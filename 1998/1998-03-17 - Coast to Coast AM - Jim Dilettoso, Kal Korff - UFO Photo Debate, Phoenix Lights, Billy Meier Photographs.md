@@ -1637,7 +1637,10 @@ You lied when you said
 Whatever, Jim. Why don't you? Why don't you go ahead?
 
 [02:06:59] Jim Dilettoso:  
-You said that Tony Ortega's story alleged that I had swindled people out of millions of dollars, including Geordie Hormel, and you knew that when you wrote it, Jim. Why don't you stand by my story that came out days later? Let me continue here. To outright swindling Geordie Hormel to the tune of several million dollars, the reporter also proves, according to recent court records, no such thing in the story or exists in fact or in truth, Dilettoso and Village Labs have been running a scam all these years. There are no court records to any such thing, and you know it. And it is not in the story. If there are such court records, Kal, by all means, quote them now.
+You said that Tony Ortega's story alleged that I had swindled people out of millions of dollars, including Geordie Hormel, and you knew that when you wrote it, Jim. Why don't you stand by my story that came out days later? Let me continue here. To outright swindling Geordie Hormel to the tune of several million dollars, the reporter also proves, according to recent court records, no such thing in the story or exists in fact or in truth, Dilettoso and Village Labs have been running a scam all these years. There are no court records to any such thing, and you know it. And it is not in the story.
+
+[02:07:42] Art Bell:  
+If there are such court records, Kal, by all means, quote them now.
 
 [02:07:49] Kal Korff:  
 Art, do you think that I have court records here when I don't even have copies of my emails? Why don't Jim? Why doesn't Jim quote?
