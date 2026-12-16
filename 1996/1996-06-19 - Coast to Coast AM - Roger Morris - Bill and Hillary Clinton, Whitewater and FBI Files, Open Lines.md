@@ -1786,7 +1786,7 @@ Well, hello, Art.
 Hello.
 
 [02:04:05] Caller 27 (Dale):  
-Hi, my name's Dale. I'm Bradenton, Florida.
+Hi, my name's Dale. I'm in Bradenton, Florida.
 
 [02:04:08] Art Bell:  
 Yes, sir.
