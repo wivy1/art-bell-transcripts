@@ -629,10 +629,10 @@ Okay, well, you would in a mausoleum, right? And what does he say? And then what
 Roger, I don't know if there is
 
 [00:34:14] Brendan Cook:  
-No.
+No. Yeah, I don't think Roger says anything in this.
 
 [00:34:14] Barbara McBeath:  
-Yeah, I don't think Roger says anything in this. Roger, what had happened was Roger had his flashlight, and he says and was taking pictures with a flash, and he says, " I hope our lights don't bother you." And this voice responded.
+Roger, what had happened was Roger had his flashlight, and he says and was taking pictures with a flash, and he says, " I hope our lights don't bother you." And this voice responded.
 
 [00:34:32] Art Bell:  
 And what we're going to hear is the response, right?
