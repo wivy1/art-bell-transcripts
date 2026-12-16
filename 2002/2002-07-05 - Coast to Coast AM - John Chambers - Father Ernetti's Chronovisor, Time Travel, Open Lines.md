@@ -324,7 +324,7 @@ Ernetti does describe did describe to Brune, and we we have it in our book way b
 Is it also true that he claimed to have recovered the original text of the Ten Commandments given to Moses? I mean, you can imagine this, this Kodak moment, you know, when Moses is holding the still smoldering tablets with the Ten Commandments on them. Is that essentially what they claimed?
 
 [00:49:20] John Chambers:  
-Well, I think that's in Peter's book. We didn't we didn't we didn't put that. Sometimes when things seemed a bit improbable, we didn't put them in. That maybe we should have. Of course, there is so much to say about it. That's the thing. I think I did hear that, but that's not anything Ernetti dwells on. Mostly, he talks about. Also, he talks about the crucifixion. He talks about this this play that we don't have anymore. And the bank robbery.
+Well, I think that's in Peter's book. We didn't we didn't we didn't put that in. Sometimes when things seemed a bit improbable, we didn't put them in. That maybe we should have. Of course, there is so much to say about it. That's the thing. I think I did hear that, but that's not anything Ernetti dwells on. Mostly, he talks about. Also, he talks about the crucifixion. He talks about this this play that we don't have anymore. And the bank robbery.
 
 [00:49:49] Art Bell:  
 The the he
