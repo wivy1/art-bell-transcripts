@@ -682,7 +682,7 @@ Yes, I have a strange habit of actually being able to predict before I even see 
 Okay.
 
 [00:42:30] Caller 14 (Robert):  
-Like the X Files, I heard about the X Files. There's going to be a show made from the FBI X archives, and they're going to make a you know X Files out of it to watch out some of their files. And then that became popular, and I knew it was going to be popular.
+Like the X-Files, I heard about the X-Files. There's going to be a show made from the FBI X archives, and they're going to make a you know X Files out of it to watch out some of their files. And then that became popular, and I knew it was going to be popular.
 
 [00:42:43] Art Bell:  
 Well, that's history, buddy. And I wish we had it recorded, but we don't. So make a prediction now for 2006 that we can record and then clap for you. You know, say, " Hey, you did it."
