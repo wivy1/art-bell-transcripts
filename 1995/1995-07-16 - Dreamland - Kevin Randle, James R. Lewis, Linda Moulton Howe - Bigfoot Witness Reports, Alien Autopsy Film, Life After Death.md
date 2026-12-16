@@ -1376,7 +1376,7 @@ Oh, okay. So I used to work with the one of the people who founded one of the wi
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?
 
 [01:38:04] James R. Lewis:  
-Well, I mean, I, I, I practiced it as when I- when I would attend the gatherings, I would participate in same way one would participate in a church service, although, although Wiccans may or may not like that comparison.
+Well, I mean, I, I, I practiced it as when I- when I would attend the gatherings, I would participate in it in the same way one would participate in a church service, although, although Wiccans may or may not like that comparison.
 
 [01:38:22] Art Bell:  
 So I may be dealing with a warlock here.
