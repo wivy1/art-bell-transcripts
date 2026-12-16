@@ -791,10 +791,10 @@ Oh yeah, most definitely.
 In other words, not just what we think we're hearing, but if a machine can be programmed to detect that tonal change, right? Then you have an extra validation here.
 
 [00:51:10] David John Oates:  
-Oh right, and you know you yourself have commented on this unique tonal shift that reversals have. You can hear it auditorily, particularly with infants,
+Oh right, and you know you yourself have commented on this unique tonal shift that reversals have. You can hear it auditorily.
 
 [00:51:21] Art Bell:  
-Which I love. They are my favorite.
+Particularly with infants, which I love. They are my favorite.
 
 [00:51:23] David John Oates:  
 Oh right, we actually we should do a couple of them.
