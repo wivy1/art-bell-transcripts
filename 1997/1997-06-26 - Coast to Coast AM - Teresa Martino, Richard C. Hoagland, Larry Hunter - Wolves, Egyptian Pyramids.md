@@ -1229,7 +1229,7 @@ We're going to electronically project up on two huge screens.
 Oh no!
 
 [01:33:56] Richard C. Hoagland:  
-Art Bell Studio in color live from Peru, and side by side as a split screen, we're going to be rotating our TV cameras because we're going to be, you know, filming and videoing the whole thing. Because afterwards, we're going to make a video, and for everyone who can't be in Phoenix, who would like to be in Phoenix, we'll make the video available through our show after the fact, probably a couple of weeks after the fact, if we do our homework correctly and do the editing, so you can see the whole thing in sequence as and see Art's participation and what we've laid out in the data and all the connections that we're in the process of now busily figuring out, and we've got some really neat folks in Phoenix who are finding some extraordinary connections and linkages, including satellite photography now. Strange things going on in the hinterlands around Phoenix.
+Art Bell Studio in color live from Pahrump, and side by side as a split screen, we're going to be rotating our TV cameras because we're going to be, you know, filming and videoing the whole thing. Because afterwards, we're going to make a video, and for everyone who can't be in Phoenix, who would like to be in Phoenix, we'll make the video available through our show after the fact, probably a couple of weeks after the fact, if we do our homework correctly and do the editing, so you can see the whole thing in sequence as and see Art's participation and what we've laid out in the data and all the connections that we're in the process of now busily figuring out, and we've got some really neat folks in Phoenix who are finding some extraordinary connections and linkages, including satellite photography now. Strange things going on in the hinterlands around Phoenix.
 
 [01:34:45] Art Bell:  
 Might I add, Richard? I have a very reliable report that in Las Vegas, just this last Monday, they had a large boomerang-shaped thing that was in the sky for quite some time. I've got reports from dispatchers here. It's not quite a Phoenix, but it's pretty close, Richard, over Las Vegas. I don't know if you'd heard about that or not.
@@ -1319,7 +1319,7 @@ That's true.
 All right, the audience needs to understand that you and I have been sitting on information for a couple of months now that we could not quite confirm sufficiently to go public with it. Yep. And what Larry has done is to give us bring back. As a matter of fact, he's just back from Egypt today, actually yesterday now, with the evidence that is going to allow us to go to pub go public with what you're about to hear.
 
 [01:45:50] Richard C. Hoagland:  
-So why do we bring him on and then I'll kind of go through the rest of the story? Sure. I won't do what I normally do is make everybody wait till the very very.
+So why don't we bring him on and then I'll kind of go through the rest of the story? Sure. I won't do what I normally do is make everybody wait till the very, very end.
 
 [01:45:56] Art Bell:  
 Yeah, please don't, Larry. Welcome to the program.
@@ -1697,7 +1697,7 @@ Very good. They put bars up over the entry into the secret room of which has bee
 All right, but we had information. I'm going to do this. If you're not Richard,
 
 [02:22:57] Richard C. Hoagland:  
-Well, one one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the Schor people themselves had filmed and not realized they in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
+Well, one one of the pieces of information was there was video, and in tracking through with this source, when the video was shot, what the video was shot of, it became apparent to me that the Schor people themselves had filmed and not realized they had filmed the digging in the late fall of 1996 of a shaft or a tunnel attempting to reach this so-called ISIS chamber from above.
 
 [02:23:29] Art Bell:  
 In other words, coming from digging a tunnel from the king's chamber.
