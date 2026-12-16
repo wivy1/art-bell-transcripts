@@ -297,7 +297,7 @@ Yes, she really said that. I-
 Bad grandmother.
 
 [00:20:55] Albert Taylor:  
-So with that kind of thing hanging over your head, you're not you're going to be fighting it. You're not going to want to see what's beyond the paralysis.
+So with that kind of thing hanging over your head, you're going to be fighting it. You're not going to want to see what's beyond the paralysis.
 
 [00:21:03] Art Bell:  
 That's for sure. Oh man, coming to steal your soul. Oh, and so you thought that for how long?
@@ -594,7 +594,7 @@ Kinds of things.
 Yes.
 
 [00:44:47] Albert Taylor:  
-But that's not the case. No matter if you, no matter what your spiritual beliefs are, no matter what your geographical location is, no matter what your academic level of achievement is, no matter what anything, No matter if your gender is, there's multiple patterns of the same types of things people are talking about all over the world, and not 100, but about 70 to 80 percent. Which to me, I think is quite phenomenal and needs to be definitely paid attention to because that's a pattern that implies some type of proof or at least is a beginning of indication of proof. So that's what I would look at. So they say the endorphins are flooding the brain, but then I can't explain why all these people are talking about the same thing.
+But that's not the case. No matter if you, no matter what your spiritual beliefs are, no matter what your geographical location is, no matter what your academic level of achievement is, no matter what anything, No matter if your gender is, there's multiple patterns of the same types of things people are talking about all over the world, and not 100%, but about 70 to 80%. Which to me, I think is quite phenomenal and needs to be definitely paid attention to because that's a pattern that implies some type of proof or at least is a beginning of indication of proof. So that's what I would look at. So they say the endorphins are flooding the brain, but then I can't explain why all these people are talking about the same thing.
 
 [00:45:40] Art Bell:  
 Absolutely fair. Yes, that's the scientific method. That's how you do it, all right.
@@ -969,10 +969,10 @@ Right.
 It's not an advertisement for some spirit to come along and possess you.
 
 [01:03:39] Albert Taylor:  
-Right. And it's not like getting out of your car and going into a building, and you have no awareness of what's going on
+Right. And it's not like getting out of your car and going into a building, and you have no awareness of what's going on with it.
 
 [01:03:45] Art Bell:  
-You're halfway to the moon, time isn't a factor. So boom, you're back in your body. Right. And
+Even if you're halfway to the moon, time isn't a factor. So boom, you're back in your body. Right. And
 
 [01:03:51] Albert Taylor:  
 But you still can monitor your breathing and everything, even though you're projected at a great distance.
@@ -1428,10 +1428,10 @@ When I spoke to you last time, you worked at McDonnell Douglas.
 When was that?
 
 [01:33:18] Caller 4:  
-In the '90s. When you were on the NFL show, Art pulled the tapes and recorded them. This guy is a fraud, sir.
+In the '90s. When you were on the Art Bell show, Art pulled the tapes and recorded them. This guy is a fraud.
 
 [01:33:24] Art Bell:  
-You're wrong about that. You're absolutely wrong. Yes, you are wrong.
+Sir, you're wrong about that. You're absolutely wrong. Yes, you are wrong.
 
 [01:33:28] Caller 4:  
 I spoke to this guy personally.
@@ -1989,13 +1989,13 @@ And it happens a lot. It makes a lot of sense. And you can, and that's great tha
 All right, west of the Rockies, you're on the air with Dr. Taylor. Hello, hello, hello. Oh, I didn't push the button. Sorry. Now I have west of the Rockies. You're on the air now.
 
 [01:58:50] Caller 12:  
-Hello, hello.
+Hello?
 
 [01:58:50] Art Bell:  
-Yes.
+Hello?
 
 [01:58:51] Caller 12:  
-Okay. Actually, I have a three question.
+Yes. Okay. Actually, I have three questions.
 
 [01:58:55] Albert Taylor:  
 Mm-hmm.
@@ -2423,7 +2423,7 @@ Okay.
 What do you mean you don't do it anymore?
 
 [02:23:38] Albert Taylor:  
-I shared with you a couple shows back, maybe even four or five shows back. We've done so many now that I saw some things in the future regarding the disintegration of my private life, my family life, and some a bunch of other things, and it really devastated me. And as and I did my best to try to stop these things from manifesting. I mean, I really did, and they still did, and it was very devastating. It was a dramatic for me back in 1996, and that's why I give only give a couple warnings on this. One of them is that you can dabble with time travel if you want, but be advised that if you do travel into the future, you may not see what's happening around the world, like Dannion Brinkley did with Chernobyl. You may see what's happening a meltdown in your own particular path, and you're gonna. And because a lot of things must happen, some I mean, we have free will; we can change some things, but some things must transpire, and you may have to live with it and just deal with it until it's over. So,
+I shared with you a couple shows back, maybe even four or five shows back. We've done so many now that I saw some things in the future regarding the disintegration of my private life, my family life, and some a bunch of other things, and it really devastated me. And as and I did my best to try to stop these things from manifesting. I mean, I really did, and they still did, and it was very devastating. It was a dramatic for me back in 1996, and that's why I only give a couple warnings on this. One of them is that you can dabble with time travel if you want, but be advised that if you do travel into the future, you may not see what's happening around the world, like Dannion Brinkley did with Chernobyl. You may see what's happening a meltdown in your own particular path, and you're gonna. And because a lot of things must happen, some I mean, we have free will; we can change some things, but some things must transpire, and you may have to live with it and just deal with it until it's over. So,
 
 [02:24:40] Art Bell:  
 If I journey to the center of the mind, you might not come back.
@@ -2681,10 +2681,10 @@ No, I wouldn't. I wouldn't pick that out as my first travel destination. No way.
 Well, according to Greek mythology, that's the realm of the Lord Hades. So I don't know.
 
 [02:39:20] Caller 21:  
-I had contact with her, so I'm kind of wondering if that's who my cat see when I'm sitting there having a few highballs at night, and I look up and she's looking at something. He kind of sticks you out. It does, doesn't it?
+I had contact with her, so I'm kind of wondering if that's who my cat see when I'm sitting there having a few highballs at night, and I look up and she's looking at something. It kind of spooks you out.
 
 [02:39:32] Art Bell:  
-All right, caller. Thank you very much, Albert. We're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out of body travel. It's you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes. Yeah. All at that number. Yes. Or obviously, you can go to your website and order through there. You can go to Hum. Probably get it there. We've got a link, I think, to Amazon from our website. Yes. So, just go to my website tonight's guest info and Albert Taylor, and then over you go and you get it. And before you know it, you'll be flying. Albert, as always, what a blast!
+It does, doesn't it? All right, caller, thank you very much. Albert, we're woefully short on time now, so let's see. Soul Traveler available now. It's really the 101 on astral travel, out of body travel. It's you can get it by calling 877-728-2736. In fact, you can get an autographed copy. You can get videotapes and you can get audiotapes. Yeah. All at that number. Yes. Or obviously, you can go to your website and order through there. You can go to Hum. Probably get it there. We've got a link, I think, to Amazon from our website. Yes. So, just go to my website tonight's guest info and Albert Taylor, and then over you go and you get it. And before you know it, you'll be flying. Albert, as always, what a blast!
 
 [02:40:16] Albert Taylor:  
 It's been great, Art.
