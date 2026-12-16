@@ -627,10 +627,10 @@ Well, I would have, you know, certainly told you not to go because I think you'r
 I appreciate it, sir. Thank you. Take care. East of the Rockies, you're on the air. Hi.
 
 [00:43:31] Caller 7:  
-Hi, Art. Did you get the answer to the two plus two doesn't equal four little word problem?
+Hi, Art. Did you get the answer to the "2 + 2 doesn't equal 4" little word problem?
 
 [00:43:36] Art Bell:  
-Well, no. He ran me through the hoops there, and I was unable to discern from his story how that meant two plus two does not equal four every day of the week.
+Well, no. He ran me through the hoops there, and I was unable to discern from his story how that meant 2 + 2 does not equal 4 every day of the week.
 
 [00:43:46] Caller 7:  
 Well, he was misstating in a way that's meant to mislead. Of course, the $3 he gave him back would have made the $27 that it costed him $30. The $2 that he kept would have made it cost the $25 it really should have cost. And that's an old trick, Art.
@@ -831,7 +831,7 @@ Two brief things earlier about the pizza boy with his little mind trick that he 
 Oh yeah.
 
 [00:51:15] Caller 9 (Stephen):  
-I wouldn't bring it up except for I see this all the time, and what it is is simply a trick of resetting the context on a person, where the idea to draw you into the storyline or some aspect of it.
+I wouldn't bring it up except for I see this all the time, and what it is is simply a trick of resetting the context on a person, where the idea is to draw you into the storyline or some aspect of it.
 
 [00:51:26] Art Bell:  
 Right, that's right.
