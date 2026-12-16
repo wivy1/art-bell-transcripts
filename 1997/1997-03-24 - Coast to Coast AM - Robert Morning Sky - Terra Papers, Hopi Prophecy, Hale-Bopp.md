@@ -2211,14 +2211,17 @@ Hole.
 [03:10:36] Unknown Speaker 15:  
 Mel's Hole.
 
-[03:10:36] Caller 34 (Wayne):  
-What
-
 [03:10:38] Art Bell:  
-Station do you listen to? Art Bell. No, that's the program. What station do you listen
+What station do you listen to?
+
+[03:10:40] Caller 34 (Wayne):  
+Art Bell.
+
+[03:10:41] Art Bell:  
+No, that's the program. What station do you listen to?
 
 [03:10:44] Caller 34 (Wayne):  
-To? It's something like KABC. K O K O H K O G K K O H. Yeah. That's Reno. Yes, Reno. Right. Okay.
+It's something like KABC. K O K O H K O G K K O H. Yeah. That's Reno. Yes, Reno. Right. Okay.
 
 [03:11:05] Art Bell:  
 See, you could do it. But anyway, what about Mel's Hole?
