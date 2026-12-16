@@ -1141,7 +1141,7 @@ Okay, back to your book, psychic, Physics of the Impossible. Just one more momen
 Sure.
 
 [01:45:36] Art Bell:  
-As a theoretical physicist, if what happened to me happened to you? How would that affect you?
+As a theoretical physicist, if what happened to me happened to you, how would that affect you?
 
 [01:45:50] Michio Kaku:  
 Well, first, I guess I would be kind of shaken because, of course, you know we're only human. Then later, I would, I guess, put on my physicist hat and say, well, maybe it was a coincidence, you know, maybe not, you know, synchronicity, maybe accidentality, you know, who knows?
