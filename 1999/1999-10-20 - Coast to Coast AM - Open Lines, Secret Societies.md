@@ -2603,7 +2603,13 @@ We had a water heater that blew up in our laundry room, and it was the most viol
 Yeah, see, that's even worse. Yeah. You just don't ever feel the same about things, do you?
 
 [01:57:58] Caller 20 (Terry):  
-No, you don't. I mean, they green-tagged our building, and two buildings down got a red tag. It was demolished. So you just, you know, something's watching out. You hope. Something must be watching over us, sir. Yes, sir.
+No, you don't. I mean, they green-tagged our building, and two buildings down got a red tag. It was demolished. So you just, you know, something's watching out. You hope.
+
+[01:58:10] Art Bell:  
+Something must be watching over us, sir.
+
+[01:58:12] Caller 20 (Terry):  
+Yes, sir.
 
 [01:58:12] Art Bell:  
 Thank you very much.
