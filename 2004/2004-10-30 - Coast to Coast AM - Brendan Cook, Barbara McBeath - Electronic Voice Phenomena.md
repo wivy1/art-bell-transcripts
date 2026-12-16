@@ -1117,10 +1117,10 @@ So I mean, it's just such a weird context of this woman asking me, " Am I alone?
 [01:11:38] Art Bell:  
 Here it is.
 
-[01:11:48] Unknown Speaker 1:  
+[01:11:48] Unknown Speaker 1 (recording):  
 Are you alone?
 
-[01:11:50] Brendan Cook:  
+[01:11:50] Brendan Cook (recording):  
 It's acting weird.
 
 [01:11:52] Art Bell:  
@@ -1138,13 +1138,13 @@ Not my voice, and it's not Jenny's voice, and we were the only two females in th
 [01:12:53] Art Bell:  
 All right, listen closely one more time, folks. Here it is. Now listen closely. The " Are you alone?" Part is coming out of nowhere.
 
-[01:13:13] Unknown Speaker 1:  
+[01:13:13] Unknown Speaker 1 (recording):  
 Are you alone?
 
-[01:13:14] Brendan Cook:  
+[01:13:14] Brendan Cook (recording):  
 Acting weird.
 
-[01:13:15] Unknown Speaker 1:  
+[01:13:15] Unknown Speaker 1 (recording):  
 Are you alone? Are you alone?
 
 [01:13:16] Art Bell:  
@@ -1270,16 +1270,16 @@ And then you're going to hear a child say, " Help me!"
 [01:22:37] Art Bell:  
 Oh, really? Here we go.
 
-[01:22:41] Barbara McBeath:  
+[01:22:41] Barbara McBeath (recording):  
 Is there someone here? Will you make your presence known to us?
 
-[01:22:45] Unknown Speaker 1:  
+[01:22:45] Unknown Speaker 1 (recording):  
 Help me!
 
 [01:22:48] Art Bell:  
 Oh God!
 
-[01:22:49] Unknown Speaker 1:  
+[01:22:49] Unknown Speaker 1 (recording):  
 Help me!
 
 [01:22:51] Art Bell:  
@@ -1288,7 +1288,7 @@ Oh, jeez! All right, that goes down already as one of the worst. That's definite
 [01:23:13] Brendan Cook:  
 I mean, for me, you really can. It's. I mean, listening to it is self-explanatory. I mean, whether you know really whether you believe it says help me or not, because you know we realize a lot of these voices are subjective, and that by us saying what we think it's saying, then people are going to go, oh, that's what it says. But I mean, especially with that voice, just listening to the tone and the emotion in it, whether you believe it's saying help me or not, it's just not a good voice, and you can tell that it's not happy, and it does sound confused. Here it is again.
 
-[01:23:48] Barbara McBeath:  
+[01:23:48] Barbara McBeath (recording):  
 Is there someone here? Will you make your presence known to us?
 
 [01:24:00] Art Bell:  
@@ -1677,7 +1677,7 @@ All right. Now, this one, this was also recorded in Deer Lodge Prison. This was 
 [01:54:32] Art Bell:  
 Ah, oh, here we go.
 
-[01:54:34] Barry:  
+[01:54:34] Barry (recording):  
 Is anybody
 
 [01:54:53] Art Bell:  
@@ -1869,10 +1869,10 @@ And Brendan responds that he still got it because he makes backups of all of the
 [02:04:55] Art Bell:  
 All right. Here we go.
 
-[02:04:56] Brendan Cook:  
+[02:04:56] Brendan Cook (recording):  
 I still got it. I make backups of all of them?
 
-[02:05:02] Unknown Speaker 1:  
+[02:05:02] Unknown Speaker 1 (recording):  
 I have to go now. I have to go now. I have to go now.
 
 [02:05:14] Art Bell:  
@@ -1884,7 +1884,7 @@ That's correct. I really don't think that they have a concept of time. I mean, a
 [02:06:22] Art Bell:  
 All right. Here it is. Here it is again, folks.
 
-[02:06:24] Brendan Cook:  
+[02:06:24] Brendan Cook (recording):  
 I still got it. I make backups of all of them.
 
 [02:06:42] Art Bell:  
@@ -2010,19 +2010,19 @@ This next one, it was, this one was taped pretty close to the screaming one. The
 [02:16:33] Art Bell:  
 Oh, God! Here we go.
 
-[02:16:35] Unknown Speaker 1:  
+[02:16:35] Unknown Speaker 1 (recording):  
 We also know that they were shipping bodies off to medical schools to use as cadavers. Yeah.
 
 [02:16:44] Art Bell:  
 I heard it.
 
-[02:16:48] Unknown Speaker 1:  
+[02:16:48] Unknown Speaker 1 (recording):  
 Yeah. Yeah. Yeah.
 
 [02:16:52] Art Bell:  
 They've really outdone themselves on these. Here you go again.
 
-[02:16:55] Unknown Speaker 1:  
+[02:16:55] Unknown Speaker 1 (recording):  
 We also know that they were shipping bodies off to medical schools to use as cadavers. Yeah. Yeah. Yeah.
 
 [02:17:11] Art Bell:  
@@ -2127,7 +2127,7 @@ Because of activity taking place in this house. The lady that lives there-it was
 [02:22:54] Brendan Cook:  
 And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it. All right, let's play this. Here we go.
 
-[02:23:15] Unknown Speaker 1:  
+[02:23:15] Unknown Speaker 1 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had nightmares.
 
 [02:23:33] Art Bell:  
@@ -2139,7 +2139,7 @@ Yes.
 [02:23:40] Art Bell:  
 Go to bed. Now everybody, listen again. Now that I've told you, see if that's what you hear.
 
-[02:23:45] Unknown Speaker 1:  
+[02:23:45] Unknown Speaker 1 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had
 
 [02:24:01] Art Bell:  
