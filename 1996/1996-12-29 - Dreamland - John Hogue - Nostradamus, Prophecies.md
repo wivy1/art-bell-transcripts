@@ -220,7 +220,7 @@ Well, it's good to know. Rather than, in my opinion, my experience, it's better 
 [00:35:21] Art Bell:  
 Yeah, but let me be the devil's advocate for a moment and say, ignorance. Okay, fine.
 
-[00:35:26] John Hogue:  
+[00:35:26] Art Bell:  
 You want to say I'm ignorant because I don't want to know? Fine.
 
 [00:35:29] Art Bell:  
