@@ -167,7 +167,7 @@ Yeah, yeah, and they last for a long time. But there were also flashes ahead, an
 Now, I have no idea what to attribute this predictive capability to. I don't have the slightest idea, but we are creatures like the ones that run around before earthquakes. You know, the little four legged ones. Electromagnetic. Yeah, we're creatures too. Electrom. That's right. Coming back to that again. I've got something I want you to hear. So just take a listen to this. This was on my show, February 12th of 2001. In other words, well, what the hell's today? Let's see. Today is going into March first. And springtime approaches. So this wasn't right on the money, but this was as close you're going to want to get. This is a caller to my show. This is why we took predictions on the air only. It was a caller to my show, 2/12 of '01. Listen to this. On West of the Rockies, you're on the air.
 
 [00:13:01] Caller 1 (Reba):  
-Hello. Yeah. Hi, Art. Hi. This is Reba calling from Caldwell.
+Hello. Yeah. Hi, Art. Hi. This is Reba calling from Colville.
 
 [00:13:04] Art Bell:  
 Hello, Reba.
@@ -179,10 +179,10 @@ And I'm calling because my prediction is something that I've seen for the last s
 Wow. Anything that would be in the Seattle area and would affect the entire West. Well, I don't know how much of Seattle would be left.
 
 [00:13:35] Caller 1 (Reba):  
-I don't know either, but it's very alarming, and that's why I moved all the way to Caldwell.
+I don't know either, but it's very alarming, and that's why I moved all the way to Colville.
 
 [00:13:40] Art Bell:  
-Caldwell, huh?
+Colville, huh?
 
 [00:13:41] Caller 1 (Reba):  
 Yep.
