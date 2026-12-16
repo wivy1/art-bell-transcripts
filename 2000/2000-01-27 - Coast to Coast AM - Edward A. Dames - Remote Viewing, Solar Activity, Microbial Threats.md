@@ -77,7 +77,13 @@ And I was one to add one. That's what.
 That listen, I'm in Nevada.
 
 [00:16:02] Caller 1 (Travis):  
-Okay. Where are you again? I'm calling from east of St. Louis, about two hours.
+Okay.
+
+[00:16:02] Art Bell:  
+Where are you again?
+
+[00:16:03] Caller 1 (Travis):  
+I'm calling from east of St. Louis, about two hours.
 
 [00:16:07] Art Bell:  
 Oh, you're that close to St. Louis, and you're taking you're taking Tennessee. Absolutely. Huh.
