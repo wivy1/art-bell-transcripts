@@ -881,7 +881,7 @@ And I think that's you know there's a.
 And how close do you think we are to that?
 
 [01:12:16] James Gardner:  
-I think we're very close. I think that's probably the step that will be tested first. I think we'll find that we will do that before we find SETI signals. Is my guess, and I think that could occur within 50 to 100 years, and maybe even sooner than that.
+I think we're very close. I think that's probably the step that will be tested first. I think we'll find that we will do that before we find SETI signals, is my guess. And I think that could occur within 50 to 100 years, and maybe even sooner than that.
 
 [01:12:34] Art Bell:  
 Maybe.
@@ -971,13 +971,10 @@ I have. I've done some thinking about that, and you know, there is a there's a n
 Yes.
 
 [01:17:53] James Gardner:  
-That you know that the creatures of Australia tend to look a lot like creatures of Europe or North America, even though they are from very different lineages, very different origins. But that there's only so many ecological niches to be occupied, and nature tends to use the same solutions over and over again. That would suggest that
-
-[01:18:18] Art Bell:  
-They would look like us,
+That you know that the creatures of Australia tend to look a lot like creatures of Europe or North America, even though they are from very different lineages, very different origins. But that there's only so many ecological niches to be occupied, and nature tends to use the same solutions over and over again. That would suggest that they would look something like us.
 
 [01:18:19] James Gardner:  
-Look something like us. Now, I think a lot of that depends on your assumption about at what level of evolution they are. If they're considerably ahead of us, life might have migrated. At least the most intelligent aspects of it might have migrated to a software environment. They might be what computer scientists call infomorphs.
+Now, I think a lot of that depends on your assumption about at what level of evolution they are. If they're considerably ahead of us, life might have migrated. At least the most intelligent aspects of it might have migrated to a software environment. They might be what computer scientists call infomorphs.
 
 [01:18:47] Art Bell:  
 Yeah,
