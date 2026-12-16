@@ -2758,7 +2758,7 @@ Your money, and it's an absolute rule you can't opt out of that your money goes 
 You can't opt out of that, but you might not get your paycheck on time.
 
 [02:16:38] Art Bell:  
-Okay. Well, you can opt out of it then.
+Okay. Well, you can't opt out of it then.
 
 [02:16:40] Caller 38 (Matt):  
 Yeah, you can opt out of it. You can, but they prefer you to have direct deposit, or they will give you if you don't have a bank account. They will provide you with a card, like a debit card, your whole paycheck goes to that. You can go to an ATM and withdraw all your money.
