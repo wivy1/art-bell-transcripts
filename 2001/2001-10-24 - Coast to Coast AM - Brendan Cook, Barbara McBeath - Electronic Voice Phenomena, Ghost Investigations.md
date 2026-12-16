@@ -266,10 +266,10 @@ Yes, sir.
 Which is almost what we need to look more to and forget about all this. What's going on Earth and start looking more out in space? Yeah, we're. Yeah, we're. What's going on?
 
 [00:13:25] Art Bell:  
-The people in the middle are all consumed with the business of life, and they are. There is
+The people in the middle are all consumed with the business of life, and they are...
 
 [00:13:30] Caller 2 (Chris):  
-Spiritual part to life that we don't even see.
+There is such a spiritual part to life that we don't even see.
 
 [00:13:32] Art Bell:  
 They hardly have time for this, and I really believe that's why.
