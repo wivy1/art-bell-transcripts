@@ -57,9 +57,9 @@ Last summer, United States Representative Steve Schiff of New Mexico, who is a R
 
 When Representative Schiff did not receive an adequate response, he went to the General Accounting Office, which is the congressional investigative arm in our government, and he asked the GAO to put pressure on the Pentagon for answers.
 
-On January 12th of this year, this month, Representative Schiff was quoted in the Dallas newspaper as saying that the Dallas news, Dallas Texas newspaper, as saying that both he and the GAO are frustrated by the Pentagon, and this was the quote in the news story: stonewalling, the refusal since June of 1993 to provide any information about the alleged Roswell crash.
+On January 12th of this year, this month, Representative Schiff was quoted in the Dallas newspaper as saying that the Dallas news, Dallas Texas newspaper, as saying that both he and the GAO are frustrated by the Pentagon's (and this was the quote in the news story) "stonewalling," the refusal since June of 1993 to provide any information about the alleged Roswell crash.
 
-Representative Schiff says that he does not know what crash, but and this is a quote from the news article: issue is whether the government of the United States has been forthright with the American people. Unquote, and if not, why not?
+Representative Schiff says that he does not know what crashed, but (and this is a quote from the news article), "The issue is whether the government of the United States has been forthright with the American people." Unquote, and if not, why not?
 
 [00:07:38] Art Bell:  
 Linda, I don't know whether you knew it or not, but that made the front page of the Albuquerque newspaper.
