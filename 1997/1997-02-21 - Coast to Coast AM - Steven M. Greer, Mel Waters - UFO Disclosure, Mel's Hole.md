@@ -2365,7 +2365,13 @@ Well, I've never heard of anything deeper than this.
 You know, I thought maybe this would be like Guinness World Book of Records type type hole here, and as the as far as you know, things I thought it would be like could have been like an old mine.
 
 [02:24:55] Art Bell:  
-Well, now here's a couple things to think about. I've heard as you go down into the earth, Mel, that it gets hotter. Ooh, right. So you would think that your fishing line with a weight on it at some point would melt or you know something. But but there's still weight on it, huh?
+Well, now here's a couple things to think about. I've heard as you go down into the earth, Mel, that it gets hotter.
+
+[02:25:01] Mel Waters:  
+Ooh.
+
+[02:25:01] Art Bell:  
+Right. So you would think that your fishing line with a weight on it at some point would melt or you know something. But but there's still weight on it, huh?
 
 [02:25:12] Mel Waters:  
 Yeah, yeah, yeah.
