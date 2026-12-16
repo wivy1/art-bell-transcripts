@@ -1710,7 +1710,7 @@ Which made sense to me. I went to a Jewish rabbi in the neighborhood. He said, "
 Mm-hmm.
 
 [02:31:14] Caller 15:  
-So then I started searching. I went all the way through. I went to a monastery for three and a half years, and I went to. I discovered Guruji in Europe, and then I discovered Sufi, which is a very good spiritual experience. And now I'm going to. I'm going to Peru to the Incas next week.
+So then I started searching. I went all the way through. I went to a monastery for three and a half years, and I went to. I discovered Gurdjieff in Europe, and then I discovered Subud, which is a very good spiritual experience. And now I'm going to. I'm going to Peru to the Incas next week.
 
 [02:31:30] Brad Steiger:  
 Right.
