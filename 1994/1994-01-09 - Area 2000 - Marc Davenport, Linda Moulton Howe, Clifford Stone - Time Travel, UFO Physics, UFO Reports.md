@@ -149,10 +149,10 @@ The descriptions was of entities that seemed to pop out of the ship with no open
 Coming through the walls of the ship.
 
 [00:14:23] Clifford Stone (recording):  
-Well, light as they would put a flash bulb type flash, they were there on top of the ship or coming up behind the ship when they could see a
+Well, light as they would put a flash bulb type flash, they were there on top of the ship or coming up behind the ship when they couldn't see.
 
 [00:14:33] Linda Moulton Howe (recording):  
-Flash of light and then a being would be there.
+A flash of light and then a being would be there.
 
 [00:14:35] Clifford Stone (recording):  
 Right.
