@@ -2204,7 +2204,13 @@ I know. I've been clicked on that now for about a minute and a half. Okay. We're
 Uh-huh.
 
 [01:46:22] Art Bell:  
-I'm afraid. All right. You know what? I've got it. Bless your heart, honey. Thank you. My wife just brought it to me. It didn't arrive; hadn't even been opened yet. I'm going to open it up right now. Voila, a CD. So after we come back from, it's a 36-second clip. And after we come back from the break, I'll be able to play this for everybody. So they did get it here.
+I'm afraid. All right. You know what? I've got it. Bless your heart, honey. Thank you. My wife just brought it to me.
+
+[01:46:30] James Gilliland:  
+It did arrive.
+
+[01:46:30] Art Bell:  
+It hasn't even been opened yet. I'm going to open it up right now. Voila, a CD. So after we come back from, it's a 36-second clip. And after we come back from the break, I'll be able to play this for everybody. So they did get it here.
 
 [01:46:46] James Gilliland:  
 All right.
