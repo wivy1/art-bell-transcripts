@@ -476,7 +476,7 @@ And there's a lot of that going around. But consider, we were at war. We were at
 Yes, and they now virtually hold the keys to the space station. They're the only ones who can get us up there.
 
 [00:54:27] Neil deGrasse Tyson:  
-They're the only one. And I used to say that we hitch a ride with them, but in fact, no, we're paying tens of millions of dollars per seat just to get to the space station. So it leads you to wonder: Do we need to be at war in order to stimulate a moving frontier in space? Because there is no question that that's what stimulated it the first time. And I joke about this. I imagine visiting China and going visiting the head of China and whispering in his ear and saying, "I just want you to leak a memo. That'd be true. Just leak a memo that says you want to put military bases on Mars." And then we would design, fund, build a spacecraft and launch it. We'd be on Mars in ten months.
+They're the only one. And I used to say that we hitch a ride with them, but in fact, no, we're paying tens of millions of dollars per seat just to get to the space station. So it leads you to wonder: Do we need to be at war in order to stimulate a moving frontier in space? Because there is no question that that's what stimulated it the first time. And I joke about this. I imagine visiting China and going visiting the head of China and whispering in his ear and saying, "I just want you to leak a memo. It doesn't have to be true. Just leak a memo that says you want to put military bases on Mars." And then we would design, fund, build a spacecraft and launch it. We'd be on Mars in ten months.
 
 [00:55:10] Art Bell:  
 Wonderful.
