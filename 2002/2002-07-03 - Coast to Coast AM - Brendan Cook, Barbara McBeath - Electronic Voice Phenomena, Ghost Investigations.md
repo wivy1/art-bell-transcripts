@@ -2090,7 +2090,7 @@ Caller,
 I still got same thing.
 
 [02:03:16] Art Bell:  
-Don't hear friend. Yeah, I don't either. But but but I appreciate the call.
+Don't hear friend. Yeah, I don't either. But I appreciate the call.
 
 [02:03:19] Caller 13:  
 Thank you. Okay. Also, I do have a question. How would a person get into something like this?
