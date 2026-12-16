@@ -919,7 +919,7 @@ Grandfather paradox.
 Disappear.
 
 [01:24:39] Fred Alan Wolf:  
-How do you do that? How do you do that? Well, this guy David Deutsch came up with the solution that was so ingenious, and he published it, by the way, in several- first in the Physics Review, which is a prestigious journal, and he also published it in Scientific American. And if you, by the way, all these references are in my latest book.
+How do you do that? How do you do that? Well, this guy David Deutsch came up with the solution that was so ingenious, and he published it, by the way, in several- first in the Physical Review, which is a prestigious journal, and he also published it in Scientific American. And if you, by the way, all these references are in my latest book.
 
 [01:24:58] Art Bell:  
 Okay.
