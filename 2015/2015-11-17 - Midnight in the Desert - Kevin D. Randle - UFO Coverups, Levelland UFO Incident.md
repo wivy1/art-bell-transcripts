@@ -1249,7 +1249,7 @@ Sure.
 If something-
 
 [02:01:15] Kevin D. Randle:  
-Get your phone out and take a picture.
+Get your phone out and take a picture of it.
 
 [02:01:17] Art Bell:  
 No, I like it.
