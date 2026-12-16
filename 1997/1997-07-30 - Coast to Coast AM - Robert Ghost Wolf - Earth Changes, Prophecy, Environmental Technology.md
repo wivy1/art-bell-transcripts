@@ -900,7 +900,7 @@ Sounds like what the Hopi say. The Hopi say that that which we do not take care 
 West of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello. Oh, I didn't push the button. I got to push the button first. There you are, west of the Rockies. Now you're on the air with Robert Ghost Wolf.
 
 [02:43:21] Caller 4:  
-Yes, sir. I am calling from just north of you. I'm calling from Rio, Nevada. I'd like to remain anonymous. I have the answers for what you seek. If you notice on the prophecy rock, the sign on the prophecy rock, you have two signs: it's a plus sign and a zero sign. The Native Americans knew that sign, and it's in their culture in every major tribe from one coast to the other.
+Yes, sir. I am calling from just north of you. I'm calling from Reno, Nevada. I'd like to remain anonymous. I have the answers for what you seek. If you notice on the prophecy rock, the sign on the prophecy rock, you have two signs: it's a plus sign and a zero sign. The Native Americans knew that sign, and it's in their culture in every major tribe from one coast to the other.
 
 [02:43:49] Art Bell:  
 What prophecy rock are you referring to? I'm sorry,
