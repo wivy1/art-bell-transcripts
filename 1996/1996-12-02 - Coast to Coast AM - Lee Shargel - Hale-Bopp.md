@@ -520,19 +520,16 @@ Exactly. But something is there. We all know that something's there. We're alrea
 All right, west of the Rockies, you're on the air with Doctor Shargel. Hi.
 
 [00:30:04] Caller 4:  
-Oh, hello, Art. Hello. It's really a pleasure talking with you. You're the the greatest talk show host ever, as far as I
+Oh, hello, Art. Hello. It's really a pleasure talking with you. You're the the greatest talk show host ever, as far as I know.
 
 [00:30:10] Art Bell:  
-Don't know about that. Well, I
+I don't know about that.
 
 [00:30:11] Caller 4:  
-Do. Well, anyway, I have a couple questions, Doctor. First one. This is more directed to Art than to you, Doctor. Do you believe that the thing that's happening on the 5th of December in Egypt may give us an opportunity to communicate with this interstellar craft that's hanging out up there? That's
-
-[00:30:27] Unknown Speaker 2:  
-A possibility.
+Well, I do. Well, anyway, I have a couple questions, Doctor. First one. This is more directed to Art than to you, Doctor. Do you believe that the thing that's happening on the 5th of December in Egypt may give us an opportunity to communicate with this interstellar craft that's hanging out up there? That's a possibility.
 
 [00:30:28] Art Bell:  
-Surely speculative, sir. I have no idea.
+It's purely speculative, sir. I have no idea.
 
 [00:30:30] Caller 4:  
 Okay. Now you said that the communication on this thing is on the K band, and your satellite dish that you get your signals back and forth, so that you can communicate with all the different affiliates.
@@ -609,7 +606,7 @@ Sarinet is a highly classified installation in Antarctica. HAARP and Saronet wil
 [00:33:18] Art Bell:  
 Well, not if it not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people. Exactly. Things locked around here. Would
 
-[00:33:55] Unknown Speaker 3:  
+[00:33:55] Unknown Speaker 2:  
 Be
 
 [00:33:56] Caller 4:  
