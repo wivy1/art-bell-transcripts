@@ -629,7 +629,7 @@ Yeah.
 Franklin Roosevelt was still alive in 1943.
 
 [00:28:33] Art Bell:  
-That's a good point. In 19, you're sure?
+That's a good point. In 1943. You're sure?
 
 [00:28:38] Mel Waters:  
 Yes, absolutely sure. Absolutely sure. It was a 1943 dime.
