@@ -1362,7 +1362,7 @@ That's coming through loud and clear, my friend.
 [01:54:10] David John Oates:  
 Okay, here's a reversal that'll send some chills down people's spines. It's one of those horrible metaphors that I never play, but this one I want to. It's extremely clear. All right. Talking about Groom Lake, Nevada.
 
-[01:54:23] Roswell News Conference (recording):  
+[01:54:23] John Haynes (recording):  
 Oh yes. My taught my daughter asked me the same question. There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or expertise in the matters. I understand there are classified things that go on there, and that's all I have to say about it.
 
 [01:54:39] David John Oates:  
@@ -1428,7 +1428,7 @@ That'll put chills down plenty of religious spines. Believe me.
 [01:57:05] David John Oates:  
 Oh yes, it will. One day I'm going to release the whole metaphoric nature of reverse speech, which quite frankly is over 70 percent of all reversals are metaphoric in content, and some of their messages are chilling. But I think the public's got enough problem dealing with reverse speech alone without bringing that one in. Let's just run that forwards and reverse the Lucifer reversal again.
 
-[01:57:30] Roswell News Conference (recording):  
+[01:57:30] John Haynes (recording):  
 There is a facility in Groom Lake, Nevada. Quite frankly, I have no knowledge or expertise in the matters. I understand there are classified things that go on there, and that's all I have to say about it.
 
 [01:57:43] David John Oates:  
