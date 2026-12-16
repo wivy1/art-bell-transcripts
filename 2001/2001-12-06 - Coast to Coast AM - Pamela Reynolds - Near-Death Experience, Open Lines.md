@@ -2276,10 +2276,10 @@ Oh,
 And it's not. But again, I can't say that's purely psychic phenomenon because there was so much information available that, and I obviously with an IQ of 160, I'm going to pay attention to that.
 
 [01:51:22] Art Bell:  
-You have an IQ of 160.
+You have an IQ of 160?
 
 [01:51:23] Pamela Reynolds:  
-60, yes. And by the way, it's my doctor would have you know that I still had that IQ after the surgical process, as well as perfect pitch. And I can tell you, if I take a Benadryl, it take or shouldn't say that a cold preparation.
+160, yes. And by the way, it's my doctor would have you know that I still had that IQ after the surgical process, as well as perfect pitch. And I can tell you, if I take a Benadryl, it take or shouldn't say that a cold preparation.
 
 [01:51:41] Art Bell:  
 You can say that. Sorry, you can say that.
@@ -2711,22 +2711,25 @@ And some of this information, then, as time goes on, is becoming more clear to y
 Exactly, exactly. It seems to pop up as I need it.
 
 [02:13:30] Caller 12 (Adam):  
-That's yeah. That was my other question: was how clear is it? It's like when you have a dream when you're awake. Immediately, you have this very vivid you know image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite. Exactly. Whereas you show you, it's sort of like you took a picture and now you're able to examine the details of the picture.
+That's yeah. That was my other question: was how clear is it? It's like when you have a dream when you're awake. Immediately, you have this very vivid you know image of what the dream was. And then as it goes, you sort of lose it. I guess this is the opposite.
+
+[02:13:42] Pamela Reynolds:  
+Exactly.
+
+[02:13:44] Caller 12 (Adam):  
+Whereas you show you, it's sort of like you took a picture and now you're able to examine the details of the picture.
 
 [02:13:48] Pamela Reynolds:  
 And it's all as if it's happening right now. It's not a memory of an event that happened ten years ago. It's an event that's ongoing.
 
-[02:13:57] Art Bell:  
-That's
-
 [02:13:58] Caller 12 (Adam):  
-Really really fascinating.
+That's really really fascinating.
 
 [02:13:59] Art Bell:  
-Yeah, it is. It is. Go ahead.
+Yeah, it is. It is. Go ahead. I'm sorry.
 
 [02:14:02] Caller 12 (Adam):  
-I'm sorry. No. Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about, and Dannion and others.
+No. Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about, and Dannion and others.
 
 [02:14:18] Art Bell:  
 Yes, it completely floored me as well as I listened. Yeah, yeah, yeah, yeah, yeah.
