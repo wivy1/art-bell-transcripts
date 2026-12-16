@@ -19,7 +19,7 @@ Doctor Mack, what about - we were talking about the way people are affected by t
 [00:02:19] John Mack:  
 Well, sometimes at first, like there was one man that was raised as a fundamentalist Christian, and initially he thought that these were demons, and the people in his community said that they were demons, and then he realized that they were something else. He wasn't quite sure what, but that it was some kind of actual beings or some kind of actual experience that was occurring in his life, and that he had a relationship with these creatures, and that this was something different than his religious training. A lot of times, when people are not familiar with the abduction syndrome, religious people will say, "Well, this, this is the work of the devil. That, that God would never appear in such strange form of humanoid beings, and they, they get labeled as embodiment of demons."
 
-But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the the phenomenon seems to me to be so, uh, reveal-, so real, and so robust, because it, it is- it kind of, um, takes precedence over people's religious experience. That may - it doesn't. It's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
+But people, there's no particular pattern of religious background associated with this, or reaction that's associated with different kinds of religious experience. Which is one of the reasons, by the way, why the the phenomenon seems to me to be so, uh, reveal-, so real, and so robust, because it, it is- it kind of, um, takes precedence over people's religious experience. In other words, it's not an expression of some kind of religious background. It has its own shape and form, which cuts across all religious backgrounds.
 
 [00:04:02] Art Bell:  
 Is there any indication with all of your research about what these beings want, or what the focus of their attention is during these abductions?
@@ -243,7 +243,7 @@ How you doing?
 [00:27:31] Caller 3 (Forest Crawford):  
 Pretty good. I've got a, a question relating to people who have experiences with aliens that are not fearful, for instance, of their experiences, or they come away with more than a traumatic rendition of that experience, and then compared to someone else who has an experience, say, with the exact kind- same kind of aliens and the same taxonomy and scenario happens, but then they're very fearful and traumatized.
 
-Basically, I'm asking for you to comment on what do you think attributes to that?
+Basically, I'm asking for you to comment on what do you think contributes to that?
 
 [00:28:06] John Mack:  
 That, I think, there- I think that psychology or psychiatry might have something to offer. In other words, I- for example, there's the last case in my book is the case of a man in his late thirties, a businessman who has what I would call a very kind of advanced state of consciousness. In other words, he's open to anything that's possible. He doesn't- he's not a- someone has to be in control. He's a person that can let in experience.
@@ -289,7 +289,7 @@ Yeah, I want to ask Dr. Mack if there's any similarities between the people that
 [00:31:33] John Mack:  
 Now, that's a very good question, and the fact that there, as far as we can tell, is not- there are- have not been any psychological characteristics found is again one of the pieces of evidence that we're dealing with something that isn't related to the personality or personal background or conflicts of the individuals.
 
-There are people that have had very disrupted, unhappy lives from- or from working-class families, but there are also cases from very wealthy families, professional families where have been very loving, intact families, as in the case of the businessman that I talked about earlier- was the chapter in, in my book. There's every type of profession represented, including psychiatrists, diplomats.
+There are people that have had very disrupted, unhappy lives from- or from working-class families, but there are also cases from very wealthy families, professional families where have been very loving, intact families, as in the case of the businessman that I talked about earlier- was the last chapter in my book. There's every type of profession represented, including psychiatrists, diplomats.
 
 [00:32:26] Art Bell:  
 All right, so it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
