@@ -176,7 +176,7 @@ Ooh, I know.
 All right, hang tight. We'll be right back from the high desert, an area near Dreamland.
 
 [00:19:37] Ross Mitchell:  
-This is Dreamland, the talk station, AM fifteen hundred KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here is Art Bell.
+This is Dreamland, the talk station, AM fifteen hundred KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here is Art Bell.
 
 [00:20:45] Art Bell:  
 Once again, here I am. That's got to be a classic, absolute classic. A Bigfoot, a photograph, and by the way, Keith is looking now through the Naples News website, and we're going to see if we can get a link to it asap. Bigfoot, all kinds of witnesses, men in black, helicopters-a real classic, Linda.
