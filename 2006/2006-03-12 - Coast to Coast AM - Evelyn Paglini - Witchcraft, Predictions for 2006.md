@@ -2174,10 +2174,10 @@ All right, I'd I'd kind of like to understand what the caller said too. How how 
 Not always. Sometimes a spirit guide was only there for a time being to assist you in a particular situation or problem. Sometimes they are there until you have gained maturity or have gone through a particular cycle or phase, and then another spirit guide will take its place.
 
 [02:02:54] Art Bell:  
-I'll be darned. Are these jobs assigned
+I'll be darned. Are these jobs assigned to people?
 
 [02:03:01] Evelyn Paglini:  
-Yes, and other times there are family members or loved ones who insist upon being the spirit guide of an individual or family member.
+Sometimes, yes. And other times there are family members or loved ones who insist upon being the spirit guide of an individual or family member.
 
 [02:03:11] Art Bell:  
 Wildcard line, you're on the air with Dr. Evelyn Paglini. Good morning.
