@@ -1654,7 +1654,7 @@ Oh yeah, I've got the deal right here.
 So do I. The World Heritage Committee. No, I've got it from the Washington Times. How about that?
 
 [01:34:54] Caller 17 (Roy):  
-Well, this is from our local paper, and it's telling about the World Heritage Committee voted. We're in Berlin, and they voted that Yellowstone that the gold mine was a threat to Yellowstone Park.
+Well, this is from our local paper, and it's telling about the World Heritage Committee voted, were in Berlin, and they voted that Yellowstone that the gold mine was a threat to Yellowstone Park.
 
 [01:35:06] Art Bell:  
 Right.
