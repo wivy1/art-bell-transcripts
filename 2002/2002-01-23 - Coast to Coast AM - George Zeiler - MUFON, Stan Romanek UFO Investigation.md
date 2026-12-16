@@ -784,7 +784,7 @@ And then along come the UFOs, and the fear was that it was the Russians. The Rus
 Okay, understandable during the height of the Cold War and the post-war years. Totally understandable, actually. But that was then, and this is now.
 
 [01:20:52] George Zeiler:  
-Well, as that evolved, aren't you have then the intelligence services start gaining power with the information that they glean. Now there's a lot of evidence to believe that there's actually been craft crashed and they've been retrieved and been reverse engineered.
+Well, as that evolved, Art, you have then the intelligence services start gaining power with the information that they glean. Now there's a lot of evidence to believe that there's actually been craft crashed and they've been retrieved and been reverse engineered.
 
 [01:21:16] Art Bell:  
 So much evidence, George, that so much secrecy that even our own congressmen and senators, elected representatives, cannot get the information. Even presidents of the U.S. that have requested information cannot get the information they seek. They cannot get the truth. The truth may be out there, but it's way out there. If a president can't get it, now maybe we'll pick up on that when we get back. We're taking a break here at the top of the hour. My guest is George A. Zeiler, who is the deputy international director and field investigator for MUFON, the big one. MUFON. I'm Art Bell, and this is Coast to Coast AM.
