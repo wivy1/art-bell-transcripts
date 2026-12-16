@@ -2096,10 +2096,10 @@ All right, here they come. Good night, Wayne.
 Okay, thank you, Art. I've had a wonderful time.
 
 [01:53:56] Art Bell:  
-Listen, I'll give you the honor. Just say good night, America. Good
+Listen, I'll give you the honor. Just say good night, America.
 
 [01:53:59] Wayne Green:  
-Night, America.
+Good night, America.
 
 [01:54:01] Art Bell:  
 That's it from from New Hampshire and from Wayne Green and from Art Bell. Good night, America. His fax number, fax folks 603-588-3205 from the high desert. Good night, America.
