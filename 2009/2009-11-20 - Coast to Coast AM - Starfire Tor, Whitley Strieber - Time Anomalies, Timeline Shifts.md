@@ -940,7 +940,7 @@ Okay?
 Sure.
 
 [02:23:25] Caller 7 (Anthony):  
-And other examples as such. I was just wondering how you pinpoint or get an idea of the locations these things may occur.
+And other examples as such. I was just wondering, how would you pinpoint or get an idea of the locations these things may occur?
 
 [02:23:37] Art Bell:  
 Oh, that's a very good question, Starfire.
