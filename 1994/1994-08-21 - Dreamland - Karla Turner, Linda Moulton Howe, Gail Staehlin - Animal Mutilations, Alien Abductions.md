@@ -1340,25 +1340,25 @@ Exactly. Fear incapacitates your ability to react rationally.
 [01:32:23] Art Bell:  
 It does. It's true. On the toll-free line, you're on the air with Doctor Turner. Good evening. No, you're not. On the wild card line, you're on the air with Doctor Turner.
 
-[01:32:30] Caller 11:  
+[01:32:30] Caller 11 (Radio Free America):  
 Hi. Radio Free America.
 
 [01:32:32] Art Bell:  
 Yes.
 
-[01:32:33] Caller 11:  
+[01:32:33] Caller 11 (Radio Free America):  
 Doctor Turner, are you familiar with the term Nephilim?
 
 [01:32:36] Karla Turner:  
 No. Yes, I am. In the works of Sitchin, and in some references to possible ancient or to ancient documents.
 
-[01:32:43] Caller 11:  
+[01:32:43] Caller 11 (Radio Free America):  
 Actually, it only happens- It's only, it's only in the Bible twice, in Genesis and in Numbers, and it refers to a, a race that was on the earth that before the flood and then after the flood, and a lot of biblical scholars believe that angels at the time before the flood of Noah had had intercourse with with women.
 
 [01:33:15] Karla Turner:  
 I'm familiar with that scenario.
 
-[01:33:17] Caller 11:  
+[01:33:17] Caller 11 (Radio Free America):  
 And what is your belief that that this is what could be happening?
 
 [01:33:25] Karla Turner:  
