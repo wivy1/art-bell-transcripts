@@ -2385,10 +2385,10 @@ Oh, so you do have stuff on your web page now.
 Oh my yes.
 
 [02:00:34] Caller 34 (Tracy):  
-Oh okay. Well, I've got a friend that I will get in contact with. All right. It's
+Oh okay. Well, I've got a friend that I will get in contact with.
 
 [02:00:37] Art Bell:  
-Www.artbell.com.
+All right, it's www.artbell.com.
 
 [02:00:39] Caller 34 (Tracy):  
 Yeah, I've got that written down. Okay,
@@ -2787,10 +2787,10 @@ Yeah. Hi. This is Phil in Downey, California.
 Hi, Phil.
 
 [02:16:38] Caller 39 (Phil):  
-I just want to make a comment about Charlie. I wonder how Charlie would have felt if his little tushy job there was taken by someone else. I don't know.
+I just want to make a comment about Charlie. I wonder how Charlie would have felt if his little tushy job there was taken by someone else.
 
 [02:16:50] Art Bell:  
-Everybody would feel the same way, probably.
+I don't know. Everybody would feel the same way, probably.
 
 [02:16:53] Caller 39 (Phil):  
 Angry. Yeah, because of of the race. Also, if you were to run a a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
