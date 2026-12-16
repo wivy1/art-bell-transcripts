@@ -418,7 +418,7 @@ I say, "Prove it. Prove it's detrimental to the national security."
 Well, I- we can sit you down and let you read all the reports we've got from our psychologists, showing that that there would be social disruption.
 
 [00:37:11] Kevin Randle:  
-I'm aware- I'm- aware that the the the Brookings Institution, for example, in 1962, did a study. They took 15 different disciplines and asked them - theologians, anthropologists, economists - what would happen if there was a confrontation between people of Earth and an alien civilization, not necessarily a face-to-face confrontation, but the fact we learned about it through radio astronomy, and and of those disciplines, 14 of them said it would be disastrous to our civilization. But isn't that also the way our civilization grows and becomes better?
+I'm aware- I'm- aware that the Brookings Institution, for example, in 1962, did a study. They took 15 different disciplines and asked them - theologians, anthropologists, economists - what would happen if there was a confrontation between people of Earth and an alien civilization, not necessarily a face-to-face confrontation, but the fact we learned about it through radio astronomy, and and of those disciplines, 14 of them said it would be disastrous to our civilization. But isn't that also the way our civilization grows and becomes better?
 
 [00:37:44] Art Bell:  
 Grows and becomes better. I guess, I guess it would be growth of a sort. Kevin, hold on just a moment. We'll come right back to you. My guest is Kevin Randle, and he is co-author of The Truth About the UFO Crash at Roswell, and directly we'll get back to him.
@@ -605,7 +605,7 @@ Not, not really. No, my undergraduate degree was in anthropology, but my area of
 
 But I know that I have seen the theories that have been presented lately about how the pyramids were constructed in Egypt, and the theories that they're being presented seem to make some sense about how, how they did it. And I know that they just uncovered not too long ago the remains of the city at the base of one of the major pyramids, that suggest that it was not the slave labor we've been led to believe, but actually a public works project, if you will.
 
-So there's, there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and, and, and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
+So there's, there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
 
 [00:49:46] Art Bell:  
 Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to, to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
@@ -1013,7 +1013,7 @@ All right. Well, I thank you. I, I, you know, that worries me a little bit, Kevi
 [01:10:09] Kevin Randle:  
 Well, my question would be, how does he relate it to the the crash at Roswell? If he if he was four or five years old, how does he know it was was related to that?
 
-The best evidence we had is that there was no flash. There was a streak of light that was seen, but the the the people who saw it were were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
+The best evidence we had is that there was no flash. There was a streak of light that was seen, but the people who saw it were all in the Roswell area, and it was a very wasn't very high in the atmosphere when it happened. Otherwise, we would have had reports like that from all over the Southwest, and we could write that off as some kind of a meteoric phenomenon or an astronomical phenomenon. So, the fact he's in Phoenix, and I just don't see how that would relate to Roswell at all.
 
 [01:10:48] Art Bell:  
 Well, I'm worried that he would make that leap of of faith, I guess.
