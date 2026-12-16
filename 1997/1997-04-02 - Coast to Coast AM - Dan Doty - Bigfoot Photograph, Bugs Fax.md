@@ -62,10 +62,10 @@ Well, for for a long time, we've heard like little stories, rumors that out in t
 Right up to the house.
 
 [00:04:21] Dan Doty:  
-Right up to the house. Right next to a car. Her and a neighbor of hers were both totally freaked out. I'm
+Right up to the house. Right next to a car. Her and a neighbor of hers were both totally freaked out.
 
 [00:04:27] Art Bell:  
-Sure.
+I'm sure.
 
 [00:04:27] Dan Doty:  
 The sheriff's department came out there. One of the deputies maybe went like three feet in the woods. Said, " All you people want to do is get on TV or something," and he wouldn't go back there and take a look.
@@ -382,10 +382,10 @@ Really?
 Yes, and basically, is you're nuts, you're crazy. On all the calls, kind of confirm that opinion after I got off the air.
 
 [00:13:21] Art Bell:  
-Well, that was a conventional way media used to react to this kind of thing, Dan. As
+Well, that was a conventional way media used to react to this kind of thing, Dan.
 
 [00:13:27] Dan Doty:  
-Far as I can tell, they still do that way.
+As far as I can tell, they still do that way.
 
 [00:13:29] Art Bell:  
 Well, some do. The smirks are becoming fewer. Anyway, so so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
@@ -430,13 +430,7 @@ Well, you may have heard early in the program there was a lady who called from A
 Oh, I heard. Wait a minute.
 
 [00:14:50] Art Bell:  
-She she was worried about going
-
-[00:14:51] Dan Doty:  
-To
-
-[00:14:51] Art Bell:  
-Sleep. She wanted.
+She she was worried about going to sleep. She wanted.
 
 [00:14:52] Dan Doty:  
 I believe she said she was a hundred miles south of it.
