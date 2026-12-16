@@ -1124,10 +1124,10 @@ Make a great sitcom.
 It would make actually a great trial because they would be required to prove something they're never going to be able to prove.
 
 [01:08:08] Peter Gersten:  
-Yeah, it's interesting, Art, because part of my I guess programming involves a trial. I wrote about it in The Ultimate Secret. Some of the things I wrote about in The Ultimate Secret, a day after I took the bar exam in Arizona, basically starting to come true. And in that story, there is a trial. Now, I don't know if I'm going to be representing Richard in the trial myself, but there is some type of trial that's in this story. So I can see myself back in the courtroom arguing. I don't know what yet, but I would guess it has something to do with sovereignty and our right of self determination. How about that?
+Yeah, it's interesting, Art, because part of my I guess programming involves a trial. I wrote about it in The Ultimate Secret. Some of the things I wrote about in The Ultimate Secret, a day after I took the bar exam in Arizona, basically starting to come true. And in that story, there is a trial. Now, I don't know if I'm going to be representing Richard in the trial myself, but there is some type of trial that's in this story. So I can see myself back in the courtroom arguing. I don't know what yet, but I would guess it has something to do with sovereignty and our right of self determination.
 
 [01:08:48] Art Bell:  
-That's pretty basic, all right.
+How about that? That's pretty basic, all right.
 
 [01:08:49] Peter Gersten:  
 Yeah, right. Any, you know,
