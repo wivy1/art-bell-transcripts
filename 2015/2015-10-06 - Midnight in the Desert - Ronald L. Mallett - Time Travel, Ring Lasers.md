@@ -361,7 +361,7 @@ There was an experiment that was done in 1971 at the Naval Observatory, U.S. Nav
 It's time travel to the past that I was interested in, and you can't do that from the special theory of relativity. So once again, the special theory of relativity says that time for a moving clock slows down, and that allows for time travel into the future, which we already have achieved, just not on a dramatic scale. Now. Time travel into the past. How does that happen? Well, Einstein's general theory of relativity does not have to do with speed. What Einstein's general theory of relativity says is that time is affected by gravity, and that's part of the key of my work because what Einstein meant by that was that the stronger gravity is, the more time slows down. That means a clock here at the surface of the Earth, where gravity is stronger, is actually ticking slower than a clock at high altitude, and that is that's important to realize that. And we actually know that that effect is real. As a matter of fact, our GPS system works because of Einstein's theory.
 
 [00:55:32] Art Bell:  
-All right. If I'm following what you're saying, would that suggest that with enough gravity, you could slow time dramatically and essentially go into the past?
+All right. If I'm following what you're saying, would that suggest that with enough gravity, you could slow time dramatically and potentially go into the past?
 
 [00:55:45] Ronald L. Mallett:  
 No, into the future.
@@ -630,7 +630,7 @@ That's very possible. The thing is, is that, and this is actually an important a
 Right.
 
 [01:31:23] Ronald L. Mallett:  
-I turn the device on today, and I leave it on for ten years. I could travel back seven years, five years, all the way back up to the point the machine was turned on, but I can't travel earlier than that because you have to realize that it's the machine that's creating.
+If I turn the device on today, and I leave it on for ten years. I could travel back seven years, five years, all the way back up to the point the machine was turned on, but I can't travel earlier than that because you have to realize that it's the machine that's creating.
 
 [01:31:40] Art Bell:  
 Oh yes.
