@@ -2703,7 +2703,7 @@ Yeah, definitely. Well, yeah, I do. I think so, and I think that a lot of that a
 [02:26:42] Art Bell:  
 Well, it's still. I'm sorry. Thank you very much for the call. I'm sorry we're out of show. It's still very troubling to hear the voices of young children, particularly young children in distress. I mean, that one you had was just over the top, guys. Really, over the top. Those those get to me like no other. Listen, as always, what a pleasure to have you on. Thank you.
 
-[02:27:03] Unknown Speaker 20:  
+[02:27:03] Barbara McBeath:  
 Well, thank you for inviting us.
 
 [02:27:04] Art Bell:  
