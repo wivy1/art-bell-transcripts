@@ -79,10 +79,10 @@ No.
 Is it
 
 [00:34:02] Art Bell:  
-DVD? No, no, no, no. Those are answers. It is not.
+DVD? No, no, no, no. Those are answers.
 
 [00:34:05] Caller 2 (Stephen):  
-Is it?
+It is not, is it?
 
 [00:34:05] Art Bell:  
 No. Present DVD technology has come quite a ways. We have what's called progressive DVD, and it's not real 1080i, but it is so damn good that when viewed on a high definition television, it's very difficult to discern from high def the real McCoy.
