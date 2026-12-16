@@ -1510,7 +1510,7 @@ Hi, it's Ted from Windsor, Ontario, Canada.
 Hi, Ted. Welcome.
 
 [01:41:53] Caller 22 (Ted):  
-Thank you. I'm predicting it's a baseball prediction, and I'm predicting that the umpire from today's Detroit and Colorado game. This will be his last season umpiring baseball. Basically, it's based on his actions that I watched on TV today, and roughly over the last week, I kept seeing some type of international sporting thing where people were arguing, and then there was a lot of media coverage on the news, and there was a bit of an investigation. And I see this. I seen this guy that was an official. He was crying later on because of what he had done. And then when I watched that game today, I has this.
+Thank you. I'm predicting it's a baseball prediction, and I'm predicting that the umpire from today's Detroit and Colorado game. This will be his last season umpiring baseball. Basically, it's based on his actions that I watched on TV today, and roughly over the last week, I kept seeing some type of international sporting thing where people were arguing, and then there was a lot of media coverage on the news, and there was a bit of an investigation. And I see this. I seen this guy that was an official. He was crying later on because of what he had done. And then when I watched that game today, I...
 
 [01:42:39] Art Bell:  
 Has this umpire been making decisions that displease you?
