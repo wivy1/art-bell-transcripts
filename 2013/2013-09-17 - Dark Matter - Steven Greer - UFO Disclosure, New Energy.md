@@ -937,7 +937,7 @@ Well, right now I'm up in Montana. It's raining.
 Okay.
 
 [02:43:45] Caller 3 (Greg):  
-And first off, I'd like to say welcome back from everybody at BellGab MV Bateman and Saucy Rossy. I think he did some videos for you.
+And first off, I'd like to say welcome back from everybody at BellGab, MV, Bateman, and Saucy Rossy. I think he did some videos for you.
 
 [02:43:56] Art Bell:  
 BellGab, indeed. Saucy Rossy, yes, yes, and oh, and boy, are some of them really good too. Did you see the last? Did you see the last one he did?
