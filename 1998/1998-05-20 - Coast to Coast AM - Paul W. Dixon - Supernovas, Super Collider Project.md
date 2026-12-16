@@ -244,67 +244,67 @@ Ah, okie dokie.
 [00:26:26] Art Bell:  
 Thank you very much. Going to hell, going straight to hell, not passing go. Yes, indeed. No, I wouldn't go down. No, of course I wouldn't go down. And by the way, while we're on the subject of holes, I've got a new article here. I can find it. Here it is. Local geologist finds deep hole. The mines closed in 1986. In 1990, three teens were found dead in the main corridor. Then nothing. We had been hoping for an opportunity to explore the old cavern for several years," said Dr. Glenn Quanstrom, professor of geology at Creekside Community College, wherever that is. But regional authorities were skittish, considering the history of the place. The history includes several sudden cave-ins and poison gas. That aside, last week Dr. Quanstrom received permission to explore the abandoned mine shafts, long a source of long local curiosity and legend. But no legend could compare with what Dr. Quanstrom's team found. There must, he said, be a bottom, but we just haven't found it yet. The team was unprepared for such a deep hole, but did lower two miles. I repeat, two miles of makeshift line down it. It would have taken more if we had it, said one of the diggers with the team. This is really exciting stuff. Dr. Quanstrom is not quite as vocal about it, but is obviously excited to explore further. So there you go, a two-mile deep hole, and they are going to continue. This is in Concord, California. They are going to continue to try and determine exactly how deep it is. It's a newspaper article, and so if you think these hole stories are bogus, you are wrong. They are absolutely real. East of the Rockies, you're on the air. Hello,
 
-[00:28:39] Caller 5 (Kansas Corn Conservative):  
+[00:28:39] Caller 5 (Kansas Corn-servative):  
 Art Bell, my good friend. Yes, hello. Yeah, let me give the old Ron Brown treatment to this here radio.
 
 [00:28:45] Art Bell:  
 All right, let's
 
-[00:28:45] Caller 5 (Kansas Corn Conservative):  
-Do this. The old Kansas Corn Conservative.
+[00:28:45] Caller 5 (Kansas Corn-servative):  
+Do this. The old Kansas Corn-servative.
 
 [00:28:47] Art Bell:  
 You're getting rid of your favorite federal radio.
 
-[00:28:50] Caller 5 (Kansas Corn Conservative):  
+[00:28:50] Caller 5 (Kansas Corn-servative):  
 Yeah. Made it shut up, didn't I?
 
 [00:28:53] Art Bell:  
 Yeah.
 
-[00:28:55] Caller 5 (Kansas Corn Conservative):  
+[00:28:55] Caller 5 (Kansas Corn-servative):  
 Anyhow, I was just wondering if you do hear anything on this particular frequency.
 
 [00:29:00] Art Bell:  
 Yes.
 
-[00:29:01] Caller 5 (Kansas Corn Conservative):  
+[00:29:01] Caller 5 (Kansas Corn-servative):  
 How you boys going to figure out where it came from?
 
 [00:29:04] Art Bell:  
 Well, of course there is no specific way to do so, and the moment we get anything real on that frequency, a hit in Bell's experiment, we would of course turn it over to SETI.
 
-[00:29:15] Caller 5 (Kansas Corn Conservative):  
+[00:29:15] Caller 5 (Kansas Corn-servative):  
 If I'm sure you've listened to CNN a lot of times because I've heard you say so constantly. And you know James Earl Jones.
 
 [00:29:25] Art Bell:  
 Yes, on the CNN.
 
-[00:29:26] Caller 5 (Kansas Corn Conservative):  
+[00:29:26] Caller 5 (Kansas Corn-servative):  
 Nobody can imitate his voice, but this is CNN. You know, just shakes the whole room. That's right. Wouldn't it be nice if you got that voice that this is UFO, just like.
 
 [00:29:37] Art Bell:  
 Well, I've got my announcer. He's pretty good. He's pretty close.
 
-[00:29:40] Caller 5 (Kansas Corn Conservative):  
+[00:29:40] Caller 5 (Kansas Corn-servative):  
 Oh, he's fantastic.
 
 [00:29:42] Art Bell:  
 Yeah,
 
-[00:29:42] Caller 5 (Kansas Corn Conservative):  
+[00:29:42] Caller 5 (Kansas Corn-servative):  
 He just makes you shiver when he gives your breaks here for you. What'd you do with Geo? Did you junk it or you still got it?
 
 [00:29:51] Art Bell:  
 Well, it is sitting in a rather sad, squashed, stationary position at the moment while we try and decide what to do.
 
-[00:30:00] Caller 5 (Kansas Corn Conservative):  
+[00:30:00] Caller 5 (Kansas Corn-servative):  
 I tell you what, if you'll give your fax number here a little bit later, because I don't have a pencil in my hand right now. Yes, I do too, have one. I'll send you a fax tomorrow. I'll make you an offer. How's that? The weather in Kansas looked like a beautiful day in L.A. today.
 
 [00:30:19] Art Bell:  
 Yeah, that's what I'm hearing. It's pretty awful what's going on down there, and we're not being told.
 
-[00:30:24] Caller 5 (Kansas Corn Conservative):  
+[00:30:24] Caller 5 (Kansas Corn-servative):  
 If we just had some palm trees, you could think you were in sunny Southern California.
 
 [00:30:28] Art Bell:  
