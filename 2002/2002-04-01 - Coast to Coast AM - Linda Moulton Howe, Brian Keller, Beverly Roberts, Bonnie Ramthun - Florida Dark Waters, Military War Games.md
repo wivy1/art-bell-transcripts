@@ -190,37 +190,37 @@ Yeah, nobody had expected that anything like that would happen, and in fact, hal
 [00:36:46] Art Bell:  
 Oh yes, by all means, Linda. Go ahead. We go. Yeah, Bill Douglas. Yeah.
 
-[00:36:55] Bill Douglas:  
+[00:36:55] Bill Douglas (recording):  
 These reservoirs have gone to extremely low capacities over the past several months. As a matter of fact, back in probably December, the one reservoir was down to approximately three percent of its capacity.
 
-[00:37:12] Linda Moulton Howe:  
+[00:37:12] Linda Moulton Howe (recording):  
 Only three.
 
-[00:37:12] Bill Douglas:  
+[00:37:12] Bill Douglas (recording):  
 Only three percent. Yes, that's the Cannonsville Reservoir.
 
-[00:37:16] Linda Moulton Howe:  
+[00:37:16] Linda Moulton Howe (recording):  
 That would mean you were seeing mud a lot in the bottom.
 
-[00:37:18] Bill Douglas:  
+[00:37:18] Bill Douglas (recording):  
 Oh, definitely, definitely. I think the lowest I'd ever heard it go down to in the past was approximately 17 percent. Typically, there'd be a couple feet of snow up in the Cascade Mountains, and that would come out, you know, in the spring rains of March and April and May. But right now, there's little to no snowpack in the mountains.
 
-[00:37:47] Linda Moulton Howe:  
+[00:37:47] Linda Moulton Howe (recording):  
 Now, what is the demand for water in the New York City area?
 
-[00:37:53] Bill Douglas:  
+[00:37:53] Bill Douglas (recording):  
 How much? The figures that I've heard most recently is approximately 1.5 billion, with a B, gallons of water a day is what they use.
 
-[00:38:06] Linda Moulton Howe:  
+[00:38:06] Linda Moulton Howe (recording):  
 And if you take that against all three reservoirs being less than half of what they should be,
 
-[00:38:15] Bill Douglas:  
+[00:38:15] Bill Douglas (recording):  
 Right.
 
-[00:38:15] Linda Moulton Howe:  
+[00:38:15] Linda Moulton Howe (recording):  
 And this is March 29. How serious is it if we do not get rain this spring, and given the fact that there's no snowpack?
 
-[00:38:29] Bill Douglas:  
+[00:38:29] Bill Douglas (recording):  
 The word I'm getting from the experts in the field are that this coming summer, if we haven't made significant impacts on bringing that deficit up, we are going to be in very serious trouble meeting all the water demands that we have here.
 
 [00:38:48] Linda Moulton Howe:  
