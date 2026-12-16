@@ -2053,7 +2053,7 @@ I pray, you know, that I have not offended.
 All right, west of the Rockies, your chance to be offended by Zeph Daniel.
 
 [02:40:50] Caller 16:  
-Hello. Yeah, no. Thanks for the program. What, taking my call? I'm listening on Santa Barbara, California, KTMS 990.
+Hello. Yeah, no. Thanks for the program. What, taking my call? I'm listening in Santa Barbara, California, KTMS 990.
 
 [02:40:58] Art Bell:  
 Yes, sir.
