@@ -1466,10 +1466,10 @@ My theory is that when just one person gets it, when everybody should have, when
 Wow. Do you agree, Brendan?
 
 [01:17:53] Brendan Cook:  
-Yes, I mean that's something that the group has talked about, and I mean at this point that seems to make the most sense.
+Yes, I mean that's something that the group has talked about.
 
-[01:18:01] Art Bell:  
-So you all get together, and I presume that you discuss the work you're doing and the results you're getting and the implications of the work that you're doing, don't you?
+[01:17:56] Art Bell:  
+And I mean at this point that seems to make the most sense. So you all get together, and I presume that you discuss the work you're doing and the results you're getting and the implications of the work that you're doing, don't you?
 
 [01:18:11] Brendan Cook:  
 Every day. Every day. Yeah. Every day. Every day.
