@@ -1081,10 +1081,10 @@ All right, continue, please.
 Oh,
 
 [01:55:10] Art Bell:  
-But whispering in my ear,
+But whispering it in my ear.
 
 [01:55:11] Evelyn Paglini:  
-Shadow people and can sometimes be seen, and they don't understand. They think they're seeing an interdimensional being, and yes, it can be. But at other times, it is a familiar that which has been cast, that which has been created by a practitioner, in order to do you harm, or to come upon you and investigate.
+Shadow people can sometimes be seen, and they don't understand. They think they're seeing an interdimensional being, and yes, it can be. But at other times, it is a familiar that which has been cast, that which has been created by a practitioner, in order to do you harm, or to come upon you and investigate.
 
 [01:55:39] Art Bell:  
 I've seen shadow beings or shadow, whatever they are. I've seen them, and I said this a long time ago when we started this whole shadow people thing. You see them, not directly so much. That's very rare. You see them sort of as flitting, sort of images, you know, in your peripheral vision. It's really weird, but you do see them.
