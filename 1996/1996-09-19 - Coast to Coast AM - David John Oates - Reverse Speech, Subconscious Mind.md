@@ -20,13 +20,13 @@ Well, David, how in the world does somebody begin the study of something like re
 Well, it was a series of coincidences, really, culminating in one single event. I was the I was the director of a halfway house for street kids in Aus in Australia, and we had an evangelist from the United States traveling through, and he was claiming that rock and roll was the devil's music, and if you played recordings backwards, you could hear the voice of Satan. Being a typical Aussie, this was rather strange. I went home that night and I just happened to have a tape player that played in reverse. And so I took a couple of my favourite my favourite tapes and ran them back. And much to my surprise, I heard at the time what I thought were fairly clear and precise phrases. I've been in amateur radio for many years, and so I've got a fairly good ear tuned to sounds, and I know and I know electronics fairly fairly well.
 
 [00:07:24] Art Bell:  
-Oh, you're a ham, are you? Yes,
+Oh, you're a ham, are you?
 
 [00:07:25] David John Oates:  
-I
+Yes, I am.
 
 [00:07:26] Art Bell:  
-Am. Oh, what what is your call?
+Oh, what what is your call?
 
 [00:07:27] David John Oates:  
 VK5ADO.
