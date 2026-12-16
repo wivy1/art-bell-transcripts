@@ -2239,8 +2239,8 @@ Well, in a way, it does because it interacts with what we're doing amongst ourse
 [02:05:06] Art Bell:  
 So, are you convinced that the other side can see and hear us with relatively little effort compared to our hearing or seeing them.
 
-[02:05:18] Brendan Cook:  
-Definitely,
+[02:05:18] Barbara McBeath:  
+Definitely.
 
 [02:05:19] Barbara McBeath:  
 I believe that they're aware of us. They are aware of what we're doing, and I believe they can hear us.
