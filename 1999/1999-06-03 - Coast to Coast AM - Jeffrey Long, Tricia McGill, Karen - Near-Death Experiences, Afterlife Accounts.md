@@ -1884,13 +1884,7 @@ I wonder how many of your listeners would walk away from heaven. I mean, from- s
 I think most of us never imagined you could walk away from heaven. Karen, it's the top of the hour, and I'm going to say thank you and let my two guests answer questions in the next hour. But you've been fantastic, Karen.
 
 [01:43:10] Karen:  
-Thank you. Thank you.
-
-[01:43:11] Art Bell:  
-I don't know what to say, but I mean-
-
-[01:43:12] Karen:  
-For allowing me on your show.
+Thank you. Thank you. I don't know what to say, but I mean- for allowing me on your show.
 
 [01:43:13] Tricia McGill:  
 Art, can you put her RealAudio up on your website for others to hear for a while?
