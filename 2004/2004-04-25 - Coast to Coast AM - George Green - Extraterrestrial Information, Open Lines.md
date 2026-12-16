@@ -2972,7 +2972,7 @@ And it's like well, first of all, what was it doing out at three o'clock in the 
 It's not remotely triangular.
 
 [02:49:26] Caller 39:  
-No, and you know it was the time of day that made it really and also the speed. How this thing it lifted up, like you said, it wasn't nothing motorized on it, no sound. Lifted up to a certain point and just like disappeared.
+No, and you know it was the time of day that made it really suspicious. And also the speed. How this thing it lifted up, like you said, it wasn't nothing motorized on it, no sound. Lifted up to a certain point and just like disappeared.
 
 [02:49:43] Art Bell:  
 That's precisely. In our case, we just watched it float out across a valley. But you know, I mean, we've had millions and millions of these reports. We could take them ad nauseum on this program. Obviously, many many Americans have seen them, like yourself. I have seen one myself. My wife has seen one, so it's a fairly common experience. The only question is, what are they? Are they ours, or are they theirs? Is there really even a theirs out there? In other words, are we being watched? Are we being toyed with, played with? Are we undergoing a slow leak of information? That is to say, breaking finally, I suppose, one day into full-blown knowledge that we do have company on this planet. I don't know the answers to those things, but that's why we're here to explore them. This is Crystal Gayle to take us on out of here. Everybody have a grand week. George will be back tomorrow night. Good night.
