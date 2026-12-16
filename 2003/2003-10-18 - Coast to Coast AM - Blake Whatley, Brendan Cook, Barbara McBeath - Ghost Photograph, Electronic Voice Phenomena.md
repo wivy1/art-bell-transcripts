@@ -1465,13 +1465,13 @@ And you hear me say, "I still got it. I keep backups of all of them." And then t
 [02:05:19] Art Bell:  
 What? Really? Okay, let's take a listen to that. Here we go.
 
-[02:05:45] EVP recording:  
+[02:05:45] Brendan Cook (recording):  
 I still got it because I make backups of all of them.
 
 [02:05:46] Art Bell:  
 I don't know how to take that one. I have to go now. I'm dead.
 
-[02:05:52] EVP recording:  
+[02:05:52] Brendan Cook (recording):  
 I still got it because I make backups of all of them.
 
 [02:06:04] Art Bell:  
