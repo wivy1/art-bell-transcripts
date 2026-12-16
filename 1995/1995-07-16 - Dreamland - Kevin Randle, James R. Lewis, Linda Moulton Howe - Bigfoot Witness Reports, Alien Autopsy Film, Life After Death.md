@@ -60,49 +60,49 @@ For a while, I lived actually in the city of Forks before I moved out here, and 
 
 I was sitting on a chair and I was dozing, and I suddenly, I felt a presence or I heard something behind me. I don't know quite what alerted me, and I turned, and there was someone standing behind me. And at the moment, I mean, at that point, I didn't even know it was anything unusual. I thought, I thought there was an intruder in the house because I didn't get a good look, and I ran for the front door to get out of the house because I thought there was an intruder in that house. And between starting up toward the front door and getting to the front door, another one just appeared in front of the door, and I ran into it. I didn't really want to touch it, you know. I just couldn't stop in time because I was getting full tilt.
 
-[00:05:08] Linda Moulton Howe:  
+[00:05:08] Linda Moulton Howe (recording):  
 So you ran into something that was very solid.
 
 [00:05:11] Unknown Speaker 1:  
 Oh, yeah, it was a being standing there, just as solid as a person would be, except it wasn't human. And I turned around and there was another, another one. And anyway, there was a little scuffle, and the first one came over and touched my head or my neck with some device, and then I, I couldn't move.
 
-[00:05:31] Linda Moulton Howe:  
+[00:05:31] Linda Moulton Howe (recording):  
 After that?
 
 [00:05:32] Unknown Speaker 1:  
 After that, I was totally, I mean, I just couldn't move. In fact, I think I lost consciousness for a moment.
 
-[00:05:37] Linda Moulton Howe:  
+[00:05:37] Linda Moulton Howe (recording):  
 What did the one feel like that you ran into, in terms of temperature and skin and/or clothing or whatever?
 
 [00:05:44] Unknown Speaker 1:  
 [unclear: How strange.] I never thought of that. I think it was a little cooler than normal. It almost felt kind of plastic-like. But it was like it was wearing some kind of protective something.
 
-[00:05:57] Linda Moulton Howe:  
+[00:05:57] Linda Moulton Howe (recording):  
 Any kind of visible clothes or emblems or anything?
 
 [00:06:02] Unknown Speaker 1:  
 I think that's hard to tell. I was very upset. I, I think they were wearing clothing. That's the impression I had, is that what I was seeing was clothing. But it was like it was all covering them, so it's hard to tell.
 
-[00:06:16] Linda Moulton Howe:  
+[00:06:16] Linda Moulton Howe (recording):  
 Oh, like a leotard or something?
 
 [00:06:18] Unknown Speaker 1:  
 I would almost compare it to what divers would wear.
 
-[00:06:24] Linda Moulton Howe:  
+[00:06:24] Linda Moulton Howe (recording):  
 Oh, really?
 
 [00:06:25] Unknown Speaker 1:  
 You know, like some kind of clothing, but it was like protective, too. I'm not absolutely certain. I mean, it could have been the skin.
 
-[00:06:33] Linda Moulton Howe:  
+[00:06:33] Linda Moulton Howe (recording):  
 Uh-huh. Anything about the eyes?
 
 [00:06:37] Unknown Speaker 1:  
 They were large and dark, and I tried to avoid looking in the eyes as much as possible. It didn't seem the smart thing to do.
 
-[00:06:46] Linda Moulton Howe:  
+[00:06:46] Linda Moulton Howe (recording):  
 How tall were they?
 
 [00:06:48] Unknown Speaker 1:  
@@ -110,13 +110,13 @@ Okay, the first one and the one in front of the door were approximately my heigh
 
 And during the whole experience, there appeared to be two kinds, the ones that were about my height and the ones that were about the height of my shoulder.
 
-[00:07:14] Linda Moulton Howe:  
+[00:07:14] Linda Moulton Howe (recording):  
 Uh-huh.
 
 [00:07:15] Unknown Speaker 1:  
 The ones that were about my height appeared to be in charge, and the other ones weren't.
 
-[00:07:19] Linda Moulton Howe:  
+[00:07:19] Linda Moulton Howe (recording):  
 Mm-hmm. And once you were paralyzed, what happened?
 
 [00:07:24] Unknown Speaker 1:  
@@ -124,19 +124,19 @@ Oh, when I was paralyzed, I was laying on the ground and I lost consciousness fo
 
 And he was looking at a stone, a stone little figurine of an elephant from a knickknack.
 
-[00:07:48] Linda Moulton Howe:  
+[00:07:48] Linda Moulton Howe (recording):  
 Oh.
 
 [00:07:49] Unknown Speaker 1:  
 And this was really weird. He picked it up in his hand, but instead of moving his hand to get the different views he wanted, he stretched and bobbed his head, which was really weird. It was like a bug or something.
 
-[00:08:01] Linda Moulton Howe:  
+[00:08:01] Linda Moulton Howe (recording):  
 He stretched and bobbed his head, like, around the object?
 
 [00:08:05] Unknown Speaker 1:  
 Um, yeah, not totally around it. I mean, he moved his hand a little bit. He couldn't get to the backside of it that way, but he tended to move his head rather than his hand if he wanted to see, like, the side of it or something.
 
-[00:08:16] Linda Moulton Howe:  
+[00:08:16] Linda Moulton Howe (recording):  
 Huh.
 
 [00:08:17] Unknown Speaker 1:  
@@ -144,13 +144,13 @@ Which was really weird. But, you know, he moved his hand some because, you know,
 
 And then I walked into the kitchen. I was being escorted, and then I don't remember anything else until I was in a room. Oh, God. And I was, I was either undressing or being undressed. I'm not sure which. I do remember dropping my clothes on the floor and [unclear: instead of putting them on] the table because I wanted to be annoying.
 
-[00:08:45] Linda Moulton Howe:  
+[00:08:45] Linda Moulton Howe (recording):  
 Annoying?
 
 [00:08:46] Unknown Speaker 1:  
 Mm-hmm. And then one of them walked in the room and was just giving me heck, telling me I would behave myself and I, I would do as I was told, et cetera, et cetera.
 
-[00:08:56] Linda Moulton Howe:  
+[00:08:56] Linda Moulton Howe (recording):  
 Hmm.
 
 [00:08:57] Unknown Speaker 1:  
