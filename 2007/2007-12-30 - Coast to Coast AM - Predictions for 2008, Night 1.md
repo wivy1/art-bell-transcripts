@@ -79,7 +79,7 @@ Hello, Adel.
 Howdy, where are you, sir?
 
 [00:12:10] Caller 2 (Bob):  
-This is Bob calling from Massachusetts, listening on WYKO Radio.
+This is Bob calling from Massachusetts, listening on WRKO Radio.
 
 [00:12:14] Art Bell:  
 Welcome.
