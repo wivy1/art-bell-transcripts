@@ -1542,7 +1542,10 @@ Right, and they're also on the cutting edge. So whether it's a good fat or a bad
 Yeah, but I don't think it has all that much to do with heroin. That's that's my.
 
 [01:55:12] Caller 14:  
-Oh no, no, it doesn't. It has to do with looking thin for the camera.
+Oh no, no, it doesn't.
+
+[01:55:13] Art Bell:  
+It has to do with looking thin for the camera.
 
 [01:55:15] Caller 14:  
 Right, right. But I'm just saying there are you know casualties of war, so to speak, being in New York and in the fast lane. That's all I meant. But about Phoenix, I just wanted to say that that that really is pretty amazing to have such a large amount of people see something like that, and you don't hear it in the main news media.
