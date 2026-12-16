@@ -877,11 +877,20 @@ I am.
 [01:28:28] Art Bell:  
 All right, then here they come. West of the Rockies. You're on the air with Dr. Moller. Hi.
 
-[01:28:32] Caller 1 (Ty):  
-Do the wild thing at 775-727-1295 Salt Spring Island, beautiful, supernatural, British Columbia.
+[01:28:32] Art Bell:  
+Do the wild thing at 775-727-1295.
+
+[01:28:37] Caller 1 (Ty):  
+Salt Spring Island, beautiful, supernatural, British Columbia.
 
 [01:28:41] Art Bell:  
-Ty, I want to slow you up a little bit. We don't allow you to give your last name, so we have to bleep that. So your name is Ty, and you're calling from BC.
+Ty, I want to slow you up a little bit. We don't allow you to give your last name, so we have to bleep that.
+
+[01:28:45] Caller 1 (Ty):  
+Sorry about that.
+
+[01:28:46] Art Bell:  
+So your name is Ty, and you're calling from BC.
 
 [01:28:50] Caller 1 (Ty):  
 That's correct.
