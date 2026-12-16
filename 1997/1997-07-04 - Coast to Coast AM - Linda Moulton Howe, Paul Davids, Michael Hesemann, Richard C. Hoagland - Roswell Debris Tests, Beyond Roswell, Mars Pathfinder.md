@@ -569,7 +569,7 @@ I hope soon. I mean, you forgot one major point, a major revelation which you wi
 Colonel
 
 [01:12:18] Michael Hesemann:  
-Corso. And I met him tonight, and I spent half an hour with him doing a preliminary interview with him. I will interview him in detail tomorrow afternoon, and I was so highly impressed by the integrity of this very nice, very friendly old gentleman. And I read his book. I believe he is telling the truth, and he claims in the book that he got all the documentation about number one the eyelashes were removed from the being died. You can see it on the alien autopsy footage. And but he did work and did get reports about the panels with the hand imprints.
+Corso. And I met him tonight, and I spent half an hour with him doing a preliminary interview with him. I will interview him in detail tomorrow afternoon, and I was so highly impressed by the integrity of this very nice, very friendly old gentleman. And I read his book. I believe he is telling the truth, and he claims in the book that he got all the documentation about number one the eyelashes were removed from the being's eyes. You can see it on the alien autopsy footage. And but he did work and did get reports about the panels with the hand imprints.
 
 [01:12:58] Art Bell:  
 Yes.
