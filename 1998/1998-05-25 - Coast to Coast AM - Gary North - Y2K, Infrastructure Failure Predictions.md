@@ -1697,10 +1697,10 @@ Right.
 Our problem is embedded chips and the old dinosaurs, as one guy put it tonight, one programmer. It's the old mainframes. Completely different technology, completely different systems.
 
 [02:21:33] Art Bell:  
-You know, it's really interesting because I remember a 60 Minutes piece a year or two ago about how our government has nothing but these old dinosaur mainframe computers in just about every agency, including the IRS, and they were talking about how far behind government agencies in general are computer-wise. And I wonder why. Why wouldn't spend the money?
+You know, it's really interesting because I remember a 60 Minutes piece a year or two ago about how our government has nothing but these old dinosaur mainframe computers in just about every agency, including the IRS, and they were talking about how far behind government agencies in general are computer-wise. And I wonder why.
 
-[02:22:00] Gary North:  
-It's real simple. And the data. Remember, if you've got mountains upon mountains of data, if it were printed out, you have to restructure your data to bring it into compliance and move it into a new architecture. Nobody would pay for it. They're still not paying for it. So it's like the guy said with respect to private industry: if you made too much noise, you got fired.
+[02:21:59] Gary North:  
+They wouldn't spend the money. It's real simple. And the data. Remember, if you've got mountains upon mountains of data, if it were printed out, you have to restructure your data to bring it into compliance and move it into a new architecture. Nobody would pay for it. They're still not paying for it. So it's like the guy said with respect to private industry: if you made too much noise, you got fired.
 
 [02:22:29] Art Bell:  
 Right. Wildcard line. You're on the air with Gary North. Hi,
