@@ -139,7 +139,7 @@ Well, when I first stumbled upon them with my son, and we were just kind of goog
 Right.
 
 [00:19:07] Scott Nelson:  
-I said, "I know it does, son, but there's language here. We, what you have to do in order to hear it is slow it down like Dad used to do in the Navy." So through I said we've got to get a hold of these tapes. So through a little bit of detective work, I got a hold of Ron, and within several days, Ron had had all three of the tapes to me.
+I said, "I know it does, son, but there's language here. We, what you have to do in order to hear it is slow it down like Dad used to do in the Navy." So I said, "We've got to get a hold of these tapes." So through a little bit of detective work, I got a hold of Ron, and within several days, Ron had had all three of the tapes to me.
 
 [00:19:31] Art Bell:  
 And you listened to them for how long before you, you know, began to realize that you were actually hearing a language?
@@ -151,7 +151,7 @@ Oh, I could tell right away.
 Really?
 
 [00:19:40] Scott Nelson:  
-Tell right away. Oh yeah, absolutely. And I think it was probably because of how many hundreds into the thousands of hours I spent listening to the human voice on tape, speeding the tapes up, slowing them down.
+I could tell right away. Oh yeah, absolutely. And I think it was probably because of how many hundreds into the thousands of hours I spent listening to the human voice on tape, speeding the tapes up, slowing them down.
 
 [00:19:57] Art Bell:  
 Sure.
@@ -359,7 +359,7 @@ By the way, years ago we had a human sound expert listen to it, a very qualified
 So in other words, worlds are similar in some ways.
 
 [00:38:21] Ron Morehead:  
-Yes.
+Yes, they are.
 
 [00:38:21] Art Bell:  
 We're going to listen to this again, and Scott, as we do listen again, what should we be listening for to try and make a little sense out of this? I mean, not that we'll understand it, but I mean, is it a fight?
