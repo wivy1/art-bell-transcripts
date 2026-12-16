@@ -831,32 +831,17 @@ To tell us the bankers are what limit us to one wife?
 [00:56:51] Caller 14:  
 Yes, it's in the books.
 
-[00:56:53] Art Bell:  
-It is in
-
-[00:56:54] Caller 14:  
-The books.
+[00:56:53] Caller 14:  
+It is in the books.
 
 [00:56:54] Art Bell:  
 Absolutely horrible.
 
 [00:56:56] Caller 14:  
-Yes, it's in
+Yes, it's in the book.
 
 [00:56:56] Art Bell:  
-The book.
-
-[00:56:56] Caller 14:  
-What
-
-[00:56:57] Art Bell:  
-Right do the bankers have to
-
-[00:56:58] Caller 14:  
-Break our
-
-[00:56:59] Art Bell:  
-Our constitutional rights.
+What right do the bankers have to break our, our constitutional rights?
 
 [00:57:01] Caller 14:  
 They are. They wanted us in debt for the rest of our life, and that's what they did. They put us in slavery, and that is what. What I what I don't understand.
