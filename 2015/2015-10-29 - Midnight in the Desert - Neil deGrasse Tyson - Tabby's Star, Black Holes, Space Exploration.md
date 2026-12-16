@@ -437,7 +437,7 @@ Yeah.
 And when you when you're at war, Cold War, of course that was. Money is flowing like rivers.
 
 [00:46:48] Art Bell:  
-Dr. Tyson, we're at- We're at a break.
+Dr. Tyson, we're at a break.
 
 [00:46:50] Neil deGrasse Tyson:  
 You couldn't justify it.
