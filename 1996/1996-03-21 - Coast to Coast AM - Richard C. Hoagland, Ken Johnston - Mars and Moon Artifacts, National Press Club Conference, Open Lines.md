@@ -835,7 +835,7 @@ The
 Evidence
 
 [01:07:10] Richard C. Hoagland:  
-From Susan Carabine. She's editor of Martian Horizons, who was typing furiously during the whole conference and experiencing a baptism of fire in the IRC chat. That's
+From Susan Karaban. She's editor of Martian Horizons, who was typing furiously during the whole conference and experiencing a baptism of fire in the IRC chat. That's
 
 [01:07:22] Art Bell:  
 What I heard. Baptism of fire. Okay, again, describing viewing one of the films taken by the astronauts on Apollo footage with plumage that was removed from that film within 24 hours, tell us about that, please.
