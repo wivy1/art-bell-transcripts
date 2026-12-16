@@ -613,7 +613,7 @@ Yeah, I stayed. I kept watching them. They had the thing happened so fast becaus
 I know, but was there, Dan? Was there? Sorry to interrupt. A consciousness. In other words, at that moment that you looked at your hand, your little hand or whatever it was, and you actually did see it, but sort of blended in. I want to try to understand whether you had good conscious, cognitive thoughts, or whether it was still sort of all. I don't know. It was a
 
 [00:42:46] Dannion Brinkley:  
-Little confusing, Art. Don't the nails early, and it's not anybody, you know, even the great Wonder Wizard Dannion, you know, it was some confusing stuff. Okay, fine. You know, you're trying to get a grip on it.
+Little confusing, Art. Don't, in those early minutes, don't let anybody, you know, even the great Wonder Wizard Dannion, you know, it was some confusing stuff. Okay, fine. You know, you're trying to get a grip on it.
 
 [00:43:01] Art Bell:  
 Yep.
@@ -1767,7 +1767,7 @@ Now one attempt art
 To communicate with the other side.
 
 [02:10:13] Dannion Brinkley:  
-Yeah, it'll do it. That was innovation. It'll do it.
+Yeah, it'll do it. It was in the vision. It'll do it.
 
 [02:10:18] Art Bell:  
 Do the toughest things with visions, with remote viewing, with prophecy of the Scallion kind, with Ed Dames. All of them. It's timelines. Timelines-that's the toughest part of it. Not that it's going to happen, but when will it happen? Seems to be the toughest of all.
