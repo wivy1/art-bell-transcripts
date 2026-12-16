@@ -911,7 +911,7 @@ Topography.
 Yes.
 
 [01:13:48] Richard C. Hoagland:  
-And it found there are two regions on Mars that bulge above the mean datum or the quote sea level, even though Mars doesn't have seas anymore. One is Tharsis, huge set of volcanoes on a huge uplift, and on the opposite side of the planet. All right. Scroll down just a tad on your screen, you'll see it named Arabia. If you look at the geometry of the Tharsis and Arabia bulges, compare it to now the graphic on the right-hand graphic, of the neutron blue, moderate absence of neutrons indicating absorption by water by hydrogen down there. They are exactly the same. The only thing you have to do is make a transform in your mind because the graphic from MOLA is looking at the North Pole.
+And it found there are two regions on Mars that bulge above the mean datum or the quote sea level, even though Mars doesn't have seas anymore. One is Tharsis, huge set of volcanoes on a huge uplift, and on the opposite side of the planet. All right. Scroll down just a tad on your screen, you'll see it named Arabia. If you look at the geometry of the Tharsis and Arabia bulges, compare it to now the graphic on the right, the HEND graphic, of the neutron blue, moderate absence of neutrons indicating absorption by water by hydrogen down there. They are exactly the same. The only thing you have to do is make a transform in your mind because the graphic from MOLA is looking at the North Pole.
 
 [01:14:34] Art Bell:  
 So you're telling me there's water at these two bulge points.
@@ -1076,7 +1076,7 @@ Maybe he was just playing it scientifically safe.
 Maybe, but I mean, given that he's already saying on the one hand that's a huge signal. In other words, science is conservative when it's dealing with marginal data. It's right at the edge between noise and information.
 
 [01:22:11] Art Bell:  
-Well, you said that yourself. In a way, you didn't quite say that. You said the signal is not what it's going to be, and the definition is not what it's going to be.
+Well, you said that yourself, in a way. You didn't quite say that. You said the signal is not what it's going to be, and the definition is not what it's going to be.
 
 [01:22:17] Richard C. Hoagland:  
 Yeah, but we're talking a few percentage points.
@@ -1142,7 +1142,7 @@ Right. Okay.
 That's the crucial, major story here. I mean, we suspected because we've known since Viking that there was water in both hemispheres. We know there's water in the atmosphere. The infrared instrument on Viking actually detected water leaving Mars, as did the ultraviolet instrument, at the rate of a hundred thousand tons per hour. You know, breaking up through the sunlight, just leaving into space. So it had to come from somewhere. So we've known there's water, but we didn't know until today the distribution, and it's the distribution which is the key, because you can't get tidal distribution without there being tides. I mean, I'm sitting here looking at the top of this mountain tonight through my windows, a gorgeous gibbous moon. Few nights ago, it was full.
 
 [01:33:46] Art Bell:  
-Why should we go to Mars, Richard? I mean, I this is all very interesting, really interesting, and the foliage and the water and all the rest of it. But give me the good reasons that the good, solid national reasons why we should go to Mars.
+Why should we go to Mars, Richard? I mean, I this is all very interesting, really interesting, and the foliage and the water and all the rest of it. But give me the good reasons, the good, solid national reasons why we should go to Mars.
 
 [01:34:05] Richard C. Hoagland:  
 Well, I mean, our take on it is a little different than the NASA folks you would talk to, because our take is that the human race is not going to figure out who it is until it goes to Mars and finds out why that face is lying there at Cydonia. That the human race somehow had a genesis connected with Mars, with an exquisite civilization.
@@ -2048,7 +2048,7 @@ Where are you?
 From Providence. How you doing?
 
 [02:16:41] Art Bell:  
-Providence, Rhode Island.
+Providence, Rhode Island?
 
 [02:16:42] Caller 6:  
 Yeah.
@@ -2093,7 +2093,7 @@ Yes, I'm calling you from Kansas, and I listen to KSTP.
 Yes, sir.
 
 [02:17:18] Caller 7:  
-And when I looked at that picture, it's like, wow, just right hits right in the face. I mean, there's no question. It just you just go, damn, that looks real. It just oh, it is real. It has a pedigree. It has. Know where it came from. I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
+And when I looked at that picture, it's like, wow, it just hits you right in the face. I mean, there's no question. It just you just go, damn, that looks real. It just oh, it is real. It has a pedigree. It has. Know where it came from. I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
 
 [02:17:52] Richard C. Hoagland:  
 Sir, this is exactly what I was trying to get across to my dear friend on the other end of this phone line. He asked me earlier in the evening why NASA would do this today, down pedal, basically say nothing and just put out the pictures and the data.
@@ -2348,7 +2348,7 @@ That's right.
 Shadow government, which I had to laugh at as well.
 
 [02:39:23] Art Bell:  
-Where did they come up with that name? I'm not sure. Idiots are we raising back there or electing? I mean, five minutes, and they know that would be the dumbest thing they could call it.
+Where did they come up with that name? I'm not sure. What kind of idiots are we raising back there or electing? I mean, five minutes, and they'd know that would be the dumbest thing they could call it.
 
 [02:39:33] Caller 12:  
 You'd think they would have to be aware of that, but apparently not.
