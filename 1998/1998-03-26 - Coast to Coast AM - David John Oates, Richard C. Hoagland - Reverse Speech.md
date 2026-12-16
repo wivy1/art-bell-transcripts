@@ -2343,7 +2343,13 @@ Did it work out towards his benefit or against his benefit?
 Pretty much against.
 
 [02:27:03] Caller 3 (John):  
-Okay, because I was noticing on these tapes, on these reversals with Ed Dames, that it was working out towards his benefit. It seemed to be. Yes, seems very interesting. All right, thanks, Art. Appreciate it.
+Okay, because I was noticing on these tapes, on these reversals with Ed Dames, that it was working out towards his benefit.
+
+[02:27:10] Art Bell:  
+It seemed to be, yes.
+
+[02:27:11] Caller 3 (John):  
+Seems very interesting. All right, thanks, Art. Appreciate it.
 
 [02:27:14] Art Bell:  
 Thank you, sir, and take care. I agree. It showed Ed Dames to be congruent, and I'm not surprised. Now we could have a big argument about whether Ed Dames and remote viewing is a valid discipline. If you want to have a big argument about that, you can. But I think that it showed what I thought all along, and that is Ed Dames is passionate about what he's saying and believes what he's saying. And I think that's what came through in the reversals. Clearly came through. There was an awful lot of warning in there, and that's what Ed Dames does. His nickname is Doctor Doom. He knows that. So I'm not surprised that it came out the way it did. Now whether remote viewing is an accurate discipline or not, people will argue about that, I suppose, through the incongruity. But surely, I think it came through clearly that Ed Dames believes what he's saying. We'll be right back. All right, back to the phones we go. And east of the Rockies, you're on the air. Good morning.
@@ -2415,10 +2421,16 @@ By a what? One second, right?
 Yeah, but I mean it'll add up.
 
 [02:29:50] Caller 4:  
-Yeah, that's true. That's true. I mean, there's a lot of strange things been going on. What do you think's coming?
+Yeah, that's true. That's true. I mean, there's a lot of strange things been going on.
 
-[02:29:57] Art Bell:  
-Well, I tell you what, I'm gonna have an open mind, but listening to some of your guests, if we don't get blown away, if we don't have an asteroid that lands on Earth, I don't know. All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
+[02:29:55] Art Bell:  
+What do you think's coming?
+
+[02:29:57] Caller 4:  
+Well, I tell you what, I'm gonna have an open mind, but listening to some of your guests, if we don't get blown away, if we don't have an asteroid that lands on Earth, I don't know.
+
+[02:30:11] Art Bell:  
+All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
 
 [02:30:32] Caller 5 (Dominic):  
 Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth. Yes. I think that that's something to do with all of our, aluminum and all the weather conditions that we're having. It can't take things out of the spirit and say,
@@ -2535,7 +2547,19 @@ This is Chuck from wet Arizona here.
 Hi, Chuck. Getting pretty tired, isn't it? All this rain in the desert.
 
 [02:39:52] Caller 9 (Chuck):  
-Yes, it is. Yes, it is. I can't believe I got through. A lot of people say that. Not all the time. Anyhow, I've been listening to you for about two years, which is great. Good show tonight. My only thing, I was wondering. I think very controversial tonight. It was, but it was very powerful. It was really good, really good. I stayed up all night and had to listen to it.
+Yes, it is. Yes, it is. I can't believe I got through.
+
+[02:39:56] Art Bell:  
+A lot of people say that.
+
+[02:39:58] Caller 9 (Chuck):  
+Not all the time. Anyhow, I've been listening to you for about two years, which is great. Good show tonight. My only thing, I was wondering.
+
+[02:40:07] Art Bell:  
+I think very controversial tonight.
+
+[02:40:11] Caller 9 (Chuck):  
+It was, but it was very powerful. It was really good, really good. I stayed up all night and had to listen to it.
 
 [02:40:17] Art Bell:  
 Well, all right then. Good. Give me your impressions.
