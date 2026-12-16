@@ -995,7 +995,13 @@ Yes, I think. But this can also be true on everybody's part. That once we form a
 Indeed, wildcard line, you are on the air with Professor Harrison and Art Bell. Good morning. Hello there.
 
 [01:50:37] Caller 8 (Ben):  
-Hello. Hello. Hi. Yes.
+Hello.
+
+[01:50:37] Albert A. Harrison:  
+Hello.
+
+[01:50:38] Caller 8 (Ben):  
+Hi. Yes.
 
 [01:50:40] Art Bell:  
 Where are you, sir?
