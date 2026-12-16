@@ -1609,7 +1609,7 @@ All right. Well, that's speaking to the great masses out there. What do you thin
 Well, it's very clear that there's been a lot of a lot of secrecy. That a whole a whole system of secrecy has evolved around this, supported by a culture of denial that has been been promoted from within by by propaganda experts and so forth, and it's been very very unfortunate. I think the best thing to do is just to try to forget that. That mistake was made. It's a it's a it's a it's a it's a fossil of the Cold War at this point. It still goes on because people are afraid in the government of admitting how much money was spent and how how little came out of that expenditure, and the fact that they lied to the public for years and years. They're afraid to admit all that thing, that kind of thing. But, the same time, it looks like we now got something four or five times the size of the Earth coming into our solar system. I think they should just, we we should go back to the policy drawing boards on this thing.
 
 [02:21:14] Art Bell:  
-All right. On that note, hold up, relax for a minute, Whitley. We're going to take a break. It's the bottom of the hour. My guest is Whitley Strieber. And there will be more, on this momentous evening. I'm Art Bell, and you're listening to the American CBZ Radio Network. Stay right where you are.
+All right. On that note, hold up, relax for a minute, Whitley. We're going to take a break. It's the bottom of the hour. My guest is Whitley Strieber. And there will be more, on this momentous evening. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are.
 
 [02:21:52] Ross Mitchell:  
 CBC.
