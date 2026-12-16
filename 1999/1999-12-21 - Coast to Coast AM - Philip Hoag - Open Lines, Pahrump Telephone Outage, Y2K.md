@@ -593,7 +593,13 @@ Finally got through to you.
 You're going to be somewhere close to me, I imagine.
 
 [00:36:28] Caller 8:  
-Yeah, I'm very close to you. Well, well, well. So what's happening?
+Yeah, I'm very close to you.
+
+[00:36:29] Art Bell:  
+Well, well, well.
+
+[00:36:30] Caller 8:  
+So what's happening?
 
 [00:36:32] Art Bell:  
 Absolutely nothing. Uh huh. In other words, as you just heard, that phone official explained they've had some kind of massive failure, so we're not going to be getting any phone calls in or out of Pahrump.
