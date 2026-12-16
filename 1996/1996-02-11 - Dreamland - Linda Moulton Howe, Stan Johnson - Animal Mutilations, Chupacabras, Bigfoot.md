@@ -512,7 +512,7 @@ Yeah, I'm always in love with. I love people.
 Well,
 
 [00:26:58] Stan Johnson:  
-I don't know. I think I got a hundred hundred and forty dollars in my pocket, and that's what we've got. We live on nine hundred dollars a month.
+I don't know. I think I got a hundred hundred and forty dollars in my pocket, and that's what we've got. We live on $900 a month.
 
 [00:27:03] Art Bell:  
 We call them Sasquatch, but really, are they just the
@@ -584,7 +584,7 @@ I have.
 And what did they tell
 
 [00:29:10] Stan Johnson:  
-You? They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got nine hundred dollars a month. Why do we worry about money? My wife's seventy-five and I'm eighty.
+You? They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got $900 a month. Why do we worry about money? My wife's seventy-five and I'm eighty.
 
 [00:29:25] Art Bell:  
 So they they feel safe with you.
