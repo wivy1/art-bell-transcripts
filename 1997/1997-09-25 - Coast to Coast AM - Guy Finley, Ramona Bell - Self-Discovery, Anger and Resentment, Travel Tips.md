@@ -652,7 +652,13 @@ Absolutely not.
 Okay, then I don't see how. I don't see how the two differ. One is at a personal basis, and the other is at a national level.
 
 [00:57:14] Guy Finley:  
-Yes, that's yes, exactly it. And how are they different? One has to do.
+Yes, that's yes, exactly it.
+
+[00:57:16] Art Bell:  
+And how are they different?
+
+[00:57:17] Guy Finley:  
+One has to do.
 
 [00:57:18] Art Bell:  
 One has. Wait a minute, Guy. How are they different? In other words, the guy who fires you go across the street, you drive him out of business. That's war in capitalism.
