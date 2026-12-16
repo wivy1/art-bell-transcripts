@@ -2015,8 +2015,11 @@ Caller.
 [02:03:00] Caller 5 (Lincoln):  
 Item number three is Mardi Gras in San Diego. We have things going on in San Diego at Mardi Gras night that never happened before in San Diego on the streets, anyway. They got nudity and they got talking. It's totally crazy and wild on Fat Tuesday, February 27th. And I was wondering why some of the TV stations haven't actually come out and filmed some of the stuff that's going on out here. Maybe HBO or somebody.
 
-[02:03:24] Burt Kearns:  
-Ah, right. That's very interesting. One of the things I've noticed in finding stories to link to on `tabloidbaby.com`, I go through newspapers all around the country, and the New Orleans Times-Picayune has Mardi Gras cams that you can click into on the web all over New Orleans, from karaoke bars to the street to clubs, where the entire city seems to be just wired with streaming video and live cameras.
+[02:03:24] Art Bell:  
+All right.
+
+[02:03:26] Burt Kearns:  
+That's very interesting. One of the things I've noticed in finding stories to link to on `tabloidbaby.com`, I go through newspapers all around the country, and the New Orleans Times-Picayune has Mardi Gras cams that you can click into on the web all over New Orleans, from karaoke bars to the street to clubs, where the entire city seems to be just wired with streaming video and live cameras.
 
 [02:03:54] Art Bell:  
 Well, Mardi Gras. I know in certain cities they overdid it a little this year with the Mardi Gras celebrations. Didn't quit at midnight, and the police had to move in. It was a big mess, and I'm sure all of that will eventually be reduced to entertainment.
