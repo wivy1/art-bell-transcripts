@@ -316,10 +316,10 @@ I hope not.
 And look here, I really appreciate you direct me to Panasonic's blue laser.
 
 [00:25:35] Art Bell:  
-Oh, yeah. It'll be
+Oh, yeah.
 
 [00:25:35] Caller 5:  
-Out here in February.
+It'll be out here in February.
 
 [00:25:37] Art Bell:  
 Oh, I can't wait.
