@@ -434,13 +434,13 @@ All right.
 [00:31:47] Peter Davenport:  
 Here we go. About 50 seconds, I think it is.
 
-[00:31:50] Unknown Speaker 2:  
+[00:31:50] Unknown Speaker 2 (recording):  
 All right. I was taping the aircraft that followed the Derby and do the advertisements, and I saw a bright metallic, looked like a ball shape, go behind one of the like Cessna planes, come out the other side of it, and then about four seconds after that, as soon as it got in the center of the frame of my shot, it started to disappear in a puff of vapor, and reappear in different parts of the shot. It does this a total of nine times in about four seconds.
 
 [00:32:23] Peter Davenport (recording):  
 Oh, really?
 
-[00:32:24] Unknown Speaker 2:  
+[00:32:24] Unknown Speaker 2 (recording):  
 And when you frame-by-frame it, it takes- it cuts to and fro about 50 to 60 times. I mean it is moving faster than you can see.
 
 [00:32:34] Peter Davenport:  
