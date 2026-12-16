@@ -469,11 +469,8 @@ Nobody,
 [00:51:04] Art Bell:  
 And so we went right back to making big cars again, SUVs, all the rest of it.
 
-[00:51:08] Michio Kaku:  
-And
-
 [00:51:09] Art Bell:  
-Now here we are again, same deal.
+And now here we are again, same deal.
 
 [00:51:12] Michio Kaku:  
 Yeah, and this time there's no bailout for General Motors or for Ford because two reasons. One, people know that high tech is huge, and we don't necessarily rely on automobiles to keep the economy going anymore, right? And second of all, like I said, they bungled it. I mean, General Motors and Ford-they made the mess, right? They're to blame for the fact that they ignored all these warning signals. They ignored all the moods of the consumer. They have the least energy efficient cars of any large automobile maker, they hold the rear on every single measure of safety, quality, and especially fuel efficiency. And that's just to take a small example. So anyway, plug-in hybrids, okay, give us some ray of hope. Plug-in hybrids, for example, can run for 60 miles. 60 miles on one charge of electricity before you turn on the gasoline engine. Now most people do all their chores in the first 60 miles, which means you could be 100 percent electric with the plug-in hybrid. And now with fuel cell cars slowly hitting the market, the only thing they emit is water vapor. Think about it; you don't have to choke on the smog coming out of somebody's rear end in a car, just water vapor comes out of these fuel cell cars. So these are small little things, and I'm not sure it's enough, but I think it's a ray of hope. Now my point of view is as follows: in the next several decades, there's going to be a mix, an energy mix, okay, with different renewables competing with oil and coal. Coal prices, I mean, oil prices are continue to rise into the coming decade, but solar hydrogen costs are continuing to drop. At a certain point, they will cross when the rising price of oil crosses with the falling price of solar hydrogen. At that point, we may gradually go to a solar hydrogen economy, and that's going to be within fifteen twenty years.
@@ -1052,19 +1049,25 @@ That's right, and they're not going to look for laser frequencies, for example. 
 How likely is it, Professor, that another civilization would recognize hydrogen, the hydrogen marker, as a pretty spiffy place to send? An intentional signal,
 
 [01:50:17] Michio Kaku:  
-I think it's pretty stupid. Oh, you do. However, it's the only thing we have. Hydrogen is universal, so the SETI people say, " Why not?" You know, my answer is pretty
+I think it's pretty stupid.
+
+[01:50:19] Art Bell:  
+Oh, you do?
+
+[01:50:20] Michio Kaku:  
+However, it's the only thing we have. Hydrogen is universal, so the SETI people say, " Why not?" You know, my answer is pretty stupid.
 
 [01:50:29] Art Bell:  
-Stupid. Pretty stupid.
+Pretty stupid?
 
 [01:50:30] Michio Kaku:  
-I think it's a pretty stupid idea. However, they have a point, and that is, they only have so much money. There are a lot of frequencies to look at, and they don't have the money to scan all frequencies. So they look at what I call the watering hole frequencies that any civilization in outer space would know the hydrogen frequencies. But you know, it's like the Pony Express. Today, we don't think that the Pony Express is the most efficient way to communicate. Right? There are more efficient ways than the Pony Express. So we keep on assuming that they're as primitive as us. Okay, we assume that they have radio telescopes, that they are primitive just like us, that they're not that sophisticated. Which I think is is kind of silly. That's why I think still, even with this massive influx of funds, it's still a few percent chance that we'll actually receive signals from outer space. But hey, a few percent is a lot better than point zero zero zero one
+I think it's a pretty stupid idea. However, they have a point, and that is, they only have so much money. There are a lot of frequencies to look at, and they don't have the money to scan all frequencies. So they look at what I call the watering hole frequencies that any civilization in outer space would know the hydrogen frequencies. But you know, it's like the Pony Express. Today, we don't think that the Pony Express is the most efficient way to communicate. Right? There are more efficient ways than the Pony Express. So we keep on assuming that they're as primitive as us. Okay, we assume that they have radio telescopes, that they are primitive just like us, that they're not that sophisticated. Which I think is is kind of silly. That's why I think still, even with this massive influx of funds, it's still a few percent chance that we'll actually receive signals from outer space. But hey, a few percent is a lot better than 0.0001%.
 
 [01:51:25] Art Bell:  
-Percent. That's right. It's very exciting, actually. Yes.
+That's right. It's very exciting, actually.
 
 [01:51:28] Michio Kaku:  
-Yeah. So that's why you know it's something to write home about. You know, it's something that has changed the complexion, the terrain, the landscape. And like I said, Kepler is going to even focus the search even more. The needle in the haystack. We'll find the needles. We'll know where the needles are in the haystack.
+Yes. Yeah. So that's why you know it's something to write home about. You know, it's something that has changed the complexion, the terrain, the landscape. And like I said, Kepler is going to even focus the search even more. The needle in the haystack. We'll find the needles. We'll know where the needles are in the haystack.
 
 [01:51:46] Art Bell:  
 Okay, let's say we find a needle or some needles, and then we essentially keep it secret. And what do we do? We of course try to understand what we're hearing, I suppose. But I mean, how would you progress? Let's say you were called in, and we had found an intelligent signal. How would you suggest proceeding from that point?
@@ -1217,10 +1220,10 @@ And your bet would be,
 Well, I'd say fifty-fifty. That the see our machine was called the Super Collider to be built outside Dallas, Texas.
 
 [02:09:55] Art Bell:  
-And we gave
+And we gave up.
 
 [02:09:56] Michio Kaku:  
-Up. Are wondering how come it's a European machine? How come it's not an American machine? Well, Congress canceled our machine. The Congress gave us a billion dollars back in the ' 90s to dig a hole for this machine. Congress canceled our machine and gave us a second billion dollars to fill up the hole. I can't think of anything more stupid than giving scientists a billion dollars to dig a hole, canceling it, and giving us a second billion dollars to fill up that hole.
+People are wondering how come it's a European machine? How come it's not an American machine? Well, Congress canceled our machine. The Congress gave us a billion dollars back in the ' 90s to dig a hole for this machine. Congress canceled our machine and gave us a second billion dollars to fill up the hole. I can't think of anything more stupid than giving scientists a billion dollars to dig a hole, canceling it, and giving us a second billion dollars to fill up that hole.
 
 [02:10:22] Art Bell:  
 Isn't that what we do with most of our money, throwing holes?
