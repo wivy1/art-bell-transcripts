@@ -512,7 +512,7 @@ It's by the terminology that the reversal uses, and also by the tonality of the 
 Typically, I suppose there is no absolute, but typically, how much of or how many of the reversals, percentage-wise, turn out to be metaphoric versus literal?
 
 [00:33:14] David John Oates:  
-I find more than I would wish. At least 70 to 80 percent.
+Far more than I would wish. At least 70 to 80 percent.
 
 [00:33:19] Art Bell:  
 Wow.
