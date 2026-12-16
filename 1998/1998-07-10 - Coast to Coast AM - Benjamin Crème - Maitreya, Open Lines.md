@@ -2180,7 +2180,13 @@ Well, they're the Republicans, in my mind, and the Democrats. I don't even know 
 The entire sir. The entire. That's why I finally gave up on the Republican Party because the entire system is oriented toward buying votes, one way or the other. Largesse, distributed to those who have realized they can get it.
 
 [02:15:52] Caller 24:  
-Well, that's why I like the libertarian arguments. Me too. Basically, they want to divorce government from so many issues that basically the government can't use these issues to divide and conquer us and to basically control us. Hear, hear, hear, hear. You're right on. I called in that night that you had Harry Browne on the very last caller, and I just I really think it's wonderful that they're getting your support.
+Well, that's why I like the libertarian arguments. Me too. Basically, they want to divorce government from so many issues that basically the government can't use these issues to divide and conquer us and to basically control us.
+
+[02:16:03] Art Bell:  
+Hear, hear, hear, hear. You're right on.
+
+[02:16:04] Caller 24:  
+I called in that night that you had Harry Browne on the very last caller, and I just I really think it's wonderful that they're getting your support.
 
 [02:16:12] Art Bell:  
 I will have Harry on again.
