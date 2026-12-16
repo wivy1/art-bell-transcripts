@@ -597,10 +597,10 @@ I mean,
 I don't think so.
 
 [01:28:23] Art Bell (recording):  
-In having these things separated,
+In having these things separated, yes, it is too. It is.
 
 [01:28:26] Richard C. Hoagland (recording):  
-Yes, it is too. It is. Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
+Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
 
 [01:28:39] Art Bell (recording):  
 Here it comes.
@@ -917,8 +917,8 @@ But you know, Richard, see this person is right. Why CBN receptive to Richard? B
 [01:45:00] Richard C. Hoagland (recording):  
 And how is
 
-[01:45:00] Art Bell (recording):  
-Which is the only work he did?
+[01:45:00] Richard C. Hoagland (recording):  
+Which is the only work he did,
 
 [01:45:02] Richard C. Hoagland (recording):  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
