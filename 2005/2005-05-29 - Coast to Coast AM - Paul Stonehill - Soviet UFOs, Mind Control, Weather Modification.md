@@ -1148,7 +1148,10 @@ It sure does. And boreholes. What are boreholes?
 Things that are very, very hard to explain. Boreholes that appear in the wilderness, out of nowhere, but they are reported to be in such places after a UFO sighting or an alleged landing in the tundra, in the mountains, where there are, where there is no equipment to make such boreholes.
 
 [02:17:52] Art Bell:  
-So you're telling me they have found very deep holes where they think something has entered the Earth, possibly to take soil samples?
+So you're telling me they have found very deep holes where they think something has entered the Earth?
+
+[02:18:01] Paul Stonehill:  
+Possibly to take soil samples.
 
 [02:18:05] Paul Stonehill:  
 That's what it is, and we have a military specialist who has dedicated his life to such research, and there is a small chapter about it too.
