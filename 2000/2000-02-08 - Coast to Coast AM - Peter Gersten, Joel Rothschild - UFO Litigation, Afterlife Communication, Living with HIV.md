@@ -290,7 +290,7 @@ Are they going to let you be the guy who removes his finger from the dike and st
 [00:25:33] Peter Gersten:  
 Well, I would think so. I would in choreographing this script before I came into this 3D reality. I would think that that would be part of the script I would do for myself. In auditioning for the role of the UFO lawyer, I think that was one of the you know things I had to audition for. So with with my creativity and imagination, sure, I would program that into my cosmic computer program when I came down here and became the UFO lawyer. Why not?
 
-Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Roland. It's unbelievable, and you are a main co-conspirator in this whole
+Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole
 
 [00:26:21] Art Bell:  
 Thing. God, I hate that language. Main co-conspirator. Yeah, I guess I am. Well, I hope that it results in something. Anything. What is the most likely, or in order of likelihood, what are the most prominent possibilities of resolution here or next step?
