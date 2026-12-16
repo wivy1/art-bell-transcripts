@@ -2069,7 +2069,7 @@ Absolutely, blast off here in about a week or little, maybe a little over a week
 And then what do you do? Just stay at the road? Do you on the road? Do you sleep in the vehicle that you go in, or do you stay at hotels or how?
 
 [02:47:45] Warren Faidley:  
-Well, I used to sleep in the vehicle, but fortune on to do anymore. I need a good night's rest nowadays. But it used to be in the old days. I used to give up lodging and sometimes food to be able to afford gas and film.
+Well, I used to sleep in the vehicle, but fortunately, I don't do that anymore. I need a good night's rest nowadays. But it used to be in the old days. I used to give up lodging and sometimes food to be able to afford gas and film.
 
 [02:47:57] Art Bell:  
 You have a crew that goes with you, or
