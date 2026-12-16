@@ -719,7 +719,7 @@ And so, if he tried to convince somebody, he'd seem crazy.
 Yeah, yeah.
 
 [01:22:53] Art Bell:  
-And that brings up a question the barber in Hollywood asked. It's kind of crazy in itself, but could multiple personalities possibly be the result of multiple universes, places that are similar to ours, but where we're totally different personalities in each of them, and some of us tap into these parallel universes, and others don't, and we look at them as crazy?
+And that brings up a question that Barbara in Hollywood asked. It's kind of crazy in itself, but could multiple personalities possibly be the result of multiple universes, places that are similar to ours, but where we're totally different personalities in each of them, and some of us tap into these parallel universes, and others don't, and we look at them as crazy?
 
 [01:23:18] Charles Seife:  
 That's a really interesting idea, and in fact, some researchers actually think that there's a quantum nature to the brain. That the reason that consciousness kind of seems to you have these ideas that are nebulous and all of a sudden gel is the idea that there is a quantum nature that is like every time you think that there's these quantum processes that collapse like these Schrödinger's cats. I tend to think that those ideas are wrong, but serious researchers think that there is a quantum nature. And Sir Roger Penrose, for example, has floated this idea. I don't think he would go as far to say that multiple personalities are a function of this quantum process, but it's kind of fun to think about.
