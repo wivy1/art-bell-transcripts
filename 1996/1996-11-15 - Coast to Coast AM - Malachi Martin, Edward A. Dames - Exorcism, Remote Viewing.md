@@ -1706,10 +1706,10 @@ Yes, sir.
 And we will get it. We will get it.
 
 [02:20:47] Art Bell:  
-So then, Christians should not necessarily cower down. Oh no! Oh
+So then, Christians should not necessarily cower down.
 
 [02:20:52] Malachi Martin:  
-No! No! No! No! No! No! Baptizing them in the name of the Father, the Son, and the Holy Spirit.
+Oh no! Oh No! No! No! No! No! No! Baptizing them in the name of the Father, the Son, and the Holy Spirit.
 
 [02:20:57] Art Bell:  
 All right. West of the Rockies, you're on the air with Dr. Martin. Hello. Good morning.
