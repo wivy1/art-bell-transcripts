@@ -1713,7 +1713,7 @@ Yeah.
 Right. And and maybe you should make a book deal, Mike.
 
 [01:52:30] Michael Marcum:  
-Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could write all the technical, basically the the the meat and potatoes of it, and they can more or less do the rest.
+Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could write all the technical, basically the meat and potatoes of it, and they can more or less do the rest.
 
 [01:52:38] Art Bell:  
 Man, if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. As just an idea, David, you're you're on with Madman Marcum. Hello,
