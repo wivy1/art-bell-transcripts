@@ -2217,7 +2217,13 @@ Okay, thank you both very much for a great show.
 Well, thank you and take care. And I guess I should stop and ask you right here. We're coming to the last hour of the program, and I give all my guests a choice at this time because I know it's getting late.
 
 [02:20:20] Thunder Strikes:  
-Not for me. Not for you. So I'm definitely a late night person.
+Not for me.
+
+[02:20:21] Art Bell:  
+Not for you. So
+
+[02:20:23] Thunder Strikes:  
+I'm definitely a late night person.
 
 [02:20:24] Art Bell:  
 You're good to go, huh?
