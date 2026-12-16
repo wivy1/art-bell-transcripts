@@ -404,13 +404,19 @@ I only get about a minute and a half with them before they go because they know 
 Uh huh. All right. So the Grays think that it's religious graffiti from one of the other groups. Wildcard line, you're on the air. Hello.
 
 [00:33:07] Caller 12 (Dale):  
-Hi, this is Dale. I'm calling from Lincoln, Nebraska. This is 1240 on KFOR, KFOR. Excuse me. Kfar, you
+Hi, this is Dale. I'm calling from Lincoln, Nebraska. This is 1240 on KFOR, KFOR. Excuse me.
 
 [00:33:15] Art Bell:  
-Mean? Kfar. Kfar. Okay. Yeah, 1240.
+K-F-A-R, you mean?
+
+[00:33:18] Caller 12 (Dale):  
+K-F-O-R.
+
+[00:33:19] Art Bell:  
+K-F-O-R. Okay.
 
 [00:33:22] Caller 12 (Dale):  
-Here's Lincoln, Nebraska.
+Yeah, 1240 here in Lincoln, Nebraska.
 
 [00:33:23] Art Bell:  
 Oh, okay.
