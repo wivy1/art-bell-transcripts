@@ -226,7 +226,7 @@ Or an iPhone. I mean, who knows what we have now may have come from elsewhere. S
 I think we got a boost. I mean, I believe that our own scientific trajectory, I guess that's the way to put it, probably would get us on the path that we are on. But I happen to think that acquired technology through retrievals has probably sped things up a bit.
 
 [00:42:24] Art Bell:  
-By the way, when you get a break or anybody else out there, I got a whole bunch of computer messages. What's the cube? They said.
+By the way, when you get a break or anybody else out there, I got a whole bunch of computer messages. "What's the cube?" they said.
 
 [00:42:31] Richard Dolan:  
 Oh, I just looked at that.
