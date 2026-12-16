@@ -193,8 +193,11 @@ Good morning, Art.
 [00:45:18] Art Bell:  
 Yes, good morning, and I can hear you both clearly. That's a good thing. All right, great to have you back. How long has it been since we did a program together?
 
-[00:45:26] Barbara McBeath:  
-Oh, seems a little too long.
+[00:45:26] Brendan Cook:  
+Oh, God.
+
+[00:45:27] Barbara McBeath:  
+Seems a little too long.
 
 [00:45:28] Brendan Cook:  
 I think it was November of last year.
