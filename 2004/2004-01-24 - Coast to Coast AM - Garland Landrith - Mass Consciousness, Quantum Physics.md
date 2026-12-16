@@ -1527,10 +1527,10 @@ I'm listening.
 Anyway, but the experiment found that, and they did this pretty interestingly too. They had a person in a separate room, so they weren't even in the same room. So there was a huge wall between them and distance, and then they were looking at a television monitor.
 
 [01:39:48] Art Bell:  
-Oh, really? Okay.
+Oh, really?
 
 [01:39:49] Garland Landrith:  
-Yeah. So there was not any real direct, and I think that might have, if they had been in a real room, it would have been even higher, higher, you know, results.
+Okay. Yeah. So there was not any real direct, and I think that might have, if they had been in a real room, it would have been even higher, higher, you know, results.
 
 [01:39:57] Art Bell:  
 Yeah. Well, this is even a greater control, though. So fine.
