@@ -1301,7 +1301,7 @@ Well, the idea was-
 Were you? I'm sorry.
 
 [01:30:36] Caller 8:  
-The idea was to scatter the signals in hope that and understand. Of course, if someone go back and someone go forward.
+The idea was to scatter the signals in hope that and understand, of course, that some would go back and some would go forward.
 
 [01:30:45] Art Bell:  
 Oh,
