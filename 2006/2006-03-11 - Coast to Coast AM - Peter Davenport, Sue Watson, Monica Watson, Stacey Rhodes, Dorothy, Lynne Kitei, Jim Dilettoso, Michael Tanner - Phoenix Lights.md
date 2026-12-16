@@ -370,97 +370,103 @@ One. Well, it talks about it. A regular DVD does one bit when it's recording. Th
 [00:34:00] Art Bell:  
 Yeah, all all of these advances are astounding, and what it's going to mean, of course, is eventually holographs and all kinds of things that were, you know, Star Trek ish, and it's going to be all. It's all going to be real. Perhaps not in our lifetimes, but we are laying the groundwork for it right now. There's simply no question about it. Someday the holodeck is going to be real. West of the Rockies, you're on the air.
 
-[00:34:27] Caller 8:  
-Hi. Hi, Art. Hello. Hi, Steve, Northern California.
+[00:34:27] Caller 8 (Steve):  
+Hi. Hi, Art. Hello. Hi. Steve, Northern California.
 
 [00:34:30] Art Bell:  
 Hey Steve,
 
-[00:34:31] Caller 8:  
-KEX out of Oregon. Yes sir, fifty thousand large. Yes. I want to tell you that three or four months ago they discovered two juvenile tyrannosaurs fossilized with feathers around their necks.
+[00:34:31] Caller 8 (Steve):  
+KEX out of Oregon.
+
+[00:34:33] Art Bell:  
+Yes, sir.
+
+[00:34:33] Caller 8 (Steve):  
+Fifty thousand large. Yes. I want to tell you that three or four months ago they discovered two juvenile tyrannosaurs fossilized with feathers around their necks.
 
 [00:34:46] Art Bell:  
 Feathers.
 
-[00:34:46] Caller 8:  
+[00:34:46] Caller 8 (Steve):  
 Feathers.
 
 [00:34:48] Art Bell:  
 How big were these?
 
-[00:34:49] Caller 8:  
+[00:34:49] Caller 8 (Steve):  
 They were. One was six feet. One was seven feet. They were juveniles.
 
 [00:34:53] Art Bell:  
 There was a legitimate wire story, sir. Not many years ago.
 
-[00:34:59] Caller 8:  
+[00:34:59] Caller 8 (Steve):  
 You don't need to call me sir. Dummy, it'll work.
 
 [00:35:02] Art Bell:  
 Well, no, no, you're not a dummy. Honestly, now a legitimate wire story that a guy had found two miniature Tyrannosaurus rexes in Nevada had one of them stored in a metal tool shed, and the damn thing bore a hole right through it and got away. He had the other one, and was going to supply pictures. It was just a whale of a story. Yes,
 
-[00:35:28] Caller 8:  
+[00:35:28] Caller 8 (Steve):  
 But Art, that's nonsense. This is a real.
 
 [00:35:30] Art Bell:  
 No, it wasn't nonsense. It was a legitimate. There was a photograph of the guy with the thing in his hand.
 
-[00:35:37] Caller 8:  
+[00:35:37] Caller 8 (Steve):  
 But there are no tyrannosaurs alive today, Art.
 
 [00:35:39] Art Bell:  
 Well, okay.
 
-[00:35:40] Caller 8:  
+[00:35:40] Caller 8 (Steve):  
 They found the two fossilized ones with feathers on their neck. Two years ago, they discovered unfossilized tyrannosaur tissue.
 
 [00:35:49] Art Bell:  
 That'd be enough to do DNA.
 
-[00:35:51] Caller 8:  
+[00:35:51] Caller 8 (Steve):  
 Exactly, and I've talked to George probably three times, and I can't get anything done. The guy has talked
 
 [00:35:57] Art Bell:  
 To you. What does he want done?
 
-[00:35:58] Caller 8:  
+[00:35:58] Caller 8 (Steve):  
 Well, I'd love to have a show about dinosaurs because the today's dinosaurs are not your father's dinosaurs. And the guy to talk to his name is Robert Bakker, B A K K E R. All right.
 
 [00:36:09] Art Bell:  
 Well, you you send me an email and
 
-[00:36:11] Caller 8:  
+[00:36:11] Caller 8 (Steve):  
 I don't have a computer.
 
 [00:36:17] Art Bell:  
 You don't have a computer. This guy is a PhD. He's a you mean you can't go to a library, sir, a library and get to a computer?
 
-[00:36:20] Caller 8:  
+[00:36:20] Caller 8 (Steve):  
 Yeah, it's too far away. I hate computers anyway. You
 
 [00:36:23] Art Bell:  
 Hate why?
 
-[00:36:25] Caller 8:  
+[00:36:25] Caller 8 (Steve):  
 Because they're they're just a real pain. I don't enjoy being on them. They're stressful.
 
 [00:36:29] Art Bell:  
 Really?
 
-[00:36:30] Caller 8:  
+[00:36:30] Caller 8 (Steve):  
 I don't like having my face a foot and a half away from a from a CRT screen.
 
 [00:36:35] Art Bell:  
 Well, you use an LCD.
 
-[00:36:36] Caller 8:  
+[00:36:36] Caller 8 (Steve):  
 Well, well, I'm just one of those guys that just
 
 [00:36:39] Art Bell:  
 They're evil computers.
 
-[00:36:41] Caller 8:  
+[00:36:41] Caller 8 (Steve):  
 No, it's not that they're evil. It's just that I don't need them.
 
 [00:36:44] Art Bell:  
