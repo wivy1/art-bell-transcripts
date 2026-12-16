@@ -355,10 +355,10 @@ I want to talk about the high price of gasoline.
 Good. Somebody better.
 
 [00:40:22] Caller 11 (Barry):  
-It's out of control. I have a delivery business, and and it's costing me at least another two hundred dollars a week to run my business.
+It's out of control. I have a delivery business, and and it's costing me at least another $200 a week to run my business.
 
 [00:40:33] Art Bell:  
-See, that's what we need to be afraid of. People like you, sir, just in business out all across America. Another two hundred dollars onto the tab every week for you, and if that has not yet squeezed you out of business, just wait till it goes up another buck or buck and a half. I mean, at some point there's a breaking point for you.
+See, that's what we need to be afraid of. People like you, sir, just in business out all across America. Another $200 onto the tab every week for you, and if that has not yet squeezed you out of business, just wait till it goes up another buck or buck and a half. I mean, at some point there's a breaking point for you.
 
 [00:40:54] Caller 11 (Barry):  
 See now, my neighbor, he's an over-the-road trucker. He's independent. I'm asking him, how are you able to do this?
@@ -373,7 +373,7 @@ He's telling me that his broker is kicking him back money because they're chargi
 Right.
 
 [00:41:12] Caller 11 (Barry):  
-Was two hundred dollars. He said he got over nine hundred dollars back from the broker because they're subsidizing the the fuel.
+Was $200. He said he got over $900 back from the broker because they're subsidizing the the fuel.
 
 [00:41:21] Art Bell:  
 Well,
@@ -385,7 +385,7 @@ Over the road truckers are making it. That's the only.
 Yeah,
 
 [00:41:24] Caller 11 (Barry):  
-I'm here on the east coast. I'm seeing two thirty, two forty a gallon for diesel. Oh
+I'm here on the east coast. I'm seeing $2.30, $2.40 a gallon for diesel. Oh
 
 [00:41:28] Art Bell:  
 Yeah, look, eventually it's coming out of the consumer's pocket. The price of everything is going to go up. This whole fuel thing could drive us right into an an inflationary period that could knock us for a loop. I mean, I did a whole show on this.
