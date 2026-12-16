@@ -2933,10 +2933,10 @@ Do you have family? I mean,
 I do actually. I do. I would like to mention the energy grids and why plants die in people's households, real quick.
 
 [02:08:10] Art Bell:  
-Why plants die in people? Yeah.
+Why plants die in people's households?
 
 [02:08:12] Dallas Thompson:  
-Every word you.
+Yeah. Every word you say.
 
 [02:08:13] Art Bell:  
 I would have gotten there very soon, but okay.
