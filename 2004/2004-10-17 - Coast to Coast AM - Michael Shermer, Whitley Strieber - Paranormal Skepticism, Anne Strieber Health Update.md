@@ -2077,7 +2077,13 @@ Optimistic, with it.
 What do you have faith in?
 
 [02:35:03] Michael Shermer:  
-Faith is not the word I like to use. I have confidence in certain things, like the theory of evolution, for example. I have a high degree of confidence in that. You do because the evidence is so overwhelming.
+Faith is not the word I like to use. I have confidence in certain things, like the theory of evolution, for example. I have a high degree of confidence in that.
+
+[02:35:15] Art Bell:  
+You do?
+
+[02:35:16] Michael Shermer:  
+Because the evidence is so overwhelming.
 
 [02:35:17] Art Bell:  
 But isn't there this missing link thing?
