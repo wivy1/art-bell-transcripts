@@ -55,109 +55,109 @@ That's right, and you're now going to hear from him directly. Mr. Lewis went to 
 [00:07:51] Art Bell:  
 Here it comes, finally, folks. Gag order.
 
-[00:07:55] Kimball Lewis:  
+[00:07:55] Kimball Lewis (recording):  
 These animals had their skins removed from just behind their front shoulders, if you will, in a 360 degree pattern down to, if you can imagine, what would be the equivalent of our ankles on their hind legs, or in other words, the pastern area. And the skin was removed neatly and uniformly down to that area on these animals.
 
-[00:08:17] Linda Moulton Howe:  
+[00:08:17] Linda Moulton Howe (recording):  
 So the hide on the head and the neck was there.
 
-[00:08:21] Kimball Lewis:  
+[00:08:21] Kimball Lewis (recording):  
 Yes.
 
-[00:08:21] Linda Moulton Howe:  
+[00:08:21] Linda Moulton Howe (recording):  
 But everything else was removed down to what would be the lower half of each of the forelegs.
 
-[00:08:27] Kimball Lewis:  
+[00:08:27] Kimball Lewis (recording):  
 That's correct.
 
-[00:08:29] Linda Moulton Howe:  
+[00:08:29] Linda Moulton Howe (recording):  
 Now, was the lumen tissue, that thin tissue over muscle, still intact?
 
-[00:08:36] Kimball Lewis:  
+[00:08:36] Kimball Lewis (recording):  
 It appeared to be, yeah.
 
-[00:08:38] Linda Moulton Howe:  
+[00:08:38] Linda Moulton Howe (recording):  
 And did you find that to be unusual?
 
-[00:08:41] Kimball Lewis:  
+[00:08:41] Kimball Lewis (recording):  
 Well, from a forensic standpoint, it appeared to be an anomaly, and I really didn't have any explanation for that. I did at that point elect to have a state certified large animal specialist or veterinarian return to the scene for the purposes of taking tissue samples and for the purposes of obtaining you know any other physical evidence that we could garner from that scene.
 
-[00:09:10] Linda Moulton Howe:  
+[00:09:10] Linda Moulton Howe (recording):  
 Now that was Dr. Trish Kentner.
 
-[00:09:12] Kimball Lewis:  
+[00:09:12] Kimball Lewis (recording):  
 Yeah.
 
-[00:09:13] Linda Moulton Howe:  
+[00:09:13] Linda Moulton Howe (recording):  
 Okay, she's a veterinarian, and did she take these animals back to her clinic, or did she do the necropsies in the field?
 
-[00:09:20] Kimball Lewis:  
+[00:09:20] Kimball Lewis (recording):  
 We conducted the necropsies in the field at the site and removed some tissue samples and removed those. You know, in hindsight, it's difficult to say one way or the other which would have been the preferred method. But given the size of these animals, it's not you know as easy to just pick them up and take them in as it would be smaller specimens. So we elected We had discussed that between us and thought that the taking of tissue samples would be sufficient for analysis at that point.
 
-[00:09:52] Linda Moulton Howe:  
+[00:09:52] Linda Moulton Howe (recording):  
 And we're talking about two week old calves.
 
-[00:09:56] Kimball Lewis:  
+[00:09:56] Kimball Lewis (recording):  
 Yeah, they appeared to be about approximately two weeks old, and along those lines, one of the first questions that we asked ourselves was: Was it possible that these were calves that died during the birthing process? Because this is calving season. This is the time of year when calves are born, and so one of the things that we wanted to determine through the necropsy, and necropsy obviously being the animal version of an autopsy, we wanted to determine if these animals were stillborn or if they had been alive and thriving, and when we opened the cavity into the internal organs of the animals, we were able to determine that there was foodstuffs or milk, if you will, in the digestive process, and that we were able to determine that these calves had been nursing, and so we know that they weren't stillborn; they were alive.
 
-[00:10:50] Linda Moulton Howe:  
+[00:10:50] Linda Moulton Howe (recording):  
 And what were the other anomalies that the veterinarian discovered when she opened them up for the necropsy?
 
-[00:10:56] Kimball Lewis:  
+[00:10:56] Kimball Lewis (recording):  
 There appeared to be a diminished amount or a lack of blood in the internal areas that you would normally expect to see blood in a deceased animal, and to that extent, I mean that in the heart and in other areas, there was less blood than what a person would expect to find in an animal in that state.
 
-[00:11:21] Linda Moulton Howe:  
+[00:11:21] Linda Moulton Howe (recording):  
 Was there any blood in the chambers of the heart at all?
 
-[00:11:24] Kimball Lewis:  
+[00:11:24] Kimball Lewis (recording):  
 Not that I was able to see, and I don't believe that Trish found any.
 
-[00:11:28] Linda Moulton Howe:  
+[00:11:28] Linda Moulton Howe (recording):  
 And she is a veterinarian opening up the two calves and finding that lack of blood in the heart. What was her comment at the time?
 
-[00:11:37] Kimball Lewis:  
+[00:11:37] Kimball Lewis (recording):  
 Well, she just you know I mean at that point turned to me and made a comment that there appeared to be a lack of blood in these animals, and that was one of the remarkable and I mean that in the metaphorical sense, and that was one of the remarkable observations that we made in the field there that day was the less blood than what we would expect to find? I can't say there wasn't any blood because there was some blood, but certainly much less than what should have, what we would expect to find.
 
-[00:12:10] Linda Moulton Howe:  
+[00:12:10] Linda Moulton Howe (recording):  
 Now, what about the genitals on these animals in determining sex?
 
-[00:12:16] Kimball Lewis:  
+[00:12:16] Kimball Lewis (recording):  
 We went to obviously to sex the animals at that point for our reports, and she made the observation that the sexual organs were absent, and that we could not determine whether they were male or female from what we were looking at from a cursory overview and looking at the or attempting to look at the organs that were there. There were none. If we look at the case overall and we say what stumped us about this particular case. It would be the lack of sexual organs. It would be the absence of the skin. It would be the manner in which the animals were disposed of, and you know the lack of blood in the cavity. Although being pragmatic, I try to look toward logical explanations for these things, and yet I don't have a logical explanation. So I find myself somewhat frustrated in being unable to ascertain what really happened out there. The other thing that I guess, if you want to say, was remarkable to us was that the coyotes, which are prolific in that area, this is an area that is has a large coyote and other population of wild animals that none of these animals had touched these carcasses, and that even over a period from Friday when we believe they came to be there, which would have been on the 17th, up into the point of the 23rd, I believe, it was obvious that no coyotes or birds or other predators had disturbed these carcasses. So that was one thing that stuck out in our minds, and that was one thing that Dr. Kettner had commented that she found to be ironic about the scene there.
 
-[00:14:09] Linda Moulton Howe:  
+[00:14:09] Linda Moulton Howe (recording):  
 Or strange, because that would be an entire week without predation.
 
-[00:14:12] Kimball Lewis:  
+[00:14:12] Kimball Lewis (recording):  
 It would be an entire week without predation. We were surprised to find that coyotes had not predated or disturbed these carcasses, and we were surprised to find that the birds would not even disturb them. And so these were just the anomalies that stood out in our mind overall. And also another factor that I think probably left us a little curious was that no one has ever come forward to report their cattle missing, or that they that these were their livestock animals.
 
-[00:14:45] Linda Moulton Howe:  
+[00:14:45] Linda Moulton Howe (recording):  
 So after two weeks at the end of March, you still don't even know whose calves these are.
 
-[00:14:50] Kimball Lewis:  
+[00:14:50] Kimball Lewis (recording):  
 We don't have a clue. We're nowhere near to resolution of this than we were the day we went out there the first time,
 
-[00:15:02] Linda Moulton Howe:  
+[00:15:02] Linda Moulton Howe (recording):  
 That is odd. And there's been at least a press release from the Humane Agent Office, Oregon, which is yours. And there have been several articles in the newspapers there. And I know that there has been some, at least local television and radio. You would think that out of that somebody who had lost these many-we're talking now about 12 calves, or is it 14? 12.
 
-[00:15:30] Kimball Lewis:  
+[00:15:30] Kimball Lewis (recording):  
 12 total.
 
-[00:15:31] Linda Moulton Howe:  
+[00:15:31] Linda Moulton Howe (recording):  
 That somebody would be claiming this.
 
-[00:15:35] Kimball Lewis:  
+[00:15:35] Kimball Lewis (recording):  
 And these types of cases do generate a lot of public interest for a number of reasons, particularly in an area like this where livestock production is a big activity, and so you know, in the barber's chair in town, or in the you know the schoolroom, or wherever, there's been a lot of discussion amongst people about well, was it this or was it that, and so yeah, certainly this there's no secret that this happened, and all of the ranchers in the area are familiar with it. It's just I think that somebody owned the animals in the region and would have found out by now they were missing and would have contacted us, but that isn't what has occurred.
 
-[00:16:26] Linda Moulton Howe:  
+[00:16:26] Linda Moulton Howe (recording):  
 And the implication might be then that these eight calves cut so strangely may actually have originated in another part of the country and been placed there near Brothers, Oregon, for reasons unknown.
 
-[00:16:39] Kimball Lewis:  
+[00:16:39] Kimball Lewis (recording):  
 Well, it'd be hard for me to, you know, speculate without, I mean, not having a scientific background, I couldn't comment as to the origins of the animals. Although, you know, naturally, I would believe that they came from somewhere within a geographically relevant area that they were able to be placed there. But again, you know, it's there are factors in this case that we don't have the answers to, and at this point, I would doubt that the answers will ever manifest themselves to us.
 
-[00:17:14] Linda Moulton Howe:  
+[00:17:14] Linda Moulton Howe (recording):  
 Oh, really? You don't think you're going to solve this?
 
-[00:17:17] Kimball Lewis:  
+[00:17:17] Kimball Lewis (recording):  
 Well, and you know, I hate to say that, but I don't. I'm not optimistic that we will have resolution to this. I think that it's something that, you know, I mean, there is a file drawer in our office for unresolved cases, and you know, call it what you will. We quit. We may we quipped about the X files thing because it was a curious event. It was an event where we said, well, gee, there's no answer for that. And naturally, when you find mutilated cattle out in the desert, you know, you can office humor can run rampant, you know, and you can say all types of things. But I think the reality of it is that we are not. I doubt that we're going to have answers for how the calves came to be there, or who owned them? I don't see any resolution to that forthcoming.
 
 [00:18:04] Linda Moulton Howe:  
@@ -205,61 +205,61 @@ Do you have photographs of the area, or graphic photographs of?
 [00:26:46] Linda Moulton Howe:  
 They're going to be actually photographs that involve a mutilation that is related to something that you are now going to hear. Duane Wright, a graphics artist now in Grants Pass, Oregon. Here he is.
 
-[00:27:06] Duane Wright:  
+[00:27:06] Dwain Wright (recording):  
 There was quite a number of what they called cattle mutilation all over the high desert. Bend sits right on the edge of forest with another ridge of mountain and more forest, and that opens up into eastern Oregon, which is all high desert. It's open cattle range.
 
-[00:27:29] Linda Moulton Howe:  
+[00:27:29] Linda Moulton Howe (recording):  
 And the current place where there have been these calf deaths in Brothers, Oregon, is only about ten miles from Sand Springs.
 
-[00:27:40] Duane Wright:  
+[00:27:40] Dwain Wright (recording):  
 Yes, it's a crow flies about ten miles across the desert. Sand Springs was a watering station where they had large watering troughs. And an old rancher lived in a small travel trailer in the forest and trees to kind of overwatch open range herds and to keep the water tanks full.
 
-[00:28:07] Linda Moulton Howe:  
+[00:28:07] Linda Moulton Howe (recording):  
 So tell us exactly what was happening that day and what you first found in the ground before you talked to that cowboy.
 
-[00:28:15] Duane Wright:  
+[00:28:15] Dwain Wright (recording):  
 Well, I'd gone up there with a friend that wanted to go hunting, but the hunting season in Central Oregon that particular year was very early. There's two seasons in Bend; they call it winter and August, and either very hot or very cold. It happened to be extremely hot, well over a hundred, and you don't find deer when it's that hot. Most deer hunters go out for the exercise in nature, not necessarily to hunt the deer. So I stayed behind, and we I had parked by the watering tanks and was just walking around looking at some unusual things. Like I found a cow kind of dead, and I was noticing that particular parts were missing. I have five degrees from UCLA, including a doctorate, and I thought it was fairly unusual, and the more I looked, pretty soon I noticed someone approaching me, and it was an old rancher type, and we got to talking, and once a little bit of trust was built up, he began to say things that weren't common at the time. People didn't talk about what was happening, but essentially the cow looked to me like it had been dropped from a great distance in the sky. Cows are fairly heavy, one to two thousand or more pounds. So this is sandy soil, and it was obviously imprinted in the soil. It reminded me a lot of what they do in England with catapults-they catapult dead animals, and I've seen pictures of where they land. It makes quite an impression in the soil.
 
-[00:30:06] Linda Moulton Howe:  
+[00:30:06] Linda Moulton Howe (recording):  
 So literally, you were looking at a dead cow or bovine that was impressed, literally, in a sort of shallow crater of its own body in the sandy soil.
 
-[00:30:19] Duane Wright:  
+[00:30:19] Dwain Wright (recording):  
 Yes, that's correct. And there were things missing, like the tongue, the eyes, the penis. All these things were missing, yet they were looked as though they were done bloodlessly. I had seen lots of animals having been raised on a farm, and despite the fact animals dead, they're still profuse bleeding, and there didn't seem to be any blood. And the question in my mind was: the desert and the forests are full of wild animals. Why? Why these animals hadn't, you know, particular one hadn't been consumed by coyotes or mountain lions or bears, or just decayed? Those things hadn't happened again.
 
-[00:31:08] Linda Moulton Howe:  
+[00:31:08] Linda Moulton Howe (recording):  
 You're looking at essentially the body of an animal that is lying in its own crater with these strange, bloodless incisions. And how did you come then to talk to the cowboy?
 
-[00:31:21] Duane Wright:  
+[00:31:21] Dwain Wright (recording):  
 Well, as I kind of looked up and stood up, he was almost behind me, and we started talking first about the rifle I had along, and pretty soon I started asking him about the cow, what had happened, and what his function there was. And after half an hour or so, he began to talk about. He asked me if I believed in flying saucers, and he in turn began to talk about what he had seen at night. And he said that glowing objects, saucer shaped objects, would come across the desert at night. It's clear, it's beautiful at night, and then out there in the desert, and they would come across the desert, and where there'd be a group of animals grazing at night, some of these would just be lifted up, right up towards the objects, and later dropped out through the trees. And he said they would come crashing down through the trees and hit the ground. And he said it was frightening. He said some of these cows had been dragged across the sand by something he couldn't see, but made a sparking noise, a lot like an arc welding. I've heard that. Why other people give that same description.
 
-[00:32:47] Linda Moulton Howe:  
+[00:32:47] Linda Moulton Howe (recording):  
 And the arc welding sound was associated with the beams or these round glowing discs actually dropping the animals down through the trees or somehow lowering them and then dragging them across the ground.
 
-[00:33:02] Duane Wright:  
+[00:33:02] Dwain Wright (recording):  
 Well, he said some were just picked up in a beam of light and just floated up off the ground. He said others were just literally like they were struck over the head and fell flat on the ground and then were dragged off and then picked up by a beam of light. He said the whole thing was so bizarre. I had a similar experience on a piece of property I had at Tumalo Reservoir. I had a huge pine tree in a canyon, and it was hundreds of feet from the edge of either side of the canyon. Yet there was a probably a cow that was a half-sized cow, at any rate, in the top of that pine tree, and there was no way it could have gotten up there. And I thought about it for years. I thought it must have. That's the only way it could have got there was it was taken up by a flying saucer and dropped out. There weren't any helicopters working in the Bend area at that time. No helicopter pilot. I went to helicopter school in the U.S. Army in the Vietnam era. They're responsible people. No one would pick up a cow and drop it into a pine tree.
 
-[00:34:26] Linda Moulton Howe:  
+[00:34:26] Linda Moulton Howe (recording):  
 And this sort of thing of finding animals up in trees also was sporadically described back in the 70s, perhaps as early as the 60s in other parts of the country. And in terms of the cowboy describing what the sound of the animals dropping down through the trees, had he actually seen with his own eyes the animals dropping?
 
-[00:34:53] Duane Wright:  
+[00:34:53] Dwain Wright (recording):  
 Yes, yes, he'd actually seen it happening. He said it was frightening. He feared for his own life. It was at the time on the radio. This was happening at least once to twice every week. It would be on the local radio station about strange things happening to cows out in the desert, and it was always blamed on some type of cult activity. There were no cults up there. Period. This was at that time was a very, I guess you could use the word cowboy or redneck type community, very conservative. If there had been anybody practicing anything, they'd have been known about and eliminated from the community.
 
-[00:35:48] Linda Moulton Howe:  
+[00:35:48] Linda Moulton Howe (recording):  
 How many times had the cowboy seen those glowing discs put the beings down?
 
-[00:35:55] Duane Wright:  
+[00:35:55] Dwain Wright (recording):  
 He mentioned it happened many times. It was a common occurrence. It was. He didn't say it happened four times a week or three times a week. He said it happens a lot, and from the news reports, it did happen a lot.
 
-[00:36:12] Linda Moulton Howe:  
+[00:36:12] Linda Moulton Howe (recording):  
 Did he ever try to report that to anybody in law enforcement or anyone?
 
-[00:36:17] Duane Wright:  
+[00:36:17] Dwain Wright (recording):  
 He didn't say whether he did or not. I believe at the time, if he tried to report it, you'd be either listed as a nutcase or maybe you were involved with it. People tend to report it like ranchers missing cattle said, well, you know, something has happened, and the sheriff would come out and say, well, it was a mountain lion. I don't believe there are any mountain lions in the high desert around central Oregon. There may be, but where I live here in southern Oregon, mountain lions don't do surgical work on deer or cows. They eat the carcass up in such a means that they're they don't care what part they just gobble it up.
 
-[00:37:07] Linda Moulton Howe:  
+[00:37:07] Linda Moulton Howe (recording):  
 When you heard about this most recent round of the mutilated calves near Brothers, Oregon, what went through your mind?
 
-[00:37:16] Duane Wright:  
+[00:37:16] Dwain Wright (recording):  
 The exact same thing happening that happened before, but I believe it's been happening all along. It's just that there were so many of them in such a short time frame that it got more attention.
 
 [00:37:32] Linda Moulton Howe:  
