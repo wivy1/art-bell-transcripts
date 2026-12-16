@@ -1288,7 +1288,7 @@ Good morning.
 Hi.
 
 [01:20:59] Caller 16:  
-Hi. I was calling about a book that I was reading about a old Hindu philosophy that basically says that as we move further away from the center of the galaxy as a planet, we sort of as a conscious our consciousness sort of sleeps, and as we move back towards the center of the galaxy, we have a mass consciousness awakening.
+Hi. I was calling about a book that I was reading about an old Hindu philosophy that basically says that as we move further away from the center of the galaxy as a planet, we sort of, as a conscious- our consciousness sort of sleeps, and as we move back towards the center of the galaxy, we have a mass consciousness awakening.
 
 [01:21:19] Art Bell:  
 Yes.
@@ -1771,7 +1771,7 @@ Well, I need to get my hands on one of those CC radios.
 Yes, you do. They are a 50,000-watt Clear Channel station on 1200 in San Antonio, Texas. So that's amazing.
 
 [01:44:36] Caller 22:  
-So anyway, what I wanted to share was with you was a. Have you ever heard of a waking dream?
+So anyway, what I wanted to share with you was a- have you ever heard of a waking dream?
 
 [01:44:43] Art Bell:  
 Oh yes.
@@ -2089,7 +2089,7 @@ No.
 Oh, just as well. Anyway, go ahead.
 
 [02:04:20] Caller 26:  
-But the point is, they before my company even offered its first early retirement, I was planning to leave, and then suddenly this came up: the retirement, the whole deal, and I could go, and I came here, and nothing happened. And I thought something exciting would happen. So, give you an example. Last spring, in meditation, I was saying, "I'm tired of this. You know, I really want something to happen to let me know that I'm still in this for whatever reason." I forgot about it. That was like on a Thursday. Saturday, I was doing some painting in my house, so I decided I'd run down early to the dollar store and buy some brushes. And when I got there, I realized they opened at ten o'clock, and there was only one car in the parking area at that end of the mall. And I knew they opened. One store was empty on one side; the other side was like a post office. It was an old car, cream and green colored DeSoto, like from the '50s, but nice shape. And I didn't think it belonged to the owner. But I went in the store, and I was a little hesitant because I didn't see him standing in the window at the register. I walked in, the bell rang, no one was there. I walked through the aisle towards the back room where he might be, and I called out, and he answered me. As soon as did he answer me, there was a flutter, and this little woman came from around the shelving, and I'd say the shelving was about-I'm six three-it was a little bit lower than my shoulders. She just breezed past me. When I looked away from her and looked back to where I expected him to come out of the door, there was a tall woman standing there, looking across at me. Very pretty woman, alabaster skin, seventy, white hair, very very pretty. He came out of the door, went all the way around the outside perimeter of the store, and headed towards his register. I took the brushes I wanted, and I walked back. When I got back to where the register was, the bell rang again. A couple walked in-a young couple with a gorgeous little girl, looked like Shirley Temple, and she had her hands up over her face and she was giggling. Absolutely beautiful child, mesmerizing to look at. A big blue eyes I could see over the top of her fingertips. Her mother and father, or who I thought was her mother and father, was speaking a language I never heard before. Another couple came in, distracted me. The elderly woman, the little woman, was in front of me at the register.
+But the point is, before my company even offered its first early retirement, I was planning to leave, and then suddenly this came up: the retirement, the whole deal, and I could go, and I came here, and nothing happened. And I thought something exciting would happen. So, give you an example. Last spring, in meditation, I was saying, "I'm tired of this. You know, I really want something to happen to let me know that I'm still in this for whatever reason." I forgot about it. That was like on a Thursday. Saturday, I was doing some painting in my house, so I decided I'd run down early to the dollar store and buy some brushes. And when I got there, I realized they opened at ten o'clock, and there was only one car in the parking area at that end of the mall. And I knew they opened. One store was empty on one side; the other side was like a post office. It was an old car, cream and green colored DeSoto, like from the '50s, but nice shape. And I didn't think it belonged to the owner. But I went in the store, and I was a little hesitant because I didn't see him standing in the window at the register. I walked in, the bell rang, no one was there. I walked through the aisle towards the back room where he might be, and I called out, and he answered me. As soon as did he answer me, there was a flutter, and this little woman came from around the shelving, and I'd say the shelving was about-I'm six three-it was a little bit lower than my shoulders. She just breezed past me. When I looked away from her and looked back to where I expected him to come out of the door, there was a tall woman standing there, looking across at me. Very pretty woman, alabaster skin, seventy, white hair, very very pretty. He came out of the door, went all the way around the outside perimeter of the store, and headed towards his register. I took the brushes I wanted, and I walked back. When I got back to where the register was, the bell rang again. A couple walked in-a young couple with a gorgeous little girl, looked like Shirley Temple, and she had her hands up over her face and she was giggling. Absolutely beautiful child, mesmerizing to look at. A big blue eyes I could see over the top of her fingertips. Her mother and father, or who I thought was her mother and father, was speaking a language I never heard before. Another couple came in, distracted me. The elderly woman, the little woman, was in front of me at the register.
 
 [02:06:35] Art Bell:  
 Where are we going here?
@@ -2740,7 +2740,7 @@ It's weird to think about, but I'm told that science believes it to be true.
 That I would believe is just it's like taking what's that that that weight you have on your wheel because it creates a good balance when you're turning on you know on the highway. Right, this is the same concept. If you change the balance around, your wheel won't turn even anymore.
 
 [02:41:02] Art Bell:  
-It may be true. Yeah, I appreciate your call, sir. Thank you very much. It may be true. Many many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change slow, perhaps the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
+It may be true. Yeah, I appreciate your call, sir. Thank you very much. It may be true. Many many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change- slow, perhaps, the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
 
 [02:41:27] Caller 37:  
 Hi. Are you talking to me?
@@ -2998,7 +2998,7 @@ Well, maybe that's the lesson you're supposed to learn. Is how to control all of
 Well, we have, I think, but unfortunately, I think sometimes you have to pay a price really appreciate the lesson.
 
 [02:51:02] Art Bell:  
-Oh, you absolutely do. There's a price for everything, sir. You know the old saying: "There's no free lunch." That's a real that's born of real experience. No free lunch. First time caller line, you're on the air. Hello.
+Oh, you absolutely do. There's a price for everything, sir. You know the old saying: "There's no free lunch." That's born of real experience. No free lunch. First time caller line, you're on the air. Hello.
 
 [02:51:15] Caller 41:  
 Thank you.
