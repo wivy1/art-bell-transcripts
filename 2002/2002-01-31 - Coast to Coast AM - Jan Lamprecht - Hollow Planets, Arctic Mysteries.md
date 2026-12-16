@@ -526,7 +526,7 @@ That would definitely be bad. We would regard that as not good.
 Yeah, you know. So then it might create. You know, I mean, I'm jumping the gun talking about UFOs coming from the center of the Earth, but I'm saying, you know, maybe it's something like that. You know.
 
 [01:08:00] Art Bell:  
-Well, it's certainly as good an explanation as coming from so many light years away. That most traditional scientists say why it's utterly impossible UFOs could be here. They simply couldn't. You know, we've got Einstein's, you know, the speed of light moment or that. They say, well, it can't be. Well, it could be if they were coming from a point closer. So it's as easy to imagine as the other.
+Well, it's certainly as good an explanation as coming from so many light years away. That most traditional scientists say why it's utterly impossible UFOs couldn't be here. They simply couldn't. You know, we've got Einstein's, you know, the speed of light moment or that. They say, well, it can't be. Well, it could be if they were coming from a point closer. So it's as easy to imagine as the other.
 
 [01:08:28] Jan Lamprecht:  
 Well, you know, there are two things about the argument of them coming closer. The one is whatever applies to the hollow Earth would apply to all planets. And so one of the offbeat ideas that I mention in my book is the possibility that maybe the norm for life is not the outside of planets, but the inside of planet.
