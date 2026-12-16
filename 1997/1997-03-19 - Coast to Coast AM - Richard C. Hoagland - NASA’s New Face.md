@@ -2553,25 +2553,19 @@ No, we're not done yet.
 There, there's something now that you have to do. All right, I want you to dial the following phone number and put it on the air. And I want everybody within the sound of our voice to do the same thing. If you miss it, and we're going to play it a couple of times. If you miss it, you can do yourself. All right. You have a pencil? I've got a pencil. One eight hundred. Right. Old Navy.
 
 [03:10:39] Art Bell:  
-What are the numbers to that? I don't know. I don't have the phone in front of me. Do you
+What are the numbers to that? I don't know. I don't have the phone in front of me.
 
 [03:10:44] Richard C. Hoagland:  
-Have
+Do you have a phone in front of you?
 
 [03:10:45] Art Bell:  
-A phone in front of you? yes, I do. But every line is jammed with people wanting to ask you questions. You
+Yes, I do. But every line is jammed with people wanting to ask you questions.
 
 [03:10:50] Richard C. Hoagland:  
-Must have a
-
-[03:10:50] Art Bell:  
-Line
-
-[03:10:51] Richard C. Hoagland:  
-That goes
+You must have a line that goes out.
 
 [03:10:51] Art Bell:  
-Out. Let me try. Put
+Let me try. Put
 
 [03:10:52] Richard C. Hoagland:  
 On the
