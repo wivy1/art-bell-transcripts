@@ -1275,7 +1275,7 @@ I think it's unlikely in our lifetime, but it's not impossible. In fact, some sc
 And that evidence being?
 
 [01:42:33] Charles Seife:  
-That evidence being the very nature of quantum mechanics itself-that you have some very bizarre behavior of particles that are very small, that are in the quantum realm. They can do things like superposition, where it can be in two places at the same
+That evidence being the very nature of quantum mechanics itself-that you have some very bizarre behavior of particles that are very small, that are in the quantum realm. They can do things like superposition, where it can be in two places at the same time.
 
 [01:42:47] Art Bell:  
 At the same time. That seems so. That's like trying to get your mind around infinity. One object being in two places at the same time, folks. That's what we're talking about. They've proven this, right? Done it?
