@@ -205,7 +205,7 @@ I can't, you know, I can't hit the concrete and create a crater.
 What can you do? What can you do?
 
 [00:24:09] Caller 4:  
-This goes out to the DM Talk hashtag is Hamde Gschalt.
+This goes out to the DM Talk hashtag. I'm the Gestalt.
 
 [00:24:14] Art Bell:  
 Well, that's just a shout out, man. Come on, if you don't have a superpower, I'm going to eject you like yesterday's mail.
