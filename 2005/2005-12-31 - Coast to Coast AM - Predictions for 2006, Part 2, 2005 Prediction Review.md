@@ -2037,7 +2037,13 @@ Well, you never know.
 No, you never know about anything in this world. I appreciate your prediction, but it doesn't-it doesn't look that way. Three shows per month. Okay, got it. And recorded as number one hundred and three. Wildcard line, you're on the air. Good morning.
 
 [01:35:44] Caller 40 (Jim):  
-Hi, Art. Hi. This is Jim from Saratoga, New York.
+Hi, Art.
+
+[01:35:45] Art Bell:  
+Hi.
+
+[01:35:46] Caller 40 (Jim):  
+This is Jim from Saratoga, New York.
 
 [01:35:47] Art Bell:  
 Yes, sir.
