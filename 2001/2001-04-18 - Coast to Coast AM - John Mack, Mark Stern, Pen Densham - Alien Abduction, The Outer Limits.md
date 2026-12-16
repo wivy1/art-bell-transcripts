@@ -53,7 +53,13 @@ When Abduction, my first book on this subject was published in 1994. I had rathe
 It was greeted very well out here.
 
 [00:09:43] John Mack:  
-Yeah, but I mean, in my talking about Harvard in the medical school, and so the dean appointed a three-person committee to see if I had in some way transgressed academically or clinically or something of that sort. And this, my work was investigated for 15 months. Now, when one of the deans said to me when this committee was formed, "John, you wouldn't be in this is you know a friend," and he said, "You wouldn't be in trouble if you just said you'd found a new psychiatric syndrome of unexplained cause, but when you said that this required might require that we look at reality differently, that's what got me into trouble." Ah, and this went on for 15 months. Danny Sheehan alerted me to the potential seriousness of the whole thing. I mean, it's been sort of overblown that they were trying to get rid of me and all that. I never had believed that. I think what was about was to try to so the university could say that they were holding me to a certain standard. And
+Yeah, but I mean, in my...
+
+[00:09:44] Art Bell:  
+You're talking about Harvard?
+
+[00:09:45] John Mack:  
+In the medical school, and so the dean appointed a three-person committee to see if I had in some way transgressed academically or clinically or something of that sort. And this, my work was investigated for 15 months. Now, when one of the deans said to me when this committee was formed, "John, you wouldn't be in this is you know a friend," and he said, "You wouldn't be in trouble if you just said you'd found a new psychiatric syndrome of unexplained cause, but when you said that this required might require that we look at reality differently, that's what got me into trouble." Ah, and this went on for 15 months. Danny Sheehan alerted me to the potential seriousness of the whole thing. I mean, it's been sort of overblown that they were trying to get rid of me and all that. I never had believed that. I think what was about was to try to so the university could say that they were holding me to a certain standard. And
 
 [00:10:54] Art Bell:  
 Well, you're a tenured anyway, weren't you?
