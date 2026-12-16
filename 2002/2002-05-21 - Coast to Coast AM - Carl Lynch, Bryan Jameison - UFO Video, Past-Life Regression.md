@@ -2336,7 +2336,7 @@ Yeah.
 So are you saying, in essence, then that we all have will never run into ourselves?
 
 [02:26:59] Bryan Jameison:  
-No, I won't say that because of course I'm concerned. The book is still open, and a lot of research has to be done. I mean, theoretically, if we go back far enough, we should have some kind of a common ancestry. When we go back far enough.
+No, I won't say that because, far as I'm concerned, the book is still open, and a lot of research has to be done. I mean, theoretically, if we go back far enough, we should have some kind of a common ancestry. When we go back far enough.
 
 [02:27:14] Art Bell:  
 So, theoretically, you could run into yourself. It's just what are the odds?
