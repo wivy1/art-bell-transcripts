@@ -83,7 +83,7 @@ Yep, me too. Me too. But that's that's what our news reporters have gathered dow
 Right, that's what I'm gathering as well, and I'm glad to hear it. Thank you very much. So Los Angeles apparently quiet. We'll get a better reading at that on that at midnight as we talk to L.A. East of the Rockies, you're on the air. Hello.
 
 [00:16:59] Caller 3 (Carlson):  
-Hi, this is Carlson in Naples.
+Hi, this is Carlson, Minneapolis.
 
 [00:17:01] Art Bell:  
 Yes, sir.
