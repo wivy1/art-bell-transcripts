@@ -757,7 +757,7 @@ Well, it appears to be a title or something. Yeah, like Caliph, except it's not 
 [00:52:57] David John Oates:  
 You'll hear it in the reversal. Now listen carefully out there and fax. If you know what this group is referring to, he's describing the pictures for it.
 
-[00:53:06] Kent:  
+[00:53:06] Kent (recording):  
 You got the eyebrows there, and then you got two eye sockets there. You got the nose. You got the two holes there where the nostrils go, and then you got the mouth.
 
 [00:53:14] David John Oates:  
