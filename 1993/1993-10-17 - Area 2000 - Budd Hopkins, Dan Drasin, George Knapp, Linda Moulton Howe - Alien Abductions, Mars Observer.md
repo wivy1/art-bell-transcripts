@@ -1385,7 +1385,7 @@ Two years later, I went up and was doing business in Murphy, and the Indians all
 Ma'am, we're never going to finish this story if you don't hurry.
 
 [01:46:38] Caller 13:  
-They saw three, three flying saucers over every one of the airplanes. The whole tribe of tribesome. Yeah, it was about 1970.
+They saw three, three flying saucers over every one of the airplanes. The whole tribe saw them. Yeah, it was about 1970.
 
 [01:46:48] Art Bell:  
 Huh. All right. Thank you very much for relating that. Very much. Sorry we didn't have more time, but we don't have more time.
@@ -1397,7 +1397,7 @@ Yep.
 It has been again wonderful, and I'm sure we'll connect again. But, I will try and get your address out one more time here. It's IF, I-F, Box 30233, New York, New York 10011. And Budd, anything in particular that you want to hear about?
 
 [01:47:14] Budd Hopkins:  
-Well, again, if people feel that they may have had this sort of experience, abduction experiences, and it's causing them a little anxiety and trouble, they would like to get some information about whether or not they should explore it and how to go about it. Those are the people I'd like to hear.
+Well, again, if people feel that they may have had this sort of experience, abduction experiences, and it's causing them a little anxiety and trouble, they would like to get some information about whether or not they should explore it and how to go about it. Those are the people I'd like to hear from.
 
 [01:47:29] Art Bell:  
 All right, it's been as always, Budd. It's been a pleasure. Thank you.
