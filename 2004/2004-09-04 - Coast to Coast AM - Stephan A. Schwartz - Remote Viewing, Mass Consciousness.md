@@ -723,19 +723,16 @@ I know
 It's, but we are changing. I think, particularly in science, there is an emerging a new perspective.
 
 [00:47:58] Art Bell:  
-Is this emerging new perspective directly in opposition to well, for example, Genesis. Since you mentioned that,
+Is this emerging new perspective directly in opposition to well, for example, Genesis, since you mentioned that?
 
-[00:48:09] Stephan A. Schwartz:  
-Actually,
-
-[00:48:10] Art Bell:  
-That sounds like a yes, and you don't want. It sounds like a yes, and you don't want to say it.
+[00:48:09] Art Bell:  
+Actually, that sounds like a yes, and you don't want. It sounds like a yes, and you don't want to say it.
 
 [00:48:17] Stephan A. Schwartz:  
-No, well, actually, you know, to tell you the truth, I have to think about that because, I mean, in a sense, what's emerging is a worldview in which all life is interconnected and interdependent, and so at a certain level, that is very biblical. In terms of did the world get created six thousand years ago? Well,
+No, well, actually, you know, to tell you the truth, I have to think about that because, I mean, in a sense, what's emerging is a worldview in which all life is interconnected and interdependent, and so at a certain level, that is very biblical. In terms of did the world get created six thousand years ago?
 
 [00:48:36] Art Bell:  
-Yeah, but it's not. It's not specifically biblical, really. Not, not, not really. I mean, it's sort of just maybe biblical in scale, but not biblical in a literal sense.
+Well, yeah, but it's not. It's not specifically biblical, really. Not, not, not really. I mean, it's sort of just maybe biblical in scale, but not biblical in a literal sense.
 
 [00:48:49] Stephan A. Schwartz:  
 Well, you know, almost all although we are now talking about things that are defined by science. I mean, that's the interesting point: is that science and ancient wisdom traditions, science and Buddhism, are have a great deal to say to one another.
