@@ -1144,10 +1144,10 @@ Ah.
 That's not uncommon.
 
 [01:31:34] Art Bell:  
-I can meet you here, story for story. I can
+I can meet you here, story for story.
 
 [01:31:38] Carla Wills-Brandon:  
-Meet me. Oh, good. Yeah,
+You can meet me? Oh, good. Yeah,
 
 [01:31:39] Art Bell:  
 I can. I had a call from a young lady who said that her mother passed. I believe it was her mother, and just prior to passing, she was of course on the side of the bed, and she reached down and she gave. She was hugging her mother, and at that moment, her mother died, and she was actually above her hugging her because her mother, of course, was lying down, and at the moment of death, she felt something move through her.
@@ -1276,10 +1276,10 @@ Why the hell not? How short a time are we on Earth? Where what more important qu
 Exactly. But do you know how hard it is to get research funding?
 
 [01:38:55] Art Bell:  
-No. Why is it
+No. Why is it hard?
 
 [01:38:56] Carla Wills-Brandon:  
-Hard? It's incredibly hard. I have a friend. Actually, he's a psychiatrist and he works with IANDS.
+It's incredibly hard. I have a friend. Actually, he's a psychiatrist and he works with IANDS.
 
 [01:39:03] Art Bell:  
 What about the churches? They ought to be berserk to pay something like this.
