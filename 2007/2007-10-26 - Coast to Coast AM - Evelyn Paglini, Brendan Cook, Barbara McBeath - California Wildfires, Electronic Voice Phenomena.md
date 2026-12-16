@@ -2043,13 +2043,13 @@ Okay. Now this one, I was in the basement, and you're going to hear me say, " Is
 [01:57:18] Art Bell:  
 Was blood. Okay. Great. Here we go.
 
-[01:57:19] Brendan Cook:  
+[01:57:19] Brendan Cook (recording):  
 Anyone here? Do they want to talk to me?
 
 [01:57:28] Art Bell:  
 No question about that. Here it is again, very quickly.
 
-[01:57:34] Brendan Cook:  
+[01:57:34] Brendan Cook (recording):  
 Anyone here? Do you want to talk to me? Oh.
 
 [01:57:44] Art Bell:  
@@ -2274,13 +2274,13 @@ And then you're going to hear the kid laugh.
 [02:10:49] Art Bell:  
 Really? Okay, here we go.
 
-[02:10:52] Brendan Cook:  
+[02:10:52] Brendan Cook (recording):  
 Is anyone here?
 
-[02:10:53] Brendan Cook:  
+[02:10:53] Brendan Cook (recording):  
 No way.
 
-[02:11:08] Brendan Cook:  
+[02:11:08] Brendan Cook (recording):  
 No way.
 
 [02:11:12] Art Bell:  
@@ -2317,9 +2317,12 @@ Okay. All All right, and and nor did you did did you see him laughing?
 No, he was already out. He would have been out of the out of the frame when he was laughing. I mean, it was just that quick. That's why when you hear me say no way, he was already gone.
 
 [02:12:14] Art Bell:  
-Okay, so no way was just your reaction to seeing him quickly in the mirror. Here it is again, folks. Is anyone here?
+Okay, so no way was just your reaction to seeing him quickly in the mirror. Here it is again, folks.
 
-[02:12:44] Brendan Cook:  
+[02:12:20] Brendan Cook (recording):  
+Is anyone here?
+
+[02:12:44] Brendan Cook (recording):  
 No way. No way. No way.
 
 [02:12:44] Art Bell:  
