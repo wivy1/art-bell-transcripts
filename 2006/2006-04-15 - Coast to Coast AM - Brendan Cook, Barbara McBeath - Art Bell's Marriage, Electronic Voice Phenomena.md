@@ -1189,10 +1189,10 @@ Quite often, actually,
 At the request, no doubt, of the inhabitants.
 
 [01:16:06] Brendan Cook:  
-Oh yes, yeah. Between private residences and just you know businesses that are still operating, I would say that probably makes up about eighty percent of what
+Oh yes, yeah. Between private residences and just you know businesses that are still operating, I would say that probably makes up about eighty percent of what we do.
 
 [01:16:17] Art Bell:  
-We do. Really? I think I've heard a disproportionate number of cemeteries, but but you do go to a lot of private residences. Now I know you guys are not rich. you don't make money from doing this, so you can't go traipsing around the country on request. And I'm sure you get many of them, right?
+Really? I think I've heard a disproportionate number of cemeteries, but but you do go to a lot of private residences. Now I know you guys are not rich. you don't make money from doing this, so you can't go traipsing around the country on request. And I'm sure you get many of them, right?
 
 [01:16:37] Barbara McBeath:  
 Yes, we do.
