@@ -623,7 +623,13 @@ It's at 23 hours, 31 minutes. In other words, 23 and a half degrees. All right? 
 Right, I recall your saying that.
 
 [00:38:40] Richard C. Hoagland:  
-And those numbers for everybody who listens to my voice regularly should leap out at you because it's the Cydonian numbers. It's the Cydonian geometry. It's the inscribed tetrahedral geometry. Now wait, wait, wait, wait a minute. You mean to tell me in the whole damn galaxy, the only guys that can talk to us are from a star that happens to be located in a terrestrial tetrahedral reference frame?
+And those numbers for everybody who listens to my voice regularly should leap out at you because it's the Cydonian numbers. It's the Cydonian geometry. It's the inscribed tetrahedral geometry.
+
+[00:38:51] Art Bell:  
+Now wait, wait, wait, wait a minute.
+
+[00:38:53] Richard C. Hoagland:  
+You mean to tell me in the whole damn galaxy, the only guys that can talk to us are from a star that happens to be located in a terrestrial tetrahedral reference frame?
 
 [00:39:01] Art Bell:  
 Only in Hoagland's world, Richard.
