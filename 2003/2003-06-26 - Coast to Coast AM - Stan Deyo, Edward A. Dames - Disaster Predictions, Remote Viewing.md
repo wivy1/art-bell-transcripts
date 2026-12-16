@@ -29,7 +29,7 @@ Wow, it's the first time I can say that I've talked to a ghost.
 A ghost? Yes, here I am. The reports of my death and all that baloney.
 
 [00:13:45] Stan Deyo:  
-Well, I had the same thing after us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us. But and they called and wanted to talk to me, and I said, " Well, okay, this is me." And he says, " Well, can you prove that you're alive?" And I said, " Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
+Well, I had the same thing happen to us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us. But and they called and wanted to talk to me, and I said, " Well, okay, this is me." And he says, " Well, can you prove that you're alive?" And I said, " Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
 
 [00:14:12] Art Bell:  
 That was about like the third or fourth time around for me, Stan. So I'm almost used to it. If you can get used to your death being reported, I'm almost used to. Let's get to what's happening, Stan. Holly called me, and kind of freaked me out earlier today.
