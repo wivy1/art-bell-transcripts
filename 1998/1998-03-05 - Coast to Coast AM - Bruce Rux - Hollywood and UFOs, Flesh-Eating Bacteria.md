@@ -1876,7 +1876,13 @@ Yes, I'm here.
 All right. I bring to you then a Hollywood producer director. Is that correct?
 
 [01:45:03] Caller 12 (Dusty Garza):  
-That's correct, Art. Welcome. My name is Dusty Garza. I'm with a company called Alchemy Films, and we have just finished producing. Actually, we're in the thick of post production with a film that, honestly, Art, was inspired by your program a little over two years ago.
+That's correct, Art.
+
+[01:45:04] Art Bell:  
+Welcome.
+
+[01:45:05] Caller 12 (Dusty Garza):  
+My name is Dusty Garza. I'm with a company called Alchemy Films, and we have just finished producing. Actually, we're in the thick of post production with a film that, honestly, Art, was inspired by your program a little over two years ago.
 
 [01:45:19] Art Bell:  
 Oh my God!
