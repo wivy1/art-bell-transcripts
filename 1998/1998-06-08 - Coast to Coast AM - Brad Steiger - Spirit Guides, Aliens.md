@@ -224,7 +224,7 @@ Oh, listen, I believe it because whenever you talk about ghosts and poltergeists
 Exactly. But I got into mediumship. I got into everything and got through. I will always remember and bless Norman Mailer. I was on a panel show where everyone was just really socking it to me, but good old Norman stood by me and applauded the work and said he was going to run out right after the show and buy a copy.
 
 [00:19:24] Art Bell:  
-All right. Well, maybe we'll talk more about it in a moment. Hold on, Brad. We're at the bottom of the hour. My guest is Brad Steiger, and we're going to be talking about the strange and the unusual this night with him, and that is right up his alley. What he's been doing all his life: sex and the supernatural. Lanzarote, 1968. We'll have to ask about that. I'm Art Bell. This is Coast to Coast AM. Well, all right. Back now to Brad Steiger. How about that, Brad? A 5.1 at Mammoth. Yes. One day to be the land of a new volcano.
+All right. Well, maybe we'll talk more about it in a moment. Hold on, Brad. We're at the bottom of the hour. My guest is Brad Steiger, and we're going to be talking about the strange and the unusual this night with him, and that is right up his alley. What he's been doing all his life: sex and the supernatural. Lancer Books, 1968. We'll have to ask about that. I'm Art Bell. This is Coast to Coast AM. Well, all right. Back now to Brad Steiger. How about that, Brad? A 5.1 at Mammoth. Yes. One day to be the land of a new volcano.
 
 [00:20:04] Brad Steiger:  
 Yes, and St. Helens is acting up again too.
