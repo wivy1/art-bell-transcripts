@@ -481,7 +481,7 @@ I am indeed, and there's a library not far from where I am right now, that is a 
 I would imagine. What have you discovered? I mean, what did they believe and know?
 
 [00:51:20] John Lash:  
-Well, what I've discovered mainly are is that there was a special group of these pagans who were called Gnostics, and they seem to have have had the special knowledge regarding these aliens. They seem to have, in a sense, been dedicated to the particular task investigating what alien intrusion is and how it affects us and where those beings originate, and so I have been concentrating for my textual sources for for the text evidence on the writings of these Gnostics, which, as you you probably know, were discovered in December nineteen forty five in Egypt.
+Well, what I've discovered mainly, Art, is that there was a special group of these pagans who were called Gnostics, and they seem to have have had the special knowledge regarding these aliens. They seem to have, in a sense, been dedicated to the particular task investigating what alien intrusion is and how it affects us and where those beings originate, and so I have been concentrating for my textual sources for for the text evidence on the writings of these Gnostics, which, as you you probably know, were discovered in December nineteen forty five in Egypt.
 
 [00:52:05] Art Bell:  
 Yes,
