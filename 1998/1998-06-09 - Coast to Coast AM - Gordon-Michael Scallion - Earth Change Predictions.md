@@ -804,10 +804,10 @@ Yes.
 Okay, here we go. Let's go to the lines. First time caller line. You're on the air with Gordon-Michael Scallion. Where are you, please?
 
 [01:58:04] Caller 1:  
-I'm about 50 miles north of Anchorage. North Alaska.
+I'm about 50 miles north of Anchorage.
 
 [01:58:07] Art Bell:  
-All right.
+North Alaska. All right.
 
 [01:58:08] Caller 1:  
 And I saw the map. It looked like a big bite taken out of the west coast of Alaska, and I couldn't tell exactly where it was at. But
