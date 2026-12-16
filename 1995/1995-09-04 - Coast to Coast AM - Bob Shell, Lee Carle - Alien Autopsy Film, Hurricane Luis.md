@@ -5,7 +5,7 @@
 **Topics:** Alien Autopsy Film, Hurricane Luis  
 
 [00:00:09] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you good morning. From the Pacific Paradise of Tahiti, the Hawaiian Islands, our affiliate, our affiliate there, KHVH in Honolulu, all the way to the West Virgin Islands, presently threatened by a Category 4, maybe soon 5 hurricane. This is a bad one, and we'll be talking to the people in the Virgin Islands a little later this morning as this big storm bears down on them. South into South America, north to the North Pole. This is Coast to Coast AM, and I'm Art Bell. Good morning.
+From the High Desert and the Great American Southwest, I bid you good morning. From the Pacific Paradise of Tahiti, the Hawaiian Islands, our affiliate, our affiliate there, KHVH in Honolulu, all the way to the U.S. Virgin Islands, presently threatened by a Category 4, maybe soon 5 hurricane. This is a bad one, and we'll be talking to the people in the Virgin Islands a little later this morning as this big storm bears down on them. South into South America, north to the North Pole. This is Coast to Coast AM, and I'm Art Bell. Good morning.
 
 Now, many of you will have seen the repeat, or maybe you even saw it for the first time. It was sort of a repeat by demand of the alien autopsy, the purported alien autopsy done on Fox.
 
