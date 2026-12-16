@@ -500,7 +500,7 @@ They can order right now. We have fourteen people standing in line. All right, 1
 Which is 1-888 -690-3970.
 
 [00:37:21] Art Bell:  
-All right. Actually, through the eyes of the shaman is your third book, and I guess the fourth, a manuscript which is just beautiful. Days of Destiny, both are now available. And Days of Destiny, of course, is going to lay all of this out. This secret you're just letting. I've got a fax here that I want to ask both of you about. From Ohio, is from Ed in Cincinnati, listening to KRC. Dear Art, I was a student of the Cayce readings for about twenty years, and I distinctly remember a reading which stated that Atlantis existed as far west in the United States as the Mississippi River. Are these remains from the Atlantean culture?
+All right. Actually, through the eyes of the shaman is your third book, and I guess the fourth, a manuscript which is just beautiful. Days of Destiny, both are now available. And Days of Destiny, of course, is going to lay all of this out. This secret you're just letting. I've got a fax here that I want to ask both of you about. From Ohio, is from Ed in Cincinnati, listening to KRC. "Dear Art, I was a student of the Cayce readings for about twenty years, and I distinctly remember a reading which stated that Atlantis existed as far west in the United States as the Mississippi River. Are these remains from the Atlantean culture?"
 
 [00:38:10] Robert Ghost Wolf:  
 Intuitively. There's much more to this find than we have here, but we're not ready to speak about it yet. Because this is going to blow the top.
