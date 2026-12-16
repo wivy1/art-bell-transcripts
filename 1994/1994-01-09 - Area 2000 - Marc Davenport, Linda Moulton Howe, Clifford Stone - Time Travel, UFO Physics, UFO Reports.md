@@ -845,7 +845,7 @@ Yes, I am.
 All right, great. Well, anyway, I was just my comment about that, Marc, was just that it might be a fertile area of research for somebody to start looking into power company surge records or for any anomalies, particularly in the large system that would notice something like that.
 
 [01:20:13] Marc Davenport:  
-Yeah, we set up a worldwide or even a nationwide network of highly sensitive, I mean, highly accurate clocks and tie them all to a central computer somewhere so that we can actually track the movement of these things as they, you know, that apparently they create a temporal anomaly.
+Yeah, I think that's true. We set up a worldwide or even a nationwide network of highly sensitive, I mean, highly accurate clocks and tie them all to a central computer somewhere so that we can actually track the movement of these things as they, you know, that apparently they create a temporal anomaly.
 
 Probably a good place to put these clocks would be in the houses of the abductees who say that they're being taken nightly or weekly or so forth. Another good place to put them would be in the aircraft that actually are sent to scramble to chase these things.
 
