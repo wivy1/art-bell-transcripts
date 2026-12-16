@@ -1973,10 +1973,10 @@ We don't see branes that way. I mean, branes really are objects, and like I said
 He's already gone.
 
 [02:24:49] Lisa Randall:  
-Okay.
+Okay. Sorry about that.
 
 [02:24:50] Art Bell:  
-Sorry about that. Do you remember?
+Do you remember?
 
 [02:24:52] Lisa Randall:  
 No.
