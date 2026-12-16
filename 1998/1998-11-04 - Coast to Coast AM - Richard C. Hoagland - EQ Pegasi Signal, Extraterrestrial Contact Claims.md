@@ -655,7 +655,7 @@ Those are basically from the Arabs. They also have numbers. They also have Latin
 Gotcha.
 
 [00:47:09] Richard C. Hoagland:  
-The star in question, EQ Pegasus, is 22 light-years away. I mean, no one's going to forget that after this week, right?
+The star in question, EQ Pegasi, is 22 light-years away. I mean, no one's going to forget that after this week, right?
 
 [00:47:15] Art Bell:  
 Right.
@@ -739,7 +739,7 @@ Thank you. Anyway, the whole point of this is that the EQ designation is also bi
 Yes.
 
 [00:49:17] Richard C. Hoagland:  
-Sorry. The M-type dwarfs do flare. They're sun flares, except a thousand times or ten thousand times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting. EQ Pegasus. Pegasus is the flying horse, right? The horse of the wings.
+Sorry. The M-type dwarfs do flare. They're sun flares, except a thousand times or ten thousand times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting. EQ Pegasi. Pegasus is the flying horse, right? The horse of the wings.
 
 [00:49:38] Art Bell:  
 Yes.
@@ -1029,7 +1029,7 @@ He produced a mathematical technique for taking images and with computer making 
 Right.
 
 [01:05:08] Richard C. Hoagland:  
-That was Bracewell, the mainstreamiest you can get. So I propose this, and none of these SETI guys say, "Hey, wait a minute! Hoagland has resurrected from the archives one of our own. Maybe we should look at this." Instead, they all take a stick out and beat that poor signal to death because it's not fixed in frequency and it's not fixed on the sky. It's moving, boys and girls. It's not stuck at EQ Pegasus. It's not 22 light-years distance. Whatever it is, it's close and it's moving and it's changing frequency. Now, a few little technical facts. Don't bore people here, but a few technical facts. All right. Everyone's saying, you know, in the mainstream, oh, it's just an interference from a satellite. When they say that, they don't mean one of the probes NASA sent out, you know, Pioneers or Voyagers, because you were very right at the top of the show. They're heading in the wrong direction, Art. They're going away from us.
+That was Bracewell, the mainstreamiest you can get. So I propose this, and none of these SETI guys say, "Hey, wait a minute! Hoagland has resurrected from the archives one of our own. Maybe we should look at this." Instead, they all take a stick out and beat that poor signal to death because it's not fixed in frequency and it's not fixed on the sky. It's moving, boys and girls. It's not stuck at EQ Pegasi. It's not 22 light-years distance. Whatever it is, it's close and it's moving and it's changing frequency. Now, a few little technical facts. Don't bore people here, but a few technical facts. All right. Everyone's saying, you know, in the mainstream, oh, it's just an interference from a satellite. When they say that, they don't mean one of the probes NASA sent out, you know, Pioneers or Voyagers, because you were very right at the top of the show. They're heading in the wrong direction, Art. They're going away from us.
 
 [01:06:02] Art Bell:  
 Right.
@@ -1197,7 +1197,7 @@ Oh no, that's 51 Pegasus. That has nothing to do with EQ. That's the star system
 Well, they go on to say they talk about the spectrograph analysis and the graphic that they have is very similar to the one on your page, and it talks about the large object having an orbit of four point two two nine three days.
 
 [01:11:28] Richard C. Hoagland:  
-Yeah, this is the 51 Pegasus story, which is old news. Has nothing to do with EQ Pegasus, which is a separate star system.
+Yeah, this is the 51 Pegasus story, which is old news. Has nothing to do with EQ Pegasi, which is a separate star system in the same constellation.
 
 [01:11:35] Art Bell:  
 All right.
@@ -1407,7 +1407,7 @@ Yeah, you're way up there. All right, hold on. We're at the top of the hour. We'
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:28] Art Bell:  
-I always love that phasing. Good morning, everybody. Richard C. Hoagland is here, and we are discussing the Pegasus situation. Is that the right way to phrase it, or phase it? I don't know. We'll get back to it in a moment, and we are taking calls, only calls that relate specifically to this. If you have information or a significant comment on this, we want to hear it, and we will be laying more heavily into the phones as we move along. So, as the old saying goes, don't touch that dial. All right, as we try to unravel this very interesting story, hoax or whatever it is, cover- Here's a pretty good question for you, Richard. It says, "Art and Richard, I'm having a terrible problem understanding the nature of the EQ Pegasus signal. Is it just a carrier wave, or is it ones and zeros? Is it modulated? Is the signal a code? Does it say anything, or is it just a noise pulse? Help! I'm going nuts. Bill in San Diego."
+I always love that phasing. Good morning, everybody. Richard C. Hoagland is here, and we are discussing the Pegasus situation. Is that the right way to phrase it, or phase it? I don't know. We'll get back to it in a moment, and we are taking calls, only calls that relate specifically to this. If you have information or a significant comment on this, we want to hear it, and we will be laying more heavily into the phones as we move along. So, as the old saying goes, don't touch that dial. All right, as we try to unravel this very interesting story, hoax or whatever it is, cover- Here's a pretty good question for you, Richard. It says, "Art and Richard, I'm having a terrible problem understanding the nature of the EQ Pegasi signal. Is it just a carrier wave, or is it ones and zeros? Is it modulated? Is the signal a code? Does it say anything, or is it just a noise pulse? Help! I'm going nuts. Bill in San Diego."
 
 [01:21:38] Richard C. Hoagland:  
 Okay, according to the engineering I've looked at, it appears to be just a carrier wave. In other words, just a signal. There's no information on it. Now there's a body of literature about how you deal with a thing like this, and for many years in this literature, which is now 30 years old, since Morrison and Cocconi's first paper in Nature back in 1959, and then Frank Drake's Project Ozma at Green Bank at the radio telescope, an 85-foot dish, where in 1961 I believe they listened to a few stars for signals.
