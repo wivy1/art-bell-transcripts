@@ -1306,7 +1306,7 @@ I'm not. No, it's not that I necessarily want to go quickly into that experience
 Right. Right.
 
 [01:17:01] Sarah:  
-But the point is, when it comes, I have an acceptance of it that I wish I could communicate to other people because it is such a joy. Because nothing in your in my ordinary life now, no matter how hard it gets, can really shake my idea of who I am, and I know that even death will not dissolve my awareness of who I am. And I think that is one of the biggest things that people worry about when they die. They feel like they're going to disintegrate, and
+But the point is, when it comes, I have an acceptance of it that I wish I could communicate to other people because it is such a joy. Because nothing in your in my ordinary life now, no matter how hard it gets, can really shake my idea of who I am, and I know that even death will not dissolve my awareness of who I am. And I think that is one of the biggest things that people worry about when they die. They feel like they're going to disintegrate and disappear. and
 
 [01:17:31] Art Bell:  
 Cease to exist.
