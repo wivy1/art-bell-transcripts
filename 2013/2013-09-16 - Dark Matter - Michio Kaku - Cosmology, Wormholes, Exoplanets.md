@@ -677,10 +677,16 @@ That's right. Some people think that maybe it's already occurred because we're t
 Right. Oh, I get it. I get it. And you know what? I wasn't worried when we started this program tonight. Now I'm worried. Professor, stay right where you are, and we will be right back. Now I'm actually worried. How about you?
 
 [01:35:07] Ross Mitchell:  
-From geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. Do call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836. Pretty
+From geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. Do call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:35:21] Art Bell:  
-Cool number, huh? 1-855-REAL-UFO. But don't call yet. Don't do it. What happens is you just you call and you let it ring. It'll ring for twenty rings and then you'll get frustrated and say bad things about me. And so just don't call. Just relax. We'll get to calls here shortly. Right now, I'm still contemplating two stars coming together. They can actually see them coming together. The gamma ray burst that will occur when that happens, and the fact that they're pointed at us like a gun barrel. First, I ever heard of this. Some of you out there may want to Google WR100. Is it four or one hundred nine? One hundred four. One hundred four. Okay, right. So, Professor, my guest is Professor Michio Kaku. They're watching these stars come together. Now, that makes me ask: Well, if they're actually watching them move toward each other with the consequences you discussed, they should be able to at least make a rough guess about how long it is before they get together. With what we're seeing, looking back in time like that, and sort of know when it might happen or not.
+Pretty cool number, huh? 1-855-REAL-UFO. But don't call yet. Don't do it. What happens is you just you call and you let it ring. It'll ring for twenty rings and then you'll get frustrated and say bad things about me. And so just don't call. Just relax. We'll get to calls here shortly. Right now, I'm still contemplating two stars coming together. They can actually see them coming together. The gamma ray burst that will occur when that happens, and the fact that they're pointed at us like a gun barrel. First, I ever heard of this. Some of you out there may want to Google WR100. Is it four or one hundred nine?
+
+[01:36:06] Michio Kaku:  
+104.
+
+[01:36:07] Art Bell:  
+104. Okay, right. So, Professor, my guest is Professor Michio Kaku. They're watching these stars come together. Now, that makes me ask: Well, if they're actually watching them move toward each other with the consequences you discussed, they should be able to at least make a rough guess about how long it is before they get together. With what we're seeing, looking back in time like that, and sort of know when it might happen or not.
 
 [01:36:43] Michio Kaku:  
 Well, yes or no? First of all, each of these two stars is unstable. They will undergo the process of supernova. That's the laws of physics. We know it's going to happen, even if they don't collide. They individually, they can undergo the process. We just don't know when it's going to happen. It may have already happened, in which case tomorrow we could be fried, or it may take millions of years to happen. It's sort of like Yellowstone National Park. You know, we know the Yellowstone is on top of a supervolcano. Sooner or later, we know the Yellowstone is going to erupt and tear the guts out of the United States. But we don't know when. It could be thousands of years from now or tomorrow. So we have to live with that uncertainty among all the other uncertainties.
