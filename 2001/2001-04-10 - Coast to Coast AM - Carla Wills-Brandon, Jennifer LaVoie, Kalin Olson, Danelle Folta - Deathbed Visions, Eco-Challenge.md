@@ -363,7 +363,7 @@ So did I.
 And how in heaven's name did you patch that boat?
 
 [00:25:50] Kalin Olson:  
-You know when it happened so fast that I mean there was not I mean literally there's nothing we could do. I mean Danelle and I, this is Kalin, we just weren't strong enough to keep the boat off of the rocks. And the first thing we did was to get it out of the water and get it up on land. And we just started looking at it, thinking, what are we going to do? What are we going to do? And neither one of us wanted to be out, and we were nervous for our teammates because they were, you know, trekking through the jungle. They had no idea what we were doing. We were all on our own, and we just had to put our heads together, and we just had to think fast, and you know, your survival instincts come out.
+You know when it happened so fast that I mean there was nothing, I mean literally there's nothing we could do. I mean Danelle and I, this is Kalin, we just weren't strong enough to keep the boat off of the rocks. And the first thing we did was to get it out of the water and get it up on land. And we just started looking at it, thinking, what are we going to do? What are we going to do? And neither one of us wanted to be out, and we were nervous for our teammates because they were, you know, trekking through the jungle. They had no idea what we were doing. We were all on our own, and we just had to put our heads together, and we just had to think fast, and you know, your survival instincts come out.
 
 [00:26:31] Art Bell:  
 How close was that to it's all over?
