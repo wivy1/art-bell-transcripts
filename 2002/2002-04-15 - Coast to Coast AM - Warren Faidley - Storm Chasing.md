@@ -1808,7 +1808,7 @@ Just as a matter of interest, since you do this as a full time profession, when 
 No, you know I enjoy that.
 
 [02:22:58] Art Bell:  
-I don't. You really enjoy a nice day.
+Do you really enjoy a nice day?
 
 [02:23:00] Warren Faidley:  
 I really do. You know I don't enjoy the death and destruction.
