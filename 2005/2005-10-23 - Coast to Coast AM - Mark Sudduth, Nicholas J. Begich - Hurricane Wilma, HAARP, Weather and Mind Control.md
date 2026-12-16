@@ -1586,7 +1586,7 @@ Right,
 Wildcard Line, you're on the air with Dr. Begich. Hello.
 
 [02:23:57] Caller 12 (Paul):  
-Yeah, I heard 73 is Paul out in Vancouver, Washington. I'm a certified EPA microbiologist, chemist, and I shouldn't say microbiologist because that's hunting season, those guys. Anyway, my question is, why is the signature? I'm like on it. I'm a 73 guy, ham radio operator. I put a microphone on my sonicator one on, and it has 83 percent the exact same signature as your HAARP and burst. And those bursts kill bacteria and disrupt cells. And why are they doing that?
+Yeah, Art, 73. It's Paul out in Vancouver, Washington. I'm a certified EPA microbiologist, chemist, and I shouldn't say microbiologist because that's hunting season, those guys. Anyway, my question is, why is the signature? I'm like on it. I'm a 73 guy, ham radio operator. I put a microphone on my sonicator one on, and it has 83 percent the exact same signature as your HAARP and burst. And those bursts kill bacteria and disrupt cells. And why are they doing that?
 
 [02:24:27] Art Bell:  
 All right. Well, first of all, I don't know if we know that's true. That these kind of signals, when they return to Earth, have some effect on at the bacteria. Maybe they do.
