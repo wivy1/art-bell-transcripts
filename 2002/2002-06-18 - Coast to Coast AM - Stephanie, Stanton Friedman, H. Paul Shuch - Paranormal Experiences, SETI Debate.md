@@ -1360,10 +1360,10 @@ But that was our government, and and they said it was a weather balloon.
 Right now, the reason I would say it's a weather balloon, if I were trying to cover up my own exotic spacecraft, is because then afterwards I can say, alien spacecraft. What do you mean, alien spacecraft? I never said that.
 
 [01:28:37] Art Bell:  
-Wait a minute. Wait a minute. Are you suggesting we had exotic craft of the kind you're talking about in 19 what 47? 47. I
+Wait a minute. Wait a minute. Are you suggesting we had exotic craft of the kind you're talking about in 19 what 47? 47.
 
 [01:28:45] H. Paul Shuch:  
-Think the possibility is pretty good that we have today and had then things that the public cannot possibly imagine.
+I think the possibility is pretty good that we have today and had then things that the public cannot possibly imagine.
 
 [01:28:53] Stanton Friedman:  
 There's a difference between saying we had things that the public can't imagine and saying we had wreckage of an intelligently controlled extraterrestrial spacecraft with bodies. Yep.
