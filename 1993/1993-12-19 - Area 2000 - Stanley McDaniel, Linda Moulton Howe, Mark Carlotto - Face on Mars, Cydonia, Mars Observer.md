@@ -39,29 +39,29 @@ Tonight I discussed that issue of possible artificial structures in the Martian 
 
 Tonight, I began by asking him if he thought the face was artificial, not made by nature,
 
-[00:06:51] Mark Carlotto:  
+[00:06:51] Mark Carlotto (recording):  
 I think that there's a 51% chance that it's artificial.
 
-[00:06:59] Linda Moulton Howe:  
+[00:06:59] Linda Moulton Howe (recording):  
 Only 51.
 
-[00:07:00] Mark Carlotto:  
+[00:07:00] Mark Carlotto (recording):  
 Well, I like to be conservative. However, I think the 1% over even odds is more than enough to justify the work that I've done and others have done because the payoffs are so great. It's I like to try to be careful not to oversell this.
 
 There's really no way of verifying when you're dealing with remotely sensed imagery, and you know Mars is just one example, but whatever we're doing studies, you know, using satellite imagery of the Earth and doing landform analysis, you really need to look at the ground truth because you can be fooled by imagery, and you really need to go there to know for sure, or you need to have imagery that's just so good that there's no question about it, and that that's not the case.
 
 I you know quite frankly, I think there's a I feel that and I always have felt that there's a fairly good chance that this is artificial, but I like to be conservative and kind of keep things conservative in my estimates on this.
 
-[00:08:17] Linda Moulton Howe:  
+[00:08:17] Linda Moulton Howe (recording):  
 What were your own personal first thoughts when you began to think, "My God, this is artificial"?
 
-[00:08:28] Mark Carlotto:  
+[00:08:28] Mark Carlotto (recording):  
 Like I said, it was almost an intuition when I first saw the face on Mars in the newspaper article. Something about it just sort of grabbed me. And even though the caption [unclear] face staring up [unclear] the surface of Mars, even though it kind of made light of it, there's something about it that just sort of grabbed me.
 
-[00:09:03] Linda Moulton Howe:  
+[00:09:03] Linda Moulton Howe (recording):  
 And the more you worked with it,
 
-[00:09:05] Mark Carlotto:  
+[00:09:05] Mark Carlotto (recording):  
 The more I've worked with it, the more I'm convinced there is something there because essentially every test and experiment that I've done has indicated that it is unusual. The one thing I did mention was the fractal analysis, and all this work is published in a peer-reviewed journal. The methodology that evaluated it, and in fact, the methodology that has been applied other imagery, planetary as well as terrestrial imagery, but the fractal analysis showed the face to be the least natural object for an area about the size of the state of Rhode Island. This was really all the imagery I had available at the time.
 
 What the fractal analysis does is it, if you will, it ranks the image by its degree of artificiality, and it uses fractals as a model for deciding whether something in an image is artificial or natural.
@@ -70,16 +70,16 @@ Fractals are, as they used to model a whole range of natural phenomena. In fact,
 
 Well, the attention is going to fractal analysis is turning it around instead of using fractals to generate images, we're using fractals to analyze it. And when you do this, the face stands out like a sore thumb.
 
-[00:10:39] Linda Moulton Howe:  
+[00:10:39] Linda Moulton Howe (recording):  
 As being totally anomalous?
 
-[00:10:41] Mark Carlotto:  
+[00:10:41] Mark Carlotto (recording):  
 As being highly anomalous. In fact, it's being the most anomalous feature over this area I mentioned, slightly greater than the size of the state of Rhode Island.
 
-[00:10:52] Linda Moulton Howe:  
+[00:10:52] Linda Moulton Howe (recording):  
 And then the question that remains is: if it is artificial, why did somebody build something that was a mile high and a mile and a half long, shaped like a primate head?
 
-[00:11:04] Mark Carlotto:  
+[00:11:04] Mark Carlotto (recording):  
 Well, that's anybody's guess. I mean, that's a loaded question. The you know, a lot of people have speculated on terrestrial connections, and I think, basically, I guess I like to take things one step at a time, at least in this sort of a conversation, to say just this, that if the face is artificial, then it's going to change all of our lives.
 
 The sort of junction we're at right now is trying to collect some better imagery to decide whether this is in fact artificial or natural. If it's artificial, then it's going to open up a whole range of investigations.
