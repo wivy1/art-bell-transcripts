@@ -1616,7 +1616,13 @@ The luchero. What's that? Teachers have seen it. Kids all over us see it. They s
 What? What? What is it?
 
 [01:40:58] Caller 21 (Morris):  
-Well, from what the kids say, it's hairy, long hair, long arms, about four feet tall. It's very fast. It has run along the side of a car at 50 miles an hour. Excuse me, I have a bad cold. I can hear it. Yeah, it runs along. This thing's incredible. I can call it. You can hear it between three and four in the morning. You can hear it more places where there's more homes, and I'm talking suburbs. It makes a call. If I call it, it comes. Not directly to me. Sometimes it goes to my neighbor's house and scares the wits out of them.
+Well, from what the kids say, it's hairy, long hair, long arms, about four feet tall. It's very fast. It has run along the side of a car at 50 miles an hour. Excuse me, I have a bad cold.
+
+[01:41:18] Art Bell:  
+I can hear it.
+
+[01:41:20] Caller 21 (Morris):  
+Yeah, it runs along. This thing's incredible. I can call it. You can hear it between three and four in the morning. You can hear it more places where there's more homes, and I'm talking suburbs. It makes a call. If I call it, it comes. Not directly to me. Sometimes it goes to my neighbor's house and scares the wits out of them.
 
 [01:41:43] Art Bell:  
 Why would you call such a thing?
@@ -2411,7 +2417,13 @@ Well, if I may,
 I know there were those who said that as in 2010, a news, you know, there would be some monstrous explosion and another sun would be born. Right.
 
 [02:17:40] Caller 31 (Gloria):  
-If I may say one last thing, please. Wasn't that right? Yes, you're right. I appreciate it. It says five places in the Bible. Even Christ said that there's going to be a tribulation period, but the sun shall be darkened, and the moon shall not give her light, and the stars that fall from heaven, and the powers of the heavens shall be shaken before the Lord appears, and I think this is dangerous to be tampering with the planets. It's like building a. It says that, by the way, five places in the Bible. Peter said it. It's in the Book of Revelation. It's in the Old Testament. Joel, the prophet, said it, and I believe Isaiah said it too. And I think it's very dangerous to be tampering with the. It's like building a Tower of Babel.
+If I may say one last thing, please.
+
+[02:17:42] Art Bell:  
+Wasn't that right?
+
+[02:17:43] Caller 31 (Gloria):  
+Yes, you're right. I appreciate it. It says five places in the Bible. Even Christ said that there's going to be a tribulation period, but the sun shall be darkened, and the moon shall not give her light, and the stars that fall from heaven, and the powers of the heavens shall be shaken before the Lord appears, and I think this is dangerous to be tampering with the planets. It's like building a. It says that, by the way, five places in the Bible. Peter said it. It's in the Book of Revelation. It's in the Old Testament. Joel, the prophet, said it, and I believe Isaiah said it too. And I think it's very dangerous to be tampering with the. It's like building a Tower of Babel.
 
 [02:18:24] Art Bell:  
 Well, I'm not so sure that we can tamper with it. It may be way beyond our ability to tamper. There are many things we can tamper with, but the dynamics that are driving all of this, I think, are probably beyond us. But what do I know? Maybe they have some secret Tesla technology that will pull our fat out of the fire. I just, I rather doubt that. West of the Rockies, you're on the air. Hello.
