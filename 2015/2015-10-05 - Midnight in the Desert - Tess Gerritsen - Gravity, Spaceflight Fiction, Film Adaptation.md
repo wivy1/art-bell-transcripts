@@ -1838,7 +1838,7 @@ I believe if you use the keywords hybrids. Hybrids eyes beam bright when lights 
 Okay, I will look for.
 
 [02:12:09] Caller 10 (John):  
-The amazing thing was, the amazing thing was, before the lights went out, if you freeze the video and you look at these people,
+The amazing thing was, before the lights went out, if you freeze the video and you look at these people,
 
 [02:12:16] Art Bell:  
 Yes,
