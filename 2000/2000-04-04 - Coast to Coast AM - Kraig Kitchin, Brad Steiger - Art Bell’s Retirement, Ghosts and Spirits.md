@@ -1504,7 +1504,7 @@ Okay.
 [01:51:17] Caller 7:  
 And he was a pirate.
 
-[01:51:20] Brad Steiger:  
+[01:51:20] Art Bell:  
 What do you mean by a relationship?
 
 [01:51:23] Caller 7:  
