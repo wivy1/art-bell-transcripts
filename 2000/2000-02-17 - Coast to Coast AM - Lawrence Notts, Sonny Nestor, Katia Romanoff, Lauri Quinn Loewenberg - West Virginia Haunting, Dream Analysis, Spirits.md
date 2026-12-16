@@ -1879,25 +1879,16 @@ They're
 They're fun.
 
 [01:53:28] Art Bell:  
-Rather, rather enjoyable.
-
-[01:53:30] Unknown Speaker 8:  
-Actually,
-
-[01:53:31] Art Bell:  
-And remember,
+Rather, rather enjoyable, actually.
 
 [01:53:33] Katia Romanoff:  
-They come to balance our sexual energies.
+And remember, they come to balance our sexual energies.
 
 [01:53:36] Art Bell:  
 They're generally big teases, you know. Dreams are big teases, but but not always. Sometimes you justify a cigarette when you wake up, you know.
 
-[01:53:49] Lauri Quinn Loewenberg:  
-So there's
-
 [01:53:52] Art Bell:  
-A lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. she said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
+So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. she said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
 
 [01:54:15] Katia Romanoff:  
 Well, now that's not REM sleep, obviously. If you're laughing,
@@ -2064,7 +2055,7 @@ Hi. I have an answer for the guy who has the force on the on the land of the bur
 [02:13:56] Art Bell:  
 Native American.
 
-[02:13:57] Unknown Speaker 9:  
+[02:13:57] Unknown Speaker 8:  
 Yes.
 
 [02:13:57] Caller 1:  
@@ -2103,7 +2094,7 @@ No sage as far as
 [02:15:05] Art Bell:  
 Sage plant.
 
-[02:15:05] Unknown Speaker 10:  
+[02:15:05] Unknown Speaker 9:  
 Sage plant,
 
 [02:15:05] Caller 1:  
@@ -2205,7 +2196,7 @@ Yeah.
 [02:18:31] Caller 2 (Missing Learjet Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
-[02:18:47] Unknown Speaker 11:  
+[02:18:47] Unknown Speaker 10:  
 Yeah.
 
 [02:18:48] Caller 2 (Missing Learjet Tim):  
@@ -2295,7 +2286,7 @@ And the road and everything. And I go, okay, I'm all set.
 [02:27:43] Caller 3 (Wolfe):  
 And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go.
 
-[02:28:03] Unknown Speaker 12:  
+[02:28:03] Unknown Speaker 11:  
 Okay. All right.
 
 [02:28:06] Art Bell:  
