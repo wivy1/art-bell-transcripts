@@ -1020,7 +1020,7 @@ Sure.
 Okay, I used Ouija boards in the past. I know you had a story that you don't want to discuss your experience with Ouija board.
 
 [00:51:43] Art Bell:  
-No, I'm going to talk about it.
+No, I'm not going to talk about it.
 
 [00:51:45] Caller 14:  
 Right? You don't want to, right?
