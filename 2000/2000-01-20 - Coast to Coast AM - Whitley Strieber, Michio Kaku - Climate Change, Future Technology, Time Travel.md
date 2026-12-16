@@ -1013,7 +1013,16 @@ That's right. And even even without having sea level rise engulf Wall Street. Yo
 I hear you. There have been examples recently of monster storms. One, for example, actually no two, that hit France and knocked down a third of the trees in France.
 
 [01:17:53] Michio Kaku:  
-That's right. And the Palace of Versailles lost a few thousand trees. That's right. Notre Dame, which has been there for what 700 years, Yes, its spires. Some of its spires toppled over. You know, these things have been standing there for seven hundred years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from. Thank you. From ocean water, basically, the heat of ocean water.
+That's right. And the Palace of Versailles lost a few thousand trees. That's right. Notre Dame, which has been there for what 700 years, Yes, its spires. Some of its spires toppled over. You know, these things have been standing there for seven hundred years, and all of a sudden, these things are beginning to topple over because of monster storms. And the Earth heats up. Storms get more powerful. Yes, that's where the energy of hurricanes come from.
+
+[01:18:14] Art Bell:  
+Thank you.
+
+[01:18:15] Michio Kaku:  
+From ocean water, basically.
+
+[01:18:17] Art Bell:  
+The heat of ocean water.
 
 [01:18:18] Art Bell:  
 And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change. Mm-hmm. It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
