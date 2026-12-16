@@ -2405,7 +2405,7 @@ Hi, Art.
 Hello.
 
 [02:29:30] Caller 11:  
-I just want this to say. I I used to like George Carlin, but anything hearing his comments, he's he's whacked.
+I just want this to say. I I used to like George Carlin, but after hearing his comments, he's he's whacked.
 
 [02:29:41] Art Bell:  
 Think so?
