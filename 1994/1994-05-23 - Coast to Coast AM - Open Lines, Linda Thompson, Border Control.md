@@ -970,7 +970,7 @@ Okay, I'm listening to you on like three different channels and it's delayed. I'
 Where are you?
 
 [00:44:28] Caller 14:  
-I'm in Santa Barbara listening to you out of KQFB and also KOGO out of San Diego.
+I'm in Santa Barbara listening to you out of KQSB and also KOGO out of San Diego.
 
 [00:44:37] Art Bell:  
 All right, very good.
@@ -3423,7 +3423,7 @@ Hello.
 Yes, sir. Where are you?
 
 [02:12:30] Caller 44:  
-From Missoula, Montana, calling on KGBO.
+From Missoula, Montana, calling on KGVO.
 
 [02:12:32] Art Bell:  
 Yes, sir.
