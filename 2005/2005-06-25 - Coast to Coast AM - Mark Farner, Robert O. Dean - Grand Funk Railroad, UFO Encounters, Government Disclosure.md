@@ -11,7 +11,7 @@ The original Grand Funk Railroad, the band you might recall recorded a total of 
 Good to be here with you, Art.
 
 [00:05:18] Art Bell:  
-Kind of great to have you. What part of the country are you in?
+God, it's great to have you. What part of the country are you in?
 
 [00:05:21] Mark Farner:  
 In Michigan, the northern tip of the Lower Peninsula.
@@ -605,7 +605,7 @@ Good evening, Art.
 It's great to have you.
 
 [00:41:18] Robert O. Dean:  
-Be back. It's been a while since we spoke.
+Good to be back. It's been a while since we spoke.
 
 [00:41:21] Art Bell:  
 It has been, hasn't it? Actually, how long, Robert?
