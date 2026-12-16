@@ -528,10 +528,10 @@ Really?
 Yeah.
 
 [00:58:01] Art Bell:  
-And so, yeah, that's a point. That's just. You sure this isn't an inside job, right, Patrick? I mean, you don't you don't have any connections in the
+And so, yeah, that's a point. That's just. You sure this isn't an inside job, right, Patrick? I mean, you don't you don't have any connections in the bank?
 
 [00:58:12] Patrick Combs:  
-Bank. No, but my friend told me what I ought to do is go try and get a job at the bank now.
+No, but my friend told me what I ought to do is go try and get a job at the bank now.
 
 [00:58:20] Art Bell:  
 Well, you've got a good point. By the way, do you work? What kind of work are you in?
