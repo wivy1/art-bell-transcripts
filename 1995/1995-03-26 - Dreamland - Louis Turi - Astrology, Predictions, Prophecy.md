@@ -87,7 +87,7 @@ But later on, with your permission, I'd like to ask your listeners to make some 
 How how do you perceive these predictions? How do you see these predictions? How do they come to you?
 
 [00:06:15] Louis Turi:  
-Okay, first of all, when I punch my computers, I'm looking at the landmine of the planet. It's the same energy that NASA used to send a shuttle, but instead of using the rational mind, I can't I can't listen to them talk to each other, and they are telling me when a specific day there there will be a very negative energy coming down from the universe. This would translate into an earthquake, and or anything else for that matter.
+Okay, first of all, when I punch my computers, I'm looking at the landmine of the planet. It's the same energy that NASA used to send a shuttle, but instead of using the rational mind, I can listen to them talk to each other, and they are telling me when a specific day there there will be a very negative energy coming down from the universe. This would translate into an earthquake, and or anything else for that matter.
 
 I'd like to mention to you though, on the 5th of January, I was in Channel 10 in Phoenix. I was in Channel 3 in Tucson, and I was on- I cannot say the name of this radio station- but I send you the tapes. And I gave the exact date of January 16th, and I asked everybody, please make notes. So January 16th. So it's unarguable. Is there? Of course, they call me back to be on the show again, and of course, also the Seismological Institute add those dates.
 
@@ -676,7 +676,7 @@ Well, what information did you give on the Ecuador quake as far as prediction?
 Well, like all the other quake, including the one in Japan, including the one, all the earthquakes so far that happened, I have the exact date of every one of them, sir. I can send you the proof of all this.
 
 [00:42:33] Caller 6:  
-This Ecuador quake, though, did you say it would happen in Ecuador? The coordinates that it happened?
+This Ecuador quake, though, did you say it would happen in Ecuador? Does it give the coordinates that it happened?
 
 [00:42:39] Louis Turi:  
 What I said, Uranus, the planet of sudden release of energy, rules earthquakes, is in charge of this date of today, and it's on my book. It's printed, and it was printed a year and a half ago.
@@ -941,7 +941,7 @@ Yes, sir.
 Okay, I was wondering about- I understand there's a deal called a Spiral Calendar, which has to do with the stars and the moon and the sun and planets and stuff that all come together, and it can tell you what's going to happen, such as financial things. I understand that the stock market is going to crash around mid-October or something of this year. I was wondering if he thinks that may have any substance or if it's just a load of crap.
 
 [00:55:55] Louis Turi:  
-Okay. Again, this energy can also affect the financial world. I did predict of the crash of the Dow Jones and so forth. Again, this is to get all this information. My book and cover all that, but I cannot do it over the telephone, obviously.
+Okay. Again, this energy can also affect the financial world. I did predict of the crash of the Dow Jones and so forth. Again, this is to get all this information. My book can cover all that, but I cannot do it over the telephone, obviously.
 
 But yes, the stars do affect our finances and affect our career. The stars affect the twelve specific area of man. Each area of our life is commanded by a specific energy. Like every part of your body is controlled by a specific star, which indicate why you are prone to suffer one area and not in the others.
 
