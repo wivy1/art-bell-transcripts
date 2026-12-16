@@ -290,7 +290,7 @@ Yes, sir. Well, it's kind of interesting because I had an experience similar to 
 I don't know what the book entails since I haven't read it.
 
 [00:37:07] Caller 6 (Paul):  
-Well, I don't ruin the book for you, but
+Well, I don't want to ruin the book for you, but
 
 [00:37:10] Art Bell:  
 Well, don't ruin the book for me. Just tell me about your experience. What happened to you?
