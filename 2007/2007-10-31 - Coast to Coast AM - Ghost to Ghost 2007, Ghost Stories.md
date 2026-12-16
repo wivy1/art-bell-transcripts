@@ -1458,31 +1458,31 @@ Yeah. Well, well, my dad went down to investigate because my dad saw something g
 [02:11:08] Art Bell:  
 I wonder. I wonder if there's a certain period of time after you die when you do have an opportunity to do something like that. Man obviously did. He had intended to make that visit, and I wonder if there is a certain period of time after you pass when you can accomplish or finish or send a message or cause a piece paper to fly in the middle of the room or something so that somebody knows that you are on the other side, east of the Rockies. You're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
-[02:11:50] Caller 33:  
+[02:11:50] Caller 33 (Kat):  
 Good morning.
 
 [02:11:51] Art Bell:  
 Hi. Turn your radio off,
 
-[02:11:53] Caller 33:  
+[02:11:53] Caller 33 (Kat):  
 Please. Oh, I got my finger on the radio.
 
 [02:11:55] Art Bell:  
 There you go.
 
-[02:11:56] Caller 33:  
+[02:11:56] Caller 33 (Kat):  
 Am I on the air?
 
 [02:11:57] Art Bell:  
 You are.
 
-[02:11:58] Caller 33:  
+[02:11:58] Caller 33 (Kat):  
 Oh, this is Kat from Idaho.
 
 [02:12:00] Art Bell:  
 Hi, Kat.
 
-[02:12:01] Caller 33:  
+[02:12:01] Caller 33 (Kat):  
 I'm a palm reader, and I was reading up in a little town, just coming from Salt Lake City on the way to Yellowstone Park, and had a little lady come up, and I said, " Now, in your right hand, if you've ever had a visit from a guardian spirit, an angel, it'll show in your hand." She had a line that came right in when she was 17 years old, and I said, " Here's a visit from a guardian angel, 17." She says, " No, no." She says, " My girlfriend saw my dead mother." She says, " My mother died when I was 12," and she says, " When we were 17, my dead mother appeared to my girlfriend in her bedroom." She said, " I wasn't there." She said, " I was coming home from a ball game. I was a cheerleader," and she said, " I'd stopped at the shell station to get gas, and she says I ran into some the motorcycle gang there, and I was in kind of a nefarious position with the guys. They kind of backed her into the alley, and she says, " But my mother, dead mother, appeared to my girlfriend in her bedroom, and she says the spirit spoke to her and it says, ' Go help Polly Shell.'" And so I, her girlfriend, was there, and I looked in her hand. Gosh darn, she had a line right at the same place, age seventeen. And the lady said, " She says my dad." She appeared to my dad too, and she says my and the father walked over, and I looked in his hand, and right there at age thirty nine, he had a line going into his onto his timeline, and I said, " What happened?" He says, " It's eleven o'clock at night. I'm sitting there reading newspaper." And he says, " I looked up on the wall. There was a big, huge painting of my dead wife." And he says, " I swear those lips moved." And he says, " They said, ' Go help Holly now, Shell.' The lady's name was Holly. She says, ' Go help Holly now.'" And he says, " It was the strangest thing." And he says, " His daughter walked in, saw the same thing. He says, ' Let's go.' They jumped in the car and took off for town. They lived three miles out. The girlfriend jumped in her car and she took off too. And they all headed for town, looking for Holly. Well, they found Holly, and motorcycle gang was just about that close to raping that little girl, and they saved her and brought her home. Now, I said to the father, I said, " Well, what age were you when this Holly was born?" He says, " Well, I was twenty-two years old." Well, twenty-two plus seventeen is thirty-nine. So the lines all matched up exactly when the dead mother appeared to the girlfriend and to the father, and the dead mother said, " Go help Holly, Shell."
 
 [02:14:51] Art Bell:  
