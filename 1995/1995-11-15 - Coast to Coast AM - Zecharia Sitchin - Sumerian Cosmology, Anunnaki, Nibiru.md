@@ -321,7 +321,7 @@ Now, I felt that to be serious, and I'm a serious researcher, and nobody challen
 Yes.
 
 [00:36:57] Zecharia Sitchin:  
-Second, from where? From where? You can't say well the universe must be populated by others light years away. Not from where it has to be technically feasible. And thirdly, to say when? When? I mean you can't say you know in ancient times, thousands of years ago. You have to be specific.
+Second, from where? From where? You can't say well the universe must be populated by others light years away. From where? It has to be technically feasible. And thirdly, to say when? When? I mean you can't say you know in ancient times, thousands of years ago. You have to be specific.
 
 [00:37:22] Art Bell:  
 All right, Doctor.
