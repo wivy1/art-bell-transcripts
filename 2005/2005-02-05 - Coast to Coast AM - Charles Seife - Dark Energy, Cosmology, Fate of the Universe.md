@@ -954,7 +954,10 @@ Yes, to great, great accuracy. It's stunning, actually. To I mean, I have a math
 Let me try and see if I'm grasping this. Prior to the Big Bang, there was nothing but dark energy.
 
 [01:15:51] Charles Seife:  
-Prior to the Big Bang, well, physics doesn't really reach that far. Although there are some theories, you can actually get down to the first few microseconds after the Big Bang. Physicists know pretty well how physics works up to the just very, very millionths of a second after the Big Bang. But go beyond that, and physics breaks down, and the laws don't really give you much traction. So you go to the point of the Big Bang, and everything breaks down. You have to just guess, and there are a number of good guesses. One guess is that there was nothing at all. All of a sudden, it just-
+Prior to the Big Bang, well, physics doesn't really reach that far. Although there are some theories, you can actually get down to the first few microseconds after the Big Bang. Physicists know pretty well how physics works up to the just very, very millionths of a second after the Big Bang. But go beyond that, and physics breaks down, and the laws don't really give you much traction. So you go to the point of the Big Bang, and everything breaks down. You have to just guess, and there are a number of good guesses. One guess is that there was nothing at all.
+
+[01:16:21] Art Bell:  
+All of a sudden, it just-
 
 [01:16:29] Art Bell:  
 Nobody can grasp that. There cannot be nothing.
