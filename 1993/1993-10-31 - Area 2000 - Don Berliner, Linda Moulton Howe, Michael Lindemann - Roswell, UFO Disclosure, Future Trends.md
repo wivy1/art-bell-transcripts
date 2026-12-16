@@ -83,7 +83,7 @@ Any other current examples that you'd cite? In other words, the pathway being pr
 [00:07:03] Michael Lindemann:  
 Well, it's unclear again where or whether there's a plan. But one thing's for sure: the amount of alien imagery in our culture is skyrocketing. We see it in all different venues. We see it in the straight press. We see it on television, all kinds of specials, both fictional and documentary. We see it to a mind-boggling degree in advertising. There's a whole, in fact, a very strong undercurrent of abduction themes in all kind, everything from television sitcoms to advertising for all kinds of different products. Whether you're talking about hamburgers, telephones, airplanes, or anything else, we're seeing these this undercurrent of thematic material about abduction.
 
-This to me is absolutely extraordinary. I search my, search my soul, asking the question: Is there any? Is this really a strong hook for selling, you know, hamburgers or Hondas? And I say to myself, I don't know about that, but I do know this.
+This to me is absolutely extraordinary. I search my soul, asking the question: Is there any? Is this really a strong hook for selling, you know, hamburgers or Hondas? And I say to myself, I don't know about that, but I do know this.
 
 Today, and this is something that I show every single time I give a public talk. I throw up on the screen a cartoon. It's a Ziggy cartoon. You know that little kind of doughboy, funny guy.
 
@@ -422,7 +422,7 @@ Oh, sure. I'd be surprised if that weren't the case. We keep trying to follow up
 We've heard from a number of people who have reasonable stories about seeing scraps of material long after the crash, but as yet we haven't found any.
 
 [00:41:13] Art Bell:  
-All right, I promised you this story. This cleared the wire literally a couple of hours ago. Thought you might find it interesting, along with the audience. A new study says people who think they've seen a UFO or space alien are no crazier than the rest of us. Researchers found that UFO reporters scored no worse than others on tests of psychological health, intelligence, and fantasy proneness. Study co-author Patricia Cross of Carleton University in Ottawa says they appeared to be quote very normal end quote. Cross reports the work in the Journal of Abnormal Psychology.
+All right, I promised you this story. This cleared the wire literally a couple of hours ago. Thought you might find it interesting, along with the audience. A new study says people who think they've seen a UFO or space alien are no crazier than the rest of us. Researchers found that UFO reporters scored no worse than others on tests of psychological health, intelligence, and fantasy proneness. Study co-author Patricia Cross of Carleton University in Ottawa says they appeared to be quote, "very normal," end quote. Cross reports the work in the Journal of Abnormal Psychology.
 
 The finding does not mean these people actually spotted a UFO or space alien. Cross thinks many misrepresented unfamiliar sights or experiences, and were influenced by a prior belief in visits by space aliens, but she says the findings contradict the idea that these people have wild imaginations and are easily swayed into believing the unbelievable. Fascinating.
 
@@ -1483,7 +1483,7 @@ I don't know anything about it.
 All right, Don. It has been a very good interview, and again, I enjoy your caution on all of these things, and I share it. Is there anything you'd like to tell everybody out there? Do you have any con, for example? Do you want to be contacted by anybody for any reason?
 
 [01:46:07] Don Berliner:  
-Well, if people want to contact the FUFOR if they're- if they're interested in what we're up to and like to participate in any way, they're welcome to write to us at post office box 277 Mount Rainier, Maryland. That's R A I N I E R, Maryland. 20712, and we'll send you information, and go from there.
+Well, if people want to contact the FUFOR if they're interested in what we're up to and like to participate in any way, they're welcome to write to us at post office box 277 Mount Rainier, Maryland. That's R A I N I E R, Maryland. 20712, and we'll send you information, and go from there.
 
 [01:46:38] Art Bell:  
 All right, lots of people left on the lines, but not lots of time. So Don, I'm going to simply say thank you. Thank you very much for the interview, and I'm not going to have a chance to get your fax number off the air here. Somebody else steps right in, but I will contact you, Don, and get your fax number. I'd be glad to send you this Associated Press story.
