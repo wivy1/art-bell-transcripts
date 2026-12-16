@@ -2091,7 +2091,13 @@ Did you see the crop circle?
 Oh yes, I'm actually writing a story for Canadian magazine.
 
 [02:01:45] Art Bell:  
-Oh, you are, Caroline. Caroline, we're listen. We're near the top of the hour. I'd like to keep you over at least another thirty minutes. Can I do that? Yes. All right. Good. Stay right where you are. And since we're on the subject, since she happened to mention what she believes, I want you to listen something to something through the top of the hour that I think you'll find fascinating. Listen carefully to the words and see what this suggests to you. We'll be back.
+Oh, you are, Caroline. Caroline, we're listen. We're near the top of the hour. I'd like to keep you over at least another thirty minutes. Can I do that?
+
+[02:01:53] Caroline Davies:  
+Yes.
+
+[02:01:53] Art Bell:  
+All right. Good. Stay right where you are. And since we're on the subject, since she happened to mention what she believes, I want you to listen something to something through the top of the hour that I think you'll find fascinating. Listen carefully to the words and see what this suggests to you. We'll be back.
 
 [02:02:18] Music:  
 I was a highwayman, along the coach roads I did ride, with sword and pistol by my side. Many a young maid lost her baubles to my trade. Many a soldier shed his life blood on my blade. The masters hung me in the spring of ' 25, but I am still alive.
