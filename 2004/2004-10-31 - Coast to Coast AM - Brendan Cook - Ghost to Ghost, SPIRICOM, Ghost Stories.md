@@ -71,7 +71,7 @@ The scientists who did the Spiricom experiments that you're hearing this morning
 Are perfected only with the passage of time. The quality of the voices on the tapes began to improve, but very slowly. Let me play for you now an excerpt from some of the tapes made in 1977 by Raymond Cass, a hearing aid specialist in England. The German words following the comment by Mr. Cass are repeated a total of three times.
 
 [00:27:10] Tape recording:  
-Hello, we're still here. We're packing up now to go back to Brüggen. And if there's someone here who is with us, the only thing that's in the way. The only thing that's in the way. The only thing that's in the way.
+Hello, we're still here. We're packing up now to go back to Bridlington. And if there's someone here who is with us, the only thing that's in the way. The only thing that's in the way. The only thing that's in the way.
 
 [00:27:32] George Meek (recording):  
 You'll agree that is a little easier to make out. I personally became involved in EVP research in 1971.
