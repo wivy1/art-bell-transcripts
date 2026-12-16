@@ -15,7 +15,7 @@ Now, instead of telling you about Wayne Green, I thought it might be interesting
 Who is Wayne Green?
 
 [00:02:23] Wayne Green:  
-Well, I'm not sure people are that interested in Wayne Green, but I think they are interested in the things that I've managed to learn. Nevertheless,
+Well, I'm not sure people are that interested in Wayne Green, but I think they are interested in the things that I've managed to learn.
 
 [00:02:33] Art Bell:  
 Nevertheless, Wayne, who are you?
