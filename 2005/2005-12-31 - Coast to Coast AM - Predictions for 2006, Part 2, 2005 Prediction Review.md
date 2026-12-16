@@ -2725,13 +2725,7 @@ Yeah. Well, that's what I've been seeing the last couple weeks.
 And you think there'll be quick movers?
 
 [01:59:53] Caller 52 (Jeff):  
-Yeah.
-
-[01:59:54] Art Bell:  
-Like in
-
-[01:59:54] Caller 52 (Jeff):  
-The new one.
+Yeah, like in the new one.
 
 [01:59:55] Art Bell:  
 Like with a real sprint in their step.
