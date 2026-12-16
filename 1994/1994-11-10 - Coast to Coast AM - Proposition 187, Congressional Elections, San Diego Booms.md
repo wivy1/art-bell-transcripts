@@ -3209,7 +3209,7 @@ No,
 I honestly believe it to be correct.
 
 [02:46:11] Caller 52:  
-I think the one that bothered me the most, though, is-I don't know if you're familiar with the Ted Kyrle race.
+I think the one that bothered me the most, though, is-I don't know if you're familiar with the Tate-Kreidler race.
 
 [02:46:18] Art Bell:  
 I know. I'm sorry, I'm not.
