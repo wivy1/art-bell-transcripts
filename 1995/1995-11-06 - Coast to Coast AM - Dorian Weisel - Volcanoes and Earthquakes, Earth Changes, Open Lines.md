@@ -2383,7 +2383,10 @@ That's right.
 But I did that. I mean, I'm an amateur. I'm an engineer up here, a software engineer. I'm a few miles south of the Canadian border, and I'm just been getting this stuff off the internet. I mean, this stuff is obvious. How can people deny it?
 
 [02:51:03] Art Bell:  
-All right, thank you. Because of the liability of saying it.
+All right, thank you.
+
+[02:51:04] Dorian Weisel:  
+Because of the liability of saying it.
 
 [02:51:06] Art Bell:  
 Yeah, that's right. You know, Stan Deyo again in Australia, and there is a link from my web page to his web page now. By the way, maps, satellite photographs of areas of the Earth that are hot, and he says that a lot of areas on the Earth right now show tremendous amounts of heat, and that will correlate with what you're saying about magma movement.
