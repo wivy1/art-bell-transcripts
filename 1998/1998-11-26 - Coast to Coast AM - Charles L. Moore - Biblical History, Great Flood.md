@@ -2611,8 +2611,11 @@ Now, religion has become a bad word in our society, and you say you should be sp
 [02:44:15] Art Bell:  
 All right. Well, that's his answer. First-time caller line, you're on the air with Father Moore. Hi.
 
-[02:44:20] Caller 20 (Robert):  
-Ah, hello. Good morning, Art.
+[02:44:20] Charles L. Moore:  
+Ah, hello.
+
+[02:44:21] Caller 20 (Robert):  
+Good morning, Art.
 
 [02:44:22] Art Bell:  
 Yes, good morning. Where are you?
