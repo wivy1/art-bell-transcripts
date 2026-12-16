@@ -1437,10 +1437,10 @@ Happy birthday, Art! This is Corky. I hope the next fifty are as great as your f
 Happy birthday, Art! From Sherman Simmons at the flagship station.
 
 [01:24:54] Christine Wallace (recording):  
-Happy birthday, Art Bell! From Christine Wallace and Kathy's assistant, wishing you all the best. From a little man with a big heart.
+Happy birthday, Art Bell! From Christine Wallace and Kathy's assistant, wishing you all the best.
 
 [01:25:01] Ross (recording):  
-This is Ross saying, "Have a birthday, Art!"
+From a little man with a big heart. This is Ross saying, "Have a birthday, Art!"
 
 [01:25:03] Tim Caswell (recording):  
 Happy five oh, Art! From Tim Caswell in Affiliate Relations.
@@ -1506,7 +1506,7 @@ Art, in commemoration of your birthday, I'm doing something I would never ever d
 Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
 [01:28:05] New board operator (recording):  
-It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from Daniel Newbordoff.
+It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from [unclear: Daniel], your new board op.
 
 [01:28:12] Omar (recording):  
 Hi Art, this is Omar over at CBC. I'm the guy who cuts all your promos. Happy fiftieth birthday.
