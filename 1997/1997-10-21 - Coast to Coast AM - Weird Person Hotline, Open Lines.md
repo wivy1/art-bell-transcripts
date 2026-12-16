@@ -1198,7 +1198,13 @@ Well, it's just something weird to talk about that I did.
 Well, that's why I have the weird line open.
 
 [01:15:23] Caller 12:  
-Right, right. That's so you can't tell me. I could tell you. I could tell you maybe, you know, person to person conversation, but not on the air.
+Right, right.
+
+[01:15:26] Art Bell:  
+So you can't tell me?
+
+[01:15:29] Caller 12:  
+I could tell you. I could tell you maybe, you know, person to person conversation, but not on the air.
 
 [01:15:35] Art Bell:  
 All right. Well, then I'm going to leave it at that. Then you've got to be able to tell everybody, not just me. Got to be able to tell everybody. This is an open radio program, so when you get ready to, you know, make it all public, when you are going to let it all out, well, call me back on my weird person line. You are on the air. Good morning.
@@ -2872,7 +2878,7 @@ I'm calling from San Jose, California.
 Okay.
 
 [02:18:38] Caller 25 (Sachidananda):  
-KFO country.
+KSFO country.
 
 [02:18:39] Art Bell:  
 Yes, sir.
@@ -3442,7 +3448,7 @@ Where are you?
 My name is Jeff, and I'm in Sacramento.
 
 [02:45:30] Art Bell:  
-Well, Jeff, KST country, of course. So you've only got time, Jeff. I know. To get the honors, so you've got them. Do it.
+Well, Jeff, KSTE country, of course. So you've only got time, Jeff. I know. To get the honors, so you've got them. Do it.
 
 [02:45:37] Caller 31 (Jeff):  
 Okay, great.
