@@ -1868,7 +1868,7 @@ Once again, here is Boris Said. Boris?
 Yes, sir.
 
 [03:10:58] Art Bell:  
-You've done very well. We are in the stretch run here. Okay. Now your videotape is absolutely astounding. I've got a copy, so now I can tell the audience that I watched it stem to stern. They will love it. How do they get it? 1-800-243-1438. 1438, and it's 25 bucks plus $3 shipping and handling.
+You've done very well. We are in the stretch run here. Okay. Now your videotape is absolutely astounding. I've got a copy, so now I can tell the audience that I watched it stem to stern. They will love it. How do they get it? 1-800-243-1438. 1438, and it's $25 plus $3 shipping and handling.
 
 [03:11:26] Boris Said:  
 Right. And all the contributions, they are donations, they all go directly and specifically towards our efforts to get back over there this spring and get that tunnel open. I'm going to take twenty people with me as witnesses. They're going to go at 50% of a normal rate, which is our film crew rate, with EgyptAir and the local Movenpick Hotel over there, which is the five-star hotel. Two people are going to go absolutely free of the twenty, but
