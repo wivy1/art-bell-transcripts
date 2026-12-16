@@ -430,7 +430,7 @@ Yes, I do.
 You do. Have you led a reasonably good life? Do you think?
 
 [00:32:01] Sarah:  
-Well, you know, when this happened, which was now ten years ago, it took me that long. As Jeff was saying for him, it took me about ten years before I was really able to talk about this to
+Well, you know, when this happened, which was now ten years ago, it took me that long. As Jeff was saying for him, it took me about ten years before I was really able to talk about this to anybody else.
 
 [00:32:11] Art Bell:  
 Sure, sure.
