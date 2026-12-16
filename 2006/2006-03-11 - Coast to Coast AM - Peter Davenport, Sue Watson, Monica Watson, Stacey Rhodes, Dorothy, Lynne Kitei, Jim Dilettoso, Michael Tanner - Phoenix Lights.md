@@ -1240,14 +1240,11 @@ Yeah.
 [01:22:50] Peter Davenport:  
 And to be honest with you, I wish I'd never heard about a UFO.
 
-[01:22:55] Art Bell:  
-But
-
 [01:22:56] Peter Davenport:  
-This job has hooks on
+But this job has hooks on it.
 
 [01:22:58] Art Bell:  
-It. Yeah.
+Yeah.
 
 [01:22:58] Peter Davenport:  
 And once you start taking these calls and talking to people like Dorothy and Sue Watson and Stacey Rhodes, and you hear their stories, how can you turn your back on this and say, " Well, I've had enough"? I know these things are real. You have seen them too, of
