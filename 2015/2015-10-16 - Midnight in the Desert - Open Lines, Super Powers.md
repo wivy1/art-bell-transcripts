@@ -19,7 +19,7 @@ All right, a little bit of news, and that's all there is. A little bit of news. 
 Regarding the chilling message that I played last night, remember that the coded message, it was chilling too. I said it came from a SAC frequency, and sure enough, it did. I got this anonymous response today from somebody who obviously knows what it was, and it reads: "Dear Art, very nice EAM or emergency action message you played for us last night. If it had been an actual emergency, we would not have seen the sun today, nor drank coffee above ground. The EAMs are uncommon, but other instances have been recorded that follow the same format as the ones you played. The phone tones at the end, number sign and nine, were unique. EAMs best received upper sideband 40.724 megahertz, 6.739 megahertz, 8.992 megahertz, and 11.175 megahertz." That's where we got that one, or that's where somebody on Reddit got that one. Boy. It is chilling to listen to too. I mean, if it was the real thing, you know, all-out nuclear, whatever. That's what that's kind of thing that you would hear, just exactly like that. So it's we caught a pretty rare one actually. All right, so that's kind of the story for tonight. Again, all the phone lines are now full. Everything is going full tilt boogie already. So I have no idea what awaits. But on open lines nights, I just try to have fun. So anything you've got that's good, you're going to want to phone in. You've got the numbers, so let's rock, shall we? Friday night, open lines, anything goes. Bring it on. I think I'm ready. I'm Art Bell, and this is Midnight in the Desert.
 
 [00:15:44] Ross Mitchell:  
-Taking you from today into tomorrow. This is Midnight in the Desert with Art Bell. To call the show. Dial one nine five two, CALL ART. That's one nine five two two two five fifty two seventy eight.
+Taking you from today into tomorrow. This is Midnight in the Desert with Art Bell. To call the show. Dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:15:58] Art Bell:  
 It is cool. I mean, when we're on the air here, it is always midnight somewhere in the nation. It is sweeping across the nation. So every minute we're on the air, it's turning midnight somewhere. Perhaps somewhere near you. With that in mind, it's open lines. Anything goes. Let's rock, shall we? How about Lake Charles, Louisiana? Hi.
@@ -595,7 +595,7 @@ Yeah, that's what some people fear. Anyway, I was thinking it would be great to 
 You mean literally that we all? Well, okay. Thank you very much for the call, and I'll consider it. How might that occur? How might our society devolve, or, depending on your point of view, I guess, evolve into a technological singularity? For all I know, we're not all that far away from it right now. The smartest person I know is Google, and I use her all the time. You notice I give it the feminine reference. Google is awesome. What is there that you can ask Google that she cannot answer? Nothing. She knows it all. Virtually knows it all. I think it's cool. I love Google. Whatever it is, I turn to Google. Sounds like an ad, doesn't it? I'm Art Bell. This is Midnight in the Desert, and yeah, I like this song.
 
 [00:46:08] Ross Mitchell:  
-Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's one nine five two, CALL ART.
+Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:46:23] Art Bell:  
 That's it. The Superpower Line is area code 575-208-7787. First time callers only at area code 775-285-5800. And well, all right, let's go to the first time caller line. I like first time callers. You're on the air.
@@ -1225,7 +1225,7 @@ Okay,
 You got it, buddy. Later. Remember, email your stories to `artbell@knye.com` and put your phone number there.
 
 [01:15:40] Ross Mitchell:  
-Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial one nine five two two two five fifty two seventy eight. That's 1-952-CALL-ART.
+Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
 I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55. Going to my superpower line, you are on the air. Hello.
