@@ -1921,7 +1921,7 @@ Oh, thanks a lot, Art.
 Right, take care. There's so much more that we just don't understand. The kind of thing that is discussed on this program. And I'm comfortable, you know, with the fact that a lot of people ridicule and a lot of people laugh, and that's fine. But time after time, I've been here enough years now that time after time, I've seen the laughable become the reality. So, if you want to hear what's discussed. nowhere else, at least some good percentage of which has the possibility of becoming absolute reality. This would be the place, and why it's not done in more places, I don't know. A wild card line, you're on the air. Hello.
 
 [02:15:16] Caller 18 (Tim):  
-Yeah. Hello, Art. This is Tim. I'm calling from Illinois, listening on WLEC.
+Yeah. Hello, Art. This is Tim. I'm calling from Illinois, listening on WLAC.
 
 [02:15:21] Art Bell:  
 Yes, sir.
