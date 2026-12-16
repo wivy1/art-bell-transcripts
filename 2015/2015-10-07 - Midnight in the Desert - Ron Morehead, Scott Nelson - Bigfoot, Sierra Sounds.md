@@ -704,7 +704,7 @@ They will leave in a heartbeat. And just yeah, I got a lot of tips on my website
 All right. Well, here's a question for you, both actually. They are so rare. They are so hard to find. They are associated more than not many times with UFO sightings, do you think either one of you that there is a paranormal aspect to them?
 
 [01:00:53] Ron Morehead:  
-I have come to believe that there is, yes, based on all the evidence I've found over forty some years of researching this, and what I've found in our camp too. There's been some very strange things happen our camp besides just these vocalizations.
+I have come to believe that there is, yes, based on all the evidence I've found over forty some years of researching this, and what I've found in our camp too. There's been some very strange things happen in our camp besides just these vocalizations.
 
 [01:01:10] Art Bell:  
 Oh,
@@ -719,7 +719,7 @@ All right, for Scott-
 Yes,
 
 [01:02:42] Art Bell:  
-Scott, what is this that, in your mind, after all your study, absolutely makes this a language? But what as what parts of it say this is a language?
+Scott, what is this that, in your mind, after all your study, absolutely makes this a language? But what parts of it say this is a language?
 
 [01:02:55] Scott Nelson:  
 Well, first off, it the Berry-Morehead tapes display virtually every characteristic of human language that there is. The most important being, again, the conversational turns between two creatures, taking turns speaking to each other back and forth, the repeating of morphemes, or what we might call syllables or minimal words between the two of them. You know exactly the way humans do.
