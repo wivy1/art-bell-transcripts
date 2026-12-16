@@ -1637,7 +1637,7 @@ It is way out there, but it, but I...
 But.
 
 [02:25:58] Wil McCarthy:  
-Extracting information from the future, I'm not so sure about extracting information from parallel universes.
+Extracting information from the future, I'm not so sure about. Extracting information from parallel universes...
 
 [02:26:05] Art Bell:  
 Maybe.
