@@ -912,7 +912,7 @@ You're going to a realm of existence where everything is set in order, and you h
 Is it individualized, David? Do you think? Look, I understand you may not be able to answer some of these questions, but you know, heaven for David Scott and heaven for Art Bell might be, if we were to try and describe them right now, very different sorts of things. I'm not altogether sure that I would be happy going to a place of light where I could learn. For me, heaven might be an entirely different concept. In fact, is- and so what do you say about that?
 
 [01:17:02] David Scott:  
-I agree with that. I agree that you're- This is the fascinating thing about it, and I'll answer that by posing a question in this way: What your beliefs or your thoughts literally create what you receive in this life and the life after? What if that literally your thoughts create your heaven or your hell?
+I agree with that. I agree that you're- This is the fascinating thing about it, and I'll answer that by posing a question in this way: What if your beliefs or your thoughts literally create what you receive in this life and the life after? What if that literally your thoughts create your heaven or your hell?
 
 [01:17:32] Art Bell:  
 Well, yeah. I mean, we can play all kinds of what if games. I'm very interested in what actually is. Now, I understand you have no way of knowing that.
