@@ -2860,7 +2860,7 @@ This is a simplistic thing. It started with Reagan. Well, I earn my money. I, yo
 Listen. All right, listen, you two. We're gonna we're gonna have to hold it right there. And I I do want you to hear this. Appreciate the debate, but listen to her words. Very informative. If we ever get to it.
 
 [02:41:18] Art Bell:  
-Ah, this is a bad song. Really is, but actually it's very catchy. She's even kind of cute sounding. Then you got to listen to what she says in the second part of the chorus, where she gets to sing. Now, listen to this, and you'll hear what that guy was talking about. Sounds like a. Sounds like a Spanish valley girl. That's it. Girl, don't you? East to the Rockies. You're on the air. Hello.
+Ah, this is a bad song. Really is, but actually it's very catchy. She's even kind of cute sounding. Then you got to listen to what she says in the second part of the chorus, where she gets to sing. Now, listen to this, and you'll hear what that guy was talking about. Sounds like a. Sounds like a Spanish valley girl. That's it. Girl, don't you? East of the Rockies. You're on the air. Hello.
 
 [02:42:03] Caller 34:  
 Yeah, all right. I'm just curious. Has your show been banned on the internet in China?
