@@ -1024,11 +1024,8 @@ You obviously thought they were going to kill you.
 [01:15:41] Bob Lazar:  
 Oh, no question.
 
-[01:15:44] Art Bell:  
-That was the
-
 [01:15:45] Bob Lazar:  
-Impetus for going on the news.
+That was the impetus for going on the news.
 
 [01:15:47] Art Bell:  
 Yeah, yeah, and the famous or infamous Channel Eight thing.
