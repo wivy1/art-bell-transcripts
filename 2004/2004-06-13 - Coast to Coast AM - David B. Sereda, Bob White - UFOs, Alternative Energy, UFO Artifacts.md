@@ -1889,7 +1889,13 @@ Well, it may be because of rap.
 Maybe
 
 [01:59:54] Art Bell:  
-You see, we're sending rap up. We're sending rap, and if anything, produce a negative result for humanity. It's rap.
+You see, we're sending rap up.
+
+[01:59:56] David B. Sereda:  
+We're sending rap,
+
+[01:59:57] Art Bell:  
+And if anything, produce a negative result for humanity. It's rap.
 
 [02:00:02] David B. Sereda:  
 Well, when we expose plants to rap music, apparently they shrivel up and die. So who knows what rap is doing in space?
