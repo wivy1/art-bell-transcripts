@@ -383,7 +383,7 @@ Well, you know the one thing you said before about the scientists. You know, lik
 I don't. Right. All right. Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
 
 [00:44:36] Art Bell:  
-Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think. You'll find into a lot of what we've talked about on this program, the professor has traveled the earth in search of clues to what's happened before we got here, and may occur. You want to think about it this way: after we're gone, so that's what's coming up. If you'll just stay exactly where you are, this is Coast to Coast AM.
+Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up. If you'll just stay exactly where you are, this is Coast to Coast AM.
 
 [00:46:50] Art Bell:  
 Here we go, folks. Here comes the professor. He is Professor Peter D. Ward. He is a professor of geological sciences at the University of Washington, Seattle. He is author of many books, including Rare Earth, In Search of Nautilus, The End of Evolution. I was finalist for the Los Angeles Times Book Award. Methuselah's Trail, which won the Paleontological Society's Golden Trilobite Award for the best popular science book of 1992. Here is Professor Ward. Professor, welcome.
@@ -425,7 +425,7 @@ Yes. Unbelievable catastrophes have punctuated geological time. There's no getti
 All right. How long ago would you say the last one was? I mean, was it the dinosaurs going belly up, or what?
 
 [00:48:34] Peter D. Ward:  
-Well, ten minutes ago, because I believe we're in such a catastrophe now, and have been really for the last fifteen thousand years. There's been just unending catastrophe. We had 15,000 years ago. Of course, we had mammoths, mastodons, saber-toothed tigers, all the great ice age creatures. And in those 15,000 years, we have lost those as well as a significant portion of biodiversity. So we are in a catastrophe.
+Well, ten minutes ago, because I believe we're in such a catastrophe now, and have been really for the last 15,000 years. There's been just unending catastrophe. We had 15,000 years ago. Of course, we had mammoths, mastodons, saber-toothed tigers, all the great ice age creatures. And in those 15,000 years, we have lost those as well as a significant portion of biodiversity. So we are in a catastrophe.
 
 [00:49:01] Art Bell:  
 We just we're like the lobster that is getting warmer and warmer and warmer, and just enjoying the heat and the not knowing we're about to boil.
@@ -497,7 +497,7 @@ Well, I agree with you entirely. I'm in the midst of writing a new book with my 
 Oh yes.
 
 [00:54:41] Peter D. Ward:  
-So our book is called The Ends of the World, and we are taking the best science that we know and predicting how the Earth and its habitability will come about, how the end of that will occur. So we're not. Neither of us. We suspect that neither of us are crackpots. And the publishing world actually did this book wonderfully up for us. But it is something that no one really has thought about. It's not just kind of the stark, raving view of how the world will end, but what is the best information? And we go back to climate records and we go back to geological evidence, and we have some pretty clear trends of how we will transform from this warm, benevolent world to a much worse place.
+So our book is called The Ends of the World, and we are taking the best science that we know and predicting how the Earth and its habitability will come about, how the end of that will occur. So we're not. Neither of us. We suspect that neither of us are crackpots. And the publishing world actually bid this book wonderfully up for us. But it is something that no one really has thought about. It's not just kind of the stark, raving view of how the world will end, but what is the best information? And we go back to climate records and we go back to geological evidence, and we have some pretty clear trends of how we will transform from this warm, benevolent world to a much worse place.
 
 [00:55:21] Art Bell:  
 Well, if we do go back through the courtesy of ice samples, core in the Antarctic or whatever, what do we learn? How many times has this occurred? Has it been as drastic each time? Are some worse than others from a percentage of change point of view? What do we learn?
@@ -899,7 +899,7 @@ You've already alluded to it, Art, in the previous segment. You mentioned that i
 Yes,
 
 [01:31:41] Peter D. Ward:  
-That is unprecedented. Again, from those ice cores, we know that such a rapid warming is we're seeing, and again, that rapid warming paradoxically could create all of a sudden rapid cooling. But that change is as rapid as anything that's happened on the planet in the last two hundred thousand years.
+That is unprecedented. Again, from those ice cores, we know that such a rapid warming as we're seeing, and again, that rapid warming paradoxically could create all of a sudden rapid cooling. But that change is as rapid as anything that's happened on the planet in the last two hundred thousand years.
 
 [01:31:59] Art Bell:  
 Well, a lot of people who are real antagonists about global warming don't seem to grasp the concept that global warming could suddenly turn into a very cold place to be. They don't get how that can happen. They say, "Well, getting colder." So, what would you say to them? I mean, how do you get them to understand that global warming doesn't automatically mean everything gets hotter? It might mean that, but it doesn't automatically mean that. It could mean the opposite, and they just can't grasp it.
@@ -1025,7 +1025,7 @@ SETI absolutely hates me.
 I bet
 
 [01:41:46] Peter D. Ward:  
-I've been loving it. I actually got to go on Nightline and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about two hundred million dollars to date, and have found zip. And the SETI line is: they walk a very fine line. Is that, look, you got to give us money. We got to. We've just started looking, but the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl
+I've been loving it. I actually got to go on Nightline and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is: they walk a very fine line. Is that, look, you got to give us money. We got to. We've just started looking, but the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl
 
 [01:42:21] Art Bell:  
 Sagan
@@ -1073,7 +1073,7 @@ And the outer edges of galaxies, it turns out, there aren't enough supernovas to
 Right.
 
 [01:44:01] Peter D. Ward:  
-We now have measurements of metallicity across the galaxy. The outer edges of the galaxy don't have enough metal to build Earth-like planets. So I'm seeing a balance between mass extinction and metal as a region, a narrow region where you should expect to look for intelligence.
+We now have measurements of metallicity across the galaxy. The outer edges of the galaxy don't have enough metal to build Earth-like planets. So I'm seeing a balance between mass extinction and metal as defining a region, a narrow region where you should expect to look for intelligence.
 
 [01:44:19] Art Bell:  
 That sounds logical. At least intelligence of the sort that we can comprehend.
@@ -1091,7 +1091,7 @@ Well,
 Would you go that far?
 
 [01:44:55] Peter D. Ward:  
-I was. Here's a fly in the wall. I got to.
+I was. Here's a fly on the wall. I got to see-
 
 [01:44:58] Art Bell:  
 Now Jill Tarter listens to me down at Arecibo, so
@@ -1454,10 +1454,10 @@ Back now to Professor Ward. Welcome back, Professor.
 Thank you, Art.
 
 [02:12:41] Art Bell:  
-I just there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward. Hello.
+I just there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward.
 
 [02:12:52] Caller 6:  
-Yes, thanks for taking my.
+Hello. Yes, thanks for taking my call.
 
 [02:12:54] Art Bell:  
 Boy, I can barely hear you, sir.
@@ -1783,10 +1783,10 @@ It's a very legitimate question. We sit in this world we've been watching for so
 Okay.
 
 [02:37:04] Art Bell:  
-All right. All right. Well, thank you very much. Thank you, caller. Take care. Wildcard line, you're on the air with Professor Ward.
+All right. All right. Well, thank you very much. Thank you, caller. Take care. Wildcard line, you're on the air with Professor Ward. Hello.
 
 [02:37:10] Caller 12 (Christopher):  
-Hello. Good morning, Art. Good morning, Professor Ward.
+Good morning, Art. Good morning, Professor Ward.
 
 [02:37:13] Peter D. Ward:  
 Good morning.
@@ -1897,7 +1897,7 @@ Yeah, that's right. East of the Rockies, you're on the air with Professor Ward. 
 Professor Ward. Great show.
 
 [02:43:13] Peter D. Ward:  
-Appreciate it.
+I appreciate it.
 
 [02:43:13] Caller 13 (Glenn):  
 Thank you.
@@ -1912,10 +1912,10 @@ This is Glenn calling from South Texas.
 Okay.
 
 [02:43:18] Caller 13 (Glenn):  
-Seems to me I saw a show. It was either on volcanism or human ancestry, but I think the human population was narrowed to just a few thousand individuals sometime in the past.
+It seems to me I saw a show. It was either on volcanism or human ancestry, but I think the human population was narrowed to just a few thousand individuals sometime in the past.
 
 [02:43:35] Peter D. Ward:  
-That's correct.
+That's correct, sir.
 
 [02:43:35] Caller 13 (Glenn):  
 Was that you? I thought.
@@ -2005,10 +2005,10 @@ Yes.
 More of more interest is the position of continents because when continents they move around through continental drift. When they accumulate in places, it affects the Earth markedly.
 
 [02:50:07] Art Bell:  
-I may be able to fit one in here. First-time caller line. You're on the air with Professor Ward. Hello. Hello.
+I may be able to fit one in here. First-time caller line. You're on the air with Professor Ward. Hello.
 
 [02:50:12] Caller 16 (Joe):  
-This is Joe over in Albuquerque.
+Hello, this is Joe over in Albuquerque.
 
 [02:50:14] Art Bell:  
 Yes, Joe.
@@ -2056,10 +2056,10 @@ Well, I kind of worried earlier tonight with the news from Europe. I got this fr
 Well, thank you for the opportunity. Let's do it again, Art.
 
 [02:53:02] Art Bell:  
-We shall, and I'm going to be thinking about that that book.
+We shall, and I'm going to be thinking about that book.
 
 [02:53:05] Peter D. Ward:  
-In you know where to get hold of it.
+You know where to get hold of it?
 
 [02:53:08] Art Bell:  
 Yeah, I do. In the meantime, your book is available on `amazon.com`. How about bookstores?
