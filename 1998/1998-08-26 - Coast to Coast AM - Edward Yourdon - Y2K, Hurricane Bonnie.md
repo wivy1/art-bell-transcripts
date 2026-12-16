@@ -1451,7 +1451,7 @@ In the Boston area, and I'm the blind man you wrote about.
 Oh, that's right. Here's the man who's blind, Ed. What is your question?
 
 [02:24:06] Caller 7 (Joe):  
-I have a story, and I hope Art, you'll we'll get in touch with me, Ed. We had an experience up here, two stories actually in Boston with the MRI machines. One of the technicians did a test. He rolled his date over to the year 2000, and can you guess what happened?
+I have a story, and I hope, Art, you'll get in touch with me. Ed, we had an experience up here, two stories actually in Boston with the MRI machines. One of the technicians did a test. He rolled his date over to the year 2000, and can you guess what happened?
 
 [02:24:23] Art Bell:  
 It probably stopped.
