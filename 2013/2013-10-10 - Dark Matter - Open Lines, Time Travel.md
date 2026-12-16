@@ -969,7 +969,7 @@ That's right. Look, a lot of people would say, you know, I I really don't believ
 How many of you would do that for $25,000? It's a guy with horns, and he's glowing a little reddish color. And yeah, his eyes are kind of glowing red. But he's got twenty five grand in cold hard cash. All you got to do is put your signature on that line. You don't believe in all that stuff, right? Sign here. Dark matter. You're on the air.
 
 [01:10:29] Caller 20 (Bill):  
-Art Bell, this is Bill. Twenty years. Hey, friendly truck drivers, calling you in. Welcome back, buddy. Haven't heard you for a long time.
+Art Bell, this is Bill. One of your friendly truck drivers calling you in. Welcome back, buddy. Haven't heard you for a long time.
 
 [01:10:39] Art Bell:  
 Thank you.
