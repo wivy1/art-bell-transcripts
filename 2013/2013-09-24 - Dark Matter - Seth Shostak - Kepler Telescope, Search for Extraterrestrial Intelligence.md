@@ -1365,7 +1365,7 @@ Money, money, money.
 Yeah, I hate to sound like a broken record, but if the money were there, you could finish the array. You could build 350 antennas, or the remaining 300. What is it, eight antennas? You could build that within two years. You could have them up and running. I think.
 
 [02:32:29] Art Bell:  
-All right, and John says the following: quantum entanglement, very interesting, is certainly information that travels faster than the speed of light. Is it not? And if it can do that, I will add, then isn't that one answer to traveling faster than light?
+All right, and John says the following: "Quantum entanglement, very interesting, is certainly information that travels faster than the speed of light. Is it not?" And if it can do that, I will add, then isn't that one answer to traveling faster than light?
 
 [02:32:51] Seth Shostak:  
 Yeah, John raises a point that again is very frequently raised. Doesn't quantum entanglement happen instantaneously? And it does. If you have two entangled particles or photons or whatever, and you look at one and you find that it you know is spinning this way, the other one will be spinning the other way. And if somebody measures it, that's what they'll find. But it turns out, and you can ask your local physicist this, but it turns out that it's not a way of sending information faster than the speed of light. It sounds like it might be, but it isn't. I you know I had a Stanford physicist.
@@ -1380,7 +1380,7 @@ Yeah, well, no. It's just that to communicate, what you have to do is you have t
 Yes,
 
 [02:34:00] Seth Shostak:  
-That's one of the things. And but that you didn't send any information to the other one. All you did was determine what the other one would be if somebody looked at it, and you didn't actually send any bits of information. You couldn't send a Shakespearean sonnet that way. I, as I say, the Stanford physicist. I asked him this point blank. I said, "I'm getting all these emails from people who keep saying quantum entanglement, quantum entanglement. That's the way to send information faster than light." And he wrote me back in all caps. He was. He said, "Get that."
+That's one of the things. And but that you didn't send any information to the other one. All you did was determine what the other one would be if somebody looked at it, and you didn't actually send any bits of information. You couldn't send a Shakespearean sonnet that way. I, as I say, the Stanford physicist. I asked him this point blank. I said, "I'm getting all these emails from people who keep saying quantum entanglement, quantum entanglement. That's the way to send information faster than light." And he wrote me back in all caps. He was. He said, "Forget that."
 
 [02:34:28] Art Bell:  
 Okay. I don't even I don't understand Seth how the particles could be doing the same flips and flops without some form of communication, and I don't think you can tell me how that's happening, can you?
