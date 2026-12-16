@@ -2763,7 +2763,7 @@ That's kind of like a portal. It's more like a magnetic energy corridor through 
 Did they really say "ain't" on Vega Six?
 
 [02:03:20] Caller 32:  
-Well, no, I kind- I kind of picked that up here. I'm kind of on vacation this week. See.
+Well, no, I kind of picked that up here. I'm kind of on vacation this week. See.
 
 [02:03:25] Art Bell:  
 You mean vacation from Vega Six, or vacation from a job here on Earth? No,
