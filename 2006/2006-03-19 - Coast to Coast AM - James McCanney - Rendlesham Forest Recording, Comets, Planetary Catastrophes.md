@@ -942,10 +942,10 @@ Well, exactly, and your your book clearly had an impression on a few people.
 A few.
 
 [01:08:39] James McCanney:  
-The movie was The Day
+The movie was...
 
 [01:08:43] Art Bell:  
-After Tomorrow.
+The Day After Tomorrow.
 
 [01:08:44] James McCanney:  
 Yeah, it and it certainly rose the awareness of people.
