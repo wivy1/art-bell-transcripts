@@ -1361,7 +1361,7 @@ Hi. Yeah. Hi, Arch.
 Where are you, sir?
 
 [02:55:44] Caller 6:  
-I'm calling from Valpariso, Indiana.
+I'm calling from Valparaiso, Indiana.
 
 [02:55:46] Caller 7 (Paul):  
 This is Paul from Green Bay.
