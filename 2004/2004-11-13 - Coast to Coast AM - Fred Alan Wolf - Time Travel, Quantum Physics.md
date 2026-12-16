@@ -1204,10 +1204,10 @@ That's right. Yes. In the same way that I ask you questions and you respond to m
 Novelty.
 
 [01:45:43] Fred Alan Wolf:  
-Yeah, there'd be something really novel about it. Now we're getting, you know, people. Some people. This is debatable, by the way. This whole point is very debatable, and the AI people are really up in arms with us quantum computer guys because we're talking about you need quantum physics to really make something AI, and these guys are saying no, you don't. You need like Stephen Wolfram's invention of the pattern recognition machines and things which follow simple rules to make very complex patterns. I say yeah, yeah, yeah, yeah. That's all true, but who's recognizing the patterns?
+Yeah, there'd be something really novel about it. Now we're getting, you know, people. Some people. This is debatable, by the way. This whole point is very debatable, and the AI people are really up in arms with us quantum computer guys because we're talking about you need quantum physics to really make something AI, and these guys are saying no, you don't. You need like Stephen Wolfram's invention of the pattern recognition machines and things which follow simple rules to make very complex patterns. I say yeah, yeah, yeah, yeah. That's all true, but who's recognizing the patterns? Machine isn't.
 
 [01:46:17] Art Bell:  
-Machine isn't. So really refined. How far away are we from what you would consider real artificial intelligence? Are we there now?
+So really refined. How far away are we from what you would consider real artificial intelligence? Are we there now?
 
 [01:46:31] Fred Alan Wolf:  
 No,
