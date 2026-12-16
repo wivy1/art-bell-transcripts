@@ -241,55 +241,55 @@ Yeah, this was an interaction between a young gal and with her brother, with som
 [00:22:01] Maine Witness (recording):  
 We break in, and my brother saw something that he thought was an airplane, and he said he thinks that's an airplane. I said I don't know, I can't see it. And then we got there, like it wasn't too high up in there. It looked like maybe three telephone poles up in there, and it wasn't moving. So I pulled over, put my hazards on, and looked up above me, and there was it was almost it looked like it was almost shaped like a square, like a diamond, but with a very vague, like maybe octagon thing around it.
 
-[00:22:36] Peter Davenport:  
+[00:22:36] Peter Davenport (recording):  
 Mm-hmm.
 
 [00:22:36] Maine Witness (recording):  
 And then there was four bright white, yellowish, really bright lights on each corner.
 
-[00:22:42] Peter Davenport:  
+[00:22:42] Peter Davenport (recording):  
 Uh-huh.
 
 [00:22:43] Maine Witness (recording):  
 And then in the middle of it, there was a blinking red light. And then my lights shut off, and I didn't shut them off on my own.
 
-[00:22:53] Peter Davenport:  
+[00:22:53] Peter Davenport (recording):  
 Uh-huh.
 
 [00:22:53] Maine Witness (recording):  
 And then I got a really weird feeling, and I couldn't move. I was just staring at it, and then all of a sudden, all the lights went off. And then I blinked and looked over, and it had moved across the street, over some trees, because we had gotten out of the car to look at it, and the lights went out. So when I looked up again, it had moved, because we thought it had gone away, and it was across the street, like way over. Was its lights on? But this time, it was moving.
 
-[00:23:21] Peter Davenport:  
+[00:23:21] Peter Davenport (recording):  
 Wow. When you said the lights went out, does that mean the lights on your car went out?
 
 [00:23:24] Maine Witness (recording):  
 Yeah, the lights on my car went out.
 
-[00:23:26] Peter Davenport:  
+[00:23:26] Peter Davenport (recording):  
 Uh-huh.
 
 [00:23:26] Maine Witness (recording):  
 And I was feeling like really tingly and stuff.
 
-[00:23:29] Peter Davenport:  
+[00:23:29] Peter Davenport (recording):  
 Mm hmm.
 
 [00:23:29] Maine Witness (recording):  
 My insides are feeling like really tingly, and I couldn't move.
 
-[00:23:32] Peter Davenport:  
+[00:23:32] Peter Davenport (recording):  
 Mm hmm.
 
 [00:23:33] Maine Witness (recording):  
 And then, so we waited, watched it, and it was just like hovering, like over, just like not moving, just like swaying side to side. And then the lights went off, so we thought it was gone. And then when we looked back up, had gone across the street diagonally, but there was like no noise or nothing.
 
-[00:23:55] Peter Davenport:  
+[00:23:55] Peter Davenport (recording):  
 Mm hmm.
 
 [00:23:56] Maine Witness (recording):  
 And it was just like going. It was very odd.
 
-[00:23:59] Peter Davenport:  
+[00:23:59] Peter Davenport (recording):  
 Okay.
 
 [00:24:01] Art Bell:  
@@ -729,73 +729,73 @@ We do. I have about a. Let's go into the issue of close encounters of some varie
 [01:29:13] Art Bell:  
 All right.
 
-[01:29:14] Peter Davenport:  
-What
+[01:29:14] Peter Davenport (recording):  
+What happened?
 
 [01:29:16] Doylestown Witness (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
-[01:29:26] Peter Davenport:  
+[01:29:26] Peter Davenport (recording):  
 Mhm.
 
 [01:29:26] Doylestown Witness (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
-[01:29:32] Peter Davenport:  
+[01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
 [01:29:35] Doylestown Witness (recording):  
 It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
 
-[01:29:45] Peter Davenport:  
+[01:29:45] Peter Davenport (recording):  
 Yeah.
 
 [01:29:46] Doylestown Witness (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
-[01:29:53] Peter Davenport:  
+[01:29:53] Peter Davenport (recording):  
 Mhm.
 
 [01:29:53] Doylestown Witness (recording):  
 Like the brightest I'd seen.
 
-[01:29:55] Peter Davenport:  
+[01:29:55] Peter Davenport (recording):  
 Mhm.
 
 [01:29:56] Doylestown Witness (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
 
-[01:30:03] Peter Davenport:  
+[01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
 [01:30:06] Doylestown Witness (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
 
-[01:30:46] Peter Davenport:  
+[01:30:46] Peter Davenport (recording):  
 Really?
 
 [01:30:46] Doylestown Witness (recording):  
 You ever go to a rock and roll concert?
 
-[01:30:50] Peter Davenport:  
+[01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
 [01:30:51] Doylestown Witness (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
-[01:30:57] Peter Davenport:  
+[01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
 [01:30:59] Doylestown Witness (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
-[01:31:07] Peter Davenport:  
+[01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
 [01:31:11] Doylestown Witness (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
 
-[01:31:56] Peter Davenport:  
+[01:31:56] Peter Davenport (recording):  
 Yeah.
 
 [01:31:58] Doylestown Witness (recording):  
