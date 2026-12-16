@@ -1774,7 +1774,7 @@ Point of order is sustained, and the bill falls.
 [02:42:10] Vic Ratner:  
 Chief sponsor John McCain said $50 million in tobacco company ads had won the day. At the White House, President Clinton appeared shaken, but not giving up.
 
-[02:42:19] Bill Clinton:  
+[02:42:19] Bill Clinton (recording):  
 I want the tobacco lobby and its allies on Capitol Hill to know that from my point of view, this battle is far from over.
 
 [02:42:27] Vic Ratner:  
