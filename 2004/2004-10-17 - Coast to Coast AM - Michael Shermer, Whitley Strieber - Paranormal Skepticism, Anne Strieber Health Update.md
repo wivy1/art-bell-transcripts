@@ -1693,7 +1693,13 @@ Well, no, there's more humane ways to handle it and deal with it. And cancers do
 I mean, but what if a doctor believes that, and for good reason, I might add, maybe even verifiable reason, that a patient who believes that they will get better by a giant percentage will, and a patient who thinks they're going to die is damn well going to die. And if there's a difference in belief, then it's on the doctor's side.
 
 [02:08:22] Michael Shermer:  
-Okay, I see your point. It's a good point. However, what about the patients who are told this by the doctors and they die anyway? So what are they supposed to think? Well, one thing they don't complain.
+Okay, I see your point. It's a good point. However, what about the patients who are told this by the doctors and they die anyway? So what are they supposed to think?
+
+[02:08:31] Art Bell:  
+Well, one thing they don't complain.
+
+[02:08:32] Michael Shermer:  
+They don't have any bad thoughts.
 
 [02:08:33] Art Bell:  
 They don't bitch about it.
