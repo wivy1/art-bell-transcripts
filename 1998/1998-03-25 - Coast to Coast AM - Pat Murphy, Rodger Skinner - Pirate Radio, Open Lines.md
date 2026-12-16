@@ -687,7 +687,7 @@ And I worked for Heath as a technician. There was another case where you know we
 That must have been a really frustrating job.
 
 [00:32:48] Caller 4 (John):  
-It was. But one thing that I learned after working I worked for Lafayette for many years and then I worked for Heath and I was all stumbling on one thing and one of the other technicians says to me, "Hey, don't rely on the band on the diode being on the right end.
+It was. But one thing that I learned after working I worked for Lafayette for many years and then I worked for Heath and I was all stumbling on one thing and one of the other technicians says to me, "Hey, don't rely on the band on the diode being on the right end."
 
 [00:33:05] Art Bell:  
 No, you check it with an ohm meter.
