@@ -703,7 +703,7 @@ Right.
 Yeah.
 
 [01:07:47] Joel Rothschild:  
-Okay. Year after he dies, I'm in a thrift store, going through a bunch of old books. I found I find a book called The Wealth of Friendship from 1878, compilation of quotes. Take buy it for a buck. Take it home. Reading it. Get to the middle of the book. There's a bookmark, acid etched and stuck on the page. One quote in the entire book was underlined. Meeting is the beginning of parting. is it a coincidence? You tell me.
+Okay. Year after he dies, I'm in a thrift store, going through a bunch of old books. I found I find a book called The Wealth of Friendship from 1878, compilation of quotes. Take buy it for a buck. Take it home. Reading it. Get to the middle of the book. There's a bookmark, acid etched and stuck on the page. One quote in the entire book was underlined: "Meeting is the beginning of parting." Is it a coincidence? You tell me.
 
 [01:08:18] Art Bell:  
 I I I
