@@ -611,7 +611,7 @@ That's what you
 Pointed out. The main reason to go to Mars.
 
 [00:38:55] Richard C. Hoagland:  
-That is what Peter pointed out, and that was a point on which Garvin blinked. He said, " Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those. So it was that I used as the break point to get into the politics of Brookings,
+That is what Peter pointed out, and that was a point on which Garvin blinked. He said, " Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those." So it was that I used as the break point to get into the politics of Brookings,
 
 [00:39:14] Art Bell:  
 Yes,
@@ -1202,7 +1202,7 @@ So it was a little bit of the roll of the dice.
 It was, and NASA didn't realize it until they looked at this August 1972 flare. We got a whole chapter on that in our book, *Storms from the Sun*. On that.
 
 [01:31:19] Art Bell:  
-What made you? What made you decide to write this book anyway?
+What made you decide to write this book anyway?
 
 [01:31:23] Ramon E. Lopez:  
 Well, I have always been interested in communicating this kind of science to the public at large. there's a tremendous fascination with space, and that's how I got into this business. I mean, I was a kid when the Apollo missions were going on, and and the moon landings made a huge impact on me, and that's why I went into space science. I think it's the responsibility of scientists to communicate to the public because people want to know.
@@ -1400,7 +1400,7 @@ Yeah.
 Yeah. Sure.
 
 [01:49:43] Ramon E. Lopez:  
-You know, space weather has made the has made the news. Back in January of 1997, there was a fairly significant space weather event that was implicated in the loss of a satellite, AT&T's Telstar 401.
+You know, space weather has made the news. Back in January of 1997, there was a fairly significant space weather event that was implicated in the loss of a satellite, AT&T's Telstar 401.
 
 [01:49:58] Art Bell:  
 Right.
