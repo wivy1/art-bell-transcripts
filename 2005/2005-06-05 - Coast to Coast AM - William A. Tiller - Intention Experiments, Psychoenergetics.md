@@ -656,7 +656,7 @@ I just hope that the firefighters are safe.
 I hope they are, and thank you very, very much for the tip. So, Yucca Mountain, virtually on fire, and he's right, certainly right. That has not made the news. Now, our guest, William A. Tiller, welcome, William. Welcome to the program.
 
 [00:43:55] William A. Tiller:  
-Well, thank you. Looking forward to our joint adventure.
+Well, thank you. I'm looking forward to our joint adventure.
 
 [00:44:00] Art Bell:  
 And I'm sure it will be an adventure too. I don't understand at all what psychoenergetic science even is. So that's an obvious starting point.
@@ -698,7 +698,7 @@ Right. Of course, we don't have a good definition of consciousness.
 No, we don't.
 
 [00:45:40] William A. Tiller:  
-Point in time.
+At any point in time.
 
 [00:45:41] Art Bell:  
 No, we don't.
