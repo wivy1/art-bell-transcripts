@@ -1483,19 +1483,19 @@ Tell you a lot.
 [02:15:12] Art Bell:  
 Okay. All right. Well, then here's a witness to it.
 
-[02:15:14] Terry Osland:  
+[02:15:14] Terry Osland (recording):  
 The Cadborosaurus, the serpent, was about 20 feet, probably from the beach. It was like going back thousands of years and actually seeing something prehistoric.
 
-[02:15:28] Don Berends:  
-We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus. There
+[02:15:28] Don Berends (recording):  
+We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus.
 
 [02:15:36] Unknown Speaker 14:  
-Was this huge neck and head came out of the water, and about 15 feet maybe behind that, big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
+There was this huge neck and head came out of the water, and about 15 feet maybe behind that, big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
 
 [02:15:55] Art Bell:  
 And then here is yet one other.
 
-[02:16:00] Unknown Speaker 15:  
+[02:16:00] Jason Walton (recording):  
 There's got to be some reason this animal comes into this part of the world. The sea serpents and these mysterious animals are sighted all over the place, all over the world, in every sea. But this animal is sighted every year, and we just have to think that it's here for some purpose, whether that's reproductive reasons. And if it wasn't for the fact that you have hundreds of people seeing exactly the same thing, there probably wouldn't be a point to all this. But it's the one thing that drives us all on.
 
 [02:16:33] Art Bell:  
@@ -1815,7 +1815,7 @@ All right. We're going to hear from Dean Harrison now, and we're going to follow
 [02:37:31] Dean Harrison:  
 The favorite means of death of animals by the Yowie: decapitation, a quick break of the neck, and bodily dismemberment. All those things don't sit very well with me.
 
-[02:37:42] Unknown Speaker 16:  
+[02:37:42] Unknown Speaker 15:  
 I was told we have kangaroos, wallabies, wombats, everything, but what I heard behind that bush is something I have never heard, and nor could I describe that roar to anybody. It was so menacing, so savage, and it was directed at me. It made the hair on my neck literally stand up. I break out into goose pimples every time I think about it.
 
 [02:38:09] Art Bell:  
@@ -2471,7 +2471,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 17:  
+[03:23:59] Unknown Speaker 16:  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin:  
@@ -2483,7 +2483,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin:  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 17:  
+[03:24:27] Unknown Speaker 16:  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell:  
