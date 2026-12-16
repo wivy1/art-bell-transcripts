@@ -1796,7 +1796,7 @@ From East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rocki
 Once again, here I am. Good morning. The debate continues between Kal Korff and Jim Dilettoso. Now back to my guests and the debate, and I want to give Kal Korff a chance here. Kal, you use two words. One was swindler, and we sort of dealt with that. I would like to move on to the other con artist. Now, in that category, I suppose you might certainly suggest if somebody misrepresents their educational credentials, that it is a con by the very definition of what do you know about Jim Dilettoso's alleged misrepresentation of educational background?
 
 [02:15:53] Kal Korff:  
-Well, I don't think it's alleged anymore because I think Jim will admit, hopefully tonight, for the first time in front of a large audience, that he had claimed on Don Ecker's radio show, The Old UFOs Tonight, that used to be on. And I cite this in my book. The interview is in there. You can ask Don Ecker. I don't think Jim will dispute it. We were both on that show years ago.
+Well, I don't think it's alleged anymore because I think Jim will admit, hopefully tonight, for the first time in front of a large audience, that he had claimed on Don Ecker's radio show, the old *UFOs Tonight*, that used to be on. And I cite this in my book. The interview is in there. You can ask Don Ecker. I don't think Jim will dispute it. We were both on that show years ago.
 
 [02:16:14] Art Bell:  
 Okay.
