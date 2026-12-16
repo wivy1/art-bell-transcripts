@@ -1058,7 +1058,7 @@ Boy, the MO is beginning to sound familiar now, isn't it?
 Absolutely.
 
 [01:18:47] Budd Hopkins:  
-Well, Art, let me tell you that when we did the Roper survey, one of the questions we asked was, "Have you ever?" And these were not beliefs; these were, "Have you had these experiences?" One of the questions asked was, "Have you ever seen unusual lights or balls of light in a room with you, which neither you nor anyone else could explain?" And actually, eight percent of the American people said yes to that, which is extraordinary.
+Well, Art, let me tell you that when we did the Roper survey, one of the questions we asked was, "Have you ever?" And these were not beliefs; these were, "Have you had these experiences?" One of the questions asked was, "Have you ever seen unusual lights or balls of light in a room with you, which neither you nor anyone else could explain?" And actually, 8% of the American people said yes to that, which is extraordinary.
 
 [01:19:10] Art Bell:  
 That is extraordinary.
@@ -1066,7 +1066,7 @@ That is extraordinary.
 [01:19:11] Budd Hopkins:  
 So even if you say that's that's four times too many, say, but to cut it down, mistakes or you know people misread things, you're still dealing with a very high percentage.
 
-And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with two percent of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps five million Americans who are abduct who have been through this.
+And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with 2% of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps five million Americans who are abduct who have been through this.
 
 [01:19:59] Art Bell:  
 That's a lot of occurrences, but hold on just a moment. We'll come right back to you. Back to the telephones and on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
