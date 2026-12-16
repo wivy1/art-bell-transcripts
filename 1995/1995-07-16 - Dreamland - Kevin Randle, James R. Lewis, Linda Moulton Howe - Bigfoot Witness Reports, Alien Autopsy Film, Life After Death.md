@@ -1202,7 +1202,7 @@ And then the, the very next day, I went over to to with this friend of mine over
 It is. It is an interesting line, Doctor. People who see entities or ghosts or spirits are there. Do you find that as you study cases like that, that they say their expectations are met of what that entity ought to look like, or that it was completely outside what they could have even imagined? It's an important question.
 
 [01:27:39] James R. Lewis:  
-Well, I think the answer to that is mixed because I think that seeing so-called ghosts ranges- is, is, is not a simple phenomenon because sometimes I think people people do simply project and see see something that's not there.
+Well, I think the answer to that is mixed because I think that seeing so-called ghosts ranges- is not a simple phenomenon because sometimes I think people do simply project and see something that's not there.
 
 [01:28:01] Art Bell:  
 You understand the implication of the question. In other words, if they if they see what they expect to see, then obviously the chances they made it up in their own mind are greater.
@@ -1370,7 +1370,7 @@ Have you ever heard of a fellow named by the name of Aidan Kelly?
 Yeah. Well, she's gone.
 
 [01:37:09] James R. Lewis:  
-Oh, okay. So I used to- I used to work with the one of the people who founded one of the witchcraft traditions, and and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I, I haven't really done much in that area for quite a few years.
+Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I, I haven't really done much in that area for quite a few years.
 
 [01:37:52] Art Bell:  
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?
