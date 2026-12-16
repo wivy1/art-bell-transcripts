@@ -461,7 +461,7 @@ And it also led to the predictions of survival of consciousness after death. Now
 Is that what a sane scientist does?
 
 [01:03:56] Gary E. Schwartz:  
-Is what a sane scientist does. They keep their controversial things quiet. However, and this is the more important message for your audience. It certainly was for me. Even though the theory led to the prediction, among other things, about survival of consciousness after death, I wasn't about to do any research in that area until I met Linda, who is the co-author of the book and is also now my better half. Now here's what happened with Linda, and this is very important. I met Linda in 1993, actually at a conservative scientific meeting, and we developed a very fast friendship. And shortly thereafter, she asked me a question that no one had ever asked me before. She said, " Do you think it's possible that my father is still here?" Now, her father
+Is that what a sane scientist does? They keep their controversial things quiet. However, and this is the more important message for your audience. It certainly was for me. Even though the theory led to the prediction, among other things, about survival of consciousness after death, I wasn't about to do any research in that area until I met Linda, who is the co-author of the book and is also now my better half. Now here's what happened with Linda, and this is very important. I met Linda in 1993, actually at a conservative scientific meeting, and we developed a very fast friendship. And shortly thereafter, she asked me a question that no one had ever asked me before. She said, " Do you think it's possible that my father is still here?" Now, her father
 
 [01:04:46] Art Bell:  
 Is still here.
