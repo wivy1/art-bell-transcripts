@@ -925,7 +925,7 @@ Well, that's Peter didn't allude to that, but he asked if it was seismic, and I 
 But if it was not seismic, how does it, Peter? Help me out here. How does it begin below you and move up?
 
 [00:40:58] Peter Davenport:  
-That's a good question, Art, and I don't know. There's a possibility that the percipients are somehow mistaken. That the nature of the sound is such that it incapacitates, or overrides, or confuses their aural capability, their hearing of this event, I don't know, but it was so unusual that I thought our listeners tonight would like to know about this one.
+That's a good question, Art, and I don't know if there's a possibility that the percipients are somehow mistaken, that the nature of the sound is such that it incapacitates, or overrides, or confuses their aural capability, their hearing of this event, I don't know, but it was so unusual that I thought our listeners tonight would like to know about this one.
 
 [00:41:24] Caller 11 (Bill):  
 On that note, here it felt like it was almost an intensive perpetration to hypnotize my sensory perceptions. That's how I felt, yeah. And in the sense that that something was going on. It was low, thunderously roaring, but not just pleasing to the ear like the jet coming out of the sky suddenly hitting upon us. You know, switched to something that was almost harmonic with my body and resonating. Yeah, and I could feel it, and that's what the gentleman, the young boy, said. He felt it more. He said that without my prompting. He felt it more than heard it, and that's what I felt.
