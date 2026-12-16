@@ -1313,7 +1313,7 @@ No. Oh,
 Three cries like that. Oh, oh, unbelievably rich. I went in the house. I stood there for a minute and went back up to bed, got in the bed, and suddenly there was the feeling of a presence in the room. And the damnedest thing, I suddenly felt like there was somebody right there, and scared the living daylight out of me. And then I had a flashback to my babyhood, so vivid it was like I was reliving my babyhood with the mind of an adult inside a baby's body, and I relived the moment when I first walked on two feet. It was stunning, unbelievable. Art, what is this about? What am I telling you? I don't know.
 
 [01:41:22] Art Bell:  
-I don't know either. I'm trying to put together what's saying right now.
+I don't know either. I'm trying to put together what you're saying right now.
 
 [01:41:26] Whitley Strieber:  
 Well, what I'm telling you is that David has got part of the story, but this is a very big, complicated story. It's as big as our souls, and our souls are a whole lot bigger than we dare to face. That's what I'm telling you.
@@ -1880,10 +1880,10 @@ Yeah, I noticed that because cash goes out of my pocket.
 That's right. That's right. You got to pay for it. Of course, you got to pay for it. People don't. They think the internet is free. Where'd you guys get that? Bandwidth, sending the information, costs money. That's why you pay a bill every month. Well, when you send a lot of information to thousands of people, then you pay a lot. You pay a lot, and I ask. That's how it works.
 
 [02:20:19] Whitley Strieber:  
-But in any case, anyway, the point is this: that that now it has been winnowed down to a few hundred thousand people who go on my website every month, and the people who are listening to this radio program, no one else will ever know what I'm talking about tonight. In a way, it's too late. I can't go on Larry King; they'd never even think of having me on there again, or the Today Show, or there be an article in the New Yorker. I mean, New York Times or a profile in the New Yorker, they would never touch it.
+But in any case, anyway, the point is this: that that now it has been winnowed down to a few hundred thousand people who go on my website every month, and the people who are listening to this radio program, no one else will ever know what I'm talking about tonight. In a way, it's too late. I can't go on Larry King; they'd never even think of having me on there again, or the Today Show, or there be an article in the New Yorker. I mean, New York Times or a profile in the New Yorker, they would never touch it. Never touch it.
 
 [02:21:00] Art Bell:  
-Never touch it. You don't think so?
+You don't think so?
 
 [02:21:03] Whitley Strieber:  
 No, I don't think so. And it's like it's almost like there's somebody somewhere who has to justify what they're doing. They have to go before some council or something and say, "Well, we told them, we explained it, we did this, and we told them everything." Only what they don't say is they told us in such a way that nobody will listen. You know, so there's something that we have got we've got a monkey on our back here. There's no question about that. There is a monkey on the back of mankind, and it's invisible. And we have a government that is desperately pretending that that monkey's not there. And they say, "What is the reason for the secrecy? It could not be more obvious."
