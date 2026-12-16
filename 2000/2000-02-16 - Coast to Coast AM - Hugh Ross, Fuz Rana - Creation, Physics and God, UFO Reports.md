@@ -272,11 +272,8 @@ It'd
 
 Be better to describe it as infinity to the infinity power. in other words, in a single line of time, you can have an infinite number of cause and effect events sequentially strung out. But in a plane of time, you can have an infinity of an infinity of those kinds of cause and effect expressions.
 
-[00:27:16] Art Bell:  
-That's not just
-
-[00:27:17] Hugh Ross:  
-Time; it's also space. There are places where the Bible speaks about the equivalent of several dimensions of space beyond length, width, and height. The Bible is also the whole, only, holy book that explicitly describes God's attributes in a way that are impossible to fit into just length, width, height, and time, but are easily conceived within ten spacetime dimensions or more.
+[00:27:16] Hugh Ross:  
+Now, it's not just time, it's also space. There are places where the Bible speaks about the equivalent of several dimensions of space beyond length, width, and height. The Bible is also the whole, only, holy book that explicitly describes God's attributes in a way that are impossible to fit into just length, width, height, and time, but are easily conceived within ten spacetime dimensions or more.
 
 [00:27:43] Art Bell:  
 Gentlemen, for both of you, or either one of you, when did this Big Bang occur?
