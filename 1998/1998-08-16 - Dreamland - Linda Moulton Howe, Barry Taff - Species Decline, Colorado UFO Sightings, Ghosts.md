@@ -1268,7 +1268,7 @@ All right. Hold on. We'll be back to you in a moment. From an area adjacent to a
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [02:28:51] Art Bell:  
-Once again, here I am, and we will ask Dr. Taff in a moment about his book. And I've got several faxes here. One available line west of the Rockies at 1-800-618-8255, and somebody is about to comment. You'll hear it in the fax on the pet situation. That one, absolutely. If you're a cat person, I'm sure that wouldn't blow you away. All right, back now to back to well, not quite back to my guest. Back to my guest in a moment. I'm Art Bell, and you're listening to Tree. All right, now back to Dr. Taff. Doctor, welcome back.
+Once again, here I am, and we will ask Dr. Taff in a moment about his book. And I've got several faxes here. One available line west of the Rockies at 1-800-618-8255, and somebody is about to comment. You'll hear it in the fax on the pet situation. That one, absolutely. If you're a cat person, I'm sure that wouldn't blow you away. All right, back now to back to well, not quite back to my guest. Back to my guest in a moment. I'm Art Bell, and you're listening to Dreamland. All right, now back to Dr. Taff. Doctor, welcome back.
 
 [02:31:46] Barry Taff:  
 Yeah, pleasure to be here.
@@ -1304,7 +1304,7 @@ The other problem is, we live in a day and age, and it is proven to me every day
 Right. That's you know that's one of the real main gripes or put forth by skeptics and debunkers, and it's a very good statement. However, the logic that just because we can fake something, therefore everything is fake, is faulty logic. I know that would say that. Well, we can make a great movie about going to the moon. So I guess Apollo never. We never had the Apollo program.
 
 [02:35:24] Art Bell:  
-Ah, I'm glad you brought that up because several times, Doctor, I have put photographs up of things that I knew to be absolutely authentic, either because I took them myself, or because they occurred to me, and I, you know, I put them up, and I and even totally authentic things, you will get somebody who will say, I took out my Photoshop number six or whatever, and I went down pixel number 597 and I saw a gray shaded area on the right. Your photograph is a fake. Now that comes even when the photographs are genuine. So we have this day and age where nothing is believed.
+Ah, I'm glad you brought that up because several times, Doctor, I have put photographs up of things that I knew to be absolutely authentic, either because I took them myself, or because they occurred to me, and I, you know, I put them up, and I and even totally authentic things, you will get somebody who will say, "I took out my Photoshop number six or whatever, and I went down pixel number 597 and I saw a gray shaded area on the right. Your photograph is a fake." Now that comes even when the photographs are genuine. So we have this day and age where nothing is believed.
 
 [02:36:07] Barry Taff:  
 Oh yeah, I mean there are you know the people out there who say that you get captured in the anomalous you know luminous activity, and they say well obviously it's computed CG or it's you know done with some type of optical printing process.
