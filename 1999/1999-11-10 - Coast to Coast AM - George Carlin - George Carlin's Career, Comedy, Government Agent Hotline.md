@@ -1535,7 +1535,7 @@ I have not since 1977, when I began with them 12 shows ago. They have never said
 Right.
 
 [01:41:24] George Carlin:  
-But I had an album career in the '70s where I had six albums, and four of them went gold. You referred to one of them, the Class Clown album, had the seven words you can never say on TV. Right. The next album after that, Occupation Fool, had a had a sequel called Filthy Words, and that's the one that went to the Supreme Court. I'm the only comedian who ever had one of his routines as the subject of a Supreme Court case. And in 1978, they decided five to four that those seven words I said were indecent. It wasn't an obscenity case, but it was called. They created a whole new category of filth just for me, and I was trying to. I am perversely proud of that. I'm a footnote in American legal history, but I then, when my album career kind of, you know, you can't be the hot new guy in town forever.
+But I had an album career in the '70s where I had six albums, and four of them went gold. You referred to one of them, the Class Clown album, had the seven words you can never say on TV. Right. The next album after that, *Occupation: Foole*, had a had a sequel called "Filthy Words", and that's the one that went to the Supreme Court. I'm the only comedian who ever had one of his routines as the subject of a Supreme Court case. And in 1978, they decided five to four that those seven words I said were indecent. It wasn't an obscenity case, but it was called. They created a whole new category of filth just for me, and I was trying to. I am perversely proud of that. I'm a footnote in American legal history, but I then, when my album career kind of, you know, you can't be the hot new guy in town forever.
 
 [01:42:16] Art Bell:  
 That's
