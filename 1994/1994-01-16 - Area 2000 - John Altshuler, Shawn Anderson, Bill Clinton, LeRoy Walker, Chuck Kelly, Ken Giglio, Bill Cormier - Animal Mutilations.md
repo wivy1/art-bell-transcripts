@@ -301,7 +301,7 @@ Israel is treating the Syrian offer as something not exactly new. Prime Minister
 
 A lawyer for figure skater Tonya Harding has issued a statement saying Harding, as he puts it, categorically denies all accusations that she was involved in the assault on rival skater Nancy Kerrigan. Harding's bodyguard and two other men have been arrested in connection with the case. The U.S. Olympic Committee met Sunday to discuss the Harding situation. USOC President Leroy Walker admits it's a tough case.
 
-[00:35:18] LeRoy Walker:  
+[00:35:18] LeRoy Walker (recording):  
 We are troubled by this incident, which seems to smack of an abridgment of the fair play concept, and unfortunately, seemingly, allegedly, has been perpetrated by individuals within that same sport.
 
 [00:35:38] Shawn Anderson:  
