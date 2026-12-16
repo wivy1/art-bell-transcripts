@@ -1635,16 +1635,13 @@ I feel like punching somebody. Yeah, you know that's what it makes feel like. Yo
 And the thing about it is, it's always a few people. It's always a few people that get a lot of power in and go crazy and just.
 
 [02:32:02] Art Bell:  
-No, but there can't possibly be a statute allowing experimentation on the general American public. There can't be. If I didn't know any better, I think I was in Nazi Germany.
+No, but there can't possibly be a statute allowing experimentation on the general American public. There can't be.
 
-[02:32:13] Art Bell:  
-It is ridiculous. ridiculous, is right. All right, I've got to run. Look, I'm in a chat room right now. AOL, if you want to join in, you're welcome to. It's just enter keyword Art Bell. We're in the Periscope area, the Grassy Knoll chat room. Come on in.
+[02:32:08] Caller 28 (Scott):  
+If I didn't know any better, I think I was in Nazi Germany. It is ridiculous.
 
-[02:32:39] Unknown Speaker 1:  
-My
-
-[02:33:33] Unknown Speaker 14:  
-Girl.
+[02:32:15] Art Bell:  
+It's ridiculous, is right. All right, I've got to run. Look, I'm in a chat room right now. AOL, if you want to join in, you're welcome to. It's just enter keyword Art Bell. We're in the Periscope area, the Grassy Knoll chat room. Come on in.
 
 [02:34:23] Art Bell:  
 If you feel the need to talk with others, and that's about half of why I do it, hearing this kind of information, I I surely do understand that. That's why we've opened up in a chat room. If you'd like to join us, you're certainly welcome to. It's on America Online, and with their new policy, that is to say, whatever it is, seventeen, nineteen, ninety-five, or something for unlimited online time, I think it's going to perk up the chat rooms considerably. And besides, when you're hearing these kinds of things, you really do need to talk to somebody else about it. Otherwise, you get feeling the way I do anyway. And I swear, there are not that many times I feel violent. But you know, I read something like this, and I'd like to punch somebody. I'd like to lay somebody right out. How the hell can our own government do this? How can they do it? I mean, out in the open, there it is. Somebody just sent me a fax. Why shouldn't the government test weapons against its enemies? In other words, the citizens. You know, I was in the Air Force. I came up the old-fashioned way, and I just I'm breathless. I can't believe this could be true, and yet there it is. And we've got a link to it. Go read it. It's on the web page. Link right up there to the Cornell Law link, and you can read this statute. It's insane. You got to laugh lest you cry. At any rate, if you want to join us in the chat room, it's on American Line and. it's in an area called Periscope. Periscope, and you can get there by going online and just hitting keyword. And then when you get keyword, type in Art Bell, or type in Periscope. Either way, you'll go to the Periscope area. And then when you get there, click on Grassy Knoll chat room. Boys thought that was pretty cool name for a chat room, the Grassy Knoll. So there you are.
@@ -1664,7 +1661,7 @@ I just had two kind of follow-up questions for you. I was curious if you ever he
 [02:39:46] Art Bell:  
 Have many times now said the same thing, sir. I got a a fax from him indicating he had been attacked, physically attacked. The entity released, and then he gave me a number, and I've tried that number a gazillion times, and I can't get hold of him. That is as far as it has gone.
 
-[02:40:04] Unknown Speaker 15:  
+[02:40:04] Unknown Speaker 14:  
 Okay,
 
 [02:40:04] Caller 29:  
@@ -1784,7 +1781,7 @@ Okay, there's your first example. That was a pneumonic plague virus. It's the sa
 [02:46:17] Art Bell:  
 Sir.
 
-[02:46:17] Unknown Speaker 16:  
+[02:46:17] Unknown Speaker 15:  
 U.S.
 
 [02:46:18] Caller 32:  
@@ -1916,7 +1913,7 @@ Yes,
 [02:53:48] Caller 35:  
 And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the in the air. Well, they did that up here in Alaska. You know
 
-[02:54:02] Unknown Speaker 17:  
+[02:54:02] Unknown Speaker 16:  
 That
 
 [02:54:03] Art Bell:  
@@ -1925,7 +1922,7 @@ That stuff smells absolutely foul. I mean, it is horrible smelling.
 [02:54:08] Caller 35:  
 I used
 
-[02:54:08] Unknown Speaker 18:  
+[02:54:08] Unknown Speaker 17:  
 To
 
 [02:54:08] Art Bell:  
