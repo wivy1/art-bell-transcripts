@@ -119,10 +119,10 @@ Yeah.
 There's a big land grab going on. That was that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe five thousand. The banker would give them twenty thousand, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
 
 [00:09:48] Art Bell:  
-Yeah, you think you think that was a large orchestrated movement? Yeah,
+Yeah, you think you think that was a large orchestrated movement?
 
 [00:09:53] Willie Nelson:  
-And it's still going on. That's why we're still losing five hundred a week. That's why the farmer is not making enough money to make his payments. That's how you take something away from somebody is to cut their income where they you know where they can't make their payments.
+Yeah, and it's still going on. That's why we're still losing five hundred a week. That's why the farmer is not making enough money to make his payments. That's how you take something away from somebody is to cut their income where they you know where they can't make their payments.
 
 [00:10:08] Art Bell:  
 All right, we're a big country, and our country seems like it feeds a lot of the rest of the world. These big corporate farms achieve some of that. There are some people out there who might say, if the small American farm, you know, family farm goes away, it won't affect them. They'll continue to eat. Why should the American people care?
