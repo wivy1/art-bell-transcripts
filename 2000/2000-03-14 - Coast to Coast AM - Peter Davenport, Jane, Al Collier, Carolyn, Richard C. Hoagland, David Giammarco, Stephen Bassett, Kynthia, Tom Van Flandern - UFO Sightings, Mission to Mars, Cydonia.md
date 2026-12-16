@@ -788,13 +788,13 @@ Well, I'm going to throw my hat in the ring in the following arena. I think De P
 At the end, you know, in the part that I wrote, according to Time Magazine, yes. You know, when you go back and you compare what I have in Monuments, which is a careful, loving, meticulously detailed expose of what might have happened, all the loving details of how this interaction between Mars and Earth could have taken place, stacks up with what I hope is some pretty good science. The thing that I was left with is, oh, I wish some of that was on the screen. All the questions that people would have that you're sitting there having about what happened.
 
 [01:02:46] Art Bell:  
-Yeah. By the way, Richard, where was the rest of Cydonia? In other words, they showed they said Cydonia, and they showed the face, but you didn't see any of the rest of the monuments. You didn't see the pyramid. You didn't see the tetrahedral form.
+Yeah. By the way, Richard, where was the rest of Cydonia? In other words, they showed they said Cydonia, and they showed the face, but you didn't see any of the rest of the monuments.
 
-[01:03:01] Richard C. Hoagland:  
-Exactly.
+[01:02:58] Richard C. Hoagland:  
+You didn't see the pyramid. You didn't see the tetrahedral form. Exactly. You didn't see any of the other city structures.
 
-[01:03:01] Art Bell:  
-See any of the other city structures? But they specifically named a real place on Mars without duplicating it.
+[01:03:03] Art Bell:  
+But they specifically named a real place on Mars without duplicating it.
 
 [01:03:09] Richard C. Hoagland:  
 You know, I get the feeling not that De Palma's pissed, that De Palma is lying low because he pulled a fast one on the agency. And I will tell you one of the clues, one of the solid pieces of data.
