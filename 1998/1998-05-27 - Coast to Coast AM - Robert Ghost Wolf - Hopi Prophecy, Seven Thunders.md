@@ -884,10 +884,10 @@ Okay.
 The Schumann theory, to me, is the Schumann theory. It's an interesting theory, and it's based upon one perception of finding out what's going on with frequency based from moving radio waves.
 
 [01:11:05] Art Bell:  
-Yeah, one way of measuring something. It's one way of measuring something,
+Yeah, one way of measuring something.
 
 [01:11:09] Robert Ghost Wolf:  
-But if we one was to really want to go into understanding Earth frequency, I would suggest that they read the books on the Mayan prophecies by José Argüelles, or and they would get into understanding the work of Nikola Tesla,
+It's one way of measuring something, but if we one was to really want to go into understanding Earth frequency, I would suggest that they read the books on the Mayan prophecies by José Argüelles, or and they would get into understanding the work of Nikola Tesla,
 
 [01:11:25] Art Bell:  
 Right?
