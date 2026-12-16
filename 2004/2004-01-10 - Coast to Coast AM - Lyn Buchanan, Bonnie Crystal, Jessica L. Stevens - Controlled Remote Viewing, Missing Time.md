@@ -350,7 +350,13 @@ Well, that's what I thought about the button that fell off my coat a few years a
 Gotcha. Well then, see maybe on the other side of the coin, things do disappear. I mean, they just disappear. What do you suppose might occur to them? Maybe they slip into a little tiny hole into another dimension where they're never going to be found again. West of the Rockies, you're on the air. Cheerio.
 
 [00:27:20] Caller 4 (Michael):  
-Yeah. Hello, Art. Hi. This is Michael listening to 550 KFYI in Phoenix.
+Yeah. Hello, Art.
+
+[00:27:21] Art Bell:  
+Hi.
+
+[00:27:22] Caller 4 (Michael):  
+This is Michael listening to 550 KFYI in Phoenix.
 
 [00:27:26] Art Bell:  
 Yo, Michael.
