@@ -569,13 +569,7 @@ So we were, you know, way up there.
 Typically, I think about what is the low end of human.
 
 [01:10:40] Gary E. Schwartz:  
-The low end is
-
-[01:10:42] Art Bell:  
-About maybe twenty
-
-[01:10:43] Gary E. Schwartz:  
-To thirty hertz.
+The low end is about maybe twenty to thirty hertz.
 
 [01:10:44] Art Bell:  
 Yeah, twenty or thirty hertz. That's what I thought.
