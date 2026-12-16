@@ -627,7 +627,7 @@ Oh yes, clearly yes, clearly.
 Okay, so he was getting the run around. We know that you know we know that Clinton was making inquiries. We know that Carter made inquiries. We know that Gerald Ford made inquiries. These things I can all back up, and we know that J Edgar Hoover was making inquiries and couldn't get anywhere. So when we say government, it's like a shadowy arm of our government, not necessarily the elected representatives, but the members that operate more in the shadows that don't come and go as elected representatives do.
 
 [01:48:00] Art Bell:  
-What I remember most about Schiff is that the documents he was seeking, a mysteriously, were reported to be.
+What I remember most about Schiff is that the documents he was seeking, a mysteriously, were reported to be destroyed.
 
 [01:48:10] James Fox:  
 Okay, now I got. Now I've got something really cool to tell you.
