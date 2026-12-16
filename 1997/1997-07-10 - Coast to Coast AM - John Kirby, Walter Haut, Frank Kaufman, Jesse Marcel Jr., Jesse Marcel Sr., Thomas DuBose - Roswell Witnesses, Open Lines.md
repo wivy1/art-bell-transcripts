@@ -742,13 +742,13 @@ That's right, Art. Let me just set the stage for a moment. When the crash occurr
 [01:08:37] Jesse Marcel Jr. (recording):  
 Well, in 1940, I was going to school at Roswell. I think it was the St. Peter's School there in Roswell, in grade school. And of course, my dad was the Air Force intelligence officer at the Roswell Army Airfield.
 
-[01:08:53] John Kirby:  
+[01:08:53] John Kirby (recording):  
 And today, you're a physician.
 
 [01:08:55] Jesse Marcel Jr. (recording):  
 Right. I have a practice of medicine and actually specializing in ear, nose, and throat disease here in Helena, Montana, where I've been for the last 26 years.
 
-[01:09:06] John Kirby:  
+[01:09:06] John Kirby (recording):  
 Now you were down in Roswell for the 50th anniversary celebration. What were your thoughts about that?
 
 [01:09:11] Jesse Marcel Jr. (recording):  
@@ -760,13 +760,13 @@ Great comment, because it was good for the Roswell Chamber of Commerce. Sure, yo
 [01:09:41] Jesse Marcel Jr. (recording):  
 Yep. Well, you know, as my as you know, my dad was a base intelligence officer, and as such, it was his job to investigate unusual events, you know, aircraft accidents things of this nature. And it wasn't too unusual for him to fill a house for a period of time. And that night in particular, I remember he woke my mother and myself up very excited because he found you know he was out to recover some debris from the desert out of Roswell, and he thought this was unusual enough that he wanted us to see it. So he then woke us up, and I think he said something like words like flags also, although I'm not sure about that. But I think that was the meaning he was getting to us.
 
-[01:10:22] John Kirby:  
+[01:10:22] John Kirby (recording):  
 Can you describe what you saw?
 
 [01:10:24] Jesse Marcel Jr. (recording):  
 Well, when I well, mother, I got up in the kitchen. There was a lot of debris on the floor, and there are some metal foils, some metal structural members like I-beams, and some black plastic like bakelite at that time. And I do remember the first thing he wanted us to do was to look for any electronic components such as vacuum tubes or resistors, condensers, when, if there was anything like that.
 
-[01:10:52] John Kirby:  
+[01:10:52] John Kirby (recording):  
 How much debris did you see?
 
 [01:10:54] Jesse Marcel Jr. (recording):  
@@ -784,13 +784,13 @@ Yeah, in fact, they brought it back in an old car, and they I think they had a c
 [01:11:35] Jesse Marcel Jr. (recording):  
 You know I handled it, I picked it up, but I didn't try to bend it or stress it in any way. I just handled it and just looked at it, and to me it just looked like some foil-like material, but not reinforced foil with paper or any other backing, but just a plain foil.
 
-[01:11:51] John Kirby:  
+[01:11:51] John Kirby (recording):  
 Was it flexible at all, as far as you could tell?
 
 [01:11:53] Jesse Marcel Jr. (recording):  
 You know I think it would have been. Had I tried to bend it looked like it would have been. Any rate, so.
 
-[01:11:59] John Kirby:  
+[01:11:59] John Kirby (recording):  
 Now you also saw what look like eye beams. Can you describe those?
 
 [01:12:02] Jesse Marcel Jr. (recording):  
@@ -802,7 +802,7 @@ You know, the strange thing about this, Art, is a recent report suggested that i
 [01:13:19] Jesse Marcel Jr. (recording):  
 I don't think there's anything like that. I when I went down to Roswell, I went by Socorro, New Mexico, to talk to Professor Moore, who was one of the project people on Mogul. He was kind enough to bring a radar target from a mogul balloon to my motel room, where I examined it and had a question very specifically about the tape with the flowers or whatever is on it. And what he described was far different from what I saw. That the tape where these flowers were imprinted were much too wide, maybe an inch or more wide, whereas the figures I saw were much smaller than that. You know, like a quarter of an inch. And I don't think these were rubbed off on the inside surface of that metal beam either.
 
-[01:14:01] John Kirby:  
+[01:14:01] John Kirby (recording):  
 Now, were these silver-colored beams, or were they more of a balsa wood type?
 
 [01:14:05] Jesse Marcel Jr. (recording):  
@@ -814,7 +814,7 @@ So one of the other things that they claimed in terms of the mogul balloon, a mo
 [01:14:54] Jesse Marcel Jr. (recording):  
 Well, you know, I asked Dr. Moore about the foil because the foil I saw was not backed with or reinforced in any way, shape, or form. Now the foil he showed me with the current, with that mobile target they had there, was paper backed. And he did say that the foil was paper backed. There was other foil that was not paper backed, but he did have some sort of structural rigidity to it. But the foil I saw did not have anything like that. Not no reinforcement at all.
 
-[01:15:23] John Kirby:  
+[01:15:23] John Kirby (recording):  
 A while back, there was a film released from Ray Santilli showing wreckage from the Roswell crash. Supposedly, did the wreckage that you saw look anything like the wreckage shown in the footage?
 
 [01:15:33] Jesse Marcel Jr. (recording):  
@@ -838,7 +838,7 @@ Now the other question was, were these really looking like flowers, or what did 
 [01:16:17] Art Bell:  
 All right.
 
-[01:16:21] John Kirby:  
+[01:16:21] John Kirby (recording):  
 Can you describe any of the characters in more detail? I think you mentioned flowers were there geometrical shapes as well.
 
 [01:16:26] Jesse Marcel Jr. (recording):  
@@ -853,7 +853,7 @@ Right.
 [01:17:11] Jesse Marcel Jr. (recording):  
 Well, what happened is that night. You know, we packaged the debris back up and put in the car, and he drove off. And I didn't see him for a while, maybe not the next day or maybe the day after that. I'm not sure. But when he came in, he was quite clear that we were not to talk about this any longer.
 
-[01:17:28] John Kirby:  
+[01:17:28] John Kirby (recording):  
 Now, in the Roswell film, it showed that you had a piece of debris which you had to give back. Is that true?
 
 [01:17:33] Jesse Marcel Jr. (recording):  
@@ -877,7 +877,7 @@ I asked him what happened afterward to his dad. Here's what he said: How do you 
 [01:18:02] Jesse Marcel Jr. (recording):  
 Well, you know, I don't think it affected him or his career very much. You know, as far as that not being able to tell the difference between a radar balloon and a self flanking sensor, he did have training in radar school, which I'm sure he recognized the different types of radar targets. The Roland target is for sure, which is what the mobile balloon carried. So he did not confuse what he saw with a radar target, and I can tell you right now, what I saw was not a radar target either, because I you know enough about that to tell that. And but as far as causing problems for his career, it did not cause any problems for the career because actually he was promoted a short time after that.
 
-[01:18:43] John Kirby:  
+[01:18:43] John Kirby (recording):  
 Did he ever give you any more details about the crash or the debris afterwards?
 
 [01:18:47] Jesse Marcel Jr. (recording):  
