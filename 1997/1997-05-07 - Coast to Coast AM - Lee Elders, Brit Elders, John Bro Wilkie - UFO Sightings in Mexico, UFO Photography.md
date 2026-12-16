@@ -647,7 +647,7 @@ Good Lord.
 So they're very upset now. The airline people down there-they don't want to talk about it. Obviously, the government-they don't know what's going on, so they don't want to talk about it. So the pilots are up in arms. They have a very strong union down there, and they can literally register a voice that needs to be heard. Now, I understand Jaime has tried to get several appointments with the head of the transportation department in Mexico City, but he's been unable to as yet. Another thing they pointed out, which was very interesting to us, you mentioned earlier this dimensional thing. the air traffic controllers tell us that all of a sudden these blips appear over Teotihuacan. That's the Temple of the Moon and Sun, which is north east or yeah northeast of Mexico City, about fifty miles.
 
 [01:05:31] Lee Elders:  
-They appear there, they travel, they chart them on radar all the way into the volcano, the Popocatapetl area. Then they disappear. It's almost like they fly through a door, an unseen door, and this is very curious to them because they ask us if we believed in the dimensional thing, and we said yes, we think it's possible, and they said, well, that would explain what we're seeing on radar.
+They appear there, they travel, they chart them on radar all the way into the volcano, the Popocatépetl area. Then they disappear. It's almost like they fly through a door, an unseen door, and this is very curious to them because they ask us if we believed in the dimensional thing, and we said yes, we think it's possible, and they said, well, that would explain what we're seeing on radar.
 
 [01:05:55] Art Bell:  
 All right, how good is the footage that you've got on your videotapes?
