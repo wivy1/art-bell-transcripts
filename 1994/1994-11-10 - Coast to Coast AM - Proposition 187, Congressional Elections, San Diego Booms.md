@@ -398,7 +398,7 @@ Interesting. Well, I don't know what to say to that. It might be. It's as good a
 Yeah, it's a good article in Popular Science. I'm not sure which issue it is, but I also wanted to say hi to the Bronx brother. He's down in San Diego on vacation.
 
 [00:38:49] Art Bell:  
-All right. Well, hopefully he's listening, Bronx brother. Good morning. So you're not supposed to do those things, really, but of course they just sort of they just sort of slip out on wild card line. You're on the air. Hi.
+All right. Well, hopefully he's listening, Bronx brother. Good morning. So you're not supposed to do those things, really, but of course they just sort of slip out. On wild card line, you're on the air. Hi.
 
 [00:39:02] Caller 6:  
 Hi, Art. Calling from San Diego.
@@ -543,7 +543,7 @@ So to speak.
 Yes. Anyway, I'd like to make a comment here. I think the elections are really a big statement on on responsibility and accountability with our government.
 
 [00:49:16] Art Bell:  
-Well, somebody called in just before the news with what I thought was a rather provocative question. They said, "Look, this is indeed a was a referendum on the president's job, and the the the grade is a failing grade on the first two years. While we don't have votes of confidence in this country, and the president is entitled to stay in office for two more years, the caller asked, "Should he be asked to resign?"
+Well, somebody called in just before the news with what I thought was a rather provocative question. They said, "Look, this is indeed a was a referendum on the president's job, and the the the grade is a failing grade on the first two years." While we don't have votes of confidence in this country, and the president is entitled to stay in office for two more years, the caller asked, "Should he be asked to resign?"
 
 [00:49:43] Caller 8:  
 Well, that's not. I think that there's a whole lot of people that would agree there, and that's not a bad idea at all. Except for the fact that what you're left with is probably worse than what you got now. If we ended up with Al Gore in office, it would be a big blunder.
