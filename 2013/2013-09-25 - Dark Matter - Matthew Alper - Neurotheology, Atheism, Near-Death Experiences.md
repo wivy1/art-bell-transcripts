@@ -1911,7 +1911,7 @@ I must say, I was terribly shocked to hear you use God's name in that way.
 I put it-
 
 [02:53:37] Art Bell:  
-At all.
+Or at all.
 
 [02:53:37] Matthew Alper:  
 I put it in quotes. I put it in quotes. You didn't hear?
