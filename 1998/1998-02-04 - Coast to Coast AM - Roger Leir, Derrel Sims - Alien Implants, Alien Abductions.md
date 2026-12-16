@@ -146,7 +146,7 @@ I just well, email or anything. I was real surprised by that because normally th
 Derrel, if you would give us a little bit of your own background, have I ever interviewed you, Derrel?
 
 [00:11:50] Derrel Sims:  
-Certainly, you have. In fact, you gave me a compliment one time that I framed. I'm the investigator who interviewed several years ago, and I did a posthypnotic suggestion on one of the abductees we had with their permission, and it got a reaction from the alien presence. And in fact, they reacted in such a way that they abducted eight of our people, including my senior investigator.
+Certainly, you have. In fact, you gave me a compliment one time that I framed. I'm the investigator that you interviewed several years ago, and I did a posthypnotic suggestion on one of the abductees we had with their permission, and it got a reaction from the alien presence. And in fact, they reacted in such a way that they abducted eight of our people, including my senior investigator.
 
 [00:12:18] Art Bell:  
 Oh my!
