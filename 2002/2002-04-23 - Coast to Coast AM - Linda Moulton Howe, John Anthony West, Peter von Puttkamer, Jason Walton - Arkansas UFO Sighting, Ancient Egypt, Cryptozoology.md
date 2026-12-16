@@ -2155,13 +2155,13 @@ Well, that's what we address in the show because we're saying, okay, so the sett
 [03:08:57] Art Bell:  
 Let's give them a little taste of what we've got here. We've got a Col Bailey, who's a monster hunter, on a camping experience, and then this Dr. Michael Archer from the Australian Museum discusses a cloning experiment, which is about to bring back, apparently bring back the Tasmanian tiger from extinction. So those two cuts coming up right now. First Col Bailey.
 
-[03:09:25] Col Bailey:  
+[03:09:25] Col Bailey (recording):  
 It was early one morning. Out of nowhere came this mysterious yip yip, like a fox terrier dog, a high pitched yip yip, and almost immediately an echo like that. I was fascinated. Now this is exactly as old bushmen had told me that the tiger sounds like. I knew then, in my own mind, that the tiger was here. It gave me great satisfaction to hear that.
 
 [03:09:53] Art Bell:  
 All right, and now, Doctor Archer, Doctor Michael Archer, who apparently is prepared, has enough DNA to bring this thing back. Listen to this.
 
-[03:10:05] Michael Archer:  
+[03:10:05] Michael Archer (recording):  
 We've discovered that a pickled pup of a thylacine, an animal we all thought and accept broadly is extinct, has been extinct since 1936, was actually preserved by a collector in Tasmania in 1866. In pickling this pup, he passed into the future the possibility that its DNA could be preserved. So we dipped into this pickled pup just on the off chance and against a storm of people who said it's impossible. You'll never find it. And when we came up, there was this wonderful, high-quality DNA in vast quantities. We have the thylacines' complete DNA.
 
 [03:10:41] Art Bell:  
