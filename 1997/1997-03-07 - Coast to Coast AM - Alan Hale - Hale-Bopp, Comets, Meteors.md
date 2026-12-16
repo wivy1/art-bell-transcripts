@@ -1444,7 +1444,7 @@ Hello, Art. I just came in from the outdoors, set my binoculars up. So excuse my
 Oh, it is. Yes. I
 
 [01:42:33] Caller 3 (Mark):  
-Let my binoculars adjust. Mr. Hale, I have a few quick comments, or in fact, one comment and several quick questions by May. With no disrespect to your discovery, Mister Hale, I would like to suggest to you that this comet has already been named from its possible appearance in the middle of the second millennium BC.
+Let my binoculars adjust. Mr. Hale, I have a few quick comments, or in fact, one comment and several quick questions, if I may. With no disrespect to your discovery, Mister Hale, I would like to suggest to you that this comet has already been named from its possible appearance in the middle of the second millennium BC.
 
 [01:42:56] Art Bell:  
 Well, with no disrespect intended, I'm sure he is Doctor Hale.
