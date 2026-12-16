@@ -469,10 +469,10 @@ No, it was like eight feet tall. I mean, it was terrible.
 Oh, sure. I just relax away with that.
 
 [00:45:19] Caller 4:  
-Well, I looked that one up too, and apparently in the area in which I was living at the time, that was something that people saw commonly. But anyway, I guess it has something more to do with the extraterrestrial experience. But all of that aside,
+Well, I looked that one up too, and apparently in the area in which I was living at the time, that was something that people saw commonly. But anyway, I guess it has something more to do with the extraterrestrial experience.
 
 [00:45:33] Art Bell:  
-Listen, I'm sorry, I've got to interrupt you. I'm 70. If what I saw had turned into a praying mantis, I'd be dead now.
+But all of that aside, listen, I'm sorry, I've got to interrupt you. I'm 70. If what I saw had turned into a praying mantis, I'd be dead now.
 
 [00:45:42] Caller 4:  
 Yes. I well.
