@@ -908,7 +908,10 @@ Yes.
 Yes.
 
 [02:28:02] Caller 2:  
-Oh, I didn't. I see. It's you.
+Oh, I didn't.
+
+[02:28:02] Art Bell:  
+No, see, it's you.
 
 [02:28:04] Art Bell:  
 Go ahead.
