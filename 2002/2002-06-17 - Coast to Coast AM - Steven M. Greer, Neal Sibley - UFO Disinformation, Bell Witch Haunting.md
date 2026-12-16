@@ -2328,7 +2328,7 @@ Penguin Books, The National Directory of Haunted Places. Dennis William Hauck gi
 There's one you better. Beautiful, beautiful book. You needed art. Did you say North Carolina?
 
 [02:43:14] Caller 4 (Kyle):  
-I believe either North or South Carolina, but art. There's a lot of times you have guests on and you say, " Oh, I didn't know about that. I didn't know about this." But this book is great. It covers about 90 of things that you've missed. Okay, the body, straight book,
+I believe either North or South Carolina, but art. There's a lot of times you have guests on and you say, " Oh, I didn't know about that. I didn't know about this." But this book is great. It covers about 90% of things that you've missed. Okay, the body, straight book,
 
 [02:43:24] Art Bell:  
 But the body in the well, Neal. I
