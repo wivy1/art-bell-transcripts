@@ -1142,187 +1142,187 @@ So then he just looked at me and goes, " Well, there's not a whole lot of differ
 [01:33:47] Art Bell:  
 All right. Well, what it means is probably since you made no choice at all, it's purgatory for you. I don't know. That's a strange one, but it was a dream. Now to Anthony on Skype. Hello, Anthony.
 
-[01:34:05] Caller 15 (Anthony and Stella):  
+[01:34:05] Caller 15 (Anthony):  
 All right. How are you?
 
 [01:34:06] Art Bell:  
 Very well. Where are you, Anthony?
 
-[01:34:09] Caller 15 (Anthony and Stella):  
+[01:34:09] Caller 15 (Anthony):  
 I'm in Stillwater, Minnesota, about 15 minutes outside of Minneapolis.
 
 [01:34:12] Art Bell:  
 Well, all right. You have a good ghost story, I hope.
 
-[01:34:16] Caller 15 (Anthony and Stella):  
+[01:34:16] Caller 15 (Anthony):  
 You know I do, but I'll tell you what. My wife had sent in part of the story to the wormhole to you.
 
 [01:34:23] Art Bell:  
 Yes.
 
-[01:34:24] Caller 15 (Anthony and Stella):  
+[01:34:24] Caller 15 (Anthony):  
 And what I want to do is because she can tell it so much better than I can, and it's really a phenomenal story. If I hand it to her, Stella is her name.
 
 [01:34:32] Art Bell:  
 Okay, you're breaking up on me a little bit. You're going to put her on the phone. Is that what you're going to do?
 
-[01:34:37] Caller 15 (Anthony and Stella):  
+[01:34:37] Caller 15 (Anthony):  
 That's right.
 
 [01:34:38] Art Bell:  
 That's all right. Let's have her. Okay.
 
-[01:34:40] Caller 15 (Anthony and Stella):  
+[01:34:40] Caller 15 (Anthony):  
 All right. Here's Stella.
 
 [01:34:41] Art Bell:  
 Stella.
 
-[01:34:43] Caller 15 (Anthony and Stella):  
+[01:34:43] Caller 15 (Stella):  
 Hello.
 
 [01:34:44] Art Bell:  
 Hey, Stella. Hi there.
 
-[01:34:46] Caller 15 (Anthony and Stella):  
+[01:34:46] Caller 15 (Stella):  
 Hi. Roswells.
 
 [01:34:48] Art Bell:  
 Roswells. Thank you.
 
-[01:34:50] Caller 15 (Anthony and Stella):  
+[01:34:50] Caller 15 (Stella):  
 Thank you. So our ghost story. We live in a house in historic Stillwater, Minnesota, built in 1860 something.
 
 [01:35:02] Art Bell:  
 Mm-hmm.
 
-[01:35:03] Caller 15 (Anthony and Stella):  
+[01:35:03] Caller 15 (Stella):  
 And we have pretty much had some occurrences since moved in here two years ago in April. It started with whistling, like kind of muffled whistling, not wind or pipes or anything. Believe me, I know what those sound like. It was somebody whistling a tune, and then I would start to hear like old record music playing. And I went outside to see if some kid was sitting outside out front blasting their car stereo, and nobody in sight. It was only from the house. And then things started to escalate more and more. There would be the sounds of like a glass setting down on a table, and there'd be no one home. And I was out front of our home, and there was no one inside. And I heard a knock coming from the inside the front door.
 
 [01:36:01] Art Bell:  
 Yeah.
 
-[01:36:02] Caller 15 (Anthony and Stella):  
+[01:36:02] Caller 15 (Stella):  
 So I was a little afraid to go back inside the house at that moment.
 
 [01:36:06] Art Bell:  
 I understand.
 
-[01:36:07] Caller 15 (Anthony and Stella):  
+[01:36:07] Caller 15 (Stella):  
 Things escalated more and more after that. Knives, like kitchen knives, would fly off of the table in the kitchen, and we have hardwood floors.
 
 [01:36:20] Art Bell:  
 Oh.
 
-[01:36:20] Caller 15 (Anthony and Stella):  
+[01:36:20] Caller 15 (Stella):  
 And yes, and it wouldn't just fall down flat. Point down, stabbed into the floor, inches away from my husband several times.
 
 [01:36:30] Art Bell:  
 Mm.
 
-[01:36:31] Caller 15 (Anthony and Stella):  
+[01:36:31] Caller 15 (Stella):  
 He's fortunate that he hopped out of the way quickly.
 
 [01:36:34] Art Bell:  
 This is where I begin to think about moving.
 
-[01:36:38] Caller 15 (Anthony and Stella):  
+[01:36:38] Caller 15 (Stella):  
 Yes, we actually have been talking to real estate agents, friends, anybody looking for another house to live in.
 
 [01:36:46] Art Bell:  
 I've seen. I actually, you know, I've seen that in movies where knives slowly pull out of the holder and sometimes head through midair towards somebody. No, no, no. That's it. That's
 
-[01:36:58] Caller 15 (Anthony and Stella):  
+[01:36:58] Caller 15 (Stella):  
 Yeah. That's pretty much what was happening. And then I was sitting on our couch, and the TV screen. You know, when a TV's off, you can see the reflection in it still.
 
 [01:37:08] Art Bell:  
 Sure.
 
-[01:37:10] Caller 15 (Anthony and Stella):  
+[01:37:10] Caller 15 (Stella):  
 So I was just kind of staring off in the space, and I saw in the reflection walking towards me a full-bodied. I could. It was not even out of the corner of my eye. I could see it directly, but in the reflection of the TV, a full-bodied. It was a man. It was a figure, and it was walking right towards me. I screamed, jumped up. My husband said, " Oh my gosh, what's wrong?" And then it disappeared, and that was horrifying.
 
 [01:37:38] Art Bell:  
 Yeah, that'd be it. That'd be actually the knife. The knives would have been it, but then so tell me, you did move.
 
-[01:37:45] Caller 15 (Anthony and Stella):  
+[01:37:45] Caller 15 (Stella):  
 We are still here right now. Actually, the spirit here will usually cut off our cell phone conversation. Like it'll drop the signal on our cell phones if we ever talk about it. Like the spirit while we're in the house. Like if I'm if I call my mommy and talk to her about how I'm scared about the ghost. So it will even cut off on our home landline.
 
 [01:38:10] Art Bell:  
 Well, just drop the call. Apparently, it's decided not to mess around with Skype.
 
-[01:38:15] Caller 15 (Anthony and Stella):  
+[01:38:15] Caller 15 (Stella):  
 I'm surprised. Actually, I told my husband while he was waiting on the line. I hope it doesn't cut us off the Skype.
 
 [01:38:22] Art Bell:  
 You made it through. I, you know, that you're still in the house. I'm amazed.
 
-[01:38:28] Caller 15 (Anthony and Stella):  
+[01:38:28] Caller 15 (Stella):  
 Well, there's one more thing here I got for you. I got a strange feeling in our backyard. Our landlord had dug up our old deck. It was all rotting and falling apart, and he put in a new one. And he didn't just dig, you know, post holes for the deck. He kind of dug up the whole front half of the backyard.
 
 [01:38:46] Art Bell:  
 Right.
 
-[01:38:46] Caller 15 (Anthony and Stella):  
+[01:38:46] Caller 15 (Stella):  
 So ground that hadn't been dug up basically since the house was built. I was walking our little tiny teacup Chihuahua Ellie outside in the backyard. I saw something on the ground in the dirt that had been dug up.
 
 [01:39:01] Art Bell:  
 Right.
 
-[01:39:01] Caller 15 (Anthony and Stella):  
+[01:39:01] Caller 15 (Stella):  
 And it was a human tooth. So I did a little more digging, and I found probably at least fifty, sixty human bones in the yard.
 
 [01:39:15] Art Bell:  
 Bones? Oh my god! Now what?
 
-[01:39:18] Caller 15 (Anthony and Stella):  
+[01:39:18] Caller 15 (Stella):  
 Yes.
 
 [01:39:18] Art Bell:  
 Oh my god!
 
-[01:39:19] Caller 15 (Anthony and Stella):  
+[01:39:19] Caller 15 (Stella):  
 Recognizably human parts.
 
 [01:39:21] Art Bell:  
 At this point, you call the police.
 
-[01:39:24] Caller 15 (Anthony and Stella):  
+[01:39:24] Caller 15 (Stella):  
 Yes. We're gonna. Yeah. Oh, and some very old coins. My husband just reminded me from early 1900s.
 
 [01:39:34] Art Bell:  
 Huh.
 
-[01:39:35] Caller 15 (Anthony and Stella):  
+[01:39:35] Caller 15 (Stella):  
 It was a little disturbing because.
 
 [01:39:39] Art Bell:  
 No, that's not a little disturbing, hon. That's really really disturbing. And you know, once I'm digging in my backyard and I start finding bones, that's it. I stop. I call the police. But you found once again. How many bones, please?
 
-[01:39:55] Caller 15 (Anthony and Stella):  
+[01:39:55] Caller 15 (Stella):  
 I'd say about fifty. There's probably near a full like set of teeth, and several large. I'm gonna assume they're like phalanges, finger bones, you know. And but they're all. It doesn't look like somebody just. My friends tell me, " Oh, well, a long time ago, people would just bury their loved ones in their yard if they couldn't afford a funeral." And I said, " Well, that sounds a little odd to me, anyways." But if they're all in like hacked up pieces, which doesn't, there's no. I try to rationalize it, like, well, I can't really actually
 
 [01:40:35] Art Bell:  
 Hack up pieces. Not good. None of this is any good. I don't know. Maybe you shouldn't call the police. Maybe you should call a priest.
 
-[01:40:46] Caller 15 (Anthony and Stella):  
+[01:40:46] Caller 15 (Stella):  
 I know. We actually have a friend of ours. Her family is friends with the Dalai Lama, so he blessed some herbs, like some like incensey herbs, for us to burn in the corners of the house, and we're gonna get on that.
 
 [01:41:03] Art Bell:  
 So you actually had the Dalai Lama told about this?
 
-[01:41:07] Caller 15 (Anthony and Stella):  
+[01:41:07] Caller 15 (Stella):  
 Yes, yes, and the Dalai Lama personally blessed and sent us herbs to kind of that we're supposed to burn in. I think like, is it every room? Asking my husband, every room in the house to get rid of the evil and try to get out whatever's in here because it's more and more each almost every day.
 
 [01:41:32] Art Bell:  
 Oh, why are you still there?
 
-[01:41:36] Caller 15 (Anthony and Stella):  
+[01:41:36] Caller 15 (Stella):  
 Oh, trust me, we have been looking at every single possibility we can to try to find another house to rent, buy apartment. There have been times where we've been we've thought about you know packing up all our pets. We have a cat and a dog and a turtle and a hamster.
 
 [01:41:53] Art Bell:  
 I hey, I would have thought of that and actually done it.
 
-[01:42:00] Caller 15 (Anthony and Stella):  
+[01:42:00] Caller 15 (Stella):  
 Yeah, I know. Just
 
 [01:42:03] Art Bell:  
