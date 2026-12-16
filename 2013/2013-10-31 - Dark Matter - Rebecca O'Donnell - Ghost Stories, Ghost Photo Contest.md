@@ -310,7 +310,7 @@ Okay.
 This is a story about when my wife and I were newlyweds, and as newlyweds, kind of do around that time, they'll go visit their parents, you know, once a week or so. And my wife said she was going to go visit her mother. I said, " That's fine. I'm going to go ahead and just stay home. I'm in my pajamas." And about 40 minutes later, she came back and she said, " You're not going to believe what happened to me on the ride home," and being the foolish young husband, I said that that sounds great, honey. But let me go ahead and just finish up this video game that I'm playing right now, and so that frustrated her.
 
 [00:28:42] Art Bell:  
-You're already like a husband. You're already like a husband of about ten years. Not a newlywed. A newlywed jumps up and. Yeah, I'm sure.
+You're already like a husband of about ten years. Not a newlywed. A newlywed jumps up and. Yeah, I'm sure.
 
 [00:28:53] Caller 3 (Jason):  
 So she was a little frustrated, and it wasn't until the next day that I was able to get her to tell me what happened. Apparently, on the ride home, she had just left her mom's home, and she got the feeling that you get when you're being watched. And she looked off to her left, and she saw the classic shadow figure staring at her, and followed her.
@@ -1155,7 +1155,7 @@ I'm in Stillwater, Minnesota, about 15 minutes outside of Minneapolis.
 Well, all right. You have a good ghost story, I hope.
 
 [01:34:16] Caller 15 (Anthony and Stella):  
-You know I do, but I'll tell you. I'll tell you what. My wife had sent in part of the story to the wormhole to you.
+You know I do, but I'll tell you what. My wife had sent in part of the story to the wormhole to you.
 
 [01:34:23] Art Bell:  
 Yes.
@@ -2280,7 +2280,7 @@ In Washington, and they decided to move here full time. Decided to sell this lit
 Yes.
 
 [03:19:07] Caller 35 (Adam):  
-And when they offered it back to the original family, the father said, " I'm too old to look after it. I'll offer it to my kid." So he called up his son, and his son was like, " No, I don't want the cabin. It's haunted." And the son, the father's like, " What do you mean?" He goes, " Well, it used to be an old man in coveralls pointing at the light switch." So the old man was like, " Okay, don't worry, I won't sell to you. I'll tell him, no thanks." So he calls back to my friend's dad, and he goes, " Sorry, we don't want it." And long story short, my son says the place is haunted. My friend's dad goes, " Oh, that's funny." My son says the place is haunted too, and he goes, " What's wrong?" He goes, " Well, he says that there's an old man pointing at a light switch." He goes, " Oh, okay. I'll ask my son what he says." Sure enough, my friend's little brother says he sees the exact same thing. This is ten years apart that they're seeing the same ghost.
+And when they offered it back to the original family, the father said, " I'm too old to look after it. I'll offer it to my kid." So he called up his son, and his son was like, " No, I don't want the cabin. It's haunted." And the son, the father's like, " What do you mean?" He goes, " Well, it used to be an old man in coveralls pointing at the light switch." So the old man was like, " Okay, don't worry, I won't sell to you. I'll tell him, no thanks." So he calls back to my friend's dad, and he goes, "Sorry, we don't want it." And long story short, "My son says the place is haunted." My friend's dad goes, "Oh, that's funny. My son says the place is haunted too," and he goes, " What's wrong?" He goes, " Well, he says that there's an old man pointing at a light switch." He goes, " Oh, okay. I'll ask my son what he says." Sure enough, my friend's little brother says he sees the exact same thing. This is ten years apart that they're seeing the same ghost.
 
 [03:20:04] Art Bell:  
 Well, there's, I guess, pretty good basis for that sort of thing. It is said that ghosts do things repetitively. Sometimes, again and again and again, maybe that's some sort of karma that comes upon them. But they're always doing the same thing. Some kind of cycle, some kind of repetitive cycle. Hello there, in Canada, Mike, you're on the air.
