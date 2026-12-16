@@ -251,7 +251,7 @@ When I was at the Cape during the launch of Apollo-Soyuz, which was the 1975 mis
 Yes.
 
 [00:39:32] Richard C. Hoagland:  
-I was at Cape Canaveral, and I got an extraordinary opportunity to meet the Russian poet Yevdoshenko, and to see the actual spacecraft that the Russians had brought over to the Cape to Cape Canaveral.
+I was at Cape Canaveral, and I got an extraordinary opportunity to meet the Russian poet Yevtushenko, and to see the actual spacecraft that the Russians had brought over to the Cape to Cape Canaveral.
 
 [00:39:45] Art Bell:  
 Right,
@@ -347,7 +347,7 @@ I was arguing with Tom Filiaogi, to be honest with you.
 So you guys had video just rolling, right?
 
 [00:51:55] Lan Lamphere:  
-We had set up a film camera on this storm. It was a very nice, very tight RFD coming into this storm. Was a rear flanking downdraft was punching into this meso, and we were on Highway 53, about five miles west of Loco, Oklahoma. Clears the bell, real nice. We had a really nice cue or cumulus going up in front of us. The RFD was kicking in, so I decided, excuse me, to set the still camera up and time lapse camera up on it.
+We had set up a film camera on this storm. It was a very nice, very tight RFD coming into this storm. Was a rear flanking downdraft was punching into this meso, and we were on Highway 53, about five miles west of Loco, Oklahoma. Clear as a bell, real nice. We had a really nice cue or cumulus going up in front of us. The RFD was kicking in, so I decided, excuse me, to set the still camera up and time lapse camera up on it.
 
 [00:52:33] Art Bell:  
 Right.
@@ -617,7 +617,7 @@ I didn't know that, but that's pretty cool for me. That's kind of morbid, but it
 Yeah. Anyway, there does seem to be a sort of a basic change in the weather out here in the desert. It's finally beginning to warm up a little bit, but we should be at 110 plus now, and we've been in the 80s. I mean, it's weird everywhere. Of course, you know about what's going on down in Texas.
 
 [01:21:14] Lan Lamphere:  
-Yeah, yeah, Texas is. There should have been a lot more activity as far as the storm season in Texas than there was. I've been to Texas about seven to eight, maybe nine times this year, and most of the days that I were there were big bust days, and which is very unusual because the cape was on those days was very strong. The lifting then index was very strong, and nothing happened. Which is, I mean, I'm not trying to start any type of you know panic or anything.
+Yeah, yeah, Texas is. There should have been a lot more activity as far as the storm season in Texas than there was. I've been to Texas about seven to eight, maybe nine times this year, and most of the days that I were there were big bust days, and which is very unusual because the CAPE was on those days was very strong. The lifting index was very strong, and nothing happened. Which is, I mean, I'm not trying to start any type of you know panic or anything.
 
 [01:21:43] Art Bell:  
 How long? How close to a tornado have you been?
