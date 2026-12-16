@@ -3179,7 +3179,7 @@ And happy New Year.
 And the very same to
 
 [04:22:14] Caller 28:  
-You. Thank you. I'm calling from like Tip City, Ohio.
+You. Thank you. I'm calling from like Tipp City, Ohio.
 
 [04:22:17] Art Bell:  
 Okay.
