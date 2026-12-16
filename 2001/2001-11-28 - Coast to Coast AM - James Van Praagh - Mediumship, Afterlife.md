@@ -1790,7 +1790,7 @@ I love you for that.
 It's kind of a break.
 
 [01:58:36] James Van Praagh:  
-I can't tell you. I mean, I did the Joan Rivers show today, and I mean, every five seconds there was a reading. But the thing which is awful about that is I was just tuning into that person, and you know, there's a button you can push, and I was just getting information, and they had to change the commercial break, and that's not fair to the person you know calling in or myself. So I prefer shows also where I can just speak to people, and they can ask questions they've always wanted to ask, and it's not personal in nature because you know everyone can be helped if it's a general question.
+I can't tell you. I mean, I did the Joan Rivers show today, and I mean, every five seconds there was a reading. But the thing which is awful about that is I was just tuning into that person, and you know, there isn't a button you can push, and I was just getting information, and they had to change the commercial break, and that's not fair to the person you know calling in or myself. So I prefer shows also where I can just speak to people, and they can ask questions they've always wanted to ask, and it's not personal in nature because you know everyone can be helped if it's a general question.
 
 [01:59:02] Art Bell:  
 Sure. Okay. Well, here they come then. First time caller line, you're on the air with James Van Praagh. Hi.
