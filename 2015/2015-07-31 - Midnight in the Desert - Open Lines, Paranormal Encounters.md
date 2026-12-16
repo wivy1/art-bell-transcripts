@@ -1474,43 +1474,43 @@ Yeah, you got me back on 73s, Art, keep your stick on the ice.
 [01:18:01] Art Bell:  
 I, that's a ham radio thing. Let's go by phone to, well, it says Mansfield, Ohio. I never really know. People move around so much now. Hello.
 
-[01:18:14] Caller 13 (Stephen):  
+[01:18:14] Caller 13 (Steve):  
 Hey, how you doing there, Art?
 
 [01:18:15] Art Bell:  
 Very well, sir. Thank you.
 
-[01:18:17] Caller 13 (Stephen):  
-That's great to hear you again. This is Stephen, Ohio. Got a UFO story to tell you. A little quickie. I was just sitting here at my desk, minding my own business, just playing on the computer, and I sometimes go to the door and look out, and I looked out, and to the left of my house there was a green, kind of like a welding torch light, but it was in an empty field, which there used to be.
+[01:18:17] Caller 13 (Steve):  
+That's great to hear you again. This is Steve in Ohio. Got a UFO story to tell you. A little quickie. I was just sitting here at my desk, minding my own business, just playing on the computer, and I sometimes go to the door and look out, and I looked out, and to the left of my house there was a green, kind of like a welding torch light, but it was in an empty field, which there used to be.
 
 [01:18:51] Art Bell:  
 Wait wait wait wait. Are you telling me this is happening tonight?
 
-[01:18:54] Caller 13 (Stephen):  
+[01:18:54] Caller 13 (Steve):  
 No no no no no.
 
 [01:18:55] Art Bell:  
 Okay.
 
-[01:18:55] Caller 13 (Stephen):  
+[01:18:55] Caller 13 (Steve):  
 No this happened back in the past.
 
 [01:18:57] Art Bell:  
 All right.
 
-[01:18:58] Caller 13 (Stephen):  
+[01:18:58] Caller 13 (Steve):  
 I can't remember like a year ago maybe.
 
 [01:19:00] Art Bell:  
 Gotcha.
 
-[01:19:01] Caller 13 (Stephen):  
+[01:19:01] Caller 13 (Steve):  
 And yeah, and it was a like it was green. It was big and it was green and it was like a welding torch, a light, real bright. And nobody else seen it because I've even asked one of my neighbors, which lives two houses up from me, who I know, and he didn't see it. But I told him about it too. But anyway, I just want to tell you, I didn't want to really. Well, you do know where I am, so the man in black may be coming, right?
 
 [01:19:26] Art Bell:  
 That's right. All right, thank you very much.
 
-[01:19:30] Caller 13 (Stephen):  
+[01:19:30] Caller 13 (Steve):  
 All right, I love you, man. Take care.
 
 [01:19:32] Art Bell:  
