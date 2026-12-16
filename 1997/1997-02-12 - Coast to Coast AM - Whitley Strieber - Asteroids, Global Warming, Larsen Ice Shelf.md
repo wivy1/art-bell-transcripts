@@ -658,10 +658,10 @@ I want to ask you a really hard question. Almost all of this that is going on, t
 Far fewer children. Yeah.
 
 [01:09:41] Art Bell:  
-Now, there are various ways to reduce the population. Birth control being, I suppose, first, but opposed by the church, opposed for many other reasons worldwide. Now, either it's my feeling, either we can reduce the population-a very unlikely scenario. China can do it because they, you know, they're a dictatorship and they say you will do the following. But there, actually, even though there are so many of them, they are still a minority, considering the rest of the world's population. Or something will do it for us. It will
+Now, there are various ways to reduce the population. Birth control being, I suppose, first, but opposed by the church, opposed for many other reasons worldwide. Now, either it's my feeling, either we can reduce the population-a very unlikely scenario. China can do it because they, you know, they're a dictatorship and they say you will do the following. But there, actually, even though there are so many of them, they are still a minority, considering the rest of the world's population. Or something will do it for us.
 
 [01:10:19] Whitley Strieber:  
-Absolutely. Nature's going to do it if we don't do it. There's no question about that. I don't think at this point.
+It will. Absolutely. Nature's going to do it if we don't do it. There's no question about that, I don't think, at this point.
 
 [01:10:24] Art Bell:  
 So then, if Whitley Strieber were the population control czar, and you could literally order anything to happen you wanted to order. What would you do?
