@@ -2108,10 +2108,10 @@ Well, I mean, the assassination apparently cut off or co-opted a plan that Kenne
 What if you're wrong?
 
 [02:53:29] Richard C. Hoagland:  
-No, scientists can be wrong. You know, if you're wrong, you go back and you ask yourself, what have I learned from being wrong?
+Well, scientists can be wrong.
 
-[02:53:36] Art Bell:  
-Then you've got to go back and really rethink the entire thing, because at that point, this long brick road of data points that you've built toward making this prediction.
+[02:53:31] Art Bell:  
+You know, if you're wrong, you go back and you ask yourself, what have I learned from being wrong? Then you've got to go back and really rethink the entire thing, because at that point, this long brick road of data points that you've built toward making this prediction.
 
 [02:53:51] Richard C. Hoagland:  
 Well, remember the road you're talking about, the yellow brick road here, is a political road. It's the it's attempting to impute meaning to a pattern. It can be abrogated if the forces that don't want this to work are overwhelming those that do want it to work. In other words, if at the last minute the other guys, the suppressors, succeed and they land this thing where nothing interesting is going on, then of course it will go on as planned. The very fact that there are these noises about Phoenix, the very fact that there is this weirdness out there about fear and loathing and horror in the heartland, or in this case in Phoenix, Arizona, indicates to me that it isn't a lead pipe cinch guys are going to win this time. That there's too much effort put into the other side, and that maybe we can give them a little help here, because the transformation of consciousness, if in fact we get to see what's waiting at Cydonia, is almost unimaginable. New things will be born that that we cannot even contemplate tonight, if that thing lands where the numbers say it's going to land.
