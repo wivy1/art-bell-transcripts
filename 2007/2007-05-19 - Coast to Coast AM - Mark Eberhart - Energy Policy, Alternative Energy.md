@@ -938,7 +938,7 @@ Oh, it'd be catastrophic.
 Catastrophic.
 
 [01:04:11] Mark Eberhart:  
-The same thing. If the same thing were to happen, that would happen in as you mentioned in when Iran basically cut off three million barrels a day. That just threw the whole world into it into a tizzy. If the same thing were to happen now, it would be catastrophic. The Saudis were for some reason to say not we're not pumping anymore, it would be the whole world would go into a major collapse. Major collapse. Opinion, and I'm not an economist, of course.
+The same thing. If the same thing were to happen, that would happen in as you mentioned in when Iran basically cut off three million barrels a day. That just threw the whole world into it into a tizzy. If the same thing were to happen now, it would be catastrophic. If the Saudis were for some reason to say, "We're not pumping anymore," it would be the whole world would go into a major collapse. Major collapse. That's my personal opinion, and I'm not an economist, of course.
 
 [01:04:46] Art Bell:  
 Well, that doesn't exactly comfort me at all. I went through the one in the '70s. I remember fights and lines and all kinds of trouble. You go through that one?
