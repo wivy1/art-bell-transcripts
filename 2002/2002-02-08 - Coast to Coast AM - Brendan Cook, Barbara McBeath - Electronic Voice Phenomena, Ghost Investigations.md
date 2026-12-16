@@ -1423,13 +1423,10 @@ I believe they do. I think, in fact, those two that we played tonight, the Bye B
 Right.
 
 [01:53:18] Barbara McBeath:  
-They
+They knew we were leaving.
 
 [01:53:19] Art Bell:  
 Good point. See Ya.
-
-[01:53:20] Barbara McBeath:  
-Knew we were leaving.
 
 [01:53:23] Art Bell:  
 See Ya is a is an interesting phrase.
