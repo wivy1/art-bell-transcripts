@@ -1418,7 +1418,7 @@ Of course, you'll see stars behind it. But, like I said, duality with hot and co
 Yeah, you keep going to the cold. I don't know if would that be true, Professor? Would a black hole be cold, as we understand it, colder than I don't know, space, totally out of the atmosphere?
 
 [02:18:19] Paul J. Steinhardt:  
-No, the reason why it's dark isn't because it's cold, but the reason why it's dark is because it has such a concentration of mass that the gravitational force is enough to hold anything from being able to escape its gravity, including light itself. So it isn't, in fact, as you get to the core, getting ever hotter, but the light that's being emitted simply can't escape from its gravity.
+No, the reason why it's dark isn't because it's cold, but the reason why it's dark is because it has such a concentration of mass that the gravitational force is enough to hold anything from being able to escape its gravity, including light itself. So it is, in fact, as you get to the core, getting ever hotter, but the light that's being emitted simply can't escape from its gravity.
 
 [02:18:48] Art Bell:  
 And actually, black holes have been known to eat suns for breakfast, haven't they?
