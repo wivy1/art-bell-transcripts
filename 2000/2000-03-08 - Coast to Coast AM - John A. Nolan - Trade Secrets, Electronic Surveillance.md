@@ -1685,7 +1685,7 @@ Twenty six dollars,
 I think. Yeah. And when you go to `Amazon.com`, how much is it?
 
 [01:47:01] John A. Nolan:  
-Actually, right at Christmas time, they raised it up to twenty six dollars. I guess it was. I guess they figured that they could make more money by not reducing the price. Really? Yeah. That made me a little bit crazy. It had been like at eighteen.
+Actually, right at Christmas time, they raised it up to $26. I guess it was. I guess they figured that they could make more money by not reducing the price. Really? Yeah. That made me a little bit crazy. It had been like at eighteen.
 
 [01:47:13] Art Bell:  
 Yeah. They're supposed like a thirty percent discount.
@@ -1727,7 +1727,7 @@ I'm going to look for you here in a minute. I'm going to log onto my own website
 I think when it first came out, it was $18.70, and then somebody told me just before Christmas that that they'd put it up to 26, and they said their explanation for it was one of the book people said that they have a man.
 
 [01:48:12] Art Bell:  
-Would you look at this? Right, I'm there. I see your book, Confidential. Here it is. John Nolan list price 26. Our price 24.70. You save one dollar and thirty cents. What has happened to Amazon?
+Would you look at this? Right, I'm there. I see your book, Confidential. Here it is. John Nolan list price $26. Our price $24.70. You save $1.30. What has happened to Amazon?
 
 [01:48:29] John A. Nolan:  
 I don't know.
