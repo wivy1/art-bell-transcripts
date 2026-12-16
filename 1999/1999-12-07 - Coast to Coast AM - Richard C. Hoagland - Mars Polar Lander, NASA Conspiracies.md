@@ -687,7 +687,7 @@ Exactly.
 But they don't know what to do.
 
 [01:03:17] Richard C. Hoagland:  
-Well, we are 20 million in a country and a nation of 260 million. The last time I looked at numbers like that, that's about what 10. Yep.
+Well, we are 20 million in a country and a nation of 260 million. The last time I looked at numbers like that, that's about what 10%. Yep.
 
 It only takes two percent to create a revolution anywhere, anytime.
 
@@ -985,7 +985,7 @@ Well, here's here's a note from an opinion maker, dear Richard. I am a reporter 
 Really?
 
 [01:32:32] Richard C. Hoagland:  
-I always regretted not being able to get the interview on the air. But I just wanted to let you know that some members of the national media do support you. I find your analysis far more believable and plausible than any of the Pavlovs spoon-fed from NASA or the so-called experts. You could be 100 wrong, but isn't it worth reporting as part of the infinite possibilities of ongoing space exploration?
+I always regretted not being able to get the interview on the air. But I just wanted to let you know that some members of the national media do support you. I find your analysis far more believable and plausible than any of the Pavlovs spoon-fed from NASA or the so-called experts. You could be 100% wrong, but isn't it worth reporting as part of the infinite possibilities of ongoing space exploration?
 
 [01:32:56] Art Bell:  
 Indeed.
