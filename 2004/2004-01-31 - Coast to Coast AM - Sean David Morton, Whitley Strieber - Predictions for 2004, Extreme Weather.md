@@ -1344,7 +1344,7 @@ And it's also we've archived a dozen newsletters or so. The one about that was a
 All right, good. All right, first time caller line. You are on the air with Sean David Morton. Hello. Hello. Hello. I can barely hear you, dear. You're going to have to scream at us.
 
 [02:21:50] Caller 1:  
-Okay. I was calling. I have great interest in the earth changes that I heard him speak about. I have received prophecies for several years myself, and the recent prophecy that I had in 1999 showed a vision of the earth, and it had changed, similar to a drawing that I subsequently found thereafter in a book about the heart written by Mr. Baggett, who you had on your show.
+Okay. I was calling. I have great interest in the earth changes that I heard him speak about. I have received prophecies for several years myself, and the recent prophecy that I had in 1999 showed a vision of the earth, and it had changed, similar to a drawing that I subsequently found thereafter in a book about the heart written by Mr. Begich, who you had on your show.
 
 [02:22:23] Art Bell:  
 Yes.
