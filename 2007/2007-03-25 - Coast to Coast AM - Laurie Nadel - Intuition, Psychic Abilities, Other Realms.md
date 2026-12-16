@@ -864,7 +864,7 @@ You hope I'm right about what?
 I hope you're right about there being an existence after physical death.
 
 [01:57:32] Laurie Nadel:  
-I think that there is something after physical death that may not be understandable to us. I don't think that. I personally don't believe that. You know, you go to heaven and you hang out in the traditional way and you know play the harp and everything is wonderful. I think and I spent many years and training and reading with in Buddhism and I do believe that there are different levels of experience and growth in consciousness.
+I think that there is something after physical death that may not be understandable to us. I don't think that, I personally don't believe that, you know, you go to heaven and you hang out in the traditional way and you know play the harp and everything is wonderful. I think and I spent many years and training and reading with in Buddhism and I do believe that there are different levels of experience and growth in consciousness.
 
 [01:58:06] Art Bell:  
 I'm not looking forward to a harp. I've never been big on harps, nor hanging out on clouds or any of that other traditional sort of stuff.
