@@ -906,7 +906,7 @@ Mean those laws, things like the midnight deadline, are laid down for a reason. 
 Right. So are the laws only enforceable when they're on the bank side? Right. Is a good question. Hold on one second.
 
 [01:19:44] Patrick Combs:  
-Why are people questioning the bank's ethics? Like, hey, you know, Patrick legally got a claim to the money, and banks, you know, banks depend on those laws for their profit.
+Why aren't people questioning the bank's ethics? Like, hey, you know, Patrick legally got a claim to the money, and banks, you know, banks depend on those laws for their profit.
 
 [01:19:53] Art Bell:  
 It's true.
