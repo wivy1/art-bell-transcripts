@@ -1949,7 +1949,13 @@ As far as the comment goes, what I'd like to say is that that I am aware that at
 Ah. Ah. Yes, I can imagine they would be doing that. Very interesting. So they're going to their attorneys and they're saying, " Look, what is our exposure? You know, if something happens."
 
 [01:50:45] Caller 8:  
-That's exactly right. There's a number of considerations there. One being time: two days versus two weeks. Another, for example, being third-party liability. As we've heard tonight, a lot of these companies are connected to the grid, and it might be a third-party company that has a Y2K problem that causes the power outage, or it might be.
+That's exactly right. There's a number of considerations there. One being time: two days versus two weeks. Another, for example, being third-party liability.
+
+[01:51:02] Art Bell:  
+As we've heard tonight, a lot of these companies are connected to the grid, and it might be a third-party company that has a Y2K problem that causes the power outage.
+
+[01:51:14] Caller 8:  
+Or it might be-
 
 [01:51:17] Art Bell:  
 Oh, I see.
