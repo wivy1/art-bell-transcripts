@@ -641,7 +641,7 @@ Exactly.
 How did he try to stop you?
 
 [00:52:13] David Kagan:  
-Well, I will tell you that just prior to Sunstroke's publication date for the first edition, which was February nineteen ninety three, just two weeks before the official publication date, the senior editor of the Putnam Berkeley Group, Mr. John Talbot, who incidentally is the man who edited Sunstroke. This Sunstroke is his baby. Now he called me that day to say that Dr. Peter Glaser, who is the man who first proposed the solar power satellite project, and the company he's affiliated with, which is the Arthur D. Little Company, a Cambridge think tank. Now, senior editor John Talbot called me to say that Dr. Glaser and Arthur D. Little had contacted Berkeley, my publisher, directly, and that they're trying to suppress the publication of the book of Sunstroke. Now, Dr. Glaser and Arthur D. Little's attorneys threatened lawsuits against the Putnam Berkeley Group and myself.
+Well, I will tell you that just prior to Sunstroke's publication date for the first edition, which was February nineteen ninety three, just two weeks before the official publication date, the senior editor of the Putnam Berkley Group, Mr. John Talbot, who incidentally is the man who edited Sunstroke. This Sunstroke is his baby. Now he called me that day to say that Dr. Peter Glaser, who is the man who first proposed the solar power satellite project, and the company he's affiliated with, which is the Arthur D. Little Company, a Cambridge think tank. Now, senior editor John Talbot called me to say that Dr. Glaser and Arthur D. Little had contacted Berkley, my publisher, directly, and that they're trying to suppress the publication of the book of Sunstroke. Now, Dr. Glaser and Arthur D. Little's attorneys threatened lawsuits against the Putnam Berkley Group and myself.
 
 [00:53:27] Art Bell:  
 Really?
@@ -659,7 +659,7 @@ Yes,
 And they get wind of it, and they decide they don't want it, and put on pressure. Funding might dry up. Who knows what could happen?
 
 [00:54:10] David Kagan:  
-That's precisely the case. Money, vast quantities of money, in fact, billions are involved here. There is great pressure put against my publisher, the Berkeley Publishing Group, and myself. We persevered, and I'm happy to say that the power of the free press prevailed. We won. We won a hard fought battle. We were sweating. We wanted that book out. Berkeley is behind me 100, and we had to fight tooth and nail against The forces of Dr. Glaser and Arthur D. Little, of course, they're probably it's like an iceberg. They were just at the tip of it. Who knows what lay behind beneath them?
+That's precisely the case. Money, vast quantities of money, in fact, billions are involved here. There is great pressure put against my publisher, the Berkley Publishing Group, and myself. We persevered, and I'm happy to say that the power of the free press prevailed. We won. We won a hard fought battle. We were sweating. We wanted that book out. Berkley is behind me 100, and we had to fight tooth and nail against The forces of Dr. Glaser and Arthur D. Little, of course, they're probably it's like an iceberg. They were just at the tip of it. Who knows what lay behind beneath them?
 
 [00:54:55] Art Bell:  
 All right, your book is about to become a movie, isn't it?
