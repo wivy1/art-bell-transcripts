@@ -1929,7 +1929,7 @@ Let me try. I don't know what device I have on. It's the headphones, probably.
 Yeah, it'll really confuse you. It's like thirty seconds in the past. It's like time travel.
 
 [01:48:57] Caller 19 (Tysha):  
-Can you hear me? Okay, now
+Can you hear me okay now?
 
 [01:48:59] Art Bell:  
 I can, but it's going to confuse you.
