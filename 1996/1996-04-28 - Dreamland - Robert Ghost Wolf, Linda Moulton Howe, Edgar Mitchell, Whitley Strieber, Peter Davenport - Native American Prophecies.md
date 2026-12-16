@@ -1337,7 +1337,7 @@ Robert, we're out of time. I mean, we're really out of time. So, I have only eno
 I'll be looking forward to it. And if anybody misses me, catch me in Phoenix on June 22nd and 23rd. I'll be at the Prophecy Conference down there at the Dobson Ranch.
 
 [01:52:02] Art Bell:  
-All right, that's it. Thank you very much, Robert. Robert Ghost Wolf, my guest. If you want a copy of this program, or you want to get our newsletter on deadline, it's one eight hundred nine one seven four two seven eight. One eight hundred nine one seven four two seven eight from the High Desert. I'm Art Bell. Good night.
+All right, that's it. Thank you very much, Robert. Robert Ghost Wolf, my guest. If you want a copy of this program, or you want to get our newsletter on deadline, it's 1-800-917-4278. 1-800-917-4278 from the High Desert. I'm Art Bell. Good night.
 
 [01:52:21] Announcer:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit is real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
