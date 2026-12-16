@@ -148,7 +148,7 @@ Well, to be frank with you, we would already know of its existence. We were talk
 We do?
 
 [00:23:06] David Darling:  
-Pretty much sure of it.
+We could be pretty much sure of it.
 
 [00:23:07] Art Bell:  
 You mean there could not be rogue objects in an orbit that only returns every I don't know, 10,000 years?
