@@ -891,13 +891,13 @@ I mean, just listening to him forward, David. Everybody, I think, and that was w
 [01:15:12] David John Oates:  
 And that's exactly what his reversals are: very simple, very direct, very much to the point. So let us begin, and with the one of the very first ones we found.
 
-[01:15:22] Philip J. Corso:  
+[01:15:22] Philip J. Corso (recording):  
 I had an instruction book where I made the notes and my report that I gave to the general next morning.
 
 [01:15:29] David John Oates:  
 Okay, he's talking. You know, he was speaks for itself, and then backwards he says, " Sworn the general."
 
-[01:15:35] Philip J. Corso:  
+[01:15:35] Philip J. Corso (recording):  
 The general.
 
 [01:15:36] Art Bell:  
@@ -936,7 +936,7 @@ That's right.
 [01:16:21] David John Oates:  
 He's describing it now.
 
-[01:16:23] Philip J. Corso:  
+[01:16:23] Philip J. Corso (recording):  
 How big would you say this creature was? Well, it wasn't even five feet tall. In fact, I thought it was a small child when I first saw it.
 
 [01:16:29] David John Oates:  
@@ -972,7 +972,7 @@ All right, more Corso.
 [01:17:49] David John Oates:  
 Okay, and this next one we're going to. Oh, he's just talking about the aliens again. Just a little bit delay in getting this one up. I'm sorry. Okay, so here we come. He's talking about the aliens still on the truck, or five trucks total.
 
-[01:18:10] Philip J. Corso:  
+[01:18:10] Philip J. Corso (recording):  
 And he said that it came from some airfield in Fort Riley. They said, and they're hidden like Patterson Air Force Base. And that was all of a set.
 
 [01:18:18] David John Oates:  
@@ -996,13 +996,13 @@ Oh, very, very okay. Yes.
 [01:18:44] David John Oates:  
 Yeah, and this is a theme. You know, I've done you know half a dozen of these analyses now, and I'm beginning to notice threads now connecting all these together. Common themes and common information being verified and confirmed. This next one is this next one is also a common theme, and this was in a veterinary office.
 
-[01:19:09] Philip J. Corso:  
+[01:19:09] Philip J. Corso (recording):  
 Well, we have veterinarians, and that's a logical place to keep some of this, sure.
 
 [01:19:14] David John Oates:  
 And this reversal says, say they must speak. It's helpful, and I think it's a slightly frustration that he has because they don't speak, and that's something that the Victor commented on as well, was that the aliens don't speak, and I think this is him wanting them to speak because it would be helpful. They say they must speak. It's helpful. So they must speak. So they must speak. Okay. Yep. Okay. And this next one is extremely straightforward. I mean, what you see with the Colonel Corso is essentially exactly what you get. He's talking about the intelligence reports, etc.
 
-[01:19:56] Philip J. Corso:  
+[01:19:56] Philip J. Corso (recording):  
 Because the intelligence process is collect, evaluate, cooperate, and then come forward with your report.
 
 [01:20:04] David John Oates:  
@@ -1014,25 +1014,25 @@ Yes, it does.
 [01:20:12] David John Oates:  
 Yeah, and a lot of his reversals are very simple. There's really no need for an explanation. This one, this is an amusing one. This one here had me laughing. He was talking about his relationship with General Trudeau.
 
-[01:20:28] Philip J. Corso:  
+[01:20:28] Philip J. Corso (recording):  
 Oh boy. Later on, he used to joke a lot when he come into my office and he say, " Where's Corso's junk file? Where's nut file? Because the items are actually on my desk and they look like I picked them out of a wastepaper or something."
 
 [01:20:42] David John Oates:  
 And he's just reminiscing. Sure. Backwards, he says, " I set him off once in a while."
 
-[01:20:49] Philip J. Corso:  
+[01:20:49] Philip J. Corso (recording):  
 I'll set him off once in a while.
 
 [01:20:51] Art Bell:  
 Oh man.
 
-[01:20:52] Philip J. Corso:  
+[01:20:52] Philip J. Corso (recording):  
 I'll set him off once in a while.
 
 [01:20:54] Art Bell:  
 Oh man.
 
-[01:20:55] Philip J. Corso:  
+[01:20:55] Philip J. Corso (recording):  
 I'll set him off once in a while.
 
 [01:20:56] Art Bell:  
@@ -1053,31 +1053,31 @@ He was getting tired.
 [01:21:57] David John Oates:  
 He was getting tired, and you also had a couple of them come out of left field. It was like, huh, what does that mean? It seemed to have no relationship or context to the forward dialogue. Just, just, just you know, just maybe a half a dozen of them, and you can track it. His mind's drifting. He's going off into some other place. So that's what I noticed. Not at the beginning of the interviews, but towards the end, they would drop off, particularly in clarity, and seem to lose their contextual relationships. So that's what I let's look at another one here. This he's just talking about the general again. I think
 
-[01:22:37] Philip J. Corso:  
+[01:22:37] Philip J. Corso (recording):  
 Projects that went out were normal research and development contracts. Makes sense. Yes, they weren't sub rosa or anything like that.
 
 [01:22:45] David John Oates:  
 Right.
 
-[01:22:45] Philip J. Corso:  
+[01:22:45] Philip J. Corso (recording):  
 Or any so we can't tell you enough. We put them out in essence.
 
 [01:22:50] David John Oates:  
 And reversal says you know Roswell boss, and I think he's talking about Trudeau, probably in charge of all the artifacts collected from Roswell. I would imagine.
 
-[01:23:01] Philip J. Corso:  
+[01:23:01] Philip J. Corso (recording):  
 You know Roswell boss.
 
 [01:23:03] Art Bell:  
 Huh.
 
-[01:23:03] Philip J. Corso:  
+[01:23:03] Philip J. Corso (recording):  
 You know Roswell boss.
 
 [01:23:05] David John Oates:  
 I think that's fairly clear.
 
-[01:23:06] Philip J. Corso:  
+[01:23:06] Philip J. Corso (recording):  
 You know Roswell boss.
 
 [01:23:07] Art Bell:  
@@ -1110,13 +1110,13 @@ We've got about a minute.
 [01:24:55] David John Oates:  
 Okay, we'll do one very quickly. He's talking about Project Rainbow and a man named John von Neumann. Oh, I just lost it. Let me. All right. Okay, here, here, here it is.
 
-[01:25:08] Philip J. Corso:  
+[01:25:08] Philip J. Corso (recording):  
 A file I had in there. It was labeled Project Rainbow.
 
 [01:25:13] Art Bell:  
 Rainbow.
 
-[01:25:14] Philip J. Corso:  
+[01:25:14] Philip J. Corso (recording):  
 Project Rainbow was von Neumann's, John von Neumann's project,
 
 [01:25:18] David John Oates:  
@@ -1134,7 +1134,7 @@ I'm amazed. I know. I know. Forward and reverse.
 [01:25:45] David John Oates:  
 Oh, that. Okay, let's do it forward. Yeah. Okay, quick heel. We go.
 
-[01:25:50] Philip J. Corso:  
+[01:25:50] Philip J. Corso (recording):  
 It was Rainbow Project Rainbow. Rainbow. Project Rainbow was von Neumann's, John von Neumann's project,
 
 [01:25:58] David John Oates:  
@@ -1182,16 +1182,16 @@ Well, let us continue with what we have left of Colonel Corso.
 [01:40:10] David John Oates:  
 Okay, all right. Now this next reverse was very significant, considering the fact that Colonel Corso claims that a lot of the things that he found laid the foundation stone for most of our technological society. Now, and in this one, he's talking about. He's just talking about. What he's generally doing. He talks about integrated circuits, right at the very end.
 
-[01:40:34] Art Bell:  
+[01:40:34] Art Bell (recording):  
 Never actually transferred materials.
 
-[01:40:36] Philip J. Corso:  
+[01:40:36] Philip J. Corso (recording):  
 You transferred, well, ideas. At certain stages, we did.
 
-[01:40:39] Art Bell:  
+[01:40:39] Art Bell (recording):  
 Oh, you did.
 
-[01:40:39] Philip J. Corso:  
+[01:40:39] Philip J. Corso (recording):  
 At certain stages, but it had to progress. Example: General Trudeau told me one day, getting back to the integrated circuits.
 
 [01:40:46] David John Oates:  
@@ -1233,7 +1233,7 @@ And have David Oates in court with his reverse speech to prove it, huh?
 [01:42:04] David John Oates:  
 Well, I don't think we'll wreak the court for a while. But anyway, this next one is a little bit of a mystery. Someone may know this actually refers to a name. I'm not too sure what it means, but let's play it anyway.
 
-[01:42:16] Philip J. Corso:  
+[01:42:16] Philip J. Corso (recording):  
 Well, we weren't, and maybe I have some intuition not to fund this and start it because we really weren't not in permission to exploit this and develop it.
 
 [01:42:24] David John Oates:  
@@ -1260,7 +1260,7 @@ I think it's Gratzin. I listened to it several times. Let me do it again. Do it 
 [01:42:56] Art Bell:  
 That's very.
 
-[01:42:57] Philip J. Corso:  
+[01:42:57] Philip J. Corso (recording):  
 Lucky Gratzin said, " Not for fun."
 
 [01:42:59] Art Bell:  
@@ -1269,7 +1269,7 @@ Yeah, that's really really clear. But I wonder what it means.
 [01:43:03] David John Oates:  
 Well, I have no idea. The next one, I think is probably connected. And it's talking about the whole financial aspect of it. So you got to realize, I mean, these all eventually became a commercial enterprise, you know. So it's not for fun.
 
-[01:43:16] Philip J. Corso:  
+[01:43:16] Philip J. Corso (recording):  
 I have no idea today. I asked some officers not too long ago that I know to try to keep quiet, and I told them where I thought the file could be. But it's up to somebody else to change to track it down because I can't do it. I'm not.
 
 [01:43:31] David John Oates:  
@@ -1398,7 +1398,7 @@ Yes.
 [01:47:44] David John Oates:  
 Okay. Here's another amusing one. He's talking about a friend of his who's fluent in. He starts to say he's fluent in German, then he changes it to he's fluent in Russian. On
 
-[01:47:54] Philip J. Corso:  
+[01:47:54] Philip J. Corso (recording):  
 The other hand, is Victor Feday, Library of Congress librarian, one of the top men, then he went to formulation committee. Great friend of mine, born in Russian.
 
 [01:48:05] David John Oates:  
@@ -1410,7 +1410,7 @@ Sure.
 [01:48:08] David John Oates:  
 Okay, he simply says backwards. Must have shown off. I think it's an internal dialogue to himself. He's a he's bragging about his friend. So must have shown off.
 
-[01:48:18] Philip J. Corso:  
+[01:48:18] Philip J. Corso (recording):  
 Must have shown off. Must have shown off.
 
 [01:48:23] Art Bell:  
@@ -1596,7 +1596,7 @@ Sure.
 [02:04:27] David John Oates:  
 The whole intelligence field, etc. And then he's back on the body he saw again. He's repeating that story. I want to play these reversals. This is a separate account, so it's significant. The reversal
 
-[02:04:46] Philip J. Corso:  
+[02:04:46] Philip J. Corso (recording):  
 Saw a body at Fort Riley, Kansas. But I put that out of my mind until I could corroborate information.
 
 [02:04:53] David John Oates:  
@@ -1617,7 +1617,7 @@ I mean, man, it's mind blowing. Here he is again.
 [02:05:42] Art Bell:  
 Could you have been looking at a dummy, a non-bee? You know,
 
-[02:05:46] Philip J. Corso:  
+[02:05:46] Philip J. Corso (recording):  
 I told people in late interviews that I will not criticise the system service.
 
 [02:05:54] David John Oates:  
@@ -1665,13 +1665,13 @@ And then when I became the missile commander at the range in New Mexico, I start
 [02:07:51] David John Oates:  
 Okay. I'm not going to play the rest of the forwards. It's a long section. It's the reversal I really want to play. There's two right next to each other that said NASA's cut the dollar. Who did it? The first reversal, NASA's cut the dollar, followed by who did it? And I think it's referring to funding being withdrawn or something.
 
-[02:08:11] Philip J. Corso:  
+[02:08:11] Philip J. Corso (recording):  
 NASA's cut the dollar. Who did it?
 
 [02:08:14] Art Bell:  
 Wow.
 
-[02:08:15] Philip J. Corso:  
+[02:08:15] Philip J. Corso (recording):  
 Cut the dollars. Who did it?
 
 [02:08:16] David John Oates:  
@@ -1755,7 +1755,7 @@ All right. Boy, you did some fast work, didn't you?
 [02:14:28] David John Oates:  
 Oh yes, I did. And we're going to start with this conference now. Is he's talking about there? As we know, they haven't had any problems so far. There be no computer resets, etc.
 
-[02:14:42] Unknown Speaker 2:  
+[02:14:42] Unknown Speaker 2 (recording):  
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
 
 [02:14:53] David John Oates:  
@@ -1773,7 +1773,7 @@ Then set even greater land distance rover records on Mars by going a full six me
 [02:15:39] David John Oates:  
 Okay, the rover is out hunting around. Two reversals. The first one says, " Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means. And
 
-[02:16:18] Unknown Speaker 2:  
+[02:16:18] Unknown Speaker 2 (recording):  
 The white man's skull. We see it now hidden.
 
 [02:16:21] Art Bell:  
@@ -1788,13 +1788,13 @@ That even greater land distance rover records on Mars by going a full six meters
 [02:16:43] David John Oates:  
 And they just talk about they're traveling behind these two rocks. It's just operations the rovers being put through. And I think we are seeing one of the other things that rover is doing, looking for a city and the remains of something. We'll play those two reversals again.
 
-[02:17:05] Unknown Speaker 2:  
+[02:17:05] Unknown Speaker 2 (recording):  
 Hurry over barracks, hurry over barracks.
 
 [02:17:08] David John Oates:  
 I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it now hidden, and the
 
-[02:17:16] Unknown Speaker 2:  
+[02:17:16] Unknown Speaker 2 (recording):  
 White man's skull we see it now hidden. And the white man's skull we see it now hidden.
 
 [02:17:21] Art Bell:  
@@ -1935,7 +1935,7 @@ All right.
 [02:23:31] David John Oates:  
 Get the rest of them. But I have a couple little goodies here. I want to. I've actually got a couple reversals on the actual landing itself. So let me just run some of them.
 
-[02:23:44] Unknown Speaker 3:  
+[02:23:44] Unknown Speaker 3 (recording):  
 That is still alive on the surface, and that was the biggest uncertainty as to whether it was going to make it to the surface and hit the surface. That means the parachutes worked, the heat shield worked, the airbags worked. It all worked.
 
 [02:23:56] Art Bell:  
@@ -1956,7 +1956,7 @@ It's near. Let's reverse the plan.
 [02:24:35] David John Oates:  
 It's the first. What's the first? I know. No, Richard Hoagland will have something to say on that. And these next couple reversals, the last I'll play on this. And these. This is my present for Richard. This is Dan Goldin.
 
-[02:24:51] Dan Goldin:  
+[02:24:51] Dan Goldin (recording):  
 And a young man, Kirk, good old, came up to me and said, " Dan, we can't be on the internet because we're going to get too many hits."
 
 [02:25:03] David John Oates:  
@@ -1968,7 +1968,7 @@ Very clear. Very clear.
 [02:25:21] David John Oates:  
 Just thanking someone for doing that for him. We got. We're almost down to the last one here now. All right. This There's three more to play. Here we go on this one. This
 
-[02:25:35] Dan Goldin:  
+[02:25:35] Dan Goldin (recording):  
 Is exciting. We are now really in the electronic age, and I'm so proud that we could get this information to everyone who wants to see it.
 
 [02:25:43] David John Oates:  
@@ -1992,7 +1992,7 @@ Well, there you are, folks. Your tax dollars at work.
 [02:26:08] David John Oates:  
 Oh, actually, that brings up another one I should play too. This is well. This is just the last one here.
 
-[02:26:14] Dan Goldin:  
+[02:26:14] Dan Goldin (recording):  
 Me at this point turn the program over to the real people who did it, and tell you and all the people who work for you how proud I am, the Vice President, the President, and the American people.
 
 [02:26:26] Art Bell:  
@@ -2347,7 +2347,7 @@ Right. We see we're into a highly emotional situation. The right brain clicks in
 
 So okay, let me just move on down the list here, and oh look, here's one of my here's one of my favorite ones. I play this on the most programs I'm on, and it's a Bill Clinton denying charges of moral dishonesty. I'm sure I played it on your program before.
 
-[02:46:16] Bill Clinton:  
+[02:46:16] Bill Clinton (recording):  
 There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor or not as governor and as president,
 
 [02:46:28] David John Oates:  
