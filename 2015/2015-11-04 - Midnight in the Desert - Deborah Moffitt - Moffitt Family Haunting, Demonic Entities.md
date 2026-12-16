@@ -683,10 +683,10 @@ Ah, okay.
 Yeah. So she was going to talk to him. She said when she looked at him, he just stared at her and just stared, and she was she got frightened, and she just she left him alone. She said she didn't care if he was planting trees upside down. She just left.
 
 [00:43:58] Art Bell:  
-I get that. So
+I get that.
 
 [00:44:00] Deborah Moffitt:  
-Things were happening. It was happening on both sides, and then everything stopped. It was like it just stopped. So we thought, well, okay, everything's okay now.
+So things were happening on both sides, and then everything stopped. It was like it just stopped. So we thought, well, okay, everything's okay now.
 
 [00:44:09] Art Bell:  
 So did somebody go out there and plant the trees correctly, or did they stand forever looking silly?
