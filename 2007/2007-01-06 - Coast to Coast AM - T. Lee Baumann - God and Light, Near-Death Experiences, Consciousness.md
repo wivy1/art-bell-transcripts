@@ -400,7 +400,7 @@ Yeah, for a while now. Are you still actively practicing?
 I am not. I got into administrative medicine, basically working for insurance companies back in 1990, and I've just slowly reduced my workload since that time. Especially when I got into this writing, it has just been an overwhelming thrill to be able to influence, you know, so many people without having to without the laying on of hands.
 
 [00:43:27] Art Bell:  
-What made you decide? What made you decide to write a book?
+What made you decide to write a book?
 
 [00:43:30] T. Lee Baumann:  
 Well, it was quite serendipitous. What happened back in the 1970s, and this was when I was actively practicing. I considered myself a religious skeptic, and I developed an interest because of Raymond Moody, who was another physician and philosopher who came out with the first book, first published book on the near-death experience. Obviously, being a physician, that interest interested me. I, both my wife, who was also a physician, and myself, found ourselves unfortunately resuscitating people, and we always wondered, you know, what exactly was going on during the resuscitative process. We, we had a good idea what was going on from the medical and physiologic standpoint, but from the spiritual standpoint, of course, you learn absolutely nothing. And I guess that's because there's really nothing to learn. Nothing can be proven from that standpoint.
@@ -585,7 +585,7 @@ And of course, I, you know I didn't believe in ghosts, and I certainly there was
 Oh,
 
 [01:02:42] T. Lee Baumann:  
-And in the bed next to me, she screams, which honestly she does on occasion when she's sleeping. She has nightmares, but anyway, she woke up, and I said, " I said Brenda, are you all right?" And she said, " Yes, I I was being chased by a white apparition.
+And in the bed next to me, she screams, which honestly she does on occasion when she's sleeping. She has nightmares, but anyway, she woke up, and I said, "Brenda, are you all right?" And she said, "Yes, I was being chased by a white apparition."
 
 [01:03:01] Art Bell:  
 Wow!
@@ -818,7 +818,7 @@ But you can you take can you take part of it and say I believe this, and and the
 I I try not to reject any idea. You know, I find even blatant lies probably have some truth in them. You know, I think that's certainly extreme. But you know, often when you read about some of these stories in the newspaper, and you say, " You know, I know that's not true." Usually, I find that there might be some small phrase in there which probably is true.
 
 [01:27:58] Art Bell:  
-I'm going to give you something to worry you. It's worried me ever since I heard it. Somebody that I interviewed and very much liked, John Lear, actually the son of Bill Lear, claims to have not authored this himself, but passed it on from somebody else. He said, " When you die, it is traditional to everybody knows to go to the light. Go to the light." He said, " It's a trick. Don't go to the light. Go to the darkness. The light is a trick, and ever since I heard that, it has bothered the hell out of me.
+I'm going to give you something to worry you. It's worried me ever since I heard it. Somebody that I interviewed and very much liked, John Lear, actually the son of Bill Lear, claims to have not authored this himself, but passed it on from somebody else. He said, " When you die, it is traditional to everybody knows to go to the light. Go to the light." He said, " It's a trick. Don't go to the light. Go to the darkness. The light is a trick," and ever since I heard that, it has bothered the hell out of me.
 
 [01:28:38] Art Bell:  
 Huh.
