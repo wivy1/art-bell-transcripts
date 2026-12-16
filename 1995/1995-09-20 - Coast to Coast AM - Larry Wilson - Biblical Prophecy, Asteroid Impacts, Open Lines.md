@@ -311,7 +311,7 @@ It was. It was. It gives new meaning to near Earth objects.
 How How big was it?
 
 [00:27:17] Larry Wilson:  
-Well, there was some debate on its actual size, but some concluded that it could have been, you know, three hundred meters across, thousand feet diameter.
+Well, there was some debate on its actual size, but some concluded that it could have been, you know, 300 meters across, 1,000 feet in diameter.
 
 [00:27:28] Unknown Speaker 1:  
 Huh.
@@ -455,10 +455,10 @@ Yes, yes. My the reason I couched my words is that there is a possibility that I
 Okay, that's that's good, Larry. How do you connect? What what science would you quote? To connect your belief with regard to blowing trumpets.
 
 [00:37:20] Larry Wilson:  
-Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, one hundred to three hundred years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
+Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
 
 [00:38:30] Art Bell:  
-I see. 300 years is a lot longer, from my point of view as a mere mortal, than time before the year 2000.
+I see. 300 years is a lot longer, from my point of view as a mere mortal, than sometime before the year 2000.
 
 [00:38:42] Larry Wilson:  
 Yes.
