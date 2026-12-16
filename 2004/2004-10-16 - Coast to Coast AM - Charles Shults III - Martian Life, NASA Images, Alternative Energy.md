@@ -1342,7 +1342,7 @@ So one would think that people capable of that sort of technology would absolute
 [02:17:06] Charles Shults III:  
 Yes, they would.
 
-[02:17:09] Art Bell:  
+[02:17:09] Charles Shults III:  
 But they're not doing it.
 
 [02:17:10] Charles Shults III:  
