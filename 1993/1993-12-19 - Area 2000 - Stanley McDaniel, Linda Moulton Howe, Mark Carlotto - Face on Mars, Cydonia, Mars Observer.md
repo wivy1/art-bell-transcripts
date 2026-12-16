@@ -916,7 +916,7 @@ Yes, I think that is correct. Yes.
 Well, plus, caller, if you write to the president, you will generally get back a letter saying thank you for your input. Thank you. And there's a mechanical signature at the bottom.
 
 [01:36:31] Caller 3:  
-Amazing. Well, I would think that that being a philosopher as you are, what probably would have grabbed you, and I don't know your background in mathematics, would be the pure mathematics of it, and I would. That's something that really intrigued me. The hearing, Richard Howe, sorry. I would think just the mathematics itself, because to me, mathematics is pure science, and there's really no way to offer it that I know of.
+Amazing. Well, I would think that that being a philosopher as you are, what probably would have grabbed you, and I don't know your background in mathematics, would be the pure mathematics of it, and I would. That's something that really intrigued me. The hearing, Richard Howe, sorry. I would think just the mathematics itself, because to me, mathematics is pure science, and there's really no way to alter it that I know of.
 
 [01:37:03] Stanley McDaniel:  
 Yes, there's material in my report. There's new research that hasn't been put in any other document so far, and it involves a very careful analysis of the what's called the geometry of the D&M pyramid that establishes very strong, very high probability that the model of that pyramid put forward by Erol Torun is accurate, and this particular side of the mathematics is in my report for the first time ever.
@@ -1038,7 +1038,7 @@ Hello.
 Hello.
 
 [01:43:27] Caller 6:  
-Yeah, Art. He asked a question earlier that was real interesting. You said, " Why would they send a billion-dollar project into space knowing there was a problem with it?" Were you talking about the Mars Observer?
+Yeah, Art. You asked a question earlier that was real interesting. You said, "Why would they send a billion-dollar project into space knowing there was a problem with it?" Were you talking about the Mars Observer?
 
 [01:43:38] Art Bell:  
 That is correct.
