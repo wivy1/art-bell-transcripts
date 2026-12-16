@@ -640,19 +640,19 @@ Okay, this next one that I'm going to bring up here. This one was recorded in a 
 [00:59:54] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[00:59:55] Unknown Speaker 1:  
+[00:59:55] Unknown Speaker 1 (recording):  
 Be nice.
 
 [00:59:56] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[00:59:58] Unknown Speaker 1:  
+[00:59:58] Unknown Speaker 1 (recording):  
 Be nice.
 
 [00:59:59] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[01:00:00] Unknown Speaker 1:  
+[01:00:00] Unknown Speaker 1 (recording):  
 Be nice.
 
 [01:00:01] Art Bell:  
@@ -664,19 +664,19 @@ Absolutely.
 [01:00:14] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[01:00:15] Unknown Speaker 1:  
+[01:00:15] Unknown Speaker 1 (recording):  
 Be nice.
 
 [01:00:16] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[01:00:18] Unknown Speaker 1:  
+[01:00:18] Unknown Speaker 1 (recording):  
 Be nice.
 
 [01:00:19] Patrick Burns (recording):  
 Oh, more fire ant mounds.
 
-[01:00:20] Unknown Speaker 1:  
+[01:00:20] Unknown Speaker 1 (recording):  
 Be nice.
 
 [01:00:21] Art Bell:  
@@ -811,10 +811,10 @@ Ghost in the machine, yeah. Okay, we can squeeze one more in. Let's do it.
 [01:10:02] Patrick Burns:  
 All right. This one, another name comes through. This was in Calhoun Square as well, I believe. This was back a couple of months ago, and you'll hear the name Chuck being called out. Let me stop. Let me bring that up. I'm sorry.
 
-[01:10:28] Patrick Burns:  
+[01:10:28] Patrick Burns (recording):  
 If Amy's not here, who's here?
 
-[01:10:31] Unknown Speaker 2:  
+[01:10:31] Unknown Speaker 2 (recording):  
 Chuck. Chuck. Chuck.
 
 [01:10:36] Art Bell:  
@@ -835,7 +835,7 @@ Yeah.
 [01:10:48] Patrick Burns:  
 Let me play it again.
 
-[01:10:52] Unknown Speaker 2:  
+[01:10:52] Unknown Speaker 2 (recording):  
 Chuck. Chuck. Chuck.
 
 [01:10:58] Art Bell:  
@@ -1135,7 +1135,7 @@ Her name comes through. She was present with me on this tour this evening, and y
 [01:29:33] Patrick Burns (recording):  
 We're on the south side of 432 Abercorn.
 
-[01:29:38] Unknown Speaker 2:  
+[01:29:38] Unknown Speaker 2 (recording):  
 Marley. Marley. Marley. Marley.
 
 [01:29:44] Patrick Burns:  
@@ -1159,7 +1159,7 @@ I wonder how your wife reacts to hearing her name in one.
 [01:29:59] Patrick Burns:  
 Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it. I just tried to amplify it a little bit. Let's see if this make helps any.
 
-[01:30:18] Unknown Speaker 2:  
+[01:30:18] Unknown Speaker 2 (recording):  
 Marley. Marley. Marley.
 
 [01:30:25] Art Bell:  
