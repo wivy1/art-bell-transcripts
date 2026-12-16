@@ -1347,10 +1347,10 @@ Well, it's very similar. Actually, this is in every religion. You'll find these 
 All right, but you you mentioned that they mentioned that there's going to be some large event that they keep talking about coming up. Yes, aside from your conference, that is.
 
 [02:40:29] James Gilliland:  
-Yes, yes. Actually, it's the Bay Area UFO Expo I'm speaking at next. No, that's not it. It's that's coming up in September. But there is a major event coming up, and I've been trying to nail it down and get a real clear message on what it is. But there's a lot of things building up to it, and and we're seeing that right now. You know, an increase in earthquake activity, and you know, there's 59 volcanoes going off right now, and underneath the ocean as well. So you're having a volcano in your neck of the woods right now. That's we've
+Yes, yes. Actually, it's the Bay Area UFO Expo I'm speaking at next. No, that's not it. It's that's coming up in September. But there is a major event coming up, and I've been trying to nail it down and get a real clear message on what it is. But there's a lot of things building up to it, and and we're seeing that right now. You know, an increase in earthquake activity, and you know, there's 59 volcanoes going off right now, and underneath the ocean as well. So you're having a volcano in your neck of the woods right now. That's...
 
 [02:41:03] Art Bell:  
-Got a real beauty getting ready to go called the Mayon volcano, just to the south of me, James. I'm a little concerned, but I'm also fascinated, and I may take a trip during one of my five breaks, to go down and actually see the volcano, believe it or not.
+We've got a real beauty getting ready to go called the Mayon volcano, just to the south of me, James. I'm a little concerned, but I'm also fascinated, and I may take a trip during one of my five-day breaks, to go down and actually see the volcano, believe it or not.
 
 [02:41:20] James Gilliland:  
 Yeah, we have we have Mount St. Helens right by us.
