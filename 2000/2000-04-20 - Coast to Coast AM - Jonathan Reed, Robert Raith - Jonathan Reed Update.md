@@ -398,10 +398,10 @@ That's in the book, and the emails, thousands of them, are thousands have been o
 I know.
 
 [00:31:09] Robert Raith:  
-Daniel Sheehan talked about how there's so much insight in the UFO community. We're not there to speak to them. We're here to speak to the heart and the mind of the people. And in Laughlin, it was overwhelming. The people just loved it. They were completely supportive, and it was absolutely
+Daniel Sheehan talked about how there's so much insight in the UFO community. We're not there to speak to them. We're here to speak to the heart and the mind of the people. And in Laughlin, it was overwhelming. The people just loved it. They were completely supportive, and it was absolutely fantastic.
 
 [00:31:30] Jonathan Reed:  
-Spoke in Laughlin to over 700 people.
+We spoke in Laughlin to over 700 people.
 
 [00:31:34] Art Bell:  
 I heard that, yes.
