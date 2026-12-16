@@ -2400,7 +2400,7 @@ I'm glad. Where Where are you?
 I'm in Albuquerque.
 
 [02:47:05] Art Bell:  
-Albuquerque, KLB, the big one in Albuquerque.
+Albuquerque, KOB, the big one in Albuquerque.
 
 [02:47:08] Caller 37:  
 Right, and I want you to go see the movie, The Arrival.
