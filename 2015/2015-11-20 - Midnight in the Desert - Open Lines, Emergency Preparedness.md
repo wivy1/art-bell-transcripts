@@ -1858,7 +1858,7 @@ You would.
 You would.
 
 [01:59:25] Caller 24:  
-Yes. What do I do to keep my battery charged? You know, not just have a battery, but how am I going to keep it charged for a while? What about if gasoline runs out? You know, how do we keep it charged? You know, you think about a lot of things like that that that have a bearing on how we would continue to do these things if we had something that you know a disaster. But
+Yes. What do I do to keep my battery charged? You know, not just have a battery, but how am I going to keep it charged for a while? What about if gasoline runs out? You know, how do we keep it charged? You know, you think about a lot of things like that that have a bearing on how we would continue to do these things if we had something that you know a disaster. But
 
 [01:59:51] Art Bell:  
 It's pretty. It's actually pretty scary, sir. Contemplating how thin the line of civilization really is, in other words, how little disruption it really would take to make people go completely berserk. They're halfway there now.
