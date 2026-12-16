@@ -1772,7 +1772,19 @@ Yeah, yeah. I have an entire other story. I know you don't have time for it now,
 Oh, you asked for that?
 
 [03:03:27] Caller 13:  
-Yeah, and it was pretty interesting what happened. I watched for about another ten minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around. Yes. So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff. You must, yes. I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything, but it was just you. They didn't wake up. But what I first thought it was, we have a neighbor that just lives next to us that drives a diesel, and I thought, well, he's coming down our lane with it, with his engine brakes on. But then I thought impossible. He wouldn't be using it since it breaks, you know. So in fact, what was it going so slow? Well, it started at a very low pitch, went up to a high pitch, and then back down low again. It felt it throughout every inch of my body. Immediately, I was overcome with very powerful sleepiness. I lost all vision. I lost any sense of orientation in three dimensions. I couldn't tell if I was standing up, laying down. Yes. Couldn't see. I don't think I remember feeling anything either. But it seemed like a long time to me. But I'm sure it was just a matter of seconds. My vision came back, and I was still lying in bed. And it felt like going down in an elevator.
+Yeah, and it was pretty interesting what happened. I watched for about another ten minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around. Yes. So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff. You must, yes. I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything,
+
+[03:04:13] Art Bell:  
+But it was just you.
+
+[03:04:15] Caller 13:  
+They didn't wake up. But what I first thought it was, we have a neighbor that just lives next to us that drives a diesel, and I thought, well, he's coming down our lane with it, with his engine brakes on. But then I thought impossible. He wouldn't be using it since it breaks, you know. 
+
+[03:04:32] Art Bell:  
+So in fact, what was it?
+
+[03:04:33] Caller 13:  
+Going so slow. Well, it started at a very low pitch, went up to a high pitch, and then back down low again. It felt it throughout every inch of my body. Immediately, I was overcome with very powerful sleepiness. I lost all vision. I lost any sense of orientation in three dimensions. I couldn't tell if I was standing up, laying down. Yes. Couldn't see. I don't think I remember feeling anything either. But it seemed like a long time to me. But I'm sure it was just a matter of seconds. My vision came back, and I was still lying in bed. And it felt like going down in an elevator.
 
 [03:05:18] Art Bell:  
 Any idea how much time had passed?
