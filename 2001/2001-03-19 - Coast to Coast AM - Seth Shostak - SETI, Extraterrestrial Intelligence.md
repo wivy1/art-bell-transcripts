@@ -589,10 +589,10 @@ Exactly. That's right. You've got to kind of know where the listeners are, as op
 Gets there.
 
 [00:38:15] Seth Shostak:  
-Gets there. The stars move. It's
+Gets there. The stars move.
 
 [00:38:17] Art Bell:  
-Moved, right?
+It's moved, right?
 
 [00:38:18] Seth Shostak:  
 Yes, you got to lead it like you lead a duck, right?
