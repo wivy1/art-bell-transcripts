@@ -1150,7 +1150,13 @@ Think so?
 Well, he said three weeks.
 
 [00:58:34] Art Bell:  
-Ah, you're quite right about that. It's been a lot longer than three weeks, it certainly has. And start making plans again. Thank you very much. Yes, the sun calmed down after a, I mean, truly out of control period of time for our sun, and baby, it was out of control. In terms of where we were in the 11-year cycle, for us to be getting those super flares was frightening. That's the word, frightening. It actually frightened me. It was way out of control. We had stuff they couldn't even measure that was beginning to happen. Now, could it rear its ugly head again? Yes, at any moment. Did it in the three-week time period Ed Dames talked about? Talked about? No, it did not. First-time caller line, you're on the air. Hi.
+Ah, you're quite right about that.
+
+[00:58:36] Caller 15 (Kevin):  
+It's been a lot longer than three weeks.
+
+[00:58:38] Art Bell:  
+It certainly has. And start making plans again. Thank you very much. Yes, the sun calmed down after a, I mean, truly out of control period of time for our sun, and baby, it was out of control. In terms of where we were in the 11-year cycle, for us to be getting those super flares was frightening. That's the word, frightening. It actually frightened me. It was way out of control. We had stuff they couldn't even measure that was beginning to happen. Now, could it rear its ugly head again? Yes, at any moment. Did it in the three-week time period Ed Dames talked about? Talked about? No, it did not. First-time caller line, you're on the air. Hi.
 
 [00:59:21] Caller 16 (Rod):  
 Hi, I. Hi. It's an honor to speak to you.
