@@ -521,7 +521,7 @@ All right. So here's a big question for you, and that is: people like yourself, 
 Well, first off, if I have a case of suspected demonic possession, I will always do an interview in person. It can't be done on the phone. I need to sit down with that person and speak to them. That's the first thing. But the dangers at that point, well, I don't. You know, it's up to God what these demons are allowed to know. So. If God obscures from this demon, this person is reaching out for help. The demon won't know it, but in most cases, the demon is going to know that this person is reaching out for help, and most likely it's going to try to stop that person from doing that. A lot of times, I would have activity happen in my house, and I wasn't quite sure if it was a case that I dealt with or one that I was going to get or one that I'm dealing with at the moment. So, but usually, if I would have some phenomenon happen within the next few days, I would wind up getting a case of genuine possession. Wow. That I know that everybody that's in this work that's doing it from the right point of view. Has experienced that, so you know they will know.
 
 [01:07:37] Art Bell:  
-Are you married with children? I want to know, Ralph, what you're.
+Are you married with children? I really don't know, Ralph, what you're-
 
 [01:07:42] Ralph Sarchie:  
 Well, I'm divorced.
