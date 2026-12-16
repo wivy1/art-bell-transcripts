@@ -4,100 +4,100 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** Mars Pathfinder, NASA Secrecy, Egyptian Symbolism  
 
-[00:00:00] Chancellor Broadcasting Staff:  
+[00:00:00] Chancellor Broadcasting Staff (recording):  
 A few of us at the network just wanted to dedicate this little song to you on this special day. Happy birthday to you. Happy birthday to you. Happy birthday, Art Bell, To you!
 
-[00:00:51] Steve Burgess:  
+[00:00:51] Steve Burgess (recording):  
 Arthur, this is Steve Burgess from Affiliate Relations, and from me and all the rest of the staff here, we want to wish you a very happy birthday.
 
-[00:00:57] Chancellor Broadcasting Staff:  
+[00:00:57] Chancellor Broadcasting Staff (recording):  
 Brian Saylor, Holly Marple, Arthur, Tim Austin, Happy birthday to you, big guy! John Newman, Lisa Lyon, Alex Joy, Karen Edding, Bob Just, and Fredenberg, Thomas West, Donna Customer Service, Mike Stafford, Stephanie Smith, Vicki Eastwood, Jose Corona, Omar Corona, Marcelo Corota, Miley Reed, and here's one you haven't heard: Verlin Beard, Kathy Parr, Jennifer Bates, Jim Oaks, Yutta Stensgaard, Julian Hudson, Summer Thompson, Roger Daniels, Valerie Knight, Marvin Pangburn, Douglas Sims Gardner, David Shortreed, Alan Masters, Delaney Conrad.
 
-[00:01:38] Alan Corbeth:  
+[00:01:38] Alan Corbeth (recording):  
 Hey Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
-[00:02:15] Dave Dawson:  
+[00:02:15] Dave Dawson (recording):  
 Hey Art, this is the regular guy here, and I have been informed that now you have become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but the rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owner of nighttime radio, Art Bell. Happy birthday, Art!
 
-[00:02:42] Deborah Ray:  
+[00:02:42] Deborah Ray (recording):  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health, wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.
 
-[00:02:55] Ed Nowicki:  
+[00:02:55] Ed Nowicki (recording):  
 Hi Art, this is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
 
-[00:03:08] Caller 1 (Elvis):  
+[00:03:08] Caller 1 (Elvis) (recording):  
 Art, it's your old buddy Elvis, and I've been listening to your show out there, and I have a few of them life after death experiences I'd like to talk to you about. Art, happy birthday!
 
-[00:03:14] Ross Mitchell:  
+[00:03:14] Ross Mitchell (recording):  
 This is your off stage announcer Ross Mitchell in Reno, and it seems as though you have more than one birthday per annum, or maybe it's just that celebrating your birthday involves so many people in so many markets. I just hope I look as young as you do when I get to be that age. Not to imply that you're old, Art, but if watching Jurassic Park: Lost World reminds you of your childhood, then maybe you should start with the calcium supplements. And very possibly, the real reason your program now starts an hour earlier is because you just can't stay up as late as you once did. Art, many happy returns.
 
-[00:03:49] Caller 2 (Linda):  
+[00:03:49] Caller 2 (Linda) (recording):  
 Hi, Art. Happy 52nd and a hundred more. Love ya, Linda.
 
-[00:03:56] Brian Jennings:  
+[00:03:56] Brian Jennings (recording):  
 Hello, Art. It's Brian Jennings, the Super Talk Radio Consultants Inc. Guy, and just happy birthday. Many, many, many great wishes to you because I've known you for a number of years. We've put you on over 20 stations that I consult and work with in their programming departments. And frankly, if I had a hundred and twenty stations, I would put you on all of them. You're terrific. You've really lit up the night, so to speak, coast to coast. Happy birthday, Art. Take care now.
 
-[00:04:28] Caller 3 (Stan and Holly):  
+[00:04:28] Caller 3 (Stan and Holly) (recording):  
 Hi, old artichoke from the sunny shores of Far West Australia. This is your older Texan friend and his lady, wishing you well for your 52nd birthday. We tried to arrange an earthquake for you, but well, we could only arrange some bad weather. Sorry. Anyway, from Stan and Holly, happy birthday.
 
-[00:04:45] Michael Holm:  
+[00:04:45] Michael Holm (recording):  
 Live long and prosper. It's Michael Holm from Cusco, and I just wanted to wish my good friend Art Bell a very happy birthday, and I hope all his wishes come true.
 
-[00:04:56] Brad Steiger:  
+[00:04:56] Brad Steiger (recording):  
 Art, it's Brad Steiger. Happy birthday, and just remember, buddy, you're not getting older, you're getting better.
 
-[00:05:04] Sherry Hansen Steiger:  
+[00:05:04] Sherry Hansen Steiger (recording):  
 Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed and happy birthday.
 
-[00:05:11] David Masters:  
+[00:05:11] David Masters (recording):  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[00:05:24] Art Bell's father:  
+[00:05:24] Art Bell's father (recording):  
 Hi Trey, your listeners may not know you by this name, but this is Dad. And here it is again, another birthday. And may you have had, and may you have, whichever the case may be, the happiest and happiest of all. And from Ricky too.
 
-[00:05:42] Caller 4 (Bryce Zabel):  
+[00:05:42] Caller 4 (Bryce Zabel) (recording):  
 Hey Art, it's Bryce Zabel. Hey listen, since majestic twelve forced NBC to cancel Dark Skies, had to go underground. I mean I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. Their traces are so good these days. You got less than thirty seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
-[00:06:15] Andy Ludlum:  
+[00:06:15] Andy Ludlum (recording):  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday and continued success, Art.
 
-[00:06:33] Nancy Zintak:  
+[00:06:33] Nancy Zintak (recording):  
 Hey, Art Bell. This is Nancy Zintak calling you from Planet Radio WGST in Atlanta, Georgia. And I have to say, welcome to our planet. We dig having your wild, weirdness on overnights and the response has been great.
 
-[00:06:50] Jack Swanson:  
+[00:06:50] Jack Swanson (recording):  
 Happy birthday from the great city by the bay, home of the Golden Gate Bridge, Fisherman's Wharf, and more unusual people than reside on most planets in this universe. This is Jack Swanson, program director at KSFO San Francisco. All of us at KSFO and all of us in Northern California wish you Art a happy birthday and many many more.
 
-[00:07:12] Sherri Sawyer:  
+[00:07:12] Sherri Sawyer (recording):  
 Art, this is Sherri Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very very happy birthday.
 
-[00:07:19] Tony Miner:  
+[00:07:19] Tony Miner (recording):  
 This is Tony Miner, program director of Hot Talk 570 KVI in Seattle. Art, you are nighttime radio period in the Seattle area and in the whole Puget Sound region, on behalf of the whole KVI staff, let me wish you a very happy birthday and a great broadcast year.
 
-[00:07:39] Randall Bloomquist:  
+[00:07:39] Randall Bloomquist (recording):  
 This is Randall Bloomquist at WBT in Charlotte, North Carolina. Happy birthday, Art! You're the king of overnight talk in the southeast.
 
-[00:07:47] Rich Carey:  
+[00:07:47] Rich Carey (recording):  
 Art, Rich Carey here, 570 Wins, WHNZ in Tampa Bay, Florida. My friend, I don't know if you live on the edge, but your show is right on it. Thanks for great radio and happy birthday.
 
 [00:07:59] Keith Rowland (recording):  
 And we dig your gig. Happy birthday, Art, from Keith, your webmaster. May you have a million hits a day and no visits from the government.
 
-[00:08:09] Merle Haggard:  
+[00:08:09] Merle Haggard (recording):  
 Hold on a minute. This is Merle Haggard, the only one I know of that sings country music and listens to the Art Bell show, and I want to say happy birthday to you. I understand you're going to be 52. That's a wonderful age. I wish I could be 52 again. But anyway, from everybody in my camp, we want to say happy birthday to Art Bell.
 
-[00:08:32] Michael Harrison:  
+[00:08:32] Michael Harrison (recording):  
 Hey there, Art Bell. This is your friend Michael Harrison, editor of Talkers Magazine, the trade publication in talk radio, and also occasional weekend broadcaster on the Talk Radio Countdown Show heard across the nation. Taking this opportunity to wish you a very happy birthday, and certainly also to congratulate you on, according to our research, being the number four most listened to talk show host in America. And of course, you are getting kind of old, and if you're able to hang in there, maybe soon you'll be number three, two, and one. But you're definitely a testimony to how people can continue to live productive lives into their senior years. Nevertheless, I'm only kidding. Best wishes to your continued success and happy birthday, Art.
 
-[00:09:19] Bob Crane:  
+[00:09:19] Bob Crane (recording):  
 This is Bob Crane from C. Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And select antennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
 
-[00:09:45] Whitley Strieber:  
+[00:09:45] Whitley Strieber (recording):  
 It's Whitley. I want to wish you a happy 413th birthday, or whatever it is, maybe the 412. Many happy returns of the day, and I will wish you a happy birthday on behalf of Victor too, but this is not and never has been Victor.
 
-[00:10:02] Malachi Martin:  
+[00:10:02] Malachi Martin (recording):  
 Art, this is Father Malachi Martin, sending you birthday greetings. Art, this is your birthday, and I do feel, as one man to another, that you have merited great praise and great gratitude from people like me, guests you have had on your show, how much pleasure you gave them, besides giving them the opportunity to speak to a very wide audience, which you have created by your skill as a broadcaster, and so congratulations. May you live and thrive for decades and decades to come. Amen.
 
-[00:10:43] Caller 5 (Tony Howell):  
+[00:10:43] Caller 5 (Tony Howell) (recording):  
 Hey Art, there's one more thing from me, Little Tony Howell.
 
 [00:10:53] Art Bell:  
@@ -962,100 +962,100 @@ Now the personal computer allows us guys to be equal to them guys because we can
 [01:19:16] Art Bell:  
 All right, we're not going to have time for this. We're approaching the top of the hour, so we've got a couple of things to do, and when we come back, we will talk in detail about your prediction and why you're saying this will happen. So, Richard, stay right where you are. We will return. All right. Okay. All right. We'll be back. There's a lot to hear, and it's coming up next. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[01:20:57] Chancellor Broadcasting Staff:  
+[01:20:57] Chancellor Broadcasting Staff (recording):  
 A few of us at the network just want to dedicate this little song to you on this special day. Happy birthday to you! Happy birthday to you! Shh. Happy birthday, Art Bell. Happy birthday to you.
 
 [01:21:26] Steve Burgess (recording):  
 Arthur, this is Steve Burgess from Affiliate Relations, and for me and all the rest of the staff here, we want to wish you a very happy birthday.
 
-[01:21:26] Chancellor Broadcasting Staff:  
+[01:21:26] Chancellor Broadcasting Staff (recording):  
 Brian Saylor, Holly Marple, Arthur, Tim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, and Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. Yutta Stensgaard. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
 
-[01:22:14] Alan Corbeth:  
+[01:22:14] Alan Corbeth (recording):  
 Hey Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
-[01:22:51] Dave Dawson:  
+[01:22:51] Dave Dawson (recording):  
 Hey Art, this is the regular guy here, and I have been informed that now you have well become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owners of nighttime radio, Art Bell.
 
-[01:23:16] Deborah Ray:  
+[01:23:16] Deborah Ray (recording):  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health. Wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.
 
-[01:23:31] Ed Nowicki:  
+[01:23:31] Ed Nowicki (recording):  
 Hi, Art. This is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you Happy Birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy Birthday, Art.
 
-[01:23:44] Caller 1 (Elvis):  
+[01:23:44] Caller 1 (Elvis) (recording):  
 Art, it's your old buddy Elvis, isn't that? I've been listening to your show quite a lot there, and I have a few of them life after death experiences I like to talk to you about.
 
-[01:23:52] Ross Mitchell:  
+[01:23:52] Ross Mitchell (recording):  
 Art, Happy Birthday. This is your off stage announcer Ross Mitchell in Reno, and it seems as though you have more than one birthday per annum, or maybe it's just that celebrating your birthday involves so many people in so many markets. I just hope I look as young as you do when I get to be that age. Not to imply that you're old, Art, but if watching Jurassic Park: Lost World reminds you of your childhood, then maybe you should start with the calcium supplements. And very possibly, the real reason your program now starts an hour earlier is because you just can't stay up as late as you once did. Art, many happy returns.
 
-[01:24:25] Caller 2 (Linda):  
+[01:24:25] Caller 2 (Linda) (recording):  
 Hi, Art. Happy 52nd and a hundred more. Love you, Linda.
 
-[01:24:33] Brian Jennings:  
+[01:24:33] Brian Jennings (recording):  
 Hello, Art. It's Brian Jennings, the Super Talk Radio Consultant Inc. Guy, and just happy birthday. Many, many, many great wishes to you because I've known you for a number of years. We've put you on over 20 stations that I consult and work with in their programming departments. And frankly, if I had 120 stations, I would put you on all of them. You're terrific. You really lit up the night, so to speak, coast to coast. Happy birthday. Take care now.
 
-[01:25:05] Caller 3 (Stan and Holly):  
+[01:25:05] Caller 3 (Stan and Holly) (recording):  
 Hi, old artichoke from the sunny shores of far west Australia. This is your older Texan friend and his lady wishing you well for your 52nd birthday. We tried to arrange an earthquake for you, but well, we could only arrange some bad weather. Sorry. Anyway, from Stan and Holly, happy birthday.
 
-[01:25:23] Michael Holm:  
+[01:25:23] Michael Holm (recording):  
 Live long and prosper. Michael Holm from Cusco, and I just wanted to wish my good friend Art Bell a very happy birthday, and I hope all his wishes come true.
 
-[01:25:33] Brad Steiger:  
+[01:25:33] Brad Steiger (recording):  
 Art, it's Brad Steiger. Happy birthday, and just remember, buddy, you're not getting older, you're getting better.
 
-[01:25:41] Sherry Hansen Steiger:  
+[01:25:41] Sherry Hansen Steiger (recording):  
 Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed and happy birthday.
 
-[01:25:48] David Masters:  
+[01:25:48] David Masters (recording):  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[01:26:01] Art Bell's father:  
+[01:26:01] Art Bell's father (recording):  
 Hi, Trey. Your listeners may not know you by this name, but this is Dad, and here it is again, another birthday, and may you have had and may you have, whichever the case may be, the happiest and happiest of all, and from Ricky too.
 
-[01:26:18] Caller 4 (Bryce Zabel):  
+[01:26:18] Caller 4 (Bryce Zabel) (recording):  
 Hey, Art, it's Bryce Zabel. Hey, listen, since Majestic Twelve forced NBC to cancel Dark Skies, had to go underground. I mean, I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. The traces are so good these days. You got less than thirty seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
-[01:26:52] Andy Ludlum:  
+[01:26:52] Andy Ludlum (recording):  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday, and continued success, Art.
 
-[01:27:09] Nancy Zintak:  
+[01:27:09] Nancy Zintak (recording):  
 Hey, Art Bell. This is Nancy Zintak calling you from Planet Radio WGST in Atlanta, Georgia. And I have to say, welcome to our planet. We dig having your wild weirdness on overnights, and the response has been great.
 
-[01:27:27] Jack Swanson:  
+[01:27:27] Jack Swanson (recording):  
 Happy birthday from the great city by the bay, home of the Golden Gate Bridge, Fisherman's Wharf, and more unusual people than reside on most planets in this universe. This is Jack Swanson, program director at KSFO, San Francisco. All of us at KSFO, and all of us in Northern California, wish you Art a happy birthday and many, many more.
 
-[01:27:49] Sherri Sawyer:  
+[01:27:49] Sherri Sawyer (recording):  
 Art, this is Sherri Sawyer at one of your new affiliates, WREC Radio in Memphis, and we're wishing you a very, very happy birthday.
 
-[01:27:56] Tony Miner:  
+[01:27:56] Tony Miner (recording):  
 This is Tony Miner, program director of Hot Talk 570 KVI in Seattle. Art, you are nighttime radio, period, in the Seattle area and in the whole Puget Sound region. On behalf of the whole KVI staff, let me wish you a very happy birthday and a great broadcast year.
 
-[01:28:16] Randall Bloomquist:  
+[01:28:16] Randall Bloomquist (recording):  
 This is Randall Bloomquist at WBT in Charlotte, North Carolina. Happy birthday, Art! You're the king of overnight talk in the southeast.
 
-[01:28:24] Rich Carey:  
+[01:28:24] Rich Carey (recording):  
 Art, Rich Carey here, Five Seventy Wins WHNZ in Tampa Bay, Florida. My friend, I don't know if you live on the edge, but your show is right on it. Thanks for great radio and happy birthday.
 
 [01:28:36] Keith Rowland (recording):  
 And we dig your gig. Happy birthday, Art, from Keith, your webmaster. May you have a million hits a day and no visits from the government.
 
-[01:28:46] Merle Haggard:  
+[01:28:46] Merle Haggard (recording):  
 Hold on a minute. This is Merle Haggard, the only one I know of that sings country music and listens to the Art Bell show. And I want to say happy birthday to you. I understand you're going to be fifty-two. That's a wonderful age. I wish I could be fifty-two again. But anyway, from everybody in my camp, we want to say happy birthday to Art Bell.
 
-[01:29:09] Michael Harrison:  
+[01:29:09] Michael Harrison (recording):  
 Hey there, Art Bell. This is your friend Michael Harrison, editor of Talkers Magazine, the trade publication in talk radio, and also occasional weekend broadcaster on the talk radio countdown show heard across the nation. Taking this opportunity to wish you a very happy birthday, and certainly also to congratulate you on, according to our research, being the number four most listened to talk show host in America. And of course, you are getting kind of old, and if you're able to hang in there, maybe soon you'll be number three, two, and one. But you're definitely a testimony to how people can continue to live productive lives into their senior years. Nevertheless, I'm only kidding. Best wishes to you, continued success, and happy birthday, Art.
 
-[01:29:56] Bob Crane:  
+[01:29:56] Bob Crane (recording):  
 This is Bob Crane from C Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And select antennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
 
-[01:30:22] Whitley Strieber:  
+[01:30:22] Whitley Strieber (recording):  
 Hi, Art. It's Whitley. I want to wish you a happy 413th birthday, or whatever it is, maybe the 412. Many happy returns of the day, and I will wish you a happy birthday on behalf of Victor too. But this is not, and never has been, Victor.
 
-[01:30:41] Malachi Martin:  
+[01:30:41] Malachi Martin (recording):  
 Art, this is Father Malachi Martin, sending birthday greetings. Art, this is your birthday, and I do feel, as one man to another, that you have merited great praise and great gratitude from people like me, guests you have had on your show. How much pleasure you gave them, besides giving them the opportunity to speak to a very wide audience, which you have created by your skill as a broadcaster. And so, congratulations. May you live and thrive for decades and decades to come. Amen.
 
-[01:31:20] Tony Howell:  
+[01:31:20] Tony Howell (recording):  
 Hey, wait, Art. There's one more thing from me, little Tony Howell.
 
 [01:31:36] Art Bell:  
