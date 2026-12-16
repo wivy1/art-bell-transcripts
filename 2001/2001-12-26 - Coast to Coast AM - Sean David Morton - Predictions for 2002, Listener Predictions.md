@@ -2005,4 +2005,4 @@ I'm so sorry.
 God bless you, Art. Have the best coming New Year of the horse and Happy New Year, everybody out there. And once again, it's just been such a great honor to be a guest on your show over the last and be a family of yours really for the last ten years. So and
 
 [02:39:34] Art Bell:  
-To have you here. Thank you, Sean. Good night. That's Sean David Morton. Tomorrow night we'll pick up with all of you as our predictions for the new year continue. From the high desert, I'm Art Bell. Ta-ta.
+I'm glad to have you here. Thank you, Sean. Good night. That's Sean David Morton. Tomorrow night we'll pick up with all of you as our predictions for the new year continue. From the high desert, I'm Art Bell. Ta-ta.
