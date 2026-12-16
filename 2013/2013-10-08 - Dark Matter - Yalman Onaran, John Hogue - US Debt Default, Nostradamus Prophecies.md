@@ -1338,10 +1338,10 @@ Thanks. Yeah,
 I want to start again, George. George. Yeah. We're not allowed. I'm not going to let people put their last name on the air.
 
 [02:50:25] Caller 12 (George):  
-I didn't. I just said the. Yeah, you did.
+I didn't. I just said the.
 
 [02:50:26] Art Bell:  
-You did. You did. You did. So, George, I took that out. Yeah, you.
+Yeah, you did. You did. You did. You did. So, George, I took that out. Yeah, you.
 
 [02:50:32] Caller 12 (George):  
 Oh, I'm sorry.
