@@ -1085,8 +1085,11 @@ Ah, Pfiesteria. I'm sorry, I misunderstood you. Pfiesteria. P.
 [02:24:19] Caller 17 (J.K.):  
 Art, you ever heard of it?
 
+[02:24:20] Stephan A. Schwartz:  
+Yes.
+
 [02:24:21] Art Bell:  
-Yes. Oh well, yes, I have.
+Oh well, yes, I have.
 
 [02:24:22] Caller 17 (J.K.):  
 Pfiesteria. Okay, that's it happened in red in North Carolina. It caused some red tide. That's you ought to be concerned with the incidence of that.
