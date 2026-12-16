@@ -1322,7 +1322,7 @@ I many many years ago, I did a video clearing up some of the misconceptions and 
 Yeah, stop right there.
 
 [01:52:18] Todd Robbins:  
-Really? And he goes, yeah. And he said, by the way, Doctor LaVey is a big fan of yours. I go, what? He said, I visit him every year, and I always like to bring him a little gift. And last year, I gave him your video, and he watched it, and it reminded him of his days working in the carnival because he had that background, and he liked it so much. He sent me this lovely note. I said, " Could I get that?" Oh, sure. And it was just it was thanking him and saying lovely things about what I did and how much he admired it and how much it reminded him of the days of his youth when he worked in the carnival.
+Really? And he goes, yeah. And he said, "By the way, Doctor LaVey is a big fan of yours." I go, "What?" He said, "I visit him every year, and I always like to bring him a little gift. And last year, I gave him your video, and he watched it, and it reminded him of his days working in the carnival because he had that background, and he liked it so much. He sent me this lovely note." I said, "Could I get that?" Oh, sure. And it was just it was thanking him and saying lovely things about what I did and how much he admired it and how much it reminded him of the days of his youth when he worked in the carnival.
 
 [01:52:54] Art Bell:  
 Maybe he liked, you know, the I don't know how to put this the mood that you put people in as they watched you devour glass.
