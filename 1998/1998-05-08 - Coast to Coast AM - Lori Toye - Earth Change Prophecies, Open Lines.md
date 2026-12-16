@@ -29,7 +29,7 @@ And I wasn't really ready to become a prophet with a sandwich board, you know, w
 So at that point, you had only the bare outline of the map.
 
 [00:06:28] Lori Toye:  
-Well, it was very interesting, Art, because what evolved out of that were 80 80 sessions total. And not only did we get the outline of the map.
+Well, it was very interesting, Art, because what evolved out of that were 80 sessions total. And not only did we get the outline of the map.
 
 [00:06:39] Art Bell:  
 No, no, I don't mean later. I meant at that early point before you began doing the sessions.
@@ -548,7 +548,7 @@ Well, before we leave the phone number, when is that phone number good? Is it tw
 Yes, it is. And if the line is busy, be patient. I think that there's going to be a number of operators on this evening, so they will get through.
 
 [00:52:32] Art Bell:  
-All right, very good. The price is $25 plus six and $6.25 shipping.
+All right, very good. The price is $25 plus $6.25 shipping and handling, right?
 
 [00:52:39] Lori Toye:  
 Yeah, for the new updated map.
@@ -1130,13 +1130,13 @@ It's a sensitive subject.
 So, how big is the map?
 
 [01:44:56] Lori Toye:  
-Well, the six map scenario, which is the new updated map of global warming is a very unique poster. It's a door poster, and so it fits right on the back of your door, and it's nice because people can immediately see the progressions. So it's about two and a half by five.
+Well, the six map scenario, which is the new updated map of global warming is a very unique poster. It's a door poster, and so it fits right on the back of your door, and it's nice because people can immediately see the progressions. So it's about 2.5 by 5.
 
 [01:45:19] Art Bell:  
 About two and a half by five.
 
 [01:45:21] Lori Toye:  
-Two and a half feet by five feet.
+2.5 feet by 5 feet.
 
 [01:45:22] Art Bell:  
 That's pretty good size.
