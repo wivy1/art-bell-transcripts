@@ -2112,7 +2112,7 @@ Hi. You discussed a little while ago a certain subject. I'd like to just give yo
 Yep. You remember?
 
 [02:46:04] Caller 26 (Kate):  
-Yeah. Okay. I have a book here that is called Song of the Phoenix from Santa Fe. The lady is called Lily Fairchild.
+Yeah. Okay. I have a book here that is called Song of the Phoenix from Santa Fe. The lady is called Lily Fairchilde.
 
 [02:46:16] Art Bell:  
 Yes.
