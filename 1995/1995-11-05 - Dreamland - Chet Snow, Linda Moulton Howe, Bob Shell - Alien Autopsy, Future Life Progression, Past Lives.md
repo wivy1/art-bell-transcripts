@@ -66,7 +66,7 @@ All right, well let's settle something then right now. This seems to me a good w
 Yes, Doug and Dave.
 
 [00:06:00] Art Bell:  
-Doug and Dave. If Doug and Dave were to do their thing with a chain and board, would the kind of changes that Dr. Levingood found be apparent?
+Doug and Dave. If Doug and Dave were to do their thing with a chain and board, would the kind of changes that Dr. Levengood found be apparent?
 
 [00:06:11] Linda Moulton Howe:  
 Absolutely not. He says that the mitochondria changes in the cells would never be affected by simple physical force of feet and boards.
@@ -963,7 +963,7 @@ I have to admit, I've not.
 Nope, nor have I.
 
 [01:21:55] Caller 6:  
-Oh, very interesting book. You, everybody, should definitely read this book. It's written by a retired military officer who is anonymous. And I was listening to your coast to coast program on KVC. I believe it was either Thursday or Friday.
+Oh, very interesting book. You, everybody, should definitely read this book. It's written by a retired military officer who is anonymous. And I was listening to your coast to coast program on KABC. I believe it was either Thursday or Friday.
 
 [01:22:10] Art Bell:  
 In Los Angeles,
