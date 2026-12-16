@@ -1547,6 +1547,15 @@ All right, we're listening for “they’re coming home”. Here it comes.
 [01:55:06] Unknown Speaker 19:  
 It's four Wednesday eight twelve a.m.
 
+[01:55:10] Voice on answering machine (recording):  
+They're coming home.
+
+[01:55:18] Voice on answering machine (recording):  
+They're coming home.
+
+[01:55:22] Voice on answering machine (recording):  
+They're coming home.
+
 [01:55:24] Art Bell:  
 Oh God! Yeah, it's pretty clear.
 
@@ -1567,6 +1576,12 @@ No way. No how. No, one more time. Here you go.
 
 [01:55:48] Unknown Speaker 19:  
 Wednesday, eight, twelve a.m.
+
+[01:55:57] Voice on answering machine (recording):  
+They're coming home.
+
+[01:56:02] Voice on answering machine (recording):  
+They're coming home.
 
 [01:56:05] Unknown Speaker 20:  
 Hey,
