@@ -1383,7 +1383,7 @@ If it didn't bother Aquinas, you know, I'll give you another name: C.S. Lewis. V
 Perelandra, Out of the Silent Planet.
 
 [02:14:28] Michael Heiser (recording):  
-Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff that Christian theologians have tackled.
+Perelandra, Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff that Christian theologians have tackled.
 
 [02:14:34] Art Bell (recording):  
 Is our-
@@ -1493,7 +1493,7 @@ I read you that paragraph so that you could all out there listen to the overwhel
 [02:19:52] Art Bell (recording):  
 Let me tell you something, brother. In our Constitution, religion and the state are separated. But in reality, in politics, there is nothing at all separated.
 
-[02:20:03] Richard C. Hoagland (recording):  
+[02:20:03] Art Bell (recording):  
 Well, and politicians have to act all the time with religious belief in mind.
 
 [02:20:09] Art Bell (recording):  
@@ -1599,7 +1599,10 @@ Is from the perspective of frustration. There's a conversation they have not bee
 These people would say to you, though, I don't go anywhere to negotiate my faith.
 
 [02:25:57] Richard C. Hoagland (recording):  
-But no one's asking anyone to negotiate their faith. I don't think they need to go any further than their Bible.
+But no one's asking anyone to negotiate their faith.
+
+[02:26:00] Michael Heiser (recording):  
+I don't think they need to go any further than their Bible.
 
 [02:26:02] Art Bell (recording):  
 I understand. I'm just telling you how hard a mission you have in front of you. Not that you're not used to hard.
