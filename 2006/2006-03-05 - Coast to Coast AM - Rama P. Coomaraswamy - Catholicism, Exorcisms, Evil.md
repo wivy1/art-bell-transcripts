@@ -2338,7 +2338,10 @@ All right, Father, are there are there demons that conduct the kind of attacks t
 Well, it's very hard to say because there are disturbed people, and you know, one one has to be very careful not to call everything due to a demon.
 
 [02:23:26] Art Bell:  
-Right. No, I just simply asked if if such things have been recorded. If if if in fact you believe that there have been attacks by demons of that sort. Well, yes, I think that there have been,
+Right. No, I just simply asked if if such things have been recorded. If if if in fact you believe that there have been attacks by demons of that sort.
+
+[02:23:37] Rama P. Coomaraswamy:  
+Well, yes, I think that there have been,
 
 [02:23:40] Rama P. Coomaraswamy:  
 But I'm very hesitant to be specific about that. However, I think she is quite right to be fearful of this person and to take every precaution to avoid him.
