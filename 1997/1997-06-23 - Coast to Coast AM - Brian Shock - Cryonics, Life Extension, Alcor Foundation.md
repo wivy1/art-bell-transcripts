@@ -2051,7 +2051,19 @@ Ah, ah. So, again, you will be frozen. Your wife will be frozen. Instructions wi
 Well, probably so. Who knows if I were to go into suspension first, my wife might decide she wanted to remarry, and that would be an interesting problem. Sure would. There's, as a matter of fact, it's kind of an interesting little situation. The man who came up with the whole concept of cryonics, a man named Robert Ettinger, who's still with us, actually has a wife in suspension, but is also married currently to a very living wife.
 
 [02:50:11] Art Bell:  
-Huh. So he's, I have to think he's a little nervous about what would happen if they're both brought back together. And his present wife may not be so wild about it either. No, no, I have to think there's going to be a little bit of a battle there. Probably has a problem with it. Yeah, I can imagine. Oh my goodness, West of the Rockies, you're on the air with Brian Shock. Hi.
+Huh.
+
+[02:50:11] Brian Shock:  
+So he's, I have to think he's a little nervous about what would happen if they're both brought back together.
+
+[02:50:20] Art Bell:  
+And his present wife may not be so wild about it either.
+
+[02:50:23] Brian Shock:  
+No, no, I have to think there's going to be a little bit of a battle there.
+
+[02:50:30] Art Bell:  
+Probably has a problem with it. Yeah, I can imagine. Oh my goodness, West of the Rockies, you're on the air with Brian Shock. Hi.
 
 [02:50:37] Caller 23 (Sherry):  
 Well, good morning, Art, and Mr. Shock. This is Sherry from Pacific Grove.
