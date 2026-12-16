@@ -1343,7 +1343,7 @@ Hello. Good evening.
 Good evening, sir. Where are you?
 
 [01:27:02] Caller 1:  
-I am calling from Austin, Texas. All right. Twelve hundred, Dallas, San Antonio.
+I am calling from Austin, Texas. I'm on 1200, out of San Antonio.
 
 [01:27:08] Art Bell:  
 Now here's an interesting situation. You're both in the Austin area, which means that this signal is going about several hundred thousand miles for the two of you to be talking to each other right next to each other,
