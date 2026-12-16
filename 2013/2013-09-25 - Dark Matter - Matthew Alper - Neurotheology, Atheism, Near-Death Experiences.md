@@ -1310,7 +1310,7 @@ Yes.
 So it's 30% atheism in Europe. So if it all comes down to physical brains, then like gray matter parts, then why that difference in the bell curve?
 
 [02:13:37] Matthew Alper:  
-Well, again, a good question. There's a chapter in my book. Why is America so religious? A biohistorical hypothesis, and essentially, and they've you know there's UN reports on the correlation between a number of things: development in a nation, literacy statistics, and religiosity. And essentially, the less developed a country is, the lower the literacy rate, the higher religiosity there tends to be. More people going to church, more people claiming they believe in God; that it plays a strong role in their life. America is an anomaly because here we are, a developed country with a relatively low, you know, high literacy rate, and yet we rank very high in the religiosity curve.
+Well, again, a good question. There's a chapter in my book, "Why Is America So Religious?: A Bio-Historical Hypothesis," and essentially, and they've you know there's UN reports on the correlation between a number of things: development in a nation, literacy statistics, and religiosity. And essentially, the less developed a country is, the lower the literacy rate, the higher religiosity there tends to be. More people going to church, more people claiming they believe in God; that it plays a strong role in their life. America is an anomaly because here we are, a developed country with a relatively low, you know, high literacy rate, and yet we rank very high in the religiosity curve.
 
 [02:14:29] Art Bell:  
 And how do you account for that?
