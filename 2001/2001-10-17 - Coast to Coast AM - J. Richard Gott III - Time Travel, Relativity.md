@@ -1931,7 +1931,7 @@ Well, these solutions are curved, and so again, it's like on the surface of the 
 Professor, just a second or two before the Big Bang, was there time?
 
 [02:26:51] J. Richard Gott III:  
-Well, the standard answer to that question is time was created at the Big Bang, along with space, and so there was no time and was no space. This is like saying there's no point. What's south of the South Pole, so to speak? We're we were also saying that Li-Xin Li and I were saying that there could be a small time loop at the very beginning, so that there was no the universe had a finite beginning, but no actual earliest event that you could point to because there was a little circular loop of time right at the beginning.
+Well, the standard answer to that question is time was created at the Big Bang, along with space, and so there was no time and was no space. This is like saying there's no point south of the South Pole, so to speak. We're we were also saying that Li-Xin Li and I were saying that there could be a small time loop at the very beginning, so that there was no... The universe had a finite beginning, but no actual earliest event that you could point to because there was a little circular loop of time right at the beginning.
 
 [02:27:30] Art Bell:  
 So yeah, I think I finally follow that now.
