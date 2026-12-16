@@ -1480,8 +1480,10 @@ Professor, you know so much about what may well happen, what's happened in the p
 [02:14:34] Peter D. Ward:  
 Well, Art, how about this? I'll come down to your trailer. We'll spend a month together. How about co-authoring it?
 
+I'd love to spend some time with you.
+
 [02:14:40] Art Bell:  
-I'd love to spend some time with you. I would. I would love. I'd absolutely love to do that.
+I would. I would love. I'd absolutely love to do that.
 
 [02:14:47] Peter D. Ward:  
 And well, get me on the show again. You know where I am, and I'm happy. Anytime you want me, I'll be here.
