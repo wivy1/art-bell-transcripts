@@ -2354,7 +2354,13 @@ And making six identical units, and that's another difficult step.
 All right. All right. To the phones. I promised. So here we go. Wildcard line. You're on the air with James Cox. Hello,
 
 [02:00:47] Caller 1 (Ross):  
-Hi Art. Good evening. This is Ross from Las Vegas, listening on KDWN 720. Yes, sir. And Mr. Cox, good evening.
+Hi Art. Good evening. This is Ross from Las Vegas, listening on KDWN 720.
+
+[02:00:51] Art Bell:  
+Yes, sir.
+
+[02:00:52] Caller 1 (Ross):  
+And Mr. Cox, good evening.
 
 [02:00:54] James Cox:  
 Good evening.
