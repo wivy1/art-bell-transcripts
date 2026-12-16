@@ -2006,25 +2006,25 @@ All right. Now, this one, I was actually testing the sound card and the micropho
 [02:30:07] Art Bell:  
 All right, here we go.
 
-[02:30:08] Brendan Cook:  
+[02:30:08] Brendan Cook (recording):  
 Hey, Rog.
 
-[02:30:09] Roger:  
+[02:30:09] Roger (recording):  
 Yes.
 
-[02:30:10] Brendan Cook:  
+[02:30:10] Brendan Cook (recording):  
 Say something. Just talk.
 
-[02:30:12] Roger:  
+[02:30:12] Roger (recording):  
 Hello.
 
-[02:30:13] Brendan Cook:  
+[02:30:13] Brendan Cook (recording):  
 Do it again.
 
-[02:30:14] Roger:  
+[02:30:14] Roger (recording):  
 Hello.
 
-[02:30:21] Brendan Cook:  
+[02:30:21] Brendan Cook (recording):  
 Okay.
 
 [02:30:21] Unknown Speaker 13:  
@@ -2033,7 +2033,7 @@ I'm working.
 [02:30:22] Unknown Speaker 13:  
 Uh huh.
 
-[02:30:22] Brendan Cook:  
+[02:30:22] Brendan Cook (recording):  
 Thank you.
 
 [02:30:23] Unknown Speaker 13:  
@@ -2047,31 +2047,31 @@ I'm working.
 [02:30:29] Art Bell:  
 There you have it. We'll do that once more. I was working comes through. I I think very clearly.
 
-[02:30:35] Brendan Cook:  
+[02:30:35] Brendan Cook (recording):  
 Hey, Rog.
 
-[02:30:36] Roger:  
+[02:30:36] Roger (recording):  
 Yes.
 
-[02:30:36] Brendan Cook:  
+[02:30:36] Brendan Cook (recording):  
 Say something. Just talk.
 
-[02:30:37] Roger:  
+[02:30:37] Roger (recording):  
 Hello.
 
-[02:30:39] Brendan Cook:  
+[02:30:39] Brendan Cook (recording):  
 Do it again.
 
-[02:30:41] Roger:  
+[02:30:41] Roger (recording):  
 Hello.
 
-[02:30:42] Brendan Cook:  
+[02:30:42] Brendan Cook (recording):  
 Okay.
 
 [02:30:43] Unknown Speaker 13:  
 I'm working.
 
-[02:30:46] Brendan Cook:  
+[02:30:46] Brendan Cook (recording):  
 Thank you.
 
 [02:30:48] Unknown Speaker 5:  
