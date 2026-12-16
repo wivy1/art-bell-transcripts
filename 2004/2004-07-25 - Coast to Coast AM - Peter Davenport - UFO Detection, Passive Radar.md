@@ -422,13 +422,13 @@ Yeah.
 At any rate, we've got a witness right now, don't we?
 
 [00:51:56] Peter Davenport:  
-We do indeed, Art. I'm looking forward to going to him here in a minute. But before we go to him, I'd like to take just a minute, if I could, to talk about one of my colleagues out in Ohio. In fact, he's been on this program. You'll recognize the name immediately, Kenny Young.
+We do indeed, Art. I'm looking forward to going to him here in a minute. But before we go to him, I'd like to take just a minute, if I could, to talk about one of my colleagues out in Ohio. In fact, he's been on this program. You'll recognize the name immediately, Kenny Young from Cincinnati.
 
 [00:52:12] Art Bell:  
 Of course.
 
 [00:52:13] Peter Davenport:  
-From Cincinnati, he's brought some just dramatic information to your audience and to many other audiences. I have dealt with a lot of UFO investigators in the ten years that I've been director here in Seattle. I haven't found one that does the job of UFO investigation and communication better than Kenny does, and I mention all of this because just over the last week he's had some really, really tough medical problems. With I didn't realize it, but he's been suffering with leukemia all these years that he's been doing this wonderful work he does out there, and he's taken a turn for the worst. And I just wanted to bring this to the attention of our audience because he's certainly one of the best UFO investigators in this country today.
+He's brought some just dramatic information to your audience and to many other audiences. I have dealt with a lot of UFO investigators in the ten years that I've been director here in Seattle. I haven't found one that does the job of UFO investigation and communication better than Kenny does, and I mention all of this because just over the last week he's had some really, really tough medical problems. With I didn't realize it, but he's been suffering with leukemia all these years that he's been doing this wonderful work he does out there, and he's taken a turn for the worst. And I just wanted to bring this to the attention of our audience because he's certainly one of the best UFO investigators in this country today.
 
 [00:53:06] Art Bell:  
 Many of my audience, this audience, will remember the incredible audio we had of the officers who had the sighting. It was in the Ohio area, the Midwest area.
