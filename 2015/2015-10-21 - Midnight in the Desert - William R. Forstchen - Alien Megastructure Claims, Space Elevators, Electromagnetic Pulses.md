@@ -1664,16 +1664,16 @@ An interesting open question, to be sure. Boy, there are so many threats, aren't
 We didn't get to one year after.
 
 [02:17:08] Art Bell:  
-One year after last month. Yeah. So, folks, enjoy those books, Professor. Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray, and I
+One year after last month. Yeah. So, folks, enjoy those books, Professor. Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray.
 
 [02:17:21] William R. Forstchen:  
-Loved it.
+I loved it.
 
 [02:17:22] Art Bell:  
-So I'm sorry about that and everything else that occurred during the show. Strange night to be sure, but one I'm very glad I shared with you, Professor. You
+So I'm sorry about that and everything else that occurred during the show. Strange night to be sure, but one I'm very glad I shared with you, Professor.
 
 [02:17:33] William R. Forstchen:  
-And your family are in my prayers. Be safe.
+You and your family are in my prayers. Be safe.
 
 [02:17:36] Art Bell:  
 Take care, my friend. And for everybody else, remember what I said at the beginning of the show, please. I got to essentially say something that I've been thinking about all my life. I want to thank everybody who had anything to do with this show. Telos, Joe Talbot, Keith, my webmaster, Heather Wade, my producer, Stream Guys, LB. Net sales, Pete Everhart, TuneIn Radio, Amy Martin, who does the news and such a good job with it. From everybody, coast to coast, twenty-five time zones wide. Good night.
