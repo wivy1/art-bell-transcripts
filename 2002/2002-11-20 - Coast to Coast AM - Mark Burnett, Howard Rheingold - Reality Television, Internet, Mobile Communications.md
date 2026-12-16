@@ -149,7 +149,7 @@ And so you know, those people would do that with or without the TV cameras. It's
 It's not the money, is it? I mean, I forget what it was. If some paltry amount of money to win Eco-Challenge, right?
 
 [00:16:47] Mark Burnett:  
-Yeah, I mean, between a team of four, the winning team split $50,000 between the four of them. It's not. Somebody cost them that to get there.
+Yeah, I mean, between a team of four, the winning team split $50,000 between the four of them. It probably cost them that to get there.
 
 [00:16:54] Art Bell:  
 Yeah, absolutely.
@@ -392,10 +392,10 @@ With regard to future possible locations, I doubt you're going to tell me very m
 No, I've not, but I've looked at the possibility of it for a future location.
 
 [00:35:14] Art Bell:  
-Really? That be a summertime or wintertime affair?
+Really? Would that be a summertime or wintertime affair?
 
 [00:35:18] Mark Burnett:  
-Wouldn't it be summer? You know, it's the whole gold rush thing. So there's some logical, historical, core value to that place.
+It wouldn't need to be summer. You know, it's the whole gold rush thing. So there's some logical, historical, core value to that place.
 
 [00:35:28] Art Bell:  
 What about general locations around the world? Now you went to Africa. I can see sort of how you did that, but I guess you always have to worry about the areas themselves. For example, you really couldn't go anywhere in the Middle East right now. Wars are rumored and brewing, and there's trouble. And so that's like you got to x that out almost, don't you?
@@ -449,7 +449,7 @@ They also sign the contract. So you know, oh, it goes well beyond the person. Bu
 I suppose that's right. What about the future of reality TV? I mean, you're almost sort of the father here of reality TV at this level, for sure. You're that, and so you'd be the one to tell us where it's going to go. I mean, what's next? Television always has to push the envelope with everything they do, and that includes reality TV. And I notice it's getting wilder and wilder and wilder. Where's it going?
 
 [00:39:25] Mark Burnett:  
-Well, I don't really know, but I do know that it's hard to beat Survivor. It's the original, and it just it looks like a movie in the quality of it, and it's hard for me to top it. A space project would be something pretty fantastic. Watch people go through space training and get it all the way pushed to space.
+Well, I don't really know, but I do know that it's hard to beat Survivor. It's the original, and it just it looks like a movie in the quality of it, and it's hard for me to top it. A space project would be something pretty fantastic, to watch people go through space training and get an ordinary person to space.
 
 [00:39:43] Art Bell:  
 It would. That's worth doing.
