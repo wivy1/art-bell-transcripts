@@ -983,7 +983,7 @@ She had never had that.
 Then yes, then she actually dreamed his name, which is impossible. So anyway, that would seem to suggest that there is some sort of cellular memory in our body parts, and particularly those you know our heart, our lungs, which are in the center of our body. Here.
 
 [01:33:41] Neil Slade:  
-Well, there is a write-up of this particular subject in a German magazine called GEO, and a professor Wolfgang Prince believes all this research is giving new meaning to the saying gut reaction. Gut reaction.
+Well, there is a write-up of this particular subject in a German magazine called GEO, and a professor Wolfgang Prinz believes all this research is giving new meaning to the saying gut reaction. Gut reaction.
 
 [01:34:02] Art Bell:  
 Gut reaction.
@@ -995,7 +995,7 @@ This particular area, this bundle, this knot of nerves receives a lot of informa
 Huh.
 
 [01:34:23] Neil Slade:  
-We're talking about a hundred billion nerve cells. This is more nerve cells in this area, than held in the entire spinal cord. Now, Doctor Prince believes that one of the functions of this area in the belly may be the storing and memory of feelings, of information, and that.
+We're talking about a hundred billion nerve cells. This is more nerve cells in this area, than held in the entire spinal cord. Now, Doctor Prinz believes that one of the functions of this area in the belly may be the storing and memory of feelings, of information, and that.
 
 [01:34:57] Art Bell:  
 How about especially the food that it is processed for all its living time? In other words, it's processed what beer or whatever else it was she wanted. It's processed all of these foods, right? They go through your stomach, your intestinal tract. They just make their way all over the place, right?
