@@ -1910,7 +1910,13 @@ Oh, send it. I'll wear it.
 What size do you wear?
 
 [02:07:11] Art Bell:  
-Medium large, extra large. Probably extra large. I'll send you an extra large. Okay, thank you. That's very nice of you. And yes, indeed, I do have a Arecibo T-shirt on right now. Seth sent that. Now, what I'd like to do for the two of you is to kind of expose you to the public right now and see where that that takes us. You're obviously pretty good friends, and you have more points of agreement than you do disagreement. There's no question about it. I think you'd probably work well together. You both think that?
+Medium large, extra large. Probably extra large.
+
+[02:07:15] H. Paul Shuch:  
+I'll send you an extra large.
+
+[02:07:16] Art Bell:  
+Okay, thank you. That's very nice of you. And yes, indeed, I do have a Arecibo T-shirt on right now. Seth sent that. Now, what I'd like to do for the two of you is to kind of expose you to the public right now and see where that that takes us. You're obviously pretty good friends, and you have more points of agreement than you do disagreement. There's no question about it. I think you'd probably work well together. You both think that?
 
 [02:07:43] H. Paul Shuch:  
 Yeah, I believe so. Yes. Yeah, I agree.
