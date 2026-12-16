@@ -110,7 +110,7 @@ Yes.
 Now, I guess there are aspects of what you do that also could be, if applied, called being a spiritual warrior, right?
 
 [00:12:20] Debbie Anderson:  
-I believe so, Art. To me, spiritual spiritual warrior is someone who sees honesty and fights to bring honesty to the forefront, to bring justice to the forefront. Okay. I have tried as best as possible to integrate that fight in my religion, my my my my crafting, and in my legal practice.
+I believe so, Art. To me, spiritual spiritual warrior is someone who sees honesty and fights to bring honesty to the forefront, to bring justice to the forefront. Okay. I have tried as best as possible to integrate that fight in my religion, my crafting, and in my legal practice.
 
 [00:12:50] Art Bell:  
 All right, but now I'm going to ask you a what if question. Sure. And here it is: if you decided that you had a a dire enemy, somebody was coming after you, somebody who wanted to do you harm, somebody who wanted to, in some way, injure you, and you wanted to use your craft to either protect yourself against that or to strike at them first, could you do that?
@@ -890,7 +890,7 @@ Most of us do believe in reincarnation. One of the ways that we differ in our ou
 Right.
 
 [01:04:55] Debbie Anderson:  
-We we we like it here on planet Earth. We we're not looking to get off. We're looking to learn lessons and have experiences and hopefully be better to our fellow human beings and other non-human animals. But we don't. We we we're happy where we are.
+We like it here on planet Earth. We we're not looking to get off. We're looking to learn lessons and have experiences and hopefully be better to our fellow human beings and other non-human animals. But we don't. We're happy where we are.
 
 [01:05:17] Art Bell:  
 Is it actually possible to get off the wheel, as you put it? In other words, to not be reincarnated?
