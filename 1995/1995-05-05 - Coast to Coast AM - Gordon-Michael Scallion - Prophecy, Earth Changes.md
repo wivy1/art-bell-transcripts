@@ -299,13 +299,13 @@ To this date, I have beaten that horse to a pulp.
 I'm sure.
 
 [00:25:24] Gordon-Michael Scallion:  
-I still do not know. My, my current theory is that it was something that I created in my in my subconscious or superconscious mind to open me up or to to just get my attention. You know, maybe to throw some kind of switch.
+I still do not know. My, my current theory is that it was something that I created in my in my subconscious or superconscious mind to open me up or to to just get my attention. You know...
 
-[00:25:44] Art Bell:  
-Yeah,
+[00:25:41] Art Bell:  
+Maybe to throw some kind of switch.
 
 [00:25:44] Gordon-Michael Scallion:  
-But I I don't know. You know, I I thought, is this a, this kind of spirit that came to to to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
+Yeah, but I I don't know. You know, I I thought, is this a, this kind of spirit that came to to to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
 
 [00:26:03] Art Bell:  
 Well, are, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
