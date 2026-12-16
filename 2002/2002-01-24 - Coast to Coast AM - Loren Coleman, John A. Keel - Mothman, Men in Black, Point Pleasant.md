@@ -2261,7 +2261,13 @@ That he had to stop.
 Yeah, that was his phrase. So I put it in the book.
 
 [02:59:36] Art Bell:  
-Oh, did you? And with his name. With his name.
+Oh, did you?
+
+[02:59:37] John A. Keel:  
+And with his name.
+
+[02:59:38] Art Bell:  
+With his name.
 
 [02:59:39] John A. Keel:  
 Yeah. Well, while I was there talking to this man, a secretary came in with a big red folder marked top secret, and she put a newspaper clipping in it. That was probably an entertainment they devised for visitors' benefit.
