@@ -35,7 +35,7 @@ And I am in Colorado, where I spoke at the International Forum on New Science in
 
 One such abductee is a Colorado woman that I interviewed today, who has seen non-human creatures in her apartment. She desires to remain anonymous, but has agreed to share her experience with our Dreamland listeners, and I'd like to play an excerpt from that interview now.
 
-[00:05:23] Unknown Speaker 1:  
+[00:05:23] Unknown Speaker 1 (recording):  
 1993 was in spring, March or April. I was getting ready to go to bed, turn out all the lights except for one I always leave in the foyer right by the entrance to my apartment. Lay down, and from where my bed is, I can see into the living room and through the skylight, just through.
 
 And I was startled because right as I looked up, there was three real short little beings. There's a door to my bedroom that was open, and these beings were so small. The top of their heads just went to like the door handle, about three feet. At that, they looked like babies, and I'm thinking, my God, these look like little white babies. And I didn't see the eyes of the face. The moment I saw them, I couldn't move.
@@ -44,40 +44,40 @@ You know, I was then by my bed and everything. I couldn't reach, put my arm outs
 
 And their skin was like onion skin. I mean, it's almost like if you see someone's fingerprint, you can see the lines in there. You could actually see the texture, and their skin seemed so thin. But it reminded me like a fingerprint or onion skin, and it was so white. It was almost like there was a light inside them. They were so, it was so bright from the tree. And that's all I remembered at all.
 
-[00:07:27] Linda Moulton Howe:  
+[00:07:27] Linda Moulton Howe (recording):  
 They must have gotten close to you for you to see something like this
 
-[00:07:30] Unknown Speaker 1:  
+[00:07:30] Unknown Speaker 1 (recording):  
 Oh, they were coming. They were coming straight towards me. When I saw them at the door, and I could see their eyes right there, and just those in that face just kept coming. And when I was shocked when I saw them, I tried to move to grab my gun because I was startled, like, what is this, or who's in my room? And immediately, as I had visual contact, I immediately could not move.
 
 And that's why I told myself, 'Okay, you've done something to me where I can't move.' But it's kind of like trying to remember someone who's mugging you, trying to get a good description. Except I didn't look up and saw their eyes or their face. I only could concentrate on their torso because it was just in matter of seconds. Yeah, they were coming so fast, and I remember little, tiny, tiny, thin, long arms.
 
-[00:08:19] Linda Moulton Howe:  
+[00:08:19] Linda Moulton Howe (recording):  
 Now, to listeners listening to this, they may think this is a scary story, but you're still here. Now, what would you say to the listeners now? You've had multiple encounters with something that you would consider to be non-human, right?
 
-[00:08:36] Unknown Speaker 1:  
+[00:08:36] Unknown Speaker 1 (recording):  
 Right, definitely.
 
-[00:08:38] Linda Moulton Howe:  
+[00:08:38] Linda Moulton Howe (recording):  
 And it's happened since you were a child, and you are still here. What is your sort of residue now from a life of interaction with something we're all trying to understand that's not human? What do you feel that they want from you?
 
-[00:08:53] Unknown Speaker 1:  
+[00:08:53] Unknown Speaker 1 (recording):  
 I feel like I'm being studied by not one but several different groups. It's almost like, 'Okay, what did this group do? Let's go see.' And I feel like, well, at times, like a lab mouse with no say-so, no clear answers.
 
 But some groups, it seems like they're more interested in human emotions, how people react in certain situations. Some, it's physical, a physical examination.
 
-[00:09:30] Linda Moulton Howe:  
+[00:09:30] Linda Moulton Howe (recording):  
 Do you think that this is anything to be actually afraid of?
 
-[00:09:36] Unknown Speaker 1:  
+[00:09:36] Unknown Speaker 1 (recording):  
 I guess it's a human thing. It must be because spiritually, I feel like I'm tied into God and things like that. But each time you're abducted, you don't get self-assured. It's not like, 'Okay, I've been abducted several times. I'm coming back. I'm going to be okay.' Each time they take you, you don't- you wonder if you're ever coming back, because there's nothing to guarantee. They don't talk to you. They don't tell you, 'It's okay. We're just taking you for this and this, and we'll bring you back.' It's the most isolated, loneliest feeling any person can experience because you're in an environment that is somewhere else that you can't do anything about. You don't know where you're at or how it works. You just know one minute you see something, they're taking you through the doors, taking you through the walls, through the windows.
 
 Oh, you feel relieved when you return, but you're traumatized when you return, usually with losing time. Right? Not always. Not always. It depends if you're looking at a clock or what. You know, if you can keep track of it.
 
-[00:10:55] Linda Moulton Howe:  
+[00:10:55] Linda Moulton Howe (recording):  
 Now, in terms of people who are hearing about the abduction syndrome and conferences in which there are discussions with abductees and with researchers and investigators, if you were personally, from the basis of multiple interactions with this, whatever this non-human intelligence or non-human intelligences are, were to just speculate on how things might unfold in the future about whether we're going to have some kind of public interaction, what would you speculate?
 
-[00:11:29] Unknown Speaker 1:  
+[00:11:29] Unknown Speaker 1 (recording):  
 I think this is going to continue to increase. Leading up to- I think one day they will make themselves known. I think one day you're going to look outside and the sky is going to be filled with craft.
 
 [00:11:45] Linda Moulton Howe:  
