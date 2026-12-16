@@ -1576,13 +1576,13 @@ And this man's voice comes in and says, " They've hurt me."
 [01:40:07] Art Bell:  
 Really? All right. You see, I don't listen to any of these beforehand. I have a list, but I don't listen to any of these because I want to hear them the same time as you all do.
 
-[01:40:22] Barbara McBeath:  
+[01:40:22] Barbara McBeath (recording):  
 Hello.
 
 [01:40:34] Art Bell:  
 Yeah, that's hard to hear, but I hear it. They've heard me is obviously what's being said. Listen very, very carefully.
 
-[01:40:42] Barbara McBeath:  
+[01:40:42] Barbara McBeath (recording):  
 Hello? Anyone here?
 
 [01:40:56] Art Bell:  
@@ -1615,7 +1615,7 @@ Yeah. Oh yeah, that's a that's very very clear.
 [01:42:10] Barry (recording):  
 Can we can go down there?
 
-[01:42:20] Roger:  
+[01:42:20] Roger (recording):  
 Yeah.
 
 [01:42:20] Art Bell:  
