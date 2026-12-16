@@ -1684,8 +1684,11 @@ Do you think a teller actually processed this, or do you think it may have been 
 [02:02:48] Patrick Combs:  
 I have no idea. That's an interesting question.
 
+[02:02:52] Art Bell:  
+And if it is, I bet they're looking real hard at the software now.
+
 [02:02:52] Unknown Speaker 8:  
-And if it is, I bet they're looking real hard at the software now. Mm-hmm.
+Mm-hmm.
 
 [02:02:58] Art Bell:  
 Well, I'll leave it at that. A first-time caller line. You're on the air.
