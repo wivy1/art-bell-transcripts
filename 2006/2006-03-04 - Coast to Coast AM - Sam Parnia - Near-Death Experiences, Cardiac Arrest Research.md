@@ -1202,7 +1202,7 @@ Okay, but it has to be real. I mean, it has to be real. If somebody can come bac
 Yes, what that would mean, and by real, I'll just define that. What that would mean is that, and this is very difficult for us to understand and explain scientifically, but we'd have to accept it, and we'd have to try to understand it better. Is that actually there can be a separation of mind and consciousness from the brain at the end of life or at any other time? That actually, mind and consciousness may not only be simply be a product of brain activity; it may be a separate scientific entity that we haven't yet discovered.
 
 [01:46:40] Art Bell:  
-I've got a fast blast here. That's a little computer. People can talk to me by computer while the show's going on, and they're reminding me that there was a very old study that I'd love to have you comment on. I wish I had the. I think it was might have been Reuters News or AP. Now one of the big wire services reported on a this doctor who, in the eighteen hundreds, Doctor Parnia, actually measured people's weight at the moment of death.
+I've got a fast blast here. That's a little computer. People can talk to me by computer while the show's going on, and they're reminding me that there was a very old study that I'd love to have you comment on. I wish I had the. I think it was might have been Reuters News or AP. Now one of the big wire services reported on a - this doctor who in the eighteen hundreds (Doctor Parnia) actually measured people's weight at the moment of death.
 
 [01:47:09] Sam Parnia:  
 Yes.
