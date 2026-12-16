@@ -1030,7 +1030,7 @@ Well, this is the hundredth monkey story. It's often called. It's a story that i
 Yes.
 
 [02:02:37] Rupert Sheldrake:  
-But although it's a good story, it's not particularly accurate. It's one of those things that's improved in the telling. What really happened was something a bit like that, but the story was embellished by Lyall Watson in his book Lifetide, and he made it clear he was actually improving the story. He said, " Let us imagine that on a particular day, an extra monkey, let us say the hundredth one, starts washing these sweet potatoes. Then suddenly, they're all doing it everywhere. Well, there was evidence that monkeys picked it up on other islands, but it wasn't. Nobody ever documented this critical mass phenomenon. That was something Lyall Watson made up, and in the retellings of the story, the details have got more and more embellished.
+But although it's a good story, it's not particularly accurate. It's one of those things that's improved in the telling. What really happened was something a bit like that, but the story was embellished by Lyall Watson in his book Lifetide, and he made it clear he was actually improving the story. He said, "Let us imagine that on a particular day, an extra monkey, let us say the hundredth one, starts washing these sweet potatoes. Then suddenly, they're all doing it everywhere." Well, there was evidence that monkeys picked it up on other islands, but it wasn't. Nobody ever documented this critical mass phenomenon. That was something Lyall Watson made up, and in the retellings of the story, the details have got more and more embellished.
 
 [02:03:29] Art Bell:  
 But there was a nugget of truth to it.
