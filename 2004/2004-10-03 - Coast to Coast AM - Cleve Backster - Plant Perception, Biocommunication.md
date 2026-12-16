@@ -113,10 +113,10 @@ Yeah,
 If you take that those lines and overlap them, you get a pattern, and it's a
 
 [00:19:40] Art Bell:  
-So okay. So you think then that this it is the
+So okay. So you think then that this…
 
 [00:19:43] Caller 2 (John):  
-Flower of Life.
+It is the Flower of Life.
 
 [00:19:45] Art Bell:  
 I got it. So you think he's put the secret code on the cover of the book.
@@ -917,7 +917,7 @@ Yes, protectors.
 Yes, sir. Well, they just you know they don't go to the trouble to try to explain anything. In fact, they don't go to the trouble to look for themselves to see something that's going on.
 
 [01:04:20] Art Bell:  
-Hold it on. Hold it on that note. We'll be right back. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
+Hold it on that note. We'll be right back. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:05:59] Ross Mitchell:  
 Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
