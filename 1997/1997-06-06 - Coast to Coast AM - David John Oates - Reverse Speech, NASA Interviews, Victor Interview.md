@@ -1226,7 +1226,13 @@ They warned you first. Get me to get McAdnall. They warned you first. Get me to 
 I hear it, but not as clearly.
 
 [01:55:46] David John Oates:  
-Right, okay. I'll just do it one more time. See a surf yonder way, Earth, then it, no, no, no, this. And the third, the odd way, that's so it gets into metaphors, but it's the old attitude, the old approach. You know, they warned you first. I don't know who the they is, but we've got the gun now. You know, this is American much, and wasn't the way I see it, and let's do things the way that we've always done it before. And I think they are very afraid about what on up in Mars, as the next reversal, and you can, and this whole thing just painting a picture and a plot that gets thicker and thicker as the tape went on. It's like unraveling a mystery tale. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. Personally, I've never been convinced with this. Isaac, and backwards, there's two reversals here. First one says these ships are on it, but nobody's getting answered. You shift to on the conversation yet? You shift to on the conversation yet? You hear that one, okay?
+Right, okay. I'll just do it one more time. See a surf yonder way, Earth, then it, no, no, no, this. And the third, the odd way, that's so it gets into metaphors, but it's the old attitude, the old approach. You know, they warned you first. I don't know who the they is, but we've got the gun now. You know, this is American much, and wasn't the way I see it, and let's do things the way that we've always done it before. And I think they are very afraid about what on up in Mars, as the next reversal, and you can, and this whole thing just painting a picture and a plot that gets thicker and thicker as the tape went on. It's like unraveling a mystery tale.
+
+[01:56:32] Ray Villard (recording):  
+And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. Personally, I've never been convinced with this.
+
+[01:56:45] David John Oates:  
+Isaac, and backwards, there's two reversals here. First one says these ships are on it, but nobody's getting answered. You shift to on the conversation yet? You shift to on the conversation yet? You hear that one, okay?
 
 [01:57:00] Art Bell:  
 Yeah,
