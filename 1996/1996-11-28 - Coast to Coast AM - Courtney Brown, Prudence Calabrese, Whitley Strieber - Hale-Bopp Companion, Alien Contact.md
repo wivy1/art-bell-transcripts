@@ -1310,7 +1310,7 @@ Absolutely.
 Okay, then the question then is begged: Why are you coming forward? You can only answer for yourself. I know, but why are you coming forward now? If those are the consequences.
 
 [01:50:33] Prudence Calabrese:  
-I don't think that those need to be the consequences. I think that the government really doesn't understand the the stamina and the and the courage of its own people. I I believe that the beings operating this object are not hostile, and that they're coming to to bring something to us that we need, and that, and sure. There, when whenever there is a big event or an announcement, there will be chaos. But I believe that that after the initial shock, that people will come to accept it. I mean, people have had to accept all sorts of things throughout human history, and I believe that this will really be no different. That there will be an initial shock, but then people will bounce back.
+I don't think that those need to be the consequences. I think that the government really doesn't understand the the stamina and the and the courage of its own people. I I believe that the beings operating this object are not hostile, and that they're coming to to bring something to us that we need, and that, and sure. There, when whenever there isn't a big event or an announcement, there will be chaos. But I believe that that after the initial shock, that people will come to accept it. I mean, people have had to accept all sorts of things throughout human history, and I believe that this will really be no different. That there will be an initial shock, but then people will bounce back.
 
 [01:51:24] Art Bell:  
 All right. On balance, then, as far as you're concerned, more important to know than not know.
