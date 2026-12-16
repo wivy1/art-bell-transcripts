@@ -593,10 +593,10 @@ Yeah, okay.
 It shall I? Clever, clever, right?
 
 [00:46:02] David John Oates:  
-Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying. Right. Wasn't that always raises warning bells in my mind when I see that type of thing? Don't you? So then we moved on to the next reversal, and here's the forward dialogue. Here, she had said, " Okay, that
+Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying. Right. Wasn't that always raises warning bells in my mind when I see that type of thing? Don't you? So then we moved on to the next reversal, and here's the forward dialogue here.
 
-[00:46:30] Kent:  
-The courier would bring them by," and so then I didn't have much to do until Federal Express got there.
+[00:46:30] Kent (recording):  
+She had said, "Okay, that the courier would bring them by," and so then I didn't have much to do until Federal Express got there.
 
 [00:46:38] David John Oates:  
 So he was just talking about the courier, which he was going to bring her him more cylinders for the photos. Right. I mean, a reversal here that says they were smart. They were smart. Okay.
