@@ -684,7 +684,7 @@ And that's about how I've come to understand this.
 I'm with you,
 
 [01:13:14] Richard Kieninger:  
-And that's about the same way that most of the people who have said, "Well, if this is a life raft, no, and the civilization is going to sink, maybe I should invest some interest in this sort of thing," right? But I would say that maybe we just have a lot of fun together and enjoy one another. We have certainly a lot of things that we can talk about and understand rather than people looking at us as cans. No, within the group.
+And that's about the same way that most of the people who have said, "Well, if this is a life raft, no, and the civilization is going to sink, maybe I should invest some interest in this sort of thing," right? But I would say that maybe we just have a lot of fun together and enjoy one another. We have certainly a lot of things that we can talk about and understand rather than people looking at us askance within the group.
 
 [01:13:47] Art Bell:  
 How big is the group? How many people are involved?
