@@ -1348,7 +1348,7 @@ Dobro dlya.
 Well, Paul. Yes, I'm Russian descent, all Russian dissident. I see. Paul, I would like to ask you a question about appearance of UFO during the Chernobyl incident. If you know anything about, can you elaborate?
 
 [02:07:14] Paul Stonehill:  
-A whole chapter in my book. Absolutely. Based on Mr. Khrachatvili information and some other ones. Ah. The rumor has not the rumor, but the report has it that actually UFO helped subside the explosion and
+A whole chapter in my book. Absolutely. Based on Mr. Kratokhvil information and some other ones. Ah. The rumor has not the rumor, but the report has it that actually UFO helped subside the explosion and
 
 [02:07:30] Caller 3 (Misha):  
 That's exactly what I heard. Yeah, absolutely. Not only subsided, but it's reduced the radiation by I think like a thousand times.
