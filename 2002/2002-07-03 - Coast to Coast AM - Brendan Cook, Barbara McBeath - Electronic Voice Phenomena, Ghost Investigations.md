@@ -560,7 +560,7 @@ It is out there. That's the trouble. It is out there. Whatever the heck it is, i
 As we we have people contact us, you know, they went out and tried it, and they're shocked that they've gotten, you know, recorded a voice at the location that they went.
 
 [00:50:42] Art Bell:  
-I've been receiving some emails from people who say, " Look, I took a digital recorder out, and I've got EVP, and I've got really high quality EVP. So don't even bother asking that question tonight. So I won't. I'm getting emails from people who say that the digital recorders, the mini CDs, those kinds of things-they're all recording EVPs out there.
+I've been receiving some emails from people who say, " Look, I took a digital recorder out, and I've got EVP, and I've got really high quality EVP. So don't even bother asking that question tonight." So I won't. I'm getting emails from people who say that the digital recorders, the mini CDs, those kinds of things-they're all recording EVPs out there.
 
 [00:51:03] Barbara McBeath:  
 And we've had people tell us, you know, we know that EVP can be recorded on the digital recorder. We haven't ourselves had luck with them too much, and so we prefer. Our preference is the magnetic magnetic tape.
@@ -806,7 +806,7 @@ No, he's here.
 He's there. Okay. Yeah. Well, I'm with him. Cook me and scatter me. All right. So a child and an old lady, and now what?
 
 [01:02:06] Brendan Cook:  
-All right. Well, this one was also recorded by GIS member Jenny, and in this clip you hear her say, " Let me live in there. It's warm in there. And directly after that, you hear a voice. It sounds like " End of my life."
+All right. Well, this one was also recorded by GIS member Jenny, and in this clip you hear her say, " Let me live in there. It's warm in there." And directly after that, you hear a voice. It sounds like " End of my life."
 
 [01:02:24] Art Bell:  
 Now it's Jenny saying, " Let me live in here."
@@ -1169,7 +1169,7 @@ Well, quite a few of them, actually. Very rarely do we actually record a voice w
 All right, onward, number eight.
 
 [01:19:12] Barbara McBeath:  
-This next voice was recorded by Barry. We had been invited to a friend's relatives' home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, " I tried to get up.
+This next voice was recorded by Barry. We had been invited to a friend's relatives' home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, "I tried to get up."
 
 [01:20:03] Art Bell:  
 I tried to get up, and was there anything that prompted it? Was it interactive, or you don't think so?
