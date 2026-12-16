@@ -511,7 +511,7 @@ Damn your lust. Never see lovers. That's right. Now let's do another one on the 
 [00:32:12] Art Bell:  
 Okay. One because
 
-[00:32:15] Unknown Speaker 3:  
+[00:32:15] Unknown Speaker 3 (recording):  
 Because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
 
 [00:32:21] David John Oates:  
