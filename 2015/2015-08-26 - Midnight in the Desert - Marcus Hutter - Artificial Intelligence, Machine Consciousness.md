@@ -677,7 +677,7 @@ Of course, yes.
 No, I don't think so. It's, I mean, we understand the processes quite well, which are running around, and I don't think there's anything even remotely there which could be regarded as intelligent on a human level.
 
 [01:17:57] Art Bell:  
-That we know of. I mean, science is frequently surprised. No.
+That we know of. I mean, science is frequently surprised, no?
 
 [01:18:02] Marcus Hutter:  
 Yeah, yeah, but I mean, it's not that we don't know what is behind the moon, or that we look at submicroscopic particles. I mean, we have designed the internet. There are IT experts who know pretty well which processes are running there. I mean, not each individual process, but you know, on average, you know, packets which are running around. And at least I have no evidence that there is some superintelligence already in the internet which is hiding from us and not telling us that it is superintelligent. It's like so. What's the best proof that superintelligent aliens exist? Is that they have not contacted us.
