@@ -1974,10 +1974,10 @@ Have you heard that?
 I've heard. I've heard of it. Yeah.
 
 [02:14:43] Caller 20:  
-Well, you should listen to it again because it predicts you. It's about a lone broadcaster working out of the desert who is operating his studio by himself, trying to turn the world on to the reality of paranormal phenomena, including UFOs, native wisdom and
+Well, you should listen to it again because it predicts you. It's about a lone broadcaster working out of the desert who is operating his studio by himself, trying to turn the world on to the reality of paranormal phenomena, including UFOs, native wisdom.
 
 [02:15:00] Art Bell:  
-What year was this?
+And what year was this?
 
 [02:15:02] Caller 20:  
 1974\. And there's a Uri Geller type character, and and it ends.
