@@ -1832,4 +1832,16 @@ All right, doctor. It sure has been a pleasure having you on the air.
 No, it's been great.
 
 [02:52:21] Art Bell:  
-You always it never fails to really get me going. And we will of course have you back again. Your new book, Aliens Above, Ghosts Below, Explorations of the Unknown on the internet, folks. Doctor, thank you so very much. Thank you, it's been a pleasure. Good night. Good night. Well, that's it for tonight, folks. Tomorrow night, Doctor Michio Kaku. I'm Art Bell from the high, chilly desert. Good night.
+You always it never fails to really get me going. And we will of course have you back again. Your new book, Aliens Above, Ghosts Below, Explorations of the Unknown on the internet, folks. Doctor, thank you so very much.
+
+[02:52:34] Barry Taff:  
+Thank you, it's been a pleasure.
+
+[02:52:36] Art Bell:  
+Good night.
+
+[02:52:36] Barry Taff:  
+Good night.
+
+[02:52:37] Art Bell:  
+Well, that's it for tonight, folks. Tomorrow night, Doctor Michio Kaku. I'm Art Bell from the high, chilly desert. Good night.
