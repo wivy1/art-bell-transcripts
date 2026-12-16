@@ -884,10 +884,10 @@ New country, yeah. I was going to ask you about new country, but before I get to
 I've been there. I've been. I've never. I'm never fear. I was never afraid of being without money. I knew that I had. I guess it's called having confidence in yourself. I knew I was going to come up with some way of earning a lot of money.
 
 [01:39:54] Art Bell:  
-Uh huh. You always knew that. Yeah, there
+Uh huh. You always knew that.
 
 [01:39:58] Merle Haggard:  
-Was no doubt in my mind. I had to make a lot of money, you know, in some way, because I was going to need a lot. In order to do the things I wanted to do, I had things mapped out, and I've done those things and went far beyond them. Beyond them, and I saw in a book today we were looking at a thing I'm very proud of. I'm the number four most biggest selling country artist of all time.
+Yeah, there was no doubt in my mind. I had to make a lot of money, you know, in some way, because I was going to need a lot. In order to do the things I wanted to do, I had things mapped out, and I've done those things and went far beyond them. Beyond them, and I saw in a book today we were looking at a thing I'm very proud of. I'm the number four most biggest selling country artist of all time.
 
 [01:40:31] Art Bell:  
 Of all time, number really.
