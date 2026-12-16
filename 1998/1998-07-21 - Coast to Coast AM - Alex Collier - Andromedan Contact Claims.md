@@ -1729,8 +1729,11 @@ All right, you bet. Thank you very much for the call and take care. West of the 
 [02:22:43] Caller 8 (Debbie):  
 Hi, Art. Hi, Alex. How are you?
 
-[02:22:45] Art Bell:  
-I'm fine. Hi.
+[02:22:45] Alex Collier:  
+I'm fine.
+
+[02:22:46] Art Bell:  
+Hi.
 
 [02:22:46] Caller 8 (Debbie):  
 Thank you. This is Debbie. I'm calling from Puyallup, Washington.
