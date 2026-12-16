@@ -781,8 +781,11 @@ So this one, and I'm not sure if we included context with this or not, because a
 [00:40:50] Art Bell:  
 Okay. I haven't previewed any of these folks, so we get what we get.
 
+[00:40:57] Barbara McBeath (recording):  
+But he was by himself when he got that voice. He wasn't in that room.
+
 [00:40:57] EVP recording:  
-But he was by himself when he got that voice. He wasn't in that room. Oh. Why can't they shut up?
+Oh. Why can't they shut up?
 
 [00:41:07] Art Bell:  
 Oh man. Okay, so that one on all kinds of levels.
@@ -799,14 +802,17 @@ Yes, a little bit,
 [00:42:00] Art Bell:  
 A little bit. Let's listen.
 
-[00:42:03] EVP recording:  
+[00:42:03] Barbara McBeath (recording):  
 But he was by himself when he got that voice.
 
 [00:42:05] Art Bell:  
 That's Barbara.
 
+[00:42:09] Barbara McBeath (recording):  
+He wasn't in that room.
+
 [00:42:09] EVP recording:  
-He wasn't in that room. Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
+Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [00:42:23] Art Bell:  
 Yeah, I think that's a young person.
@@ -850,8 +856,11 @@ And to be able to hear something that even sounds like a whisper in that four ho
 [00:43:47] Art Bell:  
 All right, we're going to take a brief break. So you two hold it right where you are. Well, no, we've got time to just do this one more time.
 
+[00:43:57] Barbara McBeath (recording):  
+But he was by himself when he got that voice. He wasn't in that room.
+
 [00:43:57] EVP recording:  
-But he was by himself when he got that voice. He wasn't in that room. Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
+Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [00:44:18] Art Bell:  
 They were talking about you. That's what I think. I know you don't want to think that, right?
