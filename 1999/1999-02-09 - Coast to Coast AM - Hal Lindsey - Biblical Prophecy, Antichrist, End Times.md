@@ -989,10 +989,10 @@ That's true. That's absolutely true.
 I don't know what's going to happen, but you know, and using my computer, I know that if you get a small virus from somewhere, that computer can become a multiplying piece of junk.
 
 [01:07:54] Art Bell:  
-Well, that's right. It can take the whole thing.
+Well, that's right.
 
 [01:07:55] Hal Lindsey:  
-Multiplying false information, or it'll just break down.
+It can take the whole thing and start multiplying false information, or it'll just break down.
 
 [01:07:59] Art Bell:  
 One last question before I go to the lines. They're all lined up here to talk to you, and it is near-death experiences. We talk about a lot about that on this program, and we have talked with a lot of people. Tomorrow night is a prime example with Dannion Brinkley of somebody who was struck by lightning. His body caught on fire. His vital signs all went away for 20 minutes. He was dead, in every way we understand death, and he came back. Such things happen. He came back with stories about where he was when he was gone. Very specific stories.
