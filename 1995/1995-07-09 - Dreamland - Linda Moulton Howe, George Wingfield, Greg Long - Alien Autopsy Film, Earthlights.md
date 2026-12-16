@@ -271,7 +271,7 @@ He was a pilot. He was a private businessman that did his business by air. He wa
 Now bear in mind, everybody, this is 1947, right?
 
 [00:36:16] Greg Long:  
-Yeah, that's right. This predates the Roswell events by several weeks. But this area of the country, the Pacific Northwest, is very interesting because not only of Kenneth Arnold's sighting, but because of a tremendous wave of sightings that occurred during that time period over the next four to six weeks. Hundreds and hundreds of sightings occurred up in this area and were documented very carefully by Ted Bloecher in a book called the UFO Report of 1947, but at the foothills of the Cascades there is the Yakima Indian Reservation. It's over a million acres of land which are held by the Yakimas and the Quapaw and some other Indian tribes since the Indian Wars of the 1840s.
+Yeah, that's right. This predates the Roswell events by several weeks. But this area of the country, the Pacific Northwest, is very interesting because not only of Kenneth Arnold's sighting, but because of a tremendous wave of sightings that occurred during that time period over the next four to six weeks. Hundreds and hundreds of sightings occurred up in this area and were documented very carefully by Ted Bloecher in a book called the UFO Report of 1947, but at the foothills of the Cascades there is the Yakima Indian Reservation. It's over a million acres of land which are held by the Yakimas and the Klickitats and some other Indian tribes since the Indian Wars of the 1840s.
 
 And I had moved to the Tri-Cities in Eastern Washington and read a newspaper report in 1978 about sightings that had been going on up there, and there were objects that were being photographed by the local fire control officer, Bill Vogel. And I decided that this was an opportunity to really dig into something that was close to home. It was in my own backyard.
 
@@ -484,7 +484,7 @@ Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot
 You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear? I think it was two weeks ago. She had the sound of something that sounded horrible. I mean, it raised the hair on the back of your neck. We're gonna we're gonna hear it again next week, and it it was-it certainly could have been like the creature you just described. It sounded awful.
 
 [01:02:19] Greg Long:  
-No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Sonoma, Washington. Sonoma has historically been a very active area for for Bigfoot.
+No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Snohomish, Washington. Snohomish has historically been a very active area for for Bigfoot.
 
 But the answer to your caller's question about whether Bigfoot is or whether we are what a successful genetic experiment-I guess you might say-sure, I really don't know how to answer that. Grover Krantz is someone you might want to invite here on your show. He's been studying Bigfoot for 20 years. He is an anthropologist at Washington State University.
 
