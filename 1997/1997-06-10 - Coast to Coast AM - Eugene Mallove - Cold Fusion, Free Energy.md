@@ -1904,109 +1904,109 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 [02:53:24] Art Bell:  
 To the phones west of the Rockies, you're high.
 
-[02:53:26] Caller 22:  
+[02:53:26] Caller 22 (Morris the Cat):  
 Hey, how's it going, sir?
 
 [02:53:29] Art Bell:  
 It's going, sir. Turn it off, actually, all the way off.
 
-[02:53:33] Caller 22:  
+[02:53:33] Caller 22 (Morris the Cat):  
 What?
 
 [02:53:33] Art Bell:  
 All the way off, actually.
 
-[02:53:34] Caller 22:  
+[02:53:34] Caller 22 (Morris the Cat):  
 It's off. It's off. It's off. It was just a little bit out of reach.
 
 [02:53:38] Art Bell:  
 Okay, go right ahead, sir.
 
-[02:53:40] Caller 22:  
+[02:53:40] Caller 22 (Morris the Cat):  
 Okay, do you realize this year, following the movie 2001, how nine thousand is supposed to be built or next year ninety eight?
 
 [02:53:47] Art Bell:  
 No, I didn't know that.
 
-[02:53:48] Caller 22:  
-Yeah. Just sorry. Hey, I got a question for you. Oh gosh, I lost my train of thought. Oh, I hate when it happens. Okay, no, I'm back. Have you done the experiment with the? Oh, this is a more calling from Seattle, Washington on KOMO 1000.
+[02:53:48] Caller 22 (Morris the Cat):  
+Yeah. Just sorry. Hey, I got a question for you. Oh gosh, I lost my train of thought. Oh, I hate when it happens. Okay, no, I'm back. Have you done the experiment with the? Oh, this is Morris the Cat calling from Seattle, Washington on KOMO 1000.
 
 [02:54:04] Art Bell:  
 Have I done what?
 
-[02:54:06] Caller 22:  
-Calling on KOMO 1000, [unclear]. That's my name.
+[02:54:06] Caller 22 (Morris the Cat):  
+Calling on KOMO 1000, Morris the Cat. That's my name.
 
 [02:54:10] Art Bell:  
 I don't. I don't know what you're talking about, sir.
 
-[02:54:12] Caller 22:  
+[02:54:12] Caller 22 (Morris the Cat):  
 No. the experiment you proposed, where you had everyone think on the UFO.
 
 [02:54:17] Art Bell:  
 Oh no, no, we have not done that yet. Have not done that. And I guarantee you, we are going to do it.
 
-[02:54:22] Caller 22:  
+[02:54:22] Caller 22 (Morris the Cat):  
 Okay. Well, I want to propose you an interesting thought. Now, I'm an individual who does not believe in aliens.
 
 [02:54:31] Art Bell:  
 That's cool.
 
-[02:54:31] Caller 22:  
+[02:54:31] Caller 22 (Morris the Cat):  
 But the next time you do that, I want to propose. I don't.
 
 [02:54:34] Art Bell:  
 You know, I don't believe in them either.
 
-[02:54:35] Caller 22:  
+[02:54:35] Caller 22 (Morris the Cat):  
 Ah. Oh really? Yeah. You do believe in it. You do believe in it. Yeah.
 
 [02:54:40] Art Bell:  
 Why? I don't. I don't believe in them. I mean, that indicates faith, and I don't make a leap of faith.
 
-[02:54:44] Caller 22:  
+[02:54:44] Caller 22 (Morris the Cat):  
 Faith,
 
 [02:54:45] Art Bell:  
 You know, until I see one, touch one, shake hands with one, say, you know, how's Andromeda or wherever you're from? Right. No, I don't believe in one. I am interested, and I suggest to you that it's more probable than not that they do exist.
 
-[02:55:01] Caller 22:  
+[02:55:01] Caller 22 (Morris the Cat):  
 Right.
 
 [02:55:02] Art Bell:  
 But be careful about those words.
 
-[02:55:04] Caller 22:  
+[02:55:04] Caller 22 (Morris the Cat):  
 I know, but for myself, I've got to see it to believe it. I follow that old train of thought.
 
 [02:55:10] Art Bell:  
 Well, we agree then.
 
-[02:55:11] Caller 22:  
+[02:55:11] Caller 22 (Morris the Cat):  
 All right, but whenever you do decide to do that, I want to propose an experiment, an actual alien abduction by me.
 
 [02:55:26] Art Bell:  
 You want to be abducted?
 
-[02:55:28] Caller 22:  
+[02:55:28] Caller 22 (Morris the Cat):  
 Yeah, just for sure. Because I don't.
 
 [02:55:30] Art Bell:  
 Go to such trouble? I mean, why not just have them come down and hover over the space needle for a while? Wouldn't that be cool?
 
-[02:55:35] Caller 22:  
+[02:55:35] Caller 22 (Morris the Cat):  
 Ah, no. Because following every movie, every book that we supposedly had, when they come down, there's always someone that provokes them, pisses them off, shoots them, kills them, or as Independence Day. Right.
 
 [02:55:48] Art Bell:  
 Well, why would you assume it would be any different? I've already had calls from people who said, "I saw a saucer, and I shot at it."
 
-[02:55:55] Caller 22:  
+[02:55:55] Caller 22 (Morris the Cat):  
 Right. Ah, I say it's too far from it. I mean, even if they were to shoot at it,
 
 [02:56:02] Art Bell:  
 Yes.
 
-[02:56:03] Caller 22:  
+[02:56:03] Caller 22 (Morris the Cat):  
 You know, that'd be like shooting a spitball at a missile.
 
 [02:56:08] Art Bell:  
