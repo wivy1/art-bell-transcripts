@@ -464,10 +464,10 @@ At five thirty this afternoon. Detectives with the Los Angeles Police Department
 LA Police Chief Bernard Parks. Also arrested was Blake's bodyguard, but police say that Blake was the triggerman in the murder. Bakley was gunned down nearly a year ago. In the Ray Lewis civil assault case, an all-female jury has acquitted the football star, the Baltimore Ravens star linebacker, accused by two women of assaulting them in 1999. And the plaintiffs have been ordered to pay Lewis five thousand dollars each for malicious prosecution. Family members who lost loved ones on United Flight 93 have heard the chilling tape of the cockpit voice recorder. Some, however, chose not to listen after being warned by the FBI the tape was very graphic. This is USA Radio News.
 
 [00:57:59] Jason Walker:  
-Health officials warning of the possible dangers of the abortion drug known as RU-486. We have more on that story from USA's John Decker. The
+Health officials warning of the possible dangers of the abortion drug known as RU-486. We have more on that story from USA's Jon Decker. The
 
-[00:58:07] John Decker:  
-FDA said it was unknown whether there is a causal relationship between a series of health problems and the use of the abortion pill known as mifepristone or misoprostol. The FDA said three women giving the abortion pill had ectopic pregnancies that ruptured, and one of the women died. Ectopic pregnancies are ones that develop outside the womb, often in the fallopian tubes. The FDA is advising doctors not to give the abortion pill to terminate ectopic pregnancies because it is not effective. The FDA also says it will continue to monitor the safety of the pill, which it approved in September 2000 over objections from pro-life groups. John Decker, USA Radio News, Washington.
+[00:58:07] Jon Decker:  
+FDA said it was unknown whether there is a causal relationship between a series of health problems and the use of the abortion pill known as mifepristone or misoprostol. The FDA said three women giving the abortion pill had ectopic pregnancies that ruptured, and one of the women died. Ectopic pregnancies are ones that develop outside the womb, often in the fallopian tubes. The FDA is advising doctors not to give the abortion pill to terminate ectopic pregnancies because it is not effective. The FDA also says it will continue to monitor the safety of the pill, which it approved in September 2000 over objections from pro-life groups. Jon Decker, USA Radio News, Washington.
 
 [00:58:46] Jason Walker:  
 On Wall Street Thursday, the Dow lost 15 points. The Nasdaq was down eight. Jason Walker with news on the USA Radio Network.
@@ -1697,10 +1697,10 @@ Men were picked up on the orders of a leading anti-terrorism judge. They're susp
 Authorities say it was not an act of terrorism. Instead, simply an accident. Small plane slamming into a skyscraper in Milan, Italy. At least three people were killed. Israeli troops have now completed the withdrawal of Jenin, but they've now encircled that West Bank city to prevent Palestinians from leaving. Palestinian officials, meanwhile, claim that Israeli soldiers massacred hundreds of civilians. Israel denies the charge. This is USA Radio News.
 
 [02:57:59] Jason Walker:  
-House has voted to keep President Bush's tax cuts from disappearing after 2010. More on that story from USA's John Decker.
+House has voted to keep President Bush's tax cuts from disappearing after 2010. More on that story from USA's Jon Decker.
 
-[02:58:06] John Decker:  
-Republicans prevailed in the House on a largely party-line vote of 229 to 198. Senate Majority Leader Tom Daschle has said he will not bring the vote up for a vote in his chamber. Nevertheless, Republicans say they will work to increase pressure on Senate Democrats, especially the 12 who voted for the tax cut last year. House Republicans say they will probably stage votes on making individual parts of the tax cut permanent. John Decker, USA Radio News, Washington.
+[02:58:06] Jon Decker:  
+Republicans prevailed in the House on a largely party-line vote of 229 to 198. Senate Majority Leader Tom Daschle has said he will not bring the vote up for a vote in his chamber. Nevertheless, Republicans say they will work to increase pressure on Senate Democrats, especially the 12 who voted for the tax cut last year. House Republicans say they will probably stage votes on making individual parts of the tax cut permanent. Jon Decker, USA Radio News, Washington.
 
 [02:58:33] Jason Walker:  
 A setback for the Bush administration's energy plan. The Senate rejecting the White House proposal to drill oil in an Arctic wildlife refuge in Alaska. On Wall Street Thursday, another day of losses, but not quite as bad. The Dow was down 15 points in heavy trading. The Nasdaq fell eight points. Jason Walker with news on the USA Radio Network.
