@@ -2588,19 +2588,19 @@ N a v y. Right.
 [03:11:07] Art Bell:  
 And a. The. Why? All right. Hold on. Okay. We're. I'm going to try this.
 
-[03:11:13] Unknown Speaker 21:  
+[03:11:13] Unknown Speaker 21 (recording):  
 Thank you Company, and welcome to a whole new way of shopping for your family. Is
 
 [03:11:18] Art Bell:  
 That the one, Richard? Yep. Are you recording?
 
-[03:11:21] Unknown Speaker 21:  
+[03:11:21] Unknown Speaker 21 (recording):  
 Short sleeved plaid shirts for men are the item of the week. Just sixteen fifty, regularly nineteen fifty. Limited to supply on hand through March twentieth.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 22:  
+[03:11:31] Unknown Speaker 22 (recording):  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:35] Art Bell:  
