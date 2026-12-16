@@ -1409,11 +1409,8 @@ And who was it that laid Vince Foster out with no blood?
 [01:54:24] Art Bell:  
 You know it's almost tiresome, sir, and nobody wants to see another presidency falter and fail. You know as Nixon did. Nobody nobody wants that for America. Nobody in the right mind could want that.
 
-[01:54:39] Caller 14:  
-And I know this is Clay. The
-
-[01:54:41] Art Bell:  
-I know this is going to be seen as Art Bell or Chris Ruddy or both, you know, going after Clinton with an agenda. But damn it, that is not what this is about.
+[01:54:39] Art Bell:  
+And I know this is going to be seen as Art Bell or Chris Ruddy or both, you know, going after Clinton with an agenda. But damn it, that is not what this is about.
 
 [01:54:52] Caller 14:  
 No, it's not about that at all. I understand it's not about that at all. But but we, you know, we as unpleasant and as distasteful as it is, if it is something that needs to be dealt with, it is something that needs to be dealt with.
