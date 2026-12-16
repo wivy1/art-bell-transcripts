@@ -19,7 +19,7 @@ Oh, Art, it's wonderful to hear that you're feeling better and that we have exci
 Okay.
 
 [00:08:38] Linda Moulton Howe:  
-And she is author of an excellent book called Crop Circles: The Greatest Mystery of Modern Times. It is featured in the bookstore at my website, `www.earthfiles.com`. It is a beautiful book, and also her beautiful new 2002 crop circle calendar is now available, and for more information about that, you can visit `earthfiles.com`. And the top story in my Real X Files section is about this Milk Hill formation, and my interviews with Lucy Pringle, with a German surveyor, and with a United States land surveyor who will make some comments from his professional point of view about this amazing formation. All right, was last half of the program.
+And she is author of an excellent book called Crop Circles: The Greatest Mystery of Modern Times. It is featured in the bookstore at my website, `www.earthfiles.com`. It is a beautiful book, and also her beautiful new 2002 crop circle calendar is now available, and for more information about that, you can visit `earthfiles.com`. And the top story in my Real X Files section is about this Milk Hill formation, and my interviews with Lucy Pringle, with a German surveyor, and with a United States land surveyor who will make some comments from his professional point of view about this amazing formation in the second half of the program.
 
 [00:09:32] Art Bell:  
 It was like last Tuesday, right? That it formed.
@@ -43,7 +43,19 @@ Now, well, there was a lot of discrepancies about the discovery in the beginning
 Hi, Lucy.
 
 [00:11:43] Lucy Pringle:  
-Hello. Good. Good morning, all. It's quarter past six in Hampshire, in England. Quarter past six in the morning at the moment. I'm delighted to hear that you're feeling so much better on those anti-inflammatories. Long may it continue and get better and better. Thank you. And Linda, good morning to you. Hi. Yes, my first impression when I actually went in on the ground, I went in with a friend, Denni Clarke, who also comes over. She comes over from America every year as a researcher, and she's been into many many crop circles just as I have. And we made our way up all the way up the Wansdyke, which is a very very steep slope, and it's quite a rutted road. And you get as far as you can, and you have to park your car, and then it's really quite a trek. You can't see anything at this point because it's the crop formation lies right at the top of a plateau, as Linda was saying. In fact, it is the highest point in the whole of Wiltshire, and then you get out of your car and you have really quite a trek along, and you suddenly find yourself going into this field, and as you go in, you look around you, and everywhere you see is just nothing but circles, and it is the most extraordinary feeling. I've never quite experienced anything like it, and we made our way in, further in, examining the circles as we went, and we couldn't find the centre. Where on earth was the centre? And I'd flown over it before, so I had a very very good idea of the general layout and the geometry and the shape and everything, but for the life of me, I simply couldn't find the center.
+Hello. Good. Good morning, Art. It's quarter past six in Hampshire, in England. Quarter past six in the morning at the moment. I'm delighted to hear that you're feeling so much better on those anti-inflammatories. Long may it continue and get better and better.
+
+[00:12:01] Art Bell:  
+Thank you.
+
+[00:12:01] Lucy Pringle:  
+And Linda, good morning to you.
+
+[00:12:03] Linda Moulton Howe:  
+Hi.
+
+[00:12:03] Lucy Pringle:  
+Yes, my first impression when I actually went in on the ground, I went in with a friend, Denni Clarke, who also comes over. She comes over from America every year as a researcher, and she's been into many many crop circles just as I have. And we made our way up all the way up the Wansdyke, which is a very very steep slope, and it's quite a rutted road. And you get as far as you can, and you have to park your car, and then it's really quite a trek. You can't see anything at this point because it's the crop formation lies right at the top of a plateau, as Linda was saying. In fact, it is the highest point in the whole of Wiltshire, and then you get out of your car and you have really quite a trek along, and you suddenly find yourself going into this field, and as you go in, you look around you, and everywhere you see is just nothing but circles, and it is the most extraordinary feeling. I've never quite experienced anything like it, and we made our way in, further in, examining the circles as we went, and we couldn't find the centre. Where on earth was the centre? And I'd flown over it before, so I had a very very good idea of the general layout and the geometry and the shape and everything, but for the life of me, I simply couldn't find the center.
 
 [00:13:33] Art Bell:  
 People don't understand that from the air you go, oh, there's a center, but down on the ground in something this large, it's like a maze.
