@@ -916,10 +916,16 @@ Well, it's certainly better than I visited the aliens, and all I got was this lo
 Yeah, right. Well, the three, the three, in in in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that that that the building block of the universe, a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
-All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out? What do you want to plug? Yeah. What do you want
+All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
 
-[01:22:44] Whitley Strieber:  
-To plug? I'll tell you what I want to plug. I don't want to plug books. What I want to plug is the human future. I think we have an incredible future, and that the thing we need to do is whatever we can to get ready for it. Whatever that means to you, whether it's read my books or whoever's books or do whatever you feel you need to do, but to get ready for it because I think this lady's right. You're asleep.
+[01:22:41] Whitley Strieber:  
+What do I want to plug?
+
+[01:22:41] Art Bell:  
+Yeah. What do you want to plug?
+
+[01:22:42] Whitley Strieber:  
+I'll tell you what I want to plug. I don't want to plug books. What I want to plug is the human future. I think we have an incredible future, and that the thing we need to do is whatever we can to get ready for it. Whatever that means to you, whether it's read my books or whoever's books or do whatever you feel you need to do, but to get ready for it because I think this lady's right. You're asleep.
 
 [01:23:09] Art Bell:  
 I'll make you plug.
