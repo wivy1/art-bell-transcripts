@@ -395,7 +395,7 @@ Well, thank you, Art, and welcome back to you.
 And have somebody of your stature, and then I push up the other button here, and Budd Hopkins, I think. Budd, hey.
 
 [00:47:21] Budd Hopkins:  
-Hi there. How are you, then, Dave?
+Hi there. How are you, Art? And Dave.
 
 [00:47:24] Art Bell:  
 So here we are with two of the world's best people looking into abduction. So I've got gee, a million questions. Congratulations on your new book coming out called Sight Unseen, Budd.
