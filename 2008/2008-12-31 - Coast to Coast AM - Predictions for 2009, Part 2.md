@@ -2386,7 +2386,7 @@ You're okay too, Deb Deb. Thanks very much for the call.
 Thanks. Bye bye.
 
 [01:49:35] Art Bell:  
-It's prediction number eighty-four, and so we'll watch that one carefully. I suppose there are enough people who dislike Obama. They might try and set him up, but according to Deb, they get caught. There's another sort of a Watergate thing, and the American press rises to the occasion. And that would be something, wouldn't it, if she hit that prediction number eighty-four? And west of the Rockies, you're on the air. Good morning.
+It's prediction number eighty-four, and so we'll watch that one carefully. I suppose there are enough people who dislike Obama. They might try and set him up, but according to Deb Deb, they get caught. There's another sort of a Watergate thing, and the American press rises to the occasion. And that would be something, wouldn't it, if she hit that prediction number eighty-four? And west of the Rockies, you're on the air. Good morning.
 
 [01:50:00] Caller 41 (Renegade):  
 Yes, Art. How do you do? Merry- Happy New Year to you.
