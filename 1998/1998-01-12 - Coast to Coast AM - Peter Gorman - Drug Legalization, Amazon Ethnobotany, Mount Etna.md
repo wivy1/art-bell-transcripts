@@ -1781,7 +1781,13 @@ Oh no, not at all. I'm. I like football, but I'm not that big a football fan. Yo
 Okay, well, blame it on the coaches. That's well,
 
 [02:38:42] Caller 25 (Ralph):  
-No, you know. But anyway, I just thought I. I've never been listening to your show for a lot of months. Young coach, there. He's got a lot to learn. Well, yeah, you know, it's the way it goes. You know, next year's always another year. Yeah, I know. I know a friend of mine at work that I work with me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
+No, you know. But anyway, I just thought I. I've never been listening to your show for a lot of months.
+
+[02:38:48] Art Bell:  
+Young coach, there. He's got a lot to learn.
+
+[02:38:50] Caller 25 (Ralph):  
+Well, yeah, you know, it's the way it goes. You know, next year's always another year. Yeah, I know. I know a friend of mine at work that I work with me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
 
 [02:39:16] Art Bell:  
 Oh yes.
