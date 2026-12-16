@@ -935,10 +935,10 @@ That's a very legitimate concern, and one that SETI scientists are aware of. One
 Indeed,
 
 [01:45:39] Albert A. Harrison:  
-One can look for energy signatures of spaceships, and then of course, there's always been the idea of the supercivilizations that consume monstrous amounts of energy and can be detected. So that's a very valid point. It may be that radio does go on forever, but we need to expand the search, and we need to look closer to home. I think. What do you think?
+One can look for energy signatures of spaceships, and then of course, there's always been the idea of the supercivilizations that consume monstrous amounts of energy and can be detected. So that's a very valid point. It may be that radio does go on forever, but we need to expand the search, and we need to look closer to home, I think, for robot probes.
 
-[01:46:03] Art Bell:  
-Oh well, that's where I was going. What do you think of the concept of von Neumann probes? In other words, that a very advanced civilization might seed a moon or nearby planetary body with some sort of robotic device designed to sit there and just wait and wait and wait, like in the movie 2001, until this society that they had observed managed to go from point A to point B, and then it would suddenly come alive and notify the robotic owners of the presence of intelligent beings.
+[01:46:02] Art Bell:  
+What do you think? Oh well, that's where I was going. What do you think of the concept of von Neumann probes? In other words, that a very advanced civilization might seed a moon or nearby planetary body with some sort of robotic device designed to sit there and just wait and wait and wait, like in the movie 2001, until this society that they had observed managed to go from point A to point B, and then it would suddenly come alive and notify the robotic owners of the presence of intelligent beings.
 
 [01:46:40] Albert A. Harrison:  
 That could-that's certainly an interesting and plausible scenario. I think that with respect to probes in general, that because we have gotten so good at miniaturization and other kinds of things, that we're more willing now to recognize that other societies may have sent out huge numbers of very small probes, some of which could be in our solar system at present. And there's a little bit of controversy over this. Is this you know being too daring and forward, or is it acceptable? But my personal position is that I think? Yeah, we have to be open to the possibility of some kind of probes.
