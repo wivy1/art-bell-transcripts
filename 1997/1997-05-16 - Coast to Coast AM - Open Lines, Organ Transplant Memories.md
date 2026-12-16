@@ -906,7 +906,7 @@ Well, hopefully, this teenage boy is now not stuck inside this fifty-seven-year-
 Well, I don't know. She has his energy. That's a plus.
 
 [01:07:42] Art Bell:  
-Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's the case, I guess it's all right. I don't know. It it really goes to these very deep questions about the nature of who we are. But it is it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
+Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It it really goes to these very deep questions about the nature of who we are. But it is it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
 
 [01:08:07] Caller 13 (Stephen):  
 Oh,
