@@ -398,7 +398,7 @@ Most certainly do. Absolutely, strange and wonderful.
 All right. Well, thanks for giving the station a plug and have a good morning. You're welcome. Take care. All right. As a KNYE listener, that's 95.1 here in Pahrump. Wildcard line, you're on the air. Hello.
 
 [00:31:46] Caller 5 (Tim):  
-Yeah. Good evening, Art. It's your legit Tim from up here in Cold Lake, Alberta.
+Yeah. Good evening, Art. It's your Learjet Tim from up here in Cold Lake, Alberta.
 
 [00:31:50] Art Bell:  
 Yes, sir. What's up?
