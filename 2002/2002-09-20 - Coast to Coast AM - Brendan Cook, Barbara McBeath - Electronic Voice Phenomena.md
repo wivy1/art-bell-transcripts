@@ -395,7 +395,13 @@ Turn your radio off, please.
 Okay.
 
 [00:34:36] Art Bell:  
-We'll wait for that. Where are you? Hey Cod. Hey Cod. All right. Proceed.
+We'll wait for that. Where are you?
+
+[00:34:38] Caller 8:  
+Cape Cod.
+
+[00:34:39] Art Bell:  
+Cape Cod. All right. Proceed.
 
 [00:34:43] Caller 8:  
 I'd like to talk to Art about the.
