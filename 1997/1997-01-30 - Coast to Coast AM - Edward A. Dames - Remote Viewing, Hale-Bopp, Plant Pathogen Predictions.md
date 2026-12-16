@@ -2055,7 +2055,7 @@ Well, I feel as you do. My three quick questions. First one. You mentioned that 
 Not nowhere will be safe, but most of the most of the survivors appear to be in temperate North America and Europe.
 
 [02:41:36] Caller 16 (Mr. Roberts):  
-Okay, I'm connected with scientists all over the world, and Mr. Professor Murray Albertson. He was the co-founder of the Peace Corps, and there's a nonprofit organization, villages. He works with it. These people know me, and I know them. And we're preparing to help villages all over the world. I would like at some time to be able to speak you privately. I want to help, Dr. Courtney Brown. He knows me. Also, the third question-just food for thought-that the appropriate time, you might consider, because you said you can, in fact, give thoughts to leaders in bringing these leaders together with the proper thoughts in order to prepare.
+Okay, I'm connected with scientists all over the world, and Mr. Professor Maury Albertson. He was the co-founder of the Peace Corps, and there's a nonprofit organization, villages. He works with it. These people know me, and I know them. And we're preparing to help villages all over the world. I would like at some time to be able to speak you privately. I want to help, Dr. Courtney Brown. He knows me. Also, the third question-just food for thought-that the appropriate time, you might consider, because you said you can, in fact, give thoughts to leaders in bringing these leaders together with the proper thoughts in order to prepare.
 
 [02:42:22] Ed Dames:  
 Sir, I did not say that.
