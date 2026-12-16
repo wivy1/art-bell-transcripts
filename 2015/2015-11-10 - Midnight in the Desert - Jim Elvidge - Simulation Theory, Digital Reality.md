@@ -501,7 +501,7 @@ No.
 It's an amazing commercial. If you haven't seen it, we can't talk about it. Anyway, the horror guy is just shaking his head at the idiots not getting in the running car and going to hide behind the. You have to see the commercial to appreciate it. I can't.
 
 [01:14:10] Jim Elvidge:  
-I'm definitely going to have to.
+I'm definitely going to have to look at it.
 
 [01:14:11] Art Bell:  
 And I wonder if our maker, our programmer isn't sort of looking down at us, you know, shaking his head. I'm not as much of an optimist. Now we can go on the other side of things. It's looking more and more every day now, like we're back on a path to blowing ourselves to smithereens. How about that one?
