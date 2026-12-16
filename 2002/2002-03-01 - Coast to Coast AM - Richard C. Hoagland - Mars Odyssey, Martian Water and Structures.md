@@ -1696,13 +1696,13 @@ The March issue of After Dark is not for the faint of heart. If you're the least
 [01:54:05] LP Phillips:  
 USA Radio Network News. I'm LP Phillips. For now, the Space Shuttle Columbia will stay right where it is, roughly 400 miles straight up. A problem with the cooling system is not serious enough to bring the oldest shuttle back to Earth immediately, but it is cause for concern. Mission managers decided to keep the crew in orbit for at least one more day while they consider all the options. Shuttle Program Manager Ron Dittemore says the crew is not in any immediate danger.
 
-[01:54:30] Ron Dittemore:  
+[01:54:30] Ron Dittemore (recording):  
 Not in a condition where we have to come home early at this time. Our initial looks at the system show it to be stable, even with the degradation.
 
 [01:54:37] LP Phillips:  
 Shuttle managers will discuss the situation again Saturday afternoon. A jury in Houston has seen the first visual proof of Andrea Yates' mental illness-a videotape showing a gaunt Yates explaining why she drowned her five children-was played in court. The video shows Yates just three weeks after the murders. Her rail-thin body is motionless, except for the constant clenching of her jaws. Prosecutors want the death penalty. Her lawyers claim she was insane. President Bush is talking about retirement, not his, yours, namely pensions. In Iowa, the president proposes reforms in the pension laws, letting private citizens invest their own Social Security.
 
-[01:55:16] George W. Bush:  
+[01:55:16] George W. Bush (recording):  
 The best way to battle an economic slowdown is to give people your own money back, so you can spend it, and as you spend it encourages new products and jobs.
 
 [01:55:31] LP Phillips:  
