@@ -584,23 +584,23 @@ Foolish people. I never dreamed that I'd meet somebody like you. And I never
 [00:43:46] Unknown Speaker 3:  
 Dreamed that I. Be it
 
-[00:43:57] Unknown Speaker 4:  
+[00:43:57] Graeme Edge (Moody Blues recording):  
 Sight, sound, smell, or touch, the something inside that we need so much. The sight of a touch, or the scent of the sand, or the strength of an oak that roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing, to lie in a meadow and hear the grass sing, to have all these things in our memories, hold
 
-[00:44:33] Unknown Speaker 5:  
+[00:44:33] Graeme Edge (Moody Blues recording):  
 And they use them to
 
-[00:44:48] Unknown Speaker 2:  
+[00:44:48] Graeme Edge (Moody Blues recording):  
 Help us to find.
 
-[00:44:56] Unknown Speaker 6:  
+[00:44:56] Unknown Speaker 4:  
 Life, life as you saw. Take this place on this trip. Just call me. Park. Take a.
 
 [00:45:06] Ross Mitchell:  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is coast to coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
-It is coming up in a moment. Peter Ward. He is a professor of biology, a professor of Earth and Space Sciences, and adjunct professor of astronomy at the University of Washington in Seattle. Pretty heavy stuff, folks. He is a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over twenty-five scientists, twenty-five studying the possibility of finding life beyond our Earth. He has published more than a hundred scientific papers dealing with paleontological, zoological, and astronomical topics. In addition, he has published twelve books and has appeared in numerous television documentaries. He's senior counselor of the Paleontological Society. Was awarded an affiliate professorship at the California Institute of Technology. Well, very well qualified to comment on the possibility of finding life elsewhere. Do you think there is life elsewhere, or perhaps the question ought to be, " Will it find us?" We will ask in a moment. Peter, welcome to the show.
+It is coming up in a moment. Peter Ward. He is a professor of biology, a professor of Earth and Space Sciences, and adjunct professor of astronomy at the University of Washington in Seattle. Pretty heavy stuff, folks. He is a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over twenty-five scientists, twenty-five studying the possibility of finding life beyond our Earth. He has published more than a hundred scientific papers dealing with paleontological, zoological, and astronomical topics. In addition, he has published twelve books and has appeared in numerous television documentaries. He's senior councilor of the Paleontological Society. Was awarded an affiliate professorship at the California Institute of Technology. Well, very well qualified to comment on the possibility of finding life elsewhere. Do you think there is life elsewhere, or perhaps the question ought to be, " Will it find us?" We will ask in a moment. Peter, welcome to the show.
 
 [00:47:12] Peter Ward:  
 Hey Art, how are you?
@@ -983,13 +983,13 @@ So are are we are we a factor? Yes or no? Yeah. Oh yes, you said totally, huh? A
 [01:06:27] Unknown Speaker 2:  
 Just can't win, yeah. Please guide me, oh why? Can I
 
-[01:06:35] Unknown Speaker 7:  
+[01:06:35] Unknown Speaker 5:  
 Get healed? I got a
 
 [01:06:39] Unknown Speaker 2:  
 Lot of those heartaches. I
 
-[01:06:45] Unknown Speaker 8:  
+[01:06:45] Unknown Speaker 6:  
 Got a lot of those tear
 
 [01:06:56] Ross Mitchell:  
@@ -1541,7 +1541,7 @@ Far more related, I think, to just really crappy. Well, you know what we did is 
 [01:48:01] Art Bell:  
 Well, I just certainly learned something. I seem to recall in the Dust Bowl the people wishing, praying, dancing for rain, as though there had not been rain in a very in a very great amount of time. I mean, it's certainly portrayed in the media as a climate event of some sort that there just was no rain. Peter, hold it right there. I mean, I'm learning something this night. How about the rest of you? Did you know that the the Great Dust Bowl event was not a climate thing? I certainly didn't. I always thought that was exactly what it was-not poor mom and pop farming. This is the first time I've ever heard anything like that. But then again, that's what this program is for-learning things you didn't know. Peter Ward is my guest. I'm Art Bell. Oh yeah.
 
-[01:50:04] Unknown Speaker 9:  
+[01:50:04] Unknown Speaker 7:  
 Talk
 
 [01:50:28] Ross Mitchell:  
@@ -1724,7 +1724,7 @@ Totally. And so the next morning, Tehran's gone, and somebody says, " George, I'
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 10:  
+[01:59:19] Unknown Speaker 8:  
 Yep,
 
 [01:59:20] Art Bell:  
@@ -2228,7 +2228,7 @@ Where are-
 [02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
-[02:26:11] Unknown Speaker 11:  
+[02:26:11] Unknown Speaker 9:  
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
@@ -2285,7 +2285,7 @@ Hmm.
 [02:28:47] Peter Ward:  
 And we've just come through the ten thousand. Well, actually, I'm sorry, wrong. Ninety thousand years of cold and ten thousand warm. We've just had ten thousand warm since the last glaciation, so we should expect to dip now into a new glaciation that should last about ninety thousand years.
 
-[02:29:01] Unknown Speaker 12:  
+[02:29:01] Unknown Speaker 10:  
 That's
 
 [02:29:02] Peter Ward:  
@@ -2312,7 +2312,7 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 11:  
+[02:31:04] Unknown Speaker 9:  
 Well,
 
 [02:32:49] Art Bell:  
@@ -2462,7 +2462,7 @@ A phone.
 [02:45:23] Art Bell:  
 A phone. You're going to have to yell at us because you're not very loud.
 
-[02:45:26] Unknown Speaker 13:  
+[02:45:26] Unknown Speaker 11:  
 Okay.
 
 [02:45:27] Caller 18 (Patrick):  
@@ -2516,7 +2516,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what thirteen or something.
 
-[02:48:12] Unknown Speaker 14:  
+[02:48:12] Unknown Speaker 12:  
 Yeah,
 
 [02:48:12] Art Bell:  
