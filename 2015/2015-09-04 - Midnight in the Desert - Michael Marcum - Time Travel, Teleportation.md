@@ -1869,7 +1869,7 @@ That's the landline number, and you're welcome to give us a call and ask Madman 
 Yep, glad to be here.
 
 [02:03:10] Art Bell:  
-John's Munda from down under. I know he's in Australia. He's wondering if you were upset that you missed the Millennium New Year's Eve.
+Jazmunda from down under. I know he's in Australia. He's wondering if you were upset that you missed the Millennium New Year's Eve.
 
 [02:03:21] Michael Marcum:  
 Well, kind of. Technically, the Millennium wasn't. Depending on who you ask, the Millennium didn't start to 2001 anyway. So.
