@@ -2297,13 +2297,10 @@ Cleve, the four people who would sit on each side of a garden, causing the veget
 Well, I hadn't heard of it in conjunction with that particular publication, but if they were to periodically do it and not do it constantly, that would be sufficient.
 
 [02:38:45] Art Bell:  
-Okay,
-
-[02:38:46] Cleve Backster:  
-It should work.
+Okay.
 
 [02:38:46] Art Bell:  
-Good job if you can get it. Wildcard line, you're on the air with Cleve Backster. Hi,
+It should work. Good job if you can get it. Wildcard line, you're on the air with Cleve Backster. Hi,
 
 [02:38:52] Caller 21 (Robert):  
 Hello, my name is Robert. I'd like to share two comments.
