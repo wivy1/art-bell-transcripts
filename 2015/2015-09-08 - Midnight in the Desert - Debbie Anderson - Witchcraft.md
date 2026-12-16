@@ -803,7 +803,7 @@ Right. Thank you for calling. And
 Thank you.
 
 [00:56:48] Art Bell:  
-Feel free to call again. Now there inevitably are people like this: people who are telling me, " Art, you're being tricked again. Being tricked actually by Satan himself, says Larry. This witchcraft, as you call it, is Satanism. Want to respond to that?
+Feel free to call again. Now there inevitably are people like this: people who are telling me, "Art, you're being tricked again. Being tricked actually by Satan himself," says Larry. "This witchcraft, as you call it, is Satanism." Want to respond to that?
 
 [00:57:10] Debbie Anderson:  
 No, I'm not a Satanist. I don't believe in Satan. I don't believe in that evil dark side. To to be a Satanist, you actually have to be a Christian or a Jew or a Muslim because those are the religions that believe in Satan. Sorry,
