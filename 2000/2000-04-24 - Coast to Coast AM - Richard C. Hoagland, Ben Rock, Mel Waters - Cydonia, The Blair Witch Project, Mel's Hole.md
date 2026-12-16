@@ -122,7 +122,7 @@ Yeah.
 Into which I guess for years people had been dumping stuff.
 
 [00:05:55] Mel Waters:  
-Oh, absolutely, and one of the things I didn't tell you about one. I think that regularly was dumped in the hole. Was a little Mexican fellow used to come around about once a week.
+Oh, absolutely, and one of the things I didn't tell you about, one of the things that regularly was dumped in the hole, was a little Mexican fellow used to come around about once a week.
 
 [00:06:07] Art Bell:  
 Yeah.
