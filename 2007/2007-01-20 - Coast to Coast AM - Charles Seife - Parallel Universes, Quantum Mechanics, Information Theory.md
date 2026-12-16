@@ -608,7 +608,7 @@ It's much tougher, and the theory of relativity says that going backwards in tim
 Like spooky action at distance, you mean?
 
 [01:40:08] Charles Seife:  
-Spooky action doesn't quite do it because spooky action doesn't actually violate relativity. It seems to, but you can't send a bit. You can't send any information using spooky action. However, if you were able to send a message on spooky action on entangled particles, you would functionally have a time machine. Yes, he was able to send a message into the past.
+Spooky action doesn't quite do it because spooky action doesn't actually violate relativity. It seems to, but you can't send a bit. You can't send any information using spooky action. However, if you were able to send a message on spooky action on entangled particles, you would functionally have a time machine. Yes, you would be able to send a message into the past.
 
 [01:40:32] Art Bell:  
 Exactly, and I'm not ruling out the possibility that even though they have not yet done it, I mean these are early days, Charles.
