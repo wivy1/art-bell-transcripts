@@ -10,7 +10,7 @@ You're listening to Coast to Coast AM with Art Bell, live on the CBC Radio Netwo
 [00:01:20] Art Bell:  
 From the high desert and the great American Southwest, I bid you good evening or good morning, depending on where you are, and welcome to another edition of Coast to Coast AM/PM, that hour that's kind of in the twilight zone, at least here on the West Coast. Good morning, everybody. I think you're going to find this a fascinating program this morning.
 
-Let me give you a little bit of background. Tell you how this happened. You're about to hear from somebody you've never heard from before, and here's why. A neighbor of mine here in little Pahrump, Nevada, said, "Hey Art, I've got a map. I think you'd be interested in, and it shows what a future America is going to look like. And it's called I Am America. And he brought it over, and it's oh, I don't know, one two and a half feet by two and a half feet or a little more. A big map. It's a big map, and in a lot of ways, it's kind of a worrisome map, or maybe not. We'll find out about more of that from Lori here in a moment.
+Let me give you a little bit of background. Tell you how this happened. You're about to hear from somebody you've never heard from before, and here's why. A neighbor of mine here in little Pahrump, Nevada, said, "Hey Art, I've got a map. I think you'd be interested in, and it shows what a future America is going to look like. And it's called I Am America." And he brought it over, and it's oh, I don't know, one two and a half feet by two and a half feet or a little more. A big map. It's a big map, and in a lot of ways, it's kind of a worrisome map, or maybe not. We'll find out about more of that from Lori here in a moment.
 
 Her name is Lori Toye, and one of the most worrisome, immediately noticed things, as far as I was concerned, is that I'm not on the map. When I say I'm not on the map, I mean Nevada for the most part. About 95 percent of it appears not to be on the map, and in fact, a great deal of what's west of the U.S. Rocky Mountains appears not to be on the map. A good, good, healthy portion of Middle America seems be a river. In other words, these are massive earth changes.
 
@@ -24,7 +24,7 @@ A lot of people might view this as just a money-making gimmick that is here to s
 
 Encouraged to continue though to release the material to the public, Lori struggled personally with the ethics that this Earth changes material would be either misinterpreted or misrepresented. Beloved Sananda, I believe it is. I'm sure I'm going to get corrected on that. Sponsor of the project repeated quote Send this message to the Earth with love.
 
-So, she listed her home with a local realtor. Sold her house. She committed to sharing the I Am America map with the rest of the world. Her home sold in two hours. The first 1,000 posters of the map were printed.
+So, she listed her home with a local realtor. Sold her house. She committed to sharing the I Am America map with the rest of the world. Her home sold in two hours. And the first 1,000 posters of the map were printed.
 
 Now, now you're going to hear about it. Let's go down to Arizona and find out what in the world this is all about. And so here from Arizona, we'll find out where is Lori Toye.
 
