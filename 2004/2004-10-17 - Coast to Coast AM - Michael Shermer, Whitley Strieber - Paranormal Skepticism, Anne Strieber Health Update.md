@@ -2335,7 +2335,13 @@ Hi, Dr. Shermer.
 Hi.
 
 [02:44:42] Caller 20:  
-Listen, you brought this up before about photons and through the slit. So I have a scientific question for you. What is your experience, or have you heard about the recent scientific advancements in the lines of bio photons, and how that relates to the light body about of human beings,
+Listen, you brought this up before about photons and through the slit. So I have a scientific question for you. What is your experience, or have you heard about the recent scientific advancements in the lines of bio photons, and how that relates to the light body?
+
+[02:45:02] Michael Shermer:  
+I don't know anything about that.
+
+[02:45:03] Caller 20:  
+The light body of human beings.
 
 [02:45:05] Art Bell:  
 And hey, you don't know anything about bio photons, so neither do I, for that matter. So what are they?
