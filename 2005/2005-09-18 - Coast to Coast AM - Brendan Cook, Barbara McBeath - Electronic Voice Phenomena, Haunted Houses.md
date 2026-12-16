@@ -1573,7 +1573,7 @@ I mean, with as much as we put into doing this, and you know, maintaining the we
 [01:59:07] Art Bell:  
 What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop a ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
 
-[01:59:33] Brendan Cook:  
+[01:59:33] Barbara McBeath:  
 You see, and that's the problem because I mean, you've got well, you know, it
 
 [01:59:41] Barbara McBeath:  
@@ -1943,12 +1943,15 @@ Yes we have.
 Do you ever get an answer?
 
 [02:17:36] Barbara McBeath:  
-No, we have yet.
+No.
 
-[02:17:38] Brendan Cook:  
-We haven't yet.
+[02:17:36] Brendan Cook:  
+We have yet.
 
 [02:17:38] Barbara McBeath:  
+We haven't yet.
+
+[02:17:38] Brendan Cook:  
 Especially, you know, when we're in cemeteries and things like that, we ask: When were you born? How old are you? Where are you buried? Is there anyone next to you that you know, or do you have loved ones next to you? Things like that. I mean, we try to get as personal information as possible.
 
 [02:17:54] Art Bell:  
