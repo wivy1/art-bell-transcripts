@@ -170,7 +170,7 @@ Yes, it is. Particularly since, since if we examine the ancient Egyptian traditi
 On on that note, we're at the bottom of the hour. We're going to come back and take calls. Holy mackerel, boy! Am I glad we had Graham back? I That's some leak, isn't it? We'll be back with Graham Hancock, author of *Fingerprints of the Gods* and more, in a moment.
 
 [00:21:03] Art Bell:  
-My guest is Graham Hancock, author of *The Message of the Sphinx*, the latest, *Fingerprints of the Gods*, new information, leaked information, nine chambers below the Sphinx, metallic objects detected. Yikes! By the way, I just got a fax from Stephen in Lemon Grove, California. Hey Art, about the GE super radio. I'm not one to idly support anything. Got one. You'll have to pry it out of my cold, dead hands. We'll get back to Graham Hancock in a moment.
+My guest is Graham Hancock, author of *The Message of the Sphinx*, the latest, *Fingerprints of the Gods*, new information, leaked information, nine chambers below the Sphinx, metallic objects detected. Yikes! By the way, I just got a fax from Stephen in Lemon Grove, California. "Hey Art, about the GE super radio. I'm not one to idly support anything. Got one. You'll have to pry it out of my cold, dead hands." We'll get back to Graham Hancock in a moment.
 
 [00:22:07] Art Bell:  
 You know I'm a big fan of cats. Somebody sent this one line to me that has stuck with me all day today. That I absolutely love. It simply says, " Hi, Art. Thousands of years ago, Egyptians worshipped cats as gods. Cats have never forgotten this. That's it." that true? By the way, did they worship cats as gods, Graham?
