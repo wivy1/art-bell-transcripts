@@ -1767,7 +1767,7 @@ Yeah, yeah, they were doing a lot of that.
 [02:15:07] David John Oates:  
 Oh, they really were. Made their fingers sore. Made your fingers sore. Yeah, there we go. That's an amusing one to get started with. And now we're going to get right down into the nitty gritty. All right. And this next reversal blew my mind. And there's two of them in a row here.
 
-[02:15:25] Unknown Speaker 2:  
+[02:15:25] Matthew Golombek (recording):  
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbs.
 
 [02:15:39] David John Oates:  
@@ -1782,7 +1782,7 @@ David, what were they? Would you please give me the forward portion of that agai
 [02:16:26] David John Oates:  
 Sure. Okay. Yeah, we go.
 
-[02:16:29] Unknown Speaker 2:  
+[02:16:29] Matthew Golombek (recording):  
 That even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later. Over to this region behind these two rocks named Calvin and Hobbes.
 
 [02:16:43] David John Oates:  
