@@ -157,7 +157,7 @@ Central Daylight Time. And how long do you estimate you witnessed it, please?
 [00:23:40] Memphis witness (recording):  
 I saw this for only about three seconds, but when you're watching it, it seems like a lot longer. But it couldn't have been any longer than that because it only, you know, traversed the sky, went into a small cloud, and did not emerge.
 
-[00:23:55] Peter Davenport:  
+[00:23:55] Peter Davenport (recording):  
 Okay.
 
 [00:23:55] Memphis witness (recording):  
@@ -169,7 +169,7 @@ Mm-hmm. And was it above the clouds or below the clouds? Could you tell?
 [00:24:07] Memphis witness (recording):  
 It was about the level of the clouds. In the northern sky, there were only a few clouds there.
 
-[00:24:12] Peter Davenport:  
+[00:24:12] Peter Davenport (recording):  
 Mm-hmm.
 
 [00:24:13] Memphis witness (recording):  
@@ -205,7 +205,7 @@ What was its size relative to, for example, a star in the sky or the full moon?
 [00:26:43] Sebring witness (recording):  
 Matter of fact, I don't know what it looks like from where you're at now, but if you look out, I think it's Venus that is off to the-
 
-[00:26:48] Peter Davenport:  
+[00:26:48] Peter Davenport (recording):  
 Yes.
 
 [00:26:48] Sebring witness (recording):  
