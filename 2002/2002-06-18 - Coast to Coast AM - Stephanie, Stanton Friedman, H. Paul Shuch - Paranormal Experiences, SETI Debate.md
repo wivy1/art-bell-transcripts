@@ -2172,7 +2172,7 @@ Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L 
 All right, give give the address again. Nobody ever gets it first time.
 
 [02:30:09] Stanton Friedman:  
-Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.vjenterprises.com/sfpage.html`. Oh my God, go to go to my
+Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`. Oh my God, go to go to my
 
 [02:30:43] Art Bell:  
 Website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now we've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments? I
