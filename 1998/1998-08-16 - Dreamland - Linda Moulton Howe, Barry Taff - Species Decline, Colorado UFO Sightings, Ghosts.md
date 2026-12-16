@@ -1231,8 +1231,14 @@ Where you're going. I know, I know, I know.
 [02:20:37] Barry Taff:  
 The whole thing is when you leave your body, what is it that leaves the body, and what is it that perceives the information?
 
-[02:20:43] Art Bell:  
-That's what I want to know. And is it really? Can we actually document that people leave their bodies? There does seem to be a body of evidence.
+[02:20:43] Barry Taff:  
+That's what I want to know.
+
+[02:20:44] Art Bell:  
+And is it really? Can we actually document that people leave their bodies?
+
+[02:20:54] Barry Taff:  
+There does seem to be a body of evidence.
 
 [02:20:56] Barry Taff:  
 Reputational evidence. Yeah, some part, Dr. Charles Tart at UC Davis has done some of the most remarkable research, strongly suggesting that something quasi-tangible can be detected by perhaps animals or instrumentation, and certainly that we can bring back objective information remote from our body.
