@@ -586,10 +586,10 @@ It is?
 Yes, people are thinking about already. There's one famous physicist who is you might call the father figure of quantum computers. His name is David Deutsch, and in order for him to build quantum computers, he is already positing and writing the groundwork papers, the seminal papers right now on how time travel is an integral part of how these computers are going to operate. Another physicist is doing work in the lab trying to create artificial gravitational fields that are strong enough that they would squelch and distort time, slowing it down. So there's a number of real efforts going on here.
 
 [01:04:11] Art Bell:  
-Do you believe that a device will be created that would allow
+Do you believe that a device will be created that would allow- Within the next hundred years?
 
 [01:04:15] Fred Alan Wolf:  
-Within the next hundred years? I'm not sure when
+I'm not sure when.
 
 [01:04:17] Art Bell:  
 That would allow travel in time both forward and in reverse?
