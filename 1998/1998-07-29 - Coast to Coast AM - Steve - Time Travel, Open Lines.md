@@ -2255,7 +2255,7 @@ Yes, I did, and actually, I'm very pleasantly surprised. At first, I thought it 
 Thank you.
 
 [02:24:14] Caller 21 (Phil):  
-It is not to make your own opinion. I'm enjoying it very much.
+And you can make your own opinions. I'm enjoying it very much.
 
 [02:24:17] Art Bell:  
 No, I intentionally kept myself away from doing that and tried to be absolutely objective. Based on what I saw, I wrote based. I wrote what I thought would occur, and I'm sorry to say, but as you will note by now, already much of it is occurring.
