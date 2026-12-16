@@ -2423,10 +2423,7 @@ Oh, really?
 And so in their minds, they were holding on and not willing to let go.
 
 [02:08:43] Art Bell:  
-Oh well, now that's really interesting.
-
-[02:08:46] James V. Hardt:  
-At least in-
+Oh well, now that's really interesting. At least in this case.
 
 [02:08:47] Art Bell:  
 They had all. Wait a minute. They had all had major surgery.
