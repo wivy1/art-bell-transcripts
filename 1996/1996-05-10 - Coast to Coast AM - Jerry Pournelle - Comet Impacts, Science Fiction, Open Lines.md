@@ -638,7 +638,7 @@ Clearly, I had some stake in in it continuing. In fact, that's why I left the ae
 How would you have done it?
 
 [00:52:52] Jerry Pournelle:  
-Basically, well, I'll even tell you the story. What happened when when Kennedy proposed that we go to the moon? Art Cantril went and talked to Jerry Wiesner, who was at that time Kennedy's science advisor, and he pointed out that if you really wanted to do it, the way to do it was to not to build those huge disintegrating totem poles and do it all in one whack. You built basically a space station, and you use the space station to fuel a ship, and you fly the ship from the space station to the moon. It comes back, and you would build the structure up, and you could do it fairly routinely, having done that.
+Basically, well, I'll even tell you the story. What happened when when Kennedy proposed that we go to the moon? Art Kantrowitz went and talked to Jerry Wiesner, who was at that time Kennedy's science advisor, and he pointed out that if you really wanted to do it, the way to do it was to not to build those huge disintegrating totem poles and do it all in one whack. You built basically a space station, and you use the space station to fuel a ship, and you fly the ship from the space station to the moon. It comes back, and you would build the structure up, and you could do it fairly routinely, having done that.
 
 [00:53:36] Art Bell:  
 And it would be reusable.
@@ -1094,7 +1094,7 @@ Yes.
 And now, Zecharia Sitchin thinks that Hale Bop may be a harbinger of more to come.
 
 [01:13:30] Jerry Pournelle:  
-Well, he's got to know more about it than I do. I what I know about comets, I largely get from Jane Shoemaker.
+Well, he's got to know more about it than I do. I what I know about comets, I largely get from Gene Shoemaker.
 
 [01:13:39] Art Bell:  
 When
@@ -1112,7 +1112,7 @@ I know that their time scheme is the same as ours.
 All right. Well, that sounds like it.
 
 [01:14:20] Jerry Pournelle:  
-And Gene Schumaker is the right guy to ask about comets and and that sort of events. He knows more about them than the next three people I know have put together.
+And Gene Shoemaker is the right guy to ask about comets and and that sort of events. He knows more about them than the next three people I know have put together.
 
 [01:14:27] Art Bell:  
 All right, Doctor West of the Rockies, you're on the air with Doctor Jerry Pournelle. Good evening.
