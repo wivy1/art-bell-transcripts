@@ -1266,10 +1266,10 @@ Yeah.
 You don't think the bottom would fall right out of the market for pot if if they allowed it nationwide, do you?
 
 [01:09:39] Art Bell:  
-The bottom fall out? What
+The bottom fall out?
 
-[01:09:40] Caller 7:  
-Do you mean?
+[01:09:40] Art Bell:  
+What do you mean?
 
 [01:09:40] Willie Nelson:  
 Well, I don't know. I think the bottom would fall out of the the black market end of it. Once they legalized it, I mean, those guys would have to figure out something else to sell.
