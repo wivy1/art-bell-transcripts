@@ -1511,7 +1511,7 @@ It was brought by the Aryans. Anyway, what I was calling about is that they buil
 [02:03:53] Bruce Goldberg:  
 Well, the Martian Chronicles is a fiction thing, but by Ray Bradbury. Do you have a question that is based on nonfiction?
 
-[02:03:59] Unknown Speaker 9:  
+[02:03:59] Art Bell:  
 Yeah, we're very short on time.
 
 [02:04:01] Caller 18:  
@@ -1520,11 +1520,8 @@ Okay, the kundalini. You conquered the chakras, and you showed a different sort 
 [02:04:07] Bruce Goldberg:  
 Vortexes. You don't conquer them. You simply have them.
 
-[02:04:11] Unknown Speaker 9:  
-All right, all right.
-
 [02:04:11] Art Bell:  
-Well, we're going to have to hold it there. He's going on and on. Doctor Goldberg, we're out of time. Sure. It really has been a pleasure. Go ahead and give out one more time the number.
+All right, all right. Well, we're going to have to hold it there. He's going on and on. Doctor Goldberg, we're out of time. Sure. It really has been a pleasure. Go ahead and give out one more time the number.
 
 [02:04:19] Bruce Goldberg:  
 Okay, the number is 1-800-527-6248. 
