@@ -922,19 +922,19 @@ Okay, yeah, it talked about that it was the beginning of the inside the pyramid 
 [01:50:00] Art Bell:  
 All right, good enough. Wildcard line, you're on the air with Sean David Morton. Good morning.
 
-[01:50:05] Caller 3:  
-Spiritual warriors, you gentlemen, you just gave me a lead in. I want to thank you for being such wonderful spiritual warriors. This is the media in Salt Lake, listening on 570 AM.
+[01:50:05] Caller 3 (Amelia):  
+Spiritual warriors, you gentlemen, you just gave me a lead in. I want to thank you for being such wonderful spiritual warriors. This is Amelia in Salt Lake, listening on 570 AM.
 
 [01:50:16] Art Bell:  
 Yes, ma'am.
 
-[01:50:18] Caller 3:  
+[01:50:18] Caller 3 (Amelia):  
 Tantra is a love making art form. There are two major teachers of that love making art form whose names I can give if it's permissible. Otherwise, that's up to you. Hey, who needs Viagra with tantra?
 
 [01:50:32] Art Bell:  
 Pardon me.
 
-[01:50:33] Caller 3:  
+[01:50:33] Caller 3 (Amelia):  
 Exactly. Stephen Gaskin on the farm in Tennessee, sixty miles south of Summertown, is a Zen Christian teacher who came out from the Haight-Ashbury, and he specializes in discussing and taught me, as a matter of fact, I'm a student of his. Tantra. The other major teacher that I know on the planet is a singer, a blues singer called Taj Mahal, and he's put together Blues Brothers 2000. The movie is from a satanic. Into the Pentecostal Black Christian, which is is healing. I work with both gentlemen. Our chakras are changing, but I have had an experience that makes me think we've had the teaching wrong from the Babylonian times, and I would like to offer at your convenience what happened to me to make me think that our chakras are red sexual, orange solar plexus, cheerful golden heart, and throat. And there is a chakra undiscovered yet through which we telepath, which is the diamond sapphire tip top of the spine. We don't have that, you know, chakra at the base.
 
 [01:51:46] Sean David Morton:  
