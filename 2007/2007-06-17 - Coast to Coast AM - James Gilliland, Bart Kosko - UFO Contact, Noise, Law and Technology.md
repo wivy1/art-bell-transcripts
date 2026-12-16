@@ -907,7 +907,7 @@ Does indeed.
 Albert Einstein published his first paper on the special theory of relativity in 1905. What did he contribute to the history of noise?
 
 [01:36:17] Bart Kosko:  
-You know, at the same year, that famous year, he he put forth the first real mathematical description of what we now call Brownian motion, or the heat diffusion equation. The modern science of noise begins. If Einstein had done nothing else, he just published a noise paper and died. He would be one of the great names in in physics because of that. And right up, it's also tied into the very. It's the bridge from classical physics to quantum mechanics to where we are now. But gets little credit for it. but in the book, I in the back trying to lay out some of very detailed endnotes, but not in the text itself to give you some sense of his accomplishment and then incredible year of 1905 when he published that and many other things.
+You know, at the same year, that famous year, he he put forth the first real mathematical description of what we now call Brownian motion, or the heat diffusion equation. The modern science of noise begins with it. If Einstein had done nothing else, if he just published a noise paper and died, he would be one of the great names in in physics because of that. And right up, it's also tied into the very. It's the bridge from classical physics to quantum mechanics to where we are now. But gets little credit for it. but in the book, I in the back trying to lay out some of very detailed endnotes, but not in the text itself to give you some sense of his accomplishment and then incredible year of 1905 when he published that and many other things.
 
 [01:36:58] Art Bell:  
 Can you reduce that to English for me? You know, the first part.
@@ -1339,7 +1339,7 @@ The trouble with time travel is twofold. First, we don't see time travelers arou
 There is some indication, Doctor, that consciousness, as being measured by experiments that were going on at Princeton, may may eclipse time in in a way. I don't know if you followed any of that or not. It's very interesting.
 
 [02:25:26] Bart Kosko:  
-I'm not sure if I eclipse time.
+I'm not sure I followed it. Eclipse time?
 
 [02:25:28] Art Bell:  
 Yeah, eclipse time. In other words, the global consciousness experiment was looking at various events, big events for the world, like nine eleven, and they were noticing that. Are you at all familiar with that experiment?
