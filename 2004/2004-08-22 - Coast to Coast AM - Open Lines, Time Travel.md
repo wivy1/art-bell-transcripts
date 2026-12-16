@@ -88,10 +88,10 @@ Is it?
 No. Present DVD technology has come quite a ways. We have what's called progressive DVD, and it's not real 1080i, but it is so damn good that when viewed on a high definition television, it's very difficult to discern from high def the real McCoy.
 
 [00:34:27] Caller 2 (Stephen):  
-So in other words, if you buy a, so if you buy a progressive scan DVD recorder,
+So in other words, if you buy a, so if you buy a progressive scan DVD recorder, you're going to get close?
 
 [00:34:33] Art Bell:  
-You're going to get close. I have one of those. You're going to get close. Now, I have to stop and listen to me for a second.
+I have one of those. You're going to get close. Now, I have to stop and listen to me for a second.
 
 [00:34:39] Caller 2 (Stephen):  
 Sure.
