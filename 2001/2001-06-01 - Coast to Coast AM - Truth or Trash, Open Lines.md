@@ -3643,7 +3643,13 @@ Thank you.
 Good night. That's something. But a goat that moos-that would be really disconcerting to be around a goat and have it moo at you. But I guess it could happen if the goat was raised by cows; it might learn that sound. It might think that that was the normal sound for it to make. I guess that could happen. Wow. Oh, west of the Rockies, you're on the air.
 
 [02:20:15] Caller 77 (Robert):  
-Hi. Hi, Art. Hello. Hi. I just finished your book, *The Quickening*, a couple of weeks ago. Yes, sir. Like to say thank you for that.
+Hi. Hi, Art. Hello. Hi. I just finished your book, *The Quickening*, a couple of weeks ago.
+
+[02:20:20] Art Bell:  
+Yes, sir.
+
+[02:20:20] Caller 77 (Robert):  
+Like to say thank you for that.
 
 [02:20:22] Art Bell:  
 Very welcome.
