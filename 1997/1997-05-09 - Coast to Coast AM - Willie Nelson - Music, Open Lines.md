@@ -490,7 +490,7 @@ Yeah, absolutely. Basically, the same thing happened to my career when I left Na
 Yeah, I don't, I don't understand that. It's, it's like when you relax and you don't give a damn, then then it all just flows and it all happens. Yeah,
 
 [00:37:29] Willie Nelson:  
-You play golf.
+You play golf?
 
 [00:37:30] Art Bell:  
 I do not, but I imagine that rule applies with golf.
@@ -885,7 +885,7 @@ You know, I've done a little bit of television, and what I want to ask you is th
 Yeah.
 
 [00:54:56] Art Bell:  
-You know, it's like I had my little isolated part, compartmentalized part, and I did that, and I didn't even know the program was about till I got to see it. I guess it's a little different with a full motion picture, but do you get the feel of what you've done before it's done? You know, before you get to see it on the screen yourself.
+You know, it's like I had my little isolated part, compartmentalized part, and I did that, and I didn't even know what the program was about till I got to see it. I guess it's a little different with a full motion picture, but do you get the feel of what you've done before it's done? You know, before you get to see it on the screen yourself.
 
 [00:55:14] Willie Nelson:  
 Well, it happens both ways, you know. And some, if I get a chance to really work with the actors and the script and everything, well, then that's one thing. But and you're all shooting it there together and working together every day for weeks. But then when I did this King of the Hill show a few weeks ago. We met somewhere in some hotel or something, some building somewhere. Me and this guy and I read my lines, and he faked everybody else's lines, and then they went somewhere else and put it all together. So I had no idea what that was going to look like until it came out.
