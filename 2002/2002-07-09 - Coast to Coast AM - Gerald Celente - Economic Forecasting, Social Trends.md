@@ -1003,7 +1003,13 @@ And what drives the advertisers?
 Advertisers want to play it safe. They don't want anything associated with their product that may seem gloom and doom, not happy face.
 
 [01:15:36] Art Bell:  
-That's true. But they they they want ratings. And they want ratings. Most of all, they want ratings. Right.
+That's true. But they want ratings.
+
+[01:15:39] Gerald Celente:  
+And they want ratings.
+
+[01:15:40] Art Bell:  
+Most of all, they want ratings. Right.
 
 [01:15:43] Gerald Celente:  
 So they don't care about what's going on in Argentina? That country is in a revolution. It's a revolution there. There's a coup attempt that happened in Venezuela. They're on the verge of a civil war. Remember Mexico? That was going to thrive from NAFTA. Well, without us buying all their products, there's a severe recession going on there, and that place is going to unravel next, along with Brazil. The real, their currency, is at all time lows.
