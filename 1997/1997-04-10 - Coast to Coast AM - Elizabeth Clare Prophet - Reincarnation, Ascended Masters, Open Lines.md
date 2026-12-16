@@ -1286,10 +1286,10 @@ Barnes and Noble across the country.
 And my question has to do with one of. I come from a Catholic background, pretty much. They had to say, but true, I've pretty much turned my back on that. And if to say something to me, and the lines of what would you recommend for somebody to get back into a spiritual belief, not so much the Catholic belief.
 
 [01:49:48] Art Bell:  
-Well, maybe you can answer your own question, sir. Why have you turned your back on Catholicism? Well,
+Well, maybe you can answer your own question, sir. Why have you turned your back on Catholicism?
 
 [01:49:52] Caller 10:  
-I just felt that the the Catholic Church, so to speak, as an organization, was something hollow. Is there something wasn't true? Something was unfulfilling. Wasn't enough. There's more to it than what they had to offer. That's just was my feelings, and you know, I just pretty much trotted along, you know, and up till the last little while, I figured there must be more. You know, how do you get to a more spiritual feeling? What would you recommend?
+Well, I just felt that the the Catholic Church, so to speak, as an organization, was something hollow. Is there something wasn't true? Something was unfulfilling. Wasn't enough. There's more to it than what they had to offer. That's just was my feelings, and you know, I just pretty much trotted along, you know, and up till the last little while, I figured there must be more. You know, how do you get to a more spiritual feeling? What would you recommend?
 
 [01:50:26] Unknown Speaker 4:  
 Well,
