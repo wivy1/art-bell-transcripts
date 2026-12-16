@@ -2531,7 +2531,10 @@ I would love that.
 I'd also like to know who authored your Cydonia report, since we didn't.
 
 [02:17:59] Art Bell:  
-Actually, it's attributed. I didn't upload it. Somebody else did. Okay. It is attributed. So it would be nice to know who did that.
+Actually, it's attributed. I didn't upload it. Somebody else did. Okay. It is attributed. So...
+
+[02:18:05] Richard C. Hoagland:  
+It would be nice to know who did that.
 
 [02:18:07] Art Bell:  
 Do you have- Do you have the bulletin board number?
