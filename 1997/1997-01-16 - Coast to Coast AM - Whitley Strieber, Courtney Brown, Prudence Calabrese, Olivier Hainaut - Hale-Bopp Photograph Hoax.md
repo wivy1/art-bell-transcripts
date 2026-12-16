@@ -1855,7 +1855,7 @@ It's off.
 Okay. Where are you calling from, sir?
 
 [01:58:28] Caller 6:  
-I'm calling from Jamesville, Wisconsin.
+I'm calling from Janesville, Wisconsin.
 
 [01:58:30] Art Bell:  
 All right.
