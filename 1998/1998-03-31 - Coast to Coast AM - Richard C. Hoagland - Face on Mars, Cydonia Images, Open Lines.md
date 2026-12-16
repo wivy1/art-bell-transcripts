@@ -1627,8 +1627,14 @@ Okay, concerning the thing about Mars and the moon and everything, do you think 
 [02:42:26] Richard C. Hoagland:  
 It's not a matter of intercepting in the model I've been putting forth. If there is going to be trickery, the trickery already has taken place. These photos are sitting in some buffer somewhere to be slipped into the data stream. It doesn't matter what pictures come down because they already have been sent up.
 
-[02:42:44] Caller 11:  
-Right. But still, like you were saying, you want physical proof. How can you get that?
+[02:42:44] Art Bell:  
+Right.
+
+[02:42:45] Caller 11:  
+But still, like you were saying, you want physical proof.
+
+[02:42:50] Art Bell:  
+How can you get that?
 
 [02:42:51] Richard C. Hoagland:  
 Well, you need to document every step of the process. You know how computers have these infallible memories.
