@@ -262,7 +262,7 @@ Yeah, and well, it
 Would depend. It would depend, of course, on its relative altitude. That would depend. You know, it's all line of sight. In other words, if it's at forty or fifty thousand feet, or a hundred thousand feet, or three hundred thousand feet, then you've got a very, very different measurement. If, on the other hand, for example, you, I'm sure, seen a jet scream over your head. Right. You hear it about three seconds before and about three seconds after, and it's gone. So, it depends on the altitude. That's the only way you'd measure speed.
 
 [00:34:53] Caller 6 (James):  
-Yeah. What about like how? Because I'm not going to get into the whole story, but seen something about five times, had someone with me about three times, and like it, you know, stops and starts and goes back, but can never figure like how much distance it's covering and how quickly, like, you know what I mean?
+Yeah. What about like how? Because I'm not going to get into the whole story, but seen something about five times, had someone with me about three times, and like it, you know, stops and starts and goes back, but can never figure out, like, how much distance it's covering and how quickly, like, you know what I mean?
 
 [00:35:10] Art Bell:  
 Yes, I do know what you mean.
@@ -449,7 +449,7 @@ Okay, on my website tonight, under your name, there is a rendition. Let's see, w
 Yes.
 
 [00:53:39] Art Bell:  
-Is that representative? Do you believe of about what this thing looked like?
+Is that representative, do you believe, of about what this thing looked like?
 
 [00:53:49] George Zeiler:  
 It's pretty close.
@@ -557,10 +557,10 @@ How large relative to the car, and since we know the distance you claim it was a
 We've estimated it to be somewhere between twenty-four and thirty feet.
 
 [01:00:03] Art Bell:  
-Huh. It's round at the top, folks, and then at the bottom, there's a sort of a second, smaller, rounded area, and below that, what almost look like bubbles. I don't know how to describe them. It's like a spike.
+Huh. It's round at the top, folks, and then at the bottom, there's a sort of a second, smaller, rounded area, and below that, what almost look like bubbles. I don't know how to describe them.
 
 [01:00:20] George Zeiler:  
-It's like a laser spike is what it looks like to me. But it's really concave. Part of what the witnesses gave us, other than Stan, is the witnesses in the park had the object go directly over them. So they were afforded the opportunity to actually look up into it from the bottom,
+It's like a spike. It's like a laser spike is what it looks like to me. But it's really concave. Part of what the witnesses gave us, other than Stan, is the witnesses in the park had the object go directly over them. So they were afforded the opportunity to actually look up into it from the bottom,
 
 [01:00:44] Art Bell:  
 And some said it looked like a black hole in the bottom.
@@ -718,7 +718,7 @@ Well, that's an easy one. I mean, the video by itself, coupled with the initial 
 Not usually.
 
 [01:14:04] George Zeiler:  
-That was one of the phenomena that we can't understand. Is that we saw the bolts of lightning. There was no thunder. There was no sound, but you know, here's a craft that's making these obtuse angles and movements, and it's like they were putting themselves on display. That's one of the things that catches me in this one, Art, is they've been known to happen like that, but then they instantly blink out.
+That was one of the phenomena that we can't understand is that we saw the bolts of lightning. There was no thunder. There was no sound, but you know, here's a craft that's making these obtuse angles and movements, and it's like they were putting themselves on display. That's one of the things that catches me in this one, Art, is they've been known to happen like that, but then they instantly blink out.
 
 [01:14:35] Art Bell:  
 Yes, you would, and I think people are right to say, look, if these things had all of this technology, I mean, after all, we already have stealth technology for radar, and we probably have some sort of visual stealth technology developed by now as well. I'm sure we do. In fact, I know of some things I probably shouldn't talk about, and so you know a craft like this, if it did not want to be seen, surely would not be seen. Absolutely. So it must have wanted to be seen. Now, this is a very important case, along with some others. It's a very, very important case, and it makes me ask, why, why feed it to us this way, a little bit at a time? These very solid cases, like the one we're talking about right now with Stan, why would they sort of let themselves be seen every now and then, even wanting to be seen every now and then, and yet not make contact to come all that way? If in fact they have, or through another dimension, wherever they have come from, and not make contact. It doesn't make sense.
@@ -1567,10 +1567,10 @@ About a week or two, I asked somebody about swamp gas, and actually, I've never 
 Well, that works. That works. Apparently, you don't understand it. So, swamp gas. That's a great explanation.
 
 [02:24:30] Art Bell:  
-And stars exploding, right? Supernovas. Supernovas. Sure. West of the Rockies, you're on the air with George Zeiler. Hello. Hello.
+And stars exploding, right? Supernovas. Supernovas. Sure. West of the Rockies, you're on the air with George Zeiler. Hello.
 
 [02:24:40] Caller 15 (Dave):  
-This is Dave from Oregon.
+Hello. This is Dave from Oregon.
 
 [02:24:41] Art Bell:  
 Yes, Dave.
@@ -1579,10 +1579,10 @@ Yes, Dave.
 Well, I saw something strange down in Merlin. I'm not sure if it qualifies, but it was like a cloud, but it was sort of like rainbow color, you know. Yeah. It was sort of like, it didn't look three dimensional, like I just looked flat. So, have you ever heard of anything like that?
 
 [02:24:59] Art Bell:  
-Well, there are many, many reports, are there not, George, of things that are somewhere in between a UFO and a cloud, or UFOs in clouds, or UFOs that morph from clouds, and all kinds of combinations with clouds. All right. Absolutely.
+Well, there are many, many reports, are there not, George, of things that are somewhere in between a UFO and a cloud, or UFOs in clouds, or UFOs that morph from clouds, and all kinds of combinations with clouds. All right.
 
 [02:25:17] George Zeiler:  
-But that doesn't mean that it's necessarily what you saw was it? It's hard to say. It could have been the clouds and the way that the light was reflecting in the moisture content in the clouds, or whether there were ice crystals. I mean, there's a thousand different little scientific explanations.
+Absolutely. But that doesn't mean that it's necessarily what you saw was it? It's hard to say. It could have been the clouds and the way that the light was reflecting in the moisture content in the clouds, or whether there were ice crystals. I mean, there's a thousand different little scientific explanations.
 
 [02:25:38] Art Bell:  
 Sometimes here in the desert, George, we get very high winds, and when you get very high winds, you get these odd-looking clouds that, if you didn't know better, you'd say it's a gigantic UFO. But they're not, they're clouds. First-time caller line, you're on the air with George Zeiler. Hello.
