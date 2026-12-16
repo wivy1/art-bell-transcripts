@@ -1984,10 +1984,16 @@ All right. One more question, caller.
 Yes, and I was wondering if you could lend it to yourself in the future.
 
 [01:36:32] Art Bell:  
-In the future, yes.
+In the future?
+
+[01:36:32] Caller 5 (Dan):  
+Yes.
+
+[01:36:33] Art Bell:  
+I I would. Well, I don't know.
 
 [01:36:35] Steven Gibbs:  
-I I would. Well, I don't know. The same rules apply as in past time, Callie. You'd end up pushing your other self over into another dimension. That's what you do.
+The same rules apply as in past time, Callie. You'd end up pushing your other self over into another dimension. That's what you do.
 
 [01:36:43] Art Bell:  
 All right, Larry in Bristol, Virginia, wants to know how much one of your time devices cost to buy, purchase.
