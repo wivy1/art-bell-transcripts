@@ -443,10 +443,10 @@ Yeah, I've said for a long time that I I think intelligent design really doesn't
 Do you do you believe in intelligent design, one way or the other? Whether you whether you say God did it or it was a natural process with somebody's hand in it or an extraterrestrial hand or whatever, do you believe in intelligent design or is it all random?
 
 [01:27:02] Michael Heiser:  
-I do believe that there is a a creator,
+I do believe that there is a a creator.
 
-[01:27:04] Unknown Speaker 4:  
-Creator,
+[01:27:04] Art Bell:  
+Creator.
 
 [01:27:05] Art Bell:  
 A creator. Okay.
@@ -1046,13 +1046,10 @@ I got you.
 Hey, this is Billy. How y'all doing today?
 
 [02:38:14] Art Bell:  
-Fine,
-
-[02:38:15] Unknown Speaker 5:  
-Good.
+Fine, Billy.
 
 [02:38:15] Caller 9 (Billy):  
-I got a couple. I got a couple questions. I got a point that I got a point to make. And first of all, you've read that you're all over the we're all over the page here. First thing you know, first thing we get. First we get we got a creator, which is which is the Lord, right? Okay. So you want you need a biological point. Well, let's just say here, if if a alien kidnapped us and was was not thinking as, would you think that he would need a biological point too? You know, everything is molecular and made up by molecular. And if you have a creator, the creator lets made the the molecular thing for it. You know what I'm saying?
+Good. I got a couple. I got a couple questions. I got a point that I got a point to make. And first of all, you've read that you're all over the we're all over the page here. First thing you know, first thing we get. First we get we got a creator, which is which is the Lord, right? Okay. So you want you need a biological point. Well, let's just say here, if if a alien kidnapped us and was was not thinking as, would you think that he would need a biological point too? You know, everything is molecular and made up by molecular. And if you have a creator, the creator lets made the the molecular thing for it. You know what I'm saying?
 
 [02:39:05] Art Bell:  
 Okay, Mike. This is your your Mike. If you're breathing into the phone,
@@ -1162,13 +1159,13 @@ You don't. You don't need. You don't need to be.
 [02:49:05] Caller 10:  
 And I'm just. I'm just listening to you, and you're saying just just now here recently of someone being able to write a DNA. Well, I keep listening to this show, and I look up in the stars and all the vast universe and all the stars and billions and billions of trillions as like infinity up there, and I'd have to be pretty naive to think that we were the only little speck in the infinite world that their life exists as we know it. You know, I would assume that there was something somewhere in some faraway galaxy or whatever. How come they haven't reached that technology that they can write DNA? That oops, made a mistake. I'm gonna throw it over here on this rock to let it let it let it grow. You know, and see what happens. So, in in in the way you're describing it to me is there's my God. He just created us. So who is he? Who created him? Someone did the same thing to them and threw them on a rock and let them grow. You know, I don't understand.
 
-[02:50:06] Unknown Speaker 6:  
+[02:50:06] Unknown Speaker 4:  
 Well,
 
 [02:50:06] Michael Heiser:  
 I can
 
-[02:50:07] Unknown Speaker 7:  
+[02:50:07] Unknown Speaker 5:  
 Go
 
 [02:50:07] Michael Heiser:  
