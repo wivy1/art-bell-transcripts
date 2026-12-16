@@ -848,7 +848,7 @@ I suppose there were fewer people back in the long ago, but obviously it's in th
 How many?
 
 [01:40:11] Caller 7 (Blake Cousins):  
-Well, you know what? It comes out to be about 130 billion people have been born and died.
+Well, you know what? It comes out to be about 130 billion people have been born and died since the beginning of man.
 
 [01:40:17] Art Bell:  
 Okay.
