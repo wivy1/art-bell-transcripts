@@ -569,7 +569,7 @@ And that's the inter. The interesting thing is we don't see it, and that's why w
 Actually, why though? Do you think that?
 
 [00:57:31] Douglas Mulhall:  
-Carry it another way.
+They're here in another way.
 
 [00:57:32] Art Bell:  
 Yes, but why do you think the articulation that was promised and the domestic uses that were promised did not come to pass? Why do you suppose?
