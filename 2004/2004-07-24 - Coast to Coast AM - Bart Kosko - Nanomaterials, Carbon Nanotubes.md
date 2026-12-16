@@ -1028,7 +1028,7 @@ I think we've not caught up with that.
 Yeah, fuzzy no. That's what it was.
 
 [01:45:45] Bart Kosko:  
-You would think in an enlightened age, aren't that we simply wouldn't have petty thievery and things like that. But that really hasn't abated. There's more to steal now.
+You would think in an enlightened age, Art, that we simply wouldn't have petty thievery and things like that. But that really hasn't abated. There's more to steal now.
 
 [01:45:55] Art Bell:  
 No, I would say people are every bit as ready to die for their belief systems as they ever have been in all of history. I don't think that has changed very much.
