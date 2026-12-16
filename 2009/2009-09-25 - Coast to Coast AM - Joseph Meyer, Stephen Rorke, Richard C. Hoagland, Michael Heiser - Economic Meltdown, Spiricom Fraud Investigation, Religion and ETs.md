@@ -741,7 +741,13 @@ The other thing that happened is that I got called before you and I hitched up. 
 Yes,
 
 [01:35:00] Richard C. Hoagland:  
-Yeah, all the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape to date. Then was done by CBN by the Christian Broadcasting Network, by Pat Robertson, 700 Club. What do you make of that, Art? I was astonished at how thoughtful and how probing and how big they thought, and how they weren't afraid to ask the unthinkable questions that the mainstream guys, like my old friend Morton Dean, he just snickered and giggled when I was on Good Morning America. You know, when I worked with him at CBS, and he couldn't look me in the eye.
+Yeah, all the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape to date. Then was done by CBN by the Christian Broadcasting Network, by Pat Robertson, 700 Club.
+
+[01:35:19] Michael Heiser:  
+What do you make of that, Art?
+
+[01:35:20] Richard C. Hoagland:  
+I was astonished at how thoughtful and how probing and how big they thought, and how they weren't afraid to ask the unthinkable questions that the mainstream guys, like my old friend Morton Dean, he just snickered and giggled when I was on Good Morning America. You know, when I worked with him at CBS, and he couldn't look me in the eye.
 
 [01:35:39] Art Bell:  
 Well, they snicker and giggle a lot on those morning shows,
