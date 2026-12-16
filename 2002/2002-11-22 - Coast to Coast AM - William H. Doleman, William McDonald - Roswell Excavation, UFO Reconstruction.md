@@ -2078,7 +2078,13 @@ Hello, my name is Keith. I'm calling from Hamilton, Ontario, Canada.
 Yes, sir.
 
 [02:41:58] Caller 4 (Keith):  
-Hello, Art. Hi. Hello, William McDonald. I'm fantastic. I'm wondering if you're aware of the Disclosure Project.
+Hello, Art. Hi. Hello, William McDonald.
+
+[02:42:02] William McDonald:  
+I'm fantastic.
+
+[02:42:04] Caller 4 (Keith):  
+I'm wondering if you're aware of the Disclosure Project.
 
 [02:42:07] William McDonald:  
 Yes.
