@@ -3254,10 +3254,22 @@ Anything?
 We're going to be fine.
 
 [02:40:20] Art Bell:  
-All right. Anything else, caller? Let's hope that's a great opportunity for the whole world. Yes, sir. Thank you very much, and take care. First time caller line, you're on the air with Pam.
+All right. Anything else, caller?
+
+[02:40:22] Caller 17 (Gary):  
+Let's hope that's a great opportunity for the whole world.
+
+[02:40:24] Art Bell:  
+Yes, sir. Thank you very much, and take care. First time caller line, you're on the air with Pam.
 
 [02:40:31] Caller 18:  
-Hello, Art. Hello. Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them, then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
+Hello, Art.
+
+[02:40:32] Art Bell:  
+Hello.
+
+[02:40:32] Caller 18:  
+Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them, then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
 
 [02:40:49] Pamela Reynolds:  
 Yes.
