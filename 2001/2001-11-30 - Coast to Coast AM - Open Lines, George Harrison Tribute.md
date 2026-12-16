@@ -1966,7 +1966,13 @@ Well, I got a curveball to carry on from her idea.
 Okay.
 
 [02:04:28] Caller 30:  
-Which would be, you are a bit of an arrogant species, first of all. And I just want to know what you think about this idea that maybe there could be clones or souls waiting for bodies that just might be clones. Yeah. But what if we scientifically proved that everybody's born with a soul, so that it doesn't come from somewhere else? It's a you know physiological thing. There are stranger things that have happened, so that none of us really have souls. It's a metaphysical or physical thing that exists in our body already. And what if we proved nobody has any souls? Well, that's part of the point. The other point is maybe we are clones. You ever think of it?
+Which would be, you are a bit of an arrogant species, first of all. And I just want to know what you think about this idea that maybe there could be clones or souls waiting for bodies that just might be clones. Yeah. But what if we scientifically proved that everybody's born with a soul, so that it doesn't come from somewhere else? It's a you know physiological thing. There are stranger things that have happened, so that none of us really have souls. It's a metaphysical or physical thing that exists in our body already.
+
+[02:05:07] Art Bell:  
+And what if we proved nobody has any souls?
+
+[02:05:12] Caller 30:  
+Well, that's part of the point. The other point is maybe we are clones. You ever think of it?
 
 [02:05:20] Art Bell:  
 Well, sure, I've thought of it. You are relatives of the Anunnaki.
