@@ -1822,10 +1822,22 @@ Correct. Okay, and here's another one on you. This is actually you and me having
 All right.
 
 [01:29:13] David John Oates:  
-Talking about the OJ Simpson reversal. reversal. Here we go. My fondest dreams is to see AJ face to face and play him these speech reversals and just see what his reaction is. I would love to do that. I would love to see that. Yeah, I think that would be quite an amazing TV TV special.
+Talking about the OJ Simpson reversal. reversal. Here we go.
 
-[01:29:31] Unknown Speaker 18:  
-Yes, well he's busy now. He's going back to court again. Yeah.
+[01:29:16] David John Oates (recording):  
+My fondest dreams is to see AJ face to face and play him these speech reversals and just see what his reaction is. I would love to do that.
+
+[01:29:26] Art Bell (recording):  
+I would love to see that.
+
+[01:29:27] David John Oates (recording):  
+Yeah, I think that would be quite an amazing TV TV special.
+
+[01:29:31] Art Bell (recording):  
+Yes, well he's busy now. He's going back to court again.
+
+[01:29:33] David John Oates (recording):  
+Yeah.
 
 [01:29:34] David John Oates:  
 Okay, so there we have a little quick chat, and I want to play a small snippet on me again, sir. My fondest dreams is to see AJ face to face and play him these speech reversals. Okay, and backwards I say, gives him the the ultimate. I'm actually talking to myself. I'm actually using myself in a third person, but gives him the ultimate. That is my fondest dream. Okay. All right. Here it is. It gives me the alphabet.
