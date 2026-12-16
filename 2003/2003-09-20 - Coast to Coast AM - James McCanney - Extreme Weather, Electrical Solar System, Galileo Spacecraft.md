@@ -1754,7 +1754,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 You know, a lot of what you heard from James McCanney tonight, from main the mainstream point of view, is way over the top. However, if you listen carefully to what he is suggesting, it's not so over the top in the sense that conventional science just can't explain where all this energy is coming from. Does sort of say, oh, we don't know. Well, James is trying to explain that, so it's definitely worth your consideration because it's got to be coming from somewhere. You know, as I suggested, a lot of it will appear to many of you as way over the top, but enough of you, I think, will probably be intrigued to wish to read more about what Mr. McCanney is saying. James, what would you recommend? What reading would you recommend of what you have written? What should people go grab up to know more after tonight?
 
 [02:31:50] James McCanney:  
-Well, what I've done for the show, and I do this regularly, is to reduce the price of my two book set, and the second book, *Atlantis to Tesla*, is you wouldn't understand it basically unless you read the first book, and so I like people to read both of them, and so normally they're like thirty seven ninety five including postage.
+Well, what I've done for the show, and I do this regularly, is to reduce the price of my two book set, and the second book, *Atlantis to Tesla*, is you wouldn't understand it basically unless you read the first book, and so I like people to read both of them, and so normally they're like $37.95 including postage.
 
 [02:32:17] Art Bell:  
 We haven't even named your first book yet. What was that?
@@ -1778,7 +1778,7 @@ The second book.
 And together, the very special coast to coast AM price is
 
 [02:32:34] James McCanney:  
-Is twenty eight dollars.
+Is $28.
 
 [02:32:35] Art Bell:  
 Well, that is a good buy.
@@ -1790,13 +1790,13 @@ That includes shipping.
 Okay. How do they get it?
 
 [02:32:39] James McCanney:  
-And there's two ways to do that. The eight hundred number, which is active, eight hundred two eight nine two eight nine one.
+And there's two ways to do that. The eight hundred number, which is active, 800-289-2891.
 
 [02:32:49] Art Bell:  
-Okay. People are really slow on numbers. Yeah, half of them are half asleep right now, next to their bed and stuff, and they're turning on the light. So that number is one eight hundred two eight nine two eight nine one, and that's that's alive right now.
+Okay. People are really slow on numbers. Yeah, half of them are half asleep right now, next to their bed and stuff, and they're turning on the light. So that number is 1-800-289-2891, and that's that's alive right now.
 
 [02:33:05] James McCanney:  
-That is live right now, and the the price is twenty eight for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's five dollars for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P O Box fifty eight five eight, Navarre N A V A R R E, Minnesota is MN.
+That is live right now, and the the price is $28 for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's $5 for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P O Box fifty eight five eight, Navarre N A V A R R E, Minnesota is MN.
 
 [02:33:46] Art Bell:  
 Good thing most people can't spell it,
@@ -2168,7 +2168,7 @@ And my question for James is: one of the problems with the ice ages in Earth's h
 Yes, absolutely. And my first book talks about that, but the second book goes into far more detail, where I identify I identify the old North Pole as somewhere north of the state of Michigan, and that would be the center, pretty much, of the Laurentian ice cap, which they call the Laurentian Shield. But at the time, Siberia was very tropical. So basically, what happened was a pole shift. The continent of Antarctica, in fact, was in a tropical climate, and the old South Pole was in the South South Indian Ocean, near an island called McDonald Island.
 
 [02:48:49] Art Bell:  
-I was I was wishing to ask you about the possibility of pole change. I have a story on that here, but we can save that for a future program. We are out of time. Oh no! Oh yes! How does that happen? It just you know when you're having fun, it just happens. Actually, so you know one more time, you've got two books on sale, twenty eight bucks. *Planet X, Comets, and Earth Changes*, as well as *Atlantis to Tesla*, and everybody, here's a phone number. One more time, one eight hundred two eight nine two eight nine one. That's one eight hundred two eight nine two eight nine one, and that is even open right now, I guess. And it has been a pleasure having you here, James. Thank you.
+I was I was wishing to ask you about the possibility of pole change. I have a story on that here, but we can save that for a future program. We are out of time. Oh no! Oh yes! How does that happen? It just you know when you're having fun, it just happens. Actually, so you know one more time, you've got two books on sale, $28. *Planet X, Comets, and Earth Changes*, as well as *Atlantis to Tesla*, and everybody, here's a phone number. One more time, 1-800-289-2891. That's 1-800-289-2891, and that is even open right now, I guess. And it has been a pleasure having you here, James. Thank you.
 
 [02:49:34] James McCanney:  
 All right, welcome back for from everyone.
