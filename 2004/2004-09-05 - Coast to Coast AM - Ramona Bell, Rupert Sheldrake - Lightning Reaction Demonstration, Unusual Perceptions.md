@@ -1393,10 +1393,10 @@ Well, I had an experience with telepathy. I met this person actually hiding in m
 This person. I'm curious. I'm curious. Wait a minute. Hold on a sec. I'm curious. This person was living in your house for how long?
 
 [02:43:34] Caller 12 (Margaret):  
-Well, I found out later that he had been hiding there since June of 1992. Oh. And
+Well, I found out later that he had been hiding there since June of 1992. Oh.
 
 [02:43:42] Art Bell:  
-That was how long at that point?
+And that was how long at that point?
 
 [02:43:43] Caller 12 (Margaret):  
 A little over close to five years.
