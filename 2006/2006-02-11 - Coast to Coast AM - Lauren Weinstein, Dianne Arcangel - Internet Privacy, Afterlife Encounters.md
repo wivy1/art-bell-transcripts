@@ -161,7 +161,7 @@ Yes.
 You can drive away consumers if you try. If consumers start to feel that they're being too restricted in how they legitimately use these materials, that can drive people to piracy just out of spite.
 
 [00:12:02] Art Bell:  
-Okay, let's for a second move away from the movies and DVDs, and let's go back to music for a second. There has been a big drive now to allow downloading of music at a very reasonable fee, like you know, I don't know, ninety cents a song or ninety nine cents, whatever it is. That's really reasonable, and is it working?
+Okay, let's for a second move away from the movies and DVDs, and let's go back to music for a second. There has been a big drive now to allow downloading of music at a very reasonable fee, like you know, I don't know, $0.90 a song or $0.99, whatever it is. That's really reasonable, and is it working?
 
 [00:12:27] Lauren Weinstein:  
 To some degree, it is, but as with everything else, there's a lot of interesting corporate interplay involved. So, for example, while Apple iTunes, which is the eight hundred pound gorilla in that space,
@@ -1178,7 +1178,7 @@ Yeah, so that's what you did. You do what you needed to do to take care of yours
 Right.
 
 [01:41:06] Dianne Arcangel:  
-But it can happen at a later date. And Erlendur Haraldsson, who is with University of Iceland, when I was doing, I did the second phase of my study because I found that that wasn't true. It wasn't within 24 hours of the first year. He likewise had conducted a study that had never been published before and found the same thing. Almost 50 of the people in his study had been beyond the one year point. The same thing with mine.
+But it can happen at a later date. And Erlendur Haraldsson, who is with University of Iceland, when I was doing, I did the second phase of my study because I found that that wasn't true. It wasn't within 24 hours of the first year. He likewise had conducted a study that had never been published before and found the same thing. Almost 50% of the people in his study had been beyond the one year point. The same thing with mine.
 
 [01:41:37] Art Bell:  
 That's really something. So, people who see apparitions. I've never seen a ghost. I've never seen an apparition of my wife. How common is that?
@@ -1370,7 +1370,7 @@ All right. It's brought in some we meaning Dean Radin was there at the time.
 I know Dean very well.
 
 [01:53:21] Dianne Arcangel:  
-All right, Dean was there. Janine Redman and I, and Dean brought in some very very expensive equipment from Stanford. In fact, my understanding is it was two hundred and fifty thousand dollars to rent just for the weekend.
+All right, Dean was there. Janine Redman and I, and Dean brought in some very very expensive equipment from Stanford. In fact, my understanding is it was $250,000 to rent just for the weekend.
 
 [01:53:38] Art Bell:  
 I believe that could be true. Yes,
