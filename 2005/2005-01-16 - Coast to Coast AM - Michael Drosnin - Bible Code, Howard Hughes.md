@@ -430,7 +430,7 @@ No, out here talking with people in Hollywood about a couple of movies.
 Yeah, figures. Your books convert very well, don't they, into motion pictures? How do you feel about the Best Picture Award?
 
 [00:48:09] Michael Drosnin:  
-Well, I'm happy for Martin Scorsese, who, of course, is a great director. Although I don't really think this was one of his great movies, the real Howard Hughes is so much better than anything you can possibly make up.
+Well, I'm happy for Marty Scorsese, who, of course, is a great director. Although I don't really think this was one of his great movies, the real Howard Hughes is so much better than anything you can possibly make up.
 
 [00:48:28] Art Bell:  
 All right, hold it right there. I mean, we're going to attack the Howard Hughes angle very hard in a little while. But you know, as I said, I do this show, and Michael, your book, The Bible Code. I'm telling you, man, it affected this show. You know, for ever since it came out, I mean, other guests, people talking about it, controversy about it. So, a couple of questions about it. Let's do that, and then move to Howard Hughes. Like, for example, where and when did you discover the Bible Code?
