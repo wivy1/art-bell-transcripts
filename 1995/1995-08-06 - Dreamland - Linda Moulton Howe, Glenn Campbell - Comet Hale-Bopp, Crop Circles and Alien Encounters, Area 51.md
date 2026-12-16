@@ -73,10 +73,10 @@ Okay. This man said that I could play this excerpt on Dreamland. He's asked to r
 [00:12:08] Linda Moulton Howe:  
 All right. So here is a man from Florida. This is current, conscious encounter.
 
-[00:12:15] Unknown Speaker 1:  
+[00:12:15] Unknown Speaker 1 (recording):  
 Yes,
 
-[00:12:16] Unknown Speaker 2:  
+[00:12:16] Unknown Speaker 2 (recording):  
 75%, 70% of of the encounters that I had, that what I saw, were, that what I was allowed to see, were primarily the the little what I call drones or worker type. They're about three, three and a half feet tall, and they pretty much fit the description of generally what you'll see on television shows or or magazines, which is the the sort of big teardrop eyes, the pointed faces. I call them drones. I call them workers.
 
 The aliens that I'm familiar with that seem to manage them or run them are in essence about the same size, atrophied looking, skinny looking, body wise. They almost look like someone, and I was told that I shouldn't say this, but I can't help it because this is what they look like to me. They look like an individual who's be in the latter stages of that terrible disease A. They just look that sickly, but yet I know they're not sick. I know they're strong, but they just affect their appearance when you look at them. Like, oh, this guy's in the latter stages of terrible malnutrition or A's or something like that.
