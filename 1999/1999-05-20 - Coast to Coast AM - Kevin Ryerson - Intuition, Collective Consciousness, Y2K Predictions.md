@@ -1382,7 +1382,7 @@ Sure.
 Sure. I sent you a letter and a couple of faxes about a request I had for you to interview somebody, and I wonder if you got them.
 
 [02:03:09] Art Bell:  
-That's so generic that I can't possibly.
+That's so generic that I can't possibly answer.
 
 [02:03:11] Caller 11 (Debbie):  
 Well, I sent you a package about Meher Baba and Bhau Kalchuri.
