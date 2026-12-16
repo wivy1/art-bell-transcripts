@@ -408,10 +408,10 @@ Yeah. You hope they are in some ways. I mean, you know, it'd be nice if they wou
 There's a lot of evidence that others have existed. I mean, look at the city off Cuba now. With look at all the other archaeological evidence building up, and maybe it's always a race from the formation of intelligent man, and I'm obviously suggesting it's been around. A man's intelligent man has been around before and gone. Maybe it's always a race with, from the time man steps foot on Earth, and begins to grasp some sort of technology, whether it be like ours or very different, a race to see whether he can beat the elements getting him.
 
 [00:38:38] Whitley Strieber:  
-Right, and in some cases we haven't beat the elements. You know that city is absolutely amazing. It's 2,300 feet under the ocean. It means it must be incredibly ancient, and what took it down to a depth like that? If it's not, like,
+Right, and in some cases we haven't beat the elements. You know that city is absolutely amazing. It's 2,300 feet under the ocean. It means it must be incredibly ancient.
 
-[00:38:58] Art Bell:  
-No pun intended, Whitley. Some rapid change,
+[00:38:52] Art Bell:  
+And what took it down to a depth like that, if it's not, like, no pun intended, Whitley, some rapid change?
 
 [00:39:02] Whitley Strieber:  
 Some very, very rapid change. That right? Because, I mean, that area hasn't been a hasn't been, as far as we understand it, hasn't been above water in thousands and thousands of years. So, incidentally, an interesting thing is happening with that. The National Geographic Society was supposed to go there this summer, and now the because of 9/11, and what they describe as Cuban red tape.
@@ -1800,9 +1800,15 @@ God! And I was really hoping that whatever children were there would interact wi
 How frequently do these voices overlap your voices? In other words, in the middle of either asking a question or trying to elicit a response, or speaking to the air, whatever you do, the voice comes in on top of your voice.
 
 [02:15:25] Barbara McBeath:  
-It'll happen quite often because we're not aware that we're getting a response at the time. Of course not. Sometimes we could, I, me, myself, I could just kick myself for going on talking.
+It'll happen quite often because we're not aware that we're getting a response at the time.
 
-[02:15:36] Brendan Cook:  
+[02:15:30] Art Bell:  
+Of course not.
+
+[02:15:31] Barbara McBeath:  
+Sometimes we could, I, me, myself, I could just kick myself for going on talking.
+
+[02:15:36] Art Bell:  
 I hear you, but you would have no way of knowing.
 
 [02:15:39] Barbara McBeath:  
