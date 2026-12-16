@@ -3631,7 +3631,7 @@ Well, how about that?
 That sounds like the subject for another program.
 
 [03:21:29] Art Bell:  
-In the meantime, one more time, so they can't say we have not done it. If they want to write to you, and a lot of people will write, they simply send something to Wayne Green, Peterborough, New Hampshire, zip code zero three four five eight. That's zip code zero three four five eight. Or call one of the two following eight hundred numbers beginning at nine o'clock Eastern time. One eight hundred two seven four seven three seven three seventy three seventy three or one eight hundred six seven seven eight eight three eight. That's one eight hundred six seven seven eight eight three eight. Is that about right?
+In the meantime, one more time, so they can't say we have not done it. If they want to write to you, and a lot of people will write, they simply send something to Wayne Green, Peterborough, New Hampshire, zip code zero three four five eight. That's zip code zero three four five eight. Or call one of the two following eight hundred numbers beginning at nine o'clock Eastern time. 1-800-274-7373, 7373, or 1-800-677-8838. That's 1-800-677-8838. Is that about right?
 
 [03:22:22] Wayne Green:  
 That'll do it.
