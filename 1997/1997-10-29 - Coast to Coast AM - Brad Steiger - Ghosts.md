@@ -815,7 +815,7 @@ And contrary to one of our callers, arguments do not really bring about harmony.
 Well, all I know is that bang scared the hell out of me. Yeah, yeah. All right, listen. Here's something from a pastor, Pastor Bradley, who's a listener to this program and chimes in from time to time. "Dear Art, I'm a born again Christian. Have had a near death experience as well as other paranormal experiences. I found what Brad was saying about alcohol and drug abuse very interesting. I've been saying this very thing myself for quite a few years now. I don't agree with everything that he says, but I do find it very interesting." And so he's going to send you information on his NDE. I mean, this is a I'd love to see. And it's on the way. So he agrees with you regarding drug and alcohol abuse and that sort of thing, and then I have one other comment on the Bible, and I'm not trying to bring it back to that point. But one thing, and this is we've talked about it on the show over the last couple of days. I've always had this problem with organized religion, Brad, and the fact that we, according to most organized religions, are supposed to have this great fear of God. To me, it doesn't seem like God is supposed to be a fearful character.
 
 [01:56:00] Brad Steiger:  
-No, to me, Jesus speaks of a God of love, and that's not a god that I feel obeys to.
+No, to me, Jesus speaks of a God of love, and that's the God that I feel obeisance to.
 
 [01:56:08] Art Bell:  
 Yeah, there we are.
