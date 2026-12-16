@@ -803,7 +803,13 @@ Right, because that's there's a lot of technology, and it seems kind of funny we
 Yeah.
 
 [01:00:55] Caller 7 (Gary):  
-I also want to suggest a couple guests that you had on before I go, and now I can't remember their names, but there were pretty good shows, and I started listening back in November. What were they about? They were the one guy you had who had his whole house rehabbed into that big radio station looking for the messages in the sky.
+I also want to suggest a couple guests that you had on before I go, and now I can't remember their names, but there were pretty good shows, and I started listening back in November.
+
+[01:01:06] Art Bell:  
+What were they about?
+
+[01:01:07] Caller 7 (Gary):  
+They were the one guy you had who had his whole house rehabbed into that big radio station looking for the messages in the sky.
 
 [01:01:15] Art Bell:  
 Oh yes, of course.
@@ -1424,7 +1430,10 @@ Okay, and once again, my response would be it depends on what it's exposed to. N
 Krell.
 
 [01:39:59] Charles Ostman:  
-They had actually stumbled into what we're about to enter. I.e., they had, I wouldn't call it nanotech exactly, but they had developed this system, this gigantic machine, if you will, which was capable of rendering material things based on whatever you could think up in your mind. And of course, there was a collective intelligence involved, which made this whole entire enterprise possible. What is that called?
+They had actually stumbled into what we're about to enter. I.e., they had, I wouldn't call it nanotech exactly, but they had developed this system, this gigantic machine, if you will, which was capable of rendering material things based on whatever you could think up in your mind. And of course, there was a collective intelligence involved, which made this whole entire enterprise possible.
+
+[01:40:19] Art Bell:  
+What is that called?
 
 [01:40:19] Art Bell:  
 The creation of material from literally as we see it, nothing.
