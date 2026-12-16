@@ -62,16 +62,16 @@ It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The
 Absolutely, it does.
 
 [00:08:15] Art Bell:  
-There's absolutely
+There's absolutely no way around it.
 
 [00:08:16] Dannion Brinkley:  
-No way around it. No way.
+No way.
 
 [00:08:19] Art Bell:  
-All right. So anyway, growing up, you grew up in South Carolina. Yep. And by the way, folks, they did a movie. If you can ever get hold of the movie they did on on Dan, you've really got to watch it. Who played you? Eric
+All right. So anyway, growing up, you grew up in South Carolina. Yep. And by the way, folks, they did a movie. If you can ever get hold of the movie they did on on Dan, you've really got to watch it. Who played you?
 
 [00:08:36] Dannion Brinkley:  
-Roberts.
+Eric Roberts.
 
 [00:08:37] Art Bell:  
 Eric Roberts played you in the movie. Yeah.
@@ -1851,10 +1851,10 @@ And I made him really mad because I was yelling or something, and he said, " I k
 You know that's not all that bad, actually.
 
 [02:14:44] Dannion Brinkley:  
-Well, but you know, just shows that I irritate the life out of my friends, and I don't really mean to. But art in the course of bringing this center into play, in the end of life, I could find that place that could make the difference in end of life care. Now the centers came from a spiritual world, and I brought it back. And I've been saying this over and over. My father will back it up, and everybody who knows me, it's the same stuff I've talked
+Well, but you know, just shows that I irritate the life out of my friends, and I don't really mean to. But art in the course of bringing this center into play, in the end of life, I could find that place that could make the difference in end of life care. Now the centers came from a spiritual world, and I brought it back. And I've been saying this over and over. My father will back it up, and everybody who knows me, it's the same stuff I've talked about.
 
 [02:15:10] Art Bell:  
-About. Yeah, with a big exasperated sigh. I'm sure.
+Yeah, with a big exasperated sigh. I'm sure.
 
 [02:15:13] Dannion Brinkley:  
 Oh God! Even you, look how often you have to hear it.
