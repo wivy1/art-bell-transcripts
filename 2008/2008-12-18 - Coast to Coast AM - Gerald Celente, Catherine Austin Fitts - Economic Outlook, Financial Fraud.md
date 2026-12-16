@@ -45,7 +45,7 @@ Okay, good. What are they going to call this ten years from now when they look b
 Well, they called it the Panic of '07, as you read, and what we wrote in our Trends Journal just one year ago, almost it was December 17th, actually.
 
 [00:09:10] Art Bell:  
-That was '07, 101 years ago. This is- I'm talking about the one we're going through now.
+No, that was '07, 101 years ago. This is- I'm talking about the one we're going through now.
 
 [00:09:15] Gerald Celente:  
 Right. They called it the Panic of '07. We called it a year ago the Panic of '08.
@@ -442,7 +442,7 @@ Well, I'm not sure that I put Madoff in the same category, knowing what we know 
 Well, if you look at his operation, that this was an operation that had significant institutional support. It had to have had tremendous institutional support for many years.
 
 [00:58:24] Art Bell:  
-Boy, they're sure not painting it that way. I mean, they're painting it. Can anybody tell me how and maybe somebody else. I mean, it couldn't have been Madoff, and you know, his own computer and sending out the reports every month just doesn't work.
+Boy, they're sure not painting it that way. I mean, they're painting it, you know: It was just Madoff and maybe somebody else. I mean, it couldn't have been Madoff, and you know, his own computer and sending out the reports every month just doesn't work.
 
 [00:58:39] Catherine Austin Fitts:  
 Well, I'll give you an example. In 1993, do you remember the First American Bank? It was the Clark Clifford and the husband of Wonder Woman.
