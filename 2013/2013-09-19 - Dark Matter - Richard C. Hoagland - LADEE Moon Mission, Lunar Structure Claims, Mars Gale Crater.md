@@ -684,7 +684,7 @@ Dome on the moon. Maybe that's what I'm saying here. Maybe, and if it is a dome 
 Oh, you caught me!
 
 [00:42:55] Ross Mitchell:  
-From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL UFO. That's 1-855-732-5836.
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:08] Art Bell:  
 Ah, my, had the mic open, that I actually started singing. I do that with my bumper music, and I think I got the first little tiny syllable out and realized, oh no! Welcome back to Dark Matter, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and, here's somebody who says, " Art, I have absolutely no idea what Richard is talking about. I'm not following this dome on the moon thing. No idea." All right. Well, look, it's up to you. But what we're talking about is at `artbell.com`, my website. So go there, `artbell.com`. Look for the photographs. We're now on the second photograph, which is photograph number two of a dome on the moon. Now, this would have to be a dome that either we put there. I'll get back to that in a moment, or the Russians put there, or ET put there. One of the three. If it was us, then it would have been an earlier civilization, and you have to admit that's certainly a possibility-that it was an earlier civilization. After all, it is our moon. Why would somebody want to build a condo on somebody else's moon? So, I'm going for the " it was us a long time ago" idea at best, Richard. Hello, Richard.
@@ -3272,7 +3272,7 @@ The current Curiosity mission has a very complicated gadget inside called the SA
 All right, all right, Richard, sit tight. We've got a short break ahead. You're listening to Dark Matter, and I must say, number nine, number nine, number nine. If you see any photograph on my website, `artbell.com`, this picture, number nine. My goodness, it's just about got me.
 
 [03:21:01] Ross Mitchell:  
-From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL UFO. That's 1-855-732-5836.
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:14] Art Bell:  
 I'll tell you something. If Jodie Foster's wormhole had collapsed as many times as mine has tonight, she'd be dead as a doornail. Never would have made it. Thank you all for the messages, but we're sort of overdoing it. We're gonna have to figure out a way to prop up Google or something. I don't know. It's crazy. Anyway, Richard C. Hoagland is my guest, and there's not a lot of time left. So let's go here and say, " Dark Matter, you're on."
