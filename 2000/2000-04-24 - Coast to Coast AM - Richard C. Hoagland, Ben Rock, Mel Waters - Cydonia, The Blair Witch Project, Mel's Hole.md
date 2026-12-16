@@ -1097,7 +1097,7 @@ What?
 I have no back teeth.
 
 [00:47:16] Art Bell:  
-You have no back teeth.
+You have no back teeth?
 
 [00:47:17] Mel Waters:  
 None.
