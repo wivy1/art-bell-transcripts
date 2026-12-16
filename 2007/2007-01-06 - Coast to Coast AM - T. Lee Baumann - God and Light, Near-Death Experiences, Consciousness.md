@@ -669,7 +669,13 @@ You know, thirty years ago, I would have dismissed such experiments as you know 
 Just yeah, as nonsense, or there was an explanation lying out there somewhere. We would just find it, you know, eventually. But any more, no, I I do not believe in accidents anymore. So I that does not shock me as as much as many might think it would.
 
 [01:11:58] Art Bell:  
-Oh, doctor, this is serious research. It's been going on for some time, and since you're, because of the work you're doing, you've absolutely got to look into this. It's fascinating stuff. I will do that. Been going on for years, so so there's something outside of time with respect to human consciousness itself, which which I guess would key into what you're saying with light being outside of the time spectrum.
+Oh, doctor, this is serious research. It's been going on for some time, and since you're, because of the work you're doing, you've absolutely got to look into this. It's fascinating stuff.
+
+[01:12:09] T. Lee Baumann:  
+I will do that.
+
+[01:12:10] Art Bell:  
+Been going on for years, so so there's something outside of time with respect to human consciousness itself, which which I guess would key into what you're saying with light being outside of the time spectrum.
 
 [01:12:25] T. Lee Baumann:  
 Exactly, and art. There is something I would like to say to you and and the listeners out there. I I want you to understand. I am not the type of person that feels at this point in my life that I have all the answers. I am still learning, and you know my books. do offer an explanation for a higher being in the universe, but I do want everyone to understand I am still learning, and I by no means do have all the answers. I have found some very interesting relationships between physical light and attributes that we have ascribed to God throughout the millennia, and I think there is a significant connection. But I do not have all the answers, so
@@ -830,10 +836,10 @@ Well, you know, in fact, when I hear people say, " Well, Dr. Baumann, how do you
 The ones
 
 [01:28:54] T. Lee Baumann:  
-Where people do not see light, where they're in darkness and groping figures or grasping at them? There are so many stories where the person having that particular NDE, if if all they do is say, " Oh God, help me," what happens? All of a sudden, the light appears And embraces them. Now that doesn't happen all the time, but but but that's a very common theme when people are in those dark, hellish NDEs that you often hear about. But yes, do
+Where people do not see light, where they're in darkness and groping figures or grasping at them? There are so many stories where the person having that particular NDE, if if all they do is say, " Oh God, help me," what happens? All of a sudden, the light appears And embraces them. Now that doesn't happen all the time, but but but that's a very common theme when people are in those dark, hellish NDEs that you often hear about. But yes.
 
 [01:29:28] Art Bell:  
-You believe in a heaven and a hell?
+Do you believe in a heaven and a hell?
 
 [01:29:31] T. Lee Baumann:  
 I do. Well, I believe in a heaven. I have not rejected a hell. I think that's certainly a possibility, but I don't know.
