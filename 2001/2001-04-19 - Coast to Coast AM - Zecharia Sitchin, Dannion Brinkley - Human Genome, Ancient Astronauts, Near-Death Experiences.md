@@ -1610,7 +1610,7 @@ So if I had made it up in 1992, it would still be the most wondrous stuff in the
 Yeah, hold on for all of those that are sitting out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
 
 [01:55:46] Dannion Brinkley:  
-It's 25 years.
+Next 25 years.
 
 [01:55:47] Art Bell:  
 Chernobyl and.
