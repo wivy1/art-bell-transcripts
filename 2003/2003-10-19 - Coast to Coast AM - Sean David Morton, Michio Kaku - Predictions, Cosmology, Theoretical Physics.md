@@ -1076,7 +1076,13 @@ That's right. That's the plan. And it's within the realm of it's within the laws
 Oh, I that. Also, now it takes what 18,000 miles an hour plus to escape Earth's gravity. But you're telling me the space elevator could just slowly and easily
 
 [01:41:56] Michio Kaku:  
-Easily. You just push the button and push the up button. And the space elevator slowly climbs up at whatever rate you want. No g forces on you at all. It's a leisurely ride through the ionosphere,
+Easily.
+
+[01:41:57] Art Bell:  
+You just push the button.
+
+[01:41:58] Michio Kaku:  
+And push the up button. And the space elevator slowly climbs up at whatever rate you want. No g forces on you at all. It's a leisurely ride through the ionosphere,
 
 [01:42:09] Art Bell:  
 And you just sort of slowly notice. Gee, I'm not as heavy as I was about five minutes ago.
