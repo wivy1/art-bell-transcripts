@@ -1547,55 +1547,55 @@ Thank you very much.
 [02:00:40] Art Bell:  
 Take care. West of the Rockies, you're on the air with Pat Mooney and Art Bell. Hi.
 
-[02:00:45] Caller 15 (Lady of Kenai):  
-Really missed you, Art. This is Lady of Kenai, home of Dick Lobdell. Where he's not on in the mornings, like drinking decaffeinated coffee.
+[02:00:45] Caller 15 (Lady of Knik):  
+Really missed you, Art. This is Lady of Knik, Kenai, home of Dick Lobdell. Where he's not on in the mornings, like drinking decaffeinated coffee.
 
 [02:00:53] Art Bell:  
 Well, I take it that means that you are now happily ensconced back in the west of the Rockies line.
 
-[02:01:00] Caller 15 (Lady of Kenai):  
+[02:01:00] Caller 15 (Lady of Knik):  
 Yeah, but I signed up for long distance service today too to call you on that wild card line to see what was going on.
 
 [02:01:06] Art Bell:  
 Oh, really?
 
-[02:01:07] Caller 15 (Lady of Kenai):  
+[02:01:07] Caller 15 (Lady of Knik):  
 You costed me. I got a phone because of you, and now this.
 
 [02:01:10] Art Bell:  
 I'm sorry.
 
-[02:01:11] Caller 15 (Lady of Kenai):  
+[02:01:11] Caller 15 (Lady of Knik):  
 Oh, that's all right. I sat through Millennium to see what you look like.
 
 [02:01:14] Art Bell:  
 Yes.
 
-[02:01:15] Caller 15 (Lady of Kenai):  
+[02:01:15] Caller 15 (Lady of Knik):  
 And that one scene with that poor girl on that table.
 
 [02:01:18] Art Bell:  
 Yes.
 
-[02:01:19] Caller 15 (Lady of Kenai):  
+[02:01:19] Caller 15 (Lady of Knik):  
 It gave me really bad flashbacks to my last visit to the gynecologist. I mean, it was really hard sitting through it.
 
 [02:01:24] Art Bell:  
 Let's not go there.
 
-[02:01:26] Caller 15 (Lady of Kenai):  
+[02:01:26] Caller 15 (Lady of Knik):  
 I know it's horrible. What I want to tell you is what y'all's talking about right now is kind of like where it's written about two cents for a grain of barley and spare the oil and the wine. And when it comes to this weather, it seems like even Mother Nature is answering to Father God. And that,
 
 [02:01:44] Art Bell:  
 I'm with you.
 
-[02:01:45] Caller 15 (Lady of Kenai):  
+[02:01:45] Caller 15 (Lady of Knik):  
 And that little statue that they gave you, your melted cam candle,
 
 [02:01:50] Art Bell:  
 Snuff candle. Actually,
 
-[02:01:51] Caller 15 (Lady of Kenai):  
+[02:01:51] Caller 15 (Lady of Knik):  
 Your snuff candle. Well, what I was thinking, maybe you could do the first annual Kingdom of Nye Ostrich Award, and you have this ostrich with his head going in the ground, and have his neck coming up with his head embedded in his tail feathers as the ultimate of one keeping themselves in the dark. Love you, Art.
 
 [02:02:10] Art Bell:  
