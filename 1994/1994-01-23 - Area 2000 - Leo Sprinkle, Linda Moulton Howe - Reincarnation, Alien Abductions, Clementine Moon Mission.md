@@ -136,7 +136,7 @@ All right, now I think you'll find this a fascinating segment this evening, Dr. 
 
 He has participated in many regional and national television programs, including ABC Television, That's Incredible!, NBC's Tom Snyder Tomorrow Show. He's been invited to speak at several international conferences.
 
-In his family, have developed and marketed a booklet and videotape on self hypnosis procedures entitled " Transforming Two Words Yourself" from Laramie, Wyoming. Here is Dr. Leo Sprinkle. Dr. Sprinkle, good evening.
+He and his family have developed and marketed a booklet and videotape on self hypnosis procedures entitled " Transforming Two Words Yourself" from Laramie, Wyoming. Here is Dr. Leo Sprinkle. Dr. Sprinkle, good evening.
 
 [00:15:59] Leo Sprinkle:  
 Good evening.
