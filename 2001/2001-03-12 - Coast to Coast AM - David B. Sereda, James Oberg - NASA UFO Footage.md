@@ -1560,25 +1560,25 @@ They are not off-the-shelf cameras. I've got that confirmed from Joe Nuth. I act
 [02:12:00] James Oberg:  
 Cameras been flying in the shuttle for twenty years, and I've been in mission control watching the video from them for that long. And we've seen what happens with bright objects in this particular kind of vidicon because it's got the image intensifier, and especially in low light levels, it can get over bright in the middle of a bright white field. And just for prevent burnout, the vidicon the central.
 
-[02:13:30] Michio Kaku:  
+[02:13:30] Michio Kaku (recording):  
 Our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe. Very close to us. That's right. And that's causing an enormous amount of articles in the New York Times, Time magazine, music magazine, There could be another universe, perhaps a millimeter away from our universe. Now, remember the novel The Invisible Man.
 
-[02:14:04] Art Bell:  
+[02:14:04] Art Bell (recording):  
 Yes.
 
-[02:14:05] Michio Kaku:  
+[02:14:05] Michio Kaku (recording):  
 If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe. Now think about it. If you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible.
 
-[02:14:30] Art Bell:  
+[02:14:30] Art Bell (recording):  
 Well, would there be conceivably another universe as populated as this one, and very much like or very much different from this one?
 
-[02:14:42] Michio Kaku:  
+[02:14:42] Michio Kaku (recording):  
 Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, you would feel its gravity. The other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Of course, this is still wild speculation. But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible and light goes underneath it. But it would have gravity. Gravity goes across hyperspace.
 
-[02:15:21] Art Bell:  
+[02:15:21] Art Bell (recording):  
 But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
-[02:15:33] Michio Kaku:  
+[02:15:33] Michio Kaku (recording):  
 We would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. We think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look like different stars. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II. If these things are existing,
 
 [02:16:36] Art Bell:  
