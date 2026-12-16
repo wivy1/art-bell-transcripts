@@ -2146,13 +2146,13 @@ All right. One more, and then we'll go back to the phones. Joseph in Seattle wan
 The only comment I would make is that some, some of the so-called or so-defined sightings of extraterrestrials sounds like demonic activity, but I have never examined the thing closely and scientifically and professionally, so I don't know. But some of it sounds very like demonic activity and nothing to do with extraterrestrial beings, if such things exist.
 
 [03:36:20] Art Bell:  
-Do you rule out the possibility of extraterrestrial beings? No, I do not. We
+Do you rule out the possibility of extraterrestrial beings?
 
 [03:36:24] Malachi Martin:  
-Just
+No, I do not. We just don't know.
 
 [03:36:25] Art Bell:  
-Don't know. Would the existence of them in any way shake your faith?
+Would the existence of them in any way shake your faith?
 
 [03:36:29] Malachi Martin:  
 No, it would not. Not the slightest way. It would expand my consciousness. For instance, when Columbus discovered America, in that set discovered America, it was a mind opener for the Europeans.
