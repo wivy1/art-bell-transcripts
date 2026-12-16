@@ -1080,10 +1080,10 @@ All right, this is another child's voice, and again from a mausoleum. Here we go
 Yes, and it does. You know, to me, that one really does make me feel that it is asking, "What is that recorder for?" Or, of course, it probably doesn't even know what that is.
 
 [01:24:21] Art Bell:  
-God. So, if you're trying to put together what the other side is like, then curiosity and it has to go into the mix. If we interpret properly here, that's a child reacting to the presence of a recorder, and it does sound that way. Hey, what's that for? Well, and that's such a. I mean, it's such a typical child's response.
+God. So, if you're trying to put together what the other side is like, then curiosity and it has to go into the mix. If we interpret properly here, that's a child reacting to the presence of a recorder, and it does sound that way. Hey, what's that for?
 
 [01:24:44] Brendan Cook:  
-I mean, to be curious like that, and you know, asking what is everything for. I mean, I've got a three-year-old nephew that's all he does. I mean, he asks, "What's that? What's that?"
+Well, and that's such a. I mean, it's such a typical child's response. I mean, to be curious like that, and you know, asking what is everything for. I mean, I've got a three-year-old nephew that's all he does. I mean, he asks, "What's that? What's that?"
 
 [01:24:54] Art Bell:  
 Yeah.
