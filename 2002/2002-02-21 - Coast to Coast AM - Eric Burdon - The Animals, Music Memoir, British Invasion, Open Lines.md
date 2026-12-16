@@ -188,7 +188,7 @@ Oh yes,
 We've had just the strangest weather here. I live a little over an hour from the Twin Cities South, and our tulips and daffodils are already starting to come up.
 
 [00:22:46] Art Bell:  
-I know, I know, Chris. There's another story on NOAA about the last three months being the last or the warmest recorded in history. Now, I've been getting this again and again and again and again. The story comes up about every three months. Now that's beginning to tell us something.
+I know, I know, Chris. There's another story on NOAA about the last three months being the warmest recorded in history. Now, I've been getting this again and again and again and again. The story comes up about every three months. Now that's beginning to tell us something.
 
 [00:23:05] Caller 4 (Chris):  
 Well, what's really weird is not even a week ago it was about 50 degrees. Then two days ago we had thunder showers move. Now Tuesday our forecasted weather is a high of eight degrees above zero and a low of minus two.
@@ -1940,7 +1940,7 @@ I understand. All right, hold on.
 Then comes in what you call creative accountants,
 
 [02:26:54] Art Bell:  
-Creative accounting, $6 million, creative accounting. All right, Eric Burdon is my guest. I'm Art Bell. This is Coast to Coast AM in the nighttime.
+Creative accounting. $6 million in creative accounting. All right, Eric Burdon is my guest. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [02:29:16] Art Bell:  
 Rock music is kind of very light at times, and sometimes it's very dark.
