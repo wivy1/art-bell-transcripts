@@ -295,103 +295,103 @@ No, I've seen probably 40 or more in my lifetime. I'm 64 years old, and I don't 
 [00:18:01] Art Bell:  
 Well, you've seen a lot. I mean, I'm 59, and I've only seen two. Thank you very much for the call. And maybe what he saw was not a craft of any kind, but rather some sort of spirit or essence or something, which is another aspect of what we cover on this program. West of the Rockies, you're on the air. Hi.
 
-[00:18:18] Caller 4 (Chad):  
+[00:18:18] Caller 4 (Desert Chad):  
 Hi, Art.
 
 [00:18:18] Art Bell:  
 Hi.
 
-[00:18:19] Caller 4 (Chad):  
+[00:18:19] Caller 4 (Desert Chad):  
 This is Desert Chad.
 
 [00:18:21] Art Bell:  
 Hi, Chad. Where in the desert, pray tell, are you?
 
-[00:18:24] Caller 4 (Chad):  
+[00:18:24] Caller 4 (Desert Chad):  
 Actually, I was. I'm the former operator of Mojave Desert phone booth.
 
 [00:18:28] Art Bell:  
 I chatted. Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away. They did, yeah.
 
-[00:18:53] Caller 4 (Chad):  
+[00:18:53] Caller 4 (Desert Chad):  
 And they chased me out of the desert.
 
 [00:18:54] Art Bell:  
 Yeah, and that was the end of that story. Anyway,
 
-[00:18:56] Caller 4 (Chad):  
+[00:18:56] Caller 4 (Desert Chad):  
 Anyway, I'm calling you from beautiful downtown San Francisco right now. And the last time I talked to you, I had a sighting out there, my second trip to the phone booth, and I never got into the details of it with you. And a lot of, I got a lot of emails saying, "Why didn't you tell Art?"
 
 [00:19:10] Art Bell:  
 Well, of course. I mean, Art's only on the show doing a show about this kind of thing. So how could you? And why did you not tell me?
 
-[00:19:19] Caller 4 (Chad):  
+[00:19:19] Caller 4 (Desert Chad):  
 Yeah.
 
 [00:19:19] Art Bell:  
 All right. So you're in this phone booth, this rare out in the middle of nowhere phone booth in the desert, and you saw why.
 
-[00:19:28] Caller 4 (Chad):  
+[00:19:28] Caller 4 (Desert Chad):  
 Yes, it was. I was enjoying the view, as you know. You can see the whole Milky Way out there. There's no lighting, and so I'm looking at the stars, and then I noticed this yellow light. It just kind of it popped into view. Actually, there was a flash, and then a few seconds later, this light was there.
 
 [00:19:44] Art Bell:  
 Yeah.
 
-[00:19:45] Caller 4 (Chad):  
+[00:19:45] Caller 4 (Desert Chad):  
 And then it dropped down a little bit, and then it started zigzagging, zigzagging.
 
 [00:19:51] Art Bell:  
 In a way that military aircraft, for example, couldn't do.
 
-[00:19:56] Caller 4 (Chad):  
+[00:19:56] Caller 4 (Desert Chad):  
 No, no, no. It was yeah. There's no way. This thing was rocking back and forth, and it was getting bigger.
 
 [00:20:02] Art Bell:  
 That's really interesting. A lot of UFOs are seen rocking back and forth, and I wonder what that motion means.
 
-[00:20:08] Caller 4 (Chad):  
+[00:20:08] Caller 4 (Desert Chad):  
 I have no idea, but this is this gets really strange. When it came down, it swung in the sky around, and I had-I was looking out my side window of my van. I had to turn around and look out the window of my back door.
 
 [00:20:20] Art Bell:  
 Yes.
 
-[00:20:21] Caller 4 (Chad):  
+[00:20:21] Caller 4 (Desert Chad):  
 And this thing was maybe, I would say about the distance, 500 feet back.
 
 [00:20:28] Art Bell:  
 500 feet.
 
-[00:20:29] Caller 4 (Chad):  
+[00:20:29] Caller 4 (Desert Chad):  
 Roughly, I'm pretty good at distance here, and the height was about six telephone poles high. Like
 
 [00:20:36] Art Bell:  
 A-you mean like a saucer?
 
-[00:20:38] Caller 4 (Chad):  
+[00:20:38] Caller 4 (Desert Chad):  
 It was. Yeah. This is the part of the story I don't tell too many people because.
 
 [00:20:43] Art Bell:  
 All right, real quick.
 
-[00:20:44] Caller 4 (Chad):  
+[00:20:44] Caller 4 (Desert Chad):  
 Okay, it looked like one of those 1950 B movie flying saucers. It didn't look real.
 
 [00:20:51] Art Bell:  
 Uh huh.
 
-[00:20:52] Caller 4 (Chad):  
+[00:20:52] Caller 4 (Desert Chad):  
 It looks. It looked totally fake, and it started rocking, tipping on end to end. It looked-I thought it was just going to fall onto the desert floor.
 
 [00:21:00] Art Bell:  
 Hey Chad, maybe they were making a movie. Did that occur to you?
 
-[00:21:05] Caller 4 (Chad):  
+[00:21:05] Caller 4 (Desert Chad):  
 You know, I thought that, but then the way it took off, I thought there was no way. I mean, that thing shot off so quick toward.
 
 [00:21:10] Art Bell:  
 Well, I mean, you were out there in the middle of the desert, where a movie company would do that sort of thing, or on the other hand, where something like this genuinely would appear. All right, listen, Chad. I got to bug out.
 
-[00:21:21] Caller 4 (Chad):  
+[00:21:21] Caller 4 (Desert Chad):  
 Okay.
 
 [00:21:22] Art Bell:  
