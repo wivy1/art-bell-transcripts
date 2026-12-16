@@ -779,7 +779,7 @@ Well, I actually don't think so. I think there are a wide array of people who've
 Well, you're right. This was not in his book.
 
 [01:40:26] Steven M. Greer:  
-Okay, now listen on. Listen to this. He-he this extraterrestrial lifeform told the colonel. Now, this is according to a good friend of his. I have no reason to believe this woman is lying, and said, you know, invited to come on board. And Colonel Corso, because we're being a brash American military, I said, " What's in it for me?" And the extraterrestrial turned and said, " A new world, if you can take it." Now, prior to that, the colonel had asked, " Are you friend or foe?" And this ET lifeform said, " Neither."
+Okay, now listen on. Listen to this. He-he this extraterrestrial lifeform told the colonel. Now, this is according to a good friend of his. I have no reason to believe this woman is lying, and said, you know, invited to come on board. And Colonel Corso, because we're being a brash American military, he said, " What's in it for me?" And the extraterrestrial turned and said, " A new world, if you can take it." Now, prior to that, the colonel had asked, " Are you friend or foe?" And this ET lifeform said, " Neither."
 
 [01:40:57] Art Bell:  
 Yeah, that would be a military response, friend or foe.
