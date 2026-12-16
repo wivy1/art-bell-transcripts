@@ -167,7 +167,13 @@ No, it's not. Two nights ago on KOGO here in San Diego on the Rick Roberts show,
 Well, I don't know until you see the photographs. I don't know, and then the other question is, really, I mean, really, is somebody's private sexual life anybody's damn business? As long as they do their job, and I make this a general reference now to George Bush with those allegations unspecified, and of course President Clinton and many, many others. People aren't perfect. People are not perfect, and as long as they're doing the job that they've been elected to do, then I really do wonder if it is an issue, even for an elected official. I really don't think so. I mean, if it affects the job they're doing, then it's one thing. If it doesn't, then I really think we've gone too far. I really think we've gone too far. I mean, think of yourself. What have you ever done, huh? What have you done behind the bleachers in the back seat of some kind of car, you know. Hell, I did a lot of that. Drive-in theaters. Huh? Remember drive-in theaters? So we've all done a lot of stuff, and so I don't know about that. Austin, Texas, huh? On the international line, you are on the air. Hello.
 
 [00:31:11] Caller 3:  
-Hi. Hi. I just wanted to see how disappointed I was that nothing happened with Y2K.
+Hi.
+
+[00:31:12] Art Bell:  
+Hi.
+
+[00:31:12] Caller 3:  
+I just wanted to see how disappointed I was that nothing happened with Y2K.
 
 [00:31:17] Art Bell:  
 Oh, here we go. Where are you, by the way?
