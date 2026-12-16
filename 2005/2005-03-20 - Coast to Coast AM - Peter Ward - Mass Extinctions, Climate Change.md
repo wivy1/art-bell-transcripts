@@ -801,7 +801,7 @@ Yeah, about one quarter of Siberia is covered with lava, and it came out of a nu
 Out of curiosity, do scientists know? Do you know how much oxygen left the atmosphere?
 
 [00:55:29] Peter Ward:  
-Well, went from twenty-one percent today to about eleven percent.
+Well, went from 21% today to about 11%.
 
 [00:55:32] Art Bell:  
 How serious? The
@@ -1158,7 +1158,7 @@ Agreed.
 Is there going to be a psychological tipping point where finally people start saying, " My gosh, we really do need to do something," and start pounding on their politicians?
 
 [01:20:35] Art Bell:  
-Well, why don't we look at Europe? Europe hit three dollars long, long ago, and they haven't tipped yet.
+Well, why don't we look at Europe? Europe hit $3 long, long ago, and they haven't tipped yet.
 
 [01:20:43] Peter Ward:  
 Well, but Europe's a special case too, Art, as you know, that they make most of their governments make the majority of their tax money out of gasoline, and they don't have the income tax systems that we do, so they're taxed hugely, taxed out of gas taxes, and those cars already are getting twice the mileage as most of ours are. I mean, they drive those little bitty roller skates in France and Spain. There are some big cars, but an awful lot of really efficient cars too. But those people have been dealing with that for twenty or thirty years. I mean, they're pretty indoctrinated into that. Whereas we've subsidized little gasoline for so long that it will be a gigantic political shock to our system when this comes to pass. Well,
