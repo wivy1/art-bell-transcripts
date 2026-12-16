@@ -2663,10 +2663,10 @@ And also, you used to, you used to tell us about the four brothers who made that
 Well, I I don't know where you would get that. I don't know anything about four brothers.
 
 [03:15:31] Caller 37:  
-Oh, well, there was a group. They had very unusual music. He was looking. My brother was looking for abstract music, and we a
+Oh, well, there was a group. They had very unusual music. He was looking. My brother was looking for Aztec music, and we a
 
 [03:15:46] Art Bell:  
-Group called Cusco, C U S C O.
+That would be a group called Cusco, C U S C O.
 
 [03:15:48] Caller 37:  
 K U S.
