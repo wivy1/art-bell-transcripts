@@ -787,7 +787,13 @@ I agree with everything Miss Martin says. I kindly disagreed to previous callers
 That's what he said. He said they were skinned.
 
 [00:53:15] Ann N. Martin:  
-No. And and that is not true. That is not true. Not the dogs and cats.
+No.
+
+[00:53:16] Art Bell:  
+And and that is not true?
+
+[00:53:17] Ann N. Martin:  
+That is not true. Not the dogs and cats.
 
 [00:53:20] Art Bell:  
 Not the dogs and cats. You know that caller?
