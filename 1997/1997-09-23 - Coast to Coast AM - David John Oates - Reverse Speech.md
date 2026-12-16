@@ -512,13 +512,13 @@ It's by the terminology that the reversal uses, and also by the tonality of the 
 Typically, I suppose there is no absolute, but typically, how much of or how many of the reversals, percentage-wise, turn out to be metaphoric versus literal?
 
 [00:33:14] David John Oates:  
-Far more than I would wish. At least 70 to 80 percent.
+Far more than I would wish. At least 70% to 80%.
 
 [00:33:19] Art Bell:  
 Wow.
 
 [00:33:20] David John Oates:  
-Of the reversals are metaphoric in nature, and I maintain that is because the unconscious mind thinks and functions in pictures and images or metaphor. And the unconscious mind is by far the greatest region of human consciousness. Only five to ten percent of the totality of our of the psyche exists in the conscious area of the mind, and reverse speech is accessing all areas of consciousness. So you're getting a vast majority of metaphoric reversals, and you know, and the whole area of interpretation of reversals is still a science that is being understood and unravelled as we go. There's no doubt in my mind, and many of the minds of my peers, that the phenomenon of reverse speech itself is extremely real. I think I've validated that beyond any shadow of a doubt, as far as I'm concerned.
+Of the reversals are metaphoric in nature, and I maintain that is because the unconscious mind thinks and functions in pictures and images or metaphor. And the unconscious mind is by far the greatest region of human consciousness. Only 5% to 10% of the totality of our of the psyche exists in the conscious area of the mind, and reverse speech is accessing all areas of consciousness. So you're getting a vast majority of metaphoric reversals, and you know, and the whole area of interpretation of reversals is still a science that is being understood and unravelled as we go. There's no doubt in my mind, and many of the minds of my peers, that the phenomenon of reverse speech itself is extremely real. I think I've validated that beyond any shadow of a doubt, as far as I'm concerned.
 
 [00:34:17] Art Bell:  
 Have you done any reversals yet on President Clinton or Vice President Gore regarding the campaign finance scandal?
