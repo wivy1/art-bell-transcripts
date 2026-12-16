@@ -1742,10 +1742,10 @@ If you were to be able to travel and travel and travel and travel, you would eve
 Right. And I think they'll be able to prove it through light beams.
 
 [02:00:27] Art Bell:  
-That's an interesting statement. If the universe is round, well, wait.
+That's an interesting statement. Well, wait.
 
 [02:00:31] Caller 39 (John):  
-They will eventually connect.
+If the universe is round, I think they will eventually connect.
 
 [02:00:34] Art Bell:  
 Oh, you're right. You're right. You're right. Light, even light itself would not curve, but it would if it went all the way around. Okay, I'm with you, but I don't know how they would prove it.
@@ -2167,7 +2167,7 @@ I know it would be a wonderful thing, and I just I really hope, and I also belie
 So, I had an email from JC recently. Something about his having tracked down his wife.
 
 [02:23:15] Caller 51:  
-Oh yeah, I was thinking about that as well this evening, and how that's going for him. So, who knows how that will happen? But I.
+Oh yeah, I was thinking about that as well this evening, and how that's going for him. So, who knows how that will happen? But I think that's a good idea.
 
 [02:23:25] Art Bell:  
 Yeah, if JC finds inner peace, I would say that the world has changed.
