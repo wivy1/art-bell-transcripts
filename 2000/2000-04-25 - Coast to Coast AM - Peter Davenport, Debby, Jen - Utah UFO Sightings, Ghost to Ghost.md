@@ -869,16 +869,22 @@ Yes.
 And that house has two ghosts in it. One is my brother, and the other is my mother.
 
 [00:47:44] Art Bell:  
-Oh my God! You know who they are.
+Oh my God! You know who they are?
 
 [00:47:46] Caller 4 (Jean):  
 I know who they are.
 
 [00:47:47] Art Bell:  
-How do you know who they are? I mean, do you actually see?
+How do you know who they are? I mean, do you actually see that?
 
 [00:47:51] Caller 4 (Jean):  
-I'm absolutely positive and without doubt, and I can tell you how. Please. In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer. And it was a very tragic thing, as you can well imagine. And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very very ill. And in 1983, we lost her to cancer. So the house was sold.
+I'm absolutely positive and without doubt, and I can tell you how.
+
+[00:47:54] Art Bell:  
+Please.
+
+[00:47:56] Caller 4 (Jean):  
+In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer. And it was a very tragic thing, as you can well imagine. And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very very ill. And in 1983, we lost her to cancer. So the house was sold.
 
 [00:48:24] Art Bell:  
 Right.
