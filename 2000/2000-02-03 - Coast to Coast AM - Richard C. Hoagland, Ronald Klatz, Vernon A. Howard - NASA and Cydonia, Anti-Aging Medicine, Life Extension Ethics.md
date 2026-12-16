@@ -221,10 +221,10 @@ Obviously there are. Of course there are. Whatever anybody may or may not think 
 Well, if this is an even-handed process, if this is strictly just a film designed to lay for people some interesting possibilities in an entertaining fashion and to, you know, involve the American people in basically buying tickets to go to a film, they'd be crazy not to include links to Enterprise because, frankly, we have a very large and very vocal constituency, and that constituency, through your program, was what got us the pictures of Cydonia after twenty some years, a couple years ago. But I don't think it's a level playing field. I think it will be a cold day on Mars before they link. And frankly, I don't care because we have some other interesting things planned, and there is some real news that may be eclipsing even the political momentum of this film in the next few days.
 
 [00:17:07] Art Bell:  
-Well, and yeah, and we'll get to that in a moment. I think I think that I know what you are referring to, but I'll tell you something that link ought to be up on that site. What is it? MissionToMars dot com or something like that. I bet.
+Well, and yeah, and we'll get to that in a moment. I think I think that I know what you are referring to, but I'll tell you something that link ought to be up on that site. What is it? `missiontomars.com` or something like that. I bet.
 
 [00:17:19] Richard C. Hoagland:  
-MissionToMars dot com.
+`missiontomars.com`.
 
 [00:17:21] Art Bell:  
 Yeah. Okay. Well, you have
