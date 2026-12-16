@@ -1222,7 +1222,7 @@ There are spiritual seances of the same kind, channeling, waiting for the spirit
 Doctor, we talked about earlier the quickening. You talked about an increase in possession or exorcisms of eight hundred percent. Eight hundred percent. In how many? In what? In what span of time have we seen this increase?
 
 [02:22:05] Malachi Martin:  
-Since about nineteen sixty-nine to nineteen eighty-nine, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Wind Swept House. and it's all a lot of it is negative. There's a lot of negativity, and and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
+Since about nineteen sixty-nine to nineteen eighty-nine, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. and it's all a lot of it is negative. There's a lot of negativity, and and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
 
 [02:22:52] Art Bell:  
 Ah, when when we come back after the bottom of this hour, I would like to ask you whether we are approaching the final days. I want to ask you about the rapture.
@@ -1666,10 +1666,10 @@ Yes, they can.
 You have many books. You've been a very prolific writer.
 
 [03:08:51] Malachi Martin:  
-Sixteen, and I have one at the present moment called " Wind Swept House," which is about the present condition of the of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm-I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm-I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
+Sixteen, and I have one at the present moment called " Windswept House," which is about the present condition of the of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm-I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm-I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
 
 [03:09:31] Art Bell:  
-It's called Wind Swept House.
+It's called Windswept House.
 
 [03:09:32] Malachi Martin:  
 That's right. Published by
