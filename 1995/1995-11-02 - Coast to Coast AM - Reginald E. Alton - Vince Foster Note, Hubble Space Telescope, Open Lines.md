@@ -2224,7 +2224,7 @@ Art.
 Right. West of the Rockies, you're on the air.
 
 [02:12:56] Caller 25:  
-Hi, Art. I'm calling from Two Side, Oregon.
+Hi, Art. I'm calling from Seaside, Oregon.
 
 [02:12:59] Art Bell:  
 Yes.
