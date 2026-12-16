@@ -2380,7 +2380,7 @@ We haven't heard from him for so long.
 J C Festus, I'm going to call him.
 
 [02:45:49] Caller 35:  
-That's perfect. I'm colored from Oahu, Hawaii.
+That's perfect. I'm calling from Oahu, Hawaii.
 
 [02:45:54] Art Bell:  
 Oh, how are the islands?
