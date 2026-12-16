@@ -2344,14 +2344,14 @@ Actually, there will be people who will come out of the woodwork and say, "Yes, 
 [02:45:32] Art Bell:  
 All right, everybody who is presently on the line waiting, I'm going to get you on. Everybody else, hang up. Just hang up, cooperate, and hang up. And what we want is exactly what you just heard from Evelyn. Are there people out there that actually have been part of a breeding farm or have been about to be used in a ritual sacrifice and have escaped? Do you really have personal knowledge of this? If you do, then I want to hear from you and only you. Everybody else, hang up. Listen to me because you're not going to get on the air anyway. So hang up. Wildcard line, you're on the air with Dr. Evelyn Paglini.
 
-[02:46:12] Caller 21:  
+[02:46:12] Caller 21 (Zen Man):  
 Hi, Art. Hi, Evelyn. Hi. Wow, what you just said just scared the hell out of me.
 
 [02:46:18] Evelyn Paglini:  
 Well, I want to scare the hell out of you because you see, if we bring it to light, then they're not going to be able to stay in the shadows and do these dastardly deeds. I want awareness of the public out there.
 
-[02:46:31] Caller 21:  
-Okay, well, this is a Zen man in Alaska, and Art, as you well know, there's a lot of alcoholism up here in Alaska. I know that. Yes. Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you. Yes. And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
+[02:46:31] Caller 21 (Zen Man):  
+Okay, well, this is a Zen Man in Alaska, and Art, as you well know, there's a lot of alcoholism up here in Alaska. I know that. Yes. Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you. Yes. And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
 
 [02:47:38] Evelyn Paglini:  
 You can, but it would take an awful long time, and it would take a lot of psychological interpretation with the person, as well as ritual and a personal nature.
@@ -2359,13 +2359,13 @@ You can, but it would take an awful long time, and it would take a lot of psycho
 [02:47:47] Art Bell:  
 Mm-hmm.
 
-[02:47:50] Caller 21:  
+[02:47:50] Caller 21 (Zen Man):  
 I've had some luck getting rid of some of these. I don't know what you would call it-a low-level possession, maybe. Mm-hmm. Just with the you know the force of my will. I haven't done any rituals or anything. I've just, you know, confronted the thing, whatever it is. And it, you know, it's scary to listen to these tapes because you can hear the thing. I'll try to imitate the sound. It goes kind of like that in the background of the tape, and it's nothing that I heard at the time I was talking to him.
 
 [02:48:26] Evelyn Paglini:  
 Well, that is an energy that goes into the body and takes possession, and once in possession, can do God knows what.
 
-[02:48:38] Caller 21:  
+[02:48:38] Caller 21 (Zen Man):  
 Yeah, and they usually do God knows what. Exactly, I'm being kind. I've seen some very very bizarre behavior out of these individuals.
 
 [02:48:47] Evelyn Paglini:  
@@ -2374,7 +2374,7 @@ If you opened up my case history in my filing cabinet, you would not believe wha
 [02:48:57] Art Bell:  
 All right, sir.
 
-[02:48:58] Caller 21:  
+[02:48:58] Caller 21 (Zen Man):  
 Thank you.
 
 [02:48:59] Art Bell:  
