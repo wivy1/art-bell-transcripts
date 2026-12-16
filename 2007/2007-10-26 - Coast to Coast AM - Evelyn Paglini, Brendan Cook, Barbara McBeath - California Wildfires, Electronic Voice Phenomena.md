@@ -1312,10 +1312,10 @@ Okay, so the EVP actually comes first. Listen carefully.
 [01:22:48] Unknown Speaker 5:  
 Wow.
 
-[01:22:52] Barry:  
+[01:22:52] Barry (recording):  
 Anybody
 
-[01:22:54] Barry:  
+[01:22:54] Barry (recording):  
 In here?
 
 [01:23:04] Art Bell:  
