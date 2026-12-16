@@ -351,10 +351,7 @@ Well, my best day happened about ten years ago, and believe it or not, the first
 You you consider having a ghost talk to you a good day? Okay.
 
 [00:52:28] Caller 8 (Tim):  
-Yeah.
-
-[00:52:28] Art Bell:  
-Who
+Yeah, who doesn't?
 
 [00:52:30] Caller 8 (Tim):  
 Well, I was working down down southern Texas, a little all-night gas station, and a guy pulled up in an old ' 50s style Cadillac.
@@ -363,7 +360,7 @@ Well, I was working down down southern Texas, a little all-night gas station, an
 That's a nice car.
 
 [00:52:41] Caller 8 (Tim):  
-And I was talking to him, and he thought he looked really familiar. And finally, came to me who it was, and I said, " If you who I think you are, aren't you supposed to be dead?" And he said, " Boy, don't remember, don't believe everything you hear." And when he pulled away, I called my friend and told him who it was, and he didn't believe me either.
+And I was talking to him, and I thought he looked really familiar. And finally, came to me who it was, and I said, " If you who I think you are, aren't you supposed to be dead?" And he said, " Boy, don't remember, don't believe everything you hear." And when he pulled away, I called my friend and told him who it was, and he didn't believe me either.
 
 [00:53:05] Art Bell:  
 So you had, in fact, been talking to a ghost. Who was this person? I a friend or what?
