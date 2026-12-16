@@ -923,7 +923,13 @@ Gee, I would too. And there are a number of theoretical physicists who believe t
 Oh, look! I mean, the Earth has been hit by asteroids and comets in the past, and it will be hit again. It's not a question of if it's going to happen, and you know that this is one reason why the Congress has supported NASA in searching for asteroids and comets that could potentially hit the Earth using telescopes, using the giant radio telescope in Arecibo in Puerto Rico and other telescopes around the world. You know this is an important national issue now, national defense issue, if you will, and it is going to happen. It may not be in our lifetimes. It might not be in our kids' lifetimes. It could be tomorrow. You know, and so the more we can do to protect ourselves and prepare as a species, I think the better off we'll be.
 
 [02:00:41] Art Bell:  
-All right. When we come back, Professor. We'll allow the audience to ask questions. I've held you for two hours. I do want to ask a little more about deflecting some nasty object that might be headed our way. That's great. But we'll open the phone lines. All right, Professor. Hold tight. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
+All right. When we come back, Professor. We'll allow the audience to ask questions. I've held you for two hours. I do want to ask a little more about deflecting some nasty object that might be headed our way.
+
+[02:00:53] Jim Bell:  
+That's great.
+
+[02:00:54] Art Bell:  
+But we'll open the phone lines. All right, Professor. Hold tight. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
 Indeed, here I am. It is a rare opportunity for you to speak to somebody of this caliber, Jim Bell, associate professor in the Cornell University Astronomy Department. His B.S. from Caltech and his Ph.D. from the University of Hawaii, and he is the guy running Spirit and Opportunity, the little machines we've got roving about Mars and taking some incredible photographs now three years, three years into what was supposed to be perhaps a three month mission, and so if you have any questions about Mars or any general questions, now would be the opportunity to speak to a man you just don't get to speak to every day. All of that coming right up. Stay right where you are.
 
