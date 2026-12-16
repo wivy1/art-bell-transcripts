@@ -880,10 +880,10 @@ Well, it's just that it sounded like an acronym in your case for conservative, a
 No, you reached that conclusion in your own head.
 
 [01:17:54] Art Bell:  
-Only based on the people that you
+Only based on the people that you named.
 
 [01:17:55] Emmanuel McLittle:  
-Named. What did I say was conservative?
+What did I say was conservative?
 
 [01:17:57] Art Bell:  
 Well, you named. I'm
