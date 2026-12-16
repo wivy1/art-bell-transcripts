@@ -2111,4 +2111,4 @@ Wait a minute. Area code what? 505. 505, and then the number, please.
 899\.
 
 [02:54:22] Art Bell:  
-899-9641. 9641. All right, Richard. Thank you. I'm sure there'll be more to talk about next week, and I'm sure you'll be happy to know Stan Tenen's coming back. I'm delighted. All right, take care, Richard. You too, Ed. Stay tuned. Yeah, stay tuned. No kidding, folks. Well, that's it. What a week it has been! Don't forget.
+899-9641. 9641. All right, Richard. Thank you. I'm sure there'll be more to talk about next week, and I'm sure you'll be happy to know Stan Tenen's coming back. I'm delighted. All right, take care, Richard. You too, Ed. Stay tuned. Yeah, stay tuned. No kidding, folks. Well, that's it. What a week it has been! Don't forget Colonel Corso coming this Sunday on Dreamland and a big week next week. I'm Art Bell.
