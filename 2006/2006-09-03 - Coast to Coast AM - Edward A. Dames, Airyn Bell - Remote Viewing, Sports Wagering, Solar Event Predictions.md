@@ -1072,25 +1072,25 @@ It bores me to tears. Politics bores me to tears.
 [02:14:40] Art Bell:  
 Yeah, well, I understand that general politics certainly bores me to tears. But the last presidential election, my God, it was really, really was something. Wildcard line, you're on the air with Major Ed Dames.
 
-[02:14:56] Caller 13 (Rat Man):  
+[02:14:56] Caller 13 (Ratman):  
 Good morning, Happy Labor Day.
 
 [02:14:59] Art Bell:  
 Thank you.
 
-[02:14:59] Caller 13 (Rat Man):  
-Hi, this is Rat Man from Hoagie Land.
+[02:14:59] Caller 13 (Ratman):  
+Hi, this is Ratman from Hoagie Land.
 
 [02:15:03] Art Bell:  
-Rat Man,
+Ratman,
 
-[02:15:05] Caller 13 (Rat Man):  
+[02:15:05] Caller 13 (Ratman):  
 And I'd like to ask two short questions of Major Dames. The first one would be: Has he encountered any religious prejudices or prescriptions against the teaching of his skills?
 
 [02:15:20] Art Bell:  
 Go ahead. Answer that now.
 
-[02:15:21] Caller 13 (Rat Man):  
+[02:15:21] Caller 13 (Ratman):  
 Off the air.
 
 [02:15:22] Art Bell:  
@@ -1102,7 +1102,7 @@ Yes, in the military unit, it started in the military unit at Catholics, Catholi
 [02:15:52] Art Bell:  
 Second question.
 
-[02:15:53] Caller 13 (Rat Man):  
+[02:15:53] Caller 13 (Ratman):  
 Yes. Do you think remote viewing may aid someone in the art of healing?
 
 [02:15:59] Edward A. Dames:  
