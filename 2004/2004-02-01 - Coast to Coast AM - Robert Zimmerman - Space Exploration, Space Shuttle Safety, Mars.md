@@ -2378,7 +2378,7 @@ How big a problem? How big a problem is space junk now? Both to our satellites, 
 It's an issue. It's an issue that has to be dealt with.
 
 [02:45:07] Art Bell:  
-How much one?
+How much of one?
 
 [02:45:09] Robert Zimmerman:  
 It depends on who you talk to. My impression of the situation is it just needs awareness at this point more than anything else, and it also depends on where in orbit you are. I mean, if you're in geosynchronous orbit, it's not so much junk that's going to hit you. It's just that there's just so many slots up there for geosynchronous satellites, so there's kind of a fight to get who's going to get what slot.
