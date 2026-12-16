@@ -1574,7 +1574,13 @@ They told you that?
 Yes. And I think that they were doing the best that they could in terms of the context of what they knew. You know, this is a fantastic occurrence. They had a job to do, which was to keep me alive, and that's more what they were concentrating on, other than trying to, you know, fit in fit what happened to me into the context of something that they knew, since it was something outside what they knew, I don't really think they knew what to do with it.
 
 [01:41:24] Art Bell:  
-There would be no way for you to correlate the events that you went through to the five times that you flatlined, would there? In other words, there would be in terms of time, or even synchronicity. In other words, you can't put together in your mind.
+There would be no way for you to correlate the events that you went through to the five times that you flatlined, would there? In other words, there would be
+
+[01:41:33] Caller 6 (Sarah):  
+In terms of time,
+
+[01:41:34] Art Bell:  
+Or even synchronicity. In other words, you can't put together in your mind.
 
 [01:41:40] Caller 6 (Sarah):  
 No, like if each time I flatlined, I might have been in one of those different worlds or something like that.
@@ -1583,7 +1589,13 @@ No, like if each time I flatlined, I might have been in one of those different w
 Sure.
 
 [01:41:45] Caller 6 (Sarah):  
-It would be a one. It'd be wonderful to say that happened, but you don't know that to be true. I can't honestly say that. All I can honestly say is that I know they lost me, and I know that this experience was obviously extended over a long period of time because it because three days had passed before I returned to my body, and by then my parents were there, and I don't remember actually if I communicated much to them at all about it. I know I told my close circle of friends, but again I met with a great deal of kind of skepticism. And again, everyone was kind of humoring me because I was so injured, so I really shut up about it, and I shut up about it really until I came here to Las Vegas and found the little advertisement that Trish had put in one of the papers saying that she had a support group that she was creating for people with near death experience, and I thought, okay, I'm going to go and I'm going to talk to other people who've had this experience, and then I'm not going to feel so alone and frightened and strange.
+It would be a one. It'd be wonderful to say that happened,
+
+[01:41:47] Art Bell:  
+But you don't know that to be true.
+
+[01:41:48] Caller 6 (Sarah):  
+I can't honestly say that. All I can honestly say is that I know they lost me, and I know that this experience was obviously extended over a long period of time because it because three days had passed before I returned to my body, and by then my parents were there, and I don't remember actually if I communicated much to them at all about it. I know I told my close circle of friends, but again I met with a great deal of kind of skepticism. And again, everyone was kind of humoring me because I was so injured, so I really shut up about it, and I shut up about it really until I came here to Las Vegas and found the little advertisement that Trish had put in one of the papers saying that she had a support group that she was creating for people with near death experience, and I thought, okay, I'm going to go and I'm going to talk to other people who've had this experience, and then I'm not going to feel so alone and frightened and strange.
 
 [01:42:55] Art Bell:  
 Have you met in the group or anywhere else anybody who has who had the experience you had?
