@@ -2234,16 +2234,13 @@ Humans will go to Mars, and there will be an unpleasant surprise. Now think abou
 Now, what do you think?
 
 [02:37:43] Richard C. Hoagland:  
-What the hell does he mean by an
+What the hell does he mean by an unpleasant surprise?
 
 [02:37:44] Art Bell:  
 Unpleasant surprise?
 
-[02:37:46] Richard C. Hoagland:  
-Surprise.
-
 [02:37:46] Art Bell:  
-What do you think he means?
+Surprise. What do you think he means?
 
 [02:37:48] Richard C. Hoagland:  
 I think he means we come face to face, unattended, everybody, with the reality of what the face on Mars really means.
