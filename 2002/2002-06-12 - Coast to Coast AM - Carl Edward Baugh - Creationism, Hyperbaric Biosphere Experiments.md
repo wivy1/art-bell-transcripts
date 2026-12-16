@@ -1545,7 +1545,7 @@ Hi, Art. Love the show.
 Thank you. Where are you?
 
 [02:16:19] Caller 10:  
-I am in Saint Catharines, Ontario. I'm listening to you on WBN out of Buffalo.
+I am in Saint Catharines, Ontario. I'm listening to you on WBEN out of Buffalo.
 
 [02:16:24] Art Bell:  
 All right, excellent. Go ahead.
