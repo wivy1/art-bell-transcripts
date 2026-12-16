@@ -232,7 +232,7 @@ And then you heard a guy scream, and you heard a thud, and I hurriedly walked do
 Yes.
 
 [00:26:41] Caller 4:  
-And I woke up. My heart was beating a whole nine yards. Well, about six months later, my cousin and a friend of ours, we were driving along. We were out by the St. Louis Airport. This is when it was very much undeveloped, and I felt a strange feeling. And I said, "Hey, pull into this, pull into this driveway." The whole thing was a shambles. We pulled in, got out of his jeep, and started walking up towards this so-called remnants of a house where there was like half of a brick chimney down, and the roof was like down on the ground.
+And I woke up. My heart was beating a whole nine yards. Well, about six months later, my cousin and a friend of ours, we were driving along. We were out by the St. Louis Airport. This is when it was very much undeveloped, and I felt a strange feeling. And I said, "Hey, pull into this driveway." The whole thing was a shambles. We pulled in, got out of his jeep, and started walking up towards this so-called remnants of a house where there was like half of a brick chimney down, and the roof was like down on the ground.
 
 [00:27:12] Art Bell:  
 Yes.
