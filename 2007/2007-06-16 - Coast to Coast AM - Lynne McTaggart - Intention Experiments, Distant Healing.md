@@ -1106,10 +1106,7 @@ I notice you say here that
 Global warming now.
 
 [01:51:02] Art Bell:  
-Yeah, I notice you say here there are good days and bad days for intention. Science hates that.
-
-[01:51:08] Lynne McTaggart:  
-They hate it.
+Yeah, I notice you say here there are good days and bad days for intention. Science hates that. They hate it.
 
 [01:51:11] Lynne McTaggart:  
 Science does hate it, but luckily we can actually quantify it, and I'll tell you why. The big change, the big thing that seems to affect intention, is geomagnetic influence, and that for people don't understand this is just about what happens when the you know the sun is a furious star. The sun is constantly throwing solar flares and and and coronal mass ejections and all kinds of things at the Earth.
