@@ -311,22 +311,13 @@ I? Can I? May I, David? Ask you to do one, make a request, special request. Neil
 Oh yes, I've been trying to get hold of that speech actually.
 
 [00:20:41] Art Bell:  
-Oh, all right, we'll see if we can find it for you. But if if you, boy, would I love to hear what's in that one. All right. I
+Oh, all right, we'll see if we can find it for you. But if if you, boy, would I love to hear what's in that one. All right.
 
 [00:20:49] David John Oates:  
-Have got so many mysteries for you guys.
-
-[00:20:51] Art Bell:  
-I've
+I have got so many mysteries for you guys.
 
 [00:20:51] David John Oates:  
-Been,
-
-[00:20:52] Art Bell:  
-I've been
-
-[00:20:53] David John Oates:  
-Doing this for thirteen years.
+I've been, I've been doing this for thirteen years.
 
 [00:20:54] Art Bell:  
 I understand, David. Hold tight. David John Oates is my guest. Reverse speech is the topic. We'll be right back.
