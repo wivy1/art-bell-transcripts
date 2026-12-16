@@ -291,7 +291,7 @@ Oh, sure. You can get the. In fact, you can get the exact date of death. Actuall
 Do people want to know?
 
 [00:32:13] Bruce Goldberg:  
-Well, you know, it's interesting. A lot of them don't, of course, but inquiring minds want to know. I guess, is a way of doing it. One thing really I'm more interested in is not so much the exact date, because certain things you can prevent. You can prevent getting hit by a car if you didn't leave your house that day. Yes, but you can't prevent necessarily dying of old age or dying in your sleep at 3 o'clock in the morning in the year 2020.
+Well, you know, it's interesting. A lot of them don't, of course, but inquiring minds want to know. I guess, is a way of doing it. One thing really I'm more interested in is not so much the exact date, because you can't. Certain things you can't prevent. You could prevent getting hit by a car if you didn't leave your house that day. Yes, but you can't prevent necessarily dying of old age or dying in your sleep at 3 o'clock in the morning in the year 2020.
 
 [00:32:34] Art Bell:  
 So then they want to know the manner. They-
