@@ -1603,7 +1603,7 @@ That a hundred, two hundred fish change instantly, and they don't bump into each
 Yes,
 
 [02:03:19] Jim Berkland:  
-How do they do that? It has to be electrical. Now, when I had a bobcat as a pet, I was with the U.S. Geological Survey. Used to go in traffic and drive down there with me, and when I'd leave him home, my mother would always say, " Jim's coming home. Put on the coffee or reheat the dinner." He's coming home at regular hours, regular days. She would know he's coming home because the bobcat would get up and wait by the front door, and I debunked it. I just didn't want to. My mom, what does she know? She's not a scientist. It can't be.
+How do they do that? It has to be electrical. Now, when I had a bobcat as a pet, I was with the U.S. Geological Survey. Used to go in traffic and drive down there with me, and when I'd leave him home, my mother would always say, " Jim's coming home. Put on the coffee or reheat the dinner." He's coming home at irregular hours, irregular days. She would know he's coming home because the bobcat would get up and wait by the front door, and I debunked it. I just didn't want to. My mom, what does she know? She's not a scientist. It can't be.
 
 [02:03:52] Art Bell:  
 Oh, it's been well proven.
