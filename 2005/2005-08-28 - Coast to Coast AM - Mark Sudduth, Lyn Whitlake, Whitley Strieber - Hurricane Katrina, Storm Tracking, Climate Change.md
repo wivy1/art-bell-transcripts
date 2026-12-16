@@ -2078,7 +2078,10 @@ I guess they pretty much wrote those refineries off in that little valley there.
 Yeah, it's just I guess sinking in to me how much this means to have that refinery infrastructure gone or offline for a certain period of time. You know, we're already in a precarious situation with gas prices. This is just going to do the worst.
 
 [02:39:35] Caller 13 (Dennis):  
-Yeah, well, this is where everybody says in America that they'll change their driving habits at $3 a gallon. Vacations get shorter and closer or not at all.
+Yeah, well, this is where everybody says in America that they'll change their driving habits at $3 a gallon.
+
+[02:39:41] Art Bell:  
+Vacations get shorter and closer or not at all.
 
 [02:39:47] Art Bell:  
 Yeah, that's like saying get ready for a new lifestyle because we're on the edge of that right now.
