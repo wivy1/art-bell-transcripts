@@ -704,10 +704,10 @@ Yeah, yeah.
 And several years ago, I had been suggesting it, and you finally made the move to digital recording. And now you do a little bit of both, is that correct?
 
 [00:52:02] Brendan Cook:  
-Oh yeah, yeah. Well, you know, we-I don't even know that we use the analog as much anymore at all. I can't even recall the last time I touched an analog recorder. Yeah,
+Oh yeah, yeah. Well, you know, we-I don't even know that we use the analog as much anymore at all. I can't even recall the last time I touched an analog recorder.
 
 [00:52:12] Barbara McBeath:  
-And mine broke, so I can't use the analog at all now.
+Yeah, and mine broke, so I can't use the analog at all now.
 
 [00:52:16] Brendan Cook:  
 But now we've even gone into recording right to the computer and condenser mics and mixers and all that.
@@ -830,10 +830,10 @@ If you can speak, will you speak so I can hear you?
 [unclear] [unclear] [unclear]
 
 [01:00:47] Art Bell:  
-I don't know. That one sounds it. I'd go with Brian myself. But I always thought
+I don't know. That one sounds it. I'd go with Brian myself.
 
 [01:00:55] Barbara McBeath:  
-It sounded like Brendan.
+But I always thought it sounded like Brendan.
 
 [01:00:59] Art Bell:  
 All right. One more time.
@@ -1391,10 +1391,10 @@ And some of the people that work there have had experiences, so you know they. I
 Does it take a lot of talking to talk them him into it, sometimes.
 
 [01:26:16] Barbara McBeath:  
-No, well, sometimes it does, and sometimes we can't gain access to locations, even buildings that are going to be torn down. We can't gain access
+No, well, sometimes it does, and sometimes we can't gain access to locations, even buildings that are going to be torn down. We can't gain access to them.
 
 [01:26:25] Art Bell:  
-To them. Okay, all right. Rawlins Prison Number Nine.
+Okay, all right. Rawlins Prison Number Nine.
 
 [01:26:28] Brendan Cook:  
 All right. Now, this one there, there's really a lot of context, but what you're listening for is a screaming, and you're going to hear the prison director talking to me, saying, " We know that we had a dungeon here at one time. Have you guys ever read that diary we sell called ' The Sweet Smell of Sagebrush'?" And you hear me say no, and she says, " Well, the sweet, the sweet smell of sagebrush was written by an inmate there, and at about that point, you're going to start hearing just the almost blood-curdling man screaming.
