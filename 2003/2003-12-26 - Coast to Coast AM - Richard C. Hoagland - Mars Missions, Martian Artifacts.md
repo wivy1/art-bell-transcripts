@@ -1901,13 +1901,25 @@ Well, will he set it up as a vision with funding?
 That is, of course, the major question, and we won't know the answer until the speech is made. But I do know that we had major input on the State of the Union last year. You know, we turned out almost 20,000 responses in a couple of days.
 
 [01:58:45] Art Bell:  
-Well, you know, I do agree that just announcing an effort to return to the moon, I don't think, would light many fires out there. Been there,
+Well, you know, I do agree that just announcing an effort to return to the moon, I don't think, would light many fires out there.
 
 [01:58:54] Richard C. Hoagland:  
-Done that.
+Been there, done that.
 
 [01:58:55] Art Bell:  
-I've been there, done that. The only reason to go to the moon and going back would be interesting enough from a lot of perspectives. Actually, from my perspective, yes, but in terms of exciting the nation, exciting the world, giving us all a vision, Mars would have to be it.
+I've been there, done that.
+
+[01:58:56] Richard C. Hoagland:  
+The only reason to go to the moon.
+
+[01:58:57] Art Bell:  
+And going back would be interesting enough from a lot of perspectives. Actually,
+
+[01:59:02] Richard C. Hoagland:  
+From my perspective.
+
+[01:59:03] Art Bell:  
+Yes, but in terms of exciting the nation, exciting the world, giving us all a vision, Mars would have to be it.
 
 [01:59:12] Richard C. Hoagland:  
 The theory now, and I tend to agree, is that the president is going to wait to see what happens with the two NASA rovers on the 3rd and the 24th? The State of the Union follows, like on the 27th, I think. So with one or both of them down, successful, and with the avid flux to the websites, you know, that will happen a la Pathfinder in '97.
