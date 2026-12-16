@@ -1332,7 +1332,13 @@ We hocked our firstborn. Let me tell you for this one.
 Well, I wish you well with it. Certainly, the timing is just about right.
 
 [02:13:40] Stan Deyo:  
-Well, this is why we did it, Art. We knew that people had to get the information in a form that it would they could absorb rapidly and it would stick with them. Pictures do that as well as the writing. You know, I mean, you've done that.
+Well, this is why we did it, Art. We knew that people had to get the information in a form that it would they could absorb rapidly and it would stick with them.
+
+[02:13:49] Art Bell:  
+Pictures do that as well as the writing.
+
+[02:13:50] Stan Deyo:  
+You know, I mean, you've done that.
 
 [02:13:52] Art Bell:  
 Before this hour ends, I want to add one more thing, and that is, ladies and gentlemen, there is a breaking news story that's going to break in the Dallas Morning News, with respect to what did in fact occur, what was known about Waco, and this is going to blow the top off everything. So, you might want to check it out. It's by Lee Hancock, and it's going to appear in the Dallas Morning News today. Is Dallas Morning News, and I think a lot of people are going to be very angry when they read this. I just wanted to get that in. Wildcard line. You're on the air with Stan and Holly Deyo in Australia.
