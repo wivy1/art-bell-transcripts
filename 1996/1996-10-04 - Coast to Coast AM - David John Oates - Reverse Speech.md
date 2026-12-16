@@ -1396,7 +1396,7 @@ Sure
 That's Exactly How he feels. Let me let me just run another one on Dole with a similar sentiment to that. It's actually from the same speech, so he he's got these things running, and we're loading it up now. And here we are, forward.
 
 [01:12:39] Bob Dole (recording):  
-Bill Clinton says that he and his party, and I use a quote, said we are unalterably opposed to our to our tax relief program. Frankly, I didn't think there was such a thing as a Clinton position that couldn't be altered.
+Bill Clinton says that he and his party, and I use a quote. He said, "We are unalterably opposed to," to our tax relief program. Frankly, I didn't think there was such a thing as a Clinton position that couldn't be altered.
 
 [01:12:57] David John Oates:  
 Okay, that was he said. He needs his lesson real good.
