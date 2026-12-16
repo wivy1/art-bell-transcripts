@@ -86,7 +86,7 @@ Well, I am going to opt for a positive evolution here, and we might be able to c
 May I ask you a personal question? Yeah. Do you think, Linda, more likely that we will find the missing link, or the equivalent of the obelisk?
 
 [00:12:27] Linda Moulton Howe:  
-In this new book, "Glimpses of Other Realities," Volume Two, that's coming out in March, I'm actually trying to deal with what appear to be growing implications that our history, our forebears, may actually be linked manipulation of DNA in already evolving primates, and that would mean, Art, that the missing link is not what we are expecting to find. Understand somewhere, it means that the potential is that the missing link has to do with another intelligence interacting with our planet. And is the human family prepared, ready, and desiring to understand more about what I think of as the forbidden history of man?
+In this new book, "Glimpses of Other Realities," Volume Two, that's coming out in March, I'm actually trying to deal with what appear to be growing implications that our history, our forebears, may actually be linked manipulation of DNA in already evolving primates, and that would mean, Art, that the missing link is not what we are expecting to find under sand somewhere. It means that the potential is that the missing link has to do with another intelligence interacting with our planet. And is the human family prepared, ready, and desiring to understand more about what I think of as the forbidden history of man?
 
 [00:13:20] Art Bell:  
 I don't think so, Linda.
@@ -344,7 +344,7 @@ No, that's why I wanted to give a little background. It turned out to be a more 
 Oh no, that's quite all right.
 
 [00:36:12] Dolores Cannon:  
-What happened so that you would understand that it is not a case of channeling at all? It was totally spontaneous and unexpected.
+That's what happened so that you would understand that it is not a case of channeling at all. It was totally spontaneous and unexpected.
 
 [00:36:20] Art Bell:  
 Okay, we will come back and we will delineate between what you have done and channeling, and then launch into what you know about Nostradamus.
