@@ -2013,7 +2013,7 @@ Yeah, that's right. Play with.
 [02:26:50] David John Oates:  
 The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one. Sure. This was on a reporter who was actually asked the questions, and it was such a clear reversal. I normally, you know, I just didn't. I quite. I heard it quite by accident when I was rewinding the tape.
 
-[02:27:25] Unknown Speaker 4:  
+[02:27:25] Unknown Speaker 4 (recording):  
 These very dramatic differences in temperature and wind between five feet up and right down on the surface it suggests that in the immediate neighbourhood of the surface there is in fact a distinct micro environment.
 
 [02:27:39] David John Oates:  
@@ -2067,7 +2067,7 @@ Oh, we've had people in this country do that.
 [02:29:46] David John Oates:  
 Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, " Well, how do you plan to celebrate now, Mister Hawke?"
 
-[02:29:58] Unknown Speaker 5:  
+[02:29:58] Unknown Speaker 5 (recording):  
 What do you celebrate? What do you celebrate? What is celebration like now? Oh, several cups of tea.
 
 [02:30:05] David John Oates:  
@@ -2100,7 +2100,7 @@ Huh? Yeah, what do you say is right? I've never heard that's a riot.
 [02:30:53] David John Oates:  
 Oh yeah. Well, here's one I found on Hillary Clinton on the Larry King show, and she's talking about life in the Washington way. And we're just loading this up now. And one, two, three, quick as a flash, here it is.
 
-[02:31:12] Hillary Clinton:  
+[02:31:12] Hillary Clinton (recording):  
 We're also very pleased by everything that he's been able to do, and we've loved being here. So you know, it's kind of Washington way. Balances it way. It helps out.
 
 [02:31:22] David John Oates:  
@@ -2198,13 +2198,13 @@ Yeah. Okay. All right. The one we had to check with you off air is actually a ve
 
 And so this one here is actually from my sister, and I've got permission to use this. And she actually came out to me in America to do session work, and so I'm asking her, you know, you're my sister. Are we going to have problems doing this? I have some concerns, Annie, with you being my sister.
 
-[02:38:06] Annie:  
+[02:38:06] Annie (recording):  
 Yes.
 
-[02:38:07] David John Oates:  
+[02:38:07] David John Oates (recording):  
 And me doing the trance work. Do you think my concerns are valid, or am I just being paranoid?
 
-[02:38:11] Annie:  
+[02:38:11] Annie (recording):  
 I was going to say you don't need to be concerned, or maybe there is a.
 
 [02:38:18] David John Oates:  
@@ -2261,7 +2261,7 @@ And if I can, I'll hunt you down.
 [02:41:52] David John Oates:  
 Oh boy, I better, you better get that investor's house now. Okay. Here's a, here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
 
-[02:42:24] Unknown Speaker 6:  
+[02:42:24] Unknown Speaker 6 (recording):  
 Don't laugh, but when you said that word, reminds me of my first business. Oh really? I was about nine years old. Doing what? Well, back east they used coal in the winter time.
 
 [02:42:37] David John Oates:  
