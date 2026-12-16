@@ -26,10 +26,10 @@ Encouraged to continue though to release the material to the public, Lori strugg
 
 So, she listed her home with a local realtor. Sold her house. She committed to sharing the I Am America map with the rest of the world. Her home sold in two hours. The first 1,000 posters of the map were printed.
 
-Now, now you're going to hear about it. Let's go down to Arizona and find out what in the world this is all about. And so here from Arizona, we'll find out where is Lori Toye. Lori,
+Now, now you're going to hear about it. Let's go down to Arizona and find out what in the world this is all about. And so here from Arizona, we'll find out where is Lori Toye.
 
 [00:05:12] Art Bell:  
-Hi.
+Lori, hi.
 
 [00:05:13] Lori Toye:  
 Hi, Art.
