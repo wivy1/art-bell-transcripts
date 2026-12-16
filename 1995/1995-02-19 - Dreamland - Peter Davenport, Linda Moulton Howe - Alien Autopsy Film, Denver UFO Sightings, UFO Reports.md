@@ -196,7 +196,7 @@ Thank you.
 [00:08:55] Art Bell:  
 We'll talk to you next week. That's Linda Moulton Howe from Philadelphia, and that was a remarkable report. That was really a remarkable report, and we're going to follow this up with Mr. Davenport, who's coming on next, Peter Davenport, and he is in charge of, I guess, the National UFO Reporting Center, located in Seattle, Washington. So we will ask him about the report we just heard. Ask him if he's seen or heard anything like it. In just a moment, you're listening to Dreamland.
 
-Many of you, health, the National UFO Reporting Center, located in Seattle, was founded in 1974 by Mr. Robert Gribble. He served as director until July of '94. That's 20 years. The center's primary function over the last two decades has been to receive, record, and to the greatest degree possible, cooperate and document sighting reports from individuals who have been witness to unusual, possibly UFO-related events.
+Many of you, health, the National UFO Reporting Center, located in Seattle, was founded in 1974 by Mr. Robert Gribble. He served as director until July of '94. That's 20 years. The center's primary function over the last two decades has been to receive, record, and to the greatest degree possible, corroborate and document sighting reports from individuals who have been witness to unusual, possibly UFO-related events.
 
 The principal means used by the center to receive sighting reports has been its telephone hotline, area code 206-722-3000, 206-722-3000, which has operated almost continuously since 1974. During that tenure, the hotline has received and processed many tens of thousands of calls, most of which are cataloged and available upon request for research and other purposes.
 
