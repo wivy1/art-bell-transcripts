@@ -1720,10 +1720,10 @@ Think we've been talking about some of the things that that I would constitute a
 Well, yes. See, it's so compelling that I wonder why it didn't force some kind of, you know, conclusion statement on your part. That oh God, I don't know, hinted at something so gigantic, Nick. How could you avoid making such a statement?
 
 [01:50:55] Nick Pope:  
-Yeah. Well, we didn't really do end of tour reports. Just like you
+Yeah. Well, we didn't really do end of tour reports.
 
 [01:51:00] Art Bell:  
-Didn't have a name.
+Just like you didn't have a name.
 
 [01:51:02] Nick Pope:  
 Yeah, exactly. It's maybe we should have done, but we we never did. It was not the the process. You just simply I took over from someone who'd been doing that job, and I handed over to someone who carried on doing that job.
