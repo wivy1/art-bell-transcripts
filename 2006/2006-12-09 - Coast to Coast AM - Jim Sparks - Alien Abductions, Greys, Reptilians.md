@@ -1110,7 +1110,13 @@ Well, see what I've seen is I can't say all of that comes from that, but they th
 So in other words, they've they've almost given up on on the governments.
 
 [02:34:20] Jim Sparks:  
-Well, they got another plan for them too. Oh, which is and you and and there's others who've who've who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like like to hear it with them because it'll.
+Well, they got another plan for them too.
+
+[02:34:24] Art Bell:  
+Oh.
+
+[02:34:24] Jim Sparks:  
+Which is and you and and there's others who've who've who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like like to hear it with them because it'll.
 
 [02:34:35] Art Bell:  
 I would yes.
