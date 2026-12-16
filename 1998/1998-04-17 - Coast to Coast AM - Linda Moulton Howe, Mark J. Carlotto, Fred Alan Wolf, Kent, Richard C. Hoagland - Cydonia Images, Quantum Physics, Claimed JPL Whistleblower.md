@@ -37,61 +37,61 @@ Yes, and what listeners will find surprising is that I'm now going to do a repor
 [00:07:05] Art Bell:  
 All right, here it comes.
 
-[00:07:07] Mark J. Carlotto:  
+[00:07:07] Mark J. Carlotto (recording):  
 Okay, like your home computer, the Global Surveyor has just so much memory, and what they wanted to do was take a long strip so that they didn't miss the face. And so, in order to take this long strip, they had to give up something because they just had so much memory. And what they gave up was the number of picture elements or pixels per line. They went from 2048 to have that to 1024. It still covers the same amount of terrain, the same number of kilometers on the ground, but the resolution wasn't as high. It was only half of what the camera could have done. But it still, it was still good enough.
 
-[00:07:46] Linda Moulton Howe:  
+[00:07:46] Linda Moulton Howe (recording):  
 From your point of view, it's still good enough.
 
-[00:07:48] Mark J. Carlotto:  
+[00:07:48] Mark J. Carlotto (recording):  
 Absolutely.
 
-[00:07:49] Linda Moulton Howe:  
+[00:07:49] Linda Moulton Howe (recording):  
 So you don't have any real argument with Dr. Malin's choice to save on memory and use 1024 pixels per line instead of the 2048.
 
-[00:08:00] Mark J. Carlotto:  
+[00:08:00] Mark J. Carlotto (recording):  
 No argument.
 
-[00:08:02] Linda Moulton Howe:  
+[00:08:02] Linda Moulton Howe (recording):  
 And about the questions of, here's having said, Dr. Malin having said that the atmosphere conditions on April 5th would be clear, and he expected that if he could shoot it, he would get a good clear image. And then, when the image was put in photographs and on television, it seemed to be very low in the grayscale. How do you explain that?
 
-[00:08:29] Mark J. Carlotto:  
+[00:08:29] Mark J. Carlotto (recording):  
 Okay, the conditions over the face were relatively clear. I think he mentioned that over the Viking lander sites, there was cloud cover and the surface was obscured. But even though there weren't any clouds over the face, there was haze, and the background also had brightness variations caused, I think, although it hasn't been confirmed, but I think by frost. And so this creates a situation where you have a lot of artifacts in the image, things that are making it difficult to interpret the image, and this is why I believe they processed the picture the way they did, which washed out a lot of the detail, at least in the version they released to the media. But the raw image had a low number of gray levels, mainly because of the haze and the fact that pictures taken in the winter time when the sun angle isn't very high, and so there wasn't it wasn't you know an optimal condition for imaging. Compare that to some of the other pictures he's taken that has a that have a much larger dynamic range.
 
-[00:09:36] Linda Moulton Howe:  
+[00:09:36] Linda Moulton Howe (recording):  
 Then I asked Dr. Carlotto about the differences in sun and camera angles between the new and the old Viking face photos, and how he has been superimposing for the last couple of weeks the 1998 angles on the old 3D Viking image to see how it would compare more like oranges to oranges instead of bananas to apples.
 
-[00:09:59] Mark J. Carlotto:  
+[00:09:59] Mark J. Carlotto (recording):  
 Well, you know when that first image came in on the fifth, it was really a couple of days before I was really oriented. It was confusing because the camera angle was different, the lighting was way different, and of course there's a lot more resolution, a lot more detail there. But to help make the comparison between it and the Viking, the older Viking data, I took the old Viking data and because of the way the Viking imagery was collected, it was really easy at the time to do what's called shape from shading, which is to estimate what the terrain or the 3D structure of the face might be. And so, using the 3D model derived from the Viking data, I reprojected the Viking data to look like the MGS image would look.
 
-[00:10:56] Linda Moulton Howe:  
+[00:10:56] Linda Moulton Howe (recording):  
 Meaning the Mars Global Surveyor.
 
-[00:10:59] Mark J. Carlotto:  
+[00:10:59] Mark J. Carlotto (recording):  
 Right. So the Global Surveyor image was taken about 45 degrees off nadir. In other words, not looking straight down, but 45 degrees off straight down. And it was taken from the side, from the west side. The original Viking imagery was taken almost directly above, and so by using the.
 
-[00:11:18] Linda Moulton Howe:  
+[00:11:18] Linda Moulton Howe (recording):  
 And at what time?
 
-[00:11:18] Mark J. Carlotto:  
+[00:11:18] Mark J. Carlotto (recording):  
 It was in the summer afternoon. Summer late afternoon, so the sun was to the northwest, which is the upper left of the face, whereas.
 
-[00:11:26] Linda Moulton Howe:  
+[00:11:26] Linda Moulton Howe (recording):  
 So to be clear, in 22 years ago, it was a camera looking down on a summer afternoon on the face with a low sun angle, and in 1998 April, it was early morning winter with a very low angle coming up from the chin.
 
-[00:11:45] Mark J. Carlotto:  
+[00:11:45] Mark J. Carlotto (recording):  
 That's right, and the camera off 45 degrees off nadir, so there were a lot of differences. But the using the Viking terrain model or the terrain model derived from the Viking data, I was able then to take the Viking and reproject it to look like the MGS image, and so in fact, this is up on my website. There's a sequence that fades from the late afternoon, the 35A72 image to a subsequent to another image of 70A13 image. These are both Viking images, and then fades from that to the MGS image, and all the features are pretty aligned, pretty close to being aligned with each other. And I do a fade, and you can see the correlation. All just about all the features that we had seen and we had predicted we would see in MGS are there, and it's a lot clearer now because before it was difficult to mentally map one perspective to another, but you can kind of see them all. And when you once you do this, the this new image is really quite remarkable. The platform or the headdress, the base that the face is constructed on, is extremely symmetrical, even more strikingly symmetrical in the new imagery than in the Viking imagery.
 
-[00:13:16] Linda Moulton Howe:  
+[00:13:16] Linda Moulton Howe (recording):  
 Yeah, I think one of the major news magazines said it looks as if the bottom had been drawn with a straight edge.
 
-[00:13:22] Mark J. Carlotto:  
+[00:13:22] Mark J. Carlotto (recording):  
 Yeah, and it's also you can see the other side of it, and it seems to for the other side away from the camera, and it's equally straight and highly symmetrical, not just laterally, but in both directions. What's also very striking is this beveled edge along the side. It's very even, and you know people have remarked about if you look out of your look out of a plane flying over the southwest, you're likely to see all sorts of mesas that look like the face. I've never seen, and you can talk to geologists. We're talking the other night on the air with Jim Urjavec, who's a geologist that's done a lot of analysis on this imagery, and he's he studies looked for a long time, for a similar type of mesa, and you just don't find this kind of regularity. So you've got a very symmetrical platform or base with this very precise beveled edge. The top of the head, the forehead, has these crossed lines. They're very straight. We saw them in the Viking imagery, and they're there in the MGS imagery. They're very, very straight lines, and I haven't heard of a good geological explanation for them either.
 
-[00:14:44] Linda Moulton Howe:  
+[00:14:44] Linda Moulton Howe (recording):  
 But why doesn't it look like a face now?
 
-[00:14:46] Mark J. Carlotto:  
+[00:14:46] Mark J. Carlotto (recording):  
 Well, why doesn't it look like a face? If it is a face, it's highly eroded. Clearly, the nose is not a smooth sculpted. There seems to have been some materials that slid down. There's some other signs of rockslides or degradation, erosion along the nose. The eye also is not there in the sense that we expected it. There is a geometry that's set up by the terrain above where the eye is. It's a cliff, and there is also some features in where the pupil, the very small black area that DiPietro noticed a few years ago, in the middle of the eye, and in the Viking images, they work out so that the dark area or this pupil, which appears to be a slight protuberance or protrusion, casts a deep shadow that looks black. In the MGS image, it shows up as a bright spot where it's supposed to be, but we don't seem to have a an eye cavity not in the same location. It seems like the eye cavity was a shadow cast by the brow of the face, so it doesn't seem to be. I mean, we didn't see exactly what we were we anticipated there, but we're seeing our structures that that do give the impression at certain lighting angles that that you've got an eye there. Whether it was designed to do that or whether it was an accident, we don't know. So if we can get another picture of the face from above in the next couple of months, or later on in the mission with more you know more illumination on the right side, so we can see, then that'll tell us. I think that'll be the conclusive picture because if we do get if we do get indications of facial features on the right side, continuation of the mouth, symmetry of the nose ridge, and some indication of an eye, then I think we have to acknowledge that we have a facial form. You know, regardless of its present condition, it clearly is very eroded.
 
 [00:17:14] Linda Moulton Howe:  
@@ -115,37 +115,37 @@ Before this night is over, I think we're probably going to make some people angr
 [00:20:05] Linda Moulton Howe:  
 Hi, Art. Thanks. I had just asked Dr. Carlotto in light of fractal mathematical work that he has done on the face, and had concluded this past year that there was a high probability that the face was an artificial structure. What would he comment on the current new April image, Dr. Carlotto?
 
-[00:20:29] Mark J. Carlotto:  
+[00:20:29] Mark J. Carlotto (recording):  
 With the face at the scale to the up to the scale of the Viking or the scale of the Viking imagery, it looked fractal. But now getting really close up, you're seeing detail that was not present in the original Viking data, and it's beginning to look more terrain-like because you're seeing the signs of erosion, which is you know making the terrain look more fractal, more irregular, more like a natural rock formation than a face.
 
-[00:20:58] Linda Moulton Howe:  
+[00:20:58] Linda Moulton Howe (recording):  
 And that's an important point. From the face in 1976 was the camera shot?
 
-[00:21:05] Mark J. Carlotto:  
+[00:21:05] Mark J. Carlotto (recording):  
 Well, it was a different camera. You know, the resolution was 50 meters per pixel. You know, now we're looking at something that's, you know, two to four meters per pixel. It's considerably better. So you're seeing detail that you didn't see in the Viking imagery.
 
-[00:21:24] Linda Moulton Howe:  
+[00:21:24] Linda Moulton Howe (recording):  
 Well, sort of like being in a museum when you're close to a painting and you see all the brushstrokes, and you really can't quite see clearly the face or the flowers or the water. But when you stand back across the room, it suddenly is a very clear picture.
 
-[00:21:40] Mark J. Carlotto:  
+[00:21:40] Mark J. Carlotto (recording):  
 That's right. And the Viking in the Viking imagery, we did see all subtle features that we couldn't make out, and we're right at the resolution limit of the camera. And we can see these features in the MGS image. In fact, in this new image, we see what appears to be nostrils, and they correspond to a flat area on the nose. The these thin lines I mentioned above the forehead. We saw there's a broad pattern of stripes across the face on one of the Viking images. It's very pronounced, and you can see the indications of that in the MGS image. You can see where that's coming from, and the pupil. You know all these things. You can see it in the MGS image, and it really you know makes sense now. You have that context of the higher resolution MGS image within the lower resolution Viking image.
 
-[00:22:35] Linda Moulton Howe:  
+[00:22:35] Linda Moulton Howe (recording):  
 Do you feel that the door is still open on this being artificial?
 
-[00:22:37] Mark J. Carlotto:  
+[00:22:37] Mark J. Carlotto (recording):  
 Absolutely. I think the final judgment will rest on what's on the other side of the face, and ultimately what we find in the city. In you know the next pass, NASA will be targeting presumably some objects in the city again, and I think you know the fortress, for example, that could be the smoking gun. Even something that is severely eroded, if it's a piece of architecture with straight sides and edges, should look more artificial, given that it's degraded more so than a sculpted humanoid face, because the face again, if it's degraded, then you know you don't know whether or not that's just part of the style of the artist, not to finish it to a certain level of detail. You know, just a coarse representation is good enough. But for architecture, you would expect to see more telltale signs of artificiality: the straight edges and repeated features, you know, internal geometry and sort and that sort of thing.
 
-[00:23:47] Linda Moulton Howe:  
+[00:23:47] Linda Moulton Howe (recording):  
 And in the 1976 Viking photograph, what is referred to as the fort definitely has a very clear 90 degree angle from that particular perspective. And I think what I'm hearing you say is that if Dr. Malin could get a photograph in the current resolution on that fort image, that 90 degree angle might be seen more clearly about how it's structured.
 
-[00:24:13] Mark J. Carlotto:  
+[00:24:13] Mark J. Carlotto (recording):  
 That's right, and you know even if it's severely degraded, there might be enough there. There might be enough of the architecture still there to come through, and be pretty evident. So you know I think the test now for artificiality kind of moves away from the face and looks to some of these other objects. Because what happens I think is if we get start getting more pictures of these other objects and they all start turning out to be like the face, they're all eroded, and we're predicting, like say, the right side of the face is also present in terms of facial detail. If that's not there, and the details we're looking for in the forehead aren't there, and so on and so forth, then I think we have to abandon our hypothesis. But we're not there yet, and this new image has really done nothing to sway us, most of us, either way. We're a little bit more, or I should say, a little less naive now as to what we expect to find, and we're realizing that these structures are they do appear to be very old, that they are degraded, and so the signs or the evidence for artificiality are going to be very very subtle. You know this. I think this point is lost with the news media by and large because they're looking for you know it's got to be black and white. It's got to be obvious.
 
-[00:25:40] Linda Moulton Howe:  
+[00:25:40] Linda Moulton Howe (recording):  
 Like a Walt Disney carving.
 
-[00:25:43] Mark J. Carlotto:  
+[00:25:43] Mark J. Carlotto (recording):  
 Yeah. Or like you know the monolith in 2001. You know very often when you take a picture of these you know these ancient cities like the lost city of Ubar in the Middle East done by shuttle radar back a few years ago the indications that there was something was there was very subtle and it only took ultimately was resolved by someone going there and digging in the sand. Unfortunately we can't do that now and we may not be able to do that for a long time, but there's a part of me that thinks, and in fact has accepted the possibility that we're just not going to be able to verify or prove our hypothesis with MGS imagery or with remotely sensed imagery. But privately, I think that, and this is the intuition that I have and that many others have, when you look at this imagery, that there is something there, and one day, hopefully, we'll know.
 
 [00:26:45] Linda Moulton Howe:  
