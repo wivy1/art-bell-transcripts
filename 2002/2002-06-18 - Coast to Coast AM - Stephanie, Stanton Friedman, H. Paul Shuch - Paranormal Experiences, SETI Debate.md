@@ -465,55 +465,61 @@ Huh.
 [00:23:54] Art Bell:  
 Take care. yeah. What is it about the state of Washington and these holes, anyway. The middle of the street. Boy, I'll tell you, we live-we live in a time of weird news, don't we? Again, the CNN-the story I have talking about this fault line, the Evansville earthquake, actually the Midwest earthquake, you ought to call it really. It says Johnston from the U.S. Geological Survey said it was an arm of the New Madrid fault zone. And then it goes on here to talk about the New Madrid fault. And this is from `CNN.com`, for what it's worth. East of the Rockies, you're on the air. Hello.
 
-[00:24:44] Caller 2:  
-Hi, Art. This is in Halfmoon, New York, WGY. Yes, sir. First thing, I got a couple of things. The C-130 that crashed.
+[00:24:44] Caller 2 (Don):  
+Hi, Art. This is Don in Halfmoon, New York, WGY.
+
+[00:24:46] Art Bell:  
+Yes, sir.
+
+[00:24:48] Caller 2 (Don):  
+First thing, I got a couple of things. The C-130 that crashed.
 
 [00:24:51] Art Bell:  
 Yes.
 
-[00:24:51] Caller 2:  
+[00:24:51] Caller 2 (Don):  
 Did you ever see the movie Always?
 
 [00:24:53] Art Bell:  
 No.
 
-[00:24:54] Caller 2:  
+[00:24:54] Caller 2 (Don):  
 Steven Spielberg, Always, with Holly Hunter, Richard Dreyfuss, was a really good movie about the pilots that flew the old air bombers to fight all these forest fires. Yeah. Well, if you remember in the Air Force, the C-130, this was an A-type, so it's probably back in the Vietnam era.
 
 [00:25:12] Art Bell:  
 Maybe so, but still.
 
-[00:25:14] Caller 2:  
+[00:25:14] Caller 2 (Don):  
 Yeah, but you're taking an awful lot of stress. That airplane is. It's like taking your 30-year-old car and put it into a Daytona 500.
 
 [00:25:20] Art Bell:  
 I know, but both wings.
 
-[00:25:22] Caller 2:  
+[00:25:22] Caller 2 (Don):  
 Yeah, that stress is terrible. You're pulling up, and you know you're like an A-10 attack for those things. You know, that's just putting stress on.
 
 [00:25:30] Art Bell:  
 I know, but those things are-they were built like.
 
-[00:25:34] Caller 2:  
+[00:25:34] Caller 2 (Don):  
 Oh yeah, they were. But
 
 [00:25:35] Art Bell:  
 You're putting
 
-[00:25:35] Caller 2:  
+[00:25:35] Caller 2 (Don):  
 Thirty years of. I know. I would. I was within. I've been with the airlines for thirty-three years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.
 
-[00:25:55] Caller 2:  
+[00:25:55] Caller 2 (Don):  
 Even one of the, I think it was a pilot on TV who said fatigue. Yeah, we took a lot of airplanes out of service, airline service, because of fatigue. It just gets so much the, airplane the airplane can't take it anymore. You know. Yeah. They're taking all. They're you know so you look at some of those planes are DC-4s, DC-6s, all old Navy planes that took off the carriers thirty years ago.
 
 [00:26:16] Art Bell:  
 Yeah, but they all have to go through the same. Oh yeah, the same and the same. Sure, sure, sure, sure, sure. They all have to go through the same airworthiness checkups checkups all the time.
 
-[00:26:28] Caller 2:  
+[00:26:28] Caller 2 (Don):  
 That's true, but there's just not enough people to do all those functions.
 
 [00:26:32] Art Bell:  
