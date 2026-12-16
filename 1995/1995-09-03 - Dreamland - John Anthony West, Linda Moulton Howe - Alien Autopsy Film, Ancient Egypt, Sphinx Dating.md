@@ -118,31 +118,31 @@ Take care, Linda, and to your guest as well. Thank you. And that is news. We'll 
 [00:14:03] Art Bell:  
 Now, for many years in this country, there has been a great debate about Barry Gold - Barry Goldwater and whether he actually spoke to General LeMay with regard to UFOs and something held at Wright-Patterson Air Force Base. It's almost been an urban legend. Thanks to a friend of mine at KCMO in Kansas City, Mike Murphy, who just happened to have an interview with Barry Goldwater. We got Barry Goldwater's response to exactly that question. You need wonder no longer. Get close to your radio. It's a little difficult to hear. It was on one of those interviews done with a tape recorder down in the middle of the table. But there is no mistaking who it is. I want you to listen to the following very carefully: an interview of Barry Goldwater. Listen to what he has to say about General LeMay.
 
-[00:15:43] Mike Murphy:  
+[00:15:43] Mike Murphy (recording):  
 But there's, there's all these conspiracy stories now that come out, and the greatest one of all. Now I don't know whether this is folklore, whether this is true, but I've been a flying saucer fan since I was a little kid. I used to know. I used to know Major Donald Keyhoe. His mother used to live next door to us. So back in the 40s, he came out with Flying Saucers Are Real and all these books. So I'm a little kid, and I've been with this all my life. And maybe this is folklore, but the story is you tried to find something out about the Roswell crash.
 
-[00:16:22] Barry Goldwater:  
+[00:16:22] Barry Goldwater (recording):  
 No.
 
-[00:16:23] Mike Murphy:  
+[00:16:23] Mike Murphy (recording):  
 Is that true?
 
-[00:16:24] Barry Goldwater:  
+[00:16:24] Barry Goldwater (recording):  
 I, I know that in at Wright-Patterson Air Force had, and I have to assume it's still there. Had a room, I think they called the Blue Room or the Green Room, in which was assembled all the information that the Air Force had put together on UFOs. So I called my friend Curt LeMay, and I said, "What about this, Curt? Can I see the stuff in there?" Or he cussed me out in every poor little word.
 
-[00:17:05] Mike Murphy:  
+[00:17:05] Mike Murphy (recording):  
 Do you remember what he said?
 
-[00:17:06] Barry Goldwater:  
+[00:17:06] Barry Goldwater (recording):  
 I
 
-[00:17:07] Barry Goldwater:  
+[00:17:07] Barry Goldwater (recording):  
 Can't repeat it.
 
-[00:17:08] Mike Murphy:  
+[00:17:08] Mike Murphy (recording):  
 He said,
 
-[00:17:09] Barry Goldwater:  
+[00:17:09] Barry Goldwater (recording):  
 "Don't ever ask me that again, and don't ever talk about it to anybody. I don't want to hear you ever mention it." Now I, I can't - I won't sit here and say I believe in UFOs, but I can tell you this: there's about two billion planets in this universe that we know about. How many other universes are there? We don't know. Nobody can tell me that this is the only planet of two billion on which there are living things like people.
 
 [00:17:54] Art Bell:  
