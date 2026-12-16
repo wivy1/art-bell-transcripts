@@ -920,10 +920,10 @@ Oh yeah,
 But let's be real about this. Okay, it could set off a panic. It could set off all sorts of bizarre shenanigans on the part of you know crazies out there, as well as you know well-meaning people confronted with the existence of other people that are maybe even superior to us, right?
 
 [01:40:45] Art Bell:  
-Or even probably superior
+Or even probably superior to us.
 
 [01:40:47] Michio Kaku:  
-To us. Probably they will be because our technology is only three hundred years old. You know, three hundred years ago we didn't have much technology to talk about at all, and in outer space, three hundred years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about ten billion years old. So the chances are that they these civilizations could be a million years ahead of us.
+Probably they will be because our technology is only three hundred years old. You know, three hundred years ago we didn't have much technology to talk about at all, and in outer space, three hundred years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about ten billion years old. So the chances are that they these civilizations could be a million years ahead of us.
 
 [01:41:13] Art Bell:  
 How much do you know about the protocols?
@@ -1532,7 +1532,10 @@ All right. Well, Professor, as always, it has been such a pleasure being on the 
 Mm-hmm.
 
 [02:35:53] Art Bell:  
-Thank you, and we will definitely do it again one day. You're just really fun to talk to. Take care.
+Thank you, and we will definitely do it again one day. You're just really fun to talk to.
+
+[02:35:58] Michio Kaku:  
+Take care.
 
 [02:35:59] Michio Kaku:  
 Anytime.
