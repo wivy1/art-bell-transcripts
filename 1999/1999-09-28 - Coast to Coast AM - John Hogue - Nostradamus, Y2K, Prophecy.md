@@ -925,7 +925,7 @@ Yeah, not the environmental problems. They're there certainly, and they're real.
 We're causing them.
 
 [01:20:55] John Hogue:  
-But the real problem is the two legged ecological disaster that's not kind of taking stock on how it's destroying the environment, and we have to change inside. We have to see how we tick and why we're not functioning. Well, change don't really help us to do that.
+But the real problem is the two legged ecological disaster that's not kind of taking stock on how it's destroying the environment, and we have to change inside. We have to see how we tick and why we're not functioning well. Change will really help us to do that.
 
 [01:21:18] Art Bell:  
 Change in what way? Change inside. Become more spiritual. Cast away our cars and our homes and our-
@@ -943,7 +943,7 @@ It's basically the first step. We is we have to look at what it is in that makes
 Our humanity, John. Yep. We are consumers. Even people in third world countries, they may not have what we have, but they want what we have.
 
 [01:22:00] John Hogue:  
-Sure, but it's mathematically impossible. It's not going to happen. If you know that the estimate is made that if everybody consumed like Americans, the world could sustain a population of 2.5 billion people.
+Sure, but it's mathematically impossible. It's not going to happen. You know that the estimate is made that if everybody consumed like Americans, the world could sustain a population of 2.5 billion people.
 
 [01:22:13] Art Bell:  
 Huh.
