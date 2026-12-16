@@ -1484,7 +1484,7 @@ Yes, pictures, videos. Well, we have all sorts of stuff.
 That's correct.
 
 [01:54:01] Art Bell:  
-Dot com. Yep. Okay. Well, that's easy. All right. Now, oh wait! Just before we do, Rob in Sacramento, fast blast me the following. Damn good question, too. He says, "If it's hell, they're picking up in the EVPs. Then, why are they getting children? Since children are ideally exempt from hell, being pure and innocent. That's a pretty good question. I think.
+Dot com. Yep. Okay. Well, that's easy. All right. Now, oh wait! Just before we do, Rob in Sacramento, fast blast me the following. Damn good question, too. He says, "If it's hell they're picking up in the EVPs, then why are they getting children, since children are ideally exempt from hell, being pure and innocent?" That's a pretty good question, I think.
 
 [01:54:32] Barbara McBeath:  
 I don't believe that it is hell as we think of it traditionally.
