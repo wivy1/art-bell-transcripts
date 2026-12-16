@@ -1684,7 +1684,10 @@ And do what to the ice? You said it would melt.
 In a it should melt in a matter in this in the sun in the presence of the sun. The ultraviolet light is is a great measurement. Hotter than the light that we get down here on the earth, and we know how hot it can be in Death Valley in August. The ultraviolet light temperature is extremely high. It would melt the ice extremely fast, and water balls traveling from distant portions.
 
 [02:22:43] Art Bell:  
-As a comet burns as it approaches our sun, same theory, James. It burns up,
+As a comet burns as it approaches our sun, same theory, James.
+
+[02:22:48] David B. Sereda:  
+It burns up.
 
 [02:22:48] James Oberg:  
 Yeah, very slowly, and passes the sun. Well, lots of times, not really slowly. We had ice problems on the space shuttle. Occasionally, there'd be ice build up around some of the vents, and then one of the wastewater dumps. They had this three or four foot long icicle built up there, and they couldn't get to melt. They were turning to the sun and just wouldn't melt. So I don't understand this idea about ice vaporizing in the intense sunlight.
@@ -1963,7 +1966,13 @@ So you've an excuse to make things up and misunderstand things.
 Well, I'll look for the email where you.
 
 [02:39:56] James Oberg:  
-Everybody knows what the fireflies were on Glenn's flight. What were they? It's water coming off his flash evaporator. They, Carpenter discovered that in his next flight because he could pound on the wall next to the flash evaporator and he could create blizzards by just pounding on the wall. This is the spacecrafts are spacecraft is cooled by having small amount of water sprayed against the cooling loops outside, and as they and they flash into ice, they absorb the heat from these loops and dissipate the heat from the electronics in the capsule. It's a very simple, very standard piece of equipment. There's even one on the shuttle, the flash evaporator, and there, and on the Russian spacecraft too.
+Everybody knows what the fireflies were on Glenn's flight.
+
+[02:40:00] David B. Sereda:  
+What were they?
+
+[02:40:01] James Oberg:  
+It's water coming off his flash evaporator. They, Carpenter discovered that in his next flight because he could pound on the wall next to the flash evaporator and he could create blizzards by just pounding on the wall. This is the spacecrafts are spacecraft is cooled by having small amount of water sprayed against the cooling loops outside, and as they and they flash into ice, they absorb the heat from these loops and dissipate the heat from the electronics in the capsule. It's a very simple, very standard piece of equipment. There's even one on the shuttle, the flash evaporator, and there, and on the Russian spacecraft too.
 
 [02:40:36] David B. Sereda:  
 That all sounds fancy and nice. Now, what do you think of Glenn's statement on Frasier? Do you think it was merely comical and unquantified?
