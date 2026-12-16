@@ -500,13 +500,13 @@ Oh, I'm doing good. How are you?
 Fine. Talking to your mom now about what's been going on around your property now for years and years, and apparently goes on nearly every night. So you verify her story?
 
 [00:42:25] Sierra:  
-Oh yeah, and on top of her story, I've had, you know, my own encounters separately. Like, I'd go to the bathroom and outside the window there'd be a growl, and I'd go back and tell mom, you know, did you hear that? You know, and it would be just at me. And then, boy,
+Oh yeah, and on top of her story, I've had, you know, my own encounters separately. Like, I'd go to the bathroom and outside the window there'd be a growl, and I'd go back and tell mom, you know, did you hear that? You know, and it would be just at me. And then…
 
 [00:42:43] Art Bell:  
-For me, I it ruined the moment.
+Boy, for me, I… it ruined the moment.
 
 [00:42:45] Sierra:  
-I'm telling you, I only got out there fast. It was my baptism, so right. So we had this, we had this back bedroom, and I was sleeping back there for some reason. And and I was I was laying with my head by the window, and this only happened like once. And it was like a a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right. I thought, no, it had to be a cat, and I thought that was no cat.
+I'm telling you, I only got out there fast. It was my bathroom, so right. So we had this, we had this back bedroom, and I was sleeping back there for some reason. And and I was I was laying with my head by the window, and this only happened like once. And it was like a a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right. I thought, no, it had to be a cat, and I thought that was no cat.
 
 [00:43:32] Art Bell:  
 All right, if you if you were to describe what you saw, would it come out any differently? I mean, what did you see? Describe what you saw.
