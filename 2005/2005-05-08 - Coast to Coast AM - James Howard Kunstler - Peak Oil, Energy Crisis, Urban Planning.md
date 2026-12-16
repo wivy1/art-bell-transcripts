@@ -615,7 +615,13 @@ No, I could imagine, for example, a situation where an adjacent oil field sudden
 Well, let's put it this way: you know, there are liquids down there in the sedimentary layers, and over time, there will be some movement of them. But the fact is that no significant major American oil field has ever spontaneously refilled or even shown any partial amount of refilling. It's really you know it's really a myth that this is happening, and it kind of interestingly reflects the degree of wishful thinking that exists in the country.
 
 [00:56:03] Art Bell:  
-Yes, all right. So we'll get back to the Jiminy Cricket syndrome, as I call it. All will be well. All right. Well, that's one myth down the drain. Another said frequently is that American oil wells are capped, and most of them are capped because of the price of oil. And when it when the time comes right, we will uncap them and have all the oil we need. What say you?
+Yes, all right.
+
+[00:56:03] James Howard Kunstler:  
+So it harks back to the Jiminy Cricket syndrome, as I call it.
+
+[00:56:06] Art Bell:  
+All will be well. All right. Well, that's one myth down the drain. Another said frequently is that American oil wells are capped, and most of them are capped because of the price of oil. And when it when the time comes right, we will uncap them and have all the oil we need. What say you?
 
 [00:56:31] James Howard Kunstler:  
 Well, what I say is that a lot of these oils, which are in the older producing areas in Texas, Oklahoma, and California, you know, places that have been pumped for you know going on eighty, a hundred years, these wells were capped because they were producing so poorly, and they probably do have some oil left. And there is belief that if you go back in there with new technology like horizontal drilling and bottle brush drilling, that you will extract enough oil to make it worthwhile. That said, you know it doesn't mean that the fields will not then deplete entirely, or that the oil that comes out won't be you know a tremendous amount. It'll just be a bit, and there are all kinds of bottom feeders in the oil industry who can make a living extracting small amounts of oil from played out wells.
