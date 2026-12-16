@@ -215,10 +215,10 @@ Yes, I hear him prompting you in the background.
 Yes, he probably wants to say something to you as well.
 
 [00:32:13] Art Bell:  
-Okay, go ahead. Hello,
+Okay, go ahead.
 
 [00:32:14] Caller 4:  
-How are you today?
+Hello, how are you today?
 
 [00:32:15] Art Bell:  
 Just fine.
@@ -758,7 +758,7 @@ Well, probably not traveling faster than light, but even at more mundane speeds,
 Huh? That's that's very interesting. So you think life is? Do you think it's uncommon to the point that it may not be out there at all?
 
 [01:16:27] Richard Massey:  
-It may not. It may not. Certainly rare, I think. But then this is this is wild skepticism, wild
+It may not. It may not. Certainly rare, I think. But then this is this is wild skepticism, wild guessing.
 
 [01:16:36] Art Bell:  
 That's all right. That's what this program is all about.
