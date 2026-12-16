@@ -3778,9 +3778,12 @@ We had Mulroney. He was good buddies with Reagan.
 Yeah. Well, that's true.
 
 [04:16:04] Caller 20:  
-But you don't have. Don't have that free trade agreement. But you don't have now, do you?
+But you don't have. Don't have that free trade agreement.
 
-[04:16:08] Art Bell:  
+[04:16:06] Art Bell:  
+But you don't have now, do you?
+
+[04:16:08] Caller 20:  
 What?
 
 [04:16:10] Caller 20:  
