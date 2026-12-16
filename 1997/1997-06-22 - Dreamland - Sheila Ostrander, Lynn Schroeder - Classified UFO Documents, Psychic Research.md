@@ -565,8 +565,8 @@ Who were trying to do quite nice things. Learn to heal. Learn show the rapport. 
 [00:47:49] Caller 4 (Diana):  
 Okay. All right.
 
-[00:47:50] Lynn Schroeder:  
-I don't know what your friend was doing, but I'm glad he was a nice guy because most.
+[00:47:50] Art Bell:  
+I don't know what your friend was doing, but I'm glad he was a nice guy because most...
 
 [00:47:54] Caller 4 (Diana):  
 He was a lovely man. Thank you.
