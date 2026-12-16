@@ -1675,7 +1675,7 @@ Yeah, I'd like to- two things. I'd like to point out that there is a major myste
 Right.
 
 [02:25:23] Caller 1 (Pat):  
-But as far as Adam and Eve, they were created in the second chapter, at some point after the first week of creation, approximately as the genealogy supports, that was about 6,000 years ago, and that's a mystery. I think a lot of Christians try to incorporate the two.
+But as far as Adam and Eve, they were created in the second chapter, at some point after the first week of creation. Approximately, as the genealogy supports, that was about 6,000 years ago, and that's a mystery. I think a lot of Christians try to incorporate the two.
 
 [02:25:41] Art Bell:  
 So-
