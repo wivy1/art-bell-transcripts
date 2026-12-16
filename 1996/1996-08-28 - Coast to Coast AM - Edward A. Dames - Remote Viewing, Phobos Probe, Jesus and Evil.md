@@ -1553,10 +1553,10 @@ All right, back to the lines on the first time caller line. You're on the air wi
 Hi. Hello. Hi, Art. I love your show.
 
 [02:13:01] Art Bell:  
-Thank you. Where are you? I'm in
+Thank you. Where are you?
 
 [02:13:03] Caller 17:  
-Woodland Hills. All right. Question is, I was wondering if the major had done anything about research on the pyramids, specifically what, if anything, is in them that no one is telling us, or that they might know, and what also might be underneath the Sphinx that I've heard
+I'm in Woodland Hills. All right. Question is, I was wondering if the major had done anything about research on the pyramids, specifically what, if anything, is in them that no one is telling us, or that they might know, and what also might be underneath the Sphinx that I've heard
 
 [02:13:20] Art Bell:  
 About. Wonderful question. Graham Hancock and others, many others, have talked about that. They think there is a wealth of knowledge, a virtual library, containing the knowledge of a previous civilization in a chamber below the Sphinx.
