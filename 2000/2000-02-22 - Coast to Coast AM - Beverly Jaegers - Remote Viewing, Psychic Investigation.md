@@ -1383,7 +1383,7 @@ And we can't take cases from the public.
 All right, Beverly, I know you have written books, and I want to give you a chance to plug them. You haven't plugged a thing, so I'm gonna make you plug them. What have you written?
 
 [01:21:47] Beverly Jaegers:  
-Well, Beverly, I've written 22.
+Oh, golly, I've written 22.
 
 [01:21:49] Art Bell:  
 You have,
