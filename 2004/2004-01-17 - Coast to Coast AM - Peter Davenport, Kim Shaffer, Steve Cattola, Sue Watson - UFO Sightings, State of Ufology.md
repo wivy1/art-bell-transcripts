@@ -1177,7 +1177,7 @@ Remind everybody of the agenda.
 The agenda was they had a specific interest in all of those cases that we had posted to our website that pertain to the alleged presence of a UFO in proximity to a commercial airliner. After all, this was only about ten months after the tragedy of TWA 800 off the coast of New York, and that was that. Appeared at the outset of what was to have been a one-hour meeting, and point of fact, it went to four hours nonstop. Art, so I conclude from that fact that they clearly were getting information that they found interesting and that was worth their while. Halfway through that meeting, Art, one of the individuals present turned to me and they said, "Peter," this individual said, "Peter, we have a special question for you, and I can almost repeat the question verbatim from memory.
 
 [01:42:28] Art Bell:  
-Please, don't go right ahead.
+Go right ahead.
 
 [01:42:30] Peter Davenport:  
 He said, "In all of the data you have collected that we see on your website, is there anything that has given you the suspicion that there might be someone working inside the U.S. government, in an extra-constitutional fashion, that is the term he used, relative to the UFO phenomenon?" Now, the people who have heard me before on this program, who know me up here in Seattle, and you, and most of all, know that I rarely have any difficulty in expressing my opinion or speaking my mind.
