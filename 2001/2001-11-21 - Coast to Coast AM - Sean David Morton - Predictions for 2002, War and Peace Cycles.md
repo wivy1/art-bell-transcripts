@@ -656,10 +656,10 @@ Thanks a lot.
 Thank you very much, and take care. You see now that's a survey of how many Pahrumpians, and about three quarters of them so far have seen these lights that I'm talking about. A lot of recent bulletin news, bulletin type news about what's going on in this area. It is strange. On the Pahrump line, you're on the air. Hello.
 
 [00:39:48] Caller 10:  
-All right. I'm sure glad you got the FM station. Wasn't the K9 was very terrible.
+All right. I'm sure glad you got the FM station. Wasn't the KDWN was very terrible.
 
 [00:39:54] Art Bell:  
-Well, it's a wonderful station. K9 is a wonderful station, sir. It's just that their troubled signal is out here because of the distance. Anyway,
+Well, it's a wonderful station. KDWN is a wonderful station, sir. It's just that their troubled signal is out here because of the distance. Anyway,
 
 [00:40:02] Caller 10:  
 I'm a radio handsman. I know all about that.
