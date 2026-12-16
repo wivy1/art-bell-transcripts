@@ -990,10 +990,10 @@ You think you're generating random numbers? You're not.
 You're not.
 
 [01:42:45] Adair Butchins:  
-It may have something to do with that. I can't explain that, but as far as actual consciousness is concerned, I can explain the various theories that people have. But it is very strange because when you think of it, if you read stories about statues in the story, you have a statue, then the statue suddenly comes to life. Well, we all think, you know, this is just a story. But in fact, if you go over about three or four billion years, it's true because here you have a universe with completely non-conscious elements: carbon, oxygen, nitrogen, and so on, hydrogen, and you put them all together, and suddenly you're finding a living person with the sense of identity who can think. How on earth can these conscious thoughts arise from non-conscious material?
+It may have something to do with that. I can't explain that, but as far as actual consciousness is concerned, I can explain the various theories that people have. But it is very strange because when you think of it, if you read stories about statues in the story, you have a statue, then the statue suddenly comes to life. Well, we all think, you know, this is just a story. But in fact, if you go over about three or four billion years, it's true because here you have a universe with completely non-conscious elements: carbon, oxygen, nitrogen, and so on, hydrogen, and you put them all together, and suddenly you're finding a living person with the sense of identity who can think. How on earth can these conscious thoughts arise from non-conscious material? That is the real question.
 
 [01:43:49] Art Bell:  
-That is the real question. Then, based on most of what I think I've heard you say, wouldn't prayer, you know, praying to God, wouldn't that be more or less a total waste of time, Adair?
+Then, based on most of what I think I've heard you say, wouldn't prayer, you know, praying to God, wouldn't that be more or less a total waste of time, Adair?
 
 [01:44:06] Adair Butchins:  
 Yes, I don't think even Rabbi Rayner doesn't seem to think that petition.
