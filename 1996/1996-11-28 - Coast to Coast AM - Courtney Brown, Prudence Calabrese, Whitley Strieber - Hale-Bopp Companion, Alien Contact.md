@@ -971,7 +971,13 @@ That is the indication he has given us at this time, and we are certainly hoping
 All right, let's go then to the lines and begin to talk to some people. First-time caller line, you're on the air with Prudence Calabrese and Art Bell. Hello.
 
 [01:28:58] Caller 1 (Jeff):  
-Hi, hi, Art and Miss Calabrese. Hi. Jeff from Tahoe, California. Before we get into scientific explanations of what's going on, everything, I just want to kind of touch on the moral issue of what's going on here. I totally have respect for you guys. Not you guys are obviously sticking your neck out on the line. and I guess what the callers just probably need to hear is is reassurance on that level. obviously if this is a hoax, I'm in I'm being entertained tonight, but I don't believe it is. I believe you're both respect respectable people and and and going on that. So I just
+Hi, hi, Art and Miss Calabrese.
+
+[01:29:02] Prudence Calabrese:  
+Hi.
+
+[01:29:02] Caller 1 (Jeff):  
+Jeff from Tahoe, California. Before we get into scientific explanations of what's going on, everything, I just want to kind of touch on the moral issue of what's going on here. I totally have respect for you guys. Not you guys are obviously sticking your neck out on the line. and I guess what the callers just probably need to hear is is reassurance on that level. obviously if this is a hoax, I'm in I'm being entertained tonight, but I don't believe it is. I believe you're both respect respectable people and and and going on that. So I just
 
 [01:29:39] Art Bell:  
 You know with with as much information callers I have right now, I can only say what I said in the warning at the beginning. That is to the best of my knowledge.
