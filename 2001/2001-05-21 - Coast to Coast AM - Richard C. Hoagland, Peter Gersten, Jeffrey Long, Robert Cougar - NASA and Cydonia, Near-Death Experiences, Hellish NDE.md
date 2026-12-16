@@ -1319,7 +1319,10 @@ Well, let me tell you, Father Malachi Martin. I interviewed many times the late 
 God, Art, you don't know what you just said.
 
 [01:40:05] Art Bell:  
-Yeah, I'll bet. Are you, Cougar? We're going to have to talk.
+Yeah, I'll bet.
+
+[01:40:06] Jeffrey Long:  
+Are you, Cougar? We're going to have to talk.
 
 [01:40:08] Jeffrey Long:  
 Oh my, that's I was not aware of that particular show, but I need to listen to it again. Cougar, carry on.
