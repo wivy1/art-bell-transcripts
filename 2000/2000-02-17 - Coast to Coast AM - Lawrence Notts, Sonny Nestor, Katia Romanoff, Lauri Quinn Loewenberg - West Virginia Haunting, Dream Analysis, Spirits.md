@@ -2395,7 +2395,13 @@ I you know I don't have anybody to talk to. I'm just by myself here alone. I
 Got you. So you're
 
 [02:31:14] Caller 3 (Wolfe):  
-So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars. I hear you. Suddenly, you know what I mean?
+So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
+
+[02:31:26] Art Bell:  
+I hear you.
+
+[02:31:27] Caller 3 (Wolfe):  
+Suddenly, you know what I mean?
 
 [02:31:28] Art Bell:  
 Yes.
