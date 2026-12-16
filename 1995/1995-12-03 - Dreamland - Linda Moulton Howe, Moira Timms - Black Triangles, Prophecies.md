@@ -185,10 +185,10 @@ Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is j
 Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my facters suggested, the beginning of Gordon Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon Michael Scallion.
 
 [00:26:08] Moira Timms:  
-I spoke to him two days ago. Two
+I spoke to him two days ago.
 
 [00:26:11] Art Bell:  
-Days ago.
+Two days ago?
 
 [00:26:11] Moira Timms:  
 Yes. He didn't mention anything about earthquakes.
@@ -197,10 +197,10 @@ Yes. He didn't mention anything about earthquakes.
 Oh, he did not.
 
 [00:26:15] Moira Timms:  
-No. Is
+No.
 
 [00:26:16] Art Bell:  
-There anything he did mention that would be relevant that you'd like to pass along?
+Is there anything he did mention that would be relevant that you'd like to pass along?
 
 [00:26:21] Moira Timms:  
 Well, I was going to mention it later in the show when it kind of came up organically. Okay. Because he's talking about something quite different as far as the major focus for next year. So, I'll just leave that for later on.
