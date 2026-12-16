@@ -1622,7 +1622,7 @@ But there are no Raiders cheerleader. I'll tell you that right now. I'm Art Bell
 This, of course, is Coast to Coast AM.
 
 [02:21:24] Art Bell:  
-Couple of items of note here. One, the Associated Press says the Census Bureau is now predicting the population of the U.S. That's here is going to double in 100 years. That's double. Can you imagine what it's going to be like when the population in this country is double what it is right now. That's almost impossible to comprehend. That's what they're saying. Another AP story, and this one, this one, this
+Couple of items of note here. One, the Associated Press says the Census Bureau is now predicting the population of the U.S. (that's here) is going to double in 100 years. That's double. Can you imagine what it's going to be like when the population in this country is double what it is right now. That's almost impossible to comprehend. That's what they're saying. Another AP story, and this one, this one, this
 
 [02:21:56] Art Bell:  
 One you might file away in your brain. Next time you get a speeding ticket, see if you can give it a shot.
