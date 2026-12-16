@@ -637,10 +637,16 @@ Okay, this is my.
 Okay, turn your radio off first, dear.
 
 [00:50:05] Caller 12 (Rebecca):  
-Oh, I'm sorry. It's
+Oh, I'm sorry.
 
 [00:50:06] Art Bell:  
-Going to be very confusing for you otherwise, because we're putting you directly on the air. So it's all right. All right. And your what is your first name?
+It's going to be very confusing for you otherwise, because we're putting you directly on the air.
+
+[00:50:11] Caller 12 (Rebecca):  
+Okay, it's off.
+
+[00:50:12] Art Bell:  
+All right. And your- what is your first name?
 
 [00:50:14] Caller 12 (Rebecca):  
 Rebecca.
