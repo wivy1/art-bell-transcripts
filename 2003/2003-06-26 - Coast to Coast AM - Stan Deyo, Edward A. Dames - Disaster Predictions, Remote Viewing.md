@@ -1426,16 +1426,13 @@ Is such a big thing. I sketched your antenna.
 Well, you know what, Ed? Okay, we'll get into this in a second, but that's not a hard call, Ed, because I'm talking about almost nothing else.
 
 [02:11:52] Edward A. Dames:  
-Yes, you have, but it didn't occur to me that that would be. I was thinking it would be something like your cat or Ramona or something like that. But there was. I
+Yes, you have, but it didn't occur to me that that would be. I was thinking it would be something like your cat or Ramona or something like that. But there it was. I sketched this friggin antenna.
 
 [02:12:00] Art Bell:  
-Antenna! Don't you call my antenna that? No, it's been an important part. It's been something I designed, and that's what I
+Antenna! Don't you call my antenna that? No, it's been an important part. It's been something I designed.
 
 [02:12:09] Edward A. Dames:  
-Used to do when
-
-[02:12:10] Art Bell:  
-I sweated blood over.
+And that's what I used to do when I sweated blood over.
 
 [02:12:11] Edward A. Dames:  
 If I needed to know if a spy was recruitable, an agent as a spy master, I needed to know if, let's say, a foreign scientist would be ready to sell out his or her country, and I had to do these kind of things. Use remote.
