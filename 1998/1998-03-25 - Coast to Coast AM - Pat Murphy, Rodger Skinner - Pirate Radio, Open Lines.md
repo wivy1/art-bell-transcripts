@@ -2048,10 +2048,10 @@ And I am on four hundred radio stations, and I am very mindful of the fact that 
 Let me let me interrupt you for a second. I'd have to disagree with that because even in the beginning days of radio, they went to the networks. They went to NBC, CBS, NBC Blue. There was always some kind of a network entertainment that was coming in.
 
 [01:38:18] Art Bell:  
-True.
+True. The problem now is with the consolidation.
 
-[01:38:19] Pat Murphy:  
-The problem now is with the consolidation, and here in Norfolk is a good example. We had a fellow that had one local talk station, and it was a pretty good talk station. And he decided to buy another station. In fact, he ended up buying four stations. He couldn't run them, and as a result, he ended up putting satellite programming on all four of the stations. All four of the stations have dropped in ratings.
+[01:38:22] Pat Murphy:  
+And here in Norfolk is a good example. We had a fellow that had one local talk station, and it was a pretty good talk station. And he decided to buy another station. In fact, he ended up buying four stations. He couldn't run them, and as a result, he ended up putting satellite programming on all four of the stations. All four of the stations have dropped in ratings.
 
 [01:38:43] Art Bell:  
 Right.
