@@ -13,87 +13,87 @@ Linda
 [00:00:56] Art Bell:  
 Howe, an investigative journalist, an Emmy award-winning investigative journalist, used to produce TV documentaries and sort of investigated her way into the world of crop circles and animal mutilations. I am, you know, it's kind of a, it's a funny thing. I I got a fax tonight regarding the very person that she's going to be interviewing, Ingo Swann, and I'll read the portion of that here in a moment. It is a small world. So Linda's coming up from Philadelphia. followed by scientist astronaut Brian O'Leary. He'll be here from Maui, Hawaii, and I have good, very fond memories of Maui, where I once lived for about six months. And so that's on tap for this evening. A couple of notes.
 
-[00:01:50] Linda Moulton Howe:  
+[00:01:50] Linda Moulton Howe (recording):  
 Just that remote viewing is only 15% reliable. I see only plus media this past week.
 
-[00:01:59] Ingo Swann:  
+[00:01:59] Ingo Swann (recording):  
 Nobody knows the real story of remote viewing. The media has no idea what remote viewing is. The American public certainly has no idea, and so they're all getting off on this. Haha! Look at the government spending, wasting money on psychic research. Well, it wasn't psychic research. It was threat analysis of this kind of stuff by the Soviet Union. And if it was imperative at the time, then that threat analysis would be undertaken. Everybody improved it from Congress. sixty-five percent accuracy. Oh yeah. We wouldn't have been a business without. Yes, we had to become competitive or compatible, at least, with these other conventional forms of intelligence gathering, or we wouldn't have had a penny more.
 
-[00:03:05] Linda Moulton Howe:  
+[00:03:05] Linda Moulton Howe (recording):  
 And if you could be that reliable, then why would there be at this point in the fall of 1995 the kind of release from the Central Intelligence Agency that has just come out that questions this and says it's only 15% reliable?
 
-[00:03:22] Ingo Swann:  
+[00:03:22] Ingo Swann (recording):  
 I don't know. I don't know. I can't, you know, nobody understands the work of the CIA. Do you?
 
-[00:03:31] Linda Moulton Howe:  
+[00:03:31] Linda Moulton Howe (recording):  
 No.
 
-[00:03:32] Ingo Swann:  
+[00:03:32] Ingo Swann (recording):  
 No, I don't think anybody does. And I think that the CIA might not understand their workings a lot of the time, too. I don't know. But I was completely stunned when I was sent a copy of that release. And I think every other person that was involved with the project, you know, there were easily over 500 to 1,000 people. That's totally flippant, too. So I don't know. I mean, I've never been able to answer all the questions, and I certainly can't answer that. But I think that the real reason will surface here one of these days. But in this case, some of the documents from 73, 74, and 75 have been declassified. And these are some of the eight martini things that Norm personally referred to on the Nightline program.
 
-[00:04:25] Linda Moulton Howe:  
+[00:04:25] Linda Moulton Howe (recording):  
 Well, could you explain for our Dreamland audience what the eight martini is?
 
-[00:04:30] Ingo Swann:  
+[00:04:30] Ingo Swann (recording):  
 The eight martini remote viewing event is one that is so really astonishingly good that it breaks everybody's reality. And they have to go out and drink eight martinis to recover. That's what it means.
 
-[00:04:47] Linda Moulton Howe:  
+[00:04:47] Linda Moulton Howe (recording):  
 Did you ever have an eight-tini remote viewing?
 
-[00:04:50] Ingo Swann:  
+[00:04:50] Ingo Swann (recording):  
 Oh, yes.
 
-[00:04:51] Linda Moulton Howe:  
+[00:04:51] Linda Moulton Howe (recording):  
 Can you give that again?
 
-[00:04:52] Ingo Swann:  
+[00:04:52] Ingo Swann (recording):  
 Every time I've seen it happen with me or with other people, it's so amazing. Each time it happens, you never get used to it, you know. And it just blows your mind. And the really good ones just blow you away.
 
-[00:05:07] Linda Moulton Howe:  
+[00:05:07] Linda Moulton Howe (recording):  
 What would be one of your best?
 
-[00:05:10] Ingo Swann:  
+[00:05:10] Ingo Swann (recording):  
 Oh, one of the best ones was probably the one that happened. One of those that happened in 1973 after I said to the project at SRI that we would offer remote viewing as foretelling by the sponsors, you know. So they shipped out a coordinate, and there was a thing to do about it. And it turned out to be, I thought the coordinate was in the middle of the Atlantic Ocean. I said, there's only water here. And so Dr. Puthoff, who was working with me, said, well, I mean, he said, well, there must be something around here. Look around and see what you can see. So in the haze of this sort of land sticking up, and I said, well, there's a seashore we got over there. So it turned out that this was an island. And I said, well, I can call it an island, but that's not enough data to show that this is, well, that's just an average guess that there would be an island here. So we decided that I should draw the contour of the island. And we didn't have paper big enough in this locked room we were in.
 
 And then I put some buildings on it and everything, and they had some outhouses which were sort of horse tents, and there was bird doo doo everywhere, you know, the birds were in abundance, lots of them, so much fun. And it turned out not only was the contour really recognizable at that island in all respects, but that it happened to be a joint Soviet-French research installation. And when the gossip got out that their secret remote, their secret research station had been penetrated by a psychic, they protested. The French and the Soviets protested to Washington unofficially. That got into the gossip lights too, so we were blown away.
 
-[00:07:14] Linda Moulton Howe:  
+[00:07:14] Linda Moulton Howe (recording):  
 Well, how did they protest in writing to the president?
 
-[00:07:17] Ingo Swann:  
+[00:07:17] Ingo Swann (recording):  
 I don't know how they protested. The phone call, the fish board was lighting up. Oh, boy, what a fuss you've made here. But you were that accurate.
 
-[00:07:27] Ingo Swann:  
+[00:07:27] Ingo Swann (recording):  
 Well, I mean, you know, if you look at it, you can say 65% very easily, and more, actually. And this is before our project got classified even. That's been popping up in the public domain. So that was the first one that really blew us away, not only because of the remote viewing and the quality of it, but because of the repercussions and the impact it caused. That you were that accurate that two foreign nations would actually respond to Washington. That was a spontaneous thing. You can call that spontaneous RV. It was definitely 65% or more efficient. And do you know what the result was? What? We got offered more money.
 
-[00:08:15] Unknown Speaker 1:  
+[00:08:15] Unknown Speaker 1 (recording):  
 Right. Right. Okay, that's the bottom line, right? And it kept going on like that for at least 20 years. And it kept going on like that for, well, for 18 years that I know of, actually. Well, isn't there a point where you were remote viewing at least one Soviet submarine and saw something that was like a disk behind it? Yes. That was so top secret that one. And Howard Blum put it in his book out there. Right. And I think out of all of it, it just blew me away. Because I know what the tickets were on that one, you know. Yeah.
 
-[00:08:55] Linda Moulton Howe:  
+[00:08:55] Linda Moulton Howe (recording):  
 Well, did you personally, I mean, do you feel at this day it was a UFO behind a submarine?
 
-[00:08:59] Ingo Swann:  
+[00:08:59] Ingo Swann (recording):  
 Well, if you read Howard Blum's book, you'll see the whole thing. He got it all right, except that the table was round and not square. And there was all sorts of brass sitting there, and Puthoff was on my left, and this military sergeant general was on my right, and I was hunching away. They gave me the cordon, and I was hunching away. This was one of these big test things that went on, you know, with witnesses. And the room was filled. And so I was doing my remote viewing, you know, through the booth.
 
-[00:09:32] Unknown Speaker 2:  
+[00:09:32] Unknown Speaker 2 (recording):  
 Right.
 
-[00:09:32] Ingo Swann:  
+[00:09:32] Ingo Swann (recording):  
 And on the... Taylor passed something and I stopped it in my tracks, and I looked at that, and oh my God! So I whispered over in Hal's ear, and I said, Hal, I don't know what to do. I think this submarine shot down a UFO, or a UFO fired on him. What shall I do? And poor Puthoff went as pale as an egg, you know. And he looked at me, and he said, whispered back, he said, Oh Christ, Ingo, it's your show. You do what you think you should do. So I just simply sketched out this picture of the UFO, and there's this guy sitting on my right, and he grabbed that from me and he said, what's that written for? And I said, sir, I think it's rather obvious what that is. And he took that paper and he stood up and when he stood up, everybody else stood up except me and Puthoff. And they walked out of the room, all of them. So Puthoff and I went back to the hotel and I said, "Oh Christ, we've blown the program." So we went out and got drunk on margaritas and stuff like that, but back there, it's all right. So two days later, Puthoff got a call. The call said, okay, how much money do you want?
 
-[00:10:42] Unknown Speaker 2:  
+[00:10:42] Unknown Speaker 2 (recording):  
 Wow.
 
-[00:10:43] Linda Moulton Howe:  
+[00:10:43] Linda Moulton Howe (recording):  
 Did you ever see anything like that disc again in any of the other remote viewing sessions you did?
 
-[00:10:50] Ingo Swann:  
+[00:10:50] Ingo Swann (recording):  
 No, but, well, not for the, not none of them for the sponsors, but, you know, we did a lot of playing around in private work and things like that.
 
-[00:10:59] Linda Moulton Howe:  
+[00:10:59] Linda Moulton Howe (recording):  
 And you encountered the disks and and into this issue of a non-human intelligence.
 
-[00:11:07] Ingo Swann:  
+[00:11:07] Ingo Swann (recording):  
 Well, this complicates this particular issue. I'll only say that I know we are not alone.
 
 [00:11:14] Unknown Speaker 2:  
