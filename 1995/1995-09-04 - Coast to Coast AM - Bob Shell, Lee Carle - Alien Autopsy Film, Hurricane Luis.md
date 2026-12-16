@@ -2577,7 +2577,7 @@ Maximum sustained winds are 140 miles an hour.
 What about- do they say anything with regard to whether they feel it will strengthen, maintain, or what's it doing?
 
 [02:33:21] Lee Carle:  
-Well, they did not say that. But let me read what it says here. The maximum sustained winds are 140 miles an hour with higher gusts. Luis remains a powerful Category 4 hurricane on the Saffir-Simpson scale, similar to Hurricane Hugo in 1980. Little significant change in strength is likely during the next 24 hours. Our feeling is knowing tracking storms before we've had four or five of them through here, and Hugo was the best lesson we ever had. That if it hits a landmass area, it tends to degrade the storm itself, dissipate it somewhat.
+Well, they did not say that. But let me read what it says here. "The maximum sustained winds are 140 miles an hour with higher gusts. Luis remains a powerful Category 4 hurricane on the Saffir-Simpson scale, similar to Hurricane Hugo in 1980. Little significant change in strength is likely during the next 24 hours." Our feeling is knowing tracking storms before we've had four or five of them through here, and Hugo was the best lesson we ever had. That if it hits a landmass area, it tends to degrade the storm itself, dissipate it somewhat.
 
 [02:33:55] Art Bell:  
 Yes.
