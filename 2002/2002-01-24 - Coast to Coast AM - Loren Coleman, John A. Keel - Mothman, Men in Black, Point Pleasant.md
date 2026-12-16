@@ -1724,10 +1724,10 @@ Will you really?
 If you think I can hold up here.
 
 [02:21:41] Art Bell:  
-Well,
+Well, I'm not the best judge of that.
 
 [02:21:42] John A. Keel:  
-I'm not the best judge of that. I'm very tired, but I'll I can.
+I'm very tired, but I'll I can.
 
 [02:21:46] Art Bell:  
 You want to give it a try?
