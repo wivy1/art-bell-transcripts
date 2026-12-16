@@ -2899,8 +2899,11 @@ Yes.
 [02:50:18] Caller 29 (Tony):  
 I was kind of wondering, those bugs, they come towards the light. What happens to them when they hit the light? They hit your car.
 
-[02:50:27] Art Bell:  
-I don't think I'm going towards the light. They meet their mommy and daddy.
+[02:50:27] Caller 29 (Tony):  
+I don't think I'm going towards the light.
+
+[02:50:28] Art Bell:  
+They meet their mommy and daddy.
 
 [02:50:30] Caller 29 (Tony):  
 Mhm. Well, that's all I wanted to call about.
