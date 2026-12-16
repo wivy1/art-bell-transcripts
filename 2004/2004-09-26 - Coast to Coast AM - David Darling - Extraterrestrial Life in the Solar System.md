@@ -1841,7 +1841,10 @@ Yeah, some of it yeah, some of it looks really really interesting. I'm more kind
 Well, one large looming question about these near death experiences would be that only a small percentage who code and then come back have them. That's a big looming question.
 
 [02:07:41] David Darling:  
-Yeah, but there's enough commonality, I suppose, of the ones who do.
+Yeah, but there's enough commonality, I suppose.
+
+[02:07:43] Art Bell:  
+Of the ones who do.
 
 [02:07:45] Art Bell:  
 Well, there is that. That's right.
