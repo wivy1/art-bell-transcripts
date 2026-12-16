@@ -1521,7 +1521,7 @@ I don't think that was a serious question.
 I well, I don't either. But all right, we'll leave it at that. Rick in Toronto, Canada, you're on with Richard.
 
 [02:12:55] Caller 10 (Rick):  
-Hi, 640 AM Richard, do you think this is the canaries with the precursor for an ice age coming in 2012? The bees are migrating to areas that they can survive in, meaning they're leaving areas that will be too cold for them to survive in.
+Hi, 640 AM. Richard, do you think this is the canaries with the precursor for an ice age coming in 2012? The bees are migrating to areas that they can survive in, meaning they're leaving areas that will be too cold for them to survive in.
 
 [02:13:14] Richard C. Hoagland:  
 Well, remember that was just an idea that Art threw out a couple hours ago. We have no data that the bees are migrating anywhere. We haven't had a set of calls from Canada saying, " Wait a minute, what are all these bees doing coming across the border without their passports?"
