@@ -1043,7 +1043,7 @@ Oh, and still is.
 All right, east of the Rockies, you're on the air with Al Taylor. Hi.
 
 [01:25:39] Caller 12 (Chad):  
-Yes, good morning, Art. This is Chad in Kil Country, Louisiana.
+Yes, good morning, Art. This is Chad in KEEL country, Louisiana.
 
 [01:25:43] Art Bell:  
 Yes, sir.
