@@ -933,10 +933,10 @@ And I felt like that sort of feeling coming on, but I never really went any fart
 Well, then you must be something of a control freak.
 
 [00:49:20] Alex Heard:  
-Yeah, I think that's fair. I mean, I was trying. I was giving it my best.
+Yeah, I think that's fair. I mean, I was trying. I was giving it my best. I am.
 
 [00:49:25] Art Bell:  
-I am. I felt that myself, and there's no way that I'm comfortable going any further with it than that, but I felt that coming on. What I had, I had without asking for it. Thank you very much. No warning at all. Have you seen the ghost photograph yet?
+I felt that myself, and there's no way that I'm comfortable going any further with it than that, but I felt that coming on. What I had, I had without asking for it. Thank you very much. No warning at all. Have you seen the ghost photograph yet?
 
 [00:49:40] Alex Heard:  
 No. Now, where do I find it once I get to the main site?
