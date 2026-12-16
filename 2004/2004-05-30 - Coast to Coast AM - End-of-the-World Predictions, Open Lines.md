@@ -3271,7 +3271,13 @@ Oh, I'm sorry,
 Blinking out on us. So anyway,
 
 [02:38:35] Caller 47 (Douglas):  
-Anyway, that when we would be at the crest of the wave, these were huge rolling waves. I can't even imagine. These were huge rolling waves that didn't break. And when we were at the crest of the wave, anyway, the bow of the ship would come out of the water as well as the stern, and the props would just you know make the whole ship shudder because they were still going.
+Anyway, that when we would be at the crest of the wave, these were huge rolling waves.
+
+[02:38:42] Art Bell:  
+I can't even imagine.
+
+[02:38:44] Caller 47 (Douglas):  
+These were huge rolling waves that didn't break. And when we were at the crest of the wave, anyway, the bow of the ship would come out of the water as well as the stern, and the props would just you know make the whole ship shudder because they were still going.
 
 [02:39:00] Art Bell:  
 Got it.
