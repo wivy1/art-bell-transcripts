@@ -85,7 +85,7 @@ Do you refer, by the way, as you speak of this, to Sitchin's twelfth planet?
 Yes.
 
 [00:07:58] Art Bell:  
-Ah. All right. Well, the twelfth planet. I interviewed, as a matter of fact, Mr. Sitchin about three weeks ago. About three weeks ago, I think. And so I'm quite familiar with what he believes that this planet, this world planet, returns every so often.
+Ah. All right. Well, the twelfth planet. I interviewed, as a matter of fact, Mr. Sitchin about three weeks ago. About three weeks ago, I think. And so I'm quite familiar with what he believes that this planet, this rogue planet, returns every so often.
 
 [00:08:19] Patrick Quirk:  
 Oh, I misunderstood you, Art.
@@ -94,7 +94,7 @@ Oh, I misunderstood you, Art.
 Okay.
 
 [00:08:22] Patrick Quirk:  
-No, is a planet that's still here with us.
+No, this is a planet that's still here with us.
 
 [00:08:25] Art Bell:  
 Oh, okay.
@@ -172,7 +172,7 @@ And what happened there, Art, is when the people who took heed of the warning th
 Oh, it matters to a lot of people, though.
 
 [00:14:40] Patrick Quirk:  
-Okay, but it's all, perspective, all the same one, all the same source, and we'll step in and save us and show us the way back to the garden. Looking-
+Okay, but it's all, my perspective, all the same one, all the same source, and will step in and save us and show us the way back to the garden. Looking-
 
 [00:14:50] Art Bell:  
 Why, I wonder. Listen, we're at the bottom of the hour. Hold on, just one moment. Now I see why they dub him Spawn, a spawn of Satan, as they have me. We'll be right back.
@@ -583,7 +583,7 @@ Okay. Well, here's, I believe, what you're saying. In other words, I believe tha
 Absolutely.
 
 [00:48:15] Art Bell:  
-But the naysayers, the people who think that the kinds of things that you're saying and others are saying, is a bunch of bunk. They say this is just a way to cover yourself. In other words, then when something doesn't happen, you have an opportunity then to come back and say, you see, it didn't happen because we got the message out and people became more spiritual, and so it's all a big hoax.
+But the naysayers, the people who think that the kinds of things that you're saying and others are saying, is a bunch of bunk. They say, "This is just a way to cover yourself. In other words, then when something doesn't happen, you have an opportunity then to come back and say, 'You see, it didn't happen because we got the message out and people became more spiritual,' and so it's all a big hoax."
 
 [00:48:40] Patrick Quirk:  
 Of course, of course, the events are going to happen, Art. The perception is what can be altered.
@@ -604,7 +604,7 @@ I've been there twice, Art. There's no pain associated with death. It's- But it'
 So then, would you suggest that an understanding of death itself, or the process of death, physical death, once that understanding is reached, there would not be fear of the changes that are to come, whether you're one of the one in 1,000 or not?
 
 [00:50:57] Patrick Quirk:  
-Well, you know, it really doesn't matter for one of the one in 1,000 or not, it's a process that each of us are going to have to do at one time or another. It becomes a matter of understanding that this is not all there is. There is more, and while we're here, we have - each of us have our own destiny. Each of us have our own trademark, so to speak. We have the freedom of choice to leave some kind of a mark in this world. You realize that when you find your destiny, you can achieve your destiny in approximately 25 seconds, and that's when you set motions into events that will take place and transpire and unfold as your life goes on. When this life is over, and this seems to become tantamount to the level of understanding, people are willing to accept. They don't believe this life will ever be over, and I've been there too. I know what it's like. At one time, a long time ago, I was young, and I thought that I could bounce higher than the moon and last longer than rock.
+Well, you know, it really doesn't matter if we're one of the one in 1,000 or not. It's a process that each of us are going to have to do at one time or another. It becomes a matter of understanding that this is not all there is. There is more, and while we're here, we have - each of us have our own destiny. Each of us have our own trademark, so to speak. We have the freedom of choice to leave some kind of a mark in this world. You realize that when you find your destiny, you can achieve your destiny in approximately 25 seconds, and that's when you set motions into events that will take place and transpire and unfold as your life goes on. When this life is over, and this seems to become tantamount to the level of understanding, people are willing to accept. They don't believe this life will ever be over, and I've been there too. I know what it's like. At one time, a long time ago, I was young, and I thought that I could bounce higher than the moon and last longer than rock.
 
 [00:52:02] Art Bell:  
 Oh yes.
@@ -640,7 +640,7 @@ That's right.
 And maybe only a couple of rooms within our house. But there are ways around that. There, like I mentioned before, in the latest manuscript, Keepers of the Beast, there's a technique for getting around that.
 
 [00:55:35] Art Bell:  
-All right, and as a matter of fact, hold on one second. Let me redo this. As a matter of fact, we now have a link to your website on my website, and the one you wanted me get up earlier. So everybody, if you would go up to my website, which is `www.artbell.com`, and go down to Speaking Wind's name, you will see a link to `EnergyMedicineAssociation.com`, and just click on that, and you can go do some reading about what you're hearing about right now. Wildcard line, you're on the air with Speaking Wind. Good morning.
+All right, and as a matter of fact, hold on one second. Let me redo this. As a matter of fact, we now have a link to your website on my website, and the one you wanted me get up earlier. So everybody, if you would go up to my website, which is `www.artbell.com`, and go down to Speaking Wind's name, you will see a link to `energymedicineassociation.com`, and just click on that, and you can go do some reading about what you're hearing about right now. Wildcard line, you're on the air with Speaking Wind. Good morning.
 
 [00:56:11] Caller 1 (Waldo):  
 Hi, it's Waldo.
@@ -718,7 +718,7 @@ Yes.
 619 area code or something, and you were writing like eight or nine books or something, and I had two. Have you written any more? I mean, have you published any more?
 
 [00:58:50] Patrick Quirk:  
-As a matter of fact, I have six new ones, and I have been in front of the computer for the last year and a half for about 18 hours a day. They are, you can look at them. Go to Art's website and then tap on the `EnergyMedicineAssn.com`. There's treatments and synopses in them. Right now, we're working with some Hollywood producers that are interested, and we're talking back and forth. We're still in a talking state. For all six books, to do movies and TV series on them.
+As a matter of fact, I have six new ones, and I have been in front of the computer for the last year and a half for about 18 hours a day. They are, you can look at them. Go to Art's website and then tap on the `energymedicineassn.com`. There's treatments and synopses in them. Right now, we're working with some Hollywood producers that are interested, and we're talking back and forth. We're still in a talking state. For all six books, to do movies and TV series on them.
 
 [00:59:19] Caller 1 (Waldo):  
 Well, I got chills, man. I'm so happy for you.
@@ -988,7 +988,7 @@ In manuscript form, they are signed by me. They're signed over to whoever buys t
 Wow. Wow, that's absolutely excellent. And how do they obtain that?
 
 [01:10:31] Patrick Quirk:  
-They just go into that `EnergyMedicineAssn.com` website.
+They just go into that `energymedicineassn.com` website.
 
 [01:10:36] Art Bell:  
 All right. That we have a link to.
@@ -997,7 +997,7 @@ All right. That we have a link to.
 Yes, and they click on to order books from me.
 
 [01:10:41] Art Bell:  
-I know you're also on `Amazon.com`.
+I know you're also on `amazon.com`.
 
 [01:10:45] Patrick Quirk:  
 I am?
@@ -1012,7 +1012,7 @@ No.
 Well, you are.
 
 [01:10:49] Patrick Quirk:  
-There are so many wonderful people that put me out there, and it's so neat to know. I get messages from everyone, but on the `EnergyMedicineAssociation.com`, the button on the bottom ties directly into my email.
+There are so many wonderful people that put me out there, and it's so neat to know. I get messages from everyone, but on the `energymedicineassociation.com`, the button on the bottom ties directly into my email.
 
 [01:11:03] Art Bell:  
 Okay.
@@ -1530,7 +1530,7 @@ Yes. And I went on night work so I can listen to it every night. Okay. Speaking 
 Yes.
 
 [01:47:00] Caller 9 (Mike):  
-I hate to sound like a wimp, but I'm so frightened by all this. I have a five-year-old child. I feel bad for my Ted because he hasn't had his chance to live yet.
+I hate to sound like a wimp, but I'm so frightened by all this. I have a five-year-old child. I feel bad for my kid because he hasn't had his chance to live yet.
 
 [01:47:12] Art Bell:  
 Yes.
@@ -2166,7 +2166,7 @@ Santa Rosa. Okay. Extinguish your radio as a first item, if you would, please?
 I would like to tell you about an experience that I had in 1972. I was lying across my bed when all of a sudden I felt this tremendous magnetic pull. It was so traumatic that it pulled me from my physical body, and then I seemed to be traveling. Instead, I went down into the earth, straight down into the earth at tremendous speed, and there seemed to be someone with me, and I felt a hand in my back and kept consoling me and telling me there was nothing to be afraid of. Soon we were at the center of the earth, and it was nothing but a hollow, hollowness of a globe, and all as far as I could see, there was hollowness. I was led out into the center of this globe in a light that was shining down. We went down through this light, and then we came out on the side of a mountain somewhere in south - in Mexico or Central America, because of the types of homes and villages that we seem to pass over at a tremendous rate of speed. We finally came to this lake, and I looked down, and on the lake were eight UFOs, and they were - beside every two UFOs there seemed to be a small building, like either making repairs or using it to draw water from this lake. And then I heard a woman's voice. She said, "June, can you hear me?" And I turned around, and I saw this woman all in white floating there in the air, and she said, "Until you escape from the world of godliness, will you discover the real truth?"
 
 [02:24:56] Art Bell:  
-Well, I don't know. I don't know about all of that. Until you escape from the world of godliness, she said. She was dragged down, bad direction to start with, and until you escape from the world of godliness. Speaking Wind, comments?
+Well, I don't know. I don't know about all of that. "Until you escape from the world of godliness," she said. She was dragged down, bad direction to start with, and "until you escape from the world of godliness." Speaking Wind, comments?
 
 [02:25:13] Patrick Quirk:  
 I know that a lot of times the people that I've encountered in life have had similar experiences, and what that does is, I'll just caveat it real quickly. It takes one into their own selves, into within themselves, and shows them: is there anything that I have understood in life, basically? And they're always given a clue on how to fill up the void within themselves. And it usually occurs when there has been a loss or there is a worry about someone very close. These voices that they hear are very important, but they're very important to them, and it shows them a direction to go. But they are valid.
