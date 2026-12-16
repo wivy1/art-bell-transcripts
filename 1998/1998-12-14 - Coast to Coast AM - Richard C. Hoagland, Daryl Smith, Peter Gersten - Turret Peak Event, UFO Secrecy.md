@@ -1653,11 +1653,8 @@ Now to get back to Gary, and his question was two-part. One about what happened 
 [01:46:37] Art Bell:  
 I'm curious too.
 
-[01:46:38] Peter Gersten:  
-And the second part was had to do with
-
-[01:46:41] Art Bell:  
-3D manufactured technology.
+[01:46:38] Art Bell:  
+And the second part was had to do with 3D manufactured technology.
 
 [01:46:44] Peter Gersten:  
 Yeah, well, the second one is the easier one to answer. So let's talk about that. Basically, what I see evidence of. Can you hear me all right?
