@@ -59,13 +59,13 @@ Yes, I've written several books.
 Oh,
 
 [00:10:33] Larry Wilson:  
-One of them is titled " Warning: Revelation is about to be fulfilled." And I also publish a monthly newsletter called Daystar.
+One of them is titled " Warning: Revelation is about to be fulfilled." And I also publish a monthly newsletter called *Day Star*.
 
 [00:10:46] Art Bell:  
 Say that again.
 
 [00:10:47] Larry Wilson:  
-I publish a monthly newsletter called Daystar.
+I publish a monthly newsletter called *Day Star*.
 
 [00:10:50] Art Bell:  
 Daystar.
