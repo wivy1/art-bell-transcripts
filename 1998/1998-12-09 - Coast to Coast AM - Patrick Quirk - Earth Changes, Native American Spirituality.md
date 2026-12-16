@@ -547,7 +547,7 @@ Very nice guy. I spoke to him, matter of fact, earlier today, and I have intervi
 Oh my!
 
 [00:46:08] Art Bell:  
-And that was arranged by Robert Ghost Wolf, and they said virtually exactly what you're saying. It took a lot longer to say it because we had to translate, but it sort of fits in with- I interview prophets. I interview scientists. I interview physicists. I interview people like yourself, and I interview Catholic priests. I interview gazillions of people who look at what's going on in our world, and from all of these different disciplines and belief systems, you're all saying roughly the same thing. And I'm going to be honest with you, that scares the hell out of me.
+And that was arranged by Robert Ghost Wolf, and they said virtually exactly what you're saying. It took a lot longer to say it because we had to translate as we went, but it sort of fits in with- I interview prophets. I interview scientists. I interview physicists. I interview people like yourself, and I interview Catholic priests. I interview gazillions of people who look at what's going on in our world, and from all of these different disciplines and belief systems, you're all saying roughly the same thing. And I'm going to be honest with you, that scares the hell out of me.
 
 [00:46:52] Patrick Quirk:  
 Oh. It can, Art. It can.
