@@ -299,7 +299,7 @@ Not at all. They have no. This is a mystery like Stonehenge and the Sphinx and t
 So scientifically, it doesn't exist.
 
 [00:28:45] Art Bell:  
-That's odd. All right, I've got a question by fax, and we'll get to the phone shortly. Dear Art, would you ask your guest if the crystal skull that she describes is similar in appearance to the one shown at the beginning of the TV series Arthur C. Clarke's Mysterious World?
+That's odd. All right, I've got a question by fax, and we'll get to the phone shortly. "Dear Art, would you ask your guest if the crystal skull that she describes is similar in appearance to the one shown at the beginning of the TV series Arthur C. Clarke's Mysterious World?"
 
 [00:29:00] JoAnn Parks:  
 That one is the that skull is the one in the British Museum.
@@ -367,7 +367,10 @@ Here, when I was working with the healer,
 Oh, just sec. Where are you calling?
 
 [00:33:06] Caller 1:  
-Oh, from KRAM, St. Louis, right? Okay.
+From KRAM, St. Louis.
+
+[00:33:09] Art Bell:  
+Oh, St. Louis, right? Okay.
 
 [00:33:10] JoAnn Parks:  
 When I was working with the healer, all types of people come from all over the world. We worked with cancer people. He worked with my own child. They gave her three months to live. She had osteogenic sarcoma and she was twelve years old and had her left leg amputated to the hip. And it was very only fifteen hundred children live in the United States. The healer worked with her. She touched the skull. They did keep her going and the tumors completely remissions from her lungs and she lived for over three more years, very well. However, the healer, when he got sick and he could no longer do his healing work, she became sick again and passed away when she was just 16 years old. We they healed all kind of things there, but I never know what's going to be healed. It's just people. It's like it's almost like the healing comes from within the person. The power of the skull is just the healing is within the person who holds the belief system.
@@ -615,7 +618,7 @@ That's what I believe.
 [00:46:41] Art Bell:  
 Stay right there. We'll be right back to you. Lines are open, and we'll be back to you all. Here's Joe.
 
-All right. A lot of people are obviously taking this very seriously. Here's a fax from Anchorage. Art, in April of '86, I had the opportunity to spend some time with the Crystal Skull in the Museum of Mankind in London. I had known of these skulls since the early 1970s, but had very little information about them. I'm a sensitive. The only information given on the skull was that it came from Mexico? It immediately drew me to it. There was a tremendous power about it. Looking into the eye socket seemed to sort of pull you into it. There was an energy consciousness imbued in it. Is that what you generally hear, JoAnn?
+All right. A lot of people are obviously taking this very seriously. Here's a fax from Anchorage. "Art, in April of '86, I had the opportunity to spend some time with the Crystal Skull in the Museum of Mankind in London. I had known of these skulls since the early 1970s, but had very little information about them. I'm a sensitive. The only information given on the skull was that it came from Mexico? It immediately drew me to it. There was a tremendous power about it. Looking into the eye socket seemed to sort of pull you into it. There was an energy consciousness imbued in it." Is that what you generally hear, JoAnn?
 
 [00:47:32] JoAnn Parks:  
 Exactly. I hear these same stories over and over again.
