@@ -1788,11 +1788,8 @@ Charlie.
 [01:59:39] Caller 29 (Anti-Extremist):  
 Charlie, liberal, yeah.
 
-[01:59:40] Art Bell:  
-This is
-
 [01:59:40] Caller 29 (Anti-Extremist):  
-The anti-extremist because they are the extremists. And I do want to say something about the stealth aircraft, but first I want to respond to those Democrats that have called. They've been in power so long, and they do not like losing power.
+This is the anti-extremist because they are the extremists. And I do want to say something about the stealth aircraft, but first I want to respond to those Democrats that have called. They've been in power so long, and they do not like losing power.
 
 [01:59:59] Art Bell:  
 No.
