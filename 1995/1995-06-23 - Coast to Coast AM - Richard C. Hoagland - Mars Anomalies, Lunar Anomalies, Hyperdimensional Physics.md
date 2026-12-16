@@ -589,19 +589,7 @@ Apparently.
 So
 
 [00:37:42] Richard C. Hoagland:  
-Who
-
-[00:37:42] Art Bell:  
-Built
-
-[00:37:42] Richard C. Hoagland:  
-Very big and
-
-[00:37:43] Art Bell:  
-Rather
-
-[00:37:44] Richard C. Hoagland:  
-Extraordinary structures, and then something happened, and they are no longer there. They are no longer home.
+Who built very big and rather extraordinary structures, and then something happened, and they are no longer there. They are no longer home.
 
 [00:37:49] Art Bell:  
 Would it be your view that these were the original inhabitants of Mars, evolving as we have here on Earth, or that they came from elsewhere?
