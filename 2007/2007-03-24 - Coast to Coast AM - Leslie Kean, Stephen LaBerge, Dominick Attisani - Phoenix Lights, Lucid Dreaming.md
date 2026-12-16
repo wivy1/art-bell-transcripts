@@ -421,7 +421,7 @@ Other countries are so much more open. For example, Mexico, where they've actual
 Right.
 
 [00:37:04] Art Bell:  
-And they report on these things here. As the old movie goes, I know I don't want to report one of those things.
+And they report on these things. Here, as the old movie goes, I know I don't want to report one of those things.
 
 [00:37:10] Leslie Kean:  
 Exactly. I think we're really on the extreme, and that was and again the example I gave of both Belgium and the UK, which have acknowledged publicly that these triangles exist and that they can't identify them. They're not American. They're not every anything else that you can explain. I mean,
