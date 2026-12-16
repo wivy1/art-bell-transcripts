@@ -1741,8 +1741,11 @@ I don't know what the universe has planned for us. Possibly, you know, something
 [01:46:23] Art Bell:  
 That's right.
 
-[01:46:24] Peter Gersten:  
-Also, what's interesting is two weeks ago, or last week, all of a sudden, an English newspaper did a story on a CIA report that was released at least I think in 1997 also, and that was played up as if it was released the other day, so that got a lot of attention. So who knows what the media, what the media's reasons are for you know?
+[01:46:24] Art Bell:  
+Also, what's interesting is two weeks ago, or last week, all of a sudden, an English newspaper did a story on a CIA report that was released at least I think in 1997 also.
+
+[01:46:36] Peter Gersten:  
+And that was played up as if it was released the other day, so that got a lot of attention. So who knows what the media, what the media's reasons are for you know?
 
 [01:46:47] Art Bell:  
 It's like somebody turns a switch out there and they decide it's time to tell the story.
