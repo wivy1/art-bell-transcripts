@@ -1865,7 +1865,13 @@ A what?
 Punxsutawney, you know.
 
 [02:29:19] Kevin Ryerson:  
-Yes, yes, yes, yes, yes, yes, yes. Exactly what it is. It's a matter of whether or not the Lords of Karma see their shadow or not. Whether or not we'll have six more weeks of winter. But in that, he then began to ask Situ, you know. He says, "You know, do you feel this is relevant to UFOs?" And the teacher himself, he goes, "I sometimes wonder." He goes, "That's a good question." So the ancient myths and the ancient story keepers, this knowledge, they are very, very keenly aware that it has- that there is a holistic linkage between these times extraterrestrials, and that knowledge indeed is becoming more forthcoming.
+Yes, yes, yes, yes, yes, yes, yes.
+
+[02:29:20] Art Bell:  
+Exactly what it is.
+
+[02:29:21] Kevin Ryerson:  
+It's a matter of whether or not the Lords of Karma see their shadow or not. Whether or not we'll have six more weeks of winter. But in that, he then began to ask Situ, you know. He says, "You know, do you feel this is relevant to UFOs?" And the teacher himself, he goes, "I sometimes wonder." He goes, "That's a good question." So the ancient myths and the ancient story keepers, this knowledge, they are very, very keenly aware that it has- that there is a holistic linkage between these times extraterrestrials, and that knowledge indeed is becoming more forthcoming.
 
 [02:29:59] Caller 16 (Karen):  
 All right, and Cayce mentioned too that if America does not wake up and become more like what you're talking about to bring forward a golden age, that as always, as it's been shown in history, civilization will die out and move westward. So if we want to maintain what we have and improve on it, then we just need to wake up, don't we?
