@@ -2269,7 +2269,7 @@ Well, I love it, but I still don't want to eat a bushel of it. There's a lot of 
 All right. Well, I appreciate your call, sir. I thank you. My wife makes me eat things that I don't want to eat. So did my mom, and it's probably as well because I wouldn't eat them otherwise. I just wouldn't. I like corn, but in a lot of restaurants where you go, you know, they mix those foul peas in with the corn, and unless you're willing to sit there and separate each kernel of corn from each foul pea, you can't eat it. East of the Rockies, you're on the air. Hello.
 
 [02:50:45] Caller 24 (John):  
-Hi, Art. How you doing? This is John from Kemel Park, New Jersey.
+Hi, Art. How you doing? This is John from Kilmer Park, New Jersey.
 
 [02:50:49] Art Bell:  
 I think I'm dying, actually.
