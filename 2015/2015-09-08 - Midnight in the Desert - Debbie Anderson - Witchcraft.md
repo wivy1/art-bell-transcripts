@@ -95,7 +95,7 @@ So, do they honestly call it the the broom closet?
 Yes, that's how we refer to it. Coming out of the broom closet.
 
 [00:11:18] Art Bell:  
-That's great. Okay. Oh God. Yes. When I originally advertised, I I I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many many interviews I did with Evelyn Paglini?
+That's great. Okay. Oh God. Yes. When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many many interviews I did with Evelyn Paglini?
 
 [00:11:42] Debbie Anderson:  
 I heard very many of them. Yes. She she was an amazing woman and such a great loss. She was such a wonderful teacher. And because of people like Dr. Paglini, it makes it easier for people like me to be out of the broom closet as a witch. She. Because she did so much good.
@@ -1519,7 +1519,7 @@ It does
 Wiccan ethics and and legal ethics.
 
 [01:40:28] Art Bell:  
-Yes, but but but as an attorney, you might still go ahead and represent somebody that you're pretty well aware is guilty as sin.
+Yes, but as an attorney, you might still go ahead and represent somebody that you're pretty well aware is guilty as sin.
 
 [01:40:38] Debbie Anderson:  
 Absolutely.
@@ -1864,7 +1864,7 @@ Okay, sir. See, we we've got a witch on now, so
 I know, but she sounds like a good.
 
 [01:55:07] Art Bell:  
-She is a good witch, but but but you're you're off on a different tangent.
+She is a good witch, but you're you're off on a different tangent.
 
 [01:55:12] Caller 14:  
 Oh, I'm happy to get through, and my pleasure.
