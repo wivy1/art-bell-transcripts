@@ -1390,10 +1390,10 @@ See what you could do. Okay, number six.
 All right. In this clip, you're going to hear me see, or you're going to hear me say, see. Mainly, what I'm doing here with the photographs now is just photographs to document the way the place looks, and then the owner of the building says, " Yeah." And then you hear what sounds like a kid say, " Push it with that one."
 
 [01:24:52] Art Bell:  
-All right, here we go. See, mainly what I'm
+All right, here we go.
 
 [01:24:55] Brendan Cook (recording):  
-Doing with the photographs now is just photographs to document the way the place looks.
+See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
 [01:25:01] Building owner (recording):  
 Yeah.
