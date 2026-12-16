@@ -2280,17 +2280,20 @@ I do too.
 [02:26:22] Art Bell:  
 Anyway, we'll find out, won't we? Yes, we will. Appreciate the call. Have a good night. You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
 
-[02:26:36] Caller 34 (Lucky):  
-Hi. Hi. This is Lucky.
+[02:26:36] Art Bell:  
+Hi.
+
+[02:26:37] Caller 34 (Lucky):  
+Hi. This is Lucky.
 
 [02:26:39] Art Bell:  
 Lucky? Huh?
 
 [02:26:41] Caller 34 (Lucky):  
-Yeah.
+Yeah, in Ohio.
 
 [02:26:43] Art Bell:  
-Ohio. Ohio, Lucky. Okay.
+Ohio, Lucky. Okay.
 
 [02:26:44] Caller 34 (Lucky):  
 Yeah. I was wondering last week you said something about what would happen after the creation, or after a a disaster? I mean.
