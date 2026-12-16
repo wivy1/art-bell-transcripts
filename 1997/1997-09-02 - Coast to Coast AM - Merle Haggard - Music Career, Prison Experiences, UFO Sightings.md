@@ -998,7 +998,7 @@ Very strongly. Oh, it's great.
 Ah, it's obviously a song about reincarnation. And all years ago, I just happened to be watching MTV, and I caught that song, and it just it hit me so profoundly. And it always has ever since. It just it says the right things. It says I think what I believe. I think I believe in reincarnation.
 
 [01:48:53] Merle Haggard:  
-To supply the properties for all the beliefs in the world. I believe he's really that big. I really believe there's somebody in charge with the size and the magnitude to cover your religion, my religion, and everybody else's.
+I believe that the God that I believe in is big enough to supply the properties for all the beliefs in the world. I believe he's really that big. I really believe there's somebody in charge with the size and the magnitude to cover your religion, my religion, and everybody else's.
 
 [01:49:12] Art Bell:  
 It almost has to be that way, doesn't it?
