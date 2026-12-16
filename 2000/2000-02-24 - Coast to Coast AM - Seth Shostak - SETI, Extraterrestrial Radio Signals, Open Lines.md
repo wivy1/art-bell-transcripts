@@ -811,11 +811,8 @@ Yeah, they left out the second half of the story. Exactly. Exactly.
 [01:02:34] Art Bell:  
 So.
 
-[01:02:36] Seth Shostak:  
-So that's
-
 [01:02:36] Art Bell:  
-How that one happened.
+So that's how that one happened.
 
 [01:02:38] Seth Shostak:  
 That's how that one happened.
