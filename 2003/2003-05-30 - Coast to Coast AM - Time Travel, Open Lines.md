@@ -2642,10 +2642,10 @@ A seven-point Richter déjà vu. Yeah, no, I'm with you, and that would occur to
 Well, and like I said, my sister was there, and she got it too.
 
 [02:36:36] Caller 27 (Kathleen):  
-But I had not heard any theories.
+But I had not heard that.
 
 [02:36:38] Art Bell:  
-Do you have any theories about it at all? Anything? Any thoughts about what force might have produced that, or why?
+Any theories? Do you have any theories about it at all? Anything? Any thoughts about what force might have produced that, or why?
 
 [02:36:47] Caller 27 (Kathleen):  
 I think somehow it is a time shift in some way, and of course, since the movies Matrix have come out, kind of makes you wonder. But I just have to wonder if it's not a time shift of some sort, and every now and then I will also dream about something occurring a day or two before it actually occurs.
