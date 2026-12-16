@@ -1223,7 +1223,7 @@ Oh, really?
 No, because probably for political reasons, it was aimed at a a star cluster called M thirteen. It happens to be a big ball of stars in our own galaxy, but M thirteen's roughly twenty one thousand light years away.
 
 [01:30:16] Art Bell:  
-Twenty one thousand light.
+Twenty one thousand light-years away.
 
 [01:30:17] Seth Shostak:  
 You know, that's a heck of a distance. That's that's farther away. That's that's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in nineteen seventy four. So what is that? That's twenty six light years away.
