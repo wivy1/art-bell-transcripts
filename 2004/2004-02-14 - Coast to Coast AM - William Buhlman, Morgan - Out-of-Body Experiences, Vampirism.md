@@ -2851,13 +2851,7 @@ As you as you know, the entire Stargate program is kind of built around that pot
 Yes.
 
 [02:23:29] William Buhlman:  
-I mean, you know, the military was trained to spy on the Soviets using the same kind of, let's just say, ability. Fifty million dollars was spent by the military in Fort Meade. I'm from Maryland.
-
-[02:23:42] Art Bell:  
-I'm
-
-[02:23:42] William Buhlman:  
-Originally, and
+I mean, you know, the military was trained to spy on the Soviets using the same kind of, let's just say, ability. Fifty million dollars was spent by the military in Fort Meade. I'm from Maryland originally.
 
 [02:23:43] Art Bell:  
 Remote viewer on tomorrow night.
@@ -2866,10 +2860,10 @@ Remote viewer on tomorrow night.
 Yeah, I mean that's another whole topic, but it's related to this topic.
 
 [02:23:48] Art Bell:  
-I've I've always known it was. I mean, the
+I've I've always known it was.
 
 [02:23:51] William Buhlman:  
-Two are like peas in a pod, but it's just a. You know, that's of course for the audience. Information we're speaking of remote viewing.
+I mean, the two are like peas in a pod, but it's just a. You know, that's of course for the audience. Information we're speaking of remote viewing.
 
 [02:24:00] Art Bell:  
 I you know I wrote a book. We're connected, William. I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It it all relates that there's some commonality,
