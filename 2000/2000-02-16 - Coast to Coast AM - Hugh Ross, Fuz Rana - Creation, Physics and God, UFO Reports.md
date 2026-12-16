@@ -296,7 +296,7 @@ Yes, which I would conclude is also consistent with the biblical statement on wh
 And man's appearance on Earth.
 
 [00:28:21] Hugh Ross:  
-Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10 to 60,000 years ago. genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
+Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10,000 to 60,000 years ago. genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
 
 [00:28:55] Art Bell:  
 So then you take the the literal view of of Genesis and and creation.
