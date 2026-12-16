@@ -632,7 +632,13 @@ Earthquake.
 The odds are right. It's going to be annihilated eventually. I mean, it's not if, it's just when. And I mean, I always whenever I'm on the West Coast, I'm always you know aware of that. I'm always aware, especially places like San Francisco. I'm always aware that you know someday they're going to it's just inevitable going to suffer an absolute catastrophic earthquake. But most people don't. They want to play the odds. They don't. They don't want to leave because of that reason.
 
 [01:29:11] Art Bell:  
-Well, you know, I do understand the psychology, though they do get hit a lot, and I guess when you're sitting watching on TV, you said to yourself, "Why in the world do they stay there?" Especially in those areas near Oklahoma City that seem to get hit again and again. And what is it about Oklahoma City? Any thoughts on that?
+Well, you know, I do understand the psychology, though.
+
+[01:29:15] Warren Faidley:  
+They do get hit a lot.
+
+[01:29:17] Art Bell:  
+And I guess when you're sitting watching on TV, you said to yourself, "Why in the world do they stay there?" Especially in those areas near Oklahoma City that seem to get hit again and again. And what is it about Oklahoma City? Any thoughts on that?
 
 [01:29:33] Warren Faidley:  
 Well, again, it's what we discussed earlier. You know, Oklahoma City went many, many, many years without a tornado strike. I forget how long. I wrote it in one of my books about how long it had gone. It was a crazy amount of time until it started getting hit, and then getting hit again and again and again. You know, most recently, Moore and the El Reno tornadoes. But again, I think a lot of it is just dependent upon where that. A lot of it's just fate. A lot of it's just you know bad luck of just having a very strong thunderstorm that produces a very you know violent tornado go through your area. You know, why couldn't it been you know a hundred miles south or a hundred miles north, where the populations are a lot lower?
