@@ -2099,7 +2099,13 @@ Mm-hmm.
 Yep. Well, I always thought that God should have provided us with an actual eye that looks toward the rear. I mean, think how that would be if you had an eye and you could actually, or better yet, how about 360-degree vision? Talk about an improvement! Now there would be one, 360-degree vision. There would be no peripheral vision because there'd be no periphery. You'd see it all. Slight design flaw there, huh? Or maybe we're just not supposed to see it coming. Wildcard line, you're on the air. Hello.
 
 [02:16:40] Caller 3 (Mark):  
-Good morning, Art. Good morning. This is Mark calling from Houston, listening to you on AM 740 KTRH.
+Good morning, Art.
+
+[02:16:41] Art Bell:  
+Good morning.
+
+[02:16:42] Caller 3 (Mark):  
+This is Mark calling from Houston, listening to you on AM 740 KTRH.
 
 [02:16:47] Art Bell:  
 And talking on a cell phone, right? Hello. See, we lost him. Now you ask why I complain about cell phones. That's why. God, we should put them all in one big pile and burn them. All except mine and my friends. East of the Rockies, you're on the air. Hello.
