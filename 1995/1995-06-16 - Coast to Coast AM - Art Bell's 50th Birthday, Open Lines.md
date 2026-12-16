@@ -598,7 +598,7 @@ It's a strange but wonderful experience to awaken to the sound of your voice waf
 [00:47:13] Art Bell:  
 Oh yes,
 
-[00:47:13] Art Bell's Mother:  
+[00:47:13] Art Bell's Mother (recording):  
 We bought that house with you children in mind-a barn for Barbara's horse, a big bedroom with a closet of her own for your sister Tina, and a radio shack on the third floor for you. After managing to talk to some fellow ham and getting him to give you a huge Japanese antenna, you clamped climbed up on the roof of that three-story house to install it, as I watched in abject terror from below. 
 
 Obviously, you survived the experience and have gone on to phenomenal success in your chosen field. I'd like you to know how much I treasure your frequent phone calls, the wonderful fax machine you sent us, those lovely flowers that arrive on special occasions, all the things so important and endearing to mothers. I'll close by saying how much I love you, and to express the hope that the next fifty years will be as exciting and rewarding as the first fifty. Again, happy birthday from both of us, honey.
@@ -1026,7 +1026,7 @@ Well, that yes, all right. That may be so, and that may be underway right now. T
 [01:05:25] Art Bell:  
 Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
-[01:06:03] Art Bell's Mother:  
+[01:06:03] Art Bell's Mother (recording):  
 Hi, honey. This is-
 
 [01:06:07] Art Bell:  
