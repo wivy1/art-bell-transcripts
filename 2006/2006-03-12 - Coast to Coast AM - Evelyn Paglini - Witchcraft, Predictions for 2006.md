@@ -2789,7 +2789,7 @@ Or they can call me at eight one eight nine eight five nine nine three five, or 
 Real quickly.
 
 [02:28:22] Evelyn Paglini:  
-Paglini, P O Box five seven nine three two, Sherman Oaks, California, nine one four one three.
+P-A-G-L-I-N-I, P O Box five seven nine three two, Sherman Oaks, California, nine one four one three.
 
 [02:28:34] Art Bell:  
 As always, Evelyn, thank you and blessed be. Blessed be. Good night. There you have it, Evelyn Paglini.
