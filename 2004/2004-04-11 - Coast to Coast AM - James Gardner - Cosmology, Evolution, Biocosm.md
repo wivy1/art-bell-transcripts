@@ -1370,7 +1370,7 @@ I think in the sense that we pass down through the stream of history.
 But the real answer is
 
 [01:51:37] James Gardner:  
-Not in a personal sense.
+But not in a personal sense.
 
 [01:51:38] Art Bell:  
 So the real answer is no.
