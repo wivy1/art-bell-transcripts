@@ -1093,10 +1093,22 @@ Theory, but it's something that you do. You get obsessed with these little thing
 All right, all right. Let's let's go west to the Rockies. You're on the air with Michelle LaVigne. Hello.
 
 [01:10:41] Caller 5:  
-Oh, hello. Good evening, Mr. Bell, and to you and your guest. Where are you? I am down here in the San Joaquin Valley, Fresno, California. Okay. And KMJ via yeah the big five eighty. You
+Oh, hello. Good evening, Mr. Bell, and to you and your guest.
+
+[01:10:45] Art Bell:  
+Where are you?
+
+[01:10:46] Caller 5:  
+I am down here in the San Joaquin Valley, Fresno, California.
+
+[01:10:50] Art Bell:  
+Okay.
+
+[01:10:51] Caller 5:  
+And KMJ, yeah, the Big 580.
 
 [01:10:53] Art Bell:  
-Bet.
+You bet.
 
 [01:10:54] Caller 5:  
 Okay, if I can make a couple of quick comments and a question for your guest.
