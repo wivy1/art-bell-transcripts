@@ -2334,8 +2334,11 @@ Sure.
 [01:53:36] Art Bell:  
 Now, what about that kind of stuff? In other words, you've got some guy who puts on something that is totally filthy. How far does the First Amendment go?
 
+[01:53:51] Art Bell:  
+All the way?
+
 [01:53:51] Pat Murphy:  
-All the way. I'm a firm believer that my right to swing my fist ends where your face begins. If I'm not doing you any harm.
+I'm a firm believer that my right to swing my fist ends where your face begins. If I'm not doing you any harm.
 
 [01:54:00] Art Bell:  
 Yeah, but my face might begin when when my 7-year-old turns on the radio and runs into that real filth. Now that might be where my nose drops get smooshed.
@@ -2787,10 +2790,10 @@ I got to tell you that the first thought that crosses my mind, and I'm sure you'
 Sure.
 
 [02:18:33] Pat Murphy:  
-And and it progressively gotten bigger and bigger until the bigness has now excluded the local broadcasters. We're now going full cycle back to the 10, 15, 20 watt stations to reach the local people. I don't think that the three kilowatt. Although you know the class A, he does have a good point. If it's considered a class A commercial, it may go through. It seems that from the top down at the FCC, because the new chairman Bill Kennard is in fact interested in establishing a low power radio service so that small business, churches, and community groups can use the airways to broadcast to their communities. Well, if it's from the top down, there's a good chance for it.
+And and it progressively gotten bigger and bigger until the bigness has now excluded the local broadcasters. We're now going full cycle back to the 10, 15, 20 watt stations to reach the local people. I don't think that the three kilowatt. Although you know the class A, he does have a good point. If it's considered a class A commercial, it may go through. It seems that from the top down at the FCC, because the new chairman Bill Kennard is in fact interested in establishing a low power radio service so that small business, churches, and community groups can use the airways to broadcast to their communities.
 
 [02:19:20] Art Bell:  
-Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
+Well, if it's from the top down, there's a good chance for it. Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
 
 [02:19:24] Pat Murphy:  
 I would say that would be the sticking point.
