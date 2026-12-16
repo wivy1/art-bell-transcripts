@@ -1723,13 +1723,19 @@ And I proposed that NASA could do something about this whole thing. And I think 
 All right. Well, we're going to have to hold your list there, sir. But I, you know, we can say what we want from NASA, but we better come up with a few bucks. I mean, really, NASA's budget gets smaller and smaller, and our expectations for NASA get bigger and bigger. I think we need to back it up with money. I really mean that, money. And people say, " Oh, no, no, no, no, no." If we don't get busy and set a goal for ourselves, something that you know is going to be really hard to do, whether it's going to Mars or whatever, we're going to atrophy as a nation. That's what I believe. As a nation, it's already begun. We're going to atrophy. What is that? Well, if you are lazy and don't use something, it after a while it will atrophy, right? Your arm, your leg, your muscles-you've got to use them or you atrophy. And that's kind of mentally what's happening to America. We don't have a clear goal. We have clear fears, but not a clear goal. Anyway, off soapbox Skype, you're on the air. Hi,
 
 [01:51:27] Caller 22:  
-Hi. How are you? Quite well, thank you. It's an amazing show you have tonight. It is a lot of crazy things going on, eh? The guy runs through a car into another person, and well, you know, it kind of throws back to your other show you had the other night with Matrix, whole thing.
+Hi. How are you?
+
+[01:51:29] Art Bell:  
+Quite well, thank you.
+
+[01:51:31] Caller 22:  
+It's an amazing show you have tonight. It is a lot of crazy things going on, eh? The guy runs through a car into another person, and well, you know, it kind of throws back to your other show you had the other night with Matrix, whole thing.
 
 [01:51:50] Art Bell:  
-Well, I'm not sure that's Matrix, but it might be. You
+Well, I'm not sure that's Matrix, but it might be.
 
 [01:51:53] Caller 22:  
-Never know, way.
+You never know, eh?
 
 [01:51:55] Art Bell:  
 You never know. If it's all the digital world, it could be just a glitch. Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, " Did you see it?".
@@ -2206,19 +2212,16 @@ Forced immunization. Senate bill just passed a bill making veterans mandatory fo
 Forest immunizations? No, I haven't. Not for vets. Vancouver, you're on the air. Hi. Going once, going twice, gone. Yeah, no. Uh-oh, sorry. You got to be there when I come to the phone. Hello. I'm.
 
 [02:20:50] Caller 36:  
-I'm trying to
+I'm trying to be.
 
 [02:20:51] Art Bell:  
-Be. Go. Go. Talk.
+Go. Go. Talk.
 
 [02:20:53] Caller 36:  
 Hello. I. Okay. Okay. Yeah. Hi. I just want to say that you should listen to the music of Stan Ridgway and consider putting some of it on for bumper music.
 
-[02:21:05] Art Bell:  
-It would be
-
 [02:21:05] Caller 36:  
-Absolutely perfect.
+It would be absolutely perfect.
 
 [02:21:06] Art Bell:  
 All right, thank you. You're on the air. Hello.
