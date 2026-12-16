@@ -2731,7 +2731,7 @@ And you also mentioned soul travel.
 Mm-hmm.
 
 [02:45:36] Caller 16:  
-And I think you were trying to make a distinction between them.
+And I think you were trying to make a distinction between them?
 
 [02:45:41] Albert Taylor:  
 No, I did not.
