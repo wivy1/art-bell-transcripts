@@ -112,10 +112,10 @@ And strangely enough, I had to come from Pahrump, Nevada, to Las Vegas to do the
 Hey, Art. How you doing?
 
 [00:17:18] Art Bell:  
-Fine. It is kind of a cross we've made here. What kind
+Fine. It is kind of a cross we've made here.
 
 [00:17:22] George Knapp:  
-Of weird? Yeah, but it's a real nice place out here.
+It's kind of weird, yeah, but it's a real nice place out here.
 
 [00:17:23] Art Bell:  
 Oh, it's beautiful in Pahrump. And as a matter of fact, keep your eyes open out there.
@@ -622,7 +622,7 @@ Yes. This is very interesting tonight. A couple of things with abductions that a
 In what sense?
 
 [01:04:55] Caller 3:  
-In what sense? The same way as I was watching a thing on the television the other day where they were working with gorillas and stuff like this, and with lions and going in and taking samples and doing stuff like this. And it might be the same way that they're just doing a zoological research on us as another entity. But the other part was you were talking about remote viewing. What do you know about this guy by the name of Al Bielek that was talking about a lot of the same things that you're talking about?
+In what sense? The same way as I was watching a thing on the television the other day where they were working with gorillas and stuff like this, and with blinds and going in and taking samples and doing stuff like this. And it might be the same way that they're just doing a zoological research on us as another entity. But the other part was you were talking about remote viewing. What do you know about this guy by the name of Al Bielek that was talking about a lot of the same things that you're talking about?
 
 [01:05:27] Art Bell:  
 Oh yes, all right, sir. Thank you, Al Bielek and the Philadelphia.
