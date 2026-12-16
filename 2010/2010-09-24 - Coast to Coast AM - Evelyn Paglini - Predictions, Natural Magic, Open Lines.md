@@ -1457,7 +1457,7 @@ Evelyn, I frequently do an EVP show. I'm sure you've heard them.
 Oh yes.
 
 [02:25:13] Art Bell:  
-With a couple up in Utah, and they do that. They say identify yourself. You know, they're trying to get these electronic voices, and they do get them. It's unnerving, but it's opening a door. And I've asked them time and time again, " Aren't you concerned? And even they keep saying no. Even been followed home once or twice, and still they continue doing what they're doing. I think at some risk, and I've always told them that, but they say no.
+With a couple up in Utah, and they do that. They say identify yourself. You know, they're trying to get these electronic voices, and they do get them. It's unnerving, but it's opening a door. And I've asked them time and time again, "Aren't you concerned?" And even they keep saying no. Even been followed home once or twice, and still they continue doing what they're doing. I think at some risk, and I've always told them that, but they say no.
 
 [02:25:43] Evelyn Paglini:  
 Well, they do know that they are taking some risk, and most of the time they're going after residual haunting. They are not trying to call upon a spirit or an entity and asking it to come in. You're not asking for Aunt Lucy. You're asking for anything, and that's when you can get something that you didn't bargain for, something you didn't know was going to come through, and you don't know how to deal with it.
