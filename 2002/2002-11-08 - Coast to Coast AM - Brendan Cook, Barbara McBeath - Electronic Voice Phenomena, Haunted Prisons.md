@@ -530,13 +530,19 @@ Yes, we would. Oh, definitely.
 Right.
 
 [00:51:32] Brendan Cook:  
-The only problem is a lot of the places that we go, and I'm not saying all, but a lot of the places that we go are very old historic buildings, and some of the people that are supposedly haunting these buildings died a hundred years ago, when you could not have obtained a recording.
+The only problem is a lot of the places that we go, and I'm not saying all, but a lot of the places that we go are very old historic buildings, and some of the people that are supposedly haunting these buildings died a hundred years ago.
 
-[00:51:49] Art Bell:  
-Exactly, sure, and
+[00:51:47] Art Bell:  
+When you could not have obtained a recording.
+
+[00:51:49] Brendan Cook:  
+Exactly.
+
+[00:51:50] Art Bell:  
+Sure.
 
 [00:51:50] Brendan Cook:  
-That's actually, I mean, that's quite a lot of the cases that we go on are very old hauntings.
+And that's actually, I mean, that's quite a lot of the cases that we go on are very old hauntings.
 
 [00:51:56] Art Bell:  
 Now that in itself is a kind of interesting thing, isn't it? Very old hauntings. Why wouldn't you be more likely to hear from the recently departed than the dearly departed? You know, those gone for quite a while.
