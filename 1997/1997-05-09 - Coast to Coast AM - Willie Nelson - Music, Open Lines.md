@@ -2466,11 +2466,8 @@ Yeah, that's a rumor.
 [01:58:25] Caller 25 (Don):  
 Is it a rumor or was it true?
 
-[01:58:28] Art Bell:  
-You
-
 [01:58:28] Willie Nelson:  
-Know, it's I can't remember for sure,
+You know, it's… I can't remember for sure,
 
 [01:58:30] Art Bell:  
 Short-term memory loss on the subject.
