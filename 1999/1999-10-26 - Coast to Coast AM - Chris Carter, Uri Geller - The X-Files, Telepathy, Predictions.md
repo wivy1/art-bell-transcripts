@@ -1217,7 +1217,13 @@ Good morning, Art. Unbelievable.
 Where are you, sir?
 
 [01:41:43] Caller 5 (Silwan):  
-I am in El Granada, California, south of San Francisco. All right. I just got home. Came in the door. Got online. Got the phone number and started calling. I was coming back from a late night jam session with some buddies. Got a Nissan Pathfinder, and the fog light hasn't been working for over a month. It's like a little separate switch in the light stalk. So I turned it to the on position and still wasn't working. I did the first work, nothing happened. The second one, like instant, I said it, the light flickered. The third one, stayed on. And then I flicked the switch probably another 20 times and it worked every single time. It was unbelievable. I'm freaked out.
+I am in El Granada, California, south of San Francisco.
+
+[01:41:46] Art Bell:  
+All right.
+
+[01:41:47] Caller 5 (Silwan):  
+I just got home. Came in the door. Got online. Got the phone number and started calling. I was coming back from a late night jam session with some buddies. Got a Nissan Pathfinder, and the fog light hasn't been working for over a month. It's like a little separate switch in the light stalk. So I turned it to the on position and still wasn't working. I did the first work, nothing happened. The second one, like instant, I said it, the light flickered. The third one, stayed on. And then I flicked the switch probably another 20 times and it worked every single time. It was unbelievable. I'm freaked out.
 
 [01:42:23] Uri Geller:  
 What? By the way, what's your name?
