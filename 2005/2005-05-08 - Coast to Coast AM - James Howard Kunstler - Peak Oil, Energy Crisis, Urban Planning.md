@@ -1587,13 +1587,13 @@ Well, I don't know if I would attribute that to the design of subway cars.
 No, but a move toward a mass transit system. I mean, these are things that only really government can do.
 
 [02:45:28] James Howard Kunstler:  
-Well, yes, you do need some agreement at all levels of government that these things are necessary. Right now, we're having a debate in Congress about allocating, you know, something like $1.8 billion to saving Amtrak, you know we're spending $80 billion in Iraq, and a lot of it to fix the sewers and electrical systems of Iraq, and we're not even willing to spend a small fraction of that keep maintaining our existing rail system. And you know it's true we have a railroad system that the Bulgarians would be ashamed of at this point, and we have to do better. I don't happen to agree with the caller that Americans are going to voluntarily step out of their cars and stop driving individually.
+Well, yes, you do need some agreement at all levels of government that these things are necessary. Right now, we're having a debate in Congress about allocating, you know, something like $1.8 billion to saving Amtrak, you know we're spending $80 billion in Iraq, and a lot of it to fix the sewers and electrical systems of Iraq, and we're not even willing to spend a small fraction of that keep maintaining our existing rail system. And you know it's true we have a railroad system that the Bulgarians would be ashamed of at this point, and we have to do better. I don't happen to agree with the caller that Americans are going to voluntarily step out of their cars and stop driving individually just out of patriotism.
 
 [02:46:20] Art Bell:  
 I don't think so.
 
 [02:46:21] James Howard Kunstler:  
-Just out of patriotism, they will stop doing that when they are compelled to do it by circumstances and not before.
+They will stop doing that when they are compelled to do it by circumstances and not before.
 
 [02:46:28] Art Bell:  
 All right, east of the Rockies, your turn with James Howard Kunstler. Good morning.
