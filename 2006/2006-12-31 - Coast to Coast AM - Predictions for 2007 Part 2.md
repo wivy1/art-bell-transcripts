@@ -2178,7 +2178,7 @@ And it's
 A Super Bowl.
 
 [02:25:25] Caller 52 (Tony):  
-It's a twenty-five percent psychic and maybe seventy-five percent educated guess.
+It's a 25% psychic and maybe 75% educated guess.
 
 [02:25:30] Art Bell:  
 Well, okay. As long as at least some one quarter of it is is psychic, I'll record it. It's prediction number one hundred four.
