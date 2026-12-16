@@ -1006,8 +1006,11 @@ I would love that very much. Thank you.
 [02:39:03] Peter Gersten:  
 I'm sorry, Bob.
 
-[02:39:04] Art Bell:  
-Don't apologize, Peter. No need to. And Peter, the same goes for you. But you're going to be with us next hour. So
+[02:39:04] Robert O. Dean:  
+Don't apologize, Peter.
+
+[02:39:06] Art Bell:  
+No need to. And Peter, the same goes for you. But you're going to be with us next hour. So
 
 [02:39:10] Peter Gersten:  
 I will.
