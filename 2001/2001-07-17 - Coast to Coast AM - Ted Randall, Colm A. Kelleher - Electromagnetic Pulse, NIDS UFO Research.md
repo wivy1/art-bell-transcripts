@@ -2209,10 +2209,10 @@ Here in about six hours on my neck.
 Oh boy.
 
 [02:53:28] Caller 12 (Montana John):  
-So I know what you're going through. At any rate,
+So I know what you're going through.
 
 [02:53:32] Art Bell:  
-What about the research project? Tell me.
+At any rate, what about the research project? Tell me.
 
 [02:53:34] Caller 12 (Montana John):  
 I have in the middle of putting together a team of doing research on Sasquatch sightings.
