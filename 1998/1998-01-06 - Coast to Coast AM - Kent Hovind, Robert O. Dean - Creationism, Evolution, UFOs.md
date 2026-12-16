@@ -17,7 +17,7 @@ I understand you are having storms in Pensacola, Florida, right now.
 Well, we do get a lot of rain, but we don't have to shovel it.
 
 [00:10:55] Art Bell:  
-We do like that, Martin. That's true. I've had a lot of bad luck with that lately. I had a guest last night, Mr. Mars, who I'm going to have on the program again soon, because he was having storms down in Texas, and just as we were putting him on the air, his phone line blew up, and we never did get him on the air.
+We do like that. Yeah, that's true. I've had a lot of bad luck with that lately. I had a guest last night, Mr. Mars, who I'm going to have on the program again soon, because he was having storms down in Texas, and just as we were putting him on the air, his phone line blew up, and we never did get him on the air.
 
 [00:11:14] Kent Hovind:  
 Oh, you'll enjoy him, Tex Mars. I've been on his program. He's really good.
