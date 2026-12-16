@@ -556,9 +556,12 @@ So you think you know when you're going to die?
 [00:51:22] Dannion Brinkley:  
 Oh, sure. I mean, they give me pretty much. I mean, I pretty much go through a lot of stuff knowing what it's all about. And you know, sometimes I push myself too far, and other times because I want to achieve what I want to achieve based on knowing I don't die and knowing I've had my panoramic life reviews, and that I am without any question. You do not die. It does not happen, and anybody who tells you that it does is a liar. It just doesn't happen. And so, then to get that in the minds of everybody in my age group, and a little older than me, and maybe a little younger. But I just talk to my age group because they're looking the same as I'm looking. And as I watched all this stuff happen, I have used it as a guideline for something that I saw when I was dead. Nothing, nothing you were reading is newer than 22 years old. But it's come true all the way down to the chip.
 
-When I said this in 1975 and 76 and 77 and 78, like everybody around me, like listening to my dad, he's he makes faces at me because I'm like a broken record. He's been hearing it for you know so many years. And this chip technology and how the brain would grow on a chip and the chip would be implanted and encode your information in it. They could control your moods and not they, but the system put it in place. And it's all coming true.
+When I said this in 1975 and 76 and 77 and 78, like everybody around me, like listening to my dad, he's he makes faces at me because I'm like a broken record. He's been hearing it for you know so many years. And this chip technology and how the brain would grow on a chip and the chip would be implanted and encode your information in it. They could control your moods and not they, but the system put it in place.
 
-[00:52:52] Art Bell:  
+[00:52:50] Art Bell:  
+And it's all coming true.
+
+[00:52:52] Dannion Brinkley:  
 Yeah, I have copies of the reports on it.
 
 [00:52:54] Dannion Brinkley:  
