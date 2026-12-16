@@ -2293,7 +2293,7 @@ Hello. Hi. Hello, Art.
 Hi.
 
 [02:51:47] Caller 51 (Marianne):  
-Oh my! This this is Marianne calling from Glenshaw, New Jersey.
+Oh my! This this is Marianne calling from Blairstown, New Jersey.
 
 [02:51:54] Art Bell:  
 Welcome.
