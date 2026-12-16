@@ -2447,7 +2447,19 @@ One word is called wax beans.
 Yeah. You know, we had a rule in our house that you never got to dessert unless you cleaned up everything on your plate. So I used to eat those damn things. You know how I do? I had a glass of milk right at every meal, of course, and so I would eat like one lima bean at a time and wash it down with milk like a pill. You know, I'd never chew it.
 
 [02:19:21] Caller 32 (Randall):  
-Can't blame you there. It was good dessert. This is Randall up in Reno. Yes. Thinking instead of everybody worrying about what's going to happen if it does turn out very badly for us. Why don't we think of now doing some hydroponic farming, back in filling food supplies and that.
+Can't blame you there.
+
+[02:19:23] Art Bell:  
+It was good dessert.
+
+[02:19:24] Caller 32 (Randall):  
+This is Randall up in Reno.
+
+[02:19:26] Art Bell:  
+Yes.
+
+[02:19:26] Caller 32 (Randall):  
+Thinking instead of everybody worrying about what's going to happen if it does turn out very badly for us. Why don't we think of now doing some hydroponic farming, vacuum-sealing food supplies and that.
 
 [02:19:39] Art Bell:  
 Now, those are some good ideas,
