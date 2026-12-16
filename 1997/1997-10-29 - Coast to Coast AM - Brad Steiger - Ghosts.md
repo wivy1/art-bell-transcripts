@@ -712,16 +712,16 @@ Or maybe it's pointless to argue with someone. The caller might be that you're t
 [01:42:04] Caller 1 (John):  
 No, not my own beliefs challenged. I promote an argument because argument is discourse, and argument is the only way that opposing ideas so anybody can make their own choice.
 
-[01:42:13] Art Bell:  
-Yeah, discussion works. That's arguments never work.
+[01:42:13] Brad Steiger:  
+Yeah, discussion works, but arguments never work.
 
-[01:42:15] Brad Steiger:  
+[01:42:15] Art Bell:  
 That's right. No, I absolutely agree with that. And he, in my again, because of his own insecurities, he's trying to convince himself. If he was truly, absolutely convinced and had rock solid faith, he wouldn't even pick up the phone.
 
-[01:42:30] Art Bell:  
+[01:42:30] Brad Steiger:  
 I would agree with that, but then that's our opinion.
 
-[01:42:34] Brad Steiger:  
+[01:42:34] Art Bell:  
 That's exactly right.
 
 [01:42:37] Art Bell:  
