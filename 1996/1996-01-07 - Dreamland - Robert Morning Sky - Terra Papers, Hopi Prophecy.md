@@ -492,8 +492,11 @@ Oh, isn't that something?
 [00:58:41] Art Bell:  
 Let's go to the phones west of the Rockies. You're on the air with Robert Morning Sky.
 
+[00:58:47] Art Bell:  
+Hi.
+
 [00:58:47] Caller 1 (Kirk):  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [00:58:48] Art Bell:  
 All right. Where are you, sir?
