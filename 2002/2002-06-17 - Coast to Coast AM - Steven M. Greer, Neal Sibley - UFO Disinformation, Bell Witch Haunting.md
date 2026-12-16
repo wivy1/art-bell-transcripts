@@ -238,10 +238,10 @@ Well, you would think that a guy named Bell would know about the Bell Witch, wou
 Thank you, Art. Being Satan's number one enemy-that's a wonderful title. I just wish it paid better. But
 
 [00:47:47] Art Bell:  
-Well, I forget the title. You know, having a priest say that to you-well, this is
+Well, I forget the title. You know, having a priest say that to you.
 
 [00:47:53] Neal Sibley:  
-A Southern preacher, Baptist preacher.
+Well, this is a Southern preacher, Baptist preacher.
 
 [00:47:55] Art Bell:  
 Yes, Southern Baptist preacher. Whatever. So any preacher tell you tell you you're his number one enemy, as Satan's, that would that that one would cause you to lose some sleep at night.
