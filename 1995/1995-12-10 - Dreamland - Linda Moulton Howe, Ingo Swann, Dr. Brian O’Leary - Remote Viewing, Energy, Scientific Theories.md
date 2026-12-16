@@ -213,31 +213,13 @@ So at that time, given my worldview at the time, my perspectives, I well, at fir
 Are you at all privy, by the way, to any of the results you obtained in that area? I've always been very interested in psychokinesis.
 
 [00:20:02] Dr. Brian O'Leary:  
-Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert John and that's L J H N. Robert John and and Brenda Dunn and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and and and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually
-
-[00:21:09] Art Bell:  
-Influence the
-
-[00:21:10] Dr. Brian O'Leary:  
-Random
-
-[00:21:11] Art Bell:  
-Event
-
-[00:21:11] Dr. Brian O'Leary:  
-Generator and somewhat repeatable pattern.
+Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert John and that's L J H N. Robert John and and Brenda Dunn and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and and and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually influence the random event generator and somewhat repeatable pattern.
 
 [00:21:14] Art Bell:  
-To what degree? That's
+To what degree?
 
 [00:21:16] Dr. Brian O'Leary:  
-Personalized.
-
-[00:21:16] Art Bell:  
-That is
-
-[00:21:17] Dr. Brian O'Leary:  
-Matched with the person's own identity.
+That's personalized. That is matched with the person's own identity.
 
 [00:21:19] Art Bell:  
 I understand. To to what degree? What is the best they achieve?
