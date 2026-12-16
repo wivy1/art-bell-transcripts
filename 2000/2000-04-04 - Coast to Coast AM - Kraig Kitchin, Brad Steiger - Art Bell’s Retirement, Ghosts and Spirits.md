@@ -1364,7 +1364,7 @@ And or the extras in a dream. Exactly, isn't it fascinating when we have a dream
 Well, I'll turn loose the line. I enjoyed speaking with you.
 
 [01:44:25] Brad Steiger:  
-Well, I enjoyed sharing. You're sharing with us.
+Well, I enjoyed your sharing with us.
 
 [01:44:28] Art Bell:  
 Thank you very much, and take care. So, that was closer toward the end of what you meant by spirit mimic.
