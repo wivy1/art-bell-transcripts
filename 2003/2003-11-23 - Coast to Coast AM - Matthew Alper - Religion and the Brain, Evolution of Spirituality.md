@@ -110,7 +110,7 @@ All right. You take care.
 Right. You too. Yes. Absolutely proud to have Roland Emmerich, and you know, I'm sure he's just well. The trailer shows you. Go take a look if you want. I mean, you go to Google and put in The Day After Tomorrow, and you'll get to the trailer, and it's just incredible. I mean, absolutely, it's a jaw dropper. You'll go, wow! I want to see that, and I want to see that. Wildcard line, you're on the air. Hi.
 
 [00:26:29] Caller 2 (James):  
-Hi, Art. This is James in Arctic, Kansas City.
+Hi, Art. This is James in arctic Kansas City.
 
 [00:26:32] Art Bell:  
 In Arctic, it's cold there, is it a little cool?
