@@ -1228,7 +1228,10 @@ I know,
 Just right at a critical moment.
 
 [02:12:58] Budd Hopkins:  
-The CIA is everywhere. What can I say?
+The CIA is everywhere.
+
+[02:12:59] Art Bell:  
+What can I say?
 
 [02:13:02] Art Bell:  
 Never rule it out. Anyway, so where were we? What I did is I took a couple of calls. As you might imagine, they were from abductees until the top of the hour, and decided to let your phone rest. But they were abductees, and you know all their stories. And people have varying abilities to tell stories in either believable or unbelievable ways. But they were abductees, and so. Any idea how widespread the real phenomena might be?
