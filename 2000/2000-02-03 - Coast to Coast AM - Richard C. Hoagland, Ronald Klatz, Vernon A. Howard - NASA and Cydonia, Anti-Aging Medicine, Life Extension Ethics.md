@@ -507,11 +507,8 @@ And we'll tackle that. But
 [00:38:16] Richard C. Hoagland:  
 I mean, one last thing. You know, I'm going to plug this viciously from now on. Go out and buy the damn book. If you want to know what's really been going on with your government and NASA and Cydonia, go to the movie by all means. All right, I'm going to go five or six times myself at least.
 
-[00:38:30] Art Bell:  
-But
-
 [00:38:31] Richard C. Hoagland:  
-Get the book and find out what's really been going on. And if you do all that, then when our motion picture comes to the theaters and we can discuss that in more detail next week, you'll have a balanced view. Or as Paul Harvey used to say, one of your esteemed colleagues, Art,
+But get the book and find out what's really been going on. And if you do all that, then when our motion picture comes to the theaters and we can discuss that in more detail next week, you'll have a balanced view. Or as Paul Harvey used to say, one of your esteemed colleagues, Art,
 
 [00:38:46] Art Bell:  
 The rest of the story.
