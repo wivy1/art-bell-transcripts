@@ -1691,7 +1691,7 @@ From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Mo
 Good morning, everybody from Florida. Today, it seems the International Space Station is now going to be delayed once again. In addition to that, we were going to spend the U.S. was going to spend about $17.4 billion as our part of it. That cost has now gone to $21 billion, and of course the Russians' share has gone up as well. So they're not giving us a date, but the International Space Station is now delayed once again. Houston, bacteria tainted oysters from Galveston Bay have sickened about 368 people. Of the 368 made ill, 66 cases have been confirmed by lab. So they're having more trouble down in Texas. Other news: You recall I told you Etna was beginning to get active. Check this out: Ash belching out of Mount Etna forced officials to close their only airport Thursday in Sicily as the volcano sent up plumes of smoke six miles high. The airport was shut down late Wednesday, remain closed until Thursday afternoon, while workers cleared runways of a quarter-inch layer of ash that had made the tarmac slick. Ten flights were either canceled or delayed for hours, or diverted to the only other main airport in Palermo. So there you go, folks. In a moment, we'll be back and continue open lines through the balance of the show. Don't forget Gary North tomorrow night. Y2K. Now here's another interesting story. Just before we proceed, from Vancouver, British Columbia. Check this out. British Columbia residents may not always be able to see the hundreds of whales living in nearby waters, but thanks to a new radio station, they can hear them. Beginning this week, Vancouver Island residents can tune into Orca FM for the world's first 24-hour a day broadcast of whale sounds, picked up by a microphone placed on the seabed 120 miles northwest of Vancouver. The microphone is near Robson Bight, right off of Vancouver Island's northeastern coast, and can apparently pick up the sounds of whales within a nine-mile radius. Scientists say the area is home to about 750 killer whales in various groups. The station is broadcasting the whale sounds around Robson Bight. That's B-I-G-H-T, and the transmission is also being picked up from a landline at the Vancouver Aquarium and broadcast there. The aquarium says it hopes to eventually make the noises available on the internet. All right. Whale researcher John Ford organized the project. Says the whale sounds range from excited sounds indicating they're getting food, all the way to squeaks and squawks indicating they are either socializing or mating. Huh. West of the Rockies, you are on the air. Hello. No, I don't know what that was, but it was not discernible. East of, maybe it was a whale. East of the Rockies, you're on the air.
 
 [02:22:39] Caller 24 (Tom):  
-Hi. Yeah, this is Tom. This is the Art Bell show.
+Hi. Yeah, this is Tom. This is the Art Bell show?
 
 [02:22:44] Art Bell:  
 What would be your best guess?
@@ -1703,13 +1703,13 @@ Yes.
 You're right.
 
 [02:22:49] Caller 24 (Tom):  
-You want a five-second delay?
+Are you on a five-second delay?
 
 [02:22:52] Art Bell:  
 More like seven.
 
 [02:22:53] Caller 24 (Tom):  
-Okay. Should I turn my radio now?
+Okay. Should I turn my radio down?
 
 [02:22:55] Art Bell:  
 What do you think?
@@ -1997,7 +1997,13 @@ Okay. All right.
 Thank you very much. As a matter of fact, there have been a couple of cases of ejecta from the sun, and that is different than a solar flare. Ejecta is when a, for lack of a better phrase, a blob of the sun literally breaks off and heads toward the planet, and it doesn't, of course, hit in that form. But we were hit by radiation, great amounts of it, a couple of times already this month. It's obviously very active. West of the Rockies, you're on the air.
 
 [02:31:20] Caller 28 (Kelly):  
-Yes. Good morning, Art. Good morning, Kelly. Calling from Oregon, Klamath Falls, Oregon.
+Yes. Good morning, Art.
+
+[02:31:21] Art Bell:  
+Good morning.
+
+[02:31:22] Caller 28 (Kelly):  
+Kelly calling from Oregon, Klamath Falls, Oregon.
 
 [02:31:24] Art Bell:  
 Yes, sir.
