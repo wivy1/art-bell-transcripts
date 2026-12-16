@@ -819,10 +819,10 @@ Okay.
 So
 
 [01:15:19] Matthew Alper:  
-You've experienced a sensation where you've believed you've been out of your body. I've
+You've experienced a sensation where you've believed you've been out of your body.
 
 [01:15:22] Art Bell:  
-Been dreaming all my life. I know what dreams are, even odd and bizarre dreams. I know that I've been dreaming, and I know that one time, Matthew, I left my body.
+I've been dreaming all my life. I know what dreams are, even odd and bizarre dreams. I know that I've been dreaming, and I know that one time, Matthew, I left my body.
 
 [01:15:33] Matthew Alper:  
 Okay.
