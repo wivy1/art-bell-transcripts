@@ -157,7 +157,13 @@ Hello. Yes. Hello. Good morning. This is James calling from Worcester, Massachus
 Hey, James.
 
 [00:28:51] Caller 3 (James):  
-How are you? Fine. Still open lines, right?
+How are you?
+
+[00:28:52] Art Bell:  
+Fine.
+
+[00:28:53] Caller 3 (James):  
+Still open lines, right?
 
 [00:28:55] Art Bell:  
 I beg your pardon?
@@ -1732,10 +1738,10 @@ All right, back to the phones. West of the Rockies, you're on the air with John 
 Oh, this is Y2Carl in Seattle, and I'm just realizing that my voice is traveling 44,000 miles to talk to a guy that's about eight blocks away.
 
 [02:40:45] Art Bell:  
-That's exactly correct. Yes. So,
+That's exactly correct. Yes.
 
 [02:40:47] Caller 11 (Carl):  
-I mean, really, I live on Capitol Hill too. Well, I got three things here, and I'll just spit them out and let you guys respond to them, and I'll try to be brief. And number one is I have a hard time with prophecies, and actually, John touched on it earlier. People are always going on about the Book of Revelations. I always thought that if you read it in the context of its time, the Book of Revelations is a veiled thing about Nero and his persecutions of the Christians. And I have a problem of people using the Bible as a thing of prediction because it's a book in translation. And unless these people who are coming up with this stuff know their Aramaic, Greek, and Hebrew really well, and I have the same problem with Nostradamus in that he says a French speaker in the 16th century. The second thing I have is, and it has to deal with new art and it has to deal with thought experiments, you know. And I was thinking about that because you're always talking about you don't want to do thought experiments, but yet in a way with your program you do. And oftentimes I refer to your program as being sort of doomsday du jour.
+So, I mean, really, I live on Capitol Hill too. Well, I got three things here, and I'll just spit them out and let you guys respond to them, and I'll try to be brief. And number one is I have a hard time with prophecies, and actually, John touched on it earlier. People are always going on about the Book of Revelations. I always thought that if you read it in the context of its time, the Book of Revelations is a veiled thing about Nero and his persecutions of the Christians. And I have a problem of people using the Bible as a thing of prediction because it's a book in translation. And unless these people who are coming up with this stuff know their Aramaic, Greek, and Hebrew really well, and I have the same problem with Nostradamus in that he says a French speaker in the 16th century. The second thing I have is, and it has to deal with new art and it has to deal with thought experiments, you know. And I was thinking about that because you're always talking about you don't want to do thought experiments, but yet in a way with your program you do. And oftentimes I refer to your program as being sort of doomsday du jour.
 
 [02:41:49] Art Bell:  
 Oh, absolutely.
