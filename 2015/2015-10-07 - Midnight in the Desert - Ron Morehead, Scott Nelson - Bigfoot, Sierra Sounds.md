@@ -1134,8 +1134,8 @@ All right. Now the next thing, you know, we could go on and on about this, but e
 [01:32:19] Ron Morehead:  
 No, this is between me and one of the creatures.
 
-[01:32:22] Art Bell:  
-Oh, between two of the creatures.
+[01:32:22] Ron Morehead:  
+It's not between two of the creatures.
 
 [01:32:24] Ron Morehead:  
 It's one of them trying to get my attention, and I was mocking it or mimicking it, I should say, or it was mimicking me. I'm not sure which way it was going. You'll hear it.
