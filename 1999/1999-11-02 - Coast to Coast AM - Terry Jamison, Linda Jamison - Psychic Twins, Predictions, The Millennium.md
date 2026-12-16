@@ -553,10 +553,10 @@ Blind man, identical twins. Yes, we are. Yes, you are. Huh? Do you live close by
 We live in the same house.
 
 [00:50:10] Art Bell:  
-Same house. All right. First of all, Most people in my audience, myself included, don't have a twin. So, the obvious question first: What's it like being a twin? Is it are there ups and downs to it? Good good things
+Same house. All right. First of all, Most people in my audience, myself included, don't have a twin. So, the obvious question first: What's it like being a twin? Is it are there ups and downs to it? Good good things and bad things?
 
 [00:50:29] Unknown Speaker 10:  
-And bad things? Yeah, it's a lot more difficult actually than people think, because you really have to define your own identity over time, and and many twins don't manage to do that. And it's a real I would say a real power struggle for a while.
+Yeah, it's a lot more difficult actually than people think, because you really have to define your own identity over time, and and many twins don't manage to do that. And it's a real I would say a real power struggle for a while.
 
 [00:50:44] Unknown Speaker 10:  
 I think there are more ups than downs though. Art, it's a very magical and special and wonderful relationship that I think few people ever can have. It's almost like a marriage.
