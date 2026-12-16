@@ -808,7 +808,13 @@ No. No, no, no, no. It's okay.
 Do you frequently tell people what you're telling me now?
 
 [00:32:02] Caller 5:  
-No. No. Nope. That's probably a good idea. Right.
+No. No. Nope.
+
+[00:32:03] Art Bell:  
+That's probably a good idea.
+
+[00:32:05] Caller 5:  
+Right.
 
 [00:32:06] Art Bell:  
 They wouldn't. A lot of them wouldn't take it real well.
