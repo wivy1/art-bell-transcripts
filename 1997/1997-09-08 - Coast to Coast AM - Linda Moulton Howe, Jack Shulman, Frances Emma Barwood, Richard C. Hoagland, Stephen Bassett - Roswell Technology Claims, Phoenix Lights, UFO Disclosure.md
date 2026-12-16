@@ -746,7 +746,13 @@ That's an interesting idea.
 And you label the chairs, and they'll all be sitting up there, either filled or embarrassingly empty.
 
 [01:51:11] Richard C. Hoagland:  
-Now you know, of course, we have geologists. We have Ron Nicks who's going to participate. Sure, I know. In our effort, and David John Oates. Now David called me. Was it this morning or yesterday? No, this morning. It was this morning. It was this morning. He's got some additional confirmatory evidence that the most interesting things we have suspected, in fact, out of their own mouths, these NASA personnel that we've been watching on television, out of their own mouths, we will find out the truth, and we will lay that out on Thursday again, when we held our event in Phoenix, you know, we invited Frances and she came. That's the neat thing about a politician who is a representative of the people. When the people ask, they respond. That's why the city should not turn her out tomorrow.
+Now you know, of course, we have geologists. We have Ron Nicks who's going to participate. Sure, I know. In our effort, and David John Oates. Now David called me. Was it this morning or yesterday?
+
+[01:51:21] Art Bell:  
+No, this morning. It was this morning.
+
+[01:51:23] Richard C. Hoagland:  
+It was this morning. He's got some additional confirmatory evidence that the most interesting things we have suspected, in fact, out of their own mouths, these NASA personnel that we've been watching on television, out of their own mouths, we will find out the truth, and we will lay that out on Thursday night. Again, when we held our event in Phoenix, you know, we invited Frances and she came. That's the neat thing about a politician who is a representative of the people. When the people ask, they respond. That's why the city should not turn her out tomorrow.
 
 [01:52:03] Art Bell:  
 Well, actually, today in the time zone here. I don't think that. When Frances, will we begin to get news of the results of this recall election?
