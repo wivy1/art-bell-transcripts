@@ -1427,7 +1427,13 @@ Good to have you back.
 Thank you,
 
 [02:12:39] Caller 8:  
-Dr. Kaku. I think you're an inspiration. Thank you. I'm going to try to be a quick head so other people get a chance. I remember you gave a presentation concerning dark matter.
+Dr. Kaku. I think you're an inspiration.
+
+[02:12:41] Michio Kaku:  
+Thank you.
+
+[02:12:42] Caller 8:  
+I'm going to try to be quick here so other people get a chance. I remember you gave a presentation concerning dark matter.
 
 [02:12:48] Michio Kaku:  
 That's right.
@@ -1730,7 +1736,7 @@ Hi.
 This is Tawasi in Eugene, Oregon. Yes, I too want to go and throw tea in the sea, you know, because of the obfuscation and all that. But my question is, do you see us using love to cross those dimensions and really sort of pass over the gap that we need to cross to get to the next? What is it, Type One civilization? Because I really see so much hate in the world, especially you know, I mean, the Middle East.
 
 [02:41:44] Art Bell:  
-Oh no, he's got a very good question in a way. I mean, it's not exactly a strain on scientific question, but his point about so much hate versus what it might take to make the transition, Professor,
+Oh no, he's got a very good question in a way. I mean, it's not exactly a straight-on scientific question, but his point about so much hate versus what it might take to make the transition, Professor,
 
 [02:42:00] Michio Kaku:  
 Well, I think yes, it is going to take a lot of love and a lot of luck. Luck doesn't sound very scientific, but I think out there in outer space, there are probably many civilizations which didn't make it. You know, dying Type Zero civilizations that didn't make the transition. So I think we're going to have a lot of love and a lot of luck. Okay, but also I think in some sense history is on our side in the sense that you see the trend toward Type One happening every time you open the newspaper. Every time I open the newspaper, I see I hear stories about the internet. I hear stories about the European Union, where countries that have hated each other for the last thousand years are now getting together to compete in the world marketplace. Right. I hear stories about Hollywood movies going around the world, you know, altering local cultures, and I see the beginnings of type one everywhere. Okay, however, as was pointed out, we have all the challenges that still face us: pollution on a global scale in the form of global warming and nuclear weapons. Those are the only two things that I can see that can halt the march to type one: is weapons and pollution. And I think that we are entering that very crucial period where it is going to take a lot of love.
