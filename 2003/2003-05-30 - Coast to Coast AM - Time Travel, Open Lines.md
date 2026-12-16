@@ -591,7 +591,7 @@ Nunnehi. Nunnehi. Really?
 Yes.
 
 [00:46:07] Art Bell:  
-Then out like a name. All right, Nunnehi. You traveled into the future.
+That's an elegant name. All right, Nunnehi. You traveled into the future.
 
 [00:46:12] Caller 7 (Nunnehi):  
 Yes, in 1988.
@@ -620,11 +620,8 @@ Jesus told you you were about to meet dead people.
 [00:47:20] Caller 7 (Nunnehi):  
 Yes, but I didn't quite understand him. So I was in my able in my ability to understand him. I thought, oh, it's going to be ghostly, and oh, they're going to be see through. They're going to be there's going to be mist around them when they speak. It's going to echo. You know, it's going to be very boring.
 
-[00:47:38] Unknown Speaker 3:  
-Very
-
 [00:47:38] Art Bell:  
-Standard, most to your surprise.
+Very standard, most to your surprise.
 
 [00:47:41] Caller 7 (Nunnehi):  
 I knew that my path was to walk out into the front yard. I got to the end of the driveway. We have chain link front fence. I live in Sacramento, California, and I put my hand on the chain link fence post, and I saw lines of people, and these were all the people who had ever lived. Lived, yes, everybody was ever lived.
@@ -905,7 +902,7 @@ Yeah, I think what you'd get out of it would be milliwatts because it's being de
 [01:03:03] Art Bell:  
 But the science has got to be pursued. It's got to be pursued, and it never has been. I've got a break here, and I appreciate your call. And you're dead. You're dead right. In some respects, you're dead right. But this has got to be pursued. It's what Nikola Tesla was working on, and it could be some kind of ultimate answer. Should we decide to pursue it? Good morning. I'm Art Bell.
 
-[01:03:44] Unknown Speaker 4:  
+[01:03:44] Unknown Speaker 3:  
 With
 
 [01:05:05] Ross Mitchell:  
@@ -1033,7 +1030,7 @@ Pop, pop, light bulbs, that kind of thing.
 [01:10:13] Caller 11 (Kimberly):  
 No, just it's mainly you know I can't wear watches on my wrist. I can wear them around my neck, and they're fine. But I can't wear watches on my wrist. I can't. I can't be near the stereo. Mm-hmm. It makes the radio stations jump. Mm-hmm.
 
-[01:10:25] Unknown Speaker 5:  
+[01:10:25] Unknown Speaker 4:  
 Mm-hmm.
 
 [01:10:26] Art Bell:  
@@ -1414,7 +1411,7 @@ Found it appropriate though. It fits you.
 [01:37:35] Art Bell:  
 No, it doesn't. You know, I am intrigued, but more repulsed by politics. Ah
 
-[01:37:42] Unknown Speaker 6:  
+[01:37:42] Unknown Speaker 5:  
 Well,
 
 [01:37:43] Caller 18 (Joe):  
@@ -1621,16 +1618,16 @@ Okay, yes.
 [01:45:10] Art Bell:  
 We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doing
 
-[01:45:22] Unknown Speaker 7:  
+[01:45:22] Unknown Speaker 6:  
 Alright? A little driving on
 
-[01:45:29] Unknown Speaker 8:  
+[01:45:29] Unknown Speaker 7:  
 A
 
-[01:45:44] Unknown Speaker 9:  
+[01:45:44] Unknown Speaker 8:  
 You
 
-[01:45:55] Unknown Speaker 8:  
+[01:45:55] Unknown Speaker 7:  
 Love
 
 [01:47:13] Ross Mitchell:  
@@ -2254,7 +2251,7 @@ Three weeks later, you find the doctor is now the PhD has committed suicide.
 [02:17:21] Caller 23:  
 Yeah.
 
-[02:17:21] Unknown Speaker 10:  
+[02:17:21] Unknown Speaker 9:  
 Huh.
 
 [02:17:22] Caller 23:  
