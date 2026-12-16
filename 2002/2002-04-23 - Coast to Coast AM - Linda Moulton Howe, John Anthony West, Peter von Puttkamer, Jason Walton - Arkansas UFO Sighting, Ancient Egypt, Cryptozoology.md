@@ -52,19 +52,19 @@ Now here is a brief excerpt from the videotape audio, and it will be followed by
 [00:08:34] Art Bell:  
 A sighting as it occurs.
 
-[00:08:36] Unknown Speaker 1:  
+[00:08:36] Unknown Speaker 1 (recording):  
 Just there, here. I think you need to look further south. See those two bright stars? They're kind of moving between.
 
-[00:08:46] Unknown Speaker 2:  
+[00:08:46] Unknown Speaker 2 (recording):  
 Oh yeah. They are not, man.
 
-[00:08:47] Unknown Speaker 3:  
+[00:08:47] Unknown Speaker 3 (recording):  
 Holy shit!
 
-[00:08:47] Unknown Speaker 2:  
+[00:08:47] Unknown Speaker 2 (recording):  
 Look, look, right up here. A triangle, there.
 
-[00:08:51] Unknown Speaker 3:  
+[00:08:51] Unknown Speaker 3 (recording):  
 Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
 
 [00:09:00] Linda Moulton Howe:  
