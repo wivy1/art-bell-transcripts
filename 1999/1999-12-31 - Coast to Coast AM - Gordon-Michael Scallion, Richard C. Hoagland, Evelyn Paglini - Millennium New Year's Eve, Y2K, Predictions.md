@@ -364,7 +364,7 @@ AMA forty KXNT North Las Vegas, where we not only bring you the best local news,
 I'm Dan Raviv, live in Times Square, New York. One hour to go. Y2K means Year 2000. So far, no major Y2K problems. The new year begins here and all over the East Coast in 60 minutes, and an estimated million and a half people are here in Times Square to cheer the moment. As a matter of fact, CBS News correspondent Lumiliano, they've been cheering all day, right? Ah,
 
 [00:50:38] Lou Miliano:  
-Wigs of pencil, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Mayer. And
+Wigs of pencil, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Maer. And
 
 [00:51:03] Peter Maer:  
 With less than an hour until 2000, a huge crowd has packed the mall. First Lady Hillary Clinton pointed to the statue of Abraham Lincoln and said, " This crowd is celebrating on sacred ground."
@@ -391,13 +391,13 @@ That's what the cop told us. I said I said it was a good natured crowd.
 He said it's because there are no New Yorkers here to ruin it. Well, there are plenty of New Yorkers live from Times Square. This is CBS News.
 
 [00:53:03] Sam Litzinger:  
-Russia is welcoming in the new year with a fireworks display and some concerns about the future. Vladimir Putin's the new man running Russia now that Boris Yeltsin has stepped down as president. CBS News reporter Bill Gasparini says Putin has already appeared in public, pinning medals on Russian veterans of the fighting in Chechnya.
+Russia is welcoming in the new year with a fireworks display and some concerns about the future. Vladimir Putin's the new man running Russia now that Boris Yeltsin has stepped down as president. CBS News reporter Bill Gasperini says Putin has already appeared in public, pinning medals on Russian veterans of the fighting in Chechnya.
 
 [00:53:23] Unknown Speaker 10:  
 This is a way for Putin to show that he's a man of action, paying homage to the soldiers who are serving in Chechnya. A war which many would say is the vehicle which has propelled Putin into the position he's in. His hardline stand against Chechen fighters who are accused of terrorism has won him widespread support in Russia.
 
 [00:53:39] Sam Litzinger:  
-Bill Gasparini in Moscow. Sounds like some people in Asia were actually hoping there would be Y2K problems. They went to automatic teller machines today to see if maybe a computer glitch had put money into their bank accounts. No such luck, as far as we know. Everything seems to be working normally. I'm Sam Litzinger, CBS News.
+Bill Gasperini in Moscow. Sounds like some people in Asia were actually hoping there would be Y2K problems. They went to automatic teller machines today to see if maybe a computer glitch had put money into their bank accounts. No such luck, as far as we know. Everything seems to be working normally. I'm Sam Litzinger, CBS News.
 
 [00:54:44] Ross Mitchell:  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network. The The Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator. And have them dial 800-893-0903. This
@@ -792,7 +792,7 @@ X N T. The best in talk radio. But when you're in the mood for some
 Music, we bring you the best local news
 
 [01:41:17] Dan Raviv:  
-Year, Happy New Century, and most would say Happy New Millennium. Fireworks go off over Times Square, New York. Hacked in behind metal barriers, the crowd goes wild, unaware that police just reported arresting one man nearby with a loaded, unlicensed rifle. But no other trouble reported. Our live coverage continues with CBN News correspondent Lou Milliano, barely able to hear. I'll bet with all their shouting, hugging, and kissing, what
+Year, Happy New Century, and most would say Happy New Millennium. Fireworks go off over Times Square, New York. Hacked in behind metal barriers, the crowd goes wild, unaware that police just reported arresting one man nearby with a loaded, unlicensed rifle. But no other trouble reported. Our live coverage continues with CBS News correspondent Lou Miliano, barely able to hear. I'll bet with all their shouting, hugging, and kissing, what
 
 [01:41:43] Lou Miliano:  
 An absolutely incredible display! A thrilling outpouring of emotion, every imaginable response to the climax of the party of the century. An explosion of tears as that huge descending sparkling crystal ball emblazoned the brilliant 2000. Confetti cannons are creating a blizzard of color, showering the hugs and the kisses and the tears down here in the street, and over all of this a spectacular fireworks display, turning night into day. With all of the hourly time zone dancers and huge puppets and pageantry returning now, with this crowd going absolutely wild. With more now, back to Dan Raviv.
@@ -801,7 +801,7 @@ An absolutely incredible display! A thrilling outpouring of emotion, every imagi
 That's Lou Miliano live here in Times Square. And where did President Clinton speak at the giant Washington D.C. celebration on the Mall? Where CBS News White House correspondent Peter Maer is standing by. Peter,
 
 [01:42:34] Peter Maer:  
-This is the crowning moment of the national New Year's celebration here on the Washington Mall. President Clinton has just ignited a symbolic fuse that is turning the Washington Monument into a huge Roman candle. Hundreds of small rocket-shaped sparklers are cascading, sending a fountain of fireworks off the sides of the towering monument. It's called the Midnight Moment here, as the memories of 1999 flow into the hopes for 2000 and beyond. Reporting live, I'm Peter Mayer, CBS News, with the President at the Lincoln Memorial. What about computer glitches? Here's CBS News correspondent Barry Bagnato at the Y2K Center here in Washington.
+This is the crowning moment of the national New Year's celebration here on the Washington Mall. President Clinton has just ignited a symbolic fuse that is turning the Washington Monument into a huge Roman candle. Hundreds of small rocket-shaped sparklers are cascading, sending a fountain of fireworks off the sides of the towering monument. It's called the Midnight Moment here, as the memories of 1999 flow into the hopes for 2000 and beyond. Reporting live, I'm Peter Maer, CBS News, with the President at the Lincoln Memorial. What about computer glitches? Here's CBS News correspondent Barry Bagnato at the Y2K Center here in Washington.
 
 [01:43:18] Barry Bagnato:  
 Barry. Worrying and billions of dollars spent, officials here are surprised, pleasantly surprised that no significant Y2K problems have been reported anywhere in the world. Power and communication systems.
@@ -1211,10 +1211,10 @@ And here in New York, the crowds are dispersing. Some people are still cheering.
 Dan, some minor problems, but mostly tonight it sounded like this from the FAA's Monty Belger. We can say with certainty that we've had absolutely no safety problems, no breakdowns or interruptions in any of our active air traffic control systems. Cash is still spitting out of ATMs, water is still flowing through the pipes, and computers are still working. Officials say the transition appears to be successful, but they warn problems could still emerge. Live at the CBS News Y2K desk, I'm Howard Arenstein. Dan.
 
 [02:29:10] Dan Raviv:  
-President Clinton led the New Year's celebrations on the Mall in Washington between the Washington Monument Monument and the Lincoln Memorial, where huge screens showed a documentary film made by Steven Spielberg, in part narrated by Mr. Clinton. People all over the world seem to be having a happy New Year so far. Here's CBS News reporter Elaine Cobb in Paris, where 12 o'clock came seven hours ago.
+President Clinton led the New Year's celebrations on the Mall in Washington between the Washington Monument Monument and the Lincoln Memorial, where huge screens showed a documentary film made by Steven Spielberg, in part narrated by Mr. Clinton. People all over the world seem to be having a happy New Year so far. Here's CBS News reporter Elaine Cobbe in Paris, where 12 o'clock came seven hours ago.
 
-[02:29:29] Elaine Cobb:  
-The show is over now. It's time to go in search of a party. An estimated 1.2 million people thronged the Champs Elysees for midnight and a stunning 90-minute music and light show. Eleven giant Ferris wheels lit up the avenue. The Eiffel Tower danced its way into the year 2000 with a dazzling fireworks display. Elaine Cobb, CBS News, on the Champs Elysees, Paris.
+[02:29:29] Elaine Cobbe:  
+The show is over now. It's time to go in search of a party. An estimated 1.2 million people thronged the Champs Elysees for midnight and a stunning 90-minute music and light show. Eleven giant Ferris wheels lit up the avenue. The Eiffel Tower danced its way into the year 2000 with a dazzling fireworks display. Elaine Cobbe, CBS News, on the Champs Elysees, Paris.
 
 [02:29:52] Dan Raviv:  
 Stay with us in 57 minutes. The New Year's moment in the Mountain Time Zone. For now, from Times Square, New York. This is CBS News.
@@ -1841,7 +1841,7 @@ It may be the eve of a new millennium here, but it has the feel of a Hollywood p
 David Dow, live in Los Angeles. Here's an ironic Y2K computer glitch. The nation's official timekeeper, the U.S. Naval Observatory, on its website reported the date, the year 19100. They fixed it now. From Times Square, New York. This is CBS News.
 
 [03:18:37] Sam Litzinger:  
-Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Twombly of CBS affiliate WOSL in San Juan says some people are celebrating the new year by living dangerously. What
+Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Taumenin of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously. What
 
 [03:18:50] Unknown Speaker 31:  
 Goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
