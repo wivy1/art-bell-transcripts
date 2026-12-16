@@ -1398,10 +1398,10 @@ They're fairly widely available, and the genuine tape recording. I think sometim
 How long is the recording?
 
 [01:27:17] Nick Pope:  
-It's about 17 minutes, but he was hitting the the stop button every now and then. So, do you
+It's about 17 minutes, but he was hitting the the stop button every now and then. So...
 
 [01:27:26] Art Bell:  
-Have that recording?
+Do you have that recording?
 
 [01:27:27] Nick Pope:  
 Yes, yes, I do.
