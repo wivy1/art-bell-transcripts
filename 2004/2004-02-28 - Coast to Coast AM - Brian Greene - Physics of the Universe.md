@@ -1097,10 +1097,10 @@ Because the extreme conditions required to actually initiate the sequence of eve
 But, doctor, what do we know about what the conditions were at the instant of the Big Bang?
 
 [01:26:09] Brian Greene:  
-We don't know at the instant-that's the problem-but we do know, or
+We don't know at the instant-that's the problem-but we do know...
 
 [01:26:12] Art Bell:  
-Even prior to
+Or even prior to?
 
 [01:26:13] Brian Greene:  
 Prior to is even a more difficult question, we can come to if you want. But we do understand what they were a split second after.
