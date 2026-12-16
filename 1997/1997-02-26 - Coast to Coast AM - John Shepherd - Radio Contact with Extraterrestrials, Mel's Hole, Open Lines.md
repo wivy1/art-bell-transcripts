@@ -2954,7 +2954,10 @@ Yeah. It's a terrible, terrible idea.
 Ten minutes later, when like you know you can't see, are you there through the bubble? You know.
 
 [03:22:47] Art Bell:  
-Terrible. What am I going to do for my radio show?
+Terrible.
+
+[03:22:47] Caller 39:  
+What am I going to do for my radio show?
 
 [03:22:50] Art Bell:  
 What radio show?
