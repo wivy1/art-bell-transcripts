@@ -77,7 +77,10 @@ Yes, I think you know if you talk to people that have had the near death experie
 Well, that would do it. From one room to another. That'd do it. Looking down, seeing your own body. Go, oh, I died, huh?
 
 [00:10:08] Barbara McBeath:  
-I think a lot of cases, if there's like an accidental death, a murder, and that's where most of the ghost stories come from.
+I think a lot of cases, if there's like an accidental death, a murder…
+
+[00:10:18] Art Bell:  
+And that's where most of the ghost stories come from.
 
 [00:10:20] Art Bell:  
 Yes, they come from suicides. They come from unrequited love. They come from murders, as you said. They come from unexpected and fast deaths, and it would seem like whatever it is that's left, as you point out, I guess either doesn't know it's dead, or isn't prepared to accept the fact that it's dead.
@@ -1562,10 +1565,10 @@ Yeah, this is something that's just come up. We've just recently been asked to. 
 Yes.
 
 [01:32:39] Brendan Cook:  
-And we came up with some really interesting stuff in this house. And what's interesting is we have a picture on the website from a house that's not even two blocks away from there, that somebody had, you know, photographed and sent to us. So we don't know if it's something about that area or
+And we came up with some really interesting stuff in this house. And what's interesting is we have a picture on the website from a house that's not even two blocks away from there, that somebody had, you know, photographed and sent to us.
 
-[01:32:59] Art Bell:  
-Maybe the ground.
+[01:32:55] Art Bell:  
+So we don't know if it's something about that area or maybe the ground.
 
 [01:33:00] Brendan Cook:  
 Well, and see, we've thought because it's on a fault line, and maybe there's some geophysical energy taking place that's maybe helping the stuff manifest. Or, I mean, who knows?
