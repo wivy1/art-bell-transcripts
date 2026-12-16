@@ -563,7 +563,7 @@ Well, I was extremely impressed. Concerned is a little sidelight to that, but I 
 Yes, it is.
 
 [00:57:27] Stanton Friedman:  
-And the Hong Kong UFO Society came along. I had met Moon Fong, who's the president of it, several years ago in California, and so they arranged things and they sponsored a talk by me in Hong Kong, for which they charged admission, was sold out over a week in advance. Very pleased about that. Eighty Hong Kong dollars.
+And the Hong Kong UFO Society came along. I had met Moon Fong, who's the president of it, several years ago in California, and so they arranged things and they sponsored a talk by me in Hong Kong, for which they charged admission, was sold out over a week in advance. Very pleased about that. HK$80.
 
 [00:57:50] Art Bell:  
 A lot of interest over there, then.
@@ -779,19 +779,19 @@ Ignorance of the data.
 I see.
 
 [01:09:37] Stanton Friedman:  
-After I talk about each of these large-scale scientific studies, I ask how many people here have read this, and you know, it's one percent, two percent on a good day,
+After I talk about each of these large-scale scientific studies, I ask how many people here have read this, and you know, it's 1%, 2% on a good day,
 
 [01:09:45] Art Bell:  
 Right?
 
 [01:09:47] Stanton Friedman:  
-So the first is ignorance. I've talked to as many as 2,000 people at once, thousand engineers and scientists at once. I never get more than one or two percent who've reviewed any of these large sources of data. Now I happen to believe if one is expressing a purportedly professional opinion from a publicly appointed pedestal, I like that alliteration there. One has an obligation to have studied the data, or to shut up, or at least preface one's remarks with "Look, I don't know anything about this subject. Here's my personal opinion. We're all entitled to those." But professional opinions about most things require knowledge and ethics.
+So the first is ignorance. I've talked to as many as 2,000 people at once, thousand engineers and scientists at once. I never get more than 1% or 2% who've reviewed any of these large sources of data. Now I happen to believe if one is expressing a purportedly professional opinion from a publicly appointed pedestal, I like that alliteration there. One has an obligation to have studied the data, or to shut up, or at least preface one's remarks with "Look, I don't know anything about this subject. Here's my personal opinion. We're all entitled to those." But professional opinions about most things require knowledge and ethics.
 
 [01:10:23] Art Bell:  
 Yes.
 
 [01:10:24] Stanton Friedman:  
-Yes. The second problem is the fear of ridicule, laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about ten percent believe they've seen a flying saucer. Then I ask how many of you reported what you saw. Ninety percent of the hands go down. Biggest reason for not reporting: they think I was some kind of a nut.
+Yes. The second problem is the fear of ridicule, laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they think I was some kind of a nut.
 
 [01:10:45] Art Bell:  
 Absolutely.
@@ -1603,7 +1603,7 @@ That's right.
 Yes.
 
 [02:04:06] Stanton Friedman:  
-Very careful. And remember that a significant percentage, twenty or more percent, of the people that Budd worked, who came to him because they thought they had a possible experience, he concluded didn't have an experience. That there were other problems there. So it's not like he jumps on a bandwagon with everybody. And you know that's the crazy thing here that you know if you're going to focus on supernova, for example, most stars are not supernovas. You know, but there are some that are black holes.
+Very careful. And remember that a significant percentage, 20% or more, of the people that Budd worked, who came to him because they thought they had a possible experience, he concluded didn't have an experience. That there were other problems there. So it's not like he jumps on a bandwagon with everybody. And you know that's the crazy thing here that you know if you're going to focus on supernova, for example, most stars are not supernovas. You know, but there are some that are black holes.
 
 [02:04:37] Art Bell:  
 That's right.
