@@ -937,8 +937,8 @@ I think you're going to get a movie about you before I get one about me.
 [01:30:44] Art Bell:  
 Oh, I don't think so. West of the Rockies, you're on the air with Jack Anderson. Hello there, where are you, please?
 
-[01:30:48] Caller 5:  
-Hi, Art. This is the Lone Gumm from your affiliate in Boise News Radio, 630 KIDO. How you doing?
+[01:30:48] Caller 5 (Lone Gunman):  
+Hi, Art. This is the Lone Gunman from your affiliate in Boise News Radio, 630 KIDO. How you doing?
 
 [01:30:55] Art Bell:  
 Boise, Idaho. Yes, sir.
@@ -955,7 +955,7 @@ Yeah, I am.
 [01:31:08] Art Bell:  
 Okay.
 
-[01:31:09] Caller 5:  
+[01:31:09] Caller 5 (Lone Gunman):  
 Well, I'm not. So, anyways, Jack, I saw a report on Dateline NBC tonight that I never thought I would see on NBC. We all remember the bombing of the Sudanese supposed chemical weapons plant in the wake of the Monica scandal. I don't know a lot about it, but I remember it well. Dateline, I guess they launched an investigation into this, and what they found was basically the only evidence that the United States had against the Sudan factory was a soil sample, which was taken about eight months ago outside the plant, and this was when the plant was under different ownership, and they basically bombed the embassy on the strength of that, and the allegation that Dateline was making was really, you know, that Clinton did this.
 
 [01:32:03] Art Bell:  
@@ -967,13 +967,13 @@ That's the bottom line, and the answer is Bill Clinton would do it, has done it,
 [01:32:31] Art Bell:  
 Is that blunt enough for you, sir?
 
-[01:32:33] Caller 5:  
+[01:32:33] Caller 5 (Lone Gunman):  
 It is, and you know, I cross sort of cross-referenced it in my mind with. Well, you did a repeat show the other night with the guest. I can't remember what his name, but he was talking about Clinton's changing his stance on the nuclear policy, where we would absorb a strike before retaliating.
 
 [01:32:49] Art Bell:  
 That's right.
 
-[01:32:50] Caller 5:  
+[01:32:50] Caller 5 (Lone Gunman):  
 Well, right. I can't imagine that we would prefer to take a nuclear attack before we retaliate it, but we would attack a small chemical plant in Sudan, and also they've never made any reparations for this. And Clinton was more than happy to make reparations to the Chinese embassy in Yugoslavia that we bombed. So it kind of shows you where the man's ties are.
 
 [01:33:15] Jack Anderson:  
