@@ -898,7 +898,7 @@ I understand. All right. What is your age, if we might ask?
 I'm seventy six.
 
 [00:57:22] Art Bell:  
-Seventy six. All right. All right. I would also like to sort of relay something onto you, as I do the program, Father. I get these little computer messages from listeners. You know, as it's going along, they can send them, and one of them that I've got here says from James in, let's see, Toronto, Canada. He says, " Art, the statement from your guest that homosexuality is evil is just plain hurtful and mean. I'm a gay man, and I don't remember choosing my sexuality, and I go about my life treating others with dignity and respect. How can love be evil? I, I kind of agree with that, Father. How can love even, even if it's something that I might not agree with, or the church might not agree with, but if it's love, how can that be evil? I'd like to understand that myself.
+Seventy six. All right. All right. I would also like to sort of relay something onto you, as I do the program, Father. I get these little computer messages from listeners. You know, as it's going along, they can send them, and one of them that I've got here says from James in, let's see, Toronto, Canada. He says, " Art, the statement from your guest that homosexuality is evil is just plain hurtful and mean. I'm a gay man, and I don't remember choosing my sexuality, and I go about my life treating others with dignity and respect. How can love be evil?" I, I kind of agree with that, Father. How can love even, even if it's something that I might not agree with, or the church might not agree with, but if it's love, how can that be evil? I'd like to understand that myself.
 
 [00:58:22] Rama P. Coomaraswamy:  
 Well, love is dependent upon the will, and one can love bad things as well as good things, so that not all love is to be necessarily approved. Now, I certainly insist that I would treat a homosexual with dignity and with respect. That doesn't mean that I necessarily would approve of his lifestyle.
@@ -1327,7 +1327,7 @@ Yes, yes, I would put you. I think you could put it that way.
 So you feel the church has strayed that far, and well,
 
 [01:31:07] Rama P. Coomaraswamy:  
-Let me quote Malachi. He said, " The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the the structure of the church as we have known it, God is letting it die because it isn't working to save souls. That's almost a direct quote from Malachi.
+Let me quote Malachi. He said, " The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the the structure of the church as we have known it, God is letting it die because it isn't working to save souls." That's almost a direct quote from Malachi.
 
 [01:31:40] Art Bell:  
 Wow, he was really something, and and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?
