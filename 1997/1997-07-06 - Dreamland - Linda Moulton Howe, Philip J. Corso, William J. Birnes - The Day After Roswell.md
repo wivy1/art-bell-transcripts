@@ -280,7 +280,7 @@ Evacuations happened yesterday with 37 homes, and they've all returned home and 
 [00:55:32] Russ Rothman:  
 Forest Fire Information Officer Debbie Hyde Sato. This is USA Radio News. Exit polls in Mexico City give the mayoral election to leftist leader Cardenas, possibly a landslide. And if so, it's going to send a major message to the ruling PRI. A possible loss as well in the lower house. In the U.S., two major investigative committees get into gear this week in Congress. Tennessee's Senator Fred Thompson looking into the DNC, taking millions of dollars from overseas donors.
 
-[00:57:03] Fred Thompson:  
+[00:57:03] Fred Thompson (recording):  
 I think it's important that the committee lay out the facts that it can, give depth and perception the facts that are already on the record, and paint a picture.
 
 [00:57:11] Russ Rothman:  
@@ -856,7 +856,7 @@ According to Jonathan Pollard's attorney, Pollard would be released in exchange 
 [01:57:17] Russ Rothman:  
 In Northern Ireland, hundreds of Orange Protestants, protected by thousands of troops and police, were allowed to march through the Catholic sector, and that set off demonstrations and protests. Some 200 protesters had to be dragged away by police, and a bomb was thrown at a police station in Belfast. You're listening to USA Radio News. The Senate Governmental Affairs Committee is scheduled to start its probe into allegations of financial impropriety in the nineteen ninety six Democrat campaign race. With a major question being, did the Democratic National Committee accept illegal foreign campaign contributions? Tennessee Republican Senator Fred Thompson chairs the committee. He appeared on ABC's This Week program.
 
-[01:58:31] Fred Thompson:  
+[01:58:31] Fred Thompson (recording):  
 Clearly, if you've got questions of foreign involvement, foreign illegal foreign participation in our electoral process, you've got a serious problem on your hands.
 
 [01:58:42] Russ Rothman:  
