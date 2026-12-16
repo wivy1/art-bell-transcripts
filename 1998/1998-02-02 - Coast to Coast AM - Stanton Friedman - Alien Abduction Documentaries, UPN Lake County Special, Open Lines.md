@@ -247,8 +247,23 @@ Yes.
 [00:27:43] Art Bell:  
 It would seem to be a possibility. I thank you for your call from Australia. If the Iraqis were to be as silly as to use biological or chemical weapons against us, I think it entirely probable that we would return with nuclear theater nuclear devices. Ones probably that go deep into the ground and explode and take out bunkers and whatever else might be underground. I'm told the coming fracas will use nearly all smart weapons, whereas the last war used a very small percentage of them. I don't know. Would a president start a war to divert attention from a domestic difficulty? If you saw Wag the dog, east of the Rockies, you're on the air.
 
+[00:28:39] Art Bell:  
+Hello.
+
 [00:28:40] Caller 6 (Tim):  
-Hello. Hello. How are you doing? Okay, sir. Hi. I just want to say you have a great program. Well, it's different. Yeah. This is Tim from Ontario.
+Hello. How are you doing?
+
+[00:28:41] Art Bell:  
+Okay, sir.
+
+[00:28:42] Caller 6 (Tim):  
+Hi. I just want to say you have a great program.
+
+[00:28:45] Art Bell:  
+Well, it's different.
+
+[00:28:46] Caller 6 (Tim):  
+Yeah. This is Tim from Ontario.
 
 [00:28:48] Art Bell:  
 Yes, Tim.
