@@ -978,7 +978,7 @@ Hey, good evening, Art. Good evening, Doc. How are you doing tonight?
 [02:11:50] Sean Carroll:  
 Good,
 
-[02:11:51] Unknown Speaker 3:  
+[02:11:51] Art Bell:  
 Fine.
 
 [02:11:52] Caller 8 (Bill):  
@@ -1077,7 +1077,7 @@ Dr. Carroll, Nikola Tesla was working on energy essentially from the ether, from
 [02:25:31] Sean Carroll:  
 Well, all I can say is that I would be extremely surprised if that were the case. The dark energy, in particular, is sort of the most useless kind of energy there can possibly be. You know, if you imagine having a gallon of water, if that gallon of water is at the top of a mountain, you can do something useful with it because as it comes down the mountain, as it rolls down, you can put a little flywheel there and extract energy from it. But once the water is down in the valley, it's useless to you in terms of getting energy out. And all the dark energy is down at the bottom of the valley in this particular metaphor. So the fact that the dark matter and the dark energy are very hard to interact with at all, and the fact that, especially for the dark energy, their form of energy is kind of useless. Would make it extremely, extremely surprising to me that we will ever use tap into them as practical energy sources. But
 
-[02:26:25] Unknown Speaker 4:  
+[02:26:25] Unknown Speaker 3:  
 I
 
 [02:26:25] Art Bell:  
