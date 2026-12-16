@@ -649,7 +649,7 @@ Well, we're glad to have you here in the country, and I imagine you're going to 
 Well, I hope so. I find it very stimulating. I find it very stimulating to engage in questions and answers, and you know, we were talking earlier about the transformation of consciousness, and and one thing that's clear to me, as I travel around the United States, is that there are huge numbers of incredibly good-willed, decent and kind-hearted, open-minded, free-thinking people in this country, and this ultimately, I believe, will be the salvation of the United States and of the world.
 
 [01:49:55] Art Bell:  
-Well, I hope you're right. You know, they are not regularly reported by the media, so we don't hear a lot about.
+Well, I hope you're right. You know, they are not regularly reported by the media, so we don't hear a lot about it.
 
 [01:49:59] Graham Hancock:  
 We don't hear a lot about it, but but good people are out there everywhere, and although the United States may be operating in a very harmful and negative way on the world stage at the moment, inside the United States, there are people who are deeply troubled by this and and deeply troubled by by the behavior of their own government. Of course, I'm speaking also of Britain because Britain and the United States are in this together, and the same is true in Britain. More and more of us are deeply concerned by what our governments are doing with our money and supposedly in our name, and deeply concerned by the tyranny and oppression of the individual that is the characteristic and hallmark of these governments. And what a tragedy it is after a two thousand year struggle towards democracy that we've given it all up for so little in the modern age.
