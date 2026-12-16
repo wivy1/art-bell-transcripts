@@ -89,7 +89,7 @@ All right. I'll go right ahead. I had a conversation with a consultant about thi
 Now, a year ago, when you had that conversation with him in some specific detail, was he aware of retired Army Colonel Philip J. Corso?
 
 [00:24:30] Jack Shulman:  
-He may be aware and may have been aware of an individual who did what Colonel Corso claims that Colonel Corso did, but he did not
+He may be aware and may have been aware of an individual who did what Colonel Corso claims that Colonel Corso did, but he did not know an individual by the name of Colonel Corso, nor had he ever read any of Colonel Corso's publications.
 
 [00:24:44] Linda Moulton Howe:  
 Which had not come out at all until July of '97. So he was provoked by hearing pieces of other information that he knew were true from his experience.
