@@ -684,7 +684,7 @@ The modern religion, but the one we can most identify with is the Christian reli
 That's right.
 
 [00:58:03] John Rhodes:  
-And I will only say this is that all you have to do is look at the reptilian in the Garden of Eden, and when he had interfered originally with the overall plan, God, Jehovah, whatever, came down and said, "You have behaved like I've told you. You know you've interfered. Now get the underground. I will cast the underground, and man's heels shall be upon your forehead, and you shall be at man's heel."
+And I will only say this is that all you have to do is look at the reptilian in the Garden of Eden, and when he had interfered originally with the overall plan, God, Jehovah, whatever, came down and said, "You haven't behaved like I've told you. You know you've interfered. Now get the underground. I will cast the underground, and man's heels shall be upon your forehead, and you shall be at man's heel."
 
 In other words, they were cast underground. There wasn't-
 
@@ -1163,13 +1163,10 @@ Look, we're out of time. There's never enough time. Give out your address and ph
 [01:33:03] John Rhodes:  
 Okay, if you'd like to receive a package of information concerning this, send $10, money order or check. And if you'd like to receive the self-hypnosis cassette for abductees, the same amount. Please add $2 additional for shipping and handling. To John Rhodes. That's R-H-O-D-E-S, Post Office Box 50381, Henderson, Nevada, 89016-0381. And if you need that address again, just call the voicemail. That's area code 702-391-3335.
 
-And I'd like to take this opportunity to really thank you very much for all the great work that you've been doing through all the years. You know, you really have stepped out on the limb when you first started coming out with this information, Art, and you've actually created waves that have felt repercussions not only locally, internationally, and internationally, but I'm sure dimensionally as well.
+And I'd like to take this opportunity to really thank you very much for all the great work that you've been doing through all the years. You know, you really have stepped out on the limb when you first started coming out with this information, Art, and you've actually created waves that have felt repercussions not only locally, nationally, and internationally, but I'm sure dimensionally as well.
 
 [01:34:08] Art Bell:  
-John, I
-
-[01:34:09] John Rhodes:  
-Will be remembered.
+John, you will be remembered.
 
 [01:34:10] Art Bell:  
 Thank you. I, I live on limbs. John Rhodes, we'll have you back. Thanks for being here.
