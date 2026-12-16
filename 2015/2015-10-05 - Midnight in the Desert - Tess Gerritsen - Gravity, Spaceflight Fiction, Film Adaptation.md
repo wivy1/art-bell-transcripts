@@ -49,7 +49,7 @@ That's the way it works over there. But I got the book.
 Well, I'm sorry to put you through all that.
 
 [00:12:00] Art Bell:  
-No, it's all right. It's just the way things are done there. Anyway, your book Gravity remains probably, I guess, in the top eight books that I've read in my whole life, and that's saying a lot. And so, when I heard that the movie Gravity was coming out, I went, " Yes, Tess, yes." Her book is becoming a movie. What a movie it's going to be! And then, and then,
+No, it's all right. It's just the way things are done there. Anyway, your book Gravity remains probably, I guess, in the top eight books that I've read in my whole life, and that's saying a lot. And so, when I heard that the movie Gravity was coming out, I went, "Yes, Tess, yes. Her book is becoming a movie. What a movie it's going to be!" And then, and then,
 
 [00:12:35] Tess Gerritsen:  
 And then,
