@@ -978,7 +978,7 @@ Yes, yes. I mean, it it does it it yes yes and and and even I think some of the 
 All right. So you're not saying baloney.
 
 [02:08:18] Raymond Moody:  
-No, no, no, no, no, no. I mean, I'm saying I don't know. I mean, I've seen things that I don't understand, and I also know that some things can be done by trickery. So that it, the wise person ought to consult, really become educated before.
+No, no, no, no, no, no. I mean, I'm saying I don't know. I mean, I've seen things that I don't understand, and I also know that some things can be done by trickery. So that it, the wise person ought to consult, really become educated before trying it out.
 
 [02:08:33] Art Bell:  
 All right, how do you how do you do that? Are there any books you recommend to people?
