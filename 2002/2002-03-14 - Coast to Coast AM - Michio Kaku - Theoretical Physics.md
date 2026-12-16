@@ -787,10 +787,10 @@ I see. You have like a web page for this? I'd be more than happy to look at it.
 If my webmaster was at home, he's in route right now.
 
 [00:53:42] Michio Kaku:  
-Oh, send me email then, and just I
+Oh, send me email then, and just...
 
 [00:53:44] Art Bell:  
-Would be glad to do that. But but I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
+I would be glad to do that. But but I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
 
 [00:54:00] Unknown Speaker 4:  
 Right.
