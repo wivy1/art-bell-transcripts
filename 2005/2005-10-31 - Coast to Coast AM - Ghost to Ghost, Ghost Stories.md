@@ -91,7 +91,7 @@ Yes, I have.
 Yeah, fantastic. Yeah, I know, and so many of them appear to be small children. You know, and as you're considering life after death, man, the last thing you want to imagine is that a child remains on this earth as it was after something, for example, like that. I mean, that's to me, that's horrifying, and even to the EVP people, it's horrifying. And so there you go. And so you think that what was heard was a ghost, and it was a child.
 
 [00:07:01] Caller 1 (Dave):  
-Well, I know when I heard it was there was no mistake in it when I heard it. And like I said, Joe said he heard the same thing. I didn't have to ask him. Did you hear the kid laugh? He just said I heard what sounded like a kid laughing.
+Well, I know when I heard it was there was no mistake in it when I heard it. And like I said, Joe said he heard the same thing. I didn't have to ask him, "Did you hear the kid laugh?" He just said, "I heard what sounded like a kid laughing."
 
 [00:07:13] Art Bell:  
 God, I really appreciate the call. Thank you.
@@ -2395,7 +2395,7 @@ So I wake up and have an attack of what appears to be sleep paralysis, which I'm
 I am.
 
 [02:21:26] Caller 30:  
-And I had never had this happen to me before. Kind of, you know, unfamiliar with it. And I battled with this for about five minutes, and then fell immediately back into a deep sleep. Into this sleep, I was in this dream state where I was in like a grayish, like hallway, and I saw my grandfather who had committed suicide when I was about six months old, and I went to approach him and hug him, and he pops me right in the nose. Oh, bloodies my nose in the dream, and we're struggling, and a woman in a blue gown came and got this, got my grandfather off of me, and told me it's going to be okay. She's just confused. I'm so sorry. Wow. So when I wake up, I snap immediately, back just completely awake, not the least bit tired, and there's my ex-girlfriend, and she is bawling. I mean, completely in tears. Couldn't get a word out of her for an hour, and finally, when I did get a word out of her, she said, " What does she mean?" That I'm confused. And I said, " What are you talking about?" She said, " I heard her voice through you, and I heard a groan." And at that moment, Art, my nose gushed blood.
+And I had never had this happen to me before. Kind of, you know, unfamiliar with it. And I battled with this for about five minutes, and then fell immediately back into a deep sleep. Into this sleep, I was in this dream state where I was in like a grayish, like hallway, and I saw my grandfather who had committed suicide when I was about six months old, and I went to approach him and hug him, and he pops me right in the nose. Oh, bloodies my nose in the dream, and we're struggling, and a woman in a blue gown came and got this, got my grandfather off of me, and told me it's going to be okay. She's just confused. I'm so sorry. Wow. So when I wake up, I snap immediately, back just completely awake, not the least bit tired, and there's my ex-girlfriend, and she is bawling. I mean, completely in tears. Couldn't get a word out of her for an hour, and finally, when I did get a word out of her, she said, "What does she mean that I'm confused?" And I said, " What are you talking about?" She said, " I heard her voice through you, and I heard a groan." And at that moment, Art, my nose gushed blood.
 
 [02:22:45] Art Bell:  
 Oh my God!
