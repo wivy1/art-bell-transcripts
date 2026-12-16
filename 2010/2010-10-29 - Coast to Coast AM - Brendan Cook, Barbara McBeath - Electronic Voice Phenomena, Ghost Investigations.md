@@ -1052,7 +1052,7 @@ All right, let's go.
 Come back. Come back. Come back.
 
 [01:14:39] Art Bell:  
-Okay, there you go, folks. There is the response to our little test, and I-I'll grant you, it was clear. It was as clear as could be, and everybody heard the same thing. How about that?
+Okay, there you go, folks. There is the response to our little test, and I'll grant you, it was clear. It was as clear as could be, and everybody heard the same thing. How about that?
 
 [01:14:52] Brendan Cook:  
 Yeah. No.
@@ -1357,7 +1357,7 @@ Catholic.
 Catholic.
 
 [01:44:12] Barbara McBeath:  
-We're all - we're all different.
+We're all different.
 
 [01:44:15] Art Bell:  
 Right. So anyway, on to number fourteen. What is it?
