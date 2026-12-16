@@ -2141,7 +2141,7 @@ All right. Well, very good. I think that's probably.
 I would agree with that, and I never said I'd go down there fearlessly. I just said, given the opportunity to go, I'd go.
 
 [03:28:31] Art Bell:  
-All right. The videotape will explain it all to you, and you can get it by calling 1-800-243-243-1438. I've got the numbers. One- sorry, 1-800-243-1438. Or if you're in California, no, I'm sorry, if you're in Washington, Washington, or maybe out of the country, you can call area code 425-455-1053. Boris, we're out of time.
+All right. The videotape will explain it all to you, and you can get it by calling 1-800-243… 243-1438. I've got the numbers. One- sorry, 1-800-243-1438. Or if you're in California, no, I'm sorry, if you're in Washington, Washington, or maybe out of the country, you can call area code 425-455-1053. Boris, we're out of time.
 
 [03:29:03] Boris Said:  
 Well, thanks again, Art.
