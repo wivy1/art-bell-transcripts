@@ -2674,8 +2674,11 @@ Well, I just said if somebody came back after a week of being dead,
 [03:07:36] Caller 6:  
 After a week of being dead.
 
-[03:07:37] Art Bell:  
-Okay, well, now will that help you out a little?
+[03:07:37] Caller 6:  
+Okay, well.
+
+[03:07:38] Art Bell:  
+Now, wouldn't that help you out a little?
 
 [03:07:40] Caller 6:  
 Well, sure, but that's very extraordinary, and I've never heard of that.
