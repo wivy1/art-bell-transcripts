@@ -2065,10 +2065,10 @@ Which is the key star in all of this, because Sirius is Isis, Sirius consort of 
 All right, and that is where the question shall remain for the moment. We'll come back and deal with more of this and what's going on in Egypt. We've got some news about Egypt that you may want to hear shortly. This is CBC.
 
 [02:29:08] Unknown Speaker 1:  
-AM fifteen hundred KSC three.
+AM fifteen hundred KSTP.
 
 [02:29:14] Unknown Speaker 1:  
-Fifteen hundred KSC three. Hi rookie
+Fifteen hundred KSTP. Hi rookie
 
 [02:29:27] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
