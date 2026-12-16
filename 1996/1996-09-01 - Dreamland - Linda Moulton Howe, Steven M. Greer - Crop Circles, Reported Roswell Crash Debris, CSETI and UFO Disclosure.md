@@ -115,55 +115,55 @@ Right.
 [00:07:53] Linda Moulton Howe:  
 Last week, I interviewed Nick Nicholson, editor of the Circular Review, who had seen the tape through the black and white viewfinder of the camera owned by the college student. Mr. Nicholson said he could not see circles forming, but tonight I have an interview with crop circle researcher Colin Andrews, who has a color copy of the actual videotape recorded around 5:00 5:00 a.m. August 11th, from the hilltop at Oliver's Castle, looking down on the wheat fields below, where allegedly there was nothing the day before. Colin says the snowflake-like symbol can be seen forming. This is Colin Andrews.
 
-[00:08:34] Colin Andrews:  
+[00:08:34] Colin Andrews (recording):  
 But what I see on the color film is, I have to say, extremely impressive. There's no fudging the issue that the crop circles are not in the field one moment and seven seconds later they are. And during that seven seconds, two spheres have come into the viewfinder of the camera, and they're very clear. They're as clear as anything I've seen related to these spheres. And as I know you also know, Linda, we have now five or six films with spheres of this kind on them, moving about the fields of southern England, where the crop circles have formed or are prior to their arrival. There is no question that these circles are forming underneath the spheres. There there are actually four spheres in all. As two leave the area, a third one comes in from the west, joined by a fourth which comes up out of the field. It actually appears to come out of a cereal crop itself, and takes on takes the same route as the first two spheres, which then also move out of the area very fast. So in seven seconds, we have the commencement of the construction of the pattern, which is about a seven to ten feet diameter circle, which you can see, the plants are oscillating.
 
-[00:09:47] Linda Moulton Howe:  
+[00:09:47] Linda Moulton Howe (recording):  
 When you say oscillation, do you mean you can actually see the wheat moving back and forth?
 
-[00:09:51] Colin Andrews:  
+[00:09:51] Colin Andrews (recording):  
 Yes, you can see that the heads of the wheat have been pushed over, and that the light is is actually casting off of the stems as opposed to the heads. The central circle of the snowflake pattern is round about 60 or 70 feet in diameter, and the whole of that circle is formed in probably two seconds. With the arms then connecting, and further circles set over those arms are positioned into the field in less than seven seconds.
 
-[00:10:20] Linda Moulton Howe:  
+[00:10:20] Linda Moulton Howe (recording):  
 Could you compare what you're seeing in the color tape to the Steve Alexander and the two German students' videotapes of several years back?
 
-[00:10:30] Colin Andrews:  
+[00:10:30] Colin Andrews (recording):  
 Yes, they look very, very similar, very similar. The the the spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They they do have a certain shrewness brilliance to them that would certainly give me the impression that that they are self illuminated.
 
-[00:10:55] Linda Moulton Howe:  
+[00:10:55] Linda Moulton Howe (recording):  
 But not bright lights.
 
-[00:10:57] Colin Andrews:  
+[00:10:57] Colin Andrews (recording):  
 They're not. No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're not causing any flare on the camera at all.
 
-[00:11:09] Linda Moulton Howe:  
+[00:11:09] Linda Moulton Howe (recording):  
 But
 
-[00:11:09] Colin Andrews:  
+[00:11:09] Colin Andrews (recording):  
 They're extremely clear, and I would guess that they're probably within about a hundred and fifty 150 feet of the camera itself. So, this is the best, the clearest material we've, I think, yet seen of these spheres, if they are real.
 
-[00:11:23] Linda Moulton Howe:  
+[00:11:23] Linda Moulton Howe (recording):  
 Could you compare the sizes them to the tramlines, for example, and just guess about how big each one of these objects is?
 
-[00:11:29] Colin Andrews:  
+[00:11:29] Colin Andrews (recording):  
 Yes. The first two to appear, one is a little smaller than the other. The larger of the two would be approximately 14, 16, 18 inches, perhaps, in diameter, but certainly less than two feet in diameter. And the second, I would say, several inches smaller. And then they are joined. In fact, as they exit the field, in comes the third, and then a fourth, and they again compare. One is a little smaller than the other, and about the same sizes as the first two, but there are definitely four spheres.
 
-[00:12:04] Linda Moulton Howe:  
+[00:12:04] Linda Moulton Howe (recording):  
 And so now the question is, what are these objects? And if they are the objects that have been making the formations for the last seven, eight, nine, maybe ten years, in fact, are they someone's technology, or are they in fact some kind of non-human intelligence interaction with these formations?
 
-[00:12:25] Colin Andrews:  
+[00:12:25] Colin Andrews (recording):  
 Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these fears some part of our our technology? And are the military directly involved? Well, if they are, there's something here new for sure. Right. Right.
 
-[00:13:03] Linda Moulton Howe:  
+[00:13:03] Linda Moulton Howe (recording):  
 Advanced technology, regardless of whether it's human made or other intelligence made.
 
-[00:13:09] Colin Andrews:  
+[00:13:09] Colin Andrews (recording):  
 That's right. I have engaged an agency in England at a personal cost to investigate the cameraman, and I'm saying that publicly, of course, for the first time. But I think that's a responsible thing to do. And beyond that, you know, I would want to engage the very best people in the world to analyze this footage, as far as the man is as far as the man is concerned, I think we need to be a little more satisfied as to what motive might be and what he's up to, basically. Well,
 
-[00:13:38] Linda Moulton Howe:  
+[00:13:38] Linda Moulton Howe (recording):  
 Is it true that he is a student registered at Nottingham University?
 
-[00:13:43] Colin Andrews:  
+[00:13:43] Colin Andrews (recording):  
 No, it is true that he was a student at Nottingham University, but that is not where he is now. He is a man that has studied American studies, and he is a man that has certainly some very good contacts in the television and video business. But having had a discussion with him and listened to his case as to why he was there, he has been totally shocked by what has happened. He also tells me that there were a number of military people leaving the area, it looked as if they were map reading on a map reading exercise, and that actually is not that unusual in that part of the country. It's a military area, but the last person to leave this particular team of military personnel looked at him as as they passed and said, " Did you get what you came for?" That could mean almost anything, of course. It alarmed him to because he is of the opinion that they observed or might have been part of in some way what was going on in the field and knew that he had filmed it.
 
 [00:14:50] Linda Moulton Howe:  
