@@ -50,7 +50,13 @@ So he tried doing this for several times and was relatively unsuccessful. So who
 Claw.
 
 [00:07:41] Roger Leir:  
-And got a hold of me. I said, " You know, I'd be very much interested in seeing this." So I made a trip up to Bakersfield and looked at the towel and looked at this thing. And by golly, it looked like a claw and it felt like a claw. So here's where it all began. I said, " We got to find out, you know, what this thing is because we may really have something here of scientific importance." So we sent it off first of all to the University of California in Berkeley to the Department of Zoology, and a professor there who was head of the department. They looked at it and he couldn't identify it. He wouldn't. He didn't know what kind of claw it was. He didn't know what it was. So we went back with a letter written and signed by him. Said he couldn't find out what this is.
+And got a hold of me. I said, " You know, I'd be very much interested in seeing this." So I made a trip up to Bakersfield and looked at the towel and looked at this thing. And by golly, it looked like a claw and it felt like a claw. So here's where it all began. I said, " We got to find out, you know, what this thing is because we may really have something here of scientific importance." So we sent it off first of all to the University of California in Berkeley to the Department of Zoology, and a professor there who was head of the department. They looked at it and he couldn't identify it. He wouldn't.
+
+[00:08:24] Art Bell:  
+He didn't know what kind of claw it was.
+
+[00:08:26] Roger Leir:  
+He didn't know what it was. So we went back with a letter written and signed by him. Said he couldn't find out what this is.
 
 [00:08:36] Art Bell:  
 What about the basic? Is it animal, vegetable, mineral? I mean, did they do any initial tests? Try and find out whether it was biological at all.
