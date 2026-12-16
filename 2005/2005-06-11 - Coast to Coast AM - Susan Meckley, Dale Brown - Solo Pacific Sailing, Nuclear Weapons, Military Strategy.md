@@ -11,7 +11,7 @@ We talked to her out in the Pacific Ocean. I think she was about oh, I don't kno
 Well, let's see. I'm a 72-year-old great-grandmother. Been a lifelong ambition to take a boat and sail off in the Pacific, and I found that at this age I can no longer safely handle my 46-foot sailboat offshore. It just was too much boat for me, so I traded down to a 32-foot. And although this is like a little toy with not that much room on it, I can handle it. So I left Oakland, California, a couple of years ago, sailed down, spent two years cruising in Mexico, all over, and now I have left Mexico, Puerto Vallarta actually, and heading for Hilo. And I am told that if you do a circumnavigation, the Panama or Mexican mainland to Hilo is the longest open water passage. So far it's been I think 31 or 32 days. I should be there in another two, two and a half days.
 
 [00:01:30] Art Bell:  
-Wonder if that brings back memories for Susan. Here she is. Susan, welcome to the program.
+I wonder if that brings back memories for Susan. Here she is. Susan, welcome to the program.
 
 [00:01:34] Susan Meckley:  
 Oh, thank you. Yes, it does bring back memories. But you know, those 34 days, I don't remember it as 34 days. It's kind of an all blur. It just blended into just a couple.
@@ -47,7 +47,7 @@ To be doing this is, I mean, for most people, it's outrageous, Susan. How come? 
 Ah, it's just been a lifelong dream to do this, and the waves out there. The only thing, and I remember, I kept thinking, there's a poem or something that says, "The ocean so big and my boat is so small." Good God, that's true, because some of those swells. I mean, I knew I was going to die.
 
 [00:03:41] Art Bell:  
-Oh, you know, that's something I was wondering about too. Before you'd embark on a mission like this to take a small sailboat from Mexico to Hawaii and then further on, we'll talk about that here in a bit. You'd almost have to, I think, make peace with your maker and say, you know, some I'm going to do, and you know, if the odds stack up against me and I don't make it, then hey- Did you do something like that?
+Oh, you know, that's something I was wondering about too. Before you'd embark on a mission like this to take a small sailboat from Mexico to Hawaii and then further on, we'll talk about that here in a bit. You'd almost have to, I think, make peace with your maker and say, you know, something I'm going to do, and you know, if the odds stack up against me and I don't make it, then hey- Did you do something like that?
 
 [00:04:08] Susan Meckley:  
 That's exactly right. Because I've done more in my life than most people ever think of doing. I'm living my dream, and I figure if I go now, well, I go. I'm not going to do anything to hasten it, but I'm going to go. And then each day I would thank the Lord for, "Hey, you got me through safely
