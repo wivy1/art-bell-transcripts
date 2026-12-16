@@ -1184,10 +1184,10 @@ I'm surviving.
 Books a hit.
 
 [01:26:16] Albert Taylor:  
-I'm
+I'm surviving.
 
 [01:26:16] Art Bell:  
-Surviving, and so I say once again, how can you be sure that this angelic being that has something to do with all this, you know, that you don't know it?
+And so I say once again, how can you be sure that this angelic being that has something to do with all this, you know, that you don't know it?
 
 [01:26:25] Albert Taylor:  
 And
