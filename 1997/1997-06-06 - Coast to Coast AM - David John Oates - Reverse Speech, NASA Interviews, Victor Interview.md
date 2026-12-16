@@ -610,7 +610,7 @@ And I guess as background, everybody should understand that for years now I have
 [01:07:32] David John Oates:  
 Okay, now I've got a lot of reversals to get through, so we're going to move through these fairly fast. I presume that one of the chaps, Ray, was a little bit more than the public relations officer by his very first reversal.
 
-[01:07:43] NASA guest (recording):  
+[01:07:43] Ray Villard (recording):  
 We're run by a consortium of universities, and we're based at Johns Hopkins University. And the primary goal of my office is to put out the latest findings from Hubble.
 
 [01:07:55] David John Oates:  
@@ -622,7 +622,7 @@ I am the Lord. Yeah.
 [01:08:07] David John Oates:  
 I am the Lord, which tells us he's a little bit more than just a public relations officer. So they sent you some heavy guns, and then this next reversal really sets the theme for the entire NASA transcript.
 
-[01:08:19] NASA guest (recording):  
+[01:08:19] Ray Villard (recording):  
 The selection and who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director.
 
 [01:08:34] David John Oates:  
@@ -646,7 +646,7 @@ God, that's clear. Yeah, exceptionally clear. Oh my goodness, that's clear. And 
 [01:09:56] David John Oates:  
 Correct. And I want to point out there that the guys asking a question and a lot of these reversals in here are questions. They know a whole bunch of stuff and they are wanting answers to these. Now let's move right along.
 
-[01:10:09] NASA guest (recording):  
+[01:10:09] Ray Villard (recording):  
 That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved an eclipse.
 
 [01:10:20] David John Oates:  
@@ -655,7 +655,7 @@ Okay. And this reversal says they've known the shield was up. I'm not too sure w
 [01:10:57] Art Bell:  
 Oh, you do it the way you want.
 
-[01:10:58] NASA guest (recording):  
+[01:10:58] Ray Villard (recording):  
 We did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to,
 
 [01:11:09] David John Oates:  
@@ -673,7 +673,7 @@ There. Oh God, that's clear.
 [01:11:53] David John Oates:  
 Yes it is. I want to know what's going on on Venus. Quite frankly, I didn't think we had anything going on there? It's yeah. I don't pretend to have the answers on some of these, and you know, well, we'll talk more as time goes on. And here he is, and they're talking about the talking about. You ask him. A Hubble's pictures deliberately degraded.
 
-[01:12:15] NASA guest (recording):  
+[01:12:15] Ray Villard (recording):  
 I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver.
 
 [01:12:25] David John Oates:  
@@ -685,7 +685,7 @@ Oh my gosh.
 [01:12:35] David John Oates:  
 I told you, Art. These are some of the clearest reversals I have found. You wait till we get to Victor. He's amazing. You asked lots of questions about life. Is there life out there? That's right. Yes, they were sort of edging around it a little bit.
 
-[01:12:54] NASA guest (recording):  
+[01:12:54] Don Savage (recording):  
 Certainly, if you do the math, the probability is very high, almost 100% that there is life out there, and a very good chance that there's intelligent life somewhere else.
 
 [01:13:04] David John Oates:  
@@ -751,7 +751,7 @@ I do, please.
 [01:16:04] David John Oates:  
 I guess.
 
-[01:16:05] NASA guest (recording):  
+[01:16:05] Don Savage (recording):  
 Certainly. If you do the math, the probability is very high, almost 100% that there is life out there, and a very good chance that there's intelligent life somewhere out there.
 
 [01:16:15] Art Bell:  
@@ -772,7 +772,7 @@ All right. Well, please continue.
 [01:16:33] David John Oates:  
 Okay. And okay. The next one, he expands the theme of life a little bit more. And I'm still warming up here. You know, it gets better and better as the tape goes on. And you can imagine me during the verses; I was just shocked. And they anyway. They ran the gamut from you know. Oh, this one. Let me introduce this. They're talking about the Brookings report, and part of the recommendation of the Brookings report was that it wouldn't be good to the general population to know that there is life.
 
-[01:17:03] NASA guest (recording):  
+[01:17:03] Don Savage (recording):  
 Ran the gamut from you know disruptions, and certainly in some societies and cultures would react more strongly than others. And then at the other end of the scale, it could possibly you know bring the world together in a new unity.
 
 [01:17:18] David John Oates:  
@@ -790,7 +790,7 @@ Well, we're dealing here, everybody. Remember, with things in reverse, that are 
 [01:18:03] David John Oates:  
 Correct, and I've and some of the reversals had me puzzled. There's some technical terms, and I'll play. You know, I will play those ones that I don't know what they mean. But I'm sure some of your listeners out there who have technical scientific background is is going to know exactly what these mean. And here's one talking about the reception of intelligent radio signal.
 
-[01:18:25] NASA guest (recording):  
+[01:18:25] Don Savage (recording):  
 In the past, patterns have been found, and then they determined later on that these were actually from natural phenomenon, leading to and in fact to some very interesting astronomical discoveries.
 
 [01:18:39] David John Oates:  
@@ -814,7 +814,7 @@ Oh my!
 [01:18:54] David John Oates:  
 And I'm hoping that this broadcast is going to get some people to admit. And here we have an interesting one that's actually obscure, doesn't directly relate to what he's saying for this particular time, but it leads up to the reversals on the face on Mars.
 
-[01:19:14] NASA guest (recording):  
+[01:19:14] Don Savage (recording):  
 Yes, and the reason that they would have that proprietary period of, in some cases, six months to a year. I think a year is the longest I've ever heard.
 
 [01:19:23] David John Oates:  
@@ -823,7 +823,7 @@ And it says fly by the weapon. Badly. Oh yes, isn't it? Badly. Oh yes, the weapo
 [01:19:44] Art Bell:  
 A rumor about an antimatter cloud. Are you referring to the what some are calling an anti matter cloud?
 
-[01:19:51] NASA guest (recording):  
+[01:19:51] Ray Villard (recording):  
 No, that's a different that's a different thing. Now this was a burst we think from very far away,
 
 [01:19:57] David John Oates:  
@@ -850,7 +850,7 @@ And it's interesting because there's a reversal right at the very end of the tap
 [01:21:32] Art Bell:  
 Two proposals to go to Europa did not make the cut. Is that correct?
 
-[01:21:38] NASA guest (recording):  
+[01:21:38] Don Savage (recording):  
 Yeah. Let me tell you what this is all about. Sometime last year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs.
 
 [01:21:58] David John Oates:  
@@ -874,7 +874,7 @@ These are amazing reversals. I can only imagine as you were going through these,
 [01:25:33] David John Oates:  
 I certainly did. I it completely amazed me. And to be frank, I had to at the one stage I was actually questioning myself about reverse speech. Even you know, can this stuff be real? Especially when we get to the face on Mars. But you know, after 14 years, I have grown to completely and utterly and totally trust the information I find in reverse speech. It just haven't it just hasn't yet proven itself to be wrong. So my worldview has been changed dramatically from this tape, quite frankly. So let's continue. I will just replay that one about the scientist. Okay, about the Europa mission. Why mess with the scientist? Was awful. It shocked you all. Why mess the scientists? I'm saying. Of course, you've got scientists backwards, and he's talking about scientists forwards. So you've got that direct complementarity again. This guy obviously was upset about the Europa mission being cancelled, and he's another one talking about Europa
 
-[01:26:42] NASA guest (recording):  
+[01:26:42] Don Savage (recording):  
 Outside of the Earth. Of course, we look at Mars and we look at Europa, and with this refund excitement about Europa, and then of course these two missions they were proposed that weren't selected. I think that there was some disappointment,
 
 [01:26:58] David John Oates:  
@@ -898,7 +898,7 @@ Yeah, yeah, handstands.
 [01:27:36] David John Oates:  
 Okay. Well, well, this, well, this one. Now, Richard Hoagland will probably like this one. This is about the. You asked him why. You asked Why has man not stepped onto the moon again?
 
-[01:27:46] NASA guest (recording):  
+[01:27:46] Don Savage (recording):  
 We certainly are very enthusiastic about exploring space and want to get back out there and certainly look forward to getting the international space station up and running and hope that that could lead to exploration of the moon and Mars.
 
 [01:28:04] David John Oates:  
@@ -910,7 +910,7 @@ Say that again.
 [01:28:14] David John Oates:  
 Heard they had this warning. And actually, the heard is not as clear as I thought it was. After warning. Yep. Yeah. After warning. And what warning? Why? They heard this warning. And okay. And here's an amusing one. This is you asked him about the Mir space station, and I was in fits of laughter when I found this one.
 
-[01:28:43] NASA guest (recording):  
+[01:28:43] Don Savage (recording):  
 What I've heard was they did have a couple of situations of, I think a leak in a, coolant system.
 
 [01:28:54] David John Oates:  
@@ -946,7 +946,7 @@ Of course, all right,
 [01:31:24] David John Oates:  
 Okay. So let's move on to Mars, the face on Mars.
 
-[01:31:28] NASA guest (recording):  
+[01:31:28] Don Savage (recording):  
 Well, scientific position, I guess, is that we have a very limited data set. We've got, I think, about nine images from the Viking era, which was the Viking missions were orbiting and also two landers, but two orbiters of Mars.
 
 [01:31:49] David John Oates:  
@@ -970,7 +970,7 @@ All right. Well, please continue. Okay.
 [01:35:52] David John Oates:  
 So now we're moving right along, and they're talking about mapping.
 
-[01:35:57] NASA guest (recording):  
+[01:35:57] Don Savage (recording):  
 Shortly after it when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there. And it's kind of a neat thing.
 
 [01:36:09] David John Oates:  
@@ -1012,7 +1012,7 @@ Oh hell yes, we're involved with Cydonia. My God, that's congruent.
 [01:37:23] David John Oates:  
 Absolutely, they're far more heavily involved. Very modest Cydonia than what they're even telling us. Know, they've. I want to know what the ray gun reversal means. Quite frankly, I want to know why they're involved with Cydonia. I want to know what this next reversal means, which I'm pulling up right now. Are you listening, Richard? Okay, here we go. Talking about the face on Mars.
 
-[01:37:53] NASA guest (recording):  
+[01:37:53] Ray Villard (recording):  
 This feature that looks like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. We're the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:38:09] David John Oates:  
@@ -1060,7 +1060,7 @@ Very clear, vessel. Yes, very clear.
 [01:44:48] David John Oates:  
 And let me just, you know, what so what we've got so far is Mars at this rate. Mars at this ray gun. We're involved with Cydonia. We're riding a shielded vessel, and now to this one. Talking about Mars, the face on Mars, of course. We've got a few more on face on Mars.
 
-[01:45:05] NASA guest (recording):  
+[01:45:05] Don Savage (recording):  
 Well, what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking.
 
 [01:45:19] David John Oates:  
@@ -1102,7 +1102,7 @@ All right.
 [01:47:14] David John Oates:  
 Okay. Well, okay. Now this next one, I'm going to play it. The class decided that I shouldn't play it because I didn't think it was that clear. So they may turn out to be right, but anyway, I'm going to play it anyway.
 
-[01:47:28] NASA guest (recording):  
+[01:47:28] Don Savage (recording):  
 Yeah, that was, I guess, one of the original, I guess, seat-of-the-pants estimates on what possibly caused the formation to look the way it does, and it ended up.
 
 [01:47:42] David John Oates:  
@@ -1114,7 +1114,7 @@ I can hear it, yes.
 [01:48:06] David John Oates:  
 Okay, well, good. I'm glad I played it. So, what does it mean? What? What? What research? What gun? What is safe? This whole thing has just raised so many questions in my mind. There's obviously something going on in Mars far more than we possibly know. And this next reversal is extremely significant. He's and here's the forwards
 
-[01:48:30] NASA guest (recording):  
+[01:48:30] Don Savage (recording):  
 On it, and you don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:48:40] David John Oates:  
@@ -1138,7 +1138,7 @@ They're clearly talking about the ability to cloak. You know I hate to get Star 
 [01:50:03] David John Oates:  
 Oh, that's the first thing that hit me, and that was a very Star Trekky type reversal: shielded vessel, Mars setting, a ray gun, the saving a gun and the one I played earlier fly by the weapon. If you remembered that, I made a particular point of that and said, you know, this is a theme coming up. And the whole theme I'm getting in this Mars reversals is that they suspect there's something down in Mars. I think there was one reversal I can't play; just wasn't clear enough. But the whole hint is that that that there's been either they've been shot at or something's happened and they're going back. I think armed and shielded to have a look and see what's there. And this next reversal is amusing. He's you'll hear him actually stuttering and stammering, trying to explain them facing Mars away.
 
-[01:50:58] NASA guest (recording):  
+[01:50:58] Don Savage (recording):  
 And they on the list of images that they want to get to try to understand the terrain better and how the features may have been geologically formed and affect.
 
 [01:51:14] David John Oates:  
@@ -1150,7 +1150,7 @@ Oh, that's so clear.
 [01:51:31] David John Oates:  
 That's extremely clear. And all these reversals are clear, you know. I was just shocked at the clarity and the consistency of information throughout this whole trend. It's just sort of painting a picture, and this next one's just as scary.
 
-[01:51:47] NASA guest (recording):  
+[01:51:47] Don Savage (recording):  
 So those kinds of things have always been very interesting. The face itself, to the degree that you know people have enhanced the pictures,
 
 [01:51:59] David John Oates:  
@@ -1162,7 +1162,7 @@ Yes, speaks for itself.
 [01:52:09] David John Oates:  
 Yes. Forced to pierce it. Why are they? Why are they going up there again? A shielded vessel, a gun. Are they hiding a fort? Forced to pierce it. You know, there's something going on. There's no doubt in my mind. And after 14 years of working with reverse speech, seeing it validated over and over again, I mean, I just have to believe what I'm doing.
 
-[01:52:30] NASA guest (recording):  
+[01:52:30] Don Savage (recording):  
 I don't think that the scientists that and planetary geologists that I've talked to feel that there's just not enough there to convince them that this is anything but a natural formation.
 
 [01:52:44] David John Oates:  
@@ -1210,7 +1210,7 @@ That's all right. Go right ahead.
 [01:54:28] David John Oates:  
 Okay.
 
-[01:54:28] NASA guest (recording):  
+[01:54:28] Don Savage (recording):  
 They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it.
 
 [01:54:42] David John Oates:  
@@ -1240,7 +1240,7 @@ All right. Where are we going to move on to now? Well, how close are we? Are we?
 [01:57:45] David John Oates:  
 We're almost done on NASA. Let me just. Do we have time for a couple more? Yeah, sure. Yeah, okay. Here, here's a funny one. Well, I'll just skip a couple. There, that's the main one on the face on Mars. You know, there's something there. I'm sure. They know there's something there. They're going back there, armed and shielded, the way I see it. And this one's amusing.
 
-[01:58:09] NASA guest (recording):  
+[01:58:09] Don Savage (recording):  
 Is this a natural change, a climactic change, or is this something that that we're doing to the planet? We just don't know. And it does help to understand how planets change and our two nearest neighbors, Venus and Mars.
 
 [01:58:21] David John Oates:  
@@ -1258,7 +1258,7 @@ All right, we've got time for one more. Okay,
 [01:59:33] David John Oates:  
 They're talking about asteroids in orbit. You know, they're looking for asteroids.
 
-[01:59:38] NASA guest (recording):  
+[01:59:38] Don Savage (recording):  
 Right. What we're doing now is starting on a the right path, which is to catalog and identify all of the Earth-crossing asteroids that that could potentially threaten the Earth. And we think there's probably about 2,000. I believe we have.
 
 [01:59:55] David John Oates:  
