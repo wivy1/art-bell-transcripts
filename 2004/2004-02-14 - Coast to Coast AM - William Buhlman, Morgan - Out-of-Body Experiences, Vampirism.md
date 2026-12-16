@@ -1655,11 +1655,8 @@ Every now and then, and I'm sure this is true of everybody. As you approach slee
 [00:58:03] William Buhlman:  
 Right. You know, no no one knows what sleep is.
 
-[00:58:07] Art Bell:  
-It isn't
-
 [00:58:07] William Buhlman:  
-About it. Science does not know what a dream is, and we really don't know what sleep. What happens when we sleep for a third of our lives? No one really truly knows.
+Think about it. Science does not know what a dream is, and we really don't know what sleep. What happens when we sleep for a third of our lives? No one really truly knows.
 
 [00:58:18] Art Bell:  
 You're right. We don't.
