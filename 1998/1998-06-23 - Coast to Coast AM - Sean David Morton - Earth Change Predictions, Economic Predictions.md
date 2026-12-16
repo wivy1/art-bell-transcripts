@@ -7,8 +7,11 @@
 [00:00:03] Art Bell:  
 First time caller line, you're on the air.
 
+[00:00:05] Art Bell:  
+Hi.
+
 [00:00:05] Caller 1 (Sue):  
-Hi. Hi, Art Bell. Yes. Hi, this is Sue, and I'm going to try to say this right, if for the listeners, I'm calling on 1240 AM news talk WJIM Lansing, Michigan.
+Hi, Art Bell. Yes. Hi, this is Sue, and I'm going to try to say this right, if for the listeners, I'm calling on 1240 AM news talk WJIM Lansing, Michigan.
 
 [00:00:15] Art Bell:  
 That is the exact proper way to do it. Good for you.
@@ -943,10 +946,22 @@ The Tibetans talk a lot about how we're going from a three chakra system, which 
 [01:53:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton.
 
-[01:53:14] Caller 4 (Tim):  
-Hi, hello there. Hello, Art. Yes. My name is Tim. I'm in Columbus, Ohio.
+[01:53:12] Sean David Morton:  
+Hi.
 
-[01:53:18] Art Bell:  
+[01:53:14] Art Bell:  
+Hello there.
+
+[01:53:14] Caller 4 (Tim):  
+Hello, Art.
+
+[01:53:15] Art Bell:  
+Yes.
+
+[01:53:16] Caller 4 (Tim):  
+My name is Tim. I'm in Columbus, Ohio.
+
+[01:53:18] Sean David Morton:  
 Yes, sir.
 
 [01:53:19] Caller 4 (Tim):  
