@@ -681,7 +681,7 @@ Okay, well this this not not that, but this is what I've heard. And as a matter 
 Right.
 
 [01:10:03] Matthew Alper:  
-And his his name is Doctor Sadwin, and he was the chief of neuropsychiatry at a graduate hospital at University Pennsylvania, which is like a top ten school.
+And his his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Graduate Hospital at University of Pennsylvania, which is like a top ten school.
 
 [01:10:12] Art Bell:  
 Sure.
