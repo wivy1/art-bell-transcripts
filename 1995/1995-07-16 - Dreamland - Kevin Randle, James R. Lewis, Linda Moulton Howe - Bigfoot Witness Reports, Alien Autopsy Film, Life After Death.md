@@ -978,10 +978,10 @@ Now, traditionally, two-tiered money systems have been created so that you might
 So here's the deal, simple deal. Two North American Trading will send you a free copy of this bill, no strings attached, because they're smart. They sell gold, see, and you see. And once you've read this bill and you realize what's going on, the move to gold will be natural. But for right now, well, it's on the subject. Find out what's happening from government cover-ups to the nuts and health-conscious folks. No, yes.
 
 [01:12:28] Caller 3:  
-Can you tell me the basis of the movie? I heard it was from a Halloween. A poltergeist
+Can you tell me the basis of the movie? I heard it was from the hospital in St. Louis.
 
 [01:12:36] Art Bell:  
-Or The Exorcist?
+Poltergeist or The Exorcist?
 
 [01:12:39] Caller 3:  
 Yeah, The Exorcist.
