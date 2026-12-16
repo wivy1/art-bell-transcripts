@@ -275,7 +275,10 @@ Well, I don't think that they, I don't think that they're reporting these from t
 Shaving degrees.
 
 [00:20:10] Whitley Strieber:  
-Yeah, so they won't scare people. Well, yesterday, we also have these changes taking place in the ocean. This cold area in the Gulf that has appeared that is virtually, I am told, devoid of life.
+Yeah, so they won't scare people. Well, yesterday, we also have these changes taking place in the ocean. This cold area in the Gulf that has appeared.
+
+[00:20:23] Art Bell:  
+That is virtually, I am told, devoid of life.
 
 [00:20:28] Art Bell:  
 Can you imagine that? An area of the ocean completely devoid of life.
