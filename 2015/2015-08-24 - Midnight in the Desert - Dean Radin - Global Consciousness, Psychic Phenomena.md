@@ -927,7 +927,7 @@ Okay.
 And it's led to all of these wonderful books that are out there now about changing, change your mind, change your brain, books like that. It's all about brain stuff. But the Dalai Lama is somewhat frustrated in all this because he wants the scientists to start talking about the rest of what his beliefs are of Tibetan Buddhism, which involve all of the psychic and mystical experiences. The scientists who are generally invited to those meetings don't know anything about this area, and so they usually just dismiss it, or they say, "Well, we don't know anything about it."
 
 [01:16:41] Art Bell:  
-Uh huh. Some scientists have even had supernormal experiences. There is your book title: "Supernormal Experiences During Meetings." Meetings with the Dalai Lama, and I think you know of something specific that happened to psychologist Paul Ekman. Is it?
+Uh huh. Some scientists have even had supernormal experiences. There is your book title: "Supernormal." Experiences during meetings, meetings with the Dalai Lama, and I think you know of something specific that happened to psychologist Paul Ekman. Is it?
 
 [01:17:01] Dean Radin:  
 Yeah, Paul Ekman. So Paul Ekman is a famous American psychologist who came up with the idea of analysis of micro movements in the face.
