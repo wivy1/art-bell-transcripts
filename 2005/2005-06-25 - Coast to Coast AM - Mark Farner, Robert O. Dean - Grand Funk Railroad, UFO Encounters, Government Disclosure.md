@@ -380,7 +380,7 @@ Well, it caused a lot of questions.
 Like that.
 
 [00:27:33] Mark Farner:  
-Like, where the hell did that come from? And who was in it? You know. Yeah, and I don't think it has any, you know, varying effect on what I believe as far as the unconditional love of God. I just because that's my creator, and my mother's side. I'm Cherokee Indian, and in fact, I was given the Cherokee Medal of Honor last year. And it's the creator, and we refer to him within the Cherokee, you know, the Cherokee Nation, and the creator created that. I don't know what for.
+Like, where the hell did that come from? And who was in it? You know. Yeah, and I don't think it has any, you know, varying effect on what I believe as far as the unconditional love of God. I just because that's my creator, and my mother's side. I'm Cherokee Indian, and in fact, I was given the Cherokee Medal of Honor last year. And it's the creator, and we refer to him within the Cherokee, you know, the Cherokee Nation, and the creator created that. I don't know what for. I don't have any answers.
 
 [00:28:15] Art Bell:  
 Mark, do you think that what you saw was not of this earth? I'm sure that you've turned that over in your mind enough times.
