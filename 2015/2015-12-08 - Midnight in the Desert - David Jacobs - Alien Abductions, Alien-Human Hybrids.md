@@ -780,7 +780,7 @@ It is a global phenomenon, and we only talk about it in America because we know 
 Telepathy.
 
 [01:40:24] David Jacobs:  
-Telepathically, right? So the question then is: Is there an alien language at all? I mean, how do we get to that? Because we never hear grunts and squeaks, you'd think that if they're talking among themselves, that they wouldn't be speaking so that the person could understand English and tap into them.
+Telepathically, right? So the question then is: Is there an alien language at all? I mean, how do we get to that? Because whenever you hear grunts and squeaks, you'd think that if they're talking among themselves, that they wouldn't be speaking so that the person could understand English and tap into them.
 
 [01:40:45] Art Bell:  
 All right.
