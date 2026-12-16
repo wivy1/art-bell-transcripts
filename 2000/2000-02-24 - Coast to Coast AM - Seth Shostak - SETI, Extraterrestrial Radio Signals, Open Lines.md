@@ -1112,10 +1112,10 @@ Well, then in 1980, I think it was either 80 or 81. This this woman who was sitt
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
 
 [01:24:00] Seth Shostak:  
-Well, no, it wasn't quite that low on the on
+Well, no, it wasn't quite that low on the, on the food chain.
 
 [01:24:03] Art Bell:  
-The food chain. True. Your educational background is roughly what? What did you graduate from?
+True. Your educational background is roughly what? What did you graduate from?
 
 [01:24:11] Seth Shostak:  
 Well, I have a I have a I have a physics degree, an undergraduate physics degree from Princeton, and a Ph.D. in astronomy from Caltech. Okay,
