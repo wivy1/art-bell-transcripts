@@ -1202,7 +1202,13 @@ Forty? You were born in '47?
 Yes.
 
 [01:56:20] Art Bell:  
-Okay. Well, I was born in '45. Now, the news conference I'm referring to only took place a few years ago. That was the one where they held up the dummies. Oh, you didn't catch that one? Oh, yes. I mean that was high camp humor. As far as I'm concerned, it was so awful.
+Okay. Well, I was born in '45. Now, the news conference I'm referring to only took place a few years ago. That was the one where they held up the dummies. Oh, you didn't catch that one?
+
+[01:56:31] George Zeiler:  
+Oh, yes.
+
+[01:56:33] Art Bell:  
+I mean that was high camp humor. As far as I'm concerned, it was so awful.
 
 [01:56:38] George Zeiler:  
 Well, you know, I'll relate another one to you that just happened recently here in our own city that I live in. Yes. Again, Buckley called the police department because they had a radar sighting of something hovering over the southwest end of their installation, and they requested the police department to go out and see if they could see it, which they couldn't because of the light clutter. But on the instructions that they gave to the police department, they indicated that if anybody calls from the media or from civilians wondering what that is, just tell them that it's a supernova.
