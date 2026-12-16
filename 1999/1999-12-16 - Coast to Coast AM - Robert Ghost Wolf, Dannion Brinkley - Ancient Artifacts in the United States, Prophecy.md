@@ -1106,7 +1106,13 @@ Highly probable.
 I'll say that now.
 
 [01:33:05] Caller 3:  
-Terrific. That's that would be an excellent point. And here, I'm in the Clemente area of Albuquerque, New Mexico. Listening to you on 770 KOB. Yes, sir. And very spiritual area out here. And it seems like that in every portion of like a religion or some kind of sect, or you know, there's always a missing link that you know fails to tie everything together really tight. And it seems like this might actually be something that could tie almost all of those things together in a way of all different parts of religions and you know from every part of the country here on our earth. And what do you think about that? Do you think this could actually tie many things, like you know Catholicism, to you know Muslims and stuff like that? Do you think it has that kind of an impact?
+Terrific. That's that would be an excellent point. And here, I'm in the Clemente area of Albuquerque, New Mexico. Listening to you on 770 KOB. Yes, sir. And very spiritual area out here. And it seems like that in every portion of like a religion or some kind of sect, or you know, there's always a missing link that you know fails to tie everything together really tight. And it seems like this might actually be something that could tie almost all of those things together in a way of all different parts of religions and you know from every part of the country here on our earth.
+
+[01:33:42] Art Bell:  
+And what do you think about that?
+
+[01:33:44] Caller 3:  
+Do you think this could actually tie many things, like you know Catholicism, to you know Muslims and stuff like that? Do you think it has that kind of an impact?
 
 [01:33:52] Robert Ghost Wolf:  
 Dannion and I talked extensively about that. Again, we're only looking at a you know teaspoon of what we are looking at in the whole with what we found, and we haven't even gone into the major excavation yet. But yes, it does do that, and I think that that ramification of that would have to do that. We're all going to have to do some mind changing here. We're going to have to look at things through another eye, and maybe that's you know like Art said, that's going to get a lot of people upset. Yeah, the truth doesn't always come sugar coated, and when what we're looking at right here is a global representation of different cultures. I mean, we've got African figures, we've got Sumerian figures, we've got ancient Hebrew, we've got Egyptian, we've got Roman, we've got Mayan, we've got Native American, and they're all tied together in this time capsule is a good word, and that's what these twelve sacred sites were, and they're not unknown. As a matter of fact, there's been a lot that's gone on with people trying to bring that information out. As I said in the beginning of the show, I've done a lot of work with speaking wind on this. All the sites are there. The time capsules? Is a good word for it. They're there, so we would have the records.
