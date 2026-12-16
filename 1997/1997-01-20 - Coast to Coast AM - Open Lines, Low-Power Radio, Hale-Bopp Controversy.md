@@ -2681,7 +2681,7 @@ Yeah, but like I know.
 I mean, I'll have him on again, but you know, let's let a little time pass.
 
 [02:16:57] Caller 38:  
-Oh, yeah. I just, I, I have a. Well, I'm wondering if it's hard to come out and and check out a house.
+Oh, yeah. I just, I, I have a. Well, I'm wondering, do they charge to come out and and check out a house?
 
 [02:17:07] Art Bell:  
 I guess you would have to ask. That's one question we did not ask.
@@ -2693,7 +2693,7 @@ Because I, I just, I used to live in this house, and and I'm still living in the
 Is it haunted?
 
 [02:17:27] Caller 38:  
-Well, I I think so. It's hard to tell people that because they think they're crazy, unless they've seen it and but there's still all the things that happened there had witnesses and different witnesses.
+Well, I I think so. It's hard to tell people that because they think you're crazy, unless they've seen it and but there's still all the things that happened there had witnesses and different witnesses.
 
 [02:17:39] Art Bell:  
 Is it going on now?
