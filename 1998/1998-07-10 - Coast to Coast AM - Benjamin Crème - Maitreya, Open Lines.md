@@ -1669,11 +1669,8 @@ Let's come up with the figures. Come up with the figures. All right, I have quot
 [01:54:19] Art Bell:  
 All right, look. Let me tell you. So hold it now, now, now. Pause now. Let me say something. All right, I'll let you traddle on there. Look, cocaine is a drug that, in order to, unlike marijuana, in order to achieve the same level of high, requires increased dosage. There's no question about that.
 
-[01:54:39] Caller 18 (Eric):  
-No, there's no
-
 [01:54:42] Art Bell:  
-Question about it.
+No, there's no question about it.
 
 [01:54:43] Caller 18 (Eric):  
 There is a question about
