@@ -1367,10 +1367,10 @@ Albert Einstein proposed that time and space are closely related, and as we hurt
 Indeed, so
 
 [01:34:53] Caller 17 (Ed):  
-The Earth is moving within our galaxy. It's
+The Earth is moving within our galaxy. 
 
 [01:34:58] Art Bell:  
-Moving right along, sir. Yes.
+It's moving right along, sir. Yes.
 
 [01:35:00] Caller 17 (Ed):  
 And I think I would propose that we're all time travelers as we move along on the Earth.
