@@ -1371,8 +1371,11 @@ All right. Now we're actually somewhere else for the rest of these recordings. T
 [01:23:51] Art Bell:  
 You call it the exchange building. What is that?
 
-[01:23:54] Brendan Cook:  
-It was a stock exchange building. Originally, yeah, in the 19 I believe 20s, it was a stock exchange building, and then
+[01:23:54] Barbara McBeath:  
+It was a stock exchange building.
+
+[01:23:56] Brendan Cook:  
+Originally, yeah, in the 19 I believe 20s, it was a stock exchange building, and then
 
 [01:24:01] Barbara McBeath:  
 Cattle and sheep, and
@@ -1990,7 +1993,7 @@ You're going to hear Brendan say, " I wonder if there is a plug in here."
 Right.
 
 [01:55:49] Barbara McBeath:  
-And a voice comes in and it says, " My name's Ashton or Ashton."
+And a voice comes in and it says, " My name's Afton or Ashton."
 
 [01:55:57] Art Bell:  
 Ah, here we go.
