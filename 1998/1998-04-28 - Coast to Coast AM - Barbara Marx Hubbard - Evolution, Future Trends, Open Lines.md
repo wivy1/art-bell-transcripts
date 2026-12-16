@@ -641,7 +641,7 @@ And he finishes. Then let's see if she's still Miss Sunshine. Oh. But then here 
 Louis Marx.
 
 [01:01:52] Art Bell:  
-Louis Marx. I'm sorry. You and I played with his creations. Remember Marx toys? Barbara, can you tell a fascinating story about your father and Dwight Eisenhower? Something that occurred around the time of World War One. It involves a toy train and what Gimbels could not do, but Marx did. What's he talking about?
+Louis Marx. I'm sorry. You and I played with his creations. Remember Marx toys? "Barbara, can you tell a fascinating story about your father and Dwight Eisenhower? Something that occurred around the time of World War One. It involves a toy train and what Gimbels could not do, but Marx did?" What's he talking about?
 
 [01:02:12] Barbara Marx Hubbard:  
 Oh my goodness. Well, it wasn't World War One. I'm not that old, but my father was a toy maker, and one of his friends was Bernard Gimbel of the Gimbel stores.
