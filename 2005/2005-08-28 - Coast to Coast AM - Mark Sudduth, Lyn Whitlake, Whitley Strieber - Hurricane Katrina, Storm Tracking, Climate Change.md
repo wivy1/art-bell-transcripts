@@ -128,7 +128,7 @@ Amen.
 All right, thank you very, sir. Thank you very much for the call and take care. Godspeed, you're going to need it. I can't imagine why anybody would stay there. Can you? I don't know if you've seen any of the graphics that they've been popping up for us to see about New Orleans, but the way New Orleans is built, it is a bowl. You know that's potentially under the worst case scenario going to fill up. The pumps are not going to be able to handle it. New Orleans is going to be river twenty or thirty feet of water. How does anybody make the decision to stay under those circumstances? Even pets. I mean, that's almost. But then, how does anybody leave one of their animals? Now, I'm a strange person about animals. Maybe not so strange. Maybe there are many others like me. But to me, they are my children. To my wife, they are our children. We really, really care about them, and I don't think. I don't think I could walk away, knowing there is almost a sure chance that my pet is going to die, is going to drown. I just, I don't think I could do that. Let me try. Our guest right now. I understand his phone may be clear. We'll see if he's there. This is Talk Radio on the Run. Something we do a lot around here. So let's see what we get. Let's give it a try. And here we go. Maybe, Mark. The ring is good. It was busy. Rings are good.
 
 [00:15:17] Mark Sudduth:  
-Hello, Mister Mark.
+Hello, this is Mark.
 
 [00:15:18] Art Bell:  
 Mark, hi. This is Art Bell.
@@ -140,10 +140,10 @@ Hey, Art.
 And your phone was busy.
 
 [00:15:25] Mark Sudduth:  
-Busy. Oh, that's not good. Nobody was on the phone with me there. That's weird.
+Busy. Oh, that's not good. Nobody was on the phone with me there.
 
 [00:15:29] Art Bell:  
-Yeah, that is strange. Well, that's the hurricane. We'll blame it on that. And it's going to be blamed for lots of things, I guess. All right, first of all, Mark, I read something about you. I let you know, read a little bio, but I want to understand exactly why you're down there. Well, first of all, you're where? You're in Gulfport.
+That's weird. Yeah, that is strange. Well, that's the hurricane. We'll blame it on that. And it's going to be blamed for lots of things, I guess. All right, first of all, Mark, I read something about you. I let you know, read a little bio, but I want to understand exactly why you're down there. Well, first of all, you're where? You're in Gulfport.
 
 [00:15:51] Mark Sudduth:  
 Yes, I'm in Gulfport, Mississippi, where things are going downhill quickly.
