@@ -679,14 +679,11 @@ That's true, and that that is not consistent with most of what modern physics sa
 [01:50:56] Art Bell:  
 Is that what our problem? Is that our problem, Bob? That that what we call the laws of physics are simply not being looked beyond by the physicists that we have out there right now?
 
-[01:51:09] Robert Koontz:  
-That's-
-
 [01:51:09] Art Bell:  
 The real hardware guys I'm talking about.
 
 [01:51:13] Robert Koontz:  
-Essentially correct. We use electrodynamics without gauge transformations, but you need if you want to have free energy or if you want to have electrogravitic effects, these exotic phenomena, you must include gauge transformations. This goes back to Maxwell's equations. They were apparently mistranslated early on. It gets complex, but basically, if you don't have gauge trans, if you don't include scalar waves, which I also call gauge If you don't include gauge transformations, then your electrodynamics is incomplete. You cannot describe what happens to two canceling photons. Two simple, Art. Two canceling photons. What happens to the energy? So anyhow, okay. Now your antenna voltage.
+That's essentially correct. We use electrodynamics without gauge transformations, but you need if you want to have free energy or if you want to have electrogravitic effects, these exotic phenomena, you must include gauge transformations. This goes back to Maxwell's equations. They were apparently mistranslated early on. It gets complex, but basically, if you don't have gauge trans, if you don't include scalar waves, which I also call gauge If you don't include gauge transformations, then your electrodynamics is incomplete. You cannot describe what happens to two canceling photons. Two simple, Art. Two canceling photons. What happens to the energy? So anyhow, okay. Now your antenna voltage.
 
 [01:52:05] Art Bell:  
 All right. So we'll get back to that in just one second. So if you're talking to another physicist, one locked currently within the laws of so-called laws of physics, you would tell him to look at what specifically to do. What specifically?
