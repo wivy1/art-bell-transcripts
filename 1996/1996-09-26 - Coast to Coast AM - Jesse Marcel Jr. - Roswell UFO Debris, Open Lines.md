@@ -2831,16 +2831,22 @@ Just not really quick to believe, like you know, all this sort of.
 Well, I don't
 
 [02:26:25] Caller 28:  
-Know. I'm not. I don't listen to the. Do you
+Know. I'm not. I don't listen to the.
 
 [02:26:27] Art Bell:  
-Believe? Do you believe that animals become as species become extinct?
+Do you believe? Do you believe that animals become as species become extinct?
 
 [02:26:34] Caller 28:  
 Yeah.
 
 [02:26:34] Art Bell:  
-You do. You do believe that? Yeah. Is it unreasonable to believe that new species appear?
+You do. You do believe that?
+
+[02:26:36] Caller 28:  
+Yeah.
+
+[02:26:37] Art Bell:  
+Is it unreasonable to believe that new species appear?
 
 [02:26:44] Caller 28:  
 No, I mean I think yeah that happens for sure, but not not not by such a big leap as you know something that sucks blood. You know, feeds in a completely different manner than.
