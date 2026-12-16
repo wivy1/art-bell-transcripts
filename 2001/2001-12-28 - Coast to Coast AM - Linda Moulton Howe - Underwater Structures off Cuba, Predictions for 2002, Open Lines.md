@@ -226,97 +226,97 @@ Thanks, Art. Well, that December 15th article you were referencing in the Lancet
 [00:25:36] Art Bell:  
 Fell over on the street.
 
-[00:25:41] Pim van Lommel:  
+[00:25:41] Pim van Lommel (recording):  
 When he was admitted in the hospital, they had been doing CPR for more than half an hour. He was deeply unconscious and cyanotic when he was admitted in the hospital, and he was very bad shape. He had no blood pressure, no heartbeat, and so they were performing CPR. And after one and a half hour in the hospital, at last they had blood pressure and heartbeat. Yes. There was brain damage, so there was no spontaneous respiration, so they had to intubate him. And when the nurse tried to intubate him, he had to remove the dental prosthesis and put it on the crash car. And the patient had to be on artificial respiration for more than one week in the ICU. And then he came back to the cardiac ward. And the first time that the nurse entered his room for giving medication, the patient recognized the nurse and said, "Oh, you was the one who was there when I was admitted in the hospital, and you took out my denture, the dental prosthesis, to intubate me." And he could describe exactly what doctors were there? How they looked like? What the room was looked like? And the nurse was so upset because he'd never heard of an NDE before, so he rang us and we explained him, and then we asked him to write down everything what had happened.
 
-[00:27:17] Linda Moulton Howe:  
+[00:27:17] Linda Moulton Howe (recording):  
 And what is doing the perceiving since it's not an active brain, eye, ear system?
 
-[00:27:24] Pim van Lommel:  
+[00:27:24] Pim van Lommel (recording):  
 Exactly, exactly. That means that when there is no activity in the brain, let's say flat EEG, and people can still have a full consciousness with cognition, with emotion, with memories from their youth, or for the possibility of perceiving that it means that it must be something that can be received by your brain. So there is something out of your body, but you can receive in your body by your brain.
 
-[00:28:01] Linda Moulton Howe:  
+[00:28:01] Linda Moulton Howe (recording):  
 Do you think that that is indirect proof of a soul, spirit?
 
-[00:28:07] Pim van Lommel:  
+[00:28:07] Pim van Lommel (recording):  
 No, I never used the word because everybody has his own ideas about it. So I never use the word mind or spirit or soul because I think it's very hard to know what somebody else means. So I was talking about consciousness and memories or self-identity.
 
-[00:28:26] Linda Moulton Howe:  
+[00:28:26] Linda Moulton Howe (recording):  
 What you're saying is that the concept of soul and spirit almost becomes political because of different religious interpretations.
 
-[00:28:33] Pim van Lommel:  
+[00:28:33] Pim van Lommel (recording):  
 Exactly, exactly, exactly. Nobody, everybody has his own idea about it, and nobody knows what somebody else thinks about it.
 
-[00:28:40] Linda Moulton Howe:  
+[00:28:40] Linda Moulton Howe (recording):  
 And yet, and yet, something is perceiving the details of a room, people, and those false teeth. What is doing the perceiving?
 
-[00:28:52] Pim van Lommel:  
+[00:28:52] Pim van Lommel (recording):  
 So that is your consciousness, with your identity and with your memories, and you can give it a name, but I won't. You can call it mind or so, but I won't, because somebody else thinks perhaps something different about it.
 
-[00:29:06] Linda Moulton Howe:  
+[00:29:06] Linda Moulton Howe (recording):  
 Your bottom line from doing this research is that you have at least in 18% of the cases of the more than 300 cardiac patients that you studied, 18% have some kind of recollection of something happening during a period of time in which they were clinically dead or a period.
 
-[00:29:31] Pim van Lommel:  
+[00:29:31] Pim van Lommel (recording):  
 What we didn't know, but there always has been theories about it, that it just is a physiological reaction of anoxia of the brain, so a lack of oxygen, or that is some chemical reaction of endorphins, or it is a psychological reaction to death, or it is medication, and that's what we did in this first prospective study to look if there could be any explanation of having an NDE, and when you look at the two groups of patients-the 18% who did report some form of memory, and the 82% who didn't-there is no difference in medical, psychological, physiological, or pharmacological things. It's all the same.
 
-[00:30:21] Linda Moulton Howe:  
+[00:30:21] Linda Moulton Howe (recording):  
 So, in a way, you were trying to control for the very arguments that have been made in the past that it was a chemical or some other kind of explanation. But then, it seems that we are left with an even greater question: Why is it that of these 300 some patients, that only 18% had a near-death experience?
 
-[00:30:44] Pim van Lommel:  
+[00:30:44] Pim van Lommel (recording):  
 Exactly. I don't know, but the only thing we can know is that when it should be a physiological reaction, so due to a lack of oxygen to the brain, then when you have a cardiac arrest, you have no blood pressure, there's no oxygen going to the brain, you lose your consciousness, and your breathing stops, and your reflexes stops, and everything stops, and then you have an eighty percent of people in such situation who have full consciousness, so that's a mystery.
 
-[00:31:17] Linda Moulton Howe:  
+[00:31:17] Linda Moulton Howe (recording):  
 Another interesting part of your study was the finding that after two years, there seemed to be a transformation in these the 18% who had the NDE memories. There was a transformation in their relationship to their life and other people and the world around them. And that, by eight years, if I read your data correctly, the NDE actually had an even more increased impact of change, transformation of thought on people after eight years.
 
-[00:31:55] Pim van Lommel:  
+[00:31:55] Pim van Lommel (recording):  
 And the main thing is that the life insight changes and their fear of death disappears.
 
-[00:32:02] Linda Moulton Howe:  
+[00:32:02] Linda Moulton Howe (recording):  
 When you talk with that group, do you get any insights from them about why they themselves feel that some sort of philosophical, spiritual transformation continues to increase eight years after an NDE.
 
-[00:32:17] Pim van Lommel:  
+[00:32:17] Pim van Lommel (recording):  
 Well, it's the process of that. They first of all they cannot talk about it. They are neglected or laughed at by doctors and nurses and family. And what I write is that individuals there is a society negative response to NDE, which leads individuals to deny, suppress their experience for fear of rejection or ridicule. And so they cannot talk about it. At last, when they trust somebody or find somebody who is open, then they can talk about it. And then the integration starts of the changed insight of losing the fear of death and what is important in life, those people at a panoramic life review.
 
-[00:33:05] Linda Moulton Howe:  
+[00:33:05] Linda Moulton Howe (recording):  
 And in those panoramic life reviews, what has impressed you about them?
 
-[00:33:11] Pim van Lommel:  
+[00:33:11] Pim van Lommel (recording):  
 Well, that is that all thoughts and words and deeds have been kept somewhere, and that you again feel what happened when you did something or thought something, and that you feel the emotions of the other person who was involved. So you feel the emotion of emotions of somebody else, or when you gave love or just neglected them as well, and you feel that, and that it gives you insight in what you did. What was the emotional effect on somebody else?
 
-[00:33:49] Linda Moulton Howe:  
+[00:33:49] Linda Moulton Howe (recording):  
 Now it is, I would think, in a civilization in which there have been many religions who have evolved over the last several thousand years about the moment of death and a transition of consciousness to God and heaven or Allah and heaven or whatever the word. Now that is the religious context for most of the people on the planet. Why would anyone then describing a near-death experience ever be treated with ridicule or disbelief?
 
-[00:34:32] Pim van Lommel:  
+[00:34:32] Pim van Lommel (recording):  
 Because they try to explain for something that they experience. There are no words for, and they are talking about meeting deceased relatives. They're talking about celestial landscape. They're talking about being of light, and a lot of people don't want to hear it.
 
-[00:34:53] Linda Moulton Howe:  
+[00:34:53] Linda Moulton Howe (recording):  
 They don't want to hear it
 
-[00:34:54] Pim van Lommel:  
+[00:34:54] Pim van Lommel (recording):  
 Because they say it's impossible. You have been have had some hallucination, or it was the effect of medication, or calm down, etc. So they cannot express what they want about their experience because they cannot talk about it. Also, in Holland, our churches are very conservative, and the people who ever dared to talk about it, let's say, were not welcome anymore in the church.
 
-[00:35:21] Linda Moulton Howe:  
+[00:35:21] Linda Moulton Howe (recording):  
 But you can see why this is not only ironic but contradictory. If the church talks about praying and going to heaven upon death, why would there be any ridicule of people who described exactly such a process?
 
-[00:35:40] Pim van Lommel:  
+[00:35:40] Pim van Lommel (recording):  
 Because for them, it's not a matter of belief, but a matter of knowing.
 
-[00:35:47] Linda Moulton Howe:  
+[00:35:47] Linda Moulton Howe (recording):  
 The NDE experiencer.
 
-[00:35:49] Pim van Lommel:  
+[00:35:49] Pim van Lommel (recording):  
 Yes, they say dead is. To our surprise, dead was not dead. I was there still. So, and that's a lot of- People going to church said that you cannot say that. But in the Bible, something different.
 
-[00:36:07] Linda Moulton Howe:  
+[00:36:07] Linda Moulton Howe (recording):  
 But isn't that why people are in church to survive death and go to heaven?
 
-[00:36:14] Pim van Lommel:  
+[00:36:14] Pim van Lommel (recording):  
 I think perhaps to believe but not to know. But I know. But you know, if you ever talk to people with an NDE, and you always, wherever you talk to them, also I know Ken Ring as well, and then he talked to people, and we have it here. I talked to hundreds of Indians. You always have the same problem that the people know by size it is not proof that it's something possible else or beyond the body. So they neglect it, ignore it. I say it's not proven, but it is not what you can prove as a medical doctor. I don't know, but what they say, exactly what you say. That's what they know. They always say, "I don't believe in, let's say, life after death." But I know there is some continuity of me, which survives my body.
 
-[00:37:16] Linda Moulton Howe:  
+[00:37:16] Linda Moulton Howe (recording):  
 And why is that memory only in 18% of the patients that you studied?
 
-[00:37:21] Pim van Lommel:  
+[00:37:21] Pim van Lommel (recording):  
 I don't know. I don't know. I can always say why is that? There are still a lot of people who don't have an experience, but it is for me. It's even a wonder that it happens, and I cannot explain it. It's a miracle. I mean, it's a miracle that it happens because I cannot explain it.
 
 [00:37:43] Linda Moulton Howe:  
