@@ -2683,10 +2683,10 @@ Yeah, that
 Is great. And something else I want to mention, I too am a fellow ham, also here.
 
 [02:48:47] Art Bell:  
-Oh, you
+Oh, you are?
 
 [02:48:47] Caller 13:  
-Are. Yes, I am.
+Yes, I am.
 
 [02:48:48] Art Bell:  
 Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on on FM on ten meters.
