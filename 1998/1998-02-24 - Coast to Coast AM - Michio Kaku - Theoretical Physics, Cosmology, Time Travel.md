@@ -503,7 +503,7 @@ That there are more big bangs.
 That's right, and they exist in a sea of nothing. And we have, like boiling water, an infinite number of bubbles that are constantly forming in the ocean of nothing.
 
 [00:39:22] Art Bell:  
-Bubbles.
+Bubbles, aren't we?
 
 [00:39:23] Michio Kaku:  
 Our universe is nothing but one bubble.
