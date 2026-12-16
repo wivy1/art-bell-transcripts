@@ -238,7 +238,7 @@ You got my attention. Where do I see it? Well,
 I was going to say that if you have, if you're going to have Roger Leir as a guest in the future, he has the images and he has the videos, and also if if you search it down, if if anybody searches down for Turkey UFO on on the internet, there's there's a link to this analysis that this expert did in Chile, and and I just wanted to point out to the audience that we've been looking for these kind of images for a long time.
 
 [00:24:11] Art Bell:  
-All right, I have an idea. I have an idea. Why don't you do this for me? Go find the link you were just talking about, and send it over to webmaster at `artbell.com`. Now, if you do that, Keith will look for the of the link and put it up on the website. How would that be?
+All right, I have an idea. I have an idea. Why don't you do this for me? Go find the link you were just talking about, and send it over to webmaster at `artbell.com`. Now, if you do that, Keith will look for the link and put it up on the website. How would that be?
 
 [00:24:32] Caller 5 (Ryan):  
 Sounds good.
