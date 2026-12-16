@@ -1191,7 +1191,7 @@ Yeah, welcome back on the air. Glad to hear you.
 Thank you.
 
 [02:27:03] Caller 10:  
-A long time. Okay, in regards to BPL, most of the systems that are in use are carried on the high voltage line distribution lines, and that's what radiates. And there's a very definite problem with that. Heck, it could even not only interfere with emergency communications on high frequencies, as used by the government Military Affiliate Radio System, of which I'm a member, hams, and so on, could even cause plane crashes by interfering with air communications. There is a low voltage system which just goes on the power line into the house, but does not get on the high voltage lines, which is clean, as proven by the American Radio Relay League. So, hopefully, that will be the system which eventually prevails. You know, let the market decide. I am, I'm ham like yourself.
+It's been a long time. Okay, in regards to BPL, most of the systems that are in use are carried on the high voltage line distribution lines, and that's what radiates. And there's a very definite problem with that. Heck, it could even not only interfere with emergency communications on high frequencies, as used by the government Military Affiliate Radio System, of which I'm a member, hams, and so on, could even cause plane crashes by interfering with air communications. There is a low voltage system which just goes on the power line into the house, but does not get on the high voltage lines, which is clean, as proven by the American Radio Relay League. So, hopefully, that will be the system which eventually prevails. You know, let the market decide. I am, I'm ham like yourself.
 
 [02:28:06] Lauren Weinstein:  
 I think one of the problems is that if you're only going to use the low voltage system, you have to have a way to get the data to those transmission points to people's drops essentially, and that means building another network, which is a much more expensive proposition than just dumping the data onto the high voltage lines, which is much more economical, but then introduces all of these additional interference problems.
@@ -1320,7 +1320,7 @@ That leads off to all kinds of different things. It leads off to the Privacy For
 That's V-O-R-T-E-X dot com, right?
 
 [02:38:54] Lauren Weinstein:  
-That's
+That's right.
 
 [02:38:54] Art Bell:  
 Also you have another one. That's P-F-I-R dot org,
