@@ -1076,7 +1076,7 @@ Through the isthmus of Panama,
 Okay,
 
 [01:52:46] Caller 8:  
-Or anywhere in that region where it would be effective. And we would only enrich those people, which would only decrease their population growth. But we'd enrich people in our own continents that need an economic base where they're at. And it's a type of thing where you could put tracers on that water and see if it was effective in suppressing
+Or anywhere in that region where it would be effective. And we would not only enrich those people, which would only decrease their population growth. But we'd enrich people in our own continents that need an economic base where they're at. And it's a type of thing where you could put tracers on that water and see if it was effective in suppressing
 
 [01:53:06] Caller 8:  
 The specific change.
