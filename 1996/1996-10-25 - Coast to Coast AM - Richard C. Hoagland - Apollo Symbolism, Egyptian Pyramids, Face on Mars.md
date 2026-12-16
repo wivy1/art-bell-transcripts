@@ -401,7 +401,13 @@ So you're not claiming to have found Mariner Nine data.
 No, we have not found Mariner Nine Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner Nine was in ' 71 and Viking was in ' 76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner Nine data.
 
 [00:32:51] Art Bell:  
-Do we know that Mariner Nine overflew the area? Yes, yes we do. We do.
+Do we know that Mariner Nine overflew the area?
+
+[00:32:55] Richard C. Hoagland:  
+Yes, yes we do.
+
+[00:32:55] Art Bell:  
+We do.
 
 [00:32:56] Richard C. Hoagland:  
 Mariner Nine overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerids and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Marin or not.
