@@ -335,19 +335,7 @@ Gentlemen, indicating it's miles and miles and miles beyond you to the north.
 Richard and Doctor, hold on. We've got a break here. We're at the top of the hour, so we'll pick it up at that point when we come back. We will also talk about what can and cannot be said by those people who went to the moon. We'll get into that topic. Very interesting. Upcoming. Richard C. Hoagland, Doctor Mitchell, back in a few. These two gentlemen and gentlemen, it's all yours once again.
 
 [00:37:37] Edgar Mitchell:  
-I just that might I say to our listeners that dedication. Could you keep it short? Some of the people, folks have been writing
-
-[00:37:47] Art Bell:  
-In
-
-[00:37:47] Edgar Mitchell:  
-With rather
-
-[00:37:48] Art Bell:  
-Lengthy ones, and I can't
-
-[00:37:49] Edgar Mitchell:  
-Quite handle that.
+I just that might I say to our listeners that dedication. Could you keep it short? Some of the people, folks have been writing in with rather lengthy ones, and I can't quite handle that.
 
 [00:37:49] Art Bell:  
 All right, so a line or two at the most.
