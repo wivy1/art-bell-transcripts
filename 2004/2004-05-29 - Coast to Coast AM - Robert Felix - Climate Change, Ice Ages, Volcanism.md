@@ -362,7 +362,7 @@ I'm nowhere near the radio.
 Okay, good.
 
 [00:40:57] Caller 7 (Robert):  
-Is Robert calling from El Paso?
+This is Robert calling from El Paso.
 
 [00:40:59] Art Bell:  
 Okay, Robert.
