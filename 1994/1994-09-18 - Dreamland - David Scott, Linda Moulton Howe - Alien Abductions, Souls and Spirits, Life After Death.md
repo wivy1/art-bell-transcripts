@@ -1534,7 +1534,7 @@ I'm Art Bell. Stay right where you are.
 Radio Network.
 
 [01:53:39] Art Bell:  
-It is. I'm Art Bell, and this is Dreamland, and I'm about to read a fax in a moment. I can do that because I have a fax machine. That follows, right? Number is 1-800-522-8 [unclear: dozen], which follows up on something I said earlier, David.
+It is. I'm Art Bell, and this is Dreamland, and I'm about to read a fax in a moment. I can do that because I have a fax machine. That follows, right? Number is 1-800-522-8863, which follows up on something I said earlier, David.
 
 “Art, I'll be trying to get through on the wildcard line, but in the event I can't, I'd like to give you some specifics on the experiment you alluded to with regard to weight loss at the time of death. Although I remain pragmatic and skeptical on the subject, I continue to keep an open mind for my own insight. It is interesting that you referenced unexplained weight loss, as I'm quite familiar with the specifics of this alleged phenomenon. The experiment reportedly was conducted at Massachusetts General Hospital sometime in the '30s or '40s. I'm unable to recall exactly. Nevertheless, the procedure was reported, I believe, in a book called The Third Eye.
 
