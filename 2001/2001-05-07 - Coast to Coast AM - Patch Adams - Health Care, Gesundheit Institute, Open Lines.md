@@ -914,7 +914,7 @@ I made millions of mistakes as a doctor. Was never sued.
 Never sued.
 
 [01:11:06] Patch Adams:  
-And the thing is, practically no one has sent us donations. I would wager that 95 of the people that know and love me haven't. That outside of some extras and Mike Farrell and Marv Minoff, who were friends before they were producers, no one connected to the movie gave me a donation. All the people at the world premiere, all those furs, they all, I, they said, "Oh, I love the movie." I handed my card and said, "Do you love it enough to support it?" Not one sent a donation.
+And the thing is, practically no one has sent us donations. I would wager that 95% of the people that know and love me haven't. That outside of some extras and Mike Farrell and Marv Minoff, who were friends before they were producers, no one connected to the movie gave me a donation. All the people at the world premiere, all those furs, they all, I, they said, "Oh, I love the movie." I handed my card and said, "Do you love it enough to support it?" Not one sent a donation.
 
 [01:11:39] Art Bell:  
 Really?
