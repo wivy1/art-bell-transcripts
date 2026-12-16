@@ -1277,16 +1277,19 @@ Oh, it's pretty generous.
 Yeah, I would.
 
 [00:53:31] Art Bell:  
-I would say that would keep her well. She must have smelled the color of the money. I mean, basically, I figured she must have known if you were giving her 25 grand, there was a lot more.
+I would say that would keep her well. She must have smelled the color of the money. I mean...
+
+[00:53:36] Mel Waters:  
+Basically, I figured.
+
+[00:53:37] Art Bell:  
+She must have known if you were giving her 25 grand, there was a lot more in that hole.
 
 [00:53:41] Mel Waters:  
 Well,
 
-[00:53:41] Art Bell:  
-Someone in that hole, but
-
 [00:53:42] Mel Waters:  
-I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
+But, I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
 
 [00:53:49] Art Bell:  
 Well, yeah, but if she's got control of the property now, then she's probably made a deal.
