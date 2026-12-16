@@ -1298,7 +1298,7 @@ Well, how much time do we have left?
 This is radio. I have time. Give me the best version you can without you know.
 
 [01:45:17] Robert O. Dean:  
-Well, let me make it clear, if I can, Art, that my reading and my involvement with the Assessment was simply a beginning for me. Much of the information that I've collected over the last thirty five years did not come from the Assessment.
+Well, let me make it clear, if I can, Art, that my reading and my involvement with the Assessment was simply a beginning for me. Much of the information that I've collected over the last 30, 35 years did not come from the Assessment.
 
 [01:45:30] Art Bell:  
 But let's talk about what did.
