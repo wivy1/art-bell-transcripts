@@ -1271,7 +1271,13 @@ And what really is an issue is that well they've said it themselves. If in the n
 Yeah.
 
 [01:53:52] Art Bell:  
-Mhm. That's pretty freaky to think about. I mean, what if we are? What if we really are alone? Well, well, that'd be pretty terrible. It well, I think it would be. All right, thank you very much. I wonder how many of the rest of you think it would be terrible. How do you feel about that? Would it be terrible if we were alone? Would it really be? Oh, I guess in one way, perhaps, but maybe in another, it would mean that humans are really special, and maybe that's also an extremely egotistical attitude to imagine we are special. But so far, we are. Wildcard Line, you're on the air. Hello.
+Mhm. That's pretty freaky to think about. I mean, what if we are? What if we really are alone?
+
+[01:54:01] Caller 1:  
+Well, well, that'd be pretty terrible.
+
+[01:54:04] Art Bell:  
+It well, I think it would be. All right, thank you very much. I wonder how many of the rest of you think it would be terrible. How do you feel about that? Would it be terrible if we were alone? Would it really be? Oh, I guess in one way, perhaps, but maybe in another, it would mean that humans are really special, and maybe that's also an extremely egotistical attitude to imagine we are special. But so far, we are. Wildcard Line, you're on the air. Hello.
 
 [01:54:39] Caller 2 (Daniel):  
 Is that- is this me?
