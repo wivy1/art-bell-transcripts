@@ -536,7 +536,13 @@ Boy, don't you hope it's a hoax? I'm not sure. I'm not exactly sure what I hope 
 If it's a hoax, we can just go on. Everybody can keep believing the same old crap they're doing and living an everyday life, but if it is not a hoax, we have to change and we have to realize there's a whole world of existence spiritually, mentally, and physically, categorically, historically, culturally, ethnologically, politically.
 
 [00:40:44] Art Bell:  
-Somebody would have had to have gone to an unbelievable amount of trouble to make it a hoax. I mean, how could it would not have been easily done? It would have been extremely, incredibly expensive, and hide it in the middle of a cornfield, in the middle of nowhere. That's where it was found, in the middle of a cornfield.
+Somebody would have had to have gone to an unbelievable amount of trouble to make it a hoax. I mean, how could it would not have been easily done? It would have been extremely, incredibly expensive.
+
+[00:40:58] Robert Ghost Wolf:  
+And hide it in the middle of a cornfield, in the middle of nowhere.
+
+[00:41:04] Art Bell:  
+That's where it was found? In the middle of a cornfield?
 
 [00:41:07] Robert Ghost Wolf:  
 Well, close to that. I'm not going to say exactly, but something like that.
