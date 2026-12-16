@@ -303,7 +303,7 @@ Yes, and so if you began to have terrifying visions, John, uncontrollable, terri
 I had them?
 
 [00:42:19] Art Bell:  
-Yeah, if you had them, would you- would you go to the world and and offer them up, or would you keep your mouth shut?
+Yeah, if you had them, would you go to the world and offer them up, or would you keep your mouth shut?
 
 [00:42:27] John Hogue:  
 Well, it is from my own personal experience because it has happened sometimes- that I think, in- to adequately study this rather fringy, subjective subject as prophecy, you have to have one foot firmly grounded in scholarship, and you have the have the other one extended out into the more subjective sides of one's consciousness, and experiment with these things.
