@@ -665,7 +665,7 @@ Right.
 So this is where we get all these laws from. It comes from the first five books of the Old Testament, the original Mosaic code, Genesis, Exodus, Leviticus, Numbers, Deuteronomy. So every seven years, you let the land lie fallow, and you do all these things. You give everybody in the society a chance to start over, fresh and clean. And seven times seven is then forty nine. And in the forty ninth year, the biggest cycle has to do with you let the land lie fallow for two years, and in the forty ninth and fiftieth year, you don't grow crops.
 
 [00:48:25] Art Bell:  
-Well, I think our agricultural community has been adhering to that.
+Well, I don't think our agricultural community has been adhering to that.
 
 [00:48:30] Sean David Morton:  
 Well, as you can see, why they have all the acts of God that are occurring in the Midwest, why they have the you know the fires and the floods and the heats, it's because they're literally drying out the land in such a way. And of course, the biblical laws about food were always the most stringent because if the food is bad, the people get weak and they eventually cannot defend themselves and they'll eventually be taken over and enslaved.
