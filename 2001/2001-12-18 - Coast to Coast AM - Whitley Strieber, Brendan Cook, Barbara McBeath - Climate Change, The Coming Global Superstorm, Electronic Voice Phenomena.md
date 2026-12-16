@@ -905,14 +905,20 @@ And he, you'll hear him say, " Time don't mean nothing to them usually," and you
 [01:16:17] Art Bell:  
 Okay, here we go.
 
+[01:16:22] Roger (recording):  
+Time don't mean nothing to them usually.
+
 [01:16:22] EVP recording:  
-Time don't mean nothing to them usually. Yeah. Yeah. Yeah.
+Yeah. Yeah. Yeah.
 
 [01:16:26] Art Bell:  
 Oh, that could not be more clear and yet eerie at the same time. Listen again, folks. No, wait a minute, wait a minute. Here we go.
 
+[01:16:32] Roger (recording):  
+Time don't mean nothing to him. Usually,
+
 [01:16:32] EVP recording:  
-Time don't mean nothing to him. Usually, yes, yes, yes.
+yes, yes, yes.
 
 [01:16:38] Art Bell:  
 That one creeps me out. That creeps me out a little bit. But that's also what I hear from everybody in the field of study that whatever we understand time wise here has no meaning whatsoever, no relevance on the other side. Time is meaningless.
@@ -1347,7 +1353,13 @@ At least a hundred times. All right, same deal on this one. You want to say wher
 Yeah, this was actually recorded in that same mental hospital as the voice before the last one. All right. And you're going to hear in this clip Barbara say, " We invite you to come and be with us and talk to us," and then you're going to hear a deep man's voice.
 
 [01:41:38] Art Bell:  
-And it's the audience's job to decide what the deeps, a deep man's voice, is saying. Here we go. We invite you to come and visit us and talk to us. That's pretty weird. So during the break, you all decide what it is you're hearing there. There you've got it. You decide for yourself what was it you were hearing. Fast blast me with what you thought you heard, and we'll compare it to what they came up with after listening about a hundred times. I'm Art Bell.
+And it's the audience's job to decide what the deeps, a deep man's voice, is saying. Here we go.
+
+[01:41:44] Barbara McBeath (recording):  
+We invite you to come and visit us and talk to us.
+
+[01:41:55] Art Bell:  
+That's pretty weird. So during the break, you all decide what it is you're hearing there. There you've got it. You decide for yourself what was it you were hearing. Fast blast me with what you thought you heard, and we'll compare it to what they came up with after listening about a hundred times. I'm Art Bell.
 
 [01:43:28] Art Bell:  
 And that's it folks, you've got to feel it. And if you stretch a little, you can. More EVP coming up.
@@ -1697,8 +1709,14 @@ Audibly heard it. Because right after it happens, you're going to hear Barbara s
 [02:08:20] Art Bell:  
 Okay.
 
-[02:08:24] EVP recording:  
-What was that? I thought it was you. What?
+[02:08:24] Barbara McBeath (recording):  
+What was that?
+
+[02:08:25] Roger (recording):  
+I thought it was you.
+
+[02:08:27] EVP recording:  
+What?
 
 [02:08:36] Art Bell:  
 Well, I'm not sure what to make of that myself. I'm not sure what to make of that. I don't know what that sound was. It could have been a whistle, or it could have been an attempt at trying to form a word. I can't make it out.
