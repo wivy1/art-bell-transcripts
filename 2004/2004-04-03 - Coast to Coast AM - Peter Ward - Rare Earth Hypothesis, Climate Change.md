@@ -966,7 +966,7 @@ Well, that's my sense of it. The next book I want to write is called "The Defens
 So you have now come to believe that this is the most likely and that it's imminent. I mean, are you that far down the road?
 
 [01:41:05] Peter Ward:  
-Well, it's the only way it's not imminent is if we can really begin controlling climate in a fashion that we don't do yet. And one of the really scary aspects about-
+Well, it's the only way it's not imminent is if we can really begin controlling climate in a fashion that we don't do yet. And one of the really scary aspects about climate change is that we can't control climate.
 
 [01:41:15] Art Bell:  
 You don't know anything about that, by the way, do you? In other words, whether there are any current climate control efforts underway, have you heard any big rumors, even?
