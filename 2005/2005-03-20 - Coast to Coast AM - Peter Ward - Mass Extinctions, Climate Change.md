@@ -2418,7 +2418,13 @@ I'm certainly very well aware of that, caller. As you know, I interviewed Willie
 Well, it's a tremendous move. And again, I saw an article where they're talking about biodiesel combined with hybrid technology, and they're talking about at least a hundred mile per gallon, and maybe one hundred fifty. And you're not using anybody's oil but our own. I think it's just so fantastic. I do not understand why there are not gigantic tax credits now being waved around.
 
 [02:43:57] Art Bell:  
-I don't know why we're not using it. I mean, it's my understanding, unless Willie was wrong, and I don't think he was. I don't think he's wrong at all. You can take this stuff and just put it into the existing trucks, the diesel trucks that are roaring across at a giant rate, not only here but in China as well, with no conversion whatsoever, just take this bio product, put it in the tank, and go. That's it. There's no magic beyond that. It'd be a boon for the farmers and a boon for us. I don't see why we don't do it.
+I don't know why we're not using it. I mean, it's my understanding, unless Willie was wrong, and I don't think he was.
+
+[02:44:03] Peter Ward:  
+I don't think he's wrong at all.
+
+[02:44:04] Art Bell:  
+You can take this stuff and just put it into the existing trucks, the diesel trucks that are roaring across at a giant rate, not only here but in China as well, with no conversion whatsoever, just take this bio product, put it in the tank, and go. That's it. There's no magic beyond that. It'd be a boon for the farmers and a boon for us. I don't see why we don't do it.
 
 [02:44:28] Peter Ward:  
 Well, the reason we may not be, and I get, I don't know, but I'm, I'm curious as to what the emissions of that stuff will be. Again, we're, we're regulated to the point now that we have to have highly refined gasoline, and this stuff just may not be refined to the point. You may actually have more emissions coming out of the.
@@ -2436,7 +2442,13 @@ I can't say it for an actual fact, but I had a number of people send me graphs s
 Well, there you go then.
 
 [02:44:57] Art Bell:  
-And and so even if it's an even bet on the emission side, or it's a little bit better bet considering the source, and what we'd be offsetting. It seems worth doing no matter what. So, so there you are. There you go. West of the Rockies, you're on the air with Peter Ward. Good morning.
+And and so even if it's an even bet on the emission side, or it's a little bit better bet considering the source, and what we'd be offsetting. It seems worth doing no matter what. So, so there you are.
+
+[02:45:10] Peter Ward:  
+There you go.
+
+[02:45:11] Art Bell:  
+West of the Rockies, you're on the air with Peter Ward. Good morning.
 
 [02:45:14] Caller 18 (Patrick):  
 Morning, Art and Peter.
