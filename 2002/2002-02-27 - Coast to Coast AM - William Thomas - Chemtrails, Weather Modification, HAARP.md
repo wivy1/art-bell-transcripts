@@ -774,271 +774,271 @@ Okay.
 [01:10:09] Art Bell:  
 Here we go. Maybe.
 
-[01:10:18] S. T. Brendt:  
+[01:10:18] S. T. Brendt (recording):  
 For the record, you work at a metropolitan area airport in air traffic control. In fact, you are a federal employee. Is that correct?
 
 [01:10:25] Deep Sky (recording):  
 Yes.
 
-[01:10:26] S. T. Brendt:  
+[01:10:26] S. T. Brendt (recording):  
 And I am the journalist and radio personality that spoke with you via phone on Monday, March 12, 2001.
 
 [01:10:31] Deep Sky (recording):  
 Yes.
 
-[01:10:32] S. T. Brendt:  
+[01:10:32] S. T. Brendt (recording):  
 Well, I would like to reconstruct our conversation of March 12, 2001, as near to the original as possible, with the exceptions of anything that might identify you, and the addition of a few questions that have since arisen in my mind. Is this agreeable to you?
 
 [01:10:45] Deep Sky (recording):  
 Yes.
 
-[01:10:46] S. T. Brendt:  
+[01:10:46] S. T. Brendt (recording):  
 At approximately 12:55 p.m. on Monday, March 12, 2001, I called your airport's air traffic control tower, and I spoke directly with you. Correct?
 
 [01:10:55] Deep Sky (recording):  
 Yes.
 
-[01:10:56] S. T. Brendt:  
+[01:10:56] S. T. Brendt (recording):  
 I gave you my exact location, which you recognized, and informed you of what seemed to me to be an unusual amount of air traffic visible in our area. In fact, I told you that we were witnessing over 30 jets in less than an hour, mostly flying northeast to southwest, over 30,000 feet. Did I not?
 
 [01:11:12] Deep Sky (recording):  
 Yes.
 
-[01:11:13] S. T. Brendt:  
+[01:11:13] S. T. Brendt (recording):  
 And what do you remember as your answer?
 
 [01:11:15] Deep Sky (recording):  
 I have relatives in that area, so I knew where you were calling from and what should be visible to you.
 
-[01:11:20] S. T. Brendt:  
+[01:11:20] S. T. Brendt (recording):  
 Do you remember telling me in that time span that you had nine jets in or out of your airspace?
 
 [01:11:24] Deep Sky (recording):  
 Yes.
 
-[01:11:25] S. T. Brendt:  
+[01:11:25] S. T. Brendt (recording):  
 Did I ask if you could see all the traffic on your screens that we were witnessing?
 
 [01:11:30] Deep Sky (recording):  
 Yes, and I told you that we own everything to 10,000 feet; that we filter everything else out. We could see it if we chose to, but we don't unless we have something of our own coming in at that altitude.
 
-[01:11:39] S. T. Brendt:  
+[01:11:39] S. T. Brendt (recording):  
 And what altitude is that?
 
 [01:11:40] Deep Sky (recording):  
 Over 30,000 feet.
 
-[01:11:42] S. T. Brendt:  
+[01:11:42] S. T. Brendt (recording):  
 And what do you remember telling me of international air traffic that would be visible to us, if any?
 
 [01:11:46] Deep Sky (recording):  
 I said that there is an increase of international flights on Monday, and especially in the afternoons, and that you might be seeing international flights coming into Boston or New York.
 
-[01:11:55] S. T. Brendt:  
+[01:11:55] S. T. Brendt (recording):  
 Did you ask me if I'm usually in this area during the week or just a visitor?
 
 [01:12:00] Deep Sky (recording):  
 Yes, I thought that you might not be used to the normal amount of air traffic that we have here during the week.
 
-[01:12:04] S. T. Brendt:  
+[01:12:04] S. T. Brendt (recording):  
 And I told you that I am here every day during the week and sometimes on weekends.
 
 [01:12:08] Deep Sky (recording):  
 Yes,
 
-[01:12:09] S. T. Brendt:  
+[01:12:09] S. T. Brendt (recording):  
 So I am used to normal air traffic. Did I insist that this was not normal? That what we were seeing was considerably more air traffic than I can remember seeing here, even in the summer.
 
 [01:12:18] Deep Sky (recording):  
 Yes.
 
-[01:12:21] S. T. Brendt:  
+[01:12:21] S. T. Brendt (recording):  
 Didn't I ask how it was that we could see so many jets, and whose air traffic was it, if not yours? That is, if you filter out most everything over 10,000 feet.
 
 [01:12:31] Deep Sky (recording):  
 Yes, and I told you that Boston Center is in Nashua, New Hampshire, also Kennebunk VOR.
 
-[01:12:37] S. T. Brendt:  
+[01:12:37] S. T. Brendt (recording):  
 Boston Center being another air traffic control center in the Northeast.
 
 [01:12:40] Deep Sky (recording):  
 Yes, the one that handles a good deal of traffic, including international flights.
 
-[01:12:43] S. T. Brendt:  
+[01:12:43] S. T. Brendt (recording):  
 And what is Kennebunk VOR?
 
 [01:12:45] Deep Sky (recording):  
 It's a major navigational aid to international air traffic in the Northeast.
 
-[01:12:49] S. T. Brendt:  
+[01:12:49] S. T. Brendt (recording):  
 At this point, did I mention that my partner was outside the building, still counting several more jets in the air at the same time as we spoke?
 
 [01:12:56] Deep Sky (recording):  
 Yes.
 
-[01:12:57] S. T. Brendt:  
+[01:12:57] S. T. Brendt (recording):  
 And what was your answer to that?
 
 [01:12:59] Deep Sky (recording):  
 I said that that amount of air traffic in such a short span of time was unusual, even though you would see more international air traffic in the afternoon.
 
-[01:13:06] S. T. Brendt:  
+[01:13:06] S. T. Brendt (recording):  
 Did you mention to me that you had to reroute some air traffic?
 
 [01:13:09] Deep Sky (recording):  
 Yes.
 
-[01:13:10] S. T. Brendt:  
+[01:13:10] S. T. Brendt (recording):  
 And why was that?
 
 [01:13:11] Deep Sky (recording):  
 We had to bring in a couple in lower. That is, we had two from the Northeast that had to come in under their usual altitude. They had to come in at 10,000 feet or under. We had Boston Center take one.
 
-[01:13:21] S. T. Brendt:  
+[01:13:21] S. T. Brendt (recording):  
 So, if I'm hearing this correctly, on March 12, 2001, you had a reason not to filter out everything over 30,000 feet?
 
 [01:13:28] Deep Sky (recording):  
 Yes.
 
-[01:13:29] S. T. Brendt:  
+[01:13:29] S. T. Brendt (recording):  
 So you did see some, and I quote, "stepped up activity." Yourself?
 
 [01:13:33] Deep Sky (recording):  
 Yes.
 
-[01:13:34] S. T. Brendt:  
+[01:13:34] S. T. Brendt (recording):  
 Didn't you question that?
 
 [01:13:35] Deep Sky (recording):  
 No.
 
-[01:13:35] S. T. Brendt:  
+[01:13:35] S. T. Brendt (recording):  
 Well, why not?
 
 [01:13:37] Deep Sky (recording):  
 Because I had an explanation for that.
 
-[01:13:39] S. T. Brendt:  
+[01:13:39] S. T. Brendt (recording):  
 Did someone ask you to reroute your traffic?
 
 [01:13:41] Deep Sky (recording):  
 Yes.
 
-[01:13:41] S. T. Brendt:  
+[01:13:41] S. T. Brendt (recording):  
 Who?
 
 [01:13:42] Deep Sky (recording):  
 I can tell you that I received a call telling me what I had to do.
 
-[01:13:45] S. T. Brendt:  
+[01:13:45] S. T. Brendt (recording):  
 You mean reroute air traffic?
 
 [01:13:47] Deep Sky (recording):  
 Yes.
 
-[01:13:48] S. T. Brendt:  
+[01:13:48] S. T. Brendt (recording):  
 You can't tell me who?
 
 [01:13:49] Deep Sky (recording):  
 No.
 
-[01:13:50] S. T. Brendt:  
+[01:13:50] S. T. Brendt (recording):  
 Will you tell me why?
 
 [01:13:51] Deep Sky (recording):  
 You are sure you'll keep my name and where I work out of it?
 
-[01:13:54] S. T. Brendt:  
+[01:13:54] S. T. Brendt (recording):  
 Well, you work at a major metropolitan airport in the Northeast in air traffic control. You did agree to allow me to say that.
 
 [01:14:00] Deep Sky (recording):  
 Yes.
 
-[01:14:01] S. T. Brendt:  
+[01:14:01] S. T. Brendt (recording):  
 And I gave you my word that that is all I will say.
 
 [01:14:04] Deep Sky (recording):  
 Okay.
 
-[01:14:04] S. T. Brendt:  
+[01:14:04] S. T. Brendt (recording):  
 So will you tell me why you were told to reroute your air traffic?
 
 [01:14:08] Deep Sky (recording):  
 I was told that there was a military exercise in the area.
 
-[01:14:12] S. T. Brendt:  
+[01:14:12] S. T. Brendt (recording):  
 And did you tell me the military exercise combined with your traffic and international traffic, is probably why I was seeing stepped up activity?
 
 [01:14:19] Deep Sky (recording):  
 Yes,
 
-[01:14:20] S. T. Brendt:  
+[01:14:20] S. T. Brendt (recording):  
 And you used the phrase "stepped up."
 
 [01:14:22] Deep Sky (recording):  
 Yes, I probably did.
 
-[01:14:23] S. T. Brendt:  
+[01:14:23] S. T. Brendt (recording):  
 Did you say, of course, they wouldn't give you any of the particulars, and that you don't ask; you just do your job?
 
 [01:14:28] Deep Sky (recording):  
 Yes, something like that.
 
-[01:14:29] S. T. Brendt:  
+[01:14:29] S. T. Brendt (recording):  
 Well, since Monday the twelfth, have we spoken?
 
 [01:14:31] Deep Sky (recording):  
 Yes, a couple of times.
 
-[01:14:33] S. T. Brendt:  
+[01:14:33] S. T. Brendt (recording):  
 To set up this interview?
 
 [01:14:34] Deep Sky (recording):  
 Yes.
 
-[01:14:35] S. T. Brendt:  
+[01:14:35] S. T. Brendt (recording):  
 Did I ask if you happen to notice an increase in air traffic on the twelfth?
 
 [01:14:39] Deep Sky (recording):  
 Yes.
 
-[01:14:39] S. T. Brendt:  
+[01:14:39] S. T. Brendt (recording):  
 And you said
 
 [01:14:40] Deep Sky (recording):  
 I did notice a little more than usual. Yes.
 
-[01:14:43] S. T. Brendt:  
+[01:14:43] S. T. Brendt (recording):  
 In the last couple of years, can you recall any other times when you were asked to reroute air traffic?
 
 [01:14:48] Deep Sky (recording):  
 Just a couple of times, maybe as much as four times.
 
-[01:14:51] S. T. Brendt:  
+[01:14:51] S. T. Brendt (recording):  
 Were you asked to reroute air traffic yesterday or today?
 
 [01:14:54] Deep Sky (recording):  
 Yes,
 
-[01:14:54] S. T. Brendt:  
+[01:14:54] S. T. Brendt (recording):  
 Both days?
 
 [01:14:56] Deep Sky (recording):  
 Well, I'd rather not say both days, but yes, I was.
 
-[01:14:59] S. T. Brendt:  
+[01:14:59] S. T. Brendt (recording):  
 For the same reason as Monday?
 
 [01:15:01] Deep Sky (recording):  
 I have to be careful of my job. I have a family to support.
 
-[01:15:03] S. T. Brendt:  
+[01:15:03] S. T. Brendt (recording):  
 Well, I understand you have helped me tremendously, and I won't do anything or add anything to the information that you have given me here in this interview today. I will not do anything to compromise the promise of anonymity that I gave you. But will you answer that one last question?
 
 [01:15:17] Deep Sky (recording):  
 About?
 
-[01:15:18] S. T. Brendt:  
+[01:15:18] S. T. Brendt (recording):  
 Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the twelfth of March?
 
 [01:15:25] Deep Sky (recording):  
@@ -1062,266 +1062,269 @@ We're ready to go.
 [01:15:50] Art Bell:  
 Okay, fire away. Here we go.
 
-[01:15:52] S. T. Brendt:  
+[01:15:52] S. T. Brendt (recording):  
 We've spoken with each other via phone, and we've met before. Correct?
 
 [01:15:56] Deep Sky (recording):  
 Yes.
 
-[01:15:57] S. T. Brendt:  
+[01:15:57] S. T. Brendt (recording):  
 When I called you to set up this follow-up interview, did you tell me about a trip you made on March 26, 2001, to my area?
 
 [01:16:03] Deep Sky (recording):  
 Yes.
 
-[01:16:04] S. T. Brendt:  
+[01:16:04] S. T. Brendt (recording):  
 Would you tell me about that trip? Why you made it, and what you observed?
 
 [01:16:08] Deep Sky (recording):  
 I wanted to see for myself what air traffic would be visible to you on any given Monday from noon to 1:00 p.m.
 
-[01:16:14] S. T. Brendt:  
+[01:16:14] S. T. Brendt (recording):  
 And what did you observe?
 
 [01:16:16] Deep Sky (recording):  
 I saw one jet flying at approximately 31,000 feet, traveling east to southwest. I also saw two smaller aircraft at much lower altitudes.
 
-[01:16:26] S. T. Brendt:  
+[01:16:26] S. T. Brendt (recording):  
 Did you mention something about traffic that might be visible to me from our local jetport?
 
 [01:16:30] Deep Sky (recording):  
 Yes.
 
-[01:16:30] S. T. Brendt:  
+[01:16:30] S. T. Brendt (recording):  
 And how much traffic would be visible to me of the nine jets in or out of that jetport on March 12?
 
 [01:16:36] Deep Sky (recording):  
 Possibly one or two of those jets.
 
-[01:16:38] S. T. Brendt:  
+[01:16:38] S. T. Brendt (recording):  
 Would any international traffic be visible to me?
 
 [01:16:41] Deep Sky (recording):  
 Yes, but a small amount.
 
-[01:16:42] S. T. Brendt:  
+[01:16:42] S. T. Brendt (recording):  
 Not the number of jets that I had witnessed on March 12, 2001.
 
 [01:16:46] Deep Sky (recording):  
 No.
 
-[01:16:46] S. T. Brendt:  
+[01:16:46] S. T. Brendt (recording):  
 Which you told me were probably a combination of a military exercise and international traffic.
 
 [01:16:51] Deep Sky (recording):  
 Yes.
 
-[01:16:51] S. T. Brendt:  
+[01:16:51] S. T. Brendt (recording):  
 And that was 30-plus jets in 45 minutes from 12:10 p.m. to 12:55 p.m.
 
 [01:16:56] Deep Sky (recording):  
 That is what you reported to me. Yes.
 
-[01:16:59] S. T. Brendt:  
+[01:16:59] S. T. Brendt (recording):  
 But you've since proven to yourself that I wouldn't see much international traffic.
 
 [01:17:02] Deep Sky (recording):  
 Yes.
 
-[01:17:03] S. T. Brendt:  
+[01:17:03] S. T. Brendt (recording):  
 You also saw a lot of activity on your screen on the twelfth. You told me you witnessed stepped up activity on the twelfth, the twentieth, and the twenty-first of March.
 
 [01:17:11] Deep Sky (recording):  
 Yes.
 
-[01:17:12] S. T. Brendt:  
+[01:17:12] S. T. Brendt (recording):  
 And this was due to military exercises?
 
 [01:17:14] Deep Sky (recording):  
 Yes.
 
-[01:17:16] S. T. Brendt:  
+[01:17:16] S. T. Brendt (recording):  
 Was there considerably more traffic on the twelfth than there was on the twentieth or the twenty-first?
 
 [01:17:20] Deep Sky (recording):  
 Yes.
 
-[01:17:21] S. T. Brendt:  
+[01:17:21] S. T. Brendt (recording):  
 And would I be able to witness this activity from my location?
 
 [01:17:24] Deep Sky (recording):  
 Yes.
 
-[01:17:25] S. T. Brendt:  
+[01:17:25] S. T. Brendt (recording):  
 Is it customary to reroute air traffic for military exercises from your tower? That is, does this occur on a regular basis?
 
 [01:17:32] Deep Sky (recording):  
 No, not really. Not from my airspace. No.
 
-[01:17:35] S. T. Brendt:  
+[01:17:35] S. T. Brendt (recording):  
 But it might be from other areas.
 
 [01:17:37] Deep Sky (recording):  
 That is possible. Yes.
 
-[01:17:39] S. T. Brendt:  
+[01:17:39] S. T. Brendt (recording):  
 Well, is there a reason why you're so worried about your identity? Worried enough to have me alter your voice on the tape?
 
 [01:17:44] Deep Sky (recording):  
 Yes.
 
-[01:17:45] S. T. Brendt:  
+[01:17:45] S. T. Brendt (recording):  
 And why is that?
 
 [01:17:46] Deep Sky (recording):  
 I don't know how much I could tell you that you can record.
 
-[01:17:49] S. T. Brendt:  
+[01:17:49] S. T. Brendt (recording):  
 You mean this might compromise your identity?
 
 [01:17:51] Deep Sky (recording):  
 It could.
 
-[01:17:52] S. T. Brendt:  
+[01:17:52] S. T. Brendt (recording):  
 Oh, I'll let that one go. Did you witness any radar anomalies due to the exercise? That is, was it degraded or maybe enhanced during the operation on March 12?
 
 [01:18:04] Deep Sky (recording):  
 Somewhat degraded, yes.
 
-[01:18:06] S. T. Brendt:  
+[01:18:06] S. T. Brendt (recording):  
 Was radar painting any or any kind of clutter or cloud in a clear sky?
 
 [01:18:12] Deep Sky (recording):  
 Yes, there was what you might call a haze.
 
-[01:18:15] S. T. Brendt:  
+[01:18:15] S. T. Brendt (recording):  
 Would this affect flight safety?
 
 [01:18:17] Deep Sky (recording):  
 That would depend on the density.
 
-[01:18:19] S. T. Brendt:  
+[01:18:19] S. T. Brendt (recording):  
 Was safety affected on March 12, 20, or 21, 2001?
 
 [01:18:23] Deep Sky (recording):  
 Not from my perspective, no.
 
-[01:18:26] S. T. Brendt:  
+[01:18:26] S. T. Brendt (recording):  
 Did your orders to reroute air traffic come from military personnel?
 
 [01:18:30] Deep Sky (recording):  
 No.
 
-[01:18:30] S. T. Brendt:  
+[01:18:30] S. T. Brendt (recording):  
 Did they come from a higher civil authority?
 
 [01:18:33] Deep Sky (recording):  
 Yes, but I can't tell you who, so please don't ask.
 
-[01:18:36] S. T. Brendt:  
+[01:18:36] S. T. Brendt (recording):  
 Are you aware of this happening in any other air traffic regions?
 
 [01:18:39] Deep Sky (recording):  
 Yes.
 
-[01:18:40] S. T. Brendt:  
+[01:18:40] S. T. Brendt (recording):  
 On the same dates?
 
 [01:18:41] Deep Sky (recording):  
 Yes, and other dates as well.
 
-[01:18:43] S. T. Brendt:  
+[01:18:43] S. T. Brendt (recording):  
 Many regions?
 
 [01:18:44] Deep Sky (recording):  
 I wouldn't say many now.
 
-[01:18:46] S. T. Brendt:  
+[01:18:46] S. T. Brendt (recording):  
 Some regions?
 
 [01:18:47] Deep Sky (recording):  
 Yes.
 
-[01:18:48] S. T. Brendt:  
+[01:18:48] S. T. Brendt (recording):  
 What regions?
 
 [01:18:49] Deep Sky (recording):  
 Well, one was south of my location.
 
-[01:18:51] S. T. Brendt:  
+[01:18:51] S. T. Brendt (recording):  
 Will you tell me where?
 
 [01:18:52] Deep Sky (recording):  
 I'd rather not.
 
-[01:18:54] S. T. Brendt:  
+[01:18:54] S. T. Brendt (recording):  
 Were you told the type of aircraft that was involved in the military exercise?
 
 [01:18:58] Deep Sky (recording):  
 Yes.
 
-[01:18:59] S. T. Brendt:  
+[01:18:59] S. T. Brendt (recording):  
 Were they tanker type aircraft?
 
 [01:19:01] Deep Sky (recording):  
 Yes.
 
-[01:19:02] S. T. Brendt:  
+[01:19:02] S. T. Brendt (recording):  
 Where did they originate?
 
 [01:19:03] Deep Sky (recording):  
 I really can't disclose that information. It might identify me.
 
-[01:19:07] S. T. Brendt:  
+[01:19:07] S. T. Brendt (recording):  
 Okay. To your knowledge, did any aircraft cross into Canadian airspace?
 
 [01:19:12] Deep Sky (recording):  
 That was what was indicated on my equipment. Yes.
 
-[01:19:14] S. T. Brendt:  
+[01:19:14] S. T. Brendt (recording):  
 On March 12?
 
 [01:19:15] Deep Sky (recording):  
 Yes.
 
-[01:19:16] S. T. Brendt:  
+[01:19:16] S. T. Brendt (recording):  
 Do you know or were you told the nature of the operation?
 
 [01:19:20] Deep Sky (recording):  
 Only after the fact.
 
-[01:19:21] S. T. Brendt:  
+[01:19:21] S. T. Brendt (recording):  
 When?
 
 [01:19:22] Deep Sky (recording):  
 On the twenty-second
 
-[01:19:22] S. T. Brendt:  
+[01:19:22] S. T. Brendt (recording):  
 Of March?
 
 [01:19:23] Deep Sky (recording):  
 Yes.
 
-[01:19:24] S. T. Brendt:  
+[01:19:24] S. T. Brendt (recording):  
 Was this a radar experiment?
 
 [01:19:26] Deep Sky (recording):  
 Not that I was told.
 
-[01:19:27] S. T. Brendt:  
+[01:19:27] S. T. Brendt (recording):  
 Was this a weather modification experiment?
 
 [01:19:30] Deep Sky (recording):  
 That approximates what I was subsequently told. Yes.
 
-[01:19:33] S. T. Brendt:  
+[01:19:33] S. T. Brendt (recording):  
 Will you elaborate on that?
 
 [01:19:34] Deep Sky (recording):  
 I'd rather not. No.
 
-[01:19:36] S. T. Brendt:  
-Okay. Well, thank you again for agreeing to this interview, and as I promised, I will not disclose your identity for any reason. And that's pretty much the second tape.
+[01:19:36] S. T. Brendt (recording):  
+Okay. Well, thank you again for agreeing to this interview, and as I promised, I will not disclose your identity for any reason.
+
+[01:19:43] S. T. Brendt:  
+And that's pretty much the second tape.
 
 [01:19:45] Art Bell:  
 Whew! That's some second tape, S. T. I want to thank you a million for coming on here, so that the audience that's listening tonight could have the background for what we're about to do.
@@ -2037,49 +2040,49 @@ It did that, Art. It also gave us an incredible reality check, and at least some
 [02:21:44] Art Bell:  
 I'm with you there. West of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:21:49] Caller 10 (Lee Ann):  
+[02:21:49] Caller 10 (Lee):  
 Hi.
 
 [02:21:49] Art Bell:  
 Hi.
 
-[02:21:50] Caller 10 (Lee Ann):  
-This is Lee Ann, Phoenix.
+[02:21:50] Caller 10 (Lee):  
+This is Lee in Phoenix.
 
 [02:21:52] Art Bell:  
 Yes.
 
-[02:21:53] Caller 10 (Lee Ann):  
+[02:21:53] Caller 10 (Lee):  
 And I wanted to give you my opinion of what our government is doing to us.
 
 [02:21:57] Art Bell:  
 Okay.
 
-[02:21:57] Caller 10 (Lee Ann):  
+[02:21:57] Caller 10 (Lee):  
 I have noticed the chemtrail spraying in Phoenix for the last three years always occurs on the days that we have this forecast for our high pollution days. So I figured, okay, it's a government experiment. They're trying to do something to cut down on the air pollution, and I think that it's an experiment that's gone wrong. And what they have created here, at least in Arizona, we're having a drought. We've had a drought for three years. Flagstaff, which is supposed to have snow and they have ski resorts, those people are going broke, and I think that their consequences is they've destroyed our natural weather patterns. And I think, if the truth be known, I think people could probably sue over this. At least the people are losing their businesses because there's no longer any snow in Flagstaff.
 
 [02:22:50] William Thomas:  
 Ma'am, you're right on the mark. You're right on the mark there. The National Center for Atmospheric Research in Boulder, Colorado, reminds us that if you put a little bit of particulate, such as the silver iodide that's been used in cloud seeding since the '40s, into the air, the available moisture will accrete around it, and you will have rain. No mystery there. But they said if you pour tons and tons and megatons of particulates into the atmosphere, and these tankers hold 150,000 to 300,000 pounds of material per aircraft. They said if you put that kind of material into the air, it will attract all the moisture and take it out of the air, and you will have drought.
 
-[02:23:33] Caller 10 (Lee Ann):  
+[02:23:33] Caller 10 (Lee):  
 Well, that's what we have here in Arizona. I don't know about the other states.
 
 [02:23:37] Art Bell:  
 Well, you're in a very similar climate to that which I am here. You're probably 10 degrees on average above us in Phoenix, but, ma'am, confirm what I'm saying. Normally here in the desert, it's very warm even in the winter. Certainly most of the months of the year, very warm during the day. But then, of course, in the city, and if you're really in the middle of Phoenix, it might not cool down as much at night because of the amount of concrete. But out here where I am, with radiational cooling, you get oh my gosh, thirty, forty, fifty degrees difference between many days and many many nights, right?
 
-[02:24:13] Caller 10 (Lee Ann):  
+[02:24:13] Caller 10 (Lee):  
 Well, it has been cooling down here lately in Phoenix. It's been warm in the evening.
 
 [02:24:17] Art Bell:  
 I know, but what I'm saying is that would be the normal condition with a lot of radiational cooling at night, right?
 
-[02:24:22] Caller 10 (Lee Ann):  
+[02:24:22] Caller 10 (Lee):  
 Right.
 
 [02:24:22] Art Bell:  
 And if you don't get that radiational cooling at night, then the weather patterns that are generated over your area and my area, the whole southwest part of the country, are going to be radically altered. You know, if there's a lot of cloud cover or a smoggy, dirty atmosphere, you're just not going to get that much radiational cooling, and therefore the weather patterns that are generated over our area and then move east are going to be radically altered. Yes.
 
-[02:24:48] Caller 10 (Lee Ann):  
+[02:24:48] Caller 10 (Lee):  
 Yes, and that-that's what's happened. Their experiment has failed. They were trying to destroy air pollution, and they've destroyed our natural weather pattern, and they're causing droughts.
 
 [02:25:02] William Thomas:  
