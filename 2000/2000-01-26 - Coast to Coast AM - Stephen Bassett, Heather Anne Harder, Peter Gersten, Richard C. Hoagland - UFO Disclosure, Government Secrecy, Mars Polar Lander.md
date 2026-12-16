@@ -1728,49 +1728,49 @@ Correct.
 [02:31:42] Art Bell:  
 All right, wildcard line. You're on the air with Richard C. Hoagland.
 
-[02:31:45] Caller 2 (Tim):  
+[02:31:45] Caller 2 (Missing Learjet Tim):  
 Ah, Richard, it's missing Learjet Tim calling from Cold Lake, Alberta, Canada.
 
 [02:31:50] Art Bell:  
 Yes.
 
-[02:31:51] Caller 2 (Tim):  
+[02:31:51] Caller 2 (Missing Learjet Tim):  
 Long, long story. That's a long story. We, I'm on an airbase up here in Canada, a regular caller to our show, and I've been on, well, I don't know, four times in the last couple months, and I've been maintaining that the MPL landed and was there, and mildly trashed by Art, who said it burned up the atmosphere. But I hope I'm vindicated here within the next couple days.
 
 [02:32:10] Richard C. Hoagland:  
 But it may take longer. But yeah, this see, well, when I read this, is, there's just too much coincidence about this. I think that we've got honest guys and dishonest guys, and the honest guys has figured out they've been snookered. Frankly, I don't think this was accidental. I don't think Linscott just because he had nothing better to do was looking for this signal, and I think that he persisted in a way that had to politically get through the system to get the right kind of test. And the fact that he's not himself holding a press conference tonight is because now that he's got a signal and he's got proof in hand that this thing is not gone, he's got a real problem. What the hell really happened?
 
-[02:32:48] Caller 2 (Tim):  
+[02:32:48] Caller 2 (Missing Learjet Tim):  
 Yeah,
 
 [02:32:48] Richard C. Hoagland:  
 Because he's now figured out that somebody is lying big time, and that of course is like finding out that your mother or your I mean, these people believe in the NASA family. If I had a dollar for every time I was told not to make waves and keep it in the NASA family, I'd be able to fund Enterprise on those things alone. So you've got a real psychological hurdle here. A lot of people who are participating in this, who are analyzing data or who are looking at this on the web or talking to each other, are probably going through one hell of a psychological trauma because this now would prove to them that, and they're going to be very disturbed as to what they do next.
 
-[02:33:25] Caller 2 (Tim):  
+[02:33:25] Caller 2 (Missing Learjet Tim):  
 Well, my my question, you know, dealing with NASA, we've got actually we've got here up in Cold Lake, Air Force Base here in Alberta, we've got two teams of NASA astronauts coming in tomorrow night for cold weather survival, winter survival out in our practice range.
 
 [02:33:40] Art Bell:  
 Oh yes,
 
-[02:33:41] Caller 2 (Tim):  
+[02:33:41] Caller 2 (Missing Learjet Tim):  
 And they're going to be up there and they're in for some cold weather, atmospheric.
 
 [02:33:45] Richard C. Hoagland:  
 Any of the guys that went to the moon, or are these shuttle crews?
 
-[02:33:48] Caller 2 (Tim):  
+[02:33:48] Caller 2 (Missing Learjet Tim):  
 No, these are shuttle crew people. Okay, absolutely. My question really deals with the fact that you know NASA is a big organization; it's huge, and no one likes to get.
 
 [02:33:58] Richard C. Hoagland:  
 Wait, wait, wait, stop! Stop you there. Why are shuttle crews testing survival in the Arctic?
 
-[02:34:05] Caller 2 (Tim):  
+[02:34:05] Caller 2 (Missing Learjet Tim):  
 Well, it's Northern Alberta. It's not the Arctic, but the weather is pretty darn close.
 
 [02:34:08] Art Bell:  
 But why are they doing it?
 
-[02:34:09] Caller 2 (Tim):  
+[02:34:09] Caller 2 (Missing Learjet Tim):  
 Cold weather survival, cold winter. It's for you know pilots get it. I guess air crews and.
 
 [02:34:12] Richard C. Hoagland:  
@@ -1782,13 +1782,13 @@ You know what? He's right about that. You know-
 [02:34:22] Richard C. Hoagland:  
 Why are they testing in those latitudes? What do they expect to be doing?
 
-[02:34:28] Caller 2 (Tim):  
+[02:34:28] Caller 2 (Missing Learjet Tim):  
 Maybe you know I could probably answer that by saying cold weather survival. You know, for the individual would probably be. Remember Apollo thirteen.
 
 [02:34:36] Art Bell:  
 I know, I know that jet pilots go through it.
 
-[02:34:38] Caller 2 (Tim):  
+[02:34:38] Caller 2 (Missing Learjet Tim):  
 Yeah, that's right. Apollo thirteen. Remember when they died?
 
 [02:34:41] Art Bell:  
@@ -1797,25 +1797,25 @@ You're talking about a moon mission now.
 [02:34:43] Richard C. Hoagland:  
 A moon mission could have landed anywhere to get home safely. But no, not the shuttles. Not the shuttle.
 
-[02:34:49] Caller 2 (Tim):  
+[02:34:49] Caller 2 (Missing Learjet Tim):  
 When they lost pressure in Apollo thirteen, it got really cold inside, and they had to operate in very cold temperatures, and memory loss, and all that kind of thing.
 
 [02:34:56] Richard C. Hoagland:  
 I don't. You don't do that in a field test. You do that in a simulator.
 
-[02:35:00] Caller 2 (Tim):  
+[02:35:00] Caller 2 (Missing Learjet Tim):  
 Oh yeah, that's true too. But this is a real thing. But a question that basically Richard is is that you know it's such a huge organization, and when it comes to egg on the face, would they take this type of hit? I mean, this NPL thing may find them all in the
 
 [02:35:14] Richard C. Hoagland:  
 Yeah, but remember we're not talking about the official big agency. We're talking tiny rogue elements within it that are twisting and manipulating and pulling strings. And the guy right next to these people doesn't even know they're playing on another team.
 
-[02:35:26] Caller 2 (Tim):  
+[02:35:26] Caller 2 (Missing Learjet Tim):  
 Well, how about Dan Goldin? Wouldn't he know? I mean, he's the guy.
 
 [02:35:29] Richard C. Hoagland:  
 Why?
 
-[02:35:29] Caller 2 (Tim):  
+[02:35:29] Caller 2 (Missing Learjet Tim):  
 He'd have to be in on it.
 
 [02:35:31] Richard C. Hoagland:  
@@ -1830,7 +1830,7 @@ Yes.
 [02:35:34] Richard C. Hoagland:  
 Did you ever see Jurassic Park?
 
-[02:35:36] Caller 2 (Tim):  
+[02:35:36] Caller 2 (Missing Learjet Tim):  
 Yeah, I did.
 
 [02:35:36] Richard C. Hoagland:  
