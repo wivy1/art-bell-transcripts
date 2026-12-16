@@ -1748,10 +1748,10 @@ No, sir. I lost your I lose your signal right around Columbia.
 All right, I'm going to read this to you. Okay. Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet. Okay, so the two bottom stars. Yep. And then one quarter of the sky toward the horizon to the east is a very bright star. Okay. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
 
 [02:04:38] Caller 28 (Keith):  
-Okay. All
+Okay.
 
 [02:04:39] Art Bell:  
-Right.
+All right.
 
 [02:04:39] Caller 28 (Keith):  
 That's real nice. And then one other thing.
