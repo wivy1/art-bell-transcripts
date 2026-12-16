@@ -1057,20 +1057,11 @@ Ah, the monster is
 [01:46:09] Unknown Speaker 5:  
 Availed.
 
-[01:46:09] Caller 4 (Mike):  
-Well, I was
-
-[01:46:10] R. Leo Sprinkle:  
-Wondering if,
-
-[01:46:11] Caller 4 (Mike):  
-If
-
-[01:46:11] R. Leo Sprinkle:  
-In your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
+[01:46:09] R. Leo Sprinkle:  
+Well, I was wondering if, if in your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
 
 [01:46:21] Caller 4 (Mike):  
-Well, I, I, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow, but there's another anything here happen where I was asleep in bed?
+Well, I, I, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow. But another interesting thing happened where I was asleep in bed.
 
 [01:46:32] Art Bell:  
 Well, I don't understand how you kept your cool during that. If a being like that walked in on me, I'd say, " Okay, your death, I'm ready. Let's go."
