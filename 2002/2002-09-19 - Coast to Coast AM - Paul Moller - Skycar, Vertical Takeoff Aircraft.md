@@ -230,10 +230,10 @@ Sup, Art. This is Jeff from Sumter, South Carolina.
 Okay,
 
 [00:38:25] Caller 6 (Jeff):  
-I listen to you on WDXY 1040 in-
+I listen to you on WDXY 1040.
 
 [00:38:29] Art Bell:  
-Sumter.
+In Sumter?
 
 [00:38:30] Caller 6 (Jeff):  
 Yeah.
