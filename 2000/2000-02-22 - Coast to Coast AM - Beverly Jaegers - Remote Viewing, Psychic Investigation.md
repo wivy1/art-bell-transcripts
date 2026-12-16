@@ -1116,10 +1116,10 @@ No.
 No.
 
 [01:06:22] Beverly Jaegers:  
-No. We stop at the moment of death. No. I.
+No. We stop at the moment of death. No. I. What is the other side?
 
 [01:06:27] Art Bell:  
-What is the other side? I have no idea, Beverly.
+I have no idea, Beverly.
 
 [01:06:30] Beverly Jaegers:  
 We don't either.
