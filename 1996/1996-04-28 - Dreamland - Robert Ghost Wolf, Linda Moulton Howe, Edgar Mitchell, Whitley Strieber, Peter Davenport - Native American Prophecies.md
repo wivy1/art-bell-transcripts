@@ -25,7 +25,7 @@ Oh.
 [00:03:05] Linda Moulton Howe:  
 And I talked with Dr. Mitchell briefly on Friday as well in the morning, just before I left. And here for a recap for our Dreamland audience is Dr. Physicist Astronaut Edgar Mitchell.
 
-[00:03:27] Edgar Mitchell:  
+[00:03:27] Edgar Mitchell (recording):  
 What I said was that these people claim to have been in meetings or places where contact between ETs and our people took place. Okay. there are some that claim that they're back engineering to learn how to build, to learn the technological side of E.T. craft. But there are new ones coming forward that have been reticent to speak out, but that are getting quite elderly now and want to try to clear the record before they die. All I can say is that I was impressed by what little I gleaned at these meetings. The purpose of the meetings was to open the doors to get the classification released right invitation was released to get these people granted amnesty from their security provisions. It was not to get the information out to the public, because these folks will tell their stories under the right circumstances. Those right circumstances are means an executive order by the President of the United States to give amnesty to all the insiders who have been in on the extraterrestrial UFO story and who have signed oaths.
 
 [00:05:02] Linda Moulton Howe:  
@@ -34,46 +34,46 @@ And I wondered if Dr. Mitchell had received any warnings not to talk so straight
 [00:05:12] Linda Moulton Howe:  
 All right.
 
-[00:05:14] Linda Moulton Howe:  
+[00:05:14] Linda Moulton Howe (recording):  
 Has anybody ever come to you from an intelligence group or anybody in the government and said, Dr. Mitchell, don't talk about this?
 
-[00:05:21] Edgar Mitchell:  
+[00:05:21] Edgar Mitchell (recording):  
 No, but I'm expecting it.
 
-[00:05:25] Linda Moulton Howe:  
+[00:05:25] Linda Moulton Howe (recording):  
 If you are expecting it, what's your response going to be?
 
-[00:05:29] Edgar Mitchell:  
+[00:05:29] Edgar Mitchell (recording):  
 Go down. Give me your badge number and I'll talk about it and I'll get the press.
 
-[00:05:36] Linda Moulton Howe:  
+[00:05:36] Linda Moulton Howe (recording):  
 Mm-hmm. Mm-hmm. And you feel this strongly now because... why?
 
-[00:05:43] Edgar Mitchell:  
+[00:05:43] Edgar Mitchell (recording):  
 The evidence is mounting.
 
 [00:05:46] Linda Moulton Howe:  
 The evidence is mounting for a breakthrough for everyone's consciousness about ETs, according to author and abductee Whitley Strieber, who has been here this weekend at the Whole Life Conference, and he talked to me today about a new book called The Secret School to be released in November. This is Whitley Strieber about the intent of his new book. The Secret School.
 
-[00:06:12] Whitley Strieber:  
+[00:06:12] Whitley Strieber (recording):  
 The book will be a tool for empowerment because as this whole new relationship with the cosmos opens up, we need empowerment. We need to understand what our powers and abilities are, and our relationship with this strange spacetime fabric, which seems to be quite different than what we've been taught. Very different than what we've been taught. One of the things I learned in the Secret School context Time can be looked at as the future is like water. The present is like something that compresses it into ice and the past is like ice. But you can go back into the past, and you can change things because ice is full of bubbles, and now it's not all completely frozen. And you can go into the future, and you can you can shape the future if you know what you're doing. We need to evolve a science of prophecy because we are at the razor's edge on this planet. As we talk right now, we prices are beginning to go through the ceiling. Gasoline prices are beginning to rise. Gas prices may go down again in the fall, but the but the fact of the matter is, the planet, in according to Watch Institute basically has reached its capacity to feed human beings.
 
-[00:07:33] Linda Moulton Howe:  
+[00:07:33] Linda Moulton Howe (recording):  
 Right,
 
-[00:07:33] Whitley Strieber:  
+[00:07:33] Whitley Strieber (recording):  
 Supply and demand are now out of whack.
 
-[00:07:37] Linda Moulton Howe:  
+[00:07:37] Linda Moulton Howe (recording):  
 Out of whack. And art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book? I think
 
-[00:08:04] Whitley Strieber:  
+[00:08:04] Whitley Strieber (recording):  
 Anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that when I feel. feel is a tremendous sense of a huge energy just flowing into me and flowing into all all over the world. That that that that there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.
 
-[00:08:47] Linda Moulton Howe:  
+[00:08:47] Linda Moulton Howe (recording):  
 Do you think when the visitors are introduced, things will come unstrung in a lot of different ways.
 
-[00:08:53] Whitley Strieber:  
+[00:08:53] Whitley Strieber (recording):  
 Now, certain things are going to get a lot stronger. Like if I can predict, if I may be so bold for own life, my experience in part was so terrible and so negative and so difficult to deal with that I ended up clinging to my relationship with God because that was all I had. And bearing in mind, you're talking to a person who didn't even necessarily believe before his experiences that God even existed. I ended up with the realization that part of human destiny is to become a companion to eternal being, and that this is an immediate, real, and absolutely true presence that's available to all of us right now. One of the things that this overwhelmingly powerful experience of general contact is going to do is along is it's going to force us to grasp at the strongest things that we know, and that will be of all of them the strongest. The relationships we have with the unseen at the powerful spiritual level.
 
 [00:09:57] Linda Moulton Howe:  
