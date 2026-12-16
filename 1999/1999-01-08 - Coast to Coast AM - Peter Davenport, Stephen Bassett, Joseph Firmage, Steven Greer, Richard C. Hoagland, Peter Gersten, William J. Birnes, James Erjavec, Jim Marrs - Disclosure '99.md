@@ -941,7 +941,7 @@ Once again, here I am. You're hearing from many of the top names in ufology toni
 
 Oh, one quick note, I'm getting multiple reports at this hour. Then at about 22:10 hours, Alaska Standard Time, something really large, producing bright daylight type flashes, was seen over the Anchorage area from Sutton, 75 miles north of Anchorage, to Anchorage International Airport. I would appreciate any additional verification or reports we can get on that. Back to our show in a moment.
 
-All right. Once again, we are joined by Stephen Bassett in Washington D.C., Peter Gersten, an attorney, founder of CAUS, Citizens Against UFO Secrecy, and the publisher of course the CAUS Updates, the Mail Updates, and now William J. Birnes. And one quick thing, Peter, I would like as many people as possible to get your newsletter. Would you quickly tell everybody how they do that?
+All right. Once again, we are joined by Stephen Bassett in Washington D.C., Peter Gersten, an attorney, founder of CAUS, Citizens Against UFO Secrecy, and the publisher of, of course, the CAUS Updates, the Mail Updates; and now William J. Birnes. And one quick thing, Peter, I would like as many people as possible to get your newsletter. Would you quickly tell everybody how they do that?
 
 [02:01:18] Peter Gersten:  
 All they have to do is go to the website. The website is `www.caus.org`. That's `www.caus.org`, and yet- and they'll get the homepage. Just scroll down to the place they can leave their email address, and they're free. And they come out daily.
