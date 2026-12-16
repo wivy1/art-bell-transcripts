@@ -350,7 +350,7 @@ I'm calling from Liberal, Kansas.
 Liberal, Kansas. Hi.
 
 [00:49:29] Caller 1:  
-Yes. me, Mr. Joseph.
+Yes. Excuse me, Mr. Joseph.
 
 [00:49:31] Frank Joseph:  
 Yes,
