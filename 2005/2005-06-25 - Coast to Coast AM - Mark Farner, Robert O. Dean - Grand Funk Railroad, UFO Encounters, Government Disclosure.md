@@ -2597,7 +2597,7 @@ If I may, before you sign off here, I'd like to tell people to go to my website.
 Which is?
 
 [02:29:20] Robert O. Dean:  
-I've got you know `beyondzebra.com`. I've got some recommended reading lists, and there are a few videos and CD-ROMs that I made. And my wife has got a dynamite book called The Confessions of a Intergalactic Anthropologist.
+I've got you know `beyondzebra.com`. I've got some recommended reading lists, and there are a few videos and CD-ROMs that I made. And my wife has got a dynamite book called The *Confessions of an Intergalactic Anthropologist*.
 
 [02:29:37] Art Bell:  
 That's almost hard to get out.
