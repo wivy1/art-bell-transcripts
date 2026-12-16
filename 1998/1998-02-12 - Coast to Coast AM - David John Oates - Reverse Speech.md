@@ -1030,13 +1030,13 @@ And we're going to run that one now.
 [01:05:20] Jim Lehrer (recording):  
 The senator mentioned trial lawyers and campaign. That means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
 
-[01:05:35] Paula Jones's Attorney (recording):  
+[01:05:35] Bill Clinton (recording):  
 Well, I try to articulate my positions as clearly as possible. Tell people what I stand for, and let them decide whether they're going to support me or not.
 
 [01:05:44] David John Oates:  
 And the reverse will actually occur on this section here. I try to articulate my positions.
 
-[01:05:48] Paula Jones's Attorney (recording):  
+[01:05:48] Bill Clinton (recording):  
 Well, I try to articulate my positions as clearly as possible.
 
 [01:05:52] David John Oates:  
