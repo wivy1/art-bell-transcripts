@@ -1786,7 +1786,7 @@ Then, please clear it up for me.
 [01:50:14] Hal Lindsey:  
 I'm sorry, Art. I didn't. I was.
 
-[01:50:17] Art Bell:  
+[01:50:17] Hal Lindsey:  
 I probably wasn't paying close enough attention at that moment.
 
 [01:50:21] Hal Lindsey:  
