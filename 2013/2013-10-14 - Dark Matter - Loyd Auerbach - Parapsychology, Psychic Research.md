@@ -1953,7 +1953,7 @@ Well, we need the money. You know, there are many universities that probably, if
 There you go. Yeah,
 
 [02:53:49] Loyd Auerbach:  
-And I was like, " Well, why that?" He said, " Because if you got the football, the athletic department supporting you, and the athletic department is important to the survival of the university, you can't go wrong." And he's kind of right. I mean, the university has to get something out of it. It can't just be a million dollars to establish a chair of parapsychology. It has to be five million dollars, half of which goes to the university, and the other half establishes the department. So you know, it has to be done correctly. But we still need we need that angel. We need you know we need Sir Richard Branson to come out with the money for us. You know, he likes Mavericks. We're Mavericks.
+And I was like, " Well, why that?" He said, " Because if you got the football, the athletic department supporting you, and the athletic department is important to the survival of the university, you can't go wrong." And he's kind of right. I mean, the university has to get something out of it. It can't just be $1 million to establish a chair of parapsychology. It has to be $5 million, half of which goes to the university, and the other half establishes the department. So you know, it has to be done correctly. But we still need we need that angel. We need you know we need Sir Richard Branson to come out with the money for us. You know, he likes Mavericks. We're Mavericks.
 
 [02:54:22] Art Bell:  
 All right. If you have a third question, drop it now.
