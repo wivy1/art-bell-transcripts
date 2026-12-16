@@ -323,7 +323,10 @@ There are there's the Ubatuba sample object seen to explode near Ubatuba, Brazil
 René, in this piece coming up, do you deal at all with the hard physical evidence aspect of it, or are you more into the sightings aspect?
 
 [00:27:42] René Barnett:  
-I think we're into a little bit of both, and basically what it what it is is it's just what we're calling it. It's the Strange Universe Top Ten UFOs, Top Ten Greatest UFOs. So what it is is that we're just listing it, giving a little bit of background and a little bit of evidence from each case, including a little bit of hard physical evidence.
+I think we're into a little bit of both, and basically what it what it is is it's just what we're calling it. It's the Strange Universe Top Ten UFOs, Top Ten Greatest UFOs. So what it is is that we're just listing it, giving a little bit of background and a little bit of evidence from each case.
+
+[00:28:03] Art Bell:  
+Including a little bit of hard physical evidence?
 
 [00:28:07] René Barnett:  
 Yes, we're speaking about that. I don't know that we had any evidence in our possession to show, but we but we did speak about that.
