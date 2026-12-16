@@ -883,7 +883,10 @@ We're trying to find out what's there, nature of the other side,
 Of course.
 
 [01:15:10] Brendan Cook:  
-So, can you describe what it's like where you're at? And then this child says, " I saw something move. There might be monsters over there," which is sad. Can you describe what it's like where you're at?
+So, can you describe what it's like where you're at? And then this child says, " I saw something move. There might be monsters over there," which is sad.
+
+[01:15:24] Brendan Cook (recording):  
+Can you describe what it's like where you're at?
 
 [01:15:40] Unknown Speaker 8 (recording):  
 I saw something move. Something move.
