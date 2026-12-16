@@ -156,10 +156,10 @@ Also. Well, tranquilizers, I think, have to take into account the mass, weight, 
 And if you're wrong, then the animal could very well die, or could get pretty pissed at getting darted and chase you. I don't know if I can say that on the radio or not. Ah, you too. Too late, anyways. But it could come right after you too. So we tell everybody, you know, just when you see something like that, photograph it, look at everything you can, try to communicate if you can. Oddly enough, these things are incredibly curious. I have many, many reports. As a matter of fact, this my first story. I was told by this old fellow up in Carson, Washington. Datus Perry is his name. That if you take a stick and you rap it on a stump or a tree and make a knocking noise, and you do it in a pattern like three raps and pause, and two raps and pause, you get an answer. And so I spent all day wandering around the woods, feeling like a fool doing this one day. But all of a sudden, I got an answer, and it just floored me. I was just really shocked. And I've mentioned this to several other people since then, and they've had the same results. Quite a few people, as a matter of fact. And I found that there was a society at one time in California, the Bay Area group, where they've done the same thing, even written a paper on it. A fellow had made a big drum-like thing and taken it up into the woods and banged it around and had replies. Something to do with the curiosity of the things, or maybe it's some communication thing that they recognize themselves and use. We just don't really know.
 
 [00:17:32] Art Bell:  
-All right. Well, what about what about this? What you alluded to the fact that Bigfoot might be human. What exactly do you think Bigfoot is? Okay.
+All right. Well, what about what about this? What you alluded to the fact that Bigfoot might be human. What exactly do you think Bigfoot is?
 
 [00:17:43] Ray Crowe:  
-Now my personal opinion, and there's lots and lots of people that disagree with this. Doctor Krantz, in particular, I think it's an early man, and I'm going for a relic Homo erectus, and I have a lot of reasons for that.
+Okay, now my personal opinion, and there's lots and lots of people that disagree with this. Doctor Krantz, in particular, I think it's an early man, and I'm going for a relic Homo erectus, and I have a lot of reasons for that.
 
 [00:17:58] Art Bell:  
 A relic. Wait, wait. A Homo erectus.
@@ -1379,7 +1379,7 @@ Yes.
 If it's Jeff again, you can't call on the first-time caller line. You've already called.
 
 [02:17:13] Caller 15 (Jeff):  
-I had the wrong line the
+I had the wrong line the other day.
 
 [02:17:14] Art Bell:  
 Well, I'm sorry, Jeff. You get one shot as a first-time caller, and then after that, you're not that anymore. Wildcard line, you're on the air.
@@ -1400,10 +1400,10 @@ I'm fine.
 Yeah, I was calling about the.
 
 [02:17:30] Art Bell:  
-Actually, I'm not. I'm coming down with a terrible cold now. Are you? Yeah, I'm a
+Actually, I'm not. I'm coming down with a terrible cold now. Are you?
 
 [02:17:32] Caller 16:  
-First-time caller. I'm kind of nervous, and I like your show a lot. I, you know, got your book and your newsletter. I was calling about the the Republicans. Is if ever there were a vulnerable president, Clinton would be the one. I I just I don't know. It's not that there aren't. I'm kind of nervous here.
+Yeah, I'm a first-time caller. I'm kind of nervous, and I like your show a lot. I, you know, got your book and your newsletter. I was calling about the the Republicans. Is if ever there were a vulnerable president, Clinton would be the one. I I just I don't know. It's not that there aren't. I'm kind of nervous here.
 
 [02:17:59] Art Bell:  
 Well, just say what you want to say.
