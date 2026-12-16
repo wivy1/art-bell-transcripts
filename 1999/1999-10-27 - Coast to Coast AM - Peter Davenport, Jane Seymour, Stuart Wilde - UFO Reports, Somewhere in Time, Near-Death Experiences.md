@@ -287,7 +287,13 @@ How is he?
 He's doing great. He's very excited about the progress that they're having with the American Paralysis Association, which he's now he his foundation has merged. They've got. I mean, they're going to be starting human trials, I believe, this year.
 
 [00:34:36] Art Bell (recording):  
-So he continues for spinal regeneration in his lifetime.
+So he continues to hope...
+
+[00:34:37] Jane Seymour (recording):  
+For, for spinal regeneration!
+
+[00:34:38] Art Bell (recording):  
+In his lifetime?
 
 [00:34:40] Jane Seymour (recording):  
 Oh yeah, I mean they're starting this year. It's amazing. I mean the big push right now, he said, is it's a question of how much money they can raise. The more money they can raise, the sooner they can find a cure to this, because they have the scientists, they have the experiments, they have the people who are willing to be the guinea pigs, and you know they've proven it in laboratory testing with animals that it does work, and so now it's a question of doing it on human beings.
@@ -314,7 +320,7 @@ Oh yes, and I read it. I just said I have to play this role, and I was so supers
 Well, you know, it going back to if it were released today, I would love to see it re-released because there are so many people who would benefit from the love in that movie.
 
 [00:38:22] Jane Seymour (recording):  
-I think it would be great, you know, we're out with the internet and everything. If people got together and made a campaign to ask Universal to re-release it, maybe it would happen. I mean, amazing things were happening with John Quinn, but I think it's that's one that I think is really worth. If people really feel that strongly about it, and I don't think you're alone. I know for one, General Colin Powell, it's his favourite movie of all time.
+I think it would be great, you know, we're out with the internet and everything. If people got together and made a campaign to ask Universal to re-release it, maybe it would happen. I mean, amazing things were happening with Dr. Quinn, but I think it's that's one that I think is really worth. If people really feel that strongly about it, and I don't think you're alone. I know for one, General Colin Powell, it's his favourite movie of all time.
 
 [00:38:45] Art Bell (recording):  
 Well, you know, I think you're right. There really could not be a sequel to it. It is what it is, and it would never be improved on.
@@ -332,7 +338,7 @@ Plus.
 Plus. I have no movie.
 
 [00:39:15] Jane Seymour (recording):  
-It just needs a big ship.
+It didn't need a big ship!
 
 [00:39:16] Art Bell (recording):  
 And I'm a big movie fan, Jane. But that movie, nothing has ever moved me like that movie, and I can't even really explain it. It's just it's something to my very core that was affected. So.
