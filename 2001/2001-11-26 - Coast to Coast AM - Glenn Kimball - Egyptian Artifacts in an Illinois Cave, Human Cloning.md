@@ -159,10 +159,10 @@ I miss it. There are places.
 Registration information is right there. Where? Let's see. I'm on my own website. Here, here, here. To this info. Wait a minute here. I haven't even looked myself. So what do I know? Let's see under. I would think program, and then live streaming. Oh yeah, okay, live streaming audio, right? Right. And there's a when you click on live streaming audio, then there's something very bold that says click here to subscribe. Now I'm not a computer genius, but I would think that click here to subscribe is probably a clue.
 
 [00:18:23] Caller 2:  
-The after dark place is where I went, and it said click here to subscribe.
+The After Dark place is where I went, and it said click here to subscribe.
 
 [00:18:28] Art Bell:  
-Well, after dark is the newsletter.
+Well, After Dark is the newsletter.
 
 [00:18:30] Caller 2:  
 I found that out. Okay. Relatively new to your show.
