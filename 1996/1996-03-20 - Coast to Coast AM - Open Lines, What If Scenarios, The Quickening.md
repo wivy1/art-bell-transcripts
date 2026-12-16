@@ -1456,7 +1456,7 @@ I believe that.
 And I've got a rage. I'm telling you, it's building up, and I can be a whirlwind. If this is if this is downplayed, I mean, this is momentous stuff. It's big, and if they try to sluff it off, I mean, this I rank this right up there with fire, the wheel. I mean, you know, don't you?
 
 [01:51:17] Art Bell:  
-Yes, I do. If in other words, if the information is accurate, and I think there is at least enough substance to demand it be examined, then yes, it is that biggest story. I am not. I have no. I'm not a scientist, and I listen as you do to Richard, but he's got an awful lot behind him.
+Yes, I do. If in other words, if the information is accurate, and I think there is at least enough substance to demand it be examined, then yes, it is that big a story. I am not. I have no. I'm not a scientist, and I listen as you do to Richard, but he's got an awful lot behind him.
 
 [01:51:41] Caller 23 (Mitch):  
 Well, I believe him.
