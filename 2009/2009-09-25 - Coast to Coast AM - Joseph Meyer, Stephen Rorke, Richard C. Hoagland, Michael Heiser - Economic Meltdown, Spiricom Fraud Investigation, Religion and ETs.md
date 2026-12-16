@@ -1611,7 +1611,7 @@ I understand. I'm just telling you how hard a mission you have in front of you. 
 Richard's used to uphill battles.
 
 [02:26:14] Richard C. Hoagland (recording):  
-That's been thrown at us for the questions we have raised.
+The nonsense that's been thrown at us for the questions we have raised.
 
 [02:26:19] Art Bell (recording):  
 Yes,
