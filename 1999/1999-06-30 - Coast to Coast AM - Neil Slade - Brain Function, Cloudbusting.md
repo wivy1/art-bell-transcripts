@@ -1626,28 +1626,28 @@ Well, you know, people want to know about it, and it's really, you know, the mai
 [01:29:12] Art Bell:  
 Yeah, at the moment at least. First-time caller line, you're on the air with Neil Slade and Art Bell. Hi.
 
-[01:29:17] Caller 4 (Aline Nor):  
-Hi, this is Aline Nor calling from San Francisco Bay Area.
+[01:29:17] Caller 4 (Allie):  
+Hi, this is Allie and we're calling from the San Francisco Bay Area.
 
 [01:29:20] Art Bell:  
 Yes.
 
-[01:29:21] Caller 4 (Aline Nor):  
+[01:29:21] Caller 4 (Allie):  
 Hi, Neil. Hi, Art. I actually have two questions, and the first question is, when you speak of clicking the amygdala forward, it sounds like you're speaking of it in a singular form. And from what I've read in your book, there are two, one on either side, and I'm wondering, do you have to click each side individually, or when you click, do they just click together?
 
 [01:29:43] Art Bell:  
 Yeah, good point.
 
 [01:29:44] Neil Slade:  
-Okay. Is this Aline that-
+Okay. Is this Allie that-
 
-[01:29:45] Caller 4 (Aline Nor):  
+[01:29:45] Caller 4 (Allie):  
 Yeah.
 
 [01:29:46] Neil Slade:  
 I've been emailing? Oh, nice to get you on the phone.
 
-[01:29:48] Caller 4 (Aline Nor):  
+[01:29:48] Caller 4 (Allie):  
 I know.
 
 [01:29:49] Neil Slade:  
@@ -1656,7 +1656,7 @@ It happens. You know, Art. You know, I- people I'm in communication with somehow
 [01:29:55] Art Bell:  
 It happens. Yes.
 
-[01:29:55] Caller 4 (Aline Nor):  
+[01:29:55] Caller 4 (Allie):  
 After many phone calls.
 
 [01:29:57] Neil Slade:  
@@ -1668,25 +1668,25 @@ Right.
 [01:30:31] Neil Slade:  
 And so you don't have to do them together, but normally you just kind of do. And we say amygdala just because it slips off the tongue a little easier to think of you know one thing rather than flicking both the amygdala. So, does that answer your question?
 
-[01:30:48] Caller 4 (Aline Nor):  
+[01:30:48] Caller 4 (Allie):  
 It does. It does, and I think that naturally they've just been clicking forward, as I've been clicking forward. That's what I felt anyway.
 
 [01:30:55] Neil Slade:  
 Yes.
 
-[01:30:55] Caller 4 (Aline Nor):  
+[01:30:55] Caller 4 (Allie):  
 My other question is, earlier you were talking about when you're clicked forward and you're in this constant state of, you know, utilizing your frontal lobes, you begin to sort of have this contact with people around you.
 
 [01:31:10] Neil Slade:  
 Yes.
 
-[01:31:11] Caller 4 (Aline Nor):  
+[01:31:11] Caller 4 (Allie):  
 Sort of not a verbal contact, but more of a mind contact.
 
 [01:31:16] Neil Slade:  
 Yes.
 
-[01:31:17] Caller 4 (Aline Nor):  
+[01:31:17] Caller 4 (Allie):  
 And I'm wondering if you're in an area where, say, you're in a socioeconomically depressed area, and you know people tend to be more in a reptilian state around you, if that's going to affect you somehow.
 
 [01:31:32] Art Bell:  
