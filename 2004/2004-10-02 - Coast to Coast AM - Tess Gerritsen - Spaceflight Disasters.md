@@ -2032,13 +2032,13 @@ Well, that's why they're movies.
 That's right.
 
 [02:23:19] Caller 9 (Stephen):  
-All right, we've got a bunch of hungry fishermen here, and I've got to ask a question. We all been sitting around. We're down here in Lakeview, Fall, Alabama. By the way, this is Stephen.
+All right, we've got a bunch of hungry fishermen here, and I've got to ask a question. We all been sitting around. We're down here in Lake Eufaula, Alabama. By the way, this is Stephen.
 
 [02:23:26] Art Bell:  
 Yes, yes, Stephen.
 
 [02:23:27] Caller 9 (Stephen):  
-Calls from Lakeview. This one's for you on excellent satellite radio.
+On Lake Eufaula. This one's for you on excellent satellite radio.
 
 [02:23:30] Art Bell:  
 Yes, sir.
