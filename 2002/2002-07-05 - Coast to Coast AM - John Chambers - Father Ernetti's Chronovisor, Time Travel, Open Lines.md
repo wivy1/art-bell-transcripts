@@ -1269,13 +1269,13 @@ Do you think that would be a possibility? His machine?
 Oh, you mean to have a machine H.G. Wells style?
 
 [01:42:56] Caller 11 (Richie):  
-Yeah, they
+Yeah, there you go.
 
 [01:42:56] Art Bell:  
-Got. Oh, okay, Richie. You
+Oh, okay, Richie.
 
 [01:42:57] Caller 11 (Richie):  
-Think his stories?
+Do you think his story is…?
 
 [01:42:58] Art Bell:  
 Do I think it could be? Yes, of course I think it could be. Of course I think it could be, Richie. Yes, that's what I've been talking about all night with this chronovisor, and or even a machine like the H.G. Wells machine. For all we know, physical time travel absolutely is possible. Now, when you talk to today's modern theoretical physicists, they're going to tell you that they too believe it's possible, but that would take energy or an amount of energy that a modern man cannot amass. It's kind of an interesting road that we're going down right now. In other words, modern theoretical physicists are beginning physicists are beginning to see how time travel can occur. They're simply saying the limitation that we've got right now. The reason we can't do it is because we don't have enough energy. But they talk of black holes and event horizons and wormholes and all that sort of thing. So while once mainstream science was laughing at time travel, it is not now. It is in fact is saying it's probably possible, but we just don't have enough energy. Well, that's a pretty big leap, I would say, from laughing at it to yes, we now think it's possible, and then it's just one more leap to hey, guess what? East of the Rockies, you're on the air. Good morning. Hey, hello. Turn your radio off, please.
