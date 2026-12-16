@@ -851,7 +851,7 @@ It's not fair, and it gives everybody an opportunity to say what a total freak t
 Yeah, well, you'll never convince anyone with one reversal. I mean, that could be purely coincidence. Let's look at one more reversal: the State of the Union. This is a bit of a controversial reversal. God, I'm God, I'm half. Well, I've already started now, so let's play it. Sure. I've some people that disagree with the interpretation on this and what it says. So, but anyway, let's do it. If you want to disagree with me, this is the one to do it on.
 
 [00:51:59] Bill Clinton (recording):  
-On America, that has continued to rise through every age against every challenge, a people of great works and greater possibilities, who have always, always found the wisdom and strength to come together as one nation.
+An America that has continued to rise through every age against every challenge, a people of great works and greater possibilities, who have always, always found the wisdom and strength to come together as one nation.
 
 [00:52:14] David John Oates:  
 Now, I've got this as saying you might see a war, see a war, but I've had a lot of people say it says see a wall, see a wall, but I'm not hearing the L on the.
