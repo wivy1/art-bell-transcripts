@@ -857,13 +857,7 @@ Good answer. West of the Rockies, you're on the air with Doctor Pournelle. Hi.
 Hi, Art. Hi, Doctor Pournelle. Andy in Eugene, Oregon. Hi. I was wondering, Doctor Pournelle, your considered opinion on on Robert Monroe's work in involving interdimensional travel and so on. Are you familiar?
 
 [01:05:13] Jerry Pournelle:  
-I'm
-
-[01:05:14] Jerry Pournelle:  
-Afraid I'm not. I'm I am what you would call a hard science writer, and I I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I I know some people who do pay a great deal of attention to that sort of thing, but I am not one of
-
-[01:05:38] Jerry Pournelle:  
-Them.
+I'm afraid I'm not. I'm I am what you would call a hard science writer, and I I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I I know some people who do pay a great deal of attention to that sort of thing, but I am not one of them.
 
 [01:05:39] Caller 3 (Andy):  
 Sure. Okay. Thanks. And Art, congratulations on being number one, pal.
@@ -896,10 +890,7 @@ And powers is certainly one of them.
 No, I like science fiction that may well or could easily be seen to become science fact.
 
 [01:06:54] Jerry Pournelle:  
-Yeah, that's the sort of thing I like to write
-
-[01:06:56] Jerry Pournelle:  
-When I can.
+Yeah, that's the sort of thing I like to write when I can.
 
 [01:06:57] Art Bell:  
 I fully understand. East of the Rockies, you're on the air with Doctor Pournelle. Hi.
