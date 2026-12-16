@@ -2273,7 +2273,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 Sometimes you're just in a Layla kind of mood. That it is a kind of mood. If this music, you just kind of close your eyes, roll with it a little bit. Sort of just creates a mood all of its own. The Layla mood. We'll be right back. Well, this is sweet. Stephen in Wellfleet, Massachusetts, says, "Hey, Art, Art Bell. I can only hope it gets as cold, no matter where you are, as it is here in New England." Sincerely, Stephen. Well, it's cold here now. Laugh as you will, but it's currently 26.2 degrees, and that's pretty chilly for the desert, even for the desert, pretty chilly. Thanks, Stephen. First time caller line, you're on the air. Hello.
 
 [02:12:01] Caller 29 (Doug):  
-Hi, this is Doug. I'm calling from Canada. I'm Vancouver Island.
+Hi, this is Doug. I'm calling from Canada on Vancouver Island.
 
 [02:12:04] Art Bell:  
 Hello, Doug.
