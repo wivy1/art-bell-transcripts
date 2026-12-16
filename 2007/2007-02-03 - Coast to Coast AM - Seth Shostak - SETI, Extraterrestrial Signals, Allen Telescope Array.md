@@ -1028,7 +1028,7 @@ How the New York Times was calling us up. I got a call from them. I think 10 hou
 We're not spending any tax money whatsoever on the search for extraterrestrial intelligence, right?
 
 [01:34:24] Seth Shostak:  
-There's a little bit of tax money that's gone into some of the electronics for radio astronomy, but not for SETI. There's no money for SETI, no government money for SETI in this country. Not hasn't been for. Oh, it's been like 14 years now. That's right.
+There's a little bit of tax money that's gone into some of the electronics for radio astronomy, but not for SETI. There's no money for SETI, no government money for SETI in this country. It hasn't been for, oh, it's been like 14 years now. That's right.
 
 [01:34:40] Art Bell:  
 What about the rest of the world, Seth? Are they spending any government money anywhere on this?
