@@ -34,7 +34,7 @@ I made a prediction last year, and I'd kind of like to stick with that one this 
 One moment, please. Let me get out my official number ninety-five. Way down there, huh?
 
 [00:12:27] Caller 1 (Bud):  
-Yeah, I was last.
+Yeah, I was the last caller.
 
 [00:12:28] Art Bell:  
 Let me see if I got it right.
