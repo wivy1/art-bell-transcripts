@@ -836,10 +836,10 @@ Yeah. The fear God thing-I don't buy into that. Oh
 My! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
 
 [00:53:12] Art Bell:  
-But you think there is something. In other words, there is some sort of order, and that means there has to be something, right? Well,
+But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
 
 [00:53:18] George Carlin:  
-I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is there is a kind of order that we can't explain, that is, you know, beyond our our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
+Well, I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is there is a kind of order that we can't explain, that is, you know, beyond our our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
 
 [00:53:53] Art Bell:  
 Do you wonder about after you die, whether there will be anything or nothing?
@@ -1568,7 +1568,7 @@ So you you save the controversy for the albums or the HBOs.
 Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and and you are interpreting the world through your own prism. So that's an artistic process. And and I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game it's that happens in the in the stadium, but they show them at home and unchanged. That's what I do for HBO.
 
 [01:44:38] Art Bell:  
-Do people write stuff for you, or do you write
+Do people write stuff for you, or do you write it?
 
 [01:44:40] George Carlin:  
 Never
