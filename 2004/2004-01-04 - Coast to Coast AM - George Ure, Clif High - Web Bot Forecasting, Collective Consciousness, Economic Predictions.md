@@ -374,7 +374,7 @@ Oh, how are you tonight?
 Just fine.
 
 [00:26:59] Caller 6 (Patrick):  
-I'm calling you from Muskegon, Pennsylvania. My name's Patrick.
+I'm calling you from Moosic, Pennsylvania. My name's Patrick.
 
 [00:27:03] Art Bell:  
 Okay.
