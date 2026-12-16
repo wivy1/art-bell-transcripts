@@ -944,7 +944,7 @@ Hold on, we're at the bottom of the hour, Professor. I'm Art Bell. This is Coast
 A lot of people ask where this research is going. Well, in the West and even other parts of the world, a lot of people prefer pretty blue eyes. And it may be that soon you'll be able to order up exactly what you want.
 
 [01:06:55] Art Bell:  
-Once again, Professor Ronald Munson. Professor, welcome back. You have received a fair amount of grant money, right? National Endowment for Humanities, Walden Spring Fund, National Science Foundation. I have big, big organizations, big money for research. What's going on with stem cell research now, and the money flow?
+Once again, Professor Ronald Munson. Professor, welcome back. You have received a fair amount of grant money, right? National Endowment for Humanities, Weldon Spring Fund, National Science Foundation. I have big, big organizations, big money for research. What's going on with stem cell research now, and the money flow?
 
 [01:07:21] Ronald Munson:  
 I think that we're now faced with a big problem with stem cell research. It's such a hot political issue that we really don't know whether it's going to be adequately funded, as I think you and all your listeners know, this is a topic that has broken the ranks of those who are politically conservative on the abortion topic, because there are those who favor stem cell research who would otherwise oppose abortion or destroying embryos, because they see what it promises, and I think that we can, in the very near future, have to settle this issue as to whether we are going to get on the stem cell bus or whether we're going to be left behind.
