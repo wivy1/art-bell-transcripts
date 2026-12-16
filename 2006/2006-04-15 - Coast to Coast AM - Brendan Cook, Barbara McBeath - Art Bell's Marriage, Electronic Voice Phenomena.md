@@ -1099,13 +1099,19 @@ We're inviting you to speak with us. You might have to tell your name. You talk 
 That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here That is clearly a woman's laugh.
 
 [01:12:35] Barbara McBeath:  
-Yeah, there was there was me and Jenny were the two women that were there, and neither one of us laughed like that. That wasn't our laugh. Well, and at that
+Yeah, there was there was me and Jenny were the two women that were there, and neither one of us laughed like that. That wasn't our laugh.
 
 [01:12:43] Brendan Cook:  
-Point, nobody else was inside the mausoleum after the door was shut.
+Well, and at that point, nobody else was inside the mausoleum after the door was shut.
 
 [01:12:46] Art Bell:  
-It's nice to hear a little humor from the other side. If you ask me, it's been a while, isn't it? Oh yeah, I'll say. Definitely nice to hear a little bit of humor. To know that people can have humor, can react-that's one of the basic. You know, what do we have? Love, hate, different emotions, jealousy, various emotions. It's just good to hear a happy one.
+It's nice to hear a little humor from the other side. If you ask me,
+
+[01:12:50] Barbara McBeath:  
+It's been a while, isn't it?
+
+[01:12:51] Art Bell:  
+Oh yeah, I'll say. Definitely nice to hear a little bit of humor. To know that people can have humor, can react-that's one of the basic. You know, what do we have? Love, hate, different emotions, jealousy, various emotions. It's just good to hear a happy one.
 
 [01:13:10] Barbara McBeath:  
 Yes, because there's very few and far between.
