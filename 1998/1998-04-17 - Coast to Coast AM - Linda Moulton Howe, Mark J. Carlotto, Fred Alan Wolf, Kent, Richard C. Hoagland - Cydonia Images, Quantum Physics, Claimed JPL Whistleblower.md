@@ -988,7 +988,7 @@ A million universes to go down.
 A million universes to go down. Art, thank you, my friend.
 
 [01:40:07] Art Bell:  
-You're very welcome. Take care. And that, folks, is Doctor Fred Alan Wolf, and what a pleasure he is. I received a detailed three-page fax from, I will call him Kent for now, in Ohio earlier today. Linda Moulton Howe has also talked to Kent, at my behest, and that what he has to say is solid as a rock. Kent was a Jet Propulsion Laboratory employee who was just fired. He's on the line now. Kent, welcome to the program.
+You're very welcome. Take care. And that, folks, is Doctor Fred Alan Wolf, and what a pleasure he is. I received a detailed three-page fax from, I will call him Kent for now, in Ohio earlier today. Linda Moulton Howe has also talked to Kent, at my behest, and feels that what he has to say is solid as a rock. Kent was a Jet Propulsion Laboratory employee who was just fired. He's on the line now. Kent, welcome to the program.
 
 [01:40:43] Kent:  
 Hi, Art.
@@ -2023,7 +2023,7 @@ Oh yes, I got fired at quarter to two.
 Quarter to two.
 
 [02:37:19] Kent:  
-Yes, I specifically remember because I was I looked at Mister Skyler's digital clock and it said 13:45 when I walked
+Yes, I specifically remember because I was I looked at Mister Skyler's digital clock and it said 13:45 when I walked out of the office.
 
 [02:37:30] Art Bell:  
 A couple of details. This is so important, Kent. The photographs you say in your fax detail we didn't cover were in color.
