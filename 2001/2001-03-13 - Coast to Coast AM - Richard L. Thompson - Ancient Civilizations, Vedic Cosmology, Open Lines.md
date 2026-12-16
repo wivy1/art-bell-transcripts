@@ -12,7 +12,7 @@ Art Bell, who's lucky he's not glowing in the dark. I don't think I am yet, anyw
 
 The story of the ice circles is on the website right now, along with photographs, so you can actually see them for yourselves. One remote viewer in Hawaii last hour thought it was human, human stuff. Might be, don't know. That's pretty thin ice, though. More ways than one.
 
-Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science with Michael Cremo, Forbidden Archaeology. He was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
+Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science with Michael Cremo, Forbidden Archeology. He was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
 
 All right, Dr. Thompson, welcome to the program.
 
@@ -61,7 +61,7 @@ Yes, of the solar system. In fact, you see one interesting thing about the solar
 Right.
 
 [00:07:20] Richard L. Thompson:  
-And the plane of that orbit is called the ecliptic, and all of the planets orbit in nearly the same plane. There, orbit in planes that are tilted by maybe let's say five degrees at most from the ecliptic plane. So if you look at all the planetary orbits, basically that is flat. And it turns out that the flat Earth actually was that plane of the solar system.
+And the plane of that orbit is called the ecliptic, and all of the planets orbit in nearly the same plane. They orbit in planes that are tilted by maybe let's say five degrees at most from the ecliptic plane. So if you look at all the planetary orbits, basically that is flat. And it turns out that the flat Earth actually was that plane of the solar system.
 
 So to get back to your original question, what does this have to do with an ancient, more scientifically advanced civilization? Well, the dimensions of the orbits, as indicated from the text, and I'll tell you how you arrive at this. But the basic conclusion is that these dimensions are quite accurate from the point of view of modern astronomy,
 
@@ -84,10 +84,10 @@ About one in twenty thousand that they would match.
 That things would match as closely as they did.
 
 [00:08:48] Art Bell:  
-All right. You were the co-author of Forbidden Archaeology. Forbidden Archaeology seemed to suggest that early man was using more scientific tools or tools earlier than he should have been. That there was knowledge back then that should not have been, and there are artifacts that have been recovered from the earth that would certainly suggest there were things going on back there that should not have been in the time of early man. Is that roughly correct?
+All right. You were the co-author of Forbidden Archeology. Forbidden Archeology seemed to suggest that early man was using more scientific tools or tools earlier than he should have been. That there was knowledge back then that should not have been, and there are artifacts that have been recovered from the earth that would certainly suggest there were things going on back there that should not have been in the time of early man. Is that roughly correct?
 
 [00:09:19] Richard L. Thompson:  
-Well, yes. Forbidden archaeology gives evidence that at least tool making human beings or hominids, as they call them, were in existence long before the accepted time frame.
+Well, yes. Forbidden Archeology gives evidence that at least tool making human beings or hominids, as they call them, were in existence long before the accepted time frame.
 
 [00:09:34] Art Bell:  
 How much longer, roughly?
@@ -170,10 +170,10 @@ I mean, even if you look at Christian fundamentalism, which just since you menti
 But the real objection to this kind of idea concerning ancient civilization really comes from modern scholarship. The basic standpoint of modern scholarship is that if you go back, let's say, to the known classical period, the time of the Greeks and the Romans and the Babylonians and so forth, people were pretty scientifically undeveloped in those days. And then, if you go back further, they must have been even more scientifically undeveloped. So there's a tendency to argue that if there is evidence that they were more advanced, there must be something wrong with that evidence.
 
 [00:17:53] Art Bell:  
-So it argues it's like Forbidden Archaeology. Then it it's the scientists who would be most upset if they had to come to terms with what you believe to be true.
+So it argues it's like Forbidden Archeology. Then it it's the scientists who would be most upset if they had to come to terms with what you believe to be true.
 
 [00:18:05] Richard L. Thompson:  
-Yes, basically, and there are political factors involved in this too. You know, in Forbidden Archaeology, we introduce the concept of the knowledge filter, which is that knowledge that disagrees with the predominant paradigm tends to get filtered out.
+Yes, basically, and there are political factors involved in this too. You know, in Forbidden Archeology, we introduce the concept of the knowledge filter, which is that knowledge that disagrees with the predominant paradigm tends to get filtered out.
 
 [00:18:25] Art Bell:  
 Right.
@@ -410,7 +410,7 @@ All right, but it wasn't actually a measurement of a human body part. It just ha
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:33] Art Bell:  
-Maybe we don't know all we think we know about where we came from and the history of humanity. Maybe there's a lot more history there than we think there is. My guest is Dr. Richard L. Thompson, co-author of Forbidden Archaeology. You remember that one, right? And his brand new book, Mysteries of the Sacred Universe. We may go way back. We'll be right back.
+Maybe we don't know all we think we know about where we came from and the history of humanity. Maybe there's a lot more history there than we think there is. My guest is Dr. Richard L. Thompson, co-author of Forbidden Archeology. You remember that one, right? And his brand new book, Mysteries of the Sacred Universe. We may go way back. We'll be right back.
 
 Once again, Dr. Richard L. Thompson, Doctor. A lot of people say, " Look." In fact, I've got this message from somebody in Carson City, Nevada. Any high-tech civilization would leave behind lots of high-tech trash. Where is the advanced building materials? Where are the titanium tools? There'd be a lot of this kind of stuff left behind. If not that high-tech, then certainly high-tech enough that we'd be able to dig it up and find it.
 
@@ -598,7 +598,7 @@ All right, all right, we've got to hold it right there. We're at the bottom of t
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:33] Art Bell:  
-It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archaeology. Know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
+It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archeology. Know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
 
 Once again, here is Dr. Richard L. Thompson. Ben in Indianapolis, Indiana writes, Doctor, if all this is true, then where are the global communication satellites? They'd have needed them for global communications. Global communications is necessary for a global society, which you're describing. Did they rust in space?
 
@@ -1198,7 +1198,7 @@ You know, if you think about it, maybe we always go back to where we started fro
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:19] Art Bell:  
-Dr. Richard L. Thompson is my guest, co-author of Forbidden Archaeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you. Okay. First time caller line, you're on the air with Dr. Thompson. Hello.
+Dr. Richard L. Thompson is my guest, co-author of Forbidden Archeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you. Okay. First time caller line, you're on the air with Dr. Thompson. Hello.
 
 [01:47:58] Caller 3 (Mike):  
 Hi, this is Mike calling from Azusa, California.
