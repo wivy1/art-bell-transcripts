@@ -1023,7 +1023,7 @@ Well, you know, on the first couple days when it was just completely fun, it was
 That's right.
 
 [01:24:27] Patrick Combs:  
-But when I first told my mother, she goes, she goes, Patrick, you have got to stop doing things like this. You know, you're not 18 anymore, and she goes, you know, don't you spend any of that money? I said, I'm not going to spend any of the money.
+But when I first told my mother, she goes, she goes, "Patrick, you have got to stop doing things like this. You know, you're not 18 anymore," and she goes, "You know, don't you spend any of that money?" I said, "I'm not going to spend any of the money."
 
 [01:24:41] Art Bell:  
 How old are you now, by the way?
