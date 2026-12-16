@@ -3508,7 +3508,7 @@ How can you go back in the water after that?
 They do that. They come up in the water, and the rush of water that they bring with them helps wash them back out into the water.
 
 [02:16:20] Art Bell:  
-I didn't ask that. I said, how could you go back in the water?
+No, I didn't ask that. I said, how could you go back in the water?
 
 [02:16:25] Caller 37 (Steve):  
 How can I go back on the water? Well, being in Alaska, you live off the land, and you have to subsistence fish.
