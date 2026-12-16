@@ -1246,10 +1246,28 @@ That is the voice of Ross Mitchell. And then, actually, when you get to the song
 West of the Rockies, on the Wild Card Line,
 
 [01:40:03] Art Bell:  
-That's Ross Mitchell. And there's more. Wild Card Line, you're on the air. Hello. Hello. Hello. Yes, hello. Art Bell show. Yes,
+That's Ross Mitchell. And there's more. Wild Card Line, you're on the air. Hello. Hello. Hello. Yes, hello.
 
-[01:40:16] Caller 16:  
-That's true. Wow. Wow. I don't believe it. Try and believe it. Really? That we never get on the Art Bell at all. Never, tried for a couple of years. Now you're on. Wow. Am I talking to Art Bell?
+[01:40:15] Caller 16:  
+Art Bell show?
+
+[01:40:16] Art Bell:  
+Yes, that's true.
+
+[01:40:17] Caller 16:  
+Wow. Wow. I don't believe it.
+
+[01:40:20] Art Bell:  
+Try and believe it.
+
+[01:40:21] Caller 16:  
+Really? That we never get on the Art Bell at all. Never, tried for a couple of years.
+
+[01:40:24] Art Bell:  
+Now you're on.
+
+[01:40:25] Caller 16:  
+Wow. Am I talking to Art Bell?
 
 [01:40:28] Art Bell:  
 Yes, I'm the only one here.
