@@ -1955,13 +1955,13 @@ Well, that probably means she's involved.
 Oh, of course. And it just seems to me. I mean, it seems like a lot of your guests seem to be coming into strange peril,
 
 [02:34:06] Art Bell:  
-And I never come into well,
+And I never come into peril.
 
 [02:34:09] Caller 15 (Michael Hemmingson):  
-Not that we know.
+Well, not that we know.
 
 [02:34:11] Art Bell:  
-Was the real thrust of the article, wasn't? In other words,
+Was the real thrust of the article, wasn't it? In other words,
 
 [02:34:13] Caller 15 (Michael Hemmingson):  
 Yeah, like
