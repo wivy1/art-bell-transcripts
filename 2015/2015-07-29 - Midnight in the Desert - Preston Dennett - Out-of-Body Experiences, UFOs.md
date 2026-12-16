@@ -50,7 +50,7 @@ I looked at the cube.
 Okay. Now it doesn't look like a UFO. Well, in the strictest sense, I guess it does. It's unidentified and it appears to be flying. Other than that, though, it doesn't match up with you know what most people think it ought to look like. But it's weird. Weird, really weird.
 
 [00:14:43] Preston Dennett:  
-Right. Right. No, it's not silver metallic. It's not saucer shaped. It's not V shaped. It's not you know spherical.
+Right. Right. No, it's not silver or metallic. It's not saucer shaped. It's not V shaped. It's not you know spherical.
 
 [00:14:50] Art Bell:  
 Right.
