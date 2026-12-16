@@ -970,10 +970,10 @@ It got used up and
 Yeah, there was nothing left once it came back from around the sun. There was nothing there.
 
 [01:12:04] Art Bell:  
-All right, there have been reports of of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that? Yes,
+All right, there have been reports of of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that?
 
 [01:12:25] Alan Hale:  
-And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
+Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
 
 [01:13:01] Art Bell:  
 Can you tell us what part of the radio spectrum those emissions were were most easily observed in?
