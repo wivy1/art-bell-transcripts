@@ -1163,7 +1163,19 @@ No, it's not perfect alignment. I already told you that five thousand years ago,
 So you don't agree that for that thing to be so many hundreds of however billions of miles away, that there's not a very very nicely perfect alignment with our North Pole for it to stay directly above it all year long?
 
 [01:10:25] Josh Grindlay:  
-Jon, the Earth is a gyroscope. Its axis is precisely fixed on the North Pole. Not on the North Pole. The North Pole is on the North Pole star, the North Pole star. Jon Polaris just happens to be lined up on our North Pole. You just so you just have never. 26,000 years from now, it will be lined up again. So you're not listening to me, Jon. You're really you're. The trouble, Jon, is you don't seem to understand basic, simple physical facts, which have been proven over centuries of thought and reason and measurement. And what you're talking about has nothing to do with measurement.
+Jon, the Earth is a gyroscope. Its axis is precisely fixed on the celestial sphere.
+
+[01:10:32] Jon the Morgile:  
+On the North Pole.
+
+[01:10:34] Josh Grindlay:  
+Not on the North Pole.
+
+[01:10:37] Jon the Morgile:  
+The North Pole is on the North Pole star, the North Pole star.
+
+[01:10:40] Josh Grindlay:  
+Jon, Polaris just happens to be lined up on our North Pole. You just so you just have never. 26,000 years from now, it will be lined up again. So you're not listening to me, Jon. You're really you're. The trouble, Jon, is you don't seem to understand basic, simple physical facts, which have been proven over centuries of thought and reason and measurement. And what you're talking about has nothing to do with measurement.
 
 [01:11:08] Jon the Morgile:  
 No, what you're talking about has to do with nothing to do with reality, sir.
