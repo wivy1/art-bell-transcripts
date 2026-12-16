@@ -1994,7 +1994,13 @@ Let's see. Where should I start? Well, my parents lived in a house that was prob
 Right.
 
 [01:23:37] Caller 23 (Mike):  
-And my mom's mom, my maternal grandmother, went upstairs and sprinkled the holy water on the door. And. And it shook. The door shook. The door shook. She said visibly. I mean, like. I don't know. I was one. I don't remember a thing. This is the story I was told by my parents, and I'm pretty sure it's true because they were freaked out and moved out the next day. Well, as an update to that, I'm now in a happy relationship with my girlfriend, and we have a baby, or well, a three-year-old.
+And my mom's mom, my maternal grandmother, went upstairs and sprinkled the holy water on the door. And. And it shook.
+
+[01:23:47] Art Bell:  
+The door shook?
+
+[01:23:48] Caller 23 (Mike):  
+The door shook. She said visibly. I mean, like. I don't know. I was one. I don't remember a thing. This is the story I was told by my parents, and I'm pretty sure it's true because they were freaked out and moved out the next day. Well, as an update to that, I'm now in a happy relationship with my girlfriend, and we have a baby, or well, a three-year-old.
 
 [01:24:08] Art Bell:  
 A three-year-old.
