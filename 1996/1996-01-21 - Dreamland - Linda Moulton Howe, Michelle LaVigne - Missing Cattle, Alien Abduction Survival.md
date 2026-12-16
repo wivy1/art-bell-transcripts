@@ -1634,13 +1634,10 @@ Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.
 
 [01:36:37] Caller 12 (Mark):  
-And yes, one more. And have you ever sensed any real sensitivity during these alien encounters, or do they come across like typical physicians. Yeah,
-
-[01:36:46] Unknown Speaker 20:  
-That's
+And yes, one more. And have you ever sensed any real sensitivity during these alien encounters, or do they come across like typical HMO physicians?
 
 [01:36:47] Art Bell:  
-A good one.
+Yeah, that's a good one.
 
 [01:36:51] Michelle LaVigne:  
 Yeah, actually, that's one of the that's one of the big myths out there. One of the biggest myths out there that they have absolutely no feelings. That they little robotic little guys that kind of do their own thing and and could give a damn if you live or die. And the the truth is, if you're lying on a table screaming in horror or or they know that if they give you even an inch to move, you're going to scratch their eyes out. They're probably going to ignore you and just go about their duties very robotically and just kind of you know just kind of do their work. But once you open a dialogue with them and once you start interacting with them and talking with them, you find that they do have emotions. They do have feelings. Sometimes they express things differently than we would. Like I mentioned before, they have a sense of humor that that I don't think many of us would find incredibly funny.
@@ -1702,5 +1699,5 @@ Thank you, Art.
 [01:39:54] Art Bell:  
 Bye, bye. Take care. That's it, folks. We are out of time. Again, my special edition book, one eight hundred eight six four seven nine nine one, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. mapped yet. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
 
-[01:40:38] Unknown Speaker 21:  
+[01:40:38] Unknown Speaker 20:  
 Dreamland.
