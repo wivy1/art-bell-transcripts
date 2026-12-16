@@ -1351,10 +1351,10 @@ Have you feel it will make you reverent.
 I don't care who you are. That's right. Okay, so a cathedral, huh?
 
 [01:35:39] Dannion Brinkley:  
-Yeah, I mean, they will make you in awe of the human consciousness, and they built them and designed them in sacred art and forms that that came from over there. I've seen the original model now, Art, of where those cathedrals came from. The original models over there in the spirit world, and it's where you come from, and it's a place that you're a part of that you go to after you have this near death experience, or this death and the panoramic life review. You go to this place, and it's where you reunite with your grouping. You know, you we come from different levels and different places, and some of us are more advanced than others, and some of us like me are lesser advanced. Then we have medium range people and teams come. I mean, this is what I believe because I've watched it through three, and I've been you know. All right, so then what
+Yeah, I mean, they will make you in awe of the human consciousness, and they built them and designed them in sacred art and forms that that came from over there. I've seen the original model now, Art, of where those cathedrals came from. The original models over there in the spirit world, and it's where you come from, and it's a place that you're a part of that you go to after you have this near death experience, or this death and the panoramic life review. You go to this place, and it's where you reunite with your grouping. You know, you we come from different levels and different places, and some of us are more advanced than others, and some of us like me are lesser advanced. Then we have medium range people and teams come. I mean, this is what I believe because I've watched it through three, and I've been you know.
 
 [01:36:25] Art Bell:  
-Came to you then?
+All right, so then what came to you then?
 
 [01:36:27] Dannion Brinkley:  
 Then these twelve beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were they were beings that were different from the being that was with me. With
