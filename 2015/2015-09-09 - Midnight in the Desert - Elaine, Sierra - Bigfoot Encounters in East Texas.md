@@ -1565,7 +1565,7 @@ That's the sound they made, and they hovered right over me and Sierra. And they 
 Really,
 
 [02:02:31] Elaine:  
-Really. And there was something inside because they come over to the edge, looked like a cockpit with lights inside, and they looked down at us, and we looked up at them. And then they kind of just float. They, you know, they went away, and they'd come back about every forty minutes, forty-five minutes. And finally, about midnight, they must have been sending me a message because I told Sierra, I said, " We got to call our neighbor and let them see them. They're coming back, so I call my neighbor. They went outside, and they seen them above our house. And we stood out in the middle of the road. And another one came from the north, and they all left and went east. And I never saw them again.
+Really. And there was something inside because they come over to the edge, looked like a cockpit with lights inside, and they looked down at us, and we looked up at them. And then they kind of just float. They, you know, they went away, and they'd come back about every forty minutes, forty-five minutes. And finally, about midnight, they must have been sending me a message because I told Sierra, I said, "We got to call our neighbor and let them see them. They're coming back," so I call my neighbor. They went outside, and they seen them above our house. And we stood out in the middle of the road. And another one came from the north, and they all left and went east. And I never saw them again.
 
 [02:03:14] Art Bell:  
 So your neighbors are witnesses.
