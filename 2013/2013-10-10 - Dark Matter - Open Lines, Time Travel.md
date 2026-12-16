@@ -2011,7 +2011,7 @@ I was coming out of Atlanta on a night run going to Miami. I come across the bor
 Right.
 
 [02:30:29] Caller 44:  
-I felt okay, so I feel okay. Let's head on down. So I get down to my drop down in Miami, and I'm almost an hour early. Now this run normally takes me ten and a half hours to make the run. I make the same fuel stop every day going down and back. I, you know, I didn't know what to make of it. I didn't want to think nothing of it until I went to take down the information. I have a commercial GPS on my truck because I record my miles and fuel mileage and all that off it. I saved it on my GPS. This happened seventy-two thousand two hundred and seven miles ago, and it showed my average speed on the run sixty-two miles an hour, and I had a peak speed of one hundred and seven point three miles an hour on this truck.
+I felt okay, so I feel okay. Let's head on down. So I get down to my drop down in Miami, and I'm almost an hour early. Now this run normally takes me ten and a half hours to make the run. I make the same fuel stop every day going down and back. I, you know, I didn't know what to make of it. I didn't want to think nothing of it until I went to take down the information. I have a commercial GPS on my truck because I record my miles and fuel mileage and all that off it. I saved it on my GPS. This happened seventy-two thousand two hundred and seven miles ago, and it showed my average speed on the run sixty-two miles an hour, and I had a peak speed of 107.3 miles an hour on this truck.
 
 [02:31:18] Art Bell:  
 Oh my goodness!
