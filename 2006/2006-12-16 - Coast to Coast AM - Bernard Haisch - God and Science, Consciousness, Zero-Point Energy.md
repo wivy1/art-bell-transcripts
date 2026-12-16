@@ -501,7 +501,7 @@ But
 No, no, no, no. It's fascinating, and I'm with you. I'm just saying that the scientific community is probably going to be banging on your head, and the religious community is probably going to be trying to sock you in the stomach.
 
 [01:32:12] Bernard Haisch:  
-Well, that's quite possible, and I would suggest that both sides go to my website, the Cal Physic or the website, `TheGodTheory.com`, and see some of my questions and answers, and some of my perspective on why I've written this book. Because I, I wrote it because I think that ideas like this could put could
+Well, that's quite possible, and I would suggest that both sides go to my website, the Calphysics or the website, `TheGodTheory.com`, and see some of my questions and answers, and some of my perspective on why I've written this book. Because I, I wrote it because I think that ideas like this could put could
 
 [01:32:31] Bernard Haisch:  
 Put the planet in on a better trajectory. If we could put behind us some of the outdated ideas of religion, some of the the aspects of religion that are causing more problems than they're benefiting mankind, we would be in much better shape. And on the other hand, I don't think that a kind of materialistic philosophy that says, " Look, there there is no purpose behind the universe. There's no purpose behind our lives. It's all just an accident. It's all just statistics. Move on and don't worry about there being any God or any purpose for your life, that's not a good philosophy for a civilization to have. In fact, I think that's ultimately a deadly philosophy for a civilization to have.
