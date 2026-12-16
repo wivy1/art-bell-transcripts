@@ -536,10 +536,10 @@ I think I could bring us closer to agreement here and put it on a different leve
 And colleagues,
 
 [00:58:07] Edgar Mitchell:  
-And colleagues, okay, colleagues, right? There is certain evidence that simply doesn't fit with our model of how the moon was put together. What's coming out of this? I'm
+And colleagues, okay, colleagues, right? There is certain evidence that simply doesn't fit with our model of how the moon was put together.
 
 [00:58:22] Richard C. Hoagland:  
-Glad
+What's coming out of this? I'm glad
 
 [00:58:22] Edgar Mitchell:  
 To
