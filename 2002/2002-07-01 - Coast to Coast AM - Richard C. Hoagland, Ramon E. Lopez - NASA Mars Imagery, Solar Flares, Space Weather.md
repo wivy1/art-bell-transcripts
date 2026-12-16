@@ -608,10 +608,10 @@ Well, Richard, if what you anomalous guys say turns out to be true, you represen
 That's what you
 
 [00:38:53] Art Bell:  
-Pointed out. The main reason that is
+Pointed out. The main reason to go to Mars.
 
 [00:38:55] Richard C. Hoagland:  
-What Peter pointed out, and that was a point on which Garvin blinked. He said, " Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those. So it was that I used as the break point to get into the politics of Brookings,
+That is what Peter pointed out, and that was a point on which Garvin blinked. He said, " Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those. So it was that I used as the break point to get into the politics of Brookings,
 
 [00:39:14] Art Bell:  
 Yes,
