@@ -503,7 +503,7 @@ That's right. Up until now, it was your children and your wife.
 Right.
 
 [00:25:51] Art Bell:  
-Bad enough, but you hadn't seen.
+Bad enough, but you hadn't seen anything.
 
 [00:25:53] Caller 1 (Marshall):  
 Oh, I didn't see nothing. I'd be, I'd just kind of pacify them. Yeah, yeah, okay, whatever. Well, this happened all through, you know, as they're growing up. Okay.
@@ -716,7 +716,7 @@ We encourage the apparitions. We encourage people from the other world.
 I wonder if that's a good thing. Have you, haven't you ever wondered whether, in doing so, you're trapping whoever it is?
 
 [00:35:12] Caller 2:  
-No, we had. We thought. We thought that we would give these wandering spirits a home, and make them our friends.
+No, we hadn't. We thought. We thought that we would give these wandering spirits a home, and make them our friends.
 
 [00:35:20] Art Bell:  
 Well, good luck to you, but listen, you be careful.
