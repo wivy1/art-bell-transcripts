@@ -198,10 +198,10 @@ That's right. It may take perhaps another century before we get enough technolog
 By what means will it scan?
 
 [00:58:10] Michio Kaku:  
-It has a telescope by which it looks at dimming of starlight when starlight dims a little.
+It has a telescope by which it looks at dimming of starlight.
 
-[00:58:16] Art Bell:  
-A planet's going in front of it.
+[00:58:15] Art Bell:  
+When starlight dims a little, a planet's going in front of it.
 
 [00:58:18] Michio Kaku:  
 That's called the transit, not a total eclipse, but a dimming of the light because the planet goes in front of the face of the star.
