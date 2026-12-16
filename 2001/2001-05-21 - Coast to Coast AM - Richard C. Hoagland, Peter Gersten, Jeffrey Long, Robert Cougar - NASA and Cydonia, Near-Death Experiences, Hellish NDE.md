@@ -143,7 +143,7 @@ All right, within a 21-day period.
 Holy smokes!
 
 [00:11:40] Richard C. Hoagland:  
-It says in this case, NASA responded to the request by FACETS presented in the letter by Peter Gersten to Mr. Goldin on March 16th by initiating a complex set of MGS spacecraft operations to ensure that the highest possible resolution images of the Cydonia face feature.
+It says, "In this case, NASA responded to the request by FACETS (presented in the letter by Peter Gersten to Mr. Goldin on March 16th) by initiating a complex set of MGS spacecraft operations to ensure that the highest possible resolution images of the Cydonia face feature."
 
 [00:11:59] Art Bell:  
 Well, this is wonderful, wonderful. So, how do they look?
