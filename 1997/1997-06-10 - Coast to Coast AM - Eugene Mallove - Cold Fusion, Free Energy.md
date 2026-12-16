@@ -2031,7 +2031,7 @@ Right. My love is aviation. I want to ask you. This happened about six months ag
 No. Nor would you expect to.
 
 [02:58:01] Caller 23:  
-Any word from Madman Markham?
+Any word from Madman Marcum?
 
 [02:58:03] Art Bell:  
 No, and I'm concerned about Madman. Seriously concerned.
