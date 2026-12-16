@@ -2112,7 +2112,13 @@ Oh, okay, Art.
 First time caller line. You're on the air with John Hutchison and Art Bell. Hello. Hello.
 
 [02:13:42] Caller 1:  
-Hello there. Oh yes. Hello. Am I on?
+Hello there.
+
+[02:13:43] Art Bell:  
+Oh, yes. Hello.
+
+[02:13:43] Caller 1:  
+Am I on?
 
 [02:13:44] Art Bell:  
 Yes, indeed you are. You're on.
