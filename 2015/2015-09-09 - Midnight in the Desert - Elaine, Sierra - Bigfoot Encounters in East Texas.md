@@ -434,7 +434,7 @@ It's scary. I got the green
 All right, so I I cut some of that out is what I did. Okay, Elaine,
 
 [00:39:17] Elaine:  
-You know, and he does that.
+Bloodhound, you know, and he does that.
 
 [00:39:19] Art Bell:  
 I beg pardon?
