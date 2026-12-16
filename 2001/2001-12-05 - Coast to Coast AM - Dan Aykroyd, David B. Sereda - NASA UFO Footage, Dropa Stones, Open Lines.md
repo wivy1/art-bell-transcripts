@@ -1188,10 +1188,10 @@ But at minimum,
 Two to three miles wide.
 
 [01:40:33] Art Bell:  
-Those are big, big objects. Now let's backtrack just a little bit. The tether broke. Now it was a fascinating experiment that, as far as I know, they have not yet repeated. Who knows why? It was an
+Those are big, big objects. Now let's backtrack just a little bit. The tether broke. Now it was a fascinating experiment that, as far as I know, they have not yet repeated. Who knows why?
 
 [01:40:46] Dan Aykroyd:  
-Energy gathering thing, right?
+It was an energy gathering thing, right?
 
 [01:40:48] Art Bell:  
 It sure was. And as a matter of fact, they gathered so much energy. When we say the tether broke, that's not exactly what occurred.
