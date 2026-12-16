@@ -1371,10 +1371,10 @@ Yeah, Mr. Bowman, the one that I told you about earlier.
 Right.
 
 [01:21:19] Beverly Jaegers:  
-And the Atlanta thing, and now and then we get something like that, unfortunately. But we haven't heard anything about that one or no one. We have to be asked. We don't volunteer. I
+And the Atlanta thing, and now and then we get something like that, unfortunately. But we haven't heard anything about that one or no one. We have to be asked. We don't volunteer.
 
 [01:21:33] Art Bell:  
-Understand.
+I understand.
 
 [01:21:34] Beverly Jaegers:  
 And we can't take cases from the public.
