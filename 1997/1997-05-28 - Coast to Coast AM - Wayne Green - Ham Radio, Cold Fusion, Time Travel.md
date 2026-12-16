@@ -383,7 +383,13 @@ Sure.
 Let's try it.
 
 [00:24:40] Wayne Green:  
-Well, you know that's one of the problems that psychics have had. I You know they. Some of them can do awfully well, but they spend their whole life proving to one person after another that they can do it, and it gets rather frustrating after a while. And of course, again, we have the subconscious. We have things like reincarnation, past lives.
+Well, you know that's one of the problems that psychics have had.
+
+[00:24:44] Art Bell:  
+I know.
+
+[00:24:44] Wayne Green:  
+And, you know, they, some of them can do awfully well, but they spend their whole life proving to one person after another that they can do it, and it gets rather frustrating after a while. And of course, again, we have the subconscious. We have things like reincarnation, past lives.
 
 [00:25:03] Art Bell:  
 Yes.
