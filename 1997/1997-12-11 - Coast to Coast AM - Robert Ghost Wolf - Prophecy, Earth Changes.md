@@ -233,7 +233,7 @@ The consensus basically was that it was the time to have done it. Of controversy
 Oh, that those were the winds that knocked down the gazillions of trees, right?
 
 [00:31:08] Robert Ghost Wolf:  
-Gazillions of trees. They picked up bleachers in the schoolyards and carried them across the football field. And it's all part of what's in the prophecies of the seven thunders. Now, the prophecies of the seven thunders are, I didn't speak about in my book Last Cry because I didn't know that the world would be ready for them. To be honest with you, but as I started to write, what was going to be originally just an addition to the book that people could plug into the website and get, and I realized that as I was compiling these seven thunders, it was all happening, and so I don't think that there's a reason basically to hold back. If you're of the like mind, that we should go ahead and let them know.
+Gazillions of trees. They picked up bleachers in the schoolyards and carried them across the football field. And it's all part of what's in the prophecies of the seven thunders. Now, the prophecies of the seven thunders, Art, I didn't speak about in my book Last Cry because I didn't know that the world would be ready for them. To be honest with you, but as I started to write, what was going to be originally just an addition to the book that people could plug into the website and get, and I realized that as I was compiling these seven thunders, it was all happening, and so I don't think that there's a reason basically to hold back. If you're of the like mind, that we should go ahead and let them know.
 
 [00:32:01] Art Bell:  
 That's what this program. We are not about holding back here, Robert. Whatever the consequences.
