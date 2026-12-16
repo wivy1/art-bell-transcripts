@@ -1587,10 +1587,10 @@ Well, good morning to you, Temptation.
 Oh, thanks so much. Listen, I want to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing " Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
 
 [01:20:36] Willie Nelson:  
-We'll kick it
+We'll kick it off.
 
 [01:20:37] Caller 11 (Sandy):  
-Off. Okay.
+Okay.
 
 [01:20:38] Willie Nelson:  
 Amazing grace,
