@@ -1025,7 +1025,7 @@ All right. How much is this tape?
 It is $19.95 plus $4.95 for shipping and handling. The total price is $24.90.
 
 [01:53:01] Art Bell:  
-Twenty four ninety.
+$24.90.
 
 [01:53:03] Whitley Strieber:  
 Ninety. Two four nine zero.
