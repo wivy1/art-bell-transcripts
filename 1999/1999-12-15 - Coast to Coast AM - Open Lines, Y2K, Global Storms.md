@@ -1996,7 +1996,7 @@ Yeah, you know they don't have the same kind of Bill of Rights and Constitution 
 Right.
 
 [02:14:47] Art Bell:  
-A lot of people.
+A lot of people don't.
 
 [02:14:47] Caller 24 (Steve):  
 I was just curious, you know, with the Tet Offensive and China's habit of attacking around New Year's Eve, that it was kind of interesting that all our governments going deep underground. The second thing is, could you give a message to Richard C. Hoagland and ask him why he's so wrapped up in the conspiracy and seems to have turned his back on the actual technology that he's uncovered?
