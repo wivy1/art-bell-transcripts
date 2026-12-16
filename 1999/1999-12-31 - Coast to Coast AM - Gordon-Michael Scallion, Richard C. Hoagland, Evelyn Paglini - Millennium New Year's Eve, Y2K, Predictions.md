@@ -3203,13 +3203,13 @@ I had a flat tire.
 The eight policemen had a flat tire.
 
 [04:22:57] Caller 28:  
-Yeah, it was a little bit of an over response, maybe. I don't know. Did
+Yeah, it was a little bit of an over response, maybe. I don't know.
 
 [04:23:01] Art Bell:  
-They change the tire for the person? And no,
+Did they change the tire for the person?
 
 [04:23:03] Caller 28:  
-No, they just they all were standing looking at it when we left.
+And no, no, they just they all were standing looking at it when we left.
 
 [04:23:06] Art Bell:  
 They were they were supervising.
@@ -4315,22 +4315,19 @@ I see. So you you you're comfortable with the protection of all the police?
 Well,
 
 [04:59:22] Caller 39:  
-I wasn't worried at home either, but it's nice to get away. Don't have a nice air-conditioned room, but it's just wild here. Just everyone's running around. There's fireworks everywhere. As a matter of fact,
+I wasn't worried at home either, but it's nice to get away. Don't have a nice air-conditioned room, but it's just wild here. Just everyone's running around. There's fireworks everywhere.
 
 [04:59:34] Art Bell:  
-I can hear some of
+As a matter of fact, I can hear some of it.
 
 [04:59:37] Caller 39:  
-It. Oh, it's surrounded by smoke. It's
+Oh, it's surrounded by smoke. It's quiet now.
 
-[04:59:38] Art Bell:  
-Quiet now. Well, wait about another forty-one minutes or
+[04:59:40] Art Bell:  
+Well, wait about another forty-one minutes or so.
 
 [04:59:43] Caller 39:  
-So. Oh, there
-
-[04:59:44] Caller 39:  
-Is some more going now.
+Oh, there is some more going now.
 
 [04:59:46] Art Bell:  
 Yep, I heard it
