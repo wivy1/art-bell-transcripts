@@ -226,10 +226,10 @@ Possibly not at all, and the next two missions to Mars already scheduled will ha
 Wouldn't surprise me, Doctor. What is your book?
 
 [00:40:10] Tom Van Flandern:  
-Dark Matter, Missing Planets, missing-
+Dark Matter, Missing Planets, missing- Missing Planets, and New Comets.
 
 [00:40:16] Art Bell:  
-Missing Planets, and New Comets. And where can people get it?
+And where can people get it?
 
 [00:40:18] Tom Van Flandern:  
 North Atlantic Books is the publisher. Either their favorite bookstore, or they can order it through Meta Research. Will you have a link?
