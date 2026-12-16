@@ -373,11 +373,8 @@ Yeah, that's right. And I, you know, I don't don't think I'd have it now.
 [00:20:13] Art Bell:  
 Huh. There have been stories that there were large crews that went out to, in quotes, vacuum up the area.
 
-[00:20:22] Jesse Marcel Jr.:  
-Do
-
 [00:20:24] Art Bell:  
-You know anything about that? Did your dad say that? He did say they vacuumed
+Do you know anything about that? Did your dad say that? He did say they vacuumed
 
 [00:20:27] Jesse Marcel Jr.:  
 The area. Yeah, those were his words, and that was when I was talking to him. I know it was today. That conversation was in 1980.
