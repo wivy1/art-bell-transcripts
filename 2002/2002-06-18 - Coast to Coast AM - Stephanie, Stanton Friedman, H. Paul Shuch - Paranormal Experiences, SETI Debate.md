@@ -1526,7 +1526,7 @@ So you're you're sort of a cherry picker then.
 Clearly, the universe has too much diversity not to have been developed through some sort of an orderly process.
 
 [01:36:49] Art Bell:  
-You're a charlatan too, Stan, right?
+You're a cherry picker too, Stan, right?
 
 [01:36:51] Stanton Friedman:  
 Well, I guess you'd have to say yes, Art. I was raised Jewish as well, sang in the choir, you know, the whole business. And my notion-I think it's an insult to the concept of God to think of one little planet, and this is it, and that's all there is, and that's all he's managed to do. Because then he's been a failure. If you look at us, a primitive society, major activity, tribal warfare. My goodness, this is God. But if you look at it as this is an aberrant place that has missed the way, when I said before, primitive society, then it takes on a different you. And you know these are interesting times with what's happening in the Middle East and with everybody invoking God. Most of the world's problems right now seem to be sort of religion based, whether it's India, you know, or the Middle East. And Ireland is simmered down a little bit, but there are serious problems all over the world that have to do with: Is there a God, and whose side is he on or she on? So that's an area that I I tend to stay away from only because what can I do about it?
