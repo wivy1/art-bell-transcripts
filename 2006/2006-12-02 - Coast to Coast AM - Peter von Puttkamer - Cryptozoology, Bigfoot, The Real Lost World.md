@@ -1075,7 +1075,13 @@ Well, I've heard different accounts of what Bigfoot is supposed to sound like, a
 Well, I had a recording that was allegedly a Bigfoot, and it'll stand the hair right up on the back of your neck. It's a it's a high pitched screeching, inhuman scream is the only way I can put it. Wildcard line one, Chuck in Kentucky. You're on the air with Peter von Puttkamer.
 
 [02:16:05] Caller 8 (Chuck):  
-Hello, Art. Peter, hi. Hi. I was fascinated when you were speaking earlier on the Jersey Devil. I grew up in South Jersey, right on the outskirts of Lebanon State Forest, and I remember hearing those stories from the time I was about first grade on. And I mean, contrary to the the one thing you had said about it killing the parents, I hadn't heard that part of the story.
+Hello, Art. Peter?
+
+[02:16:06] Peter von Puttkamer:  
+Hi.
+
+[02:16:06] Caller 8 (Chuck):  
+Hi. I was fascinated when you were speaking earlier on the Jersey Devil. I grew up in South Jersey, right on the outskirts of Lebanon State Forest, and I remember hearing those stories from the time I was about first grade on. And I mean, contrary to the the one thing you had said about it killing the parents, I hadn't heard that part of the story.
 
 [02:16:29] Caller 8 (Chuck):  
 Heard everybody was appalled at the look of this thing, and it went screaming into the night. But it didn't hurt anybody.
