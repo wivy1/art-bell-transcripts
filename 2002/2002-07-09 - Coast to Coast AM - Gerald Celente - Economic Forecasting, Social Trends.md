@@ -916,7 +916,9 @@ Yeah, well, you know, and what I love is like how these guys on CNBC that got ca
 Yeah, yeah.
 
 [01:11:19] Gerald Celente:  
-You know it's a joke. Look, this is one of the reasons why our people can't see what's coming. It's because of the junk news, the dumbed down media. I have in front of me a New York Times story. It's almost a half a page from January fifteenth, two thousand and two. Hardly ancient history. And this is the headline: How to persuade the young to watch the news? Program it, news executives say. And here's what they go on to say: In a May-December romance, CNN began collaborating with MTV last month to produce sassier news segments, just what we need. Sassy news. They took these dot-com refugees, and now they have them reading the news.
+You know it's a joke. Look, this is one of the reasons why our people can't see what's coming. It's because of the junk news, the dumbed down media. I have in front of me a New York Times story. It's almost a half a page from January fifteenth, two thousand and two. Hardly ancient history. And this is the headline: "How to persuade the young to watch the news? Program it, news executives say." And here's what they go on to say: "In a May-December romance, CNN began collaborating with MTV last month to produce sassier news segments."
+
+Just what we need. Sassy news. They took these dot-com refugees, and now they have them reading the news.
 
 [01:12:10] Art Bell:  
 You think it'll succeed?
