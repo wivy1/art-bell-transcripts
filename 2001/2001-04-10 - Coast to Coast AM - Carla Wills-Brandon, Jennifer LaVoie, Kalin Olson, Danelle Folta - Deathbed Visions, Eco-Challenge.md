@@ -1875,61 +1875,64 @@ I actually thought that I was seeing the actual energy because I believe very mu
 [02:30:51] Art Bell:  
 I have nothing to add to that. I appreciate the call. Thank you very much, and take care. On my international line, you're on the air with Dr. Wills-Brandon. Hello, where are you, please?
 
-[02:31:04] Caller 5:  
+[02:31:04] Art Bell:  
 Hello there.
 
 [02:31:07] Art Bell:  
 I think I press. Oh, I didn't press the right button. Let me try it now. Now on the international line, I think you're on the air. Hello.
 
-[02:31:13] Caller 6:  
-Hello. Can you hear me?
+[02:31:13] Art Bell:  
+Hello.
+
+[02:31:14] Caller 5:  
+Can you hear me?
 
 [02:31:14] Art Bell:  
 I hear you. Where are you, sir?
 
-[02:31:16] Caller 6:  
+[02:31:16] Caller 5:  
 I'm actually in Osan Air Base. That's in South Korea. That's about five miles from a Korean city called Pyeongtaek.
 
 [02:31:24] Art Bell:  
 Welcome to the program. Glad to have you, sir.
 
-[02:31:26] Caller 6:  
+[02:31:26] Caller 5:  
 Ah, glad to be here. I've listened to you for years and years, and really enjoyed your show.
 
 [02:31:30] Art Bell:  
 Thank you.
 
-[02:31:30] Caller 6:  
+[02:31:30] Caller 5:  
 I still enjoy it. Actually, I have two things that actually happened. One with a near death experience, or not near death. I'm sorry, but with a death experience. I took care of my mom here several years ago, and I lost her to cancer. But not the night she died, but the next night, about two, I'd say about two or three o'clock in the morning, and I was in a sleep, and I felt like, you know, when you're a little kid, you get the kiss on the forehead when your mommy and daddy's like kissing you goodnight.
 
 [02:32:00] Art Bell:  
 Oh yes.
 
-[02:32:00] Caller 6:  
+[02:32:00] Caller 5:  
 Is like one of those, and like the feel, you know, like everything's okay. Now my daughter, she's grown up too. She told me the next day she called me. She was grandma was here, and I go, what do you mean grandma was here? She was about two o'clock the morning. I felt someone kiss my forehead, and I just felt this sense of well-being, and everything's okay. Kind of weird, huh?
 
 [02:32:22] Carla Wills-Brandon:  
 That's very common when we have direct contact with deceased loved ones on the other side, and there is a sense of physical touch. There's always this overwhelming report of a sense of well-being. It's a wonderful feeling.
 
-[02:32:40] Caller 6:  
+[02:32:40] Caller 5:  
 Yes, yes. Now I have kind of a comical, it is almost bordering on a comical ghost story because you got to remember I'm over here, and so the natives, of course, the Korean, a lot of them, they don't speak English. So my daughter, then she was a lot younger then, she was over here visiting me in Korea, so we stayed in this hotel. Can I say the name of the hotel?
 
 [02:33:01] Art Bell:  
 Yeah, sure. I don't care.
 
-[02:33:02] Caller 6:  
+[02:33:02] Caller 5:  
 Okay, it's the Creole Hotel. All right. Okay. Anyways, they have a treat here, a Korean treat called yakimandu, which is basically a fried meat dumpling. It was like Friday night, and I told her, and we were on the sixth floor. And I told her, says, " Okay, I'll be right back. I'm gonna go down get some yakimandu, and I'll be back in a minute." So I went down the hallway, got to the elevator, and hear my daughter screaming. Right. I run back into the room, and we got to picture this. Like overseas, they got these like fans in the room that you like pull the cord, and the fan like rotates and blows and stuff like that. Right. And they had a TV with the old potentiometer type, not the push button, but like you had to like physically move it, and you feel the click, then the volume control.
 
 [02:33:44] Art Bell:  
 There's a lot of them.
 
-[02:34:31] Caller 6:  
+[02:34:31] Caller 5:  
 Go. I want another room now. True story.
 
 [02:34:35] Art Bell:  
 Yeah, I appreciate it, especially all the way from Korea. Okay,
 
-[02:34:37] Caller 6:  
+[02:34:37] Caller 5:  
 Thank you,
 
 [02:34:39] Art Bell:  
@@ -1953,19 +1956,19 @@ And just continue the process. I'm a firm believer that they hear us, and eventu
 [02:36:53] Art Bell:  
 Wish for it to be so. In other words, all right, all right. First time caller line, you're on the air with Dr. Carla Wills-Brandon. Hi.
 
-[02:37:00] Caller 7:  
+[02:37:00] Caller 6:  
 Hello. This has been weighing rather heavily on my mind because it just happened on Sunday. I was in Navarre, which is just outside of Gulf Breeze, Florida, and I was at the beach. And I went out swimming, and I was trying to teach my nephew how to boogie board. Well, sure enough, my boogie board broke, and then I had noticed a man. He was probably one of the older men out there, and I was staying out there a little bit longer. It had an uncontrollable thirst. I couldn't control it, and I had to go back to shore. Well, sure enough, as soon as I had hit the shore, my nephew or my niece had come in to tell me my nephew had passed out. The timing of the event was the man actually ended up drowning. He died, and it was at the exact moment that it had occurred. The reason why it's been weighing so heavily on my mind is because my niece had called me over and warning, telling me that my nephew had passed out, and I was the only one that could tend to my nephew. So as I went to see my nephew, he had he was it was a rather nice day. It's Florida, but he had complained of not only blacking out, but then he was shivering, couldn't move. We finally got him some water, calmed him down, and I had this overwhelming compulsion to get off the island altogether. The reason why that is so important is because I'm a big guy, I'm about six foot two, 300 pounds, a fairly good swimmer, and my wife was sitting there on the beach, and they actually pulled him ashore about 10 feet away from her. She was right there, right in the general area that we were swimming, and it's as if it seemed to me that by my nephew passing at or passing out at the very moment that that gentleman died, kind of pulled me out of the water, because I know my personal characteristic would have been the fact that I would have gone out to the water and tried my best to save him. I found out the next day the actual reason that he drowned was he was trying to save someone else. And it's been overwhelming in my mind trying to when something is so blatantly obvious that had pulled me out of that water and perhaps saved me from drowning myself trying to save that person. And the but the biggest part of this and I guess this is a deathbed intervention perhaps is the fact that the coincidence of my nephew passing out at the exact moment he has never passed out in his entire life before. The prior yet the Saturday we had taken a six-mile walk for the March of Dimes and he was full of energy not a problem, and then just out of nowhere, you know, we'd only been at the beach for 30 minutes, couldn't have, you know, suffered from heat exhaustion. It was a very beautiful day.
 
 [02:39:53] Art Bell:  
 Gotcha.
 
-[02:39:53] Caller 7:  
+[02:39:53] Caller 6:  
 And it was very unnerving, not I mean, to actually see something that was so blatantly obvious. Doctor, had he had a history of passing out?
 
 [02:40:04] Art Bell:  
 Gotcha.
 
-[02:40:04] Caller 7:  
+[02:40:04] Caller 6:  
 And so that's been kind of weighing on my mind, implications of that entire event, and perhaps the relationship between him passing out and the person dying at that very moment. Doctor,
 
 [02:40:18] Carla Wills-Brandon:  
@@ -1980,7 +1983,7 @@ I think in some situations, yes, that's true. But the adamant sense of intuitive
 [02:41:31] Art Bell:  
 All right, Wildcard Line, you're on the air with Dr. Wills-Brandon. Good morning.
 
-[02:41:34] Caller 8:  
+[02:41:34] Caller 7:  
 Hi, good morning. And Doctor, I think you're a great guest. I could listen to this for hours. And I think the timing of you being on here is very prescient. As Art talked about, we live in interesting times and in quickening times. And I think the timing of you being on here is just great. And I think you're doing a great service. My question is this: You mentioned that, and I find it very difficult to believe how the religious community could be hesitant or opposed to what you're saying, when at least from a from the Christian side of it, fundamentalist or Catholic, however, the whole Bible points exactly to everlasting life, and it speaks directly about death and what it is. In fact, if these religious types would just look at the book, the first I wonder if it's the fear of death. Here's my point: that these people are denying something about death, because the first lie that the supposedly the human race fell into was when Satan said, " You surely won't die." And it seems like ever since then we've had this aversion. Obviously, where it seems more than an aversion to death. I'm just wondering if these people still have that in them where they can't seem to face what you're saying because you mentioned that it won't be peachy keen and there are levels. Yet when you just read the scriptures themselves, especially in 2 Corinthians 5, it speaks directly to that issue, saying that everyone will be you know judged. I'm not talking about whipped or beaten, but everyone will be judged by their works. So there are levels in there. And so could you tell me when that nun and priest spoke to that man or came to that man and they told him that there's going to be certain levels or certain lessons to be learned? Could you describe a little bit more and how long those lessons might take?
 
 [02:43:21] Carla Wills-Brandon:  
@@ -2001,31 +2004,31 @@ Yes, I think it must be incredibly confusing for the religious community to hear
 [02:45:19] Art Bell:  
 All right, back to my international line. You're on the air. Where are you, please? Hello.
 
-[02:45:24] Caller 9:  
+[02:45:24] Caller 8:  
 Hello. I am calling from Ontario, Canada.
 
 [02:45:27] Art Bell:  
 Oh, actually, you're not supposed to be on the international line. So.
 
-[02:45:30] Caller 9:  
+[02:45:30] Caller 8:  
 Yeah, I know. As I was listening to the, you're a gentleman there who speaks the ad. He spoke the number so fast. It's the only one I could write down.
 
 [02:45:37] Art Bell:  
 Well, I'm just amazed you made it through. Anyway,
 
-[02:45:39] Caller 9:  
+[02:45:39] Caller 8:  
 Thank you.
 
 [02:45:39] Art Bell:  
 Go ahead.
 
-[02:45:40] Caller 9:  
+[02:45:40] Caller 8:  
 Okay, great. First-time caller, and I-I think this is along the lines which people are talking about. When I was about five years old, I was sleeping in my room upstairs, and I just awoke throughout the night. One time during the night, and at the end of my bed was standing my mother. My mother's alive to this day. She's still alive. She's healthy and everything. And there she was standing, and when I saw her, I immediately kind of got scared. Like I'm only five years old at the time, but I knew that there was something wrong. I knew it was my mom, but I knew there was something wrong. And I could remember her being ghost-like, basically sort of a white outline, but like all her features were there. Yes. And her eyes were black. I know that. And she was pointing, and I looked to where she was pointing, and I had a little pile of stuffed animals, so I figured she was angry because I didn't put them away. And I remember pulling the sheet over my head and pulling it down over my eyes, and looking again, and she was still pointing. And at this point, she locked eyes with me, and she just basically loomed towards me, and this scared the hell out of me. And I threw the blankets aside and I ran through her, down to the hallway, and actually, it's fun. I still tell this story. My heart rate accelerates as I tell it.
 
 [02:47:03] Art Bell:  
 No, go ahead, go ahead. We don't have a lot of time, so hurry.
 
-[02:47:06] Caller 9:  
+[02:47:06] Caller 8:  
 Okay. And I got to the end of the stairwell, and there she was. She turned around and she started floating down the hallway towards me. So I ran down the stairs, jumped into her bedroom, and when I jumped into her bed, I hit her in the back like I knew she was still in bed. And the thing I'm getting at is, what was that? What was I having a ghost-like vision of somebody who is still alive? And I woke up in my mother's bed the next day, and I knew she was there because I so I hit her in the back. Did you keep me on the line so I could hear the answer too?
 
 [02:47:35] Art Bell:  
