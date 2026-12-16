@@ -5,16 +5,16 @@
 **Topics:** NASA Photographs, Moon and Mars, Egyptian Connections  
 
 [00:00:21] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be across all these many, many time zones. From the Tahitian Hawaiian island chains all the way eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole and worldwide on the internet. This is Coast to Coast AM. Top of the morning, everybody. I'm Art Bell. Tonight, Richard C. Hoagland from Manhattan, New York, Instrument Science Award winner, NASA consultant, consultant to Walter Cronkite, will be with us, along with Ken Johnston from the Seattle area. Ken has 30 years' experience in the aerospace industry, including 13 years with Boeing. He has been a flight instructor on the Boeing 737, 200, 300, 400, and 500 airplanes. The 737, the 707, 727, and 757 airplanes. He holds a commercial single and multi-engine airplane instrument airplane flight instructor pilot license. He worked as an aerospace engineer for several major aerospace companies in Houston on the Apollo, Skylab, and Shuttle programs. So he is an insider, and he will be with us as well. All of that coming up shortly. Going to be an interesting program this morning. Buckle down and get ready. Many of you don't know what our Senate has done or is doing. Let's now get underway to Manhattan, and well, let's say hi to both our guests. Actually, Richard C. Hoagland, are you there?
+From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be across all these many, many time zones. From the Tahitian Hawaiian island chains all the way eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole and worldwide on the internet. This is Coast to Coast AM. Top of the morning, everybody. I'm Art Bell. Tonight, Richard C. Hoagland from Manhattan, New York, Angstrom Science Award winner, NASA consultant, consultant to Walter Cronkite, will be with us, along with Ken Johnston from the Seattle area. Ken has 30 years' experience in the aerospace industry, including 13 years with Boeing. He has been a flight instructor on the Boeing 737, 200, 300, 400, and 500 airplanes. The 737, the 707, 727, and 757 airplanes. He holds a commercial single and multi-engine airplane instrument airplane flight instructor pilot license. He worked as an aerospace engineer for several major aerospace companies in Houston on the Apollo, Skylab, and Shuttle programs. So he is an insider, and he will be with us as well. All of that coming up shortly. Going to be an interesting program this morning. Buckle down and get ready. Many of you don't know what our Senate has done or is doing. Let's now get underway to Manhattan, and well, let's say hi to both our guests. Actually, Richard C. Hoagland, are you there?
 
 [00:02:03] Richard C. Hoagland:  
-Good morning,
+Good morning, Art.
 
 [00:02:04] Art Bell:  
 All right. Good morning, Richard. Up again late in Manhattan, and I believe Ken Johnston in Seattle. Ken, are you there?
 
 [00:02:12] Ken Johnston:  
-Yes, I am. Good morning, good morning, everyone.
+Yes, I am. Good morning, Art. Good morning, everyone.
 
 [00:02:15] Art Bell:  
 Right. There are many areas to move through, Richard. I'll let you take the lead and update us on what occurred with the rallies at JPL and at the Cape.
