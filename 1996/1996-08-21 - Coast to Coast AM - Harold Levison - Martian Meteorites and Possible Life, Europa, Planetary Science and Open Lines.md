@@ -278,7 +278,7 @@ Now, back to Doctor Levison. Doctor, are you there?
 I am.
 
 [00:23:48] Art Bell:  
-Good. All right. Let's approach it this way. Somebody just sent me a fax from a place called South Lyon, Michigan, and says this rock is much more likely from Earth, says. Come on, Art. A rock from Mars, 50 million years ago. Isn't it more likely that it came from Earth? How about Hudson Bay, Guatemala, after an asteroid hit? This whole topic is not observable, so it is not science, but religious faith. Signed, Ron, in Michigan. So it sounds to me like perhaps a religious objection, very thinly veiled. But he's saying it is on the part of science, a kind of a religious faith, Doctor. How would you respond to that?
+Good. All right. Let's approach it this way. Somebody just sent me a fax from a place called South Lyon, Michigan, and says this rock is much more likely from Earth, says. Come on, Art. A rock from Mars, 50 million years ago. Isn't it more likely that it came from Earth? How about Hudson Bay or Guatemala after an asteroid hit? This whole topic is not observable, so it is not science, but religious faith. Signed, Ron, in Michigan. So it sounds to me like perhaps a religious objection, very thinly veiled. But he's saying it is on the part of science, a kind of a religious faith, Doctor. How would you respond to that?
 
 [00:24:32] Harold Levison:  
 Not science. I, to be honest with you, I don't know what that means. It seems to me that this isotropic isotopic dating or fingerprinting that we've done on this rock is very, very convincing to me.
