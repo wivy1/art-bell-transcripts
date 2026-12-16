@@ -1194,7 +1194,7 @@ Not on Sunday morning.
 [00:59:04] Art Bell:  
 Knocking on doors. Let me tell you about how to get out of your body, man.
 
-[00:59:08] Albert Taylor:  
+[00:59:08] Art Bell:  
 Can I come in for a moment?
 
 [00:59:09] Art Bell:  
