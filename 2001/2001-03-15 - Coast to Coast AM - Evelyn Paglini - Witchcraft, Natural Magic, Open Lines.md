@@ -140,10 +140,16 @@ Well, you know, I know you're doing open lines. I was on a flight from Florida u
 Really? On the way up. Did the pilot see it?
 
 [00:20:08] Caller 3:  
-Well, I don't know. I asked the flight attendant. Students, look at this! Oh my God, it's on the wing. Well, it wasn't on the wing. I'm not going to exaggerate, but it was very close to the aircraft, pounding on the window.
+Well, I don't know. I asked the flight attendant. Students, look at this! Oh my God, it's on the wing. Well, it wasn't on the wing. I'm not going to exaggerate, but it was very close to the aircraft.
+
+[00:20:23] Art Bell:  
+Pounding on the window!
+
+[00:20:25] Caller 3:  
+Not quite.
 
 [00:20:26] Art Bell:  
-Not quite. No, not quite. But running parallel with your airplane, huh?
+No, not quite. But running parallel with your airplane, huh?
 
 [00:20:30] Caller 3:  
 Absolutely, absolutely.
