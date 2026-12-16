@@ -1953,7 +1953,7 @@ Yeah, missing time is very common. Budd Hopkins wrote a book called Missing Time
 Right.
 
 [03:18:23] Whitley Strieber:  
-And the man says, " Well, we can certainly let you do that, but you won't remember even that, but for a few minutes." And I said, " Well, then I want a copy of the tape." He said, " No, that we can't give you." And I said, " I thought about it for a second. I said, ' Well, okay, we'll do it.'" And he says, " Would you like to listen to the tape now, and I said, " Well, we haven't made the tape." Half an hour had passed.
+And the man says, " Well, we can certainly let you do that, but you won't remember even that, but for a few minutes." And I said, " Well, then I want a copy of the tape." He said, " No, that we can't give you." And I said, I thought about it for a second. I said, "Well, okay, we'll do it." And he says, "Would you like to listen to the tape now?" And I said, "Well, we haven't made the tape." Half an hour had passed.
 
 [03:18:49] Art Bell:  
 I get it. Yeah,
