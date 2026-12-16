@@ -2033,10 +2033,10 @@ That was one of the better Dreamland.
 Yes, I'm glad you enjoyed it.
 
 [01:58:48] Caller 25 (Ron):  
-And because I'm a Betty Eadie fan, oh
+And because I'm a Betty Eadie fan.
 
 [01:58:51] Art Bell:  
-Yeah, yeah, you're not going to want to miss the one. Well, really, anything I've got coming up. You know, I've got Preston Nichols coming up on Friday night, Saturday morning,
+Oh, yeah, yeah, you're not going to want to miss the one. Well, really, anything I've got coming up. You know, I've got Preston Nichols coming up on Friday night, Saturday morning,
 
 [01:58:59] Caller 25 (Ron):  
 And you've been talking about him for quite a while now.
