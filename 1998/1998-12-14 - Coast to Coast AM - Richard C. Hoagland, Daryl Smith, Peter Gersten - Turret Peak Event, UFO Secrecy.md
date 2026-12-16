@@ -965,7 +965,7 @@ Well, that's not what I'm saying. You said no ground rules, so if you have a que
 What is the Kingdom of Nye?
 
 [01:00:23] Art Bell:  
-The Kingdom of Nye. The Kingdom of Nye. The Kingdom of Nye is Nye County. That's N-Y-E. Nye County, Nevada. That's what the Kingdom of Nye is, and the way they run this county out here, you've ever been here, is more like a kingdom than it is a county. That's what the Kingdom of Nye is.
+The Kingdom of Nye. The Kingdom of Nye. The Kingdom of Nye is Nye County. That's N-Y-E. Nye County, Nevada. That's what the Kingdom of Nye is, and the way they run this county out here, if you've ever been here, is more like a kingdom than it is a county. That's what the Kingdom of Nye is.
 
 [01:00:42] Peter Gersten:  
 Okay. Thank you.
