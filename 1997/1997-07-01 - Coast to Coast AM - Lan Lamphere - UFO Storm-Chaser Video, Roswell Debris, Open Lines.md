@@ -488,7 +488,13 @@ Really?
 They never heard it hit bottom. So I mean, it's certainly possible. Oh yes. I mean, that's what I was also wondering about. J.C. Have you ever talked to him since?
 
 [00:30:16] Art Bell:  
-No, J.C. has not called since he called me when I had a guest on, and was giving me a devil of a time as usual, and. And I missed it, bummer. Yeah. So I think it's up on the website as a real audio file if you have a computer.
+No, J.C. has not called since he called me when I had a guest on, and was giving me a devil of a time as usual, and.
+
+[00:30:25] Caller 7 (Kent):  
+And I missed it, bummer.
+
+[00:30:26] Art Bell:  
+Yeah. So I think it's up on the website as a real audio file if you have a computer.
 
 [00:30:31] Caller 7 (Kent):  
 Oh yes, I do.
@@ -671,7 +677,13 @@ Well, let me mention something to you, okay?  Okay. I just got a call from Richa
 Well, they also said that they've had this experience with this sort of phenomenon in the past with Viking.
 
 [00:44:04] Art Bell:  
-Yes, but if you've looked at how this object, Sir, how Pathfinder is going to land, it's a big bouncing ball, roughly. It's got a lot of padding on it. It's designed to come down and then sort of hit hard and bounce. You know that right? And it's made with a material stronger than Teflon. Yes, but if it were to encounter winds anywhere near 300 miles an hour, imagine what would occur.
+Yes, but if you've looked at how this object, Sir, how Pathfinder is going to land, it's a big bouncing ball, roughly. It's got a lot of padding on it. It's designed to come down and then sort of hit hard and bounce. You know that right?
+
+[00:44:19] Caller 11 (Scott):  
+And it's made with a material stronger than Teflon.
+
+[00:44:22] Art Bell:  
+Yes, but if it were to encounter winds anywhere near 300 miles an hour, imagine what would occur.
 
 [00:44:29] Caller 11 (Scott):  
 Well, I'm I they took this into consideration. I guess time will tell on Friday, but I don't believe there's going to be any problem with it. They did they spent most of the research money that they had on testing the system, and they tested it through a lot of different scenarios. And I don't believe that they're going to be they're going to be kiboshed by a strong wind. They tested it for stronger winds than that they're going to then 300. So I don't see any problem. But time will tell on Friday, won't it?
