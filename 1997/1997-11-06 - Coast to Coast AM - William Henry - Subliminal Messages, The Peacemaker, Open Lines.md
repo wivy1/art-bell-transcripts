@@ -443,16 +443,10 @@ Yeah, put very well. I would have asked exactly the same question.
 And you know, and if these parts about Daniel and Revelation, as well as all, because the whole Bible talks about the coming of Christ, not just Daniel and Revelation, but they do concentrate on it. If those parts there that you keep picking out, you know, to make your points are true, why isn't the part about God being the only God also true? Why is that?
 
 [00:39:19] William Henry:  
-Oh well, the reason is because those parts of the Bible you mentioned the book of Genesis just a moment ago when you described in the beginning was the word. Well,
+Oh well, the reason is because those parts of the Bible you mentioned the book of Genesis just a moment ago when you described in the beginning was the word.
 
 [00:39:27] Caller 1 (John):  
-That's-
-
-[00:39:27] William Henry:  
-Actually-
-
-[00:39:27] Caller 1 (John):  
-Man.
+Well, that's actually Matthew.
 
 [00:39:28] William Henry:  
 That text came from.
