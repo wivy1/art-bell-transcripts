@@ -1145,7 +1145,7 @@ Exactly, the woman. There's a woman in England who has seen it a couple of times
 [01:38:38] Art Bell:  
 That's right, and she caught a hell of a photo. And I and so I think she sold it to somebody for television. But
 
-[01:38:45] David B. Sereda:  
+[01:38:45] Dan Aykroyd:  
 Yeah, that was Robert Kiviat.
 
 [01:38:47] Art Bell:  
