@@ -815,10 +815,10 @@ Well, he thinks it's not practical. Why?
 Just because I guess because it's never happened, despite all the promises.
 
 [01:23:08] Art Bell:  
-Oh, the front page of all these magazines over the years.
+Oh.
 
 [01:23:11] Paul Moller:  
-People tend to get jaded, and they say, "Gee, you know, if it really could happen, it would have happened."
+The front page of all these magazines over the years, people tend to get jaded, and they say, "Gee, you know, if it really could happen, it would have happened."
 
 [01:23:16] Art Bell:  
 Yeah,
