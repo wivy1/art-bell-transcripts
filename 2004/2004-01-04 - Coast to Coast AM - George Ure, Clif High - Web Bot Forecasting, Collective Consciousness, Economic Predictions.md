@@ -1472,22 +1472,16 @@ Right.
 And I should be dealing with T ones. at a bare minimum fractional T1s,
 
 [01:32:17] Art Bell:  
-At
+At least.
 
 [01:32:18] Clif High:  
-Least the difference really is the number of reads we get. I'm working now with one, maybe two million over the course of three or four days, and I ought to be doing a hundred million a day.
+The difference really is the number of reads we get. I'm working now with one, maybe two million over the course of three or four days, and I ought to be doing a hundred million a day.
 
 [01:32:29] Art Bell:  
 Well, it's still amazing what one can do with even limited, but you know, general broadband capability. I mean, I can understand how you're getting the results, but just try and imagine if you had computational power thousands of times greater than you've got now, as in perhaps a Cray of some sort, and unlimited bandwidth. Heaven only knows what you might come up with.
 
-[01:32:54] George Ure:  
-While you're describing
-
-[01:32:55] Art Bell:  
-What
-
-[01:32:55] Clif High:  
-The Chinese have.
+[01:32:54] Clif High:  
+Well, you're describing what the Chinese have.
 
 [01:32:56] George Ure:  
 Yeah, I was going to mention that they're what was it, Tinghua or some such place?
