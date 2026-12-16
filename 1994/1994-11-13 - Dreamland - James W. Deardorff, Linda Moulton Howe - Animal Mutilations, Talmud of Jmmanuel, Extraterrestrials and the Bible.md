@@ -217,7 +217,7 @@ Billy Meier.
 Billy Meier.
 
 [00:21:32] James W. Deardorff:  
-Huh. And that got me interested in looking into more and more things, and I came across this document called the Testament of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more the ring of proof to it.
+Huh. And that got me interested in looking into more and more things, and I came across this document called the Talmud of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more the ring of proof to it.
 
 [00:22:04] Art Bell:  
 How did you, Jim? How did you come upon this document? How did you get it?
