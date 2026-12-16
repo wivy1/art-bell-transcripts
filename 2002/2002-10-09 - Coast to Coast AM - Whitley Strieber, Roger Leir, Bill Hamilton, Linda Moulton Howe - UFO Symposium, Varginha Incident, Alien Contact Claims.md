@@ -488,13 +488,7 @@ It's like the Chilbolton crop circles last summer. That face and the one of the 
 I recall that, and the complexity of this is by magnitudes even greater.
 
 [00:52:59] Whitley Strieber:  
-Even greater, and it is not only that; it's even done in two different types of
-
-[00:53:06] Art Bell:  
-Presentation,
-
-[00:53:07] Whitley Strieber:  
-Presentation, photographic reproduction, and television scan line. In other words, part of it is done like print reproduction, and part of it is done like a television image.
+Even greater, and it is not only that; it's even done in two different types of presentation, photographic reproduction, and television scan line. In other words, part of it is done like print reproduction, and part of it is done like a television image.
 
 [00:53:19] Art Bell:  
 Yeah.
