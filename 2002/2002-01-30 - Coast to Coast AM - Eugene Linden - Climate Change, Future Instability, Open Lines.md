@@ -1106,7 +1106,10 @@ I agree. I think they are making an error, but I think it's human nature and it'
 Right.
 
 [01:31:58] Eugene Linden:  
-And I mean, you see, not to change the subject, but an analogy to this in the Enron crisis: good times also lead to bad accounting practices. When the market's going up, you're willing to tolerate a whole lot of things until it leads to a collapse, and then we close the barn door, and you know now we're put. We're thinking of you know regulating accountants and doing all these things in financial markets to prevent against something that's already happened, and that's the history of markets. It's the history of wars. It's the history of government.
+And I mean, you see, not to change the subject, but an analogy to this in the Enron crisis: good times also lead to bad accounting practices. When the market's going up, you're willing to tolerate a whole lot of things until it leads to a collapse, and then we close the barn door, and you know now we're put. We're thinking of you know regulating accountants and doing all these things in financial markets to prevent against something that's already happened, and that's the history of markets. It's the history of wars.
+
+[01:32:31] Art Bell:  
+It's the history of government.
 
 [01:32:33] Art Bell:  
 We govern by crisis. When something is upon us, then they begin to do something they do not anticipate at all.
