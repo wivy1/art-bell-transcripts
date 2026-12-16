@@ -677,10 +677,10 @@ I have personal reasons to understand that Evelyn Paglini is is the real thing. 
 Thank you so much. It's always a pleasure to be with you, Art, and coast to coast.
 
 [00:40:08] Art Bell:  
-Good to have you. Really good to have you. Would you please, if it's, I mean, I call you a witch. I don't know if that's appropriate or not. Yes,
+Good to have you. Really good to have you. Would you please, if it's, I mean, I call you a witch. I don't know if that's appropriate or not.
 
 [00:40:17] Evelyn Paglini:  
-It is.
+Yes, it is.
 
 [00:40:18] Art Bell:  
 Okay. Would you please give sort of a capsule description? There's going to be a lot of people listening this morning, who, all of whom have heard of a witch, but they don't really know what a real witch does. I mean, tell me about witchcraft. Tell me about the power. What can be done? What's real? Tell me about witchcraft.
@@ -719,10 +719,10 @@ All right. So then, capsulized. It is simply a power that is, and it can be used
 That is correct. There is no black or white. Any practitioner must take responsibility for their action, because it is by their intent is the outcome, and that outcome is either one of positive, which may be, let's say, you want to affect change, help a person with their career, their love life, or even their health, or you can affect it in a negative fashion by removing the career from an individual, causing health difficulties.
 
 [00:43:40] Art Bell:  
-Boy, that's a lot of power. If it's real, and I certainly agree with you that it is, that's a very, very great deal of power. And it
+Boy, that's a lot of power. If it's real, and I certainly agree with you that it is, that's a very, very great deal of power.
 
 [00:43:50] Evelyn Paglini:  
-Has been used by practitioners of every tradition for thousands of years.
+And it has been used by practitioners of every tradition for thousands of years.
 
 [00:43:58] Art Bell:  
 And in fact, as I read at the beginning, your grandfather, I guess, initiated you. Is that fair?
