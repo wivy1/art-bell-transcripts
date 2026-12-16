@@ -1640,7 +1640,7 @@ Well, no, no. I mean, you you could be in the wrong. You could be using the wron
 Well, there are other religions, sir. I appreciate your call that have had prophecy fulfilled very accurately as well. I don't know. We're off into territory that really tomorrow night it would be better served tomorrow night. A wild card line. You're on the air. Hi.
 
 [02:18:15] Caller 16 (Brian):  
-Hi there. This is Brian from Stark K I D O Radio and Eddie Hall. You bet. Previous guests talked about the power of prayer, which prayer I suppose has a hundred definitions as far as whether or not you're asking for something or which direction it's going in. Well, what if instead of petri dishes we were talking humans, and instead of bacteria we were talking virus, and what if instead of we were hoping for something good we were hoping for something bad, and what if the people that have AIDS and had AIDS and died so rapidly did so because of our negative thoughts?
+Hi there. This is Brian from Star, KIDO Radio in Idaho. You bet. Previous guests talked about the power of prayer, which prayer I suppose has a hundred definitions as far as whether or not you're asking for something or which direction it's going in. Well, what if instead of petri dishes we were talking humans, and instead of bacteria we were talking virus, and what if instead of we were hoping for something good we were hoping for something bad, and what if the people that have AIDS and had AIDS and died so rapidly did so because of our negative thoughts?
 
 [02:18:53] Art Bell:  
 All of that could be true.
