@@ -1615,10 +1615,10 @@ No, it's not. All because it's a system. I. It's just like flight school or anyt
 Oh no, kidding. Now, now, do you? That's very interesting. Do you? Do you? Do you do a lot of work, Ed, for large companies? You know, corporate clients, people who can pay you for your time.
 
 [02:02:54] Edward A. Dames:  
-Not anymore. We're all. We're all. We're all of us are in training now. We we train and we teach. That's that's primarily how we make living, and our volunteer work is strictly volunteer. But is that turning
+Not anymore. We're all. We're all. We're all of us are in training now. We we train and we teach. That's that's primarily how we make living, and our volunteer work is strictly volunteer.
 
 [02:03:09] Art Bell:  
-Down an awful lot of money?
+But isn't that turning down an awful lot of money?
 
 [02:03:10] Edward A. Dames:  
 Yeah, it is our. But you know this. How much money does a person need? I mean, you know, we all have our individual interests as well. Now the individual interests are very different. For instance, my primary hobby is the nature of the soul, and others like Aaron Donahue who is very very professional. His is analytics and exploring other metaphysical and esoteric things. But so we have hobbies of ours. F. M. Bonsall III is on associative remote viewing and other other things.
