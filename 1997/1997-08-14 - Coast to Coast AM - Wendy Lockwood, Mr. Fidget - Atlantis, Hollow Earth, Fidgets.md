@@ -1985,13 +1985,13 @@ You mean other people call you that too?
 Exactly. Since I mean, here's you need to read that first page. As a matter of fact, Art, I give you permission if you care to scan the first page of the comic book and put that on the web because it explains real clearly what happened.
 
 [01:44:59] Art Bell:  
-Okay. Can do that.
+Okay. I can do that.
 
 [01:45:01] Mr. Fidget:  
 Start to finish, it explains it. So I
 
 [01:45:05] Art Bell:  
-Can do that.
+I can do that.
 
 [01:45:05] Mr. Fidget:  
 Take some calls.
