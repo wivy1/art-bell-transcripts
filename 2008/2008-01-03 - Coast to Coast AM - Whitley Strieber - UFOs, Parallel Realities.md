@@ -768,7 +768,7 @@ I never even looked. I never. I didn't look at all. I was aware of this happenin
 So, do you think all this was done just to make you aware of the nature of these various?
 
 [01:15:50] Whitley Strieber:  
-You know, I've wondered why it was done. I really was have wondered because it has a kind of a, you know, there's no specific reason for it except it embedded in my mind.
+You know, I've wondered why it was done. I really was have wondered because it has a kind of a, you know, there's no specific reason for it except it embedded in my mind these new ideas.
 
 [01:16:08] Art Bell:  
 Well, except you're look, you're a communicator. You write books about this kind of thing. You go on radio programs. You talk to people about this kind of thing. So maybe somebody wanted you to understand the real nature of things.
