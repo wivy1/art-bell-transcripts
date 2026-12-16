@@ -1393,10 +1393,10 @@ Eight four nine nine. I'm going to send you some donuts.
 Really?
 
 [01:42:46] Caller 16:  
-I've got a fax here too. I've got a fax. You're going to
+I've got a fax here too. I've got a fax.
 
 [01:42:50] Art Bell:  
-Fax me donuts?
+You're going to fax me donuts?
 
 [01:42:52] Caller 16:  
 Well, I could fax you a picture of it. I'll fax you a Starbucks joke that you may like. All right. Yeah, I was listening the other night, and this idiot comes on the air, and he was really bad-mouthed.
