@@ -1330,13 +1330,13 @@ How you doing?
 Just fine.
 
 [01:59:22] Caller 20 (Texas Bob):  
-We're listening to you tonight on KPW, KEX, and KOH.
+We're listening to you tonight on KPNW, KEX, and KOH.
 
 [01:59:27] Art Bell:  
 Three, huh? Okay. Yeah,
 
 [01:59:29] Caller 20 (Texas Bob):  
-We start with KPW and KEX and end up with KOH.
+We start with KPNW and KEX and end up with KOH.
 
 [01:59:32] Art Bell:  
 All right.
