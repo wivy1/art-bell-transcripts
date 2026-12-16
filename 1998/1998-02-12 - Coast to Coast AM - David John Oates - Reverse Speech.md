@@ -1163,7 +1163,7 @@ I think the photo's still up there. Yeah.
 Yeah. Okay. All right. We'll look at a couple of others. I'm just. I haven't played these for a long time now. I'm just trying to remember which were the best ones. I'm just going down my list here. She's talking. Here, she's talking about a birthmark that she has,
 
 [01:10:38] Harlot (recording):  
-And it bothered quite a few people that mark began to slowly disappear as they grow older. I still have it, but not in the fulfillment of that it was at birth.
+And it bothered quite a few people That mark began to slowly disappear as I grow older. I still have it, but not in the fulfillment of that it was at birth.
 
 [01:10:51] David John Oates:  
 And this part is in a. The birthmark was in a feminine part of the body, and backwards. She says, " How terrible! I'll get that rapist." How terrible! I'll get that rapist.
@@ -1733,7 +1733,7 @@ That's right.
 The ultimate truth detector. Here's an interesting one that's out on left field too. He had several reversals out in left field.
 
 [01:37:14] Art Bell (recording):  
-What do you hope to find? Will you are going to attempt then to breach the door found by Gantenbrink? What do you imagine you might find?
+What do you hope to find? You are going to attempt then to breach the door found by Gantenbrink. What do you imagine you might find?
 
 [01:37:23] Zahi Hawass (recording):  
 You know, I really do not. I cannot really answer this question until we take the photograph to see what's behind this door.
