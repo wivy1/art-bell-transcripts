@@ -1112,7 +1112,7 @@ Having people call travel agents.
 Having people call the local travel agents.
 
 [01:58:46] Art Bell:  
-The only problem, okay, the only problem I saw with that is that the local travel agent is going to just you know they got a busy day. They're trying to make money, and they're just going to discard this without calling the other cruise lines. They're going to think it's not city.
+The only problem, okay, the only problem I saw with that is that the local travel agent is going to just you know they got a busy day. They're trying to make money, and they're just going to discard this without calling the other cruise lines. They're going to think it's nut city.
 
 [01:59:03] Gene Meyers:  
 Well, that's a possibility. I thought that if the callers called the travel agents, said they heard about it on the show, and they understood that Carnival or one of the cruise lines was at least discussing the possibility of supporting these stations sometime in the future.
