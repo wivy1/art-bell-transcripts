@@ -592,7 +592,7 @@ Oh, yes, Linda. There were a number of reports that the SETI program has yielded
 [01:04:28] Linda Moulton Howe:  
 Yes, in Glimpses of Other Realities. At the beginning of chapter four, which I was going to right now, it's TIME magazine, June 21, 1993, about a little over a year ago, page 19.
 
-Quote: After a year of the most intensive search ever mounted to detect radio signals from extraterrestrial civilizations, astronomers from the University of California, Berkeley, have picked up 164 signals out of 30 trillion recorded that, quote, “bear further investigation.” Unquote. This does not mean that ETs have been found, only that these anomalies have not yet been otherwise explained. Unquote.
+Quote: "After a year of the most intensive search ever mounted to detect radio signals from extraterrestrial civilizations, astronomers from the University of California, Berkeley, have picked up 164 signals out of 30 trillion recorded that, quote, “bear further investigation.” Unquote. This does not mean that ETs have been found, only that these anomalies have not yet been otherwise explained." Unquote.
 
 That was in June of 1993. By the fall of 1993, just within a very short period of time, literally weeks of this announcement, Congress had cut the appropriations for that particular SETI program.
 
