@@ -2216,7 +2216,7 @@ Morning, Art.
 Good morning, sir.
 
 [02:01:05] Caller 24 (Henry):  
-Morning. This Henry listening to some 790 KSD.
+Morning. This is Henry listening to Tucson 790 KNST.
 
 [02:01:08] Art Bell:  
 Yes, sir.
