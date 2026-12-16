@@ -779,13 +779,7 @@ But it's gone the opposite way. I mean, we had the big gas crisis; everybody fre
 Which is why it would be so. It seems to me it would make so much sense if somebody like Al Gore, who has written about global warming long before anybody running for president, used this as a time to make all of these issues clear, and he might actually make some headway. But he, like all the others, have remained silent
 
 [01:32:40] Art Bell:  
-On. Well, but in his case, he at one time was not silent, so his silence now is very telling. And what it's telling me is that to discuss this or to or to it's a
-
-[01:32:51] Linda Moulton Howe:  
-Political
-
-[01:32:53] Art Bell:  
-Death sentence.
+On. Well, but in his case, he at one time was not silent, so his silence now is very telling. And what it's telling me is that to discuss this or to or to it's a political death sentence.
 
 [01:32:55] Linda Moulton Howe:  
 Yes, but as Doctor Wigley said, it matters because the Earth is its own large machine, and forces are at work. Climate change is upon us. It's going to continue to evolve, regardless of what we do. As you heard Dr. Baker say, it takes you're talking about a 300 year arc on carbon dioxide to go into the atmosphere and come out. 300 year arc.
