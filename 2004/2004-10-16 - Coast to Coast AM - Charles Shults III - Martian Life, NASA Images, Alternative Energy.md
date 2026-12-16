@@ -613,7 +613,13 @@ Structural material, like say a metal
 Frame, and we set them up like Venetian blinds or louvers, we could use a computer to control their aim, where they end up, and how much sun we either aim at the Earth or shut off from the Earth. We could cool areas by blotting out sunlight in some areas, and we could heat areas by adding sunlight to others.
 
 [01:18:39] Art Bell:  
-And now, of course, that is tampering with Mother Nature, and there's always the possibility of, I don't know, unintended consequences when you do that sort of thing, and that's true. But of course, we also have to argue that we've probably already done that with the climate, with our industries, as it stands. All right. Well, somebody just before you got on said, you know, there ought to be an X Prize for energy, the way we just had the X Prize, which has now been won for, you know, what is it, a craft that will carry as many as three into low Earth orbit?
+And now, of course, that is tampering with Mother Nature, and there's always the possibility of, I don't know, unintended consequences when you do that sort of thing.
+
+[01:18:52] Charles Shults III:  
+And that's true. But of course, we also have to argue that we've probably already done that with the climate, with our industries, as it stands.
+
+[01:19:01] Art Bell:  
+All right. Well, somebody just before you got on said, you know, there ought to be an X Prize for energy, the way we just had the X Prize, which has now been won for, you know, what is it, a craft that will carry as many as three into low Earth orbit?
 
 [01:19:20] Charles Shults III:  
 Into space within a two-week period, without any pieces being dropped off.
