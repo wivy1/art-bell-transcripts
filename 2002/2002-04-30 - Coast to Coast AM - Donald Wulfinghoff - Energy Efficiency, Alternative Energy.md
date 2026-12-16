@@ -902,10 +902,10 @@ Here's the good news: the very same insulation that saves you money for cooling 
 So either way, the answer is basically the same, huh?
 
 [01:19:45] Donald Wulfinghoff:  
-Absolutely. And if you're starting with a clean slate, if you're going to have a house built, let's take the ideal case: you can afford to design your own house and a brand new house.
+Absolutely. And if you're starting with a clean slate, if you're going to have a house built, let's take the ideal case: you can afford to design your own house.
 
 [01:19:56] Art Bell:  
-Hold that thought during the break. We're at the top of the hour. We're talking about energy, talking about how you can save big time money. This is something you're going to want to listen to.
+A brand new house. Hold that thought during the break. We're at the top of the hour. We're talking about energy, talking about how you can save big time money. This is something you're going to want to listen to.
 
 [01:20:17] Ross Mitchell:  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
