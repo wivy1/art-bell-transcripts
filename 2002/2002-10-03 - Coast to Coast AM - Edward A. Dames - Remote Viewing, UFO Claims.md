@@ -71,7 +71,13 @@ Your father's dead, Elaine.
 In just a moment, the Hall of Fantasy will present the Shadow People. And now for our story, an original tale of fantasy by Richard Thorne entitled "The Shadow People."
 
 [00:26:08] David (radio drama recording):  
-Somewhere along the line of your life, you've met them. You have come in contact with the shadow people. When did we first discuss it? Oh yes, Brian and Elaine and I. It was in my apartment. There was only one light on in the entire place. What's wrong, Elaine? What's the matter?
+Somewhere along the line of your life, you've met them. You have come in contact with the shadow people. When did we first discuss it? Oh yes, Brian and Elaine and I. It was in my apartment. There was only one light on in the entire place.
+
+[00:26:35] Brian (radio drama recording):  
+What's wrong?
+
+[00:26:35] David (radio drama recording):  
+Elaine, what's the matter?
 
 [00:26:38] Elaine (radio drama recording):  
 It's silly, I know, but I've I thought I saw something in that doorway over there.
