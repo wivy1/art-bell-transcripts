@@ -1647,117 +1647,117 @@ Ha ha ha ha! You got him. You got him good, too. At least two of them. All right
 Thanks, Art.
 
 [01:02:02] Art Bell:  
-And take care. Well told. You see, it can be an absolute lie. You don't have to tell the truth here. If you've got something good enough, well, yeah, sure, let it fly. But if you want to make something up, this is the time for lying. I believe it's Tom. Hello, Tom. T H O M. Tom? Yep. Gone. All right. Too bad. Let's see. Manila Thriller.  Hello.
+And take care. Well told. You see, it can be an absolute lie. You don't have to tell the truth here. If you've got something good enough, well, yeah, sure, let it fly. But if you want to make something up, this is the time for lying. I believe it's Tom. Hello, Tom. T H O M. Tom? Yep. Gone. All right. Too bad. Let's see. Manila Thrilla.  Hello.
 
-[01:02:33] Caller 28 (Manila Thriller):  
+[01:02:33] Caller 28 (Manila Thrilla):  
 Hello.
 
 [01:02:34] Art Bell:  
 Yes. Turn off your device, please.
 
-[01:02:36] Caller 28 (Manila Thriller):  
+[01:02:36] Caller 28 (Manila Thrilla):  
 I will, Art.
 
 [01:02:37] Art Bell:  
 Okay - Okay.
 
-[01:02:41] Caller 28 (Manila Thriller):  
+[01:02:41] Caller 28 (Manila Thrilla):  
 I'm here.
 
 [01:02:42] Art Bell:  
 All right. Good. Where are you calling from?
 
-[01:02:45] Caller 28 (Manila Thriller):  
+[01:02:45] Caller 28 (Manila Thrilla):  
 I am calling from Burbank, California.
 
 [01:02:46] Art Bell:  
 Burbank. Okay.
 
-[01:02:48] Caller 28 (Manila Thriller):  
+[01:02:48] Caller 28 (Manila Thrilla):  
 Yes, sir.
 
 [01:02:48] Art Bell:  
 Excellent. Do you have a story?
 
-[01:02:50] Caller 28 (Manila Thriller):  
+[01:02:50] Caller 28 (Manila Thrilla):  
 I sure do.
 
 [01:02:51] Art Bell:  
 All right. Let her rip.
 
-[01:02:52] Caller 28 (Manila Thriller):  
+[01:02:52] Caller 28 (Manila Thrilla):  
 Story. It's a true story. You guys are going to hear the truth tonight.
 
 [01:02:55] Art Bell:  
 All right. Well.
 
-[01:02:56] Caller 28 (Manila Thriller):  
+[01:02:56] Caller 28 (Manila Thrilla):  
 Okay.
 
 [01:02:56] Art Bell:  
 I mean, how can we know?
 
-[01:02:57] Caller 28 (Manila Thriller):  
+[01:02:57] Caller 28 (Manila Thrilla):  
 I'll relate to this, and I'll keep it PG.
 
 [01:02:59] Art Bell:  
 Okay.
 
-[01:03:00] Caller 28 (Manila Thriller):  
+[01:03:00] Caller 28 (Manila Thrilla):  
 I was 17. We were cruising through the Sunset Strip, looking for some action at 17. Me and my cousins and some friends, and we saw these two beautiful girls walking down the street that were over six foot tall with their heels on, and they were done up. So you know, we circled around a couple times and we started chatting up to them. So they took us back to a hotel, and you know, there was four of us. We're all 17, 18, 19, like that. I was 17.
 
 [01:03:32] Art Bell:  
 There were four of you.
 
-[01:03:33] Caller 28 (Manila Thriller):  
+[01:03:33] Caller 28 (Manila Thrilla):  
 There were four of us.
 
 [01:03:35] Art Bell:  
 Two of them.
 
-[01:03:36] Caller 28 (Manila Thriller):  
+[01:03:36] Caller 28 (Manila Thrilla):  
 Two women.
 
 [01:03:37] Art Bell:  
 And they took you to that hotel?
 
-[01:03:39] Caller 28 (Manila Thriller):  
+[01:03:39] Caller 28 (Manila Thrilla):  
 No, they weren't threatened. We weren't threatened by them. So.
 
 [01:03:41] Art Bell:  
 Okay.
 
-[01:03:42] Caller 28 (Manila Thriller):  
+[01:03:42] Caller 28 (Manila Thrilla):  
 You know, we're just looking to have a good time. It's a long time ago.
 
 [01:03:45] Art Bell:  
 I get it.
 
-[01:03:45] Caller 28 (Manila Thriller):  
+[01:03:45] Caller 28 (Manila Thrilla):  
 And so, you know, they were actually business people, you know, business ladies. So I got my choice. So I picked Portia, and Portia took me over to her part of the room, and we did our thing. And you know, I felt really good about myself. I was like, I, you know, I was like, wow, this is, you know, I mean, she's gorgeous, like being with a Playboy bunny. And I was like, dang, I felt good. So then, you know, I went and waited in the living room, and you know, we're all a few hours went by. We're drinking with these girls and stuff, and all of a sudden, the other girl started going, " Oh my gosh! Oh my gosh! Oh my gosh! I can't believe it! I can't believe it!" And I was like, got kind of concerned. I'm like, what? What? She's like, I can't believe it! I can't believe it! I've known her forever. I can't. I said what? She goes. I can't tell you. I can't tell you. And I'm like, what is it? She goes. It's a man. And I'm like, oh my gosh.
 
 [01:04:38] Art Bell:  
 Wait, wait, wait, wait, wait.
 
-[01:04:39] Caller 28 (Manila Thriller):  
+[01:04:39] Caller 28 (Manila Thrilla):  
 It's a man.
 
 [01:04:40] Art Bell:  
 Wait, it's a man. So who's the man? Portia?
 
-[01:04:42] Caller 28 (Manila Thriller):  
+[01:04:42] Caller 28 (Manila Thrilla):  
 Portia, the one I chose of the two.
 
 [01:04:44] Art Bell:  
 Oh my god.
 
-[01:04:45] Caller 28 (Manila Thriller):  
+[01:04:45] Caller 28 (Manila Thrilla):  
 Fifty-fifty and I picked the man.
 
 [01:04:46] Art Bell:  
 All right. All right. And that's your story.
 
-[01:04:49] Caller 28 (Manila Thriller):  
+[01:04:49] Caller 28 (Manila Thrilla):  
 That's my tranny. That's my tranny tale.
 
 [01:04:51] Art Bell:  
@@ -1793,25 +1793,25 @@ I'm going to say trash, and I hope it is for his sake. Because why would you eve
 [01:05:43] Art Bell:  
 I don't know. I don't know. We're going to find out, though. So let's see. We've got trash, true, true, trash. Again, we're split. This jury splits a lot. All right, they're absolutely split, buddy, over your story. So I guess we have to ask you what I'm going to bring the jury in.
 
-[01:06:04] Caller 28 (Manila Thriller):  
+[01:06:04] Caller 28 (Manila Thrilla):  
 Tranny talk.
 
 [01:06:07] Art Bell:  
 Is it the truth or is it absolute trash?
 
-[01:06:10] Caller 28 (Manila Thriller):  
+[01:06:10] Caller 28 (Manila Thrilla):  
 Okay, Art, just let me preface. Okay, rewind, fast forward 25 years. I'm in France, going to the Moulin Rouge. Same thing happens. Two gorgeous tall ladies walked up.
 
 [01:06:20] Art Bell:  
 No, no, no, no, no. No, don't, no, no, no. You can't tell two stories. No, Is it?
 
-[01:06:26] Caller 28 (Manila Thriller):  
+[01:06:26] Caller 28 (Manila Thrilla):  
 I said no. So it's true, Art.
 
 [01:06:27] Art Bell:  
 It's true.
 
-[01:06:29] Caller 28 (Manila Thriller):  
+[01:06:29] Caller 28 (Manila Thrilla):  
 It is a true story, and my nickname was Sunset for many years after that.
 
 [01:06:33] Art Bell:  
@@ -1823,7 +1823,7 @@ No, I don't.
 [01:06:37] Caller 24 (Ed):  
 No,
 
-[01:06:37] Caller 28 (Manila Thriller):  
+[01:06:37] Caller 28 (Manila Thrilla):  
 It's the 21st century, Art. Anything goes.
 
 [01:06:40] Art Bell:  
