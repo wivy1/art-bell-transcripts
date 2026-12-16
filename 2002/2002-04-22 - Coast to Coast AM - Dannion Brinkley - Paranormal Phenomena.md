@@ -3395,25 +3395,25 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 [03:52:48] Unknown Speaker 16:  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Caller 27:  
+[03:52:57] Caller 27 (recording):  
 I'm with the society that it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
 
-[03:53:05] Art Bell:  
-And you lion sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
+[03:53:05] Art Bell (recording):  
+And you lying sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
 
-[03:53:13] Caller 27:  
+[03:53:13] Caller 27 (recording):  
 Oh really?
 
-[03:53:15] Art Bell:  
+[03:53:15] Art Bell (recording):  
 Gerbil. Declawed gerbil. There's no such thing.
 
-[03:53:18] Caller 27:  
+[03:53:18] Caller 27 (recording):  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
-[03:53:22] Art Bell:  
+[03:53:22] Art Bell (recording):  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. This order of the declawed gerbil, my butt.
 
-[03:53:34] Unknown Speaker 1:  
+[03:53:34] Art Bell (recording):  
 That. That I
 
 [03:54:00] Unknown Speaker 17:  
