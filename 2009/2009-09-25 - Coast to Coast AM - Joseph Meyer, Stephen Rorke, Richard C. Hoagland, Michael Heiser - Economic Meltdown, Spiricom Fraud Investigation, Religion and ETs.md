@@ -597,10 +597,10 @@ I mean,
 I don't think so.
 
 [01:28:23] Art Bell (recording):  
-In having these things separated, yes, it is too. It is.
+In having these things separated,
 
 [01:28:26] Richard C. Hoagland (recording):  
-Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
+Yes, it is too. It is. Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
 
 [01:28:39] Art Bell (recording):  
 Here it comes.
@@ -699,10 +699,10 @@ Yeah.
 Grammatically, you can have great stretches of time in which, okay, and again, this is all theoretical. I wasn't there, so I don't know. In which you have lots of things happening. So again, the only people.
 
 [01:32:53] Art Bell (recording):  
-I'm not sure what you just said. I mean, okay. What I'm saying is, see, I'm with literal people.
+I'm not sure what you just said. I mean,
 
 [01:32:56] Michael Heiser (recording):  
-Let me illustrate it. Let me illustrate it with the first verse of the Bible.
+Okay. What I'm saying is, see, I'm with literal people. Let me illustrate it. Let me illustrate it with the first verse of the Bible.
 
 [01:33:00] Art Bell (recording):  
 Day by day, it said what he did.
@@ -917,8 +917,8 @@ But you know, Richard, see this person is right. Why CBN receptive to Richard? B
 [01:45:00] Richard C. Hoagland (recording):  
 And how is
 
-[01:45:00] Richard C. Hoagland (recording):  
-Which is the only work he did,
+[01:45:00] Art Bell (recording):  
+Which is the only work he did?
 
 [01:45:02] Richard C. Hoagland (recording):  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
