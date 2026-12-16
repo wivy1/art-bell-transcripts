@@ -623,13 +623,13 @@ You can't control it.
 Right.
 
 [01:12:37] Gary E. Schwartz:  
-It was sort of like that with this early work. We would see anomalies in the signals,
+It was sort of like that with this early work. We would see anomalies in the signals...
 
 [01:12:43] Art Bell:  
-But not all.
+But not all?
 
 [01:12:43] Gary E. Schwartz:  
-We could not explain, but certainly not all the time. But it was enough. It was enough to say
+...which we could not explain, but certainly not all the time. But it was enough. It was enough to say
 
 [01:12:50] Art Bell:  
 Something's happening.
