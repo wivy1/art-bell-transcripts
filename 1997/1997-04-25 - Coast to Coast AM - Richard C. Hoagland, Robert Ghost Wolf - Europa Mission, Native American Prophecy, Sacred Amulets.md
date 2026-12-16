@@ -2389,19 +2389,19 @@ Thank you for the show, you guys.
 [04:42:09] Art Bell:  
 Take care. First time caller line, you're on the air with Robert Ghost Wolf. Good morning. Hello. You're on. Too bad they waited and then at the last minute ducked. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
-[04:42:25] Caller 24 (Mark Fisher):  
-Good morning, Art. This is Mark Fisher, local bacon pig in Portland.
+[04:42:25] Caller 24 (Marcus):  
+Good morning, Art. This is Marcus here, local bacon pig in Portland.
 
 [04:42:28] Art Bell:  
 Ah, yes, sir.
 
-[04:42:29] Caller 24 (Mark Fisher):  
+[04:42:29] Caller 24 (Marcus):  
 And I wanted to extend my congratulations on an excellent show, and thanks to Robert Ghost Wolf for being there. I have a question concerning Native American spirituality. In my grander prombleations through the AOL chat rooms. I was rather saddened to find that more than one Native American spiritual student and practitioner evidently harbors some mistrust and occasionally even resentment to non-Native Americans who have engaged in what I can only describe I guess as cultural theft or plagiarism. In that there has been a lot of wholesale borrowings of Native American traditions with little or no real understanding and very little attempt to really step into those particular shoes for a while and walk the walk and really understand from the heart what the Native American traditions are all about. I'd like to ask Robert, from his viewpoint, What is the best way for a non-Native American student of spiritual traditions to tender the respect that those traditions are due and worthy of?
 
 [04:43:41] Robert Ghost Wolf:  
 I think that we have to realize that we're going through a society, and America is very unique in this manner in that we have an extremely vibrant cross-cultural society here, and there is there there is a lot of pain in the memory of people who have basically been forced to be silent and forced not to speak out. I mean, forced not to be able to speak out their their spirituality beliefs with credibility for a long time, and there's there's a lot of social resentment that goes on because there is an extreme amount of poverty and neglect that goes on on on reservations, they're really extremely depressing, and and there has been a lot of abuse of Native American spirituality. But the best way to to find out the truth about what's going on with the Native Americans is to simply be open hearted and open minded, and to speak with a straight tongue. You may get tested in the beginning. It's a warrior's nature to test, but eventually the true heart holds through. And once you befriend each other, then there's no difference in color. When you go inside the ayahuasca lodge, there's no color.
 
-[04:44:50] Caller 24 (Mark Fisher):  
+[04:44:50] Caller 24 (Marcus):  
 I'm very glad and heartened to hear that, also that the Native American practitioners and teachers are getting together pool resources, I think you're right. It's time this was happening.
 
 [04:45:02] Robert Ghost Wolf:  
@@ -2416,7 +2416,7 @@ Join the hoop.
 [04:45:05] Art Bell:  
 And
 
-[04:45:07] Caller 24 (Mark Fisher):  
+[04:45:07] Caller 24 (Marcus):  
 Thank you very much for your help.
 
 [04:45:08] Art Bell:  
