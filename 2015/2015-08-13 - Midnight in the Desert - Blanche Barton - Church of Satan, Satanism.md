@@ -177,7 +177,7 @@ I would never, I'd never argue with this. No, you're dead right. We are little s
 With the right intent, there-you know-again, Anton LaVey lays it out very clearly in the Satanic Bible. There are certain elements that need to be addressed, including you know imagery, and there's also the balance factor. He includes that very very important element because you know he says that you need to be aware of who you are and what potency you have. If you're a 25-watt person, you shouldn't, and you're sexually attracted to a 100-watt woman or man, maybe you know should set your sights a little lower than trying to attract that particular person. You know to start out.
 
 [00:19:42] Art Bell:  
-Huh. Interesting, interesting. But again, I'm going to keep going down this road as far as I can take you. And I will ask: Is it possible to use a person's essence, how bodily fluids, whatever essence, in a positive way for them, as well as a negative way for them?
+Huh. Interesting, interesting. But again, I'm going to keep going down this road as far as I can take you. And I will ask: Is it possible to use a person's essence, bodily fluids, whatever essence, in a positive way for them, as well as a negative way for them?
 
 [00:20:07] Blanche Barton:  
 Absolutely. We have three basic rituals. We have lust, compassion, and destruction. So the point of going into the ritual chamber in the first place is not primarily to move the universe in the way you want it to. I mean, that's of course good as a side effect, but it's a psychodrama. Let me give you an example.
