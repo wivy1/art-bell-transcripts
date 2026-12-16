@@ -188,10 +188,10 @@ It means we were lied to, or I guess maybe not intentionally lied to. Maybe the 
 And so for me, when I watched it is transforming this man. And when I watched it, I said, " Well, let me see." And I just looked at it. I was going to Egypt, and a lot of those things I don't know anything about the Egyptians. I know, and if I can find out where it came from, what age it is, and what dynasty, knowing it's from the time Greeks occupied, and I can prove that it before 1492 geologically, that is the wildest stuff in the world.
 
 [00:15:49] Art Bell:  
-I hear you, man. All right, everybody hold on, and I recommend if you want to know, if you really want to know what we're talking about here, go to my website or the Wolf Lodge dot net website. And all right, for those of you trying to get to the photographs, even our website, which has tremendous amount of bandwidth, is being completely bogged down right now with people trying to see the photographs, so they're loading slowly. Bear with us. You can see them on one of two websites, mine or the Ghost Wolf Lodge dot net. Is that right, Robert?
+I hear you, man. All right, everybody hold on, and I recommend if you want to know, if you really want to know what we're talking about here, go to my website or the `wolflodge.net` website. And all right, for those of you trying to get to the photographs, even our website, which has tremendous amount of bandwidth, is being completely bogged down right now with people trying to see the photographs, so they're loading slowly. Bear with us. You can see them on one of two websites, mine or the Ghost Wolf Lodge dot net. Is that right, Robert?
 
 [00:16:23] Robert Ghost Wolf:  
-Wolf Lodge dot org. O-R-G. O-R-G.
+`wolflodge.org`. O-R-G. O-R-G.
 
 [00:16:26] Art Bell:  
 Okay, thank you. Both even my site I notice is bogging down right now.
