@@ -2825,7 +2825,31 @@ Hey there. How the hell y'all doing?
 Good morning. Pretty damn good, sir. Turn your radio off.
 
 [02:18:07] Caller 20 (Zach):  
-Hang on. It's been a slack night on that, Art. Most people had it off already, huh? Well, yeah. Hello. It's been pretty good. Yeah. Hi. Hi. Okay. Yeah. My name is Zach. I'm calling y'all out of Dallas. Dallas? Okay. Yeah. Got a question for actually you, Mr. Art Bell.
+Hang on.
+
+[02:18:09] Mr. Fidget:  
+It's been a slack night on that, Art. Most people had it off already, huh?
+
+[02:18:12] Caller 20 (Zach):  
+Well, yeah. Hello.
+
+[02:18:13] Art Bell:  
+It's been pretty good.
+
+[02:18:13] Caller 20 (Zach):  
+Yeah.
+
+[02:18:14] Art Bell:  
+Hi.
+
+[02:18:14] Caller 20 (Zach):  
+Hi. Okay. Yeah. My name is Zach. I'm calling y'all out of Dallas.
+
+[02:18:18] Art Bell:  
+Dallas?
+
+[02:18:18] Caller 20 (Zach):  
+Okay. Yeah. Got a question for actually you, Mr. Art Bell.
 
 [02:18:23] Art Bell:  
 Okay.
