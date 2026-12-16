@@ -144,7 +144,7 @@ Well, it's actually a little more interesting. In the last week, since Tom and I
 Yes.
 
 [00:12:02] Richard C. Hoagland:  
-And I've been particularly zeroing in on the professional observatories and the major research institutions like the Lunar and Planetary Lab at the University of Arizona, or the Pic du Midi page from the observatory, which is fourteen thousand feet up in the southern part of France in the so-called Pyrenees Mountains between Italy and and France, and and many others. The European Southern Observatory, which is headed in Germany, but has telescopes down in the southern hemisphere in I think it's South America, isn't it?
+And I've been particularly zeroing in on the professional observatories and the major research institutions like the Lunar and Planetary Lab at the University of Arizona, or the Pic du Midi page from the observatory, which is fourteen thousand feet up in the southern part of France in the so-called Pyrenees Mountains between Italy and France, and many others. The European Southern Observatory, which is headed in Germany, but has telescopes down in the southern hemisphere in I think it's South America, isn't it?
 
 [00:12:36] Tom Van Flandern:  
 Yes, that's right
