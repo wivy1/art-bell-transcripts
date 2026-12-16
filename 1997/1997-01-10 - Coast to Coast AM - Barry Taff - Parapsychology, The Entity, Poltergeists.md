@@ -1077,7 +1077,7 @@ Is it from the ground, or is it the the building?
 [01:37:32] Barry Taff:  
 Well, we I think it's the space because we've had cases where old houses that were haunted were torn down and new condos or homes were built, and the new condos or homes were haunted. So it suggests that the space is affected, whether it's from the ground or it's some sort of space time anomaly. I don't know. I don't know.
 
-But you know what's interesting, as I said when I was last on when I was on Dreamland, we've had a number of cases that began as poltergeist manifestations and evolved into abductions, and others that started as abductions and evolved into poltergeists. Would suggest that the encounter with one alters you in some way to make the the next one much more likely. What that means, I don't know.
+But you know what's interesting, as I said when I was last on when I was on Dreamland, we've had a number of cases that began as poltergeist manifestations and evolved into abductions, and others that started as abductions and evolved into poltergeists, which suggests that the encounter with one alters you in some way to make the the next one much more likely. What that means, I don't know.
 
 [01:38:14] Art Bell:  
 Is there a way? I I know this sounds dumb, but I inevitably get faxes asking, believe it or not, there are people who want this kind of thing to happen to them.
