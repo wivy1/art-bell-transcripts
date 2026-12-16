@@ -408,7 +408,7 @@ All of them, all the ones that I I talk about and write about.
 Yes.
 
 [00:36:25] Katharina Wilson:  
-Are vivid? They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the the experiences I chose to to to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
+Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the the experiences I chose to to to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
 
 [00:36:58] Art Bell:  
 All right. All right. Well, then give me some of those that are very specific. Because what you described when you got your scoop mark, for example, where were you? Were you taken to a craft? What kind of a craft were you in? Who was this doctor? Was he- you said vaguely or fairly humanoid. Or-
