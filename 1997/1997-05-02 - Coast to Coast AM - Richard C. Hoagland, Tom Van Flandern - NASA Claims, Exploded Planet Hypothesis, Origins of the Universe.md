@@ -540,10 +540,10 @@ And some of those occasions, I thought he was probably he didn't know, and the o
 Sorry, you have not yet even sent me the LCS tape, so I'm standing against Richard.
 
 [01:00:21] Richard C. Hoagland:  
-Well, let me let me tell you what we're doing, and then I'll back up and tell you what's in it. So what I've had a duplicate set of this original data on high quality broadcast version beta sent to a team of orbital dynamicists, celestial mechanics experts, kind of like Tom. I
+Well, let me let me tell you what we're doing, and then I'll back up and tell you what's in it. So what I've had a duplicate set of this original data on high quality broadcast version beta sent to a team of orbital dynamicists, celestial mechanics experts, kind of like Tom.
 
 [01:00:39] Art Bell:  
-Was going to say Tom is in that category.
+I was going to say Tom is in that category.
 
 [01:00:41] Richard C. Hoagland:  
 Yep. Except Tom deals with things normally, and these guys design the systems that took astronauts into Earth orbit with Mercury, Gemini. So they're used to the flight dynamics of things where you can change orbits. We have to do it using rockets. All right. The the first blush account from one of the key engineers who's leading this team, who may in fact be listening tonight, when I sent him the earlier tapes prior to are getting the the ultimate version from Houston, was my God, I don't believe what I'm seeing. Now, what I've asked this team to do, which we will put on the web. 
