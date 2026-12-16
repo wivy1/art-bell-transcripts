@@ -235,7 +235,7 @@ But being scientists, we have to be cautious, and so I wouldn't want to give a d
 What about hard math in this area? And I don't want to get too technical because it's a general audience. But is there a way, Professor, to do some math and to put probabilities and to input all this to a computer and for it?
 
 [00:27:28] Stanley McDaniel:  
-Yes, actually, a professor of physics right now is in the process of trying to develop a statistical analysis of the data that's been developed by the other researchers, and I have hope that we'll have soon some actual result. I would say that in Richard Hoagland's book, he made The Monuments of Mars. He also made a move in that direction. There is a small discussion of that issue there too, and some formulas and mathematics.
+Yes, actually, a professor of physics right now is in the process of trying to develop a statistical analysis of the data that's been developed by the other researchers, and I have hope that we'll have soon some actual result. I would say that in Richard Hoagland's book, he made- in *The Monuments of Mars*, he also made a move in that direction. There is a small discussion of that issue there too, and some formulas and mathematics.
 
 [00:27:59] Art Bell:  
 Yes. Well, he claims to have developed some new form of physics to apply to some of the equations he used. I didn't quite understand all of it.
