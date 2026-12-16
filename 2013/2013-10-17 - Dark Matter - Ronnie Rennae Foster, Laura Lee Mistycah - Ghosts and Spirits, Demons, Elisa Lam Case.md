@@ -2588,8 +2588,14 @@ Really. Okay, well that's easy enough. So you just mentioned Dark Matter, but ag
 [03:27:13] Art Bell:  
 All right. Women of integrity. Thank you so very much, and we'll do it again, ladies.
 
-[03:27:20] Ronnie Rennae Foster:  
-Awesome. Thank you, Art. It's been great. You have a good night.
+[03:27:20] Laura Lee Mistycah:  
+Awesome.
+
+[03:27:21] Ronnie Rennae Foster:  
+Thank you, Art. It's been great.
+
+[03:27:23] Laura Lee Mistycah:  
+You have a good night.
 
 [03:27:24] Art Bell:  
 Good night. That's it, folks. I'm sorry we're out of time. For those who are asking, many people ask who is that angelic voice at the end of your program? This is Crystal Gayle, and she sang this song for me many years ago, and. That's the lady with really long hair, Crystal Gayle. Good night, everybody. See you next week.
