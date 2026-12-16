@@ -44,7 +44,7 @@ It was one of those things originally that I think my first intuitive flash was.
 You know, I too had that experience, Sean. I got to lay in the sarcophagus and alone, virtually, and it's not easily described. There's a feeling that washes over you in there that is odd.
 
 [00:06:33] Sean David Morton:  
-Well, there's another one of the famous stories about it is Napoleon asked to be left in the King's Chamber alone, and he was so rattled and so shaken up by what happened to him there that he would never speak of it, even on his deathbed. They asked him what happened to you in the pyramid, and he said, "If I told you, you would not believe me."
+Well, there's another one of the famous stories about it is Napoleon asked to be left in the King's Chamber alone, and he was so rattled and so shaken up by what happened to him there that he would never speak of it, even on his deathbed. They asked him, "What happened to you in the pyramid?" And he said, "If I told you, you would not believe me."
 
 [00:06:49] Art Bell:  
 I wasn't rattled, nor was I shaken, but I was affected. I really definitely was affected. Anyway, look, you're in the business of predictions, and so you've made some, and I want to go through them with you now. Right now, the whole country wants to know where the hell Osama bin Laden is, and you've got a prediction about him, don't you?
