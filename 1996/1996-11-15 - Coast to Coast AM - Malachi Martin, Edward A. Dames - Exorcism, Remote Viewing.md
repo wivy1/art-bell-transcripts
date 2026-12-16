@@ -20,10 +20,7 @@ Malachi, welcome to the show.
 Thank you very much, Art. It's such a pleasure and an honor.
 
 [00:04:15] Art Bell:  
-And it is, is to have you
-
-[00:04:16] Malachi Martin:  
-As well.
+And it is, is to have you as well.
 
 [00:04:17] Art Bell:  
 Let me tell you, after the last program we did,
@@ -3021,10 +3018,10 @@ Another place that I was blessed to visit was communist China. Ah. They are goin
 That's right. That's right. But you see, that's that's it's a human situation. It's not paradisiacal.
 
 [03:03:10] Art Bell:  
-Ah, exactly. Yes, Father, we are at the end of yet another program. It was just it just went bonkers. It
+Ah, exactly. Yes, Father, we are at the end of yet another program. It was just it just went bonkers.
 
 [03:03:19] Malachi Martin:  
-Went like a flash of lightning. It really did. And I want to thank you so much for having me on.
+It went like a flash of lightning. It really did. And I want to thank you so much for having me on.
 
 [03:03:24] Art Bell:  
 Well,
