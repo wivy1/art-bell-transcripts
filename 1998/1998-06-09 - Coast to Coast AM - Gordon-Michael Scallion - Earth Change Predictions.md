@@ -1194,7 +1194,10 @@ I'm well aware of it,
 And but it just seems that tonight seems to be a very calming one. So it seems that probably that'll just mean that the next new moon will be the agitating one.
 
 [02:21:16] Art Bell:  
-That could be, but fortunately, it is at least as far as I can tell, it is calm.
+That could be.
+
+[02:21:17] Caller 10 (Larry):  
+But fortunately, it is, at least as far as I can tell, it is calm.
 
 [02:21:23] Caller 10 (Larry):  
 So yeah, I'm glad to see at least so far that. Well, I'm sure that there's still plenty of people scared out there and frightened out there, and as am I. I'm really in no position to be saving my hide right now, but I'll tell you what, I'm not going to let it stop me. I'm going to keep working towards getting where I need to go, and I suggest that others do that too.
