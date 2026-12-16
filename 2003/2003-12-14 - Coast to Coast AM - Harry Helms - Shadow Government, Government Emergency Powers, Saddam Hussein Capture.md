@@ -104,7 +104,7 @@ Yes. Hello, Art.
 Yes, sir.
 
 [00:09:35] Caller 3 (Wade):  
-This is Wade calling from Louisa, Kentucky. Listening to you on 1100 AM, Al Cleveland.
+This is Wade calling from Louisa, Kentucky. Listening to you on 1100 AM out of Cleveland.
 
 [00:09:38] Art Bell:  
 Howdy do.
