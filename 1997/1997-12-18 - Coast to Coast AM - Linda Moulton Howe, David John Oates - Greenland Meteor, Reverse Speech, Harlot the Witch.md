@@ -280,8 +280,8 @@ Go find the political stuff, the very clear political stuff for me. My favorite 
 [00:22:54] David John Oates:  
 Okay, this is a classic one. This is Bill Clinton's inauguration and his first term. It's not Bill Clinton talking, but it's you know it's someone. It's just the announcer, and the particular thing is notice carefully what he says about the outgoing Bush administration.
 
-[00:23:37] Wendell Ford (recording):  
-Warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
+[00:23:18] Wendell Ford (recording):  
+Today, our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
 [00:23:38] David John Oates:  
 You know we couch our language in such niceties.
