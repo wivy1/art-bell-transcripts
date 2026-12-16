@@ -106,95 +106,95 @@ Localities.
 Sure.
 
 [00:12:17] Linda Moulton Howe:  
-And I'll give phone numbers out at the end of this report. But I'd like to share one more interesting thing because, in addition to new animal mutilations, unusual circles and ovals have been found in at least two United States cornfields this fall. Both formations have been about 55 feet in diameter. One was discovered in Bad Axe, Michigan, and another near Arlington, Iowa, in August. And I just learned about it and talked to the farmers today, Mr. Ray Camper and his wife, and it's a very interesting story.
+And I'll give phone numbers out at the end of this report. But I'd like to share one more interesting thing because, in addition to new animal mutilations, unusual circles and ovals have been found in at least two United States cornfields this fall. Both formations have been about 55 feet in diameter. One was discovered in Bad Axe, Michigan, and another near Arlington, Iowa, in August. And I just learned about it and talked to the farmers today, Mr. Ray Kamper and his wife, and it's a very interesting story.
 
 [00:12:52] Art Bell:  
 All right, good.
 
-[00:12:54] Unknown Speaker 1:  
+[00:12:54] Ray Kamper (recording):  
 It wasn't a completely round circle. It was more. After we've looked at it more, it's more shaped like a an eye or a football or something like that. It was more oblong than what it was round.
 
-[00:13:08] Linda Moulton Howe:  
+[00:13:08] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:13:09] Unknown Speaker 1:  
+[00:13:09] Ray Kamper (recording):  
 And the corn was all tipped to the inside all the way around, like the spokes on a wheel.
 
-[00:13:13] Linda Moulton Howe:  
+[00:13:13] Linda Moulton Howe (recording):  
 Right.
 
-[00:13:13] Unknown Speaker 1:  
+[00:13:13] Ray Kamper (recording):  
 Instead of being in a swirly condition or something like that, why this was all just straight right towards the center, and that brown spot would kind of be the hub in the center of the wheel.
 
-[00:13:34] Linda Moulton Howe:  
+[00:13:34] Linda Moulton Howe (recording):  
 So the corn that's lying down is green.
 
-[00:13:39] Unknown Speaker 1:  
+[00:13:39] Ray Kamper (recording):  
 Yeah. Well, it was at that time, yeah.
 
-[00:13:41] Linda Moulton Howe:  
+[00:13:41] Linda Moulton Howe (recording):  
 And then when it gets to the center, it was what color?
 
-[00:13:45] Unknown Speaker 1:  
+[00:13:45] Ray Kamper (recording):  
 Well, it was kind of brown, like it's been, well, like to say scorched or something. It was, but just the top layer of stalks were that way.
 
-[00:13:51] Linda Moulton Howe:  
+[00:13:51] Linda Moulton Howe (recording):  
 Underneath?
 
-[00:13:51] Unknown Speaker 1:  
+[00:13:51] Ray Kamper (recording):  
 Underneath it was green yet then. It's just like one layer of stalks. It looked like the corn in the center was down first, and then as you put the corn in from the center, then it got several layers thick right in the center then.
 
-[00:14:07] Linda Moulton Howe:  
+[00:14:07] Linda Moulton Howe (recording):  
 Okay.
 
-[00:14:08] Unknown Speaker 1:  
+[00:14:08] Ray Kamper (recording):  
 And that corn underneath that first layer of corn was was green yet then. But the top we.
 
-[00:14:15] Linda Moulton Howe:  
+[00:14:15] Linda Moulton Howe (recording):  
 But the top was brown as if it had.
 
-[00:14:17] Unknown Speaker 1:  
+[00:14:17] Ray Kamper (recording):  
 Top was brown, yeah.
 
-[00:14:17] Linda Moulton Howe:  
+[00:14:17] Linda Moulton Howe (recording):  
 As if it had been scorched.
 
-[00:14:19] Unknown Speaker 1:  
+[00:14:19] Ray Kamper (recording):  
 Yeah.
 
-[00:14:20] Linda Moulton Howe:  
+[00:14:20] Linda Moulton Howe (recording):  
 Now has anyone, you or anyone else in that area, have you seen any strange, unusual thing in the sky?
 
-[00:14:27] Unknown Speaker 2:  
+[00:14:27] Unknown Speaker 1 (recording):  
 No.
 
-[00:14:27] Unknown Speaker 1:  
+[00:14:27] Ray Kamper (recording):  
 No, not really. There was two or three reported. No. At that time, we had kind of a meteor shower in this area here, and some of them, after we found out, they found out about this. Of course, nobody remembers everything then, and and they'd seen a couple red balls. They described them as if in the area anyway. believe they're not.
 
 Yeah, but they've kind of everybody's looked at as ruled out as being a meteor. Yeah,
 
-[00:15:06] Linda Moulton Howe:  
+[00:15:06] Linda Moulton Howe (recording):  
 But it's not a meteor.
 
-[00:15:07] Unknown Speaker 1:  
+[00:15:07] Ray Kamper (recording):  
 No, that's what they. That's what they ruled out anyway.
 
-[00:15:11] Linda Moulton Howe:  
+[00:15:11] Linda Moulton Howe (recording):  
 And what about both of you? Have Have either of you seen anything like this before?
 
-[00:15:16] Unknown Speaker 1:  
+[00:15:16] Ray Kamper (recording):  
 No, not in this area or not anywhere. No.
 
-[00:15:19] Linda Moulton Howe:  
+[00:15:19] Linda Moulton Howe (recording):  
 And how long have you been farming corn?
 
-[00:15:23] Unknown Speaker 1:  
+[00:15:23] Ray Kamper (recording):  
 Oh, no, we just celebrated our 50th wedding anniversary, and and that's 50 years anyway we've been farming.
 
-[00:15:27] Linda Moulton Howe:  
+[00:15:27] Linda Moulton Howe (recording):  
 So in 50 years, you've never seen anything like this.
 
-[00:15:29] Unknown Speaker 1:  
+[00:15:29] Ray Kamper (recording):  
 Never even heard about one out in this particular area, anyway.
 
 [00:15:39] Linda Moulton Howe:  
@@ -411,13 +411,13 @@ But I will tell you one thing on this, Art. Jay Barbree from NBC News is a frien
 [00:42:11] Art Bell:  
 All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, " Ghosts in the Air." More coming up.
 
-[00:42:29] Unknown Speaker 3:  
+[00:42:29] Unknown Speaker 2:  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
 [00:42:58] Bob Hirshon (recording):  
 A mystery of missing meteors. I'm Bob Hirshon, and this is *Why Is It?* In popular legend, some craters are rumored to have been caused by alien spacecraft crashing into the Earth. In fact, the craters do come from objects crashing in from outer space, comets and meteorites. But what Isler Coats of Metairie, Louisiana, wants to know is
 
-[00:43:19] Unknown Speaker 4 (recording):  
+[00:43:19] Unknown Speaker 3 (recording):  
 Why is it there are no meteors? What happens to the meteors when they make the crater?
 
 [00:43:24] Bob Hirshon (recording):  
@@ -441,7 +441,7 @@ How could people here think that he is so wonderful and a savior when he is a ty
 [00:45:30] Jan Johnson:  
 Castro tonight took his pitch for lifting the economic embargo on Cuba to a church in Harlem. He says Washington acts as though there is still a cold war. I'm Jan Johnson.
 
-[00:46:02] Unknown Speaker 5:  
+[00:46:02] Unknown Speaker 4:  
 One oh six.
 
 [00:46:32] Ross Mitchell:  
@@ -1298,10 +1298,10 @@ So that's a hell of a lot of territory.
 [01:52:24] Art Bell:  
 It is. All right, Martin. Hold on. We'll be right back to you. Anybody wanting to fax in a question, it's area code seven zero two seven two seven eight four nine nine eighty four ninety nine. I'm Art Bell, my guest Martin Caidin. If it's got anything to do with aircraft, and odd and unusual occurrences, he's your man. This is Dreamland.
 
-[01:52:58] Unknown Speaker 6:  
+[01:52:58] Unknown Speaker 5:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:58:38] Unknown Speaker 7:  
+[01:58:38] Unknown Speaker 6:  
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena, then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, *An Alien Harvest* and *Glimpses of Other Realities*, are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena. You will enjoy these books and videos available directly from LMH Productions. You can dial one eight hundred seven zero seven ninety nine ninety three to order. That's one eight hundred seven zero seven nine nine nine three.
 
 [01:59:38] Art Bell:  
