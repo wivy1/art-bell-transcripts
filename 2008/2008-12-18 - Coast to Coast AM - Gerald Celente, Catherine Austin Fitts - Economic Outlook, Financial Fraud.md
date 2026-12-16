@@ -753,7 +753,7 @@ No, no, not yet.
 Not yet.
 
 [01:31:55] Catherine Austin Fitts:  
-Not yet. Where the shakeout is far from over.
+Not yet. The shakeout is far from over.
 
 [01:31:59] Art Bell:  
 Oh well, good. Let's talk about that for a second. Okay. How far from over? There's people calling bottoms to the market now.
@@ -777,7 +777,7 @@ We're not even close.
 Where do you see it settling?
 
 [01:32:18] Catherine Austin Fitts:  
-When you see it?
+When you say "it"…
 
 [01:32:21] Art Bell:  
 Sure. Let's just talk about the Dow, for example.
