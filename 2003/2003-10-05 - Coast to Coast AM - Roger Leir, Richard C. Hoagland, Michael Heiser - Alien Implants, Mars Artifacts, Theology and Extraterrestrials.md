@@ -2232,7 +2232,7 @@ And as missionary enterprises may have schools and a good deal of literature att
 I know that if someone actually said that on this program, they'd get a lot of really nasty emails.
 
 [02:13:24] Richard C. Hoagland:  
-This is a government document, circa 1959. Let me emphasize that. Here's the here's the part that's really intriguing, for them, meaning these fundamentalist anti-science sects used by NASA, the discovery of other life, rather than any other space product, would be electrifying, since the main ones, among these sects, are broadly international. In their scope and are in some places a news source, the principal distributors of mass media materials, an important source of value interpretation, a central social institution, an educational institution, and so on. Some scattered studies need to be made, both in their home centers and churches and their missions, in relation to attitudes about space activities and extraterrestrial life.
+This is a government document, circa 1959. Let me emphasize that. Here's the here's the part that's really intriguing, for them (meaning these fundamentalist anti-science sects, as used by NASA), the discovery of other life, rather than any other space product, would be electrifying, since the main ones, among these sects, are broadly international. In their scope and are in some places a news source, the principal distributors of mass media materials, an important source of value interpretation, a central social institution, an educational institution, and so on. Some scattered studies need to be made, both in their home centers and churches and their missions, in relation to attitudes about space activities and extraterrestrial life.
 
 [02:14:20] Art Bell:  
 Yeah.
