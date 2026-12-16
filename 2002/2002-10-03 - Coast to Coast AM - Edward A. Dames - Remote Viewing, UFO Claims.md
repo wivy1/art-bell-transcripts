@@ -46,8 +46,14 @@ Elaine, have you been? I mean, have you seen anything else since you spoke to me
 [00:25:12] Elaine (radio drama recording):  
 No, I haven't. Ever since mother died, nothing's happened.
 
-[00:25:16] Radio Drama Male Voice (recording):  
-Well, I only hope. Came from upstairs. Come on. You don't. I don't know anything. I only hope.
+[00:25:16] David (radio drama recording):  
+Well, I only hope. Came from upstairs. Come on.
+
+[00:25:21] Elaine (radio drama recording):  
+You don't.
+
+[00:25:22] David (radio drama recording):  
+I don't know anything. I only hope.
 
 [00:25:25] Elaine (radio drama recording):  
 Even if anything happened to him.
@@ -97,8 +103,14 @@ You see, Elaine, nothing's wrong, nothing at all.
 [00:26:51] David (radio drama recording):  
 Are you satisfied that there's no one else here but us?
 
-[00:26:54] Radio Drama Female Voice (recording):  
-Yes. Oh, I'm sorry. I just thought that I leave the overhead lights on. I'm sorry. I thought. Put them back on, David, please.
+[00:26:54] Elaine (radio drama recording):  
+Yes. Oh, I'm sorry. I just thought that I leave the overhead lights on.
+
+[00:26:58] David (radio drama recording):  
+I'm sorry. I thought.
+
+[00:26:59] Elaine (radio drama recording):  
+Put them back on, David, please.
 
 [00:27:01] David (radio drama recording):  
 All right, Elaine.
