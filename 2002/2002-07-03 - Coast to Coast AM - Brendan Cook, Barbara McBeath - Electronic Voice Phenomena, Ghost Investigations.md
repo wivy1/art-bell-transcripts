@@ -980,7 +980,7 @@ And we were looking for the light this night, and you'll hear her ask, " Do you 
 Really?
 
 [01:09:07] Brendan Cook:  
-And then I say wow because I thought I saw the light. And then Jay says, " What did you see it?"
+And then I say wow because I thought I saw the light. And then Jenny says, "What? Did you see it?"
 
 [01:09:13] Art Bell:  
 Okay, here it comes.
