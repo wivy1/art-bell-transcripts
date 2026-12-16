@@ -317,7 +317,7 @@ Yeah, some French fries, which might explain, again, from a public relations sta
 Yes, well, Professor, when they ask NASA directly, or you know, they've had a million press conferences. I mean, hasn't somebody said, "Look, at minimum, these astronauts would have taken 1,800 rem. How are they alive?" That's very direct question. How's it answered?
 
 [01:07:55] Stephen Rorke:  
-Well, Philip Plait has done that in his book. You know, he's the bad astronomer who demystifies moon hoaxes. You know, moon hoax theories.
+Well, Philip Plait has done that in his book. You know, he's the "Bad Astronomer" who demystifies moon hoaxes. You know, moon hoax theories.
 
 [01:08:08] Art Bell:  
 Right.
