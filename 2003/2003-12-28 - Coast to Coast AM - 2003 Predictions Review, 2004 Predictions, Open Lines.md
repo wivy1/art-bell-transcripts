@@ -2544,43 +2544,43 @@ Yeah.
 [02:05:55] Art Bell:  
 All right. Okay, I've got it. Thank you very much. All right, I'll just put down next pope very controversial. Well, I suppose all popes are to some degree controversial. But you heard what he was talking about. Wildcard line, you're on the air. Hello.
 
-[02:06:08] Caller 36:  
-Hello. Yes. From York, Pennsylvania. How you doing?
+[02:06:08] Caller 36 (Chris):  
+Hello. Chris from York, Pennsylvania. How you doing?
 
 [02:06:11] Art Bell:  
 York, Pennsylvania. I know exactly where you are.
 
-[02:06:14] Caller 36:  
+[02:06:14] Caller 36 (Chris):  
 Ah, I got a prediction for you.
 
 [02:06:16] Art Bell:  
 I used to live in a place called Blue Ridge Summit. Do you know where that is?
 
-[02:06:19] Caller 36:  
+[02:06:19] Caller 36 (Chris):  
 Yeah. Yes, I do. Yeah. I've been many times.
 
 [02:06:22] Art Bell:  
 What a place! I've lived right up on the mountaintop near where the president flies to. Anyway.
 
-[02:06:27] Caller 36:  
+[02:06:27] Caller 36 (Chris):  
 Yeah. Yeah. Howard Stern's girlfriend gets pregnant. You like Howard?
 
 [02:06:37] Art Bell:  
 Yes, I like that one. That's a good one. Ah, yeah. I'm putting it down right now.
 
-[02:06:46] Caller 36:  
+[02:06:46] Caller 36 (Chris):  
 And what number is that one?
 
 [02:06:47] Art Bell:  
 It's number thirty-five. Thirty-five.
 
-[02:06:50] Caller 36:  
+[02:06:50] Caller 36 (Chris):  
 Wow. Okay.
 
 [02:06:51] Art Bell:  
 All right. Later.
 
-[02:06:52] Caller 36:  
+[02:06:52] Caller 36 (Chris):  
 Thank you, Art.
 
 [02:06:57] Art Bell:  
