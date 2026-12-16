@@ -1305,13 +1305,13 @@ But you said it with conviction. So I'm not exactly sure what she said. I do und
 [01:56:52] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Long before the futuristic vision of Orbit City was unveiled in The Jetsons, flying cars captivated the world's imagination, but so far the goal of creating a working flying car has proved elusive. Now, one company claims it is one step closer to making the technology a reality after releasing new designs for its revolutionary vehicle known as the TF-X. This new concept vehicle, which doubles as both a plane and a land car, has fold-out wings with twin electric motors attached to each end. These allow it to move from a vertical to a horizontal position and will be powered by a 300 horsepower engine. According to the company, thrust will be provided by a ducted fan, and the vehicle will have a cruising speed of 200 miles per hour, along with a 500 mile flight range. The planned four-person TF-X will be semi-autonomous and use computer controls so that passengers can simply type in a destination before taking off. The latest model was unveiled at the Experimental Aircraft Association's annual fly-in in Oshkosh, Wisconsin. This is a very interesting concept and vehicle, and an equally interesting video online at `ArtBell.com`. Take a look at it. Let us know what you think. And yet another story from `ArtBell.com`. Keith has been busy tonight. This is an interesting story about a motorbike that runs on water. A Brazilian man, Ricardo Azevedo from São Paulo, has shown off his wonder bike to the world. The magic machine can travel up to 500 kilometers on a liter of water. The so-called T Power H2O vehicle is powered by water and an external car battery to produce electricity and split the hydrogen from the water molecules. As a result, combustion is created, giving the motorbike the impetus to move. In the video, he first drinks from the bottle, proving that it's indeed water and not some kind of other fuel. Then he fills the canister and rides off. Wow! It seems to work. Check it out at `artbell.com`. Oh, so much paranormal and weird news out there. So little time. We need your news tips. You can become a Dark Matter News correspondent. Expose the darkness. Join us at `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News. Police are raising alarms about online privacy after they say a hacker sent a 27-year-old Toronto woman intimate photos of herself and her boyfriend watching Netflix from the previous night,
 
-[01:59:22] Davis Carr:  
+[01:59:22] Davis Carr (recording):  
 It freaks me out. And I know people who actually put tape over their camera lens on their laptop.
 
 [01:59:29] Leo Ashcraft:  
 Ontario's former privacy commissioner, who now runs the Privacy and Big Data Institute at Ryerson University, calls this case an invasion of privacy and a violation of property rights.
 
-[01:59:40] Ann Cavoukian:  
+[01:59:40] Ann Cavoukian (recording):  
 Their computer was basically accessed completely inappropriately in an unauthorized manner, and then to add insult to injury, the webcam was used to capture them in very intimate moments.
 
 [01:59:52] Leo Ashcraft:  
