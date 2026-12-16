@@ -1051,7 +1051,7 @@ My speech. That's that's fine. Go ahead.
 [01:03:31] David John Oates:  
 Yeah.
 
-[01:03:33] Unknown Speaker 1:  
+[01:03:33] Unknown Speaker 1 (recording):  
 How old? How old are you? Since I was 17. And you're. Ah, older. I'm 47. And
 
 [01:03:39] David John Oates:  
