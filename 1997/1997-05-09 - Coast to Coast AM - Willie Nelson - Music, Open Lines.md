@@ -1203,7 +1203,7 @@ But everything is relative. You know, there's. I used to have this saying: of al
 How do you handle it mentally? Once, once you got to the point where I mean, there was a breakout in your career. All of a sudden, you know, you were known nationally. I mean, everybody began to know you, and it's a pressure, isn't it?
 
 [01:07:17] Willie Nelson:  
-Well, I guess it is. You know, I I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Farren Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
+Well, I guess it is. You know, I I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
 
 [01:07:41] Art Bell:  
 You gonna you gonna ever stop? You gonna ever go fishing, or you gonna keep singing till you drop?
