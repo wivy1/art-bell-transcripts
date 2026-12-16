@@ -1181,7 +1181,13 @@ All right. Can you target a human soul?
 I'm not actually. I'm not actually sure what a soul is.
 
 [02:28:15] Art Bell:  
-Okay. I'm not sure. You can suppose I let's change word. What does that mean to you? Can you target an individual consciousness, Russell?
+Okay. I'm not sure. You can suppose I let's change word.
+
+[02:28:21] Russell Targ:  
+What does that mean to you?
+
+[02:28:22] Art Bell:  
+Can you target an individual consciousness, Russell?
 
 [02:28:28] Russell Targ:  
 So you can sometimes what a person's intentions are. Yes, you can focus on their health. You can often be in contact with a person who's deceased and communicate with their spirit or the residual awareness that the aspect that survived. So you can learn a surprising amount about persons living and dead through opening yourself up to these kinds of experiences.
