@@ -1511,10 +1511,10 @@ Brendan, you and I are very much alike in terms of the reaction we have. Barbara
 Well, I think that's my nature.
 
 [01:29:38] Art Bell:  
-It apparently is. I mean, how how do you do that? I mean, how do you do
+It apparently is. I mean, how how do you do that? I mean, how do you do that?
 
 [01:29:44] Barbara McBeath:  
-That? Oh, I don't know. It's just my makeup, I guess. I don't know.
+Oh, I don't know. It's just my makeup, I guess. I don't know.
 
 [01:29:48] Art Bell:  
 You just don't get rattled, do you?
