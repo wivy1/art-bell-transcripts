@@ -272,7 +272,7 @@ All right.
 [00:27:06] Kirkland witness (recording):  
 Kirkland.
 
-[00:27:06] Peter Davenport:  
+[00:27:06] Peter Davenport (recording):  
 Oh, Kirkland. What did you see, please?
 
 [00:27:09] Kirkland witness (recording):  
@@ -290,7 +290,7 @@ Uh huh.
 [00:27:34] Kirkland witness (recording):  
 And it was just above tree level, and there were no blinking lights, as there were in an airplane. And I came to a stop in the street, and I realized I was just short of my house. It frightened me, and I turned in the driveway and you know my car, the garage door opener, hoping that it would open fast enough. It began to move, and I turned on my radio because I was wondering whether there was any noise or anything. I'm turning into the driveway and moving at the same time, and it started to move down the street like towards me, but so slowly. I mean, it just couldn't have been an airplane.
 
-[00:28:13] Peter Davenport:  
+[00:28:13] Peter Davenport (recording):  
 Was there any sound?
 
 [00:28:14] Kirkland witness (recording):  
@@ -302,7 +302,7 @@ Okay.
 [00:28:16] Kirkland witness (recording):  
 As I zipped into the garage and pressed the Genie so the garage door would go down, and I ran into the house, turned off the alarm, and went to the window to see if what I could see anything else. The house was dark, but there was nothing there at that point.
 
-[00:28:30] Peter Davenport:  
+[00:28:30] Peter Davenport (recording):  
 See it besides yourself? Do you know?
 
 [00:28:31] Kirkland witness (recording):  
@@ -314,13 +314,13 @@ Yeah.
 [00:28:34] Kirkland witness (recording):  
 But no sound at all anywhere.
 
-[00:28:37] Peter Davenport:  
+[00:28:37] Peter Davenport (recording):  
 Yeah. And what time did you see it, please? About 11:30?
 
 [00:28:39] Kirkland witness (recording):  
 About 11:30.
 
-[00:28:40] Peter Davenport:  
+[00:28:40] Peter Davenport (recording):  
 Uh huh. And how long did you witness it from start to finish, do you estimate?
 
 [00:28:44] Kirkland witness (recording):  
@@ -398,7 +398,7 @@ Oh boy.
 [00:32:54] Fort Smith witness (recording):  
 This is really shocking. I never seen anything like this before.
 
-[00:32:57] Peter Davenport:  
+[00:32:57] Peter Davenport (recording):  
 Could you see anything between the three golden lights? Three golden lights and a red light.
 
 [00:33:02] Fort Smith witness (recording):  
@@ -452,13 +452,13 @@ This is happening all over the country. Let me play one more. That was not the o
 [00:34:55] Gresham witness (recording):  
 I was running a call, got done with the call, was pulling off the street to the left, and very bright lights up in the sky. Can't tell the distance, and a perfect shape of a triangle. Very slow away from me into the horizon. I was up on a hill, kind of went down into a valley, so you could see very well in the sky, and just moved off in the distance.
 
-[00:35:24] Peter Davenport:  
+[00:35:24] Peter Davenport (recording):  
 Yeah. And you were looking down on it or up?
 
 [00:35:26] Gresham witness (recording):  
 No, I was looking up at it, but the ground kind of sank in front of me, so it gave you a very good view.
 
-[00:35:33] Peter Davenport:  
+[00:35:33] Peter Davenport (recording):  
 Mm-hmm. So it went out across a valley or -
 
 [00:35:35] Gresham witness (recording):  
