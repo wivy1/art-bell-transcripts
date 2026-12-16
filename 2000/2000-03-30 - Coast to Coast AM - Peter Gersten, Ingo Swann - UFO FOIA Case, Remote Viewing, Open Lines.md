@@ -2603,7 +2603,7 @@ And I'm also a member of the El Cajon Historical Society, which is where I live.
 Oh, I know it well. How did you absorb what you heard from Ingo Swann tonight?
 
 [03:00:47] Caller 5 (Leslie):  
-I find him rather interesting. One thing I was curious about asking him some time was: would it interfere with someone who already is sensitive to the other side? I am. A near-death experience at the age of four.
+I find him rather interesting. One thing I was curious about asking him some time was: would it interfere with someone who already is sensitive to the other side? I am. I had a near-death experience at the age of four.
 
 [03:01:01] Art Bell:  
 Would it interfere with somebody sensitive?
