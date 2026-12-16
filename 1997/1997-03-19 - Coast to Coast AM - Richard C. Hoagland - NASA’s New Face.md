@@ -2871,22 +2871,22 @@ Know
 What the code number for it is? No, I'm not sure.
 
 [03:25:12] Art Bell:  
-X33. Yep, I've got a photograph of it on my website. Did you know that, Richard? You
+X33. Yep, I've got a photograph of it on my website. Did you know that, Richard?
 
 [03:25:16] Richard C. Hoagland:  
-Know what the highest degree of masonry
+You know what the highest degree of masonry is?
 
 [03:25:19] Art Bell:  
-Is? Well, 33. Exactly. Do you
+Well, 33. Exactly.
 
 [03:25:23] Richard C. Hoagland:  
-Know where Pathfinder is landing on Mars in
+Do you know where Pathfinder is landing on Mars in July?
 
 [03:25:30] Art Bell:  
-Thirty third latitude? No, nineteen point
+Thirty third latitude?
 
 [03:25:33] Richard C. Hoagland:  
-Five. Look, I rest my case. It's all over but the shouting. Look, please, folks, go to these old navy stores and ask to find out what's going on. Oh, I
+No, nineteen point five. Look, I rest my case. It's all over but the shouting. Look, please, folks, go to these old navy stores and ask to find out what's going on. Oh, I
 
 [03:25:46] Art Bell:  
 Can't wait to see the results of this one.
@@ -2898,28 +2898,16 @@ And believe me, if enough of you do it, such shockwaves will be sent to the core
 Either that, or the old navy chain will come to me and advertise. West of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [03:26:06] Richard C. Hoagland:  
-You're
+You're laughing, Art.
 
 [03:26:07] Art Bell:  
-Laughing, Art. I'm laughing because that was going to work. All right, caller. Kind of curious, how
+I'm laughing because that was going to work. All right, caller.
 
-[03:26:11] Richard C. Hoagland:  
-Does
-
-[03:26:12] Art Bell:  
-A
-
-[03:26:12] Richard C. Hoagland:  
-Store tie
+[03:26:10] Caller 6:  
+Kind of curious, how does a store tie in with all of this?
 
 [03:26:13] Art Bell:  
-In
-
-[03:26:13] Richard C. Hoagland:  
-With
-
-[03:26:13] Art Bell:  
-All of this? Well, we just explained that there's some kind of connection point for the old navy, which is when the water covered the planet from a previous time. About right, Richard. Yeah, yeah. See.
+Well, we just explained that there's some kind of connection point for the old navy, which is when the water covered the planet from a previous time. About right, Richard. Yeah, yeah. See.
 
 [03:26:27] Richard C. Hoagland:  
 And the navy guys were the ones that survived and preserved this core of civilization to rebuild in the next cycle. Now that does not mean that every employee of the old navy stores knows what's going on. All it takes is one person to be the contact point, and what you've done quietly. In other words, look-you've seen enough John Wayne movies to know that when the balloon goes up, you get the phone call and your report in. Right.
