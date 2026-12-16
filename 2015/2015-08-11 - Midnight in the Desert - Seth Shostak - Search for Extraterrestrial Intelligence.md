@@ -937,7 +937,7 @@ Okay, well, that's yet a different direction, and although you can also use that
 No, they wouldn't.
 
 [01:08:05] Seth Shostak:  
-No, but the casinos might toss them out after a while. I don't know, but I, you know, ESP has been tested occasionally. You know, they've run some experiments and they say, okay, look, you claim you can do it," and they put people who claim they can do it into you know a testing situation where they're trying to send the you know the color of a card or whatever it is to somebody in another room, and it doesn't work. It doesn't work.
+No, but the casinos might toss them out after a while. I don't know, but I, you know, ESP has been tested occasionally. You know, they've run some experiments and they say, "Okay, look, you claim you can do it," and they put people who claim they can do it into you know a testing situation where they're trying to send the you know the color of a card or whatever it is to somebody in another room, and it doesn't work. It doesn't work.
 
 [01:08:27] Caller 4 (Ken):  
 One last comment: the CIA has used it in remote viewing, so I know that some of it's proven, some of it's not. But I appreciate all those answers, and it was really good talking to you. And keep up the good work.
