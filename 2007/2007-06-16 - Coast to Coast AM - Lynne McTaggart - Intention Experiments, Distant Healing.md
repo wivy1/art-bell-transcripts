@@ -266,7 +266,7 @@ Yes, and we have people who call to disagree with me as well, so that I can tell
 Isn't that a little self-serving? I agree with J.C. Line.
 
 [00:27:14] Caller 5 (J.C.):  
-Not only do I agree with J.C. Line, but I I think that J.C. is a great and wonderful person. Line, the the J.C. is absolutely correct. Line, the I will do J.C.'s will. Line, I will obey J.C. Line. Yes, I could have as many lines as I wanted to to glorify me because I glorify God, and God has chosen me to be His ten star general, not you.
+Not only do I agree with J.C. Line, but I think that J.C. is a great and wonderful person. Line, the J.C. is absolutely correct. Line, the I will do J.C.'s will. Line, I will obey J.C. Line. Yes, I could have as many lines as I wanted to to glorify me because I glorify God, and God has chosen me to be His ten star general, not you.
 
 [00:27:35] Art Bell:  
 Actually, if we were doing some sort of donation work for Mental Health Week, you'd be just my guy. Listen,
