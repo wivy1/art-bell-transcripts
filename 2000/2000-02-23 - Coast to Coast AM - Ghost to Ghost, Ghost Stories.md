@@ -1265,7 +1265,7 @@ Hey, good morning, Art.
 Good morning to you, sir.
 
 [01:19:27] Caller 11:  
-Hey, calling you from Morowa, Illinois.
+Hey, calling you from Maroa, Illinois.
 
 [01:19:28] Art Bell:  
 Okay.
