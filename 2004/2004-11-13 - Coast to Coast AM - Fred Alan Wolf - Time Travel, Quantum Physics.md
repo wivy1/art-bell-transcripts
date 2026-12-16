@@ -714,11 +714,8 @@ Well,
 [01:15:33] Art Bell:  
 In other words, what I guess I'm going to ask again: you would be transported into the past ten years. You would be-
 
-[01:15:42] Fred Alan Wolf:  
-You would-
-
-[01:15:43] Art Bell:  
-Ten years younger.
+[01:15:42] Art Bell:  
+You would be ten years younger.
 
 [01:15:44] Fred Alan Wolf:  
 You sit in the thing, and you transport. You would go. You would get younger.
