@@ -467,7 +467,7 @@ I'm not surprised. Not at all.
 You're not.
 
 [00:41:56] Scott Corrales:  
-No. Either it doesn't matter. It Is just an absolutely personal opinion. Whether their perceptions are warranted or not, I think the media has played a crucial role in shaping this opinion. Simply, you know, our programs like the X Files and what have you, out of the government is up to tricks. Things are being kept from us, and this is actually just a viewpoint.
+No. Either it doesn't matter. It Is just an absolutely personal opinion. Whether their perceptions are warranted or not, I think the media has played a crucial role in shaping this opinion. Simply, you know, our programs like the X-Files and what have you, out of the government is up to tricks. Things are being kept from us, and this is actually just a viewpoint.
 
 [00:42:25] Art Bell:  
 So you think it's Hollywood that has formed this?
