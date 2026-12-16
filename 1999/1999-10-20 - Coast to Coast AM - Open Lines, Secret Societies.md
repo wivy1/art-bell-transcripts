@@ -3011,7 +3011,13 @@ Gore.
 Yes.
 
 [02:13:54] Caller 22:  
-And I'll tell you this. It's going to be the most boring damn election we've ever had. There is. You're exactly right. But Gore's involved. I mean, there's so many people that are involved in this deal.
+And I'll tell you this.
+
+[02:13:55] Art Bell:  
+It's going to be the most boring damn election we've ever had.
+
+[02:13:58] Caller 22:  
+There is. You're exactly right. But Gore's involved. I mean, there's so many people that are involved in this deal.
 
 [02:14:04] Art Bell:  
 I have held the view for a long time, and if it turns out to be Bush Gore, I honestly hold the view that there's not two cents worth of difference in the way they will govern.
