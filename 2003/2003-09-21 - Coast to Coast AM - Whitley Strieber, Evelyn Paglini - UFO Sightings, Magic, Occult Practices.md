@@ -794,7 +794,10 @@ Because it is a protectant. sets up a shield. It sets up a barrier, and so there
 And that's only one way. Of course, you use herbs magically too.
 
 [01:07:54] Art Bell:  
-Yes, and so that's why I'm very proud of her that she's growing so many herbs.
+Yes.
+
+[01:07:55] Evelyn Paglini:  
+And so that's why I'm very proud of her that she's growing so many herbs.
 
 [01:07:59] Art Bell:  
 But they would have an effect on somebody that that somebody wouldn't even realize. It would turn them away from an otherwise negative action toward you. That's really interesting.
