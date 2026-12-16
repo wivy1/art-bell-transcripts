@@ -2439,11 +2439,8 @@ A number one.
 [01:57:19] Jane Bell:  
 How nice of you.
 
-[01:57:20] Caller 29 (Jeff):  
-Kind
-
 [01:57:20] Art Bell:  
-Of you.
+Kind of you.
 
 [01:57:21] Caller 29 (Jeff):  
 Sorry, I haven't been able to call you much lately, Art.
@@ -2478,14 +2475,11 @@ True. And another question is, you said Art was pretty tall. How tall is Art?
 [01:57:50] Jane Bell:  
 Well, I think he's about six two or.
 
-[01:57:53] Unknown Speaker 14:  
-No,
-
 [01:57:53] Art Bell:  
-Not that tall. About six one,
+No, not that tall. About six one, maybe.
 
 [01:57:55] Caller 30 (Jim):  
-Maybe. Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's forty years. Thank you.
+Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's forty years. Thank you.
 
 [01:58:02] Jane Bell:  
 Thank you, sir.
@@ -2493,11 +2487,8 @@ Thank you, sir.
 [01:58:03] Art Bell:  
 Thank you.
 
-[01:58:04] Jane Bell:  
-That's
-
 [01:58:04] Art Bell:  
-Very kind. West of the Rockies, you're on the air with Ma Bell. Hi.
+That's very kind. West of the Rockies, you're on the air with Ma Bell. Hi.
 
 [01:58:07] Caller 31 (Steve):  
 Yeah, this is Steve in Portland.
@@ -2747,7 +2738,7 @@ And Ma Bell, I want to tell you hello.
 [02:05:42] Jane Bell:  
 Thank you.
 
-[02:05:43] Unknown Speaker 15:  
+[02:05:43] Unknown Speaker 14:  
 Hello.
 
 [02:05:43] Caller 18:  
@@ -2915,7 +2906,7 @@ Yeah, I kind of notice that.
 [02:09:35] Art Bell:  
 Yeah, it it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:09:50] Unknown Speaker 16:  
+[02:09:50] Unknown Speaker 15:  
 Yeah.
 
 [02:09:51] Art Bell:  
@@ -3578,7 +3569,7 @@ Thank you.
 [02:29:27] Caller 46 (Sky):  
 And Art, once again, Charlie Liberal reaches a new low.
 
-[02:29:31] Unknown Speaker 17:  
+[02:29:31] Unknown Speaker 16:  
 Yeah,
 
 [02:29:32] Art Bell:  
@@ -3608,7 +3599,7 @@ If you're having trouble hearing me, I'm on a car phone, and I'm in my big rig b
 [02:30:18] Art Bell:  
 All right. No, I hear you just fine. Go ahead.
 
-[02:30:21] Unknown Speaker 18:  
+[02:30:21] Unknown Speaker 17:  
 Okay.
 
 [02:30:21] Caller 47:  
@@ -3635,7 +3626,7 @@ Okay. One other thing I'd like to comment on while I have you on here was your g
 [02:31:46] Art Bell:  
 Should have asked her. What was that?
 
-[02:31:47] Unknown Speaker 19:  
+[02:31:47] Unknown Speaker 18:  
 How
 
 [02:31:47] Caller 47:  
@@ -3863,7 +3854,7 @@ By the way, if you want to send my mom a fax before she leaves, she'll be here t
 [02:38:55] Jane Bell:  
 I certainly am taking them home. And the first one I got said, "Welcome, Ma Bell." That one I'm going to frame and put up in the den in Long Island.
 
-[02:39:04] Unknown Speaker 20:  
+[02:39:04] Unknown Speaker 19:  
 All
 
 [02:39:04] Art Bell:  
@@ -3980,7 +3971,7 @@ I think that's a woman.
 [02:41:22] Art Bell:  
 Listen, that radio's got to go off or we're. Oh, turn it off.
 
-[02:41:28] Unknown Speaker 21:  
+[02:41:28] Unknown Speaker 20:  
 Okay. Well.
 
 [02:41:31] Caller 54 (Gloria):  
