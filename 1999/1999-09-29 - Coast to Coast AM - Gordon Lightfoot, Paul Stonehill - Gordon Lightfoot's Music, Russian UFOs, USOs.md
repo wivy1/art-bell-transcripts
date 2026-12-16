@@ -491,7 +491,13 @@ Yeah, it was related to me by the engineer, the next day I was quite amused. I t
 He didn't say why.
 
 [00:35:27] Gordon Lightfoot:  
-He said I can't sing this. So you know you have a thirty five piece orchestra and everything sitting there. I was not there for that. I got there the next night and he was doing Stevie Wonder's You Are the Sunshine of My Life. Really, I loved it. I thought he was doing a great job on it, and they finished that one. But then I don't think it appeared on the album.
+He said I can't sing this. So you know you have a thirty five piece orchestra and everything sitting there. I was not there for that. I got there the next night and he was doing Stevie Wonder's You Are the Sunshine of My Life.
+
+[00:35:44] Art Bell:  
+Really?
+
+[00:35:45] Gordon Lightfoot:  
+I loved it. I thought he was doing a great job on it, and they finished that one, but then I don't think it appeared on the album.
 
 [00:35:50] Art Bell:  
 So why do you think he couldn't have done or felt he couldn't do that song? Why do you think?
