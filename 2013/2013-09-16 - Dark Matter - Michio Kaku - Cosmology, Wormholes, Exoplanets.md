@@ -1925,7 +1925,7 @@ My goodness! And you know, in what time zone in the world do I come on at six fi
 It didn't make any sense.
 
 [03:20:11] Art Bell:  
-It doesn't make any sense to either. All right, listen. Thank you very much. We've got to take a break here. Very short one. We'll be back. A couple of breaks an hour. More content. More stuff to really talk about. I'm Art Bell.
+It doesn't make any sense to you either. All right, listen. Thank you very much. We've got to take a break here. Very short one. We'll be back. A couple of breaks an hour. More content. More stuff to really talk about. I'm Art Bell.
 
 [03:21:45] Ross Mitchell:  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
