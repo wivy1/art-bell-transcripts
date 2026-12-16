@@ -1400,7 +1400,13 @@ Yeah,
 And humor is the one thing that does make it less strong, less affecting of you.
 
 [01:34:25] Art Bell:  
-I yes, I understand that. I use it myself. It is a wonderful tool to deal with this kind of thing. The movie, of course, dramatized the ooze out of the walls and the flies and all the rest of that.
+I yes, I understand that. I use it myself.
+
+[01:34:28] George Lutz:  
+It is a wonderful tool to deal with this kind of thing.
+
+[01:34:32] Art Bell:  
+The movie, of course, dramatized the ooze out of the walls and the flies and all the rest of that.
 
 [01:34:40] George Lutz:  
 The flies were real.
