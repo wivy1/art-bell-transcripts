@@ -1205,10 +1205,7 @@ All right, I'm more than a little fascinated with remote viewing. I view it as a
 Capacity?
 
 [00:46:57] Art Bell:  
-Human
-
-[00:46:58] Marilyn Schlitz:  
-Capacity or a human?
+Human capacity or a human...
 
 [00:46:59] Art Bell:  
 I guess capacity. Most remote viewers will say that everybody can do it. Virtually everybody can do it. Do you agree or disagree with that?
