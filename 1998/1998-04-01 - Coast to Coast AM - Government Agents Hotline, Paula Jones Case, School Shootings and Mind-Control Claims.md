@@ -1605,7 +1605,7 @@ Jesse Jackson, his envoy to Africa, was here in the press room and said that he 
 [01:45:41] Joe Vaughn:  
 When the president flies back to Washington late today, he'll still have to contend with the continuing investigation being carried out by Independent Counsel Kenneth Starr. Starr told reporters in Washington yesterday the Paula Jones ruling will have no effect on his investigation.
 
-[01:45:55] Kenneth Starr:  
+[01:45:55] Kenneth Starr (recording):  
 We've been given jurisdiction to investigate whether criminal offenses were committed, and it's independent of the civil litigation. So we're going on about our work.
 
 [01:46:04] Joe Vaughn:  
