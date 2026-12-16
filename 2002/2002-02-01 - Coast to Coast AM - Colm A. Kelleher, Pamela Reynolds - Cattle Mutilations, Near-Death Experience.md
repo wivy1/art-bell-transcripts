@@ -2363,10 +2363,10 @@ I didn't see any hell, but I can't tell you it doesn't exist just because I didn
 Do you think part of what is expected of you is to be able to tell people about, you know, about all of this? Was that part of it?
 
 [02:10:27] Pamela Reynolds (recording):  
-Yes. However, I was warned on the other side not to come down here and start the Church of the Gospel according to Pam. That there had been enough of that.
+Yes. However, I was warned on the other side not to come down here and start the Church of the Gospel according to Pam. That there had been enough of that, to tell the simple truth.
 
 [02:10:39] Art Bell (recording):  
-Tell the simple truth. It's true. There's been a lot of that, Pam. Listen, if you'll stick around one more hour, I'll open the lines. I'd love to be able to let people ask questions.
+It's true. There's been a lot of that, Pam. Listen, if you'll stick around one more hour, I'll open the lines. I'd love to be able to let people ask questions.
 
 [02:10:48] Pamela Reynolds (recording):  
 Great.
