@@ -116,7 +116,7 @@ Hello. Hello there, it's just me, Fritz from Phoenix.
 Hey, Fritz.
 
 [00:26:38] Caller 3 (Fritz):  
-Wait till Sarah sees your full documentary on UPN Monday night, April the sixth. Her hair will stand up.
+Wait till Sarah sees the UFO documentary on UPN Monday night, April the sixth. Her hair will stand up.
 
 [00:26:44] Art Bell:  
 Will it? Is it going to be better than the last one on UPN?
