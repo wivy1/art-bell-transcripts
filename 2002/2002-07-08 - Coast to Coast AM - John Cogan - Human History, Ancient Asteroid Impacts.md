@@ -584,10 +584,10 @@ There are those who speculate that there was land connection between Cuba and Ce
 Yeah, that's right. That's the only thing I can think of.
 
 [01:11:07] Art Bell:  
-But to begin to find underwater cities a half mile down, you've got to scratch your head and say, look, there's not much that would account for this in. last many millions of years, and we weren't making roads millions of years ago. So, gee, let's think about this for a moment.
+But to begin to find underwater cities a half mile down, you've got to scratch your head and say, look, there's not much that would account for this in the last many millions of years, and we weren't making roads millions of years ago. So, gee, let's think about this for a moment.
 
 [01:11:23] John Cogan:  
-Yeah, that's a puzzle. I I've read another report that in off of India, and
+Yeah, that's a puzzle. I I've read another report that off of India, and...
 
 [01:11:31] Art Bell:  
 Oh yes, yeah, they they found one there, and this one's in much more shallow water.
