@@ -1307,7 +1307,13 @@ Don't ask me why I put this man on the air. I listen. I appreciate your call. Th
 This is, I think, the day before the last announcement, I'm about to end the autograph. I have two books. One is called The Art of Talk. It's a brand new book, and it is an autobiography. It's about my life, pictures of my parents and pictures me when I was a baby, some of them rather embarrassing, but mostly it's about talk radio, my life in talk radio, and it has been revised. It's a beautiful book, and it's about to go into the bookstores nationwide. And as you know, I have another book called The Quickening, and it was a New York Times bestseller list. Both of these books, for about the next day, in other words, I'm about to say the end. I kind of look at how many books I have to sign, and I'm making a decision. And probably tomorrow night, I'm going to announce the end. On my international line, you're on the air. Hi.
 
 [02:01:02] Caller 7 (Eric):  
-Well, hi, Art. This is Eric. I'm calling from Winnipeg, Manitoba, in Canada. Yes. And I just wanted to comment. I was trying to get on earlier to warn you about how Nigeria is fraught with.
+Well, hi, Art. This is Eric. I'm calling from Winnipeg, Manitoba, in Canada.
+
+[02:01:07] Art Bell:  
+Yes.
+
+[02:01:08] Caller 7 (Eric):  
+And I just wanted to comment. I was trying to get on earlier to warn you about how Nigeria is fraught with.
 
 [02:01:17] Art Bell:  
 Oh, everybody knows there's all kinds of fraud over there. But you know something?
