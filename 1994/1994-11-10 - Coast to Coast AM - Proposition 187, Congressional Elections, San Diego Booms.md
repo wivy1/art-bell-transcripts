@@ -2038,7 +2038,7 @@ That's what I'm saying. The Democrats are just as angry as the Republicans. Repu
 Well, yeah, but there is one thing, though. You're absolutely correct. They did not. But, ma'am, the people swept out of office were Democrats, not not Republicans.
 
 [02:03:22] Caller 35:  
-Now, I know Mike Synar was a Democrat too, and the Democrats won't throw him out. He was thrown out in the primary, and everybody threw McCurdy out. I'm a Republican. Don't don't get me wrong.
+Now, I know Mike Synar was a Democrat too, and the Democrats were the ones that threw him out. He was thrown out in the primary, and everybody threw McCurdy out. I'm a Republican. Don't don't get me wrong.
 
 [02:03:35] Art Bell:  
 See what you're documenting for me is absolutely correct. The country, the entire country, not just Republicans, but the whole country, has moved to the right.
@@ -3217,7 +3217,7 @@ I honestly believe it to be correct.
 I think the one that bothered me the most, though, is-I don't know if you're familiar with the Tate-Kreidler race.
 
 [02:46:18] Art Bell:  
-I know. I'm sorry, I'm not.
+No, I'm sorry, I'm not.
 
 [02:46:20] Caller 52:  
 To me, I had-he was-I think he leaves the ninth district here. Norm Dicks is my congress, but I mean, they elected guy over Mike Kreidler that-I mean, he's never-he's never had a paycheck in his life. Twenty-nine years old. Not that-that's a disclaimer. But I just couldn't understand it.
