@@ -2454,8 +2454,11 @@ They haven't had anything aggressive or anything happen against them. Just the e
 [02:43:22] Art Bell:  
 It certainly would unravel me. You got this website Ghostpix g h o s t p I x dot com, which is probably right now overloaded, and there's more than just audio on there. I'm getting messages from, you know, fast blast messages saying there's some extremely disturbing video up there as well.
 
-[02:43:41] Brendan Cook:  
-Disturbing? I don't know about disturbing.
+[02:43:41] Barbara McBeath:  
+Disturbing?
+
+[02:43:43] Brendan Cook:  
+I don't know about disturbing.
 
 [02:43:45] Art Bell:  
 That was the word they used. Disturbing.
