@@ -1942,7 +1942,7 @@ The other part here is that Viktor Frankl comes to mind. I read his book Man's S
 No, it was PG-13.
 
 [02:32:44] Caller 16 (Richard):  
-It was? Okay. Then they had it mismarked at Blockbuster. I'm sorry, I will go back and get that. And I was wondering why do they put an R rating on such good films when more people could be exposed to?
+It was? Okay. Then they had it mismarked at Blockbuster. I'm sorry, I will go back and get that. And I was wondering why do they put an R rating on such good films when more people could be exposed to it?
 
 [02:32:55] Stephen Simon:  
 No, no, we were very careful about that.
