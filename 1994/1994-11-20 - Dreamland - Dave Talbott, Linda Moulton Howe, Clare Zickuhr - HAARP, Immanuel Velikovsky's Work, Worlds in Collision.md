@@ -868,7 +868,7 @@ Doctor Victor Clube will be present. He's the head of the Department of Astrophy
 And the, and, and the theme?
 
 [01:22:23] Dave Talbott:  
-And the theme is Velikovsky, Ancient Myth and Modern Science. Now, what am able to bring to this discussion is the ancient mythology.
+And the theme is Velikovsky, Ancient Myth and Modern Science. Now, what I am able to bring to this discussion is the ancient mythology.
 
 What really rounds out a discussion such as this is having a physicist, an engineer, an astronomer, a geologist, an archaeologist, an anthropologist, a mythologist, and a historian all sitting together and comparing notes. Because it has really happened that over the past 20 years, some real leaders in the scholarly community, coming from many different types of education and training, are drawing converging conclusions that are supportive of Velikovsky.
 
@@ -929,7 +929,7 @@ Oh yeah.
 That's a good point.
 
 [01:27:29] Dave Talbott:  
-Oh yes. And and now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light achieved the center and and rose and sat no more, and presided over a a golden age.
+Oh yes. And and now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light which achieved the center and and rose and sat no more, and presided over a a golden age.
 
 Now that age of perfection ended in a sweeping catastrophe, and it's really a myth that corresponds perfectly with the myths of other ages, with the myths of golden ages around the world.
 
