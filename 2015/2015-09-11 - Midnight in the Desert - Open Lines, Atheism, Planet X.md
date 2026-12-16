@@ -61,7 +61,7 @@ Well, yes, we can't. We of course we can't talk about truth. You know, I mean th
 What do you mean we can't talk about truth?
 
 [00:07:02] Art Bell:  
-All right, no, I I I disqualify you as a candidate. Can't talk about truth. If you don't think that Planet X is about to crush us, then you're not a good candidate for this debate. Hello there. Hello. Hello. Sounds like you. Sounds like you're in a vehicle or something.
+All right, no, I disqualify you as a candidate. Can't talk about truth. If you don't think that Planet X is about to crush us, then you're not a good candidate for this debate. Hello there. Hello. Hello. Sounds like you. Sounds like you're in a vehicle or something.
 
 [00:07:22] Caller 2:  
 Well, I am, but I'm not driving. It's okay.
@@ -1594,7 +1594,7 @@ Well, no, but having said that. There is obvious evidence of these satanists get
 Yes, it was Father Malachi Martin who said that he believed that the influence of Satan is up 800% in Europe.
 
 [01:22:05] Caller 22 (Michael):  
-And then there is the born again, not sorry, these New Age people that are getting weird. The the the the the more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic and left it at fifteen years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over twenty years old, can't turn around and say, " Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
+And then there is the born again, not sorry, these New Age people that are getting weird. The more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic and left it at fifteen years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over twenty years old, can't turn around and say, " Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
 
 [01:23:03] Art Bell:  
 No, wait a minute. Earlier, you said you were confused.
@@ -2197,7 +2197,7 @@ Yeah, I just came back in here to the in the other room, and and just give me a 
 And this should affect my atheist in what way?
 
 [01:44:27] Caller 27 (Don):  
-Well, he he he believes in the Big Bang theory, and I just said, how is that any?
+Well, he believes in the Big Bang theory, and I just said, how is that any?
 
 [01:44:32] Art Bell:  
 Actually, I don't know that he does. He's supernatural. We haven't asked him that,
