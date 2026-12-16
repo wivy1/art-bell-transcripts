@@ -877,10 +877,10 @@ I see. All right. Just sort of wanted to check. I've never asked about that, and
 No, I've been happily married for 35 years, going on 36.
 
 [01:16:09] Art Bell:  
-Then I'm sorry. And if
+Then I'm sorry.
 
 [01:16:10] Barbara McBeath:  
-Not to Brendan, he hasn't been alive that long.
+And it's not to Brendan, he hasn't been alive that long.
 
 [01:16:12] Art Bell:  
 I see. All right. All right. Very good. So we've got pretty good demographics going here. All right. And our next one.
