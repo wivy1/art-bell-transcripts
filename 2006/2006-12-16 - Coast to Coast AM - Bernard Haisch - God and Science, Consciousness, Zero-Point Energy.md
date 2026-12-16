@@ -1025,8 +1025,11 @@ Nor could I. Don in Oklahoma City, you're on the air with Doctor Haisch, and not
 [02:38:13] Caller 17 (Don):  
 Hi, Art. Hi, Doctor Haisch. How you guys doing tonight?
 
+[02:38:16] Bernard Haisch:  
+It's fine.
+
 [02:38:16] Art Bell:  
-It's fine. Just fine.
+Just fine.
 
 [02:38:17] Caller 17 (Don):  
 Good. I wanted to ask you. I've read a book here recently that just kind of rang true with me. It talked about the beginnings of what we call God, saying that there was a void and the void created a vacuum and energy and the force. But anyway, he goes on. This author goes on to talk about God being a an energy that is wanting, as much as you talked about a little bit tonight, wanting to experience. And stated that when he lowered his vibrational level, or when God lowered its vibrational level, and created the Big Bang to enter into this physical dimension, that the physical laws of this dimension apply. And one of those laws is for every force, there's an equal and opposite force. He believes the battle of good versus evil is when God entered this dimension through the Big Bang. That an equal and opposite force was created that is here to limit God's experience in this dimension.
