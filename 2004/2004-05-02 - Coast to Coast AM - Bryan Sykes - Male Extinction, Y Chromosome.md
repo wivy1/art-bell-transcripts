@@ -1300,7 +1300,13 @@ Yes.
 Yes. People don't understand how very difficult it is to be a messenger, and how perilous it's truly perilous to be a messenger, particularly this kind of news.
 
 [02:24:55] Bryan Sykes:  
-Well, I mean, in a way, they didn't amount to anything. I'm glad they, but in a way, they kind of proved the point, really. In other words, you accepted most of those emails as evidence, and then there were, and but then they were equally balanced, or balanced far more by people who, I mean, of course, the press release and what happened went out around the wires and stuff. It was only a very summary, really. But I mean, so they were balanced by many messages, which, while not exactly looking for, well, not looking forward to the end of men.
+Well, I mean, in a way, they didn't amount to anything. I'm glad they, but in a way, they kind of proved the point, really.
+
+[02:25:08] Art Bell:  
+In other words, you accepted most of those emails as evidence.
+
+[02:25:12] Bryan Sykes:  
+And then there were, and but then they were equally balanced, or balanced far more by people who, I mean, of course, the press release and what happened went out around the wires and stuff. It was only a very summary, really. But I mean, so they were balanced by many messages, which, while not exactly looking for, well, not looking forward to the end of men.
 
 [02:25:48] Art Bell:  
 Well, let's put it right after that. How many sounded like that young lady?
