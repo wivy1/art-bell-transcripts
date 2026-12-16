@@ -1562,7 +1562,7 @@ Yeah, I know. But I did not see it. Thank you very much. No, I didn't get to see
 Isn't it amazing how people who have nothing say always get in, and the people who actually have something to contribute have to try for hours.
 
 [02:03:49] Art Bell:  
-Well, and you hung up. Well, isn't it amazing that you're one of the ones who had nothing to contribute and spent hours endeavoring to get in to say that? Hang up! Ridiculous. East to the Rockies, you're on the air.
+Well, and you hung up. Well, isn't it amazing that you're one of the ones who had nothing to contribute and spent hours endeavoring to get in to say that? Hang up! Ridiculous. East of the Rockies, you're on the air.
 
 [02:04:02] Caller 24 (George):  
 Well, good morning, Art.
@@ -2087,7 +2087,7 @@ No, sir. And this will be the only time that I will ever do this.
 All right. Then stay put for a minute. Hold on. I'll come to you in a second. Stand by.
 
 [02:25:54] Art Bell:  
-That well, that wasn't worth it at all. I went to the phone line, and he started telling me this story about a crash, a UFO crash, prior to World War II. And I said, " Well, can you get me the information?" And he said, and he said, " No, no, I'm scared. I can't do it. I can't give you the information. No documentation. No information. Well, so then what am I supposed to do with it? I mean, come on, folks. Shh. That's a big waste of time. I've got to talk to you off the air, Art. Well, you could have said all that on the air. You're not sending me anything. You talked about. You said faxes, snail mail, email, whatever. A pretty good privacy, whatever you, whatever way you're not willing to send me anything, any documentation, but you're going to weave a tale while I play a commercial. Give me a break. Back to the phones, east to the Rockies. You're on the air. Hi.
+That well, that wasn't worth it at all. I went to the phone line, and he started telling me this story about a crash, a UFO crash, prior to World War II. And I said, " Well, can you get me the information?" And he said, and he said, " No, no, I'm scared. I can't do it. I can't give you the information. No documentation. No information. Well, so then what am I supposed to do with it? I mean, come on, folks. Shh. That's a big waste of time. I've got to talk to you off the air, Art. Well, you could have said all that on the air. You're not sending me anything. You talked about. You said faxes, snail mail, email, whatever. A pretty good privacy, whatever you, whatever way you're not willing to send me anything, any documentation, but you're going to weave a tale while I play a commercial. Give me a break. Back to the phones, east of the Rockies. You're on the air. Hi.
 
 [02:26:54] Caller 30 (Jim):  
 Hi, my name is Jim from Chicago.
