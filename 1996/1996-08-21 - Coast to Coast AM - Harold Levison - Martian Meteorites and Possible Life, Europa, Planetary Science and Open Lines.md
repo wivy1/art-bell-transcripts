@@ -983,7 +983,7 @@ What we've what has been discovered in the last few years is a belt of comets, v
 Right?
 
 [01:32:11] Harold Levison:  
-Who was a very famous American, actually was Dutch, but he spent his professional career in the U.S. planetary scientist, and he suggests that this ring may have been there 50 years ago, and that idea sort of faded away from favor mainly because no one would have a chance to be able to observe this thing, and it was sort of forgotten about, and pretty much rediscovered. The idea was rediscovered about 10 or 15 years ago, but the first proof that it was there was actually only gotten in 1992. So here's a whole new region of the solar system, previously unguessed, that we're currently studying.
+Who was a very famous American (actually was Dutch, but he spent his professional career in the U.S.) planetary scientist, and he suggests that this ring may have been there 50 years ago, and that idea sort of faded away from favor mainly because no one would have a chance to be able to observe this thing, and it was sort of forgotten about, and pretty much rediscovered. The idea was rediscovered about 10 or 15 years ago, but the first proof that it was there was actually only gotten in 1992. So here's a whole new region of the solar system, previously unguessed, that we're currently studying.
 
 [01:32:55] Art Bell:  
 All right, very good. Let I promised we'll go to the phone, so let's do a little bit of that. First-time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
