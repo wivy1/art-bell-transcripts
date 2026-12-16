@@ -433,8 +433,8 @@ Sure. Oh, I agree. Yeah. I certainly agree. But I it was not to me as Contact wa
 [00:34:17] Richard C. Hoagland:  
 Well, but remember, you deal with this subject matter almost every night. For most Americans, this will come as a startling revelation that Mars somehow reached into the nursery and affected, created, managed the origin and evolution of life on Earth, up to doing and including Homo sapiens. That is going to be a stunner for a lot of people. In fact, I said the other night when I was doing a show in Canada that it's going to make the evolutionists and the creationists pissed off at De Palma because he hits them both over the head. Well, for most people, that is a pretty amazing piece of film.
 
-[00:34:55] David Giammarco:  
-I'll tell you a little secret, Richard. I was in a theater with only about ten other people here in Toronto. I went to a you know a midday noontime showing. There were about ten people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there, did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
+[00:34:55] Art Bell:  
+I'll tell you a little secret, Richard. I was in a theater with only about ten other people here in Nevada. I went to a you know a midday noontime showing. There were about ten people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there, did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
 
 [00:35:26] Art Bell:  
 All right, both of you hold on. We'll be back to you after the break. We've got a break. You're at the top of the hour, so stay right where you are. This is Coast to Coast AM. Right back where we started from. Home, Cydonia. Stay right there.
