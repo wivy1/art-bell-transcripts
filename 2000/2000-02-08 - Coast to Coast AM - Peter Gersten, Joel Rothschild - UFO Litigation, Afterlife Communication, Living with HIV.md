@@ -1864,11 +1864,8 @@ It sounds silly.
 [02:26:09] Art Bell:  
 Your cat?
 
-[02:26:10] Joel Rothschild:  
-No,
-
 [02:26:10] Art Bell:  
-It doesn't sound silly.
+No, it doesn't sound silly.
 
 [02:26:11] Joel Rothschild:  
 Well, see, that's the reluctant. sensibility, not wanting to tell. I mean, I still have it. I mean, here I have this book out, and I still, it's still difficult to share these stories at times.
