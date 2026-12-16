@@ -779,7 +779,7 @@ And we're sitting under a tree, just hanging out and playing, catching ball or s
 Right.
 
 [00:45:18] James Van Praagh:  
-And I said, "What two kids?" I said, "Look, those kids are playing over there." I said, "What are you talking about, James? You're crazy." We walked over there. As we walked over, I didn't see the two little children anymore. We looked at the tombstone; they were playing around, and it was a brother and sister who had died at the age of five.
+And they said, "What two kids?" I said, "Look, those kids are playing over there." I said, "What are you talking about, James? You're crazy." We walked over there. As we walked over, I didn't see the two little children anymore. We looked at the tombstone; they were playing around, and it was a brother and sister who had died at the age of five.
 
 [00:45:34] Art Bell:  
 Oh, this brings on a very big question, James. I've got some people that come on periodically who are recording electronic voice phenomena.
