@@ -163,10 +163,16 @@ Well, I guess what is the rest of what they're looking at Mars? They're looking 
 Huge canyons like Valles Marineris, the volcanoes like the Olympus Mons and the Tharsis region, and lots of craters, lots of mountains, rills, valleys that have been washed out by this huge flood that occurred on the planet. But all kinds of features that are natural and known to occur on other planets or moons too. But in Cydonia, we see things that only occur in Cydonia. And another one that's in the new just got this last week is has a lot of people buzzing like the tracks that we saw in the first picture. The new one is a series of embedded triangles.
 
 [00:28:44] Art Bell:  
-Yes. Are you referring to the massive tetrahedral ruin photograph? No, that was where the tracks were, right?
+Yes. Are you referring to the massive tetrahedral ruin photograph?
+
+[00:28:48] Tom Van Flandern:  
+No, that was where the tracks were, right?
+
+[00:28:51] Art Bell:  
+Right.
 
 [00:28:52] Tom Van Flandern:  
-Right. That was in the first photograph. Yeah. In the new photograph, there's a series of embedded triangles that's only been noticed in the last few days. Each time we go back to these photographs and study them with a different resolution or magnification, we discover new features we didn't notice before.
+That was in the first photograph. Yeah. In the new photograph, there's a series of embedded triangles that's only been noticed in the last few days. Each time we go back to these photographs and study them with a different resolution or magnification, we discover new features we didn't notice before.
 
 [00:29:12] Art Bell:  
 Well, I do you think you know? You said that any open-minded, well-trained scientist is going to understand or agree with. Do you think we have enough open-minded scientists, specifically Dr. Malin, for example, who will be convinced enough to take additional pictures of Cydonia?
