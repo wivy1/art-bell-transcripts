@@ -2364,10 +2364,10 @@ Oh, I know.
 And I drive cabs, so it's very entertaining to me. It's
 
 [02:53:03] Art Bell:  
-Well, I appreciate that, but but the you know the fact of the matter is, if we don't go somewhere, we'll be nowhere, and then you'll be lonely in your camp.
+Well, I appreciate that, but but the you know the fact of the matter is, if we don't go somewhere, we'll be nowhere, and then you'll be lonely in your cab.
 
 [02:53:12] Caller 20:  
-Yeah. So you know, I I really got got bothered by many of the things I was hearing tonight. You know, I love the information on.
+Yeah. So you know, I I really got got bothered by many of the things I was hearing tonight. You know, I love the information on the program.
 
 [02:53:22] Art Bell:  
 Listen, listen. My program is actually over. So, in view of the sale pending, one hundred one hundred five one. Tell the audience adios.
