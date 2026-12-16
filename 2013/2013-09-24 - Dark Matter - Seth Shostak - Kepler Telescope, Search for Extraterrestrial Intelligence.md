@@ -737,7 +737,7 @@ And you know, there's very little I can say because you know, there's just not e
 All you really need, buddy, is to see it yourself. Yeah, I'd love for that to happen to you. It happened to me, Seth. And once you've seen it, that will never go away. It changes you. It happened to me, Seth. I know. I think I've described it to you before. A triangle came about 150 feet above me, floating, not flying, defying gravity, or maybe lighter than air, but I don't believe that. No propulsion, but it was moving right along. Watched it go right across a valley. A military commented that it was a C-130. In other words, I had an experience of the magnitude that you just flat can't deny or ignore. It was either something super secret, and I acknowledge it could be that, but I don't think it was, Seth. And it was just right above me. I could have, I could almost touch the damn thing. So, if you had an experience like that, I wonder how you could do your job anymore.
 
 [01:31:27] Seth Shostak:  
-I would switch my job description. I think, I you know somebody told me once. He said, if I thought there was a 1% chance that we were really being visited, then I would spend all my time on that problem. I think a lot of people would think a lot of people would. I probably wouldn't.
+I would switch my job description. I think, I you know somebody told me once. He said, "If I thought there was a 1% chance that we were really being visited, then I would spend all my time on that problem." I think a lot of people would think a lot of people would. I probably wouldn't.
 
 [01:31:42] Art Bell:  
 If you saw something of that magnitude, would it cause you to change your focus?
@@ -1380,7 +1380,7 @@ Yeah, well, no. It's just that to communicate, what you have to do is you have t
 Yes,
 
 [02:34:00] Seth Shostak:  
-That's one of the things. And but that you didn't send any information to the other one. All you did was determine what the other one would be if somebody looked at it, and you didn't actually send any bits of information. You couldn't send a Shakespearean sonnet that way. I, as I say, the Stanford physicist. I asked him this point blank. I said, "I'm getting all these emails from people who keep saying quantum entanglement, quantum entanglement. That's the way to send information faster than light." And he wrote me back in all caps. He was. He said, "Forget that."
+That's one of the things. And but that you didn't send any information to the other one. All you did was determine what the other one would be if somebody looked at it, and you didn't actually send any bits of information. You couldn't send a Shakespearean sonnet that way. I, as I say, the Stanford physicist. I asked him this point blank. I said, "I'm getting all these emails from people who keep saying 'quantum entanglement, quantum entanglement. That's the way to send information faster than light.'" And he wrote me back in all caps. He was. He said, "Forget that."
 
 [02:34:28] Art Bell:  
 Okay. I don't even I don't understand Seth how the particles could be doing the same flips and flops without some form of communication, and I don't think you can tell me how that's happening, can you?
