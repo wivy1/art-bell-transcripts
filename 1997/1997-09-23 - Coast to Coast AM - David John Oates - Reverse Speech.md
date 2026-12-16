@@ -2383,8 +2383,11 @@ Everybody, alert in Washington, D.C. You guys are going to love this. This is ou
 [02:34:20] David John Oates:  
 Right. This is Bill Clinton being asked how does he avoid being unduly influenced? And actually, I'll play another one afterwards. I don't think I'm playing a program. Oops, we had a little computer glitch. Let's do that again.
 
+[02:34:35] Jim Lehrer (recording):  
+Trial lawyers and campaign-that means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
+
 [02:34:35] Bill Clinton (recording):  
-Trial lawyers and campaign-that means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns? Well, I try to articulate my positions as clearly as possible. Tell people what I stand for and let them decide whether they're going to support me or not.
+Well, I try to articulate my positions as clearly as possible, tell people what I stand for and let them decide whether they're going to support me or not.
 
 [02:34:55] David John Oates:  
 Now, the contextual relationship is important here. Here's a forward again. I try to articulate my positions as clearly as possible.
@@ -2443,13 +2446,13 @@ Now everybody should recall as they listen to this that the country, in effect, 
 [02:37:43] David John Oates:  
 We go, and we have a long leader on this one.
 
-[02:37:47] Inauguration commentator (recording):  
+[02:37:47] Wendell Ford (recording):  
 Today, our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the 42nd president of the United States.
 
 [02:38:09] David John Oates:  
 And the reversal occurs in this section here. Goodbye to there it is backwards. You're fired. And again. Let me run that again. I've got a little bit of effects on this one.
 
-[02:38:27] Inauguration commentator (recording):  
+[02:38:27] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.
 
 [02:38:37] David John Oates:  
