@@ -1456,7 +1456,13 @@ Back to abduction. Abductions.
 Yeah, there is a new book. The author, Susan, Doctor Susan Clancy, was on that Peter Jennings special. We could spend the whole program talking about that, but I won't. But there's a write-up on my website at `www.stantonfriedman.com`. She was also in the Larry King special, and she's you know pushing always toward sleep paralysis, totally ignoring as they did on the air the multiple witness cases. You know, like we got a new contagious disease, sleep paralysis, which is pretty silly.
 
 [01:56:04] Art Bell:  
-Well, all right, but let's back up a little bit and let me get over on her side, play devil's advocate, whatever you want to say. I mean, look, I take a lot of calls here on the air about people who claim to have been abducted, with varying stories to go with them. Some of them, yes, sound very, very convincing. Others, I just know there's an underlying problem. So yeah, I agree with you. So Stanton, are there going to be a healthy percentage that do have underlying other problems.
+Well, all right, but let's back up a little bit and let me get over on her side, play devil's advocate, whatever you want to say. I mean, look, I take a lot of calls here on the air about people who claim to have been abducted, with varying stories to go with them. Some of them, yes, sound very, very convincing. Others, I just know there's an underlying problem. So...
+
+[01:56:26] Stanton Friedman:  
+Yeah, I agree with you.
+
+[01:56:27] Art Bell:  
+So Stanton, are there going to be a healthy percentage that do have underlying other problems?
 
 [01:56:35] Stanton Friedman:  
 Gee, and Barry Bonds doesn't hit a home run every time he goes to bat either.
