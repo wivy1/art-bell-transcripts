@@ -25,7 +25,7 @@ We had you on Dreamland, and you're probably on just about double the number of 
 Great, let's do it.
 
 [00:06:21] Art Bell:  
-I'm a really big movie fan, Stephen. I have, I guess, as many as a couple of thousand movies. I collect them, but I don't- even though I collect them, I don't frequently watch a movie twice. When I first met my wife, Ramona, one of the first things I showed her was Somewhere in- I had fallen in love with this film. I mean, I just didn't like this film. I would watch it again and again and again. And I sat Ramona down, and she watched it, and she had exactly the same experience with that movie that I did. I don't think that there ever is going to be another movie like it ever in the world. It was just- it affected me that strongly.
+I'm a really big movie fan, Stephen. I have, I guess, as many as a couple of thousand movies. I collect them, but I don't- even though I collect them, I don't frequently watch a movie twice. When I first met my wife, Ramona, one of the first things I showed her was Somewhere in Time, and I had fallen in love with this film. I mean, I just didn't like this film. I would watch it again and again and again. And I sat Ramona down, and she watched it, and she had exactly the same experience with that movie that I did. I don't think that there ever is going to be another movie like it ever in the world. It was just- it affected me that strongly.
 
 [00:07:11] Stephen Simon:  
 Oh, thank you.
@@ -790,10 +790,7 @@ Well, you don't want to be known as a fudgie.
 I was just going to say that this business is definitely not a fudgie.
 
 [01:16:30] Art Bell:  
-Mackinac.
-
-[01:16:30] Caller 1:  
-Sorry about that.
+Mackinac. Sorry about that.
 
 [01:16:31] Stephen Simon:  
 That's okay.
@@ -1974,7 +1971,7 @@ And there is such a huge audience there of people who go to movies constantly wh
 [02:35:09] Art Bell:  
 Of course not.
 
-[02:35:11] Stephen Simon:  
+[02:35:11] Art Bell:  
 But if you can't, most people who can avoid the R avoid the R.
 
 [02:35:18] Art Bell:  
