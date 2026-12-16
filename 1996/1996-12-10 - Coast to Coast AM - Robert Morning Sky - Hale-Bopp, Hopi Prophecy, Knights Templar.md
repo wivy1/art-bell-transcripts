@@ -566,7 +566,7 @@ Good morning.
 Good morning,
 
 [01:30:05] Caller 1 (Marco):  
-Sir. First day that neither one of you are in trouble with me.
+Sir. I want to first say that neither one of you are in trouble with me.
 
 [01:30:07] Art Bell:  
 Well, where is me? Where are you?
