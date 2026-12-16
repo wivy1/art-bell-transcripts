@@ -284,10 +284,13 @@ All right, hold it, hold it right there. We're going to do our break. We'll come
 Once again, Russell Targ. Russell, welcome back. I just sort of wanted to establish that in the beginning whether you really thought that it's possible that our minds may turn out to be the most powerful force in the universe. That's something to think about, Russell.
 
 [00:39:16] Russell Targ:  
-I was to move into time when we quiet our minds.
+It allows us to move into time when we quiet our minds.
+
+[00:39:19] Art Bell:  
+Uh-huh.
 
 [00:39:22] Russell Targ:  
-Huh. So, for example, the thing that most excites me at the moment is that we've been able to organize a conference on retrocausality, how the future affects the past, or how you're able to know the future. And this is going to be sponsored by the American Association for the Advancement of Science at San Diego University next week. So, be scientists, mainly physicists from all over the world, investigating how you're able to move your consciousness into the future, and I think that it'll shed a lot of light on the extent to which we don't understand time at all. But I have no.
+So, for example, the thing that most excites me at the moment is that we've been able to organize a conference on retrocausality, how the future affects the past, or how you're able to know the future. And this is going to be sponsored by the American Association for the Advancement of Science at San Diego University next week. So, be scientists, mainly physicists from all over the world, investigating how you're able to move your consciousness into the future, and I think that it'll shed a lot of light on the extent to which we don't understand time at all. But I have no.
 
 [00:39:59] Art Bell:  
 So you're convinced then that we can move our consciousness into the future?
