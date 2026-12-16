@@ -1326,8 +1326,14 @@ Okay, very good. I do appreciate it.
 [02:06:36] Art Bell:  
 All right, thank you very much for the call and take care. West of the Rockies, you're on the air with Paul Stonehill. Good morning.
 
-[02:06:43] Caller 3 (Misha):  
-Hello there. Hello. Yes, sir.
+[02:06:43] Art Bell:  
+Hello there.
+
+[02:06:44] Caller 3 (Misha):  
+Hello.
+
+[02:06:44] Art Bell:  
+Yes, sir.
 
 [02:06:45] Art Bell:  
 You're on there. Where are you?
@@ -2264,8 +2270,11 @@ I tend to believe that we certainly are not alone in the universe. It's just way
 [03:05:58] Art Bell:  
 In fact, really, to contemplate what you just suggested is incredible. That might be the biggest surprise of all. Imagine the shock! Imagine the scientists going berserk! Imagine NASA swallowing hard. I mean, we finally make it through hook or crook or a black hole or whatever, and we get to some other civilization. I mean, we pop out on the other side of a black hole, in a machine or a spaceship or whatever, and there is a planet revolving with obvious cities lit up like a Christmas tree. You know, kind of like Earth must look like. And on it we find beings very much like ourselves. Biped, you know, all the usual features, right, in the range that that man talked about, and when we investigate their belief system as we begin to communicate with them, we find a record either identical to or nearly identical to our Bible. That would have as big an impact as the other possibility, wouldn't it? A first-time caller line. You're on the air.
 
+[03:07:14] Art Bell:  
+Hi.
+
 [03:07:15] Caller 19 (Wayne):  
-Hi. Hi.
+Hi.
 
 [03:07:16] Art Bell:  
 Hello.
