@@ -1370,8 +1370,11 @@ Well, I'm sure you will, because we all want to survive. I mean, that's human na
 [02:32:29] Art Bell:  
 Okay, my friend, take care. It's human nature, is right. It is the survival instinct, and it is a very basic instinct indeed. We had to talk about that not very long ago. Not a lot of time left. East of the Rockies, you're on the air.
 
+[02:32:43] Art Bell:  
+Hi.
+
 [02:32:43] Caller 14 (Daniel):  
-Hi. Hi, Art. This is Daniel in Memphis.
+Hi, Art. This is Daniel in Memphis.
 
 [02:32:45] Art Bell:  
 Oh, Daniel.
