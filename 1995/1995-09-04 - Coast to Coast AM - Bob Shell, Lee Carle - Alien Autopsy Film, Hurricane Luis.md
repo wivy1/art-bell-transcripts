@@ -1825,10 +1825,10 @@ Oh, you have?
 Oh, yes, and those are in the process of working their way through channels, at the moment.
 
 [01:49:49] Art Bell:  
-Question is whether they'll come back with big black blobs or they
+Question is whether they'll come back with big black blobs or-
 
 [01:49:53] Bob Shell:  
-May. But if they do, the blobs are sometimes as, as important as the stuff that's not blobs.
+They may. But if they do, the blobs are sometimes as, as important as the stuff that's not blobs.
 
 [01:49:59] Art Bell:  
 It's true. Would you like to make any of that public now?
