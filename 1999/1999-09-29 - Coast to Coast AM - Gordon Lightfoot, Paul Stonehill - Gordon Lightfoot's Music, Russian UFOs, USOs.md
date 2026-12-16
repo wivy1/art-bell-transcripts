@@ -690,7 +690,7 @@ And he, so so. In other words, it could be somebody even worse than Lebed.
 Yes, by no means he is not the worst one. I.
 
 [00:51:56] Art Bell:  
-Oh, you know what? I don't think I meant Lebed. He's not the one that wants a last minute.
+Oh, you know what? I don't think I meant Lebed. He's not the one that wants Alaska.
 
 [00:52:00] Paul Stonehill:  
 Zhirinovsky.
