@@ -237,11 +237,8 @@ Well, here's what happened. We have had the DNA from the Elmendorf animal under 
 [00:26:58] Art Bell:  
 Some kind.
 
-[00:26:59] Whitley Strieber:  
-Yes, but
-
-[00:27:00] Art Bell:  
-Not a dog? The DNA says it's
+[00:26:59] Art Bell:  
+Yes, but not a dog? The DNA says it's not.
 
 [00:27:03] Whitley Strieber:  
 Well. It's not a normal dog. It is. There have been some speculation that it might be a Peruvian type of a type of Peruvian dog, but we just finished looking into that, and it's absolutely different. And so far, none of the biologists who've seen it can really understand the canine, the teeth. If when you look at the story, you'll see that the veterinary worker who took these pictures of this animal, and now this is not in Elmendorf. This is in Lufkin, Texas, three hundred miles from Elmendorf, where another one was shot about two weeks ago.
