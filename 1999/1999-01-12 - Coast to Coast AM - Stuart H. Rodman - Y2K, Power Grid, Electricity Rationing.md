@@ -2858,7 +2858,7 @@ I request of them to produce at the very least a toy that demonstrates overunity
 Uh huh. So this thing would my chip would start in a vessel of tepid oil, and it would make electricity. But it would cost $20,000 to use dumb money to make it. If you put smart money with scientists, the nanochip fabricators, they can make it for cheaper than that. But they hate the idea because it violates the laws of science. So I'm in a trap there.
 
 [02:43:56] Art Bell:  
-Well, see, that's where I have a problem. You say, well, we can do it, but doing it violates the laws of physics. Well, I have yet to see anybody successfully violate the laws of physics. I'm sorry, I haven't seen it. I've heard a lot of claims. I've heard a lot of talk, and it ain't so. I'm just saying that I have yet to see it demonstrated to me. And when I do, I'll be here yelling and screaming to you about my God! Look at this overunity, free energy, whatever it is. I'll be screaming it from the rooftops, but I haven't seen it yet. So, first time caller line, you're on the air. Hi,
+Well, see, that's where I have a problem. You say, well, we can do it, but doing it violates the laws of physics. Well, I have yet to see anybody successfully violate the laws of physics. I'm sorry, I haven't seen it. I've heard a lot of claims. I've heard a lot of talk, and I'm not saying that it ain't so. I'm just saying that I have yet to see it demonstrated to me. And when I do, I'll be here yelling and screaming to you about my God! Look at this overunity, free energy, whatever it is. I'll be screaming it from the rooftops, but I haven't seen it yet. So, first time caller line, you're on the air. Hi,
 
 [02:44:42] Caller 22:  
 Mr. Art Bell. I just turned my radio down.
