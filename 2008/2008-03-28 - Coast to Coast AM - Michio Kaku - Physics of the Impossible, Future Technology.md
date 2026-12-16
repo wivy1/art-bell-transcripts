@@ -946,10 +946,7 @@ All right, just run through it. In other words, tough, tougher, and toughest.
 And toughest, right?
 
 [01:24:19] Art Bell:  
-Right. Okay. A Class I would include force fields, invisibility, phasers, and Death Stars, teleportation, telepathy, psychokinesis, robots, extraterrestrials, and UFOs, starships, antimatter, and anti-universes. Now, we'll touch on some more of those, but way off in Class III impossibilities, I see you have listed precognition
-
-[01:24:42] Michio Kaku:  
-And perpetual motion machines.
+Right. Okay. A Class I would include force fields, invisibility, phasers, and Death Stars, teleportation, telepathy, psychokinesis, robots, extraterrestrials, and UFOs, starships, antimatter, and anti-universes. Now, we'll touch on some more of those, but way off in Class III impossibilities, I see you have listed precognition and perpetual motion machines.
 
 [01:24:44] Art Bell:  
 Mm-hmm. But why precognition?
