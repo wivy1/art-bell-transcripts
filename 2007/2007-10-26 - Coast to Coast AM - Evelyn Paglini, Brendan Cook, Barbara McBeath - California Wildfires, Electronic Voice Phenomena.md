@@ -1204,10 +1204,10 @@ Oh, there was the good ten. It's been this is hard marble staircase. All
 [01:16:23] Art Bell:  
 Right. Here it comes.
 
-[01:16:26] Unknown Speaker 7:  
+[01:16:26] Unknown Speaker 7 (recording):  
 Damn
 
-[01:16:36] Unknown Speaker 8:  
+[01:16:36] Unknown Speaker 8 (recording):  
 No, no, no, no, no, no, no.
 
 [01:16:40] Art Bell:  
@@ -1237,7 +1237,7 @@ Ouch!
 [01:17:29] Brendan Cook (recording):  
 Damn it!
 
-[01:17:31] Unknown Speaker 8:  
+[01:17:31] Unknown Speaker 8 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:17:37] Art Bell:  
