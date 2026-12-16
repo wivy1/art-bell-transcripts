@@ -3719,10 +3719,10 @@ Yeah, I wondered how and where he got a hold of that.
 You could type in Admiral Byrd secret diaries in Google. And I'm sure you can find a handful. Or I can personally email you some documentation.
 
 [02:31:28] Art Bell:  
-No, he's asking where you got them. So you got the
+No, he's asking where you got them. So you got them on the screen.
 
 [02:31:31] Dallas Thompson:  
-Money. I got them from some inside sources. That's basically what I'll say.
+I got them from some inside sources. That's basically what I'll say.
 
 [02:31:34] Art Bell:  
 Not just something off the internet.
