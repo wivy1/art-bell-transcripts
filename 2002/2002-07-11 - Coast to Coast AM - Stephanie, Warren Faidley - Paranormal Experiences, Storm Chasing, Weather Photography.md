@@ -1216,7 +1216,13 @@ Yeah, absolutely.
 I understand you've got a chase truck which you call Archangel. Why Archangel?
 
 [01:01:31] Warren Faidley:  
-I really can't tell you. I figured that after all these years of chasing and surviving, I must have some kind of an angel. That's the best. That's the best reasoning I can give you for the name. But yeah, it's a custom-designed chase truck. has just about everything you can imagine inside of it. From a defibrillator, in case we run across an accident or someone is struck by lightning, which is one of the biggest dangers when you're chasing. To computers, safety equipment has a full five-point harness system like NASCAR in it and a roll cage.
+I really can't tell you. I figured that after all these years of chasing and surviving, I must have some kind of an angel.
+
+[01:01:40] Art Bell:  
+That's the best.
+
+[01:01:42] Warren Faidley:  
+That's the best reasoning I can give you for the name. But yeah, it's a custom-designed chase truck. has just about everything you can imagine inside of it. From a defibrillator, in case we run across an accident or someone is struck by lightning, which is one of the biggest dangers when you're chasing. To computers, safety equipment has a full five-point harness system like NASCAR in it and a roll cage.
 
 [01:02:08] Art Bell:  
 Aren't you afraid of the electromagnetic effects on all that electronic equipment out in the middle of cells?
@@ -1708,10 +1714,10 @@ It's heading their way. That the the strong winds when you mix that with you kno
 And by the way, folks, if you click on that little map, it gives you a big map, and then it gives you all the explanation. That's really a cool link.
 
 [01:35:11] Warren Faidley:  
-Yeah, they do a great job. The SPC. I mean, this you you can't give enough credit for putting this out. Now,
+Yeah, they do a great job. The SPC. I mean, this you you can't give enough credit for putting this out.
 
 [01:35:16] Art Bell:  
-In fact, I'm bookmarking that as we speak.
+Now, in fact, I'm bookmarking that as we speak.
 
 [01:35:18] Warren Faidley:  
 Now, pilots, public, look at these now weather people. It's great information. As a matter of fact, it breaks it down here in the tornado probability, damaging wind, and large hail probabilities too.
