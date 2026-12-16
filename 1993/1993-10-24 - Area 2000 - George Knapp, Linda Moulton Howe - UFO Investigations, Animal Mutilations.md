@@ -1028,7 +1028,7 @@ I've been wanting to say for quite a while how much I appreciate your reports ea
 Well, thank you.
 
 [01:29:37] Caller 12:  
-You reported on that on the day Israel and the PLO signed their papers, a Star of David appeared in a field. Has any testing of the grain been done on that paper formation?
+You reported that on the day Israel and the PLO signed their papers, a Star of David appeared in a field. Has any testing of the grain been done on that particular formation?
 
 [01:29:50] George Knapp:  
 Ah, not to my knowledge, and that's my fault for not following it up. I'll make a note of that now and try to have some information on it for next week.
