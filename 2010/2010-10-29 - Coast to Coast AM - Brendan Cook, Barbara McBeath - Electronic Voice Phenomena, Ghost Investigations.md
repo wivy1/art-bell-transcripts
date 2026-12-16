@@ -382,10 +382,10 @@ I think we've got an example, a good example of later on on our list.
 [00:35:12] Art Bell:  
 Oh, really? Okay. All right. We're going to do number two again. This one's kind of chilling, and it is suggested that this is my room, is what's being said. If you hear something else, I'd like to hear about it. So, number two, one more time.
 
-[00:35:26] Brendan Cook:  
+[00:35:26] Brendan Cook (recording):  
 Keep talking, Barb.
 
-[00:35:27] Barbara McBeath:  
+[00:35:27] Barbara McBeath (recording):  
 It hardly picked me up the first time I said anything.
 
 [00:35:31] Unknown Speaker 2:  
