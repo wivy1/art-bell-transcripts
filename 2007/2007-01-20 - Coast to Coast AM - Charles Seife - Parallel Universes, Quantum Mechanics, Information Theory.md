@@ -798,7 +798,10 @@ Yeah, it's about ten to the hundred twenty operations before us, and about ten t
 Maybe we're having a midlife crisis.
 
 [02:04:06] Charles Seife:  
-Yes, I'd love to see what happens when the universe buys its car. I'd love to see it.
+Yes, I'd love to see what happens when the universe buys its car.
+
+[02:04:10] Art Bell:  
+I'd love to see it.
 
 [02:04:12] Art Bell:  
 Here we go. Wildcard line, Sandra in Cleveland, Ohio. You're on the air with Charles Seife.
