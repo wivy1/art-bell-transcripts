@@ -1373,7 +1373,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 You know, maybe man is not meant to be in space at all. Some suggest that, not meant to be in space at all. It's a hostile accident waiting to happen, and it actually does seem like that's exactly what it is. By the way, Robert, Ron from Vancouver, Canada, sends me on the computer. I get these messages. Move to Mars? Can't ever come back? Do I get fourteen virgins? No, Ron, you don't. Now, just thought I'd toss that in. We were actually in the middle of a pretty serious discussion about change in astronauts, and it leads me to ask you about why so many astronauts have, after their experience, had such stress manifesting itself in various ways beyond the norm one would think.
 
 [01:29:04] Robert Zimmerman:  
-Well, it depends. I mean, for the Apollo astronauts per se, they actually didn't have a great deal of stress. I think it's been exaggerated. I mean, you had situations where some of them, such as the landers, went through some life change. Edgar Mitchell was another one that went through life change.
+Well, it depends. I mean, for the Apollo astronauts per se, they actually didn't have a great deal of stress. I think it's been exaggerated. I mean, you had situations where some of them, such as Bill Anders, went through some life change. Edgar Mitchell was another one that went through life change.
 
 [01:29:20] Art Bell:  
 Oh, he sure did.
