@@ -428,7 +428,10 @@ Bad.
 And it would spread wings that were about ten feet across, and it would take off straight up in the air, and it had a curious habit of chasing automobiles.
 
 [00:57:05] Art Bell:  
-Straight up in the air? No, it didn't. Like a helicopter, right?
+Straight up in the air? No, it didn't...
+
+[00:57:08] John A. Keel:  
+Like a helicopter, right?
 
 [00:57:10] John A. Keel:  
 It didn't. You know, most birds have to do a running start.
