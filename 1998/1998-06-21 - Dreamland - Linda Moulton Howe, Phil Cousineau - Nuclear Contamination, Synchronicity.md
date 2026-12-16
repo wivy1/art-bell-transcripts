@@ -149,7 +149,7 @@ I don't know. We this we can really be in for some really strange.
 Yeah, they're going to wait and see what happens. Linda, give out your contact info.
 
 [00:17:26] Linda Moulton Howe:  
-My fax is area code 215-491-9842. That's 215-491-9842. And my new book, Glimpses of Other Realities, Volume Two, High Strangeness. It's out in bookstores, `Amazon.com`, `BarnesandNoble.com`, and the publisher has some autographed copies at 800-658-9959.
+My fax is area code 215-491-9842. That's 215-491-9842. And my new book, Glimpses of Other Realities, Volume Two, High Strangeness. It's out in bookstores, `amazon.com`, `barnesandnoble.com`, and the publisher has some autographed copies at 800-658-9959.
 
 [00:17:55] Art Bell:  
 Give that one again. People like autographed copies. Eight hundred.
