@@ -64,100 +64,100 @@ Well, and I actually think that she didn't know much, and that was what surprise
 [00:12:09] Art Bell:  
 Here we go.
 
-[00:12:11] Linda Moulton Howe:  
+[00:12:11] Linda Moulton Howe (recording):  
 Please tell me what you know at National Geographic.
 
-[00:12:17] Barbara Moffat:  
+[00:12:17] Barbara Moffat (recording):  
 We know really what the Cuban people have told us on the basis of a fairly preliminary survey that they did for another purpose, apparently earlier, I believe, last year, when they were working in testing some deep water equipment off of Havana Bay. They found some things that they thought were interesting, but it was a very preliminary search. I don't even know the details of the type of equipment being used, but they agreed that that much more specific, different type of equipment would be needed to go back to the site. So they have made a proposal to us, I believe, that we get involved and help them explore the area. And it's now just one of many, many proposals we have for such exploration that we're considering at the moment.
 
-[00:13:10] Linda Moulton Howe:  
+[00:13:10] Linda Moulton Howe (recording):  
 Who is Advanced Digital Communications?
 
-[00:13:14] Barbara Moffat:  
+[00:13:14] Barbara Moffat (recording):  
 I'm afraid I don't know details on that.
 
-[00:13:18] Linda Moulton Howe:  
+[00:13:18] Linda Moulton Howe (recording):  
 But does the National Geographic Society have knowledge about advanced digital communications?
 
-[00:13:25] Barbara Moffat:  
+[00:13:25] Barbara Moffat (recording):  
 I'm sure we do. And yes, Linda, I could find out more on that if you need me to call you back on that. I didn't ask that question.
 
-[00:13:32] Linda Moulton Howe:  
+[00:13:32] Linda Moulton Howe (recording):  
 Yeah, I really do. I'd like to talk with somebody there. Now, in terms of the Reuters story, they have talked with Paulina Zelitsky, who is identified as an ocean engineer. Can you tell me about Paulina Zelitsky?
 
-[00:13:50] Barbara Moffat:  
+[00:13:50] Barbara Moffat (recording):  
 I don't know too much except that she was, I think, I believe, born in the Soviet Union, but she and is based in Havana, and she's someone who is very involved in underwater work in the waters off of Cuba, and we have known her for some time. Again, she's someone who's just made a proposal to us to do some exploration together.
 
-[00:14:13] Linda Moulton Howe:  
+[00:14:13] Linda Moulton Howe (recording):  
 So you at the National Geographic are in communication with Paulina Zelitsky.
 
-[00:14:18] Barbara Moffat:  
+[00:14:18] Barbara Moffat (recording):  
 That's right,
 
-[00:14:19] Linda Moulton Howe:  
+[00:14:19] Linda Moulton Howe (recording):  
 And the proposal that she has made has been as an ocean engineer working with Advanced Digital Communications.
 
-[00:14:29] Barbara Moffat:  
+[00:14:29] Barbara Moffat (recording):  
 Yes, uh huh. I believe she's made the proposal on behalf of the company that she represents, ADC. But I just would say again that it is just so early on this project, and frankly, some of the things that Paulina has been quoted as saying are pretty speculative. We just don't know that anything like that really exists yet.
 
-[00:14:50] Linda Moulton Howe:  
+[00:14:50] Linda Moulton Howe (recording):  
 Well, in the Reuters article, she is quoted: "We are the first people ever to see the bottom of Cuban waters over fifty meters." And this is supposed to be down at 2,200 feet. "It is so exciting. We are discovering the influence of currents on global climate, volcanoes, the history of formation of Caribbean islands, numerous historic wrecks, and even possibly a sunken city built in the pre-classic period and populated by an advanced civilization similar to the early Teotihuacan culture of the Yucatan." And then she says, ADC was using and testing deep water equipment off Havana Bay, as you just said, when they found what she describes as clear. She says it's very clear. "We are seeing high-resolution sonar images that are showing white sand, and the in the middle of the white sand are clear, man-made, large-size architectural designs. It looks like when you fly over an urban development in a plane and you see highways, tunnels, and buildings."
 
-[00:16:03] Barbara Moffat:  
+[00:16:03] Barbara Moffat (recording):  
 Yeah, I have a copy of a story that's similar to that, and I know that she's quoted as saying all that. I think she also says we don't know what it is, and we don't have the videotape evidence yet. I mean, I think she would agree that it really is very early to even speculate as she has here. I don't know. I mean, it'd be great if it turned out to be something that exciting. Well, we hope so too, if we want to get involved.
 
-[00:16:26] Linda Moulton Howe:  
+[00:16:26] Linda Moulton Howe (recording):  
 Yes, I mean this seems very important, and it Reuters the interview also is saying that ADC has been using satellite integrated ocean bottom positioning systems, high precision side scan double frequency sonar, and remotely operated submarine robots, and that they plan to put two submersibles down there. And it sounds as if Paulina Zelitsky has been looking at high resolution sonar images.
 
-[00:16:54] Barbara Moffat:  
+[00:16:54] Barbara Moffat (recording):  
 The copy I have says that ADC's equipment includes those things. I don't know that they've had a chance to use them in this site yet, but I don't know. Obviously, there's a lot more to find out about this whole project, and that's something we're in the process of trying to do right now.
 
-[00:17:09] Linda Moulton Howe:  
+[00:17:09] Linda Moulton Howe (recording):  
 Well, since Reuters says ADC is excited but reluctant to speculate until a joint investigation with the Cuban Academy of Sciences and the U.S. National Geographic Society takes place early this summer, can you talk about the work that you're doing with the Cuban Academy of Sciences?
 
-[00:17:30] Barbara Moffat:  
+[00:17:30] Barbara Moffat (recording):  
 Again, that paragraph assumes that we have a project, and unfortunately, that hasn't been decided yet. There are many logistical questions that we're still working out, and as I said, it's one of dozens, if not hundreds, of projects that we're considering right now from all over the world. So it is really very early, even earlier than this story is indicating. I don't think we have anything official with either group,
 
-[00:17:50] Linda Moulton Howe:  
+[00:17:50] Linda Moulton Howe (recording):  
 But there must be somebody at the National Geographic Society who has even images from this high-resolution sonar that Paulina Zelitsky is describing, on which to base a decision to do this underwater archaeological work.
 
-[00:18:06] Barbara Moffat:  
+[00:18:06] Barbara Moffat (recording):  
 I haven't seen anything like that. I think it's mostly just been conversations, but I can find out.
 
-[00:18:13] Linda Moulton Howe:  
+[00:18:13] Linda Moulton Howe (recording):  
 Now, this also, this Reuters story says that, quoting from Paulina Zelitsky, "Our agenda is much broader. We are very anxious about global environmental changes. Archaeology is providing us with the means to conduct broader scientific ocean exploration." That three other foreign companies, one Canadian, one French, and one South African, operate in shallower waters than ADC under contracts with Cuban state partner GMR, all the firms have concessions to explore in different swaths of sea and would share profits with the government. Can you make any comment about these other international efforts there off the coast of Cuba?
 
-[00:19:01] Barbara Moffat:  
+[00:19:01] Barbara Moffat (recording):  
 No.
 
-[00:19:04] Linda Moulton Howe:  
+[00:19:04] Linda Moulton Howe (recording):  
 So the National Geographic Society is working only with ADC.
 
-[00:19:08] Barbara Moffat:  
+[00:19:08] Barbara Moffat (recording):  
 As far as I know, yes.
 
-[00:19:09] Linda Moulton Howe:  
+[00:19:09] Linda Moulton Howe (recording):  
 And the Cuban Academy of Sciences. Yeah.
 
-[00:19:12] Barbara Moffat:  
+[00:19:12] Barbara Moffat (recording):  
 But we aren't working with any of them for sure yet. It's just what we're considering.
 
-[00:19:17] Linda Moulton Howe:  
+[00:19:17] Linda Moulton Howe (recording):  
 And that if you do, it would be this summer of two thousand and one.
 
-[00:19:23] Barbara Moffat:  
+[00:19:23] Barbara Moffat (recording):  
 I don't know if that question has been answered, but I think that we'd like to do it as soon as possible if it does happen.
 
-[00:19:29] Linda Moulton Howe:  
+[00:19:29] Linda Moulton Howe (recording):  
 And when do you think a decision will actually be made about National Geographic going forward with the Cuban Academy of Sciences and ADC to look at this underwater find more closely?
 
-[00:19:45] Barbara Moffat:  
+[00:19:45] Barbara Moffat (recording):  
 I don't yet know that either. I know that we're seriously considering it, though.
 
 [00:19:50] Linda Moulton Howe:  
 An hour later, I found this message on my phone's voicemail.
 
-[00:19:53] Barbara Moffat:  
+[00:19:53] Barbara Moffat (recording):  
 This is Barbara Moffat at National Geographic calling back. I don't have anything else for you, I'm afraid. The principals involved in this project, most of them are not here today, but the ones people I have talked with and my boss say that the nature, the status of this project, and the place we are in this project It's still at a very confidential stage. There's nothing else that we can release. We don't have images to release. I don't even think we have any images or any other phone numbers. It's just this information is confidential right now. I'm sorry that I can't be more helpful, but I hope that you at least are able to see a little bit with what I have given you. And I'm keeping your name and number to inform you once that day comes. Thanks a lot.
 
 [00:20:41] Art Bell:  
