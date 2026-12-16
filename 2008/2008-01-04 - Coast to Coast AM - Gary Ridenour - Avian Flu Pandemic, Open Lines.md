@@ -116,7 +116,7 @@ Hello.
 Hi.
 
 [00:15:44] Caller 3 (Phil):  
-Yeah, this is from Florida.
+Yeah, this is Phil from Florida.
 
 [00:15:47] Art Bell:  
 Hi, Phil.
