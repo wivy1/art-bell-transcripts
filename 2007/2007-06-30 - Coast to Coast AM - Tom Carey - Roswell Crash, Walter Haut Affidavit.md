@@ -1085,7 +1085,7 @@ Yes, he was keeping the oath, and more importantly, his his promise to to Blanch
 Did Blanchard ever make any statements?
 
 [01:53:23] Tom Carey:  
-Very few. In a few years after this happened, he was attending a function in Roswell, and he spoke to, I believe, it was Art McQuitty, who was the publisher of the. I get confused if he was the publisher of the Roswell Morning Dispatch or he was one of the owners of KSWS, the radio station. But McQuitty, McQuitty asked him, " What was that stuff back in ' 47?" And Blanchard said was, " It was the strangest thing he'd ever seen. The strangest thing he'd ever seen."
+Very few. In a few years after this happened, he was attending a function in Roswell, and he spoke to, I believe, it was Art McQuiddy, who was the publisher of the. I get confused if he was the publisher of the Roswell Morning Dispatch or he was one of the owners of KSWS, the radio station. But McQuiddy, McQuiddy asked him, " What was that stuff back in ' 47?" And Blanchard said was, " It was the strangest thing he'd ever seen. The strangest thing he'd ever seen."
 
 [01:54:07] Art Bell:  
 And well, that certainly wouldn't be consistent with a balloon at all.
@@ -1361,7 +1361,7 @@ Well, I'll try my best, sir. But I want to say my jaw is on my chest after what 
 Yeah,
 
 [02:09:46] Caller 10 (Carol):  
-I I am so dramatically shocked to be kind of even a fringe player on this evening. I can hardly believe my fortune, and I want to thank you all. I I have in my possession a clip from the 1890s from a newspaper in Michigan where one of my father's grandfather's employees saw a UFO over a railroad. So I've sort of been a lifelong interest person here. I want to also give you quick information. On my internet, I was able to find out Art McQuitty. You referenced him earlier, and you didn't know if he was the KSWS or
+I I am so dramatically shocked to be kind of even a fringe player on this evening. I can hardly believe my fortune, and I want to thank you all. I I have in my possession a clip from the 1890s from a newspaper in Michigan where one of my father's grandfather's employees saw a UFO over a railroad. So I've sort of been a lifelong interest person here. I want to also give you quick information. On my internet, I was able to find out Art McQuiddy. You referenced him earlier, and you didn't know if he was the KSWS or
 
 [02:10:18] Art Bell:  
 Yeah. Apparently, he was the dispatch, right?
