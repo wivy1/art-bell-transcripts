@@ -1493,7 +1493,7 @@ Well, again, he's referring to what I alluded to earlier about the mystery schoo
 All right, Doctor Goldberg, we are at the end of a program. Again, they just go like that. The books that you have out now that are available now are available by calling one eight hundred Karma for You. Is that correct?
 
 [01:23:08] Bruce Goldberg:  
-That's correct. It's one eight hundred eight five two seven six two four eight. It's Past Lives, Future Lives, Ballantine book, and the Search for grace. I'll also be in Virginia Beach at December 29th and 30th for the ARE conscious dying and past life regression workshop. I'll be in Beverly Hills at the Beth Jacob Congregation on Olympic Boulevard in Beverly Hills, Los Angeles, week from tonight on the 17th of November. And the again, by the way, your listeners will call me. There, I'll be happy to send them a free little hypnotic exercise about how they can enter into their own trance without the paralysis that we discussed, and information how they can do their own conscious dying too.
+That's correct. It's 1-800-527-6248. It's Past Lives, Future Lives, Ballantine book, and the Search for grace. I'll also be in Virginia Beach at December 29th and 30th for the ARE conscious dying and past life regression workshop. I'll be in Beverly Hills at the Beth Jacob Congregation on Olympic Boulevard in Beverly Hills, Los Angeles, week from tonight on the 17th of November. And the again, by the way, your listeners will call me. There, I'll be happy to send them a free little hypnotic exercise about how they can enter into their own trance without the paralysis that we discussed, and information how they can do their own conscious dying too.
 
 [01:23:42] Art Bell:  
 All right, and that that also is available. Same number.
