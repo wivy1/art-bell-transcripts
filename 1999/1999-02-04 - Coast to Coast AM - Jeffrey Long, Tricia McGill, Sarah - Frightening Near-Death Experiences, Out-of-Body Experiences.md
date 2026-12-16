@@ -1117,10 +1117,10 @@ Right.
 But it didn't work. I didn't go in.
 
 [01:06:10] Art Bell:  
-You don't have the information to enter this world.
+You don't have the information.
 
 [01:06:13] Sarah:  
-Yes. And I thought, well, okay, and I thought to myself, well, I'm certainly going to get the information wherever I somehow I will get the information to enter that world. But that was a big disappointment for me.
+To enter this world, yes. And I thought, well, okay, and I thought to myself, well, I'm certainly going to get the information wherever I somehow I will get the information to enter that world. But that was a big disappointment for me.
 
 [01:06:27] Art Bell:  
 Right.
