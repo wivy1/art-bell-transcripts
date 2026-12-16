@@ -1303,7 +1303,13 @@ No.
 Now this is interesting because this is long before Hoagland and company and all us other guys out here got involved and figure out the significance of the tetrahedral geometry and nineteen point
 
 [01:46:30] Art Bell:  
-Okay, we've covered that. Now, Richard, 20 years ago. Please tell me, why is this spacecraft going to disappear?
+Okay, we've covered that. Now, Richard,
+
+[01:46:32] Richard C. Hoagland:  
+20 years ago.
+
+[01:46:33] Art Bell:  
+Please tell me, why is this spacecraft going to disappear?
 
 [01:46:39] Richard C. Hoagland:  
 I'm getting there. This is complicated. I'm trying to make it simple. Without the pictures, it's not simple. So I'm looking at the previous pattern, which is when Viking actually did land on Mars, which was July 20th, the anniversary of the landing date in '69 of Neil and Buzz on the moon.
