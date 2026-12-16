@@ -2441,7 +2441,7 @@ All right. Look, I I appreciate your call, but I'm not sure that I entirely agre
 Now I realize there are moral, ethical, societal arguments that you can make, and that's fine. But the last word, the final word, is not yet in. It certainly is in the minds of those who know what they believe and have faith in. And I wouldn't even begin to try to argue with that. With that, east of the Rockies, you're on the air. Hello.
 
 [02:31:11] Caller 30 (Owen):  
-Hey, this is Owen from Prince of Minnesota. Hello,
+Hey, this is Owen from Princeton, Minnesota. Hello,
 
 [02:31:13] Art Bell:  
 Owen. How are you?
