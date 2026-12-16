@@ -52,7 +52,7 @@ Absolutely.
 These light dips. What explains these light dips?
 
 [00:10:02] Jim Elvidge:  
-Okay, so I'm sure you probably talked about this a little bit last night too, if you introduced this last night. But for new listeners, if you could imagine, if you're looking at the sun, but from a position fixed relative to the sun behind, say Jupiter, every time Jupiter moved in front of you, it would block out some of the sun's luminosity, and the total amount of light that you would be receiving would be dropping down. That's essentially the way the Kepler space telescope works. It points at certain stars, certain distant stars, and it looks for these small dips in light, in the intensity of the light that it's receiving from those stars. It has ways to kind of you know check the data and make sure that this isn't something that's an aberration. But that little dip is usually caused by a planet that transits, is the word that's used, transits in front of that star and blocks out some of the light. And they found so far over a thousand exoplanets, is what they call them, in 440 star systems. They've got a bunch of unconfirmed ones that they're still trying to test, and the nearest one’s about 12 light years away.
+Okay, so I'm sure you probably talked about this a little bit last night too, if you introduced this last night. But for new listeners, if you could imagine, if you're looking at the sun, but from a position fixed relative to the sun behind, say Jupiter, every time Jupiter moved in front of you, it would block out some of the sun's luminosity, and the total amount of light that you would be receiving would be dropping down. That's essentially the way the Kepler space telescope works. It points at certain stars, certain distant stars, and it looks for these small dips in light, in the intensity of the light that it's receiving from those stars. It has ways to kind of you know check the data and make sure that this isn't something that's an aberration. But that little dip is usually caused by a planet that transits, is the word that's used, transits in front of that star and blocks out some of the light. And they've found so far over a thousand exoplanets, is what they call them, in 440 star systems. They've got a bunch of unconfirmed ones that they're still trying to test, and the nearest one’s about 12 light years away.
 
 [00:11:13] Art Bell:  
 In other words, this is the process they are using to locate these perhaps Earth-like planets.
@@ -214,7 +214,7 @@ You know, it's something that's got holes in it. So it doesn't look like a nice,
 Okay, let me ask you this: What is it that you think made the researcher at Penn State look at this and go and actually utter the word megastructures? What would it be that would cause him to do that? I mean, he had to think. He had to think about his career and his life and a lot of things before he uttered a word like that that would set begin to set off these headlines, right?
 
 [00:22:34] Jim Elvidge:  
-Absolutely, and I think it was definitely excitement that got him to say that. And there's nothing wrong with what he said. It may be the first thing that makes logical sense when you rule out some of the other ideas, like large planets. But he did retract later on, and he said- don't remember the words exactly, but they said we should approach it skeptically. It's very, very remote that it's alien structures.
+Absolutely, and I think it was definitely excitement that got him to say that. And there's nothing wrong with what he said. It may be the first thing that makes logical sense when you rule out some of the other ideas, like large planets. But he did retract later on, and he said- I don't remember the words exactly, but he said we should approach it skeptically. It's very, very remote that it's alien structures.
 
 [00:22:59] Art Bell:  
 Oh, yes, yes, I do agree. He's being cautious, and he damn well ought to be. But if this is alien, and it does represent life, I doubt we're going to get a radio signal. I'm glad they're pointing the telescopes that way. But if it is alien, how far ahead of us would that put them? Considering what we're seeing was how many years ago actually when it happened?
@@ -398,7 +398,7 @@ Exactly, and I, you know, I kind of think that that kind of thinking may outpace
 I really like you, Jim. You're a hell of an optimist. I'm afraid I'm not that optimistic. Anyway, back to the story for a moment. You must admit that this is one whale of a story, and it's going to be fun to see how. When can we find out something else, Jim? In other words, how long do you think Kepler will be down? When can we take another look? When can we know more?
 
 [00:41:47] Jim Elvidge:  
-Yeah, actually, to be honest, Art, I'm not sure what the plan is for resurrecting it. There are a couple of possibilities that have been posited so far on this that are interesting, and there's one that I looked up myself that I haven't seen anybody talk about. There was a planet discovered earlier this year that was orbiting a star called J1407b, and it had super rings. They call it a super Saturn. The rings were 200 times the size of Saturn, and they claimed that those rings blocked out 95 percent of the light from the sun from its star. So that's an interesting possibility. Now this couldn't be that because it's not periodic enough, or maybe it's wobbling or something. So the second time around, it had a little bit different signature. I don't know. There's a possibility. Another one that makes sense to me is some sort of debris field, and the question is like, how would that be created?
+Yeah, actually, to be honest, Art, I'm not sure what the plan is for resurrecting it. There are a couple of possibilities that have been posited so far on this that are interesting, and there's one that I looked up myself that I haven't seen anybody talk about. There was a planet discovered earlier this year that was orbiting a star called J1407b, and it had super rings. They called it a super Saturn. The rings were 200 times the size of Saturn, and they claimed that those rings blocked out 95% of the light from the sun from its star. So that's an interesting possibility. Now this couldn't be that because it's not periodic enough, or maybe it's wobbling or something. So the second time around, it had a little bit different signature. I don't know. There's a possibility. Another one that makes sense to me is some sort of debris field, and the question is like, how would that be created?
 
 [00:42:47] Art Bell:  
 Well, they were asked about that, and they kind of ruled that one out.
@@ -559,7 +559,7 @@ Well, the actual figure that I got in my survey conducted in 2013 was 27%. So I'
 Well, wait a minute, wait a minute, hold on a sec. You said if somebody has a spontaneous remission, it is like an alternate history. I how so? I understand the Mandela thing, effect, and what you're talking about. I don't understand how it relates to a spontaneous remission.
 
 [01:03:13] Cynthia Sue Larson:  
-Okay. Well, this is what where it gets interesting. It's it has to do with the way, like I said, facts and events could actually be different, and so it starts getting important to keep a logbook or a ledger that includes three points in time, like X, Y, Z. So when you notice, like you did in the 1980s, that would be point Y, the bifurcation point, and that would be we'd mark it down. Art Bell in the late 1980s, so whatever date that was, remembered that Nelson Mandela had died at point X, which was I don't know what date you remember, and then the Z point would be the date that you record it. So that's why three times matter. And then later you can record another event. For example, Nelson Mandela might pass away again, as he did for some of us recently. And that seems unusual because now you know something you don't expect someone to die twice. So it's you can again notice at this point in time. I heard that he had died at point X, and I'm hearing it here on day Y and recording it on day Z.
+Okay. Well, this is what where it gets interesting. It's it has to do with the way, like I said, facts and events can actually be different, and so it starts getting important to keep a logbook or a ledger that includes three points in time, like X, Y, Z. So when you notice, like you did in the 1980s, that would be point Y, the bifurcation point, and that would be we'd mark it down. Art Bell in the late 1980s, so whatever date that was, remembered that Nelson Mandela had died at point X, which was I don't know what date you remember, and then the Z point would be the date that you record it. So that's why three times matter. And then later you can record another event. For example, Nelson Mandela might pass away again, as he did for some of us recently. And that seems unusual because now you know something you don't expect someone to die twice. So it's you can again notice at this point in time. I heard that he had died at point X, and I'm hearing it here on day Y and recording it on day Z.
 
 [01:04:20] Art Bell:  
 All right, somebody will go back.
@@ -827,7 +827,7 @@ Right,
 You know, I of course have no way of scientifically proving that, but I believe it.
 
 [01:29:01] Cynthia Sue Larson:  
-We can see it with dogs, and I love cats too. But they have dog shaming websites, and when you can't shame a dog unless it has self awareness, you know.
+We can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
 
 [01:29:11] Art Bell:  
 What? Well, you know that's a good point. How can you shame a dog unless it is aware of its own misdeed?
@@ -1208,7 +1208,7 @@ I'm in Yokohama, Japan.
 Okay, all right, doctor. Time travel? Yes.
 
 [01:56:47] Cynthia Sue Larson:  
-Well, it's this again. We were talking earlier about time gates in quantum logic going two directions. So, it some people have noticed things like the vardøger situation, which is common in Norway, where people are noticed arriving before they get there.
+Well, it's this again. We were talking earlier about time gates in quantum logic going two directions. So, some people have noticed things like the vardøger situation, which is common in Norway, where people are noticed arriving before they get there.
 
 [01:57:06] Caller 5 (Richard):  
 Yokohama, Japan.
@@ -1539,4 +1539,4 @@ Really? So you've been a listener for a while?
 A long time ago, back when you were on the air, and I just feel that a lot of people are smart, but it's a whole different thing to use that intelligence and to stay active with it and pay attention. And you really do that.
 
 [02:21:11] Art Bell:  
-I do try. Thank you, Doctor. It's been a wonderful night. Take care, Doctor Cynthia Larson. All right. Well, what a night! That stiff drink that I know I really won't have sure does sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.
+I do try. Thank you, Doctor. It's been a wonderful night. Take care, Doctor Cynthia Larson. All right. Well, what a night! That stiff drink that I know I really won't have sure doesn't sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.
