@@ -80,13 +80,13 @@ Was kind of weird.
 Yeah, not a sound. As they proceeded to go up above over the hills, we watched them. As we turned around, here come three more, two in the front and one kind of in behind in sort of a triangular formation, and and they proceeded the same way up above the river and just glowing very silently, not not a noise at all.
 
 [00:08:07] Linda Moulton Howe:  
-Did anybody else driving along the road stop and pull over like you did? Yes, on
+Did anybody else driving along the road stop and pull over like you did?
 
 [00:08:11] Unknown Speaker 2:  
-The opposite side of the road, they were stopped and looking at them also. The
+Yes, on the opposite side of the road, they were stopped and looking at them also.
 
 [00:08:15] Unknown Speaker 1:  
-Ones that were going towards Wenatchee, there was two cars that stopped and watched them.
+The ones that were going towards Wenatchee, there was two cars that stopped and watched them.
 
 [00:08:21] Linda Moulton Howe:  
 So these lights caught the attention of at least three different drivers in three different cars, including yourself, to the point that three cars stopped on the side of the road to watch this.
