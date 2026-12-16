@@ -1951,13 +1951,10 @@ Well, at best. At best. According to everything I've read about the Bible, and i
 Yes.
 
 [02:28:26] Caller 22 (Kiwi):  
-I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved. All
-
-[02:28:44] Unknown Speaker 4:  
-Right,
+I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
 
 [02:28:44] Art Bell:  
-Let's let look. Let's have some fun with this. Let's say you were God.
+All right. Let's let look. Let's have some fun with this. Let's say you were God.
 
 [02:28:47] Caller 22 (Kiwi):  
 Oh
@@ -2013,7 +2010,7 @@ Then you will get one.
 [02:30:26] Caller 23 (Elwood):  
 And so we haven't received anything quite. We haven't received.
 
-[02:30:29] Unknown Speaker 5:  
+[02:30:29] Unknown Speaker 4:  
 Okay,
 
 [02:30:30] Art Bell:  
@@ -2169,7 +2166,7 @@ Well, I don't know yet because I don't know enough about Powell.
 [02:50:58] Caller 25 (Bob):  
 Well, Powell came out of New York University before he went to the point.
 
-[02:51:02] Unknown Speaker 6:  
+[02:51:02] Unknown Speaker 5:  
 All
 
 [02:51:03] Art Bell:  
