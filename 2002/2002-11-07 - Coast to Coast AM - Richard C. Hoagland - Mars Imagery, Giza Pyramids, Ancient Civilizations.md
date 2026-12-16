@@ -3136,7 +3136,7 @@ Hey, Rich. How you doing?
 Hi, Gary.
 
 [02:39:07] Caller 14 (Gary):  
-Mars Reveal here on Central East Florida, home of the Martian Revelation. Hey, Richard.
+Mars Revealer here in Central East Florida, home of the Martian Revelation. Hey, Richard.
 
 [02:39:13] Richard C. Hoagland:  
 Yes, sir.
