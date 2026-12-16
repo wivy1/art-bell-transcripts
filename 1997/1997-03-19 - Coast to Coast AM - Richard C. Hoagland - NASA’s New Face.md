@@ -2697,7 +2697,7 @@ Which says thanks for all your help, Art Bell.
 Incidentally, you know we were invited for August coming up this year to the ARE conference in Virginia Beach to be on the stage to present our data with Zahi Hawass and Robert Bauval and Joe Shore and John West and Ahmed Fayed and a couple of others, and at the last minute, apparently, Hawass has backed out. He is not going to appear at the conference. I have proposed Stan Tenen of the Meru Foundation, who has come up with some really remarkable connections now, not only to our data but also to the Egyptian time capsule model that we've alluded to on previous shows and and tonight. They have said that they are trying now to get Mark Lehner to replace Hawass. What I have proposed is they cut down my time so that we can Stan to the mix, and I'll report in a future program if this is all going to take place.
 
 [03:18:05] Art Bell:  
-All right, East to the Rockies. You're on the air with Richard C. Hoagland.
+All right, East of the Rockies. You're on the air with Richard C. Hoagland.
 
 [03:18:08] Caller 2:  
 Hi. Yeah, the reason why I've been kind of frightened by all this discussion is because of its coincidental nature to some of the things I've been getting into. Which a guy named Dr. Carl Ba, who is a religious guy who used to be a paleontologist, has been espousing some of these same things that you have discovered as fact, which is quite amazing. I think you should try to get a hold of some of his material.
