@@ -493,10 +493,10 @@ And as with any other kind of land or property, those individuals should claim p
 They are parcelled out with the public good in mind, and those who apply and get licenses must prove they serve the public interest as
 
 [01:26:46] Harry Browne:  
-Defined by the politicians.
+Defined by the politicians. And you know who they are.
 
 [01:26:47] Art Bell:  
-And you know who they are. Yeah, I do. All right, Harry. Hold on. We're going to come back, and when we do, we will take calls. And believe me, we'll get calls. Every line's been ringing minute one. So Harry Browne, back in a moment.
+Yeah, I do. All right, Harry. Hold on. We're going to come back, and when we do, we will take calls. And believe me, we'll get calls. Every line's been ringing minute one. So Harry Browne, back in a moment.
 
 [01:28:27] Art Bell:  
 Good morning, my guest is Libertarian presidential candidate Harry Browne, and we're going to get back to questions and your phone calls coming up in just a very few moments.
