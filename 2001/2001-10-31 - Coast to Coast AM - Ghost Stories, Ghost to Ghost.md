@@ -229,7 +229,7 @@ Hi, Art. How are you doing?
 I'm okay, sir. Where are you?
 
 [00:13:28] Caller 3 (John):  
-My name is John. I'm calling from Springs, Colorado.
+My name is John. I'm calling from Colorado Springs, Colorado.
 
 [00:13:31] Art Bell:  
 All right, John.
