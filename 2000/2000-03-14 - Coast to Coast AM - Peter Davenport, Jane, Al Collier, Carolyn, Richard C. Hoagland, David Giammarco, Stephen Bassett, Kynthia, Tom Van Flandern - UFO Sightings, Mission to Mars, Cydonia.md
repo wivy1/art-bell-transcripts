@@ -1255,8 +1255,11 @@ Well, I'm not satisfied.
 [01:46:41] Richard C. Hoagland:  
 And what happened to that promise?
 
-[01:46:42] Art Bell:  
-None of us are. Yeah, we got those horrendous photos that were taken at the wrong angle and were fuzzy and just not typical of what the rest. The everything they've been getting from Mars has been just spectacular, and
+[01:46:42] Tom Van Flandern:  
+None of us are.
+
+[01:46:43] Art Bell:  
+Yeah, we got those horrendous photos that were taken at the wrong angle and were fuzzy and just not typical of what the rest. The everything they've been getting from Mars has been just spectacular, and
 
 [01:46:59] Tom Van Flandern:  
 So Arthur, we now have probably better evidence for exactly what went wrong than was in any other instance in connection with this whole affair, because JPL at its website has the recipe for how it arrived picture that was released to the press, and basically they detailed the steps there, including putting it through both a high and low pass filter. The purpose of a high pass filter being to suppress details in an image in order to sharpen up edge features. The combination of those things and the extremely low contrast in the original image resulted in something that wasn't even recognizable for what we already knew was there from the 1976 images.
