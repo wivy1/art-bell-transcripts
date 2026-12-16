@@ -1764,10 +1764,10 @@ Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It wo
 God doesn't know what happened here.
 
 [02:33:54] Caller 23:  
-Yes. I don't know. So we are a mystery even
+Yes. I don't know.
 
 [02:33:59] Art Bell:  
-To God.
+So we are a mystery even to God.
 
 [02:34:00] Caller 23:  
 Well, I think so. Yes.
