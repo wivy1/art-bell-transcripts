@@ -963,7 +963,7 @@ Well, not only is Doctor Gardner correct about that, but the royal families thro
 Doctor Kimball, we've got to hold it there. Clock says we got to go. We'll be right back. This is Coast to Coast AM.
 
 [01:30:58] Glenn Kimball:  
-I know what the illness of self-rejection and those kinds of things are. I have emerged in the last five years having to - I haven't left my old bad habits and have emerged into a new believer in Christ. And-
+I know what the illness of self-rejection and those kinds of things are. I have emerged in the last five years having left my old bad habits and have emerged into a new believer in Christ. And-
 
 [01:31:16] Caller 7:  
 Oh, Doctor Kimball, that's such good news. But on the night he died, he said, "I won't drink of the fruit of the vine till I drink it anew in the kingdom." He thinks he's coming back here to drink some more. Jesus is in denial. God has the plan. God made AA, and now they're going to send Jesus back and hope that he doesn't drink, I guess.
