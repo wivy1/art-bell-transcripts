@@ -880,19 +880,19 @@ Yes, and then she'll say, " Did you feel like a tug?" And I say, " No," but she 
 [01:05:27] Art Bell:  
 Yeah, I've had a lot of stories from my my callers and emailers about blankets being yanked off them. So let's listen to this.
 
-[01:05:35] Jenny:  
+[01:05:35] Jenny (recording):  
 Did you just pull down the blanket?
 
-[01:05:36] Barbara McBeath:  
+[01:05:36] Barbara McBeath (recording):  
 No,
 
 [01:05:36] Unknown Speaker 8:  
 I did.
 
-[01:05:39] Jenny:  
+[01:05:39] Jenny (recording):  
 Did you feel like a tug?
 
-[01:05:40] Barbara McBeath:  
+[01:05:40] Barbara McBeath (recording):  
 No.
 
 [01:05:45] Unknown Speaker 8:  
@@ -901,19 +901,19 @@ I did. I did.
 [01:05:56] Art Bell:  
 That that sounds very directly responsive, and it does sound like a child, and that's totally freaky. Here we go.
 
-[01:06:05] Jenny:  
+[01:06:05] Jenny (recording):  
 Did you just pull down the blanket?
 
-[01:06:07] Barbara McBeath:  
+[01:06:07] Barbara McBeath (recording):  
 No.
 
 [01:06:08] Unknown Speaker 8:  
 I did.
 
-[01:06:09] Jenny:  
+[01:06:09] Jenny (recording):  
 Did you feel like a tug?
 
-[01:06:13] Barbara McBeath:  
+[01:06:13] Barbara McBeath (recording):  
 No.
 
 [01:06:15] Unknown Speaker 8:  
@@ -985,7 +985,7 @@ And then I say wow because I thought I saw the light. And then Jay says, " What 
 [01:09:13] Art Bell:  
 Okay, here it comes.
 
-[01:09:16] Jenny:  
+[01:09:16] Jenny (recording):  
 Do you see light?
 
 [01:09:21] Unknown Speaker 5:  
