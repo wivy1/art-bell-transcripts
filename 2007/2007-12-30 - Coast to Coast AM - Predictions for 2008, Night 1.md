@@ -2697,7 +2697,7 @@ Of the U.S. dollar today.
 Wow!
 
 [02:23:50] Caller 55 (Jeff):  
-And I can tell you in one second here. I'm just looking at my. It is. Let's see. The U.S. dollar is worth almost 98 cents now to the Canadian dollar. So the Canadian dollars were two cents more than the U.S. dollar.
+And I can tell you in one second here. I'm just looking at my. It is. Let's see. The U.S. dollar is worth almost 98 cents now to the Canadian dollar. So the Canadian dollar is worth 2 cents more than the U.S. dollar.
 
 [02:24:07] Art Bell:  
 Good Lord!
