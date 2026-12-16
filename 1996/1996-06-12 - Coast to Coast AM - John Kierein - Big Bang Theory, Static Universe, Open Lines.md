@@ -302,10 +302,10 @@ Do you know whether there are any other experiments of this type scheduled with 
 Well, there are some people very much interested in doing it. I think Dr. Papadopoulos at the University of Maryland made a big plea to do this, but I think it's falling on deaf ears because of the two problems that they've had both times they attempted to do this experiment, which was quite expensive. So I don't think that present time there are any present plans scheduled.
 
 [00:42:06] Art Bell:  
-Well, what I would like to do, if I can, is hold you over until next hour. And I'm trying to absorb a lot of what you've said, and I've probably got about half of it. Well, it's it's
+Well, what I would like to do, if I can, is hold you over until next hour. And I'm trying to absorb a lot of what you've said, and I've probably got about half of it.
 
 [00:42:18] John Kierein:  
-Pretty pretty wild thinking, and it's quite controversial.
+Well, it's it's pretty pretty wild thinking, and it's quite controversial.
 
 [00:42:22] Art Bell:  
 Well, there's another question: How do your colleagues generally accept this?
