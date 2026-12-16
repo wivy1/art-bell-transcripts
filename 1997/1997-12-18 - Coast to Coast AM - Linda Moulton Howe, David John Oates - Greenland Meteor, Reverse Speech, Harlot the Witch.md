@@ -821,7 +821,7 @@ I did, and it's okay.
 Okay. Well, here we go. She's talking about the words of Christ.
 
 [01:05:45] Harlot (recording):  
-Many shall come unto me in that day, saying, Did I or did I not, or did I do these things in Thy name? Haven't I done all these great works in Thy name? Have not I believed in You? And He shall say unto them, Leave me, you worker of lawlessness.
+Many shall come unto me in that day, saying, Did I or did I not, or did I do these things in Thy name? Haven't I done all these great works in Thy name? Haven't not I believed in You? And He shall say unto them, Leave me, you worker of lawlessness.
 
 [01:06:01] David John Oates:  
 Now remember the reversal. I'll get that rapist. This one says, "Got under thy man, having a screw." Got under thy man, out in the school. Got under thy man, out in the school. You hear that one, okay?
