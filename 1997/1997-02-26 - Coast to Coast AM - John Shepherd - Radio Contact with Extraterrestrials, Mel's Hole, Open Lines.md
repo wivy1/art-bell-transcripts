@@ -1293,7 +1293,7 @@ Yes. Hi, Art Bell.
 Hi. How you doing?
 
 [01:53:13] Caller 12 (Bill):  
-Hi. My name is Bill. I'm calling from West
+Hi. My name is Bill. I'm calling from West Hartford, Connecticut.
 
 [01:53:16] Art Bell:  
 Bill.
