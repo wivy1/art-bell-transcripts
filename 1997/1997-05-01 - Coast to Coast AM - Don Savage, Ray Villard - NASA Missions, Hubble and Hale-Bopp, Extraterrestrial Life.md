@@ -1144,10 +1144,7 @@ I'm doing. How about yourself?
 And where are you?
 
 [02:26:35] Caller 9 (James):  
-I am in Dallas, Texas, and my name is
-
-[02:26:38] Caller 9 (James):  
-James.
+I am in Dallas, Texas, and my name is James.
 
 [02:26:38] Art Bell:  
 Okay, James.
