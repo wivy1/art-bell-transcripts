@@ -1299,7 +1299,7 @@ Also. Okay, well, I'm glad you've got us.
 Thank you very much.
 
 [01:44:53] Art Bell:  
-Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KDRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
+Thank you. Hi, Art, from the night shift at Rome and Haas, Texas Inc. Chemical Plant in Houston, Texas. We listen every night on 740 KTRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
 
 [01:45:55] Caller 24 (Doctor Democrat):  
 Doctor Democrat.
