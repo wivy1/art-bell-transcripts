@@ -1243,79 +1243,79 @@ Yes, sir. This is Royanne from Liberty Township Police Department. Youngstown, O
 [01:02:33] Unknown Speaker 10:  
 Look at the radar scope, and I go 60 miles diameter of Youngstown, and there is nothing out there.
 
-[01:02:38] Unknown Speaker 1:  
+[01:02:38] Royanne:  
 Oh shit!
 
 [01:02:38] Unknown Speaker 10:  
 Not even anything else high.
 
-[01:02:43] Unknown Speaker 1:  
+[01:02:43] Royanne:  
 We've got five, five accounts, five calls in on this.
 
 [01:02:45] Unknown Speaker 10:  
 Yeah.
 
-[01:02:46] Unknown Speaker 1:  
+[01:02:46] Royanne:  
 Something flying in our area that's low to the ground. Would you be able to monitor like a Cessna or something with a light on it?
 
 [01:02:52] Unknown Speaker 10:  
 Well, if it was- Do you mean visibly?
 
-[01:02:56] Unknown Speaker 1:  
+[01:02:56] Royanne:  
 No. With the radar.
 
 [01:02:59] Unknown Speaker 10:  
 Oh, with the radar, it depends on how high it is, where they are.
 
-[01:03:08] Unknown Speaker 1:  
+[01:03:08] Royanne:  
 Okay, now I gotta go over here and tell them something, and I don't want to say you couldn't find anything. Is there any like clause I might use, and it like personal aircraft or something that might be used at night or something?
 
 [01:03:19] Unknown Speaker 10:  
 Could be, you know, just could be anything. As far as any kind of helicopter traffic, anything down low, they don't have any kind of requirements to.
 
-[01:03:28] Unknown Speaker 1:  
+[01:03:28] Royanne:  
 It made no noise.
 
 [01:03:28] Unknown Speaker 10:  
 Unless they're coming into the airport.
 
-[01:03:31] Unknown Speaker 1:  
+[01:03:31] Royanne:  
 Okay, so you have no communications with helicopters. It could be something like that.
 
 [01:03:36] Unknown Speaker 10:  
 That could be helicopters. The helicopters particularly.
 
-[01:03:39] Unknown Speaker 1:  
+[01:03:39] Royanne:  
 All right, I'm buying this 100%.
 
 [01:03:42] Unknown Speaker 10:  
 Are you know, is that location anywhere near a hospital?
 
-[01:03:46] Unknown Speaker 1:  
+[01:03:46] Royanne:  
 We are close to a hospital, but the location is away from. As low as they said it was to the ground, it would be approximately five miles away from the hospital. We're closer to that end of town. Is closer like out towards the Vienna line, Vienna Airbase area, and that's what I thought maybe it was related to.
 
 [01:04:03] Unknown Speaker 10:  
 Yeah, we haven't had anything go on. You know, nothing come from that direction.
 
-[01:04:10] Unknown Speaker 1:  
+[01:04:10] Royanne:  
 Okay.
 
 [01:04:11] Unknown Speaker 10:  
 Been here for half an hour.
 
-[01:04:12] Unknown Speaker 1:  
+[01:04:12] Royanne:  
 I'm gonna.
 
 [01:04:12] Unknown Speaker 10:  
 Like this. Guys just go out here northbound, climbed up high, and nothing's going on over there.
 
-[01:04:18] Unknown Speaker 1:  
+[01:04:18] Royanne:  
 Okay, I am gonna advise you of this. You could take it and file it under G into your garbage can if you want to. We've got accounts of this. Hold one second for me. I've got four to six calls. Hold on one second. Okay, at this time I've had four to six calls come in about a lit object, well lit object, blue green lights hovering above the area of Sampson Drive and Fifth Avenue. The object was low to the ground, did not make any noise, hovered there for some time, then continued moving down the Fifth Avenue extension. Slowed. My unit was out. He caught something he thought was red. Somebody described it as the end of a fighter pilot plane. I don't know what the hell kind of lines of continuity they're drawing here. I don't see any, but this is what I was advised of. So I wanted to call.
 
 [01:05:29] Unknown Speaker 10:  
 Okay, well, you know, we don't. We I have a. If I was downstairs in the radar room, I would have a binder with some phone numbers to have some eight hundred numbers as far as unidentified flying object reports and things like that. If you wish, you can. Well, you know, during business hours. I like I said, I don't know. No, I don't see anything out there. Nothing on the radar scope. Haven't seen anything, and you know, we don't really do anything with the information.
 
-[01:05:53] Unknown Speaker 1:  
+[01:05:53] Royanne:  
 Okay, I just I thought I'd pass along in case somebody was maybe flying without permission and you know night flying or something like that. I didn't know what was going on, but as long as I've done my job, passing along, and I don't want to sound like a crackpot, but that's what we've got in so far. Okay, thank you. Bye.
 
 [01:06:17] Unknown Speaker 4:  
@@ -2230,49 +2230,49 @@ Yes, sir. This is Royanne again from the center here in the 911 center. I called
 [01:35:16] Unknown Speaker 10:  
 In Howland Township.
 
-[01:35:18] Unknown Speaker 1:  
+[01:35:18] Royanne:  
 Howland Township.
 
 [01:35:18] Unknown Speaker 10:  
 That's hovering where?
 
-[01:35:19] Unknown Speaker 1:  
+[01:35:19] Royanne:  
 Hovering over a Henn Hyde in Howland Township. About five minutes here from the center.
 
 [01:35:27] Unknown Speaker 10:  
 What?
 
-[01:35:28] Unknown Speaker 1:  
+[01:35:28] Royanne:  
 They're seeing this. They're watching this thing. It goes 50 feet from the ground. There's blue and green lights. Some people say they see a red holding light. Hovers about 50 feet from the ground with no noise. We've had this all night.
 
 [01:35:39] Unknown Speaker 10:  
 Looking to the west. Why? Yeah, I don't see anything. I'm 70 feet in the air.
 
-[01:35:44] Unknown Speaker 1:  
+[01:35:44] Royanne:  
 I'm going up to look for this right now. My unit's coming up there. Tell me when he's out here.
 
 [01:35:48] Unknown Speaker 10:  
 Okay. Yeah, let me get a pair of binoculars. Let me call you back.
 
-[01:35:52] Unknown Speaker 1:  
+[01:35:52] Royanne:  
 Can you check that? Let me give you a number to contact. 675-2549.
 
 [01:35:57] Unknown Speaker 10:  
 Okay.
 
-[01:35:57] Unknown Speaker 1:  
+[01:35:57] Royanne:  
 All right.
 
 [01:35:58] Unknown Speaker 10:  
 All right.
 
-[01:35:58] Unknown Speaker 1:  
+[01:35:58] Royanne:  
 I'm going to look at it now myself.
 
 [01:35:59] Unknown Speaker 10:  
 All right.
 
-[01:36:00] Unknown Speaker 1:  
+[01:36:00] Royanne:  
 All right. Bye-bye.
 
 [01:36:05] Unknown Speaker 14:  
