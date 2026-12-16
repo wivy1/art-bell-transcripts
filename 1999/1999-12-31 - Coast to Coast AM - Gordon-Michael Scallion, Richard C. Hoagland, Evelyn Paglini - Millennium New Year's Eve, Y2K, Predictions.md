@@ -1841,7 +1841,7 @@ It may be the eve of a new millennium here, but it has the feel of a Hollywood p
 David Dow, live in Los Angeles. Here's an ironic Y2K computer glitch. The nation's official timekeeper, the U.S. Naval Observatory, on its website reported the date, the year 19100. They fixed it now. From Times Square, New York. This is CBS News.
 
 [03:18:37] Sam Litzinger:  
-Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Taumenin of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously. What
+Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Tuominen of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously. What
 
 [03:18:50] Unknown Speaker 31:  
 Goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
@@ -2877,10 +2877,10 @@ Other room now. No, when that when that superstructure collapsed and all those p
 Yes.
 
 [04:12:43] Caller 23:  
-That's where I used to commute to work on a daily basis, right around that time I would have been on that
+That's where I used to commute to work on a daily basis, right around that time I would have been on that highway.
 
 [04:12:49] Art Bell:  
-Highway. But you got out of there before that occurred.
+But you got out of there before that occurred.
 
 [04:12:51] Caller 23:  
 Yeah, I moved out of town, and I just have a bad feeling now
@@ -3712,10 +3712,10 @@ Hi. How are you? Fine. Happy New Year.
 Thank you.
 
 [04:37:57] Caller 34:  
-I want to make a
+I want to make a prediction.
 
 [04:37:59] Art Bell:  
-Prediction. It will be number sixty three.
+It will be number sixty three.
 
 [04:38:01] Caller 34:  
 Okay.
@@ -3781,10 +3781,10 @@ Yeah, they did. I was wondering,
 Should I get more water? I know that's well. That's how it works. Do you know that once Johnny Carson said that there was a there was a going to be a nationwide shortage of toilet paper? And this is serious. Everybody ran out and bought toilet paper. They thought he was serious, and there did become you couldn't get toilet paper, no matter what.
 
 [04:40:11] Caller 34:  
-Oh my
+Oh my goodness!
 
 [04:40:12] Art Bell:  
-Goodness! It actually happened.
+It actually happened.
 
 [04:40:14] Caller 34:  
 And the media can do
@@ -4216,7 +4216,7 @@ Raviv in Times Square. This is Dan Raviv in Times Square, where right now on bot
 Welcome to the new year in a big way in Washington D.C. Fireworks, music, huge crowds on the Washington Mall. No major Y2K problems to report either. The man in charge of checking for them says he actually expected some, but they just didn't show up. Officials say Y2K problems were not a factor in the controlled shutdowns of three nuclear power plants in South Carolina, Georgia, and Pennsylvania. They say the troubles range from a transformer problem to distribution troubles. This is CBS News.
 
 [04:52:29] Sam Litzinger:  
-Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrian Bor. The
+Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard. The
 
 [04:52:37] Unknown Speaker 70:  
 Fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the Palos Rices neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
