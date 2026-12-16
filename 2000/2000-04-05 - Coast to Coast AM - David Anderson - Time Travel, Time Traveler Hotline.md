@@ -2456,7 +2456,7 @@ Can you tell me? Have you heard of Dr. Thomas Van Flandern's work? I've recently
 I don't honestly believe there's anything to do with capacitance. And I'm familiar with a lot of the models that you might be referring to, with regards to what Dr. Flanders is doing and saying in gravity, Tide. I believe that what we're seeing in our boundary layer is a more of a general relativistic effect than anything else, in which means it's dealing with gravity. But to me, it's dealing with quantum gravity or microgravity, but it's dealing with gravity.
 
 [02:52:04] Caller 12:  
-To me, it's a fantastic idea that everything is connected on a non-local basis, and the whole point about Van Flanders' work that gravity seems to be instantaneous. Like if you shove a board in one end, it moves instantaneously on the other end. What do you think that says about the universe and reality itself?
+To me, it's a fantastic idea that everything is connected on a non-local basis, and the whole point about Van Flandern's work that gravity seems to be instantaneous. Like if you shove a board in one end, it moves instantaneously on the other end. What do you think that says about the universe and reality itself?
 
 [02:52:21] David Anderson:  
 Well, that that one word is. I can tell that you're very familiar with the subject. That one word, non-local.
