@@ -1494,11 +1494,8 @@ Do
 [02:09:24] Art Bell:  
 Advertisers still?
 
-[02:09:44] Caller 11:  
-Talk
-
 [02:10:26] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:05] Art Bell:  
 You could be listening to the theme song of the new world order and the one world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
@@ -1509,55 +1506,55 @@ Thank you.
 [02:11:55] Art Bell:  
 It's going to be interesting, I think, to get the reaction of just a general person, and I think I too can probably imagine the reactions. But I've been surprised before. Why don't we find out? First-time caller line. You're on the air with Aaron Donahue.
 
-[02:12:12] Caller 12:  
+[02:12:12] Caller 11:  
 Hello. Hello.
 
 [02:12:13] Art Bell:  
 Hi.
 
-[02:12:14] Caller 12:  
+[02:12:14] Caller 11:  
 Hi. Hello. Number one, I think is very interesting the way he keeps saying we are not are going to put a chip in you. We are not going to allow you to do this. We are going. Meaning he's on the side of what he thinks is going to be the leaders of the world.
 
 [02:12:30] Art Bell:  
 It sounds that way. Yes.
 
-[02:12:31] Caller 12:  
+[02:12:31] Caller 11:  
 Yeah, and it's still the same old left-wing crap. It's clothed in a new so-called intellectual language, but that does not necessarily mean that someone is making sense. Number one, where he gets this thing about the world is all depressed.
 
 [02:12:48] Art Bell:  
 Now, first of all, you're talking directly to him.
 
-[02:12:51] Caller 12:  
+[02:12:51] Caller 11:  
 Oh, okay, Aaron. Where do you get this idea? How depressing! But for you to spread the gloom, this is being done by television. This is being done by people not being able to control the gore and the blood and the stuff that's in in our entertainment world. We don't get to sing anymore. We have to watch these people kill each other, put on shows on vampires. There are so many youths going around.
 
 [02:13:15] Art Bell:  
 Oh my God! There's nobody who's put a vampire on the air.
 
-[02:13:18] Caller 12:  
+[02:13:18] Caller 11:  
 No, they have a show where they actually believe it.
 
 [02:13:20] Art Bell:  
 Oh, come on! Nobody would do that.
 
-[02:13:21] Caller 12:  
+[02:13:21] Caller 11:  
 Yeah, they do have one. They really do. I didn't. I couldn't believe it. And this kind of stuff is depressing.
 
 [02:13:28] Art Bell:  
 Mmm. Okay. What? All right. So it's depressing.
 
-[02:13:31] Caller 12:  
+[02:13:31] Caller 11:  
 It's depressing, but this is just another cloak socialism. This one-world government is socialism, and when you said it sounded like Nazism,
 
 [02:13:39] Art Bell:  
 Well,
 
-[02:13:39] Caller 12:  
+[02:13:39] Caller 11:  
 It is the same thing.
 
 [02:13:41] Art Bell:  
 Yeah.
 
-[02:13:41] Caller 12:  
+[02:13:41] Caller 11:  
 All these rules that Aaron and his ilk are going to put on us. Well, you know, come on. We are going to get to where we're going to revolt against all this. We want to be happy again as a people.
 
 [02:13:52] Art Bell:  
@@ -1566,7 +1563,7 @@ All right. Well, let's hear it.
 [02:13:53] Art Bell:  
 Here's an interesting question.
 
-[02:13:54] Caller 12:  
+[02:13:54] Caller 11:  
 And to have faith in God in it, by the way.
 
 [02:13:56] Art Bell:  
@@ -1644,19 +1641,19 @@ That's correct. And our door is open. They can only exclude themselves.
 [02:16:02] Art Bell:  
 So you you agree with a great deal of what they say in in some strange ways. Wildcard Line. You're on the air with Aaron Donahue. Hello.
 
-[02:16:10] Caller 13:  
+[02:16:10] Caller 12:  
 Hi.
 
 [02:16:10] Art Bell:  
 Hi.
 
-[02:16:12] Caller 13:  
+[02:16:12] Caller 12:  
 I guess your previous caller didn't hear last night's show, did she?
 
 [02:16:15] Art Bell:  
 No, maybe not. Okay.
 
-[02:16:19] Caller 13:  
+[02:16:19] Caller 12:  
 Well, Aaron, I you have talked about the extinction of humanity, and Ed Dames talked about being harvested, I would like to know what you see as the purpose of the soul, and what happens to it after death, and also who or what is God.
 
 [02:16:48] Art Bell:  
@@ -1665,13 +1662,13 @@ That's a lot. Purpose of the soul.
 [02:16:52] Aaron C. Donahue:  
 We are information systems, and our job is to evolve intellectually, spiritually, and physically, and we are supposed to reach up into the highest of information systems, which I define as God. Lucifer's gate is just another access into a higher information system. We are information systems. That's what we do. We gather. We're holographic projectors. We gather information. We were created so the universe might see itself through our own nervous systems.
 
-[02:17:19] Caller 13:  
+[02:17:19] Caller 12:  
 Is Lucifer a gate to God? Is that what you're saying?
 
 [02:17:22] Aaron C. Donahue:  
 Lucifer is a gate into the highest system of information, and Lucifer itself, its name is a song. I have to clarify that. But for all intents and purposes, it was it was designed to show us to point to our ultimate fear, which is Venus. This is what our Earth will become, and when it happens, we will lose our souls. We can't have a soul transmitting through us without a healthy planet, without the Earth being alive. So we lose our souls.
 
-[02:17:50] Caller 13:  
+[02:17:50] Caller 12:  
 Okay, so if the planet dies, our souls die.
 
 [02:17:54] Aaron C. Donahue:  
@@ -1698,19 +1695,19 @@ The the women were very angry. By the way, I don't want to shed a bad light on t
 [02:19:24] Art Bell:  
 All right. East of the Rockies, you're on the air with Aaron Donahue.
 
-[02:19:27] Caller 14 (Jason):  
+[02:19:27] Caller 13 (Jason):  
 Hello. Hello. Good evening, gentlemen.
 
 [02:19:28] Art Bell:  
 Good evening.
 
-[02:19:29] Caller 14 (Jason):  
+[02:19:29] Caller 13 (Jason):  
 Is Jason from Cleveland, listening on WTAM.
 
 [02:19:32] Art Bell:  
 Yes, sir.
 
-[02:19:33] Caller 14 (Jason):  
+[02:19:33] Caller 13 (Jason):  
 Okay, I am half asleep here, and I just would like to say, Aaron, I would like to establish contact with you in the future. A quick comment and a quick question. I'm pretty much right with you, except on the aspect of the one world government. But you know, I can let that slide. First, my quick comment is that a week ago, everything that you mentioned about consciousness being downloaded into a matrix, I actually had a very disturbing out-of-body experience in which something exactly like that was revealed to me. And my question, which I can, the answer to which I can listen to on the air, is: In what way would a Maitreya figure into this?
 
 [02:20:13] Aaron C. Donahue:  
@@ -1743,13 +1740,13 @@ Yeah,
 [02:21:47] Art Bell:  
 That certainly could be. Even the people who record these things acknowledge that could be. West of the Rockies, you're on the air with Aaron Donahue. Hello. Hello.
 
-[02:21:58] Caller 15:  
+[02:21:58] Caller 14:  
 Hello.
 
 [02:21:58] Art Bell:  
 Yes, yes, yes.
 
-[02:22:00] Caller 15:  
+[02:22:00] Caller 14:  
 Yeah, my my question is, I'm curious if can a person, when a person dies, okay, his soul is because there's when the the electric spark leaves the body, can it return to another body? I mean, is it?
 
 [02:22:26] Art Bell:  
@@ -1773,37 +1770,37 @@ We are all systems of information, and we share information. That's our job.
 [02:23:39] Art Bell:  
 That's what mankind is. Yeah, that makes sense. International line, you're on the air with Aaron Donahue. Hello.
 
-[02:23:44] Caller 16 (Sally):  
+[02:23:44] Caller 15 (Sally):  
 Yes. Good morning, Art and Aaron.
 
 [02:23:46] Art Bell:  
 Hi. Where are you calling from?
 
-[02:23:47] Caller 16 (Sally):  
+[02:23:47] Caller 15 (Sally):  
 I'm calling from Vancouver, Canada.
 
 [02:23:49] Art Bell:  
 Okay, you're going to have to kind of yell at us. You're not very loud.
 
-[02:23:51] Caller 16 (Sally):  
+[02:23:51] Caller 15 (Sally):  
 Okay, I'm listening on the CFUN 1410.
 
 [02:23:54] Art Bell:  
 Right.
 
-[02:23:54] Caller 16 (Sally):  
+[02:23:54] Caller 15 (Sally):  
 My name is Sally.
 
 [02:23:55] Art Bell:  
 Okay.
 
-[02:23:56] Caller 16 (Sally):  
+[02:23:56] Caller 15 (Sally):  
 I have a comment and a question.
 
 [02:23:57] Art Bell:  
 All right.
 
-[02:23:58] Caller 16 (Sally):  
+[02:23:58] Caller 15 (Sally):  
 The comment in response to your question, I do feel that the Earth is is revolving, is escalating towards something. You you asked if we had that feeling that it was going somewhere downhill. Yes. And the question I have for Aaron, Aaron, do you know? Do you have any sense of when this end time will happen? Is it 2012 or 2030? An idea of this world end time.
 
 [02:24:28] Aaron C. Donahue:  
@@ -1866,37 +1863,37 @@ Oxygen farms there from technology that we develop has something to do with the 
 [02:27:48] Art Bell:  
 First-time caller line, you're on the air with cheerful Aaron.
 
-[02:27:51] Caller 17 (Zoe):  
+[02:27:51] Caller 16 (Zoe):  
 Yes, hello.
 
 [02:27:52] Art Bell:  
 Hi.
 
-[02:27:53] Caller 17 (Zoe):  
+[02:27:53] Caller 16 (Zoe):  
 Hi, I'm Zoe.
 
 [02:27:54] Art Bell:  
 Zoe, okay, Zoe, you're going to have to speak up.
 
-[02:27:57] Caller 17 (Zoe):  
+[02:27:57] Caller 16 (Zoe):  
 Okay, I'm sorry, and I listen to you on my computer.
 
 [02:28:00] Art Bell:  
 Okay.
 
-[02:28:01] Caller 17 (Zoe):  
+[02:28:01] Caller 16 (Zoe):  
 Which I have no idea what the name of it is, but I listen to you on my computer, and I'm calling from Pendleton, Oregon.
 
 [02:28:08] Art Bell:  
 All right.
 
-[02:28:09] Caller 17 (Zoe):  
+[02:28:09] Caller 16 (Zoe):  
 And I really do believe a lot of what Aaron has to say. I used to be a Christian, and in the Bible it mentions a lot of things that Aaron had mentioned about being marked and things like that.
 
 [02:28:27] Art Bell:  
 All of this really is true. I mean, it it it tracks in an eerie kind of way, and if you swapped a few words, you could be a preacher.
 
-[02:28:35] Caller 17 (Zoe):  
+[02:28:35] Caller 16 (Zoe):  
 I don't think it's eerie. I think it's true, and I think that the faster it comes along, I think the better it will be. One question I want to ask Aaron, though, is: I think the oceans are dying. Now, if the oceans die, what happens to us?
 
 [02:28:54] Aaron C. Donahue:  
@@ -1911,25 +1908,25 @@ I bet we don't know the half of it.
 [02:29:09] Aaron C. Donahue:  
 It's horrible what we're doing to our marine life because of these these technologies involving communications and and you know President Bush has given the okay to develop everything between HAARP. And by the way, we're going to begin. I'm going to get in trouble for this, but I have to do it because I'm so incensed by it. We are if you if we reelect President Bush,
 
-[02:29:30] Caller 17 (Zoe):  
+[02:29:30] Caller 16 (Zoe):  
 Which he will be reelected.
 
 [02:29:31] Aaron C. Donahue:  
 Yes, I, unfortunately I can't say that, unfortunately.
 
-[02:29:34] Caller 17 (Zoe):  
+[02:29:34] Caller 16 (Zoe):  
 Well, I think he will be.
 
 [02:29:34] Aaron C. Donahue:  
 I'm sorry, because there's something else behind this that I can't really talk about.
 
-[02:29:37] Caller 17 (Zoe):  
+[02:29:37] Caller 16 (Zoe):  
 Uh-huh. I know.
 
 [02:29:38] Aaron C. Donahue:  
 It's not unfortunate, but there is it's just the way it is. We have to accept this because we're powerless. We can't break the laws. We've got to go with the system, and there is a system in place that we've got to work for peacefully, and that may require President Bush being reelected.
 
-[02:29:57] Caller 17 (Zoe):  
+[02:29:57] Caller 16 (Zoe):  
 Sometimes peacefully doesn't really bring along what needs to be done.
 
 [02:30:03] Art Bell:  
@@ -1947,19 +1944,19 @@ The After Dark Newsletter. Subscribe now by calling toll free one eight eight ei
 [02:32:46] Art Bell:  
 Wanna take a ride, ladies and gentlemen? Flight 666 is boarding just over there to the left. Once again, Aaron Donahue and Aaron, I bring back with me the young lady we were discussing things with a moment ago. Are you still there?
 
-[02:33:13] Caller 17 (Zoe):  
+[02:33:13] Caller 16 (Zoe):  
 Yes, I am.
 
 [02:33:14] Art Bell:  
 Okay, all right, good. Anything else? I didn't want to just cut you off there.
 
-[02:33:19] Caller 17 (Zoe):  
+[02:33:19] Caller 16 (Zoe):  
 Well, I wanted to find out how can we keep. I know that they're building and have built here in United States, not just for the Japanese people a long time ago, but currently camps.
 
 [02:33:33] Art Bell:  
 So it is rumored, yes.
 
-[02:33:35] Caller 17 (Zoe):  
+[02:33:35] Caller 16 (Zoe):  
 And that they're building building railroad railings, or you know, the to transport people to these camps.
 
 [02:33:44] Art Bell:  
@@ -2043,19 +2040,19 @@ Truth. You make them see it, and you live by an example. And in my case, there w
 [02:38:57] Art Bell:  
 I'm still stuck on the phrase angelic possession? Yeah, that's pretty wild. Got got to think backwards when a person talks to you. Let's see. Wildcard line, you're on the air with Aaron Donahue. Hello.
 
-[02:39:10] Caller 18:  
+[02:39:10] Caller 17:  
 Hi, Art.
 
 [02:39:11] Art Bell:  
 Hi.
 
-[02:39:11] Caller 18:  
+[02:39:11] Caller 17:  
 You and I both said Soylent Green at the same time.
 
 [02:39:14] Art Bell:  
 Oh, really?
 
-[02:39:15] Caller 18:  
+[02:39:15] Caller 17:  
 Aaron, first of all, a few truths and then a question. Yeah, Jesus said Lucifer's the father, but the father of lies, deception, cunning, cunning, deceptive, cunning. The most can imagine as I'm hearing tonight. the hope we have dominion over this world, over animals, over demons through what Christ had conquered at the cross. Another thing I heard you say, we got to remove the holy angels because and then we got to get to the demonic level. Isn't it true that Satan cannot tread on holy ground? He cannot do his work that belongs to God, and that's why you're saying all this.
 
 [02:39:55] Art Bell:  
@@ -2064,43 +2061,43 @@ Okay, well hold it. Okay, pause. Let's get some kind of answer here. Okay, that 
 [02:40:02] Aaron C. Donahue:  
 Well, what I have to say overall is this: Did not Christ? Did you know your Bible? You know your scripture. So do I. Christ said, "It's best to know thine enemy." I know it quite well. Let me put it this way: Christ himself. Yeah, Christ himself said, "Refer to himself as the morning star." Did he not?
 
-[02:40:19] Caller 18:  
+[02:40:19] Caller 17:  
 That was in a statement. He said, "I am the morning star."
 
 [02:40:22] Aaron C. Donahue:  
 Okay, what is the morning star? Right.
 
-[02:40:23] Caller 18:  
+[02:40:23] Caller 17:  
 Okay, I know the morning star also
 
 [02:40:25] Aaron C. Donahue:  
 Means Venus. What is Venus? Okay, and it's
 
-[02:40:27] Caller 18:  
+[02:40:27] Caller 17:  
 The god. The planet of love.
 
 [02:40:30] Aaron C. Donahue:  
 Okay, to you maybe, but if you go and if you go back from Hebrew, your own Bible, which you need to learn. I don't mean to be crass.
 
-[02:40:38] Caller 18:  
+[02:40:38] Caller 17:  
 No, no, I'm always learning. But it's just that you're making some statements about the Bible that are only half true. You need to look at what the Bible really saying. Do you know it's by the Holy Spirit?
 
 [02:40:49] Art Bell:  
 Ma'am, Aaron, stop. Slow up, ma'am. Okay. Go ahead and ask one more question.
 
-[02:40:57] Caller 18:  
+[02:40:57] Caller 17:  
 Okay.
 
 [02:40:58] Art Bell:  
 Then, then we'll give it back to Aaron. Ma'am.
 
-[02:41:01] Caller 18:  
+[02:41:01] Caller 17:  
 Yes.
 
 [02:41:02] Art Bell:  
 Yes. Go ahead.
 
-[02:41:03] Caller 18:  
+[02:41:03] Caller 17:  
 Oh, okay. When he when he went down to hell and got the keys, he had he has it locked up, and he knew, and he knew. He said, "It's done and it's finished." Can you do you know what he meant by that, Aaron?
 
 [02:41:20] Aaron C. Donahue:  
@@ -2154,13 +2151,13 @@ I've been in the East, and it's horrible. And I totally agree with you. Now, the
 [02:44:30] Art Bell:  
 All right, east of the Rockies, you're on the air with Aaron Donahue. Hello, hello. Going once, going twice, gone. West of the Rockies, you're on the air with Aaron Donahue. Hello,
 
-[02:44:42] Caller 19:  
+[02:44:42] Caller 18:  
 And good evening, Art and Aaron.
 
 [02:44:44] Art Bell:  
 Hi.
 
-[02:44:46] Caller 19:  
+[02:44:46] Caller 18:  
 I'm wondering if if Aaron has looked at the possibility that sometime in the far distant future, human brains will be basically plugged into computers, and that's why he can't get beyond about 2700.
 
 [02:45:03] Art Bell:  
@@ -2184,7 +2181,7 @@ No, it's our only alternative. When we go extinct, and extinction is so scary, p
 [02:46:19] Art Bell:  
 Wildcard Line, you're on the air with Aaron Donahue.
 
-[02:46:22] Caller 20:  
+[02:46:22] Caller 19:  
 Hello. I was wondering, if Aaron, can do you believe that authors can see future events and not know it and use that as material for their books?
 
 [02:46:42] Aaron C. Donahue:  
@@ -2196,37 +2193,37 @@ Do you? He's asking. Do you believe that authors, people who write books, can se
 [02:46:52] Aaron C. Donahue:  
 Yes, I believe that there are some. You know, science fiction writers have demonstrated an uncanny ability to see some some things, but not with clarity. We're all inherently psychic, and science fiction writers, especially, seem to tap into right brain functioning, and they they tend to to reflect it quite well.
 
-[02:47:13] Caller 20:  
+[02:47:13] Caller 19:  
 Yeah.
 
 [02:47:14] Aaron C. Donahue:  
 So yes, H.G. Wells, for example, is a you know in his bringing back the old ones, and that sort of mythology that he cranked out is just very interesting. And there's some question whether or not the Mad Arab really did write that prior to prior to his work. But
 
-[02:47:33] Caller 20:  
+[02:47:33] Caller 19:  
 Yeah, I was. Oh, I'm sorry.
 
 [02:47:35] Aaron C. Donahue:  
 I'm sorry.
 
-[02:47:38] Caller 20:  
+[02:47:38] Caller 19:  
 There's a book by Arthur C. Clarke.
 
 [02:47:41] Aaron C. Donahue:  
 Oh yeah.
 
-[02:47:42] Caller 20:  
+[02:47:42] Caller 19:  
 Called Childhood's End. Yeah,
 
 [02:47:44] Aaron C. Donahue:  
 Yeah. Oh yes. Yeah.
 
-[02:47:45] Caller 20:  
+[02:47:45] Caller 19:  
 Okay. Because it it a lot of what you say sounds. A lot like it.
 
 [02:47:54] Aaron C. Donahue:  
 Yes, very much so.
 
-[02:47:56] Caller 20:  
+[02:47:56] Caller 19:  
 There, I mean, it's not dead on with what you're saying, but
 
 [02:47:59] Aaron C. Donahue:  
@@ -2235,43 +2232,43 @@ It's amazing. Not all that close. But yeah, there's some similarities there. The
 [02:48:05] Art Bell:  
 Okay, East of the Rockies. We're kind of short on time. You're on the air with Aaron Donahue. Hello.
 
-[02:48:11] Caller 21 (Barb):  
+[02:48:11] Caller 20 (Barb):  
 Is this East of the Rockies?
 
 [02:48:12] Art Bell:  
 Yes, it is.
 
-[02:48:13] Caller 21 (Barb):  
+[02:48:13] Caller 20 (Barb):  
 Okay. Yeah,
 
 [02:48:14] Art Bell:  
 Yell at us. You’re very weak.
 
-[02:48:17] Caller 21 (Barb):  
+[02:48:17] Caller 20 (Barb):  
 This is Barb in Milwaukee, and the Kabbalah Center has put out a book called The 72 Names of God, and every time he brings up the 72 tones or 72 demons,
 
 [02:48:28] Art Bell:  
 Right,
 
-[02:48:29] Caller 21 (Barb):  
+[02:48:29] Caller 20 (Barb):  
 It throws me into that mindset, and I was wondering if he has a comment about that.
 
 [02:48:34] Aaron C. Donahue:  
 Yes, the Shemhamphorasch. Is that what you're referring to?
 
-[02:48:38] Caller 21 (Barb):  
+[02:48:38] Caller 20 (Barb):  
 Well, my friend sent me the book, and then you say these 72 names of God, and they relate to certain things like prosperity or curing things, and I didn't know if those were the tones that you were working with. Also,
 
 [02:48:54] Aaron C. Donahue:  
 These are the peripheral manifestations of the tones. Now, these tones refer to a gate or Lucifer's gate into a higher information system. This is the true name of Lucifer, our progenitor, and so yes, the occult connection between the two is unmistakable. Absolutely.
 
-[02:49:11] Caller 21 (Barb):  
+[02:49:11] Caller 20 (Barb):  
 So actually, it's not per se the way we're talking tonight. The seventy-two names of God. It's the seventy-two names of Lucifer.
 
 [02:49:21] Aaron C. Donahue:  
 That's correct. Our Creator is Lucifer, or for all intents and purposes, our God. Okay. It will, for a short time, become the God of the human race. It will replace all the other gods until we understand more about it.
 
-[02:49:32] Caller 21 (Barb):  
+[02:49:32] Caller 20 (Barb):  
 So you, in effect, conjured up these demons by saying these tones. Is that what I'm doing when I say these names too?
 
 [02:49:40] Aaron C. Donahue:  
