@@ -1731,7 +1731,13 @@ Yes.
 When even helium won't go to the altitude that the ozone layer is. And can somebody explain that one to me.
 
 [02:41:15] Art Bell:  
-In other words, how it gets up there to do the damage? Yeah, do the damage. Yeah. All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there? What?
+In other words, how it gets up there to do the damage?
+
+[02:41:17] Caller 15 (Bob):  
+Yeah, do the damage. Yeah.
+
+[02:41:19] Art Bell:  
+All right, Peter. CFCs. Something that supposedly humanity has a little victory here. In other words, they've begun to see some of them claim a turnaround, and that the ozone is healed to some degree. You think that's bunk? Do you think the whole thing is bunk? Do you think CFCs never get there? What?
 
 [02:41:38] Peter Ward:  
 Well, I think to get there, I don't know the physics well enough to understand how they do get there. I'm just thinking if it's a pretty heavy molecule, there's a lot of updraft that takes an awful lot of stuff higher up. But it is the single most hopeful sign, and I think it's also an indication that we can do something about carbon dioxide. Because you're right, Art. The hole in the ozone is getting smaller. This is a small victory. It's an important victory, as much for understanding and dealing with other gases as it is ozone.
@@ -1797,10 +1803,10 @@ Yes, hello.
 Yes. This is Tim. I'm in Pendleton, Oregon. You probably, Art probably remembers the town where Kenneth Arnold flew in in 1947.
 
 [02:45:00] Art Bell:  
-Yes, sir. Okay,
+Yes, sir.
 
 [02:45:00] Caller 16 (Tim):  
-I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after seventy years of living that there are still a lot of people, supposedly educated people, like never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
+Okay, I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after seventy years of living that there are still a lot of people, supposedly educated people, like never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
 
 [02:45:21] Art Bell:  
 All right. Well, that's a pretty heavy record there, Peter. Just generally respond to that. I mean, there are, of course, thousands of sightings. Some of them quite spectacular. It's got to at least cause one a little pause and say, well, yeah, hey, what if we are being? Maybe we are being visited.
@@ -1842,10 +1848,10 @@ Oh, thank you.
 Turn your radio off.
 
 [02:46:32] Caller 17 (Bill):  
-Oh, off. Okay. Off.
+Oh, off. Okay.
 
 [02:46:33] Art Bell:  
-Yes, off.
+Off. Yes, off.
 
 [02:46:35] Caller 17 (Bill):  
 Hello, Art.
