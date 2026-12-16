@@ -240,7 +240,7 @@ I did not tell her to come down.
 Yeah,
 
 [00:16:27] The Amazing Kreskin:  
-In his apartment. And furthermore, she stayed. would have seen the phenomenon she was looking for.
+In his apartment. And furthermore, if she stayed, she would have seen the phenomenon she was looking for.
 
 [00:16:32] Art Bell:  
 But the deception.
