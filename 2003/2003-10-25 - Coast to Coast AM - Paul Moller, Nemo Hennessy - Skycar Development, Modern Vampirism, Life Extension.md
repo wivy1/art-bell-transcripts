@@ -1961,16 +1961,13 @@ They self-correcting problem?
 Do they happen?
 
 [02:36:30] Nemo Hennessy:  
-Partly.
+Pardon me?
 
 [02:36:31] Art Bell:  
-Do they happen?
+Do they happen, such relationships?
 
 [02:36:32] Nemo Hennessy:  
 Oh yes.
-
-[02:36:32] Art Bell:  
-Such relationships.
 
 [02:36:33] Nemo Hennessy:  
 Yes. Yes.
