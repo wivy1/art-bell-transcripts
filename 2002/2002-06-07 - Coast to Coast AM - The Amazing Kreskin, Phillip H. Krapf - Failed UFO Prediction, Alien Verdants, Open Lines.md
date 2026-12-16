@@ -1209,16 +1209,10 @@ Ah, thank you.
 Love the show on Gabriel.
 
 [01:26:18] Art Bell:  
-Ah, oh, Gabriel. Yes. I
+Ah, oh, Gabriel. Yes.
 
 [01:26:19] Caller 6:  
-Hope he calls back. I
-
-[01:26:21] Art Bell:  
-Hope he's
-
-[01:26:21] Caller 6:  
-Able to.
+I hope he calls back. I hope he's able to.
 
 [01:26:22] Art Bell:  
 Gosh, Gabriel. Yes.
