@@ -109,7 +109,7 @@ About twenty or thirty seconds is what I think will play.
 [00:12:08] Art Bell:  
 That's fine. Go ahead.
 
-[00:12:09] Peter Davenport:  
+[00:12:09] Peter Davenport (recording):  
 Go. What you see, please.
 
 [00:12:11] Colorado Springs Witness (recording):  
@@ -127,13 +127,13 @@ Uh-huh.
 [00:12:55] Colorado Springs Witness (recording):  
 So it was relatively close to our place, but the color of this glowing light, and it stayed blue the whole streak coming down, remained glowing.
 
-[00:13:03] Peter Davenport:  
+[00:13:03] Peter Davenport (recording):  
 How long? What time did you see it, please?
 
 [00:13:05] Colorado Springs Witness (recording):  
 At eight, around eight, about eight thirty-five, honey, was it? Yeah, about ten, fifteen minutes ago.
 
-[00:13:10] Peter Davenport:  
+[00:13:10] Peter Davenport (recording):  
 Ten, okay.
 
 [00:13:12] Colorado Springs Witness (recording):  
