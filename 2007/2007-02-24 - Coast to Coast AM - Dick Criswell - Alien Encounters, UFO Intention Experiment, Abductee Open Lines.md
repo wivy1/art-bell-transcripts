@@ -1030,7 +1030,7 @@ Correct. Correct.
 Like what?
 
 [01:18:05] Dick Criswell:  
-The only the analysis came back, and the only like I said, the only thing that they could find that in the thing
+The only the analysis came back, and the only like I said, the only thing that they could find in the thing was silicon.
 
 [01:18:15] Art Bell:  
 Silicon?
