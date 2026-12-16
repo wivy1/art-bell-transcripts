@@ -2173,8 +2173,11 @@ Oh, sometimes we're packing with horses. It depends on where I'm at, where I'm g
 [02:36:20] Art Bell:  
 Okay, ma'am, I'm sorry. We've got to leave because the show is getting ready to end on us. Not a thing I can do about that. So I'm going to start by saying, Ron, Scott, thank you so much for being here. And anybody want to plug anything, do it now.
 
-[02:36:34] Ron Morehead:  
-Well, thank you for having us. Give a shout out to Daniel in Dublin. That's in California.
+[02:36:34] Scott Nelson:  
+Well, thank you for having us.
+
+[02:36:36] Ron Morehead:  
+Give a shout out to Daniel in Dublin. That's in California.
 
 [02:36:39] Art Bell:  
 Okay. How about books?
