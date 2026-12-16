@@ -1172,19 +1172,19 @@ Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east o
 [01:19:06] Art Bell:  
 It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I, I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
 
-[01:20:17] Wayne Green:  
+[01:20:17] Caller 2 (John):  
 Hi, Art.
 
 [01:20:17] Art Bell:  
 Oh, good. I'm sorry. The the good old fashioned phone company. Thank you very much.
 
-[01:20:23] Wayne Green:  
+[01:20:23] Caller 2 (John):  
 Indeed.
 
 [01:20:24] Art Bell:  
 They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals. This is something this poor person has been looking for all their life. Is that the title of your book?
 
-[01:21:07] Wayne Green:  
+[01:21:07] Caller 2 (John):  
 Art, I like to say something to you.
 
 [01:21:10] Art Bell:  
