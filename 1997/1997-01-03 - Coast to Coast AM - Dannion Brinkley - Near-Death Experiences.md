@@ -14,7 +14,7 @@ Hi, Art. How are you?
 I'm just fine. Where actually are you?
 
 [00:05:58] Dannion Brinkley:  
-I am Conyers, Georgia, which is where everyone is seeing the Mother Mary appear in the skies.
+I am in Conyers, Georgia, which is where everyone is seeing the Mother Mary appear in the skies.
 
 [00:06:07] Art Bell:  
 Oh
@@ -26,7 +26,7 @@ Yes,
 Yes, yes, yes.
 
 [00:06:11] Dannion Brinkley:  
-I thought that would be a besetting place for us to cross paths once again.
+I thought that would be a befitting place for us to cross paths once again.
 
 [00:06:15] Art Bell:  
 Well, it is. Since you are there, what are you hearing about that? I mean, what's going on down there?
