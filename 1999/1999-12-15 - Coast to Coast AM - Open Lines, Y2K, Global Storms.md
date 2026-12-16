@@ -517,7 +517,7 @@ All right. Here's the story from Framingham, Massachusetts. It's called Y2K Bunk
 This is from a friend of mine here in town, here in Pahrump. Another ham, fellow ham. He sends me the following. Thank you, Paul. By the way, Hillary Clinton died and went to heaven. Saint Peter was giving her a tour of heaven. When she noticed there were dozens of clocks on the wall, each clock displayed a different time of day. When she asked Saint Peter about the clocks, he replied, " Well, we have a clock for each person on earth, and every time they tell a lie, the hands move. The clocks tick off one second each time a lie is told. Special attention was given to two clocks. The clock belonging to Mother Teresa had never moved, ever, indicating she never had told a lie. The clock for Abraham Lincoln had only moved twice, indicating he only told two lies in his life. Hillary asked, " Where is Bill's clock?" Saint Peter said, " God has that one in his office. He's using it as a ceiling fan." East of the Rockies, you're on the air. Hello.
 
 [01:10:59] Caller 9 (Frank):  
-Hi, Art. This is Frank calling from Palm Beach, New York.
+Hi, Art. This is Frank calling from Pine Bush, New York.
 
 [01:11:02] Art Bell:  
 Hi, Frank. How are you?
