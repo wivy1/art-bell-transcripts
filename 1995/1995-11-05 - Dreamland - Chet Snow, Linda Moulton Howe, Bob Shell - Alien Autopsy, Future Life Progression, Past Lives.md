@@ -1020,7 +1020,7 @@ Yes, I do. It's in my book, Mass Dreams of the Future. That was actually given t
 All right. Could you substitute rapture?
 
 [01:26:41] Chet Snow:  
-Some people feel that yes, that's another word. We have lots of these words. We want to put words on things. There's a whole talk of what is called the photon belt now, and are going through a new kind of part of space and consciousness that's going to make time accelerate even more than it does today, to the point that everything will sort of be all light or all darkness or all stop. Well, the same thing without the words was being developed in the sixties, and Dr. Wambach was receiving this kind of information in the seventies. And again, in Mastering the Future, we go into discussion of that. So these are not new concepts. They've been around.
+Some people feel that yes, that's another word. We have lots of these words. We want to put words on things. There's a whole talk of what is called the photon belt now, and are going through a new kind of part of space and consciousness that's going to make time accelerate even more than it does today, to the point that everything will sort of be all light or all darkness or all stop. Well, the same thing without the words was being developed in the sixties, and Dr. Wambach was receiving this kind of information in the seventies. And again, in Mass Dreams of the Future, we go into discussion of that. So these are not new concepts. They've been around.
 
 [01:27:16] Art Bell:  
 All right, Doctor, hold it right there. We'll be right back to you. 
