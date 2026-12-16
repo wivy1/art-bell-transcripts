@@ -959,7 +959,7 @@ Yes, it seems to be very unusual, and this is this is why we want Hubble back, r
 I hate to ask, but I can't resist. There's not much of a possibility that a collision of that magnitude could could occur to our area of the universe here.
 
 [01:35:25] Richard Massey:  
-Not quite of that magnitude. Eventually, and this is again in in about ten million years or something from now. Eventually, our own Milky Way galaxy, which is just a single galaxy rather than the cluster that we're talking about,
+Not quite of that magnitude. Eventually, and this is again in in about 10 billion years or something from now. Eventually, our own Milky Way galaxy, which is just a single galaxy rather than the cluster that we're talking about,
 
 [01:35:36] Art Bell:  
 Right?
