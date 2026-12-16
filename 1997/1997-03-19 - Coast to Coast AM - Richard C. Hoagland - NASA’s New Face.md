@@ -1081,10 +1081,10 @@ I know.
 What I'm trying to do is to lay a trail so other people can see the process that's gone into how we've arrived where we've arrived. And if some people are upset with it, I have a wonderful suggestion: turn the dial, put a pillow over your head.
 
 [01:34:06] Art Bell:  
-No,
+I know. I tell them that all the time.
 
 [01:34:07] Richard C. Hoagland:  
-I don't. Get some sleep.
+Get some sleep.
 
 [01:34:08] Art Bell:  
 I know.
