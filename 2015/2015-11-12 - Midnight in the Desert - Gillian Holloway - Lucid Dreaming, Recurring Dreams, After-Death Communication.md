@@ -785,13 +785,13 @@ No, it's not hypnosis. It's like a meditation. So if someone were driving, you k
 [00:56:03] Art Bell:  
 Uh huh. Yeah, don't do this while driving. Definitely. All right. Just for fun, I want to hear what it sounds like. Here it is.
 
-[00:56:10] Gillian Holloway:  
+[00:56:10] Gillian Holloway (recording):  
 Hello, and welcome to a simple meditation on lucid dreaming called " Doorways to Lucid Dreams." My name is Gillian Holloway. First of all, keep in mind, lucid dreaming is perfectly natural. People have been having lucid dreams since we've been talking about dreams, so there's nothing extraordinary about this undertaking.
 
 [00:56:34] Art Bell:  
 Okay.
 
-[00:56:34] Gillian Holloway:  
+[00:56:34] Gillian Holloway (recording):  
 It's extraordinarily pleasant and valuable, but it's not that unusual. So keep that in mind as you move forward. Keep in mind also that other people have learned to cultivate and enjoy lucid dreams, and so can you. This is a learnable skill, and something that, with practice, you will be able to do.
 
 [00:56:55] Art Bell:  
