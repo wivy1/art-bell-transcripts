@@ -957,7 +957,7 @@ All right, thank you. Let's see. Next time I'm going to have Mr. Scallion on. We
 And now that may be influenced by what happens with this cycle. Now, the earthquake in Russia, about 30 miles from the Japanese coast, may well be, and according to Gordon Scallion, may well be the beginning of the cycle of the larger quakes. If it is, and if I see this cycle progress as we all fear that it might, then let me put it to you this way: before the cycle gets past South America, I will have Gordon Michael Scallion back on. Depend on it. So I'm watching the present cycle very carefully, and we will see. How's that for an answer? Best I can do. East of the Rockies, you're on the air.
 
 [01:11:01] Caller 17 (Craig):  
-Hi, Art. This is Craig in Memphis, listening on WNC.
+Hi, Art. This is Craig in Memphis, listening on WMC.
 
 [01:11:04] Art Bell:  
 Hi, Craig. Hey,
