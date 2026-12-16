@@ -2037,10 +2037,7 @@ I have actually seen. I saw things when I was a child, and I have actually seen 
 That's really interesting.
 
 [02:22:11] Caller 17 (Jenny):  
-But not personally anyone that
-
-[02:22:17] Art Bell:  
-You recognize.
+But not personally anyone that you recognize.
 
 [02:22:18] Caller 17 (Jenny):  
 Well, I take that back. I did see my brother.
