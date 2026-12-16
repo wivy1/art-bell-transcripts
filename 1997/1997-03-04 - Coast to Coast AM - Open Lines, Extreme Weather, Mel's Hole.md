@@ -1414,31 +1414,31 @@ Yeah.
 [01:20:03] Art Bell:  
 All right. Well, we'll ask the audience. 20 years ago. That's a long time. I generally don't take UFO reports unless they're current. Now, obviously, if you're seeing something currently in the sky, we want to get the news on the air and get as many people as possible outside trying to confirm what's going on. But as a general rule, we don't take UFO reports from the far distant past. West of the Rockies, you're on the air, huh?
 
-[01:20:36] Caller 24:  
+[01:20:36] Caller 24 (Italian Stallion):  
 Carbel, the Italian stallion.
 
 [01:20:37] Art Bell:  
 Hello.
 
-[01:20:38] Caller 24:  
+[01:20:38] Caller 24 (Italian Stallion):  
 Hey, I wanted to explain what's the big problem in our country, and I want to commend you on how you defended the Bible. That was your Holy Spirit really coming out of you.
 
 [01:20:50] Art Bell:  
 No, look, it is. I've
 
-[01:20:50] Caller 24:  
+[01:20:50] Caller 24 (Italian Stallion):  
 Never heard you. No, no.
 
 [01:20:52] Art Bell:  
 Well, nobody ever asked me that way. The fact of the matter is, there is probably more documentation for the God of the Bible than there is for the concept that a alien craft.
 
-[01:21:05] Caller 24:  
+[01:21:05] Caller 24 (Italian Stallion):  
 Yeah, that guy was real ignorant, but I really respect you for that. But the biggest problem, you know, what the biggest disease in America is?
 
 [01:21:13] Art Bell:  
 What?
 
-[01:21:14] Caller 24:  
+[01:21:14] Caller 24 (Italian Stallion):  
 That is godlessness, and and a few other reasons is because our children they see the six trillion dollar deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
 
 [01:21:41] Art Bell:  
