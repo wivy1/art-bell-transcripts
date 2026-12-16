@@ -1767,10 +1767,10 @@ Well, he said that when the world is ready or requests to, that this Maitreya wi
 Oh, see, see. Well, if he said that, well, let's wait and see.
 
 [02:34:17] Art Bell:  
-That's all. That's all we can do. That's all
+That's all. That's all we can do.
 
 [02:34:20] Malachi Martin:  
-We can do.
+That's all we can do.
 
 [02:34:20] Art Bell:  
 Wildcard line, you're on the air with Father Malachi Martin. Hello.
