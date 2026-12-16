@@ -869,10 +869,10 @@ Interesting.
 East of the Rockies, you're on the air with Professor Sprinkle. Hi. Hello.
 
 [01:30:04] Caller 3 (Jeff Waller):  
-Good evening, Art. How are you doing this evening? Just
+Good evening, Art. How are you doing this evening?
 
 [01:30:05] Art Bell:  
-Fine. Where are you?
+Just fine. Where are you?
 
 [01:30:06] Caller 3 (Jeff Waller):  
 Listen, I'm Jeff Waller. I'm calling out of Dallas, Big Five Seventy.
