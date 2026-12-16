@@ -1262,13 +1262,13 @@ I'm not sure what we just heard. All I can tell you is I got a fax that read, " 
 Yep.
 
 [01:12:46] Art Bell:  
-Dan, you're in where?
+Dan, you're in where? Arnold, Missouri, eh?
 
 [01:12:48] Caller 14 (Dan Doty):  
-Arnold, Missouri,
+Right.
 
 [01:12:49] Art Bell:  
-Eh? Right. Do you want to give your last name, Dan?
+Do you want to give your last name, Dan?
 
 [01:12:53] Caller 14 (Dan Doty):  
 Well, yeah, Dan D. Doty.
