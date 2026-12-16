@@ -272,13 +272,13 @@ And I can tell you something about the alien abductions. It isn't aliens.
 Where are you from?
 
 [00:27:12] Caller 7:  
-Percent.
+100%.
 
 [00:27:13] Art Bell:  
 Where are you from?
 
 [00:27:14] Caller 7:  
-Alien is doing it.
+No alien is doing it.
 
 [00:27:16] Art Bell:  
 Okay. Where are you from? Is a question. Five seconds to answer. Four.
