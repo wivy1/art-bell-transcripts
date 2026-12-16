@@ -770,16 +770,7 @@ I've actually got a numerical, quantitative measurement further down in the pape
 Give me the reflectivity figures for some other. I don't know for for wood or for iron or. Oh, all right.
 
 [00:56:59] Richard C. Hoagland:  
-Well, let's let's do Mars. The average reflectivity of Martian stuff,
-
-[00:57:03] Unknown Speaker 5:  
-Mazes,
-
-[00:57:03] Art Bell:  
-Ground, well,
-
-[00:57:04] Richard C. Hoagland:  
-Good canyons,
+Well, let's let's do Mars. The average reflectivity of Martian stuff, mesas, ground, canyons,
 
 [00:57:05] Art Bell:  
 Yes,
@@ -1672,13 +1663,13 @@ I thought we evolved from.
 [01:38:45] Richard C. Hoagland:  
 Well, but I'm saying if you didn't know, if you didn't have a genetic, if
 
-[01:38:48] Unknown Speaker 6:  
+[01:38:48] Unknown Speaker 5:  
 We're
 
 [01:38:48] Michael Heiser:  
 If we're all related. Mm-hmm.
 
-[01:38:50] Unknown Speaker 6:  
+[01:38:50] Unknown Speaker 5:  
 And
 
 [01:38:51] Michael Heiser:  
@@ -1834,10 +1825,10 @@ I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask yo
 [01:46:38] Ross Mitchell:  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[01:47:14] Unknown Speaker 7:  
+[01:47:14] Unknown Speaker 6:  
 Remember
 
-[01:47:54] Unknown Speaker 7:  
+[01:47:54] Unknown Speaker 6:  
 Skies
 
 [01:47:59] Ross Mitchell:  
@@ -1930,7 +1921,7 @@ Six thousand years ago.
 [01:55:03] Michael Heiser:  
 On on Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.
 
-[01:55:14] Unknown Speaker 7:  
+[01:55:14] Unknown Speaker 6:  
 Right.
 
 [01:55:15] Michael Heiser:  
@@ -2312,7 +2303,7 @@ Well, a lot of this, though, gentlemen, is going to depend on how this occurs. A
 [02:20:51] Michael Heiser:  
 Well, the first, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic, if there's a genetic similarity, that doesn't mean that that one species created another.
 
-[02:21:17] Unknown Speaker 8:  
+[02:21:17] Unknown Speaker 7:  
 Let me read.
 
 [02:21:17] Michael Heiser:  
