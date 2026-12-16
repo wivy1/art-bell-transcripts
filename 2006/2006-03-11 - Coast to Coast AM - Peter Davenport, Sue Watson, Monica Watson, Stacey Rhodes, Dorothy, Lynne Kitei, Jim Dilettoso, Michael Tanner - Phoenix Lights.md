@@ -995,10 +995,10 @@ Oh my God! Really?
 Yes, and I did have a 35 millimeter camera. I was attempting to take pictures, but the object was so huge that even one orb or one light completely filled my lens to where I couldn't even take a picture. Someone would have thought I took a close up of a light.
 
 [01:06:25] Art Bell:  
-Stacey, how I hear you. How close would you say the craft was to you? How high in the sky? No
+Stacey, how I hear you. How close would you say the craft was to you? How high in the sky?
 
 [01:06:32] Stacey Rhodes:  
-More than 2,500 feet.
+No more than 2,500 feet.
 
 [01:06:36] Art Bell:  
 And would you agree with Sue and Monica as to the size of this thing?
