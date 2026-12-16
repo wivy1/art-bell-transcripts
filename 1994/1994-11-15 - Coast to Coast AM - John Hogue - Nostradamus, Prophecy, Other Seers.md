@@ -1077,7 +1077,7 @@ Oh, I was going to ask. I was going to ask, John, are- are some- is some portion
 Oh, it's unavoidable. It's unavoidable if one has a mind that is conditioned in one particular corner of the world to see things in a certain way. There's no doubt that that I will taint it, the the prophecy. The difference that that I propose to your listeners is that my study and practice of meditation probably makes me better able to take a step back from my own prophetic biases and examine them as well as the interpretation.
 
 [02:36:10] Art Bell:  
-On the- on the toll-free line, you're on the air with John Hogue. Good morning. Where are you calling from, please?
+On the toll-free line, you're on the air with John Hogue. Good morning. Where are you calling from, please?
 
 [02:36:14] Caller 5:  
 Good morning. I'm calling from Lake Elsinore, California. Two real quick questions. I read a prophecy of Nostradamus where he says that on July 7, 1999, his prophecy will be fulfilled. I like your comment on that.
