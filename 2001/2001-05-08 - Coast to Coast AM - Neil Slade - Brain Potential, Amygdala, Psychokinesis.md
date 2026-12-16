@@ -311,7 +311,7 @@ Well, my apologies, and I'm sending my computer into the corner now for being ba
 Yeah, and they're going to take over one day too. Well, all right. So listen, earlier tonight I crawled to the computer when I woke up from my evening nap, and first thing I looked at was this video, and it blew me away. Of course, it's going to do that for everybody. You watch this, and let's talk about exactly what the hell's going on in this video? Shall we?
 
 [00:50:16] Neil Slade:  
-You got to tell people they don't have a home computer. Get to your public library.
+You got to tell people, if they don't have a home computer, get to your public library.
 
 [00:50:21] Art Bell:  
 Yeah, that's right.
