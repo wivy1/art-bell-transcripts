@@ -1532,10 +1532,10 @@ In other words, can lycanthropy be kind of a gift?
 Yes, it can be, and like everything else, it can have a good purpose or a needle purpose.
 
 [01:57:07] Art Bell:  
-Father, would you get a little bit away from the phone for
+Father, would you get a little bit away from the phone for me?
 
 [01:57:10] Malachi Martin:  
-Me? Sorry, I'm sorry. Pardon me.
+Sorry, I'm sorry. Pardon me.
 
 [01:57:11] Art Bell:  
 That's all right. I
@@ -1769,7 +1769,13 @@ And then even her mother passes away, and she for life for her life has the suff
 Yes.
 
 [02:07:45] Art Bell:  
-I'll ask more about it when we get back. Father Malachi Martin is my guest from the High Desert on a very early Saturday morning. This is CBC. Back to Father Malachi Martin, the young lady who called, or not so young. Have we lost contact with? Well, not in the sense that she's still listening. I think she gave us her story. She asked to receive that pain, and she has had it now all her life. How is that possible to transfer in that way pain, and what can she do?
+I'll ask more about it when we get back. Father Malachi Martin is my guest from the High Desert on a very early Saturday morning. This is CBC. Back to Father Malachi Martin, the young lady who called, or not so young.
+
+[02:08:10] Malachi Martin:  
+Have we lost contact with her?
+
+[02:08:12] Art Bell:  
+Well, not in the sense that she's still listening. I think she gave us her story. She asked to receive that pain, and she has had it now all her life. How is that possible to transfer in that way pain, and what can she do?
 
 [02:08:23] Malachi Martin:  
 Well, the first comment to make upon it is that it's a very dangerous thing to do, and the man she spoke to-it's not he who transferred the pain. It's God, but you cannot tempt God.
