@@ -1347,7 +1347,7 @@ They appeared to be humanoid. I didn't see any of the kind of stuff that you saw
 Okay. All right. So, the briefing. What the heck happens?
 
 [01:35:42] Robert D. Miles:  
-Well, first of all, it was a it was a briefing of hope. It was a briefing of a briefing that was directed at hopefully changing the conditions on Planet And although it wasn't all positive, in the sense that
+Well, first of all, it was a it was a briefing of hope. It was a briefing of a briefing that was directed at hopefully changing the conditions on planet Earth. And although it wasn't all positive, in the sense that
 
 [01:36:05] Art Bell:  
 Well, I need a lot more detail than this. I understand it was hope, but exactly what? How did the briefing manifest itself? Did someone walk on and talk to you? Were you given visions, seeing things? What?
