@@ -1787,9 +1787,9 @@ With the impact still spreading, talks are to continue this morning at two strik
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. The Asian economic crisis is hitting home. Weyerhaeuser says its second quarter profits will be well below what was predicted because of slumping demand for its wood products in Asia. The problem is particularly bad for the Federal Way based company in Japan because of a sharp drop in the housing market and the continued weakening of the yen. Air and ground crews are trying to rescue a Canadian man off of Mount Rainier. That happened yesterday morning after he broke his ankle while hiking. George Lynn has more.
 
 [02:43:30] George Lynn:  
-The hiker from Alberta, Canada, was with two friends when he broke his ankle at the 10,000 foot level. Rescue crews in the air and on land are now trying to get to the man who's said to be in stable condition. Donna Ryers with Mount Rainier National Park.
+The hiker from Alberta, Canada, was with two friends when he broke his ankle at the 10,000 foot level. Rescue crews in the air and on land are now trying to get to the man who's said to be in stable condition. Donna Rahier with Mount Rainier National Park.
 
-[02:43:43] Unknown Speaker 15:  
+[02:43:43] Donna Rahier:  
 They are going to lower themselves to his location. It's going to be more of a technical rescue than they initially thought, so it's going to take longer to accomplish.
 
 [02:43:54] George Lynn:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 16:  
+[03:30:08] Unknown Speaker 15:  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
