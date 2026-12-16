@@ -278,16 +278,19 @@ All right, how much longer before this begins to really harm you personally, fin
 Well, like I say, I've been doing other things on the side, so I'm sort of insulated. But oh, I can imagine it's been what the second week now. Most people, most of the drivers, the rank, the teamsters, and even management too. To be honest, we're maybe one or two paychecks away from being in a big, big trouble. Big trouble. People like their toys, they like their boats, and you know, new automobiles and stuff. And you know, face it, you're looking at a younger set that you know it's really starting to really hurt a lot of people. And I'd like to see it brought to a conclusion.
 
 [00:34:59] Art Bell:  
-So would I. And shortly. Thank you very very much for the call. We will continue with this only calls, please, from UPS employees, management, and union. I want to hear from the union and the union, you know all the lines are full, obviously. So, if you're a union out there, a union rep, and you want to have a word about this, why this strike is important. So far, I've heard from a management person and a feeder driver, and they don't sound so convinced. So, if you're a union type person, you can fax me and I'll get you on the air. If you want your point of view heard, my fax number is area code 702-727-8499. Would like to have all sides heard from. On the wildcard line, you're on the air. Hello. Hi. Hi. What do you do, sir?
+So would I. And shortly. Thank you very very much for the call. We will continue with this only calls, please, from UPS employees, management, and union. I want to hear from the union and the union, you know all the lines are full, obviously. So, if you're a union out there, a union rep, and you want to have a word about this, why this strike is important. So far, I've heard from a management person and a feeder driver, and they don't sound so convinced. So, if you're a union type person, you can fax me and I'll get you on the air. If you want your point of view heard, my fax number is area code 702-727-8499. Would like to have all sides heard from. On the wildcard line, you're on the air. Hello.
+
+[00:36:20] Caller 3:  
+Hi.
+
+[00:36:20] Art Bell:  
+Hi. What do you do, sir?
 
 [00:36:23] Caller 3:  
 I'm a preloader slash air driver, and I've worked for UPS for like approximately 18 years.
 
 [00:36:30] Art Bell:  
-Preloaders slash
-
-[00:36:32] Caller 3:  
-Air driver.
+Preloaders slash air driver.
 
 [00:36:33] Art Bell:  
 Air driver. What does that mean?
