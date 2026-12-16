@@ -1247,10 +1247,10 @@ But this job has hooks on it.
 Yeah.
 
 [01:22:58] Peter Davenport:  
-And once you start taking these calls and talking to people like Dorothy and Sue Watson and Stacey Rhodes, and you hear their stories, how can you turn your back on this and say, " Well, I've had enough"? I know these things are real. You have seen them too, of
+And once you start taking these calls and talking to people like Dorothy and Sue Watson and Stacey Rhodes, and you hear their stories, how can you turn your back on this and say, " Well, I've had enough"? I know these things are real. You have seen them too,
 
 [01:23:18] Art Bell:  
-Course.
+Of course.
 
 [01:23:19] Peter Davenport:  
 And I think it is crucially important that my fellow citizens, the American people, understand that this appears to be going on, and the press and their government is saying nothing or very little about it.
