@@ -1596,7 +1596,7 @@ Hi, John.
 John, yes. What? How can we help you?
 
 [01:34:13] Caller 4 (John):  
-Yeah, I was checking, like you were mentioning. I was checking whether what he was saying in his article there with the press conference being canceled, whether some of his information was correct, and in an article in the New Statesman of August 12th, nineteen- their cover story. "Somebody’s Listening," as you've already mentioned, it says Project 415, a top-secret new global surveillance system can tap a billion calls in a year in the UK alone.
+Yeah, I was checking, like you were mentioning. I was checking whether what he was saying in his article there with the press conference being canceled, whether some of his information was correct, and in an article in the New Statesman of August 12th, 1988, their cover story. "Somebody’s Listening," as you've already mentioned, it says Project 415, a top-secret new global surveillance system can tap a billion calls in a year in the UK alone.
 
 [01:34:47] Art Bell:  
 All right, everybody's confirming this, then.
