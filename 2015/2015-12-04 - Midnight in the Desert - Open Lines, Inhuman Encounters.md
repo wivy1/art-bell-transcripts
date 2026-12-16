@@ -720,139 +720,139 @@ I will tell him he's a Vietnam vet, so I will relay that to him.
 [00:50:16] Art Bell:  
 All right, thank you so very much, and there you have it. That's our special line. Inhuman encounters line, face to face with something, right? Clearly not human. If that happened to you, we want to hear from you as soon as possible. And on Skype, here comes somebody named Wolfman. Hello.
 
-[00:50:39] Caller 9 (Wolfman):  
+[00:50:39] Caller 9 (Wolfman Mike):  
 Hi, Art. It's Wolfman from the DM Talkers here.
 
 [00:50:44] Art Bell:  
 DM Talkers, okay.
 
-[00:50:45] Caller 9 (Wolfman):  
+[00:50:45] Caller 9 (Wolfman Mike):  
 I'm shout out to them.
 
 [00:50:48] Art Bell:  
 Yeah, they're a good group. Some nights they're just rotten to the core.
 
-[00:50:53] Caller 9 (Wolfman):  
+[00:50:53] Caller 9 (Wolfman Mike):  
 Oh, I know, but we're good at heart. It's just all fun. It's all fun.
 
 [00:50:58] Art Bell:  
 Yeah, I know it is. I know.
 
-[00:51:00] Caller 9 (Wolfman):  
+[00:51:00] Caller 9 (Wolfman Mike):  
 And it's entertainment too.
 
 [00:51:02] Art Bell:  
 Oh, I know. Why do you think I'm considering eating this light bulb?
 
-[00:51:07] Caller 9 (Wolfman):  
+[00:51:07] Caller 9 (Wolfman Mike):  
 Oh my God, I can't believe you're really going to do that. I've seen someone do it when I was a kid, and I think it was that guy you had on the show.
 
 [00:51:14] Art Bell:  
 Oh yeah, Tony Robbins.
 
-[00:51:15] Caller 9 (Wolfman):  
+[00:51:15] Caller 9 (Wolfman Mike):  
 I was down at the Barnum and Bailey Circus over there.
 
 [00:51:15] Art Bell:  
 Yeah, he ate a light bulb, and he's
 
-[00:51:17] Caller 9 (Wolfman):  
+[00:51:17] Caller 9 (Wolfman Mike):  
 Yeah.
 
 [00:51:17] Art Bell:  
 Still around to talk about it. So you know, I watched his video several times. I feel like I kind of know what I'm doing.
 
-[00:51:25] Caller 9 (Wolfman):  
+[00:51:25] Caller 9 (Wolfman Mike):  
 Wow. Well, I guess it all comes out in your in one clump, and everything kind of. Apparently, it goes through pretty easy, and I say go for it.
 
 [00:51:36] Art Bell:  
 Really,
 
-[00:51:36] Caller 9 (Wolfman):  
+[00:51:36] Caller 9 (Wolfman Mike):  
 I would. I wouldn't be too worried. I've seen other guys do it. So
 
 [00:51:40] Art Bell:  
 Really,
 
-[00:51:40] Caller 9 (Wolfman):  
+[00:51:40] Caller 9 (Wolfman Mike):  
 If you've been taught how to do it properly, I think you can do it.
 
 [00:51:43] Art Bell:  
 Well, I've watched his video. I know.
 
-[00:51:47] Caller 9 (Wolfman):  
+[00:51:47] Caller 9 (Wolfman Mike):  
 Well, okay, you could do still do sound effects, and we.
 
 [00:51:51] Art Bell:  
 So I'm self-taught.
 
-[00:51:54] Caller 9 (Wolfman):  
+[00:51:54] Caller 9 (Wolfman Mike):  
 Anyways, the last caller with that creature that she saw looking through the window. I've had a similar encounter. I was going to talk about something else, but I'm going to go into this because when I was a kid, I seen similar creatures, and my brothers and sisters saw it too. And we found out later that that house was built on a native burial ground.
 
 [00:52:18] Art Bell:  
 Really?
 
-[00:52:20] Caller 9 (Wolfman):  
+[00:52:20] Caller 9 (Wolfman Mike):  
 Yeah, and in the trees in the backyard, one time my brother and I saw the trees in the backyard actually form into a face with the leaves.
 
 [00:52:28] Art Bell:  
 Yeah.
 
-[00:52:29] Caller 9 (Wolfman):  
+[00:52:29] Caller 9 (Wolfman Mike):  
 Yeah, and it was the face of a Native Indian, North American Indian person, and it was trying to talk to us, but we couldn't understand it. But we actually had the Catholic Church come in and do an exorcism on the property there.
 
 [00:52:47] Art Bell:  
 Wow! Did they? Did they?
 
-[00:52:47] Caller 9 (Wolfman):  
+[00:52:47] Caller 9 (Wolfman Mike):  
 My parents did that.
 
 [00:52:49] Art Bell:  
 Yeah, did they comment at all? Did they feel anything?
 
-[00:52:54] Caller 9 (Wolfman):  
+[00:52:54] Caller 9 (Wolfman Mike):  
 Oh yes,
 
 [00:52:55] Art Bell:  
 Really?
 
-[00:52:55] Caller 9 (Wolfman):  
+[00:52:55] Caller 9 (Wolfman Mike):  
 Oh yeah. The priest. I went with the priest. This was my first time where I actually participated in the exorcism. So I still do. I actually went with the priest, and he taught me how to do it. I was asking him how to do it as we went through. So I learned how to do this. Self. So I've done it for many people since then, and kids can sleep at night after I do my thing.
 
 [00:53:19] Art Bell:  
 No, there you have it. You watch, you learn, you do.
 
-[00:53:23] Caller 9 (Wolfman):  
+[00:53:23] Caller 9 (Wolfman Mike):  
 Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there is woods and stuff. So I was walking with a staff, and kind of like Moses, I noticed the fireflies were really building up in one area, so I went over there, and I banged staff on the ground. I said, " Show yourself, spirit of nature."
 
 [00:54:09] Art Bell:  
 Show yourself.
 
-[00:54:11] Caller 9 (Wolfman):  
+[00:54:11] Caller 9 (Wolfman Mike):  
 Show yourself, spirit of nature, because I knew something was watching me.
 
 [00:54:16] Art Bell:  
 Right.
 
-[00:54:17] Caller 9 (Wolfman):  
+[00:54:17] Caller 9 (Wolfman Mike):  
 Well, one single firefly came up to me, right up to my face, and then it blew up into a like a sphere, a ten like ten inch sphere of red glowing energy, like a ball of energy.
 
 [00:54:33] Art Bell:  
 Oh my god!
 
-[00:54:35] Caller 9 (Wolfman):  
+[00:54:35] Caller 9 (Wolfman Mike):  
 It scared the crap out of me.
 
 [00:54:37] Art Bell:  
 Gotcha.
 
-[00:54:38] Caller 9 (Wolfman):  
+[00:54:38] Caller 9 (Wolfman Mike):  
 Like, yeah, I think I bit off more than I can chew here, and I kind of just backed off. I could feel the energy coming, and it was looking at me. I think it wanted to communicate with me. I was too scared, so I actually turned around and ran towards my brother's house. I kept looking back, and it stayed there. It wasn't trying to attack me or anything, but I really-that was the strangest thing that I've ever encountered. I've encountered a lot of strangest strange things, but that one takes the cake.
 
 [00:55:15] Art Bell:  
 But nothing after that.
 
-[00:55:17] Caller 9 (Wolfman):  
+[00:55:17] Caller 9 (Wolfman Mike):  
 Oh my gosh, Art! I've seen so many things. I could go on a whole show about Lake Erie mis-the Lake Erie mysteries.
 
 [00:55:25] Art Bell:  
@@ -2364,373 +2364,373 @@ Hey, Art. Star Wars: The Force Awakens next week in Hollywood. Jedi Miller. Hell
 [02:14:24] Art Bell:  
 Next week, huh? All right. Hi, you're on the air.
 
-[02:14:29] Caller 44 (Wolfman Mike):  
+[02:14:29] Caller 9 (Wolfman Mike):  
 I've seen a were-rabbit. It's Wolfman Mike again from shout-out DM Talk.
 
 [02:14:36] Art Bell:  
 All right, a lot of people up there. I guess you're on the air. Hello. Going once, going twice, gone.
 
-[02:14:43] Caller 45:  
+[02:14:43] Caller 44:  
 Evil came to me when I was four years old.
 
 [02:14:45] Art Bell:  
 Really? All right. Thank you. Hello, you're on the air.
 
-[02:14:49] Caller 46:  
+[02:14:49] Caller 45:  
 JC, I summon you.
 
 [02:14:51] Art Bell:  
 That might work. Hello, you're on the air.
 
-[02:14:55] Caller 47:  
+[02:14:55] Caller 46:  
 My prayers go out to all people in San Bernardino.
 
 [02:14:59] Art Bell:  
 Ah, me too. Hi, you're on the air.
 
-[02:15:02] Caller 48:  
+[02:15:02] Caller 47:  
 Hi, I just wanted to give you kudos and praise for pulling the trigger. I'm sorry, you're not a better shot.
 
 [02:15:10] Art Bell:  
 I didn't pull the trigger. I got close. Hello, you're on the air.
 
-[02:15:14] Caller 49:  
+[02:15:14] Caller 48:  
 Jet fuel can't melt steel beams.
 
 [02:15:19] Art Bell:  
 You're on the air. Hello.
 
-[02:15:20] Caller 50:  
+[02:15:20] Caller 49:  
 Yes, 2.8 million species on the planet. Not a single one of them eats money, including you. Let's make America great again.
 
 [02:15:27] Art Bell:  
 We don't need money. Okay, thank you. Hello, you're on the air.
 
-[02:15:31] Caller 51:  
+[02:15:31] Caller 50:  
 Thank you, Art. I just want everyone that can hear me to pray for me to have an awesome day tomorrow. Thank you.
 
 [02:15:36] Art Bell:  
 You're very welcome. Have an awesome day, dude. Hi, you're on the air.
 
-[02:15:41] Caller 52:  
+[02:15:41] Caller 51:  
 Why do you always sound like David Brinkley, Art?
 
 [02:15:46] Art Bell:  
 Do you really think so? You're on the air. Hello.
 
-[02:15:52] Caller 53:  
+[02:15:52] Caller 52:  
 Yes. Watch the initial version of the Manchurian Candidate with Frank Sinatra. Incredible movie. Watch the first fifteen minutes and pay attention to the bibliography of the brain control.
 
 [02:16:05] Art Bell:  
 All right.
 
-[02:16:05] Caller 53:  
+[02:16:05] Caller 52:  
 They should talk about.
 
 [02:16:06] Art Bell:  
 All right, thank you. Hello. You're on the air.
 
-[02:16:10] Caller 54:  
+[02:16:10] Caller 53:  
 Hello, Art. You need to have John Cusack as a guest.
 
 [02:16:13] Art Bell:  
 John Cusack, look into it. All right. Thank you. You're on the air. Hello.
 
-[02:16:19] Caller 55:  
+[02:16:19] Caller 54:  
 Watch the free online video titled " We Need to Talk About Sandy Hook."
 
 [02:16:25] Art Bell:  
 Okay. Thank you. You're on the air. Hello.
 
-[02:16:28] Caller 56:  
+[02:16:28] Caller 55:  
 A bird in the hand is worth two in the bush.
 
 [02:16:32] Art Bell:  
 We all know that. You're on the air. Hello.
 
-[02:16:36] Caller 57:  
+[02:16:36] Caller 56:  
 You need to learn about Islam from Dr. Bill Warner.
 
 [02:16:42] Art Bell:  
 Okay, well, there you go. On the air, you are. Go ahead.
 
-[02:16:48] Caller 58:  
+[02:16:48] Caller 57:  
 When seconds count, The police are only minutes away.
 
 [02:16:52] Art Bell:  
 I hope so. You're on the air. Hello.
 
-[02:16:54] Caller 59:  
+[02:16:54] Caller 58:  
 I fell down the rabbit hole and I came out on Earth. Good night.
 
 [02:17:00] Art Bell:  
 Yeah. Good night. You're on the air. Hello. Hello,
 
-[02:17:06] Caller 60:  
+[02:17:06] Caller 59:  
 Mr. Bell.
 
 [02:17:07] Art Bell:  
 Yes.
 
-[02:17:08] Caller 60:  
+[02:17:08] Caller 59:  
 How dare you?
 
 [02:17:10] Art Bell:  
 I do dare. How dare you? Hello. You're on the air.
 
-[02:17:15] Caller 61:  
+[02:17:15] Caller 60:  
 God came to me when I was four years old, as well.
 
 [02:17:19] Art Bell:  
 And you're on the air. Hello,
 
-[02:17:22] Caller 62:  
+[02:17:22] Caller 61:  
 Ayy LMAO, remove kebab.
 
 [02:17:25] Art Bell:  
 All right, you're on the air. Hello.
 
-[02:17:27] Caller 63:  
+[02:17:27] Caller 62:  
 Good luck, Art, with the show.
 
 [02:17:29] Art Bell:  
 Ah, thank you. I need it. You're on the air. Hello. Okay, well, that gets bleeped. Hello, you're on the air.
 
-[02:17:38] Caller 64:  
+[02:17:38] Caller 63:  
 Hey, Art.
 
 [02:17:39] Art Bell:  
 Yes.
 
-[02:17:40] Caller 64:  
+[02:17:40] Caller 63:  
 Hello. If you eat kettle chips, it makes your glass sound more glassier.
 
 [02:17:45] Art Bell:  
 Oh, should have told me that.
 
-[02:17:47] Caller 64:  
+[02:17:47] Caller 63:  
 I'm sorry.
 
 [02:17:49] Art Bell:  
 Earlier, thank you. You're on the air. Hello.
 
-[02:17:52] Caller 65:  
+[02:17:52] Caller 64:  
 I saw shadow people in Afghanistan. And I see them in the house too.
 
 [02:17:56] Art Bell:  
 I bet they're everywhere. Actually, you're on the air. Hello.
 
-[02:17:59] Caller 66:  
+[02:17:59] Caller 65:  
 I want you to have Willie Nelson on again.
 
 [02:18:01] Art Bell:  
 I would love to have Willie Nelson on again. Thank you. You're on the air. Hello.
 
-[02:18:07] Caller 67:  
+[02:18:07] Caller 66:  
 Please have someone make your books into an audio book on Audible, please.
 
 [02:18:11] Art Bell:  
 It's already been done. I've got an audio book. You didn't know that? On Audible? An Audible audio book. Well, what other kind of audio book would there be? You're on the air. Hello. Hello. Hello. Going once. Going twice. Oops! Too late. Gotta be fast. Come on, folks. This is fast blast. So you gotta get right on it. You're on the air. Hello.
 
-[02:18:34] Caller 68:  
+[02:18:34] Caller 67:  
 Art.
 
 [02:18:35] Art Bell:  
 Yes.
 
-[02:18:37] Caller 68:  
+[02:18:37] Caller 67:  
 Trump '16, baby. Let's make America great again.
 
 [02:18:40] Art Bell:  
 Oh, that'll be interesting to see. Hello. You're on the air.
 
-[02:18:44] Caller 69:  
+[02:18:44] Caller 68:  
 What doesn't kill us makes us stronger or insane.
 
 [02:18:48] Art Bell:  
 Is that a political comment?
 
-[02:18:50] Caller 69:  
+[02:18:50] Caller 68:  
 No, just a personal belief.
 
 [02:18:52] Art Bell:  
 I couldn't resist. Sorry. Hello, you're on the air.
 
-[02:18:56] Caller 70:  
+[02:18:56] Caller 69:  
 Turkish Star Wars is the most bizarre movie I've ever seen.
 
 [02:18:59] Art Bell:  
 Turkish Star Wars. Yeah, it's kind of like that over there. And if any other nations join, they're going to need the Force. Hello, you're on the air.
 
-[02:19:08] Caller 71:  
+[02:19:08] Caller 70:  
 Hey, you just had what your crazy guy came on the air and you cut him off.
 
 [02:19:14] Art Bell:  
 I did. Everybody gets cut off. You get ten seconds. Hi, you're on the air.
 
-[02:19:19] Caller 72:  
+[02:19:19] Caller 71:  
 You give me a heart attack. You owe me a big favor.
 
 [02:19:22] Art Bell:  
 I don't want to do that. No heart attacks. But it was pretty cool stunt anyway. Hi, you're on the air.
 
-[02:19:29] Caller 73 (Jake):  
+[02:19:29] Caller 72 (Jake):  
 Hi, Art. My name is Jake. I'm from Scappoose, Oregon.
 
 [02:19:32] Art Bell:  
 Hey, Jake. What can I do for you? Three.
 
-[02:19:35] Caller 73 (Jake):  
+[02:19:35] Caller 72 (Jake):  
 Well,
 
 [02:19:36] Art Bell:  
 Two.
 
-[02:19:37] Caller 73 (Jake):  
+[02:19:37] Caller 72 (Jake):  
 I've been hearing some pretty interesting-
 
 [02:19:38] Art Bell:  
 One. Hello, you're on the air. Hello, you're on the air.
 
-[02:19:45] Caller 74:  
+[02:19:45] Caller 73:  
 Hey, Art. Blues Image thinks you're great, man. Keep playing "Ride Captain Ride." Thanks, buddy.
 
 [02:19:50] Art Bell:  
 All right, thank you. Hi, you're on the air. Hello. No.
 
-[02:19:57] Caller 75:  
+[02:19:57] Caller 74:  
 Hello, I-
 
 [02:19:58] Art Bell:  
 Hi, you're on the air.
 
-[02:20:01] Caller 76:  
+[02:20:01] Caller 75:  
 Hi, I love the show that you did when people were telling lies and you had judges.
 
 [02:20:06] Art Bell:  
 Oh, we'll do that again. Yeah, truth or trash. You're on the air. Hello.
 
-[02:20:11] Caller 77:  
+[02:20:11] Caller 76:  
 Art, play some Freebird to play us out tonight. Freebird, rock.
 
 [02:20:13] Art Bell:  
 Been a long time since I've heard that. You're on the air. Hello.
 
-[02:20:19] Caller 78:  
+[02:20:19] Caller 77:  
 Hello.
 
 [02:20:20] Art Bell:  
 Howdy.
 
-[02:20:21] Caller 78:  
+[02:20:21] Caller 77:  
 Is it me?
 
 [02:20:21] Art Bell:  
 Is you.
 
-[02:20:24] Caller 78:  
+[02:20:24] Caller 77:  
 Okay. All right. Good. I think it's pretty scary. Last week during Fast Blast, someone predicted a terrorist attack.
 
 [02:20:30] Art Bell:  
 Yeah, that might be true. You're on the air. Hello.
 
-[02:20:34] Caller 79:  
+[02:20:34] Caller 78:  
 Yes, sir. Good morning. Gas is only good if you can pass it.
 
 [02:20:39] Art Bell:  
 Well, that's right. Okay. Thank you very much. Hello. You're on the air.
 
-[02:20:45] Caller 80:  
+[02:20:45] Caller 79:  
 Enter Sandman!
 
 [02:20:48] Art Bell:  
 You're on the air. Hello.
 
-[02:20:50] Caller 81:  
+[02:20:50] Caller 80:  
 Iowa Hawkeyes. Let's go, baby.
 
 [02:20:53] Art Bell:  
 Yeah.
 
-[02:20:53] Caller 81:  
+[02:20:53] Caller 80:  
 Beat Michigan State tomorrow, boys. Good night.
 
 [02:20:55] Art Bell:  
 Okay. Thank you. Hello. You're on the air.
 
-[02:20:59] Caller 82:  
+[02:20:59] Caller 81:  
 Fifteen minutes of creativity can inspire you.
 
 [02:21:02] Art Bell:  
 Yep. Ah, you're on the air. Hello.
 
-[02:21:07] Caller 83 (Rick):  
+[02:21:07] Caller 82 (Rick):  
 Well, Rick, the Vegas cabbie here. So glad you blow George Noory out of the water.
 
 [02:21:13] Art Bell:  
 Ah, well, thank you for the opinion. You're on the air. Hello.
 
-[02:21:17] Caller 84:  
+[02:21:17] Caller 83:  
 Hi. Most of your callers are idiots, and I think that guns need to be taken out of the whole world.
 
 [02:21:23] Art Bell:  
 You really think all guns? Well, you need to call again. We need to have a talk. Hello. You're on the air.
 
-[02:21:29] Caller 85:  
+[02:21:29] Caller 84:  
 My cat's breath smells like cat food.
 
 [02:21:32] Art Bell:  
 Mm-hmm. You're on the air. Hello. Hello. Hello. You're on the air. Hello. Hello. Hello. You're on the air.
 
-[02:21:43] Caller 86:  
+[02:21:43] Caller 85:  
 Art.
 
 [02:21:44] Art Bell:  
 Yes.
 
-[02:21:45] Caller 86:  
+[02:21:45] Caller 85:  
 Art. I got a quick understanding that I've been working on for years, but it explains quantum entanglement. Explains the double split experiment.
 
 [02:21:53] Art Bell:  
 Okay, well, there's not enough time for that. Hello, you're on the air.
 
-[02:21:57] Caller 87:  
+[02:21:57] Caller 86:  
 Art, thanks for coming back. This country needed to hear your voice.
 
 [02:22:00] Art Bell:  
 Take care, buddy. You're on the air, and I'm about out of time. Hello.
 
-[02:22:04] Caller 88:  
+[02:22:04] Caller 87:  
 Hey, LMAO. Hey, LMAO.
 
 [02:22:10] Art Bell:  
 Over the limit. You're on the air. Hello.
 
-[02:22:15] Caller 89:  
+[02:22:15] Caller 88:  
 Art, I love you. Roswell's to you, baby.
 
 [02:22:19] Art Bell:  
 Thank you.
 
-[02:22:19] Caller 89:  
+[02:22:19] Caller 88:  
 `Infowars.com`.
 
 [02:22:22] Art Bell:  
 You're on the air. Hello.
 
-[02:22:24] Caller 90:  
+[02:22:24] Caller 89:  
 I love the show. Thank you.
 
 [02:22:26] Art Bell:  
 Well, thank you, and tell the world good night.
 
-[02:22:30] Caller 90:  
+[02:22:30] Caller 89:  
 Good night.
 
 [02:22:31] Art Bell:  
 Good night, world. Come on.
 
-[02:22:34] Caller 90:  
+[02:22:34] Caller 89:  
 Good night, world.
 
 [02:22:35] Art Bell:  
