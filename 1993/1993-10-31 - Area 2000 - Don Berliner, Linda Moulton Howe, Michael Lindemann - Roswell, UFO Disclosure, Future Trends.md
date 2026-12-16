@@ -1382,7 +1382,7 @@ No,
 No, no.
 
 [01:42:55] Don Berliner:  
-That's Berlin.
+That's Berlitz.
 
 [01:42:56] Caller 16:  
 Oh, I'm sorry. Okay, I screwed that one up altogether. Okay, second question. We're all getting old. I'm sorry. Earlier, Al Bielek was mentioned, and I wondered if you had done any research or writing about the Philadelphia Experiment. I just understood that you said you don't. You're not really a researcher, but I wondered what you knew about that.
