@@ -2161,7 +2161,7 @@ So one night he's sleeping, and then he hears crashing and clanging coming from 
 Okay.
 
 [01:41:06] Caller 26 (Rory):  
-And he, you know, he peeks out from the sleeping bag, and he said, " You know, I thought it was a bear again, but he's it stood up, and he said, " It looked like it was like one of almost seven feet tall, covered in hair, and just you know, dumpster diving, so to speak."
+And he, you know, he peeks out from the sleeping bag, and he said, " You know, I thought it was a bear again, but he's it stood up," and he said, " It looked like it was like one of almost seven feet tall, covered in hair, and just you know, dumpster diving, so to speak."
 
 [01:41:28] Art Bell:  
 It is a sad state of affairs that one has to imagine Bigfoot resorting to dumpster diving. But okay.
