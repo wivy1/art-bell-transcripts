@@ -2039,7 +2039,13 @@ Well, we could do an awful lot on the possibility of an energy source, and that 
 The book has been out about three months.
 
 [02:49:35] Art Bell:  
-So it's a baby. A baby. And where might people grab one up? I mean, the usual `Amazon.com`?
+So it's a baby.
+
+[02:49:36] Anthony Rizzi:  
+A baby.
+
+[02:49:38] Art Bell:  
+And where might people grab one up? I mean, the usual `Amazon.com`?
 
 [02:49:43] Anthony Rizzi:  
 `Amazon.com`. Our website, `iapweb.org`. Barnes & Noble is carrying them on their shelves. You know, `BarnesandNoble.com`.
