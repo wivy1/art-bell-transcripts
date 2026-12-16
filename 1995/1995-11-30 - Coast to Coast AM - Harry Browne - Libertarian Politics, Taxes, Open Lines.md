@@ -1756,10 +1756,10 @@ I know, I feel the same. I
 Feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
 
 [02:40:14] Art Bell:  
-Yeah, I'm very pragmatic. I think it's going to be a dull Clinton race, and in such a situation, I have no idea what I'm going to do.
+Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in such a situation, I have no idea what I'm going to do.
 
 [02:40:20] Caller 19:  
-Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Doel is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
+Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Dole is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
 
 [02:40:54] Art Bell:  
 Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do.
