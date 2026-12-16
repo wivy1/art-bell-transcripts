@@ -701,10 +701,10 @@ But
 Okay, so I'm insane and stupid. But
 
 [00:36:41] Richard C. Hoagland:  
-No, the argument is insane and stupid.
+No, the argument is insane and stupid. What is your position?
 
 [00:36:44] Wayne Green:  
-What is your position? They said, according to the fellow from NASA, anybody who doesn't believe that we went to the moon is a nut.
+They said, according to the fellow from NASA, anybody who doesn't believe that we went to the moon is a nut.
 
 [00:36:52] Art Bell:  
 Yeah, he did say that,
