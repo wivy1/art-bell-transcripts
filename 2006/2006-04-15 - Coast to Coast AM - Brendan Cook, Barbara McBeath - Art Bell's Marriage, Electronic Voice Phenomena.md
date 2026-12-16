@@ -1501,10 +1501,10 @@ Oh yeah.
 What questions would you ask if you were able to?
 
 [01:30:17] Barbara McBeath:  
-I would ask why. Why are they still here? One of the things I'd want to
+I would ask why. Why are they still here? One of the things I'd want to know.
 
 [01:30:25] Art Bell:  
-Know. Or how about where are you? Where are you?
+Or how about where are you? Where are you?
 
 [01:30:28] Brendan Cook:  
 That's that. I mean, I'd also like to know: Are they even aware? I mean, are they aware that they've passed on? That they're not physically here anymore?
@@ -1828,10 +1828,10 @@ Right,
 Not as portable as what we normally use.
 
 [01:47:50] Art Bell:  
-My guess is some in the audience will take these recordings and do the filtering work themselves. And what we're going to get at the end of that. It'll be fun to compare that to the old digital method, which you know didn't have the amplification, but it did have the clarity. So, you know, and the
+My guess is some in the audience will take these recordings and do the filtering work themselves. And what we're going to get at the end of that. It'll be fun to compare that to the old digital method, which you know didn't have the amplification, but it did have the clarity. So, you know,
 
 [01:48:10] Barbara McBeath:  
-Portability
+And the portability
 
 [01:48:11] Art Bell:  
 And the portability. So it sounds like you're still a fan of the old way, Barbara. Is that?
