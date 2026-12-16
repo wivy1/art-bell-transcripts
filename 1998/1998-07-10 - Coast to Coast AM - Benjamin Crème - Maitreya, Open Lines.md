@@ -1634,7 +1634,13 @@ He said as of the top of the hour, the America Online is where I got it from.
 Yeah,
 
 [01:52:30] Caller 18 (Eric):  
-That it's been an unmitigated disaster. Well, did he quote statistics? He did not. And the Dutch ambassador to the United States is properly quoted as saying he is confounded and amazed because now a couple of buttes from the official documentation of the Netherlands drug policy, published jointly by the Netherlands Ministry of Health and Justice, updated regularly and entitled appropriately, the drug policy of the Netherlands will elegantly dash some of the pervasive lies which masquerade as common sense on this issue. Those lies which Barry McCaffrey is coming to Europe with in his suitcase, first marijuana. In the absence of the silliness of prohibition, marijuana's appeal and pathology is as follows: Use begins in the late teen years, 17 to 18.
+That it's been an unmitigated disaster.
+
+[01:52:33] Art Bell:  
+Well, did he quote statistics?
+
+[01:52:35] Caller 18 (Eric):  
+He did not. And the Dutch ambassador to the United States is properly quoted as saying he is confounded and amazed because now a couple of buttes from the official documentation of the Netherlands drug policy, published jointly by the Netherlands Ministry of Health and Justice, updated regularly and entitled appropriately, the drug policy of the Netherlands will elegantly dash some of the pervasive lies which masquerade as common sense on this issue. Those lies which Barry McCaffrey is coming to Europe with in his suitcase, first marijuana. In the absence of the silliness of prohibition, marijuana's appeal and pathology is as follows: Use begins in the late teen years, 17 to 18.
 
 [01:53:25] Art Bell:  
 No, well, look, you don't need to go. You don't need to go through all this. I know about.
