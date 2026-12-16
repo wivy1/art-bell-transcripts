@@ -682,7 +682,7 @@ To stop doing it?
 Yes.
 
 [01:39:24] Stuart Hameroff:  
-Well, I don't know. I think the world right now could use all the help it can get. There's a lot of things that you know. Assuming-
+Well, I don't know. I think the world right now could use all the help it can get. There's a lot of things that, you know, assuming a lot of things.
 
 [01:39:31] Art Bell:  
 There is certainly that point of view. Let me tell you what I worried about. People wanted me to move toward, you know, diverting the course, for example, of a hurricane, and I thought, well, yeah, maybe we could give that a shot, but what if, since we don't really know what we're doing, what if we do divert a hurricane, for example, away from the coast, give it two more days in the ocean, and then the effect of what we're doing wears off, and during those two days it goes from a heavy tropical storm to a Category Four or Five hurricane, then hits land? In other words, I didn't really know totally what I was doing, and I saw many possibilities for error with catastrophic results. That's why I stopped, Doctor.
