@@ -285,7 +285,13 @@ My father's name? You know, my father died when I was young, and I did not know 
 Then your adopted father, his name. I I read in the beginning of the Terra Papers that an individual. I guess I'm going to have to resort to that. had an encounter with what he thought were star people.
 
 [00:33:24] Robert Morning Sky:  
-That's correct. And that person is my grandfather, my adopted grandfather. We called him Dareany, D-A-R-E-A-N-Y, Dareany. He was relatively fearless, foolish in the eyes of some. In the sense that he seemed to have no fear, he would he would confront situations where perhaps wiser people might walk away from a difficult situation. He would confront it fully. He had no fear of death, and you know, a brave person he admired and respected by others. Dare, he essentially meant he was willing to not necessarily dare, but to accept virtually any challenge. He was not he was not an unwise man. He always took calculated risks, and so I was very proud of him. But a lot of people do consider him, or did consider him, a renegade. Considered him a very foolish man. At the same time, as I said, I'm very proud of him. He
+That's correct.
+
+[00:33:25] Art Bell:  
+And that person is?
+
+[00:33:28] Robert Morning Sky:  
+My grandfather, my adopted grandfather. We called him Dareany, D-A-R-E-A-N-Y, Dareany. He was relatively fearless, foolish in the eyes of some. In the sense that he seemed to have no fear, he would he would confront situations where perhaps wiser people might walk away from a difficult situation. He would confront it fully. He had no fear of death, and you know, a brave person he admired and respected by others. Dare, he essentially meant he was willing to not necessarily dare, but to accept virtually any challenge. He was not he was not an unwise man. He always took calculated risks, and so I was very proud of him. But a lot of people do consider him, or did consider him, a renegade. Considered him a very foolish man. At the same time, as I said, I'm very proud of him. He
 
 [00:34:29] Art Bell:  
 Told you stories, didn't he?
