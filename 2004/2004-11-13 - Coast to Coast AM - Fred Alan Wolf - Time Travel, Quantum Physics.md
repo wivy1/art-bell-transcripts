@@ -502,7 +502,7 @@ And in Israel, it occurs if not daily on a very frequent basis. Peo- blow themse
 Well, I lived in Israel for a while, and during the time that in the '60s and early '70s, and it was on wartime footing. Then I lived in during the time that in Northern Ireland, I lived in Belfast for a while during the time that that insanity was going on.
 
 [00:57:42] Art Bell:  
-Boy, you've lived- You've lived in some very contentious areas.
+Boy, you've lived in some very contentious areas.
 
 [00:57:45] Fred Alan Wolf:  
 I deliberately chose to go to those areas. I wanted to find out what was going on.
