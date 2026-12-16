@@ -248,7 +248,7 @@ Yeah, yeah, and you know they do it without you even knowing that you're getting
 Right.
 
 [00:15:16] Hank Cohen:  
-But when you think back on it, you realize, and you know, these writers are so good at, and the actors too, obviously, but at setting it up early on, kind of what it's going to be about, and then you just enjoy the story, and at the end, it all ties up, and it's in that in a pretty bow, but just in a sort of full circle sort of way.
+But when you think back on it, you realize, and you know, these writers are so good at, and the actors too, obviously, but at setting it up early on, kind of what it's going to be about, and then you just enjoy the story, and at the end, it all ties up, and not in a pretty bow, but just in a sort of full circle sort of way.
 
 [00:15:36] Art Bell:  
 There's one show that really really sticks out in my mind. I was at the time retired. I've been in and out of radio a bunch of times, and I was getting ready to come back in and do the weekend program for the network, and I had a lot of fans, and so I simply went up to a website, and I posted the phrase " mysterious and reassuring." Oh wow! They went berserk, speculating about when I was coming back and all the rest of it. I just fell in love with that phrase, " mysterious and reassuring." That would be the show where you had the photo album, which was not a scrapbook, and entitled it " Mysterious and Reassuring," and I thought that was such a classic piece while you were going through how these people met their endings.
@@ -544,7 +544,7 @@ Yeah. I didn't know if I could say that or not.
 [00:33:04] Hank Cohen:  
 Oh, sure you can say it. Sure you can.
 
-Yeah, sorry if we were supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius our executive producer for us, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
+Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius our executive producer for us, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
 
 [00:33:34] Art Bell:  
 Boy does it ever
