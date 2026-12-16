@@ -955,7 +955,7 @@ All right. Well, very close to the bottom of the hour, but we have two guests, C
 You've got Chris, but we can both hear you
 
 [01:43:32] Art Bell:  
-Also there?
+Hi, Chris. Mark, are you also there?
 
 [01:43:33] Mark:  
 Yeah, this is Mark.
