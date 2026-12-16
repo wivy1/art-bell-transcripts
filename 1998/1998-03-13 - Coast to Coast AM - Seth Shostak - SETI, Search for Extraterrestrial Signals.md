@@ -92,7 +92,7 @@ All right. So if they wanted to answer us, their signal back to us, assuming the
 Also correct. Now take the case where they're only twenty five light years away. After all, there are stars that close. Sure. Okay. So they picked us up twenty five years ago, and they sent a message back, say, and we could be picking that up today. In fact, I think that was more or less the premise in Contact.
 
 [00:11:01] Art Bell:  
-By the way, the premise that got you here was somebody sent me a fax saying that Wolf 359 or something or another, a very popular science fiction star, I you a signal that you would receive that you had a hit at SETI, what is called a hit, and that was totally false, right?
+By the way, the premise that got you here was somebody sent me a fax saying that Wolf 359 or something or another, a very popular science fiction star, I understand, had sent you a signal that you had received that you had a hit at SETI, what is called a hit, and that was totally false, right?
 
 [00:11:24] Seth Shostak:  
 It was false.
@@ -101,7 +101,7 @@ It was false.
 Was false.
 
 [00:11:26] Seth Shostak:  
-In fact, if we had a real detection, you and I wouldn't be on the phone now, Art. I'd be on the Cotizar, and you know my picture would be on the cover of the Rolling Stone, or my boss's picture would be on the cover of the Rolling Stone. I mean, everybody would know about it.
+In fact, if we had a real detection, you and I wouldn't be on the phone now, Art. I'd be on the Côte d'Azur, and you know my picture would be on the cover of the Rolling Stone, or my boss's picture would be on the cover of the Rolling Stone. I mean, everybody would know about it.
 
 [00:11:38] Art Bell:  
 Well, we have yet to discuss that aspect of your work. I have certain questions about that, but let's stick with sort of you know the whole concept before we get down to the specifics. So, fifty light years, we're out about that far right now. It is reasonable that there could be life. Why do we presume? Is it reasonable, Seth, to presume that any intelligent species that would have evolved somewhere else would evolve eventually using the RF spectrum, radio, television, something?
@@ -137,7 +137,7 @@ Well, that's why the name was chosen. This used to be a NASA program up until 19
 You were due to receive like $100 million or something like that.
 
 [00:15:13] Seth Shostak:  
-Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than you know one tenth or one percent of the NASA budget. It was something like 4¢ per year per taxpayer.
+Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than, you know, one-tenth of 1% of the NASA budget. It was something like 4¢ per year per taxpayer.
 
 [00:15:29] Art Bell:  
 That's why did the budget get killed?
