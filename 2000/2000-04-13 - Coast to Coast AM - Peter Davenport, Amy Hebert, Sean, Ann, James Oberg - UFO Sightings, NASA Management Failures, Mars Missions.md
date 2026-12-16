@@ -161,7 +161,7 @@ I don't have a very big website.
 Oh, that's all right.
 
 [00:11:02] Amy Hebert:  
-But it's got an animation of the video footage. I animated it to distills and put them together as an animation to make it easier for downloading for people to view it. And it shows the projectile or object, right object that's heading up towards the alleged fireball.
+But it's got an animation of the video footage. I animated it, took the stills and put them together as an animation to make it easier for downloading for people to view it. And it shows the projectile or object, right object that's heading up towards the alleged fireball.
 
 [00:11:17] Art Bell:  
 All right, I am now on a web page entitled the Windsor Incident.
