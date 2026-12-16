@@ -2105,7 +2105,7 @@ Absolutely.
 Yes.
 
 [02:03:07] Caller 27:  
-And I don't do it very often. And I said I'm the line, and I said this is going to stop here, this is going to stop now. And who knows? Maybe my conscious thought is helping, you know, the unfortunate happenings to come about.
+And I don't do it very often. And I said, "I'm the line," and I said, "This is going to stop here. This is going to stop now." And who knows? Maybe my conscious thought is helping, you know, the unfortunate happenings to come about.
 
 [02:03:23] Art Bell:  
 Perhaps so, and maybe the thing that we discussed last night. Do you remember? I once said that the only circumstance under which I would consider the use of this power, whatever it is, this mass consciousness thing that we've discovered, basically on this program, thank you very much, would be something as catastrophic, perhaps, as what this what's being described in this article. And I'm not saying right now to you that I'm advocating its use for that, but this would be in the class that I would consider it for. I mean, at some point, what have you got to lose? And if something this catastrophic is really on the way, then it may be in order that a worldwide effort at changing it would be in order. Hi, international line, you're on the air.
