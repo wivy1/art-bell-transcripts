@@ -233,7 +233,7 @@ And this guy said, "I thought the answer was very evasive and most telling. I su
 Now, isn't this something? So, we do know that the Wednesday news conference is definitely on. Is that correct?
 
 [00:16:38] Richard C. Hoagland:  
-It's a go. And by the way, Enterprise will have a very important representative at the press conference. And according to the GeoCities website, there is going to be a live, RealAudio feed. So, what we're going to do is to arrange to have that over on Enterprise, at `EnterpriseMission.com`, so that anybody with a computer can actually tune in and listen to the press conference from here in the States.
+It's a go. And by the way, Enterprise will have a very important representative at the press conference. And according to the GeoCities website, there is going to be a live, RealAudio feed. So, what we're going to do is to arrange to have that over on Enterprise, at `enterprisemission.com`, so that anybody with a computer can actually tune in and listen to the press conference from here in the States.
 
 [00:17:04] Art Bell:  
 Then, okay, I want to line up our ducks here. Also, there were reports about Harvard. I got them. You got them. And there have been some sort of follow-up reports about Harvard.
