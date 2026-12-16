@@ -3346,7 +3346,7 @@ Well, you see, the bishop, the local bishop, has the authority. Bishop Ito was t
 But doesn't it ultimately go to the Vatican?
 
 [02:42:29] Caller 48 (Joel):  
-No, no, not have to be.
+No, no, it does not have to be.
 
 [02:42:31] Art Bell:  
 Really?
