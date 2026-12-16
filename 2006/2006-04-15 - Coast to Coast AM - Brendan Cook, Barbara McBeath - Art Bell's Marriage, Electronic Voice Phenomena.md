@@ -2040,7 +2040,7 @@ Oh.
 [01:57:47] Building owner (recording):  
 I don't think you can do it while you're still recording that, do you?
 
-[01:57:55] Unknown Speaker 10:  
+[01:57:55] Unknown Speaker 10 (recording):  
 Probably not.
 
 [01:58:04] Art Bell:  
@@ -2232,10 +2232,10 @@ That this is bad. It's dead. In insert of a. I don't know. There's emotion behin
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave. It's
 
-[02:07:25] Unknown Speaker 12:  
+[02:07:25] Unknown Speaker 12 (recording):  
 Dead.
 
-[02:07:26] Unknown Speaker 4:  
+[02:07:26] Unknown Speaker 4 (recording):  
 It's dead.
 
 [02:07:31] Art Bell:  
