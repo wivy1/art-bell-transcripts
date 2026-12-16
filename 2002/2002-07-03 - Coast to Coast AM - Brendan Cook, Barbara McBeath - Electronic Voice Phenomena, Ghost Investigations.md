@@ -1675,13 +1675,13 @@ It's definitely a very weird experience not to hear that after I heard it throug
 [01:45:33] Art Bell:  
 Let's go.
 
-[01:45:36] Barbara McBeath:  
+[01:45:36] Barbara McBeath (recording):  
 Will you talk with us?
 
 [01:45:45] Art Bell:  
 Well, that was all easy to make out. Please talk with us, and then the yoo-hoo sound, kind of like almost taunting. Listen.
 
-[01:45:54] Barbara McBeath:  
+[01:45:54] Barbara McBeath (recording):  
 Please talk with us.
 
 [01:46:04] Art Bell:  
