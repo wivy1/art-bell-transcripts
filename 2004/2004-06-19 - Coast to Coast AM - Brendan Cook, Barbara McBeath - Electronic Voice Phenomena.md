@@ -1823,14 +1823,14 @@ No, this isn't my voice.
 [02:13:46] Art Bell:  
 Oh, oh, I see. Oh, all right, here we go.
 
-[02:13:59] EVP recording:  
-I can see it, boss. Just one screw I have to take out.
+[02:13:59] Brendan Cook (recording):  
+I can see it fine. Just one screw I have to take out.
 
 [02:14:01] Art Bell:  
 Well, I personally have always thought that there was some other force that hung around computers. That's pretty good though. This might help, and a woman's voice. One more time.
 
-[02:14:13] EVP recording:  
-I can see it, boss.
+[02:14:13] Brendan Cook (recording):  
+I can see it fine.
 
 [02:14:24] Art Bell:  
 Are you sure that's not Barbara's voice?
