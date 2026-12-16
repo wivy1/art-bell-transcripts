@@ -443,7 +443,7 @@ Yeah, that's absolutely correct. It might have that power and that would be a mi
 Well, that too, and it also leads to questions like, in the sense of manipulating our own consciousness, which is in and of itself an energy, and somehow transferring that energy to this same reality. In order to, you know, the possibilities are just endless.
 
 [00:38:02] Art Bell:  
-There they are, and it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even-I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
+There they are, and it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
 
 [00:38:38] Caller 8:  
 Yeah, I see it as a total possibility, and it also
