@@ -53,67 +53,67 @@ That's right.
 [00:04:32] Art Bell:  
 Go right ahead, Linda.
 
-[00:04:33] Bob Shell:  
+[00:04:33] Bob Shell (recording):  
 So I called up my friend, who is in intelligence, officially retired.
 
-[00:04:45] Linda Moulton Howe:  
+[00:04:45] Linda Moulton Howe (recording):  
 And can I just ask for a qualifier? Did this friend work in the inner sanctum related to MJ-12 or any of the special projects in the Truman administration?
 
-[00:04:57] Bob Shell:  
+[00:04:57] Bob Shell (recording):  
 Not, not to my personal knowledge.
 
-[00:04:58] Linda Moulton Howe:  
+[00:04:58] Linda Moulton Howe (recording):  
 Okay.
 
-[00:04:59] Bob Shell:  
+[00:04:59] Bob Shell (recording):  
 Not to my personal knowledge.
 
-[00:05:00] Linda Moulton Howe:  
+[00:05:00] Linda Moulton Howe (recording):  
 Do you mean that he may have?
 
-[00:05:03] Bob Shell:  
+[00:05:03] Bob Shell (recording):  
 I doubt that he did. I know he knows a lot about this stuff.
 
-[00:05:07] Linda Moulton Howe:  
+[00:05:07] Linda Moulton Howe (recording):  
 Okay. Well, I won't interrupt any further.
 
-[00:05:09] Bob Shell:  
+[00:05:09] Bob Shell (recording):  
 But I don't think he was ever officially involved in. But anyway, I called him up when I first got into this, and I said, Jim, let me tell you this story. I told him about the film, and I said, well, maybe it is. And he said, well, I figured it was a matter of time. And I said, Jim, am I getting myself in any personal danger by getting involved in this? He said, let me get back to - let me get back to you on that. So he called me back three days later after talking to some of his friends. He said, Bob, I don't think you have anything to worry about because if they had wanted this hushed up, Santilli and the cameraman both would have been dead a week ago.
 
-[00:05:55] Linda Moulton Howe:  
+[00:05:55] Linda Moulton Howe (recording):  
 He said that. Yeah.
 
-[00:05:56] Bob Shell:  
+[00:05:56] Bob Shell (recording):  
 Okay. And so, based on that assurance from him, I went ahead and got involved in it. And I have had no sign that anybody is monitoring me, following me. Nobody's threatened me. I see no intelligence involvement at all, which really surprises the hell out of me.
 
-[00:06:17] Linda Moulton Howe:  
+[00:06:17] Linda Moulton Howe (recording):  
 Anything else? Any other information that comes to you from sources verifying it in some way?
 
-[00:06:26] Bob Shell:  
+[00:06:26] Bob Shell (recording):  
 Only that I have talked to one man who was referred to me by my other friend.
 
-[00:06:34] Linda Moulton Howe:  
+[00:06:34] Linda Moulton Howe (recording):  
 By Jim.
 
-[00:06:34] Bob Shell:  
+[00:06:34] Bob Shell (recording):  
 Yeah, this man is an active intelligence officer, very high level, who says that he has personally seen those control panels, the things with the handprints,
 
-[00:06:50] Linda Moulton Howe:  
+[00:06:50] Linda Moulton Howe (recording):  
 Right?
 
-[00:06:50] Bob Shell:  
+[00:06:50] Bob Shell (recording):  
 Years ago, back in the '60s, and he said he was peripherally involved in a project that was attempting to reverse engineer them. And what they are is computers. And he said that after all the years of research they had done on them, they were no closer to understanding them than they were the first day they laid eyes on them.
 
-[00:07:16] Linda Moulton Howe:  
+[00:07:16] Linda Moulton Howe (recording):  
 And the knots placed in the palm, at the ridges of the lower knuckles, at the tips of the fingers, and so forth, they impress one as having some kind of connection to whatever electrical field or nerve impulse there would be.
 
-[00:07:35] Bob Shell:  
+[00:07:35] Bob Shell (recording):  
 What he said these things are is the way he put it to me was neuron-based computers.
 
-[00:07:41] Linda Moulton Howe:  
+[00:07:41] Linda Moulton Howe (recording):  
 Neuron-based.
 
-[00:07:43] Bob Shell:  
+[00:07:43] Bob Shell (recording):  
 Yeah, not electronic, but biological in base. Which is very curious because there's an article in this month's Discovery Magazine talking about building just such a thing. Our computer scientists are working in that direction.
 
 [00:08:02] Linda Moulton Howe:  
