@@ -1002,7 +1002,7 @@ But if they do, but I mean, I've just been here and listened to you pen on them 
 Well, Michael, you now you've put your finger on a very sore spot. The difficulty is, first of all, we're not sure at all that the Novus Ordo, the new form of the mass, is valid. And even if it were valid, there are certain laws that the priests and bishops are breaking now, as regards the distribution of the sacrament. Yeah, it's a very complex question, and you can't trust their judgment. It's very hard to give you a hard and fast rule for single instances, but you've got to be very careful.
 
 [01:52:47] Caller 4 (Michael):  
-Okay. Well, I promise my next two questions will be a lot simpler. In the second story of your book, *Hostage to the Devil*, it was the Virgin and the Girlfriars, I'm not mistaken.
+Okay. Well, I promise my next two questions will be a lot simpler. In the second story of your book, *Hostage to the Devil*, it was *The Virgin and the Girl-Fixer*, I'm not mistaken.
 
 [01:52:58] Malachi Martin:  
 Yeah.
