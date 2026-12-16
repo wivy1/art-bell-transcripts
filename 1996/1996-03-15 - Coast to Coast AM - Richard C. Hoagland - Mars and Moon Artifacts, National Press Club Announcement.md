@@ -106,7 +106,7 @@ Is that a good assessment?
 That's it.
 
 [00:11:33] Art Bell:  
-All right, we'll get back to the New York Times article included in in your release. It says, " Photos show astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs." Good God, what are you talking about?
+All right, we'll get back to the New York Times article. Included in in your release, it says, "Photos show astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs." Good God, what are you talking about?
 
 [00:11:50] Richard C. Hoagland:  
 We have NASA photographs of astronauts amid the ruins on the moon. Furthermore, we have Soviet photographs of ruins taken from orbit, which corroborate what the NASA photographs show, and we will be presenting those.
