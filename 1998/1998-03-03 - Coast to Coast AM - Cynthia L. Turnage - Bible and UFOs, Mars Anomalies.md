@@ -1058,7 +1058,13 @@ If we know a huge earthquake's going to hit in Tokyo. We can mass evacuate peopl
 All right. There would have been a million places during this interview so far that I could have stopped you, and pressed you for details. But what I'm going to do is let the audience do it instead. And I'm sure each person will pick up on something different. The one thing I would ask the audience is: yes, this is controversial, but be polite. Press Cynthia if you like, but please be polite when you do it. Otherwise, I'll blow you out of here like a bad wind. First time caller line, you're on the air with Cynthia Turnage. Hello.
 
 [00:58:42] Caller 1 (Laura):  
-Hi. Hi. This is Laura in Eugene. I'm just calling to. Usually, I've never called your show before. I listen to you every night, but this is actually upsetting me. The things I just wanted to clarify a couple of things for her. Sure. Number one, you can see stars in space. I don't know who told her that or where she got that, but that's one of the reasons that we build telescopes on mountains is because our atmosphere interferes with our collection of starlight.
+Hi.
+
+[00:58:42] Art Bell:  
+Hi.
+
+[00:58:43] Caller 1 (Laura):  
+This is Laura in Eugene. I'm just calling to. Usually, I've never called your show before. I listen to you every night, but this is actually upsetting me. The things I just wanted to clarify a couple of things for her. Sure. Number one, you can see stars in space. I don't know who told her that or where she got that, but that's one of the reasons that we build telescopes on mountains is because our atmosphere interferes with our collection of starlight.
 
 [00:59:13] Art Bell:  
 Now that's very good point, Cynthia. We go up high on mountains to lessen the atmosphere. What about that?
