@@ -1874,7 +1874,7 @@ Huh. Is that, Robert, what a Bigfoot smells like, rotting flesh?
 Well, and okay, now I'm going to have to gross some of your people out.
 
 [02:49:37] Art Bell:  
-That's all right. It's real late. Good and grossing matter.
+That's all right. It's real late. Go ahead and gross them out.
 
 [02:49:39] Robert W. Morgan:  
 All right. Here's a theory that I have that I think is pretty accurate. Let's go back to Native Americana. If we wanted to hunt buffalo, we would dress like a buffalo, walk hunched over like a buffalo, and if you found fresh buffalo scat, if you're a good hunter and you have a strong stomach, you're going to roll in it. It's exactly how you're going to get close. I had had so many reports that were so oddball, Art. I could, I just didn't accept them. I couldn't believe it.
