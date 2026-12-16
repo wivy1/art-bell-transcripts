@@ -1361,7 +1361,7 @@ Right.
 Oh, it was a mission. And so you, and for that reason, you had a camera with you.
 
 [01:15:31] Caller 14 (Dan Doty):  
-Not at that time. No, we just wanted to see we could find them.
+Not at that time. No, we just wanted to see if we could find them.
 
 [01:15:34] Art Bell:  
 All right. So off you went into the woods.
