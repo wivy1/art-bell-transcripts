@@ -1000,7 +1000,13 @@ Yeah. What I'm going to have to do is try to find a dissident that is a weather 
 All right, I understand. Wildcard line, you're on the air with Jonathan.
 
 [00:52:03] Caller 7 (Pam):  
-Good morning. Hi. Hi. Good morning, Jonathan. I'm this is Pam. I'm calling from Vancouver, Washington.
+Good morning.
+
+[00:52:04] Art Bell:  
+Hi.
+
+[00:52:05] Caller 7 (Pam):  
+Hi. Good morning, Jonathan. I'm this is Pam. I'm calling from Vancouver, Washington.
 
 [00:52:10] Art Bell:  
 Yes.
