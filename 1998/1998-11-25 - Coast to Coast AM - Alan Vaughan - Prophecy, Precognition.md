@@ -802,7 +802,7 @@ Well, intuition is a word that I use a lot, but it includes just about everythin
 Well, that of course brings up the question about the nature of time itself.
 
 [01:00:38] Alan Vaughan:  
-Well, certainly does. You know, I've worked out a new theory. I've just published it, or just a brief of it in the MUFON UFO Journal.
+Well, certainly does. You know, I've worked out a new theory. I've just published it, or just a brief description of it in the MUFON UFO Journal.
 
 [01:00:47] Art Bell:  
 Really,
