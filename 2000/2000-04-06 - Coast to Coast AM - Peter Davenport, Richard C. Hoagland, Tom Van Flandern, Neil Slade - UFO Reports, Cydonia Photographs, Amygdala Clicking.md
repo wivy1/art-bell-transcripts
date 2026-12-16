@@ -1221,11 +1221,8 @@ There are so much. There's such a wealth of detail in these images. I'll probabl
 [01:03:09] Art Bell:  
 Two weeks.
 
-[01:03:10] Tom Van Flandern:  
-This is
-
 [01:03:10] Richard C. Hoagland:  
-Like drinking from a fire hose, Art.
+This is like drinking from a fire hose, Art.
 
 [01:03:12] Tom Van Flandern:  
 But yeah, it is. But we'll have the sort of the highlight results from a quick once over in maybe three or four days.
@@ -1240,7 +1237,7 @@ Yes.
 I can see stunning rectilinear, geometric, very weird, artificial-looking things that don't belong on the surface of Mars.
 
 [01:03:42] Art Bell:  
-Richard, do you think the photographs of the are still in another drawer.
+Richard, do you think the photographs of the face are still in another drawer?
 
 [01:03:47] Richard C. Hoagland:  
 You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that that platform that it sits on, where we know there's interesting stuff.
