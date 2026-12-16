@@ -1219,7 +1219,7 @@ Right.
 [02:00:57] Caller 10 (Terry):  
 I was wondering if I could give the website so people could look at it. It's-
 
-[02:01:01] Art Bell:  
+[02:01:01] Richard Heinberg:  
 Not on the air. No, you can't.
 
 [02:01:03] Caller 10 (Terry):  
