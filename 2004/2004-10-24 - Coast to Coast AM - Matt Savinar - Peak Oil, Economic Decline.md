@@ -1520,10 +1520,10 @@ The problem is is again we use 82.5 million barrels of oil per day. Even if like
 That long ago.
 
 [02:04:23] Matt Savinar:  
-Yeah, that people think that that was somehow the first warning, and now this is our second chance. That was our warning shot, With those politically created oil shocks, and we woke up. And if we had started massive retrofitting of our economy, we
+Yeah, that people think that that was somehow the first warning, and now this is our second chance. That was our warning shot, With those politically created oil shocks, and we woke up. And if we had started massive retrofitting of our economy...
 
 [02:04:38] Art Bell:  
-Almost did
+We almost did.
 
 [02:04:40] Matt Savinar:  
 Right. And if we had started and sustained it into this day, it would have been incredibly challenging, phenomenally challenging. We may not have succeeded, but it would have been a possibility. But now, this civilization as a whole is pretty much there is no hope for it. Well, got to worry about yourself and getting your organic garden going and doing whatever else you can.
