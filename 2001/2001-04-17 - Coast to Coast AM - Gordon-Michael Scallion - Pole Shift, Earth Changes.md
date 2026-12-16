@@ -242,7 +242,13 @@ Have you ever heard of the magazine Backwoods Home?
 Backwoods Home. No, I don't think so.
 
 [00:32:34] Caller 5:  
-It's pretty interesting. They have several different articles about you know libertarianism and basically self-reliance. Well, I'm into that. Yeah. The publisher is named Dave Duffy, and they have a senior editor named John Earl Silveira.
+It's pretty interesting. They have several different articles about you know libertarianism and basically self-reliance.
+
+[00:32:41] Art Bell:  
+Well, I'm into that.
+
+[00:32:42] Caller 5:  
+Yeah. The publisher is named Dave Duffy, and they have a senior editor named John Earl Silveira.
 
 [00:32:52] Art Bell:  
 Uh huh.
