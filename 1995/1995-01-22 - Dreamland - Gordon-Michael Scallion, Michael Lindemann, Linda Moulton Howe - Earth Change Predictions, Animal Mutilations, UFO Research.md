@@ -1302,6 +1302,3 @@ This has been Dreamland, a program dedicated to an examination of areas in the h
 We have - I guess I will take this time to once again say thank you for all these many, many months of Dreamland. It has been a great pleasure bringing this kind of material to you. It is an alternative kind of radio that you'll not hear anywhere else.
 
 So one more time around the horn here because we're getting so many calls on it right now. I understand with the nature of the program, with regard to Mr. Scallion's appearance. Tapes of the program with Visa or MasterCard may be purchased. 1-800-917-4278. 1-800-917-4278. Once again, on behalf of everybody, and there are many people who bring this program to you, Dreamland. Good night.
-
-[02:02:14] Unknown Speaker 1:  
-I'm a stranger in a strange land.
