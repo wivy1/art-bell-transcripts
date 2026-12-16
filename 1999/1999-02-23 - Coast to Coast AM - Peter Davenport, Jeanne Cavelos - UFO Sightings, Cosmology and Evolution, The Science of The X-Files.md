@@ -30,13 +30,13 @@ That's correct.
 [00:08:24] Peter Davenport:  
 We've taken a bunch of reports about that incident, and here in a minute or two, I'd like to play an audio cut from one of the first people who reported it to us. My suspicion, Art, is that this object was very unusual. That's subject to confirmation, as always, of course. But we have a number of reports from people who had a very good look at that object this morning. Again, we're talking about an object 2:30 this morning, less than 20 hours ago, that went screeching across Pomona and La Verne, perhaps Topanga Canyon, and it did a turn, and the interesting thing about this as well is that it had a long, very razor sharp tail to it that suddenly turned off, and people could see one, two, or three lights remaining in the head of this object. We still don't know what it is. A great deal of work to be done, but if anybody saw that object this morning at about 2:30 to 2:35 a.m. Pacific, or preferred, time over Los Angeles, we would like to hear from them over our website. All right, let me play a brief audio cut of what was reported to us. I think it's about a minute and 20 seconds long. There we go.
 
-[00:09:42] Unknown Speaker 2:  
+[00:09:42] Unknown Speaker 2 (recording):  
 At 2:30 in the morning, 2:30, I'm traveling from the east, heading west on the 10 freeway, about east of the 215, which is near an area called Pomona, California. In front of us, there were two of us in the car. We looked up and we saw a very bright orange, a classic fireball, but it was very bright orange and it was traveling from the northeast, heading to the southwest. It appeared at kind of an angle. Like I've seen comets before and I've seen asteroids, and this thing was moving very slow. It appeared to be about 12,000 feet up, and it was about as big as my thumb. And the tail on this fireball was so precisely sharp. I mean, it was like the head of a pin. There were no flickering flames. It was moving fairly slowly, and about 20 seconds of watching it move across in front of us, the tail just-it's like it stopped, as if it was some sort of a thruster engine that turned off. And then you could see a couple of lights, and you could see solidity to the object, although I couldn't see it really clear because it was dark. And it just kind of coasted across the sky as a solid bunch of lights.
 
-[00:10:53] Peter Davenport:  
+[00:10:53] Peter Davenport (recording):  
 And how long did you see it from start to finish?
 
-[00:10:56] Unknown Speaker 2:  
+[00:10:56] Unknown Speaker 2 (recording):  
 At least a minute. I mean, there were two of us in the car. We were so excited. We go, "Oh my God, I can't believe what that is!" And it's the brightness of the orange was-it was like if you look.
 
 [00:11:05] Peter Davenport:  
@@ -135,25 +135,25 @@ Port Angeles, Washington. This is two and a half days ago, Art, not 30, maybe 40
 [00:16:10] Art Bell:  
 Okay.
 
-[00:16:10] Unknown Speaker 3:  
+[00:16:10] Unknown Speaker 3 (recording):  
 I and my wife looked out the west end of our bedroom window, and as we looked, we saw large flashing, and it was very, very, very bright. And as it came headed east, more and more, it was round. At first, I thought it was a plane, but there was no noise, no sound, and as we watched it, it kind of glided and hovered over heading east, and came over my daughter's house and headed east, and it finally came over our house and kept heading east, but it kind of moved slow, and it was so huge, and it had different colored lights blinking. It had the back of it like a bluish lights blinking, quite a bit of blue, and towards the back of it, but all around the side and the front was different bright colors as red, orange, and the regular car light type thing, but very bright. And oh gosh, there were so many different colors, and to me it was I know airplane. I've seen I know airplanes when I see airplane lines, but these made the airplane bright lights look very dim. There was no sound whatsoever. Heading east, we ran out the front yard and watched it, and headed towards Port Angeles. But as it got towards Port Angeles, it hung a right and kind of hovered to the south to the mountains.
 
-[00:17:32] Peter Davenport:  
+[00:17:32] Peter Davenport (recording):  
 When did this happen on Sunday?
 
-[00:17:34] Unknown Speaker 3:  
+[00:17:34] Unknown Speaker 3 (recording):  
 Sunday morning. Sunday morning.
 
-[00:17:36] Peter Davenport:  
+[00:17:36] Peter Davenport (recording):  
 And how long do you estimate you watched this thing from start to finish, please?
 
-[00:17:40] Unknown Speaker 3:  
+[00:17:40] Unknown Speaker 3 (recording):  
 Oh wow, it wasn't very long. I probably would. I'm guessing at a minute, minute and a half, something like that. So it was kind of low. We have very large, tall trees on the west end of our property, and so it was kind of low, and but we saw it very clearly.
 
-[00:17:58] Peter Davenport:  
+[00:17:58] Peter Davenport (recording):  
 Bigger than a gymnasium?
 
-[00:18:00] Unknown Speaker 3:  
+[00:18:00] Unknown Speaker 3 (recording):  
 Oh yes, way bigger. Yeah. I mean, to us this was just-it was unbelievable. Yeah. It was-it was just awesome. The thing was so pretty, really. It was very pretty.
 
 [00:18:11] Art Bell:  
@@ -180,13 +180,13 @@ Yeah. Please go right ahead.
 [00:18:51] Peter Davenport:  
 Back to back. Here we go. Here's the wife.
 
-[00:18:56] Unknown Speaker 4:  
+[00:18:56] Unknown Speaker 4 (recording):  
 It was maybe a star dying because it was kind of blinking from a distance. Then I looked and I waited a little bit and then I saw like lightning. So we got out of bed and looked at that. Then we saw these like two headlights coming through the. It was kind of foggy around it, and then they kept coming over, like you said, across two daughters' houses and then over by us. And we went out. There was nope, and it was big, very colorful, but the lights were really bright. And the blue and the red, especially the two like the headlights. They were quite bright, real bright.
 
-[00:19:37] Peter Davenport:  
+[00:19:37] Peter Davenport (recording):  
 Okay.
 
-[00:19:38] Unknown Speaker 4:  
+[00:19:38] Unknown Speaker 4 (recording):  
 All right.
 
 [00:19:40] Peter Davenport:  
