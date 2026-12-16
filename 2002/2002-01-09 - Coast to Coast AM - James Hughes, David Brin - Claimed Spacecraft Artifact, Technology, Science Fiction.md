@@ -1725,10 +1725,10 @@ You do.
 Well, of course. Look, I'm not, I'm not going to say there's no such thing as any conspiracy.
 
 [01:44:00] Art Bell:  
-Okay. Oh, really? Okay. What I
+Okay. Oh, really? Okay.
 
 [01:44:04] David Brin:  
-Am going to say is that the universe is so interesting. Real aliens would be so interesting. The kinds of things that we're talking about in most of these UFO stories are tediously dumb and unimaginative. It's 1954, schlock science fiction. It's not at all like the universe is. Show me something that's interesting, and my imagination might have something to feed on. As it is, I'm going to look at these UFO stories, and I'm going to pick them apart. And they're so easy to pick apart. Phil Klass has been doing it for years. Oh, please, Art, show me something.
+What I am going to say is that the universe is so interesting. Real aliens would be so interesting. The kinds of things that we're talking about in most of these UFO stories are tediously dumb and unimaginative. It's 1954, schlock science fiction. It's not at all like the universe is. Show me something that's interesting, and my imagination might have something to feed on. As it is, I'm going to look at these UFO stories, and I'm going to pick them apart. And they're so easy to pick apart. Phil Klass has been doing it for years. Oh, please, Art, show me something.
 
 [01:44:54] Art Bell:  
 No, no, wait a minute. Phil Klass is right up on, right up in there with the fellows who did the Air Force presentation. I've had Phil Klass on the air several times.
