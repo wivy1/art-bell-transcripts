@@ -1332,10 +1332,10 @@ Yes, it is, and I thank my lucky stars that the man came along and took care of 
 Well, you know then that it takes, you know, it takes a fair amount of money even to keep one researcher full-time going.
 
 [02:03:11] Charles Shults III:  
-Yes, it does. You have to be able to see that there's some sort of eventual benefit, or, you know, something's got to come out of it for the good overall, either a profit or good for humanity or something. And his big push is for education and benefits for the human race, and I agree with that fully.
+Yes, it does. You have to be able to see that there's some sort of eventual benefit, or, you know, something's got to come out of it for the good overall, either a profit or good for humanity or something. And his big push is for education and benefits for the human race.
 
 [02:03:30] Art Bell:  
-To me, you've already proven there is life or was life on Mars. Probably is life on Mars. Where does your research- Where do you go from here?
+And I agree with that fully. To me, you've already proven there is life or was life on Mars. Probably is life on Mars. Where does your research- Where do you go from here?
 
 [02:03:44] Charles Shults III:  
 Well, there's been a number of interesting discoveries along the way, some large and some small. A small bit of information, for instance, the Martian seashells we discovered, particularly in the Sol 9 images, are counterclockwise. They're backwards from terrestrial seashells, which are spinning clockwise.
