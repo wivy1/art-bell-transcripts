@@ -686,7 +686,7 @@ Well, I think the housing market in California, Art, is insane, and I think pric
 Yes. So you actually view the housing market there as going yet higher through what the end of the year or can you project beyond that? What do you think? I mean, it's a big housing bubble.
 
 [00:58:49] Joseph Meyer:  
-Well, I think you have to keep in perspective where mortgage rates were a year ago and basically where they are now. You take a 30-year fixed mortgage, a federal home loan mortgage. It's currently 6.01. A year ago, Art, it was 5.70. So we've only seen roughly 30 basis points in about a year in a 30-year fixed mortgage. Now a 15-year is currently 5.35, and a year ago it was approximately 5.03. So these mortgage rates, even though rates have started to move up, are still at this point extremely attractive.
+Well, I think you have to keep in perspective where mortgage rates were a year ago and basically where they are now. You take a 30-year fixed mortgage, a federal home loan mortgage. It's currently 6.01%. A year ago, Art, it was 5.70%. So we've only seen roughly 30 basis points in about a year in a 30-year fixed mortgage. Now a 15-year is currently 5.35%, and a year ago it was approximately 5.03%. So these mortgage rates, even though rates have started to move up, are still at this point extremely attractive.
 
 [00:59:29] Art Bell:  
 But again, let me circle back to my original question. Do you believe this will keep? It'll keep climbing through the end of the year. Where do you see the housing bubble turning?
@@ -809,7 +809,7 @@ Where is this going to end? I wish I had the answer.
 Well, that was going to be my question for you, Joseph. Obviously, prices are on the rise, and even looking at the short term, Joseph, what does it look like will happen?
 
 [01:10:54] Joseph Meyer:  
-Well, oil, Art, hit $42 a barrel in 1990, and that would be the equivalent in today's dollars of $57.27 a barrel. Crude oil makes up approximately about 48% of the price of a gallon of gas. I believe we're going to see oil move significantly higher, and I've got a target for oil, probably in the next three years, $65 a barrel.
+Well, oil, Art, hit $40.42 a barrel in 1990, and that would be the equivalent in today's dollars of $57.27 a barrel. Crude oil makes up approximately about 48% of the price of a gallon of gas. I believe we're going to see oil move significantly higher, and I've got a target for oil, probably in the next three years, $65 a barrel.
 
 [01:11:24] Art Bell:  
 My God.
