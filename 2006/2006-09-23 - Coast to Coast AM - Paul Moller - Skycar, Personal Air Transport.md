@@ -1267,7 +1267,13 @@ That was a riot, wasn't it? Absolutely a riot. Yeah, I'll see what I can do. Sen
 Okay, and best wishes to you and your wife.
 
 [02:24:21] Art Bell:  
-All right, buddy. Take care. Thank you. And by the way, if you want to reach me, I'm Art Bell a r t b e l at aol dot com or Art Bell at mindspring dot com. That's probably the better way to go. Art Bell at mindspring m I n d s p r I n g. So that's Art Bell at mindspring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air. Hi,
+All right, buddy. Take care.
+
+[02:24:22] Caller 28:  
+Thank you.
+
+[02:24:23] Art Bell:  
+And by the way, if you want to reach me, I'm Art Bell a r t b e l at aol dot com or Art Bell at mindspring dot com. That's probably the better way to go. Art Bell at mindspring m I n d s p r I n g. So that's Art Bell at mindspring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air. Hi,
 
 [02:24:54] Caller 29 (Sam):  
 Hey, hey, Sam in Michigan.
