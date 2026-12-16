@@ -1767,7 +1767,7 @@ No way. No way. Wow, wow, that's a wow.
 Well, that was like I said, this is the one clip out of every. Well, there's one other clip, but it has just changed my entire view of what we do and how we do it and what I think.
 
 [02:05:54] Art Bell:  
-Have you ever come to the point where you said, " That's it, no more. I'm not doing this anymore.
+Have you ever come to the point where you said, "That's it, no more. I'm not doing this anymore"?
 
 [02:06:00] Brendan Cook:  
 Not yet, but I've been close.
