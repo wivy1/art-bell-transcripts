@@ -44,7 +44,7 @@ Well, it sounds a little corny, actually, but my parents told me ghost stories w
 It's not corny.
 
 [00:21:30] Dale Kaczmarek:  
-Kind of stuck with me as I began to get a little bit older and tried to find out which stories were true, which stories were false. There are a lot of stories in the Chicago and area, in the suburbs that I've been working on for quite a number of years, and some have turned out to be dead ends. Others tend to be more evidential as far as what's there.
+Kind of stuck with me as I began to get a little bit older and tried to find out which stories were true, which stories were false. There are a lot of stories in the Chicagoland area, in the suburbs that I've been working on for quite a number of years, and some have turned out to be dead ends. Others tend to be more evidential as far as what's there.
 
 [00:21:54] Art Bell:  
 And of course that is going to be the next question: what is there? But I mean, how did you begin? Do you begin it as a hobby? I know now you give tours and that sort of thing. So, in a sense, I guess you're a professional. Is that fair?
