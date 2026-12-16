@@ -467,7 +467,13 @@ George Noory.
 Yep.
 
 [00:36:17] Art Bell:  
-Yes. Yeah. Yes, indeed. Very, very convenient to get all the plugs in you want. I know Zahi Hawass. You know, he's a friend and you know him. Oh yeah, I know him very well, and he's quite the guy, and he has his own views about who built pyramids, and he's pretty five ton block headed about it.
+Yes. Yeah. Yes, indeed. Very, very convenient to get all the plugs in you want. I know Zahi Hawass. You know, he's a friend.
+
+[00:36:28] Caller 8:  
+You know him?
+
+[00:36:28] Art Bell:  
+Oh yeah, I know him very well, and he's quite the guy, and he has his own views about who built pyramids, and he's pretty five ton block headed about it.
 
 [00:36:40] Caller 8:  
 He's definitely plugging that the Egyptians did it, but
