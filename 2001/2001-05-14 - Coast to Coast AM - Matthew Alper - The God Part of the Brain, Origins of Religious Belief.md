@@ -24,7 +24,7 @@ Brooklyn.
 Brooklyn. That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek? Seeing Newsweek come out with this, you must have flipped.
 
 [00:07:40] Matthew Alper:  
-Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually. Right. And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, thanks, but I can't help you. Now four years later, she puts out an article, "God in the Brain," pretty close to the title of my book, "The God Part of the Brain."
+Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually. Right. And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, thanks, but I can't help you. Now four years later, she puts out an article, "God and the Brain," pretty close to the title of my book, "The God Part of the Brain."
 
 [00:08:12] Art Bell:  
 Sure.
@@ -114,7 +114,7 @@ So they can have a spiritual experience, a connection with all that is, while th
 Exactly. You don't have. There doesn't have to be a connection to the Bible because the religious impulse. What that does is it compels us to adhere to some kind of church doctrine, to adhere to a set of religiously oriented social norms and mores. It also compels us to engage in ritualistic behaviors. So to give an example, for instance, if you take like Muslim prayer, they pray five times a day. Their religious impulse compels them to congregate in groups, to gather in a group, adhere to a certain particular church doctrine, kneel down, face a certain direction, and then what that does-that's their religious impulse, compelling them to do all of these movements. And then what happens is that triggers the spiritual aspects of the brain, the frontal and parietal lobe to become suppressed, which then takes away sense of self and timelessness and spacelessness. In which case, we they then engage in a spiritual experience, which is interpreted because we're religious creatures. Those sensual experiences are then interpreted as proof that there's some kind of transcendental reality.
 
 [00:21:28] Art Bell:  
-Or for example, the new wave religion in Japan right now is Nichiren Shoshu Soka Gakkai, and they will chant Nam-myoho-renge-kyo for hours on end. Nam-myoho-renge-kyo, Nam-myoho-renge-kyo, hours on end. Same-
+Or for example, the new wave religion in Japan right now is Nichiren Shoshu Soka Gakkai, and they will chant Nam-myoho-renge-kyo for hours on end. Nam-myoho-renge-kyo, Nam-myoho-renge-kyo, hours on end. Same effect?
 
 [00:21:46] Matthew Alper:  
 Actually, a separate team of Japanese researchers have shown that repetitive rhythms, which are utilized in religious aspects in terms of chant, dance, prayer, meditational mantras, stimulates the brain's hypothalamus, which induces a state of either arousal or serenity. It can do one or the other. So if you think of like the whirling dervishes who just like spin themselves into this aroused, you know, religious ecstatic experience, or at the same time it can create that sense of serenity. So again, all of these different all of these different behaviors that we engage in, whether it's prayer or chant or meditation, stimulate different parts of the brain which trigger, which evoke different types of experiences, and what they're finding again is that you know here we've got this impulse to engage in these behaviors, to congregate in groups, and then pray. It stimulates this type of experience, and again, all of a sudden we're having this. We feel a loss of sense of self. We almost like a giving ourselves over to some higher power, and we interpret that sensual experience again as evidence that there is a higher power, there is another external transcendental world.
@@ -123,10 +123,10 @@ Actually, a separate team of Japanese researchers have shown that repetitive rhy
 All right. So you've come a long way in identifying and delineating a little bit of difference in spirituality and religious belief and faith, that's fine. What I don't get is, I guess, still how you make the leap from the fact that you've identified a part of the brain that that is functional for all of this, and suggest as a result that there is no God, that God is our invention. In other words, why should we not expect these areas of the brain to be active? After all, our brains is where we do our brain is where we do all our higher level thinking. Our frontal lobe is responsible for a lot of higher level thinking. Why should that be a surprise? And why should that even suggest to us that God or the afterlife are not real simply because we've identified biological areas where there's stimulation when we think of these things?
 
 [00:24:11] Matthew Alper:  
-Okay, well, they're two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever.
+Okay, well, they're two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever. Correct.
 
 [00:24:20] Art Bell:  
-Correct. Yes.
+Yes.
 
 [00:24:21] Matthew Alper:  
 That Art Bell is going to somehow, in some spirit form, you're going to be flying through the cosmos, thinking, "Hey, I'm Art Bell and I'm living forever."
@@ -183,7 +183,7 @@ That's right. This need of consciousness.
 This need to worship.
 
 [00:27:54] Matthew Alper:  
-Mm-hmm. So what this suggests, and it's not that it's the first proof. I mean, there are other proofs. There's the socio-biological argument. The fact that any time there's a behavior that's universal to a species, it's it implies that there's a mechanism. So the fact that like all beavers build dams, that all beavers choose to build dams, no, they're wired that way. There's a survival mechanism. It has an adaptive value to build a dam, which suggests that again, the fact that they all do it means that they're wired that way. The fact that all humans believe in some form of an afterlife, worship some particular deity, etc. That we engage in all these specific behaviors, just like all beavers build dams, all humans pray, suggesting we're wired this way. That it's the act of a reflex.
+Mm-hmm. So what this suggests, and it's not that it's the first proof. I mean, there are other proofs. There's the socio-biological argument. The fact that any time there's a behavior that's universal to a species, it implies that there's a mechanism. So the fact that like all beavers build dams. Did all beavers choose to build dams? No, they're wired that way. There's a survival mechanism. It has an adaptive value to build a dam, which suggests that again, the fact that they all do it means that they're wired that way. The fact that all humans believe in some form of an afterlife, worship some particular deity, etc. That we engage in all these specific behaviors, just like all beavers build dams, all humans pray, suggesting we're wired this way. That it's the act of a reflex.
 
 So even though I can't prove there is no God, all I can suggest is all our entire basis for knowing God and for believing in one is contingent on biological mechanisms that operate from the brain. And where does the brain come from? It's the product of natural selection. So again, and then it comes down to does one is one going to embrace evolutionary theory, or is one going to embrace some kind of primitive creationism, suggesting that the Earth is you know six thousand years old and that life is six thousand years old. I think that we live in a time where there's enough evidence suggesting otherwise. We have whole sciences, genetic sciences now, that are based on evolutionary theory. Genes and the transformation of genes through evolution is the basis of evolutionary theory. Anybody who wants to contest that we're made up of a set of genetic components at this point has taken on, you know, the entire rational world. So, we have all this reason to believe that we're the products of evolution. Therefore, our brains are the product of evolution, and if there are these mechanisms in there that we're wired this way genetically, again, it's not indication that there's a god. It's just indication that nature works in a particular way that it selects certain particular mechanisms that have an adaptive value, one of them being a belief in an afterlife, a belief in a god, in some higher being that would provide us with a sense of comfort. Because the minute you take away that god, and the way you the minute you take away that belief in an afterlife, you know there we are left standing facing our inevitable death.
 
@@ -308,10 +308,10 @@ The economic cycle. Which cycle?
 No, the human reaction to the economic cycle. I wouldn't be so bold as to suggest we could get stop the economic cycle, but the human reaction to it, we might.
 
 [00:42:39] Matthew Alper:  
-Okay, and again, and the only way to stop the human reaction to this would be to understand what it is that we're reacting to, and the only way to understand it is to say, okay, well, what are the origins of religiosity? I.e.
+Okay, and again, and the only way to stop the human reaction to this would be to understand what it is that we're reacting to, and the only way to understand it is to say, okay, well, what are the origins of religiosity?
 
 [00:42:51] Art Bell:  
-To grasp what you're saying.
+I.e., to grasp what you're saying.
 
 [00:42:53] Matthew Alper:  
 Exactly.
@@ -567,7 +567,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 You know, when Lennon wrote this, people said he was a communist. They thought he was thinking of communism. I don't think so. I think he was thinking about something altogether different. But that's just me, and I'm a dreamer too. I'm Art Bell. Matthew Alper is my guest, and he'll be right back. So, Matthew, do you think that Lennon was way ahead of his time, even more ahead of his time than you? Or do you think that Lennon was singing about a perfect communist state, as so many said back then?
 
 [01:13:30] Matthew Alper:  
-Think he was just a man seeking peace, and you know, seeking world peace. He had very Eastern values, and I think that's pretty much what he was singing about.
+I think he was just a man seeking peace, and you know, seeking world peace. He had very Eastern values, and I think that's pretty much what he was singing about.
 
 [01:13:44] Art Bell:  
 What he said, and no religion too, including Eastern religions.
@@ -627,13 +627,13 @@ Okay, well that's a good answer. Except for I would believe that since there's a
 Genetic proof that there's a part of well if there's a part of the brain from which we acquire self-conscious awareness, it must it means that there's a gene responsible for creating that part of the brain,
 
 [01:17:22] Caller 1:  
-Which you must admit is different than all the other levels of species from the amoeba on up. Yes, it's unique.
+Which you must admit is different than all the other levels of species from the amoeba on up.
 
 [01:17:29] Matthew Alper:  
-It is unique,
+Yes, it's unique.
 
 [01:17:31] Caller 1:  
-And so how do you evolve something as unique as a and intangible and unphysical as it conscious?
+It is unique. And so how do you evolve something as unique as a and intangible and unphysical as it conscious?
 
 [01:17:39] Matthew Alper:  
 Well, see, that's the thing. It's not that intangible. And again, these sciences are now breaking through and finding that they're completely tangible. As a matter of fact, as you talk about things like awareness of good and evil, it's true only humans have what I refer to in my book as moral consciousness. There's a chapter in my book called the morality, guilt and morality function. These are two behaviors that are unique to the human species, just as much as music and mathematical awareness are. You know, every species is unique. There are other animals that have awarenesses, you know, or perceptions of either vision or hearing that supersede our own. And again, we're unique in that we have these other cognitive components. One of them being moral wiring.
@@ -750,10 +750,10 @@ Oh, it sure is.
 Well, first of all, I think there's a difference between all of a sudden and a slow shift in paradigm, which I think could be a much healthier way to go about this.
 
 [01:26:31] Art Bell:  
-Well, I used the word miracle. That was for you, right?
+Well, I used the word miracle. That was for you.
 
 [01:26:35] Matthew Alper:  
-If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here." Mad Max, or Mad, we'd have total disarray. Well, Mad Max-that's that's a different scenario.
+Right. If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here." Mad Max, or Mad, we'd have total disarray. Well, Mad Max-that's that's a different scenario.
 
 [01:27:01] Art Bell:  
 Not all that different. In other words, if there was no afterlife consequence, if there was no consequence to misbehavior, no no consequence to stealing the big ripoff, all the rest of it, and it was sudden, then you would have the Mad Max scenario. Really?
