@@ -1579,10 +1579,10 @@ Yes,
 Yes. Waiting for the question. All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, " Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
 
 [02:23:44] Art Bell:  
-All right, are they angels? We sort of covered that already. We covered that. I would like
+All right, are they angels? We sort of covered that already.
 
 [02:23:49] John Lash:  
-To respond to the second point.
+We covered that. I would like to respond to the second point.
 
 [02:23:50] Art Bell:  
 Good.
@@ -1804,10 +1804,10 @@ Does,
 Yeah. God did not create the Archons; who did? It was according to the Gnostic story, and believe me, this is some story. It's an entirely different story than we're familiar with through the Bible and through the Christian idea of creation.
 
 [02:39:26] Art Bell:  
-Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, " Yes, yes, yes, yes." But when you get down to the details, they're going to be going, " Huh? Well, no. Wait a minute. Hold on. Well, no." They're
+Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, " Yes, yes, yes, yes." But when you get down to the details, they're going to be going, " Huh? Well, no. Wait a minute. Hold on. Well, no."
 
 [02:39:41] John Lash:  
-Going to be going, " No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.
+They're going to be going, " No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.
 
 [02:39:56] Art Bell:  
 Clearly, yes. First time caller line, you're on the air with John Lash in Belgium. Hi. Hello.
