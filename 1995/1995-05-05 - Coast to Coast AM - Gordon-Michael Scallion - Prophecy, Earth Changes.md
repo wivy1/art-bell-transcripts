@@ -902,7 +902,7 @@ Now, I think we have to rethink. We have to start thinking in terms of earthquak
 There are- Okay, let me stop you there, Gordon, because whenever you say that, there are always people who say that is impossible. The top of the scale is supposed to be what, ten?
 
 [01:27:42] Gordon-Michael Scallion:  
-Well, there, there is no, there is no, no top of the scale. For the long- for the longest time we've, we've had different scales. We've had the Richter scale and currently we're using the magnitude scale. There's various scales in Japan, for example. There are seven quakes there. Is is their most destructive, which was Kobe, you know, which which and that was it. That that as far as quakes go was not a a huge released quake. It wasn't, you know, it wasn't what we would call an eight or a nine or greater.
+Well, there, there is no, there is no, no top of the scale. For the long- for the longest time we've, we've had different scales. We've had the Richter scale and currently we're using the magnitude scale. There's various scales in Japan, for example. There are seven quakes there. Is is their most destructive, which was Kobe, you know, which which and that was it. That that as far as quakes go was not a huge release quake. It wasn't, you know, it wasn't what we would call an eight or a nine or greater.
 
 [01:28:12] Art Bell:  
 Not what you're saying is going to happen.
