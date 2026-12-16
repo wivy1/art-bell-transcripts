@@ -722,19 +722,19 @@ In the article. Isn't that interesting? By almost like church lady.
 Isn't that
 
 [00:32:43] Richard C. Hoagland:  
-Interesting? Leon Geroff has had it out for this investigation from the beginning. When I was many years ago and we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
+Interesting? Leon Jaroff has had it out for this investigation from the beginning. When I was many years ago and we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
 
 [00:33:07] Art Bell:  
 Investigation.
 
 [00:33:07] Richard C. Hoagland:  
-And that same afternoon, we went across the street to Time Magazine to sit down with Leon Gerow, their science editor,
+And that same afternoon, we went across the street to Time Magazine to sit down with Leon Jaroff, their science editor,
 
 [00:33:15] Art Bell:  
 And
 
 [00:33:16] Richard C. Hoagland:  
-To brief him on our investigation. Gerow subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
+To brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
 
 [00:33:38] Art Bell:  
 Well, Richard, I've learned something over the past two or three weeks, and it is that the American the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I just watched it happen.
@@ -815,4 +815,4 @@ Keep me informed on how that goes. And we've got to go. But Richard, thank you s
 The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed and there is more. So stay tuned.
 
 [00:37:34] Art Bell:  
-All right, my friend. Talk to you soon, Richard C. Hoagland. From an area near Manhattan, actually, I think he is in Manhattan, overlooking it anyway. There you are. As for me, I wouldn't assume, Mister Jaroff, because I do from an occasion absolutely nonsensical things, and sometimes very serious things. I simply assume that you are all adult enough out there to understand and separate one from the other. In other words, we're programming, I hope, to
+All right, my friend. Talk to you soon, Richard C. Hoagland. From an area near Manhattan, actually, I think he is in Manhattan, overlooking it anyway. There you are. As for me, I wouldn't sue Mister Jaroff because I do on occasion absolutely nonsensical things, and sometimes very serious things. I simply assume that you are all adult enough out there to understand and separate one from the other. In other words, we're programming, I hope, to rational people.
