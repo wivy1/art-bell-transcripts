@@ -3445,7 +3445,13 @@ He is also a reporter for the London Sunday Times,
 Right?
 
 [03:02:11] Richard C. Hoagland:  
-Which about as stiff as you can get. It certainly is. Makes the New York Times look a bit tabloid by comparison. This man has done a phenomenal piece of independent research. Has spent about five years putting together a thesis documented in this book that basically this planet has been host to prior high-tech civilizations, plural.
+Which is about as stiff as you can get.
+
+[03:02:13] Art Bell:  
+It certainly is.
+
+[03:02:14] Richard C. Hoagland:  
+Makes the New York Times look a bit tabloid by comparison. This man has done a phenomenal piece of independent research. Has spent about five years putting together a thesis documented in this book that basically this planet has been host to prior high-tech civilizations, plural.
 
 [03:02:32] Art Bell:  
 It's called Fingerprints of the Gods.
