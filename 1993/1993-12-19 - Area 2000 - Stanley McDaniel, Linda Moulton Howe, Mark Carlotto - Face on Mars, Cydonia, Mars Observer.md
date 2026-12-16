@@ -1014,10 +1014,10 @@ I believe that's a minimum number that they discovered. Yes. Would be older.
 All right. Wildcard line three. Time grows short with Professor McDaniel. Good evening.
 
 [01:43:09] Caller 5:  
-Hello.
+Hello. Hello. Yeah.
 
 [01:43:09] Art Bell:  
-Hello. Yeah. Yes, turn your radio off, please.
+Yes, turn your radio off, please.
 
 [01:43:15] Caller 5:  
 Turn it off.
