@@ -1037,7 +1037,7 @@ All right. Now, what you're going to hear is Barbara saying, " But he was by him
 [01:26:13] Art Bell:  
 Ha ha! Alrighty.
 
-[01:26:15] Barbara McBeath:  
+[01:26:15] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:26:22] Unknown Speaker 4:  
@@ -1052,7 +1052,7 @@ What's the picture? What's the picture?
 [01:26:34] Art Bell:  
 Oh, that one was great. A little, a little attitude there.
 
-[01:26:38] Barbara McBeath:  
+[01:26:38] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:26:47] Unknown Speaker 4:  
@@ -1073,7 +1073,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 [01:29:39] Art Bell:  
 This piece of bumper music fits in so well with so much of what I do, including tonight. The GIS are here. Brendan Cook, Barbara McBeath are part of a group that record the voices of the dead. That is what I think we're listening to tonight. And rougher stuff is directly ahead. Soon, they'll take us to a mental hospital, and that will be rough stuff. Stay right there.
 
-[01:30:24] Barbara McBeath:  
+[01:30:24] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:30:32] Unknown Speaker 8:  
@@ -1232,19 +1232,19 @@ I don't know if it is Gaelic, but I can't understand.
 [01:37:29] Art Bell:  
 Well, somebody in the audience will. Let's let's try it. Here we go.
 
-[01:37:32] Jenny:  
+[01:37:32] Jenny (recording):  
 See in in Ireland, where they have the euros, it was less expensive.
 
 [01:37:51] Art Bell:  
 Ooh, I don't know what that is. I I don't know what's being said. Clearly, it's a different voice. Somebody in the audience may speak whatever language is involved here. So your help, folks, listen very carefully. Once again.
 
-[01:38:04] Jenny:  
+[01:38:04] Jenny (recording):  
 See in in Ireland, where they have the euros, it was less expensive.
 
 [01:38:23] Art Bell:  
 You know, you want my shot at what was being said? What's that? I thought, I thought the voice might have said, " I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, " I seek delirium" or something like that. See if you hear that.
 
-[01:38:46] Jenny:  
+[01:38:46] Jenny (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:38:56] Art Bell:  
