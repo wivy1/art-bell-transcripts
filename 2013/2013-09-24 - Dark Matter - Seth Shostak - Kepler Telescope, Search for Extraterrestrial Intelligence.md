@@ -617,10 +617,10 @@ Well,
 Yeah, there was kind of a lilt to your voice there.
 
 [01:17:09] Seth Shostak:  
-Well, I'm just trying to think that we are your makers, and we're coming to visit you. Like you know.
+Well, I'm just trying to think that "we are your makers, and we're coming to visit you." Like you know.
 
 [01:17:16] Art Bell:  
-I'm sorry, very simple. I know the big part of it is we are your makers. That's the big part of the signal. Well, that would be very disturbing.
+I'm sorry, very simple. I know the big part of it is "we are your makers." That's the big part of the signal. Well, that would be very disturbing.
 
 [01:17:25] Seth Shostak:  
 Okay, the idea that our makers might be deep in space. I mean, that's not crazy. I mean, there are theories. There's this theory of panspermia that's been in the news recently. In fact, because there's the claim by some academics in the UK in England who say that they sent a balloon up into the stratosphere here recently and they collected stuff up there and they found all this you know bacterial stuff that's biology up there and they say it's coming from space and consequently we're being rained on all the time by life from space, and maybe that's what seeded the life on Earth. This is this goes beyond the idea that we might be Martians because Mars may have seeded us, but you know that we might be being seeded from a planet 50 light years away, as you say. That's possible, but all you have to do is walk on down to the local natural history museum and look at all the skeletons in there-not just the dinosaurs, but you know, look at everything, and you'll find that gee, you know, our skeleton looks a lot like the skeleton of the primates that we came, which looks a lot like the skeleton from the ground sloths or whatever that they came from. And right there's this continuity that goes back as far as you want to go. It goes all the way back at least three and a half billion years, maybe four. So, if they are our makers, these guys are pretty long in the tooth because they would have had to have seeded the Earth with essentially bacteria, you know, four billion years ago, and that's okay by me. I mean, I don't have any problem with that if they did it. And that's okay. Maybe there's a lot of life out there because these guys are act you know actively planting it.
