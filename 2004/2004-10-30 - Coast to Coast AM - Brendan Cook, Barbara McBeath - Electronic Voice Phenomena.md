@@ -93,10 +93,10 @@ New world leader. All right. New world leader. What's up tonight?
 What's up tonight? Well, I don't know. I wanted to get that email off to you, but I don't. I don't have enough bells on it. It's a one eight hundred number.
 
 [00:16:35] Art Bell:  
-Now who's in the background making all the
+Now who's in the background making all the noise?
 
 [00:16:37] Caller 2 (New World Leader):  
-Noise? Somebody's objecting to me using her phone.
+Somebody's objecting to me using her phone.
 
 [00:16:40] Art Bell:  
 I'll tell you what. I'm going to have to break away from this because I can't let. Yeah, I know.
