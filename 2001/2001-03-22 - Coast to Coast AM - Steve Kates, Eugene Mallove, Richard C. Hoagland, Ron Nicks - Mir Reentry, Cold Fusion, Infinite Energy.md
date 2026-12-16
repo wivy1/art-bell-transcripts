@@ -1091,7 +1091,19 @@ They said the point is. Detail. Of course, we want the message out, dear man in 
 No, he's complaining about you're not giving any. You did a big build up, and then you didn't give it.
 
 [02:00:13] Eugene Mallove:  
-Oh, sure, he wants the machine. This is the real thing. This is just like part of the American Physical Society. The same echo. Show us the car that works, okay? Yes. Right. The same thing could have been said of the Wright brothers, and in fact, it was after the astronomer Newman. Well, they eventually did it. I mean, they flew. After Newcomb, I'm sorry, after Simon Newcomb, when he finally admitted that they were flying, even though he had said it would take a million years for them to ever learn how to fly, if ever. Once he agreed that they had flown, five years after they had done it, he finally he said, " Oh well, they'll never have a passenger." Same kind of crapola. In other words, it's all moving the goalposts. I might believe, yeah, the goalposts keep moving. I might believe that the data is real, but where is the car? And then after the car, oh, now that you have a car, you'll never, of course, power the grid or anything.
+Oh, sure, he wants the machine. This is the real thing. This is just like part of the American Physical Society. The same echo. Show us the car that works, okay? Yes. Right. The same thing could have been said of the Wright brothers.
+
+[02:00:26] Richard C. Hoagland:  
+And in fact, it was.
+
+[02:00:27] Eugene Mallove:  
+After the astronomer Newman. Well, they eventually did it. I mean, they flew. After Newcomb, I'm sorry, after Simon Newcomb, when he finally admitted that they were flying, even though he had said it would take a million years for them to ever learn how to fly, if ever. Once he agreed that they had flown, five years after they had done it, he finally he said, " Oh well, they'll never have a passenger." Same kind of crapola.
+
+[02:00:52] Richard C. Hoagland:  
+In other words, it's called moving the goalpost.
+
+[02:00:54] Eugene Mallove:  
+I might believe, yeah, the goalposts keep moving. I might believe that the data is real, but where is the car? And then after the car, oh, now that you have a car, you'll never, of course, power the grid or anything.
 
 [02:01:06] Richard C. Hoagland:  
 It is one of the things that has to happen before you can go and buy your gadget at Kmart. You know, you have to understand how the whole social dynamic of this process works. Let's go back to what I said before. This is the pioneering of a totally new physics to this generation of physicists. Exactly. It was a known physics beginning to be explored hundred years ago, and then we took a right-hand turn. We wound up down the end of this box canyon with enormous amounts of oil, spanned enormous numbers of generators, pursuing enormous numbers of consumers with failing power and grid systems and rolling blackouts. We did something wrong. You know, I have a task to do now.
