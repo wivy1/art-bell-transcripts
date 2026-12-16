@@ -1514,7 +1514,7 @@ You know, so far I'm right with you because the feeling of eternal joy and bliss
 And I guess that sounds kind of sacrilegious.
 
 [01:36:29] Art Bell (recording):  
-It does, but is be almost boring. In other words, you tired of it.
+It does, but it would be almost boring. In other words, you'd tire of it.
 
 [01:36:34] Caller 6 (Sarah) (recording):  
 I did. I tired of it because, in certain levels, it was exhausting because it was never ending.
