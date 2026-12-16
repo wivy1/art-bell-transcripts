@@ -2059,8 +2059,11 @@ What do you say to the people who say yes, but by the time we conclusively prove
 [02:40:26] Ramon E. Lopez:  
 I my personal feeling is that right now it's not necessarily the time to have a major restructuring of our economy to to deal with with this issue. I mean, that's that's a but that. See, now I've stepped away from myself as a scientist, and I'm talking is just an ordinary citizen with political views.
 
-[02:40:47] Ramon E. Lopez:  
-That's fine, and to some degree, they're based in science. But like all of us, you know, we all have our own point of view around politics and what we think we should be doing. And I tend to be a supporter of the administration in general.
+[02:40:47] Art Bell:  
+That's fine.
+
+[02:40:48] Ramon E. Lopez:  
+And to some degree, they're based in science. But like all of us, you know, we all have our own point of view around politics and what we think we should be doing. And I tend to be a supporter of the administration in general.
 
 [02:41:01] Art Bell:  
 Okay, all right, so so you you sort of you may disagree scientifically if it's suggested to you that. a man's hand has no effect on what's going on right now.
