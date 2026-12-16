@@ -838,11 +838,8 @@ Yes, I'm trying to differentiate between flares burning out and a craft taking o
 [00:58:53] Sue Watson:  
 No, the craft was over our home, and we watched it go south, and then we saw it go very quickly away south.
 
-[00:59:03] Art Bell:  
-What did
-
-[00:59:04] Sue Watson:  
-Not burn out?
+[00:59:03] Sue Watson:  
+It did not burn out.
 
 [00:59:05] Art Bell:  
 What do you two think you saw?
