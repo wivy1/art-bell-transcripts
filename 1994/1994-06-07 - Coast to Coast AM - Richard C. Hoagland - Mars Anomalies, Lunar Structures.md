@@ -4175,7 +4175,7 @@ I understand. Yes, please. So, and now my questioning is: once you get somebody 
 Can do.
 
 [03:18:49] Art Bell:  
-It does that seem like a logical follow-up?
+Does that seem like a logical follow-up?
 
 [03:18:52] Richard C. Hoagland:  
 No problemo.
