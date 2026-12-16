@@ -602,11 +602,8 @@ Well, that's really an interesting view of the whole Y2K thing. In other words, 
 [01:11:50] R. Leo Sprinkle:  
 Yes.
 
-[01:11:50] Art Bell:  
-Wouldn't
-
 [01:11:52] R. Leo Sprinkle:  
-That be a kick?
+Wouldn't that be a kick?
 
 [01:11:53] Art Bell:  
 Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and you know and electric company stuff and certain things were inevitable and yet they didn't happen.
