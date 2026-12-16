@@ -706,7 +706,7 @@ Yeah, I think it's written into law somewhere.
 If we received a signal from, you know, a planet that far away, what did he say? A thousand light years?
 
 [00:54:59] Seth Shostak:  
-He said a million light.
+He said a million light years.
 
 [00:55:00] Art Bell:  
 A million light years. That's much farther than we look. Overdoing it. Overdoing it. Say a thousand light years. That would mean that we were essentially looking a thousand light years into the past when they had radio, and so if they still exist now, in the now, now, they will have been that much more advanced. And to them, if they even paid attention to our puny little answer, assuming we sent one, we'd be to them as ants are to us.
@@ -980,7 +980,7 @@ So the question I had was a couple years ago, I heard a news story about a resea
 I haven't ever heard about this. No, that's really cool. Stop right, Michelle. Hold on, hold on. Stop right there, Seth. Have you heard anything about this?
 
 [01:14:30] Seth Shostak:  
-No, the news of Doctor Who has not made it to me. Okay, I mean, Michelle, I could say this. You know, you send out a TV signal, and it's true; it goes out into space. That part's right. And if it hits something, some of the signal bounces back. But even if it hit the moon, right, which is a pretty big object in the sky compared to anything else that you can think of, it's much bigger than, for example, Saturn looks in the sky and so forth. If even if it hit the moon and bounced back, and that would take three seconds, you would get the show three seconds later. That's hardly much of a delay at all. But the real point is, it would be very much weaker because only part of the signal actually hits the object, and even less of what hits the object actually makes it back to you. It's kind of a poor man's radar, really. And to do radar with Doctor Who, I don't know doesn't sound doesn't sound right to me, Michelle. I got to say.
+No, the news of Doctor Who has not made it to me. Okay, I mean, Michelle, I could say this. You know, you send out a TV signal, and it's true; it goes out into space. That part's right. And if it hits something, some of the signal bounces back. But even if it hit the moon, right, which is a pretty big object in the sky compared to anything else that you can think of, it's much bigger than, for example, Saturn looks in the sky and so forth. If even if it hit the moon and bounced back, and that would take three seconds, you would get the show three seconds later. That's hardly much of a delay at all. But the real point is, it would be very much weaker because only part of the signal actually hits the object, and even less of what hits the object actually makes it back to you. It's kind of a poor man's radar, really. And to do radar with Doctor Who, I don't know, doesn't sound right to me, Michelle. I got to say.
 
 [01:15:26] Caller 5 (Michelle):  
 Well, like I said, you know, this was a news story that I had heard that was all over the internet for a little bit and then went away. So who knows? It could have been faked or something. But
@@ -1025,7 +1025,7 @@ Well, Art, I'm not sure I can answer the question. I long delay echoes. I've cer
 Even so, even if it did, the math doesn't work.
 
 [01:18:19] Seth Shostak:  
-Well, it depends on the angle the bounce, but you know, the moon. You ruled out the moon, but you shouldn't rule out the moon. The moon is a quarter of a million miles away, so to go there and back is a half a million mile. So the 500,000 miles, the speed of light is 186,000 miles a second. So to go to the moon and back takes a little over three seconds.
+Well, it depends on the angle of the bounce, but you know, the moon. You ruled out the moon, but you shouldn't rule out the moon. The moon is a quarter of a million miles away, so to go there and back is a half a million miles. So the 500,000 miles, the speed of light is 186,000 miles a second. So to go to the moon and back takes a little over three seconds.
 
 [01:18:39] Art Bell:  
 Right.
@@ -1040,7 +1040,7 @@ Well,
 Maybe it did moon bounce.
 
 [01:18:43] Art Bell:  
-All right, fellow hams, hear me when I tell you, my own signal coming back to me was twenty over nine. Now that's a strong darn signal, Seth.
+All right, fellow hams, hear me when I tell you, my own signal coming back to me was 20 over 9. Now that's a strong darn signal, Seth.
 
 [01:18:53] Seth Shostak:  
 Well, it is. I don't think it was moon bounce because of that, because you wouldn't expect it to be so strong. But
@@ -1064,7 +1064,7 @@ All right, opposite direction
 All the way around the world.
 
 [01:19:55] Art Bell:  
-Opposite direction, it does go all the way around the world, but no way in the world does it take anywhere near three to four seconds. So that's inexplicable, and even if it does, it doesn't arrive back at twenty over nine. No way.
+Opposite direction, it does go all the way around the world, but no way in the world does it take anywhere near three to four seconds. So that's inexplicable, and even if it does, it doesn't arrive back at 20 over 9. No way.
 
 [01:20:10] Caller 6 (Wade):  
 No, no, and another thing: a quick invitation. Come by 3973 and six after the show.
@@ -1073,7 +1073,7 @@ No, no, and another thing: a quick invitation. Come by 3973 and six after the sh
 All right. Thank you very, very much for the call. No, there's just really no way to explain it, Seth. No, no way.
 
 [01:20:24] Seth Shostak:  
-I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the twenty over nine, which of course is ham lingo for really powerful receive signal.
+I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the 20 over 9, which of course is ham lingo for really powerful receive signal.
 
 [01:20:35] Art Bell:  
 Yes.
@@ -1628,7 +1628,7 @@ Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan
 High gain, low noise, you know,
 
 [01:52:52] Seth Shostak:  
-Yeah, it might it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from one gigahertz to fifteen gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
+Yeah, it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from one gigahertz to fifteen gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
 
 [01:53:09] Art Bell:  
 Very exciting.
@@ -1774,7 +1774,7 @@ Oh, it's kind of crazy. I can email you, so I'll get to that. Okay. But for Seth
 Mostly airplanes, right?
 
 [02:06:10] Caller 15 (Twala):  
-I mean, four five years, like stuff out of the ordinary. That's very quiet. You would say it's probably at about two to four thousand feet. And I don't know if Seth is familiar with different types of formations or anything of that sort, because one time I've seen a bundle that was in a trapezoid shape. And what they did was they stayed in a formation, very quiet. And once they were probably about 15 miles up, out of sight, they all came together, bundled, swirled really fast, and just shot in every direction.
+I mean, four five years, like stuff out of the ordinary. That's very quiet. You would say it's probably at about 2,000 to 4,000 feet. And I don't know if Seth is familiar with different types of formations or anything of that sort, because one time I've seen a bundle that was in a trapezoid shape. And what they did was they stayed in a formation, very quiet. And once they were probably about 15 miles up, out of sight, they all came together, bundled, swirled really fast, and just shot in every direction.
 
 [02:06:54] Art Bell:  
 Caller, you're not. This is you're not preaching to the choir here at all because Seth doesn't believe that they're here. So, no matter what you say, it's really not going to matter. He's searching for signals out there and is absolutely convinced they have not yet come here.
