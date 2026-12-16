@@ -1433,7 +1433,7 @@ I get that should make you feel better, Patrick. And bear in mind that there are
 I am.
 
 [01:51:53] Art Bell:  
-Okay, let's go east to the Rockies and say hi. You're on with Patrick Combs.
+Okay, let's go east of the Rockies and say hi. You're on with Patrick Combs.
 
 [01:51:59] Caller 13 (B.J.):  
 Hi, this is B.J. Art from Owensboro, Kentucky.
