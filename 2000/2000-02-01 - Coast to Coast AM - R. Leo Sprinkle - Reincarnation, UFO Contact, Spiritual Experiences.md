@@ -203,7 +203,7 @@ The psychological evidence is overwhelming. The biological evidence is overwhelm
 I'm really, I really like the title of your book, " Soul Samples." Why do you decide to call it? Where did that come from? " Soul Samples."
 
 [00:26:07] R. Leo Sprinkle:  
-It came from an event that was interesting. A guy named Keith Thompson who wrote a book, " Angels and and angels, he was interviewing me about the theme of his book that those entities that we call aliens, those entities that we call angels, are sometimes the same. Yes. Depending upon which history and which culture.
+It came from an event that was interesting. A guy named Keith Thompson who wrote a book, "Angels and Aliens," or "Aliens and Angels," he was interviewing me about the theme of his book that those entities that we call aliens, those entities that we call angels, are sometimes the same. Yes. Depending upon which history and which culture.
 
 [00:26:33] Art Bell:  
 Yes.
