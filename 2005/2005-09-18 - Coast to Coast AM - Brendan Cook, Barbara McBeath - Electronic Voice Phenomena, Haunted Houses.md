@@ -338,7 +338,7 @@ Out loud?
 He was pretty loud. We could not make out what it said. And in fact, when I first heard it, I thought the lady that owned the building had her child there or something. And I had said to Roger, I hope she doesn't have children here. And then you know I went and sought her out and found out that she did not have children there. She won't bring her children.
 
 [00:47:51] Art Bell:  
-Okay, we've always talked about people with EVP, and I've got a question. Corey from Minneapolis emailed me and said, "Hey, Art, I'm not sure whether you take. Of course, I take questions from my guests, but he wants to know whether you all have ever picked up the sound of an animal or any animal sounds at all, or what you thought were animal sounds from the other side.
+Okay, we've always talked about people with EVP, and I've got a question. Corey from Minneapolis emailed me and said, "Hey, Art, I'm not sure whether you take." Of course, I take questions from my guests, but he wants to know whether you all have ever picked up the sound of an animal or any animal sounds at all, or what you thought were animal sounds from the other side.
 
 [00:48:16] Barbara McBeath:  
 Yes, we've picked up growling, which sounded like a an animal growl, but although it could have been a person growling, you know, I mean a ghost voice growling. We've also picked up a snarling that sounded like a large mountain lion or cougar or something like that.
