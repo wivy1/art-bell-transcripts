@@ -1763,7 +1763,13 @@ Well, something like that. Yeah, when the universe was very young. I mean, you g
 Well, I have a very hard time comprehending the whole explanation of how the Big Bang occurred. I just read a really neat book by Richard Preston entitled "First Light," which is kind of a love letter to Palomar Observatory, and it was all about Palomar, its construction and use, and you know, it was suggested in there that at one time there was nothing, and that there was something smaller than the size of a cork, which then exploded into everything that now is that we can see. Yeah, I just, I just can't buy it. I just can't buy it.
 
 [02:10:54] Seth Shostak:  
-It's not something you see every day. Well, let me just, I don't know. I guess the question is, how do you buy it? Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
+It's not something you see every day. Well, let me just, I don't know.
+
+[02:11:01] Art Bell:  
+I guess the question is, how do you buy it?
+
+[02:11:03] Seth Shostak:  
+Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
 
 [02:11:35] Art Bell:  
 So it's crowded.
