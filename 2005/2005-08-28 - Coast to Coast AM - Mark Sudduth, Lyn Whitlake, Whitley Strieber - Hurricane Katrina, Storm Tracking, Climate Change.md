@@ -833,16 +833,22 @@ Oh yes, I would imagine it's everything's closed, isn't it? In other words, ever
 Gas prices are up twenty cents in Chicago.
 
 [01:09:39] Art Bell:  
-Twenty? Did you say twenty cents on the market? Since when?
+Twenty? Did you say twenty cents?
+
+[01:09:42] Caller 2:  
+On the market.
+
+[01:09:43] Art Bell:  
+Since when?
 
 [01:09:44] Caller 2:  
 Since this evening, it was on the hourly news.
 
 [01:09:47] Art Bell:  
-Good God! Up twenty cents per gallon.
+Good God! Up twenty cents.
 
 [01:09:51] Caller 2:  
-Yes.
+Per gallon, yes.
 
 [01:09:52] Art Bell:  
 At the pump. At the pump in Chicago.
@@ -1439,10 +1445,10 @@ Hard to tell. There's an interesting question. Yeah, I'd have to think about it 
 I just got a report from a friend of mine that's headed trying to head out of the area there, and he's still stuck on I-10 headed east.
 
 [02:04:26] Art Bell:  
-That's exactly what I was kind of trying to ask about that, I wonder how he was headed.
+That's exactly what I was kind of trying to ask about that, I wonder how...
 
 [02:04:32] Caller 5:  
-I think Interstate or Highway 90 going north.
+He was headed, I think, Interstate or Highway 90 going north.
 
 [02:04:35] Art Bell:  
 Uh-huh.
