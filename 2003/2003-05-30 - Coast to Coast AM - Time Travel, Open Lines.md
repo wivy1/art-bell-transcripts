@@ -1556,10 +1556,10 @@ You have. You know, there are these great secret chambers that man that you talk
 Well,
 
 [01:42:08] Art Bell:  
-Just casually looking at it, I mean, they're kept secrets. Maybe
+Just casually looking at it, I mean, they're kept secrets.
 
 [01:42:12] Caller 18 (Joe):  
-It amounts to something like skeletons in the closet, because I understand there are bones in those catacombs.
+Maybe it amounts to something like skeletons in the closet, because I understand there are bones in those catacombs.
 
 [01:42:17] Art Bell:  
 Yeah, well, maybe there's bones in the air too, you know, or in space. What I'm getting at is, I don't, I don't necessarily. Thank you for that. I don't necessarily accept that what you are suggesting-that the Catholics are looking for what everybody else is looking for on Mount Graham-I think they're looking for something very special, something perhaps secretive. Are they known to keep secrets? Yes, they're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First time caller line. You're on. Actually, time travel line. You're on the air. Hello.
@@ -1616,10 +1616,10 @@ What kind of spacecraft have you been in?
 Well, this went back to the mid-'80s, and I don't know if you have time for the story, but I'll make it as quick as I can.
 
 [01:45:07] Art Bell:  
-Well, actually, you hold on, all right? Okay,
+Well, actually, you hold on, all right?
 
 [01:45:10] Caller 19 (Steve):  
-Yes.
+Okay, yes.
 
 [01:45:10] Art Bell:  
 We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doing
