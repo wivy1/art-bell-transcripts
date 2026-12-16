@@ -754,10 +754,10 @@ Yeah.
 All right. What about our own moon? Is our own moon absolutely stable in its orbit, or is it also slowly decaying?
 
 [01:33:01] Jim Bell:  
-Well, yeah, our own moon is slowly moving away from us. Actually, when I was a kid, there was this wonderful science fiction TV series called Space:1999. Maybe you watched it, or you know, the moon was ripped away from the Earth, and that's really happening in reality. A few centimeters. I'm trying to remember. I want to quote you a number. Few centimeters per century, or something on that order. Very, very slowly. I apologize. I don't know the exact number, but it is slowly moving away because of tides, and that energy is being lost by tidal dissipation in Earth Moon system, and so that slowly moves the moon away from the Earth, and it
+Well, yeah, our own moon is slowly moving away from us. Actually, when I was a kid, there was this wonderful science fiction TV series called Space:1999. Maybe you watched it, or you know, the moon was ripped away from the Earth, and that's really happening in reality. A few centimeters. I'm trying to remember. I don't want to quote you a number. Few centimeters per century, or something on that order. Very, very slowly. I apologize. I don't know the exact number, but it is slowly moving away because of tides, and that energy is being lost by tidal dissipation in Earth Moon system, and so that slowly moves the moon away from the Earth.
 
 [01:33:42] Art Bell:  
-Now this is- here's a science fiction question for you. We always talk about something hitting the Earth. What if something hit the Moon and hit the Moon hard enough to actually send it out of its current orbit around the Earth? What effect would that have on the Earth?
+And it takes millions of years. Now this is- here's a science fiction question for you. We always talk about something hitting the Earth. What if something hit the Moon and hit the Moon hard enough to actually send it out of its current orbit around the Earth? What effect would that have on the Earth?
 
 [01:34:03] Jim Bell:  
 Well, it would change certainly the tides. The Moon is a major cause of the ocean tides, so that all those cycles that fishermen and people who live along the coast are used to would change dramatically. It would also be a big loss to all the poets and romantics of the world, right?
