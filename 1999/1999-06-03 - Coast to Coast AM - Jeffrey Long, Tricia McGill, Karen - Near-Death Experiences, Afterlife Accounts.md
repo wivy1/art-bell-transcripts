@@ -2180,11 +2180,8 @@ Oh, is this me?
 [01:58:25] Art Bell:  
 That's you.
 
-[01:58:26] Caller 2 (Gary):  
-Hey.
-
-[01:58:27] Art Bell:  
-Where are you?
+[01:58:26] Art Bell:  
+Hey, where are you?
 
 [01:58:27] Caller 2 (Gary):  
 Oh, I'm in Yarrellton, Texas.
