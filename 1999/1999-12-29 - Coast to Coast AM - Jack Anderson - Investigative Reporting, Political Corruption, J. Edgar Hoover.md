@@ -473,7 +473,13 @@ No, not Magruder. The one who defected.
 Oh, John Dean.
 
 [00:55:30] Jack Anderson:  
-Yeah, John Dean. He sent John Dean over to the FBI to ask Hoover for the file on Jack Anderson. And Hoover said, and John Dean tells this story in his book that Hoover responded, " I'll be glad to give you the file on Jack Anderson because he is lower than dog crap." Now, let me explain what I mean by that.
+Yeah, John Dean.
+
+[00:55:32] Art Bell:  
+He sent John Dean.
+
+[00:55:34] Jack Anderson:  
+He sent John Dean over to the FBI to ask Hoover for the file on Jack Anderson. And Hoover said, and John Dean tells this story in his book that Hoover responded, " I'll be glad to give you the file on Jack Anderson because he is lower than dog crap." Now, let me explain what I mean by that.
 
 [00:55:57] Art Bell:  
 Well, I do know what dog crap is, but
@@ -823,8 +829,11 @@ Yeah. Well, that happened. I don't know how that happened. I mean, one guy who d
 [01:27:09] Jack Anderson:  
 Well, let me say that I have enjoyed getting acquainted with you. I have a feeling that you and I share a lot of feelings, and I'm glad that there's somebody out there who agrees with me.
 
-[01:27:28] Art Bell:  
-There's a lot of people that agree with you. A lot of people. I want to take a few calls and let a few people ask you questions.
+[01:27:28] Jack Anderson:  
+There's a lot of people that agree with you.
+
+[01:27:30] Art Bell:  
+A lot of people. I want to take a few calls and let a few people ask you questions.
 
 [01:27:34] Jack Anderson:  
 Oh, please.
