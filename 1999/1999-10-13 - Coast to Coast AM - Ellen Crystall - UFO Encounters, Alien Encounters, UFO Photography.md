@@ -3202,7 +3202,13 @@ Morning, everybody. We're gonna have Richard C. Hoagland here tomorrow night, an
 Open lines now. Anything you all want to talk about is fair game. First time caller line, you are on the air. Hello.
 
 [03:58:17] Caller 15 (Jason):  
-How you doing, Art? Okay. I'm Jason, calling from Atlanta.
+How you doing, Art?
+
+[03:58:18] Art Bell:  
+Okay.
+
+[03:58:18] Caller 15 (Jason):  
+I'm Jason, calling from Atlanta.
 
 [03:58:20] Art Bell:  
 Yes, sir.
