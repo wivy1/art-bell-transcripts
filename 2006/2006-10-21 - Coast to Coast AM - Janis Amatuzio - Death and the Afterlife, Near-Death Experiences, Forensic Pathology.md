@@ -336,7 +336,7 @@ Yeah.
 Now it is imperative, Bob, that you tell us what station you're listening to.
 
 [00:30:19] Caller 8 (Bob):  
-Well, I am still got 840 on because I haven't gone over to Hump yet. As soon as I go over to Hump, I switch over to KNYE 95.
+Well, I am still got 840 on because I haven't gone over the hump yet. As soon as I go over the hump, I switch over to KNYE 95.
 
 [00:30:25] Art Bell:  
 Well, then you're not in Pahrump. You're in Las Vegas.
