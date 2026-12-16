@@ -1505,7 +1505,7 @@ Art, in commemoration of your birthday, I'm doing something I would never ever d
 [01:27:57] Alex (recording):  
 Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
-[01:28:05] Daniel:  
+[01:28:05] New board operator (recording):  
 It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from Daniel Newbordoff.
 
 [01:28:12] Omar (recording):  
