@@ -2038,7 +2038,7 @@ All right, we've got a bunch of hungry fishermen here, and I've got to ask a que
 Yes, yes, Stephen.
 
 [02:23:27] Caller 9 (Stephen):  
-On Lake Eufaula. This one's for you on excellent satellite radio.
+On Lake Eufaula. Listen to you on XM Satellite Radio.
 
 [02:23:30] Art Bell:  
 Yes, sir.
