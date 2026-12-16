@@ -998,7 +998,7 @@ Okay.
 Well, I can answer that in two ways. There are spirits who interact with people who are living. They see them. They respond to them. And then there are spirits that people see that seem to be repeating an endless tape loop, the same activity over and over again. And often it is reliving a violent end. And I agree with you. I think that is trapped energy more than a ghost. And in some cases, I mean, on how many? Okay, Art will love this. On how many levels do we exist? For in the case of Sharon Tate, the incredible violent nature of her death, I think was out there so far in advance that two years prior to her death, she saw an apparition that was her dead. She didn't recognize. She knew it was a dead person. I don't believe she recognized it as herself. But two years before this happened to her, so maybe it had happened on another plane some other time.
 
 [01:43:33] Caller 2 (John):  
-Thank you. And my other question is: Is the Delphini Mansion haunted? I was at a shoot there a couple weeks ago, and a number of us were running around the rooms upstairs in the dark.
+Thank you. And my other question is: Is the Doheny Mansion haunted? I was at a shoot there a couple weeks ago, and a number of us were running around the rooms upstairs in the dark.
 
 [01:43:44] Laurie Jacobson:  
 I have heard that it was, but my partner in the book, Marc Wanamaker, lived there for a time and said nothing ever happened.
