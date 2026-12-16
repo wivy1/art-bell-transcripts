@@ -375,7 +375,7 @@ So as we speak, and the number goes up every day, there are 25,000 pieces of spa
 
 Now those may not be the most damaging ones because they are not coming from deep space. They are remnant of of different things. We'll talk about later probably, but probably the asteroid belt or whatever that cross our path, but have been fairly stable for obviously a long time.
 
-The more concerning are those pieces that will fall out of the Oort belt that we don't have any clue about that may be of any size between 1 and 10 miles in diameter, as just just just mentioned, and that is much more concerning. And in the scientific community, it is a real concern.
+The more concerning are those pieces that will fall out of the Oort belt that we don't have any clue about that may be of any size between 1 and 10 miles in diameter, as just mentioned, and that is much more concerning. And in the scientific community, it is a real concern.
 
 [00:36:10] Art Bell:  
 Let me ask you the question that I have asked others with regard to Shoemaker-Levy 9. Had Shoemaker-Levy 9 been headed directly toward Earth instead of Jupiter, could we have stopped it?
@@ -1338,6 +1338,9 @@ All right. Go ahead.
 
 [01:49:01] Caller 10:  
 Well, regarding the Great Pyramid, there's a couple of passages in the Old Testament, I think, regarding that. I could only find one. From what I can gather, also speaks of Christ, and that's in Isaiah, chapter 19, and that's starting with verse 19.
+
+[01:49:22] John Zajac:  
+Yes, very common passage.
 
 [01:49:24] Caller 10:  
 Oh, you're familiar with that?
