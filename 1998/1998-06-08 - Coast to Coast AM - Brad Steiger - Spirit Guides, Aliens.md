@@ -727,7 +727,7 @@ Yeah, and I mentioned it in my "One with the Light." I have a chapter.
 And his experience?
 
 [01:17:25] Brad Steiger:  
-Well, he went to different. I mean, you know, here again, people will accept or reject, as you will, listeners. He went to other dimensions. He went to, you know, explore what you want to call it heaven or the other side, or he made contact with other entities. He put a lot of it in the book, and then a lot of it, of course, was shared with all-night discussions over coffee.
+Well, he went to different. I mean, you know, here again, people will accept or reject, as you will, listeners. He went to other dimensions. He went to, you know, explore, whether you want to call it heaven or the other side, or he made contact with other entities. He put a lot of it in the book, and then a lot of it, of course, was shared with all-night discussions over coffee.
 
 [01:17:52] Art Bell:  
 The only thing that that would keep me from it, I think, would be the thought of an angry creator who would sort of tell me you have tempted and were played in an area that is mine? So you want to die, huh? Okay, fine. You're dead, and that would be that. But
@@ -763,7 +763,7 @@ His book is privately published.
 Oh, is it really?
 
 [01:19:30] Brad Steiger:  
-Yeah, I mean he published just a few copies himself so that there would be a record and like I said I do make reference to it my book One with the Light.
+Yeah, I mean he published just a few copies himself so that there would be a record and like I said I do make reference to it in my book One with the Light.
 
 [01:19:38] Art Bell:  
 You have a copy of that, do you?
@@ -790,7 +790,7 @@ Hold on, Brad. That's Brad Steiger. I'm Art Bell, and we'll be right back.
 To Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now, here again is Art.
 
 [01:21:00] Art Bell:  
-Morning, everybody. My guest is Brad Steiger, and we're going to poems with Brad in a moment. Tomorrow night, Gordon Michael Scallion. Tell your friends, Gordon Michael Scallion. Tomorrow night, and then Wednesday night, we're going to have Dean Morrow on, and the subject is going to be the Truster, invented by the Israelis, and I have a working model. This incredible device will tell you whether somebody you're talking to on the phone is telling you the truth or not, with an 85 percentile guaranteed success rate. It's going to change the world, and I'm not sure in a better for a better or worse way, I guess it depends on, like everything else, how it's used. Back now to Brad Steiger. Brad, before we just leave it completely, Flatliners was a really cool movie. But they, of course, it was Hollywood, and they had to have the awful thing from the attic. Right. And so they had the awful thing from the attic. But I, you know, the monsters. But I'll tell you, I really think that it would be possible to do such an experiment. And if it's not a judgmental, wrathful creator on the other side who's going to say, "Okay, fine, fellow, you're dead," but if it is whatever it is, then it should be possible to have that experience.
+Morning, everybody. My guest is Brad Steiger, and we're going to phones with Brad in a moment. Tomorrow night, Gordon Michael Scallion. Tell your friends, Gordon Michael Scallion. Tomorrow night, and then Wednesday night, we're going to have Dean Morrow on, and the subject is going to be the Truster, invented by the Israelis, and I have a working model. This incredible device will tell you whether somebody you're talking to on the phone is telling you the truth or not, with an 85 percentile guaranteed success rate. It's going to change the world, and I'm not sure in a better for a better or worse way, I guess it depends on, like everything else, how it's used. Back now to Brad Steiger. Brad, before we just leave it completely, Flatliners was a really cool movie. But they, of course, it was Hollywood, and they had to have the awful thing from the attic. Right. And so they had the awful thing from the attic. But I, you know, the monsters. But I'll tell you, I really think that it would be possible to do such an experiment. And if it's not a judgmental, wrathful creator on the other side who's going to say, "Okay, fine, fellow, you're dead," but if it is whatever it is, then it should be possible to have that experience.
 
 [01:22:29] Brad Steiger:  
 Well, again, I'm glad you we didn't drop the subject because I don't want you flatlining, my friend. There are natural methods. There are natural techniques. We some years ago accepted the challenge. They put targets for us in New York. They put some in England. We were in Chicago. They put some in Boston, and we were able to send people out of their bodies and just even name the labels on furniture and appliances in the rooms that they had chosen and so forth.
@@ -1029,7 +1029,7 @@ Yeah,
 [01:38:16] Art Bell:  
 And then it looks at different stress levels, and it's so accurate and so good that 85 percent of the time, slightly under that of a polygraph, it will accurately tell you whether the person you're talking to, for any given statement, is telling a lie or telling the truth. So I'll get your comments on this when we come back, but I think it'll change the world, and I'm not sure for the better or for the worse.
 
-Well, all right. Now back to Brad Steiger. Brad, I wasn't kidding about this thing called the Truster. It's real and it works, and I wonder what's going to what would happen to our society if you knew if everybody knew that they had to tell everybody else the truth would it be a complete societal breakdown these fuckers?
+Well, all right. Now back to Brad Steiger. Brad, I wasn't kidding about this thing called the Truster. It's real and it works, and I wonder what's going to what would happen to our society if you knew if everybody knew that they had to tell everybody else the truth would it be a complete societal breakdown, do you suppose?
 
 [01:39:16] Brad Steiger:  
 Well, first of all, we give obeisance to that ideal every day. We say that oh, I know what we say. Ideal,
@@ -1230,7 +1230,7 @@ Children who are really young, who don't care about their own lives, and sure as
 Sherry and I were watching the news the other night when that one of the latest came, the Oregon one, and we said, possession is as good an answer as any, because there is no explanation. I mean, there is no reason. And when these people are interviewed and the families interviewed, there is no reason. Now, again, of course, other people will pull out their hair in dismay at hearing me say such a thing. But in line with Reverend Martin, Malachi Martin, again, there is something afoot. This is a time of testing on schoolhouse Earth, and that's why I told this sincere gentleman who called, "Don't fall for any deception. You know, be very wary, be very cautious. Test the spirits as we are told to do in Scripture."
 
 [01:54:39] Art Bell:  
-Well, we've got the old model of the evil side offering deals. Want to the good side offers deals.
+Well, we've got the old model of the evil side offering deals. I wonder if the good side offers deals.
 
 [01:54:48] Brad Steiger:  
 The good side offers opportunities, no deals.
@@ -1263,7 +1263,7 @@ Mr. Bell, I do listen to your show frequently. In fact, I've become sort of atta
 Is that the time? Is that the time question?
 
 [01:55:24] Caller 7 (Diesel):  
-That is not the time question. Actually, the time question is: I've been noticing lately, we live in a digital age. I've been noticing lately on clocks when you know when things are sort of going right, it seems as though I walk into a room and there's a certain key combination of numbers, like 1111, 1023, like 123, 1234, and it seems as though it only occurs when I'm sort of on a good vibe, if you know what I mean. I see it often. I notice it a lot. I you know I comment to it, you know, to my friends and stuff.
+That is not the time question. Actually, the time question is: I've been noticing lately, we live in a digital age. I've been noticing lately on clocks when you know when things are sort of going right, it seems as though I walk into a room and there's a certain key combination of numbers, like 11:11, 10:23, like 1:23, 12:34, and it seems as though it only occurs when I'm sort of on a good vibe, if you know what I mean. I see it often. I notice it a lot. I you know I comment to it, you know, to my friends and stuff.
 
 [01:56:03] Art Bell:  
 I understand.
@@ -1272,16 +1272,16 @@ I understand.
 Really haven't been able to come up with any explanations. I don't know.
 
 [01:56:09] Art Bell:  
-For me, it's 1010.
+For me, it's 10:10.
 
 [01:56:10] Caller 7 (Diesel):  
 I'm sorry.
 
 [01:56:11] Art Bell:  
-For me, it's 1010.
+For me, it's 10:10.
 
 [01:56:12] Caller 7 (Diesel):  
-1010 exactly. Wrong science. I see a lot of twenty-three. I'll look at pictures now, especially like pyramid pictures or anything, and I'll count all the spots or anything. And for the most part, I do come up with certain numbers. I don't know.
+10:10 exactly. Wrong science. I see a lot of twenty-three. I'll look at pictures now, especially like pyramid pictures or anything, and I'll count all the spots or anything. And for the most part, I do come up with certain numbers. I don't know.
 
 [01:56:31] Brad Steiger:  
 You would be astonished at the number of letters I get that say exactly what you're saying.
@@ -1407,7 +1407,7 @@ Hi, Art. I heard y'all talking earlier about young children and how parents try 
 Well, they do.
 
 [02:10:59] Caller 9:  
-Well, as a child, my grandmother was raising me from the time when I was like six till about nine and a half, and this was in Henrico County and outside of Richmond, Virginia, and we would ride down this road called Mechanicsville and pass by this Quonset hut automobile mechanic shop, and I used to look at her and tell her all the time that I used to work in that place. You know, I would just keep telling her, and she would always say, "Oh, just be quiet, you know, it's possible, you know." And I would keep telling her that. Well, finally one day, you know, I described the whole place to her and everything, and she pulled up in there and went walking around, looking around in there, but she never said anything to me. She talked to my mom about it later on, and when I got around about fourteen or fifteen, me and my mom were sitting around late one night talking about it. She said your grandmother told me that you had described that place, and it was to a T. She says she was afraid to tell you about that. Well, then about a year after that, I was on the road with my dad in a band. We went to Devils Lake, North Dakota, and we pulled up in front of this club. And I looked at him and I told him everything-the whole layout inside this club. Now, at this point, I had never been out of Virginia or the North Carolina area at all, any time in my life. You know, we walked in and looked around, and it just about knocked me over. It was like, bam! I was just wondering what your aspect on that was, as far as is is that like a reincarnation feeling, or is that a like a telepathic type thing?
+Well, as a child, my grandmother was raising me from the time when I was like six till about nine and a half, and this was in Henrico County and outside of Richmond, Virginia, and we would ride down this road called Mechanicsville and pass by this Quonset hut automobile mechanic shop, and I used to look at her and tell her all the time that I used to work in that place. You know, I would just keep telling her, and she would always say, "Oh, just be quiet, you know, it's impossible, you know." And I would keep telling her that. Well, finally one day, you know, I described the whole place to her and everything, and she pulled up in there and went walking around, looking around in there, but she never said anything to me. She talked to my mom about it later on, and when I got around about fourteen or fifteen, me and my mom were sitting around late one night talking about it. She said your grandmother told me that you had described that place, and it was to a T. She says she was afraid to tell you about that. Well, then about a year after that, I was on the road with my dad in a band. We went to Devils Lake, North Dakota, and we pulled up in front of this club. And I looked at him and I told him everything-the whole layout inside this club. Now, at this point, I had never been out of Virginia or the North Carolina area at all, any time in my life. You know, we walked in and looked around, and it just about knocked me over. It was like, bam! I was just wondering what your aspect on that was, as far as is is that like a reincarnation feeling, or is that a like a telepathic type thing?
 
 [02:12:38] Brad Steiger:  
 Yeah, what I feel is that you're a natural clairvoyant, and when your focus is directed for whatever reason, as a child, you may have been intrigued by the Quonset hut mechanic, and you simply projected yourself traveling clairvoyance-we used to call it. You simply projected your essence in there and perceived it. In the same way with the now again past life could be, but we'd have to build a whole pattern. What did you feel? Did you feel it was you? Did you feel it was an aspect of you? The way you're describing it, I think you're a natural clairvoyant.
@@ -1470,7 +1470,7 @@ Yeah, I really or come into balance with it, you know, or bring it into balance 
 Sometimes you need to step off and then get balanced.
 
 [02:15:28] Caller 10:  
-Yeah, and it was an awesome experience. And a couple of other things. The kids had called in about seeing the 1111s. Mm-hmm. I lost a job over that one.
+Yeah, and it was an awesome experience. And a couple of other things. The kids had called in about seeing the 11:11s. Mm-hmm. I lost a job over that one.
 
 [02:15:38] Art Bell:  
 All right, listen. That sounds like an interesting story, but we're at the bottom of the hour, so I'm going to ask you to hold on, okay?
@@ -1761,7 +1761,7 @@ So this book is filled with stories like that.
 All right, bookstores. Is it in bookstores generally?
 
 [02:35:01] Brad Steiger:  
-Is in bookstores now, or I notice on your web page, `Amazon.com` has it.
+Is in bookstores now, or I notice on your web page, `amazon.com` has it.
 
 [02:35:06] Art Bell:  
 Yep.
