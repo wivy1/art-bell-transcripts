@@ -3173,10 +3173,7 @@ But the fact of the matter is, in order for that to come across to you, the list
 Right.
 
 [02:37:44] Art Bell:  
-All
-
-[02:37:45] Art Bell:  
-Right. So so now you understand a little bit of the why I interview in the manner that I do.
+All right. So so now you understand a little bit of the why I interview in the manner that I do.
 
 [02:37:49] Caller 22 (Marcus):  
 I I give you total commendation for that. That was so well done how you handled it. I I
