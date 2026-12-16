@@ -1563,7 +1563,7 @@ Hi. This is Stan and Krista from Esperance, Washington.
 Welcome to the program.
 
 [01:21:12] Caller 21 (Stan and Krista):  
-Hi. Thank you, Roswells, and this is Sten Jay on BellGab. My wife has a story about a ghost that she encountered that she's going to tell you about.
+Hi. Thank you, Roswells, and this is Stan J. on BellGab. My wife has a story about a ghost that she encountered that she's going to tell you about.
 
 [01:21:28] Art Bell:  
 All right. So you made the call and then she gets to do the talk. We're-
