@@ -2237,10 +2237,10 @@ Oh, you do,
 And we certainly would respect the spirits that are in any cave. Up around Mount Shasta, of course there are caves that have spirits. In fact, a lot of the Native Americans consider certain caves to contain the spirits of ages past, and you know they talk about the aliens underneath the Mount Shasta. Well, we've been in those caves under Mount Shasta, and so far we haven't found many aliens, but we have recognized the that that is part of the earth.
 
 [02:43:33] Art Bell:  
-Yeah, that's what we're part of. We're all part of the earth, right? We came from
+Yeah, that's what we're part of. We're all part of the earth, right?
 
 [02:43:37] Bonnie Crystal:  
-The stars.
+We come from the Earth, we come from the stars.
 
 [02:43:39] Art Bell:  
 And we go back there. We return to be part of it, and it seems like it just seems, Bonnie, like we've gone out of space. We've gone into the oceans. We've explored the landmasses pretty much now, but we've ignored all of that below us. It seems incredible that we have that there wouldn't be some something like our space program only devoted to going down where Pat Boone went.
