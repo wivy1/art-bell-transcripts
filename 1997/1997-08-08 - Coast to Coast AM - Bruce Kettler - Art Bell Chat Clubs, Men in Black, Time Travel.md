@@ -2129,10 +2129,10 @@ Hi, where are you?
 I'm in California.
 
 [01:50:44] Art Bell:  
-California. We have an echo. Hold on
+California. We have an echo. Hold on a minute here.
 
-[01:50:46] Caller 19:  
-A minute here. Let me see what I can do about that.
+[01:50:46] Art Bell:  
+Let me see what I can do about that.
 
 [01:50:47] Art Bell:  
 Let me try it now. That should be better. You're in California.
