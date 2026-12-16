@@ -5705,7 +5705,19 @@ Remember me sending you that video, then?
 I I vaguely do, but but
 
 [06:15:10] Caller 58 (Ron):  
-Yeah. Well, anyway, we got about we got about sixty two below out here for the last two days now. Sixty two below. Sixty two below. Where exactly are you? We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks.
+Yeah. Well, anyway, we got about we got about sixty two below out here for the last two days now.
+
+[06:15:16] Art Bell:  
+Sixty-two below.
+
+[06:15:18] Caller 58 (Ron):  
+Sixty-two below.
+
+[06:15:19] Art Bell:  
+Where exactly are you?
+
+[06:15:21] Caller 58 (Ron):  
+We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks.
 
 [06:15:28] Art Bell:  
 West of Fairbanks. Oh man, you are out in the middle of
