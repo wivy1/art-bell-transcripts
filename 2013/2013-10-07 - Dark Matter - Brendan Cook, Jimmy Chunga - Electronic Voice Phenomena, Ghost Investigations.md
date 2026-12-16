@@ -2339,10 +2339,10 @@ She is very, very upset.
 [02:43:03] Art Bell:  
 All right, number nineteen.
 
-[02:43:06] Brendan Cook:  
+[02:43:06] Brendan Cook (recording):  
 Oh, I can't do this.
 
-[02:43:08] Unknown Speaker 23:  
+[02:43:08] Unknown Speaker 23 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  
@@ -2360,7 +2360,7 @@ But
 [02:44:07] Art Bell:  
 Okay, here-here-here it is. One more time. Listen.
 
-[02:44:11] Brendan Cook:  
+[02:44:11] Brendan Cook (recording):  
 Oh, I can't do
 
 [02:44:20] Art Bell:  
@@ -2399,13 +2399,13 @@ Okay, so this is a private residence, and we had to say this is a private reside
 [02:47:05] Art Bell:  
 Here it is.
 
-[02:47:08] Brendan Cook:  
+[02:47:08] Brendan Cook (recording):  
 How old are you?
 
 [02:47:27] Art Bell:  
 Okay, let me do that one more time. A little more volume.
 
-[02:47:33] Brendan Cook:  
+[02:47:33] Brendan Cook (recording):  
 How old are you?
 
 [02:47:52] Art Bell:  
