@@ -1427,7 +1427,7 @@ But anyway, the 98 percent dropped to about 70 percent.
 Seventy with those who were seeking.
 
 [01:50:49] Allan L. Botkin:  
-So, so people who seek it can you know the chances are about 70 percent, best I can figure, but that's considerably lower than the 98.
+So, so people who seek it can you know the chances are about 70 percent, best I can figure, but that's considerably lower than the 98%.
 
 [01:50:59] Art Bell:  
 Right. These are surprises. Yeah. What about people with significant religious disposition, very strong fundamentalist type believers?
