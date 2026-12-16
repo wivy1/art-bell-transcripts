@@ -806,10 +806,10 @@ Yeah, that's a terrible question. There's another one you asked, something about
 Wow, that's nice. I I love switches like that. Simple humor switches. I never thought of that one.
 
 [00:52:04] Art Bell:  
-No. No,
+No?
 
 [00:52:05] George Carlin:  
-That wasn't mine.
+No, that wasn't mine.
 
 [00:52:07] Art Bell:  
 I wonder if He would though.
@@ -818,10 +818,10 @@ I wonder if He would though.
 He probably see only the finest people.
 
 [00:52:11] Art Bell:  
-You talk a lot about God. Do you really believe in God? No,
+You talk a lot about God. Do you really believe in God?
 
 [00:52:14] George Carlin:  
-No, I don't. I talk about Him as an object in our culture.
+No, no, I don't. I talk about Him as an object in our culture.
 
 [00:52:17] Art Bell:  
 You don't think there's a God?
