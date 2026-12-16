@@ -2415,7 +2415,13 @@ I'm constantly giving lectures. I'm constantly traveling and training and teachi
 All right, let's see what the audience has to say. First-time caller line, you're on the air with Jan Hodges. Hi.
 
 [02:15:30] Caller 12 (Steve):  
-Hello. Hi. Hey, yeah, my name is Steve, and I'm calling from Dayton, Ohio.
+Hello.
+
+[02:15:30] Art Bell:  
+Hi.
+
+[02:15:31] Caller 12 (Steve):  
+Hey, yeah, my name is Steve, and I'm calling from Dayton, Ohio.
 
 [02:15:35] Jan Newcombe Hodges:  
 Yeah.
