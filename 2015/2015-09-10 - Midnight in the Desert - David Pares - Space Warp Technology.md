@@ -1215,10 +1215,19 @@ Okay.
 So
 
 [02:04:51] David Pares:  
-How are the water wells apart from each other?
+How far are the water wells apart from each other?
 
-[02:04:54] Art Bell:  
-About 300 feet apart. About a little more than that, I would say. Okay. Okay. But but close.
+[02:04:54] David Pares:  
+300 feet apart?
+
+[02:04:57] Art Bell:  
+About a little more than that, I would say.
+
+[02:05:01] David Pares:  
+Okay. Okay.
+
+[02:05:02] Art Bell:  
+But but close.
 
 [02:05:03] David Pares:  
 Well, the the purple plasma that you're seeing up there, you got solar winds going. That's the flux transfer coming into the atmosphere.
