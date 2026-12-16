@@ -685,11 +685,8 @@ I do,
 [01:10:00] Art Bell:  
 Yes. Okay, caller.
 
-[01:10:02] Unknown Speaker 4:  
-Lord
-
 [01:10:02] Moira Timms:  
-Jesus, with Christian interpretation, and we could never stop this conversation. It would go on forever.
+Lord Jesus, with Christian interpretation, and we could never stop this conversation. It would go on forever.
 
 [01:10:08] Art Bell:  
 Yes, it would. That's true. All right, Moira and the caller, thank you very much, caller. Moira, hold on. We'll be right back to you. That was clarifying. If you feel the desire to control your own work hours, your work environment, be your own boss, choose your own work companions, then maybe once before the top of the hour to Moira Timms. Moira, I think that you and I look at the same things and see them perhaps somewhat differently. That's what we've got going on here. I look at the earthquakes. I look at the news because I must every single day, and I go by my feelings. You know, my instinctual-we talked about that a little while ago-almost animal-like feelings, and I can't even tell you what it is. I wouldn't even try to put it into words, except to say it's the feeling that something is coming.
@@ -712,7 +709,7 @@ I would like to say that the way I view prophecy is it's a gift. It's giving us 
 [01:12:59] Art Bell:  
 Okay, Moira, do you remember? I've said this to a lot of my guests lately, and really, we're so close to the top of the hour that I'll hold it and we'll do it after the top of the hour. I don't want to get into it because there will not be time for you to respond. Okay. But we'll come back after the top of the hour and we'll explore our differences. Stay right there. Moira Timms is my guest. Her book is Beyond Prophecies and Predictions, and it explores prophecy, prediction, the Bible, kind of meshes it all together, and you'll get more of her take on that, and a bit of what I've got to say after the news coming up next.
 
-[01:13:38] Unknown Speaker 5:  
+[01:13:38] Unknown Speaker 4:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland. The G. Gordon Liddy Show, only on Talk 102. The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and
 
 [01:14:14] Art Bell:  
@@ -847,7 +844,7 @@ Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were
 [01:24:57] Moira Timms:  
 Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific.
 
-[01:25:06] Unknown Speaker 6:  
+[01:25:06] Unknown Speaker 5:  
 You see, oh yeah, I do.
 
 [01:25:09] Moira Timms:  
