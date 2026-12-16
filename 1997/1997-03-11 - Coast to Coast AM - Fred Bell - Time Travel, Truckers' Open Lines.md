@@ -2845,10 +2845,10 @@ It's just that you know these these truckers networks are trying to sell the bro
 No,
 
 [02:30:48] Art Bell:  
-I know truckers
+I know.
 
 [02:30:49] Caller 25:  
-Listen to basically anything, but at night the majority of them that I know of all listen to talk shows. And man, at night I have a satellite system that I can talk to trucks with, and we're always communicating back about your show.
+Truckers listen to basically anything, but at night the majority of them that I know of all listen to talk shows. And man, at night I have a satellite system that I can talk to trucks with, and we're always communicating back about your show.
 
 [02:31:00] Art Bell:  
 I appreciate the call, sir. Thank you very much. East of the Rockies, you're on the air. Hi.
