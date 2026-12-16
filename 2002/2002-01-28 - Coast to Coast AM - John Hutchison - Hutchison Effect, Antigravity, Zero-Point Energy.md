@@ -1294,7 +1294,7 @@ My God!
 And then you're thinking you're going to come back to Canada, and they're going to arrest you and throw you in jail.
 
 [01:10:57] John Hutchison:  
-That's what I'm told. So chance of coming back here, and I met with the reps there from the government, and did get thrown in jail. I got so angry there with this. I have a double garage full of stuff to the ceiling of all my test equipment, and basically, they wanted me to put it in full operation again.
+That's what I'm told. So I took a chance of coming back here, and I met with the reps there from the government, and didn't get thrown in jail. I got so angry there with this. I have a double garage full of stuff to the ceiling of all my test equipment, and basically, they wanted me to put it in full operation again.
 
 [01:11:18] Art Bell:  
 Oh,
