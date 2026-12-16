@@ -1400,7 +1400,10 @@ Well, but look, I mean, remember, there was a little blank piece of DNA that was
 But why would if they were spacefaring on this larger planet, Richard? Why would they not have simply saved as many as they could and have taken them to Earth?
 
 [02:04:12] Tom Van Flandern:  
-Well, aren't the you can't just save the species on Earth because as many as you may transport here, you've come to a planet where the atmospheric gases are different. The pressure is different. The food and energy sources available are different from what you're used to.
+Well, aren't the you can't just save the species on Earth because as many as you may transport here, you've come to a planet where the atmospheric gases are different. The pressure is different. The food and energy sources available are different.
+
+[02:04:28] Richard C. Hoagland:  
+From what you're used to.
 
 [02:04:29] Art Bell:  
 Yeah, other words, environmentally, you would have to have a different creature.
