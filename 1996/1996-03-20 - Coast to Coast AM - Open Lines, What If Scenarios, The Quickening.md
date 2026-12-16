@@ -2839,10 +2839,10 @@ Oh my God.
 Yep. I was I was in hurting status when we left, but it was worth it.
 
 [02:41:02] Art Bell:  
-I limped out of there. They had to pour me out of there. I wouldn't doubt
+I limped out of there. They had to pour me out of there.
 
 [02:41:06] Caller 41 (Sandman):  
-It.
+I wouldn't doubt it.
 
 [02:41:06] Art Bell:  
 You know, people were complaining because they shut the doors at four o'clock. If they hadn't, I knew I wouldn't have been out of there at all. As it was, I stayed until eight thirty, and I was ready to drop.
