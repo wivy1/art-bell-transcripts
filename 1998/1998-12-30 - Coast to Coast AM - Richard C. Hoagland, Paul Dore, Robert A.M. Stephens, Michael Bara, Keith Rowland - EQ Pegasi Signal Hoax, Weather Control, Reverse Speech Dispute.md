@@ -1975,7 +1975,7 @@ And if he is who he says he is, and he has presented that to you and Richard and
 It is
 
 [01:32:11] Robert A.M. Stephens:  
-Based on what he has presented, and based on performance, and based on just from the civilian standpoint, just what I've gotten in 201 emails, I would have to then assess that information, taking people for what they are, and I'd have to agree 100.
+Based on what he has presented, and based on performance, and based on just from the civilian standpoint, just what I've gotten in 201 emails, I would have to then assess that information, taking people for what they are, and I'd have to agree 100%.
 
 [01:32:24] Richard C. Hoagland:  
 I am very confused. What are we talking about?
