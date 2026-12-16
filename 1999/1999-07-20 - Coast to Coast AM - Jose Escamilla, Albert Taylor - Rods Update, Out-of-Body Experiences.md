@@ -970,10 +970,10 @@ I cannot-
 I'm very curious about it.
 
 [01:33:00] Art Bell:  
-I have a question for you, which I really probably should be asking my wife, but I'll ask you, since you do research on the subject. I know that men have these dreams. Personally, I know, but do women, as frequently as men-
+I have a question for you, which I really probably should be asking my wife, but I'll ask you, since you do research on the subject. I know that men have these dreams. Personally, I know, but do women, as frequently as men, have these type of dreams?
 
 [01:33:18] Albert Taylor:  
-Have these type of dreams, or are we saying dreams?
+Or are we saying dreams?
 
 [01:33:21] Art Bell:  
 I heard a scream in the other room. I don't know what that meant.
