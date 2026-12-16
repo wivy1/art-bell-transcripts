@@ -221,7 +221,7 @@ All right, I wish I did know, but
 You do know, Seth. There's no way you could not know.
 
 [00:16:20] Seth Shostak:  
-No, they all look the same to us. They're like-they're like cats in the dark. We can't tell the light ones from the dark ones.
+No, they all look the same to us. They're like cats in the dark. We can't tell the light ones from the dark ones.
 
 [00:16:24] Art Bell:  
 Yeah, but you've got to identify in some way, identify them.
@@ -979,7 +979,7 @@ We could, yeah, absolutely. It's the best spot. I mean, they even have big crate
 Oh, you just put something orbiting the moon.
 
 [01:03:32] Seth Shostak:  
-Yeah, well, but then you got to have a radio link to that thing orbiting the moon. That's right. Yeah, you could do that, but he said, "Look, why don't you just put it just beyond the edge of the moon, and then you know all you need to do is is run a cable, fiber optic or whatever, a cable back a couple hundred miles, to the side of the moon that still faces the Earth, and there you have another.
+Yeah, well, but then you got to have a radio link to that thing orbiting the moon. That's right. Yeah, you could do that, but he said, "Look, why don't you just put it just beyond the edge of the moon, and then you know all you need to do is is run a cable, fiber optic or whatever, a cable back a couple hundred miles, to the side of the moon that still faces the Earth, and there you have another."
 
 [01:03:55] Art Bell:  
 And there you have it.
@@ -1709,7 +1709,7 @@ Yeah, I don't think. No, I don't think that is probable. But of course, we disag
 Yeah, you probably started thinking about how we're going to handle this, right?
 
 [01:47:46] Seth Shostak:  
-Yeah, yeah, yeah. I, I, I was. I'll tell you, quite frankly, I was a nervous. I was a nervous guy.
+Yeah, yeah, yeah. I, I, I was. I'll tell you, quite frankly, I was a nervous guy.
 
 [01:47:51] Art Bell:  
 I bet.
