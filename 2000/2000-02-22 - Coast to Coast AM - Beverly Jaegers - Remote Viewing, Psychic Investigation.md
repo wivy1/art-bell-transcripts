@@ -124,7 +124,7 @@ Heart. What I really want to know is why women are so sensitive about their age.
 I don't know. Absolutely no idea. I'm on the shady side of sixty. How's that?
 
 [00:06:37] Art Bell:  
-Does that does that mean almost sixty or just a little over sixty or hovering around sixty? Hovering
+Does that mean almost sixty or just a little over sixty or hovering around sixty? Hovering
 
 [00:06:43] Beverly Jaegers:  
 Around, yeah.
