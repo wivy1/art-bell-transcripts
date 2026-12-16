@@ -4345,37 +4345,28 @@ The trade winds blowing?
 No, everything is quiet.
 
 [04:59:59] Art Bell:  
-Well, then you're going to
-
-[04:59:59] Caller 39:  
-Get a lot of
-
-[05:00:00] Art Bell:  
-Smoke.
+Well, then you're going to get a lot of smoke.
 
 [05:00:00] Caller 39:  
-Oh yes, sir. Yes, sir. It's going to be like fog every year, but this year is supposed to be worse. Well,
+Oh yes, sir. Yes, sir. It's going to be like fog every year, but this year is supposed to be worse.
 
 [05:00:07] Art Bell:  
-Listen. Good luck
-
-[05:00:08] Caller 39:  
-To
+Well, listen. Good luck to you.
 
 [05:00:08] Art Bell:  
-You. Do you want to make a prediction?
+Do you want to make a prediction?
 
 [05:00:11] Caller 39:  
-I predict that they're going to outlaw fireworks in Hawaii next year. Is that a
+I predict that they're going to outlaw fireworks in Hawaii next year.
 
 [05:00:18] Art Bell:  
-Prediction or
+Is that a prediction or a wish?
 
 [05:00:20] Caller 39:  
-A wish?
+Both, sir.
 
 [05:00:21] Art Bell:  
-Both, sir. All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. Why? Okay. Well, we'll see. First time caller line. You're on the air. Hello. Yes, hi. I wanted to attempt the challenge. Oh, you want the challenge? I want the challenge. Are you up to it? so. Now ask yourself this before you really take the challenge. When I was playing these earlier, were you naming them as quickly? I knew it was the world without love, Peter Corden. You did. All right, all right. What the hell? Here we go. You really think you're
+All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. Why? Okay. Well, we'll see. First time caller line. You're on the air. Hello. Yes, hi. I wanted to attempt the challenge. Oh, you want the challenge? I want the challenge. Are you up to it? so. Now ask yourself this before you really take the challenge. When I was playing these earlier, were you naming them as quickly? I knew it was the world without love, Peter Corden. You did. All right, all right. What the hell? Here we go. You really think you're
 
 [05:01:29] Art Bell:  
 I got my fortunes. Oh, you're scaring me here. He's exactly right.
@@ -5258,25 +5249,14 @@ You'd have that
 Time to come up here
 
 [05:49:45] Art Bell:  
-When she's hovering around sixty or sixty-five below. Oh
+When she's hovering around sixty or sixty-five below?
 
 [05:49:49] Caller 48 (Chris):  
-No,
-
-[05:49:49] Art Bell:  
-It
-
-[05:49:49] Caller 48 (Chris):  
-Won't get down that
+Oh, no, it won't get down that low this year.
 
 [05:49:50] Art Bell:  
-Low
+No?
 
-[05:49:50] Caller 48 (Chris):  
-This
-
-[05:49:50] Art Bell:  
-Year. No,
 
 [05:49:51] Caller 48 (Chris):  
 This kind of we had a Chinook last week. They got up to thirty-four. I
