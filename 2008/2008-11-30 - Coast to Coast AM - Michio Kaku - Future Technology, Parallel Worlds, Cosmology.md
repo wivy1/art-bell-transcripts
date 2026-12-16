@@ -173,7 +173,7 @@ Hi.
 Thank you for taking my call.
 
 [00:38:13] Art Bell:  
-Yeah, you're very welcome. Art, would be taking these myself on the screen, but something has gone askew with my ability to actually punch up the call myself. So we've got to do this, or I wouldn't have you on the air. Anyway, welcome.
+Yeah, you're very welcome. I would be taking these myself on the screen, but something has gone askew with my ability to actually punch up the call myself. So we've got to do this, or I wouldn't have you on the air. Anyway, welcome.
 
 [00:38:28] Caller 7:  
 Well, thank you. Well, I just wanted to say, you know, opinions are like noses; everybody's got one. I wanted to give my opinion. Please. I believe that in a little over seven years, that Jesus Christ will return physically. I believe the world is on the brink of World War III, and that financial crisis is just a part of the big picture.
