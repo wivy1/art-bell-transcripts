@@ -1177,13 +1177,13 @@ All right. Well, this one I was down another section of the basement again, and 
 [01:36:32] Art Bell:  
 Oh, wonderful! Here we go.
 
-[01:36:34] EVP recording:  
+[01:36:34] Brendan Cook (recording):  
 Anyone here? They want to talk to me.
 
 [01:36:39] Art Bell:  
 Oh my. Oh my goodness, that's almost too clear this time in my mind. It clearly says there was blood. There was blood. Well, all right. Listen one more time.
 
-[01:36:57] EVP recording:  
+[01:36:57] Brendan Cook (recording):  
 Anyone here? They want to talk to me.
 
 [01:37:06] Art Bell:  
@@ -1240,8 +1240,11 @@ Is a child's voice. It sounds like a child.
 [01:39:40] Art Bell:  
 All right. Here we go.
 
-[01:39:42] EVP recording:  
-And what is transpiring here, is it something that’s fearful to you? Yes. Who kissed you?
+[01:39:42] Barbara McBeath (recording):  
+And what is transpiring here, is it something that’s fearful to you?
+
+[01:39:46] EVP recording:  
+Yes. Who kissed you?
 
 [01:39:50] Art Bell:  
 Ha!
@@ -1252,8 +1255,11 @@ Who kissed you? Who kissed you?
 [01:39:57] Art Bell:  
 Oh, isn’t that one an odd one? My goodness. That’s one of the more clear EVPs that I’ve ever heard. Again, troubling hearing it. Obviously a child. One more time.
 
-[01:40:09] EVP recording:  
-And what is transpiring here, is it something that’s fearful to you? Yes. Who kissed you?
+[01:40:09] Barbara McBeath (recording):  
+And what is transpiring here, is it something that’s fearful to you?
+
+[01:40:14] EVP recording:  
+Yes. Who kissed you?
 
 [01:40:17] Art Bell:  
 Huh.
@@ -1606,7 +1612,7 @@ Oh, I can't do this.
 [02:00:35] Art Bell:  
 Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way-I'm sorry-the way she said it. Clearly, a woman's voice. It was almost in a. It was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, list do listen carefully. Kind of a disgust in her voice. Here you go.
 
-[02:01:13] EVP recording:  
+[02:01:13] Brendan Cook (recording):  
 Oh, that can't be good.
 
 [02:01:18] Art Bell:  
@@ -1690,11 +1696,11 @@ To me, it sounds like he does like a you hate me. You know, like a growl or
 [02:06:00] Art Bell:  
 Let me try it from that perspective.
 
-[02:06:02] EVP recording:  
-We're in the Exchange Building, and we're looking to see if there is any going into the water basin or anything like that. No.
+[02:06:02] Brendan Cook (recording):  
+We're in the Exchange Building, and we're looking to see if there is any going into the water basin or anything like that.
 
 [02:06:16] Art Bell:  
-That's so slow. It sounds like it's a tape that was running at you know some portion of its allotted speed.
+Now, that's so slow. It sounds like it's a tape that was running at you know some portion of its allotted speed.
 
 [02:06:33] Barbara McBeath:  
 I also thought that there was a possibility that there was two voices in that.
