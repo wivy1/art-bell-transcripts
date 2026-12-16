@@ -92,7 +92,7 @@ Okay, I just wanted to make sure you got them.
 Yep. Thank you very much. I do. Take care. It really is getting to that point. If you saw how much mail I get, it's brought in giant bins. And effectively, it's almost. I'm telling you, it's almost to the point where I can't handle it. And where even with my wife's help, there's just no way. So I don't know. I'm doing the best I can. Same with email. It's absolutely astounding. I mean, the volume of email. If I don't know how many my box holds 300 or something, but if I empty them, two hours later it's full again. Can you imagine that? And so it's almost like now there are not enough hours in the day, and I'm not exactly certain, folks, what I'm going to do about that. There are only so many hours in any given day, and the information overload is really beginning to sneak up on me. But I'm going to keep plugging away at it for as long as I can because you have to read your own mail, otherwise you lose touch. We'll be right back. This is Coast to Coast AM, the deal.
 
 [00:19:41] Art Bell:  
-This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away, Art. You know how they are with cameras. Maybe they'll show us what we want to see on Mars. George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, may have succeeded in unmasking a sexual relationship between two consenting adults. End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
+This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away: "Art, you know how they are with cameras. Maybe they'll show us what we want to see on Mars." George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, may have succeeded in unmasking a sexual relationship between two consenting adults. End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
 
 [00:22:00] Caller 3:  
 Yeah. How you doing, Art?
@@ -281,7 +281,7 @@ I think you got to die for the answer.
 There probably will be people who die for the answer to that one, and I hope it's not all of us. No. you know, some. You remember the de Sitter space the scientist was talking about, right? From Hawaii, right. Just punch one little hole, and we all blink out.
 
 [00:28:42] Caller 4:  
-Right. Yeah, I think that's something that's ungraceful. I think you got to kind of go into the next level as with the.
+Right. Yeah, I think that's something that's ungraspable. I think you got to kind of go into the next level as with the.
 
 [00:28:52] Art Bell:  
 You mean like death?
@@ -293,7 +293,7 @@ Yeah, I think death. I think it's death.
 It might be in a way. Look, it's as good a conclusion to come to as any other. Absolutely.
 
 [00:29:03] Caller 4:  
-But I enjoy your show. You know, I don't leave on a bad note. Okay. But the other thing about the Y2K.
+But I enjoy your show. You know, I don't want to leave on a bad note. Okay. But the other thing about the Y2K.
 
 [00:29:12] Art Bell:  
 Yes.
@@ -389,7 +389,7 @@ Yeah, I think that's probably been listed in the actually in the print media tha
 Well, I'll tell you, that's one big mother of a planet, twice the size of Jupiter. I said a little while ago, and I'll say it again. If you were on Jupiter right now, there'd be enough gravity that you'd be a puddle of goo. And so imagine twice the size of Jupiter, and imagine now, sentient being of some sort that walked up right on two feet. If that being ever got here. Makes Superman look like a 90-pound weakling.
 
 [00:32:22] Caller 5:  
-Yeah, I think it would be. I think it would be pretty interesting. They had another fellow that was on, also from Time Magazine, who Michael Lemonick, who just published another book called Other Worlds.
+Yeah, I think it would be. I think it would be pretty interesting. They had another fellow that was on, also from Time Magazine, Michael Lemonick, who just published another book called Other Worlds.
 
 [00:32:35] Art Bell:  
 Yes.
@@ -473,7 +473,7 @@ Yes, sir.
 Poor you. Lucky you. Well, good. I'm glad to have you. What's on your mind other than Jamaica?
 
 [00:35:11] Caller 6:  
-Ah. I was wondering if you've ever interviewed a Dr. Ellen Crystal.
+Ah. I was wondering if you've ever interviewed a Dr. Ellen Crystall.
 
 [00:35:17] Art Bell:  
 No.
@@ -1094,7 +1094,7 @@ It's absolutely these stealth viruses. It's absolutely electronic created viruse
 So this is all part of the fourth thunder. Another thing that's part of the fourth thunder, the devil winds, you call them, huh?
 
 [01:32:07] Robert Ghost Wolf:  
-The beginning of the fourth thunder, we would start to see the devil winds, and the devil winds would be these strange windstorms that would come up out of nowhere and blow beyond 200 miles an hour. Eventually, they would start to pick up. We would see El Nino come, and El Nino not only having the effects in the ocean, where the ocean itself would heat up, sometimes 15 and 20 degrees higher than it should be. We would see strange abnormalities going on because of El Nino, where, like on South America, they're experiencing tides that are up to 15 feet higher than they should be. We're seeing entire portions of the coastline of Peru and Colombia washing into the ocean. On the other side of the Earth, we're seeing the other extreme of it. We're seeing drought fires in Australia and in Indonesia. We're seeing very low tides. It's all part of El Nino.
+The beginning of the fourth thunder, we would start to see the devil winds, and the devil winds would be these strange windstorms that would come up out of nowhere and blow beyond 200 miles an hour. Eventually, they would start to pick up. We would see El Niño come, and El Niño not only having the effects in the ocean, where the ocean itself would heat up, sometimes 15 and 20 degrees higher than it should be. We would see strange abnormalities going on because of El Niño, where, like on South America, they're experiencing tides that are up to 15 feet higher than they should be. We're seeing entire portions of the coastline of Peru and Colombia washing into the ocean. On the other side of the Earth, we're seeing the other extreme of it. We're seeing drought fires in Australia and in Indonesia. We're seeing very low tides. It's all part of El Niño.
 
 [01:32:58] Art Bell:  
 We're seeing something really weird that was on last night's program. I got a fax from a person in Oklahoma, who said they had a whole line of tornadoes, and that's not unusual for Oklahoma, of course. But what was weird was these tornadoes were actually going in the opposite direction, and that was confirmed by all. It was a big buzz on the radio, talk radio there, and television that they actually had photographs of the rotation of tornadoes the wrong way. That's almost impossible, but they've got the film.
@@ -1115,10 +1115,10 @@ Yeah.
 And I've seen winds in Montana that basically lifted up bleachers in schoolyards and carried them across the football field, and then they were gone. There were tornadoes in Idaho. You don't see tornadoes in Idaho.
 
 [01:34:21] Art Bell:  
-There have been tornadoes in the Bay Area. That's what. There have been tornadoes all over the country where there ought not be, and of course everything gets blamed on El Nino, including the Mexican fires right now. All the rest of it, everything gets blamed on El Nino. And I've got Sandeau in Australia saying, " Hey, Art, I watch the maps, and guess what? This El Nino may be letting up, but the other one's cranking up, so it's coming right back."
+There have been tornadoes in the Bay Area. That's what. There have been tornadoes all over the country where there ought not be, and of course everything gets blamed on El Niño, including the Mexican fires right now. All the rest of it, everything gets blamed on El Niño. And I've got Sandeau in Australia saying, " Hey, Art, I watch the maps, and guess what? This El Niño may be letting up, but the other one's cranking up, so it's coming right back."
 
 [01:34:49] Robert Ghost Wolf:  
-Well, that's also I talk about that in Winds of Change because basically Winds of Change got its name from El Nino, and we are now dealing with El Ninos. Used to come up every so many years,
+Well, that's also I talk about that in Winds of Change because basically Winds of Change got its name from El Niño, and we are now dealing with El Niños. Used to come up every so many years,
 
 [01:35:02] Art Bell:  
 Four years,
@@ -1208,7 +1208,7 @@ You sure can.
 They can get the books about what we're talking about, which go into everything we're discussing with a lot more detail.
 
 [01:43:19] Art Bell:  
-Okay, I wanted to read this to you. This comes from Ken. Email says, " Art, thought you might like some feedback on the Wolf Lodge materials. Yesterday, I received the book, manuscript, tape, and photos that I'd ordered from Robert Ghost Wolf immediately following his last appearance on Coast. The two volumes are beautiful; they're first class. Also, I was impressed with the fact that the photos were real glossy prints, not the photocopies I'd expected. Robert is one of my favorite guests. He goes on. I appreciate you having him on. Blah blah blah blah. Anyway, there you have it. People love them, and it really is extremely high quality stuff that you put out. So, thank you. Thought I'd read that. Anyway, listen. Let us now continue. We're in between the fourth and beginning the fifth.
+Okay, I wanted to read this to you. This comes from Ken. Email says, "Art, thought you might like some feedback on the Wolf Lodge materials. Yesterday, I received the book, manuscript, tape, and photos that I'd ordered from Robert Ghost Wolf immediately following his last appearance on Coast. The two volumes are beautiful; they're first class. Also, I was impressed with the fact that the photos were real glossy prints, not the photocopies I'd expected. Robert is one of my favorite guests." He goes on: "I appreciate you having him on." Blah blah blah blah. Anyway, there you have it. People love them, and it really is extremely high quality stuff that you put out. So, thank you. Thought I'd read that. Anyway, listen. Let us now continue. We're in between the fourth and beginning the fifth.
 
 [01:44:08] Robert Ghost Wolf:  
 Well, what happens now in the fourth is we begin to see the breakdown of the cosmology of the planet that literally holds the consciousness together. But we also start to see, as this starts to break down, we start to see the discovery of many things that have been kept hidden until this time, if we want to use that terminology, such as ancient cities start to appear. We start to find out about the secrets of the pyramid and the Sphinx. We start to find ancient texts that have been buried for hundreds of years. We start to find, and that goes for all sides. We are seeing that with the Mayan. We're seeing that with the Egyptian, and we're also seeing that in the Judeo-Christian faiths. We're seeing that there's an incredible book out, " Bloodline of the Holy Grail" by Sir Laurence Gardner, who is head of the Celtic Church over in Ireland, and he has put out from actual documents. He's not writing a story; he's simply recording his events of the bloodlines and the events that happened that were basically removed from the Bibles that we're reading today. The Bible itself is an incredible work if you can find one that's whole, and all of these things are coming up to the surface now. Sphinx that I discovered.
@@ -1217,10 +1217,10 @@ Well, what happens now in the fourth is we begin to see the breakdown of the cos
 So far, everything you've said regarding the fifth thunder, it's already happening. It's
 
 [01:45:54] Robert Ghost Wolf:  
-Already happening. Now, as we go into the fifth thunder itself, this is where we are now working with again the cosmology. The Earth is collapsing.
+Already happening. Now, as we go into the fifth thunder itself, this is where we are now working with, again, the cosmology of the Earth is collapsing. The consciousness...
 
 [01:46:08] Art Bell:  
-Consciousness. Okay, I want to stop you there. You said consciousness is beginning to collapse. How does that manifest itself? I mean, what are we looking for?
+Okay, I want to stop you there. You said consciousness is beginning to collapse. How does that manifest itself? I mean, what are we looking for?
 
 [01:46:18] Robert Ghost Wolf:  
 We lived for so long under pretexts of what reality was. We lived for how many hundreds, perhaps thousands of years, listening to what was dictated to us as this is the nature of reality, this is as far as you can go. There is nothing more beyond this. Everything is external. Everything is outside of you. So on and so forth. This is the way it happened. There is no other way it happened. In my books, I go quite extensively into the fact of the prophets who were here on this side of the earth. The Pale Prophet, who many people relate to as the Christ, the Nazarene, who actually walked with the people here. There were written documents to this effect that are all throughout this land. It's written on the rocks in Celtic writing, as a matter of fact. And when we did the show on the Sphinx and some of the petroglyphs that I found, we have deciphered many of those petroglyphs and the Celtic writing that was in the petroglyphs that literally give dates of things that occurred back then that they expect to occur now. They talk about an anomaly that happened with the sun that the sun swelled up. These are the words used in the Celtic text, and the sun swelled up and it gave birth to a fire that scorched the earth. Now, if we go back, say a thousand years ago, we will find that many of these ancient sites seem to be scorched, like either they were hit with a laser beam or some intense heat. And I would be really interested to go back to some of the ancient writings that Sir Laurence Gardner has access to because he's a sir he's a knight he can go into places that you and I can't go and look at these documents and see what they wrote about what happened in that time period. Based on the Native American writings, what happened in that time period is there was what we would today call a solar flare that engulfed many parts of the Earth.
@@ -1406,7 +1406,7 @@ I know. They only get three hours of it, but it's a great show you got. Keeping 
 Weather-wise, you're going to start to shift into very long winters up there. Very severe winters up there. You're going to have a lot of problems with water, and you're going to have a lot of problems with the collapse of social systems there, especially as we start to move into this new European dollar, debit dollar thing. We have to move in very shortly to this computerized means of money because that's the way they've got it set up. It's almost like it was deliberately forethought. But basically, your main problems over there are going to have to do with the earth, with the pollution, a lot of pollution, a lot of disease is going to break out along there. It's viruses. You, it's going to be rough to do that unless you get a source of clear water, and unless you start learning how to grow your own food again. Can't rely on what they're feeding us in the supermarkets.
 
 [02:04:39] Caller 7:  
-We're going to personally get good water. I mean, because I know the water is like really the tap water is really bad. I get bottled water, but I mean, where else can a person get water other than bottled water? Do you think get wells or
+Where can a person get good water? I mean, because I know the water is like really the tap water is really bad. I get bottled water, but I mean, where else can a person get water other than bottled water? Do you think get wells or
 
 [02:04:51] Robert Ghost Wolf:  
 Try to get wells,
