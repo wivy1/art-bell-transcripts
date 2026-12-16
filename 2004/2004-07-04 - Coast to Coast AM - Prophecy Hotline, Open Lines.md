@@ -2575,7 +2575,7 @@ I have no idea. Obviously, in my opinion, whatever's going on out there, somethi
 Well, there could be a good reason for that, sir, and one of the reasons would be the fact that I'm pretty sure if an alien came zipping down in a saucer and stepped out, he'd be, and I've said this for years, so full of lead that he wouldn't, you know, he'd hit the bottom of the saucer ramp going clank. Because so many people would view him or her, such as it would be, as or it, as a devil, a biblical, hello, devil, and they would dispatch it quite quickly. Wildcard line, you're on the air.
 
 [02:34:23] Caller 38:  
-Hello. Hello, Art. Hi. Before my prediction, you were talking about the oil from Saudi Arabia. There's a show host out in the West Coast that is just against the Saudis as well, and he mentioned we get about two percent of the oil from Saudi Arabia, so losing them would.
+Hello. Hello, Art. Hi. Before my prediction, you were talking about the oil from Saudi Arabia. There's a show host out in the West Coast that is just against the Saudis as well, and he mentioned we get about two percent of the oil from Saudi Arabia, so losing them would not be a problem.
 
 [02:34:42] Art Bell:  
 Oh no, no, that's just not true, sir. Because whether the two percent, I think that's totally inaccurate. But even if it was accurate, there's so much oil that comes out of Saudi Arabia that it goes all over the world, and we have a world oil market. If the Saudi oil were suddenly no longer available on the world oil market, I can guarantee you that what happened in the '70s would look like a picnic.
