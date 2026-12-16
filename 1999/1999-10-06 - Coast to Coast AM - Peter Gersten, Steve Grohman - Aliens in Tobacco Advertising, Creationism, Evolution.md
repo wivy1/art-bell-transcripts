@@ -2516,7 +2516,13 @@ Hey, how you doing? I was calling about that ad you're talking about, the cigare
 Oh yeah, yeah, it was in the print media in about three different newspapers around the country, maybe more.
 
 [02:24:54] Caller 14 (Jeff):  
-Yeah, I never saw that. But why do you think they would do that? Well, basically, it's funny. I mean, you got to just like lighten up about. I mean, I believe in UFOs. I've seen a couple weird things in my life, but I mean that's it's just humor. They're just selling humor. People think that's funny, and they notice the name on the ad, and they want to buy the product. It could be nothing more than that. But I think that's all it is.
+Yeah, I never saw that. But-
+
+[02:24:57] Art Bell:  
+Why do you think they would do that?
+
+[02:24:59] Caller 14 (Jeff):  
+Well, basically, it's funny. I mean, you got to just like lighten up about. I mean, I believe in UFOs. I've seen a couple weird things in my life, but I mean that's it's just humor. They're just selling humor. People think that's funny, and they notice the name on the ad, and they want to buy the product. It could be nothing more than that. But I think that's all it is.
 
 [02:25:19] Art Bell:  
 I would really like to have a representative of the company on R. J. Reynolds to explain their strategy.
