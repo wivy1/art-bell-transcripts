@@ -3538,7 +3538,7 @@ Hi, Art. Hello. Good morning. I've got a Karen Lee Bixman newsletter if you want
 So I am in there, huh?
 
 [02:37:13] Caller 53:  
-Yeah, I've got the January ' 97 newsletter.
+Yeah, I've got the January '97 newsletter.
 
 [02:37:16] Art Bell:  
 And she says I'm a trilateral commission person.
