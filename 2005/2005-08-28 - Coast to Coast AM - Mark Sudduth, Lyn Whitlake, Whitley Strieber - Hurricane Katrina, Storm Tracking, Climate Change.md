@@ -1871,7 +1871,7 @@ Where are you now, Brenda?
 I'm in Daphne, Alabama.
 
 [02:27:03] Art Bell:  
-The Alabama, and where did you come from?
+Daphne, Alabama. And where did you come from?
 
 [02:27:06] Caller 11 (Brenda):  
 Gulfport, Mississippi.
