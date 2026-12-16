@@ -912,7 +912,7 @@ I was thinking, yeah, if he could leave his phone number off the you know off th
 [01:18:58] Art Bell:  
 You willing to do that, caller?
 
-[01:18:59] Unknown Speaker 3:  
+[01:18:59] Budd Hopkins:  
 Information.
 
 [01:19:01] Caller 4:  
@@ -1408,7 +1408,7 @@ Been my pleasure. Thank you.
 [01:47:33] Art Bell:  
 Take care. That's it for Area 2000 this week. Good morning. Good evening.
 
-[01:47:38] Unknown Speaker 4:  
+[01:47:38] Unknown Speaker 3:  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences.
 
 To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
