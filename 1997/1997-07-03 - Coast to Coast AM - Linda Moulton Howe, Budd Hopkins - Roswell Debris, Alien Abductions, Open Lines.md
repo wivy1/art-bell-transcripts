@@ -716,7 +716,13 @@ No, no, no, no. We were talking only about you. Okay. All right. I'm not questio
 So so what is this science supposed to prove, in other words?
 
 [01:36:02] Art Bell:  
-Ah, it proves, for example, if you say something forward and you're telling the truth, then the reversal will be congruent. The reversal will be consistent with what you're saying forward. However, if subconsciously you don't really mean what you're saying, or put another way, you're lying, then the reversal will be congruent, but will reveal you to be a liar. Could this, for example, be used in a court of law? Well, not yet. Maybe one day. And that's the best answer I can give you. Maybe one day. I mean, they still don't admit lie detectors, do they? So reverse speech is still young. I'm sure there are many who would like to strangle this baby in its cradle. East of the Rockies, you're on the air. Hi.
+Ah, it proves, for example, if you say something forward and you're telling the truth, then the reversal will be congruent. The reversal will be consistent with what you're saying forward. However, if subconsciously you don't really mean what you're saying, or put another way, you're lying, then the reversal will be congruent, but will reveal you to be a liar.
+
+[01:36:32] Caller 1 (Ed):  
+Could this, for example, be used in a court of law?
+
+[01:36:36] Art Bell:  
+Well, not yet. Maybe one day. And that's the best answer I can give you. Maybe one day. I mean, they still don't admit lie detectors, do they? So reverse speech is still young. I'm sure there are many who would like to strangle this baby in its cradle. East of the Rockies, you're on the air. Hi.
 
 [01:37:03] Caller 2 (Lance):  
 Hi. Good morning, and Happy Independence Day from Lance in Park Hills, Missouri.
