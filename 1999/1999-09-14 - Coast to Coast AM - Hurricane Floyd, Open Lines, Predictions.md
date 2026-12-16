@@ -7,7 +7,13 @@
 And they've got the eye on the shore radar, and it is awesome. My God, that's a big eye. The feeder bands are beginning to pound northeast Florida pretty hard right now, and it is moving northwest. The latest information on Hurricane Floyd is it is 125 miles now, very much closer to the Cape. 125 miles, actually east southeast of Cape Canaveral, moving northwest at 13. Pressure at 935 millibars, and thus far no weakening in the storm. I see Titusville, Daytona Beach, down to Vero Beach and Fort Pierce are feeling the feeder waves of this hurricane-it is a monster. 2.6 million people are being evacuated-the largest evacuation in U.S. history. Where's it coming ashore? Perhaps Wilmington. Their best guess right now, Wilmington, North Carolina. But that changes with just about every report. But I see them circling Wilmington right now as the most likely area. We'll see. We're talking about the storm, and we're into open lines. Anything you want to talk about is fair game. Was off of Titusville, Florida, recording 45-foot storm surges. Holy moly! Wonder if that's true. 45-foot storm. Holy smokes! And he asks, "Question: What happens to anyone caught in their cars on these jammed highways?" Well, if they've made it far enough west, hopefully, all they have to do is sit it out. But again, I would say to those of you getting ready to go, you're going to encounter jammed highways. Number one, number two, gas may be difficult. Number three, I would take whatever supplies you're able to cram in. You know, if you've got sleeping bags, camping equipment, something to eat, you know, all that sort of thing, you'd want to get that in the car if possible. If you are evacuating, if you're trying to get out of the way of this monster, we are in open lines and we will stay that way. East of the Rockies, you're on the air. Hello.
 
 [00:02:24] Caller 1 (Ryan):  
-How you doing? I'm doing. This is Ryan from Michigan.
+How you doing?
+
+[00:02:25] Art Bell:  
+I'm doing.
+
+[00:02:26] Caller 1 (Ryan):  
+This is Ryan from Michigan.
 
 [00:02:28] Art Bell:  
 Hi, Ryan.
@@ -19,7 +25,13 @@ I just wanted to point out something. You can. You probably know about webcams, 
 I have. I'm on a webcam now.
 
 [00:02:40] Caller 1 (Ryan):  
-Oh yeah. Oh yeah. They're a lot of fun.
+Oh yeah.
+
+[00:02:40] Art Bell:  
+Oh yeah.
+
+[00:02:41] Caller 1 (Ryan):  
+They're a lot of fun.
 
 [00:02:42] Art Bell:  
 I've got actually three cameras that go in sequence.
@@ -37,10 +49,16 @@ Yeah, that's a lot of fun too.
 Yeah.
 
 [00:02:51] Caller 1 (Ryan):  
-What they got is they got webcams all over the world now. Oh, I know. So I thought it'd be kind of interesting if you got like tomorrow morning, I mean, you can watch.
+What they got is they got webcams all over the world now.
+
+[00:02:56] Art Bell:  
+Oh, I know.
+
+[00:02:57] Caller 1 (Ryan):  
+So I thought it'd be kind of interesting if you got like tomorrow morning,
 
 [00:03:01] Art Bell:  
-You can watch the crowds going to work in downtown Stockholm if you want to.
+I mean, you can watch. You can watch the crowds going to work in downtown Stockholm if you want to.
 
 [00:03:06] Caller 1 (Ryan):  
 Well, when I get home in the morning, I tell you what I'm going to do is get on the webcams and see if I can get something in Georgia or Florida.
