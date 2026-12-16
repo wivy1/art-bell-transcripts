@@ -830,7 +830,7 @@ So and of course, if there is something alive out there. We don't want to risk i
 Well, we now have an officer. We don't call them the prime directive officer.
 
 [01:44:32] Jim Bell:  
-We don't planetary protection. That really is a position at NASA. Yeah.
+We don't. Planetary Protection. That really is a position at NASA. Yeah.
 
 [01:44:40] Art Bell:  
 So that is a possibility. Now the opposite. Do we have missions already on the books that are going to bring back Martian samples?
