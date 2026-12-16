@@ -817,7 +817,7 @@ The elections.
 Well, I guess more towards.
 
 [01:12:18] John Burroughs:  
-Yeah, I mean that's just a big item, and all this stuff going on. So if they casually release these files in the UK, and then they kind of and somebody just says, well, you know that they got caught, but here's the rest of them. There's nothing to them, which they have people that they hire to do that. It's not going to make the kind of headway it would in the states that if there was no election or anything like that going on.
+Yeah, I mean that's just a big item, and all this stuff going on. So if they casually release these files in the UK, and then they kind of and somebody just says, "Well, you know that they got caught, but here's the rest of them. There's nothing to them," which they have people that they hire to do that. It's not going to make the kind of headway it would in the states that if there was no election or anything like that going on.
 
 [01:12:40] Art Bell:  
 Yeah, I suppose the election could probably cover up the news cycle a bit.
