@@ -326,10 +326,10 @@ I don't either. If you could have a dialogue with them, you might be able to get
 Okay.
 
 [00:31:18] Art Bell:  
-All right. You know,
+All right.
 
 [00:31:22] Barbara McBeath:  
-And another thing about EVP is not everyone will hear the same thing. There's some of the voices on that we're playing tonight that I hear something completely different, you know. So, but the thing is that there is a voice there that should not be.
+You know, and another thing about EVP is not everyone will hear the same thing. There's some of the voices on that we're playing tonight that I hear something completely different, you know. So, but the thing is that there is a voice there that should not be.
 
 [00:31:42] Art Bell:  
 Right. All right. Let's move on to number two. Again, recorded in this Artists and Heirlooms place.
@@ -2014,7 +2014,7 @@ My question.
 Yes,
 
 [02:31:58] Caller 11 (Connie):  
-It's okay. You know, the individual who was talking about needing all the physical aspects to actually speak doesn't mean that he's completely pushing out theories or ideas like telepathy, any other way of communicating via, you know, where you can actually hear the person's voice. I mean, it's not recorded because you're the only one hearing it. But still, telepathy and everything else-if you're actually hearing the sounds and the words-again, this is without a physical being. So I assume that means none of these theories jive with him, or
+It's okay. You know, the individual who was talking about needing all the physical aspects to actually speak. Does that mean that he's completely pushing out theories or ideas like telepathy, any other way of communicating via, you know, where you can actually hear the person's voice? I mean, it's not recorded because you're the only one hearing it. But still, telepathy and everything else-if you're actually hearing the sounds and the words-again, this is without a physical being. So I assume that means none of these theories jive with him, or
 
 [02:32:34] Art Bell:  
 Okay. Oh, your reaction, folks.
