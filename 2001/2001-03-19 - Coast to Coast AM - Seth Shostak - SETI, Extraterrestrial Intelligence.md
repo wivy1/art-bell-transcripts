@@ -1102,10 +1102,10 @@ Absolutely,
 And the next generation of that, and it's just like computers, and pretty soon you've got machines that are, you know, far smarter than the entire human population. Absolutely, and so since I think obviously that that's going to be very uncomfortable for us.
 
 [01:13:47] Art Bell:  
-Well, another, I guess what I'm saying is biology is rather fragile compared to, oh, I don't know, hundred generations of artificial intelligence improving upon itself.
+Well, another, I guess what I'm saying is biology is rather fragile compared to, oh, I don't know, hundred generations of artificial intelligence improving upon itself. We would be considered very fragile indeed.
 
 [01:14:00] Seth Shostak:  
-Yeah, we would be considered very fragile indeed, and not only fragile, but we're also very slow in improving.
+Yeah, and not only fragile, but we're also very slow in improving.
 
 [01:14:07] Art Bell:  
 Yes, yes, indeed, and a machine would be very fast. So conceivably there would be machine societies out there, machine planets, machine even areas of many planets, or perhaps spread to many planets. In other words, it could be that our first contact might be with machines that are running whatever it is. And I wonder what their attitude about biologicals would be. Maybe they wouldn't think of us in a really cheery way, Seth.
