@@ -913,7 +913,13 @@ Yeah. Good morning, Art.
 Good morning.
 
 [01:30:46] Caller 13:  
-Doing fine. Okay. First of all, there was a song by Bread. It was called " I Would Like to Make It with You." That may be true. That was about 1970 or '71. Uh huh. Okay.
+Doing fine. Okay. First of all, there was a song by Bread. It was called " I Would Like to Make It with You."
+
+[01:30:53] Art Bell:  
+That may be true.
+
+[01:30:54] Caller 13:  
+That was about 1970 or '71. Uh huh. Okay.
 
 [01:30:57] Art Bell:  
 But the question was " Precious and Few."
