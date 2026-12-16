@@ -471,7 +471,7 @@ Only once before as an experiment. We looked at Venus, which of course is very c
 [00:55:54] David John Oates:  
 And a very bizarre reversal. There's ships in Eden, buildings, and Americans there. Very precise statement. There's ships in Eden. There'll be Americans there. And once more. There's ships in Eden. There'll be Americans there. And I think that one's fairly clear too. The Americans got a slight tonal glitch on it, but still, what's Eden? Buildings and Americans? Where? It's like that. I don't claim to have the answers to a lot of these, but clearly there's a lot of there's a lot going on that we don't know anything a about. And let's look at another classic one. This is he's talking about the probability of life exists.
 
-[00:56:40] NASA Guest (recording):  
+[00:56:40] Don Savage (recording):  
 Certainly, if you do the math, the probability is very high, almost 100%, that there is life out there, and a very good chance that there's intelligent life somewhere out there.
 
 [00:56:49] Art Bell:  
@@ -564,7 +564,7 @@ Ah, actually, yes, and the situation this night looks to be not good. In other w
 [01:01:17] David John Oates:  
 There you go.
 
-[01:01:18] NASA Guest (recording):  
+[01:01:18] Don Savage (recording):  
 What I've heard was they did have a couple of situations of, I think, a leak in a coolant system, and
 
 [01:01:29] David John Oates:  
@@ -588,7 +588,7 @@ All right. Any other highlights from the NASA?
 [01:02:09] David John Oates:  
 Oh, absolutely. There's a couple I want to play. We'll just pick out a couple here. Obviously the face on Mars is a very significant section. So let me play a couple of these.
 
-[01:02:21] NASA Guest (recording):  
+[01:02:21] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [01:02:33] David John Oates:  
@@ -642,8 +642,8 @@ Now, now, once again, though, I mean, here we are talking to guys from NASA. We'
 [01:09:22] David John Oates:  
 Completely, we're riding a shielded vessel. Now, listen, yeah, the reversal before. I want to point something out before I play the next one. The reversal before says we're involved with Cydonia. Then we say we're riding a shielded vessel. Now, notice the we referencing us. The words that Reverse Speech uses is very very important. Okay, so we, I presume, is NASA. So let's move right along, and we will look at another reversal. Talk about the face on Mars.
 
-[01:09:52] NASA Guest (recording):  
-And you don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make. Some kind of a determination.
+[01:09:52] Don Savage (recording):  
+And you don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:10:02] David John Oates:  
 And two reversals here. The first one says, " Worst thing are they hiding a fort?" Or worst thing, probably the worst possible case scenario. He's talking forwards that they aren't the best pictures. They can't see it very clearly, and these are obviously questions they are asking themselves. What is there? Is it a fort? Worst thing, are they hiding a fort? I mean, as clear as day. Worst thing, are they hiding a fort? And then the next one says straight along. This next reversal occurred about three seconds later. Does their ships hide with it? Slightly grammatically incorrect. The does, which is unusual in reverse speech. Normally reversals are extremely grammatically correct. Does their ships hide with it?
@@ -678,7 +678,7 @@ Exactly.
 [01:11:33] David John Oates:  
 It's like, excuse me, what on earth is going on? And then you've got another reversal. Just making this mystery a little bit deeper still.
 
-[01:11:49] NASA Guest (recording):  
+[01:11:49] Don Savage (recording):  
 So those kinds of things have always been very interesting. The face itself, to the degree that you know, people have enhanced the picture as I,
 
 [01:12:01] David John Oates:  
@@ -690,7 +690,7 @@ Forced to pierce it.
 [01:12:11] David John Oates:  
 And what? To pierce what? The fort? The ships? What are they? What are they doing? And the whole thing that we get around the face on Mars is there is something there that they want to know. They're heavily involved with Cydonia. They're riding a shielded vessel, and they want to see what's there. They have been forced to pierce it, and now we're looking at probably this. Net. We'll just play a couple more reversals that really really tie this up in a nice little neat ribbon. All right,
 
-[01:12:45] NASA Guest (recording):  
+[01:12:45] Don Savage (recording):  
 They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it,
 
 [01:13:00] David John Oates:  
@@ -726,7 +726,7 @@ I mean, all of the ones that seem to be coming, other than the gentle references
 [01:14:32] David John Oates:  
 No, and we'll just do one more.
 
-[01:14:35] NASA Guest (recording):  
+[01:14:35] Ray Villard (recording):  
 And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So personally, I've never been convinced with this.
 
 [01:14:47] David John Oates:  
@@ -1122,7 +1122,7 @@ Well, and I've sure never heard Cydonia. By the way, can you crank that one up f
 [01:39:09] David John Oates:  
 Right, and here that one is coming up right now. That's on the forward.
 
-[01:39:16] NASA Guest (recording):  
+[01:39:16] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [01:39:28] David John Oates:  
