@@ -798,15 +798,16 @@ Well, first of all, you don't put the prover in the position of having to descri
 You're not answering my question. I asked you straight out. What criterion would you lay down for saying " aha"? A case where God intervened. Straight question.
 
 [00:58:00] Caller 9 (Michael):  
-Well, I have to respond to your question. I was saying I was answering your question directly. You don't put anybody, including yourself, as you're trying to test this question. You don't put anybody in the position of having to, in any sense, describe what God is like. You do this. You say first of all, were there superior human beings? Did they give evidence that there were superior beings above them? Not necessarily God, but he alluded
+Well, I have to respond to your question. I was saying I was answering your question directly. You don't put anybody, including yourself, as you're trying to test this question. You don't put anybody in the position of having to, in any sense, describe what God is like. You do this. You say first of all, were there superior human beings? Did they give evidence that there were superior beings above them?
 
-[00:58:40] Unknown Speaker 4:  
-To
+[00:58:36] Art Bell:  
+Not necessarily God, but he alluded to that, the possibility of others having been our creators.
 
-[00:58:41] Art Bell:  
-That the possibility of others having been our creators.
+[00:58:43] Caller 9 (Michael):  
+Pardon me?
 
-Pardon me. He alluded to that possibility of others having been our creators.
+[00:58:44] Art Bell:  
+He alluded to that possibility of others having been our creators.
 
 [00:58:47] Caller 9 (Michael):  
 Well, okay, but you have to go up the scale. So if we have superior beings with superior knowledge and wisdom to human beings, they would be a key. They would be the first step to take towards finding out more about God. We find out what those superior beings say.
@@ -904,7 +905,7 @@ Yeah, I think what you'd get out of it would be milliwatts because it's being de
 [01:03:03] Art Bell:  
 But the science has got to be pursued. It's got to be pursued, and it never has been. I've got a break here, and I appreciate your call. And you're dead. You're dead right. In some respects, you're dead right. But this has got to be pursued. It's what Nikola Tesla was working on, and it could be some kind of ultimate answer. Should we decide to pursue it? Good morning. I'm Art Bell.
 
-[01:03:44] Unknown Speaker 5:  
+[01:03:44] Unknown Speaker 4:  
 With
 
 [01:05:05] Ross Mitchell:  
@@ -1032,7 +1033,7 @@ Pop, pop, light bulbs, that kind of thing.
 [01:10:13] Caller 11 (Kimberly):  
 No, just it's mainly you know I can't wear watches on my wrist. I can wear them around my neck, and they're fine. But I can't wear watches on my wrist. I can't. I can't be near the stereo. Mm-hmm. It makes the radio stations jump. Mm-hmm.
 
-[01:10:25] Unknown Speaker 6:  
+[01:10:25] Unknown Speaker 5:  
 Mm-hmm.
 
 [01:10:26] Art Bell:  
@@ -1377,7 +1378,7 @@ And I think I would propose that we're all time travelers as we move along on th
 [01:35:07] Art Bell:  
 Well, in the broadest sense, we are. Yes. Yes, but I'm talking very specifically about the ability to actually traverse time forward or
 
-[01:35:15] Unknown Speaker 7:  
+[01:35:15] Unknown Speaker 6:  
 No?
 
 [01:35:16] Caller 17 (Ed):  
@@ -1416,7 +1417,7 @@ Found it appropriate though. It fits you.
 [01:37:35] Art Bell:  
 No, it doesn't. You know, I am intrigued, but more repulsed by politics. Ah
 
-[01:37:42] Unknown Speaker 8:  
+[01:37:42] Unknown Speaker 7:  
 Well,
 
 [01:37:43] Caller 18 (Joe):  
@@ -1623,16 +1624,16 @@ Yes.
 [01:45:10] Art Bell:  
 We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doing
 
-[01:45:22] Unknown Speaker 9:  
+[01:45:22] Unknown Speaker 8:  
 Alright? A little driving on
 
-[01:45:29] Unknown Speaker 10:  
+[01:45:29] Unknown Speaker 9:  
 A
 
-[01:45:44] Unknown Speaker 11:  
+[01:45:44] Unknown Speaker 10:  
 You
 
-[01:45:55] Unknown Speaker 10:  
+[01:45:55] Unknown Speaker 9:  
 Love
 
 [01:47:13] Ross Mitchell:  
@@ -2256,7 +2257,7 @@ Three weeks later, you find the doctor is now the PhD has committed suicide.
 [02:17:21] Caller 23:  
 Yeah.
 
-[02:17:21] Unknown Speaker 12:  
+[02:17:21] Unknown Speaker 11:  
 Huh.
 
 [02:17:22] Caller 23:  
