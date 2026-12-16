@@ -4668,13 +4668,13 @@ Hi, Tom.
 You want to hear my prediction, or do you want to play the game first?
 
 [05:21:19] Art Bell:  
-Well, I'm. I tell you, two o'clock is a cutoff, Tom. For for the game. Oh, okay. The hundred dollar challenge. Okay. Well, we don't just give you my prediction. All right. Well, no, it's not two o'clock here yet. Okay. So I mean, you're still in the ballpark. Let's hear your prediction. My prediction is that the biggest new
+Well, I'm. I tell you, two o'clock is a cutoff, Tom. For for the game. Oh, okay. The hundred dollar challenge. Okay. Well, we don't just give you my prediction. All right. Well, no, it's not two o'clock here yet. Okay. So I mean, you're still in the ballpark. Let's hear your prediction.
 
 [05:21:37] Caller 45 (Tom):  
-Internet service provider will be Kmart when they offer it for
+My prediction is that the biggest new internet service provider will be Kmart when they offer it for free.
 
 [05:21:42] Art Bell:  
-Free. You think they're going to do that?
+You think they're going to do that?
 
 [05:21:45] Caller 45 (Tom):  
 Are. As a matter of fact, I know they're going to do it, and I think they're going to do very well. Believe it or not, it's going to be called BlueLight dot com.
