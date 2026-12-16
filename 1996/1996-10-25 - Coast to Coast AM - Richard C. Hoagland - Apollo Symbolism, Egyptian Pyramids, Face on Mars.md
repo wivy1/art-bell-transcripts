@@ -1409,7 +1409,7 @@ I do.
 So when I told Boris, my dear friend Boris Said, and John, not John, Joe Schor, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved
 
 [01:37:46] Art Bell:  
-In. Is it true that Boras Said? Can you confirm that he is in Egypt now with a with a Fox Television camera?
+In. Is it true that Boris Said? Can you confirm that he is in Egypt now with a with a Fox Television camera?
 
 [01:37:54] Richard C. Hoagland:  
 He called me from the airport on route. That's how I told you I was going to get a call from him. I know he's there tonight.
