@@ -76,7 +76,7 @@ Not right.
 Oh boy. Well, so but apparently it did not hit your house. Is that correct?
 
 [00:11:38] Lyn Whitlake:  
-Well, see, that tree is about a hundred feet high, and depending upon how it came down, it could have very well extended back into part of my house. Like I don't know that he couldn't get around to the backyard. So I have other friends more bound and determined than he was to make a thorough inspection today. So I'll find out.
+Well, see, that tree is about a hundred feet high, and depending upon how it came down, it could have very well extended back into part of my house. Like, I don't know that. He couldn't get around to the backyard. So I have other friends more bound and determined than he was to make a thorough inspection today. So I'll find out.
 
 [00:11:55] Art Bell:  
 All right. Well, listen, buddy. The offer remains open. You know, we've got a guest house here, and you're welcome. Any time you want to get in your car and drive, you're welcome. But I understand why you're going to stay. You know, relatively close, of course.
