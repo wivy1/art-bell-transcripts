@@ -301,7 +301,7 @@ And thank you for calling.
 Seventy-three.
 
 [00:34:59] Art Bell:  
-Seventy-three. So, the girls are great. My wife Airyn is extremely supportive, and we've been married a while now-quite a while-and we have an eight-year-old daughter who is named Asia, and she is a straight A student. Yeah, I can brag about her a little bit, right? She's a straight A student. The, you know, the sad news is we lost Yeti. Yeti was our alpha cat, and after 23 years, you know, he was getting so sick. I realized that I was keeping him alive more for me than you know for him. So at that point, I said, "That's enough." And anyway, I don't want to talk a lot about this because it'll put me in a bad mood. Now I want to be in a good mood tonight. Abby is now taking over the position of alpha cat. Now it is that is really interesting. Abby, who is you know like number two. It's unbelievable. Abby has completely changed. It's kind of like he went from kitty to tiger. In other words, he's taken the alpha position, and poor little Dolly. Well, she's the only slave around. So anyway, the Bell household is just spiffy. Let's go here. I think somewhere outside the country, and say hello. You're on midnight. Hello. Hello. Now you're shoveling all around. You just need to get close to whatever the microphone is and talk into that.
+Seventy-three. So, the girls are great. My wife Airyn is extremely supportive, and we've been married a while now-quite a while-and we have an eight-year-old daughter who is named Asia, and she is a straight A student. Yeah, I can brag about her a little bit, right? She's a straight A student. The, you know, the sad news is we lost Yeti. Yeti was our alpha cat, and after 23 years, you know, he was getting so sick. I realized that I was keeping him alive more for me than you know for him. So at that point, I said, "That's enough." And anyway, I don't want to talk a lot about this because it'll put me in a bad mood. Now I want to be in a good mood tonight. Abby is now taking over the position of alpha cat. Now it is that is really interesting. Abby, who is you know like number two. It's unbelievable. Abby has completely changed. It's kind of like he went from kitty to tiger. In other words, he's taken the alpha position, and poor little Dolly. Well, she's the only slave around. So anyway, the Bell household is just spiffy. Let's go here. I think somewhere outside the country, and say hello. You're on midnight. Hello. Hello. Now you're shuffling all around. You just need to get close to whatever the microphone is and talk into that.
 
 [00:36:39] Caller 3:  
 Do you hear me?
@@ -346,7 +346,7 @@ Oh, thank you, Art.
 Uh huh.
 
 [00:37:20] Caller 3:  
-I've listening to your shows since about two years. I, I've listened some of the old Coast to Coast, and I've been work listening to all your shows for about that time, and it's really exciting to me to have come through.
+I've listened to your shows since about two years. I, I've listened to some of the old Coast to Coast, and I've been work listening to all your shows for about that time, and it's really exciting to me to have come through.
 
 [00:37:37] Art Bell:  
 I know it's exciting to have you come through. What is your favorite topic that we have talked about?
@@ -859,7 +859,7 @@ Figures try blame it on the ETs. In the year 2085, have we yet established conta
 There was a radio signal confirmed, but nothing since the radio signal just before the disappearances.
 
 [00:57:23] Art Bell:  
-That's kind of depressing. We had the Wow signal, and you're saying there was a radio signal actually verified as being ET.
+That's kind of depressing. We had the Wow signal, and you're saying there was a radio signal. Was it actually verified as being ET?
 
 [00:57:32] Caller 7 (Mister Smith):  
 Not that signal. There was a one around 2075.
@@ -1027,7 +1027,7 @@ That's fine.
 I have had instances where I will go to sleep. I'll wake up, and then I'll drift off to sleep, and I'll kind of, I'll hit a certain state somehow that it's like I'm half asleep, I'm half awake, or something. I don't really know how to explain this, but in that state, I've been able to catch glimpses of future events specifically like regarding me, but it's nothing actually useful.
 
 [01:04:12] Art Bell:  
-Well, I don't useful or not. Are they events that come true?
+Well, I don't care. Useful or not, are they events that come true?
 
 [01:04:16] Caller 8 (Sean):  
 They usually are, but here's the weird thing: if I try to actually think about them and decode them consciously,
@@ -1302,7 +1302,7 @@ And just you know, touch base before getting there. And I started smelling pickl
 Yeah, well, that would do it. So nothing paranormal about that.
 
 [01:20:19] Caller 11 (John):  
-No. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You conquered it. It's good to hear it.
+Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You conquered it. It's good to hear it.
 
 [01:20:30] Art Bell:  
 Thank you, buddy. Take care. I gotta go. We're on break. Bye bye.
@@ -1326,7 +1326,7 @@ Was that clear? It wasn't really, was it? Try it again.
 This is Midnight in the Desert. To call the show. If you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:26:25] Art Bell:  
-All right, there is a slim possibility that I'm on Periscope now. Now, if you've joined me, I'm ArtBell51. That's ArtBell51. In any case, I think lowercase. I suppose Art A-R-T-B-E-L-L 51. And if you're joining me on Twitter, then you have been notified that I'm on Periscope. And maybe let me do a refresh. I've asked somebody to go up there and tell me. Oh, I'm live on Periscope. Thank you very much. Cold War said. Dave said. Glenn said. Hans said. Marlene said. Oh, a lot of people said. While they're looking at me, and so that's weird. It is kind of creepy. Let's go to I don't know. Let's go overseas somewhere and say, Jeff, wherever you are, you're on midnight.
+All right, there is a slim possibility that I'm on Periscope now. Now, if you've joined me, I'm ArtBell51. That's ArtBell51. In any case, I think lowercase. I suppose Art A-R-T-B-E-L-L 51. And if you're joining me on Twitter, then you have been notified that I'm on Periscope. And maybe let me do a refresh. I've asked somebody to go up there and tell me. Oh, I'm live on Periscope. Thank you very much. Cold War said. Dave said. Glenn said. Hans said. Marlene said. Oh, a lot of people said, "Well, they're looking at me." And so that's weird. It is kind of creepy. Let's go to I don't know. Let's go overseas somewhere and say, Jeff, wherever you are, you're on midnight.
 
 [01:27:22] Caller 12 (Jeff):  
 Hey, Art Bell. How you doing, man?
@@ -1482,7 +1482,7 @@ What?
 Which we had to explain to the young man's parents.
 
 [01:30:18] Art Bell:  
-I bet that one will.
+I bet that went well.
 
 [01:30:20] Caller 14 (Donna):  
 Yeah, they said, "Oh no, you guys scratched it, so we're going to make all of you pay for it."
@@ -1839,7 +1839,7 @@ Okay, I got out of the Marines in 1971 and went back to the University of New Me
 Okay,
 
 [01:42:37] Caller 18 (Rich):  
-But the lease was about two miles wide, about eight miles long, and took us two guys several weeks to survey the whole thing. We were doing this on foot.
+But the lease was about two miles wide, about eight miles long, and it took us two guys several weeks to survey the whole thing. We were doing this on foot.
 
 [01:42:49] Art Bell:  
 Okay, we don't have a lot of time here, so we've got to kind of get to the center of the story.
@@ -2067,7 +2067,7 @@ I'll tell you two reasons why I called.
 Okay, Ray, but before that, how were you able to be a board op, if you don't mind my asking?
 
 [01:57:16] Caller 21 (Ray):  
-Well, radio is primarily an oral medium.
+Well, radio is primarily an aural medium.
 
 [01:57:19] Art Bell:  
 Oh yes.
