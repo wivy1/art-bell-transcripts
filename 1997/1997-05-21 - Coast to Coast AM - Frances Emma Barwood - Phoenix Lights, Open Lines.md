@@ -287,10 +287,10 @@ Oh, I do.
 And I felt it was degrading, and it was in a city building, and it was a taxpayer's expense, and I felt it shouldn't be there. And so I opposed it very vocally, and boy, was I.
 
 [00:23:43] Art Bell:  
-That was the the American flag. It was
+That was the the American flag.
 
 [00:23:46] Frances Emma Barwood:  
-Called Old Glory.
+It was called Old Glory.
 
 [00:23:48] Art Bell:  
 In which people had to stand on it to sign something or another. Is that right?
