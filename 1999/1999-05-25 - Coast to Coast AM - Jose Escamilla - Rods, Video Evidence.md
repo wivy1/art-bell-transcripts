@@ -559,7 +559,13 @@ Yeah, and you know they said, well, you know, curious thing about it is, you kno
 Yes, right.
 
 [00:42:28] Jose Escamilla:  
-Okay, they said that the stench that they smelled was not sour at all. It smelled like somebody was burning steaks. They said it was really weird. They said, look, it's really -
+Okay, they said that the stench that they smelled was not sour at all. It smelled like somebody was burning steaks.
+
+[00:42:36] Art Bell:  
+They said it was really weird.
+
+[00:42:38] Jose Escamilla:  
+They said, look, it's really weird.
 
 [00:42:40] Art Bell:  
 Rod steaks.
