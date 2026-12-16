@@ -1538,8 +1538,11 @@ Are you truly convinced, James, that there will not be some technological breakt
 [02:41:59] James Howard Kunstler:  
 Well, I would put it differently. Although I've said that more or less, what I am saying is that even if some miracle occurs and we discover some source of energy that we hadn't known about before, or some way of using the things that we've got that we didn't know about before, there will still be this period of hardship and turbulence that we're going to go through. That I call the long emergency. So I see the period itself as being really quite unavoidable. But I wouldn't completely foreclose the idea that the human race will discover some other way of running things.
 
-[02:42:36] Art Bell:  
-It may be, but even if they do, the transitional period is still going to be that same long emergency.
+[02:42:36] James Howard Kunstler:  
+It may be.
+
+[02:42:38] Art Bell:  
+But even if they do, the transitional period is still going to be that same long emergency.
 
 [02:42:43] James Howard Kunstler:  
 Yeah, and there's also you know, quite frankly, the prospect that the carrying capacity of the Earth for the numbers of human beings that are now living on it really has been exceeded. And whatever else happens, we're probably going to have to, you know, die back to a more sustainable population. Now, whether that happens, you know, over several generations, or you know, a millennium, or just a couple of decades, is a question that's up in the air. And it's not necessarily something that I advocate one way or the other. You know, something will happen, but I wouldn't want to advocate for it one way or the other.
