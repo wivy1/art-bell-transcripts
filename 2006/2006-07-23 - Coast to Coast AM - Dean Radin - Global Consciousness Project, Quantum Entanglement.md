@@ -1044,7 +1044,13 @@ Hi. This is John in Seattle.
 Hi, John.
 
 [02:08:37] Caller 8 (John):  
-When Mr. Radin was on back in May 4th, it was my first knowing that there were these random generator eggs. Right. And I had in the back of my head kind of a desire to see if I could Affect these generators, and you know, really sparked an experience in my head. About three days, I'm guessing, after he was on, probably about one a.m. plus or minus. I'd been to the bathroom after break, and I came back to my table where I take notes. And instead of sitting down, I just turned and put one hand on the table, and it's like my consciousness turned a little bit, and I found myself like standing in the head of a giant entity. and the earth came out of his chest, and the word one flowed from his mouth across the earth.
+When Mr. Radin was on back in May 4th, it was my first knowing that there were these random generator eggs.
+
+[02:08:51] Art Bell:  
+Right.
+
+[02:08:51] Caller 8 (John):  
+And I had in the back of my head kind of a desire to see if I could Affect these generators, and you know, really sparked an experience in my head. About three days, I'm guessing, after he was on, probably about one a.m. plus or minus. I'd been to the bathroom after break, and I came back to my table where I take notes. And instead of sitting down, I just turned and put one hand on the table, and it's like my consciousness turned a little bit, and I found myself like standing in the head of a giant entity. and the earth came out of his chest, and the word one flowed from his mouth across the earth.
 
 [02:09:54] Art Bell:  
 Well, that's quite an experience. I have no idea what it means in the larger scheme of things, but it's an interesting experience. There is, I suppose, one thing somebody could do, Doctor Radin. It's possible to go to Google. I guess you could tell everybody how to go see the eggs. But if you go and you put in Princeton space eggs, it'll get you there. You'll eventually you'll eventually see them. Would it be possible? Are the eggs now marked geographically? Do we know where each one is?
