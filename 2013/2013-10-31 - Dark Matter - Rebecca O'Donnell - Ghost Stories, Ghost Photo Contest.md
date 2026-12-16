@@ -1560,7 +1560,7 @@ Nobody there. And my first thought, I swear, my first thought was, don't scream,
 Yeah.
 
 [02:01:40] Caller 19 (Candace):  
-And I just, I felt like somebody was approaching me, and I knew we were the only three there. And I said, Debbie, I'm still taking photographs. Debbie, I, there's somebody around us, and I said, take some pictures of me. I feel like there's somebody by me.
+And I just, I felt like somebody was approaching me, and I knew we were the only three there. And I said, "Debbie, I'm still taking photographs. Debbie, I, there's somebody around us," and I said, "Take some pictures of me. I feel like there's somebody by me."
 
 [02:01:58] Art Bell:  
 Yeah.
