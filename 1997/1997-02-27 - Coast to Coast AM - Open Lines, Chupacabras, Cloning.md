@@ -2228,7 +2228,10 @@ You're in Kona, Hawaii.
 Kona, Kona.
 
 [02:13:15] Art Bell:  
-Kona goes. Finally, it only took me like what, 25 minutes?
+Kona goes. Finally.
+
+[02:13:17] Caller 57:  
+It only took me, like, what, 25 minutes?
 
 [02:13:20] Caller 57:  
 I turned the radio off. I was trying to get through, and it kept being busy.
