@@ -1283,7 +1283,7 @@ Anything's possible. And what I try and do is say I can't predict what the futur
 And well, you have done, Catherine. We're out of time. Show's over. Thank you so very very much.
 
 [02:36:42] Catherine Austin Fitts:  
-Thank you, Art.
+Thank you, Art, very much.
 
-[02:36:42] Art Bell:  
-Very much. We will do this again one time, Catherine. Thank you. Good night, and to everybody out there. See you at the end of the month.
+[02:36:43] Art Bell:  
+We will do this again one time, Catherine. Thank you. Good night, and to everybody out there. See you at the end of the month.
