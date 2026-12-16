@@ -1436,8 +1436,11 @@ The Kickstarter campaign, which ended in December of last year, was a resounding
 
 But with all this hype, there comes an important question: How in the world does this thing work? The basic premise behind the technology is something called magnetic field architecture. MFA is Henderson's term for what others may call magnetic levitation or maglev, which is already used to power superfast hovering trains in Japan, China, and South Korea. These trains use magnets to create lift and thrust, and can travel at blistering paces because there's no friction between the train's wheels and the axles and the rails. But the technology behind the Hendo hoverboard is different from other applications of maglev. The most obvious difference is that unlike a train, the board doesn't follow a track. Instead, it hovers freely on top of a surface plated in copper.
 
-[02:00:04] Thomas F. Wilson (film clip):  
-You McFly, you bojo! Don't borrow what's not water unless you've got power.
+[02:00:04] Ricky Dean Logan (film clip, as Data):  
+Hey, McFly, you bojo! Those boards don't work on water.
+
+[02:00:08] Jason Scott Lee (film clip, as Whitey):  
+Unless you've got power.
 
 [02:00:11] Leo Ashcraft:  
 But it could also be made to hover over aluminum as well as a variety of non-metal materials that are also inductors. The technology behind the hoverboard is also offered in a scaled-back form as the white box developer kit, which is simply a box equipped with the company's signature hover engines. For a look at these new futuristic hoverboards in action, visit DarkMatterNews.com. I'm Leo Ashcraft for Dark Matter News.
