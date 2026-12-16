@@ -1750,13 +1750,13 @@ That's what I believe it's asking about.
 [02:20:20] Art Bell:  
 Oh man! All right, let's see.
 
-[02:20:22] EVP recording:  
+[02:20:22] Jenny (recording):  
 I mean I saw it, but.
 
 [02:20:29] Art Bell:  
 It you know what I hear? I hear, "Can you see my name?" I really do hear that. "Can you see my name?" Oh, man!
 
-[02:20:42] EVP recording:  
+[02:20:42] Jenny (recording):  
 I mean I saw it, but.
 
 [02:20:53] Barbara McBeath:  
@@ -2005,7 +2005,7 @@ Yes.
 [02:36:10] Art Bell:  
 Okay. Here we go in the cemetery again, where they are so frequent.
 
-[02:36:14] EVP recording:  
+[02:36:14] Brendan Cook (recording):  
 Sorry for walking over where you were planted.
 
 [02:36:27] Art Bell:  
