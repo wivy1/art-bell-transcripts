@@ -941,7 +941,7 @@ And work on packet. And you don't do this without knowing what's going on techni
 Well, that's true. You do get a basic knowledge. Now, here's somebody asking from Alaska, of all places, about your view of HAARP, Project HAARP. You know what HAARP is. Yes,
 
 [01:06:24] Wayne Green:  
-I have editorialized on this. One of the things that I pointed out in my editorial was a comment by a good friend of mine, Fred Unaman, who has a book out called Raptures of the Deep, which I highly recommend. At any rate, he pointed out that this has the potential when they're blasting billions of watts of energy into the ionosphere, they don't know what's going to happen, and it has the potential for collapsing the ionosphere, which could collapse the atmosphere and create tidal waves and so forth worldwide.
+I have editorialized on this. One of the things that I pointed out in my editorial was a comment by a good friend of mine, Fred Jueneman, who has a book out called *Raptures of the Deep*, which I highly recommend. At any rate, he pointed out that this has the potential when they're blasting billions of watts of energy into the ionosphere, they don't know what's going to happen, and it has the potential for collapsing the ionosphere, which could collapse the atmosphere and create tidal waves and so forth worldwide.
 
 [01:07:03] Art Bell:  
 Oh, my!
