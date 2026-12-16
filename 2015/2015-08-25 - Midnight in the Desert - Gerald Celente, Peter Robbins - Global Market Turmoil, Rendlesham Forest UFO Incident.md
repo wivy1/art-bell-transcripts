@@ -679,7 +679,7 @@ Peter, Peter, Peter, Peter, Peter. Hold on, we got a break.
 Yep.
 
 [01:02:46] Art Bell:  
-All right, good. A lot of people feel, believe me, very strongly about this. Bobby in Coachella sends through the wormhole. Great topic, all right. Every bit as important as Roswell, if not more so. Peter, people feel very strongly about this, don't they?
+All right, good. A lot of people feel, believe me, very strongly about this. Bobby in Coachella sends through the wormhole, "Great topic, Art. Every bit as important as Roswell, if not more so." Peter, people feel very strongly about this, don't they?
 
 [01:03:06] Peter Robbins:  
 Yes, yes. Again, I've given you a capsule of the most important aspect of the first night. John Burroughs and Jim Penniston are your best guest for that. Second night transpires, and on the third night again, the deputy base commander.
