@@ -1321,7 +1321,7 @@ Yes, I am. I've been following that quite closely. Quite curious, also.
 What do you think of the quality of the video, Charlie? Have you seen any other sources than the NASA feed?
 
 [01:20:19] Charlie Plyler:  
-Not too good. Meaning, I believe it could be better. Of course, with the, I have no idea of the type of equipment they were using, but I wouldn't have thought that the video could have been a little sharper and clearer.
+Not too good. Meaning, I believe it could be better. Of course, with the, I have no idea of the type of equipment they were using, but I would have thought that the video could have been a little sharper and clearer.
 
 [01:20:33] Richard C. Hoagland:  
 Interesting.
