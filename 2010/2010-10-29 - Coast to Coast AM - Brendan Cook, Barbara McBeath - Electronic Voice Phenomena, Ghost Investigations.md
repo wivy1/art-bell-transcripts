@@ -685,16 +685,16 @@ Yeah, this is the last one, Artists and Heirlooms, and you're just going to hear
 [00:53:50] Art Bell:  
 Okay, number five, please.
 
-[00:53:52] Brendan Cook:  
+[00:53:52] Brendan Cook (recording):  
 Can you tell us what it's like where you're at?
 
-[00:53:56] Unknown Speaker 4:  
+[00:53:56] Unknown Speaker 4 (recording):  
 I didn't eat today.
 
 [00:53:58] Art Bell:  
 Oh God.
 
-[00:54:01] Unknown Speaker 4:  
+[00:54:01] Unknown Speaker 4 (recording):  
 I didn't eat today. I didn't eat today.
 
 [00:54:09] Art Bell:  
@@ -727,10 +727,10 @@ Well, it's your consciousness, and it's a mental. It's your mental state. That's
 [00:56:11] Art Bell:  
 My God. All right. I want to hear this one more time. This is very bothersome. Number five, please once more.
 
-[00:56:18] Brendan Cook:  
+[00:56:18] Brendan Cook (recording):  
 Can you tell us what it's like where you're at?
 
-[00:56:22] Unknown Speaker 4:  
+[00:56:22] Unknown Speaker 4 (recording):  
 I didn't eat today. I didn't eat today. I didn't eat today.
 
 [00:56:35] Art Bell:  
@@ -841,19 +841,19 @@ No, we don't hear it here.
 [01:03:11] Art Bell:  
 Okay. All right. Number six.
 
-[01:03:15] Unknown Speaker 5:  
+[01:03:15] Unknown Speaker 5 (recording):  
 What the hell was that pound over there? You heard it too, didn't you?
 
-[01:03:21] Brendan Cook:  
+[01:03:21] Brendan Cook (recording):  
 Yep. Yeah.
 
-[01:03:27] Unknown Speaker 6:  
+[01:03:27] Unknown Speaker 6 (recording):  
 I'm seeing a whole bunch down here.
 
 [01:03:30] Art Bell:  
 Huh.
 
-[01:03:30] Unknown Speaker 6:  
+[01:03:30] Unknown Speaker 6 (recording):  
 I'm seeing a whole bunch down here. I'm seeing a whole bunch down here.
 
 [01:03:37] Art Bell:  
@@ -877,19 +877,19 @@ What I'm hearing is I see a hole down here.
 [01:04:26] Art Bell:  
 All right, I'm going to listen again subjectively and see what I hear. Number six, please. One more time.
 
-[01:04:34] Unknown Speaker 5:  
+[01:04:34] Unknown Speaker 5 (recording):  
 What the hell was that pound over there? You heard it too, didn't you?
 
-[01:04:39] Brendan Cook:  
+[01:04:39] Brendan Cook (recording):  
 Yep. Yeah.
 
-[01:04:46] Unknown Speaker 6:  
+[01:04:46] Unknown Speaker 6 (recording):  
 I'm seeing a whole bunch down here. I'm seeing a whole bunch down here.
 
 [01:04:53] Art Bell:  
 See, that time -
 
-[01:04:53] Unknown Speaker 6:  
+[01:04:53] Unknown Speaker 6 (recording):  
 I'm seeing a whole bunch down here.
 
 [01:04:55] Art Bell:  
@@ -925,10 +925,10 @@ Oh, this was hours. I mean, between the two, I mean, this was probably two hours
 [01:06:50] Art Bell:  
 Okay, so no, no apparent connection. All right, number seven, please.
 
-[01:06:53] Barry:  
+[01:06:53] Barry (recording):  
 Hey, is Jimmy Hoffa in there?
 
-[01:06:57] Unknown Speaker 7:  
+[01:06:57] Unknown Speaker 7 (recording):  
 Feel that? Feel that? Feel that?
 
 [01:07:07] Art Bell:  
@@ -946,10 +946,10 @@ No, I don't know what I heard on it. I heard a voice that shouldn't have been th
 [01:07:26] Art Bell:  
 Right. There was a voice. There was a voice, but I couldn't tell at all what it was saying. Now maybe I just was not listening carefully. Let's do it one more time. Number seven, please listen carefully.
 
-[01:07:37] Barry:  
+[01:07:37] Barry (recording):  
 Hey, is Jimmy Hoffa in there?
 
-[01:07:41] Unknown Speaker 7:  
+[01:07:41] Unknown Speaker 7 (recording):  
 Feel that? Feel that? Feel that?
 
 [01:07:50] Art Bell:  
@@ -991,25 +991,25 @@ All right. Now, this one, this actually refers to the previous voice that you sa
 [01:10:37] Art Bell:  
 All right, number nine.
 
-[01:10:38] Barry:  
+[01:10:38] Barry (recording):  
 You stick your camera down there, don't drop it.
 
-[01:10:42] Unknown Speaker 9:  
+[01:10:42] Unknown Speaker 9 (recording):  
 Can I see it? Can I see it? Can I see it?
 
 [01:10:48] Art Bell:  
 Mm-hmm. That again is a child's voice. Gee, we're reaching that fifty percent mark easily. Can I see it? Is what the child says, and I think that is exactly what the child says. But we'll do it. We'll do it one more time, please. Number nine.
 
-[01:11:06] Barry:  
+[01:11:06] Barry (recording):  
 You stick your camera down there, don't drop it.
 
-[01:11:09] Unknown Speaker 9:  
+[01:11:09] Unknown Speaker 9 (recording):  
 Can I see it?
 
 [01:11:10] Art Bell:  
 Mm-hmm.
 
-[01:11:11] Unknown Speaker 9:  
+[01:11:11] Unknown Speaker 9 (recording):  
 Can I see it? Can I see it?
 
 [01:11:17] Art Bell:  
@@ -1162,13 +1162,13 @@ Yeah, the Egyptian is actually the Egyptian Theater, and it's an old Art Deco st
 [01:26:42] Art Bell:  
 All right, here it comes. Number eleven.
 
-[01:26:44] Unknown Speaker 10:  
+[01:26:44] Unknown Speaker 10 (recording):  
 Don't open this door.
 
 [01:26:46] Art Bell:  
 Wow.
 
-[01:26:46] Unknown Speaker 10:  
+[01:26:46] Unknown Speaker 10 (recording):  
 Don't open this door. Don't open this door.
 
 [01:26:52] Art Bell:  
@@ -1192,7 +1192,7 @@ I can see where you would go there, Art.
 [01:27:40] Art Bell:  
 All right, we're going to do it again, but it's very clear, and could she mean exactly what we just said-that you had better not open this door because what comes through you may not be pleased with? Number eleven.
 
-[01:27:55] Unknown Speaker 10:  
+[01:27:55] Unknown Speaker 10 (recording):  
 Don't open this door. Don't open this door. Don't open this door.
 
 [01:28:04] Art Bell:  
@@ -1365,7 +1365,7 @@ Number fourteen.
 [01:45:09] Brendan Cook (recording):  
 I'm going to walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23 I am now leaving.
 
-[01:45:38] Unknown Speaker 11:  
+[01:45:38] Unknown Speaker 11 (recording):  
 Get out. Get out! Get out!
 
 [01:45:55] Art Bell:  
@@ -1380,7 +1380,7 @@ You know, I wouldn't. I'm being honest with you. I wouldn't. If I came home and 
 [01:46:37] Brendan Cook (recording):  
 Trying to find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:47:04] Unknown Speaker 11:  
+[01:47:04] Unknown Speaker 11 (recording):  
 Get out! Get out! Get out!
 
 [01:47:22] Art Bell:  
@@ -1395,13 +1395,13 @@ Okay, well, an apparent sense of humor on the other side. I don't know. Number f
 [01:49:09] Brendan Cook (recording):  
 Okay, what was that? I know I'm not just magically picking stuff up here. Okay, I was talking to you guys perfectly, not even a few minutes ago. Hello. This is fantastic. Yep. I'm getting your page. Okay. What was that? That kind of sounded like a kid. Okay. This ain't cool. Yeah. Okay. I'm getting your pages. Why can't you answer me? Okay. I've got your page. Can you hear me now? That I couldn't understand anything you just said. It comes in for like not even a second. And if I have to walk ten houses down, I'm gonna be upset. Okay, I'm putting this down. Seriously, I'm shutting this off. I'm great. Hopefully, that wasn't worth anything.
 
-[01:50:40] Unknown Speaker 12:  
+[01:50:40] Unknown Speaker 12 (recording):  
 Hi.
 
 [01:50:42] Brendan Cook (recording):  
 Okay.
 
-[01:50:50] Unknown Speaker 12:  
+[01:50:50] Unknown Speaker 12 (recording):  
 Hi. Hi.
 
 [01:50:58] Art Bell:  
@@ -1461,10 +1461,10 @@ All right. Yeah, this was an old Victorian mansion, late 1800s in Utah, and it's
 [01:54:24] Art Bell:  
 Yeah, an invitation to the other side, maybe. All right, number seventeen, please.
 
-[01:54:30] Barbara McBeath:  
+[01:54:30] Barbara McBeath (recording):  
 Will you come and be with us?
 
-[01:54:32] Unknown Speaker 14:  
+[01:54:32] Unknown Speaker 14 (recording):  
 Will you come and stay with us? Will you come and stay with us? Will you come and stay with us?
 
 [01:54:43] Art Bell:  
@@ -1476,19 +1476,19 @@ All right. This place is probably four stories high, a Victorian style, and we h
 [01:55:39] Art Bell:  
 Okay, number eighteen.
 
-[01:55:40] Unknown Speaker 15:  
+[01:55:40] Unknown Speaker 15 (recording):  
 This is probably where they are, because they know we don't come up here.
 
-[01:55:47] Unknown Speaker 16:  
+[01:55:47] Unknown Speaker 16 (recording):  
 Sleep tight. Sleep tight. Sleep tight.
 
 [01:55:57] Art Bell:  
 Not good. Say good night. And the way it said is, you know, it's the end for you. Say good night. Not good. Number eighteen. One more time, please.
 
-[01:56:11] Unknown Speaker 15:  
+[01:56:11] Unknown Speaker 15 (recording):  
 This is probably where they are, because they know we don't come up here.
 
-[01:56:18] Unknown Speaker 16:  
+[01:56:18] Unknown Speaker 16 (recording):  
 Sleep tight. Sleep tight. Sleep tight.
 
 [01:56:26] Art Bell:  
@@ -1518,19 +1518,19 @@ All right, now this one, you just hear me asking: Are you by yourself? How big a
 [01:57:05] Art Bell:  
 She knows you're alone. Oh God! All right, number nineteen.
 
-[01:57:09] Brendan Cook:  
+[01:57:09] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
-[01:57:17] Unknown Speaker 17:  
+[01:57:17] Unknown Speaker 17 (recording):  
 She knows you're alone. She knows you're alone. She knows you're alone.
 
 [01:57:32] Art Bell:  
 The word " knows" is not as clear as it might be, but "she something you're alone." That part's clear. I'm not sure about " knows." I'd like to hear that one more time, and so we shall. Number nineteen, listen carefully.
 
-[01:57:48] Brendan Cook:  
+[01:57:48] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
-[01:57:56] Unknown Speaker 17:  
+[01:57:56] Unknown Speaker 17 (recording):  
 She knows you're alone. She knows you're alone. She knows you're alone.
 
 [01:58:11] Art Bell:  
