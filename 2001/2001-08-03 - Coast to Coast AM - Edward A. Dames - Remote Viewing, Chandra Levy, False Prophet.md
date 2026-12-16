@@ -1748,7 +1748,7 @@ I haven't. I have never turned my attention to that specific idea in that passag
 I imagine there would be a great deal in the Bible that you could focus on if you. Oh, endless, endless, right? East of the Rockies, you're on the air with Major Ed Dames. Hello,
 
 [02:19:57] Caller 15 (John):  
-Hi, Ed. This is John from Golden, Minnesota.
+Hi, Ed. This is John from Goodland, Minnesota.
 
 [02:19:59] Art Bell:  
 Hi, John.
