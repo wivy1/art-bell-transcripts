@@ -622,8 +622,11 @@ So maybe you're right. Maybe we are ready, and maybe the fact that we're ready m
 [00:53:34] Caller 3:  
 Great, Art, and JC. If you get a chance, call in.
 
-[00:53:37] Art Bell:  
-Have a good one. Yeah, you have a good one too. Oh, by the way, do you remember Mel's Hole? How many of you remember Mel's Hole? After the whole Mel's Hole thing, somebody in humor-this is in humor-sent me this really funny sound. I have spent a long time laughing at this sound. It is Supposedly, the sound of a cat being, without ceremony, tossed in Mel's hole. And you just you got to listen to the sound. And then there's this second sound when the cat presumably gets down, you know, five or six thousand yards or something into the well. And there's this second little pathetic sound. Listen carefully. Here we go. Cat into Mel's well. There he goes. Now listen. People will inevitably send me email. Oh, that's so cruel. How could you put that on the air? Let's throw him in one more time. It's the second sound that gets me every time. Anyway, I just happened to find that earlier tonight. You're on the air, Coast to Coast AM, on the West of the Rockies line. Hi.
+[00:53:37] Caller 3:  
+Have a good one.
+
+[00:53:38] Art Bell:  
+Yeah, you have a good one too. Oh, by the way, do you remember Mel's Hole? How many of you remember Mel's Hole? After the whole Mel's Hole thing, somebody in humor-this is in humor-sent me this really funny sound. I have spent a long time laughing at this sound. It is Supposedly, the sound of a cat being, without ceremony, tossed in Mel's hole. And you just you got to listen to the sound. And then there's this second sound when the cat presumably gets down, you know, five or six thousand yards or something into the well. And there's this second little pathetic sound. Listen carefully. Here we go. Cat into Mel's well. There he goes. Now listen. People will inevitably send me email. Oh, that's so cruel. How could you put that on the air? Let's throw him in one more time. It's the second sound that gets me every time. Anyway, I just happened to find that earlier tonight. You're on the air, Coast to Coast AM, on the West of the Rockies line. Hi.
 
 [00:54:59] Caller 4:  
 Hello. Hello. Yes, Art. I'm. I don't know where to begin, other than the
