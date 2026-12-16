@@ -734,10 +734,10 @@ I can just about picture somebody in an 18-wheeler hanging about 75 miles an hou
 Yes. Yeah. There's that, and also, I mean, knows how much he's almost got personality in his answer.
 
 [01:19:27] Art Bell:  
-Exactly. I mean,
+Exactly.
 
 [01:19:28] Brendan Cook:  
-It's almost very sarcastic. Sarcastic.
+I mean, it's almost very sarcastic. Sarcastic.
 
 [01:19:30] Art Bell:  
 Exactly. Yeah, we're here, but not alive.
