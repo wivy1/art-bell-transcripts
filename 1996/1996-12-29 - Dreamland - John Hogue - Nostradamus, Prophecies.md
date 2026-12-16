@@ -641,7 +641,7 @@ Ah, yes. Yes, that. That's good. It's definitely a hot spot of the on the planet
 And I might I might add that in the Caribbean, Montserrat is getting ready to let go big time.
 
 [01:13:18] John Hogue:  
-Yes, and Reunion did a little earthquake rumbling in the last two years. I remember I was on Northwest afternoon saying in July, August of ' 95 there might be some event, and fortunately, there was only a small quake on the top of it. So there, there again, predictions can be changed by events or directions we take. I mean, Nostradamus made it very clear that in his writings that the the future is not written in stone. It's full of quantum possibilities born out of the present.
+Yes, and Rainier did a little earthquake rumbling in the last two years. I remember I was on Northwest Afternoon saying in July, August of ' 95 there might be some event, and fortunately, there was only a small quake on the top of it. So there, there again, predictions can be changed by events or directions we take. I mean, Nostradamus made it very clear that in his writings that the the future is not written in stone. It's full of quantum possibilities born out of the present.
 
 [01:13:53] Art Bell:  
 Caller, any idea what you would like to name your new Hawaiian island?
