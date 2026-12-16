@@ -909,7 +909,7 @@ Well, I think in retrospect he definitely was because it was an embarrassment to
 Go ahead.
 
 [01:27:56] Peter Robbins:  
-This book is dynamite. Larry Warren and Peter Robbins have done an excellent job in blowing the lid off a UFO case that could be bigger and more sinister than Roswell. There is much in this book that will make you angry, and rightly so. It raises serious questions about just how far certain people will go to prevent the truth about UFOs ever becoming public. The book is meticulously researched, gripping, provocative, and will undoubtedly lead to some long overdue questions being asked at the highest levels. This is a sensational book, and no matter what the skeptics and debunkers may say, this story is not going away. Nick Pope, Ministry of Defence. Things change.
+"This book is dynamite. Larry Warren and Peter Robbins have done an excellent job in blowing the lid off a UFO case that could be bigger and more sinister than Roswell. There is much in this book that will make you angry, and rightly so. It raises serious questions about just how far certain people will go to prevent the truth about UFOs ever becoming public. The book is meticulously researched, gripping, provocative, and will undoubtedly lead to some long overdue questions being asked at the highest levels. This is a sensational book, and no matter what the skeptics and debunkers may say, this story is not going away." Nick Pope, Ministry of Defence. Things change.
 
 [01:28:39] Art Bell:  
 So, all right. So,
