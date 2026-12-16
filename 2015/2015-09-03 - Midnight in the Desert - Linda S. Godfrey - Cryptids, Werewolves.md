@@ -824,10 +824,10 @@ All right, hold on, Linda. What would you ask?
 Well, I would say that it's very common that when people spot a dog man, and they're looking at it from and it's moving quickly. Their first impression will often be that it's somebody with a hoodie or with a gray fur jacket or something like that on until they can get a better look at it.
 
 [01:31:00] Caller 4 (Abby):  
-That's exactly what it looked like, and it was really terrifying. It was running very fast, very fast. You know, like that's why I thought they couldn't even a person because that's something
+That's exactly what it looked like, and it was really terrifying. It was running very fast, very fast. You know, like that's why I thought they couldn't even a person because…
 
 [01:31:11] Linda S. Godfrey:  
-Else that I hear. Yep, they for some reason I've got a whole chapter on this in my new book. There are a certain number of them that seem to be very attracted to cars. They'll run straight into them. They'll run alongside them. They'll run right behind them, and it's very unlike normal animals, other than like farm dogs, you know, that chase a car. But it seems like there's some other agenda, and it just terrifies people. And don't worry, you're not the only person. I've never had anybody really say that they just stopped when it was in the.
+That's something else that I hear. Yep, they for some reason I've got a whole chapter on this in my new book. There are a certain number of them that seem to be very attracted to cars. They'll run straight into them. They'll run alongside them. They'll run right behind them, and it's very unlike normal animals, other than like farm dogs, you know, that chase a car. But it seems like there's some other agenda, and it just terrifies people. And don't worry, you're not the only person. I've never had anybody really say that they just stopped when it was in the.
 
 [01:31:45] Art Bell:  
 All right, hold on, hold on. Both of you, ma'am. Hold it, hold it. Both of you, hold on. Okay.
