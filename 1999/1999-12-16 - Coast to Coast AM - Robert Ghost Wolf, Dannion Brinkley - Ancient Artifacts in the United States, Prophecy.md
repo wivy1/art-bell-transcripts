@@ -1046,7 +1046,10 @@ Sorry, I didn't hear that.
 We're we are now seeing these things. They're being revealed, and we are at a state of consciousness where we can accept what they really mean.
 
 [01:28:26] Caller 2:  
-Right, she said there would be a time for that. And one in her books, I was just amazed, though. I was very curious to know whether either one of you had ever either talked to her or you know read her stuff. Evidently, you have, of course, since you're since you know. But Robert, have you spoken to her?
+Right, she said there would be a time for that. And one in her books, I was just amazed, though. I was very curious to know whether either one of you had ever either talked to her or you know read her stuff. Evidently, you have, of course, since you're since you know.
+
+[01:28:41] Art Bell:  
+But Robert, have you spoken to her?
 
 [01:28:43] Robert Ghost Wolf:  
 I have not personally spoken to Mary Summer Rain. I read her earlier books. I have not read her later books.
@@ -1469,7 +1472,13 @@ Yes. Hello, Art. Hello, Robert. Hello. This is William from Portland, listening 
 Yes, sir.
 
 [01:54:47] Caller 11 (William):  
-Robert, first I'd like to say thank you for your perseverance in bringing these things to light, so that we may all share them. And I had a comment, a question, please. First, I hope that you are taking precautions considering the unfortunate Doctor Reed and what he's gone through recently. I don't know if you're aware of that, but the powers that be will probably not be very happy with what you're bringing up. So I hope that you're being careful. Yeah, not at all. And also, I was wondering, can you give us a little hint of what else you think might be down there, or possibly any advanced artifacts or machinery or anything?
+Robert, first I'd like to say thank you for your perseverance in bringing these things to light, so that we may all share them. And I had a comment, a question, please. First, I hope that you are taking precautions considering the unfortunate Doctor Reed and what he's gone through recently. I don't know if you're aware of that, but the powers that be will probably not be very happy with what you're bringing up. So I hope that you're being careful.
+
+[01:55:10] Art Bell:  
+Yeah, not at all.
+
+[01:55:11] Caller 11 (William):  
+And also, I was wondering, can you give us a little hint of what else you think might be down there, or possibly any advanced artifacts or machinery or anything?
 
 [01:55:23] Art Bell:  
 Yeah, that's a pretty good question. If you were to speculate, Robert, about what else might be down there, what do you think?
