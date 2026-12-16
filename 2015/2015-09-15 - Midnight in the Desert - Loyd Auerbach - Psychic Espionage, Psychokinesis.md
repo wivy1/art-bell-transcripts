@@ -1605,4 +1605,10 @@ Well, it has been an astoundingly good show. Thank you, my friend.
 Thank you.
 
 [02:18:28] Art Bell:  
-Have a good night. Bye bye. That's Loyd Auerbach. Very, very good guest. We probably touched on just about everything, I think, and a little beyond. So tomorrow night, I kind of gave it away. Unless I'm wrong, I believe it is shadow people, and it's going to be a very unsettling show for me in view of what's happened recently. But unsettling-that's what we do. Good night, all.
+Have a good night.
+
+[02:18:29] Loyd Auerbach:  
+Bye bye.
+
+[02:18:29] Art Bell:  
+That's Loyd Auerbach. Very, very good guest. We probably touched on just about everything, I think, and a little beyond. So tomorrow night, I kind of gave it away. Unless I'm wrong, I believe it is shadow people, and it's going to be a very unsettling show for me in view of what's happened recently. But unsettling-that's what we do. Good night, all.
