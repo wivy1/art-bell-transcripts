@@ -600,10 +600,10 @@ Yes, in 1988.
 By how did it happen?
 
 [00:46:16] Caller 7 (Nunnehi):  
-I went to bed. I went to sleep. I woke up early morning hours. Everybody asleep, and my bedroom door was open, and I knew I must walk. I must get out of bed and walk down the hall. And when I went down the hall to the entry hall, the front door was open, and I knew I was going to go meet ghosts-people who had died. I understood, in my understanding, in my understanding, they were-I thought of them as ghosts. I thought it was going to be extremely boring. Not happy about this meeting dead people.
+I went to bed. I went to sleep. I woke up early morning hours. Everybody asleep, and my bedroom door was open, and I knew I must walk. I must get out of bed and walk down the hall. And when I went down the hall to the entry hall, the front door was open, and I knew I was going to go meet ghosts-people who had died. I understood, in my understanding, in my understanding, they were-I thought of them as ghosts. I thought it was going to be extremely boring. Not happy about this.
 
 [00:46:58] Art Bell:  
-Yeah, I mean, why did you? First of all, why, even with what happened, would you have a knowing that this was what was going to occur?
+Meeting dead people? Yeah, I mean, why did you? First of all, why, even with what happened, would you have a knowing that this was what was going to occur?
 
 [00:47:08] Caller 7 (Nunnehi):  
 Because the Great Spirit, his name is Jesus. He told me.
