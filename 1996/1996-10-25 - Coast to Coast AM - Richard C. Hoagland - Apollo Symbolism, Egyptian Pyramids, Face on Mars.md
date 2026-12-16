@@ -965,7 +965,7 @@ Yes, we're all much smarter, aren't we? So what I'm trying to do tonight, and I 
 All right, you know what I want to know next. We're at the top of the hour, Richard. When we come back, I want to know why, why they would go to all this trouble to deceive us in this way, because of what information? I'm sure you must have some thoughts on that. We'll be right back.
 
 [01:10:35] Richard C. Hoagland:  
-That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like nine thousand six hundred and fifty some odd days since the lunar landing in July twentieth of nineteen sixty nine. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Roland, our dear Scotty Roland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at eight seventeen p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit
+That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like nine thousand six hundred and fifty some odd days since the lunar landing in July twentieth of nineteen sixty nine. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Rowland, our dear Scotty Rowland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at eight seventeen p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit
 
 [01:11:58] Art Bell:  
 Because
@@ -1700,7 +1700,7 @@ Sirius.
 Now
 
 [01:50:09] Richard C. Hoagland:  
-That means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Serious? Science, be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities. Well,
+That means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Sirius? Science, be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities. Well,
 
 [01:50:26] Art Bell:  
 It's been touching our pocketbook right along.
@@ -1772,7 +1772,7 @@ And there's vans and there's lights. Everybody's watching.
 That's right.
 
 [01:52:08] Richard C. Hoagland:  
-While we're all outside, gathered around this incredible opening of the Sphinx live on television, inside, secretly, up in that room, standing around looking at the monitors and the robots, will be Dr. El-Baz and company opening the secret doorway at the end of the Sphinx, at the end of the Seria shaft.
+While we're all outside, gathered around this incredible opening of the Sphinx live on television, inside, secretly, up in that room, standing around looking at the monitors and the robots, will be Dr. El-Baz and company opening the secret doorway at the end of the Sphinx, at the end of the Sirius shaft.
 
 [01:52:28] Art Bell:  
 Hey, Richard.
