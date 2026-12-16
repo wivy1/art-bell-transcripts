@@ -709,14 +709,11 @@ The very strength of the idea.
 [01:14:48] Stephan A. Schwartz:  
 Yeah, and the strength of the people who were willing. You know, I interviewed years ago. I interviewed a bunch of people. I was writing a piece, and I interviewed a bunch of people who had been involved in the Salt Riots. And if you remember that the British wouldn't let the Indians make salt without paying a tax on it, right? And so, to stop this, to break this, because the poor people couldn't afford it, he trained Gandhi, trained a whole, essentially, an army of people, and they would they walked forward, and they were struck down by these Indian troops commanded by British officers who had bamboo staffs, and the women would pull them away and bind up their heads, and the next eighteen or whatever it was would walk forward, and they too would be struck to the ground, and this went on for a long while, and all of a sudden, then these people reported the Indians. All of a sudden, the troops turned essentially to the officers and said they looked at what they were doing. There were now enough people that it was clear what they were doing. These people were not resisting.
 
-[01:15:47] Art Bell:  
-We can no longer. They said we're not going to
-
-[01:15:48] Stephan A. Schwartz:  
-Go forward.
+[01:15:47] Stephan A. Schwartz:  
+They said, "We're not going to go forward. We're not going to do the same thing."
 
 [01:15:48] Art Bell:  
-We're not going to do the same. Can no longer do it, right?
+We can no longer do it, right?
 
 [01:15:51] Stephan A. Schwartz:  
 And so, I mean, when you think about that, the power of beingness. If you look at how all major social change occurs, you find out it always gets down to one or two people, and who attract a small group, and it's these small groups that cause massive change, either for good or ill.
