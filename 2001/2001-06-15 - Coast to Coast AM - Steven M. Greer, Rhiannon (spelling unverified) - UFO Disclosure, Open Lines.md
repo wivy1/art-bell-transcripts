@@ -1844,7 +1844,7 @@ Yeah. Well, she sent it with her mail, and lo and behold, it got sent to him.
 And what happened?
 
 [02:33:37] Caller 18 (Kerry):  
-Well, within about two hours, I'm not mistaken, he responded back, and we both just looked at each other like, "Oh my goodness."
+Well, within about two hours, if I'm not mistaken, he responded back, and we both just looked at each other like, "Oh my goodness."
 
 [02:33:45] Art Bell:  
 Well, that's Stanton. He's a very big, inquiring mind. I know Stanton very well, actually, and he would indeed respond to any sort of mail that had that kind of information in it. No question about it. Wildcard line, you're on the air. Hi.
