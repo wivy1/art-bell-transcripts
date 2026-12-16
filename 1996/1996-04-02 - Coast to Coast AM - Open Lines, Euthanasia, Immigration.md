@@ -2721,7 +2721,13 @@ It's Ray Lynch.
 Ray Lynch.
 
 [02:49:55] Art Bell:  
-Uh huh. Listen, you've got it. That's it. We're out of time. From Kenosha, Wisconsin, you know what to say. Good night, everybody. Come on, you know what to say.
+Uh huh. Listen, you've got it. That's it. We're out of time. From Kenosha, Wisconsin, you know what to say.
+
+[02:50:02] Caller 34:  
+Good night, everybody.
+
+[02:50:04] Art Bell:  
+Come on, you know what to say.
 
 [02:50:06] Caller 34:  
 This has been the Art Bell show.
