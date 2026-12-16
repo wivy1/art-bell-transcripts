@@ -527,7 +527,13 @@ Yeah, you would think they would let FACETS, the instigator of all this, know a 
 That is what Peter was told this morning that he will have a firm conversation on this on the record tomorrow.
 
 [00:37:45] Art Bell:  
-Ooh, this is so good. I'm following so many. I mean, here I have this city under the water in Cuba, and Paulina Zelitsky's out on a boat in Mexico somewhere. Well, and it could be Atlantis for God's sake. I've got 5,000 horses dying of something they obviously don't have a clue about back in Kentucky, and now I've got NASA about to announce a press conference about the face on Mars
+Ooh, this is so good. I'm following so many. I mean, here I have this city under the water in Cuba.
+
+[00:37:51] Richard C. Hoagland:  
+Half a mile down.
+
+[00:37:52] Art Bell:  
+And Paulina Zelitsky's out on a boat in Mexico somewhere. Well, and it could be Atlantis for God's sake. I've got 5,000 horses dying of something they obviously don't have a clue about back in Kentucky, and now I've got NASA about to announce a press conference about the face on Mars
 
 [00:38:10] Richard C. Hoagland:  
 For the first time in 25 years.
