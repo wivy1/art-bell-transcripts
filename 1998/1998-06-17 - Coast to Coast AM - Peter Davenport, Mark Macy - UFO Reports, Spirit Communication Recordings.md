@@ -2314,13 +2314,13 @@ Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Loui
 [03:40:28] Joe Vaughn:  
 ABC's Linda Alvin from Elton, England. Louise Woodward has returned home. Earlier at a news conference arranged for at Manchester Airport, she said the lawsuit that had been filed in Boston and by the parents of the young boy she was convicted for killing really had no point.
 
-[03:40:45] Louise Woodward:  
+[03:40:45] Louise Woodward (recording):  
 Contrary to any rumors and any speculation that I've heard in America, I've not told my story.
 
 [03:40:53] Joe Vaughn:  
 She also hinted that she hopes life will be back to normal now that she's back home. Democrats pledged to make yesterday's action in the Senate killing tobacco legislation an issue in the fall campaign. Republican leaders said the measure they scuttled was overloaded with unrelated amendments. But White House policy adviser Bruce Reed said there was really nothing wrong with the bill.
 
-[03:41:13] Bruce Reed:  
+[03:41:13] Bruce Reed (recording):  
 This is a good, strong, comprehensive piece of legislation that had a clear bipartisan majority in support, but the Republican leadership got together behind closed doors. The tobacco companies bought the gun, and the Republican leaders pulled the trigger.
 
 [03:41:28] Joe Vaughn:  
