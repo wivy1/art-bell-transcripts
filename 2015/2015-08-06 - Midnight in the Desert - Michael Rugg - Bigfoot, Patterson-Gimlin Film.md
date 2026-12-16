@@ -34,7 +34,7 @@ No.
 Yeah, nope, haven't. All right, Mike. How did you come to get started in Bigfoot research? I mean, there has to be a precipitating event of some kind, like seeing this creature or something.
 
 [00:05:26] Michael Rugg:  
-Mm-hmm. Well, you know, the beginning of that is is really hard to nail down, but I think it probably has to do with having a sighting as a child. I found that throughout my childhood, I had a particular fascination with apes, apes of all kinds. I read every Tarzan novel cover to cover. I used to want to go to the zoo all the time and hang out with the chimps and the gorillas and so on and so forth. And then, not too many years ago, I was reading an excerpt in, I think, one of John Green's books, and a lady was describing a sighting she had up in Northern California, and it made me have this flashback memory. And the memory that flashed into my head was that I actually saw Bigfoot. And the way the story goes is it was in probably 1950, and I was with my parents, my mom, my dad. My dad was a fisherman. My mom was a driftwood collector.
+Mm-hmm. Well, you know, the beginning of that is really hard to nail down, but I think it probably has to do with having a sighting as a child. I found that throughout my childhood, I had a particular fascination with apes, apes of all kinds. I read every Tarzan novel cover to cover. I used to want to go to the zoo all the time and hang out with the chimps and the gorillas and so on and so forth. And then, not too many years ago, I was reading an excerpt in, I think, one of John Green's books, and a lady was describing a sighting she had up in Northern California, and it made me have this flashback memory. And the memory that flashed into my head was that I actually saw Bigfoot. And the way the story goes is it was in probably 1950, and I was with my parents, my mom, my dad. My dad was a fisherman. My mom was a driftwood collector.
 
 [00:06:29] Art Bell:  
 Mike, may I ask your age?
@@ -784,7 +784,7 @@ And you have an event, and you if you have two people that describe it exactly t
 It's a very good point. I mean, even the police tell you, you know, eyewitnesses are absolutely generally on. Absolutely generally? Absolutely, pretty much unreliable. They, you know, they report different colors of cars. They report different clothing, different everything.
 
 [01:02:54] Michael Rugg:  
-That's why science. That's why science ignores all the witnesses of the paranormal. It's decided a priori ahead of time.
+That's why science ignores all the witnesses of the paranormal. It's decided a priori ahead of time.
 
 [01:03:00] Art Bell:  
 Thank you.
@@ -1267,7 +1267,7 @@ Hello.
 Stop listening to that. Ask your question. I fear he's done. Go ahead. You've got to go. We're waiting. You're on the air. Go ahead. Three, two, one.
 
 [01:39:30] Caller 4 (Charlie):  
-Let me try this with two or three. Let me try this with two or three conversations going on.
+Let me try this with two or three conversations going on.
 
 [01:39:37] Art Bell:  
 Well, that's hard. Do you have a question, sir? No, you don't. He's just not going to make it. Here's the deal, folks. Let me lay it out for you. When we're here talking here in my studio, every word we say is going to come out about a minute later on your device, whether it be a phone, a computer, some sort of pad, whatever it is you're listening on. God knows you can listen on about anything. So the moment you actually connect with the show, you have got to turn that off, and if you don't, you're going to be hopelessly confused and sound like that man, and you don't want to do that. He was obviously a bright guy. He just couldn't take the fact that you know he was being delayed like that. Let's go to Flagstaff, Arizona, and hope for the best. Hello.
