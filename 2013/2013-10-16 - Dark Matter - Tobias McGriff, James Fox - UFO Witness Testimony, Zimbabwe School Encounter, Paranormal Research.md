@@ -967,8 +967,11 @@ Where are you? Where are you in Georgia?
 [02:36:14] Caller 1 (Bev):  
 I'm actually in Texas right now, but it was in Northwest Georgia. I've seen it in the National Military Park there in a little town called Chickamauga, Georgia.
 
-[02:36:23] Tobias McGriff:  
-Okay. How far is that from Rome? How far is that from Rome, Georgia?
+[02:36:23] Art Bell:  
+Okay. How far is that from Rome?
+
+[02:36:25] Tobias McGriff:  
+How far is that from Rome, Georgia?
 
 [02:36:28] Caller 1 (Bev):  
 Probably about thirty miles or less.
