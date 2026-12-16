@@ -842,7 +842,13 @@ I love autographed copies. I of course get a lot of them because I interview a l
 Oh, you must have a spectacular library.
 
 [01:34:04] Art Bell:  
-Oh, you just wouldn't believe it. I truly do, and it means a lot to me. I don't know these books. Books mean a lot to me. Period. But when you have an autographed copy, it's really very very meaningful. So, ah, anyway, if you folks want an autographed copy, 1-800-949-8039. It's Hollywood Haunted. So if you're ready, Laurie, we're going to go to the phone. See what's out there. Great. All right, here it comes. First time caller line. You're on the air with Laurie Jacobson and Art Bell. Hi.
+Oh, you just wouldn't believe it. I truly do, and it means a lot to me. I don't know. These books mean a lot to me. Period. But when you have an autographed copy, it's really very very meaningful. So, ah, anyway, if you folks want an autographed copy, 1-800-949-8039. It's Hollywood Haunted. So if you're ready, Laurie, we're going to go to the phone. See what's out there.
+
+[01:34:30] Laurie Jacobson:  
+Great.
+
+[01:34:30] Art Bell:  
+All right, here it comes. First time caller line. You're on the air with Laurie Jacobson and Art Bell. Hi.
 
 [01:34:37] Caller 1 (Cat):  
 Hi. How you doing, Art?
