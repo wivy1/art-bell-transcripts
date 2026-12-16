@@ -1112,10 +1112,10 @@ So there's no other avenue. There's no other organization you can go to that wou
 Well, one of the problems we have with money with this thing is we have to be extremely careful not to commercialize it in any way. Make it sort of a deal where somebody stands to make money.
 
 [01:22:13] Art Bell:  
-No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the the kind of money, I would put it in the hands of the Smithsonian
+No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the the kind of money...
 
-[01:22:24] Lloyd Pye:  
-Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a on a open and above board basis. And I, I don't think they would do that. I really don't.
+[01:22:22] Lloyd Pye:  
+I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a on a open and above board basis. And I, I don't think they would do that. I really don't.
 
 [01:22:56] Art Bell:  
 What do you imagine? I mean, I, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,
