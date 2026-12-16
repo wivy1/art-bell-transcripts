@@ -1668,7 +1668,7 @@ Take care.
 Thank you.
 
 [02:12:55] Art Bell:  
-That's- goodbye. That's Don Styles, Springfield, Ohio. So now you know what's going on with Terence. Damn it! You know, damn it. Well, all right. Back now to our guest. I'm sorry to have kept you waiting.
+That's- goodbye. That's Don Silness, Springfield, Ohio. So now you know what's going on with Terence. Damn it! You know, damn it. Well, all right. Back now to our guest. I'm sorry to have kept you waiting.
 
 [02:13:20] Jeffrey Mishlove:  
 It's quite all right.
