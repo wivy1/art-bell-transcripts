@@ -602,7 +602,19 @@ Not only that, the solid space station will cost more than promised because of a
 It's very sad. I don't know. You know, we've been using the Russian Mir space station, and that thing is really in bad shape. We really need an international space station, not just for different types of experiments and things that we're going to develop, but also as kind of a transit base to the moon and to Mars. Right, it's very sad.
 
 [00:45:53] Art Bell:  
-All right, now onto from the hard sciences onto what I really want to talk to you. What I really want to talk about. All right, you and I have done. What do you figure? Half dozen shows. This is the sixth one. Six one. Mm hmm. It all began when people would call me up at the phone and say, " Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it. And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
+All right, now onto from the hard sciences onto what I really want to talk to you.
+
+[00:46:02] Albert Taylor:  
+What I really want to talk about.
+
+[00:46:04] Art Bell:  
+All right, you and I have done. What do you figure? Half dozen shows.
+
+[00:46:07] Albert Taylor:  
+This is the sixth one.
+
+[00:46:09] Art Bell:  
+Sixth one. Mm hmm. It all began when people would call me up at the phone and say, " Hey, Art, something really weird is happening to me. I'm having this. I'm paralyzed at night, kind of in a half sleep, half in and half out of sleep state. Paralyzed, can't move a bone. Scary as hell. I hear a buzzing sound in my head, I guess is the way to put it. And of course, this then they led me to you, and you have a book called Soul Traveler, and you maintain that our souls, our essence, may under certain circumstances actually leave our body.
 
 [00:46:54] Albert Taylor:  
 Right. Correct. Correct. One hundred percent.
