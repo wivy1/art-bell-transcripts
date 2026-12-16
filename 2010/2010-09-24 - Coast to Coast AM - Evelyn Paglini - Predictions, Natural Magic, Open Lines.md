@@ -442,7 +442,7 @@ But the loans aren't coming through from the bank. But creative financing is now
 There is that, but even the people with the cash are afraid to make the move because they're not sure it's the bottom yet. So you're saying 2012,
 
 [01:04:06] Evelyn Paglini:  
-Another year, year and a half. They have excellent opportunities at a buyer's market. Excellent opportunities for the next.
+Another year, year and a half. They have excellent opportunities at a buyer's market. Excellent opportunities for the next year.
 
 [01:04:15] Art Bell:  
 So if you had a lot of money, cash sitting on sidelines, would you begin to buy homes now?
