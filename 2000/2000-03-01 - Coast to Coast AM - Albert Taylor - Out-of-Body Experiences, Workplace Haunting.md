@@ -1610,13 +1610,19 @@ And I can't turn my email over to anybody else, and I don't.
 Right.
 
 [01:56:46] Art Bell:  
-I read all my email headers at least, and you know I kind of do a triage system. I
+I read all my email headers at least, and you know I kind of do a triage system.
 
 [01:56:53] Albert Taylor:  
-Do that. I
+I do that. I do. I do.
 
 [01:56:54] Art Bell:  
-Do. I do. I do that too. There's no choice. There wouldn't be enough hours in a day.
+You know what is radically important.
+
+[01:56:56] Albert Taylor:  
+I do that too.
+
+[01:56:57] Art Bell:  
+There's no choice. There wouldn't be enough hours in a day.
 
 [01:57:00] Albert Taylor:  
 I do that too. I'm about two months behind right now,
