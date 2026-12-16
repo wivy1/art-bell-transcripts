@@ -1074,7 +1074,7 @@ Well,
 Yeah,
 
 [01:03:43] Art Bell:  
-I interviewed a young man named Mike Markham, which I affectionately nicknamed Madman Markham.
+I interviewed a young man named Mike Marcum, which I affectionately nicknamed Madman Marcum.
 
 [01:03:49] Fred Bell:  
 Oh, good.
@@ -2003,10 +2003,10 @@ That'd be all right.
 Yeah, I didn't. I'm probably just not sending it right. Secondly, I wonder if you. I tried to get through while he was on, but I wonder if he knows of the work that Stephen Gibbs claims that he's done.
 
 [01:57:54] Art Bell:  
-I should have asked. I did. I did, of course, mention Madman Markham, not Stephen Gibbs.
+I should have asked. I did. I did, of course, mention Madman Marcum, not Stephen Gibbs.
 
 [01:57:59] Caller 12 (J.J.):  
-Uh huh. I'm familiar with your story on Madman Markham.
+Uh huh. I'm familiar with your story on Madman Marcum.
 
 [01:58:02] Art Bell:  
 Yeah.
@@ -4387,7 +4387,7 @@ Not yet. Not yet. We are all awaiting the first delivery of the machines and peo
 Well, I've known this since January, and I thought maybe a physicist at one of the colleges had took a thorough analysis and done a lot of diagnostic tests to see if this thing is really up to what he claims it is. And I got a suggestion. How about Mister Bell and Steve Gibbs being on the show together and comparing notes? What do you think of that idea?
 
 [03:23:22] Art Bell:  
-Well, maybe we'll have a sort of a, and then we could get Madman Markham, get all our time people.
+Well, maybe we'll have a sort of a, and then we could get Madman Marcum, get all our time people.
 
 [03:23:30] Caller 60:  
 Yeah, that would be interesting.
