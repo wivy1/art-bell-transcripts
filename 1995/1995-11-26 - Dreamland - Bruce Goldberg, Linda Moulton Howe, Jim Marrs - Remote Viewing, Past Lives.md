@@ -1056,10 +1056,10 @@ Yeah. Hi, Art.
 Where are you calling from?
 
 [01:26:04] Caller 8:  
-Calling from
+Calling from Wichita, Kansas.
 
 [01:26:05] Art Bell:  
-Wichita, Kansas. Wichita, Kansas. Oh, out there in the middle of the country. All right, go ahead.
+Wichita, Kansas. Oh, out there in the middle of the country. All right, go ahead.
 
 [01:26:08] Caller 8:  
 Yeah. Hi, Doctor Goldberg.
