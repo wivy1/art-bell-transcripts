@@ -728,7 +728,7 @@ Fly. I recall the incident. I recall the time. I recall everything about it, inc
 Yeah, there were a lot of rumors, a lot of partial information circulating. I frankly have no idea what happened there.
 
 [01:38:06] Art Bell:  
-All right, I'm going to jump subjects. Joy in Santa Cruz is right. She, you know, I get these computer messages through the wormhole," she says. " Wait, what? Clinton's injured knee was caused by the Phoenix Lights while he was in Florida. Please ask Peter to explain this. I'm totally confused. I remember we broke off at that point. Never explained it. Yes, yes.
+All right, I'm going to jump subjects. Joy in Santa Cruz is right. She, you know, I get these computer messages through the wormhole, she says. " Wait, what? Clinton's injured knee was caused by the Phoenix Lights while he was in Florida. Please ask Peter to explain this. I'm totally confused." I remember we broke off at that point. Never explained it. Yes, yes.
 
 [01:38:30] Peter Davenport:  
 I left our audience hanging at the break, and I apologize for that. But let me put the pieces together in the order in which I see them.
