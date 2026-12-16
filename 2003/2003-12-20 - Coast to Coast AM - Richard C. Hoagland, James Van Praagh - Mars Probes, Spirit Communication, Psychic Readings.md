@@ -2275,7 +2275,7 @@ You mean you mean you hear music in your dreams?
 [02:19:44] Caller 4:  
 Yes. Yes. No, no, no. I'm wide awake. I can lay down, and if the music isn't playing, I just say, you know, you want to put the music on tonight, and the music comes.
 
-[02:19:53] Art Bell:  
+[02:19:53] James Van Praagh:  
 That's a good one.
 
 [02:19:54] Caller 4:  
