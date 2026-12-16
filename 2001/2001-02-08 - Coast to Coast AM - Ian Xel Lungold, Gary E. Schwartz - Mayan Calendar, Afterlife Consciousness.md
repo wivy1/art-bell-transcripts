@@ -766,11 +766,8 @@ Well, that's true, but that's in the vacuum of space. Here on Earth, we have to 
 [00:51:57] Gary E. Schwartz:  
 Right, it diffuses light, but the point that I'm trying to is to make is that in the vacuum of space, energy and information does not by itself degrade or disappear. So that's the first point, and then we'll get to what happens if the light is in fact contained or modified along the way, which is how it gets to the idea that this is not just dead information, but it is actually living information, and that's the second part of the analysis. But the first part we have to understand is that information and energy does not just simply quote disappear. It may be revised along the way, but it does not end. Otherwise, we could we couldn't have a science of astrophysics. So that's fact one. Now the second part, which is what makes the work exciting, is you take that idea and you combine it with the logic of how feedback works. Now, what's feedback? We take a microphone, for example, and plug it into a an amplifier with a speaker, and then we point the microphone toward the speaker, and what happens?
 
-[00:53:05] Art Bell:  
-Well,
-
 [00:53:07] Gary E. Schwartz:  
-Hey, you did that.
+Well, hey, you did that.
 
 [00:53:08] Art Bell:  
 I'm fast.
