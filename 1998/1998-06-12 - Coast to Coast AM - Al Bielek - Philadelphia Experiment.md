@@ -1466,7 +1466,19 @@ Oh no, I don't. I actually wanted to agree with you because I grew up in the cou
 Well, thank you for doing so, and yeah, well, guns are just things, machines, mechanical devices. That's all they are, and there are far more sophisticated mechanical devices capable of far more efficient mass killing. So we should not be arguing about guns. We should be arguing about social behavior and why we have this going on, and I don't buy into the too much TV arguments, the movies, the video games. I don't buy any of that. At the expense of repeating myself, I think there is something else at work here, and that's what we're getting today. Now, I don't claim to know what it is. I really don't. But some other force is at work here, and I'll leave it at that. First time caller line, you're on the air. Hi.
 
 [01:49:15] Caller 16 (Sterling):  
-Hi, Art. Yes. Hey, this is Sterling in Reno. Yes, sir. Hey, I was calling to change subjects about the moon.
+Hi, Art.
+
+[01:49:15] Art Bell:  
+Yes.
+
+[01:49:16] Caller 16 (Sterling):  
+Hey, this is Sterling in Reno.
+
+[01:49:18] Art Bell:  
+Yes, sir.
+
+[01:49:18] Caller 16 (Sterling):  
+Hey, I was calling to change subjects about the moon.
 
 [01:49:21] Art Bell:  
 Okay, what about the moon?
