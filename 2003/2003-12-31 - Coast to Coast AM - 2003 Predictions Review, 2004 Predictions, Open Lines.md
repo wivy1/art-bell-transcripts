@@ -1513,13 +1513,13 @@ I heard that. I heard that. But I think it'll be Philadelphia, New England. Who 
 Do you want that recorded as your prediction?
 
 [01:06:24] Caller 24:  
-No, no, no. I don't want to predict that. I'd like to predict that LSU will win the Sugar, and USC will lose to Michigan, and it'll screw it.
+No, no, no. I don't want to predict that. I'd like to predict that LSU will win the Sugar, and USC will lose to Michigan, and it'll screw up…
 
 [01:06:35] Art Bell:  
 I can only take one.
 
 [01:06:37] Caller 24:  
-The BCS. All right. Here's my prediction.
+…the BCS. All right. Here's my prediction.
 
 [01:06:38] Art Bell:  
 Yeah.
