@@ -933,7 +933,13 @@ It just opened up into that space that led directly into the vehicle.
 And so, right at LaGuardia, it opens up, and you walk on board a saucer.
 
 [01:14:14] Robert D. Miles:  
-Absolutely, and it was shaped as a saucer. It was circular on the inside. I had not seen the craft at that time.
+Absolutely.
+
+[01:14:15] Art Bell:  
+And it was shaped as a saucer?
+
+[01:14:16] Robert D. Miles:  
+It was circular on the inside. I had not seen the craft at that time.
 
 [01:14:21] Art Bell:  
 In other words, you went from the
@@ -1599,9 +1605,9 @@ Well, like the safe space one, which is a large vessel that is part of my missio
 You're supposed to build a craft.
 
 [01:54:38] Robert D. Miles:  
-Absolutely,
+Absolutely.
 
-[01:54:39] Art Bell:  
+[01:54:39] Robert D. Miles:  
 And it's on the front of the cover of the book.
 
 [01:54:41] Art Bell:  
