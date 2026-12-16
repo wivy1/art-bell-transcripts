@@ -489,7 +489,10 @@ Doctor, our hour is evaporating. Is there any evidence the tapes were tampered w
 No, as you see, when they get more and more clear, it's really evident what's happening on the tapes in my mind. And you know, to speak to EVP, if we consider EVP kind of collectively to describe anomalously recorded sounds approximating vocal utterances as perceived by the listener, I think there's an expansive data set that needs to be looked at.
 
 [01:20:06] Art Bell:  
-All right, hold it, hold it right there. We're at the end of the hour. We'll come back and do a little more of this, and then move on to the moon, if you will. My guest is Dr. Stephen Rorke. We're talking about Spiricom, and he's probably blowing the whole thing wide open. I'm Art Bell. Once again, Richard C. Hoagland. Here he is, Richard.
+All right, hold it, hold it right there. We're at the end of the hour. We'll come back and do a little more of this, and then move on to the moon, if you will. My guest is Dr. Stephen Rorke. We're talking about Spiricom, and he's probably blowing the whole thing wide open. I'm Art Bell.
+
+[01:20:35] Art Bell (recording):  
+Once again, Richard C. Hoagland. Here he is, Richard.
 
 [01:20:40] Richard C. Hoagland (recording):  
 Hi there.
@@ -1032,7 +1035,7 @@ Yes, it did. Yes, it did.
 So, it set a kind of a policy
 
 [01:52:00] Richard C. Hoagland (recording):  
-Role of several groups in society.
+And it questioned the role of several groups in society.
 
 [01:52:03] Art Bell (recording):  
 Okay, so it's
@@ -1041,10 +1044,13 @@ Okay, so it's
 Religiously minded people.
 
 [01:52:06] Art Bell (recording):  
-It set a kind of a policy baseline, right? Which says you're not going to.
+It set a kind of a policy baseline, right?
+
+[01:52:09] Richard C. Hoagland (recording):  
+Yeah. And it recommended further study, which we can't find.
 
 [01:52:11] Richard C. Hoagland (recording):  
-Yeah. Which we can't find, but if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
+But if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
 [01:52:37] Art Bell (recording):  
 Well, speaking of fundamentals, I asked, "Do you think fundamentalism has changed much in, say, 40 years since Brookings?" No, it hasn't.
