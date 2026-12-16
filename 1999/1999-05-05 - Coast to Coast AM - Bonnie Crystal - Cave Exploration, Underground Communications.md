@@ -1230,7 +1230,7 @@ Yes.
 The pictures of the tracks, and we took close-ups of them.
 
 [01:26:29] Art Bell:  
-And what did they-
+And what did they say?
 
 [01:26:30] Bonnie Crystal:  
 And I put it up on a website.
