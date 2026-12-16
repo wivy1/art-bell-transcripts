@@ -216,7 +216,7 @@ Well, I was swathing the field. You go in a round and round rotation, and yeah, 
 How many? How many total circles were there?
 
 [00:33:40] David Robertson:  
-There was ten circles and one small, like a signature circle is about three feet or four feet across.
+There was ten circles and one small, sort of like a signature circle. It was about three feet or four feet across.
 
 [00:33:49] Linda Moulton Howe:  
 Like a grapeshot, Art.
@@ -588,7 +588,13 @@ Because I could see then that I had feet and they were out in front of me, but t
 Some people have breech births. It sounds like you had a breech death.
 
 [01:03:45] Betty Eadie:  
-I think so. Feet first, huh? I think so. I think it also has - probably has something to do with personality because when I want to go somewhere, I want to go direct and I do go feet first. I don't know.
+I think so.
+
+[01:03:46] Art Bell:  
+Feet first, huh?
+
+[01:03:47] Betty Eadie:  
+I think so. I think it also has - probably has something to do with personality because when I want to go somewhere, I want to go direct and I do go feet first. I don't know.
 
 [01:04:00] Art Bell:  
 Most people would be incredibly frightened of - if they were aware they were dead, which you obviously were, to go to an area where there was nothing at first but blackness.
