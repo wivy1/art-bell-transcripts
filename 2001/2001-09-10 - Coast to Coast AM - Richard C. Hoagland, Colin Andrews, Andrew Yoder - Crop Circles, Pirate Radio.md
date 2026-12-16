@@ -786,8 +786,11 @@ Absolutely. There's never been a better one.
 [00:58:06] Art Bell:  
 Oh, really? I've never heard you say that before, Colin. This is the best to date.
 
+[00:58:12] Richard C. Hoagland:  
+Oh, this is. Oh, yeah.
+
 [00:58:12] Colin Andrews:  
-Oh, this is. Oh, yeah. This is by far the pinnacle of the last twenty years.
+This is by far the pinnacle of the last twenty years.
 
 [00:58:17] Art Bell:  
 When you saw these, as you know, a long time investigator of crop circles, what did you say? I mean, how did it hit you when you first really saw these, Colin?
