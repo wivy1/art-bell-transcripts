@@ -185,13 +185,13 @@ Yeah.
 Well, I'm particularly interested in the future. What can you tell us about what you saw? What lies ahead for us?
 
 [00:27:27] Benjamin Crème:  
-What lies ahead for humanity if it makes the right decisions? And Maitreya is convinced that we shall make the right decisions, due to his work. That is why he's here to inspire humanity to make the right decisions, to create what will be a completely new type of world. He brings heavenly energies, and we change the world, so we have a new heaven and a new earth, as it says in the Bible. And Maitreya puts it this way: When you see and hear me, you will realize that you have known for long the truths which I utter. Sharing and justice, brotherhood and freedom, are not new concepts. From the dawn of time, mankind has linked his aspiration to these beckoning stars. Now, my friends, shall we anchor them in the world? These are the words of Maitreya through me, and that's what we shall do. We shall create through sharing of the world's resources for the first time on the world scale. Justice in the world, a new brotherhood, a realization of the brotherhood and sisterhood of all peoples.
+What lies ahead for humanity if it makes the right decisions? And Maitreya is convinced that we shall make the right decisions, due to his work. That is why he's here to inspire humanity to make the right decisions, to create what will be a completely new type of world. He brings heavenly energies, and we change the world, so we have a new heaven and a new earth, as it says in the Bible. And Maitreya puts it this way: "When you see and hear me, you will realize that you have known for long the truths which I utter. Sharing and justice, brotherhood and freedom, are not new concepts. From the dawn of time, mankind has linked his aspiration to these beckoning stars. Now, my friends, shall we anchor them in the world?" These are the words of Maitreya through me, and that's what we shall do. We shall create through sharing of the world's resources for the first time on the world scale. Justice in the world, a new brotherhood, a realization of the brotherhood and sisterhood of all peoples.
 
 [00:28:39] Art Bell:  
 Well, right now, right.
 
 [00:28:40] Benjamin Crème:  
-Yes,
+One family. Yes,
 
 [00:28:41] Art Bell:  
 Right now the resources in the world are severely limited, and appear to be finite, and are being used up rather quickly. So how are we going to do this sharing?
@@ -305,10 +305,10 @@ Well, dangerous in the sense that this upsets the conventional view of life and 
 Oh, this upsets nearly everybody.
 
 [00:36:24] Benjamin Crème:  
-But it must. Times, as you know, are changing, and the changing times bring new personalities in different ways into the world. Our old conceptions of the Bible story and the Gospels and so on have to change. The people who will find it probably hardest of all accept Maitreya as the leaders of the Christian and the Jewish argument,
+But it must. Times, as you know, are changing, and the changing times bring new personalities in different ways into the world. Our old conceptions of the Bible story and the Gospels and so on have to change. The people who will find it probably hardest of all to accept Maitreya are the leaders of the Christian and the Jewish organizations.
 
 [00:36:50] Art Bell:  
-Absolutely, absolutely. All right, let me try and ask you a really hard.
+Absolutely, absolutely. All right, let me try and ask you a really hard question.
 
 [00:36:53] Benjamin Crème:  
 But then they had the same problem 2,000 years ago with Jesus.
@@ -317,7 +317,7 @@ But then they had the same problem 2,000 years ago with Jesus.
 Yep, I know.
 
 [00:36:56] Benjamin Crème:  
-Jesus was there among them, and they didn't recognize.
+Jesus was there among them, and they didn't recognize him.
 
 [00:36:58] Art Bell:  
 Look, let me ask you a tough question. You said that it was proven to you in so many ways that Maitreya was real. You saw miracles. Miracles were performed for you
@@ -362,16 +362,16 @@ No.
 It suddenly happened. There is a window in Clearwater, in Florida. There is a building.
 
 [00:40:15] Art Bell:  
-I've seen it. I in fact I've got it. I know.
+I've seen it. I, in fact, I've got the photograph. I know.
 
 [00:40:17] Benjamin Crème:  
-I've got the photograph. The Madonna, 35 feet high.
+It's got a huge icon of the Madonna, 35 feet high.
 
 [00:40:22] Art Bell:  
 I know.
 
 [00:40:23] Benjamin Crème:  
-In brilliant colour, and when it was damaged by vandals, the colour was reasserted.
+In brilliant colour, and when it was damaged by vandals, the colour reasserted itself.
 
 [00:40:28] Art Bell:  
 Oh no, that's absolutely true, Benjamin. Hold on, we're at the top of the hour. The building he refers to, yes, it was vandalized, and then miraculously, the image overnight was suddenly cleared up. That is an absolutely true story. Benjamin Crème is my guest, and we're going to open phone lines when we come back, and I imagine they will be blistering. From the High Desert, this is Coast to Coast AM.
@@ -467,10 +467,10 @@ Well, I'm disappointed. I'm disappointed. I mean, I'm glad that you've got a maj
 I will do my best now to bring it about.
 
 [00:49:20] Art Bell:  
-All right. It would be a definite.
+All right.
 
 [00:49:21] Benjamin Crème:  
-Not that I have any power, but if I can twist the arm of my master and he twists Maitreya's, maybe it will happen.
+It would be a difficult thing. Not that I have any power, but if I can twist the arm of my master and he twists Maitreya's, maybe it will happen.
 
 [00:49:29] Art Bell:  
 Well, you wouldn't think twisting Maitreya's arm exactly would be the phrase.
@@ -1388,7 +1388,7 @@ And I don't mean to put down miracles, but you know something, Benjamin quoted a
 Right, right.
 
 [01:38:56] Art Bell:  
-Now, I know this is important, but I require advance notice of a miracle, and then if it happens, boy, you've got my attention.
+Now, I know this is impertinent, but I require advance notice of a miracle, and then if it happens, boy, you've got my attention.
 
 [01:39:06] Caller 16 (Casey):  
 Well, you know, I mean, you know, I figure, you know, if he can, you know, cause, you know, idols to slurp up milk and what have you, that he should be able to, you know, support himself without, you know, hitting people up for a couple of dollars. I mean, it just doesn't make any sense. I don't, you know, Mike, you know, I'm kind of putting my money on, you know, Christ being on Mars and now contacting Richard C. Hoagland. I think that's probably just as insane as anything else.
@@ -1847,10 +1847,10 @@ I am in the Philadelphia area.
 Philadelphia area, all right.
 
 [02:00:21] Caller 21 (Alan):  
-In the How country.
+Linda Howe country.
 
 [02:00:22] Art Bell:  
-Little How, the little Mulden How country, yeah. Yes. All right.
+Linda Howe, Linda Moulton Howe country, yeah. Yes. All right.
 
 [02:00:25] Caller 21 (Alan):  
 And the other night, a gentleman called in.
@@ -2123,7 +2123,13 @@ I mean what money? Do you have a job?
 Oh yes, sir.
 
 [02:13:28] Art Bell:  
-Do you working right now? Pretty. Oh, you're working now. So you're calling me on your boss's time, right?
+Do you?
+
+[02:13:28] Caller 24:  
+I'm working right now.
+
+[02:13:30] Art Bell:  
+Oh, you're working now. So you're calling me on your boss's time, right?
 
 [02:13:33] Caller 24:  
 Well, it's a very easy.
@@ -2551,11 +2557,8 @@ I know, I know,
 [02:31:52] Caller 28:  
 Call directly in.
 
-[02:31:53] Art Bell:  
-There's a
-
 [02:31:53] Caller 28:  
-Mystery of the world saw for you. Hey, got to tell you my libertarian joke before I get off the air. But what's the Kingdom of Nye?
+There's a mystery of the world solved for you. Hey, got to tell you my libertarian joke before I get off the air. But what's the Kingdom of Nye?
 
 [02:32:00] Art Bell:  
 Nye County, Nevada.
@@ -2579,7 +2582,7 @@ I see. There be ways I could find out if one was concerned espionage by remote v
 Yeah, if one's able to, I guess master the discipline of remote viewing and get very good at it, then one would or might be aware when one is being remotely viewed.
 
 [02:32:42] Caller 28:  
-Very good, sir. Libertarian joke will premiere. How many libertarians does it take to change a light bulb?
+Very good, sir. Libertarian joke, world premiere. How many libertarians does it take to change a light bulb?
 
 [02:32:48] Art Bell:  
 I don't know.
