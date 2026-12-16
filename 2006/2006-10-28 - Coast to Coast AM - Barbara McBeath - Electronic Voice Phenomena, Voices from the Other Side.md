@@ -407,7 +407,7 @@ And I was asking her, "You're going to hear me say, and what is transpiring here
 [00:49:03] Art Bell:  
 I'll cut you. All right, let's see what we've got. Here we go.
 
-[00:49:08] Barbara McBeath:  
+[00:49:08] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful?
 
 [00:49:12] Unknown Speaker 1:  
@@ -428,7 +428,7 @@ Yes, it sounds like a child, but I believe, in fact, the voices that we recorded
 [00:49:57] Art Bell:  
 All right, here we go again.
 
-[00:49:59] Barbara McBeath:  
+[00:49:59] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful?
 
 [00:50:03] Unknown Speaker 1:  
@@ -805,7 +805,7 @@ Yes, and it's the same cemetery. This was on a different occasion, different nig
 [01:20:05] Art Bell:  
 Boy, all right, here it comes.
 
-[01:20:07] Jenny:  
+[01:20:07] Jenny (recording):  
 This is where over here, where Roger got grabbed.
 
 [01:20:26] Art Bell:  
@@ -823,7 +823,7 @@ It's very sad. Some of the recordings that we get are very depressing, really.
 [01:20:45] Art Bell:  
 Well, yes, and that's why I don't understand how you can come up with the positive attitude you do about all of this. All right, here's number seven again. Listen to the intonation of the child's voice.
 
-[01:20:58] Jenny:  
+[01:20:58] Jenny (recording):  
 This is where over here, where Roger got grabbed.
 
 [01:21:13] Art Bell:  
