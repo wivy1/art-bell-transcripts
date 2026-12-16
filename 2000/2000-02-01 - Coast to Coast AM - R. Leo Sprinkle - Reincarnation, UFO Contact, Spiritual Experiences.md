@@ -495,7 +495,7 @@ Muscle testing. Are you familiar with a person holding out an arm, and someone e
 No, no, I've never heard of that.
 
 [00:55:01] R. Leo Sprinkle:  
-Ah, well, sometime if you get interested, you might check with Hawkins. I've seen him on videotape, and he's an interesting fellow. He's done genius work, I think, in regard to levels of consciousness, and he argues that we can seek and find the truth physically, but we can also seek and find the truth psychically-that is, inside. So that you know, the X Files motto is the truth is out there. Well, the motto could also be the truth is in here. Jesus said to the woman at the well, " The kingdom of heaven is within." And so we can get information from inside as well as outside.
+Ah, well, sometime if you get interested, you might check with Hawkins. I've seen him on videotape, and he's an interesting fellow. He's done genius work, I think, in regard to levels of consciousness, and he argues that we can seek and find the truth physically, but we can also seek and find the truth psychically-that is, inside. So that you know, the X-Files motto is the truth is out there. Well, the motto could also be the truth is in here. Jesus said to the woman at the well, " The kingdom of heaven is within." And so we can get information from inside as well as outside.
 
 [00:55:42] Art Bell:  
 I wonder. This sounds like such an easy test to perform. Now, just earlier today, I had a quarter pounder. I love quarter pounders. Probably the arm isn't supposed to respond to that, but I have a feeling that my arm was out there. There was quarter pounder, and I grabbed that sucker. So, does what does that say? I mean, I
