@@ -49,7 +49,13 @@ I said that to my mom a lot when I was kid. Because. Because.
 Well, in this case, because works, but because. I got that. We have. We have a moment. Now we have another moment. We can't get that last moment back. All we have is right now, and that's all there is-is now.
 
 [00:15:02] Art Bell:  
-Well, you know, that's the kind of all right. Well, fine, but that is pedestrian thinking, sir. Pedestrian thinking. All we have is now. No past, no future, but now only now, and now forever. I'm not so convinced. I think there's going to be time travel. I think there is time travel. I think there are time travelers. And frankly, that makes a whole lot more sense if some of our nation's greatest minds are correct. I have no way of knowing anything for sure, but I think it's coming. First time caller line, you're on the air. Hello.
+Well, you know, that's the kind of all right. Well, fine, but that is pedestrian thinking, sir. Pedestrian thinking. All we have is now.
+
+[00:15:13] Caller 1 (Michael):  
+No past, no future, but now only now, and now forever.
+
+[00:15:20] Art Bell:  
+I'm not so convinced. I think there's going to be time travel. I think there is time travel. I think there are time travelers. And frankly, that makes a whole lot more sense if some of our nation's greatest minds are correct. I have no way of knowing anything for sure, but I think it's coming. First time caller line, you're on the air. Hello.
 
 [00:15:46] Caller 2:  
 Hi, Art. If I were God, if what I would do, right?
