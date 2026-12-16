@@ -335,7 +335,7 @@ Turn your radio on.
 Am I on the air? Yes, you are. Thank you. Do you know if Dark Skies, the TV show, is going to be coming on anytime soon?
 
 [00:32:13] Art Bell:  
-No, it has been don't know if another network's gonna. No, by now I would say the odds are nobody is going to pick it up. It's dead meat. Did you ever watch it? I was on it.
+No, it has been canceled. Don't know if another network's gonna. No, by now I would say the odds are nobody is going to pick it up. It's dead meat. Did you ever watch it? I was on it.
 
 [00:32:26] Caller 8 (Dale):  
 You were on it. Yeah. You think it's possible the hives exist?
