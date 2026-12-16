@@ -641,10 +641,16 @@ There's no way to block it. There's there's no way to block it. There's plenty o
 His physical well being, yes.
 
 [01:02:02] Edward A. Dames:  
-There is no way to block. No, there are Faraday shield, electromagnetic shields, or any other way that we're familiar with can can can block someone because you're not going to the target. You're going to where the target exists as a pattern of information in the collective unconscious. It's the end of privacy. It
+There is no way to block. No, there are Faraday shield, electromagnetic shields, or any other way that we're familiar with can can can block someone because you're not going to the target. You're going to where the target exists as a pattern of information in the collective unconscious.
+
+[01:02:20] Art Bell:  
+It's the end of privacy.
+
+[01:02:22] Edward A. Dames:  
+It is the end of secrets.
 
 [01:02:23] Art Bell:  
-Is the end of secrets. First time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
+First time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
 
 [01:02:36] Caller 6 (Mike):  
 Hi.
