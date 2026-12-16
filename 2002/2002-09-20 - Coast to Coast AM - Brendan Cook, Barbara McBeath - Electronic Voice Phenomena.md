@@ -1540,7 +1540,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:44:51] Art Bell:  
 Oh, that one goes right over the top. Not only do you see the entity, the child. Not only do you see it, but you hear it as well. We'll replay that one for you in a moment. I agree with Darren in Decatur, Illinois, who just ass blasted me. Brendan's "No way" clinches it in that last clip. I would have totally freaked. Actually, I'm freaking anyway. Yeah, I hear you. I hear you, Darren. Here it is once again. This is not only interactive, but this is an entity sighted, seen by Brendan as the conversation went on. Listen very carefully. The first voice you hear is Brendan saying, as they usually do at GIS, is anyone here? You know, it is anybody around? Listen to this. Is anyone here? As the way it begins.
 
-[01:45:44] EVP recording:  
+[01:45:44] Brendan Cook (recording):  
 Is anyone here? No way. No way. No way.
 
 [01:46:09] Art Bell:  
@@ -1684,14 +1684,20 @@ This was also recorded in the same hotel by Roger. You're going to hear Barry, G
 [01:50:59] Art Bell:  
 Really? All right, let's listen to this.
 
+[01:51:02] Barry (recording):  
+That's just piece of crap in my kitchen.
+
 [01:51:02] EVP recording:  
-That's just piece of crap in my kitchen. I'll hurry back. I'll hurry back. I'll hurry back.
+I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:18] Art Bell:  
 That's the same man's voice, clearly saying, "Hurry back."
 
+[01:51:22] Barry (recording):  
+That's just piece of crap in my kitchen.
+
 [01:51:22] EVP recording:  
-That's just piece of crap in my kitchen. I'll hurry back. I'll hurry back. I'll hurry back.
+I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:39] Art Bell:  
 Same guy. Yeah. Hurry back. Well, you know, maybe these entities really do like- you know, I mean, often that other on the other side, obviously they're not noticed or you know even imagined frequently to be present by the living.
@@ -1732,8 +1738,14 @@ And a voice comes in that sounds like it says, "I'm sure."
 [01:52:57] Art Bell:  
 Uh huh. The Masons, huh? The Masons. All right, here we go.
 
+[01:53:02] Brendan Cook (recording):  
+You record?
+
+[01:53:02] Barry (recording):  
+Yep.
+
 [01:53:02] EVP recording:  
-You record? Yep. There's some crazy. We got a voice.
+There's some crazy. We got a voice.
 
 [01:53:12] Art Bell:  
 Now I'm trying to pin down. Does that sound like a woman's voice?
