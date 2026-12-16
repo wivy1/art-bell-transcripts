@@ -1425,7 +1425,13 @@ Good morning, Art.
 Hi there. How you doing?
 
 [01:45:36] Caller 7:  
-I'm calling from Akron, Ohio. Akron, yes, sir. I got a story about a. Well, I went to school in a small town in Xenia, Ohio, and in 1974 they had a tornado there. And on this campus of the school they had what they call an armory. I'm sure you know what an armory is. You were in the military, am I correct?
+I'm calling from Akron, Ohio.
+
+[01:45:37] Art Bell:  
+Akron, yes, sir.
+
+[01:45:38] Caller 7:  
+I got a story about a. Well, I went to school in a small town in Xenia, Ohio, and in 1974 they had a tornado there. And on this campus of the school they had what they call an armory. I'm sure you know what an armory is. You were in the military, am I correct?
 
 [01:45:57] Art Bell:  
 Yes, of course I know.
