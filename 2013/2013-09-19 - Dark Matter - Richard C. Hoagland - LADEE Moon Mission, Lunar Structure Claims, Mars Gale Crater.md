@@ -51,10 +51,10 @@ Oh nice. Can I? So where?
 Wait a minute. Wait wait wait wait wait wait. Where are you? You're in Toronto. Is that right?
 
 [00:08:07] Caller 1:  
-Yeah, just in Etobicoke. Hey,
+Yeah, just in Etobicoke.
 
 [00:08:09] Art Bell:  
-All right. And you're a Sirius XM listener.
+Hey, all right. And you're a Sirius XM listener.
 
 [00:08:12] Caller 1:  
 Yeah, for the past three years.
