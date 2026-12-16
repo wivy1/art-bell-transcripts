@@ -678,7 +678,7 @@ Good evening, Art.
 Good evening, sir.
 
 [01:01:25] Caller 9 (Joe):  
-This is Joe, calling from the area of WNAX, the torch in Yankton, South Dakota.
+This is Joe, calling from the area of WNAX, the blowtorch in Yankton, South Dakota.
 
 [01:01:31] Art Bell:  
 Yankton, South Dakota. Yes, sir.
@@ -1335,7 +1335,7 @@ All right, listen, we're not going to have time for midway creatures. I apprecia
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:46] Art Bell:  
-Actually, people's reactions to you know a story of this magnitude when they read it is interesting all by itself. Charles in Lake Lily, is it South Carolina, says, you know, Art, I think you're placing way too much faith in technology. The greatest climate change in the history of modern instruments, presumes the accuracy of our scientific instruments is somehow conclusive, which has even you must admit is pure BS. Well, no, actually, I don't. I think our scientific instruments, in terms of say measuring the temperature of the current in the Atlantic, probably are pretty good, to be honest with you.
+Actually, people's reactions to you know a story of this magnitude when they read it is interesting all by itself. Charles in Lake Wylie, is it South Carolina, says, you know, Art, I think you're placing way too much faith in technology. The greatest climate change in the history of modern instruments, presumes the accuracy of our scientific instruments is somehow conclusive, which has even you must admit is pure BS. Well, no, actually, I don't. I think our scientific instruments, in terms of say measuring the temperature of the current in the Atlantic, probably are pretty good, to be honest with you.
 
 Or let's see, John in Toledo says, "Art, global warming may be occurring, but very little, if any, of it can be blamed on human activity." You know, I'm at the stage, and I have been for a while, where I don't think it matters whether it's human activity or whether it's just a cyclic change. You know, every 13,000 x number of years, what difference does it make if our scientists, if you read this article, it's what it says. If our scientists are detecting that there's a massive change in the current in the Atlantic, then it's already underway, and there's nothing we can do about it, so we should stop arguing about whether the human hand has meaning in all of this or not, or whether it's simply cyclic. The fact that it's occurring means that we should be concentrating our efforts on what we're going to do about it. Back now to the chilly waters, the unknown waters of unscreened calls. First time caller line, you're on the air.
 
