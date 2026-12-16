@@ -1240,7 +1240,7 @@ Right. I'm a Libertalian from the Pleiades star cluster. So,
 Okay.
 
 [01:06:36] Caller 13 (Plasmon Polariton):  
-The point I'm trying to make here is it is quite not just a coincidence, but astonishing how much stellar traffic we're getting these days.
+The point I'm trying to make here is it is quite not just a coincidence, but astonishing how much interstellar traffic we're getting these days.
 
 [01:06:47] Art Bell:  
 Well, consider, consider, sir. Consider, in the last month, we've had two really hot hits in this area that we haven't had in decades and decades. I mean, it is really exciting.
