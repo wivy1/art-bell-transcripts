@@ -251,7 +251,7 @@ I know that's what they say here too. So, what is the future for this dimension?
 I don't know. I'm kind of a booby one. I guess the thing that we're most surprised about, since we've went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've seen other, I guess, I've seen other areas with the same tech level or the same technology that you have, and they have already put. They already have a colony on the moon. They've already landed people at Mars. They're towing asteroids. Listen here,
 
 [00:17:04] Art Bell:  
-I I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.
+I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.
 
 [00:17:11] Caller 1 (Robert):  
 Yes, I can hold on for just a little bit longer.
