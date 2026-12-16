@@ -4238,4 +4238,4 @@ Okay.
 [03:21:58] Art Bell:  
 Take care, Richard C. Hoagland. All right, everybody. That's it. I'm sorry. The clock actually rules us all.
 
-If you want a tape of this program, you can call area code 503-664-7966 503-664-7966 24 hours a day. If it's busy, I suggest you keep trying. Thank you all. See you tomorrow.
+If you want a tape of this program, you can call area code 503-664-7966. 503-664-7966. 24 hours a day. If it's busy, I suggest you keep trying. Thank you all. See you tomorrow.
