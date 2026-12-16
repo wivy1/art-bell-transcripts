@@ -1001,7 +1001,13 @@ Oh my!
 It would mean that nature itself, because remember, space and time are both dynamical in general relativity, and so you go through a circle in space, and in principle, you might imagine you go through a circle in time. But if space time is circular, then it's a property of space time, and so you know it allows time travel, but it doesn't. But it's very specific about how it allows it. So
 
 [01:32:40] Art Bell:  
-Well, they do say history repeats itself, right? So maybe somebody already blew it for us. Exactly, maybe. But that that really that's a kind of a pathetic ending for the world, isn't it?
+Well, they do say history repeats itself, right? So maybe somebody already blew it for us.
+
+[01:32:45] Lawrence M. Krauss:  
+Exactly, maybe.
+
+[01:32:48] Art Bell:  
+But that that really that's a kind of a pathetic ending for the world, isn't it?
 
 [01:32:54] Lawrence M. Krauss:  
 Well, it's not it's certainly not what you'd like with time travel.
