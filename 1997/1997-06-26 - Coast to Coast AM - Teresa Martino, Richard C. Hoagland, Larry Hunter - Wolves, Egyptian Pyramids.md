@@ -989,7 +989,7 @@ I don't blame them. I don't blame them a bit. I wanted to ask Miss Martino, and 
 Good.
 
 [01:10:27] Caller 5:  
-Do you think that is of the natural world, or do you think that we are separate from it?
+Do you think that man is of the natural world, or do you think that we are separate from it?
 
 [01:10:36] Art Bell:  
 I think that's a very good question.
@@ -1034,7 +1034,7 @@ Oh,
 Including a black lab, a sheltie, and one of our neighbors who has a husky. And we have come to refer to this dog as the wolf dog, especially at night when we're out in the yard sitting many evenings. This husky will just appear out of nowhere. He'll honor us with his presence for a few minutes, and then more often than not, as quickly as he appears, he's gone. I have yet to ever hear this dog bark. He yelps, and he's quite a howler and he will lie on his stomach with his front legs spread apart and leap into the air. And what I wonder Teresa, would it be reasonable to say that of all the dog breeds, maybe a husky would most closely resemble in mannerisms and physical appearance a wolf?
 
 [01:14:38] Teresa Martino:  
-Resemble in a rough way the mannerisms. I don't think so because the purebred wolves are extremely shy. They really are shy, and most you know northern dogs I've met have not been really that shy.
+Resemble in a rough way. The mannerisms, I don't think so because the purebred wolves are extremely shy. They really are shy, and most you know northern dogs I've met have not been really that shy.
 
 [01:14:54] Caller 7:  
 But you know we never see this dog during the daylight. It's only at night that he appears.
