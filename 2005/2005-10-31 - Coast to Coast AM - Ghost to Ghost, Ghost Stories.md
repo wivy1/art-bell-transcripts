@@ -151,7 +151,13 @@ No one. So the next morning, when they got up, my mother was still pretty upset.
 Wow!
 
 [00:11:27] Caller 2 (Dan):  
-In the ensuing fire, and so there she was. And she was well. My mother hadn't seen, visited her, but I mean, the old lady she saw would have put her in the long brown hair. Now, then, when she looked back, it would have been exactly as she would picture my.
+In the ensuing fire.
+
+[00:11:28] Art Bell:  
+And so there she was.
+
+[00:11:30] Caller 2 (Dan):  
+And she was well. My mother hadn't seen, visited her, but I mean, the old lady she saw would have put her in the long brown hair. Now, then, when she looked back, it would have been exactly as she would picture my.
 
 [00:11:43] Art Bell:  
 Do you think it's that the departed wants? I don't know. Somehow to comfort the living, let them know there is still an existence. I'm still here. Something I don't know.
@@ -1090,10 +1096,10 @@ Yeah, I couldn't even say there were no legs. It just kind of like nothing kind 
 Yeah. Were these things? How would you describe them as floating?
 
 [01:03:41] Caller 12 (Jim):  
-Absolutely. I was just going to say they were floating straight towards us and they weren't weaving side to side or bobbing up and down or jostling in any way that you might associate with normal walking. And smoothly
+Absolutely. I was just going to say they were floating straight towards us and they weren't weaving side to side or bobbing up and down or jostling in any way that you might associate with normal walking. And...
 
 [01:03:57] Art Bell:  
-Floating is very bad. Yeah, I mean, living humans, as you say, when you move, you jostle, you walk, you move back and forth. You don't float evenly. That's horrible to begin with.
+Smoothly floating is very bad. Yeah, I mean, living humans, as you say, when you move, you jostle, you walk, you move back and forth. You don't float evenly. That's horrible to begin with.
 
 [01:04:08] Caller 12 (Jim):  
 Okay, so that make me nervous.
@@ -1789,10 +1795,10 @@ Pardon?
 You still didn't get back to sleep, though.
 
 [01:42:51] Caller 20 (Michael):  
-Oh, that's for sure. I was up the rest of that night. Yeah, the windows opened up. You know, they just
+Oh, that's for sure. I was up the rest of that night. Yeah, the windows opened up. You know.
 
 [01:42:57] Art Bell:  
-All by themselves.
+They just all by themselves.
 
 [01:42:58] Caller 20 (Michael):  
 All by themselves. I watched the latch turn. I saw the windows opening, and I afterwards, I did talk to one of the. There were two gentlemen living there before me, and I said, " You know, you had you have a ghost, or you had a ghost, or I had a ghost anyway." And they said, " Oh yes." And I said, " Well, why didn't you tell me?" They said, " Because we thought, you know, that would really scare you, and we just figured it would probably be okay one way or the other."
