@@ -2595,11 +2595,8 @@ Sure, it is. It's obvious.
 [02:41:29] Caller 31:  
 Yeah, and I think people's attitudes have to change.
 
-[02:41:36] Unknown Speaker 15:  
-How
-
 [02:41:37] Art Bell:  
-Does that come about?
+How does that come about?
 
 [02:41:38] Caller 31:  
 I don't know. I mean, I guess maybe it has to come to where we're actually fighting over food. I mean, I mean, hopefully before that.
@@ -2733,7 +2730,7 @@ So are you? You are you ready to saddle up?
 [02:47:37] Caller 33:  
 Saddle up.
 
-[02:47:38] Unknown Speaker 16:  
+[02:47:38] Unknown Speaker 15:  
 Yes,
 
 [02:47:38] Art Bell:  
