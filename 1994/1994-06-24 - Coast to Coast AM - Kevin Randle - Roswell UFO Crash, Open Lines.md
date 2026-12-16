@@ -1441,7 +1441,9 @@ Man has got to go, doesn't he? Got to go. Pretty lippy. Three hours a day. He's 
 [01:47:35] Art Bell:  
 Absolutely, on a Saturday morning, and unlike newspapers that bury it on the last page, if I made a mistake, I'll put it right here on the front page. I think I said that the, the attorneys are now working on the side of O.J. were Alan Dershowitz and Melvin Belli. I probably meant to say Alan Dershowitz and F. Lee Bailey, and it is a pretty close association because I heard - so it was F. Lee Bailey, I guess, not Melvin Belli. Seems like Melvin ought to be involved though. F. Lee Bailey, I think, consults now, they said, on a daily basis. Isn't that what they said? So, that's being very closely involved indeed with the case.
 
-Here is from St. Louis Deadline, Dateline St. Louis, a Prodigy internet story. President Clinton, in an airborne live radio interview Friday, heatedly lashed out at Rush Limbaugh and other conservative radio talk show hosts, accusing them of quote, "a constant unremitting drumbeat of cynicism," end quote, in a phone call to a St. Louis talk radio station MOX, it is, from Air Force One. Clinton also took on evangelical Christian broadcasters, mentioning Jerry Falwell by name. Said, quote, "Remember Jesus threw the money changers out of the temple. Didn't try to take over the job of the money changers," Clinton said. Ooh, ooh, that's pretty severe stuff.
+Here is from St. Louis Deadline, Dateline St. Louis, a Prodigy internet story. President Clinton, in an airborne live radio interview Friday, heatedly lashed out at Rush Limbaugh and other conservative radio talk show hosts, accusing them of quote, "a constant unremitting drumbeat of cynicism," end quote, in a phone call to a St. Louis talk radio station MOX, it is, from Air Force One. Clinton also took on evangelical Christian broadcasters, mentioning Jerry Falwell by name. Said, quote, "Remember Jesus threw the money changers out of the temple. Didn't try to take over the job of the money changers," Clinton said.
+
+Ooh, ooh, that's pretty severe stuff.
 
 Now back to one in sympathy with that kind of rhetoric. Charles, you're back on the air again.
 
