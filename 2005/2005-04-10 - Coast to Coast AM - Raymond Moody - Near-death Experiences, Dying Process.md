@@ -1118,25 +1118,25 @@ And I was jamming to that. I was going about 45 miles an hour, and I come up to 
 [02:25:40] Art Bell:  
 All right, you too, sir. Thank you, sir. Take care. East of the Rockies, you're on the air with Dr. Moody. Hi. I'm sorry. Okay, I I had to excise what you just said. So let's start again with just your first name.
 
-[02:25:53] Caller 14:  
-Right. This is a Jr. I'm listening to you on 570 KLIF in Dallas.
+[02:25:53] Caller 14 (J.R.):  
+Right. This is J.R. I'm listening to you on 570 KLIF in Dallas.
 
 [02:25:58] Art Bell:  
 Right.
 
-[02:25:59] Caller 14:  
+[02:25:59] Caller 14 (J.R.):  
 I got ran over. Oh, hello, Dr. Moody. Hello, Art.
 
 [02:26:05] Art Bell:  
 Yes, sir.
 
-[02:26:06] Caller 14:  
+[02:26:06] Caller 14 (J.R.):  
 Yes, Sir. I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't, I don't know if it was near death or an out of body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
 
 [02:26:50] Art Bell:  
 Yes.
 
-[02:26:50] Caller 14:  
+[02:26:50] Caller 14 (J.R.):  
 In a in a real, I'll just the whole the whole thing was white. There wasn't any black on it. And she came up and sat down next to me and put her arm around me and said, " It's going to be okay." And the next thing I knew, I was waking up
 
 [02:27:05] Art Bell:  
@@ -1376,7 +1376,7 @@ Well, I hope you kept that same guitar.
 Yeah, your lucky guitar. International line, you're on the air with Dr. Moody. Hello.
 
 [02:44:51] Caller 18 (Bill):  
-Good evening, sir. It's a pleasure to talk to you. I've been listening about 10 years, and I've heard of a lot of stories. My name is Bill. I'm listening to CGB CGB out of Winnipeg, Manitoba.
+Good evening, sir. It's a pleasure to talk to you. I've been listening about 10 years, and I've heard of a lot of stories. My name is Bill. I'm listening to CJOB, CJOB out of Winnipeg, Manitoba.
 
 [02:45:01] Art Bell:  
 Yes, Bill.
