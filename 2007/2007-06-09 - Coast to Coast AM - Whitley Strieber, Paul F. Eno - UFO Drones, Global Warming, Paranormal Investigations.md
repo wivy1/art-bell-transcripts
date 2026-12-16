@@ -197,10 +197,10 @@ Right?
 Could have possibly we imagined. Now, here's why. There are there are two reasons. One is certain, and one is very weird. The certain one is this: added to the emissions that are coming from the United States and Europe, which are which are the which are the developed world, and and Japan, which the largest in terms of emissions, greenhouse gas emissions, the largest emitters. Suddenly and unexpectedly to everyone five years ago, India and China are adding massive increases with absolutely no pollution controls whatsoever of any significance in either country. China is putting online a new coal-fired power power plant every week, once a week, a new coal-fired power plant with absolutely no pollution controls at all opens in China, and this is what is causing this, it causing the tipping point to come back in time right into our faces. But there's something else going on. If you analyze Mars and the Martian polar caps, you find that they are declining too. The sun is playing some kind of a role in this that we absolutely don't understand.
 
 [00:27:31] Art Bell:  
-Well, I asked a couple of very well-credentialed climatologists about that over the last few weeks, and they say yes, it's true about Mars, but no, it's not part of what's happening here. Now, I don't know how they can come to that conclusion. But come to that conclusion.
+Well, I asked a couple of very well-credentialed climatologists about that over the last few weeks, and they say yes, it's true about Mars, but no, it's not part of what's happening here. Now, I don't know how they can come to that conclusion.
 
 [00:27:47] Whitley Strieber:  
-In fact, what they what you were hearing was politics, not science. Politics says environmental fears. The the the politics of environment of the environmental movement fear that if people think the sun's doing it, they'll quit trying to do anything about it. So so so somehow the sun is doing it to Mars, but not to the Earth. Uh huh. I don't think so.
+They can come to that conclusion. In fact, what they what you were hearing was politics, not science. Politics says environmental fears. The the the politics of environment of the environmental movement fear that if people think the sun's doing it, they'll quit trying to do anything about it. So so so somehow the sun is doing it to Mars, but not to the Earth. Uh huh. I don't think so.
 
 [00:28:12] Art Bell:  
 Well, that that would be my reaction too, Whitley. I'm just sort of passing on what they said, and they were pro global warming folks. I mean,
@@ -791,10 +791,13 @@ And this-it is the most beautiful, incredible, holy experience. And it's just ag
 But but still, we appear we appear, Paul, to die, and when we do, that specific consciousness seems to seems to die, or are you suggesting that it simply continues to exist in in along with everything else? Is that what you're saying?
 
 [01:38:24] Paul F. Eno:  
-Yes, it's a very difficult concept. It really is.
+Yes, it's a very difficult concept.
+
+[01:38:26] Art Bell:  
+It really is.
 
 [01:38:27] Paul F. Eno:  
-See it, you know. We make the mistake in our lives of thinking the things are what they appear to be, and that's one of the greatest mistakes we can make in in life at all, in business even, or anything.
+We don't see it, you know. We make the mistake in our lives of thinking the things are what they appear to be, and that's one of the greatest mistakes we can make in in life at all, in business even, or anything.
 
 [01:38:40] Art Bell:  
 I'm sure you're right about that.
