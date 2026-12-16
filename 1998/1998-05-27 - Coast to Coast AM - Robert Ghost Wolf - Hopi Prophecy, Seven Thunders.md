@@ -182,7 +182,13 @@ Well, I can buy that. Believe it or not, I know that. Thank you. It's going to s
 Hey, what's up, Art?
 
 [00:27:00] Art Bell:  
-You at the moment? Where are you? At Philadelphia. Philadelphia. W P H T.
+You at the moment? Where are you?
+
+[00:27:03] Caller 4:  
+At Philadelphia.
+
+[00:27:04] Art Bell:  
+Philadelphia. W P H T.
 
 [00:27:06] Caller 4:  
 What's that?
