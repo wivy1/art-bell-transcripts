@@ -4,7 +4,7 @@
 **Topics:** Ghost to Ghost, Ghost Stories  
 
 [00:00:30] Art Bell:  
-Good evening, and welcome to another edition, a Halloween weekend edition of Coast to Coast AM Live Talk Radio on the CBC Radio Network throughout the night time for those living and nots. I'm Art Bell, and it's good to be with you. This is the annual Coast to Coast AM Halloween show, and this morning, this evening, whatever the case may be, across all these time zones, we are going to talk about nothing but ghosts, a rather unlikely topic, save perhaps this weekend, this particular upcoming day, all Halloween Eve. It's a very dark out there. There is no discernible moon, save the dimly illuminating stars. There is no light out there at all, and on this kind of night, of course, anything can happen.
+Good evening, and welcome to another edition, a Halloween weekend edition of Coast to Coast AM Live Talk Radio on the CBC Radio Network throughout the night time for those living and not. I'm Art Bell, and it's good to be with you. This is the annual Coast to Coast AM Halloween show, and this morning, this evening, whatever the case may be, across all these time zones, we are going to talk about nothing but ghosts, a rather unlikely topic, save perhaps this weekend, this particular upcoming day, all Halloween Eve. It's a very dark out there. There is no discernible moon, save the dimly illuminating stars. There is no light out there at all, and on this kind of night, of course, anything can happen.
 
 Now, when we do a ghost show, there are a couple of things I want to say before we get started. One, I treat this subject seriously, despite the opening laugh for you. I treat this subject seriously, ladies and gentlemen, for a lot of reasons. I've heard too many stories. I've done too many programs of this nature not to treat it seriously. As you may know, over the last year, I have been fortunate in receiving from a number of people photographs of what purport to be and certainly seem to be apparitions, ghosts. Something. Surely it is something, and I cannot tell you for sure that I know that there are ghosts, nor that I even understand for certain there is an afterlife. I don't. I don't know. I'm continually searching, and I want to know, and I suspect that mimics many of you out there. You want to know, and you're searching, and these stories, and this morning may help you to- in your struggle with trying to understand whether there is really something to all this or not. So we take serious ghost stories. We don't joke. These are hopefully true stories, and I guess that's what makes it all the more frightening: the fact that they are at least given to us as real ghost stories. So anyway, welcome to the weekend. Welcome to the Halloween program, and we'll get started shortly.
 
@@ -1780,7 +1780,7 @@ Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255, 1-800-618-TALK
 [02:05:03] Art Bell:  
 If you need proof, you may not find it here. On the other hand, collectively, as you listen, to deny the intelligent, articulate stories that you're hearing seem silly.
 
-“Dear Art, my grandmother Lucy used to come to my family on certain days and tell us that she had seen the lady dressed in black. That day, somebody in the family would die. She was frighteningly right. For when she saw this woman, someone in the family always died on the same day. Lucy was the only one that could see the lady in black.” That's Ryan from Kogoland.
+“Dear Art, my grandmother Lucy used to come to my family on certain days and tell us that she had seen the lady dressed in black. That day, somebody in the family would die. She was frighteningly right. For when she saw this woman, someone in the family always died on the same day. Lucy was the only one that could see the lady in black.” That's Ryan from KOGO land.
 
 On the wild card line, you're on the air. Good morning.
 
@@ -2097,10 +2097,10 @@ And I got pretty unique story that happened to me when I was living in- in the v
 Yes.
 
 [02:24:13] Caller 32 (Greg):  
-I don't know. I had two really bad things happen to me that week. I lost a real good union job. A day later, the transmission went out on my truck. Point.
+I don't know. I had two really bad things happen to me that week. I lost a real good union job. A day later, the transmission went out on my truck.
 
 [02:24:26] Art Bell:  
-Isn't it the way? When it rains, it pours.
+Boy, isn't it the way? When it rains, it pours.
 
 [02:24:28] Caller 32 (Greg):  
 Yeah, and there's, you know, no expect- you know, I mean, they just shouldn't have happened, but they did. And then I hired this- this old black man to help me tear down a chimney and rebuild it.
@@ -2317,7 +2317,7 @@ And he jumps up, and he checks it, and he turns it off and he just looks at me a
 New Orleans and Louisiana in general strikes me as a place that is old, ripe with a lot of tradition, and it's kind of a place where ghosts would be.
 
 [02:34:09] Caller 35 (Kevin):  
-Yes, sir. We just had a write-up in our article- and our paper today about ghost stories in New Orleans, and seems to be a lot of superstition going around, especially with the old French Quarter and the Battle of New Orleans and everything. A lot of old cemeteries and such.
+Yes, sir. We just had a write-up in our article in our paper today about ghost stories in New Orleans, and seems to be a lot of superstition going around, especially with the old French Quarter and the Battle of New Orleans and everything. A lot of old cemeteries and such.
 
 [02:34:27] Art Bell:  
 I'm sure there are. It's just the right kind of atmosphere. Thank you.
