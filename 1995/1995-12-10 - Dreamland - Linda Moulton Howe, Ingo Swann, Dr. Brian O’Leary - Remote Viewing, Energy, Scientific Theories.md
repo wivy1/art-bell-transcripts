@@ -471,7 +471,7 @@ We all need to help one another through it.
 How do they get your book?
 
 [00:55:17] Dr. Brian O'Leary:  
-Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for twenty-five dollars postpaid by calling eight hundred eight four two three eight, and I'll repeat that for you. That's eight hundred, eight four two, eight three three eight. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last ten years, and that includes my books exploring inner and outer space, the second coming of science, and miracle in the void. And that can be obtained for fifty five dollars postpaid by calling the same eight hundred number. That is eight hundred eight four two, eight three three eight.
+Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for twenty-five dollars postpaid by calling eight hundred eight four two three eight, and I'll repeat that for you. That's eight hundred, eight four two, eight three three eight. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last ten years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for fifty five dollars postpaid by calling the same eight hundred number. That is eight hundred eight four two, eight three three eight.
 
 [00:56:04] Art Bell:  
 Very good. All right, I've got a bunch of people that would like to ask you questions, so let's let's take a couple. First time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
