@@ -661,7 +661,7 @@ So we can see his clock at any time. At any time, we can even touch his clock an
 [01:11:16] Art Bell:  
 Huh. All right. You said time travel to the past-a very difficult, much more difficult.
 
-[01:11:22] Michio Kaku:  
+[01:11:22] Art Bell:  
 That's much more difficult, right?
 
 [01:11:23] Art Bell:  
