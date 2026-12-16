@@ -2087,13 +2087,16 @@ Well, yeah, yeah.
 Was that? I mean, I heard a door shut. I heard a door close, right?
 
 [02:27:45] Brendan Cook:  
-Yeah, yeah, because I was leaving. But I've done this so much. Even if I had heard, I would have stayed at that point. This was, if you remember, the radio voice that we played earlier, where I was getting so upset at the
+Yeah, yeah, because I was leaving. But I've done this so much. Even if I had heard, I would have stayed at that point. This was, if you remember, the radio voice that we played earlier, where I was getting so upset at the radio.
 
 [02:28:00] Art Bell:  
-Radio. Yes, I mean, I
+Yes.
 
-[02:28:02] Jimmy Chunga:  
-Would have stayed just simply out of spite. But see, that's Brendan. Where Brendan says, " that's interesting." That's the same time when Chunga fills his pants. You know, and that's the beauty of having different members in a group like this.
+[02:28:02] Brendan Cook:  
+I mean, I would have stayed just simply out of spite.
+
+[02:28:05] Jimmy Chunga:  
+But see, that's Brendan. Where Brendan says, " that's interesting." That's the same time when Chunga fills his pants. You know, and that's the beauty of having different members in a group like this.
 
 [02:28:14] Art Bell:  
 I understand.
