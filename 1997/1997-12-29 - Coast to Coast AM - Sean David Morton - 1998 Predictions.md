@@ -386,7 +386,13 @@ No, it's about 800 or so feet. Yeah, about 800 feet.
 I thought it was 1,800.
 
 [00:31:00] Caller 6 (Cheryl):  
-No, no, or maybe he wanted to make it that high and they wouldn't let him. I can't remember. I wouldn't. Yeah, it scares me to go up there now.
+No, no.
+
+[00:31:03] Art Bell:  
+Or maybe he wanted to make it that high and they wouldn't let him.
+
+[00:31:07] Caller 6 (Cheryl):  
+I can't remember. I wouldn't. Yeah, it scares me to go up there now.
 
 [00:31:09] Art Bell:  
 So you think Mammoth is going to blow? Huh?
