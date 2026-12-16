@@ -1160,7 +1160,13 @@ What makes you think it's silver?
 It just was the color silver inside.
 
 [01:30:47] Art Bell:  
-Do you understand? There are severe laws about defacement of U.S. currency. I have no idea. You have no idea. You have no idea how serious this breach is.
+Do you understand? There are severe laws about defacement of U.S. currency.
+
+[01:30:51] Caller 12 (Nathaniel):  
+I have no idea.
+
+[01:30:53] Art Bell:  
+You have no idea. You have no idea how serious this breach is.
 
 [01:30:57] Caller 12 (Nathaniel):  
 No.
