@@ -607,10 +607,10 @@ Yeah, I think you're right. Either that, or they say, well, look, you know, why 
 Well, you've been looking for what? 45 years, did you say?
 
 [00:38:41] Seth Shostak:  
-Well, SETI's been done for 41 years. 41 years.
+Well, SETI's been done for 41 years.
 
 [00:38:44] Art Bell:  
-All right. One would assume that you've looked at the most likely prospects by now. We've looked at the closer, more likely prospects.
+41 years, all right. One would assume that you've looked at the most likely prospects by now. We've looked at the closer, more likely prospects.
 
 [00:38:51] Seth Shostak:  
 We've looked at the close ones.
@@ -2232,10 +2232,10 @@ And not received real well either.
 Well, at any rate, what I wanted to ask you is, I think this was about six or seven months ago. I picked up a one of those newspapers at the checkout.
 
 [02:23:43] Art Bell:  
-Oh yes,
+Oh yes, one of those.
 
 [02:23:43] Caller 4:  
-One of those. Typically, one that's in black and white, and usually there's like a two-headed baby on the front.
+Typically, one that's in black and white, and usually there's like a two-headed baby on the front.
 
 [02:23:48] Art Bell:  
 Yes, yes. One of those. Yes.
