@@ -1731,7 +1731,7 @@ All right, what I'll do is set this down in here. We'll move it.
 [01:44:11] Brendan Cook (recording):  
 Actually, we've already done it. Stop this, save the file, and start all over again.
 
-[01:44:15] Unknown Speaker 8:  
+[01:44:15] Unknown Speaker 8 (recording):  
 Wow.
 
 [01:44:25] Art Bell:  
@@ -1746,7 +1746,7 @@ All right. What I'll do is set this down here. We'll move it.
 [01:44:45] Brendan Cook (recording):  
 Actually, you want to be over. You don't stop this. Take the thalamus parallel
 
-[01:44:48] Unknown Speaker 8:  
+[01:44:48] Unknown Speaker 8 (recording):  
 Again. Okay. Ah, I'll
 
 [01:44:54] Art Bell:  
@@ -2193,7 +2193,7 @@ Not yet.
 [02:05:37] Brendan Cook (recording):  
 Oh, okay.
 
-[02:05:38] Unknown Speaker 11:  
+[02:05:38] Unknown Speaker 11 (recording):  
 Oh
 
 [02:05:47] Art Bell:  
