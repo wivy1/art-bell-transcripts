@@ -2861,13 +2861,7 @@ Yes,
 Listen to AM 1200 WOAI. They come in just fine down there.
 
 [02:22:37] Caller 9 (Debbie):  
-Out of
-
-[02:22:39] Art Bell:  
-San Antonio.
-
-[02:22:39] Caller 9 (Debbie):  
-I tried. I really did. I don't know if what was wrong with our reception. We were way down on the Pacific Coast.
+Out of San Antonio. I tried. I really did. I don't know if what was wrong with our reception. We were way down on the Pacific Coast.
 
 [02:22:45] Art Bell:  
 Way down. I know. I went down to Mazatlan, and they were as strong as any station in Mazatlan.
