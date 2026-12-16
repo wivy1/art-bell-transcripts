@@ -194,7 +194,7 @@ And it should it shows Travis being struck, his arms outstretched, with this bea
 Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hit him because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion that gone off in front of him, and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air there. I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [00:10:27] Art Bell:  
-All right. Well, at this point, you've probably got the engine going and you're ready to get the hell out of there, Isaac.
+All right. Well, at this point, you've probably got the engine going and you're ready to get the hell out of there, I assume.
 
 [00:10:32] Mike Rogers:  
 Right, the engine was going, and just as soon as I saw him hit the ground, I mean, there wasn't more than a couple of seconds pass after that, and and one or more of the guys from the back yelled for me to to get the hell out of there, and and my foot was on the gas at the same time.
