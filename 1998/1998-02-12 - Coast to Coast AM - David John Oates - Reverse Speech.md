@@ -617,7 +617,7 @@ Yeah. Anyway, here we are. We are talking about the president's scandal, preside
 Okay. All right. Well, let's move on a little bit. I want to. I played a reversal when I was on your show a couple of weeks ago that caused significant controversy. And I actually heard. I didn't hear the show, but I heard it was discussed on your show a couple of days after. So let's. This gets into what is he going to do about all of this to divert attention?
 
 [00:40:18] Bill Clinton (recording):  
-Well, but of all the others, a lot of them were about serious matters. They just faded away. I'm not suggesting that they weren't. I don't mean. I just all I can tell you is I'll do my best to help him get to the bottom of it,
+Well, but of all the others, a lot of them were about serious matters. They just faded away. I'm not suggesting that they weren't. I don't mean. I just all I can tell you is I'll do my best to help them get to the bottom of it,
 
 [00:40:31] Art Bell:  
 Boy, you can hear the dog wagon all the way there.
@@ -1583,7 +1583,7 @@ I'm trying to push the nigger. No comment.
 It speaks for itself. I don't have anything against you personally. Okay, now we're looking at next one down. He's talking about why he doesn't want to open the pyramids up to actually. He has trouble with people with all these different million ideas coming in.
 
 [01:31:24] Zahi Hawass (recording):  
-Well, you know, if you open the pyramids, you know, to amateurs and people who doesn't have degree in archaeology or scientist, you have millions of ideas that everyone will try to prove a theory.
+Well, you know, if you open the pyramids, you know, to amateurs and people who doesn't have degree in archaeology or scientist, you have billions of ideas that everyone will try to prove a theory.
 
 [01:31:36] David John Oates:  
 Okay, he says the world would doubt, and I think that's just a straightforward. He doesn't want to have a whole bunch of different theories in because it would cause confusion over what the pyramids are all about.
@@ -1742,7 +1742,7 @@ The ultimate truth detector. Here's an interesting one that's out on left field 
 What do you hope to find? You are going to attempt then to breach the door found by Gantenbrink. What do you imagine you might find?
 
 [01:37:23] Zahi Hawass (recording):  
-You know, I really do not. I cannot really answer this question until we take the photograph to see what's behind this door.
+You know, I really do not. I cannot really answer this question until we'll take the photograph to see what's behind this door.
 
 [01:37:31] David John Oates:  
 Okay, often in reverse speech, you well often, occasionally in reverse speech, you would get flashbacks to what he's saying here. He's thinking about something else. Reversal says, " Don't forget, you live down the shock," said the slut.
