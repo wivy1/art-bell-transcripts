@@ -698,13 +698,19 @@ All right. Hello, Ralph. Hello. I was just curious. I was curious to know how on
 Okay. At the beginning, in other words, how would they know if the influence was there, Ralph?
 
 [01:26:13] Ralph Sarchie:  
-I would have to say, by the outcome of whatever the action is, if it was good for your soul, then I would have to say that the devil had nothing to do with
+I would have to say, by the outcome of whatever the action is, if it was good for your soul, then I would have to say that the devil had nothing to do with it.
 
 [01:26:24] Art Bell:  
-It. Huh. Okay, boy, it's
+Huh.
 
-[01:26:30] Ralph Sarchie:  
-A tough question. It really is a tough question, isn't it? I mean, I could go through intricate detail on how the devil actually does that, goes about that, but as far as knowing what is our own and what is the influence of the devil, I can only go by whatever the outcome of the act is would lead you to believe on who was the most influential over the decision that you made.
+[01:26:28] Ralph Sarchie:  
+Okay, boy, it's a tough question.
+
+[01:26:30] Art Bell:  
+It really is a tough question, isn't it?
+
+[01:26:33] Ralph Sarchie:  
+I mean, I could go through intricate detail on how the devil actually does that, goes about that, but as far as knowing what is our own and what is the influence of the devil, I can only go by whatever the outcome of the act is would lead you to believe on who was the most influential over the decision that you made.
 
 [01:26:55] Art Bell:  
 Okay, let's go somewhere outside the country and Tiger Lily, hello.
@@ -902,10 +908,10 @@ He's using methods to that that human weakness. You know when you focus on a cer
 I'm sorry, He's gone. He got disconnected. Not by eye.
 
 [01:45:03] Ralph Sarchie:  
-I hope he gets back. I hope he finds me on Facebook and gets back to me. I
+I hope he gets back. I hope he finds me on Facebook and gets back to me.
 
 [01:45:06] Art Bell:  
-Hope so. I tried to pick up this person on Skype before, and they weren't there. Let's see if they are now. Hello. Going once, going twice, and once again gone. And I won't pick that one up again. Okay. Let's go to Bloomington, I believe, Illinois. Is that right?
+I hope so. I tried to pick up this person on Skype before, and they weren't there. Let's see if they are now. Hello. Going once, going twice, and once again gone. And I won't pick that one up again. Okay. Let's go to Bloomington, I believe, Illinois. Is that right?
 
 [01:45:28] Caller 8:  
 You got it. Yep. Good evening, Art.
