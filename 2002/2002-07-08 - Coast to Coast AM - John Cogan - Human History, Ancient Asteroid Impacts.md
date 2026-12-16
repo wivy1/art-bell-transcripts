@@ -188,7 +188,7 @@ Huh. So they sent you out to to to send some word, huh?
 Well, they didn't send me out to send some word, but I thought I'd do it. And I have some thoughts about what you were just talking about. You said that it, you know, might be some communistic.
 
 [00:34:19] Art Bell:  
-No, no, no. What I didn't say. I said that somebody blasted me on the computer. That this WWF report is nothing but communism. Yeah.
+No, no, no. What I didn't say. I said that somebody blasted me on the computer that this WWF report is nothing but communism. Yeah.
 
 [00:34:29] Caller 4 (Jacob):  
 Well, my my thing is this: is what's capitalism done for us lately? I mean, if you really think about it,
