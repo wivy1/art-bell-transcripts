@@ -527,7 +527,7 @@ So the president called me. It got in the newspapers because one of the guys had
 Well, during any one of these expeditions, did you find what you were looking for?
 
 [01:03:04] Robert W. Morgan:  
-Oh yes, oh absolutely. As a matter of fact, on that very first trip, the very first trip, that program that I wrote works magic. The very first night, this is hard to believe, but there were two other guys with me. We all we had was a map. I'd never been to this part of the state of Washington before. Toward Trout Lake, we had driven to the end of the road, and the snow was above the camper on my pickup truck. I got on the roof of that. We jumped off into the snow, and we went walking. It was such a beautiful night. We struck and there was a smaller one next to a larger one. We could not match the stride of the larger one, heading toward Sleeping Woman Mountain, which is a wilderness area.
+Oh yes, oh absolutely. As a matter of fact, on that very first trip, the very first trip, that program that I wrote works magic. The very first night, this is hard to believe, but there were two other guys with me. We all we had was a map. I'd never been to this part of the state of Washington before. Toward Trout Lake, we had driven to the end of the road, and the snow was above the camper on my pickup truck. I got on the roof of that. We jumped off into the snow, and we went walking. It was such a beautiful night. We struck tracks, two sets, and there was a smaller one next to a larger one. We could not match the stride of the larger one, heading toward Sleeping Woman Mountain, which is a wilderness area.
 
 [01:03:55] Art Bell:  
 Now these were tracks of two feet.
