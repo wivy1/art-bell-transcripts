@@ -2387,7 +2387,7 @@ Take care, Seth.
 Okay. Bye
 
 [02:40:06] Art Bell:  
-Bye. Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at twenty thirty five two zero three five Landings Drive in Mountain View, California nine four zero four three. Good night.
+Bye. Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at 2035, 2035 Landings Drive in Mountain View, California 94043. Good night.
 
 [02:40:30] Unknown Speaker 7:  
 SETI.
