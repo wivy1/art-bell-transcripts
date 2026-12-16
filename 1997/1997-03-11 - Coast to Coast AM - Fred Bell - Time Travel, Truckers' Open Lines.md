@@ -3959,7 +3959,7 @@ Hi, Mike.
 Hey, just curious. I'm going to be heading down towards Salt Lake here to watch the Wildcats play in the NCAA tournament, and I was wondering, what station are you on down in the Salt Lake area?
 
 [03:11:08] Art Bell:  
-You would ask. Let's see, Utah, and I will tell you in about one second. How about KTKK six thirty on the dial in Salt Lake City?
+You would ask. Let's see, Utah, and I will tell you in about one second. How about KTKK 630 on the dial in Salt Lake City?
 
 [03:11:21] Caller 53 (Mike):  
 All right, sounds good.
