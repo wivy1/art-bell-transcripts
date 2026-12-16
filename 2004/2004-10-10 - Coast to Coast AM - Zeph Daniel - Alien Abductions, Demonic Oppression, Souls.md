@@ -1612,7 +1612,7 @@ Well, like for instance, what specifically would you?
 I don't know.
 
 [02:13:39] Caller 12 (Trish):  
-You said you. I can confirm the tunnel thing. I remember we were living in Laguna Negra at the time, and he was just on a rampage. He was like, you know, whatever you do, don't you know, don't fall for that one. And then shortly after that, the John Lear.
+You said you. I can confirm the tunnel thing. I remember we were living in Laguna Niguel at the time, and he was just on a rampage. He was like, you know, whatever you do, don't you know, don't fall for that one. And then shortly after that, the John Lear.
 
 [02:13:55] Art Bell:  
 You're talking about the light in the darkness.
