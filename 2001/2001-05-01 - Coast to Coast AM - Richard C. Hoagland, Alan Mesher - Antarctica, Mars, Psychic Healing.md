@@ -2201,7 +2201,13 @@ Cure for the common cold.
 What about a cure for the common cold?
 
 [02:19:27] Caller 5 (Mickey):  
-24 hours, gone. We don't have one. I do.
+24 hours, gone.
+
+[02:19:29] Art Bell:  
+We don't have one.
+
+[02:19:30] Caller 5 (Mickey):  
+I do.
 
 [02:19:31] Art Bell:  
 You personally have a cure for the common cold?
