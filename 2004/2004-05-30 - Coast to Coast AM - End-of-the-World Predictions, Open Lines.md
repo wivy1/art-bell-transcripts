@@ -1963,7 +1963,13 @@ Oh, I know, and I almost have my own, but I just, I almost don't really want to 
 So you're going to suggest the possibility that even considering the end of the world may, in itself, bring it on.
 
 [01:43:42] Caller 28:  
-No, no, no, no, no, no. I thought about that. I didn't. But just in answering your question, my first reaction is no. I don't. I don't think that. I just think that there's not the happier things to talk about. But you had another caller that.
+No, no, no, no, no, no.
+
+[01:43:44] Art Bell:  
+I thought about that.
+
+[01:43:46] Caller 28:  
+I didn't. But just in answering your question, my first reaction is no. I don't. I don't think that. I just think that there's not the happier things to talk about. But you had another caller that.
 
 [01:43:59] Art Bell:  
 Give me a happy thing to talk about.
@@ -2416,7 +2422,10 @@ You got into a midnight showing.
 I did, and it was the theater was almost sold out, not quite, but the movie was absolutely terrific. I can't comment enough on how good the movie was. It was. How good the special effects were. It was just it was awesome.
 
 [01:59:41] Art Bell:  
-Right, without actually being able to talk about the plot, which we can't, because that's not fair to people. You can say it grabs you from the minute you get in that theater, and it doesn't let go of you until the very end.
+Right, without actually being able to talk about the plot, which we can't, because that's not fair to people. You can say it grabs you from the minute you get in that theater, and it doesn't let go of you.
+
+[01:59:52] Caller 32:  
+Until the very end.
 
 [01:59:53] Caller 32:  
 That's right.
