@@ -30,7 +30,7 @@ They have to make deadlines.
 That's right.
 
 [00:05:24] Michio Kaku:  
-So you can't go by the media. You have to go with what is testable, reproducible, and falsifiable. In other words, science. And scientists are scratching their heads over this thing. This has caught the astronomical community with their pants down. Here we have a reproducible, testable, falsifiable two events. Two events that have no logical explanation at the present time. Starlight dims by about one percent or so if Jupiter were to go in front of our star. But we have two events where starlight went down by fifteen percent and twenty-two percent-that is humongous. That is off scale. And so astronomers are going through their encyclopedia of anomalies, trying to cook up anything, anything that even comes close to a twenty-two percent diminishing of starlight. And so far, we have yet-I have yet to see in the literature anything that can logically explain this. This has really caught the community with our pants down.
+So you can't go by the media. You have to go with what is testable, reproducible, and falsifiable. In other words, science. And scientists are scratching their heads over this thing. This has caught the astronomical community with their pants down. Here we have a reproducible, testable, falsifiable two events. Two events that have no logical explanation at the present time. Starlight dims by about one percent or so if Jupiter were to go in front of our star. But we have two events where starlight went down by 15% and 22% - that is humongous. That is off scale. And so astronomers are going through their encyclopedia of anomalies, trying to cook up anything, anything that even comes close to a 22% diminishing of starlight. And so far, we have yet-I have yet to see in the literature anything that can logically explain this. This has really caught the community with our pants down.
 
 [00:06:31] Art Bell:  
 Well, Tabetha Boyajian, I guess, discovered it. She turned it over to Jason Wright. Both of them looked really, really hard at this. And as I've told other guests, Doctor, I would think considered their careers, their family, their future, and said a lot of things before they ever uttered the word "possible alien."
@@ -69,16 +69,16 @@ Well,
 We're about a hundred years.
 
 [00:12:36] Art Bell:  
-I was going to ask, could we be possibly like a point five or six or something?
+I was going to ask, could we be possibly like a 0.5 or 0.6 or something?
 
 [00:12:42] Michio Kaku:  
-Well, if you do the calculation very carefully, we are actually at a point seven.
+Well, if you do the calculation very carefully, we are actually at a 0.7.
 
 [00:12:46] Art Bell:  
-Point seven. Oh.
+0.7. Oh.
 
 [00:12:47] Michio Kaku:  
-Carl Sagan, who did the calculation, is very simple calculation. It's on an exponential scale. We know the energy output of the planet Earth. We know how much sunlight would hit the Earth in its entirety, and so you just divide, and bingo, you get point seven. So we're very close to being type one, and in a hundred years, the calculation shows that in a hundred years we'll be type one, because you know what is the internet? The internet is a type one telephone system. We're privileged to be alive to witness the birth of the first major type one technologies. The internet-that's what it is-and English will more than likely be the language of the type one civilization, and we're seeing the beginning of a Type One economy with the NAFTA, the European Union, very large trade blocs. We're seeing the beginning of a Type One sports called the Olympics and soccer. We're seeing the beginning of a Type One music, youth culture, rock and roll. These are pretty much planetary kinds of things that milestones that are happening.
+It was Carl Sagan who did the calculation. It's a very simple calculation. It's on an exponential scale. We know the energy output of the planet Earth. We know how much sunlight would hit the Earth in its entirety, and so you just divide, and bingo, you get 0.7. So we're very close to being type one, and in a hundred years, the calculation shows that in a hundred years we'll be type one, because you know what is the internet? The internet is a type one telephone system. We're privileged to be alive to witness the birth of the first major type one technologies. The internet-that's what it is-and English will more than likely be the language of the type one civilization, and we're seeing the beginning of a Type One economy with the NAFTA, the European Union, very large trade blocs. We're seeing the beginning of a Type One sports called the Olympics and soccer. We're seeing the beginning of a Type One music, youth culture, rock and roll. These are pretty much planetary kinds of things that milestones that are happening.
 
 [00:13:51] Art Bell:  
 Are you sure that the world sport might not be football as we know it?
