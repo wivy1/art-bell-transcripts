@@ -1117,10 +1117,10 @@ Okay, I got. I guess you could call it a haunted house story. There was a farmho
 Anything that could rip a toilet bolted in right out of the floor and then throw it down the stairs is nothing to be trifled
 
 [01:34:51] Caller 22:  
-With. Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about five feet away from us, we were in the like
+With. Right, and like I said, you know, when it we didn't hear it getting torn out of the floor or anything like that. We just heard it go down the stairs. You know, about five feet away from us, we were in the like boom, boom, boom, boom, boom.
 
 [01:35:00] Art Bell:  
-Boom, boom, boom, boom, boom, yeah.
+Yeah.
 
 [01:35:02] Caller 22:  
 And the kids from the basement came running up, and the girls, of course, they wanted to light out of there as quick as could be. And I, I'll tell you what, I was the first one out the door myself.
