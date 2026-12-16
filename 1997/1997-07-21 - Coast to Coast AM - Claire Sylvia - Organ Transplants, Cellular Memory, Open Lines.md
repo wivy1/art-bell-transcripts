@@ -434,10 +434,10 @@ Okay, there are two Chancellor broadcastings.
 Yeah, there are two.
 
 [00:37:27] Art Bell:  
-And that may not be our Chancellor. In fact, I can tell you, it is
+And that may not be our Chancellor.
 
 [00:37:31] Caller 10 (Kate):  
-Not. Okay. Well. Anyway, what I wanted to ask you is when you have David John Oates on.
+In fact, I can tell you, it is not. Okay. Well. Anyway, what I wanted to ask you is when you have David John Oates on.
 
 [00:37:37] Art Bell:  
 I talked to him earlier today.
