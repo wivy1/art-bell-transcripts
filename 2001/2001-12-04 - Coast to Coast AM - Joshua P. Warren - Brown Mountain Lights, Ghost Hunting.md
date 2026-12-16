@@ -283,11 +283,8 @@ I'll follow up. Thanks.
 [00:25:29] Caller 1:  
 But some suggestions. Somebody you ought to have on your show sometime. I know you've had Hal Lindsey on, but a guy named Hilton Sutton is probably the foremost prophecy teacher in the United States.
 
-[00:25:42] Art Bell:  
-Well, I
-
 [00:25:42] Caller 1:  
-Went to a seminar that he had.
+Well, I went to a seminar that he had.
 
 [00:25:44] Art Bell:  
 That I'm always interested in, sir. I've got to scoot. I appreciate the call, and I'll get hold of you through Linda. Thank you very much. Yeah, the unidentified flying objects, whatever they are out here, whether they're Area 51 or whatever, a glow. There's not intentional lights the way you would imagine seeing lights on a, you know, on an aircraft. These, it's more of a glow that we think is the production of some sort of drive system, glow is the right word. Wildcard line, you're on the air. Hello.
