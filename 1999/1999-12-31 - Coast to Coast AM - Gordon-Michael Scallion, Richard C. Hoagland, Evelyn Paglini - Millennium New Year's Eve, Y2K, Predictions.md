@@ -369,7 +369,7 @@ Wigs of tinsel, a sea of colorful bouncing balloons, as yet another cheering cou
 [00:51:03] Peter Maer:  
 With less than an hour until 2000, a huge crowd has packed the mall. First Lady Hillary Clinton pointed to the statue of Abraham Lincoln and said, " This crowd is celebrating on sacred ground."
 
-[00:51:15] Hillary Clinton:  
+[00:51:15] Hillary Clinton (recording):  
 Under Mr. Lincoln's gaze, we each stand taller and we all reach higher.
 
 [00:51:21] Peter Maer:  
