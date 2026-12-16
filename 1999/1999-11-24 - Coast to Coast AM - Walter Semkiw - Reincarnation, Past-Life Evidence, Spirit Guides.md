@@ -467,10 +467,7 @@ Some of these lights have sensors on them, so that when the sun comes up, they a
 Okay.
 
 [00:37:52] Art Bell:  
-That's possible. The other possibility is you have a very magnetic
-
-[00:37:56] Caller 5 (Roger):  
-Personality.
+That's possible. The other possibility is you have a very magnetic personality.
 
 [00:37:57] Art Bell:  
 Who knows?
