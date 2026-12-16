@@ -1193,13 +1193,25 @@ And then she says, "Begin to serve my grief with defended warlock." Very long re
 Yes, clearly, Warlock. Yes.
 
 [01:27:48] David John Oates:  
-Yeah, and she, this woman is looking for help. You know, mend my wee heart, and a defended Warlock. This is reversal on the caller that really quite stunned me when I heard it. And the Christians need to take great note of this whole program. I'm on the other side. I am a believer in God. I, 100%, praise Jesus's name. But where he says I totally praise Jesus's name backwards, he says that man is the beast. That man is the beast.
+Yeah, and she, this woman is looking for help. You know, mend my wee heart, and a defended Warlock. This is reversal on the caller that really quite stunned me when I heard it. And the Christians need to take great note of this whole program.
+
+[01:28:12] Caller 12 (recording):  
+I'm on the other side. I am a believer in God. I totally 100% praise Jesus's name.
+
+[01:28:19] David John Oates:  
+But where he says I totally praise Jesus's name backwards, he says that man is the beast. That man is the beast.
 
 [01:28:27] Art Bell:  
 That man is the beast. That man is the beast. Was as clear as could be.
 
 [01:28:32] David John Oates:  
-And this is what he says for. Let me play the forwards again. Holy one hundred percent. Praise Jesus's name. And you know, I mean, I don't want to make a statement on this. So the reversal speaks for itself. You know, we need to examine our belief systems very closely. That man is the beast. That man is the beast.
+And this is what he says forward. Let me play the forwards again.
+
+[01:28:35] Caller 12 (recording):  
+Totally 100% praise Jesus's name.
+
+[01:28:38] David John Oates:  
+And you know, I mean, I don't want to make a statement on this. So the reversal speaks for itself. You know, we need to examine our belief systems very closely. That man is the beast. That man is the beast.
 
 [01:28:51] Art Bell:  
 I don't even want to touch that one.
@@ -1213,8 +1225,8 @@ I love pain. I inflict pain on my own body, and it motivates me well.
 [01:29:23] David John Oates:  
 And reversal built me up. Only speaks for itself. Built me up. Built me up. Built me up. Built me up. Okay, let's just look at two more reversals. Directly connected to the Christian Church, I think. This one is she's talking about the. Oh no, this is actually one another caller who called in. We will. She's talking about the church as an entity. She doesn't agree with the 90 percent of the churches.
 
-[01:29:58] Harlot (recording):  
-In an entity, the church as a central location is, how should I say this, was tacked. I don't agree with 90% of the so-called churches in the world today.
+[01:29:58] Caller 17 (recording):  
+In an entity, the church as a central location is, how should I say this with tact. I don't agree with 90% of the so-called churches in the world today.
 
 [01:30:12] David John Oates:  
 And reversal is, Satan shackles. Satan shackles. Satan shackles. I mean, there's a. Satan shackles. Yeah, and there's an argument that can be made that that the church structure. Well, you know, I don't want to get into that either.
@@ -1223,7 +1235,13 @@ And reversal is, Satan shackles. Satan shackles. Satan shackles. I mean, there's
 Absolutely too congruent for my taste.
 
 [01:30:34] David John Oates:  
-Yeah, you know, actually, I'm probably one part of me you don't know. Art is I'm a prolific author. I've written probably at least 15 books in my lifetime, only two two of which are published. I've written a series of science fiction novels, and there's one book I wrote about five years ago called Apostasy in Golden Pulpits. That goes into the analysis of the church system, the church structure, and part of the conclusion I come up with is that it really is a Satan shackle because we've all been caught in this structure. So, and just one last reversal, and this is a reversal on you, right at the end of the program as you signed off, and this is it for Harlot. I think that it did Christians a great service to hear this, and reversal, it's a verse. In other words, it's a spiritual message. It's a verse.
+Yeah, you know, actually, I'm probably one part of me you don't know. Art is I'm a prolific author. I've written probably at least 15 books in my lifetime, only two two of which are published. I've written a series of science fiction novels, and there's one book I wrote about five years ago called Apostasy in Golden Pulpits. That goes into the analysis of the church system, the church structure, and part of the conclusion I come up with is that it really is a Satan shackle because we've all been caught in this structure. So, and just one last reversal, and this is a reversal on you, right at the end of the program as you signed off, and this is it for Harlot.
+
+[01:31:25] Art Bell (recording):  
+I think that it did Christians a great service to hear this.
+
+[01:31:30] David John Oates:  
+And reversal, it's a verse. In other words, it's a spiritual message. It's a verse.
 
 [01:31:36] Art Bell:  
 It's a verse. It's a verse.
