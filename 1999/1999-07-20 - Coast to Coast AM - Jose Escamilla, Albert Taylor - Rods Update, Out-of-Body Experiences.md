@@ -74,7 +74,7 @@ All right.
 And then Saturday night, I'm doing the Art Bell Chat Club chapter of Orange County. They can go to `learninglight.com`.
 
 [00:18:33] Art Bell:  
-`Learninglight.com`.
+`learninglight.com`.
 
 [00:18:35] Jose Escamilla:  
 Yeah, and it's going to be held at the Learning Light Foundation at 1212 East Lincoln Avenue in Anaheim, California, and that's Saturday.
