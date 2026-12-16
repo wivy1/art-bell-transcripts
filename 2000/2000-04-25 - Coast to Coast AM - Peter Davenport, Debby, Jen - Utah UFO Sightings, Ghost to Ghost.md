@@ -674,7 +674,13 @@ We now have another artist who is from Japan. This is a young woman who attends 
 Gotcha.
 
 [00:33:44] Caller 2:  
-And she is a Japanese citizen, although fluent in both languages. She has been followed by a ghost from her family farm in northern Japan. Now that's quite a trip. Yes, it is. And we believe that not only ghosts inhabit a building, a neighborhood, but they follow the karma of the artists. And remember, you being a broadcaster, and we have performing artists. There's a sensitive nature to the artist.
+And she is a Japanese citizen, although fluent in both languages. She has been followed by a ghost from her family farm in northern Japan.
+
+[00:33:57] Art Bell:  
+Now, that's quite a trip.
+
+[00:33:58] Caller 2:  
+Yes, it is. And we believe that not only ghosts inhabit a building, a neighborhood, but they follow the karma of the artists. And remember, you being a broadcaster, and we have performing artists. There's a sensitive nature to the artist.
 
 [00:34:19] Art Bell:  
 Oh, we're all crazy.
