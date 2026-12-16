@@ -1478,10 +1478,10 @@ Yeah.
 As a matter of fact, I would ask if we are going to spend so much money as to send a satellite to Mars, not like the Russians are going to grab it or anything. Why not include something with that capability and settle all questions? We could literally almost look at grains of sand. I mean, the military does claim that they can read a license plate from space. No, no, no higher in orbit, frankly, than we are in now in Mars on Mars. And as a matter of fact, with less atmospheric disturbance
 
 [01:58:05] Caller 13:  
-And quite a bit less pollution
+And quite a bit less pollution at that.
 
 [01:58:07] Art Bell:  
-At that. Absolutely, an occasional sandstorm, but basically, when it's quiet, it's crystal clear. There's not enough atmosphere to make it otherwise.
+Absolutely, an occasional sandstorm, but basically, when it's quiet, it's crystal clear. There's not enough atmosphere to make it otherwise.
 
 [01:58:16] Caller 13:  
 Well, it just seems like it's I don't know.
