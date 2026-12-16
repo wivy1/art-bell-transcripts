@@ -28,7 +28,13 @@ Yo, Dave. Where are you, and what's up to?
 I am in northeastern Ohio, and I am working.
 
 [00:02:43] Art Bell:  
-You're working, sir. Yes. Oh, you're working. What kind of work do you do?
+You're working, sir?
+
+[00:02:44] Caller 1 (Dave):  
+Yes.
+
+[00:02:45] Art Bell:  
+Oh, you're working? What kind of work do you do?
 
 [00:02:47] Caller 1 (Dave):  
 I am a police officer.
