@@ -1181,10 +1181,10 @@ I don't think I could have done that. Honestly, I don't.
 Well, we did not feel now. Mary's mother is in the front seat, crying hysterically. Get in the car! Get in the car! I don't like this. I'm frightened. And Mary says, " Ma, shut up."
 
 [01:57:14] Art Bell:  
-All right, listen. We're about out of time here. But what did the craft take off, or did you just drive away? This is
+All right, listen. We're about out of time here. But what did the craft take off, or did you just drive away?
 
 [01:57:21] Caller 1 (Teresa Freilicher):  
-The thing that was amazing. It just lifted straight up without making a sound, and then elevated as if to go up. But while it was with us, right in front of us, it wasn't. It wasn't. We weren't a foot from it. I mean, I could put my arm out and touch it. And it just lifted straight up, and then sort of took off, and as it took off, lights around it started circling, and different colors, and we could see people inside, and we waved goodbye.
+This is the thing that was amazing. It just lifted straight up without making a sound, and then elevated as if to go up. But while it was with us, right in front of us, it wasn't. It wasn't. We weren't a foot from it. I mean, I could put my arm out and touch it. And it just lifted straight up, and then sort of took off, and as it took off, lights around it started circling, and different colors, and we could see people inside, and we waved goodbye.
 
 [01:58:02] Art Bell:  
 People, people, well, people, as in creatures.
@@ -1481,10 +1481,10 @@ Okay. All I heard was hiss.
 Let's see.
 
 [02:19:49] Art Bell:  
-Oh, I did hear it. I did hear it
+Oh, I did hear it.
 
 [02:19:51] Caller 7 (Tony):  
-Again.
+I did hear it again.
 
 [02:19:52] Art Bell:  
 Yeah.
