@@ -1294,10 +1294,10 @@ Well, wildcard line, you're on the air with Kevin Randle, who can do three hours
 Yes, I'm Frank in Seattle.
 
 [01:51:51] Art Bell:  
-Hello, Frank. Hi,
+Hello, Frank.
 
 [01:51:52] Caller 12 (Frank):  
-How you doing? Listen, I communicated to NASA myself the other day, and I got a response back from. And I
+Hi, how you doing? Listen, I communicated to NASA myself the other day, and I got a response back from. And I
 
 [01:52:01] Art Bell:  
 Bet they sent a copy of the letter that they sent to me.
@@ -1306,10 +1306,10 @@ Bet they sent a copy of the letter that they sent to me.
 Well, they may have sent something like that, but I've got it from Doug Isbell, who was the person they contact as a NASA spokesman in the Orlando Sentinel.
 
 [01:52:16] Art Bell:  
-Yes. And
+Yes.
 
 [01:52:17] Caller 12 (Frank):  
-He wrote back to me that NASA is not canceling any plans to explore Europa.
+And he wrote back to me that NASA is not canceling any plans to explore Europa.
 
 [01:52:24] Art Bell:  
 Well, it's not technically accurate. They did not approve two proposals to go to Europa, they quote did not make the cut, and I have that from Don Savage, who's going to be with us tomorrow night. Those were his words. They did not make the cut.
