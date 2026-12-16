@@ -2356,7 +2356,7 @@ All right, I wonder if I could mention a couple of things that I'm involved in t
 Rock on.
 
 [02:10:56] Albert Taylor:  
-I'm teaching an ongoing out-of-body experience class here in Anaheim. It's called. It has a real catchy name. It's called Astral Knots, like astronauts, but it's astral.
+I'm teaching an ongoing out-of-body experience class here in Anaheim. It's called. It has a real catchy name. It's called Astral Nauts, like astronauts, but it's astral.
 
 [02:11:07] Art Bell:  
 Ha!
