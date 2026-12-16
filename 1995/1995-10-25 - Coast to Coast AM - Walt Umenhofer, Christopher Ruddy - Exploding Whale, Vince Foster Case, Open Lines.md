@@ -1826,13 +1826,13 @@ Not really. Not really. Hey, but anyhow, do I have time? Do I have time for the 
 No, no, I don't know how you can top what you've done, but go ahead. Let me hear your deficit speech. Okay,
 
 [02:24:03] Caller 20 (Doctor Democrat):  
-When Clinton took office, the deficit was three hundred billion.
+When Clinton took office, the deficit was $300 billion.
 
 [02:24:08] Art Bell:  
-Yeah. It
+Yeah.
 
 [02:24:08] Caller 20 (Doctor Democrat):  
-Came out yesterday is a hundred and sixty.
+It came out yesterday as $160 billion.
 
 [02:24:11] Art Bell:  
 Uh huh.
@@ -1841,7 +1841,7 @@ Uh huh.
 So he
 
 [02:24:14] Caller 20 (Doctor Democrat):  
-Has cut a hundred and forty billion in three years.
+Has cut $140 billion in three years.
 
 [02:24:14] Art Bell:  
 He raised taxes. Even he admitted too much.
