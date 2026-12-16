@@ -1167,7 +1167,13 @@ I would bet against it. I mean, David, if they're hiding this, if if they're hid
 But if they get enough emails, it'll make a statement. I think it'll it'll send a clear message to them.
 
 [02:23:03] Art Bell:  
-That may be. That may be. All right, let's go to wildcard line four, all the way to Utah and April.
+That may be.
+
+[02:23:04] David B. Sereda:  
+That may be.
+
+[02:23:05] Art Bell:  
+All right, let's go to wildcard line four, all the way to Utah and April.
 
 [02:23:10] Caller 16 (April):  
 Good morning and Merry Christmas.
