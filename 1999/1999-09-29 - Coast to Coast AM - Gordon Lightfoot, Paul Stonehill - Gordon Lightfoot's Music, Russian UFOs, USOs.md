@@ -29,7 +29,13 @@ I was so honored to get the fax. I held it up to my camera here, so everybody co
 Oh yeah.
 
 [00:04:34] Art Bell:  
-So many really good singers come from that kind of background, pop singers and folk alike. I mean Neil Diamond early on, boy, heavy religious influence. They get a little religion thrown in. Pointer Sisters, all of them, son of a preacher man, you know, did a lot of gospel singing, and so that's your that's where you began singing, huh?
+So many really good singers come from that kind of background, pop singers and folk alike. I mean Neil Diamond early on, boy, heavy religious influence.
+
+[00:04:46] Gordon Lightfoot:  
+They get a little religion thrown in.
+
+[00:04:48] Art Bell:  
+Pointer Sisters, all of them, son of a preacher man, you know, did a lot of gospel singing, and so that's your that's where you began singing, huh?
 
 [00:05:00] Gordon Lightfoot:  
 Yeah, I got started real early on. My mother was into having me take piano lessons as well, you know, at that time. So the singing and the piano lessons-I got right into it really young.
