@@ -599,7 +599,7 @@ There are the Brown Mountain Lights, I believe, in North Carolina, which is a fa
 But they don't seem to be related to the kind of things we're talking about here.
 
 [01:10:26] Greg Long:  
-Well, they very well may be. You know, if when I got into subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet, my two and a half feet in in in dimensions.
+Well, they very well may be. You know, if when I got into subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in in in dimensions.
 
 And the United States remarkably is very very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
 
