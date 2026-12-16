@@ -3031,10 +3031,10 @@ It would instill in the atheists and the agnostics a new conscience.
 They would come to God.
 
 [02:10:15] Caller 58 (Charlie):  
-They would have a conscience, and they would.
+They would have a conscience, and they would have a new outlook on life.
 
 [02:10:18] Art Bell:  
-That's what I said. Have a new outlook on life. Yeah, well, they certainly would, wouldn't they?
+That's what I said. Yeah, well, they certainly would, wouldn't they?
 
 [02:10:22] Caller 58 (Charlie):  
 Yes, they would.
