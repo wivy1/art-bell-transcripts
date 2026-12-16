@@ -4,7 +4,7 @@
 **Guests:** Leonard Nimoy, Charles Ostman  
 **Topics:** Star Trek, Artificial Intelligence, Nanotechnology  
 
-[00:00:23] Audiobook Narration:  
+[00:00:23] Leonard Nimoy (recording):  
 The center of the Earth, science calls it the core, legend calls it hell. Somewhere between the two lies man's imagination. It is man's blessing to explore his world, and his curse that he is never satisfied with what he finds. Astonishingly, even as we probe the edge of our solar system, we have only penetrated our own planet's crust by a handful of miles. The Earth itself poses a formidable obstacle. What scientists call the Earth's core begins approximately 1,800 miles straight down and reaches a temperature of 9,000 degrees Fahrenheit at its molten nickel-iron center, a scalding link to our cosmic creation. The center of the Earth is one of mankind's greatest untapped mysteries, hypnotically enticing, eternally elusive. 130 years ago, Jules Verne fantasized that the center of the Earth was not an inferno, but rather a habitable place, a place that could be explored. And explore it he did in 1864 with words. And now we will explore it as well with words and sounds as we embark on a journey to the center of the Earth.
 
 [00:01:54] Art Bell:  
