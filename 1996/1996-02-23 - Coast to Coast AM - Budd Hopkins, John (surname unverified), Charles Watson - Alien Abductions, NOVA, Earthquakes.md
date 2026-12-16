@@ -117,7 +117,7 @@ Oh, there's no investigation done at all. And as John will explain, one of the m
 Hold it right there, Budd and John. And we'll come back and we will find out what John's story is. That's coming next. My guest is Budd Hopkins and John. Coming next.
 
 [00:20:15] Unknown Speaker 1:  
-Here's Peoria's electronic town hall. Going strong for ten years. Oh, going strong for ten years. Peoria's talk radio. News Talk 102.3 WPAG. you know the real king of the heat here and the Select-A-Tenna which will improve any radio
+Here's Peoria's electronic town hall. Going strong for ten years. Oh, going strong for ten years. Peoria's talk radio. News Talk 102.3 WTAZ. you know the real king of the heat here and the Select-A-Tenna which will improve any radio
 
 [00:20:56] Art Bell:  
 And together, they are a killer of a combination for receiving radio. You get ten dollars off. This really is a sincere celebration. The radio, $224.95. The Select-A-Tenna, two days only. That means Saturday and Monday, tomorrow and Monday in this time zone. $10 off. It's the lowest price we've ever sold the Select-A-Tenna for at $44.95. Call the C. Crane Company Saturday morning at 9 a.m. or Monday morning at 7.30. if they're not out of stock by then at 1-800-522-8863 that's 1-800-522-8863 and then back to Bud Hopkins and John. The story coming up.
@@ -1635,7 +1635,7 @@ Yeah. Well, I I'm like that myself, and I'm sure you are. I mean, you have days 
 I can't be.
 
 [02:25:31] Unknown Speaker 9:  
-Internet on the radio. Peoria's Talk Radio News Talk 102.3 WPAZ.
+Internet on the radio. Peoria's Talk Radio News Talk 102.3 WTAZ.
 
 [02:31:20] Ross Mitchell:  
 Reach Art Bell at seven zero two seven two seven one two two two. Seven zero two seven two seven one two two two. Now here again, Art Bell.
