@@ -193,7 +193,7 @@ Based on what I read, because I'm not an astrophysicist, but this, but on what I
 
 The question is, of course, what made that nucleus explode and does bring about our present the universe. And some of the mysteries in the universe are that earlier discoveries this year show that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
 
-God, God. As a matter of fact, if those and I know that you and your lovely wife have read my books from the very first one that was Planet, you may recall that I end that book with the question: If the Anunnaki who came to Earth from Nibiru created, in quotation marks, created us through genetic intervention in the process of evolution, if they created us on Earth, us meaning Homo sapiens, who created them on their planet?
+God, God. As a matter of fact, if those and I know that you and your lovely wife have read my books from the very first one, The 12th Planet, you may recall that I end that book with the question: If the Anunnaki who came to Earth from Nibiru created, in quotation marks, created us through genetic intervention in the process of evolution, if they created us on Earth, us meaning Homo sapiens, who created them on their planet?
 
 [00:20:56] Art Bell:  
 Yes.
