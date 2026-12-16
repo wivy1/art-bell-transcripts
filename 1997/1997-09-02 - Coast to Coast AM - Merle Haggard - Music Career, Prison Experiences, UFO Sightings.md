@@ -776,7 +776,13 @@ Well, no, he left me a pager number, and I called that pager number a few hours 
 I'm sixty. I'll be sixty-one.
 
 [01:28:08] Art Bell:  
-All right. Well, I'm going to be fifty-three pretty soon. But and you would even more than me remember this when we were young. Even though we didn't know everything our government did, we were innocent, and we believed them for the most part. I mean, I used to believe the FBI when they'd come out. I believed the FBI when they'd say something. It was above reproach. It's or at least seemed to be, and we believed it was.
+All right. Well, I'm going to be fifty-three pretty soon. But and you would even more than me remember this when we were young. Even though we didn't know everything our government did, we were innocent, and we believed them for the most part. I mean, I used to believe the FBI when they'd come out. I believed the FBI when they'd say something.
+
+[01:28:30] Merle Haggard:  
+Their integrity was above reproach.
+
+[01:28:33] Art Bell:  
+It's or at least seemed to be, and we believed it was.
 
 [01:28:36] Merle Haggard:  
 We thought it was.
