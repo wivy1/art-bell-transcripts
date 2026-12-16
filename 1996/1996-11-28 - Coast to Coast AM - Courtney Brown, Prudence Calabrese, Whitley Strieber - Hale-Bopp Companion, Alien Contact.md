@@ -1322,7 +1322,7 @@ Absolutely.
 All right. First time caller line. You're on the air with Prudence Calabrese and Art Bell.
 
 [01:51:34] Caller 7:  
-Yeah. Good morning, Prudence. Good morning, Art. Hi. Good morning. I'm calling from Kearney, Nebraska, and I listen to your program on KJFW.
+Yeah. Good morning, Prudence. Good morning, Art. Hi. Good morning. I'm calling from Kearney, Nebraska, and I listen to your program on KGFW.
 
 [01:51:41] Art Bell:  
 Yes, sir.
