@@ -1214,7 +1214,13 @@ Sure.
 There was a story about Siberia, and they drilled. It was said the world's deepest hole in Siberia, and the scientists who drilled the hole, lowered heard something, and they lowered a microphone as far as they could into the hole, and they made a recording, and I had a listener who sent me a copy of that recording, and I want to play that recording. It's only a few seconds long. Listen, listen very carefully. Based on what you just described in the room that you saw, the room that seemed like hell, I wonder if it sounded like this. Sarah?
 
 [01:17:40] Caller 6 (Sarah) (recording):  
-Oh, I just got goosebumps all over my body. Me too. Oh, that was just exactly like what it sounded like. That is amazing.
+Oh, I just got goosebumps all over my body.
+
+[01:17:43] Art Bell (recording):  
+Me too.
+
+[01:17:44] Caller 6 (Sarah) (recording):  
+Oh, that was just exactly like what it sounded like. That is amazing.
 
 [01:17:51] Art Bell (recording):  
 I don't know if I wanted to hear that, but when you said that, I couldn't resist. So you had that much sensory perception. You not only saw, but you heard.
