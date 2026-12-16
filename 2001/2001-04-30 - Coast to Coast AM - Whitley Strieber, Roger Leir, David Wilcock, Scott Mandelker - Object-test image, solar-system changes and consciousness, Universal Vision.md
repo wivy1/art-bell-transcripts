@@ -1052,10 +1052,10 @@ Why don't I? Why don't I use the discussion that I've started because I was gett
 Absolutely, go ahead.
 
 [01:14:29] David Wilcock:  
-Directly into that
+Directly into that discussion of science.
 
 [01:14:30] Art Bell:  
-Discussion of science, by all means.
+By all means.
 
 [01:14:32] David Wilcock:  
 So, if we have somebody like D. D. Home who can do these things, if we have somebody like radio talk show host Art Bell who doesn't necessarily plan on having an OBE but wakes up above Paris, I paid specific attention to the feelings that you said that you had when you were up there.
