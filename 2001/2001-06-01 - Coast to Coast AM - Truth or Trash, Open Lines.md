@@ -3654,8 +3654,11 @@ Like to say thank you for that.
 [02:20:22] Art Bell:  
 Very welcome.
 
-[02:20:23] Caller 77 (Robert):  
-And it was a fairly predictive book. If you look around us today, I'm telling you, for having been published four years ago, amazingly accurate.
+[02:20:25] Art Bell:  
+And it was a fairly predictive book, if you look around us today.
+
+[02:20:30] Caller 77 (Robert):  
+I'm telling you, for having been published four years ago, amazingly accurate.
 
 [02:20:35] Art Bell:  
 Yes.
