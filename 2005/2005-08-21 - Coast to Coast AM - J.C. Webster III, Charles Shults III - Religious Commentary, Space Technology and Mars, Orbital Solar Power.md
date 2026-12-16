@@ -372,7 +372,7 @@ That is a lie, Mister Bell. It is deception from the devil. The devil's deceptio
 Everything bad is from the devil, isn't it, J.C.?
 
 [00:19:47] J.C. Webster III:  
-Everything is from.
+Everything is from the devil.
 
 [00:19:48] Art Bell:  
 You know what I think? I think you're consumed by the devil.
