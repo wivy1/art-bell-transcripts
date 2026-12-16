@@ -1902,7 +1902,7 @@ And first question: Do you have a regular mail address for computer-deprived peo
 Email? Well, you can write the City University of New York,
 
 [03:06:13] Caller 4 (Gabriella):  
-You. Now my real question. I imagine you've read Immanuel Velikovsky.
+Okay, thank you. Now my real question. I imagine you've read Immanuel Velikovsky.
 
 [03:06:22] Michio Kaku:  
 That's right. I've perused his work.
