@@ -541,19 +541,19 @@ Yeah, this is an interesting case, and I, when I make a public presentation, thi
 [01:15:22] Art Bell:  
 All right, here we go. This is entitled Adamsville.
 
-[01:15:27] Adamsville Witness:  
+[01:15:27] Adamsville Witness (recording):  
 And the entire sky turned really light-colored blue, and all of a sudden, this big white, oh yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared.
 
-[01:15:41] Peter Davenport:  
+[01:15:41] Peter Davenport (recording):  
 Okay.
 
-[01:15:42] Adamsville Witness:  
+[01:15:42] Adamsville Witness (recording):  
 Like it kind of like ding like that up the entire sky. What just happened? Like five minutes ago. Oh. So it was like 12:40 our time. About mom. Mom says about 10 seconds.
 
-[01:15:56] Adamsville Witness's Mother:  
+[01:15:56] Adamsville Witness's Mother (recording):  
 10s.
 
-[01:15:56] Adamsville Witness:  
+[01:15:56] Adamsville Witness (recording):  
 To go, it seemed to go really fast, but yet it was going from north to south.
 
 [01:16:01] Art Bell:  
@@ -568,13 +568,13 @@ All right. So we're clear. The first clip described is now seen by the second wi
 [01:17:17] Peter Davenport:  
 That's correct. He was watching it while this young the first
 
-[01:17:20] Cleveland Witness:  
+[01:17:20] Cleveland Witness (recording):  
 Reporter five minutes ago. I saw what looked like a nuclear explosion in the sky. Oh really? I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the math of it, was so great that it was
 
-[01:17:41] Peter Davenport:  
+[01:17:41] Peter Davenport (recording):  
 Yeah
 
-[01:17:41] Cleveland Witness:  
+[01:17:41] Cleveland Witness (recording):  
 You know it was blinding. It was I thought for sure that it was a nuclear bomb. Yes.
 
 [01:17:49] Art Bell:  
@@ -586,7 +586,7 @@ Yeah. So he was looking at it in the eastern sky from his vantage point. It was 
 [01:19:36] Art Bell:  
 Okay. All right. Here we go. Listen carefully, everybody. It's coming.
 
-[01:19:42] Niles Witness:  
+[01:19:42] Niles Witness (recording):  
 Okay. I saw this bright lights coming towards our home, and it this it and everything started to turn blue in our bedroom, and all the area, all our backyard, and all the neighborhood was all blue. And I jumped up and I thought, oh, I don't know what to do. I was afraid that it was going to crash into us, but it had a cabin, like in the front, it was four or five windows and very bright lights, and I thought probably someone was looking out the windows, And it was a blue, green, and like a great big round spaceship. Great big, just shaped like a hamburger, you know. But it was blue and green, and I think there was some orange on the back of it.
 
 [01:20:28] Peter Davenport (recording):  
