@@ -965,7 +965,13 @@ Right.
 Or they can hit our website if they'd like more information on our company and what we do and our projects through your website.
 
 [01:09:42] Art Bell:  
-All right. Here we go, Ed. Let's see what's out there, and there's going to be a lot. First-time caller line. You're on the air with Major Ed Dames. Hi. Hello there.
+All right. Here we go, Ed. Let's see what's out there, and there's going to be a lot. First-time caller line. You're on the air with Major Ed Dames.
+
+[01:09:49] Caller 1 (Tony):  
+Hi.
+
+[01:09:51] Art Bell:  
+Hello there.
 
 [01:09:52] Caller 1 (Tony):  
 Hello.
