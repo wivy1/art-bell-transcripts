@@ -1118,7 +1118,13 @@ I am.
 All right. I've actually waited years and hoped for years to be able to interview somebody for SETI. When you got involved in this program, it must have been pretty exciting for you. How long have you been in SETI?
 
 [01:28:13] Seth Shostak:  
-Well, I've been working for the institute for is it about eight years now. But I have to say that I did a SETI experiment in Europe when I was at a university there with Jill Tarter, who, by the way, is the prototype for the Jodie Foster character in Contact. Really? Yeah, I think we did the only experiment ever done in the Netherlands. There's a big radio telescope there, and we used it to look at the center of our galaxy, thinking that any really sophisticated aliens might put a beacon down there.
+Well, I've been working for the institute for is it about eight years now. But I have to say that I did a SETI experiment in Europe when I was at a university there with Jill Tarter, who, by the way, is the prototype for the Jodie Foster character in Contact.
+
+[01:28:28] Art Bell:  
+Really?
+
+[01:28:28] Seth Shostak:  
+Yeah, I think we did the only experiment ever done in the Netherlands. There's a big radio telescope there, and we used it to look at the center of our galaxy, thinking that any really sophisticated aliens might put a beacon down there.
 
 [01:28:42] Art Bell:  
 Sure. So, so it's been a long time now for you.
