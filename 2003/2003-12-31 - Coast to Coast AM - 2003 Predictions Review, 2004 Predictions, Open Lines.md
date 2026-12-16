@@ -2932,7 +2932,7 @@ It's like something physically is going to happen to the face.
 Oh, okay. All right, gotcha.
 
 [02:17:07] Caller 46 (Gretchen):  
-Okay, it's just I know it struck me weird, and it's on Cinco de Mayo too, which is really weird. So you know, we'll see what happens.
+Okay, it's just, I don't know, it struck me weird, and it's on Cinco de Mayo too, which is really weird. So you know, we'll see what happens.
 
 [02:17:14] Art Bell:  
 Duly recorded number 91. You see, we're doing so well. We're going to make over a hundred if I concentrate here. You're on the air of Coast to Coast AM. Hi. Hi. Hi. Where are you?
