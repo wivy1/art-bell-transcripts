@@ -416,13 +416,13 @@ And they were terrified, and they ran up out of the well, and they said, "We're 
 It might have been myth.
 
 [00:57:37] Boris Said:  
-Might have been myth, but twenty years later, they built the Aswan Dam, and it raised the water level, the water table, on the Giza Plateau by some twenty-five feet,
+Might have been myth, but twenty years later, they built the Aswan Dam, and it raised the water level, the water table, on the Giza Plateau by some 25 feet,
 
 [00:57:46] Art Bell:  
 Right,
 
 [00:57:46] Boris Said:  
-Or maybe even forty-six feet, depending on who you believe. And to make a long story short, lo and behold, there was water in the well. And the Egyptians put a motor down there and a pump, and actually pumped water out of that well for twenty years.
+Or maybe even 46 feet, depending on who you believe. And to make a long story short, lo and behold, there was water in the well. And the Egyptians put a motor down there and a pump, and actually pumped water out of that well for twenty years.
 
 [00:58:01] Art Bell:  
 Twenty years.
@@ -761,7 +761,7 @@ Absolutely. We didn't want. I didn't want any. I'm trying to sell a television s
 Uh-huh.
 
 [01:17:05] Boris Said:  
-And I didn't see any need for secrecy. But you know, in retrospect, it's 20/20 hindsight, right? It's. I began to realize what had happened. What you should know, Art, at this point probably is that in February, before we ever left on this ill-fated trip, we had a meeting with at Fox Network, and we had been negotiating with Fox to air the show. We've been negotiating in good faith with them for about three months, and when we showed up at the final meeting, which was a week before we were to come to Egypt in February, Fox presented us with a contract, a fifty-four page contract, which had half a dozen paragraphs in it that basically took total control of everything away from me, took control of the script, of the content, of the subject matter of everything. It basically made the film a work for hire and gave control to Fox. The payment that we were going to get was going to compensate Schor almost completely for all the money he'd put in, and my partners and I were going to wind up with one third of half of the net profits. And as you know, in Hollywood, there ain't no net ever. So it could have been 150 percent of the net profits.
+And I didn't see any need for secrecy. But you know, in retrospect, it's 20/20 hindsight, right? It's. I began to realize what had happened. What you should know, Art, at this point probably is that in February, before we ever left on this ill-fated trip, we had a meeting with at Fox Network, and we had been negotiating with Fox to air the show. We'd been negotiating in good faith with them for about three months, and when we showed up at the final meeting, which was a week before we were to come to Egypt in February, Fox presented us with a contract, a 54-page contract, which had half a dozen paragraphs in it that basically took total control of everything away from me, took control of the script, of the content, of the subject matter of everything. It basically made the film a work for hire and gave control to Fox. The payment that we were going to get was going to compensate Schor almost completely for all the money he'd put in, and my partners and I were going to wind up with one-third of half of the net profits. And as you know, in Hollywood, there ain't no net ever. So it could have been 150% of the net profits.
 
 [01:18:26] Art Bell:  
 One, it wouldn't make any difference. Zero, zero.
