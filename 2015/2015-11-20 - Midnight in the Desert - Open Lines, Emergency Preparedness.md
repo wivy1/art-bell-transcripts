@@ -295,10 +295,10 @@ Not so much that, but they were making. They made some water alternative water s
 Well, water is the first thing anybody would need. No question about that. Okay, so anyway, you're a prepper.
 
 [00:31:37] Caller 4:  
-As I got older, yeah, as I got older, I studied the things like the water traps and making, finding various food, shelter, all that sort of thing. Sure. More recently, I kind of one thing that going through the desert on a long hike teaches you really quickly is don't pack your bag too heavy. And that is one thing I've brought through the prepping any official prepping I've done. What I
+As I got older, yeah, as I got older, I studied the things like the water traps and making, finding various food, shelter, all that sort of thing. Sure. More recently, I kind of one thing that going through the desert on a long hike teaches you really quickly is don't pack your bag too heavy. And that is one thing I've brought through the prepping any official prepping I've done.
 
 [00:32:12] Art Bell:  
-Would like to know, if you don't mind, what is it that you think you're prepping for?
+But I would like to know, if you don't mind, what is it that you think you're prepping for?
 
 [00:32:22] Caller 4:  
 Mainly social collapse type situations. Situations where you won't be able to be at home. You will have to live off the land.
@@ -534,11 +534,8 @@ Well, actually, they say that we're you know well within our allotment as far as
 [00:45:22] Art Bell:  
 Yeah yeah yeah Chamber of Commerce
 
-[00:45:24] Caller 7:  
-Stuff,
-
 [00:45:24] Art Bell:  
-Right?
+Stuff, right?
 
 [00:45:25] Caller 7:  
 Yeah, absolutely. But I don't know. I just think it's better to be prepared than not. And you know, I was so devastated when you left back in you know whenever you went off the air, and I was just surfing on the AM dial and found you, and I'm so glad to have you back.
