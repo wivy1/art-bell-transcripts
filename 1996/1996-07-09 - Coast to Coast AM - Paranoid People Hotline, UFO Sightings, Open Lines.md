@@ -2864,7 +2864,7 @@ That's right.
 All right.
 
 [02:08:52] Caller 37 (Ed):  
-Ah, yeah. A couple of things. first, you once mentioned that you got Ray Briem. radio talk host, back on the air, talking on the radio again.
+Ah, yeah. A couple of things. First, you once mentioned that you got Ray Briem, radio talk host, back on the air, talking on the radio again.
 
 [02:09:04] Art Bell:  
 I did shortly after I came on KABC, which has now been quite a while. I said on the air I wanted to talk to Ray. I'd love to talk to him, interview him, and by gosh, we did it. He came on and we did a couple hours, I think.
@@ -3981,7 +3981,7 @@ Hi, Art. This is Ross in Phoenix.
 Yes, sir.
 
 [02:49:57] Caller 53 (Ross):  
-Listening to you on KFY. I've got a brain teaser. I was hoping you could help me with.
+Listening to you on KFYI. I've got a brain teaser. I was hoping you could help me with.
 
 [02:50:03] Art Bell:  
 Probably not. I hate those things.
