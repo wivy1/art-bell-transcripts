@@ -1970,7 +1970,10 @@ I was thinking that you know, if you tie all of this together, there's also that
 Right. Right. Well, or offer to, or convince everybody that he can. Yes.
 
 [02:34:09] Caller 13:  
-Exactly. So, I mean, that sounds like the scenario that would be set up for someone to present himself as the savior. Here's another thing to chew on, Mark. Did you know that NASA recently proposed that Earth be moved?
+Exactly. So, I mean, that sounds like the scenario that would be set up for someone to present himself as the savior.
+
+[02:34:18] Art Bell:  
+Here's another thing to chew on, Mark. Did you know that NASA recently proposed that Earth be moved?
 
 [02:34:31] Mark Hazlewood:  
 Oh, I remember that.
