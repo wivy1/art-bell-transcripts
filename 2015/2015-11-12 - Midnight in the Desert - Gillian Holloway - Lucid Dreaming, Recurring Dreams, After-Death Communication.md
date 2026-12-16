@@ -858,7 +858,7 @@ Well, gosh, you're smart. That's one of the giveaways, Art, is the point of view
 Ooh.
 
 [01:05:20] Gillian Holloway:  
-I had a dream where I said, " Well, where's the dog?" And somebody said, " Well, she's on the couch." And I looked up, and the couch was floating on the ceiling. And I thought, you know what? Couches don't float. And then I knew I was dreaming.
+I had a dream where I said, " Well, where's the dog?" And somebody said, " Well, she's on the couch." And I looked up, and the couch was floating on the ceiling. And I thought, "You know what? Couches don't float." And then I knew I was dreaming.
 
 [01:05:32] Art Bell:  
 Yes, good observation.
