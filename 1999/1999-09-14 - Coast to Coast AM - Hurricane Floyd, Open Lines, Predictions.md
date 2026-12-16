@@ -430,13 +430,25 @@ All right. Well, thanks for the call.
 Love you.
 
 [00:15:03] Art Bell:  
-See you later. You picture that tube closing, and there it is closed. I don't have to do that. I just give acne. East of the Rockies, you're on the air. Hi. Hi. Hello. Where are you?
+See you later. You picture that tube closing, and there it is closed. I don't have to do that. I just give acne. East of the Rockies, you're on the air.
+
+[00:15:13] Caller 5:  
+Hi. Hi.
+
+[00:15:14] Art Bell:  
+Hello. Where are you?
 
 [00:15:16] Caller 5:  
 I'm in Kansas City.
 
 [00:15:18] Art Bell:  
-Kansas City. Yeah. All right. Welcome. You're on the air.
+Kansas City.
+
+[00:15:19] Caller 5:  
+Yeah.
+
+[00:15:20] Art Bell:  
+All right. Welcome. You're on the air.
 
 [00:15:24] Caller 5:  
 I'm on the air.
