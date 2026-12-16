@@ -1203,7 +1203,10 @@ The shelves house artifacts, different historical things, arrowheads. I've been 
 Wow.
 
 [01:38:07] Brendan Cook:  
-Yeah, I can't make out a single word.
+Yeah.
+
+[01:38:08] Barbara McBeath:  
+I can't make out a single word.
 
 [01:38:10] Art Bell:  
 Nor can I. Nor can I. But it's a big audience out there. Incidentally, I guess we ought to get this out in case somebody wants to email you, and I'm sure a lot of people do. How can they do that?
