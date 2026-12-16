@@ -2603,7 +2603,22 @@ Hi. I'm calling from Toronto, Canada.
 Toronto.
 
 [02:26:35] Caller 15 (Bruce):  
-Yeah. Yeah. My name is Bruce. And sorry, just a little bit shocked to get through this easy. No, here you are. Here I am. Yeah. Yeah, I quite like your show. At least some of the shows that I hear, especially the cosmology-oriented shows like Michio Kaku. I really eat that stuff up, even though I don't always understand everything that. Something like Michio Kaku Grohman has a unique way of making things at least within the range of most people to try and understand or begin to grasp. It's a very difficult thing. I mean, talking about the things he talks about, string theory. Try to explain string theory. Yes, yeah, in layman's terms, you know, he does a pretty good job. But I did want to take issue with something that I heard you say. I think it was about a week or so ago, and I was kind of disappointed to hear you say that.
+Yeah. Yeah. My name is Bruce. And sorry, just a little bit shocked to get through this easy.
+
+[02:26:40] Art Bell:  
+Well, here you are.
+
+[02:26:41] Caller 15 (Bruce):  
+Here I am. Yeah. Yeah, I quite like your show. At least some of the shows that I hear, especially the cosmology-oriented shows like Michio Kaku. I really eat that stuff up, even though I don't always understand everything that. Something like Michio Kaku.
+
+[02:26:59] Art Bell:  
+Dr. Kaku has a unique way of making things at least within the range of most people to try and understand or begin to grasp. It's a very difficult thing. I mean, talking about the things he talks about.
+
+[02:27:12] Art Bell:  
+String theory. Try to explain string theory.
+
+[02:27:15] Caller 15 (Bruce):  
+Yes, yeah, in layman's terms, you know, he does a pretty good job. But I did want to take issue with something that I heard you say. I think it was about a week or so ago, and I was kind of disappointed to hear you say that.
 
 [02:27:30] Art Bell:  
 What did I say?
