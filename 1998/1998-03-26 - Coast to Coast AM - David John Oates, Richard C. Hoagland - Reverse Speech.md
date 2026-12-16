@@ -94,7 +94,7 @@ That's fine. We want to do that as well. People always wish for that.
 [00:08:46] David John Oates:  
 Let me just quickly cover the theory I'm proposing. I'm proposing that language is bi-level, forwards as well as backwards. It's a natural function of the human mind. As the brain constructs the sounds of speech, it puts them together in such a way that two messages are communicated simultaneously, forwards conscious, and backwards unconscious. When I'm talking about the unconscious, what does that mean? Does it mean another part of the human mind? Does it mean the soul or the spirit? Does it mean we're tapping into anything else? I'm not too sure. So I'm just proposing. My basic theory is that language is bi-level, forwards as well as backwards. So let's begin with the classic example, Neil Armstrong. This is actually the very first reversal I found in normal speech back in 1984, and here he is.
 
-[00:09:35] Neil Armstrong:  
+[00:09:35] Neil Armstrong (recording):  
 That's one small step for man,
 
 [00:09:46] David John Oates:  
