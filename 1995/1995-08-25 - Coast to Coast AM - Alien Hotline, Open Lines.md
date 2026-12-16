@@ -2003,7 +2003,7 @@ It seems like I have read something about.
 I think it's great news. I think it's wonderful. I think maybe this is something that is going to bring the world together. We discovered it in Italy. The Order of the Knights Templar.
 
 [01:37:17] Art Bell:  
-So what is the- what is the, the big message of the Holy Grail?
+So what is the big message of the Holy Grail?
 
 [01:37:22] Caller 26 (Bill):  
 Well, the Holy Grail, as you know, was the cup that Christ drank at it, the Last Supper.
@@ -2534,7 +2534,7 @@ Well, actually, I'm not quite sure the thickness of the Earth, but somebody sugg
 Well, yes, I can hear you. I'm at a truck- I'm at a truck stop.
 
 [01:54:12] Art Bell:  
-I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the, the world and drill in about 25 or 30. That's
+I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the, the world and drill in about 25 or 30 miles. That's
 
 [01:54:20] Caller 30:  
 What we were talking about. He's actually with me tonight.
@@ -2919,7 +2919,7 @@ You are time tourists.
 Yes. Yes.
 
 [02:10:23] Art Bell:  
-You're, you're, you're, you're time tourist rubberneckers, actually.
+You're time tourist rubberneckers, actually.
 
 [02:10:27] Caller 35:  
 Yes, ambulance chasers, if you will.
