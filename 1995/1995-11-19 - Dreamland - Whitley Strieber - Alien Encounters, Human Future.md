@@ -8,10 +8,10 @@
 Whitley Strieber tackles his efforts to find a sensible explanation. Communion, for your information, has sold over 10 million copies worldwide. Has been made into a film with Christopher Walken playing Whitley. It is the bestseller in Times. [unclear: So Noah's taken every measure possible.] And you also might want to know he's passed three independently administered lie detector tests. He still does not know what happened. Only that it is not explainable. In his latest book on the subject, Breakthrough, he offers strong circumstantial evidence that the strange beings he calls the visitors are real. What's he doing now? Well, he's working on a book called The Secret School, which is designed to shed light on what he believes their, meaning the aliens' aims or motives, might be. So, coming up in just one moment, it's Whitley Strieber, and let me clear a little content here, and we'll just roar to the top of the hour. We'll be right back. I don't know where to begin with you. I tell you, I'm going to sort of jump into a strange question, and then we'll backtrack. Okay. A very good friend of mine lives in Las Vegas. His name is John Lear, and I have interviewed and known John over the years. He once told me something on a talk show that he said you had told him that I have never forgotten and never been able to get over. He said, when you die, don't go to the light. It's a trick. Go to the dark.
 
 [00:03:41] Whitley Strieber:  
-I said that.
+I said that?
 
 [00:03:42] Art Bell:  
-He he said that you had said that him, and possibly you've forgotten it, or possibly it was never said. But I wanted to ask.
+He he said that you had said that to him, and possibly you've forgotten it, or possibly it was never said. But I wanted to ask.
 
 [00:03:50] Whitley Strieber:  
 Who knows? I mean, I've said a lot of things in this in this lifetime. I wouldn't say I haven't said that, but at the same time, I I don't know quite what the context of it would have been. I don't remember the conversation. I had some conversations with John, though, so it's possible, I guess.
@@ -44,7 +44,7 @@ Well, I might have done it. Yeah, I mean that might have been what I was talking
 Oh, so
 
 [00:04:45] Whitley Strieber:  
-Which is what gave me the idea for the story. But goodness, that's it's certainly an interesting thing to contemplate, though. Yeah, it is. It is a trick. How creepy!
+Which is what gave me the idea for the story. But goodness, that's it's certainly an interesting thing to contemplate, though. If it is a trick, how creepy.
 
 [00:04:54] Art Bell:  
 How creepy is right?
