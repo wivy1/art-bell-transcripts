@@ -308,7 +308,7 @@ And I personally wish one should do analysis first and publicity later. I'll tel
 Right.
 
 [01:00:07] Stanton Friedman:  
-You get a big crime. You ask for people to call, and you get hundreds of calls. I said, what percentage are useful? Two or three percent. That's how we solve most crimes.
+You get a big crime. You ask for people to call, and you get hundreds of calls. I said, what percentage are useful? 2% or 3%. That's how we solve most crimes.
 
 [01:00:17] Art Bell:  
 All right. You expect noise, in other words.
