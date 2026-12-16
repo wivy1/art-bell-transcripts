@@ -658,7 +658,7 @@ The thing that struck strikes me about Bean is that Bean was a visual guy. Alan 
 Well, this makes it all the more difficult.
 
 [00:56:25] Richard C. Hoagland:  
-Listen to this. He was asked in an interview, " Aren't if this was simple, anybody would be doing it." There's a profound mystery here. We got to get to the bottom of the mystery. All right. When when Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 26th anniversary of Apollo 11? All right, the 26th anniversary was 1995. Five.
+Listen to this. He was asked in an interview. Art, if this was simple, anybody would be doing it. There's a profound mystery here. We got to get to the bottom of the mystery. All right. When when Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 25th anniversary of Apollo 11? All right, the 25th anniversary was 1995. Five.
 
 [00:56:50] Art Bell:  
 Okay. Last year.
