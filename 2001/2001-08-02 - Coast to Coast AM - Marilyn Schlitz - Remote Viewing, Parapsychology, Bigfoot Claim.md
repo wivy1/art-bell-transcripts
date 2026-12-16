@@ -1292,10 +1292,10 @@ Were you an experienced remote viewer at that juncture.
 I don't know, experienced, but I had started doing experiments in about '77. Really, when Targ and Puthoff's book "Mind-Reach" came out.
 
 [00:52:44] Art Bell:  
-So you were experienced.
+So you were experienced then?
 
 [00:52:45] Marilyn Schlitz:  
-A little bit, yeah. We'd been playing with it, kind of dabbling.
+A little bit, yeah. We'd been playing with it, kind of dabbling with it.
 
 [00:52:48] Art Bell:  
 Not a complete neophyte.
@@ -1322,7 +1322,7 @@ How were the judges affected? I would assume certainly they were at the very lea
 Yeah, I mean I think that actually I think the judges were fairly open-minded people. I don't think we had recruited anybody who was so skeptical that they wouldn't give us the time. But I think anybody when you see this kind of anomaly happen, and you see it so clearly, it can shake up your worldview. It really can because we aren't taught that these things are possible.
 
 [00:54:12] Art Bell:  
-Exactly what it does. It shakes up your worldview. I absolutely agree with you. By what means do you think the human mind is able to do this? Do you have any clue? Best, even a best guess, I'll take.
+That's exactly what it does. It shakes up your worldview. I absolutely agree with you. By what means do you think the human mind is able to do this? Do you have any clue? Best, even a best guess, I'll take.
 
 [00:54:26] Marilyn Schlitz:  
 Yeah, I think of this skit by Monty Python about Anne Elk and having a theory. You know, my theory is. But what we're learning is that there is a whole new model of science that's emerging, and it's about complexity and self-organization and non-linear dynamics and quantum mechanics and non-locality, all these things I think are converging to suggest that consciousness and the physical world are engaged in ways we hadn't understood before, and that perhaps our consciousness is able to actually cause changes in the physical world, or to engage in the physical world in ways that aren't strictly cause and effect in the ways we've understood them before.
@@ -1634,7 +1634,7 @@ That's great.
 But what's there? What are the tests?
 
 [01:15:38] Marilyn Schlitz:  
-Oh, well, there's a lot of stuff there in terms of the Institute Noetic Sciences. We are many things, and I'd love to fill you in on some of that. But the experiments in particular are opportunities for people to explore their own telepathic ability or their own precognitive ability, and you can actually get a score that shows how well you did compared to everybody else.
+Oh, well, there's a lot of stuff there in terms of the Institute of Noetic Sciences. We are many things, and I'd love to fill you in on some of that. But the experiments in particular are opportunities for people to explore their own telepathic ability or their own precognitive ability, and you can actually get a score that shows how well you did compared to everybody else.
 
 [01:16:00] Art Bell:  
 Really?
@@ -1994,7 +1994,7 @@ Yes, but if you begin to discover evidence that would appear to be contrary to w
 Well, one would hope so. I mean, one tries always to be. It is not my experience, however, in terms of my scientific career, that these things, my experience is that these things are real, that there's something going on. Not everything is real, and not always is it real when people report these experiences. But I think there are very compelling bodies of data in the parapsychology literature to say that we have capacities that don't fit within the dominant view of what's possible, and that these capacities reveal something really interesting, not only about ourselves, but our relationship to each other and to the environment. And then that sense of transcendence that you alluded to before, I mean, it is about that oneness, that web of life, that that spiritual core, maybe.
 
 [01:42:42] Art Bell:  
-Have you encountered ever in your all your experimentation, remote viewing and otherwise, have you ever encountered what you consider to be a non-human entity?
+Have you encountered ever in all your experimentation, remote viewing and otherwise, have you ever encountered what you consider to be a non-human entity?
 
 [01:42:55] Marilyn Schlitz:  
 No, not in any formal experiments.
@@ -2240,7 +2240,7 @@ I think that's true. I think it's still at the stage of really trying to underst
 All right. I always ask my guests at this particular juncture if they'd be willing to stick around and perhaps take some calls from the audience.
 
 [02:03:55] Marilyn Schlitz:  
-Sure, love to.
+Sure, I'd love to.
 
 [02:03:56] Art Bell:  
 You would.
@@ -2261,10 +2261,10 @@ Thank you.
 And let's delve into the phone lines and see, after hearing all of this, what people have to ask you. All right. First-time caller line, you're on the air with Dr. Schlitz. Hello.
 
 [02:06:11] Caller 9:  
-Yes.
+Yes, hi.
 
 [02:06:11] Art Bell:  
-Hi. Hi. Where are you, sir?
+Hi. Where are you, sir?
 
 [02:06:13] Caller 9:  
 I'm just outside Palm Springs, California.
@@ -2354,7 +2354,7 @@ Yeah, well, rats. That would be the place to start probably. Is looking at rats,
 Okay. Now the consideration: Have you ever considered the fact that when people communicate and their minds are wandering off in other directions, communication is highly imperfect? However, when they are thinking about what they are saying, communication becomes very clear.
 
 [02:11:55] Art Bell:  
-You mean sometimes, like when your wife is talking to you and you're reading something, and you're sort of going.
+You mean sometimes, like when your wife is talking to you and you're reading something, and you're sort of going, "Hmm."
 
 [02:12:01] Caller 10:  
 That's relatively close. Or you can intentionally do it by speaking to somebody and letting your mind drift off in another direction and proceeding to think about something totally different. Absolutely correct.
@@ -2480,7 +2480,7 @@ Oh well, there was a wonderful book that was called *Psychic Discoveries Behind 
 I believe there's video of people in Russia bending.
 
 [02:18:11] Marilyn Schlitz:  
-Nina Kulagina, yeah, I don't really trust a lot of that, actually. I have to say, that's where my skeptic side comes.
+Nina Kulagina, yeah, I don't really trust a lot of that, actually. I have to say, that's where my skeptic side comes in.
 
 [02:18:18] Art Bell:  
 Yeah, I know the Russians are very enamored of this sort of thing, and so there could be some.
@@ -2708,13 +2708,13 @@ I think blocking. I think thinking about blocking. I think thinking about ways i
 Sounds like you're working on that aspect pretty hard.
 
 [02:36:37] Marilyn Schlitz:  
-Well, we're working on it. I mean, we could always use more people and you know more resources. As I said, it's a small field. Somebody, Jessica, who's a statistician from the University of California at Davis, calculated that I think the amount of money that has been spent in the 130 years of parapsychology is equivalent to about, I think she said, a month of mainstream psychology. So I mean, we really haven't gotten the kind of critical mass of people with the kind of resources that are necessary in order to really answer so many of the questions that are being raised.
+Well, we're working on it. I mean, we could always use more people and you know more resources. As I said, it's a small field. Somebody, Jessica Utts, who's a statistician from the University of California at Davis, calculated that I think the amount of money that has been spent in the 130 years of parapsychology is equivalent to about, I think she said, a month of mainstream psychology. So I mean, we really haven't gotten the kind of critical mass of people with the kind of resources that are necessary in order to really answer so many of the questions that are being raised.
 
 [02:37:11] Art Bell:  
 Well, maybe after you're on ABC, that'll change.
 
 [02:37:13] Marilyn Schlitz:  
-Well, I think it's Art Bellsheld is going to do it.
+Well, I think it's the Art Bell Show that's going to do it.
 
 [02:37:16] Art Bell:  
 You're sweet. Wildcard line, you're on the air with Dr. Schlitz. Good morning.
