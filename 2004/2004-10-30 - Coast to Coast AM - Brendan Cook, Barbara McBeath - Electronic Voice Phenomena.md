@@ -1716,10 +1716,10 @@ On this one, you're going to hear. Well, I think it was Brendan that recorded th
 [01:57:45] Art Bell:  
 Oh really? All right, here we go.
 
-[01:57:49] Barry:  
+[01:57:49] Barry (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:57:55] Unknown Speaker 1:  
+[01:57:55] Unknown Speaker 1 (recording):  
 I want to save the kid. I want to save the kid. I want to save the kid.
 
 [01:58:07] Art Bell:  
@@ -1731,10 +1731,10 @@ I agree.
 [01:58:17] Art Bell:  
 Okay, here it is again, folks. Listen carefully.
 
-[01:58:19] Barry:  
+[01:58:19] Barry (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:58:25] Unknown Speaker 1:  
+[01:58:25] Unknown Speaker 1 (recording):  
 I want to save the kid. almost had the key.
 
 [01:58:37] Art Bell:  
