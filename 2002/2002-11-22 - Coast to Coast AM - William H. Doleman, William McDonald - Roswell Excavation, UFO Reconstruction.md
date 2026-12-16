@@ -656,13 +656,13 @@ I guess so. The problem is, I am not a material scientist. Archaeologists use ma
 Sure,
 
 [00:57:14] William H. Doleman:  
-Really material science, but so you know, in the long run, I am nowhere near qualified to say what kinds of analyses our things should be subjected to.
+Really material science, but so you know, in the long run, I am nowhere near qualified to say what kinds of analyses our things should be subjected to...
 
 [00:57:24] Art Bell:  
 But if you get down-
 
 [00:57:25] William H. Doleman:  
-What kinds of analyses would demonstrate that something was clearly not of this earth?
+...what kinds of analyses would demonstrate that something was clearly not of this Earth.
 
 [00:57:30] Art Bell:  
 Sure, but if you get something where you've got to test down to an electron scanning microscope, that kind of thing, you're talking about time and money.
