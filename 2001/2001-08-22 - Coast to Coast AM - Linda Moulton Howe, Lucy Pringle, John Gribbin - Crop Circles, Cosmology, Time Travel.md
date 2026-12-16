@@ -239,7 +239,7 @@ You look for symmetry, and this is what we have in this formation. Of course, I 
 
 And this was very impressive for me because those irregular irregularities in the ground and in the topography did not cause any distortion or irregularity in the formation itself, which is basically a major problem for architecture, because what they have to do if they make the foundation for a house, they have to create a flat and right angular platform where they can start on, or they have to do very detailed topographical survey of the whole ground to be able to put down a building, and this is similar to because architecture makes the same what crop circles do they bring geometry on a on the ground basically, and so something was able to avoid all these known problems by creating this amazing and the biggest formation we ever had-not the longest, but the biggest we ever had-on such a hard terrain, it is something one really has to experience in the field. You know, this sheer scale, this sheer large scale-it's yeah, mind blowing. And to say it with an experienced human circle maker's word, who was baffled by and just kicked away by this formation, he said with his last words by giving a quote on this formation: "My brain hurts."
 
-[00:38:15] Linda Moulton Howe:  
+[00:38:15] Linda Moulton Howe (recording):  
 This is a guy who has made crop formations. Yeah. Said to you about Milk Hill. This makes my brain hurt.
 
 [00:38:24] Andreas Mueller (recording):  
@@ -251,7 +251,7 @@ Are you at this point left with any sense inside yourself of what could be behin
 [00:39:12] Andreas Mueller (recording):  
 I think it is. Yeah, a good word that explain what I feel is it is consciousness and intelligence, but not fixing those two words to aliens from outer space. I see the consciousness and the intelligence even in nature, but not in simple nature as we are used to experience it each day. It is some things hidden in nature. Probably it can be explained with hypernatural nature. I don't know, and probably I don't want to exclude aliens, but it's simply not what I personally feel. The first time, I feel after all these years that we are facing a phenomenon that teaches again a basic teachings on ourselves, on our environment, on our on nature, and so I see more hints for linking the phenomenon with a consciousness and intelligence, which is in nature itself and close
 
-[00:40:30] Linda Moulton Howe:  
+[00:40:30] Linda Moulton Howe (recording):  
 Close to the mind of God. So to speak.
 
 [00:40:34] Andreas Mueller (recording):  
