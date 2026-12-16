@@ -145,7 +145,7 @@ Hear you again.
 Well, thank you. Where are you?
 
 [00:30:28] Caller 2:  
-I am calling from Danville, Wisconsin, on WCLL Radio.
+I am calling from Janesville, Wisconsin, on WCLO Radio.
 
 [00:30:32] Art Bell:  
 Okay, welcome.
