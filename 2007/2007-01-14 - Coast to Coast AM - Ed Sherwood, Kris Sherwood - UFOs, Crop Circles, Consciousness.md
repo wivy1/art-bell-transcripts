@@ -784,19 +784,7 @@ Yes,
 I feel that if you took that number and you put that question into the computer, you would find that less than ten percent have been non-man-made. More than ninety percent at this point have been man-made. Unfortunately, the human hoaxing problem or deceptive circle-making problem was clear and evident in 1990, and it has been with us ever since. And there are some very determined groups been going out every year, getting mechanically better at what they do. Although obviously they cannot duplicate certain things.
 
 [01:47:22] Kris Sherwood:  
-No,
-
-[01:47:23] Ed Sherwood:  
-But they
-
-[01:47:23] Kris Sherwood:  
-Can fool a lot of people,
-
-[01:47:24] Ed Sherwood:  
-Which they have
-
-[01:47:25] Kris Sherwood:  
-Done.
+No, but they can fool a lot of people, which they have done.
 
 [01:47:26] Ed Sherwood:  
 And and we we feel from the evidence that we have found that most non-man-made crop circle formations that have appeared over the last twenty years were a communication. And as a communication, it had a beginning, a middle, and an end. And if you were, if you if you noticed what the communication was and when it started and where it was going, you could see where it ended up. And we feel like this was a prophesized. prophesised, prophetic phenomenon of our time, which, to a large extent, was was not recognised because, partly, largely, to the prodigious amount of human circle making that there has been.
