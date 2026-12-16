@@ -2744,7 +2744,13 @@ Yeah. But how long do you think, in your opinion, will the public really know th
 Well, let me answer that. In this book that I mentioned, Heaven and Earth by Zecharia Sitchin, the article that I write talks directly about that in terms of the movie Encounters of the Third Kind. Encounters of the Third Kind was based upon the French Department of UFOs. Now, most Americans don't know that they have a cabinet-level department in France devoted to UFOs. And I read an article in L'Express in the French many years ago, in which the head of the department had published an article about the results of getting together in that department in France, millions of sightings all over the world. I guess they're still doing it, and then coming up with by computer matching with some kind of commonality between these sightings. And he said, after all of that, we have an opinion, we have two opinions, or a combination of them, which are the only possibilities logically that we find can remain. Either we are being visited by people from another system, whose concern for our welfare passes our understanding, or else there is an outbreak of what Carl Jung called the human unconscious, unparalleled in the history of the race. In either case, or in a combination of them, it is the most significant event of the 20th century.
 
 [02:51:18] Art Bell:  
-Boy, I sure agree with that. How about that? I've got a rather interesting fax here from somebody named Ray. All right, "I can vouch for the fact that Father Moore is indeed a Catholic priest. But I'll bet he never told you he was the district attorney in Santa Cruz, California, in the early '50s." Is that-
+Boy, I sure agree with that.
+
+[02:51:20] Charles L. Moore:  
+How about that?
+
+[02:51:21] Art Bell:  
+I've got a rather interesting fax here from somebody named Ray. All right, "I can vouch for the fact that Father Moore is indeed a Catholic priest. But I'll bet he never told you he was the district attorney in Santa Cruz, California, in the early '50s." Is that-
 
 [02:51:41] Charles L. Moore:  
 I did say that.
