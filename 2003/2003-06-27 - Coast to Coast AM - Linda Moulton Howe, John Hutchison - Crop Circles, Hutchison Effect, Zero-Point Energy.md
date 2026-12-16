@@ -1971,10 +1971,10 @@ What? I've always seemed to have angels that come along, and I never really, you
 Suppose I'm an angel. That's true. We do. Suppose I'm an angel, and I've got some money, and I'm, I contact you, and I say, look, you know, I'm really kind of a skeptic about this kind of thing, but to be honest with you, if you can show me things levitating in the air, you can show me the liquefaction of metals. I've got the money. Let's go after it and see if we can't get rich. Be my partner, but first, prove it to me. Show me.
 
 [02:05:08] John Hutchison:  
-Yeah, that's been the story for twenty-three years. And and why
+Yeah, that's been the story for twenty-three years.
 
 [02:05:12] Art Bell:  
-Shouldn't it be?
+And and why shouldn't it be?
 
 [02:05:13] John Hutchison:  
 Yeah, story. It's like we proved it many times to many scientific teams that thought it was amazing, filmed it, and then never seemed to come through on it.
