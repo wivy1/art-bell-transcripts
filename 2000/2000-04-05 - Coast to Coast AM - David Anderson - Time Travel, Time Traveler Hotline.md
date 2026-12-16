@@ -1544,7 +1544,7 @@ DePalma. And here's another one: He put a clock over a rotating mass, and that c
 Well, you know, as I mentioned, I'm not familiar specifically with this. Now, if
 
 [01:37:42] Art Bell:  
-Well, the name doesn't matter, but does the theory sound to you?
+Well, the name doesn't matter, but does the theory sound sound to you?
 
 [01:37:48] David Anderson:  
 If the mass was extremely large, then the theory is very it's consistent with Einstein's general theory of relativity. If the mass is small, then there would need to be something else going on for that type of time dilation to occur, or time variance to occur.
