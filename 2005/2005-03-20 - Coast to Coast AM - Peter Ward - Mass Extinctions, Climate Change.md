@@ -1557,13 +1557,7 @@ The mouthful, is it? Yes, it is.
 Yeah, but that's still cool. I mean, that's a horrible-looking monster there.
 
 [01:52:24] Peter Ward:  
-Pretty cool beast, though. If you
-
-[01:52:25] Art Bell:  
-Like
-
-[01:52:25] Peter Ward:  
-Dinosaurs,
+Pretty cool beast, though. If you like dinosaurs,
 
 [01:52:26] Art Bell:  
 Well, yeah,
