@@ -581,7 +581,7 @@ I have a lot of people want to blast my sounds, blast these sounds, and I don't 
 Or what it might bring.
 
 [00:50:45] Ron Morehead:  
-It might bring something they want.
+It might bring them something they don't want.
 
 [00:50:47] Art Bell:  
 That's right. Is well, Northern California obviously with the big trees and everything, but what other big hotspots are there in your opinion?
