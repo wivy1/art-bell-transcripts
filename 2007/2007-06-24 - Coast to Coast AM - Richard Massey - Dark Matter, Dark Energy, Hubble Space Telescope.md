@@ -1610,7 +1610,7 @@ Well, it will eventually slow down and fall back in naturally, just because it's
 Professor, you know what? The show's over. I could go on with this. I, for example, would wonder if it could actually get escape velocity and keep going. But that's for another program. Listen, thank you so very much for being here tonight, and we'll do it again one time.
 
 [02:36:48] Richard Massey:  
-Oh yeah, that was my pleasure. I enjoyed it.
+Oh yeah, that was my pleasure. I enjoyed it. Thank you.
 
 [02:36:49] Art Bell:  
-Thank you. Have a great night, Professor. That's it, folks. I'm Art Bell. See you next weekend.
+Have a great night, Professor. That's it, folks. I'm Art Bell. See you next weekend.
