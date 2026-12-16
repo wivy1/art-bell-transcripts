@@ -2572,10 +2572,10 @@ About seven years.
 It takes you by surprise when you hear them, doesn't it?
 
 [02:20:00] Caller 16:  
-It used to, but I mean, it now it just really it's just I mean they're not they're not have anything to do with me, so I'm really just ignore them, you know. You
+It used to, but I mean, it now it just really it's just I mean they're not they're not have anything to do with me, so I'm really just ignore them, you know.
 
 [02:20:12] Barbara McBeath:  
-Should try to record.
+You should try to record.
 
 [02:20:12] Art Bell:  
 Yeah, you should try to record. I was. I
