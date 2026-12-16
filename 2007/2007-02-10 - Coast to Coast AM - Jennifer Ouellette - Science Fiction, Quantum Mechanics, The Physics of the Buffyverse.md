@@ -676,7 +676,7 @@ Probably not.
 Maybe that's why we have not heard from them.
 
 [00:55:36] Jennifer Ouellette:  
-Well, there's probably a lot of reasons. I'm trying to think. I know I've heard something about this. There's a physicist who basically, I mean, his premise is if there was you know if there was life anywhere near us, then you know the proof would have been that we would have heard from them by now. I mean, he basically calculated the odds and the likelihood of it. That doesn't mean that you know there aren't you know other universes and you know maybe you know people like or beings like us you know in those. But again, we're postulating that there's no possibility of communication or interaction between those. So we would have no way of knowing. We might as well be millions of light years away from
+Well, there's probably a lot of reasons. I'm trying to think. I know I've heard something about this. There's a physicist who basically, I mean, his premise is if there was you know if there was life anywhere near us, then you know the proof would have been that we would have heard from them by now. I mean, he basically calculated the odds and the likelihood of it. That doesn't mean that you know there aren't you know other universes and you know maybe you know people like or beings like us you know in those. But again, we're postulating that there's no possibility of communication or interaction between those. So we would have no way of knowing. We might as well be millions of light years away from them.
 
 [00:56:15] Art Bell:  
 Huh? It feels awfully lonely.
