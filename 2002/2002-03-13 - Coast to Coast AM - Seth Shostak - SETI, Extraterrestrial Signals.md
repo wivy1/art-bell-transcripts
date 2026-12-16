@@ -578,7 +578,10 @@ Oh, right at the top, it says SETIcam online. Okay, so from a link, folks, on my
 Well, you know, maybe they're all doing it, and they should go in small groups, Art, so that they don't bring down our servers.
 
 [00:54:38] Art Bell:  
-Wait a minute. Where do I go now? I'm. Let's see. Is it not bringing something up on your screen?
+Wait a minute. Where do I go now? I'm. Let's see.
+
+[00:54:41] Seth Shostak:  
+Is it not bringing something up on your screen?
 
 [00:54:44] Art Bell:  
 It did. Let me see. Phoenix Project Phoenix Diaries from Arecibo. Shostak, Dornsight. Better project, but I don't see a webcam. Where's Oh, the SETI Cam is online now, updating every minute. It says. I see. I had to go down a little bit where it says the SETI Cam is online. I think a lot of people have beat me, and already your site is slowing down. But I, I may be seeing it any moment here. All right. Well, I'll leave it on the screen, and hopefully a picture will come up. But you're getting slammed. And so here I sit, describing how to get there, and they all beat me. Great. All right. So you go down to Arecibo. Tell everybody how big that that dish is. It's laid out across a valley, sort of, isn't it, or across?
@@ -1484,7 +1487,7 @@ Well, I think it's kind of the nature of evidence. I mean, if if something happe
 So they might talk.
 
 [02:03:35] Seth Shostak:  
-Of course they.
+Of course they'd have to talk about it.
 
 [02:03:36] Art Bell:  
 But but I mean, how do we know that there's not a prior existing sort of agreement that it would go many many stages before it would get to the public, and one of those stages would certainly be to the government or governments involved.
