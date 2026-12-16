@@ -1457,8 +1457,14 @@ About
 [02:03:20] Caller 4 (Jeremy):  
 A year and a half ago or so, I discovered that I actually had this somewhat of a psychic ability. Pretty much, a friend told me, you know, you got to listen to these signals, pretty much like what your guest was saying. And I was wondering, now since I have these, I can pick up on these things. Would I actually be able to to communicate with somebody who's already passed away, or is that along the same lines as that? I'm relatively new to this.
 
-[02:03:41] Art Bell:  
-Asking me? Yeah. I guess he is. I don't know. I mean.
+[02:03:41] Joel Rothschild:  
+Asking me?
+
+[02:03:42] Art Bell:  
+Yeah. I guess he is.
+
+[02:03:43] Joel Rothschild:  
+I don't know. I mean.
 
 [02:03:46] Caller 4 (Jeremy):  
 You know, because I want to. You describe
@@ -1530,7 +1536,10 @@ Yeah, but you were mentally set for it. I mean, at the moment you were holding h
 Yeah, I still was. I was in a cloud. I mean, you know, you you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. When
 
 [02:07:46] Art Bell:  
-You when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean there was a physical light in the room?
+You when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean-
+
+[02:07:56] Joel Rothschild:  
+There was a physical light in the room.
 
 [02:07:59] Joel Rothschild:  
 There was a light, a very translucent light. You know what dust looks like coming through a stream of sunlight in a window.
