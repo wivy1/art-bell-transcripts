@@ -928,7 +928,7 @@ I wanted to ask Peter if he had read anything about the Japan being in the Bible
 Yes, there is a there is such a book. I don't know whether you're aware of it.
 
 [01:44:22] Peter Hadfield:  
-No, I know it.
+No, no.
 
 What's it called?
 
