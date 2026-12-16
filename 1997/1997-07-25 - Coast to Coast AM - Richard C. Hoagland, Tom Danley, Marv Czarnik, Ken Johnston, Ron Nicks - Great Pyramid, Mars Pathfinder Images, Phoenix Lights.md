@@ -1322,7 +1322,25 @@ Oh yes.
 Extraordinary rending, ripping vacuum suction forces on the downstream side.
 
 [02:02:04] Ron Nicks:  
-That's right. Now the at first glance you might say, well, okay, then how come the right side of the left hill isn't plucked? Well, the I don't know the exact answer to that, but here's what I suspect. I suspect that those two features are close enough together that when this massive flood of debris and everything else hit this thing, you had some splashback when it hit the second one. All right, and it just splashed back onto the left pyramid from the right pyramid. You see what I'm saying? Yes. Now, if you take if you follow that and say, well, okay, maybe that's a possibility. Let's look at the right side of the left peak. Right. Right. Correct. If you come down, there is indeed a break and slope there. Yes, there is. And you will notice that that break and slope. If you look, it almost goes up just a little bit before it flattens out, kind of like there was a little platform.
+That's right. Now the at first glance you might say, well, okay, then how come the right side of the left hill isn't plucked? Well, the I don't know the exact answer to that, but here's what I suspect. I suspect that those two features are close enough together that when this massive flood of debris and everything else hit this thing, you had some splashback when it hit the second one. All right, and it just splashed back onto the left pyramid from the right pyramid. You see what I'm saying?
+
+[02:02:33] Art Bell:  
+Yes.
+
+[02:02:34] Ron Nicks:  
+Now, if you take if you follow that and say, well, okay, maybe that's a possibility. Let's look at the right side of the left peak. Right. Right.
+
+[02:02:42] Art Bell:  
+Correct.
+
+[02:02:42] Ron Nicks:  
+If you come down, there is indeed a break and slope there.
+
+[02:02:45] Art Bell:  
+Yes, there is.
+
+[02:02:46] Ron Nicks:  
+And you will notice that that break and slope. If you look, it almost goes up just a little bit before it flattens out, kind of like there was a little platform.
 
 [02:02:53] Art Bell:  
 I agree.
@@ -1745,10 +1763,10 @@ All that structure, all those lines, miniations, little cubical rooms, the shado
 Scoured off of the right side of that. You know, it just it would be gone if that was older. So that really doesn't fly.
 
 [02:37:18] Art Bell:  
-All right, and again, all of this is visible in the raw data. That's right. Not the enhanced data where we're beginning to look at pixelization and so forth, but in the raw data. That's
+All right, and again, all of this is visible in the raw data. That's right. Not the enhanced data where we're beginning to look at pixelization and so forth, but in the raw data.
 
 [02:37:29] Ron Nicks:  
-Right. Because I find it very difficult to convince people by looking at very high resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
+That's right. Because I find it very difficult to convince people by looking at very high resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
 
 [02:37:59] Richard C. Hoagland:  
 Ron, let me ask you a question. Yeah. Since you brought up part of your background is photo interpretation.
