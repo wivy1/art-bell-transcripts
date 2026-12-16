@@ -18,61 +18,61 @@ All right, and if she could get in touch with me at area code 215-491-9840. I wo
 
 Also, something that I think I'm going to try to do from time to time is I get some remarkable letters from Dreamland listeners that underscore for me how many people keep something to themselves even for twenty or thirty years that, in retrospect, is a very important piece of the story of what has been our government's interaction with these things that we call flying discs or UFOs or flying saucers or whatever they are over these now almost half a century? And one of our Dreamland listeners, who now still prefers, after a 20-years-ago event, to remain anonymous, did agree to allow me to do a tape-recorded interview for airing tonight. And I think it's a very important story. And he began his letter to me, "One afternoon in November 1965" - and he was 14 years old then - "after I had finished school, I went with my mother on a shopping errand into Covina, which is in the San Gabriel Valley. It was in the mid-afternoon. That means the sun is still up, two or three o'clock in the afternoon. I remember we were waiting for the signal light to change, and I was looking out the car window, almost directly overhead. I caught something moving in an eastward direction. It was round and medium gray in color." And here, in his own voice, is what happens next.
 
-[00:05:43] Unknown Speaker 1:  
+[00:05:43] Unknown Speaker 1 (recording):  
 At almost the same time, I noticed some other aerial activity from west to east, and I noticed that there were three jet planes. Two of them had swept-back wings, much like today's modern jet fighters. One of them had straight wings, which were closer to the type we had in the early 50s. During that time, I also noticed that there was a faint white light that seemed to originate from the jet, and it seemed to be- There seemed to be something that was on its way, directly headed toward the disk, which was going to the east. I watched it gain. It was difficult to watch because they were so high, but I did watch it gain on the object or this object, and then I noticed there was a big explosion. It was like a very dark, gray-black ball, and the saucer or the disc did not come out of that explosion, that cloud.
 
-[00:06:52] Linda Moulton Howe:  
+[00:06:52] Linda Moulton Howe (recording):  
 And you could see it clearly because this was daylight?
 
-[00:06:55] Unknown Speaker 1:  
+[00:06:55] Unknown Speaker 1 (recording):  
 I saw it clearly, clearly. Yes, it was daylight. It was approximately, I would say, it was between 2:30 and three in the afternoon Pacific Standard Time. And the skies are kind of hazy, you know, in the Los Angeles area certainly at that time. But it was clear enough that I could see, you know, the shape of the jet plane, you know, what type of wings they had.
 
-[00:07:19] Linda Moulton Howe:  
+[00:07:19] Linda Moulton Howe (recording):  
 And with this big explosion, what did these jets do?
 
-[00:07:20] Unknown Speaker 1:  
+[00:07:20] Unknown Speaker 1 (recording):  
 At that point, they continued to fly eastward over into the Pomona Valley area. I watched them for a while, but by this time we had begun to move and we were proceeding on to our errands. The most important thing, of course, I was thinking that I have seen a flying saucer or UFO. I've seen three of our jet planes pursue it and apparently destroy it, and I was amazed. It really took me back.
 
-[00:07:57] Linda Moulton Howe:  
+[00:07:57] Linda Moulton Howe (recording):  
 Right.
 
-[00:07:57] Unknown Speaker 1:  
+[00:07:57] Unknown Speaker 1 (recording):  
 I couldn't believe what I was seeing, but I kept my eyes on it. And of course, as I say, the disc did not come out of that explosion, and the jets continued to fly in an eastward direction. And at that point, we were moving, and I lost visual contact with them.
 
-[00:08:17] Linda Moulton Howe:  
+[00:08:17] Linda Moulton Howe (recording):  
 And so that was in the afternoon. What happened that night?
 
-[00:08:20] Unknown Speaker 1:  
+[00:08:20] Unknown Speaker 1 (recording):  
 Well, of course that evening. Now I got back into the house and I turned on the television news, which was common in our household. We watched the news every evening. But I was looking for, you know, some mention of that phenomenon that I had noted. And I kept watching and watching, and nothing along those lines. But what I did notice was, of course, that the major news story of that evening was that there was a major blackout, which was affecting the Northeast and some of the eastern seaboard that evening.
 
-[00:08:53] Linda Moulton Howe:  
+[00:08:53] Linda Moulton Howe (recording):  
 This is the one that went on- One that went on for hours and hours?
 
-[00:09:02] Unknown Speaker 1:  
+[00:09:02] Unknown Speaker 1 (recording):  
 Yes, correct. Throughout the evening, it was a major, major story.
 
-[00:09:07] Linda Moulton Howe:  
+[00:09:07] Linda Moulton Howe (recording):  
 And if I understand from your letter, at around 8:30 that night, lights went out in your neighborhood too.
 
-[00:09:15] Unknown Speaker 1:  
+[00:09:15] Unknown Speaker 1 (recording):  
 Yes, that is- That's exactly the case. The lights went out, and of course, this was a great concern to me. I was keeping in mind what I had seen earlier today, earlier in that day, what the news story was on the East Coast, and then the fact that we had the lights go out in our neighborhood. I just couldn't help it but feel into that there was something more than just a coincidence.
 
-[00:09:45] Linda Moulton Howe:  
+[00:09:45] Linda Moulton Howe (recording):  
 Right. And when you went to the window and to look at the power lines, what did you see?
 
-[00:09:50] Unknown Speaker 1:  
+[00:09:50] Unknown Speaker 1 (recording):  
 I saw two faint green lights, which appeared to be moving in and out of the power lines. They seemed to be just dancing around the power lines. One of them was moving closer to the power station itself, that is, one of the towers, whereas the other one seemed to stay pretty much centered between the lines. And of course, that was of great concern to me as well.
 
-[00:10:18] Linda Moulton Howe:  
+[00:10:18] Linda Moulton Howe (recording):  
 Had you ever seen green lights on those power lines before?
 
-[00:10:21] Unknown Speaker 1:  
+[00:10:21] Unknown Speaker 1 (recording):  
 No, no, ma'am. No, not that I can recall.
 
-[00:10:25] Linda Moulton Howe:  
+[00:10:25] Linda Moulton Howe (recording):  
 And, uh, were- did you watch until they disappeared?
 
-[00:10:29] Unknown Speaker 1:  
+[00:10:29] Unknown Speaker 1 (recording):  
 Um, no, I can remember going back a second time to see if the light, uh, the green lights were still there, and they were. After the lights came back on in our household, I don't remember going back to the window to see if they were still there. I might have. I just don't remember it.
 
 [00:10:48] Linda Moulton Howe:  
