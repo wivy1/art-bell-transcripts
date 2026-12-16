@@ -705,13 +705,13 @@ Yes.
 And what he went through sounds an awful lot like what you almost went through.
 
 [00:58:55] Brian L. Weiss:  
-It was kind of like what John went through a little bit. I did a workshop with him in Boston some years ago because when he was regressing people to their abduction experiences, they were often remembering their past lives. So he called me up and said, "Brian, I'm validating your work,
+It was kind of like what John went through a little bit. I did a workshop with him in Boston some years ago because when he was regressing people to their abduction experiences, they were often remembering their past lives. So he called me up and said, "Brian, I'm validating your work."
 
 [00:59:14] Art Bell:  
 Uh-huh.
 
 [00:59:15] Brian L. Weiss:  
-And I would like you to do a conference with me up here in Boston," and so we did. And I was so sad to hear about his accident and his death.
+"And I would like you to do a conference with me up here in Boston," and so we did. And I was so sad to hear about his accident and his death.
 
 [00:59:23] Art Bell:  
 Yes. So he did, though. He picked up the phone and told you that he was validating your work through exploration of abductions, alleged abductions, and bumping into past lives.
@@ -1390,7 +1390,7 @@ Yes.
 And going into the future should be the same way. We can take people. I've been doing it with individuals, taking them into the future, helping them to make better decisions. Now, going five years, ten years, whatever. I've been reluctant to do that with groups because I, as I mentioned, I don't want people to get nervous. And if they think, well, you know, maybe I'll find out I have an illness or I died or a loved one died or a pet died, I'm going to be upset. So I've been very careful in doing that with my patients individually. Yes, but not in groups. In groups, I've been going 100 years ahead, but certainly with individuals one could and if you had a group of people that said, "Look, I'm okay with it. I understand that the future is a system of probabilities and possibilities, and whatever I find, I'm fine with that." That would be a group you could really do this research with.
 
 [02:21:18] Art Bell:  
-So you've limited yourself to 100 years and out for - for safety reasons, right?
+So you've limited yourself to 100 years and out for safety reasons, right?
 
 [02:21:25] Brian L. Weiss:  
 Right.
