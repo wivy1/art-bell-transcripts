@@ -422,13 +422,13 @@ Here we go.
 [00:27:26] Unknown Speaker 2:  
 I am in Fresno, California, northeast Fresno.
 
-[00:27:29] Peter Davenport:  
+[00:27:29] Peter Davenport (recording):  
 Okay.
 
 [00:27:29] Unknown Speaker 2:  
 And I was looking north out my backyard.
 
-[00:27:31] Peter Davenport:  
+[00:27:31] Peter Davenport (recording):  
 Mm-hmm.
 
 [00:27:32] Unknown Speaker 2:  
