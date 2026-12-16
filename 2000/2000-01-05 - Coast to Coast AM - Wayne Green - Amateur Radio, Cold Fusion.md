@@ -851,7 +851,13 @@ All right. Well, anyway,
 Then pretty soon you learn to hear words.
 
 [01:17:25] Art Bell:  
-I know, but it's a moot point and so forth. But that's irrelevant now because we're getting rid of all of that nonsense. And to all the old timers who are saying, "It's the end of ham radio. It's the end. A terrible class of people will be coming on, and it won't be fun anymore." The old boys' club just isn't going to be the same. What do you say to them?
+I know, but it's a moot point.
+
+[01:17:27] Wayne Green:  
+And so forth. But that's irrelevant now because we're getting rid of all of that nonsense.
+
+[01:17:32] Art Bell:  
+And to all the old timers who are saying, "It's the end of ham radio. It's the end. A terrible class of people will be coming on, and it won't be fun anymore." The old boys' club just isn't going to be the same. What do you say to them?
 
 [01:17:47] Wayne Green:  
 I say that they've been crying that ever since the novice license was introduced, and then when the technician license was introduced, they cried the same thing.
