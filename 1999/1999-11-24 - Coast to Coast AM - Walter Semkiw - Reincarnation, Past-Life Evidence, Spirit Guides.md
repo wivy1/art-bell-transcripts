@@ -360,7 +360,7 @@ But that's not all. The quick thinking of the air traffic control personnel dire
 Yeah,
 
 [00:34:10] Caller 4 (Eric):  
-He couldn't make it, so they had to give him to an alternate site, and the only knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to to you know you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
+He couldn't make it, so they had to give him to an alternate site, and all he knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to to you know you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
 
 [00:34:32] Art Bell:  
 Oh, did they really?
@@ -1171,7 +1171,7 @@ Jesus is specifically saying that John the Baptist was the reincarnation of Elia
 But for all of that, believe me, fundamentalists will come to you and they will say, " Oh, come on now, look. In other areas of the Bible, it says man will live but one time until he is resurrected. So so there's lots of controversy there.
 
 [01:44:56] Walter Semkiw:  
-Well, I guess it depends on you go back to the actual sayings of, I mean, I'm not a theologian. I can't tell you exactly what the argument is. Nor am I. But but I can tell you this: that the early church fathers did believe in reincarnation, at least some of them. And being a church father was no small thing. I mean, that's kind of like being in the Christian Hall of Fame.
+Well, I guess it depends on if you go back to the actual sayings of, I mean, I'm not a theologian. I can't tell you exactly what the argument is. Nor am I. But but I can tell you this: that the early church fathers did believe in reincarnation, at least some of them. And being a church father was no small thing. I mean, that's kind of like being in the Christian Hall of Fame.
 
 [01:45:21] Unknown Speaker 5:  
 Right.
