@@ -1659,7 +1659,13 @@ Really?
 Yeah, it's amazing.
 
 [01:46:17] Art Bell:  
-I find most vegetables depressing. That's the problem, right there. Not all, mind you, but the majority.
+I find most vegetables depressing.
+
+[01:46:21] Garland Landrith:  
+That's the problem, right there.
+
+[01:46:24] Art Bell:  
+Not all, mind you, but the majority.
 
 [01:46:26] Garland Landrith:  
 Well, actually, what I have people do that are like that is I have them go get a vegetable juice cocktail, and I have them put a an apple in it, so it tastes a little bit like apple juice. And they get all their stuff in one drink, and then they can eat whatever they want.
