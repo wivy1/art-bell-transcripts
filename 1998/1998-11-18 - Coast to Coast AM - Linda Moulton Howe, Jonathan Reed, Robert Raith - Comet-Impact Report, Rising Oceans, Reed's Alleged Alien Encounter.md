@@ -3350,43 +3350,43 @@ So 1999 could be a real kick.
 [04:21:15] Linda Moulton Howe:  
 Well, that's one scientist who consults to the Defense Department on meteors, comets, and asteroids thinks next year, in November 1999, could have a bigger Leonid storm. Dr. Edward Tagliaferri is a nuclear physicist who chairs the subcommittee on planetary defense for the American Institute of Aeronautics and Astronautics, and he consults to the U.S. Air Force's Aerospace Corporation in California. I ask him today what he expects from the 1999 Leonids, he gave an interesting historic perspective on earlier Tempel-Tuttle, what are called perihelions, which are the comet's closest approaches to the sun. Dr. Tagliaferri.
 
-[04:21:59] Edward Tagliaferri:  
+[04:21:59] Edward Tagliaferri (recording):  
 Historically, what happens is the November following the year of perihelion passage is when you have the big event. For example, in 1965, perihelion passage of Tempel-Tuttle was in May of '65. In November of '65, the peak intensity, as I recall, were about 5,000 meteors per hour. In November of '66, the peak was up at 150,000 meteors per hour.
 
-[04:22:25] Linda Moulton Howe:  
+[04:22:25] Linda Moulton Howe (recording):  
 Right.
 
-[04:22:26] Edward Tagliaferri:  
+[04:22:26] Edward Tagliaferri (recording):  
 Now, if this holds true, the next year will still be a very mild storm by historical standards, but it will be the bigger year.
 
-[04:22:33] Linda Moulton Howe:  
+[04:22:33] Linda Moulton Howe (recording):  
 So next year could still be the bigger year.
 
-[04:22:35] Edward Tagliaferri:  
+[04:22:35] Edward Tagliaferri (recording):  
 It'll be the bigger year, but just a nice show. I really do not. I've probably given 200 talks on the Leonids, and I start out every talk with the most likely thing that's going to happen is nothing. You know, when I'm talking to the satellite operators, and then I say, "But here's what could happen. Here's what you could do about it," and I go down. You know, I have a list of things.
 
-[04:22:57] Linda Moulton Howe:  
+[04:22:57] Linda Moulton Howe (recording):  
 Mhm. And the biggest show on the planet this time around was where on the other side of the world?
 
-[04:23:03] Edward Tagliaferri:  
+[04:23:03] Edward Tagliaferri (recording):  
 It was on the other side of the world. The predictions were that it was going to be in Asia, but it's beginning to look like it really happened earlier than expected. We have a team in Asia and a team in Australia on the ground. With the team in Asia has low light level TV cameras, and the team in Australia had a radar and a low light level TV camera, and they saw very little. They saw on the order of not more than 300 meteors per hour. But the reports this morning out from the Canary Islands are that they were seeing 1,000 to 2,000 per hour.
 
-[04:23:37] Linda Moulton Howe:  
+[04:23:37] Linda Moulton Howe (recording):  
 And this was from scientists?
 
-[04:23:39] Edward Tagliaferri:  
+[04:23:39] Edward Tagliaferri (recording):  
 Yeah, this is from the Canary Islands, La Palma, the observatory at La Palma.
 
-[04:23:43] Linda Moulton Howe:  
+[04:23:43] Linda Moulton Howe (recording):  
 So the west coast of Africa might have been where-
 
-[04:23:46] Edward Tagliaferri:  
+[04:23:46] Edward Tagliaferri (recording):  
 A better place to see, which just goes to show you got to watch comets. Sneaky.
 
-[04:23:52] Linda Moulton Howe:  
+[04:23:52] Linda Moulton Howe (recording):  
 You never know where they're going to hit next.
 
-[04:23:54] Edward Tagliaferri:  
+[04:23:54] Edward Tagliaferri (recording):  
 You don't know what's going to happen next. But we know that Tempel-Tuttle is not going to hit the Earth in 2097. I think that's a sure bet.
 
 [04:24:03] Linda Moulton Howe:  
@@ -3398,67 +3398,67 @@ Right.
 [04:24:19] Linda Moulton Howe:  
 Dr. Tagliaferri said the story is not true, and referred me to the astronomer he goes to for orbital calculations. That is Dr. Donald Yeomans, senior research scientist and planetary astronomer at NASA's Jet Propulsion Lab in Pasadena, California. I asked Dr. Yeomans today about the Thailand astronomer's prediction. Is this man anywhere correct in saying that on November 15th, 2097, that the Tempel-Tuttle that has caused the Leonid shower will either a near miss or could hit the Earth?
 
-[04:24:57] Donald Yeomans:  
+[04:24:57] Donald Yeomans (recording):  
 No, that's rubbish, complete rubbish. What- I don't know who the gentleman is, but I think what he did was to take the orbital elements that are in our database and freely accessible on the web, and integrate the motion of the comet forward, but neglecting all planet- what we call planetary perturbations, the effect, the gravitational tugs on the comet due to the planets. Now, if you neglect those entirely over the nearly one century interval, I can imagine you could get the Earth and the comet close to one another. But in fact, I did it in a rigorous fashion when I read that news release, the UPI release, including all planetary perturbations. And in fact, the Earth and the comet on November 5th of that year will be very widely separated. In fact, I can give you the figure. It's going to be something like 323 million miles away. So I mean, it was complete rubbish.
 
-[04:26:09] Linda Moulton Howe:  
+[04:26:09] Linda Moulton Howe (recording):  
 Why would this man release this story?
 
-[04:26:12] Donald Yeomans:  
+[04:26:12] Donald Yeomans (recording):  
 I have not a clue. I've never heard of the gentleman. And he's never done any work in this area before. I'm not saying he's a crackpot, but he was well. I don't know what he was doing, frankly, and I don't know why the story was released. And I was astonished to see that it was released.
 
-[04:26:36] Linda Moulton Howe:  
+[04:26:36] Linda Moulton Howe (recording):  
 And it was picked up by everybody.
 
-[04:26:39] Donald Yeomans:  
+[04:26:39] Donald Yeomans (recording):  
 Yep.
 
-[04:26:40] Linda Moulton Howe:  
+[04:26:40] Linda Moulton Howe (recording):  
 Well, you are, as I understand it, you are the man at JPL to check in with on any of these stories for orbits. And so, if anything else comes down the pike, I hope I can call you for a reality check.
 
-[04:26:56] Donald Yeomans:  
+[04:26:56] Donald Yeomans (recording):  
 Yes, that's exactly why we're here. NASA formed the Near-Earth Object Program Office here very recently just in part to handle just this sort of thing. So we do have the computer programs at the ready to squash these rumors of imminent Earth catastrophes.
 
-[04:27:15] Linda Moulton Howe:  
+[04:27:15] Linda Moulton Howe (recording):  
 Is there anything out there that gives you any concern in terms of projection of orbits into the future, whether it's asteroid or comet?
 
-[04:27:23] Donald Yeomans:  
+[04:27:23] Donald Yeomans (recording):  
 Well, we- every- on a daily basis we update all the orbits of the comets and asteroids that can get close to the Earth orbit and run them out for a hundred years. And at least for the objects that we know about, there is no concern whatever in the next hundred years. But of course, we only know 15 percent of the population, so that the discovery teams are working to discover the rest, and as soon as we do that, we'll have most of the population well in hand, and we can keep an eye on them.
 
-[04:27:57] Linda Moulton Howe:  
+[04:27:57] Linda Moulton Howe (recording):  
 And that's the population of asteroids as well as comets. I guess the question is, are there or can there be surprises in terms of orbiting comets?
 
-[04:28:10] Donald Yeomans:  
+[04:28:10] Donald Yeomans (recording):  
 Yes, that's a good point. We can discover the vast majority of the population of asteroids that get close to the Earth, and also the vast majority of the short-period comets that get close to the Earth. But your point is well taken. The new comets that come in out of the outer solar system, like Hale-Bopp, only begin to vaporize and show themselves when they're inside the orbit of Jupiter, as a rule, which only gives us a few months if they were to be on an Earth-impacting trajectory. So they are the wild card. On the other hand, the chances of one of those sneaking up on us is much less than the chances of an asteroid targeting us. There's many more asteroids in near-Earth space than there are comets.
 
-[04:28:59] Linda Moulton Howe:  
+[04:28:59] Linda Moulton Howe (recording):  
 And isn't one of the problems with the asteroid belt that at any given time one asteroid might hit another, and just like a cushion shot on a pool table deflect something that has been nicely in orbit and suddenly set it upon a course that could interact with the Earth?
 
-[04:29:17] Donald Yeomans:  
+[04:29:17] Donald Yeomans (recording):  
 That does happen. I mean, they don't. Well, one, they do run into each other, but only on timescales of hundreds of thousands of years. And far more likely scenario is that the regular perturbations of Jupiter on this asteroid slowly builds up the eccentricity of the orbit and turns it into an Earth crosser, and that happens over billions of years. So nothing sudden, like in the Bruce Willis movie, is likely to happen.
 
-[04:29:46] Linda Moulton Howe:  
+[04:29:46] Linda Moulton Howe (recording):  
 Armageddon.
 
-[04:29:47] Donald Yeomans:  
+[04:29:47] Donald Yeomans (recording):  
 Yeah, right. We're not worried about that scenario.
 
-[04:29:50] Linda Moulton Howe:  
+[04:29:50] Linda Moulton Howe (recording):  
 Well, if something were calculated to have changed orbit, or one of the wild card comets comes, how close are we in terms of Department of Defense, NASA, JPL-I guess technology-that might be able to handle an asteroid or a comet if it needed to be deflected?
 
-[04:30:13] Donald Yeomans:  
+[04:30:13] Donald Yeomans (recording):  
 Well, that's another good question. The plan is to nudge it gently, keep it intact, and just move it just enough so that in 10 or 20 years it'll miss the Earth. If you blow it up, then you've got a shotgun blast instead of a bullet, which is actually much worse.
 
-[04:30:30] Linda Moulton Howe:  
+[04:30:30] Linda Moulton Howe (recording):  
 Right, and is the only way that we would have to nudge-to use something like nuclear detonation-that we? How would we nudge?
 
-[04:30:39] Donald Yeomans:  
+[04:30:39] Donald Yeomans (recording):  
 Well, there are several options. The nuclear option is probably the easiest and most effective, although it's got a lot of unpleasant baggage. You can set a solar sail on the surface and let the sunlight push it around a little bit. You can put on a-
 
-[04:30:57] Linda Moulton Howe:  
+[04:30:57] Linda Moulton Howe (recording):  
 Well, that's an interesting idea. You mean that we could actually implant somehow a solar sail on an asteroid, and just the solar wind itself would be enough to sort of carry it away like a ship on a sea?
 
-[04:31:10] Donald Yeomans:  
+[04:31:10] Donald Yeomans (recording):  
 Right, not the solar wind, the solar radiation pressure. Actually, the solar wind is or charged particles, but the pressure of sunlight would do it. You can build a mass driver on the surface. That's a system where you throw material off the surface of the asteroid in one direction and introduce a thrust in the opposite direction.
 
 [04:31:30] Art Bell:  
@@ -3482,31 +3482,31 @@ And I'm Art Bell. Linda Moulton Howe is here, and we are correcting the story as
 [04:41:13] Linda Moulton Howe:  
 Hi, Art. Well, Doctor Yeomans before the break, who is a scientist at JPL and a planetary astronomer whose specialty is calculating orbits. He is talking about some technologies to deflect asteroids or comets from near Earth orbits that might hit us. And he mentioned implanting solar sails on the object or mass drivers that would throw off some of the asteroid material and create a thrust in the opposite direction. And here we pick up the interview as I ask him how you would throw this material off. You'd have to get something then on the asteroid to do that.
 
-[04:41:56] Donald Yeomans:  
+[04:41:56] Donald Yeomans (recording):  
 Right. Oh, yeah, absolutely, absolutely. I mean, that's why these are more technologically challenging options. The non-nuclear options are technologically more challenging, and the solar sail would have to be affixed to the asteroid, too, of course.
 
-[04:42:10] Linda Moulton Howe:  
+[04:42:10] Linda Moulton Howe (recording):  
 Right.
 
-[04:42:11] Donald Yeomans:  
+[04:42:11] Donald Yeomans (recording):  
 And then the ion engine-you could set up engines on the asteroid itself, and then just thrust over a long period of time and move the asteroid that way. So there are, and the defense community has come up with all kinds of exotic options, the lasers and things like that.
 
-[04:42:31] Linda Moulton Howe:  
+[04:42:31] Linda Moulton Howe (recording):  
 So. And could comets, in some way, if we knew or had the technology to heat them at a distance, could heating and melting a portion of a comet?
 
-[04:42:40] Donald Yeomans:  
+[04:42:40] Donald Yeomans (recording):  
 Yeah, that also has been suggested. If it were indeed a comet and the surface were icy. You could heat one side and it would vaporize that one side and introduce a rocket-like thrust in the opposite direction. I mean, comets do this all the time, of course, because of the sunlight.
 
-[04:42:56] Linda Moulton Howe:  
+[04:42:56] Linda Moulton Howe (recording):  
 Right.
 
-[04:42:57] Donald Yeomans:  
+[04:42:57] Donald Yeomans (recording):  
 So yes, for a comet that would be an option if you discovered it early enough. Most large comets, of course, like Hale-Bopp, are discovered only on their incoming leg. They're the what we call long-period comets, and so there wouldn't be much time to deal with something like that.
 
-[04:43:18] Linda Moulton Howe:  
+[04:43:18] Linda Moulton Howe (recording):  
 So if I understand right now from your perspective, there's nothing on the horizon in November of '98 that poses a question of peril.
 
-[04:43:29] Donald Yeomans:  
+[04:43:29] Donald Yeomans (recording):  
 Absolutely nothing.
 
 [04:43:32] Linda Moulton Howe:  
