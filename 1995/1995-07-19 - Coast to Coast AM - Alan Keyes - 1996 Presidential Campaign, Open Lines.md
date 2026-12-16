@@ -553,7 +553,7 @@ Someone called in and said, you know, that.
 [01:02:33] Art Bell:  
 You know, female. Thank you. Female is our perception, right? We define that by the difference - the differences between men and women, human beings, right? But who's to say that a creature from anywhere else would be sexually defined in the same manner we are? That's very presumptuous. Yeah.
 
-One more time, you hear me on this. We're publishing the Roswell photos in our newsletter. You still have time to order our newsletter. We're doing stuff like this all the time, and I will continue to do it because you know I pursue things of this sort. So, if you want the newsletter, if you want the photographs in this next newsletter, you need to get on the stick now. I'll be giving you the deadline. I got the photos to the publisher yesterday. The number to order our newsletter is Art Bell After Dark.
+One more time, you hear me on this. We're publishing the Roswell photos in our newsletter. You still have time to order our newsletter. We're doing stuff like this all the time, and I will continue to do it because you know I pursue things of this sort. So, if you want the newsletter, if you want the photographs in this next newsletter, you need to get on the stick now. I'll be giving you the deadline. I got the photos to the publisher yesterday. The number to order... Our newsletter is *Art Bell After Dark*.
 
 All right, I see. I'm at the bottom of the hour. I'm out of time. We'll be right back.
 
