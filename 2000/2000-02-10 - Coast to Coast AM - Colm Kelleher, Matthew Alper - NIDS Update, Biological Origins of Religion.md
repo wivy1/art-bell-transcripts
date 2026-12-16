@@ -603,10 +603,10 @@ Okay. Well, you and the vast majority of the rest of your species. So you're rig
 My species?
 
 [01:06:06] Matthew Alper:  
-Yes. Well, I'm there too, but
+Yes. Well, I'm there too, but you are, after all, our species.
 
 [01:06:09] Art Bell:  
-You are, after all, our species. You are, after all. Yeah. Thank you.
+You are, after all. Yeah. Thank you.
 
 [01:06:13] Matthew Alper:  
 Our species.
