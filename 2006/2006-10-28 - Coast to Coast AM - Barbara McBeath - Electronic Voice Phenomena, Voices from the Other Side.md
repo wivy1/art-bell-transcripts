@@ -410,7 +410,7 @@ I'll cut you. All right, let's see what we've got. Here we go.
 [00:49:08] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful?
 
-[00:49:12] Unknown Speaker 1:  
+[00:49:12] Unknown Speaker 1 (recording):  
 Yes.
 
 [00:49:16] Art Bell:  
@@ -431,7 +431,7 @@ All right, here we go again.
 [00:49:59] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful?
 
-[00:50:03] Unknown Speaker 1:  
+[00:50:03] Unknown Speaker 1 (recording):  
 Yes.
 
 [00:50:14] Art Bell:  
@@ -1060,7 +1060,7 @@ Well, that's strange. Let's listen.
 [01:38:00] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
-[01:38:06] Unknown Speaker 4:  
+[01:38:06] Unknown Speaker 4 (recording):  
 Three.
 
 [01:38:09] Brendan Cook (recording):  
@@ -1339,7 +1339,7 @@ And here it is again.
 [01:54:00] Brendan Cook (recording):  
 Oh, I can't be good.
 
-[01:54:05] Unknown Speaker 8:  
+[01:54:05] Unknown Speaker 8 (recording):  
 Good luck. Good luck. Good luck.
 
 [01:54:12] Art Bell:  
@@ -1456,7 +1456,7 @@ Great. Here we go.
 [02:03:03] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave.
 
-[02:03:11] Unknown Speaker 9:  
+[02:03:11] Unknown Speaker 9 (recording):  
 It's dead. It's dead. It's dead.
 
 [02:03:21] Art Bell:  
@@ -1465,13 +1465,13 @@ It's dead. I think it's saying it's dead. One more time.
 [02:03:25] Brendan Cook (recording):  
 Okay, this is our second recording from. We are now getting ready to leave.
 
-[02:03:33] Unknown Speaker 9:  
+[02:03:33] Unknown Speaker 9 (recording):  
 It's dead.
 
 [02:03:34] Art Bell:  
 Yeah.
 
-[02:03:37] Unknown Speaker 9:  
+[02:03:37] Unknown Speaker 9 (recording):  
 It's dead. It's dead.
 
 [02:03:43] Art Bell:  
