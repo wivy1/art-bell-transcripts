@@ -1397,7 +1397,7 @@ Huh. Now it goes on from there, including interest. You know, some of the more i
 You know, in the manner that you just described what turned out to be the power outage, I would have expected a very similar output, if you will, from a remote viewer. I mean, in almost the same language, in fact. Not quite, but almost the same language.
 
 [01:29:33] George Ure:  
-Yeah, the the difference is they had a hundred million dollars or whatever.
+Yeah, the the difference is they had $100 million or whatever.
 
 [01:29:37] Art Bell:  
 Well, I know.
@@ -1931,7 +1931,7 @@ And so one of the one of the real questions is, gosh, we here we've got this rea
 That's right.
 
 [02:01:45] George Ure:  
-You know, government looks at it and says, " Hey, this is a deep pocket for us, and we've got a forty-four trillion dollar black hole in the budget."
+You know, government looks at it and says, " Hey, this is a deep pocket for us, and we've got a $44 trillion black hole in the budget."
 
 [02:01:52] Art Bell:  
 Yeah, I frequently wonder how long, how much longer we've got the essential free ride on the internet. Do I sense it's about to come to a crashing halt?
