@@ -156,10 +156,10 @@ People who are involved in NDE research, I think are pleased. Dr. Kenneth Ring, 
 Sure.
 
 [00:27:14] Raymond E. Fowler:  
-And interestingly enough, John Carpenter, who's the head of our abduction research, our consultant in MUFON, wrote a nice blurb for the book. So I am getting some interesting and positive response from some UFO researchers, but some are completely silent. I think they're sort of stunned. Where is Fowler going? Wrong with Dr.
+And interestingly enough, John Carpenter, who's the head of our abduction research, our consultant in MUFON, wrote a nice blurb for the book. So I am getting some interesting and positive response from some UFO researchers, but some are completely silent. I think they're sort of stunned. Where is Fowler going? Wrong with Dr. Hynek and Vallée? You see.
 
 [00:27:42] Art Bell:  
-Hynek and Vallée? You see. Well, maybe that's bringing Nova kind of business at us now. The fact that so many of you are following trails bravely, I might add, that lead into writing books like this that are risky. Yeah,
+Well, maybe that's bringing Nova kind of business at us now. The fact that so many of you are following trails bravely, I might add, that lead into writing books like this that are risky. Yeah,
 
 [00:27:56] Raymond E. Fowler:  
 Well, just the abduction experience, the physical abduction experience, will probably be the only thing that's really dealt with on the Nova program. They they probably wouldn't even consider dealing with the paraphysical side of UFOs. The American Association for the Advancement of Science at one time allowed parapsychology and as a as a a science, and that only lasted a few years, and they now have dismissed that as a as a science. So Unfortunately, we've been programmed from childhood by conservative, the scientific method, I guess, and religion and philosophy and so forth, as regarding what can and what can't be. And it's just like a transponder on the aircraft. If an airplane doesn't have a transponder, you know the the control tower operators, the radar operators, just don't bother with it. And that's true. And we're we're sort of programmed that way, you know. If someone says they had an out of the body experience to another person, that person will say, well, those things can't happen. And so you have all these people having these experiences, but they keep quiet about it because they aren't supposed to happen.
