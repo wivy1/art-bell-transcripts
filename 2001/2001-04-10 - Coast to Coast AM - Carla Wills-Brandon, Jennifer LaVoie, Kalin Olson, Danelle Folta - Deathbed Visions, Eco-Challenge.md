@@ -1749,11 +1749,14 @@ And it's not like a ghost. No, they're solid. And usually the message is, " I'm 
 [02:19:50] Caller 3:  
 Well, my mother's still living, and she's 87 now, and she never believed that. She said, " Oh, that's you thought that up in your mind. You were sleeping something."
 
-[02:20:01] Art Bell:  
-And your sister was just as solid as all get out.
+[02:20:01] Carla Wills-Brandon:  
+And your sister was just as solid as all get out?
 
 [02:20:04] Caller 3:  
-Yes, as she came to comfort you,
+Yes.
+
+[02:20:05] Carla Wills-Brandon:  
+As she came to comfort you?
 
 [02:20:07] Art Bell:  
 And not like a ghost, but solid, huh?
