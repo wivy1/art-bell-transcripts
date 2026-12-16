@@ -1151,7 +1151,7 @@ So you're already fairly far along in that arena.
 I think we are for the short time that we have been hiring people and been involved in putting us together. I think we're making some important strides.
 
 [01:47:58] Art Bell:  
-Yes, we have a link, actually a couple of links on my website to a couple of your websites. I've got a lot of details on this incredibly exciting hotel cruise ship that you're planning. And is there a place on either one of these links, or will there be shortly, where people can read about the kinds of things that we're talking about tonight? What it would be like? Oh, and you do really have quite a few specifics here.
+Yes, we have a link, actually a couple of links on my website to a couple of your websites. I've got a lot of details on this incredibly exciting hotel cruise ship that you're planning. And is there a place on either one of these links, or will there be shortly, where people can read about the kinds of things that we're talking about tonight, what it would be like? Oh, and you do really have quite a few specifics here.
 
 [01:48:27] Robert Bigelow:  
 I'm not familiar. My vice president of spacecraft development handles our web page, and I'm not able to advise you as to what to access on that. I can tell you this: we have- we're in that we've designed a building, 90,000-square-foot building, 60,000 square feet of shop floor space and 30,000 square feet of it is office space. It'll be located here in Las Vegas. It'll be our headquarters.
