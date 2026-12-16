@@ -3311,19 +3311,19 @@ King Arthur.
 Nah, not a king.
 
 [02:31:22] Caller 50 (Magic Christian):  
-The Magic Christian. Saw you from Saint Guinevere Tudor. The good trip.
+The Magic Christian. Calling you from San Buenaventura. The good trip.
 
 [02:31:26] Art Bell:  
 Ah, yes, sir.
 
 [02:31:27] Caller 50 (Magic Christian):  
-Been here by the sea. First of all, I want correct a mistake that I made when I talked to you last night.
+Ventura by the sea. First of all, I want correct a mistake that I made when I talked to you last night.
 
 [02:31:32] Art Bell:  
 You made a mistake.
 
 [02:31:33] Caller 50 (Magic Christian):  
-Oh, I don't know what came over me. I got the call letters of your local affiliate here in town, KVEDN, where your friend Jerry works, right? But I gave the the wrong dial location.
+Oh, I don't know what came over me. I got the call letters of your local affiliate here in town, KVEN, where your friend Jerry works, right? But I gave the the wrong dial location.
 
 [02:31:45] Art Bell:  
 Well, that's that is unforgivable.
@@ -3573,61 +3573,61 @@ Well, they say that let's see here that the devil is the devil in the Catholic C
 [02:38:37] Art Bell:  
 Yeah, I read that. I read that myself. So yeah, I know what you're talking about. But you know what else it said? If you read further in the article, you will find that the Catholic Church is now desperately seeking the services of more exorcists because they believe that evil is on the increase all around the world. and I think they're probably dead on. Don't you? East of the Rockies, you're on the air. Hello.
 
-[02:39:07] Caller 54:  
+[02:39:07] Caller 54 (Whispers with Wind):  
 Cut the radio off.
 
 [02:39:08] Art Bell:  
 Yep, cut that radio off.
 
-[02:39:10] Caller 54:  
-This whispers with wind in Birmingham, WAPI 1070.
+[02:39:10] Caller 54 (Whispers with Wind):  
+This is Whispers with Wind in Birmingham, WAPI 1070.
 
 [02:39:14] Art Bell:  
 Yes, sir.
 
-[02:39:14] Caller 54:  
+[02:39:14] Caller 54 (Whispers with Wind):  
 Glad we got you back on. It's been a year since.
 
 [02:39:17] Art Bell:  
 Not only did you get us back on, but on a far more powerful station.
 
-[02:39:22] Caller 54:  
+[02:39:22] Caller 54 (Whispers with Wind):  
 Well, I had to search all over the nation here a couple of years ago.
 
 [02:39:25] Art Bell:  
 Yeah.
 
-[02:39:26] Caller 54:  
-Listen, I just wanted to let let the perfect Ken know that I heard a soulmate call. Was a month or two ago. She said goodnight, and I heard it. And whispers with wind is there.
+[02:39:26] Caller 54 (Whispers with Wind):  
+Listen, I just wanted to let let the perfect Ken know that I heard a soulmate call. Was a month or two ago. She said goodnight, and I heard it. And Whispers with Wind is there.
 
 [02:39:36] Art Bell:  
 Whispers. They
 
-[02:39:37] Caller 54:  
+[02:39:37] Caller 54 (Whispers with Wind):  
 Never meet each other, but.
 
 [02:39:39] Art Bell:  
-Whisper. Wait a minute. Whispers with wind.
+Whisper. Wait a minute. Whispers with Wind.
 
-[02:39:42] Caller 54:  
+[02:39:42] Caller 54 (Whispers with Wind):  
 Yeah, that's I'm
 
 [02:39:43] Art Bell:  
 Fort Cherokee. Uh huh. And so you too feel you heard your soulmate.
 
-[02:39:48] Caller 54:  
+[02:39:48] Caller 54 (Whispers with Wind):  
 I believe I heard it when she said it then, and that we were made in heaven.
 
 [02:39:53] Art Bell:  
-Well, whispers with wind. Are you sure that you didn't feel rushes with hormones?
+Well, Whispers with Wind. Are you sure that you didn't feel rushes with hormones?
 
-[02:40:02] Caller 54:  
+[02:40:02] Caller 54 (Whispers with Wind):  
 No, gods don't have hormones.
 
 [02:40:05] Art Bell:  
 So you're a god.
 
-[02:40:07] Caller 54:  
+[02:40:07] Caller 54 (Whispers with Wind):  
 I'm a son of God.
 
 [02:40:08] Art Bell:  
@@ -3637,7 +3637,7 @@ You're this. You're the son of God. A son of God. A son of God. A god or the god
 Sure.
 
 [02:40:24] Art Bell:  
-I got you. All right, whispers with wind. Thank you very much for the call and. the dating service will continue west to the Rockies. You're on the air. Hello.
+I got you. All right, Whispers with Wind. Thank you very much for the call and. the dating service will continue west to the Rockies. You're on the air. Hello.
 
 [02:40:35] Caller 55:  
 Hello.
@@ -3928,7 +3928,7 @@ Good morning, Art. How are you?
 I'm fine. How are you?
 
 [02:50:41] Caller 59 (Catherine):  
-I'm just fine. My name is Catherine. I'm calling from Rancho Cucamonga, and listening to you on thirteen fifty K C C C.
+I'm just fine. My name is Catherine. I'm calling from Rancho Cucamonga, and listening to you on 1350 KCKC.
 
 [02:50:48] Art Bell:  
 That's the way to do it.
