@@ -1683,7 +1683,7 @@ Is anybody
 [01:54:53] Art Bell:  
 Oh. Oh my God! I do hear it. I hear it too clearly. I hear it so clearly, and boy, the creak of that door. Listen, folks, we're gonna play this one again. Obviously, we do it with most of them. This one's, I think, particularly creepy. But yes, I hear it. Help! I'm in here. Isn't it quite clear? Listen yourself. Listen again. Listen very carefully, if you dare.
 
-[01:55:15] Unknown Speaker 1:  
+[01:55:15] Unknown Speaker 1 (recording):  
 In here?
 
 [01:55:39] Art Bell:  
