@@ -2048,8 +2048,14 @@ That's pretty self evident."
 [02:16:49] Art Bell:  
 Okay, Wildcard Line, you're on the air with Peter Ward. Hello.
 
-[02:16:52] Caller 12 (Erica):  
-Hello. Hi. Hi. This is Erica from Colorado, and I was wondering. I I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that?
+[02:16:52] Peter Ward:  
+Hello.
+
+[02:16:53] Art Bell:  
+Hi.
+
+[02:16:53] Caller 12 (Erica):  
+Hi. This is Erica from Colorado, and I was wondering. I I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that?
 
 [02:17:15] Art Bell:  
 Oh, he's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the fifth of May? In what year, dear? This
