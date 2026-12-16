@@ -180,7 +180,10 @@ Of slowing and stopping, and then eventually, what will happen is the cold in th
 Yes, but that wouldn't include us.
 
 [00:28:22] Whitley Strieber:  
-That would not include us. No, we would go the way of the big animals. We're too big and we're too exposed. There was even a scientist who calculated the likelihood of extinction, based on the amount of skin exposed to the atmosphere on the part of a given animal, and proved that the larger the animal, the more vulnerable it was to changes. And we are no exception to that. To climate changes, we're no exception.
+That would not include us. No, we would go the way of the big animals. We're too big and we're too exposed. There was even a scientist who calculated the likelihood of extinction, based on the amount of skin exposed to the atmosphere on the part of a given animal, and proved that the larger the animal, the more vulnerable it was to changes. And we are no exception to that. To climate changes.
+
+[00:28:50] Art Bell:  
+We're no exception.
 
 [00:28:51] Art Bell:  
 You're a researcher into all this sort of thing, and so a few hours before airtime tonight, I got an email from a gentleman in Phoenix, who shall remain unnamed until tomorrow night, because I don't want the world to descend on him until we have a chance to break the story. But he has sent me video footage, new video footage of lights that have appeared above Phoenix just a few nights ago. This was done on May 12, 2005, so it's fresh, brand new. And I took the trouble to send Whitley the video that I'm going to show you all tomorrow night. Earlier this evening, Whitley, what do you think?
