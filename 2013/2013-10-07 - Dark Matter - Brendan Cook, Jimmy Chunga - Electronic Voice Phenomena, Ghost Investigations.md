@@ -410,10 +410,7 @@ Which is, I mean, all the voices that we brought tonight, none none of them are 
 From the spirit box.
 
 [00:43:13] Brendan Cook:  
-This is what Chunga was talking about before. Jimmy was talking about before that. You know, we'll save that for later because
-
-[00:43:22] Jimmy Chunga:  
-It's almost a whole show on its own.
+This is what Chunga was talking about before. Jimmy was talking about before that. You know, we'll save that for later because it's almost a whole show on its own.
 
 [00:43:24] Brendan Cook:  
 Yeah,
