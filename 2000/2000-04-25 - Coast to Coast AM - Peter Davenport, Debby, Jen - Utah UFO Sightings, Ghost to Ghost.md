@@ -1529,7 +1529,7 @@ Yeah, yeah, it's just like somebody taps you on the neck mentally.
 And.
 
 [01:29:28] Caller 10 (Elizabeth):  
-And I turned around, and the same thing. My uncle and my aunt were together, and they were just hanging in the air, smiling. The funny part is my aunt had on her old nursing cap and her nurse blue nursing cape that she had worn that for years.
+And I turned around, and the same thing. My uncle and my aunt were together, and they were just hanging in the air, smiling. The funny part is my aunt had on her old nursing cap and her nurse blue nursing cape that she hadn't worn that for years.
 
 [01:29:47] Art Bell:  
 Well, there you are.
@@ -1844,13 +1844,13 @@ And so, I go to open the door, and I get the creepy feeling, you know, like the 
 Okay.
 
 [01:49:24] Caller 13 (Stephen):  
-Of all places, and so I called two of the others come to come, you know, check this out, see if they felt what I felt, and they felt it. And so we, I grabbed a golf club because one of my friends had brought his golf club. I have the slightest idea why, but I grabbed one of those. Not that I could do anything with it if a ghost came at me, you know.
+Of all places, and so I called two of the others come to come, you know, check this out, see if they felt what I felt, and they felt it. And so we, I grabbed a golf club because one of my friends had brought his golf club. I haven't the slightest idea why, but I grabbed one of those. Not that I could do anything with it if a ghost came at me, you know.
 
 [01:49:46] Art Bell:  
 Has it later occurred to you that a golf club versus a spirit?
 
 [01:49:51] Caller 13 (Stephen):  
-My point exactly. I have the slightest idea why I did it.
+My point exactly. I haven't the slightest idea why I did it.
 
 [01:49:55] Art Bell:  
 It's like bringing a knife to a gunfight, but all right, go ahead.
