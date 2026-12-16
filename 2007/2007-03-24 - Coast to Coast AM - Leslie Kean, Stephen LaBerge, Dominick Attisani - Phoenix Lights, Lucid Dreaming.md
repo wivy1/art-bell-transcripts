@@ -450,8 +450,11 @@ Well, the other side of the argument is there are all kinds of UFO reports, even
 [00:38:54] Leslie Kean:  
 Right now, that Iranian crash thing that was I remember reading about that. That sounded pretty interesting, but I don't know much about it.
 
-[00:39:01] Art Bell:  
-It's hard to get information out of Iran, I guess. I know there's probably another story there. I, you know, this is. I'm proud of you for following this path because you know there's the possibility of being ridiculed when you do this kind of story. So stay careful, Leslie.
+[00:39:01] Leslie Kean:  
+It's hard to get information out of Iran, I guess.
+
+[00:39:03] Art Bell:  
+I know there's probably another story there. I, you know, this is. I'm proud of you for following this path because you know there's the possibility of being ridiculed when you do this kind of story. So stay careful, Leslie.
 
 [00:39:18] Leslie Kean:  
 Thank you. It is difficult. I mean, I wasn't trying to diminish that. I get it's more difficult when I'm one-on-one with people when people ask what I do. You know, and you mention UFOs, and there's always sort of this laugh or something like that.
