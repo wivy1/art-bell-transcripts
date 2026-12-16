@@ -1357,7 +1357,7 @@ Yeah, and one of the most incredible things is a leading geologist, whom I've me
 I had heard. I think I'd heard about this.
 
 [01:42:51] Jim Berkland:  
-Well, and I've been they've been trying to include him in my book. Cal's been trying to get hold of him, but no, he's been told to be quiet or what?
+Well, and I've been they've been trying to include him in my book. Cal's been trying to get hold of him, but I don't know if he's been told to be quiet or what.
 
 [01:43:03] Art Bell:  
 Well, I've heard about this, that he was distributing all kinds of warnings.
