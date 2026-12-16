@@ -761,7 +761,7 @@ All right, thank you. I'm calling what he's doing now the Fidel Castro approach:
 So we circle now back to the question about whether you think he ought to be asked to resign. Can't force it. You can call for it in editorials. You can call for it on talk shows. You can discuss it, but you can't force it because we do not have in this country votes of confidence as they do in England. Maybe we ought to. On the first-time caller line, you're on the air. Hello there.
 
 [01:00:04] Caller 13 (Ralph):  
-Hello, this is Ralph in KX Country.
+Hello, this is Ralph in KEX Country.
 
 [01:00:07] Art Bell:  
 Hello, Ralph.
