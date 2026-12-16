@@ -848,7 +848,7 @@ You can't have one without the other. You can't have matter without space to put
 That's right.
 
 [02:13:17] Caller 11:  
-Space.
+Not even space.
 
 [02:13:18] Art Bell:  
 That's
