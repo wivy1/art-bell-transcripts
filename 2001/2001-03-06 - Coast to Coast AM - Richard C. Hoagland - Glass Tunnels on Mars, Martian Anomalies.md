@@ -122,7 +122,7 @@ Yeah, the orbit at 22,300 is called the Clarke Belt after Arthur C.
 And you're right; he's been very conservative. So a statement of this magnitude, large life on Mars, is not to be ignored. He's referring to photographs, maybe like the ones that you've got on the website, right?
 
 [00:11:34] Richard C. Hoagland:  
-Well, it's not maybe. This is where you have to go back in history a tad, because if you go to his previous statements, let's go to the one in September of nineteen of two thousand. On September sixteenth, in the London Times, which is not your average rag, Arthur was doing a piece called "How I Helped Save Star Trek." It turned out to forecast the future, and he goes on about how you know science fiction and things have pointed to a probable future, and there's a lot of theming fantasy which has become fact. And science fiction is probably best known for the General Electric prediction of space travel, even if most of the details were wrong.
+Well, it's not maybe. This is where you have to go back in history a tad, because if you go to his previous statements, let's go to the one in September of nineteen of two thousand. On September sixteenth, in the London Times, which is not your average rag, Arthur was doing a piece called "How I Helped Save Star Trek." It turned out to forecast the future, and he goes on about how you know science fiction and things have pointed to a probable future, and there's a lot of seeming fantasy which has become fact. And science fiction is probably best known for the general prediction of space travel, even if most of the details were wrong.
 
 [00:12:17] Art Bell:  
 Yes.
