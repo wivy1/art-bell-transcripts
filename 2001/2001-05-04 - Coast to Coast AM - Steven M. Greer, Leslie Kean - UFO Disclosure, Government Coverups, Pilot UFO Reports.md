@@ -595,7 +595,7 @@ Good morning. Last two and a half hours should have given you plenty to talk abo
 [01:48:57] Art Bell:  
 I've got something kind of interesting here, which I'm going to have to kludge together to play for you. But somebody sent it to me, and I thought it was kind of unique. As you know, the Roswell crash occurred in July of 1947, and there were newspaper headlines that I'm sure many of you have seen. But there was also a radio report of the Roswell crash. Now, all I'm going to be able to do is get somebody sent me a wave file of the headline as it was read over the radio in 1947. If you can imagine that, it's very short, and I'm going to have to just lean into my computer speaker and hit play and see if you're going to be able to hear this. In fact, let me just take my headphones off and do that. Here we go.
 
-[01:49:45] 1947 Radio Newscast (recording):  
+[01:49:45] Taylor Grant (recording):  
 Headline edition, July 8, 1947. The Army Air Forces has announced that a flying disc has been found and is now in the possession of the Army. Army officers say the missile found sometime last week has been inspected at Roswell, New Mexico, and sent to Wright Field, Ohio, for further inspection.
 
 [01:50:04] Art Bell:  
