@@ -1111,7 +1111,7 @@ To shake off. But at any rate, Rocket Pictures offered me-
 Money.
 
 [01:55:54] Victor:  
-A deal that I felt I could take that I that still had maintained my anonymity, although they do keep pushing me to make more and more of these statements. This call is the end of it. It was- is the end of the contractual to have happened before the end of last year, not with you, but with whoever they chose as the outside interview, and here we are now, and now they're they have Germans they have I don't know who the British they have innumerable people that they want me to talk to and I and even for money at this point I think it's more dangerous than it's worth.
+A deal that I felt I could take that I that still had maintained my anonymity, although they do keep pushing me to make more and more of these statements. This call is the end of it. It was- is the end of the contractual arrangement, and it was supposed to have happened before the end of last year, not with you, but with whoever they chose as the outside interview, and here we are now, and now they're they have Germans they have I don't know who the British they have innumerable people that they want me to talk to and I and even for money at this point I think it's more dangerous than it's worth.
 
 [01:56:42] Art Bell:  
 So you are going to take what money you have been given.
@@ -1321,7 +1321,7 @@ Think about it. Think about what would happen if the North South Pole suddenly s
 We would be reborn as we stand here.
 
 [02:27:33] Sean David Morton:  
-And what do a lot of these psychics and what do a lot of these remote viewers see? They can't see past 2012. They see people sort of wandering around in sort of a half in a half out kind of state. They don't understand why there's some people
+And what do a lot of these psychics and what do a lot of these remote viewers see? They can't see past 2012. They see people sort of wandering around in sort of a half in a half out kind of state. They don't understand why there's so many people sort of confused and blank.
 
 [02:27:44] Art Bell:  
 Well, that would be amazing. We would, in essence, in one instant, be as the total amnesia, and we would be wandering around, looking at all of this dead stuff around us, and I refer to electronics, not even beginning to understand what it is, like children.
