@@ -622,7 +622,10 @@ I don't deny it. Then he owns you, Art.
 No, he doesn't.
 
 [00:56:03] Guy Finley:  
-He does. Why are you doing what you're doing? Quite the contrary.
+He does. Why are you doing what you're doing?
+
+[00:56:06] Art Bell:  
+Quite the contrary.
 
 [00:56:07] Art Bell:  
 Well, quite the contrary. When I drive him out of business or whatever, then my internal, my intimate enemy is satisfied.
