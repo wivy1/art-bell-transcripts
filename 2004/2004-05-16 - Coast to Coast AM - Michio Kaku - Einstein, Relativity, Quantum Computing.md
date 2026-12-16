@@ -632,7 +632,10 @@ Really?
 Yeah. So again, if you throw an alarm clock into outer space and you look at it from the telescope, and the alarm clock is moving very close to the speed of light, it looks frozen. Frozen.
 
 [01:09:18] Art Bell:  
-So in other words, if there really was a time machine, and I blasted forth to 2012, you would see me as a frozen figure sitting in the time machine for that period of time.
+So in other words, if there really was a time machine, and I blasted forth to 2012, you would see me as a frozen figure sitting in the time machine.
+
+[01:09:31] Michio Kaku:  
+For that period of time.
 
 [01:09:32] Michio Kaku:  
 That's future travel. Now, past travel is much more difficult, and that requires the general theory of relativity. That actually requires warping the fabric and ripping the fabric of space and time. But to go forward in time is well established.
