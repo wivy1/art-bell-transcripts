@@ -2244,7 +2244,7 @@ Cranky. Right. Right. Actually, that that that happens to me a lot. I've got a l
 And your sleep thing-that two sleep periods a day-that's rough.
 
 [02:52:17] Art Bell:  
-Yeah, it is rough. It's different. I'm now used to it, of course, but I realize that it's rough and different and probably not very good for me. All right, listen, ladies, the dot com is your website, right?
+Yeah, it is rough. It's different. I'm now used to it, of course, but I realize that it's rough and different and probably not very good for me. All right, listen, ladies, `thedreamzone.com` is your website, right?
 
 [02:52:32] Katia Romanoff:  
 Yes, come see us.
