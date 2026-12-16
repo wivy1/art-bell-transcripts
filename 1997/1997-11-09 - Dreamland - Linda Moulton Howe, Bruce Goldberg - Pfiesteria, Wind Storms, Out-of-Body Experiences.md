@@ -797,7 +797,13 @@ I'd just like to ask him a few questions.
 Sure.
 
 [01:37:25] Caller 1:  
-After traveling, far away, like from an early age of two years old, my first conscious memories were actually being out of the body, like I'd actually see myself, right, from where I like where I've been positioned. Okay, but like throughout my life, I've been experiencing like a lot of spiritual things too. Like I've had spirits like visit me and take me places and show me things and help me with the solutions for these things.
+About astral traveling.
+
+[01:37:26] Art Bell:  
+Fire away.
+
+[01:37:27] Caller 1:  
+Like from an early age of two years old, my first conscious memories were actually being out of the body, like I'd actually see myself, right, from where I like where I've been positioned. Okay, but like throughout my life, I've been experiencing like a lot of spiritual things too. Like I've had spirits like visit me and take me places and show me things and help me with the solutions for these things.
 
 [01:37:50] Bruce Goldberg:  
 Well, I'm assuming these were not near death experiences. You were just leaving your body, just actually projecting, so to speak.
