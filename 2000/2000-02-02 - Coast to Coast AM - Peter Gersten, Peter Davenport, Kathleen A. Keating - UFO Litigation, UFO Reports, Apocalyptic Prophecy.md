@@ -2434,10 +2434,7 @@ What we couldn't live without him. We could not live without him.
 Well, he's saying that if we can either bring it on or forestall it, then we are doing this ourselves. We are in effect God.
 
 [02:25:38] Kathleen A. Keating:  
-Well, we've promoted ourselves as God,
-
-[02:25:40] Unknown Speaker 6:  
-Sure.
+Well, we've promoted ourselves as God, surely.
 
 [02:25:41] Caller 8:  
 We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
