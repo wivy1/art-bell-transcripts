@@ -1442,7 +1442,7 @@ So then you find more negative people in this realm that you're tapped into for 
 That's what it seems like.
 
 [01:52:13] Art Bell:  
-So what about the possibility that what you're actually listening to? I hate to say this or suggest it is hell.
+So what about the possibility that what you're actually listening to (I hate to say this or suggest it) is hell?
 
 [01:52:23] Barbara McBeath:  
 I believe that that could very well be.
