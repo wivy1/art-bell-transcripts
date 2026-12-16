@@ -818,10 +818,10 @@ And she comes back, and it's now working. She goes to sleep.
 Yes.
 
 [01:29:07] Gary E. Schwartz:  
-She wakes up in the morning, and the AM/PM light is off, so it's not working again. It's not
+She wakes up in the morning, and the AM/PM light is off, so it's not working again.
 
 [01:29:12] Art Bell:  
-Working again.
+It's not working again.
 
 [01:29:13] Gary E. Schwartz:  
 However, she calls Linda and tells Linda this amusing anecdote. Of course, by the way, she does not know that the results of that we how we've analyzed the data.
