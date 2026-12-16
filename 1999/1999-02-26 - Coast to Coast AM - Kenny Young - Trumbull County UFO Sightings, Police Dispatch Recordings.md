@@ -410,7 +410,10 @@ Great guy. He posted, I think, on the CNI News an article about this.
 I see.
 
 [00:27:51] Kenny Young:  
-Next thing I know, I get an email from a gentleman, Starling Price. He's the producer of Confirmation.
+Next thing I know, I get an email from a gentleman, Starling Price.
+
+[00:27:54] Art Bell:  
+He's the producer of Confirmation.
 
 [00:27:57] Art Bell:  
 Of Confirmation. So and so. The fact of the matter is, NBC got it from you.
