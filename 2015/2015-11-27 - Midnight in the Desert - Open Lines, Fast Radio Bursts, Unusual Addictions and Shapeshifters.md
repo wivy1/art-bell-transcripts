@@ -763,7 +763,7 @@ That is a little odd, sir. What do you expect your reception will be? Or no, wai
 I hope to meet her in person, at least see her.
 
 [00:44:41] Art Bell:  
-And do you think she'll look one time into your eyes and say, " Ohayou gozaimasu"?
+And do you think she'll look one time into your eyes and say, "Ohayou gozaimasu"?
 
 [00:44:52] Caller 8:  
 It would be nice.
@@ -940,7 +940,7 @@ Yeah, that's just one example of a cult, but they're really fascinating. You kno
 Well, okay, I, you know, I'll go along with you. It is fascinating that people will submit their will to somebody with a lot of charisma like that. It is odd, and it's kind of like people are giving up everything else in their life, their own, in essence, soul and willpower and everything else, and giving it to the leader of the cult. It's true.
 
 [00:53:07] Caller 10 (Brandon):  
-Yeah, it's weird. Anyways, that's not why I called. I, oh, I did want to tell you as a suggestion for a show, sure. But yeah, no. You talk a lot about near-death experiences, and you talk a lot about you know life after death and consciousness, and definitely my favorite shows. You did a show a couple weeks ago with a gentleman about past life progression, and I honestly, like, I've listened to a lot of your shows. I listen to them all the time, and that to me was the most fascinating show, and it really opened my eyes a lot. But I had a strange experience with you know the whole you know out of body experience. I've listened to some of your shows where the people kind of explain how to do it. You know, you get in that meditative state, and you know you kind of find yourself in in a sort of trance where you feel this very very strange vibration where your consciousness kind of leaves your body and it really freaked me out. But when it happened to me, it clicked in. This is an experience I had when I was a very very little boy, and I went and I you know I talked to my wife about it, who's you know she's a little skeptical. I talk about your show all the time with her, and I'm trying to convert her, but I'm it's work in progress. Anyways, I told her about this, and she clicked in, and she's like, I had that same experience when I was a kid, but I couldn't really describe it.
+Yeah, it's weird. Anyways, that's not why I called. I, oh, I did want to tell you as a suggestion for a show, sure. But yeah, no. You talk a lot about near-death experiences, and you talk a lot about you know life after death and consciousness, and definitely my favorite shows. You did a show a couple weeks ago with a gentleman about past life progression, and I honestly, like, I've listened to a lot of your shows. I listen to them all the time, and that to me was the most fascinating show, and it really opened my eyes a lot. But I had a strange experience with you know the whole you know out of body experience. I've listened to some of your shows where the people kind of explain how to do it. You know, you get in that meditative state, and you know you kind of find yourself in a sort of trance where you feel this very very strange vibration where your consciousness kind of leaves your body and it really freaked me out. But when it happened to me, it clicked in. This is an experience I had when I was a very very little boy, and I went and I you know I talked to my wife about it, who's you know she's a little skeptical. I talk about your show all the time with her, and I'm trying to convert her, but I'm it's work in progress. Anyways, I told her about this, and she clicked in, and she's like, I had that same experience when I was a kid, but I couldn't really describe it.
 
 [00:54:41] Art Bell:  
 Really,
@@ -1402,7 +1402,7 @@ Yes, I did.
 You mean like sneaking in on a line that you weren't supposed to call?
 
 [01:12:22] Caller 15:  
-No, I couldn't remember what numbers I was supposed to call, so I pushed the redial from last night before last. That's it. It rang, so I said, " Hot diggity! I hope I got the right line."
+No, I couldn't remember what numbers I was supposed to call, so I pushed the redial from last night before last. That's it. It rang, so I said, "Hot diggity! I hope I got the right line."
 
 [01:12:35] Art Bell:  
 This is bad because this. Well, I mean, I can test you if you would like.
@@ -1632,13 +1632,13 @@ So even as a dog, it's gross.
 It's a-it's gross, but you gotta eat or you'll die.
 
 [01:26:23] Art Bell:  
-Well, that's true. Trying to think of anything else I can-I can ask you.
+Well, that's true. Trying to think of anything else I can ask you.
 
 [01:26:29] Caller 16:  
 Just trying to be quiet because I don't want them to wake up. And
 
 [01:26:33] Art Bell:  
-Here you're admitting that you're their dog. That-that's very worrisome. All right, well, listen-I-I wish I could on the spot think of more to ask you.
+Here you're admitting that you're their dog. That's very worrisome. All right, well, listen-I wish I could on the spot think of more to ask you.
 
 [01:26:43] Caller 16:  
 Oh shit!
