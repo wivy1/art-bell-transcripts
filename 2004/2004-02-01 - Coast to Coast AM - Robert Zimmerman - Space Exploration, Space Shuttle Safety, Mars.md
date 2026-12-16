@@ -2036,7 +2036,7 @@ No, absolutely not. In fact, the heart and blood systems, which do get redistrib
 Well, we're downline.
 
 [02:22:53] Robert Zimmerman:  
-What happens in 18?
+What happens at 18 months?
 
 [02:22:54] Art Bell:  
 Yeah, we're downline. We're downline here far enough so that if there had been secondary consequences, we would have seen them and haven't. Is that correct?
