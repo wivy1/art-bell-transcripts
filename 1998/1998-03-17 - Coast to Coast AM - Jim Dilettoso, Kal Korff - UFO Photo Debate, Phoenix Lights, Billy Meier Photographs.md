@@ -1613,7 +1613,7 @@ I had it at the time in front of me, Jim. I don't now because I'm not. I don't h
 I spoke to Susan Doggett of the Mensa Society about their tracking down people with 200 IQs.
 
 [02:05:12] Kal Korff:  
-I've never joined Mensa. I don't believe in that group. I would never join men.
+I've never joined Mensa. I don't believe in that group. I would never join Mensa.
 
 [02:05:16] Jim Dilettoso:  
 People that have all of that, and they had no record of you. But in any case, she explained to me the attributes of people with a 200 IQ, which is a photographic memory. In any case, I spoke with my longtime friend and collaborator, and sometimes argumentative partner, Geordie Hormel, about these conditions that his wife had stated allegedly for the New Times. Three days later, he retracted and said that what he believed we were doing was legit. That there was no claim of lies or swindle, as you have alleged in the story.
