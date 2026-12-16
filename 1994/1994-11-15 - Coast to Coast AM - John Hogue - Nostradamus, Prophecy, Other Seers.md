@@ -1612,7 +1612,7 @@ And it's definitely going to be the window. It's closer to Asia than any other m
 You don't anticipate it becoming even closer yet, do you?
 
 [03:32:41] John Hogue:  
-Well, well, yes, well, I- it's ambiguous. It's a little ambiguous. Now, maybe it's ambiguous because I live here. That's my prophetic bias. But I, my feeling is more towards the. If there's seismic activity, it's in relationship to or one of the big volcanoes up here having an episode, I would be more concerned if I lived in Tacoma.
+Well, well, yes, well, I- it's ambiguous. It's a little ambiguous. Now, maybe it's ambiguous because I live here. That's my prophetic bias. But I, my feeling is more towards the. If there's seismic activity, it's in relationship to Rainier or one of the big volcanoes up here having an episode, I would be more concerned if I lived in Tacoma.
 
 [03:33:09] Art Bell:  
 I don't suppose you would consider that to be the the the great final honor, that is to say, a a prophet's final moment going up in his own prophecy.
