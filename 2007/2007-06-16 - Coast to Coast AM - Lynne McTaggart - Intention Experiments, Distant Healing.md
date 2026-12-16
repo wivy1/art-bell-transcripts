@@ -758,7 +758,7 @@ I would probably some of the experiments we're looking at right now might be kin
 Sure,
 
 [01:09:47] Lynne McTaggart:  
-That would have very interesting implications for you know pollution. Whether or not we can change that, we're looking at also human studies where we're seeing what happens to someone. This is something we're going to be doing with Dean Radin and Rupert Sheldrake. At he Radin's lab at IONS in California has all kinds of equipment, and we would like to hook up somebody and you know measuring their heart rate, their brain waves, their the blood going to their extremities, their respiration, all that kind of equipment, and we could just see whether sending intention affects that and how much it affects it.
+That would have very interesting implications for you know pollution. Whether or not we can change that, we're looking at also human studies where we're seeing what happens to someone. This is something we're going to be doing with Dean Radin and Rupert Sheldrake. Radin's lab at IONS in California has all kinds of equipment, and we would like to hook up somebody and you know measuring their heart rate, their brain waves, their the blood going to their extremities, their respiration, all that kind of equipment, and we could just see whether sending intention affects that and how much it affects it.
 
 [01:10:29] Art Bell:  
 All right, maybe I'm paranoid, but here's what I worry about. You said, for example, changing the pH of some water.
