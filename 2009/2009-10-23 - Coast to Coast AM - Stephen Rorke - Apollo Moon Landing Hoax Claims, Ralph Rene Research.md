@@ -470,7 +470,7 @@ All right, let's do it.
 Cut 30.
 
 [01:25:57] Neil Armstrong (recording):  
-Okay, your PLSS look like it's clear and okay.
+Okay, your PLSS looks like it is clearing okay.
 
 [01:26:00] Buzz Aldrin (recording):  
 Visibility, as we've said before, is not too great. Okay, I'm on the top step and I can look down over the RCU and landing gear pad. Visibility, as we've said before, is not too great.
