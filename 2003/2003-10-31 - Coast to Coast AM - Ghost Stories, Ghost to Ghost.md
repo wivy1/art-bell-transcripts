@@ -2554,7 +2554,7 @@ Yeah, right. And through all this, how are you holding up? I mean,
 Oh, I just thought it was cool. These things have happened to me over the years. I'd be driving home,
 
 [02:35:37] Art Bell:  
-So it didn't bother.
+So it didn't bother you?
 
 [02:35:38] Caller 26 (Dwayne):  
 No, one thing that happened in Santiam Pass quite often. It was always a runner, and you could slow down, go up next to the runner, and look at him and say hello, and he'd fade away.
