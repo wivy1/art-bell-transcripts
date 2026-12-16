@@ -2342,79 +2342,79 @@ I don't know, three or four or five, maybe. But you know, we you have many fans 
 [01:45:00] Art Bell:  
 I appreciate the call, sir. Thank you very much. And the prediction, all right. I'll put it down. Number one oh eight officially. And by the way, we're on track here to exceed, probably by quite a number, the number of predictions made last year. Just thought you'd want to know. Wildcard line, you're on the air. Hi.
 
-[01:45:18] Caller 45:  
+[01:45:18] Caller 45 (Tree Planter):  
 How you doing? All right. Happy New Year.
 
 [01:45:20] Art Bell:  
 Thank you, and the very same to you. Extinguish your radio for me.
 
-[01:45:24] Caller 45:  
-Yes, it's extinguished. This is a tree planter from Oregon.
+[01:45:24] Caller 45 (Tree Planter):  
+Yes, it's extinguished. This is a Tree Planter from Oregon.
 
 [01:45:27] Art Bell:  
 Yes, sir.
 
-[01:45:29] Caller 45:  
+[01:45:29] Caller 45 (Tree Planter):  
 First of all, just a little editorializing. I know you won't mind it. It's nothing harsh. But the caller that predicted the death of the Dalai Lama.
 
 [01:45:37] Art Bell:  
 Yes.
 
-[01:45:38] Caller 45:  
+[01:45:38] Caller 45 (Tree Planter):  
 I mean, as you said before, there's some. You know, I'm not going to miss him. I mean, he believes in reincarnation. What's the big deal? If he dies, he's going to come back.
 
 [01:45:47] Art Bell:  
 So it is said, yes.
 
-[01:45:49] Caller 45:  
+[01:45:49] Caller 45 (Tree Planter):  
 And the other thing, as a leader, he deserted his people when the Chinese moved in. I mean, to me, a leader stands with his people. When my type of leaders are people like Sitting Bull, Crazy Horse, Chief Joseph, who stood.
 
 [01:46:04] Art Bell:  
 Clearly, you're not going to miss the Dalai Lama, person.
 
-[01:46:07] Caller 45:  
+[01:46:07] Caller 45 (Tree Planter):  
 Yes, I know. I won't.
 
 [01:46:08] Art Bell:  
 I think I've got that. Okay.
 
-[01:46:09] Caller 45:  
+[01:46:09] Caller 45 (Tree Planter):  
 Okay. My prediction, and also I want to thank you for something of about ten years ago, a guest that you had on your program, and that guest talked about a possible cure for it was the hydrazine sulfate from a Dr. Gold at the University of Syracuse, and it was a woman who was the wife of the Penthouse publisher.
 
 [01:46:33] Art Bell:  
 Yeah, oh yes, I recall.
 
-[01:46:35] Caller 45:  
+[01:46:35] Caller 45 (Tree Planter):  
 I had cancer at that time, and that that saved my life. That interview.
 
 [01:46:40] Art Bell:  
 Well, that's hard to top, right there. All right, now I need to get your prediction, sir.
 
-[01:46:45] Caller 45:  
+[01:46:45] Caller 45 (Tree Planter):  
 My prediction is: this is from another interview. This guy several years ago said that the 2012 date of the Mayan calendar.
 
 [01:46:55] Art Bell:  
 All right. Yes.
 
-[01:46:56] Caller 45:  
+[01:46:56] Caller 45 (Tree Planter):  
 That our calendar, the Gregorian calendar that we operate on, is off.
 
 [01:47:00] Art Bell:  
 Uh-huh.
 
-[01:47:01] Caller 45:  
+[01:47:01] Caller 45 (Tree Planter):  
 And actually, next year, 2006, is 2012 in the Mayan calendar.
 
 [01:47:08] Art Bell:  
 And what do you expect to happen as a result in 2006? I. Is it just going to be the end of time?
 
-[01:47:17] Caller 45:  
+[01:47:17] Caller 45 (Tree Planter):  
 No, it's going to be the beginning of a new time. But it is-it is going to be-I don't like to use the word apocalyptic.
 
 [01:47:27] Art Bell:  
 Yes,
 
-[01:47:27] Caller 45:  
+[01:47:27] Caller 45 (Tree Planter):  
 It's going to be a planet-wide realization brought about through hard times and oppression that will move people away from their petty prejudices, and they will have to unite those that have survived this cataclysmic event. But the main thing is that the 2012 by the Mayans is coming up next year.
 
 [01:47:52] Art Bell:  
