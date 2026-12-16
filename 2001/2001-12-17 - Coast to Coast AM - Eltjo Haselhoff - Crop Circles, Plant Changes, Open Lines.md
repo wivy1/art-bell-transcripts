@@ -608,7 +608,7 @@ Where are you in the Netherlands?
 I'm well. It's hard to tell because it's dark and it's cold. But I'm in the south of the Netherlands. It's close to the Belgian border.
 
 [00:49:43] Art Bell:  
-It I guess would guess what our echo kind of disappears. Still there, but it's not bad. It's a little better than it was. Thank goodness. Well, here it comes again. Oh well. Anyway, it's so absolutely fantastic to have you on the program. It is nevertheless early, I suppose. Daylight there, right?
+Guess what? Our echo kind of disappeared. It's still there, but it's not bad. It's a little better than it was. Thank goodness. Well, here it comes again. Oh well. Anyway, it's so absolutely fantastic to have you on the program. It is nevertheless early, I suppose. Daylight there, right?
 
 [00:50:02] Eltjo Haselhoff:  
 Well, it is. It's about 8:15 in the morning. There's no daylight this time of the year. It's these days are very dark and very short.
@@ -1466,10 +1466,10 @@ Oh my!
 Yeah, my watch was mechanical. Actually, it was this auto-winding thing. You know, you move your wrist and it recharges. Same time I have. It was mechanical, but most of the time it's electronic gear that seems to act up. Though probably because it's most of the time people carry around electronic gear to make photographs, movies, and you know.
 
 [02:47:38] Art Bell:  
-Well, I've heard, for example, of batteries suddenly completely inexplicably being drained.
+Well, I've heard, for example, of batteries suddenly completely inexplicably being drained. You've heard that.
 
 [02:47:44] Eltjo Haselhoff:  
-You've heard that. That's right. Yes, it happened to me last summer in the same circle, the formation where this ninth circle appeared.
+That's right. Yes, it happened to me last summer in the same circle, the formation where this ninth circle appeared.
 
 [02:47:50] Art Bell:  
 Really?
