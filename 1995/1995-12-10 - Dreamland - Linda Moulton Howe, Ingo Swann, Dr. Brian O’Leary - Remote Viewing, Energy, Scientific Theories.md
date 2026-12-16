@@ -822,25 +822,13 @@ Okay. Well, yeah, the book does give several names of several organizations that
 Can you
 
 [01:24:34] Dr. Brian O'Leary:  
-Actually have some actual devices
-
-[01:24:36] Unknown Speaker 2:  
-Demonstrated
-
-[01:24:37] Dr. Brian O'Leary:  
-And people coming
-
-[01:24:38] Art Bell:  
-To
-
-[01:24:39] Dr. Brian O'Leary:  
-Present their results?
+Actually have some actual devices demonstrated and people coming to present their results.
 
 [01:24:40] Art Bell:  
-All right. What is that number, please? It's
+All right. What is that number, please?
 
 [01:24:42] Dr. Brian O'Leary:  
-Area code nine seven zero seven three one,
+It's area code nine seven zero seven three one,
 
 [01:24:49] Art Bell:  
 Three seven three one, and that's that's where you can see them actually demonstrated.
