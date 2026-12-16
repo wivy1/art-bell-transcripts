@@ -2031,7 +2031,7 @@ You made it. I was almost to heaven.
 [02:31:59] Art Bell:  
 I've got you. I I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
 
-First time callers, area code seven seven five seven two seven one two two two. First time caller line, you're on the air.
+First time callers, area code 775-727-1222. First time caller line, you're on the air.
 
 [02:32:46] Caller 22:  
 Hi. Hi. Hello. Wondering how he was relating stuff to the bio feedback and all that stuff. I was wondering if there's any relation to like, well, myself personally, my body temperature is always hot.
