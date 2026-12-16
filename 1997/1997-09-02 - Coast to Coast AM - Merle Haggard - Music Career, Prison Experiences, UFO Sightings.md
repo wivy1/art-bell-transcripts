@@ -491,7 +491,13 @@ Yeah, and I've wondered about same thing myself because they promise one thing, 
 I think I heard this on your show. Said that if he was elected president, one of the things he would level with the public about would be UFOs.
 
 [00:54:00] Art Bell:  
-The UFOs, and then when he was asked about that after he was in office, he lifted and tears came in his eyes. Yeah, now somebody went to one of his book signings, and tears. That's right. The guy made contact with the president and asked him why he never followed through, and he just stopped dead, and tears came to his eyes. He's that kind of guy. So you know that you might be right. They might sort of lay down the rules of the road for a president once he gets into office. I don't know, but I do know this: what's going on back in Washington right now? I used to talk a lot about politics years and years ago, but what they're doing back there right now is not particularly relevant to our lives. I mean, the arguments they're having aren't real arguments. The games.
+The UFOs.
+
+[00:54:00] Merle Haggard:  
+And then when he was asked about that after he was in office, he lifted and tears came in his eyes.
+
+[00:54:08] Art Bell:  
+Yeah, now somebody went to one of his book signings, and tears. That's right. The guy made contact with the president and asked him why he never followed through, and he just stopped dead, and tears came to his eyes. He's that kind of guy. So you know that you might be right. They might sort of lay down the rules of the road for a president once he gets into office. I don't know, but I do know this: what's going on back in Washington right now? I used to talk a lot about politics years and years ago, but what they're doing back there right now is not particularly relevant to our lives. I mean, the arguments they're having aren't real arguments. The games.
 
 [00:54:55] Merle Haggard:  
 It's almost like it's for the ears of the public.
