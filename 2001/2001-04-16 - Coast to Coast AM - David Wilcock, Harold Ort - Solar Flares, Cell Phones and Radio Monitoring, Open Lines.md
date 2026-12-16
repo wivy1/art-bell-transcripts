@@ -1658,7 +1658,7 @@ Well, yeah. He just filed that. The comment period, by the way, is still open. Y
 I well, I would too.
 
 [01:41:57] Harold Ort:  
-I would. Anybody with half a brain. But what Alan is clearly trying to do, he's trying to say, hey, look, it's a dumb law. Let's wipe it from the books. Let's recognize that this is, you know, you can enforce it. Let's fix it.
+I would. Anybody with half a brain. But what Alan is clearly trying to do, he's trying to say, hey, look, it's a dumb law. Let's wipe it from the books. Let's recognize that this is, you know, you can't enforce it. Let's fix it.
 
 [01:42:09] Art Bell:  
 Do you think that even if he got his complete wish and they simply eliminated that rule and said, okay, go play, is that not going to then encourage the people with the linear amplifiers and the freebanders who are now encroaching on 10 meters? And I'd like to crush those little suckers if I could.
