@@ -1168,10 +1168,10 @@ Do the sounds of the voices come through unimpeded, or is there some common sort
 You know, sometimes we actually we have noticed that maybe a second, two seconds before you hear a voice, there is a almost a popping noise.
 
 [01:35:01] Art Bell:  
-Really, a
+Really?
 
 [01:35:02] Brendan Cook:  
-Click, or I mean, you can really only describe it as a pop.
+A click, or I mean, you can really only describe it as a pop.
 
 [01:35:06] Art Bell:  
 That's a new one. I hadn't heard that.
@@ -1978,10 +1978,10 @@ Yeah. You got it. Will be for us. It sounded much shorter than that to me.
 Really?
 
 [02:29:00] Art Bell:  
-Yeah, yeah. I
+Yeah, yeah.
 
 [02:29:01] Brendan Cook:  
-Distinctly hear five syllables in that.
+I distinctly hear five syllables in that.
 
 [02:29:05] Barbara McBeath:  
 It will be for us.
