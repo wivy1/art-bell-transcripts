@@ -1291,10 +1291,10 @@ I'm calling from my house in San Francisco,
 California. San Francisco, okay.
 
 [01:53:20] Caller 27:  
-I'm taking it upstairs where the receiver is. I was calling to tell him the story about this place I used to live in. It was in San Jose. Okay,
+I'm taking it upstairs where the receiver is. I was calling to tell him the story about this place I used to live in. It was in San Jose.
 
 [01:53:30] Art Bell:  
-I'm going to have to pass on this one. You're going to have to try and get reconnected. That was a very bad clicking sound. First time caller line, you're on the air.
+Okay, I'm going to have to pass on this one. You're going to have to try and get reconnected. That was a very bad clicking sound. First time caller line, you're on the air.
 
 [01:53:38] Caller 28:  
 Yeah. Hi, Art. Hi. I guess I'm a first time and probably a last time caller as well.
@@ -1642,10 +1642,10 @@ That is the power of this program, sir.
 Yeah. So I was waiting to tell you that.
 
 [02:25:16] Art Bell:  
-That's a true
+That's a true story?
 
 [02:25:16] Caller 37 (Andrew):  
-Story. True story. And the next morning, I went in and I had that radio set to FM, and you guys are on AM, and it was changed to AM. So it really happened. So and it was off too.
+True story. And the next morning, I went in and I had that radio set to FM, and you guys are on AM, and it was changed to AM. So it really happened. So and it was off too.
 
 [02:25:28] Art Bell:  
 That's the power. I appreciate the call, sir. Thank you. Yes, indeed. The power. Wildcard line, you're on the air. Good morning.
