@@ -270,7 +270,7 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas. For the entire Wes
 Good evening, Area 2000 in progress. Marc Davenport on the telephone. Marc Davenport, hello there.
 
 [00:24:44] Marc Davenport:  
-Good evening.
+Yes. Good evening.
 
 [00:24:44] Art Bell:  
 Welcome to the program.
@@ -279,7 +279,7 @@ Welcome to the program.
 Thank you. Glad to be here.
 
 [00:24:49] Art Bell:  
-You have written a number of works, and we'll talk to us, I guess, about a number of things that I've been very curious about. Of all the things that we look into, I think one of the most fascinating for me is time travel. And the title of one of your works is "Visitors from Time."
+You have written a number of works, and will talk to us, I guess, about a number of things that I've been very curious about. Of all the things that we look into, I think one of the most fascinating for me is time travel. And the title of one of your works is "Visitors from Time."
 
 [00:25:09] Marc Davenport:  
 That's right.
