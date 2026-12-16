@@ -1545,10 +1545,10 @@ Good morning.
 Hey, I like that guy.
 
 [01:34:14] Art Bell:  
-Yeah, yeah, yeah. Bad figures.
+Yeah, yeah, yeah. That figures.
 
 [01:34:16] Caller 8:  
-Oh, what do you mean, bad figures?
+Oh, what do you mean, "that figures"?
 
 [01:34:17] Art Bell:  
 Well, I I mean it figures. You like people who are pretty far out, and I I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
@@ -1590,10 +1590,10 @@ My wildest dreams.
 My wildest dreams. Huh. Do you remember that one?
 
 [01:34:51] Art Bell:  
-I'm trying to remember. I. You
+I'm trying to remember. I.
 
 [01:34:53] Caller 8:  
-Know, there was this movie called Electric Dreams where the computer came to life, and they used it at the end of that movie.
+You know, there was this movie called Electric Dreams where the computer came to life, and they used it at the end of that movie.
 
 [01:35:00] Art Bell:  
 Huh.
