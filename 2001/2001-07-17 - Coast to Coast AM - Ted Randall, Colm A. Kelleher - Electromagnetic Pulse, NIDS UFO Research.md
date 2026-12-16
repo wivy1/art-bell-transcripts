@@ -259,61 +259,61 @@ She's now. You understand? You know, she's a non technical individual sitting in
 [00:22:02] Julie (recording):  
 Julie.
 
-[00:22:03] Ted Randall:  
+[00:22:03] Ted Randall (recording):  
 Julie. Mm-hmm. Did they finally get your telephone fixed over there?
 
 [00:22:06] Julie (recording):  
 Yes, they came today.
 
-[00:22:08] Ted Randall:  
+[00:22:08] Ted Randall (recording):  
 Can I ask you a favor?
 
 [00:22:10] Julie (recording):  
 Sure.
 
-[00:22:10] Ted Randall:  
+[00:22:10] Ted Randall (recording):  
 Could you tell me in your own words again what it was that happened?
 
 [00:22:14] Julie (recording):  
 Okay. Well, all right. Friday, I was just sitting there at the front desk, doing my own thing, and then it's like I heard this. It sounded like a surge of electricity running through the building and the lights went off for a second, and I looked up real quick when I heard that and saw like a flash of light on the front wall there, in front of me. Okay, light came back on, and then it did that again, and they stayed off. And again, I saw that flash of light, and I heard that sound. I don't know how other how else to describe it, except that it sounded like a surge of electricity coming through the building.
 
-[00:23:01] Ted Randall:  
+[00:23:01] Ted Randall (recording):  
 But now, when you saw the surge, or you saw the light, the flash of light.
 
 [00:23:06] Julie (recording):  
 Yeah, I didn't know where it came from, but I figured you know something outside. It wasn't like when a car will drive by and you'll see, the light move across the wall. You know, it was just a big old block of light, like it came in through the window.
 
-[00:23:24] Ted Randall:  
+[00:23:24] Ted Randall (recording):  
 But it was broad daylight outside.
 
 [00:23:26] Julie (recording):  
 Right.
 
-[00:23:26] Ted Randall:  
+[00:23:26] Ted Randall (recording):  
 There were very few clouds in the sky.
 
 [00:23:28] Julie (recording):  
 Mm-hmm.
 
-[00:23:29] Ted Randall:  
+[00:23:29] Ted Randall (recording):  
 The sun was shining very brightly, so in order to get a flash of light in the building, whatever that was, had to be really bright.
 
 [00:23:36] Julie (recording):  
 Yeah.
 
-[00:23:39] Ted Randall:  
+[00:23:39] Ted Randall (recording):  
 But it. But the power was out though when you saw the flash.
 
 [00:23:42] Julie (recording):  
 Mm-hmm.
 
-[00:23:44] Ted Randall:  
+[00:23:44] Ted Randall (recording):  
 Boy, this is weird.
 
 [00:23:45] Julie (recording):  
 Yeah.
 
-[00:23:46] Ted Randall:  
+[00:23:46] Ted Randall (recording):  
 No.
 
 [00:23:47] Julie (recording):  
