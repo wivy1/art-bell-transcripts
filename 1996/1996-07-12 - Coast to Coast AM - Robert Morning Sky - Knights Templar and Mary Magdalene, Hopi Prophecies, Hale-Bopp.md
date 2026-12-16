@@ -125,7 +125,7 @@ Yeah.
 Tell us, if you would, what were what was the information that that you were in possession of that you think led to this warning?
 
 [00:12:28] Robert Morning Sky:  
-Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, " Listen, Robert, would you please take a look at this material? My my passion in the research that we have been doing has always been linguistics, and he said, " Would you please take a look at the linguistics? Look at this new information, this new data." And I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
+Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, " Listen, Robert, would you please take a look at this material?" My my passion in the research that we have been doing has always been linguistics, and he said, " Would you please take a look at the linguistics? Look at this new information, this new data." And I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
 
 [00:13:10] Art Bell:  
 I don't know what they are. What what are the Templar?
@@ -430,10 +430,10 @@ Oh, it is unfair.
 I think so because I suppose
 
 [00:50:24] Robert Morning Sky:  
-The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All all I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it, well, that's up to the audience.
+The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All all I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it...
 
 [00:50:49] Art Bell:  
-But I'm not asking about the audience. I'm asking I'm asking you.
+Well, that's up to the audience. But I'm not asking about the audience. I'm asking I'm asking you.
 
 [00:50:53] Robert Morning Sky:  
 Do I believe Jesus did not die on the cross?
