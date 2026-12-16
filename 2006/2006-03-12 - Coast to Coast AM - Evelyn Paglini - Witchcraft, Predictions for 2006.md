@@ -2084,10 +2084,10 @@ Nice to meet you too. Yes, I have a question art for Evelyn.
 Huh. I my cat. I had two of them that died in the near past, but I have another cat here. She's about two, and she's quite a character. But she's really friendly and very talkative. But one person that came to help me in the house here, knocked on the door and she hissed. And the woman came in, and she started screaming and was attacking her. And now she's been here about three, four times, and I go through the same thing with her.
 
 [01:59:40] Art Bell:  
-All right, hold it right there. I, I, I would only say to you, ma'am, that if, if one of my cats did that to somebody who came in my house, I would invite them out. I
+All right, hold it right there. I, I, I would only say to you, ma'am, that if, if one of my cats did that to somebody who came in my house, I would invite them out.
 
 [01:59:50] Evelyn Paglini:  
-Agree.
+I agree.
 
 [01:59:51] Art Bell:  
 That's just me and cats. You know me and cats. If, if one of my cats hates somebody, I don't want that person around. Now, what can you tell us about cats, Evelyn?
