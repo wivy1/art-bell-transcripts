@@ -939,7 +939,13 @@ Okay.
 And so I just wanted to add this to the other thing. It's not quite as dramatic. Twenty
 
 [01:09:27] Art Bell:  
-Minutes, three and a half hours. Yeah, twenty minutes. That's one thing, but three and a quarter hours.
+Minutes.
+
+[01:09:27] Caller 12 (Leslie):  
+Three and a half hours.
+
+[01:09:28] Art Bell:  
+Yeah, twenty minutes. That's one thing, but three and a quarter hours.
 
 [01:09:32] Caller 12 (Leslie):  
 Mm-hmm.
