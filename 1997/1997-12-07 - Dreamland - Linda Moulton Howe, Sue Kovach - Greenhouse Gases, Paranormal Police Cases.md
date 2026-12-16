@@ -10,61 +10,61 @@ This is Dreamland. It certainly is another Sunday evening. I'm Art Bell, and as 
 [00:01:01] Linda Moulton Howe:  
 Well, hi, Art. Our Earth and solar system were in the news this past week in many areas. Negotiators for 150 nations have been meeting since December 1st in Kyoto, Japan, to discuss how much to cut back greenhouse gas emissions linked to global warming. This coming week, there might be some resolution to setting a global standard. Europe wants to reduce greenhouse gases by 15% below 1990 levels in the next 10 years. The U.S. proposal has been criticized as not strong enough, keeping greenhouse gas emissions at 1990 levels. At current rates, scientists estimate the Earth will warm up six degrees Fahrenheit over the next hundred years, raising sea levels and radically changing climate patterns. Most greenhouse gas emissions originate from the burning of fossil fuels. Back in 1992, the world governments tried voluntary restraints, which were basically ignored. So now the Kyoto meeting is an effort to set legally binding cutbacks. In other news, NASA announced that on January 5, 1998, which is only about a month away, the first in a series of new unmanned moon explorations will begin. NASA's goal is to build a permanent human base on the moon. The upcoming January launch will place a lunar orbiter called Prospector, which will circle the moon in a polar orbit every two hours at about 60 miles altitude for a year. Then Prospector will be put in a lower orbit at only six miles above the moon's surface for a close-up study. Prospector follows the Defense Department's Clementine satellite in 1994, which photographed the entire moon, including ice inside a crater at the lunar south pole. If Prospector proves there's water on the moon, a pipeline could be laid for this human base. Eventually, Prospector's fuel will run out and the satellite will crash into the moon's surface, becoming the 12th piece of Russian and American wreckage up there. According to a NASA news release, Prospector, built for NASA by Lockheed Martin of Sunnyvale, California, will not have a computer but will be guided entirely by controllers on Earth. The announcement also says that the spacecraft will not carry a camera, which seems as contradictory to expectations as NASA's resistance to have the Mars Global Surveyor take specific photographs of the Cydonia region, purported to have a large humanoid face imprints. The controversy about prior life on our Martian neighbor planet was also in the news this week. The journal Science quoted Dr. Matt Golombek, a Mars Pathfinder mission scientist, who said, "The body of evidence, including liquid water returned by the Pathfinder robot, is suggestive that conditions had been conducive for the formation of life early in Mars history." Liquid water evidence means that Mars was once much warmer with a much thicker atmosphere than now. And recently, a couple of weeks ago, a Philadelphia Inquirer newspaper headline read, "NASA revisits the face on Mars. The spacecraft will update 1976 photos. At issue, an image that some say was left by space aliens." Unquote. The article by Inquirer staff writer Faye Flam quoted geologist Dr. Michael Malin, who heads Malin Space Science Systems Corporation in La Jolla, California. Dr. Malin is in charge of the JPL cameras on the Mars Global Surveyor. According to Faye Flam, Malin said the public interest in the original 1976 Viking photos of a mile-long hill that looks remarkably like an upward-staring face has been so great that NASA plans to take new shots of the face as part of its current survey of Mars. Yeah, the taxpayers are footing the bill, Malin said, and if they want the face, NASA should try to give them the face. Unquote. Well, that statement from Dr. Malin surprised Dr. Mark Carlotto, who was in Philadelphia to give a lecture about his Cydonia Mars research at the University of Pennsylvania's bioengineering department. Dr. Carlotto is a senior staff scientist for Pacific Sierra Research Corporation of Arlington, Virginia. Pacific Sierra does government research and development, and its chief client is DARPA, the Defense Advanced Research Projects Agency that works for the Joint Chiefs of Staff. Dr. Carlotto is an expert in separating things like tanks from trees in satellite photographs using sophisticated computer analysis methods. In 1991, Dr. Carlotto's excellent book, The Martian Enigmas: A Closer Look, was published, and recently a second edition with more photographs has come out with more detailed analyses about why Dr. Carlotto thinks the objects in the Martian Cydonia region were not made by nature. Dr. Carlotto, like many others, was confused and disappointed when Dr. Malin said that his two cameras aboard the Mars Observer would not photograph the mysterious face on Mars. Critics frequently protested, "It's up there, take a picture." So Faye Flam's article describing Dr. Carlotto's lecture at the University of Pennsylvania and her information from Dr. Mike Malin that he is willing now to point the Mars Observer spacecraft at Cydonia for a photograph was a pleasant surprise. I was not able to contact Dr. Malin for this broadcast, but did talk with Dr. Carlotto about the pointing accuracy of Mars Observer, which Dr. Malin says on his website is within 15 to 17 kilometers. Now here is Dr. Mark Carlotto.
 
-[00:07:32] Mark Carlotto:  
+[00:07:32] Mark Carlotto (recording):  
 Focus here should not just be on this one face. Okay, the face is surrounded by a collection of objects that are very unusual, and it's because we have this complex of objects, a number of anomalies in a small area. That's what really makes this interesting. This makes it, no doubt, the number one target on Mars. This is a fairly large area. This is about a 20 by 20 kilometer area. So even though you can't point the camera, I mean, let's use Malin's numbers of you know 15 to 17 kilometers. Even though you have that that error, you're still likely to get it within a 20 by 20 kilometer box. And so if you target it repeatedly, every time you have the opportunity, chances are you're going to get a fair number of photos within that area. And someone actually using an orbital simulation program was able to determine, based on the orbital elements of the orbit published by NASA, that there was a possible imaging opportunity on October 18th. And whether or not they took a picture, you know, I don't know. NASA has only released five percent of the images.
 
-[00:08:42] Linda Moulton Howe:  
+[00:08:42] Linda Moulton Howe (recording):  
 Only five percent.
 
-[00:08:45] Mark Carlotto:  
+[00:08:45] Mark Carlotto (recording):  
 Yeah.
 
-[00:08:45] Linda Moulton Howe:  
+[00:08:45] Linda Moulton Howe (recording):  
 Out of a total of about how many?
 
-[00:08:47] Mark Carlotto:  
+[00:08:47] Mark Carlotto (recording):  
 About 200. And so we don't know where in the others. I'm not trying to, you know, be serious about it. It could be that they're just very poor quality and just putting the best stuff online, which anyone you know would do.
 
-[00:09:02] Linda Moulton Howe:  
+[00:09:02] Linda Moulton Howe (recording):  
 Well, you and I started talking about Cydonia in 1988, and it's now almost 10 years later. In those 10 years, you've continued to refine your investigation of looking at the images, not just the face, but the pyramid and the strange configuration that some people have referred to as this complex that may or may not be something like a city complex. In these 10 years, how would you summarize how your own attitude about the Cydonia region has evolved as you've done more and more investigation?
 
-[00:09:41] Mark Carlotto:  
+[00:09:41] Mark Carlotto (recording):  
 I would be very surprised if it turns out to be natural. In short, I, you know, I'm not saying that I'm sure or that I have proof, but there is so much evidence pointing towards artificiality. I would be surprised if Global Surveyor, when it imaged this area at higher resolutions, did not find further indications of artificiality.
 
 [00:10:10] Linda Moulton Howe:  
 Dr. Carlotto explained there is no single piece of overwhelming evidence, but when he applied fractal analysis, used in his defense work to separate man-made objects from natural, he found at least 15 pieces of evidence that fell in the non-natural category.
 
-[00:10:26] Mark Carlotto:  
+[00:10:26] Mark Carlotto (recording):  
 The point is when you have enough of it and you put it all together, and it all points to the same general direction. You can actually quantify that, and that's what I did. I quantified that working from that fractal estimate and saying all these other sources of evidence, the alignments, the detail within the fortress, so on and so forth. There's about 15 to 16 pieces of evidence that we've accumulated. What happens is you put it all together. You put it all together and you get an extraordinary amount of evidence. Specifically, we start off with a million to one odds against the artificial hypothesis, and that's in the literature. That's a good number to use for an extraordinary claim. But that says you're biased, one in a million against, or a million to one against. And then we added all this evidence from these different sources, 15, 16 sources of evidence about the face and these other objects in this area. We ended up getting numbers between a hundred and a hundred thousand to one in favor, I'm hypothesizing.
 
-[00:11:41] Linda Moulton Howe:  
+[00:11:41] Linda Moulton Howe (recording):  
 But it was artificial.
 
-[00:11:42] Mark Carlotto:  
+[00:11:42] Mark Carlotto (recording):  
 Yes.
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 What about the fort?
 
-[00:11:45] Mark Carlotto:  
+[00:11:45] Mark Carlotto (recording):  
 The fort, you know, I was. That's I've always kind of found that almost as interesting, if not more, in space because it's so, you know, it's angular. It really looks like a building or structure of some sort. And I've actually been able to do a rendering from the side, you know, in other words, a side view, and you really get the sense of the pyramid collapsing into what now looks like the fort. And so I think it's possible that that these structures are artificial, that the fort just might have been a collapsed pyramid, and that this pyramid next to the fort might in fact be hollow. When I was measuring the these objects, each one of them, the face and the fortress and these pyramids and the mounds, you can draw lines between them and you can actually do averages. So you're not just taking an arbitrary point in the city square, drawing a line through the mouth of the face and get an angle. You can actually take all these measurements and average them, you can come up with an orientation. In fact, to the angle that I got, differs only about one degree from the current summer solstice alignment direction on Mars. And this one degree translates into, if you want to buy into a solstice argument based on that wobble of Mars, translates into about a 33,000 year age. In other words, as young as, as early as 33,000 years ago, the summer solstice sunrise would have been in line with these objects. And you know, 33,000 years ago is a very interesting number because this is during that period where the Neanderthals died out on Earth, and Homo sapiens sapien emerged, and that's really where we, where modern man sort of came of age. There was a tremendous growth in consciousness, and we really became who we are now. And it's a mystery how that happened. Because we are not related to Neanderthal. We're not. There's no-
 
-[00:13:53] Linda Moulton Howe:  
+[00:13:53] Linda Moulton Howe (recording):  
 No genetic connection.
 
-[00:13:54] Mark Carlotto:  
+[00:13:54] Mark Carlotto (recording):  
 No genetic connection. It's becoming more and more of an enigma.
 
-[00:13:59] Linda Moulton Howe:  
+[00:13:59] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:13:59] Mark Carlotto:  
+[00:13:59] Mark Carlotto (recording):  
 The one thing I want to sort of close us with is that you have in Cydonia, you have this D&M Pyramid that has one face oriented very precisely due south, and then you have this arrangement of objects lined up in this sort of north of east direction, like three, 3.1 degrees north of east. I found two other sites on Mars that have the same sort of structure. They have these two other sites have a pyramidal landform with a south-based oriented, almost within measurement error, oriented to south, and they have at least one other structure that is oriented in the general, same general north of east direction. One site is about a hundred to two hundred kilometers to the southwest, and another one is about, I think, about five hundred kilometers to the southwest. And so this is telling me that this arrangement may be very significant. It's also telling me it's probably not geological. It's not just some sort of fault local to the area. But it's you know we've got these sites that are quite some distance away that seem to have other properties in common with this
 
-[00:15:11] Linda Moulton Howe:  
+[00:15:11] Linda Moulton Howe (recording):  
 And the same orientation of north, south, east, west.
 
-[00:15:15] Mark Carlotto:  
+[00:15:15] Mark Carlotto (recording):  
 Yeah, yeah. And so let's assume that you know we start talking about this somewhat openly, so becomes, you know, the scientists are not afraid to talk about it. I think these people need to come out of the closet and you know look around and the world's changed, and most people believe in the existence of extraterrestrials, and most are not threatened by it. I think most people are more concerned with the government covering it up than the truth. I think they want to know what the truth is.
 
 [00:15:45] Linda Moulton Howe:  
