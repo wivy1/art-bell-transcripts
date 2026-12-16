@@ -1230,91 +1230,91 @@ To coast and worldwide on the internet. This is Coast to Coast AM with George No
 [01:26:59] Art Bell:  
 If you've had contact, it would be very interesting to hear from you. Indeed, perhaps we should do that, and so that by the next break we're into contact ease. That's a pretty good idea. So, if any of you out there have had serious contact, then yes, call any line. Contact night. I kind of like that. We'll be right back. Back into that velvet night on the international line. You're on the air. Hello.
 
-[01:27:34] Caller 13 (Mad):  
-Hi, Art. This is Mad in Moscow.
+[01:27:34] Caller 13 (Matt):  
+Hi, Art. This is Matt in Moscow.
 
 [01:27:37] Art Bell:  
 In Moscow.
 
-[01:27:38] Caller 13 (Mad):  
+[01:27:38] Caller 13 (Matt):  
 Moscow, Russia.
 
 [01:27:39] Art Bell:  
 Moscow, Russia. What are you doing in Moscow?
 
-[01:27:44] Caller 13 (Mad):  
+[01:27:44] Caller 13 (Matt):  
 Well, you know, we live here. We've been here almost two years, and I listened to you on the computer.
 
 [01:27:52] Art Bell:  
 Be darned!
 
-[01:27:54] Caller 13 (Mad):  
+[01:27:54] Caller 13 (Matt):  
 And you come in nice and clear because the radio reception isn't very good here, you know.
 
 [01:27:59] Art Bell:  
 Yes, I'm aware of that, and then what you do get might not be. Anyway, so you listen to us on the computer, and you're all the way over in Moscow. And so, what's up?
 
-[01:28:09] Caller 13 (Mad):  
+[01:28:09] Caller 13 (Matt):  
 Well, first of all, I want to say I'm calling and saying hello from Fantastic Forum to you, of course.
 
 [01:28:15] Art Bell:  
 Ah, the Pirates,
 
-[01:28:16] Caller 13 (Mad):  
+[01:28:16] Caller 13 (Matt):  
 Which are great friends of ours. And I wanted to say that I have seen something here that was pretty strange last spring. Oh. And I checked the Davenport website, you know, for sightings, and there's very little that comes out of Russia.
 
 [01:28:32] Art Bell:  
 You bet,
 
-[01:28:33] Caller 13 (Mad):  
+[01:28:33] Caller 13 (Matt):  
 I know. Yeah, but this one was rather strange. It looked like a contrail, and it was last spring, and we saw it in the north of, you know, facing north. And I don't know really what to make of it, so I never reported it or anything like that.
 
 [01:28:51] Art Bell:  
 Okay, then what? What is it? You say it was like a contrail. What gives you the idea it was not a contrail?
 
-[01:28:58] Caller 13 (Mad):  
+[01:28:58] Caller 13 (Matt):  
 Well, you know how you see you see planes off in the distance, and you can see their contrail. This one had was like a contrail, but I couldn't see any visible plane or such thing. And it traveled rather slowly. it went behind the apartment building, so I didn't see it any longer, and I didn't see it come out the other side or anything like that. But you know, things like that happen. You never know what it is.
 
 [01:29:28] Art Bell:  
 Well, maybe it was one of ours. Maybe it was a spy plane. I mean, we fly those things so high that potentially there could be a contrail produced under the right conditions, but you wouldn't. You know, it's too far away to see the actual craft producing it.
 
-[01:29:41] Caller 13 (Mad):  
+[01:29:41] Caller 13 (Matt):  
 Yeah, but you got to remember, I'm in Russia. There isn't very much that comes over here that that isn't detected, and it's certainly not allowed.
 
 [01:29:49] Art Bell:  
 Well, when I said one of ours, I didn't mean one of yours.
 
-[01:29:51] Caller 13 (Mad):  
+[01:29:51] Caller 13 (Matt):  
 Oh,
 
 [01:29:52] Art Bell:  
 Okay.
 
-[01:29:54] Caller 13 (Mad):  
+[01:29:54] Caller 13 (Matt):  
 I mean, people.
 
 [01:29:55] Art Bell:  
 I yeah, I meant I meant it could have been something from our country over here.
 
-[01:29:59] Caller 13 (Mad):  
+[01:29:59] Caller 13 (Matt):  
 Yeah.
 
 [01:30:00] Art Bell:  
 Even though we're supposedly friends now, we still keep a pretty sharp eye on Moscow.
 
-[01:30:05] Caller 13 (Mad):  
+[01:30:05] Caller 13 (Matt):  
 Yeah, and they pretty well know what we're doing, and if we're over here, they pretty well know it. But the other sighting I had was back in 1956 in Western Massachusetts, and that was one of those cigar-shaped objects in the sky. I lived near Westover Air Force Base in Springfield, Mass.
 
 [01:30:23] Art Bell:  
 Yes.
 
-[01:30:23] Caller 13 (Mad):  
+[01:30:23] Caller 13 (Matt):  
 And that one was one. You know, I was like 12 years old or so, and so I had no idea what I was looking at, but it certainly wasn't the usual. And that's probably where I started getting interested in what what things are in the sky. That
 
 [01:30:41] Art Bell:  
 How could you not? You know, how can you not? I mean, once you have seen, or even twice, you have seen something of that sort. If you're not interested, then your heart's not beaten.
 
-[01:30:51] Caller 13 (Mad):  
+[01:30:51] Caller 13 (Matt):  
 Oh yeah, well it's been beating. I'm always looking, and you know, I I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
 
 [01:31:02] Art Bell:  
