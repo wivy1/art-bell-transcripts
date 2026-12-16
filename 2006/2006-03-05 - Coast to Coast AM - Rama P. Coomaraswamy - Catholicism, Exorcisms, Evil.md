@@ -29,10 +29,10 @@ I will. Can you hold on?
 Well, I suppose. Why not?
 
 [00:12:48] Caller 1 (Jeremy):  
-Just like ten feet away. I'll be right back.
+Just like ten feet away. I'll be right back. Thanks.
 
 [00:12:49] Art Bell:  
-Thanks. Supposed to have it close. Now, see, there's a lesson, folks. Have your radio close enough to you so that you can easily reach it. Okay. Very good.
+Supposed to have it close. Now, see, there's a lesson, folks. Have your radio close enough to you so that you can easily reach it. Okay. Very good.
 
 [00:12:57] Caller 1 (Jeremy):  
 Thanks very much, Mister Bell.
