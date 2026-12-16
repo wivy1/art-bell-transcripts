@@ -217,13 +217,13 @@ Oh, so have I.
 Yeah.
 
 [00:10:12] Wayne Green:  
-I I got to be the oh, let's see, the secretary of the Music Research Foundation in New York as a result of that, because the research foundation was run by the head of a large electric company, and the vice president of that was Graham Clater, who was a radio teletype ham.
+I I got to be the oh, let's see, the secretary of the Music Research Foundation in New York as a result of that, because the research foundation was run by the head of a large electric company, and the vice president of that was Graham Claytor, who was a radio teletype ham.
 
 [00:10:38] Art Bell:  
 There you are,
 
 [00:10:39] Wayne Green:  
-And I was putting out the radio teletype bulletin. So I got the note Graham Clater, and when they needed somebody to run the Music Research Foundation, I had a good music background, so I fit right in and wrote a book for them, and had it published and so forth on music as far as psychotherapy is concerned. And I also had the psychotherapy background because I'd been a professional psychologist before that. And another job that I got through radio teletype was working on a Guggenheim Foundation grant to provide a color organ, and you know that weird Frank Lloyd Wright building that they have at the on Fifth Avenue there.
+And I was putting out the radio teletype bulletin. So I got to know Graham Claytor, and when they needed somebody to run the Music Research Foundation, I had a good music background, so I fit right in and wrote a book for them, and had it published and so forth on music as far as psychotherapy is concerned. And I also had the psychotherapy background because I'd been a professional psychologist before that. And another job that I got through radio teletype was working on a Guggenheim Foundation grant to provide a color organ, and you know that weird Frank Lloyd Wright building that they have at the on Fifth Avenue there.
 
 [00:11:27] Art Bell:  
 Yes, sir.
