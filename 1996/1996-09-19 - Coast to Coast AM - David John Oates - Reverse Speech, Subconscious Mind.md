@@ -970,11 +970,8 @@ I'd like to put up my one eight hundred number if anyone wants to buy the book. 
 [00:59:50] Art Bell:  
 Oh, they did.
 
-[00:59:50] David John Oates:  
-When will that
-
 [00:59:51] Art Bell:  
-Air?
+When will that air?
 
 [00:59:52] David John Oates:  
 That's going to be airing in about two weeks. I don't have the exact view date yet, but they were up here for several for several hours, and you
