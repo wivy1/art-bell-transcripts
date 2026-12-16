@@ -392,7 +392,10 @@ Basically, like I said, I'm here to basically to scout out different areas to de
 Do you think that's a good idea, or do you think that's a danger? No, not such a good idea.
 
 [00:17:08] Caller 2 (Robert):  
-It's a it's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America. That's going to get me in trouble right away.
+It's a it's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America.
+
+[00:17:08] Art Bell:  
+That's going to get you in trouble right away.
 
 [00:17:18] Caller 2 (Robert):  
 It's going to get me in trouble. We did settle the slavery issue when Robert E. Lee was president.
