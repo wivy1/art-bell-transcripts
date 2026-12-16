@@ -653,8 +653,11 @@ Yeah, hopefully, but
 [01:04:24] Art Bell:  
 Do you?
 
-[01:04:26] Ted Flynn:  
-But from a Catholic perspective, from a Catholic perspective, there you know, there is a second coming, which is spoken about in the creed and is spoken about in scripture. It's absolutely there. Whether or not there is a rapture to where two go, or you know, one go with you know one being left, I don't know. But it is not something that is generally bandied about in any of the messages in scripture. But or I'm sorry, it is in scripture where somebody goes, you know, to heaven as such.
+[01:04:26] Art Bell:  
+But from a Catholic perspective...
+
+[01:04:27] Ted Flynn:  
+From a Catholic perspective, there you know, there is a second coming, which is spoken about in the creed and is spoken about in scripture. It's absolutely there. Whether or not there is a rapture to where two go, or you know, one go with you know one being left, I don't know. But it is not something that is generally bandied about in any of the messages in scripture. But or I'm sorry, it is in scripture where somebody goes, you know, to heaven as such.
 
 [01:04:57] Art Bell:  
 All right, west of the Rockies, you're on the air with Ted Flynn. Good evening.
