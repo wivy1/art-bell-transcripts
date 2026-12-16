@@ -986,7 +986,10 @@ All right. Either way. Let's stop here and agree.
 Yeah. Either way, it the loss of faith was extremely painful to me, and it wasn't until I discovered how to meditate that I found something that was anything like as fulfilling as faith used to be. So it's not that I don't have the God center in my brain, or whatever it is, it's that I have to be honest with myself, no matter what. So there's more than one kind of atheist.
 
 [01:54:54] Art Bell:  
-I suppose so. Okay, well, I that's very interesting. And really, you sort of agreed with her, didn't you? Slight difference in words, but yeah.
+I suppose so. Okay, well, I that's very interesting. And really, you sort of agreed with her, didn't you?
+
+[01:55:11] Matthew Alper:  
+Slight difference in words, but yeah.
 
 [01:55:15] Matthew Alper:  
 Well, I mean, I agree also with her initial point that I think one of the problems with religion is that it presumes that if you don't hold on to their faith, or at least faith, at least some faith, then you must be lacking in morals, and that the religious always have this claim to moral superiority, which I think is unwarranted. It's again, it comes down to actually two different mechanisms. Some people have different levels of moral consciousness. Some people have different degrees of moral of religious consciousness. There are some people which are highly religious but completely amoral. I mean, we know of this. There are also people who are highly religious and extremely moral, moralistic. The same with atheists. There are atheists who are moral. They're very giving people. They're humanistic. They call themselves secular humanists. And sure, there are atheists who are very selfish minded, and you know are not wired, you know, in a very strong way toward morality either. So it's just a matter of balancing.
