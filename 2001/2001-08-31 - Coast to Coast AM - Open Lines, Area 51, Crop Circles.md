@@ -2149,10 +2149,10 @@ How interesting?
 Well, nothing that I would consider extraterrestrial, but certainly things that have increased the coffers of our friends at Lockheed Martin and.
 
 [01:48:10] Art Bell:  
-Now we've had already two people who have called and talked about a door. A door.
+Now we've had already two people who have called and talked about a door.
 
 [01:48:17] Caller 31 (John):  
-Yes, I've heard about that.
+A door, yes, I've heard about that.
 
 [01:48:18] Art Bell:  
 Yes, the portal. A portal door. Yes.
