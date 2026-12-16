@@ -788,7 +788,7 @@ Well, it's an interesting story. Begins probably fifty, forty to fifty years ago
 That is then to suggest that all objects, animate and inanimate, are in some manner connected at a molecular level or at some level that we're trying to figure out.
 
 [00:46:22] Dean Radin:  
-They are not only connected. There's not simply interconnection, but that interconnection extends in some way that we don't yet into the realm of mind.
+They are not only connected. There's not simply interconnection, but that interconnection extends in some way that we don't understand yet into the realm of mind.
 
 [00:46:33] Art Bell:  
 I believe that, yes.
@@ -890,7 +890,7 @@ And the reason why information is interesting is because there's a leading edge 
 It from bit.
 
 [00:53:05] Dean Radin:  
-It from bit. That's the phrase that the physicist John Wheeler invented, which suggests that the that it meaning physical matter, things, events, and so on seems to arise from bits, which is his way of saying that it arises from information. So there's a whole bunch of physicists and in the nether world of physics that are looking at the possibility that a more fundamental way of describing the physical and material systems is through information alone. So here we have a connection now between a mind-matter interconnection where the glue between the two might be information. And again, this is why random systems become a very interesting target to work with.
+It from bit. That's the phrase that the physicist John Wheeler invented, which suggests that it, meaning physical matter, things, events, and so on, seems to arise from bits, which is his way of saying that it arises from information. So there's a whole bunch of physicists and in the nether world of physics that are looking at the possibility that a more fundamental way of describing the physical and material systems is through information alone. So here we have a connection now between a mind-matter interconnection where the glue between the two might be information. And again, this is why random systems become a very interesting target to work with.
 
 [00:53:52] Art Bell:  
 Doctor, is there any way of quantifying the difference between the ability to say affect a penny or even a feather, and/or a random number generator? In other words, is there any way to measure sensitivity?
@@ -1088,7 +1088,7 @@ It is worse.
 I guess it's the astronomer looking up at the sky and finding some amazing thing, and then goes out over the newswires, and everyone turns on their lights and tries to see it. And of course, the use of the telescope immediately disappears.
 
 [01:10:18] Art Bell:  
-Precisely. So, just the news of your project, your ongoing project, creates additional a non-randomness as people consider the concept. Is that- would that be fair?
+Precisely. So, just the news of your project, your ongoing project, creates additional non-randomness as people consider the concept. Is that- would that be fair?
 
 [01:10:34] Dean Radin:  
 More specifically, as they consider the global consciousness project itself, it puts a big smudge on our telescope lens.
@@ -1595,10 +1595,10 @@ Well, why not? Indeed, there doesn't seem to be any clear reason at this point w
 That's what I thought. Now, when I interview, you know, New Wave types, and I have some of them here who firmly believe in everything we're discussing right now, and carry it, in fact, well beyond that, they will say things like, "Oh, well, you can't use the force, for lack of a better name, for anything that is not good. You can only use it for good." And I have had endless arguments over that. Force is force, effect is effect, and it seems to me it can be wielded in the manner wished.
 
 [01:52:28] Dean Radin:  
-That's right, and that is supported in laboratory studies.
+That's right, and that is supported in laboratory studies, clearly.
 
 [01:52:32] Art Bell:  
-Clearly, it is.
+It is?
 
 [01:52:33] Dean Radin:  
 Yeah, I mean, even as something as simple as a random number generator, you can assign. As some experiments are designed with what's called a tri-polar protocol, where you effectively try to you think about a random generator, you try to make the squiggly random walk move up, and what that means in terms of the generators might it might be producing the equivalent of more heads than tails or more ones than zeros, something along those lines, and so if it went up, the line squiggly line moved up, you'd be successful. You it did what you wished it to do, and then you say, okay, now try to make a line go down, and it behaves accordingly. And now, as a control condition, pay attention to something else, and we'll see if squiggly line stays in the center, and it does. So what that suggests is that even for something like an inanimate, extremely simple and abstract system, it tends to respond in the direction of intention. So there's every reason to believe that for living systems, which are much more sensitive than something like an electronic circuit, if you wish beneficial thoughts, that's the direction you'll go. And if you wish malevolent thoughts, that's the direction you'll go as well.
@@ -1721,7 +1721,7 @@ Multiple cracks.
 Yes.
 
 [02:05:12] Art Bell:  
-Fascinating stuff. Again, though, here let me try this. You know quite some bit about remote viewing. Is it fair? And I can only approach this from a pedestrian point of view to assume that the realm in which remote viewers or from which they discern the information that they discern is the same exact realm that we're talking about here, or that it's very very closer has a relationship to it.
+Fascinating stuff. Again, though, here let me try this. You know quite some bit about remote viewing. Is it fair? And I can only approach this from a pedestrian point of view to assume that the realm in which remote viewers or from which they discern the information that they discern is the same exact realm that we're talking about here, or that it's very, very close or has a relationship to it?
 
 [02:05:45] Dean Radin:  
 Well, it certainly has a relationship to it because if it did not, we'd have no way of verifying that the information was true. So, for example, I'm very impressed when somebody comes into the lab and does a remote viewing test, and we can give feedback as the results, because we know that the person described the target that we were asking them to describe.
@@ -1790,7 +1790,7 @@ Oh, that's way way above chance because when a person is hot at 30%, the really 
 So then, without question, remote viewing is real. It's a real, documentable phenomenon.
 
 [02:09:57] Dean Radin:  
-Oh, there's no question of it. I mean, anyone who studies the all of the evidence in the public domain will immediately see that it's real. Again, the reason why it's not front page news everywhere is mainly because the spin put on it through the entertainment media is crazy, and the ability of people to handle it in a kind of a calm way, a rational calm way. Yes, this can be real, and also it doesn't mean that the universe is coming to an end as we know it. You know, they're both true. That yes, this can be real, and tomorrow you'll still be able to go to McDonald's and get a hamburger. They're not. You know, they're decoupled, and for a lot of people who have very strong opinions about the way the world is, they simply cannot accept that something as bizarre sounding as remote viewing can be real because it threatens their belief system, and they have the internal sense, they actually have a physical sense, that this will destroy me if I allow this to be true. And but I mean that's a psychological thing. It has nothing to do with the nature of the data, and the data is quite-
+Oh, there's no question of it. I mean, anyone who studies all of the evidence in the public domain will immediately see that it's real. Again, the reason why it's not front page news everywhere is mainly because the spin put on it through the entertainment media is crazy, and the ability of people to handle it in a kind of a calm way, a rational calm way. Yes, this can be real, and also it doesn't mean that the universe is coming to an end as we know it. You know, they're both true. That yes, this can be real, and tomorrow you'll still be able to go to McDonald's and get a hamburger. They're not. You know, they're decoupled, and for a lot of people who have very strong opinions about the way the world is, they simply cannot accept that something as bizarre sounding as remote viewing can be real because it threatens their belief system, and they have the internal sense, they actually have a physical sense, that this will destroy me if I allow this to be true. And but I mean that's a psychological thing. It has nothing to do with the nature of the data, and the data is quite-
 
 [02:11:11] Art Bell:  
 Well. In what way, since remote viewers are not told what the target is. They're only assigned some sort of number as a reference for it. The question has always been: Is it possible that the remote viewer is virtually reading the mind of the person assigning the target, or is the remote viewer really going to some sort of collective where all information resides, one way or the other, and able to pluck it from that?
