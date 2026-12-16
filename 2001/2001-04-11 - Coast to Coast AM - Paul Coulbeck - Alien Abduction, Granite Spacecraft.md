@@ -2717,7 +2717,7 @@ I'm in California.
 Okay.
 
 [02:47:58] Caller 11:  
-And by the way, I drove from Reno. I'm Northern California, and we had hail and snow and rain and sleet all day long. It's just totally incredible for this time of year.
+And by the way, I drove from Reno. I'm in Northern California, and we had hail and snow and rain and sleet all day long. It's just totally incredible for this time of year.
 
 [02:48:10] Art Bell:  
 I know.
