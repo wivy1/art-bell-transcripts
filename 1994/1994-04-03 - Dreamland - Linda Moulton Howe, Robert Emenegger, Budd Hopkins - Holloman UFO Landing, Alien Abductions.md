@@ -513,13 +513,13 @@ I certainly am.
 Okay,
 
 [00:46:28] Budd Hopkins:  
-And if I may just make a comment, because we do live in the real world too, with all the rest of this, I'm always, I'm sort of astonished at the heavy duty right wing bias of the news reports we're getting. It's really on your program. If there's so much news, it's a little sermonette about how bad anything liberal is. I'm surprised, but at any rate, I don't want to short circuit what we're talking about. But we do live in the real world, and these other things are important to us too.
+And if I may just make a comment, because we do live in the real world too, with all the rest of this, I'm always, I'm sort of astonished at the heavy duty right wing bias of the news reports we're getting. It's really on your program. It isn't so much news as a little sermonette about how bad anything liberal is. I'm surprised, but at any rate, I don't want to short circuit what we're talking about. But we do live in the real world, and these other things are important to us too.
 
 [00:46:56] Art Bell:  
-They really are. And does the twain ever meet Bud? Oh yeah, it does.
+They really are. And does the twain ever meet, Bud?
 
 [00:47:02] Budd Hopkins:  
-Yeah, absolutely. Well, the twain meets in the sense that these experiences, and we're again dealing with the whole abduction phenomenon. These experiences have such powerful effects on people's lives that there is no way that your day-to-day existence is not affected very subtly by what's happened to you.
+Oh, yeah, it does. Yeah, absolutely. Well, the twain meets in the sense that these experiences, and we're again dealing with the whole abduction phenomenon. These experiences have such powerful effects on people's lives that there is no way that your day-to-day existence is not affected very subtly by what's happened to you.
 
 Now, just to give you a quick example, if your if these experiences have happened in childhood, and that's where they seem to always start, versus abducted as a little child, and you're five years old and you wake up and you can't move, you're totally paralyzed, and you feel there's some strange figure that's come out of the closet or whatever with these huge black eyes, and you feel yourself floating or whatever, and you don't remember all of the experience. You come back with a cut on your leg that wasn't there. Maybe you're upside down in your bed, or maybe your pajamas are no longer on; they're on the floor or something, and all the signs of physical problems, and you start calling out for help for your parents, and your mother says you just had a bad dream. Get back in bed. And you try to say it wasn't a dream. It was real.
 
@@ -1569,7 +1569,7 @@ That's about it.
 And were you involved in this personally, or is it all?
 
 [01:52:09] Caller 16:  
-I was stopped on the highway. Was they had all kinds of police fire, everybody, the navy, and I went to Naval Base Exeter interviewing the people there.
+No, I was stopped on the highway. They had all kinds of police fire, everybody, the navy, and I went to Naval Base Exeter interviewing the people there.
 
 [01:52:19] Budd Hopkins:  
 And now, I you certainly wrote to me rather than to some other organization.
