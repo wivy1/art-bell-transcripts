@@ -2185,7 +2185,19 @@ Absolutely.
 Now everybody, for some reason, always assumes that one world government would mean retraining camps. It would mean concentration camps, and Americans would be thrown into concentration camps, as seen by pilots flying over the U.S. and all of that kind of thing would happen because not everybody would agree with the new one world order, right?
 
 [04:07:48] Caller 12 (Tom):  
-Yeah, yeah. Anyway, I had one other thing. What do you think about that idea that we could watch for that, like give a report once a week or something like that? You know, like Lindsey does. The one world order. Yeah. Moment. Yeah, it's just an idea. The other thing I wanted to ask you was, are you ever going to rerun any of those Malachi Martin? Of course. Good. I'm waiting for him. The one question I had, I don't know if you can answer it or not or will, but Windswept House. Yes. Do you remember the first chapter with that ritual that was in the Vatican?
+Yeah, yeah. Anyway, I had one other thing. What do you think about that idea that we could watch for that, like give a report once a week or something like that? You know, like Lindsey does. The one world order. Yeah. Moment. Yeah, it's just an idea. The other thing I wanted to ask you was, are you ever going to rerun any of those Malachi Martin?
+
+[04:08:09] Art Bell:  
+Of course.
+
+[04:08:09] Caller 12 (Tom):  
+Good. I'm waiting for him. The one question I had, I don't know if you can answer it or not or will, but Windswept House?
+
+[04:08:17] Art Bell:  
+Yes.
+
+[04:08:17] Caller 12 (Tom):  
+Do you remember the first chapter with that ritual that was in the Vatican?
 
 [04:08:23] Art Bell:  
 Yes.
