@@ -2012,10 +2012,16 @@ And yes, and they could have planets, though it's only very recently, and actual
 That's a fairly horrifying thought, and we'd see that coming for quite a while.
 
 [02:26:41] William R. Alschuler:  
-We would see that coming for quite a while, and I'm not sure we could do anything about it. I don't think we could. I think that would be one of those cases where maybe the best thing we could do would be to leave. We some of us take off for distant climes, meaning not on this planet, right?
+We would see that coming for quite a while, and I'm not sure we could do anything about it. I don't think we could. I think that would be one of those cases where maybe the best thing we could do would be to leave. We some of us take off for distant climes.
 
-[02:27:00] Art Bell:  
-Not on this planet. Maybe not even in this solar system. Gotcha. East of the Rockies, you're on the air with Professor Alschuler. Hi.
+[02:26:59] Art Bell:  
+Meaning not on this planet, right?
+
+[02:27:00] William R. Alschuler:  
+Not on this planet. Maybe not even in this solar system.
+
+[02:27:03] Art Bell:  
+Gotcha. East of the Rockies, you're on the air with Professor Alschuler. Hi.
 
 [02:27:09] Caller 13 (Chris):  
 Hello. Hello, Bill.
