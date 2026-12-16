@@ -2713,10 +2713,10 @@ No, which was which?
 All right. Thank you. Yes, this is East Wildcard Line. You're on the air. No, you're not. West of the Rockies, you're on the air. Hello.
 
 [02:52:19] Caller 33:  
-Hi, Art. Hi. Boy, that rang a bell there when you're talking about the telephone company. Well,
+Hi, Art. Hi. Boy, that rang a bell there when you're talking about the telephone company.
 
 [02:52:24] Art Bell:  
-Haven't you ever had that happen?
+Well, haven't you ever had that happen?
 
 [02:52:26] Caller 33:  
 Oh, that rang a bell. I'm not. I'm not making a pun either. Oh boy! When I was young, my mom sent me to the store one time.
