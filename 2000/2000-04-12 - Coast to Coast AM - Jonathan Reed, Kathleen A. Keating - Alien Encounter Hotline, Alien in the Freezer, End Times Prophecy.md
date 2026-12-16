@@ -320,10 +320,10 @@ No, no,
 None that you know of. But I mean, if they were to, have you had your appendix out?
 
 [00:16:03] Caller 2 (Mark):  
-No, no. See,
+No.
 
 [00:16:04] Art Bell:  
-Maybe it's not there anymore. Maybe he just snacked.
+No, see? Maybe it's not there anymore. Maybe he just snacked.
 
 [00:16:08] Caller 2 (Mark):  
 Well, I firmly believe that this was a real encounter. Hey, and Art, I'm going to miss you.
