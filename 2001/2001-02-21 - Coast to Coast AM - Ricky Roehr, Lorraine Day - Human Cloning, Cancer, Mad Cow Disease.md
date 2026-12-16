@@ -2225,55 +2225,55 @@ Well, that's one reason you feel as well as you do.
 [02:34:22] Art Bell:  
 Wildcard line, you're on the air with Dr. Lorraine Day. Hello.
 
-[02:34:25] Caller 15 (Tim):  
+[02:34:25] Caller 15 (Missing Learjet Tim):  
 Yeah. Good evening. It's Missing Learjet Tim from Cold Lake, Alberta, Canada.
 
 [02:34:29] Art Bell:  
 Yes. Yes. Welcome.
 
-[02:34:30] Caller 15 (Tim):  
+[02:34:30] Caller 15 (Missing Learjet Tim):  
 In the desert of the White Sea, if you know it, white doesn't snow. Lorraine, when you started tonight on the program, I was plugging in. I was right at the stove plugging in the coffee pot, and you started talking. And you know what I did?
 
 [02:34:43] Lorraine Day:  
 What?
 
-[02:34:44] Caller 15 (Tim):  
+[02:34:44] Caller 15 (Missing Learjet Tim):  
 And plugged it. Pulled out the juicer and destroyed a bunch of carrots.
 
 [02:34:47] Lorraine Day:  
 Good for you. Good for you.
 
-[02:34:49] Caller 15 (Tim):  
+[02:34:49] Caller 15 (Missing Learjet Tim):  
 I started that. I think you're on Art a year. It was a year ago last November, and I listened to the program and I just said, " Hey, man, you got to smarten up."
 
 [02:34:57] Lorraine Day:  
 Good.
 
-[02:34:57] Caller 15 (Tim):  
+[02:34:57] Caller 15 (Missing Learjet Tim):  
 And I started juicing. And but there's one thing I just want to ask about. The question was, is that about a year ago? I've been a beer drinker. I mean, there's probably a lot of Art's listeners out there drink beer.
 
 [02:35:11] Art Bell:  
 Art drinks beer.
 
-[02:35:11] Caller 15 (Tim):  
+[02:35:11] Caller 15 (Missing Learjet Tim):  
 Yeah. Well, I've been drinking. I'm 46 years of age.
 
 [02:35:14] Art Bell:  
 Yes.
 
-[02:35:14] Caller 15 (Tim):  
+[02:35:14] Caller 15 (Missing Learjet Tim):  
 And I've been drinking it all my life, not in great quantities, you know, just during the week, two or three times. But it came to a point about a year ago that you know, when I had three or four or five or six beers, I get a little bit of pain in my side, and I'd start passing blood.
 
 [02:35:32] Art Bell:  
 Ooh.
 
-[02:35:32] Caller 15 (Tim):  
+[02:35:32] Caller 15 (Missing Learjet Tim):  
 In my, you know, in my stool. Yes.
 
 [02:35:35] Art Bell:  
 Oh,
 
-[02:35:35] Caller 15 (Tim):  
+[02:35:35] Caller 15 (Missing Learjet Tim):  
 Stool. Yes, stool. So it was in testing. So I went in and had a bunch of tests on the barium and all that kind of stuff, and they said, " Well, we don't see any problem." But so I've been experimenting, and whenever I drink, you know, like five or six beer at once, it triggers in. It happens all over again. But if I stay away from it and I know the carrot juice. It really helps because it helps.
 
 [02:36:02] Art Bell:  
@@ -2282,7 +2282,7 @@ Well, I'm not a doctor, but I don't think you should get blood in your stool fro
 [02:36:06] Lorraine Day:  
 No, well that's not that's very an ulcer.
 
-[02:36:10] Caller 15 (Tim):  
+[02:36:10] Caller 15 (Missing Learjet Tim):  
 Like the alcohol, maybe the alcohol in the beer is triggering an ulcer.
 
 [02:36:14] Lorraine Day:  
