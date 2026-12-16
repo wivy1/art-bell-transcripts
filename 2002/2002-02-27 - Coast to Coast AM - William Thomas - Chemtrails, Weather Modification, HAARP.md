@@ -1234,7 +1234,7 @@ Yes, and other dates as well.
 Many regions?
 
 [01:18:44] Deep Sky (recording):  
-I wouldn't say many now.
+I wouldn't say many, no.
 
 [01:18:46] S. T. Brendt (recording):  
 Some regions?
