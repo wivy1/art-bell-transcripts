@@ -3203,11 +3203,8 @@ I was going to ask you about. I have a hunch about something about the Roswell.
 [02:45:47] Art Bell:  
 I mean, you said I could do that, so I said go ahead.
 
-[02:45:50] Caller 26 (Curtis):  
-Anyway, what do
-
 [02:45:50] Art Bell:  
-You want to ask about Roswell?
+Anyway, what do you want to ask about Roswell?
 
 [02:45:52] Caller 26 (Curtis):  
 Okay, Roswell, the the UFO was crashed and and the government took it, and that's been like forty, fifty years ago now. And what I believe there's a hunch about new book coming out. Yeah, I heard about that.
