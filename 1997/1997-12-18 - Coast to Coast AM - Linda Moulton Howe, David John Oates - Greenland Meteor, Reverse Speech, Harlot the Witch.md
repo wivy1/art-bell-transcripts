@@ -1321,8 +1321,8 @@ Right.
 [01:44:07] David John Oates:  
 Well. Okay. You press the play button, and nothing happens. Oh,
 
-[01:44:13] NASA Spokesman (recording):  
-The selection as it gets to use Hubble is made by committees, peer review committees of other astronomers, who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
+[01:44:13] Ray Villard (recording):  
+The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers, who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
 
 [01:44:26] David John Oates:  
 And in reverse, okay, so they're talking about funding for Hubble, but there's also some other funding they're wanting to pursue according to the reversal, and the reversal says what's locked up with their starship? This needs to be known. What's locked up with this starship? This needs to be known.
@@ -1351,7 +1351,7 @@ Now, that is totally, utterly impossible unless reverse speech is real. Cydonia 
 [01:45:14] David John Oates:  
 And point of fact, you know, I have never heard the word Cydonia in reverse speech except for this one occasion, and it still remains the only occasion I've heard Cydonia. And for those listeners who don't know, the face on Mars is located in the region known as Cydonia. So here he is talking about mapping the surface of Mars.
 
-[01:45:38] NASA Spokesman (recording):  
+[01:45:38] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter 1 sent back the picture, and then somebody noticed it on there, and it's kind of a neat thing. Gee,
 
 [01:45:51] David John Oates:  
@@ -1363,7 +1363,7 @@ Impossible.
 [01:46:14] David John Oates:  
 Right. Exactly correct. Exactly correct. And you know, there's the Mars missions too is not exactly according to reversals what it appears to be. And I need to point out too that a lot of the stuff I found on NASA has been independently corroborated by Richard C. Hoagland's research. Right, just adds even more credibility to this whole field. And here they are still talking about the face on Mars.
 
-[01:46:46] NASA Spokesman (recording):  
+[01:46:46] Ray Villard (recording):  
 This feature that looks like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. Where the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:47:03] David John Oates:  
@@ -1405,13 +1405,13 @@ Yes, sir.
 [01:48:49] David John Oates:  
 Yeah, quite amazing stuff. Let's look at a couple more of these NASA reversals. This is about the face on Mars, and
 
-[01:48:59] NASA Spokesman (recording):  
+[01:48:59] Don Savage (recording):  
 You don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:49:08] David John Oates:  
 And they obviously wonder what's going on there. Now, this is two reversals I've got back to back here, so there's actually normally there's a little bit of gibberish separating these reversals, but I've just spliced it. This one says, "Worst thing, are they hiding a fort?" It's two reversals with just a second or two of gibberish in between them. Right thing. How the hiding a fort? What? For what? And you know, it's a question. The worst thing, worst possible case scenario. What is there on the face of Mars? Who are they? Are they hiding a fort? It just raises all sorts of interesting questions. And let's just look at one more reversal on that line. And if we've got time, we can look at some other Mars reversals. We had some classic ones over the years, over the months. And this next one is also about the base on Mars, and we're just loading that up right now. And here we go.
 
-[01:50:15] NASA Spokesman (recording):  
+[01:50:15] Ray Villard (recording):  
 And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. Personally, I've never been convinced with it.
 
 [01:50:28] David John Oates:  
