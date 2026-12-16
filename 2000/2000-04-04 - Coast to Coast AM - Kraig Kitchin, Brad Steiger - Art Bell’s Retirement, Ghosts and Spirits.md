@@ -2519,7 +2519,13 @@ I'm in San Antonio, Texas.
 All right.
 
 [02:58:48] Caller 19 (Robert):  
-And what I was going to tell you is, when I was about 18, I grew up in El Paso, Texas, and I decided to work at a graveyard. And really, yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there. Not nothing. I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he want he wanted to know if I wanted to go over to Juarez, Mexico and go drink, and I said yeah sure fine fine he goes well bring your girlfriend along and I said oh I don't have a I don't have a girlfriend he goes oh you don't and I said no and I said no but I'd like one or something I said can you hook me up kind of like a joke in Juarez are you kidding yeah yeah really I know in a joking kind of way so we went over there and we were in the in this bar and I told him I was going to go to the bathroom he has he's married and she was there and I went to the bathroom and I was coming back and I decided to put some music on it was like a jukebox or something and I walked over to the jukebox and I put some stuff on different things, and a girl walks up to me, and she says, " Do you come here a lot?" And I turned around, and you know, here's this kind of slender blonde. You know, I was like, " Wow, you know, she's really hot," kind of thing.
+And what I was going to tell you is, when I was about 18, I grew up in El Paso, Texas, and I decided to work at a graveyard. And really, yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there. Not nothing. I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he want he wanted to know if I wanted to go over to Juarez, Mexico and go drink, and I said yeah sure fine fine he goes well bring your girlfriend along and I said oh I don't have a I don't have a girlfriend he goes oh you don't and I said no and I said no but I'd like one or something I said can you hook me up, kind of like a joke.
+
+[02:59:33] Art Bell:  
+In Juarez? Are you kidding?
+
+[02:59:36] Caller 19 (Robert):  
+Yeah, yeah, really, I know, in a joking kind of way, so we went over there and we were in the in this bar and I told him I was going to go to the bathroom he has he's married and she was there and I went to the bathroom and I was coming back and I decided to put some music on it was like a jukebox or something and I walked over to the jukebox and I put some stuff on different things, and a girl walks up to me, and she says, " Do you come here a lot?" And I turned around, and you know, here's this kind of slender blonde. You know, I was like, " Wow, you know, she's really hot," kind of thing.
 
 [03:00:14] Art Bell:  
 Yeah.
