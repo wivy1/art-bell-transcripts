@@ -2348,7 +2348,7 @@ What was their well? If you don't mind, sir, if you could tell me what was their
 Well, it was my last getting split up, and they couldn't get back together. My brother's cars broke down. My little brother don't even have a car. My older brother, his car was in the shop. Everybody, you know, the deal was, you know, you leave at a certain time. So my mom left, and they're kind of stuck there. So.
 
 [02:55:09] Art Bell:  
-Well, I certainly hope it all works out. I'm sorry to hear that it apparently was moving so slowly, and I hope others will call us and tell us what the current situation on the highway is. That would be a valuable call. If you're out there and you can describe the situation along the evacuation routes, that might be certainly worth knowing. Area code 775-727-1295. Let's go east to the Rockies. You're on the air. Hello.
+Well, I certainly hope it all works out. I'm sorry to hear that it apparently was moving so slowly, and I hope others will call us and tell us what the current situation on the highway is. That would be a valuable call. If you're out there and you can describe the situation along the evacuation routes, that might be certainly worth knowing. Area code 775-727-1295. Let's go east of the Rockies. You're on the air. Hello.
 
 [02:55:37] Caller 21 (John):  
 Yes. Good morning, Art.
