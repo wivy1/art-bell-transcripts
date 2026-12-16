@@ -2017,7 +2017,7 @@ Fairbanks, Alaska, way up north. Yes.
 [02:00:42] Caller 12 (Anthony):  
 And I've got two questions. The first one: Has any member of the GIS team ever gone to a pet cemetery and recorded animal sounds?
 
-[02:00:52] Unknown Speaker 16:  
+[02:00:52] Barbara McBeath:  
 Ah. We've gone to a pet cemetery, but we have not recorded animal sounds there. We have recorded animal sounds at other locations, but not at the pet cemetery.
 
 [02:01:06] Caller 12 (Anthony):  
@@ -2035,7 +2035,7 @@ Uh huh.
 [02:01:30] Brendan Cook:  
 I kind of wondered if that was them contemplating that question before it had been asked.
 
-[02:01:37] Unknown Speaker 16:  
+[02:01:37] Barbara McBeath:  
 We've we've had occurrences where it seems like they've answered a question. Sometimes there have been on occasions where they have have said something and then one of the members will repeat almost word for word what the EVP said.
 
 [02:01:55] Art Bell:  
@@ -2071,7 +2071,7 @@ The reason it's just so clear and loud. Okay. But then again, that goes back to 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.
 
-[02:02:53] Unknown Speaker 17:  
+[02:02:53] Unknown Speaker 16:  
 Out by the south side. Out by the south side. Out by the south side.
 
 [02:02:59] Art Bell:  
@@ -2134,13 +2134,13 @@ Yeah, I was I was wondering, have they ever decided to go into like a place wher
 [02:04:31] Art Bell:  
 Yeah, battlefields, battlefields. That's question you two. Have you ever gone to like Gettysburg, whatever?
 
-[02:04:38] Unknown Speaker 18:  
+[02:04:38] Unknown Speaker 17:  
 We haven't gone to Gettysburg. We've gone up to areas where there have been
 
 [02:04:44] Brendan Cook:  
 Massacres,
 
-[02:04:44] Unknown Speaker 19:  
+[02:04:44] Unknown Speaker 18:  
 Massacres, and things like that in in the old west days.
 
 [02:04:51] Art Bell:  
