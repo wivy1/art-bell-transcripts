@@ -706,7 +706,7 @@ And what is the stock market? The stock market is, in essence, runs off a series
 Yeah.
 
 [01:13:07] Sean David Morton:  
-You know, it is. It is the pulse of the people. It is not. It's not a robot. It runs off people's emotions primarily. So I'm just saying that those are interesting indicators. With that said, I actually see, and this is, you know, for a lot of the things that are going to happen this year, for a lot of the major, I mean, there's a lot of stuff in the markets that's making no sense to me. For example, I predicted. I believe when we had that brief time together, I think was on for an hour or so. When I was in Hawaii and I was working on the finishing up the prophecy, the pyramids documentary, at least writing it, and we shot it the last two weeks in November.
+You know, it is. It is the pulse of the people. It is not. It's not a robot. It runs off people's emotions primarily. So I'm just saying that those are interesting indicators. With that said, I actually see, and this is, you know, for a lot of the things that are going to happen this year, for a lot of the major, I mean, there's a lot of stuff in the markets that's making no sense to me. For example, I predicted. I believe when we had that brief time together, I think was on for an hour or so. When I was in Hawaii and I was working on the finishing up the *Prophecy of the Pyramids* documentary, at least writing it, and we shot it the last two weeks in November.
 
 [01:13:43] Art Bell:  
 Right.
