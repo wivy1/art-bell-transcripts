@@ -1889,10 +1889,10 @@ You. I'm in Anchorage anyway. Yeah. I have a kind of a comment. I sort of get wh
 Yes, ma'am. I've heard this many times, and I'm familiar with it also. It's just that he's laid out some fantastic stuff here, and other than trying to have this hue experience, there's nothing else to back it up. And I'm just saying, why not go to these Seres and tell them, look, I need your help here.
 
 [02:17:28] R. Scott Lemriel:  
-They've heard
+They've heard you.
 
 [02:17:28] Caller 7:  
-You. Yeah, no, I get Art. I totally get what you're saying to Scott, and I understand that. And I'm just curious because I've never heard of what the book or the sayrays or what Scott's talking about. And so I just thought it was interesting that I've been taught that hue is an ancient Sanskrit word for the name one of the names of God.
+Yeah, no, I get Art. I totally get what you're saying to Scott, and I understand that. And I'm just curious because I've never heard of what the book or the sayrays or what Scott's talking about. And so I just thought it was interesting that I've been taught that hue is an ancient Sanskrit word for the name one of the names of God.
 
 [02:17:51] Art Bell:  
 Right.
@@ -1952,7 +1952,13 @@ Okay.
 They want to give you the proof you're looking for. That's up to them.
 
 [02:20:34] Art Bell:  
-Well, Steve, what would Steve command them? Okay, Steve, pretend to command. Out of curiosity, Steve, what would satisfy you?
+Well, Steve, what would Steve command them? Okay, Steve.
+
+[02:20:34] R. Scott Lemriel:  
+I don't pretend to command them.
+
+[02:20:34] Art Bell:  
+Out of curiosity, Steve, what would satisfy you?
 
 [02:20:41] Caller 8 (Steve):  
 Honestly, you know, maybe some kind of a video. I mean, they got all these higher, advanced, you know, powers or anything. I mean, heck, they could figure out how to use Skype and call into your show. You know, even video chat. Or how about a worldwide to your door, knock on it, and say, you know, hey, let's do an interview. I mean, we got to do something. Make a show at the White House, interview Obama. I don't care. Don't
