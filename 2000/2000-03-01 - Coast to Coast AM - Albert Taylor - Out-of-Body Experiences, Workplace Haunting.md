@@ -1532,22 +1532,16 @@ I think God, lots of people coming. Whoever it's the paperback is coming out in 
 All of eight dollars.
 
 [01:54:38] Albert Taylor:  
-All of eight dollars. It's a good deal. It has an epilogue that brings it up to date that I just finished writing a few months ago. Oh
+All of eight dollars. It's a good deal. It has an epilogue that brings it up to date that I just finished writing a few months ago.
 
 [01:54:45] Art Bell:  
-No, kidding.
+Oh, no kidding.
 
 [01:54:46] Albert Taylor:  
 That I added to it, which is is talked about the new book also to Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available soon as the paperback hits.
 
 [01:55:00] Art Bell:  
-So
-
-[01:55:00] Albert Taylor:  
-In other words, people would
-
-[01:55:01] Art Bell:  
-Be actually wise if they can get the hardbound edition to grab that because it's not going to be around.
+So in other words, people would be actually wise if they can get the hardbound edition to grab that because it's not going to be around.
 
 [01:55:06] Albert Taylor:  
 Exactly, it's not going to be around soon. I'm not exactly sure because Dutton is the publisher, but it's still available on `Amazon.com`. I think it's about nineteen dollars or something like that.
