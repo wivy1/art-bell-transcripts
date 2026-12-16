@@ -1335,7 +1335,7 @@ Where he was closing down the station.
 [01:40:03] Art Bell:  
 Now a QSL is a card, folks. Now here's how much bravado these broadcasters have. Some of them you're going to hear are going to actually give out their addresses, PO boxes and stuff like that, which seems incredible to me. And you can write to them when you hear them and sort of identify what you heard in the broadcast. And I'll tell you what, we've got to take a very quick break. Hold on, Andrew, and we'll be right back. This is Coast to Coast AM.
 
-[01:40:30] Pirate Broadcast (Recording):  
+[01:40:30] R. F. Burns (recording):  
 This is R.F. Burns. For the next 50 seconds, Radio Clandestine will conduct a test of the Universal Spaceship and Flying Machine Imperative Locator. This includes all UFOs. This is only a test. This has been a test of the Universal Spaceship and Flying Machine Impairment Rotator. This includes all UFOs. This was just a test. We now resume regular programming on your pirate bootleg station. Radio Clandestine.
 
 [01:42:43] Art Bell:  
