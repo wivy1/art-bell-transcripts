@@ -377,7 +377,13 @@ Yeah.
 All right. Well, I appreciate the information, and I even agree with the. I think I agree for the most part with the fact that it's probably you know, it's goodbye Fourth Amendment, and it's very serious. But I don't think that's the way to go and try and stop that or reverse that law. Usually, laws like this passed in haste for an emergency, what's perceived as an emergency situation, like a law, a lot, a war, and a lot of those things. Those laws are generally repealed later, now or found unconstitutional, particularly, so that you know that would be the real path to do this. Of course, to simply find it unconstitutional, which it may be eventually, but will have served in the interim, I suppose, as we have this perceived emergency with terrorism at the moment. But yeah, I kind of support you. I mean, I understand what it means for America. It's not a good thing. Wildcard line, you're on the air. Hello.
 
 [00:39:59] Caller 7 (Greg):  
-Hi, Art. Hi. This is Greg from Cape Cod. On listening to you on WXTK.
+Hi, Art.
+
+[00:39:59] Art Bell:  
+Hi.
+
+[00:40:00] Caller 7 (Greg):  
+This is Greg from Cape Cod. I'm listening to you on WXTK.
 
 [00:40:04] Art Bell:  
 Yes, sir.
