@@ -2666,10 +2666,10 @@ Yes. I have never. Well, I've heard about ghost watching and this EVP before. I 
 Most of them, you know, what I've noticed about the children is, and I think it's what shocks you and saddens you in a way? They sound just as inquisitive and interested in what's going on, but particularly inquisitive as little children do in life.
 
 [02:35:26] Barbara McBeath:  
-Yes, they do, and that
+Yes, they do.
 
 [02:35:32] Art Bell:  
-Is hard to take.
+And that is hard to take.
 
 [02:35:33] Barbara McBeath:  
 Yeah, it is very hard to take.
