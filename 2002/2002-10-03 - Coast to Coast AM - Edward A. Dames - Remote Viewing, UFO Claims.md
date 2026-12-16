@@ -194,7 +194,7 @@ Thank you.
 Doctor Hesselius is in the study. Please come with me. Doctor, a visitor for you.
 
 [00:30:40] Dr. Hesselius (radio drama recording):  
-Oh yes, bring him in. May go now.
+Oh yes, bring him in. You may go now.
 
 [00:30:48] Radio Drama Female Voice (recording):  
 Yes, Doctor.
