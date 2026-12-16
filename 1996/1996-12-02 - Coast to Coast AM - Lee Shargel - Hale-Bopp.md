@@ -634,7 +634,7 @@ Hello, David.
 Hi, friend of Mad at Midnight's, by the way, for the Midnight Gamblers.
 
 [00:34:10] Art Bell:  
-Oh, on KBEG, of course.
+Oh, on KVEG, of course.
 
 [00:34:12] Caller 6 (David):  
 Personal friend of course. I've been listening to you for quite a while, and I have to tell you that I've had a mixed bag of emotions the last week or two.
