@@ -13,128 +13,128 @@ Now, as I reported before, eyewitnesses in different parts of the island have de
 
 The following excerpts from interviews that I did a couple weeks ago begin with a family who all saw on the same day, last August, a big, dark-eyed humanoid near their house. First, you will hear the husband, Miguel Ugosa, who watched the creature jump from inside a truck to the ground and over a five-foot-high chain-link fence. Then his wife, Madeline, and her mother, who watched through the front window of their house as the creature stood about six feet away.
 
-[00:02:06] Unknown Speaker 1:  
+[00:02:06] Unknown Speaker 1 (recording):  
 This creature is about around three to four feet high.
 
-[00:02:12] Miguel Ugosa:  
+[00:02:12] Miguel Ugosa (recording):  
 Esta criatura venía en una forma como
 
-[00:02:16] Unknown Speaker 1:  
+[00:02:16] Unknown Speaker 1 (recording):  
 In a crawling way, crawling like he was crawling.
 
-[00:02:21] Miguel Ugosa:  
+[00:02:21] Miguel Ugosa (recording):  
 Es así cuando se para aquí da un salto.
 
-[00:02:27] Unknown Speaker 1:  
+[00:02:27] Unknown Speaker 1 (recording):  
 It's just that way when he just stood right here and then he just jumped.
 
-[00:02:34] Miguel Ugosa:  
+[00:02:34] Miguel Ugosa (recording):  
 Saltó esta vez.
 
-[00:02:34] Unknown Speaker 1:  
+[00:02:34] Unknown Speaker 1 (recording):  
 Jump over the cyclone, fence.
 
-[00:02:36] Miguel Ugosa:  
+[00:02:36] Miguel Ugosa (recording):  
 Y se internó en ese pastizal alejado al taller.
 
-[00:02:40] Unknown Speaker 1:  
+[00:02:40] Unknown Speaker 1 (recording):  
 And he hid itself way up there by the grass.
 
 This appearance that I saw him, my wife also saw him the same day around two o'clock in the and four o'clock the same day in the afternoon.
 
-[00:03:03] Madeline:  
+[00:03:03] Madeline (recording):  
 Paraba al frente mía,
 
-[00:03:10] Unknown Speaker 1:  
+[00:03:10] Unknown Speaker 1 (recording):  
 Just in such as for a space of almost a minute. This creature was standing in front of me for a space of a minute. I could observe it quite well. And I could observe it very well. How far from her sitting here now? How far here? Más o menos qué distancia estaba la criatura de tu persona?
 
-[00:03:29] Madeline:  
+[00:03:29] Madeline (recording):  
 Más o menos como de cuatro a cinco pies donde está mi esposa.
 
-[00:03:34] Unknown Speaker 1:  
+[00:03:34] Unknown Speaker 1 (recording):  
 Four to five feet. How far? And the thing that really impressed me was the eyes of this creature. And I get scared. We don't have to talk about this. What? Because I have I have the experience eye to eye. Okay.
 
-[00:03:48] Linda Moulton Howe:  
+[00:03:48] Linda Moulton Howe (recording):  
 What is there anything she can compare the eyes that she was looking at to anything?
 
-[00:03:55] Unknown Speaker 1:  
+[00:03:55] Unknown Speaker 1 (recording):  
 Hay algo que tú puedas comparar los ojos de este animal con algo que tú hayas visto en la vida.
 
-[00:04:00] Madeline:  
+[00:04:00] Madeline (recording):  
 Véndala. Yo me río, pero es que lo que parece, sinceramente, este de estos extraterrestres que pintan en las películas.
 
-[00:04:11] Unknown Speaker 1:  
+[00:04:11] Unknown Speaker 1 (recording):  
 Excuse me, I have to laugh. But it seems to me like it looked like one of these extraterrestrials that you see in movies. The color of the eyes were dark gray. Ah. Lintos. The eyes, the whole eyes, was like web. Well, I'm here.
 
-[00:04:25] Linda Moulton Howe:  
+[00:04:25] Linda Moulton Howe (recording):  
 What happened at the feet?
 
-[00:04:28] Unknown Speaker 1:  
+[00:04:28] Unknown Speaker 1 (recording):  
 Y cómo eran los pies?
 
-[00:04:30] Unknown Speaker 1:  
+[00:04:30] Unknown Speaker 1 (recording):  
 Just like a human feet, but the only different that I saw is three, three toes. There was a lot of mud on the foot, but it looked like a human foot.
 
-[00:04:46] Madeline:  
+[00:04:46] Madeline (recording):  
 Buto se veía como se veía, se veía claro,
 
-[00:04:50] Unknown Speaker 1:  
+[00:04:50] Unknown Speaker 1 (recording):  
 Very clear. Did it look like fingers? Did I touch? Se veían como
 
-[00:04:55] Madeline:  
+[00:04:55] Madeline (recording):  
 Dedos. Sí, se veían como dedos.
 
-[00:04:57] Unknown Speaker 1:  
+[00:04:57] Unknown Speaker 1 (recording):  
 Just like fingers, just like fingers.
 
-[00:04:59] Madeline:  
+[00:04:59] Madeline (recording):  
 Pero con estas uñas, pero lo hacía ver como más que sé yo, más pesado.
 
-[00:05:03] Unknown Speaker 1:  
+[00:05:03] Unknown Speaker 1 (recording):  
 But the nails give you the impression of a fiercely, fiercely impression. Okay, so it would be like a hand like En las manos como las mías. How long was my nail? Como qué largo serían los dedos, las uñas.
 
-[00:05:24] Madeline:  
+[00:05:24] Madeline (recording):  
 Como cinco.
 
-[00:05:24] Unknown Speaker 1:  
+[00:05:24] Unknown Speaker 1 (recording):  
 Okay, that's about two-inch nails. Como de dos pulgadas de largo. Two-inch nails.
 
-[00:05:28] Madeline:  
+[00:05:28] Madeline (recording):  
 Y eran con curva.
 
-[00:05:29] Unknown Speaker 1:  
+[00:05:29] Unknown Speaker 1 (recording):  
 Yeah. And they were kind of curved. Yeah. The color, the color of it. Y el color de esas uñas, como.
 
-[00:05:35] Madeline:  
+[00:05:35] Madeline (recording):  
 Oh, puro. Eran gris puro.
 
-[00:05:39] Unknown Speaker 1:  
+[00:05:39] Unknown Speaker 1 (recording):  
 Gray, but very dark.
 
-[00:05:40] Madeline:  
+[00:05:40] Madeline (recording):  
 Claro, también el plumaje.
 
-[00:05:42] Unknown Speaker 1:  
+[00:05:42] Unknown Speaker 1 (recording):  
 When I started screaming, that's when my mother came out. Al principio. At the beginning. I thought it was a kangaroo. That the nose was kind of, the the face was kind of long, long face. Pero cuando I saw the back, I could see some feathers on the back that were laid down. And then I looked to see whether he had a tail, but he had no tail. So I thought that it was not a kangaroo. So he just went through the grass on the other side, and he hid itself on the grass.
 
 [00:06:32] Linda Moulton Howe:  
 A month later, in September, a computer technician named Juan Morati was walking to his car at five o'clock in the afternoon when he was frightened by a different creature.
 
-[00:06:43] Juan Morati:  
+[00:06:43] Juan Morati (recording):  
 I have I have the feeling someone was looking at me, right? I take a glance and I see it, and I see the red beak eyes, and I see the chupacabra, and I got you know worried and scared. So I kept looking to the car. I didn't want to show the animal. I had fear, so I kept walking. Then I took a second look, and I see right over there the other one, the the dry branch. Oh yeah. He was right there, and was sitting upright, not hanging down, upright. What sitting on that branch? Branch, yes, upright. No, he wasn't on hanging down like the like the bat was going up upright. Then he was all black and non-reflective black, like a bat, you know, but non-reflective. But the eyes were really round. It was like a a red Coca Cola can, but really reflective, very glassy. The eyes.
 
-[00:07:39] Linda Moulton Howe:  
+[00:07:39] Linda Moulton Howe (recording):  
 All right.
 
 What you're saying is that that whatever it was appeared black.
 
-[00:07:47] Juan Morati:  
+[00:07:47] Juan Morati (recording):  
 Non-reflective black.
 
-[00:07:49] Linda Moulton Howe:  
+[00:07:49] Linda Moulton Howe (recording):  
 Except for the eyes. The eyes. They were like a red on a Coca Cola can.
 
-[00:07:53] Juan Morati:  
+[00:07:53] Juan Morati (recording):  
 For a ketchup bottle, but really glassy, very reflective. Eyes. Then I really got scared, you know. So I kept walking without showing the animal. I had fear. What? I keep walking to the car. Then I hear this sound, blah blah blah blah blah. I look again, and he's flying away.
 
 [00:08:11] Linda Moulton Howe:  
