@@ -239,7 +239,7 @@ Right, but what I'm saying is that people feel that the so-called big one. You k
 That's right. Well, actually, I think they narrowed down to the next 30 years. Could be tomorrow or within the next 30 years, but science is out there also warning right now of a big earthquake? So you're right. You're running against the trend, but that's fine. I hope you're right.
 
 [00:26:20] Bruce Goldberg:  
-You know, the point is that is not to be scared by. This is where you play. Call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I believe me, I'm the last person in the world to to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
+You know, the point is that is not to be scared by. This is what you call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I believe me, I'm the last person in the world to to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
 
 [00:26:39] Art Bell:  
 Well, maybe this is why somebody accosted Dan Rather and demanded to know the frequency. I don't know. But
