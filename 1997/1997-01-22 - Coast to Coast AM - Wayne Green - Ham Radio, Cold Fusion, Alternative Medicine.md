@@ -96,7 +96,7 @@ Wow, that that was pretty exotic for those days.
 Right.
 
 [00:08:02] Art Bell:  
-Listen, while we're on the subject of ham radio, I've got an ARRL bulletin here in my hands, and it says, and you can tell me what this means because I'm not sure. A committee proposal for modifications to the FCC amateur licensing structure is to be published shortly. And QST members will be invited to come in on their to their directors before May 31st of 97. The board will not take action on the committee recommendations earlier than the July meeting of the board to afford members an opportunity for discussion and comment. What the hell does that mean? What are they getting ready to do?
+Listen, while we're on the subject of ham radio, I've got an ARRL bulletin here in my hands, and it says, and you can tell me what this means because I'm not sure. "A committee proposal for modifications to the FCC amateur licensing structure is to be published shortly in QST. Members will be invited to comment to their directors before May 31st of 97. The board will not take action on the committee recommendations earlier than the July meeting of the board to afford members an opportunity for discussion and comment." What the hell does that mean? What are they getting ready to do?
 
 [00:08:43] Wayne Green:  
 Nothing of any moment, I assure you. Well, the person who said, "Wouldn't it be nice if they were going to propose that we no longer have to learn the Morse code?"
