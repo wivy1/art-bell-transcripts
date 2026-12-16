@@ -641,7 +641,13 @@ Well, that's exactly what General DuBose, who was in 1947, the colonel and chief
 Well, just as Major Marcel said as well.
 
 [01:31:56] Jaime Shandera:  
-Absolutely, and he said it in several sworn testimonies and on film. So it wasn't a weather balloon. It was not part of a weather balloon train or a balloon train, a radar reflector train, or anything else.
+Absolutely, and he said it in several sworn testimonies and on film.
+
+[01:32:01] Art Bell:  
+So it wasn't a weather balloon. It was not part of a weather balloon train or a balloon train.
+
+[01:32:08] Jaime Shandera:  
+A radar reflector train, or anything else.
 
 [01:32:10] Art Bell:  
 Anything of that sort. That's clear, and you're clear about that, Doctor Johnson.
