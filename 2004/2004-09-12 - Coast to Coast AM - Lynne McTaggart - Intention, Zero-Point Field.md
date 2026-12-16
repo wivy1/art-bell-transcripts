@@ -643,10 +643,10 @@ I'm an Eskimo, and some of the things that you guys discuss. My grandmother has 
 Maybe there's a lot of wisdom in that, Rose. I think that other dimensions are a reality, and it may well be that those that we think of as aliens from some other planet or system or something are actually from right here and from another dimension. So that could well be correct. And her ancient wisdom could be right on the mark. An awful lot of what's new is really old, you know. Wildcard line, you're on the air. Hello.
 
 [00:40:07] Caller 14:  
-Hey, Art. I was watching pro football today, and I think you're right about the computers taking over. You know, look at the instant replay delays, the
+Hey, Art. I was watching pro football today, and I think you're right about the computers taking over. You know, look at the instant replay delays, the human judgment.
 
 [00:40:15] Art Bell:  
-Human judgment. I know. During it's funny, isn't it? I mean, if there's a questionable call, they can collect I don't know twenty, thirty thousand votes from the audience about which way it's going to go between the time that they decide it's questionable and the time the referee comes out from under the little thing, ready to make his judgment.
+I know. During it's funny, isn't it? I mean, if there's a questionable call, they can collect I don't know twenty, thirty thousand votes from the audience about which way it's going to go between the time that they decide it's questionable and the time the referee comes out from under the little thing, ready to make his judgment.
 
 [00:40:35] Caller 14:  
 Yeah, yeah, I'm still pulling for our own human wetware. You know, our 90 plus water bods more important than the hardware connections, aren't you?
