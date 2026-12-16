@@ -1596,7 +1596,7 @@ Oh, now this is the one that we I actually rang you about, and I told Richard on
 [01:46:19] Art Bell:  
 All right.
 
-[01:46:19] Michael Malin:  
+[01:46:19] Michael Malin (recording):  
 That I got the picture, or that you see, I actually have to target the pictures. So I say, hey, look, we're going to. It looks like the ground track is going over the face. Okay, put that target in.
 
 [01:46:31] David John Oates:  
@@ -1731,25 +1731,25 @@ Very clear. Very very clear.
 [01:53:15] David John Oates:  
 Extremely clear reversal. Now I don't know what involvement Ed Dames. I don't know Ed Dames. I don't know what involvement he has with the army or the navy. But there are reversals throughout this that talk about military involvement and military activity that is current and ongoing. So we will look at some of those. I want to look at this is the next one in order that I am playing.
 
-[01:53:41] Ed Dames:  
+[01:53:41] Ed Dames (recording):  
 Evolve these techniques to the point where they are infallible when used by a team, professional team.
 
-[01:53:48] Art Bell:  
+[01:53:48] Art Bell (recording):  
 That's a very strong word, infallible. 100% accuracy rate when you do it as a full project.
 
-[01:53:56] Ed Dames:  
+[01:53:56] Ed Dames (recording):  
 That's right.
 
 [01:53:56] David John Oates:  
 When professionals at PSI TECH do this as a full project, he's saying forwards that this is infallible when used by a full team, but backwards he says there's doubt. Then there's a little gap followed by offer the city, and that's a slightly metaphoric statement. City is a common word in reverse speech, referring to civilization. He has just released his modules on a public basis, and I think that there is some doubt. Well, particularly when he talks about the modules, there is incongruity there. I don't think that they are as infallible as he would like them to believe.
 
-[01:54:30] Ed Dames:  
+[01:54:30] Ed Dames (recording):  
 There's no, both of the city. There's no, both of the city.
 
 [01:54:34] David John Oates:  
 Got that?
 
-[01:54:35] Ed Dames:  
+[01:54:35] Ed Dames (recording):  
 There's no, both of the city.
 
 [01:54:36] Art Bell:  
@@ -1758,7 +1758,7 @@ I hear the city very clearly.
 [01:54:39] David John Oates:  
 Okay, we'll do the do it one more time.
 
-[01:54:41] Ed Dames:  
+[01:54:41] Ed Dames (recording):  
 There's no, both of the city.
 
 [01:54:43] David John Oates:  
@@ -1776,13 +1776,13 @@ Well, and then there's a I really have a problem with these metaphors. I'm sorry
 [01:55:00] David John Oates:  
 I'm just going to skip all the metaphors. Okay, I left a couple of them in. A couple. Well, there's a couple I still want to play. But defend that naval weapon. Very clear reversal. I decide to warn you. Here we have another warning reversal.
 
-[01:55:15] Ed Dames:  
+[01:55:15] Ed Dames (recording):  
 Also, the weather results, as we know, are going to break the bank in many states. Economies state wise are going to be going critical quite soon.
 
 [01:55:26] David John Oates:  
 Okay, talking about economies going critical quite soon. We've got two reversals here. The first one says, " I warn you,
 
-[01:55:32] Ed Dames:  
+[01:55:32] Ed Dames (recording):  
 I warn you, I warn you,
 
 [01:55:35] Art Bell:  
@@ -1791,7 +1791,7 @@ Clear as can be.
 [01:55:36] David John Oates:  
 Followed by, " I've seen the market,
 
-[01:55:39] Ed Dames:  
+[01:55:39] Ed Dames (recording):  
 I've seen Manaki, I've seen Manaki,
 
 [01:55:41] David John Oates:  
@@ -1827,7 +1827,7 @@ All right.
 [01:57:14] David John Oates:  
 And I'll play it, and you decide for yourself. Okay.
 
-[01:57:17] Ed Dames:  
+[01:57:17] Ed Dames (recording):  
 Well, I mentioned about the winds about a year ago that that the jet streams are becoming erratic, starting to slip and slide and drop down, and the winds would that the winds would be very high.
 
 [01:57:28] David John Oates:  
@@ -1869,7 +1869,7 @@ Martian invaders. National defense does not include that kind of thing, and it i
 [02:00:07] David John Oates:  
 What he's talking about? UFOs. National Defense did not want us to did not want to get involved in this. And reversal says they make you doubt it, referring to the UFO phenomenon.
 
-[02:00:20] Ed Dames:  
+[02:00:20] Ed Dames (recording):  
 You doubt it. You doubt it.
 
 [02:00:23] David John Oates:  
@@ -1887,7 +1887,7 @@ Right.
 [02:00:36] David John Oates:  
 Okay. Now here is a reversal that really I'm still scratching my head over. It appears to be totally incongruent with what he's saying forward, and I'm just going to run it and let people decipher themselves. Maybe Ed could even fax you and explain.
 
-[02:00:53] Ed Dames:  
+[02:00:53] Ed Dames (recording):  
 Let me tell you what PSI TECH stands by. There is a in the Sidonia region. There is one specific feature that we have remote viewed time and time again. We were so astounded by it. And again, don't forget that these are very interesting to us. Okay, PSI TECH,
 
 [02:01:10] David John Oates:  
@@ -1899,7 +1899,7 @@ Right.
 [02:01:16] David John Oates:  
 Backwards, he says two reversals. Receive the big fund, making it up, followed by deny source. A very strange reversal.
 
-[02:01:29] Ed Dames:  
+[02:01:29] Ed Dames (recording):  
 Okay, big fund making it up. Did my choices? Rosie is the big fund making it up. Did my choices? Okay.
 
 [02:01:37] Art Bell:  
@@ -1914,7 +1914,7 @@ Okay, I hear it.
 [02:01:45] David John Oates:  
 Let's do it one more time.
 
-[02:01:48] Ed Dames:  
+[02:01:48] Ed Dames (recording):  
 Rosie is the big fund making it up.
 
 [02:01:51] David John Oates:  
@@ -2034,7 +2034,7 @@ Dad." I don't know. There are so many unknowns and so many things that we're per
 [02:07:58] David John Oates:  
 He's talking about some event back there that they don't really know what's going on. And reverse, we have a very clear reversal. Now I know it's the one, and I put my little brackets next to it. We're all in trouble. That was my own personal note. But now I know it's the one. This is the key event?
 
-[02:08:16] Ed Dames:  
+[02:08:16] Ed Dames (recording):  
 No, no, it's the one. No, no, it's the one. No, no, it's the one.
 
 [02:08:21] Art Bell:  
@@ -2058,7 +2058,7 @@ That was the solar event that we're perceiving in the future that annihilates a 
 [02:08:58] David John Oates:  
 Okay. Now this is actually a metaphor, but it's a very obvious metaphor. You're talking about annihilation. I think this is very important to play quickly. He says, " Never a loss at Eve's soul. Eve is new life, new beginning. This we will not lose through this. We will begin again.
 
-[02:09:17] Ed Dames:  
+[02:09:17] Ed Dames (recording):  
 Never a loss at the soul. Never a loss at the soul.
 
 [02:09:23] Art Bell:  
@@ -2079,7 +2079,7 @@ That limits the geographical area to North America, and we know that when we per
 [02:10:34] David John Oates:  
 Now, once again, we have the word " warn." Again, hope you know I warn you.
 
-[02:10:39] Ed Dames:  
+[02:10:39] Ed Dames (recording):  
 Hope you know I warn you. Hope you know I warn you.
 
 [02:10:43] Art Bell:  
@@ -2100,13 +2100,13 @@ Another one that it's very that's even more difficult to do is missing children.
 [02:11:48] David John Oates:  
 Okay, and backwards he says, that they must feel it. That's when I grow. They must feel it. That's when I grow. That's when he gets his most satisfaction out of this,
 
-[02:12:03] Ed Dames:  
+[02:12:03] Ed Dames (recording):  
 And the V like I scroll, and the V like I scroll,
 
 [02:12:09] David John Oates:  
 And again,
 
-[02:12:09] Ed Dames:  
+[02:12:09] Ed Dames (recording):  
 And the V like I scroll.
 
 [02:12:12] David John Oates:  
@@ -2127,13 +2127,13 @@ Oh, that's clear.
 [02:12:54] David John Oates:  
 Yeah, exceptionally clear. If nothing else, he is certainly very congruent about what he is saying. There is no cons going on here that I can see. Okay, we are moving on to talking about projecting the future of a corporation.
 
-[02:13:17] Ed Dames:  
+[02:13:17] Ed Dames (recording):  
 That is one that that is one thing that we can't use that for. We cannot discern alpha numerics, but we can look and we can perceive the trajectory in time of an enterprise like a company or a corporation, what they're going to do. So it can be used in a stock market.
 
 [02:13:34] David John Oates:  
 When he says it can be used in the stock market, a very controversial reversal. The share broker in the market.
 
-[02:13:41] Ed Dames:  
+[02:13:41] Ed Dames (recording):  
 Share of bookrolling in the market. Share of bookrolling in the market. Share of bookrolling in the market.
 
 [02:13:48] David John Oates:  
@@ -2151,25 +2151,25 @@ Yes.
 [02:14:45] David John Oates:  
 Okay. Now we're getting onto. He's talking about a Stargate that he has found here that he's remote view with a once again a very simple reversal, and we are playing that right now.
 
-[02:15:00] Ed Dames:  
+[02:15:00] Ed Dames (recording):  
 There is a thing. There is a I'll call it a thing for all intents and purposes that's already in place and essentially has been waiting for waiting for someone to find it.
 
 [02:15:14] David John Oates:  
 He refers to a Stargate, I think he he said that, and then the back of it says that heals NASA.
 
-[02:15:20] Ed Dames:  
+[02:15:20] Ed Dames (recording):  
 The heals NASA.
 
 [02:15:22] Art Bell:  
 Wow.
 
-[02:15:22] Ed Dames:  
+[02:15:22] Ed Dames (recording):  
 The heals NASA. The heals NASA.
 
 [02:15:25] David John Oates:  
 Okay. So we're just looking at some very straightforward, simple reversals here. There's no doubt over what they mean. We just look at the complementarity. And here is that he is a man of concern. This one here is a very very strong reversal. He's talking about the sanctuary places that are less affected by the Mad Max scenario.
 
-[02:15:47] Ed Dames:  
+[02:15:47] Ed Dames (recording):  
 There are sanctuaries, evidently, that are places where that will be less affected by the Mad Max scenario. I've talked about these before too.
 
 [02:15:57] David John Oates:  
@@ -2181,13 +2181,13 @@ Damn the. That's the help. Damn the. That's the help. Damn the. That's the help.
 [02:16:22] David John Oates:  
 Speak for itself, I think. And let's just look at the one final reversal here that I found interesting. Was he's theorizing about pre-existence, okay. And here we go.
 
-[02:16:35] Ed Dames:  
+[02:16:35] Ed Dames (recording):  
 We have this physical bimodal brain now, this mind that associates itself with the physical reality that we have. The reality that we are before we come into existence in this body is so very different. The milieu is so very different than this physical milieu.
 
 [02:16:54] David John Oates:  
 Now this one I'll just raise some thoughts with people who talk about the reality is very different. He says they knock you off, you cry, whatever that means.
 
-[02:17:05] Ed Dames:  
+[02:17:05] Ed Dames (recording):  
 They knock you off, you cry. They knock you off, you cry.
 
 [02:17:08] David John Oates:  
