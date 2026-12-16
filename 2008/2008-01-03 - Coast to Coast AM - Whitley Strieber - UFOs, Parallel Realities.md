@@ -193,7 +193,7 @@ Anytime, anytime, JC, anytime. Bring it on.
 That's right for the Lord.
 
 [00:23:09] Art Bell:  
-Hey, let's get it. Let's get a little update. What's the latest on Edna? You said she was going to come close. Wait minute! You said she was gonna come crawling back to you, J.C.
+Hey, let's get it. Let's get a little update. What's the latest on Edna? You said she was going to come crawling… Wait minute! You said she was gonna come crawling back to you, J.C.
 
 [00:23:19] JC:  
 Very soon she will come crawling back to me on her hands and knees, and wringing and writhing and begging for forgiveness from me.
