@@ -631,10 +631,10 @@ It was astounding. Just an absolutely astounding flight. Do you have any comment
 Oh, that's absolutely true. Think of the barnstorming era, the beginning of the last century, and how quickly aircraft spread all over the world. Now that it's been shown that it's nothing more than some complex plumbing and some computer control, and that every anyone with a little money, not necessarily a government, can accomplish space flight, I think that what it means is NASA, as we know it, is on the way out, and private industry is going to pick up the ball and run with it. We're going to have a huge increase in space flights in the very near future.
 
 [01:20:09] Art Bell:  
-Well, I believe Burt Rutan did this with about $20 million to win. That's right.
+Well, I believe Burt Rutan did this with about $20 million to win.
 
 [01:20:13] Charles Shults III:  
-And think about it. He did three flights that took people into space, one person per time. But he could potentially have had three people in the ship each time.
+That's right. And think about it. He did three flights that took people into space, one person per time. But he could potentially have had three people in the ship each time.
 
 [01:20:21] Art Bell:  
 How do you think NASA felt about that flight?
