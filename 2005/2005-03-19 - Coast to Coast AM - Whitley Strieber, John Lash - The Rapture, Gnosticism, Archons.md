@@ -433,7 +433,7 @@ It's remarkable, isn't it?
 Yes, actually, it is. Where, where you're in? Where exactly?
 
 [00:47:44] John Lash:  
-I'm in Brussels. I'm outside of the city, actually, in the country.
+I'm near Brussels. I'm outside of the city, actually, in the country.
 
 [00:47:48] Art Bell:  
 Okay. Are you an expatriate? Are you? What has you in Belgium?
