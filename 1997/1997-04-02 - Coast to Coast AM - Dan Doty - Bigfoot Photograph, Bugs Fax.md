@@ -349,10 +349,10 @@ Oh,
 I'm serious. I mean, have you ever wondered whether this really happened?
 
 [00:12:30] Dan Doty:  
-Well, if Ace hadn't been there, I would have probably said, " I think I lost
+Well, if Ace hadn't been there, I would have probably said, "I think I lost it."
 
 [00:12:34] Art Bell:  
-It." Yeah, okay, I hear you. Where's Ace now?
+Yeah, okay, I hear you. Where's Ace now?
 
 [00:12:36] Dan Doty:  
 Ace is home. I called him to say that I was going to be doing this program. He said he couldn't stay up and listen to it because he had to go to work tomorrow.
@@ -370,10 +370,10 @@ Everybody ignored it.
 They didn't want to hear it.
 
 [00:13:00] Art Bell:  
-Yeah, I know about that. I don't want to hear about that stuff. I
+Yeah, I know about that. I don't want to hear about that stuff.
 
 [00:13:04] Dan Doty:  
-Called up a number of radio stations, a very large one here in St. Louis. Basically, got made fun of on the air when I told them my story, as I've told you.
+I called up a number of radio stations, a very large one here in St. Louis. Basically, got made fun of on the air when I told them my story, as I've told you.
 
 [00:13:14] Art Bell:  
 Really?
@@ -466,10 +466,10 @@ Very hairy.
 Very hairy.
 
 [00:15:13] Art Bell:  
-Yeah, that's what it looks like in the in the
+Yeah, that's what it looks like in the in the photograph.
 
 [00:15:16] Dan Doty:  
-Photograph. And the the color of the fur is almost exactly as tree bark would be.
+And the the color of the fur is almost exactly as tree bark would be.
 
 [00:15:20] Art Bell:  
 It's a little darker, actually.
