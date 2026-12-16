@@ -2909,7 +2909,7 @@ Well, it's on the Enterprise Mission website. Just go to `www.enterprisemission.
 Oh, you found it.
 
 [02:49:27] Richard C. Hoagland:  
-1-800-350-4639. 1-800-350-4639, and you can still go to Enterprise and copy it down at your leisure. And as I said during the month of January, I will finish editing with Laurie Hockola, who is my editor, who is a stunningly talented guy. This thirteen hours, and I guarantee you will not be disappointed.
+1-800-350-4639. 1-800-350-4639, and you can still go to Enterprise and copy it down at your leisure. And as I said during the month of January, I will finish editing with Lauri Hakola, who is my editor, who is a stunningly talented guy. This thirteen hours, and I guarantee you will not be disappointed.
 
 [02:49:52] Art Bell:  
 All right, I tell you what I would like to do, Richard. In addition to that, now I give you a great big fat plug, right?
