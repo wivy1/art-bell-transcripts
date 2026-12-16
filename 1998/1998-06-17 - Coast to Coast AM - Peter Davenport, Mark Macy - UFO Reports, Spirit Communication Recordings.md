@@ -2564,7 +2564,7 @@ Oh, hello. I've been trying to get in touch with you, sir. Am I on the air?
 Extinguish your radio.
 
 [03:59:34] Caller 23 (Duane):  
-Oh yeah. Number one. I can't believe this, but I am he whom that is that has been foreordained of Robert Goldswolf as the eldest about be.
+Oh yeah. Number one. I can't believe this, but I am he whom that is that has been foreordained of Robert Ghost Wolf as the eldest about be.
 
 [03:59:46] Art Bell:  
 You're what?
@@ -2636,7 +2636,7 @@ And anyway, where well, he's my hunting buddy uncle. That he had heart attack, p
 Okay, what does that have to do with you?
 
 [04:01:30] Caller 23 (Duane):  
-Did I mention my name, Duane? Duane, the Purifier. Well, it'd be interpreted as for which Monday night's program of Robert Grossworth, and I'm serious. In the likeness of what was said that I recorded that show, I've been waiting for that. I've been trying to get a hold of you.
+Did I mention my name, Duane? Duane, the Purifier. Well, it'd be interpreted as for which Monday night's program of Robert Ghost Wolf, and I'm serious. In the likeness of what was said that I recorded that show, I've been waiting for that. I've been trying to get a hold of you.
 
 [04:01:48] Art Bell:  
 Well, you've got me. So, what is it you want to say?
@@ -2684,7 +2684,7 @@ Samantha. Samantha. Yes.
 All right.
 
 [04:02:49] Caller 24 (Samantha):  
-Listen, I was so excited to hear this chap on the radio. When I was living in Ireland, around 1972, they have a program there. It's like Irish Ireland's Johnny Carson. It's Gay Byrne is his name. But one night he had a fellow on called Peter Bander, and Peter produced these tapes, and he had the voices of Arthur Schnabel, Sir John Barbirolli, and Winston Churchill.
+Listen, I was so excited to hear this chap on the radio. When I was living in Ireland, around 1972, they have a program there. It's like Irish Ireland's Johnny Carson. It's Gay Byrne is his name. But one night he had a fellow on called Peter Bander, and Peter produced these tapes, and he had the voices of Artur Schnabel, Sir John Barbirolli, and Winston Churchill.
 
 [04:03:24] Art Bell:  
 Really?
