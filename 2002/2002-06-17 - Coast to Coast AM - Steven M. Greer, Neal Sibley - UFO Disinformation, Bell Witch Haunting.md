@@ -1244,13 +1244,13 @@ Close that door for you.
 Yeah.
 
 [01:40:00] Neal Sibley:  
-If you're right with the Lord, you don't have anything to worry about. Well, and we'll, I'll be able to. Well, Neal,
+If you're right with the Lord, you don't have anything to worry about. Well, and we'll, I'll be able to.
 
 [01:40:07] Art Bell:  
-I'm concerned. You understand? Yeah,
+Well, Neal, I'm concerned. You understand?
 
 [01:40:10] Neal Sibley:  
-I've I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. but it's all going to make biblical sense. Oh, I'm I'm
+Yeah, I've I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. but it's all going to make biblical sense. Oh, I'm I'm
 
 [01:40:25] Art Bell:  
 Just I'm
