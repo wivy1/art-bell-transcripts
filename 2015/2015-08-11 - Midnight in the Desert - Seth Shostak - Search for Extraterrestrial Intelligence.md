@@ -1259,7 +1259,7 @@ Caller, would that be enough of an argument to get you to approve the money?
 Honestly, no.
 
 [01:31:53] Art Bell:  
-All right, that's what I thought. All right, the senior astronomer, and we're kidding around with him a lot. This a very serious scientist, actually, senior astronomer and director of the SETI Center for SETI research, Seth Shostak. Seth, that last caller at the end said, frankly, no, wouldn't fund you.
+All right, that's what I thought. All right, the senior astronomer, and we're kidding around with him a lot. This is a very serious scientist, actually, senior astronomer and director of the Center for SETI Research, Seth Shostak. Seth, that last caller at the end said, frankly, no, wouldn't fund you.
 
 [01:32:17] Seth Shostak:  
 Yeah.
