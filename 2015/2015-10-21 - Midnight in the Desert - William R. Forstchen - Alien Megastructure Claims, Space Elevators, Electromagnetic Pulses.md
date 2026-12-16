@@ -518,7 +518,7 @@ Everything from that glove that one of the astronauts had floated out of his spa
 A price?
 
 [00:55:46] William R. Forstchen:  
-Yeah, if essentially become garbage collectors in space, taking care of the material that's out there. It will be expensive, and we're going to have to control the traffic. The traffic in space. There's about 15 to 20,000 objects in orbit right now, of which only a fraction are viable operational satellites. Most of them are dead or debris from launches or systems breaking apart.
+Yeah, if essentially become garbage collectors in space, taking care of the material that's out there. It will be expensive, and we're going to have to control the traffic. The traffic in space. There's about 15,000 to 20,000 objects in orbit right now, of which only a fraction are viable operational satellites. Most of them are dead or debris from launches or systems breaking apart.
 
 [00:56:13] Art Bell:  
 Yeah, because our space elevator is not just at geosync; it's going all the way down, so it is subject to virtually that whole line, right?
