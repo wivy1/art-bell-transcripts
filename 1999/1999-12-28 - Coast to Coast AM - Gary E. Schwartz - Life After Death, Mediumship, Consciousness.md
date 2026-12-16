@@ -899,7 +899,7 @@ Oh please, by all means.
 By the way, this particular experiment is described in detail in the Living Energy Universe book. So if your readers are interested in all of this, they can see this firsthand.
 
 [01:33:28] Art Bell:  
-What was the title of the experiment on the other side again, please?
+What was the title of the experimenter on the other side again, please?
 
 [01:33:32] Gary E. Schwartz:  
 Oh, it was called. Well, you mean of the one that was this the clock study or the other one?
