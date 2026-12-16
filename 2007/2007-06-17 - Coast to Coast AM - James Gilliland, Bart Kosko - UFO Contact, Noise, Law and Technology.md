@@ -1429,7 +1429,7 @@ Oh, is that true?
 But my question on noise. I'm a DJ and a drummer. Have played in bands and DJed for about 20 years, and I kind of have a theory. You know, you're playing a cocktail set, playing a quiet bossa nova, and people are just sitting and drinking and talking. And as soon as you start playing a Rolling Stones song and crank it up, they're out on the dance floor and just interacting and being moved by the loudness of the music. Do you think it it emotionally triggers endorphins to cause this scenario?
 
 [02:35:01] Bart Kosko:  
-I think it does. I don't know the evidence for that, but let me come back to your point about hospital sounds. There was a study, and I cited in the book Noise, coming out of Johns Johns Hopkins, and they looked at average noise levels in hospital waiting rooms, and they found in 1965 was about 57 decibels, which is pretty loud, typical conversation levels. And as of 2005, it risen from 57 to 72 decibels on average. So hospitals are getting noisier, and that's just general noise and not just that annoying loudspeaker going all the time.
+I think it does. I don't know the evidence for that, but let me come back to your point about hospital sounds. There was a study, and I cited in the book Noise, coming out of Johns Hopkins, and they looked at average noise levels in hospital waiting rooms, and they found in 1965 was about 57 decibels, which is pretty loud, typical conversation levels. And as of 2005, it risen from 57 to 72 decibels on average. So hospitals are getting noisier, and that's just general noise and not just that annoying loudspeaker going all the time.
 
 [02:35:30] Art Bell:  
 Let me tell you one, Bart. I I just was in a hospital because my wife had a C-section.
