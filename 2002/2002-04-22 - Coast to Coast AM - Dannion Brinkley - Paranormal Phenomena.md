@@ -2424,7 +2424,7 @@ Lawmakers on Capitol Hill have offered a wide range of suggestions to end the Is
 [02:54:43] Jason Walker:  
 President Bush observing the 32nd anniversary of Earth Day in upstate New York,
 
-[02:54:48] George W. Bush:  
+[02:54:48] George W. Bush (recording):  
 And our duties as Americans to do everything we can to promote the spirit of Earth Day. We have a duty in our country to make sure our land is preserved, our air is clean, our water is pure, our parks are accessible and open and well preserved.
 
 [02:55:06] Jason Walker:  
@@ -2436,7 +2436,7 @@ The top cop in L.A. is stepping down.
 [02:56:32] Leslie Lacey:  
 Chief Bernard Parks says after 37 years as a police officer, he's throwing in the towel.
 
-[02:56:37] Bernard Parks:  
+[02:56:37] Bernard Parks (recording):  
 It is my intention to retire from the Los Angeles Police Department next week, and I will then proceed in my second phase of my public service life.
 
 [02:56:44] Leslie Lacey:  
