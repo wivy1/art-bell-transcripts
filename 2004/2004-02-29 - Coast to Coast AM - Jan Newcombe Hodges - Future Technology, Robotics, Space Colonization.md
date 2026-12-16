@@ -1831,7 +1831,7 @@ The first colonies of Mars are probably going to be pretty advanced, semi-autono
 So you're basically saying machines or biological machine combinations will colonize Mars.
 
 [01:45:07] Jan Newcombe Hodges:  
-Yes, it'll be tied into human operators. We will be on Mars. It's just we'll be here physically, but our our being will be on each one of those little systems, and each one of those will be a special unit operated by an expert system operator.
+Yes, it'll be tied into human operators. We won't be on Mars. It's just we'll be here physically, but our our being will be on each one of those little systems, and each one of those will be a special unit operated by an expert system operator.
 
 [01:45:25] Art Bell:  
 I think I get the idea. In other words, ultimately your technology could allow a person here on Earth to be on Earth and on Mars.
