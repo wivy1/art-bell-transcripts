@@ -1658,7 +1658,7 @@ I can't believe I've got you.
 Well, you do. Now what?
 
 [03:02:54] Caller 18 (Terry):  
-I'm thrilled. Now what do-
+I'm thrilled. Now what do I do?
 
 [03:03:00] Art Bell:  
 Well, that's my question. Now, what are you gonna do? It is your responsibility, having called me and getting on the air, to do something.
@@ -1910,7 +1910,7 @@ But that's not the reason I called, and what I wanted to tell you. First of all,
 Well, this - make no mistake. This is a commercial enterprise.
 
 [03:12:52] Caller 20 (Bill):  
-Yeah, no. And I-
+Yeah, no. And I think that's a good idea.
 
 [03:12:53] Art Bell:  
 However, long ago I made more money than I need, so I'm not doing that
