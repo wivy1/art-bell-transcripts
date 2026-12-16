@@ -2392,4 +2392,4 @@ All right, I'm out of time. We're really out of time. So say for all the time zo
 For all the time zones out there, good night, world.
 
 [02:25:28] Art Bell:  
-Best way to do the time we have tonight.
+That's the way to do it. That's all the time we have.
