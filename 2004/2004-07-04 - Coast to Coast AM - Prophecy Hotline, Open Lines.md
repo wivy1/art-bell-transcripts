@@ -2643,11 +2643,8 @@ On Mount Rushmore.
 [02:37:01] Caller 39:  
 On Mount Rushmore, and I thought it was a rather bizarre dream.
 
-[02:37:05] Art Bell:  
-Well,
-
 [02:37:07] Caller 39:  
-Not the usual sort of thing I have, so I'm assuming it's one of my very infrequent premonitions.
+Well, not the usual sort of thing I have, so I'm assuming it's one of my very infrequent premonitions.
 
 [02:37:11] Art Bell:  
 Yeah, heck of a court fight, I'll tell you that.
