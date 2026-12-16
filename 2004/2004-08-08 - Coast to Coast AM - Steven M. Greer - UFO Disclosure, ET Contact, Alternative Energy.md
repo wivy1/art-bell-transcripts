@@ -1292,7 +1292,7 @@ Well, look, you know, here's my attitude about that. I am always cautiously opti
 Okay.
 
 [01:16:29] Steven M. Greer:  
-Well. So when I look at this, I go, okay, maybe the news media has the ability to tell the story right because what I'm willing to give ABC News or any other news entity, any news entity, are the names, addresses, and phone numbers of dozens and dozens and dozens of top secret insiders, so they can tell this story right. Now they may want to do a fluff piece and they may do a hatchet.
+Well. So when I look at this, I go, okay, maybe the news media has the ability to tell the story right because what I'm willing to give ABC News or any other news entity, any news entity, are the names, addresses, and phone numbers of dozens and dozens and dozens of top secret insiders, so they can tell this story right. Now they may want to do a fluff piece and they may do a hatchet piece.
 
 [01:16:51] Art Bell:  
 No, I don't think so.
