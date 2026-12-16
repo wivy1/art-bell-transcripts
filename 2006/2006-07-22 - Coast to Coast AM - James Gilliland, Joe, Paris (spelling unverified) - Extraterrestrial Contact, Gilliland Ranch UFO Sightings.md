@@ -341,7 +341,7 @@ Exactly. They can just click on and see the ships.
 You know, I think I just heard somebody holler in the background. Did I?
 
 [00:56:53] James Gilliland:  
-Was a coyote?
+I thought it was a coyote.
 
 [00:56:54] Art Bell:  
 A coyote. Okay, coyote. All right. All right. Back. Even with this going on, take me back to your NDE. What happened to you? How did you have? What kind of near-death experience did you have? Because obviously, it's connected.
@@ -371,7 +371,7 @@ Yeah,
 Is there any way to describe what you mean by a level? And you were shooting through them. You say, what do you mean by levels?
 
 [00:58:48] James Gilliland:  
-Well, they're like dimensions or planes, and you move through them very quickly, and you resonate to the plane. You end up on the plane that that matches your consciousness. You might say, so so if you know if you have a very low consciousness, you don't go anywhere. If you're filled with all kinds of anger and guilt and unworthiness and fear and and a lot of you know you know memories of things you've done to others that you feel guilty about, you really don't go too far up the vibrational continuum. But if you keep going up there and just release it and let everything go, I ended up just focusing on the light as I went on the golden light, and that's where I ended up. And and I had a light body at that point, and I I had a greater consciousness and light surrounding me, and I had a conversation with that. What I call
+Well, they're like dimensions or planes, and you move through them very quickly, and you resonate to the plane. You end up on the plane that that matches your consciousness. You might say, so so if you know if you have a very low consciousness, you don't go anywhere. If you're filled with all kinds of anger and guilt and unworthiness and fear and and a lot of you know you know memories of things you've done to others that you feel guilty about, you really don't go too far up the vibrational continuum. But if you keep going up there and just release it and let everything go, I ended up just focusing on the light as I went on the golden light, and that's where I ended up. And and I had a light body at that point, and I I had a greater consciousness and light surrounding me, and I had a conversation with that, what I call the light.
 
 [00:59:40] Art Bell:  
 You had a conversation with the light.
