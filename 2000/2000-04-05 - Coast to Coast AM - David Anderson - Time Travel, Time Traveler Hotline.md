@@ -2290,7 +2290,7 @@ Oh, Timeline.
 [02:33:54] Art Bell:  
 Timeline. Thank you.
 
-[02:33:55] David Anderson:  
+[02:33:55] Art Bell:  
 The answer is I have the audio tapes, and the plastic is still wrapped around them. So
 
 [02:34:00] Art Bell:  
