@@ -866,7 +866,7 @@ Yeah, but I-
 When you're involved in energy, Jim, you are in politics, buddy.
 
 [01:01:52] Jim Bell:  
-Well, but you know what I'm trying to I guess what I'm trying to say is there you know there are ways. I mean, for example, in the economic model that I'm that I present in my book and it's there and it's all footnoted and everything else, it basically shows that initially you would invest 97 of the money you know that that energy service company would put up or even if the you know the city was going to put it up, it's actually better if the city did because they get they can get a lower interest rate than the energy service company and do introduce some kind of private, you know, public partnership, and that would be more lucrative for everybody, really. But basically, puts the money up and begins investing in efficiency. And the parameters are that you're going to save every kilowatt of capacity that you can save per thousand dollars per kilowatt of capacity saved, assuming you know buildings being used ten hours a day.
+Well, but you know what I'm trying to I guess what I'm trying to say is there you know there are ways. I mean, for example, in the economic model that I'm that I present in my book and it's there and it's all footnoted and everything else, it basically shows that initially you would invest 97% of the money you know that that energy service company would put up or even if the you know the city was going to put it up, it's actually better if the city did because they get they can get a lower interest rate than the energy service company and do introduce some kind of private, you know, public partnership, and that would be more lucrative for everybody, really. But basically, puts the money up and begins investing in efficiency. And the parameters are that you're going to save every kilowatt of capacity that you can save per $1,000 per kilowatt of capacity saved, assuming you know buildings being used ten hours a day.
 
 [01:02:44] Art Bell:  
 Huh. Governments are rarely into saving money; they just spend other people's money, taxpayers' money.
@@ -884,7 +884,7 @@ Maybe there's some energy service person out there in that business listening wh
 Yeah, people aren't necessarily doubting you, Jim. They just want specifics. How much you know, that kind of thing.
 
 [01:03:23] Jim Bell:  
-You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self sufficient in San Diego County by covering only 18 of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math. No,
+You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self sufficient in San Diego County by covering only 18% of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math. No,
 
 [01:03:53] Art Bell:  
 I had to eliminate that.
@@ -932,10 +932,10 @@ Yeah, and the subtitle is " The San Diego-Tijuana Region: A Case Study."
 A case study, and so all your work is in that specific area. You certainly keep referring to that's fine.
 
 [01:05:02] Jim Bell:  
-I well, I did actually because somebody said, well, you know, people kept saying, well, gee, that's good for us here because we got plenty of sunshine here, but you know, what about Seattle? You know, so I did run the numbers for Seattle, and whereas we have to cover 18 of our buildings and parking lots. And I didn't do a survey of, you know, per capita, you know, buildings and parking lots in Seattle. But I said, well, if there's the same number of buildings and parking lots per person in Seattle, they'd only have to cover 28.
+I well, I did actually because somebody said, well, you know, people kept saying, well, gee, that's good for us here because we got plenty of sunshine here, but you know, what about Seattle? You know, so I did run the numbers for Seattle, and whereas we have to cover 18% of our buildings and parking lots. And I didn't do a survey of, you know, per capita, you know, buildings and parking lots in Seattle. But I said, well, if there's the same number of buildings and parking lots per person in Seattle, they'd only have to cover 28%.
 
 [01:05:31] Art Bell:  
-28\. Gee, I figured people living in Seattle would have to walk around with solar powered hats. No, huh?
+28%. Gee, I figured people living in Seattle would have to walk around with solar powered hats. No, huh?
 
 [01:05:37] Jim Bell:  
 Might happen there. But no, it's it like whereas we need two square meters per kilowatt hour per day on average, you know, for production, and we only get five hours of sunlight a day, so that's why the energy savings is so much better because you get to save energy longer.
