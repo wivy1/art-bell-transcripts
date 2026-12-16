@@ -30,7 +30,13 @@ Ron Russell is a very talented man in Denver, Colorado, and he has spent his lif
 And a year and a half ago, he gave me a transparency of one of his artworks, and he says, "Linda, I want to give this to you to use in whatever way you want." And when I started working on this book, September 1 of 1992, his artwork just kept ringing in my head, and I think, in terms of Glimpses of Other Realities, that he had created something that was just almost destined for the cover of this book.
 
 [00:02:00] Art Bell:  
-So, in other words, that was the one that you ended up. That's right. Oh,
+So, in other words, that was the one that you ended up-
+
+[00:02:03] Linda Moulton Howe:  
+That's right.
+
+[00:02:03] Art Bell:  
+Oh.
 
 [00:02:03] Linda Moulton Howe:  
 That's right. And he had given it to me a whole year and a half before the book was even born.
