@@ -1934,7 +1934,7 @@ Don't buy it.
 I can't command these guys to come down and pick you up because you're what you are, the way you are. It's not my prerogative.
 
 [02:19:57] Art Bell:  
-Look, it's your job. If you're really some kind of ambassador, in my opinion, to if you want to move if you want to move all this forward, you're going to have to get past hue into something solid that people can look at and believe.
+Look, it's your job. If you're really some kind of ambassador, in my opinion, to if you want to move all this forward, you're going to have to get past hue into something solid that people can look at and believe.
 
 [02:20:16] R. Scott Lemriel:  
 I have no problem with why I'm on the show, Art.
