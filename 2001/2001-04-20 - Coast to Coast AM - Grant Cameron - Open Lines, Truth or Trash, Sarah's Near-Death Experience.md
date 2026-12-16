@@ -622,1039 +622,1039 @@ Good morning, most of you. I'm Art Bell, and this is Coast to Coast AM. And you 
 [00:46:44] Art Bell:  
 Not all that frequently. Well, I ask you to just please sit back, relax, and listen to every single word you're about to hear. A lot of people might have walked away from the radio or thought, "Oh, it's just another story," and it frankly began that way. But it is the most remarkable near-death experience I've ever heard in my whole life, and it will affect you profoundly. I think if you listen to the whole thing, really, just put down whatever you're doing and listen to it. It occurred on February fourth, nineteen ninety-nine, when I was doing a show with Dr. Tricia McGill and Dr. Jeff Long. And since it was mentioned last night, I went. All right, let's see if we can find it and get it on the air. And that's exactly what we're doing right now. So, if you have a friend, it's probably almost too late to call them. Though I guess you could. You really ought to hear this. Everybody, I think everybody ought to hear this. So, if you're ready up the network, roll it. Back now to my guests, Dr. Jeff Long and Tricia McGill. Hi, you two. Hi. Hi. All right, let's do it. Here comes from I think Las Vegas, somebody named Sarah. Sarah?
 
-[00:48:02] Caller 6 (Sarah):  
+[00:48:02] Caller 6 (Sarah) (recording):  
 Yes.
 
-[00:48:03] Art Bell:  
+[00:48:03] Art Bell (recording):  
 Welcome to the program.
 
-[00:48:04] Caller 6 (Sarah):  
+[00:48:04] Caller 6 (Sarah) (recording):  
 Thank you.
 
-[00:48:06] Art Bell:  
+[00:48:06] Art Bell (recording):  
 Sarah, stay good and close to the phone for us, and project, and if you would, just tell us what happened to you, Sarah.
 
-[00:48:15] Caller 6 (Sarah):  
+[00:48:15] Caller 6 (Sarah) (recording):  
 Well, my near-death experience happened in 1989. I was bicycling home from a volunteer position, and I got hit by a pickup truck from behind, traveling about 50 miles an hour. Truck slammed into me, and I was catapulted 60 feet forward. God. I my lungs collapsed. I most of my internal organs ruptured. I broke my pelvis. I was pretty much roadkill at that point.
 
-[00:48:42] Art Bell:  
+[00:48:42] Art Bell (recording):  
 Roadkill.
 
-[00:48:43] Caller 6 (Sarah):  
+[00:48:43] Caller 6 (Sarah) (recording):  
 Yeah. Fortunately, there was a police officer nearby who radioed an ambulance, and I was taken to a hospital rather quickly. But
 
-[00:48:49] Art Bell:  
+[00:48:49] Art Bell (recording):  
 Were you off on the side of the road or going?
 
-[00:48:51] Caller 6 (Sarah):  
+[00:48:51] Caller 6 (Sarah) (recording):  
 No, I was in the bike lane actually.
 
-[00:48:53] Art Bell:  
+[00:48:53] Art Bell (recording):  
 In the bike lane.
 
-[00:48:54] Caller 6 (Sarah):  
+[00:48:54] Caller 6 (Sarah) (recording):  
 Yeah, the woman was racing for a light, and she didn't see me.
 
-[00:48:57] Art Bell:  
+[00:48:57] Art Bell (recording):  
 Oh my God.
 
-[00:48:58] Caller 6 (Sarah):  
+[00:48:58] Caller 6 (Sarah) (recording):  
 Yes.
 
-[00:48:58] Art Bell:  
+[00:48:58] Art Bell (recording):  
 And you got thrown 60 feet with just about everything internally ruptured.
 
-[00:49:03] Caller 6 (Sarah):  
+[00:49:03] Caller 6 (Sarah) (recording):  
 Oh, it was bad.
 
-[00:49:04] Art Bell:  
+[00:49:04] Art Bell (recording):  
 Yeah.
 
-[00:49:05] Caller 6 (Sarah):  
+[00:49:05] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[00:49:05] Art Bell:  
+[00:49:05] Art Bell (recording):  
 So they 911 ambulance comes.
 
-[00:49:09] Caller 6 (Sarah):  
+[00:49:09] Caller 6 (Sarah) (recording):  
 Right. Of course, I don't have any memory of any of that though. This that information was all told to me afterwards.
 
-[00:49:14] Art Bell:  
+[00:49:14] Art Bell (recording):  
 You were out cold.
 
-[00:49:15] Caller 6 (Sarah):  
+[00:49:15] Caller 6 (Sarah) (recording):  
 Yeah, and I was having my NDE at that point, as far as I can tell.
 
-[00:49:21] Art Bell:  
+[00:49:21] Art Bell (recording):  
 Well, all right. Is there any here? Okay, I'd like to understand from that moment that you got hit. Obviously, you were not. You didn't have any warning that you were about to be hit, did you?
 
-[00:49:32] Caller 6 (Sarah):  
+[00:49:32] Caller 6 (Sarah) (recording):  
 No, not at all. In fact, I've never even seen the face of the woman that hit me.
 
-[00:49:37] Art Bell:  
+[00:49:37] Art Bell (recording):  
 Wow. So just bang.
 
-[00:49:38] Caller 6 (Sarah):  
+[00:49:38] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[00:49:38] Art Bell:  
+[00:49:38] Art Bell (recording):  
 And that's it. All right. So, what is your first recollection? Your first recollection.
 
-[00:49:45] Caller 6 (Sarah):  
+[00:49:45] Caller 6 (Sarah) (recording):  
 The first thing that I remember was being in a very complete, utterly black place. It. I didn't have any sense of up or down or direction or perspective. It was just as black as you can imagine. And in this place, I had an awareness that I still had a body, but other than that, I had no idea where I was or what was happening next at all. You know, I was just kind of stunned.
 
-[00:50:13] Art Bell:  
+[00:50:13] Art Bell (recording):  
 Was there any sense of the real world? The Sarah was no, no.
 
-[00:50:21] Caller 6 (Sarah):  
+[00:50:21] Caller 6 (Sarah) (recording):  
 No, it was.
 
-[00:50:22] Art Bell:  
+[00:50:22] Art Bell (recording):  
 You didn't rise up and see your body and all that stuff.
 
-[00:50:24] Caller 6 (Sarah):  
+[00:50:24] Caller 6 (Sarah) (recording):  
 No, I was in a. It was as if I was in a black box, except there were no walls. I couldn't see anything anywhere. There was nothing but black. It was very black too. You know, they described everything black.
 
-[00:50:36] Art Bell:  
+[00:50:36] Art Bell (recording):  
 I know. I understand. And you still had a sense that your body was there.
 
-[00:50:40] Caller 6 (Sarah):  
+[00:50:40] Caller 6 (Sarah) (recording):  
 That I still had a body. Yes.
 
-[00:50:41] Art Bell:  
+[00:50:41] Art Bell (recording):  
 Well, the first thing I would do if I had that kind of consciousness was I guess I would even in the black to retain my sanity I would try and touch myself and feel my hands and my arms and my body to see if I really was physical.
 
-[00:50:57] Caller 6 (Sarah):  
+[00:50:57] Caller 6 (Sarah) (recording):  
 Well, I don't remember doing anything like that. All I remember is that I had an awareness of kind of arms and legs, you know, that idea.
 
-[00:51:05] Art Bell:  
+[00:51:05] Art Bell (recording):  
 Yeah.
 
-[00:51:05] Caller 6 (Sarah):  
+[00:51:05] Caller 6 (Sarah) (recording):  
 Yeah. So, I was there for an unknown length of time where nothing happened. I was just in this black place.
 
-[00:51:14] Art Bell:  
+[00:51:14] Art Bell (recording):  
 Did you have emotions? Were you terrified?
 
-[00:51:17] Caller 6 (Sarah):  
+[00:51:17] Caller 6 (Sarah) (recording):  
 I was stunned, more than anything else. It was just kind of a, it was actually kind of a neutral feeling, more than anything else. But it quickly changed.
 
-[00:51:31] Art Bell:  
+[00:51:31] Art Bell (recording):  
 A neutral feeling.
 
-[00:51:32] Caller 6 (Sarah):  
+[00:51:32] Caller 6 (Sarah) (recording):  
 Yeah. Kind of. Okay. Where am I? And why am I here?
 
-[00:51:38] Art Bell:  
+[00:51:38] Art Bell (recording):  
 Yeah.
 
-[00:51:39] Caller 6 (Sarah):  
+[00:51:39] Caller 6 (Sarah) (recording):  
 And why is it that there's nothing here but me?
 
-[00:51:44] Art Bell:  
+[00:51:44] Art Bell (recording):  
 Right. No sense of anything else, any other presence, beings, or
 
-[00:51:49] Caller 6 (Sarah):  
+[00:51:49] Caller 6 (Sarah) (recording):  
 Nothing at all.
 
-[00:51:51] Art Bell:  
+[00:51:51] Art Bell (recording):  
 Wow,
 
-[00:51:51] Caller 6 (Sarah):  
+[00:51:51] Caller 6 (Sarah) (recording):  
 Just dark.
 
-[00:51:53] Art Bell:  
+[00:51:53] Art Bell (recording):  
 But you say that changed.
 
-[00:51:55] Caller 6 (Sarah):  
+[00:51:55] Caller 6 (Sarah) (recording):  
 Yes. At one point, off in what seemed to be the distance, because it was farther away from me, I started hearing a hum, and then I saw a little pinprick of light, and the sound began to get louder, and it got closer to me, and as the whatever it was drew closer, I noticed that it was a creature, that and that the creature was surrounded by flames, in very all the various colors of flames, reds and yellows, and it was, I don't know, big, like it seemed like it was eight feet tall to me, and it was huge. And it had huge teeth and huge eyes. And it was there. There was a humming all around it, and it was making you know it was growling and gnashing its teeth, and it was drooling. And from what I remember, the body of the creature itself was black, and it just was coming toward me at an incredible rate.
 
-[00:52:52] Art Bell:  
+[00:52:52] Art Bell (recording):  
 And you discerned this black against the white because you had been in total blackness, right?
 
-[00:52:56] Caller 6 (Sarah):  
+[00:52:56] Caller 6 (Sarah) (recording):  
 Right. Well, it the well against the flames. It was completely covered with flames. Oh, right. Flames were shooting out of it. It had like a huge, not like a halo, but more like it was surrounded by flames that shot out from its body.
 
-[00:53:09] Art Bell:  
+[00:53:09] Art Bell (recording):  
 How old were you when this occurred?
 
-[00:53:11] Caller 6 (Sarah):  
+[00:53:11] Caller 6 (Sarah) (recording):  
 Twenty-seven.
 
-[00:53:12] Art Bell:  
+[00:53:12] Art Bell (recording):  
 Phew. All right, so here comes a creature that looks what like a dragon, or is there any way to describe?
 
-[00:53:23] Caller 6 (Sarah):  
+[00:53:23] Caller 6 (Sarah) (recording):  
 The closest thing that I could say is that it looks, yeah, it looked a demon, really more than a dragon.
 
-[00:53:29] Art Bell:  
+[00:53:29] Art Bell (recording):  
 A demon.
 
-[00:53:30] Caller 6 (Sarah):  
+[00:53:30] Caller 6 (Sarah) (recording):  
 A demon. It was very demonic. Yeah, it had huge gnashing teeth, and it had long, scaly hands, and it was, you know, it was stomping up and down, and huge eyes. I guess it was draconic in aspect, but not like you would think of a dragon. It didn't have wings or anything like that. Although it did have flames, but the flames weren't coming out of its nose or anything like that. It was just surrounding it.
 
-[00:53:57] Art Bell:  
+[00:53:57] Art Bell (recording):  
 Huh. And so, how intellectually awake were you?
 
-[00:54:06] Caller 6 (Sarah):  
+[00:54:06] Caller 6 (Sarah) (recording):  
 I was terrified at that point. I don't know. There's no other way to describe it. I was awed and terrified at whatever this was that was coming at me.
 
-[00:54:19] Art Bell:  
+[00:54:19] Art Bell (recording):  
 So you had enough sense about you to be to have the hell scared out of you.
 
-[00:54:23] Caller 6 (Sarah):  
+[00:54:23] Caller 6 (Sarah) (recording):  
 Oh, I was utterly. Yeah, I was. I was frozen in fear.
 
-[00:54:27] Art Bell:  
+[00:54:27] Art Bell (recording):  
 I mean, this sounds like something out of the movie Alien. You know that horrid little creature, big creature, actually.
 
-[00:54:31] Caller 6 (Sarah):  
+[00:54:31] Caller 6 (Sarah) (recording):  
 Yeah, but it was except it was big, and yeah, and it was flaming too. It wasn't just slobbering. It just and it was looking at me. Do you know what I mean? It had intent that was on me.
 
-[00:54:45] Art Bell:  
+[00:54:45] Art Bell (recording):  
 You yes.
 
-[00:54:45] Caller 6 (Sarah):  
+[00:54:45] Caller 6 (Sarah) (recording):  
 Yes, it was coming for me.
 
-[00:54:48] Art Bell:  
+[00:54:48] Art Bell (recording):  
 Oh.
 
-[00:54:48] Caller 6 (Sarah):  
+[00:54:48] Caller 6 (Sarah) (recording):  
 Yes.
 
-[00:54:51] Art Bell:  
+[00:54:51] Art Bell (recording):  
 Did you? Did you? At all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, "Am I dead? Have I gone into another dimension? Have I time slipped? Something or another?" Did you think about any of that? In other words, why you were here, where you were, all of that?
 
-[00:55:15] Caller 6 (Sarah):  
+[00:55:15] Caller 6 (Sarah) (recording):  
 Only before the creature started coming toward me, did I think about anything like that. Once I realized that this was something that was coming toward me and had an intention of dealing with me, there was nothing but terror in my mind. You know, and I was just in awe because I'd never seen anything like this ever. It was so fantastic, so much beyond the realm of anything in ordinary reality. Especially because nothing-there was nothing else around it to compare it to. It's just black and this thing.
 
-[00:55:45] Art Bell:  
+[00:55:45] Art Bell (recording):  
 Okay. When I first called, I think a man answered. Was that your husband?
 
-[00:55:51] Caller 6 (Sarah):  
+[00:55:51] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[00:55:53] Art Bell:  
+[00:55:53] Art Bell (recording):  
 Uh-huh. Do you have children?
 
-[00:55:55] Caller 6 (Sarah):  
+[00:55:55] Caller 6 (Sarah) (recording):  
 Yes, I do.
 
-[00:55:55] Art Bell:  
+[00:55:55] Art Bell (recording):  
 You do. Have you led a reasonably good life? Do you think?
 
-[00:56:03] Caller 6 (Sarah):  
+[00:56:03] Caller 6 (Sarah) (recording):  
 Well, you know, when this happened, which was now ten years ago, it took me that long. As Jeff was saying for him, it took me about ten years before I was really able to talk about this to anyone else.
 
-[00:56:13] Art Bell:  
+[00:56:13] Art Bell (recording):  
 Sure.
 
-[00:56:13] Caller 6 (Sarah):  
+[00:56:13] Caller 6 (Sarah) (recording):  
 I had really led a very ordinary life. I hadn't really lived very long and done very much. You know what I mean? In terms of
 
-[00:56:21] Art Bell:  
+[00:56:21] Art Bell (recording):  
 Yes, I do.
 
-[00:56:21] Caller 6 (Sarah):  
+[00:56:21] Caller 6 (Sarah) (recording):  
 I didn't really have time to really create too much havoc. I felt that I really had led a rather ordinary life in most aspects up until that point. You know.
 
-[00:56:33] Art Bell:  
+[00:56:33] Art Bell (recording):  
 Yeah.
 
-[00:56:34] Caller 6 (Sarah):  
+[00:56:34] Caller 6 (Sarah) (recording):  
 That was another thing that seems and continues to seem fantastic to me.
 
-[00:56:39] Art Bell:  
+[00:56:39] Art Bell (recording):  
 I mean, you sound articulate. You sound like a housewife. You sound pretty normal to me.
 
-[00:56:43] Caller 6 (Sarah):  
+[00:56:43] Caller 6 (Sarah) (recording):  
 Oh, I am. Well, I listen to you, so I don't know.
 
-[00:56:47] Art Bell:  
+[00:56:47] Art Bell (recording):  
 All right, well, might put you out there a notch or so. Okay, you're not that normal then.
 
-[00:56:52] Caller 6 (Sarah):  
+[00:56:52] Caller 6 (Sarah) (recording):  
 Well, I would consider myself to be a little bit, yeah, outside of the norm. But in terms of the way I relate to the world, yeah, You know, I hold a job, I pay my taxes, all that stuff. You know.
 
-[00:57:04] Art Bell:  
+[00:57:04] Art Bell (recording):  
 So here comes this demon, demon, I guess, demon.
 
-[00:57:09] Caller 6 (Sarah):  
+[00:57:09] Caller 6 (Sarah) (recording):  
 Well, that's the way I look at it. Yeah, it was.
 
-[00:57:11] Art Bell:  
+[00:57:11] Art Bell (recording):  
 Oh, there is one more thing I need to ask you, and that is, so we can put this in perspective, your religious background.
 
-[00:57:18] Caller 6 (Sarah):  
+[00:57:18] Caller 6 (Sarah) (recording):  
 Oh, I was raised an Episcopalian.
 
-[00:57:20] Art Bell:  
+[00:57:20] Art Bell (recording):  
 Strict.
 
-[00:57:23] Caller 6 (Sarah):  
+[00:57:23] Caller 6 (Sarah) (recording):  
 No.
 
-[00:57:24] Art Bell:  
+[00:57:24] Art Bell (recording):  
 No. No.
 
-[00:57:24] Caller 6 (Sarah):  
+[00:57:24] Caller 6 (Sarah) (recording):  
 So, which is a really rather gentle sect, as far as the sects go, I think.
 
-[00:57:31] Art Bell:  
+[00:57:31] Art Bell (recording):  
 Gotcha. All right.
 
-[00:57:32] Tricia McGill:  
+[00:57:32] Tricia McGill (recording):  
 Can I ask you one thing, Sarah?
 
-[00:57:34] Caller 6 (Sarah):  
+[00:57:34] Caller 6 (Sarah) (recording):  
 Sure.
 
-[00:57:34] Tricia McGill:  
+[00:57:34] Tricia McGill (recording):  
 Didn't you tell us at the Friends of IANDS group that I have on Sundays that you were coming back from a volunteer job at the church?
 
-[00:57:43] Caller 6 (Sarah):  
+[00:57:43] Caller 6 (Sarah) (recording):  
 Yes.
 
-[00:57:44] Tricia McGill:  
+[00:57:44] Tricia McGill (recording):  
 And you were on your way home from the church.
 
-[00:57:46] Caller 6 (Sarah):  
+[00:57:46] Caller 6 (Sarah) (recording):  
 Yes, I was
 
-[00:57:47] Tricia McGill:  
+[00:57:47] Tricia McGill (recording):  
 On your bike when you got hit by a hit-and-run driver.
 
-[00:57:49] Caller 6 (Sarah):  
+[00:57:49] Caller 6 (Sarah) (recording):  
 Yes, in fact, I was getting ready to get getting ready to do a job as a deaconess at the church the very next day, and I was coming home happy, happy, happy when this happened to me. So I was on top of the world at that point.
 
-[00:58:03] Art Bell:  
+[00:58:03] Art Bell (recording):  
 So not only were you doing something for the church, but you felt good about yourself.
 
-[00:58:08] Caller 6 (Sarah):  
+[00:58:08] Caller 6 (Sarah) (recording):  
 Oh, I was very happy at that point. Yes, and I was on my bicycle, and you know, I wasn't in a car, and I was very happy about that because it was a lovely country road that I was riding on, and it was a beautiful evening. You know, it was it really caught me by surprise and turned me upside down, literally, and everything after that too.
 
-[00:58:32] Tricia McGill:  
+[00:58:32] Tricia McGill (recording):  
 Also, Art, I might mention that Sarah is carrying a lot of the physical scars of that experience too. Sarah, isn't it your right arm that's pretty much paralyzed?
 
-[00:58:42] Caller 6 (Sarah):  
+[00:58:42] Caller 6 (Sarah) (recording):  
 Yeah, I lost the use of my right arm as a result of the injuries from the accident afterwards.
 
-[00:58:46] Art Bell:  
+[00:58:46] Art Bell (recording):  
 How about the rest of you? I mean, collapsed lungs, internal organs.
 
-[00:58:50] Caller 6 (Sarah):  
+[00:58:50] Caller 6 (Sarah) (recording):  
 It took a long time before I could walk, and I suffered from a concussion also. So I had a complete loss of identity. I had to teach myself to read.
 
-[00:59:01] Art Bell:  
+[00:59:01] Art Bell (recording):  
 My God.
 
-[00:59:02] Caller 6 (Sarah):  
+[00:59:02] Caller 6 (Sarah) (recording):  
 Again, and all those normal things that happen when you get a really, really serious injury like that.
 
-[00:59:08] Art Bell:  
+[00:59:08] Art Bell (recording):  
 Amnesia.
 
-[00:59:09] Caller 6 (Sarah):  
+[00:59:09] Caller 6 (Sarah) (recording):  
 Oh yeah, it took a long time for me to become who I am now.
 
-[00:59:12] Art Bell:  
+[00:59:12] Art Bell (recording):  
 You had to actually learn to read again?
 
-[00:59:14] Caller 6 (Sarah):  
+[00:59:14] Caller 6 (Sarah) (recording):  
 Yes, I did. I couldn't. I couldn't read. I started with kids' book, like you know, "Go, Spot, Go," and I remember it being a big achievement for me when I could read People magazine. And then I went on from there because I had before the accident. I'd been and still am a very avid reader. I love to read, and the fact that that had been taken away from me was almost too much for me to bear.
 
-[00:59:37] Art Bell:  
+[00:59:37] Art Bell (recording):  
 Did parts of your? I know we're jumping ahead here, but did parts of your previous life, the reading you did, the things you enjoyed, did they slowly begin to return to you?
 
-[00:59:50] Caller 6 (Sarah):  
+[00:59:50] Caller 6 (Sarah) (recording):  
 Only parts of it, actually. What I actually had to do as part of my remembering who I was, I went back and visited my childhood home and tried to find as many people as I knew that I'd grown up with, so they could tell me about myself, and so I could sort of fit it as, oh, well, I guess this happened to me because you're telling me that it did, even though I don't really have a conscious memory of it.
 
-[01:00:14] Art Bell:  
+[01:00:14] Art Bell (recording):  
 Were you married then?
 
-[01:00:15] Caller 6 (Sarah):  
+[01:00:15] Caller 6 (Sarah) (recording):  
 No, I wasn't.
 
-[01:00:15] Art Bell:  
+[01:00:15] Art Bell (recording):  
 You weren't, single girl.
 
-[01:00:17] Caller 6 (Sarah):  
+[01:00:17] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[01:00:20] Art Bell:  
+[01:00:20] Art Bell (recording):  
 Was this here in Nevada?
 
-[01:00:23] Caller 6 (Sarah):  
+[01:00:23] Caller 6 (Sarah) (recording):  
 No.
 
-[01:00:24] Art Bell:  
+[01:00:24] Art Bell (recording):  
 No.
 
-[01:00:24] Caller 6 (Sarah):  
+[01:00:24] Caller 6 (Sarah) (recording):  
 This was in Marin County, in California.
 
-[01:00:26] Art Bell:  
+[01:00:26] Art Bell (recording):  
 Marin County.
 
-[01:00:27] Caller 6 (Sarah):  
+[01:00:27] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:00:28] Art Bell:  
+[01:00:28] Art Bell (recording):  
 How long were you to the world out? I mean, just unconscious before you came back around to some form of consciousness physically.
 
-[01:00:39] Caller 6 (Sarah):  
+[01:00:39] Caller 6 (Sarah) (recording):  
 Three days.
 
-[01:00:41] Art Bell:  
+[01:00:41] Art Bell (recording):  
 Three days in a virtual coma.
 
-[01:00:43] Caller 6 (Sarah):  
+[01:00:43] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:00:44] Art Bell:  
+[01:00:44] Art Bell (recording):  
 Did you at any time during those three days actually flatline?
 
-[01:00:49] Caller 6 (Sarah):  
+[01:00:49] Caller 6 (Sarah) (recording):  
 According to the medical records, five times.
 
-[01:00:52] Art Bell:  
+[01:00:52] Art Bell (recording):  
 Five times.
 
-[01:00:54] Caller 6 (Sarah):  
+[01:00:54] Caller 6 (Sarah) (recording):  
 Yeah, they kept losing me. They kept giving me an hour to live and then another hour to live. I was very critical for a long time.
 
-[01:01:06] Art Bell:  
+[01:01:06] Art Bell (recording):  
 Wow.
 
-[01:01:06] Caller 6 (Sarah):  
+[01:01:06] Caller 6 (Sarah) (recording):  
 It was really horrific.
 
-[01:01:08] Art Bell:  
+[01:01:08] Art Bell (recording):  
 Do you think that you know when you flatlined?
 
-[01:01:12] Caller 6 (Sarah):  
+[01:01:12] Caller 6 (Sarah) (recording):  
 Well, I think probably I don't have any conscious memory of it. As I said, for me, it I came back to my body about three days later in time.
 
-[01:01:24] Art Bell:  
+[01:01:24] Art Bell (recording):  
 So you really think you were gone for that three days?
 
-[01:01:28] Caller 6 (Sarah):  
+[01:01:28] Caller 6 (Sarah) (recording):  
 As far as I know, yes. You know, because there was basically I had the extended experience that I had, and then I was back in my body. And but as far as time is concerned, three days had passed.
 
-[01:01:45] Art Bell:  
+[01:01:45] Art Bell (recording):  
 I've never really heard a story like yours before. This is well,
 
-[01:01:48] Tricia McGill:  
+[01:01:48] Tricia McGill (recording):  
 It's not over, Art.
 
-[01:01:50] Art Bell:  
+[01:01:50] Art Bell (recording):  
 I fully oh, I fully understand that. This is really something new to me. And this isn't unusual. It's not unusual, doctor.
 
-[01:01:57] Caller 6 (Sarah):  
+[01:01:57] Caller 6 (Sarah) (recording):  
 I believe it's unusual, but I do not believe that my experience is unique. Obviously, other people that have had experiences like mine, they just may not have ever told anybody about it.
 
-[01:02:08] Art Bell:  
+[01:02:08] Art Bell (recording):  
 Obviously, since that time, and so when did you begin talking about this?
 
-[01:02:13] Caller 6 (Sarah):  
+[01:02:13] Caller 6 (Sarah) (recording):  
 Well, I spoke about it when I first came out and back to my body. I actually wasn't able to speak because I had a respirator in my face. But I started writing about it, and probably all the people in the hospital that I spoke to about it told me that I was just having intense hallucinations because of the fact that I was so incredibly injured.
 
-[01:02:33] Art Bell:  
+[01:02:33] Art Bell (recording):  
 Uh-huh.
 
-[01:02:34] Caller 6 (Sarah):  
+[01:02:34] Caller 6 (Sarah) (recording):  
 And then I told kind of my immediate circle of friends at the time, but it was such a fantastic thing that I could really feel them drawing away from me because of it.
 
-[01:02:44] Art Bell:  
+[01:02:44] Art Bell (recording):  
 That I can, Sarah. Hold on. We'll come right back to you and to Doctor Jeff Long and Tricia McGill as well. I'm Art Bell. And as the old saying goes, you ain't heard nothing yet. You've just got the groundwork. Sounds like a pretty bright, articulate girl, doesn't she? Well, she certainly was. I would classify what she had as a negative NDE, and as I said, you ain't heard nothing yet. Imagine this, though: somebody only mildly religious, yet coming home from church volunteer work, thrown 60 feet, flatlining five times, not once but five times, and when you hear what she has gone through, what she actually went through, I mean, it was bad enough: the monster, the flames and all the rest of it. Bad enough, but that was only the beginning of the terror that lay ahead for Sarah. And I don't know how the religious community is going to accept hearing this, because they always believe, of course, that that heaven. Well, there's heaven. There's perhaps purgatory, depending on how you believe, and there's hell, and not a lot in between. Well, for Sarah, there was a whole lot in between. In a moment, when we come back, we'll do part two. And amazing as all of this so far has been, it's nothing compared to what's coming up. This just absolutely was the most profound case of NDE that I've ever heard. So, stay where you are. We'll be right back with more. It's a Friday night, Saturday morning. Don't forget tomorrow morning. If you get it, the first program ever done by me, anyway, with Father Malachi Martin. It was all about exorcism, and he, of course, was the exorcist. We'll be back.
 
-[01:06:33] Art Bell:  
+[01:06:33] Art Bell (recording):  
 All right, trust me when I tell you, stick with this story. More of Sarah coming up in a moment.
 
-[01:08:03] Art Bell:  
+[01:08:03] Art Bell (recording):  
 All right, pay attention out there, everybody. Here comes more of the Sarah interview. Go ahead and roll it. Back now to Dr. Jeff Long, Tricia McGill, and Sarah. Sarah, welcome back.
 
-[01:08:15] Caller 6 (Sarah):  
+[01:08:15] Caller 6 (Sarah) (recording):  
 Thank you.
 
-[01:08:16] Art Bell:  
+[01:08:16] Art Bell (recording):  
 All right. Well, it takes a lot of guts, I think, especially publicly, to talk about this. So, you are now left without the use of one arm. Have you otherwise recovered, or are there any other lingering physical problems?
 
-[01:08:33] Caller 6 (Sarah):  
+[01:08:33] Caller 6 (Sarah) (recording):  
 Well, I have in that arm. I have a condition that's called reflex sympathetic dystrophy, which means I'm in pain all the time. So that has really changed my life in a great deal of ways, also, because when you experience pain, I think when you're that young, and I didn't really have any, you know, precedent in my life for acute injury or acute pain. So it really served to kind of change my perspective, especially about human beings and suffering.
 
-[01:09:07] Art Bell:  
+[01:09:07] Art Bell (recording):  
 Sure.
 
-[01:09:08] Caller 6 (Sarah):  
+[01:09:08] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[01:09:08] Art Bell:  
+[01:09:08] Art Bell (recording):  
 All right. Back to that most awful moment when out of the darkness, the light-a little pinprick of light-and then this horrid being with flames around it, a creature, I guess, like a monster movie coming at you, at you,
 
-[01:09:26] Caller 6 (Sarah):  
+[01:09:26] Caller 6 (Sarah) (recording):  
 At me, at an incredible rate of speed, too-not slow, very quick. It came toward me, and it was, you know, I there was nowhere to go in this black. I didn't think there was to move, you know, I didn't think to run because where was I going to go?
 
-[01:09:45] Art Bell:  
+[01:09:45] Art Bell (recording):  
 Yeah.
 
-[01:09:46] Caller 6 (Sarah):  
+[01:09:46] Caller 6 (Sarah) (recording):  
 And so what I did was this is where I really say that I had an awareness of my body because I remember standing my ground, just sort of locking my knees and gritting my teeth and balling up my hands and going, okay, whatever's going to happen's going to happen. And I closed my eyes as this creature, you know, I could feel its hot breath on me at that point, right? And what it did was actually started to pass through my body, and I had an awareness of it passing actually very slowly through my body. And as it was passing through my body, it was laughing and really gleefully laughing, as it passed through me, and then it exited behind me with a pop. And then I started moving forward in the dark. And as I was rushing forward in the dark, there were there ended up being two more of these creatures that came at me. They were different colors from that one.
 
-[01:10:49] Art Bell:  
+[01:10:49] Art Bell (recording):  
 You can actually remember. In other words, you say you rushed forward, yeah, as in physically running.
 
-[01:10:54] Caller 6 (Sarah):  
+[01:10:54] Caller 6 (Sarah) (recording):  
 No, more as in like whooshing, like flying.
 
-[01:10:57] Art Bell:  
+[01:10:57] Art Bell (recording):  
 I got you.
 
-[01:10:57] Caller 6 (Sarah):  
+[01:10:57] Caller 6 (Sarah) (recording):  
 Yeah, but then I started moving forward, and then as in this infinite black, there was no sort of idea that I was moving toward anything. There was just black.
 
-[01:11:08] Art Bell:  
+[01:11:08] Art Bell (recording):  
 Yes.
 
-[01:11:09] Caller 6 (Sarah):  
+[01:11:09] Caller 6 (Sarah) (recording):  
 And then two another one of these creatures came, but I knew what to do about this one, and I just closed my eyes, and it went through me, and then I kept going forward, and another one came, and these were both in different colors. They were still of the same aspect. They were still horrific looking, but they were just different colors than the original one. And so another one came through me, and it passed through me, and then I came to the entrance to a tunnel.
 
-[01:11:35] Art Bell:  
+[01:11:35] Art Bell (recording):  
 To a tunnel.
 
-[01:11:37] Caller 6 (Sarah):  
+[01:11:37] Caller 6 (Sarah) (recording):  
 Mm-hmm. And the tunnel was made out of clouds, or seemed to be made out of clouds. It was like gray storm clouds, different colors of storm clouds.
 
-[01:11:45] Art Bell:  
+[01:11:45] Art Bell (recording):  
 Right.
 
-[01:11:46] Caller 6 (Sarah):  
+[01:11:46] Caller 6 (Sarah) (recording):  
 And it was probably it's hard to describe, you know, how large it was because I didn't have any idea of perspective at that point. But what I can tell you is that it went up and then branched to the right, and went around to at such a turn that I actually couldn't see where the right branch of the tunnel was going. And on the sides of the tunnel were kind of doorways in the clouds, and there were several different ones of them. There wasn't just one or two. They were they went up, kind of at irregularly spaced intervals, up the tunnels on both sides.
 
-[01:12:22] Art Bell:  
+[01:12:22] Art Bell (recording):  
 Sounds almost like a maze.
 
-[01:12:24] Caller 6 (Sarah):  
+[01:12:24] Caller 6 (Sarah) (recording):  
 It wasn't really maze. It was more like a viewing gallery. You know, if you were walking down a gallery, there were windows on both sides, but these happened to be doorways in the clouds.
 
-[01:12:35] Art Bell:  
+[01:12:35] Art Bell (recording):  
 I see.
 
-[01:12:36] Caller 6 (Sarah):  
+[01:12:36] Caller 6 (Sarah) (recording):  
 So, at this point, I looked down at myself, and I no longer had my body. My body had become a little blue star, and I was just a little star of light, a little blue star. And then, as I noticed myself as a blue star, which seemed a perfectly normal thing for me to be in this context, I looked back up the tunnel, and I noticed that there were other little lights, kind of moving around the tunnel, up ahead of me. And it was far; it was a very vast distance. It wasn't as if I could just walk from one end of the tunnel very quickly if I had feet, but you know what I mean. It was far.
 
-[01:13:17] Art Bell:  
+[01:13:17] Art Bell (recording):  
 Yes.
 
-[01:13:17] Caller 6 (Sarah):  
+[01:13:17] Caller 6 (Sarah) (recording):  
 And there, these other, there were other little lights in the tunnel. Not a lot; I'd say maybe six, and some of them were blue like me, and others were kind of orange, amber-colored.
 
-[01:13:26] Art Bell:  
+[01:13:26] Art Bell (recording):  
 But you had sight as we have sight now.
 
-[01:13:29] Caller 6 (Sarah):  
+[01:13:29] Caller 6 (Sarah) (recording):  
 Yes, I was still seeing, and I was still aware, completely aware of myself. Do you know what I mean? I had a complete, utter personality of me.
 
-[01:13:35] Art Bell:  
+[01:13:35] Art Bell (recording):  
 Yes, you said. You said obviously without feet. Now you're not walking. Were you able to intentionally produce motion? Could you move yourself in a direction?
 
-[01:13:46] Caller 6 (Sarah):  
+[01:13:46] Caller 6 (Sarah) (recording):  
 Yes. Well, it happened that at I was as I was gazing in this tunnel, going, "Okay, now I'm here, and now I'm a blue star." Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but it to say
 
-[01:14:16] Art Bell:  
+[01:14:16] Art Bell (recording):  
 Now I know, but to you at that time that it was just what was happening in normal. Yeah, right. I do understand.
 
-[01:14:22] Caller 6 (Sarah):  
+[01:14:22] Caller 6 (Sarah) (recording):  
 Yes. So as I was floating along, I observed that some of the doorways in the clouds were open, while others seemed to have been shut up. In terms of, they didn't have like a door with a handle or anything like that. There was just kind of a darker area, and you couldn't see in.
 
-[01:14:37] Art Bell:  
+[01:14:37] Art Bell (recording):  
 Right.
 
-[01:14:38] Caller 6 (Sarah):  
+[01:14:38] Caller 6 (Sarah) (recording):  
 And some of the doors had characters above them, like you know, identifying what they were, but they weren't written or any characters that I'd ever seen, and sometimes that was very dim.
 
-[01:14:48] Art Bell:  
+[01:14:48] Art Bell (recording):  
 So you didn't really understand what those meant.
 
-[01:14:51] Caller 6 (Sarah):  
+[01:14:51] Caller 6 (Sarah) (recording):  
 No, not at all. I just noticed. Oh, isn't that interesting? That there were sort of something other than the clouds above the doors.
 
-[01:14:58] Art Bell:  
+[01:14:58] Art Bell (recording):  
 Did they look like Egyptian characters or Chinese or
 
-[01:15:02] Caller 6 (Sarah):  
+[01:15:02] Caller 6 (Sarah) (recording):  
 Something indecipherable. They were fantastic. They could have been any combination of those, you know, Egypto, Phoenician, Chinese, science fiction. Who knows, you know?
 
-[01:15:15] Art Bell:  
+[01:15:15] Art Bell (recording):  
 But definitely not door number one, two, and three.
 
-[01:15:17] Caller 6 (Sarah):  
+[01:15:17] Caller 6 (Sarah) (recording):  
 No, nothing that was recognizable to me at all. And that not every door had that either. Only some doors.
 
-[01:15:24] Art Bell:  
+[01:15:24] Art Bell (recording):  
 Right.
 
-[01:15:24] Caller 6 (Sarah):  
+[01:15:24] Caller 6 (Sarah) (recording):  
 Wow. So, so anyway, the first one, the first doorway that I looked into looked like hell. There were people shrieking and screaming, and there were naked human beings strewn about. You know, this horrid landscape with pools of bubbling excrement, and there's boulders, and animals were torturing people, and people were torturing each other, and you know there were creatures with pitchforks.
 
-[01:15:55] Art Bell:  
+[01:15:55] Art Bell (recording):  
 Oh my God!
 
-[01:15:56] Caller 6 (Sarah):  
+[01:15:56] Caller 6 (Sarah) (recording):  
 And you know, erupting flame geysers, and it was the kind of the artist's classic depiction of hell.
 
-[01:16:04] Art Bell:  
+[01:16:04] Art Bell (recording):  
 Well, let me stop you right there. This is the most detailed description I've ever heard. There, I want you to hear something, Sarah.
 
-[01:16:13] Caller 6 (Sarah):  
+[01:16:13] Caller 6 (Sarah) (recording):  
 Sure.
 
-[01:16:14] Art Bell:  
+[01:16:14] Art Bell (recording):  
 There was a story about Siberia, and they drilled. It was said the world's deepest hole in Siberia, and the scientists who drilled the hole, lowered heard something, and they lowered a microphone as far as they could into the hole, and they made a recording, and I had a listener who sent me a copy of that recording, and I want to play that recording. It's only a few seconds long. Listen, listen very carefully. Based on what you just described in the room that you saw, the room that seemed like hell, I wonder if it sounded like this. Sarah?
 
-[01:17:40] Caller 6 (Sarah):  
+[01:17:40] Caller 6 (Sarah) (recording):  
 Oh, I just got goosebumps all over my body. Me too. Oh, that was just exactly like what it sounded like. That is amazing.
 
-[01:17:51] Art Bell:  
+[01:17:51] Art Bell (recording):  
 I don't know if I wanted to hear that, but when you said that, I couldn't resist. So you had that much sensory perception. You not only saw, but you heard.
 
-[01:18:00] Caller 6 (Sarah):  
+[01:18:00] Caller 6 (Sarah) (recording):  
 Well. Not only that; it got worse. In that, as I got close to this doorway, I was in kind of the center of the hall, and I looked in and saw this scene, and I was like, "Whoa!" And then I went toward this door. I kind of floated toward it, and there was a sucking sensation near this door, kind of like a whirlpool, and I got actually sucked into the hell, and I was kind of catapulted above it, and I was floating above this scene, which is one reason why I can describe it in such great detail is because I was in there for a while, listening to it, looking at it, just again horrified and awed by what I was witnessing, because the scenes of torment were so incredibly imaginative and different. There was every imaginable thing going on in there. You know, it was just that you can think of in terms of torture and human misery. It was happening in there,
 
-[01:18:58] Art Bell:  
+[01:18:58] Art Bell (recording):  
 And you were sucked into.
 
-[01:18:59] Caller 6 (Sarah):  
+[01:18:59] Caller 6 (Sarah) (recording):  
 And I was sucked into it, yeah.
 
-[01:19:00] Art Bell:  
+[01:19:00] Art Bell (recording):  
 But you were above it.
 
-[01:19:02] Caller 6 (Sarah):  
+[01:19:02] Caller 6 (Sarah) (recording):  
 I was above it. Yes, I didn't have to. It wasn't as if anything was reaching for me. It was more as if I was observing it.
 
-[01:19:09] Art Bell:  
+[01:19:09] Art Bell (recording):  
 Good Lord! At this point, Sarah, at any point during all of this, didn't you begin to intellectualize your situation and ask yourself, "Where am I, and what's happened to me?" Or was it so natural that you just never went through that process?
 
-[01:19:28] Caller 6 (Sarah):  
+[01:19:28] Caller 6 (Sarah) (recording):  
 Really, I never. While this whole thing was happening, I never questioned why it was happening. I questioned what was happening in terms of, you know, is this even possible at all? But I never questioned why it was happening. It just seemed as if it was something that I needed to see, you know.
 
-[01:19:49] Tricia McGill:  
+[01:19:49] Tricia McGill (recording):  
 Or maybe you were familiar with it.
 
-[01:19:51] Caller 6 (Sarah):  
+[01:19:51] Caller 6 (Sarah) (recording):  
 Pardon me.
 
-[01:19:51] Tricia McGill:  
+[01:19:51] Tricia McGill (recording):  
 Could it be possible that Sarah, you were familiar with it because you'd been there before?
 
-[01:19:57] Caller 6 (Sarah):  
+[01:19:57] Caller 6 (Sarah) (recording):  
 That's very possible. I have no idea. All I know is that it had a strange fascination to me in its horror in its horrible way.
 
-[01:20:08] Art Bell:  
+[01:20:08] Art Bell (recording):  
 But you weren't yet really part of it.
 
-[01:20:10] Caller 6 (Sarah):  
+[01:20:10] Caller 6 (Sarah) (recording):  
 No, I didn't have to be part of it. I was floating above it, and then there was there one point where, kind of like when you're watching a horror movie and you decide, "All right, that's enough of this."
 
-[01:20:19] Art Bell:  
+[01:20:19] Art Bell (recording):  
 Yes.
 
-[01:20:19] Caller 6 (Sarah):  
+[01:20:19] Caller 6 (Sarah) (recording):  
 And I moved toward back. I said, "All right, I'm leaving," and I went back toward the door, which was the doorway out into the tunnel was visible from everywhere in this landscape. No matter where you looked, you could always see the door, and the door was always open.
 
-[01:20:36] Art Bell:  
+[01:20:36] Art Bell (recording):  
 Well,
 
-[01:20:37] Caller 6 (Sarah):  
+[01:20:37] Caller 6 (Sarah) (recording):  
 You could see the tunnel, you know, the cloud of tunnel, and in there it seemed very calm, especially considering with the tumult that's all around.
 
-[01:20:45] Art Bell:  
+[01:20:45] Art Bell (recording):  
 Well, an obvious question is, though, those who were in that hell couldn't get to that door while you could.
 
-[01:20:52] Caller 6 (Sarah):  
+[01:20:52] Caller 6 (Sarah) (recording):  
 I think my feeling about this is because of what happened next, which was actually I left without any difficulty, and as I was passing through the door, my thought at that point was that the people that were in this scene could leave it at any time; they just weren't aware that they could, because they were so caught up in their own idea that they needed to suffer.
 
-[01:21:20] Art Bell:  
+[01:21:20] Art Bell (recording):  
 Or perhaps,
 
-[01:21:22] Caller 6 (Sarah):  
+[01:21:22] Caller 6 (Sarah) (recording):  
 And you know, they say the door to hell is always open.
 
-[01:21:24] Art Bell:  
+[01:21:24] Art Bell (recording):  
 Yeah, perhaps they were keeping themselves there.
 
-[01:21:26] Caller 6 (Sarah):  
+[01:21:26] Caller 6 (Sarah) (recording):  
 Yes, they were.
 
-[01:21:28] Art Bell:  
+[01:21:28] Art Bell (recording):  
 Have you seen the recent Robin Williams movie?
 
-[01:21:31] Caller 6 (Sarah):  
+[01:21:31] Caller 6 (Sarah) (recording):  
 Yes, I did, on your recommendation, actually.
 
-[01:21:33] Art Bell:  
+[01:21:33] Art Bell (recording):  
 Really?
 
-[01:21:34] Caller 6 (Sarah):  
+[01:21:34] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:21:35] Art Bell:  
+[01:21:35] Art Bell (recording):  
 It must have jolted you pretty hard.
 
-[01:21:38] Caller 6 (Sarah):  
+[01:21:38] Caller 6 (Sarah) (recording):  
 It was very. It was. It was interesting, but not exactly the same as my experience. Only because he never had the idea of the tunnel, and the tunnel was so primary for mine.
 
-[01:21:47] Art Bell:  
+[01:21:47] Art Bell (recording):  
 Right.
 
-[01:21:48] Caller 6 (Sarah):  
+[01:21:48] Caller 6 (Sarah) (recording):  
 But his idea, and his idea of hell, was tame.
 
-[01:21:52] Art Bell:  
+[01:21:52] Art Bell (recording):  
 Tame compared to what you saw.
 
-[01:21:53] Caller 6 (Sarah):  
+[01:21:53] Caller 6 (Sarah) (recording):  
 Tame compared to what I saw, yeah.
 
-[01:21:55] Art Bell:  
+[01:21:55] Art Bell (recording):  
 Well, all of this is confusing to the layman because when you start talking about clouds and light, and being a blue light, that begins to sound kind of spiritual on the good side. Not.
 
-[01:22:10] Caller 6 (Sarah):  
+[01:22:10] Caller 6 (Sarah) (recording):  
 I don't know if it was necessarily spiritual on the good side. I think actually it's more what form humans may take when they lose their body, or what form we perceive this particular experience in. I don't know. You know, this is
 
-[01:22:26] Art Bell:  
+[01:22:26] Art Bell (recording):  
 Well, in What Dreams May Come and some other motion pictures that have been produced. There is the concept that people essentially sentence themselves to hell.
 
-[01:22:36] Caller 6 (Sarah):  
+[01:22:36] Caller 6 (Sarah) (recording):  
 Yes, and that's what I think too. I think so, definitely, from the experience that I had, that people had sentenced themselves.
 
-[01:22:44] Art Bell:  
+[01:22:44] Art Bell (recording):  
 All right.
 
-[01:22:44] Tricia McGill:  
+[01:22:44] Tricia McGill (recording):  
 That's what I've gotten from all of my research, also.
 
-[01:22:47] Caller 6 (Sarah):  
+[01:22:47] Caller 6 (Sarah) (recording):  
 Yeah.
 
-[01:22:47] Art Bell:  
+[01:22:47] Art Bell (recording):  
 So you left there on your own. You got out.
 
-[01:22:52] Caller 6 (Sarah):  
+[01:22:52] Caller 6 (Sarah) (recording):  
 I felt really lucky too because I was afraid that I wasn't going to be able to get out because that sucking sensation had been so strong coming in. And you know, even as I was leaving, I could sort of feel the energy kind of pouring back in. Sort of, if anything else unwary kind of came along, it was also going to get sucked in. You know. So it was pretty interesting in that respect. And then I was back in the tunnel,
 
-[01:23:18] Art Bell:  
+[01:23:18] Art Bell (recording):  
 Back in the tunnel of clouds and doors.
 
-[01:23:21] Caller 6 (Sarah):  
+[01:23:21] Caller 6 (Sarah) (recording):  
 Right, tunnel of clouds and doors.
 
-[01:23:22] Art Bell:  
+[01:23:22] Art Bell (recording):  
 Okay.
 
-[01:23:24] Caller 6 (Sarah):  
+[01:23:24] Caller 6 (Sarah) (recording):  
 So I decided I was going to keep going up the tunnel, and so the next world that I looked into, which was I don't remember if it was exactly the one right next to the hell, but the next door that I looked in that I have a conscious memory of, was also a kind of hell. It was a kind of a completely yellow landscape that was flat, and there were people and they were just walking, and they had their heads down, and they were totally depressed and totally self absorbed in this utter miserable state of mind, and they walked past each other and they walked next to each other, and they were totally oblivious that anybody else was there, and that was all that was happening. Except there was a sun in the sky that would cast incredibly long shadows of these people across the landscape. And again, there was this sense here, again, of another kind of misery. It wasn't as graphic,
 
-[01:24:19] Art Bell:  
+[01:24:19] Art Bell (recording):  
 Not as torturous.
 
-[01:24:21] Caller 6 (Sarah):  
+[01:24:21] Caller 6 (Sarah) (recording):  
 No, but it was. On certain levels, it was worse because these people were completely isolated and alone. And in their isolation and in their loneliness, they were utterly lost and miserable.
 
-[01:24:37] Art Bell:  
+[01:24:37] Art Bell (recording):  
 Oh my God!
 
-[01:24:39] Caller 6 (Sarah):  
+[01:24:39] Caller 6 (Sarah) (recording):  
 Oh, it was. That's what I thought too when I looked in that world. I was like, Oh my God!
 
-[01:24:44] Art Bell:  
+[01:24:44] Art Bell (recording):  
 All right.
 
-[01:24:44] Caller 6 (Sarah):  
+[01:24:44] Caller 6 (Sarah) (recording):  
 That one I didn't have to go into, though. That one I managed to. There was no sucking sensation at that door. I just looked at it.
 
-[01:24:50] Art Bell:  
+[01:24:50] Art Bell (recording):  
 You looked at it and said, "Wow. Enough of this place." All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind ever. This is somebody who flatlined five times, was thrown 60 feet by an automobile. So there is part two. Now, as the old saying again goes, you ain't heard nothing yet. I mean, this story just kept going and going and going, and obviously, this was written actually for as she related it, a number of people have asked, "Well, how was it written? Well, it was written for her, and/or written by her when she was able to finally write." And so, all of this is a very fresh recollection that you're hearing. Why would a church volunteer, a young lady without too many marks on the negative side, face something like she is obviously facing? And as I said, you just haven't heard it all yet by a long shot. I don't know, but it profoundly affected me because as I listened to her, and I like to think of myself as a pretty good judge of voices and people, it was obvious to me that she was absolutely telling the truth, as she precisely recalled it. Don't you have that impression? Not just telling a story to be on the radio at all. Nothing like it. In fact, we had to drag her to the radio to get her to do this. But once she got into it was. It should be obvious to anybody listening that this was an actual, true experience that this young lady had. And the question remains: Why? And is that really what awaits all of us? But ah, we're not done yet. Stay right where you are. The best part lies directly ahead.
 
-[01:28:08] Art Bell:  
+[01:28:08] Art Bell (recording):  
 You haven't heard it all yet. More of Sarah coming right up. I'm Art Bell. This is Coast to Coast AM.
 
-[01:28:37] Art Bell:  
+[01:28:37] Art Bell (recording):  
 Back now to Dr. Jeff Long, Tricia McGill, and Sarah. Sarah, welcome back.
 
-[01:28:43] Caller 6 (Sarah):  
+[01:28:43] Caller 6 (Sarah) (recording):  
 Thank you.
 
-[01:28:44] Art Bell:  
+[01:28:44] Art Bell (recording):  
 All right. Well, it takes a lot of guts, I think, especially publicly, to talk about this. I've never heard anything as detailed as this in my life from somebody like you ever.
 
-[01:28:58] Caller 6 (Sarah):  
+[01:28:58] Caller 6 (Sarah) (recording):  
 Well, it really, absolutely, utterly changed my life forever, and it has been the pivotal event in my existence ever since then. And one of the reasons why I want to communicate it is so that I can move forward with this and join with other people in sort of celebrating this event, so that it no longer is something that is you know just my own, and you know it's just very it takes a lot of energy, and especially with something like this where you don't have any precedent in your existence for such a thing, how do you fit that back into an ordinary reality when you return to it?
 
-[01:29:40] Art Bell:  
+[01:29:40] Art Bell (recording):  
 I don't know.
 
-[01:29:41] Caller 6 (Sarah):  
+[01:29:41] Caller 6 (Sarah) (recording):  
 I don't know either. I haven't done a very good job with that.
 
-[01:29:43] Art Bell:  
+[01:29:43] Art Bell (recording):  
 All right. Let's finish it. You came out of this second room where people were on a yellow floor, sort of.
 
-[01:29:49] Caller 6 (Sarah):  
+[01:29:49] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:29:50] Art Bell:  
+[01:29:50] Art Bell (recording):  
 In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time. So let's.
 
-[01:30:00] Caller 6 (Sarah):  
+[01:30:00] Caller 6 (Sarah) (recording):  
 No, I just felt a great deal of compassion for these people again because it seemed again like they were choosing this state, like they didn't have any idea that this was not what they had to be at all. But unfortunately, they didn't have any idea of that. All they knew is that this is what it was, and just to see all these different human beings just passing each other by like ships in the night and having no idea that anybody else was there was just so isolating and lonely.
 
-[01:30:29] Art Bell:  
+[01:30:29] Art Bell (recording):  
 Were other than that, those creatures which more than noticed you came after you. Did anybody in any one of these rooms? Were they aware you were there? Do you think?
 
-[01:30:43] Caller 6 (Sarah):  
+[01:30:43] Caller 6 (Sarah) (recording):  
 No, it was more like looking in aquarium, kind of like that idea.
 
-[01:30:47] Art Bell:  
+[01:30:47] Art Bell (recording):  
 Got you.
 
-[01:30:47] Caller 6 (Sarah):  
+[01:30:47] Caller 6 (Sarah) (recording):  
 Yeah, because in both cases the tunnel was kind of above these landscapes, so it was very much a kind of a looking down on them.
 
-[01:30:57] Art Bell:  
+[01:30:57] Art Bell (recording):  
 I've got you.
 
-[01:30:57] Caller 6 (Sarah):  
+[01:30:57] Caller 6 (Sarah) (recording):  
 Okay.
 
-[01:30:59] Art Bell:  
+[01:30:59] Art Bell (recording):  
 Then what?
 
-[01:31:00] Caller 6 (Sarah):  
+[01:31:00] Caller 6 (Sarah) (recording):  
 Well, then I decided to keep continuing up the tunnel, and the next world that made any sort of impression on me was kind of a very different one in the aspect of. It was the most beautiful thing that I'd ever seen, and in that way, the Robin Williams film touched me very deeply because the kind of color that he had there and the beautiful waterfalls and bridges and fountains, and it was sparkling and iridescent, and welcoming. And I could hear the sounds of birds and all this other thing going on in there. And it was like, oh boy! Well, I definitely want to go in there.
 
-[01:31:42] Art Bell:  
+[01:31:42] Art Bell (recording):  
 By the way, folks, it's called What Dreams May Come.
 
-[01:31:45] Caller 6 (Sarah):  
+[01:31:45] Caller 6 (Sarah) (recording):  
 Yes, it was wonderful. But this world, later, in fact, several years later, after I had this experience, I saw the paintings of an artist named Gilbert Williams, and this world was very much like his paintings. If you're familiar with his work at all,
 
-[01:32:03] Art Bell:  
+[01:32:03] Art Bell (recording):  
 I'm not.
 
-[01:32:03] Caller 6 (Sarah):  
+[01:32:03] Caller 6 (Sarah) (recording):  
 Okay, but anyway, it was luminescent. Everything was lit from within, and sparkling, and living, and gorgeous. And it was very interesting because as I went toward this world, of course I wanted to go in there. I was like, "Oh yeah." As I started to pass through the doorway, it was as if my little star nose got stuck against a piece of plastic wrap, and I couldn't go any further in to this world.
 
-[01:32:33] Art Bell:  
+[01:32:33] Art Bell (recording):  
 Oh.
 
-[01:32:34] Caller 6 (Sarah):  
+[01:32:34] Caller 6 (Sarah) (recording):  
 And a voice, kind of almost as if I touched a doorbell, a voice said, "You do not have the information to enter this world." And I was terribly disappointed, but I thought, "Okay, well, what can I do? You know, I can't go any further." In fact, I remember I kind of tried to push through this transparent covering over this world.
 
-[01:32:57] Art Bell:  
+[01:32:57] Art Bell (recording):  
 Right.
 
-[01:32:57] Caller 6 (Sarah):  
+[01:32:57] Caller 6 (Sarah) (recording):  
 But it didn't work. I didn't go in.
 
-[01:32:59] Art Bell:  
+[01:32:59] Art Bell (recording):  
 You don't have the information to enter this world.
 
-[01:33:02] Caller 6 (Sarah):  
+[01:33:02] Caller 6 (Sarah) (recording):  
 Yes. And I thought, well, okay. And I thought to myself, well, I'm certainly going to get the information wherever I somehow I will get the information to enter that world. But that was a big disappointment for me.
 
-[01:33:16] Art Bell:  
+[01:33:16] Art Bell (recording):  
 Right.
 
-[01:33:17] Caller 6 (Sarah):  
+[01:33:17] Caller 6 (Sarah) (recording):  
 So at that point, I was kind of near the very much near the end of the tunnel in terms of where it branched to the right.
 
-[01:33:25] Art Bell:  
+[01:33:25] Art Bell (recording):  
 Okay.
 
-[01:33:26] Caller 6 (Sarah):  
+[01:33:26] Caller 6 (Sarah) (recording):  
 And so I, as in my little star self, I turned around, and there, in this right branching, was a big yellow and white light that was very bright and intense and beautiful and wonderful. So I decided, okay, well, may as well go into the light. So I went into the light, and I'm in the light, and I feel this incredible feeling of joy and happiness and bliss. And I notice that's the only thing that I can feel. There's nothing else going on there, but joy and happiness and bliss, and celestial, you know, harmony. And it was overwhelming. And I said to the light, I said, "I'm here." And the light said, in this kind of big voice, it said, "Great, you know." Great. Yeah. It said, "Great, you know." And then I kind of gave myself up to the light. I merged with it. I became, I myself became nothing but eternal joy and bliss and happiness, and I kind of floated in this state for quite some time. And in this state, I lost my fear of death, and I learned a lot of things that are all kind of personal truths for me about myself in this state of joy and bliss. And this lasted for an unknown period of time, and then
 
-[01:35:00] Art Bell:  
+[01:35:00] Art Bell (recording):  
 Again, let me ask you: Were you in that state? I've experienced, Sarah, something like that in a not an NDE, but an out-of-body experience. I had just instantaneously, so I know just a little tiny bit about it.
 
-[01:35:17] Caller 6 (Sarah):  
+[01:35:17] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:35:18] Art Bell:  
+[01:35:18] Art Bell (recording):  
 Could you think? Could you intellectualize? Obviously, something was going on because you were recognizing these things about yourself. So.
 
-[01:35:28] Caller 6 (Sarah):  
+[01:35:28] Caller 6 (Sarah) (recording):  
 Yes.
 
-[01:35:29] Art Bell:  
+[01:35:29] Art Bell (recording):  
 So you had some sort of awareness.
 
-[01:35:32] Caller 6 (Sarah):  
+[01:35:32] Caller 6 (Sarah) (recording):  
 Yes, it was. It was definitely a learning state and a healing state at the same time. But I was aware of myself. Again, I never lost my awareness of who I was ever.
 
-[01:35:44] Art Bell:  
+[01:35:44] Art Bell (recording):  
 Okay.
 
-[01:35:44] Caller 6 (Sarah):  
+[01:35:44] Caller 6 (Sarah) (recording):  
 No matter what was happening, even in the state of utter joy and bliss, I was in utter joy and bliss, and yet the joy and bliss was also outside me, and happening around me. And at one point, to be perfectly honest with you, it got kind of dull. And so I decided that I was going to leave this place of joy and bliss. And so I said to the light, "I said, I'm leaving." And the light said, "Great!" And I thought, "Okay."
 
-[01:36:15] Art Bell:  
+[01:36:15] Art Bell (recording):  
 You know, so far I'm right with you because the feeling of eternal joy and bliss would, after a while, I suppose, sort of, sort of.
 
-[01:36:27] Caller 6 (Sarah):  
+[01:36:27] Caller 6 (Sarah) (recording):  
 And I guess that sounds kind of sacrilegious.
 
-[01:36:29] Art Bell:  
+[01:36:29] Art Bell (recording):  
 It does, but is be almost boring. In other words, you tired of it.
 
-[01:36:34] Caller 6 (Sarah):  
+[01:36:34] Caller 6 (Sarah) (recording):  
 I did. I tired of it because, in certain levels, it was exhausting because it was never ending.
 
-[01:36:40] Art Bell:  
+[01:36:40] Art Bell (recording):  
 Yeah.
 
-[01:36:41] Caller 6 (Sarah):  
+[01:36:41] Caller 6 (Sarah) (recording):  
 You know, there was nothing but that. There was no other emotion expressed. It was always joy and bliss.
 
-[01:36:46] Art Bell:  
+[01:36:46] Art Bell (recording):  
 So the light said, "Very wonderful." The light said, "Great."
 
-[01:36:48] Caller 6 (Sarah):  
+[01:36:48] Caller 6 (Sarah) (recording):  
 Yeah. So and I had an idea that it doesn't matter on a personal level, you know, if I it didn't matter if I was there or if I wasn't there, this light was always going to be in eternal joy and bliss.
 
-[01:37:01] Art Bell:  
+[01:37:01] Art Bell (recording):  
 You were welcome to come, welcome to go.
 
-[01:37:02] Caller 6 (Sarah):  
+[01:37:02] Caller 6 (Sarah) (recording):  
 Exactly. And so that was just wonderful. So, and then, you know, and I remember thinking, "Wow, okay, well, all right, well, I'm leaving now," and I kind of went rather quickly back down the tunnel, and I paused. This is kind of now we're kind of near the end of this here.
 
-[01:37:22] Art Bell:  
+[01:37:22] Art Bell (recording):  
 Okay.
 
-[01:37:22] Caller 6 (Sarah):  
+[01:37:22] Caller 6 (Sarah) (recording):  
 This is my last little experience. But there was a doorway near the end of the tunnel that was actually near the entrance where I came in, and this doorway looked out onto space, and there were galaxies and stars and planets, and it was utterly silent and utterly serene, and seemed, you know, if you could go out and float on that forever and be kind of numbly happy, pretty much eternally. And there's also a sense of adventure too, though. Like if you went out there, you'd become like a voyager in the galaxy.
 
-[01:38:02] Art Bell:  
+[01:38:02] Art Bell (recording):  
 Right.
 
-[01:38:03] Caller 6 (Sarah):  
+[01:38:03] Caller 6 (Sarah) (recording):  
 And I kind of hovered on this doorway, and another little being came up and started talking to me about what my options were at this point, and through the opening of the doorway, I could hear voices that were saying, "Come back, Sarah." You know, what about Zane, which is my son's name? And I got very annoyed with them because I thought, "Why are they bothering me about my son?" Of course, I'm aware that I'm going to be returning to my son and my body, but I could hear them kind of clamoring through the doorway. And so I spoke with this little other being at this doorway, and we were talking. And suddenly, it was kind of like the doorbell with the other world, where a voice said, "If you pass through this door, you can't come back." And I thought, "Okay, well, I really don't want to go out there right now." And so I plopped myself back through the door where I came, and suddenly I was back in my body, and I was in a really brightly lit hospital bed, and there were all these tubes sticking into me, and I had a respirator in my face, and my body was humming with power. It was just full of electricity, but I couldn't move it at all because at that point, I was pretty much completely paralyzed. And yet, also, you know, I was full of joy. I had no fear of death. I had all this wonderful truth about myself, and I couldn't move, and I couldn't communicate it to anyone at all.
 
-[01:39:38] Art Bell:  
+[01:39:38] Art Bell (recording):  
 You could you couldn't even write then?
 
-[01:39:40] Caller 6 (Sarah):  
+[01:39:40] Caller 6 (Sarah) (recording):  
 Oh no, and I actually, at that point, it seemed like being in the hospital bed and being in my body and being so heavy, was the abnormal part. Do you know? Yes, I. That was a jolt, and I really didn't want to be there, for a moment. But then I settled into the fact that oh well, here I was. And then, as the feeling of electricity faded, then I got the wonderful feeling of pain. So I knew I was back in my body because it hurt. And it's understandable considering the extent of my injuries.
 
-[01:40:11] Art Bell:  
+[01:40:11] Art Bell (recording):  
 How long was it before you were able to either write or talk?
 
-[01:40:15] Caller 6 (Sarah):  
+[01:40:15] Caller 6 (Sarah) (recording):  
 Talking took a month.
 
-[01:40:17] Art Bell:  
+[01:40:17] Art Bell (recording):  
 A month.
 
-[01:40:18] Caller 6 (Sarah):  
+[01:40:18] Caller 6 (Sarah) (recording):  
 Because I was on the respirator for almost that whole month, because my lungs had really been pretty badly damaged.
 
-[01:40:26] Art Bell:  
+[01:40:26] Art Bell (recording):  
 When you could talk, you began to communicate, I'm sure, didn't you? What happened to you?
 
-[01:40:32] Caller 6 (Sarah):  
+[01:40:32] Caller 6 (Sarah) (recording):  
 I did, and the health practitioners who were wonderful in terms of saving my life were very. They were upset by what I was saying. They didn't really. They told me basically that the experience that I had was a result of the hallucinations from the fact that I'd been so badly hurt, and that none of what I had experienced was real.
 
-[01:40:57] Art Bell:  
+[01:40:57] Art Bell (recording):  
 They told you that?
 
-[01:40:58] Caller 6 (Sarah):  
+[01:40:58] Caller 6 (Sarah) (recording):  
 Yes. And I think that they were doing the best that they could in terms of the context of what they knew. You know, this is a fantastic occurrence. They had a job to do, which was to keep me alive, and that's more what they were concentrating on, other than trying to, you know, fit in fit what happened to me into the context of something that they knew, since it was something outside what they knew, I don't really think they knew what to do with it.
 
-[01:41:24] Art Bell:  
+[01:41:24] Art Bell (recording):  
 There would be no way for you to correlate the events that you went through to the five times that you flatlined, would there? In other words, there would be
 
-[01:41:33] Caller 6 (Sarah):  
+[01:41:33] Caller 6 (Sarah) (recording):  
 In terms of time,
 
-[01:41:34] Art Bell:  
+[01:41:34] Art Bell (recording):  
 Or even synchronicity. In other words, you can't put together in your mind.
 
-[01:41:40] Caller 6 (Sarah):  
+[01:41:40] Caller 6 (Sarah) (recording):  
 No, like if each time I flatlined, I might have been in one of those different worlds or something like that.
 
-[01:41:45] Art Bell:  
+[01:41:45] Art Bell (recording):  
 Sure.
 
-[01:41:45] Caller 6 (Sarah):  
+[01:41:45] Caller 6 (Sarah) (recording):  
 It would be a one. It'd be wonderful to say that happened,
 
-[01:41:47] Art Bell:  
+[01:41:47] Art Bell (recording):  
 But you don't know that to be true.
 
-[01:41:48] Caller 6 (Sarah):  
+[01:41:48] Caller 6 (Sarah) (recording):  
 I can't honestly say that. All I can honestly say is that I know they lost me, and I know that this experience was obviously extended over a long period of time because it because three days had passed before I returned to my body, and by then my parents were there, and I don't remember actually if I communicated much to them at all about it. I know I told my close circle of friends, but again I met with a great deal of kind of skepticism. And again, everyone was kind of humoring me because I was so injured, so I really shut up about it, and I shut up about it really until I came here to Las Vegas and found the little advertisement that Trish had put in one of the papers saying that she had a support group that she was creating for people with near death experience, and I thought, okay, I'm going to go and I'm going to talk to other people who've had this experience, and then I'm not going to feel so alone and frightened and strange.
 
-[01:42:55] Art Bell:  
+[01:42:55] Art Bell (recording):  
 Have you met in the group or anywhere else anybody who has who had the experience you had?
 
-[01:43:02] Caller 6 (Sarah):  
+[01:43:02] Caller 6 (Sarah) (recording):  
 I haven't met anybody who's had the same experience that I've had, but I've met other people who have had the same experience in terms of their lives have been transformed in the same way that mine was by the experience that they had.
 
-[01:43:16] Art Bell:  
+[01:43:16] Art Bell (recording):  
 And how is your life now different?
 
-[01:43:19] Caller 6 (Sarah):  
+[01:43:19] Caller 6 (Sarah) (recording):  
 Well, the biggest thing I think the biggest thing that I learned from that is that I lost my fear of death. I lost any fear that I have of the fact that I will lose upon death my awareness of who I am.
 
-[01:43:37] Art Bell:  
+[01:43:37] Art Bell (recording):  
 Yeah, you know, Dannion.
 
-[01:43:38] Caller 6 (Sarah):  
+[01:43:38] Caller 6 (Sarah) (recording):  
 That is such a comfort.
 
-[01:43:39] Art Bell:  
+[01:43:39] Art Bell (recording):  
 Dannion Brinkley tells me the same thing all the time. I mean, he just says, "I'm just, I'm not afraid."
 
-[01:43:45] Caller 6 (Sarah):  
+[01:43:45] Caller 6 (Sarah) (recording):  
 I'm not. No, it's not that I necessarily want to go quickly into that experience again.
 
-[01:43:50] Art Bell:  
+[01:43:50] Art Bell (recording):  
 Right, right, right.
 
-[01:43:50] Caller 6 (Sarah):  
+[01:43:50] Caller 6 (Sarah) (recording):  
 But the point is, when it comes, I have an acceptance of it that I wish I could communicate to other people because it is such a joy. Because nothing in your in my ordinary life now, no matter how hard it gets, can really shake my idea of who I am. And I know that even death will not dissolve my awareness of who I am. And I think that is one of the biggest things that people worry about when they die. They feel like they're going to disintegrate and cease to exist.
 
-[01:44:21] Art Bell:  
+[01:44:21] Art Bell (recording):  
 And that
 
-[01:44:22] Caller 6 (Sarah):  
+[01:44:22] Caller 6 (Sarah) (recording):  
 Doesn't happen. I don't believe it happens at all. I think actually you have wonderful-that death is a wonderful adventure if you'll let it be. You know, I think that was one of the things about my experience is that death can also have some horrific aspects to it if that's your choice. But there's certainly many other avenues of death to explore.
 
-[01:44:44] Art Bell:  
+[01:44:44] Art Bell (recording):  
 Sarah, why do you think that the horrific aspects of that were your choice?
 
-[01:44:51] Caller 6 (Sarah):  
+[01:44:51] Caller 6 (Sarah) (recording):  
 In my case, yes. I think that they represented fear that I had of dying because I did have a great fear of dying. I was very kind of morbid as a child. I liked horror movies and ghost stories and all that stuff, and I loved scaring myself. But I was really very afraid of death, and also really very ignorant of death. I really knew nothing about it. No one in my immediate circle of family had had really died where I actually had a good experience of death. You know, I was ignorant of death and I was afraid of death. And I think my horrific aspects of my near-death experience represented those things in myself.
 
-[01:45:28] Art Bell:  
+[01:45:28] Art Bell (recording):  
 Dannion Brinkley is now compelled to go to hospices and to help people die.
 
-[01:45:34] Caller 6 (Sarah):  
+[01:45:34] Caller 6 (Sarah) (recording):  
 Yes, that was my first thing too. The only reason why it never happened was because I was afraid that I would go and present myself to medical practitioners, and they would turn me away as a lunatic.
 
-[01:45:45] Art Bell:  
+[01:45:45] Art Bell (recording):  
 Well, we've got a couple that didn't do that here on the phone. Sarah, I don't know how to thank you. I have never heard a story, ever, ever, like yours, and it was remarkable.
 
-[01:45:57] Caller 6 (Sarah):  
+[01:45:57] Caller 6 (Sarah) (recording):  
 Well, thank you for the opportunity, Art. It's been wonderful to share it. I hope that other people will come forward and share their experiences too, so we can learn more.
 
-[01:46:05] Art Bell:  
+[01:46:05] Art Bell (recording):  
 Yeah, maybe now they will, Sarah.
 
-[01:46:06] Caller 6 (Sarah):  
+[01:46:06] Caller 6 (Sarah) (recording):  
 Okay, wonderful.
 
 [01:46:07] Art Bell:  
