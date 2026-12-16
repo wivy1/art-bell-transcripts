@@ -320,7 +320,7 @@ What do we know about that? In other words, in order for something to have gone 
 Okay, well here's the first issue is the issue of sea level rise at the end of the ice age. That accounts for about 400 feet of submersion, and that in itself was a dramatic series of events that raised sea level by 400 feet and swallowed up 10 million square miles of the best land on earth.
 
 [00:46:13] Art Bell:  
-Well, that only leaves us with 2,200.
+Well, that only leaves us with 2,200 feet.
 
 [00:46:15] Graham Hancock:  
 Exactly, this site's 2,200 feet underwater.
