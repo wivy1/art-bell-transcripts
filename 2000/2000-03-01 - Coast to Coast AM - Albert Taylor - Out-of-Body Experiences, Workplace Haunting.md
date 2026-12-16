@@ -2487,7 +2487,7 @@ And the the fear may have come from a lot of the unknown because you weren't afr
 I was afraid because something didn't. There was no light. There was nobody there.
 
 [02:48:06] Art Bell:  
-No. All right. So conversely, my bet would be that you're scared to death of your own mortality. Now
+No. All right. So conversely, my bet would be that you're scared to death of your own mortality now, aren't you?
 
 [02:48:11] Caller 18:  
 You bet I am.
