@@ -692,7 +692,7 @@ It's humongous. That one you have to kind of use your whole body weight to just 
 While it's difficult to tell a lobster's exact age based on its weight and size, fishermen say this one is roughly 95 years old. Experts say lobsters at the deepest part of the ocean often live to be a century old. Owner Stephen Jordan is no stranger to large lobsters. Restaurant owners and diners routinely come to wholesale and retail business for ones that weigh five to ten pounds. But this one officially weighs in at a whopping 23 pounds.
 
 [01:33:24] Stephen Jordan:  
-We received it yesterday morning from one of our fishermen, John Price, who's in the Bay of Fundy, and he shipped it in. He even told us he told us to look in the crate. We opened it up and was like, whoa.
+We received it yesterday morning from one of our fishermen, John Price, who's in the Bay of Fundy, and he shipped it in. He didn't even tell us. He told us to look in the crate. We opened it up and was like, whoa.
 
 [01:33:34] Leo Ashcraft:  
 Jordan said it's been about a decade since he's seen a lobster this big. He plans to donate it to the Long Island Aquarium.
