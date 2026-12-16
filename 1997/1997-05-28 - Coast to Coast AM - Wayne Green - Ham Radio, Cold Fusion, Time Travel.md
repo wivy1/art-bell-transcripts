@@ -2860,7 +2860,13 @@ Oh yes, it's been up here for quite a while.
 Well, it's still dark here, and it fits my mood. Tell America and Canada and everywhere else good night.
 
 [02:43:31] Wayne Green:  
-Thank you very much, Art. Tell them good night. Oh, good. Well, a good morning anyway.
+Thank you very much, Art.
+
+[02:43:33] Art Bell:  
+Tell them good night.
+
+[02:43:34] Wayne Green:  
+Oh, good. Well, a good morning anyway.
 
 [02:43:36] Art Bell:  
 Yeah, good morning. All right, see you later, Wayne. Later. That's it. Good night.
