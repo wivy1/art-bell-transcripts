@@ -1979,7 +1979,7 @@ KSTP.
 Yes, sir.
 
 [03:29:03] Caller 26 (Emo):  
-And like I say, you guys got a great program. I listen to it quite a bit. But I was wondering if you guys read the book, it's the Catholic Church and Ancient Myths, and there's a chapter in that. It's by Dr. Bill Donlan, and there's a chapter in that where, somewhere in the Vatican, they found three vials of ectoplasm in there that's supposed to be like five thousand years old. And I was wondering if that could tie in the remnants or something that was left from the Miss Marions.
+And like I say, you guys got a great program. I listen to it quite a bit. But I was wondering if you guys read the book, it's the Catholic Church and Ancient Myths, and there's a chapter in that. It's by Dr. Bill Donlan, and there's a chapter in that where, somewhere in the Vatican, they found three vials of ectoplasm in there that's supposed to be like five thousand years old. And I was wondering if that could tie in the remnants or something that was left from the Sumerians.
 
 [03:29:32] Lloyd Pye:  
 I have no idea. I haven't read that book. I don't know anything about it, and it would be absolutely foolish for me to make even a speculation about that. No idea at all. I'm sorry.
