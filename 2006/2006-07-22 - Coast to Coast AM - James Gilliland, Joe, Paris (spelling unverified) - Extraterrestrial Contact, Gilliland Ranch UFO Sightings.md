@@ -868,10 +868,10 @@ Oh, we do, and we tell them to come up and see it. You know, you wouldn't believ
 Very. I'll say this to you, James. A lot of people have come to your ranch. They have seen these things, and I have yet to get any fast blast or email from anybody who says, you know, hey, I went up to the ranch, and it was obviously a bunch of baloney. I've not had one of those, not one. So the people who who have actually gone to your ranch are all on your side?
 
 [01:53:15] James Gilliland:  
-Yeah, we've had we we have had a couple. We had like two weeks once where nothing was flying. We didn't see anything, and every once in a while we'll have like three or four days or a week of just no activity at all. And then, you know, right after that, we we could see as many as fifty ships. And so, do
+Yeah, we've had we we have had a couple. We had like two weeks once where nothing was flying. We didn't see anything, and every once in a while we'll have like three or four days or a week of just no activity at all. And then, you know, right after that, we we could see as many as fifty ships.
 
 [01:53:35] Art Bell:  
-You have any idea what causes a large amount of activity? And you know, and what is there any is there anything that brings it on? Are you able to do anything to actually bring it on, or are you not at all in control?
+And so, do you have any idea what causes a large amount of activity? And you know, and what is there any is there anything that brings it on? Are you able to do anything to actually bring it on, or are you not at all in control?
 
 [01:53:51] James Gilliland:  
 Basically, we are not at all in control. These are extremely advanced beings, and you can initiate it. You can request them to come in at a certain time, and a lot of times when I meditate, I'll get a very clear message to to go out and get the cameras going, which is how we got most of this footage. And they'll say we're going to be there at ten o'clock, and we've got the cameras up, running, and rolling, and they will appear right in the area where they say they're going to appear at the exact time. And I've done this redundantly over and over again, which proves there is a telepathic contact going on. But I see over and over again, if you get a group of sincere people with open minds and loving hearts and pure intent, and they really want to know what's going on in the universe, you're going to attract you know these ships, and it's amazing how many come in when you get a real clear group together.
