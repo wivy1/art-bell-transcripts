@@ -3283,58 +3283,58 @@ Well, well, you'll find out. I guess it'll
 [03:25:47] Caller 32:  
 It'll last. Look, you know how they cook you for several hours, and I get used to it and like it.
 
-[03:25:56] Art Bell:  
+[03:25:56] Art Bell (recording):  
 Coast to coast AM with Art Bell. You never know who will drop by. And right now, I think he's in Atlantic City, New Jersey. And he's Willie Nelson. And Willie, welcome to the program.
 
-[03:26:07] Willie Nelson:  
+[03:26:07] Willie Nelson (recording):  
 Thanks, Art. How you doing?
 
-[03:26:08] Art Bell:  
+[03:26:08] Art Bell (recording):  
 I'm doing real well. I shouldn't have to introduce him. This is Leonard Nimoy. Leonard, welcome to the program.
 
-[03:26:13] Leonard Nimoy:  
+[03:26:13] Leonard Nimoy (recording):  
 Thank you. Hi.
 
-[03:26:15] Art Bell:  
+[03:26:15] Art Bell (recording):  
 Everybody knows who George Carlin is. Here he is, George Carlin. Hi, George.
 
-[03:26:19] George Carlin:  
+[03:26:19] George Carlin (recording):  
 Hello, Art.
 
-[03:26:21] Art Bell:  
+[03:26:21] Art Bell (recording):  
 How are you?
 
-[03:26:21] George Carlin:  
+[03:26:21] George Carlin (recording):  
 Quite well, thank you.
 
-[03:26:22] Art Bell:  
+[03:26:22] Art Bell (recording):  
 Jane Seymour.
 
-[03:26:23] Jane Seymour:  
+[03:26:23] Jane Seymour (recording):  
 Hi.
 
-[03:26:23] Art Bell:  
+[03:26:23] Art Bell (recording):  
 Hi.
 
-[03:26:23] Jane Seymour:  
+[03:26:23] Jane Seymour (recording):  
 You don't, you don't, you don't know me, but I love you.
 
-[03:26:28] Art Bell:  
+[03:26:28] Art Bell (recording):  
 Here he is, Merle Haggard. Merle.
 
-[03:26:29] Merle Haggard:  
+[03:26:29] Merle Haggard (recording):  
 Good morning, Art.
 
-[03:26:32] Art Bell:  
+[03:26:32] Art Bell (recording):  
 Good morning to you. Here is Gordon Lightfoot. Gordon, welcome to the program.
 
-[03:26:35] Gordon Lightfoot:  
+[03:26:35] Gordon Lightfoot (recording):  
 Thank you, Art. I'm very pleased to be with you this evening.
 
-[03:26:38] Art Bell:  
+[03:26:38] Art Bell (recording):  
 Here's Jon Voight. John, welcome.
 
-[03:26:40] Jon Voight:  
+[03:26:40] Jon Voight (recording):  
 Hi, Art. How are you?
 
 [03:26:41] Art Bell:  
