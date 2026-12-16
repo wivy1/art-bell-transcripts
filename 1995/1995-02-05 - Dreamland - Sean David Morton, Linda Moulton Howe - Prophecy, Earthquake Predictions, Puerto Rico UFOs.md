@@ -860,7 +860,7 @@ And so I've heard that, but I'm not familiar with hyperbaric pressure.
 [01:20:14] Sean David Morton:  
 Well, that has to do with not only the global warming aspect, but it's the best way I can describe it is quite literally. There's almost a with the assault of this comet on Jupiter, there has been a flux rather substantially in the gravitational field of the entire solar system, and I believe that this is one of the things that is going to lead to these massive hurricanes.
 
-Now, as far as the scientific explanation, I'm at a bit of a loss. All I can tell you is that these hurricanes are going to get bigger and larger and much nastier, and the average hurricane is going to be about the size of Hurricane Hugo. Uh, gone are going to be the days we'll have hurricanes of fifty, seventy-five, eighty miles per hour. As I said, on the average worldwide, we'll have hurricanes between 150 and 200 miles per hour. All right, I'll be hitting Florida and Hawaii.
+Now, as far as the scientific explanation, I'm at a bit of a loss. All I can tell you is that these hurricanes are going to get bigger and larger and much nastier, and the average hurricane is going to be about the size of Hurricane Hugo. Uh, gone are going to be the days we'll have hurricanes of 50, 75, 80 miles per hour. As I said, on the average worldwide, we'll have hurricanes between 150 and 200 miles per hour. All right, I'll be hitting Florida and Hawaii.
 
 [01:21:05] Art Bell:  
 All right, I don't want to leave Alaska out. They've had one large earthquake, as you know.
