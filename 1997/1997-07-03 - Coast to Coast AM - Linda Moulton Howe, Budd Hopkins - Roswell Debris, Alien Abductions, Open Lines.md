@@ -1330,31 +1330,31 @@ That's all the reports are saying.
 [02:08:14] Art Bell:  
 All right. Well, thank you very much. I lay very little credibility in information that flows through a human being who, in effect, goes into some sort of trance. And you might ask why do I appear to be closed-minded about that? And my answer to you is a straight one. There's too much of an opportunity for fraud. I at one time tried to interview Sheldon Nidle, and found it was not, from my point of view, worthwhile experience. And since that time, I have begun to discount, and in fact, even begun to object to that material being sent to me. So if you are one of the ones who keeps sending me Sheldon Nidle, Ground Crew, material, please stop. And that's all I can say about that. East of the Rockies, you're on the air. Hello.
 
-[02:09:16] Caller 14 (John):  
+[02:09:16] Caller 14 (John, Eagle One):  
 Yeah, this is John from Wyoming, New York.
 
 [02:09:19] Art Bell:  
 Hello there.
 
-[02:09:21] Caller 14 (John):  
+[02:09:21] Caller 14 (John, Eagle One):  
 I'm known as Eagle One. I suppose my friend Kenny has told you about me.
 
 [02:09:26] Art Bell:  
 I seem to recall something.
 
-[02:09:28] Caller 14 (John):  
+[02:09:28] Caller 14 (John, Eagle One):  
 Yeah. Art, on that Roswell thing.
 
 [02:09:32] Art Bell:  
 Yes.
 
-[02:09:33] Caller 14 (John):  
+[02:09:33] Caller 14 (John, Eagle One):  
 Is there a question of alien bodies being
 
 [02:09:38] Art Bell:  
 Found? Oh well, there certainly are stories. I don't. I don't think they're going to be trotting out an alien body in the news conference later today, but yes, there are stories of alien bodies found. Yes, of course, one even that lived for a while. Depending on why would you believe?
 
-[02:09:56] Caller 14 (John):  
+[02:09:56] Caller 14 (John, Eagle One):  
 Yeah, I've heard stories about that too, and is it? You know, I don't know, but it's kind of hard to get a grasp on it if there was it had lived.
 
 [02:10:12] Art Bell:  
