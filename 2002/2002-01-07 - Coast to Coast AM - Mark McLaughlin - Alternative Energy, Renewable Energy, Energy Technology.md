@@ -2045,7 +2045,7 @@ Hi, I was wondering why we say Neanderthal when it comes to energy. I mean, yeah
 I'll tell you. He's been telling me all night. It's because you can get cheaper power from fossil fuels in Florida than you can from any other source.
 
 [02:02:23] Art Bell:  
-Yep. That's exactly what it is. And it's also because companies, countries like Germany and other countries in Europe are mainly sort of socialistic, and they're willing to take taxpayer money and gosh, money that comes from incredible tax on gasoline that pushes it to four and five dollars a gallon.
+Yep. That's exactly what it is. And it's also because companies, countries like Germany and other countries in Europe are mainly sort of socialistic, and they're willing to take taxpayer money and gosh, money that comes from incredible tax on gasoline that pushes it to $4 and $5 a gallon.
 
 [02:02:44] Mark McLaughlin:  
 Well, I think they can manhandle the private sector much more there. You know what I mean?
