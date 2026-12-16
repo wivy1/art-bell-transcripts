@@ -710,7 +710,7 @@ Well, yeah, I didn't really get a chance to tell a little bit about my story. I 
 Of course, you may. As a matter of fact, if I'd known, I'd have had a link up. For all I know, I might have a link up. Keith is very good, but go ahead.
 
 [01:25:19] John Major Jenkins:  
-Well, it's very brief and simple. It's `http://edj.net/2012`, and there's a lot of new material on there too. I think your listeners will be excited about the material on there.
+Well, it's very brief and simple. It's `http://edj.net/mc2012`, and there's a lot of new material on there too. I think your listeners will be excited about the material on there.
 
 [01:25:38] Art Bell:  
 Okay, you better give that one more time slowly so I can get it. Go ahead.
@@ -803,10 +803,10 @@ Well, they are in gigantic retreat right now, you know.
 Yeah, yeah. Well, let me offer this as a mechanism that might explain how that pole shift phenomena would work, if indeed that is what is in store. You know, the galactic alignment. The December solstice sun has been slowly moving towards the galaxy. The astronomers call the galaxy the galactic equator. It's kind of like the vast equator in the sky. On the southern side of that galactic equator dividing line. Now we're right on target, right on the equator, and after this, we're going to move into an era in which we are on the northern, or at least you know through this alignment of the solstice sun, we will be oriented towards the northern part of the galaxy. Now, if there are field effects that the galaxy has intrinsic to its nature, I don't know electromagnetic, gravitational, sure, our changing orientation to that might be enough to cause this kind of flip. The analogy I like to use with this equator metaphor is to the Earth's equator. We all know that when we're in the northern hemisphere, water spins down the drain one way.
 
 [01:31:30] Art Bell:  
-That's right. And
+That's right.
 
 [01:31:31] John Major Jenkins:  
-Tornadoes and hurricanes, same thing. When we go down to the southern hemisphere, for some strange reason, the field effects have this reversal kind of effect.
+And tornadoes and hurricanes, same thing. When we go down to the southern hemisphere, for some strange reason, the field effects have this reversal kind of effect.
 
 [01:31:43] Art Bell:  
 So you know, funny thing, I lived on the island of Okinawa, now Japan, for ten years, and I never paid attention to which way the water went down the drain. And so I'm not sure of that, but you are. I mean, on the other side, it goes down the other way, huh?
