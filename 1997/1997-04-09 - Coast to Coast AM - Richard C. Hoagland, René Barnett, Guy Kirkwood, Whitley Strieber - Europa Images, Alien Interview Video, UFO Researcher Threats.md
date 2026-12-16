@@ -394,22 +394,10 @@ Thank you very much.
 Take care. Very very interesting. All right, Whitley. Welcome to the program.
 
 [00:25:15] Whitley Strieber:  
-Good
-
-[00:25:15] Art Bell:  
-To
-
-[00:25:15] Whitley Strieber:  
-Talk
+Good to talk to you, Art.
 
 [00:25:16] Art Bell:  
-To
-
-[00:25:16] Whitley Strieber:  
-You,
-
-[00:25:16] Art Bell:  
-Art. Now you were taken in first individually.
+Now you were taken in first individually.
 
 [00:25:22] Whitley Strieber:  
 Yes.
@@ -592,19 +580,7 @@ Have Roger Lier on the show. I think he's fascinating.
 I I was afraid to get too many people on. I oh no, I mean
 
 [00:34:00] Whitley Strieber:  
-I think you should have him on on his own, just
-
-[00:34:02] Art Bell:  
-To
-
-[00:34:03] Whitley Strieber:  
-Talk about
-
-[00:34:03] Art Bell:  
-His
-
-[00:34:03] Whitley Strieber:  
-Experiences with implants.
+I think you should have him on on his own, just to talk about his experiences with implants.
 
 [00:34:04] Art Bell:  
 Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is is a genuine article. In fact, more so than the film that you saw and he didn't get to see. And let me tell you what his comment was. He said, " Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, " I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
