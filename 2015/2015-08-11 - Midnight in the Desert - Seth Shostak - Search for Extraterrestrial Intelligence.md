@@ -74,7 +74,7 @@ Well, there are several ways that you might, in fact, convince yourself that you
 Back to the telescopes for a moment. You know, we have a hard time resolving small things with big telescopes on Mars, right?
 
 [00:11:04] Seth Shostak:  
-Well, yeah. I mean, I don't know what you mean by small. If you don't have an orbiter that's actually at, for example, Mars, what you can see from the ground is pretty limited. You know, big mountains things like that are probably the smallest thing you can see. Fortunately, Mars is close enough that you can, you know, put something in orbit around.
+Well, yeah. I mean, I don't know what you mean by small. If you don't have an orbiter that's actually at, for example, Mars, what you can see from the ground is pretty limited. You know, big mountains things like that are probably the smallest thing you can see. Fortunately, Mars is close enough that you can, you know, put something in orbit around it.
 
 [00:11:21] Art Bell:  
 Okay, I made a poor choice. Pluto.
@@ -820,7 +820,7 @@ Yeah, this is the question I was about to finish it.
 Okay,
 
 [01:01:52] Caller 3 (Gabrielle):  
-And we're getting a lot of them saying they're space aliens, which is a type of interdimensional being. And so my question to him is, what does he think about that? Where does he think these voices come through? I posted a video in the DM talk thing here that he can look at if he's on it. But I'll get off and listen to.
+And we're getting a lot of them saying they're space aliens, which is a type of interdimensional being. And so my question to him is, what does he think about that? Where does he think these voices come through? I posted a video in the DM talk thing here that he can look at if he's on it. But I'll get off and listen to you.
 
 [01:02:10] Art Bell:  
 No, no, no! Don't go away yet. Actually, I'm glad you have asked this question now, Seth. You're listening with very powerful dishes and computers, looking at millions of frequencies. But how can you rule out the possibility that the communication will come in some way that we simply don't expect? Maybe even one like she's talking about right now.
@@ -1343,10 +1343,10 @@ Oh, yes,
 That were supposedly picked up, according to the article, using the Arecibo Observatory in Puerto Rico, and the BBC was happy about this because indeed the tapes were gone and this sort of thing, and they could get Doctor Who back into their archive. However, it's maybe worth noting that this article was published on the first of April.
 
 [01:36:12] Art Bell:  
-Okay. First of April. Well, I bet that's a bad day for you all around, isn't it? Let's go back for a second to protocols. You said you wrote the protocols. Okay. But
+Okay. First of April. Well, I bet that's a bad day for you all around, isn't it? Let's go back for a second to protocols. You said you wrote the protocols. Okay.
 
 [01:36:31] Seth Shostak:  
-I was well chair of the committee that revised the protocols. Yeah, we never got to the protocols, did we?
+I didn't write them, but I was, well, chair of the committee that revised the protocols. Yeah, we never got to the protocols, did we?
 
 [01:36:36] Art Bell:  
 Well, no. And I want to get to them. In other words, if you received a signal, give me the official version of what would happen?
@@ -1523,7 +1523,7 @@ In Los Angeles. All right. Do you have a question for Seth?
 Actually, I wanted to just say something. It was in last year. I experienced something very strange. I was listening to Seth Shostak's lectures. I don't remember where was that. Something strange happened. I have the video that was recorded from my office. Actually, it was talking. Actually, he was talking about lots of things related to astronomy. And then the voice changed to robotic, actual voice. And after just very short sentences, it just went like robotic noise, and then something happened. Very strange was that the I think the electromagnetic wave around my office just influenced the electricity and the power that in my office that changed the actually light in my office. I wanted to talk to this. I mean, talk about this to Seth.
 
 [01:46:13] Art Bell:  
-All right. Well, Seth is here. I don't know what he's going to make out of that, nor would I make out of it. But we will find out right now, Seth.
+All right. Well, Seth is here. I don't know what he's going to make out of that, nor what I make out of it. But we will find out right now, Seth.
 
 [01:46:20] Seth Shostak:  
 Well, Masam, I don't know. You said that my voice turned into a robotic voice. Is that what you heard? It suddenly became robotic.
