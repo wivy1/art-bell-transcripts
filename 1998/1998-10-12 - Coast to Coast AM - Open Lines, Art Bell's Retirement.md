@@ -795,7 +795,7 @@ I wanted to ask you one other thing, if I may.
 Sure.
 
 [00:49:44] Caller 8:  
-You know, I keep saying it's really good that you're back, and I really mean that. That it's so good to have you back and miss you when you're gone. And I, for one, appreciate your honesty in telling us what you saw over there. We've got a lot of problems here. I could refer to like South Central L.A., and the problems that they have there. And it just makes you appreciate this country. Like you, I've traveled in other parts of the world, and it's such a great feeling to get back to America, and all the more reason why we should be concerned about our leadership and all of our people, and doing a better job.
+You know, I keep saying it's really good that you're back, and I really mean that. That it's so good to have you back and miss you when you're gone. And I, for one, appreciate your honesty in telling us what you saw over there. We've got a lot of problems here. I could refer to like South Central L.A., and the problems that they have there. And it just makes you appreciate this country. Like you, I've traveled in other parts of the world, and it's such a great feeling to get back to America, and all the more reason why we should be concerned about our leadership and all of our people, and doing a better job than we have.
 
 [00:50:22] Art Bell:  
 Well, you're absolutely correct. What people conclude is, I think, because we've had such a long period of relative peace and calm, that "it can't happen here." Put that in quotes. Well, it can happen here.
