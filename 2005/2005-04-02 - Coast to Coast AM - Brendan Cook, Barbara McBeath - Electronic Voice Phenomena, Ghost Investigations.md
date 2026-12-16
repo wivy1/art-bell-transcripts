@@ -601,10 +601,7 @@ Mormon country. So
 There's Catholic members and Mormon members.
 
 [00:59:31] Art Bell:  
-Oh, I see. So this is not a
-
-[00:59:34] Barbara McBeath:  
-Religious group.
+Oh, I see. So this is not a religious group.
 
 [00:59:35] Art Bell:  
 This is not a fundamentalist kind of. We're going to prove to the world there's a God and another side. Well, besides, my answer to that caller was, look, if that's what it was, it seems to me, and they were faking these things, we'd be getting God is great, heaven is what you all await, Jesus, that's
@@ -1917,11 +1914,8 @@ All right, number thirteen.
 [02:25:59] Brendan Cook:  
 Okay, now this one. This was I was sitting in a room by myself, and I thought that a friend of mine was in the room with me. And you'll hear me say, " Hey Lee, Lee," and of course nobody answers me. He's not even in the room with me anymore. and then a child comes in and says, " I'm hungry,"
 
-[02:26:19] Art Bell:  
-And
-
 [02:26:20] Brendan Cook:  
-To me, this child sounds like the same child in track seven.
+And to me, this child sounds like the same child in track seven.
 
 [02:26:24] Art Bell:  
 All right. Oh, really? Okay. Here we go.
@@ -1933,10 +1927,10 @@ Hey, Lee. Wait.
 Oh, the same voice as well. That's a hard call to make because the child's voice in seven was, you know, about breathing was just really hard to hear.
 
 [02:26:57] Brendan Cook:  
-Yeah, yeah. It. I mean, this this comes from us listening to it over and over again. I mean, it sounds the same. The pitch is almost the same. All
+Yeah, yeah. It. I mean, this this comes from us listening to it over and over again. I mean, it sounds the same. The pitch is almost the same.
 
 [02:27:06] Art Bell:  
-Right, people are asking about what you do now. Obviously, you chop out a little piece, and you appear to increase the gain a little bit in the three playbacks that we get. Is that all the processing you do, or is there more?
+All right, people are asking about what you do now. Obviously, you chop out a little piece, and you appear to increase the gain a little bit in the three playbacks that we get. Is that all the processing you do, or is there more?
 
 [02:27:19] Brendan Cook:  
 Most of the time, it's just simply amplifying the loops that we include at the end. There are times, you know, in the case of track seven, because we were recording in that little room and there was so much background atmosphere sounds, you know, electricity humming sounds and things like that.
