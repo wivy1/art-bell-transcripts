@@ -167,7 +167,7 @@ I'm Gene.
 Okay, Gene. What's up?
 
 [01:00:10] Caller 1 (Gene):  
-I'm calling from Cloride, Arizona tonight. First time caller, hit and miss listener over the years, but now I got XM Satellite, so I hear you every night now. The last two nights have just been phenomenal.
+I'm calling from Chloride, Arizona tonight. First time caller, hit and miss listener over the years, but now I got XM Satellite, so I hear you every night now. The last two nights have just been phenomenal.
 
 [01:00:20] Art Bell:  
 Yes. Did you hear portions of what I just played?
