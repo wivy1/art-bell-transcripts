@@ -2726,16 +2726,25 @@ Do you think that loved ones hold the dead here by not releasing them, there are
 I think that's one possibility. I don't think that's the only reason you get ghosts or spirits or anything, but I think that's one possibility that happens. I mean, I can give you a quick, for instance, my aunt when my I'm sorry, actually my great grandmother when my father died. He was actually had pulled the plug, so to speak. Yeah. And he was in a coma after an accident. And when he when they pulled the plug, the same time of the day, the doorbell at my great grandmother's house rang five or six different times over the course of ten minutes. Every time they answered the door, it would stop, and there was nobody there. And then, as soon as they shut the door, they'd sit back down. Doorbell rang again, and again, this happened quite a few times, same time of day, at his parents' house, they smelled his cologne all over the house at the same time that they pulled the plug.
 
 [02:43:37] Art Bell:  
-Yeah, I've heard a million stories like that. Thank you. We're so out of time. I'm so sorry. We're short on time. Enough time for you guys to give out. What do you want to give out most? Your web address? Yeah, just the website address. Okay.
+Yeah, I've heard a million stories like that. Thank you. We're so out of time. I'm so sorry. We're short on time. Enough time for you guys to give out. What do you want to give out most? Your web address?
+
+[02:43:50] Brendan Cook:  
+Yeah, just the website address.
+
+[02:43:52] Art Bell:  
+Okay.
 
 [02:43:53] Brendan Cook:  
-`www.ghostpix.com`. And I don't know.
+`www.ghostpix.com`.
 
 [02:44:00] Art Bell:  
-Maybe it's time. Give me your address quickly one more time.
+And I don't know, maybe it's time. Give me your address quickly one more time.
 
 [02:44:05] Brendan Cook:  
-The email address. P.O. box?
+The email address?
+
+[02:44:08] Barbara McBeath:  
+P.O. box?
 
 [02:44:09] Art Bell:  
 The email address.
