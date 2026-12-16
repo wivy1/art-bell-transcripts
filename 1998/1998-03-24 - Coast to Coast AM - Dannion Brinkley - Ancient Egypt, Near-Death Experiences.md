@@ -476,7 +476,10 @@ Toshka, Toshka, in Egypt.
 And it's right in the middle of the very fundamentalist territory.
 
 [00:45:02] Dannion Brinkley:  
-Well, it's in the southwest desert, about 450 miles from Cairo. And there, they have discovered a whole new, an older, a temple that is older literally than the oldest pyramids on Giza. They're at the very least 10,000 years old,
+Well, it's in the southwest desert, about 450 miles from Cairo. And there, they have discovered a whole new, an older, a temple that is older literally than the oldest pyramids on Giza.
+
+[00:45:19] Art Bell:  
+They're at the very least 10,000 years old,
 
 [00:45:21] Art Bell:  
 And even more incredible. Beneath that, they have they're uncovering apparently more.
