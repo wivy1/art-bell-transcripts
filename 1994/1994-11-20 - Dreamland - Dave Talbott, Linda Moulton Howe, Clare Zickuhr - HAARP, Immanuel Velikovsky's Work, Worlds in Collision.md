@@ -254,10 +254,10 @@ I guess what I'm saying is, if things were recently unstable and are even more r
 You bet. And it certainly suggests that the question is reasonable. It's only natural for people to ask that question when the comet Shoemaker-Levy plows into Jupiter. Everybody is asking that question. Could it happen here? And I think it's important for one to know that something of a cometary or cometary catastrophe sort did occur in the not so distant past, and that makes that question, "Could it happen here?" much, much more interesting.
 
 [00:30:33] Art Bell:  
-Also, I've not met anybody yet who could answer this for me, but I'll try you. Shoemaker-Levy 9. If instead of coming as it did, Shoemaker-Levy 9 had been dead on course for Earth, could we have stopped it? Boy!
+Also, I've not met anybody yet who could answer this for me, but I'll try you. Shoemaker-Levy 9. If instead of coming as it did, Shoemaker-Levy 9 had been dead on course for Earth, could we have stopped it?
 
 [00:30:45] Dave Talbott:  
-We would need a physicist on this program to answer that. Art, my intuition says no.
+Boy, we would need a physicist on this program to answer that. Art, my intuition says no.
 
 [00:30:59] Art Bell:  
 Mm-hmm.
