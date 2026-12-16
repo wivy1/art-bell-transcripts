@@ -287,7 +287,7 @@ And so, the influence of secret societies, as I said, on government has been an 
 Secret societies.
 
 [00:28:52] Jordan Maxwell:  
-Yes, by secret societies, fraternal orders, even those societies which are semi-secret and supposedly open for review. I believe that, for instance, behind what we call Scottish and York Rite, I believe is a higher degree of Freemasonry, and consequently, I find no fault with the Freemason next door, believe that behind British Freemasonry is a higher form of occult Freemasonry, and so I'm very concerned about the influence that secret societies, fraternal orders, have.
+Yes, by secret societies, fraternal orders, even those societies which are semi-secret and supposedly open for review. I believe that, for instance, behind what we call Scottish and York Rite, I believe is a higher degree of Freemasonry, and consequently, I find no fault with the Freemason next door, but I do believe that behind British Freemasonry is a higher form of occult Freemasonry, and so I'm very concerned about the influence that secret societies, fraternal orders, have.
 
 [00:29:26] Art Bell:  
 You know, Jordan, let me say something, and maybe you can come back at me in some way. I am not a great believer in conspiracy theory, and if you look at the world today, to imagine that a single entity of any sort, or a single secret society, or even a group of them, are in charge is is to me ludicrous. Because, Jordan, there is so much disorder in the world, and I mean disorder, that it's hard to imagine there's any central control. How do you refute that?
@@ -353,7 +353,7 @@ Yes, because I know that, for instance, a classic example is that the Mafia itse
 And what about all the good the Masons do?
 
 [00:36:26] Jordan Maxwell:  
-Well, I'm not talking about the the guy that lives next door to you. I'm talking about the people live down the street, the-
+Well, I'm not talking about the the guy that lives next door to you. I'm not talking about the people who live down the street, the-
 
 [00:36:31] Art Bell:  
 Local lodges.
