@@ -43,31 +43,31 @@ Yep, Dr. Burkholder told me in previous interviews that she thinks the organism 
 [00:06:12] Art Bell:  
 I told you about it Friday. Here it is, folks.
 
-[00:06:17] Tom Mangold:  
+[00:06:17] Tom Mangold (recording):  
 What we were saying was that the Pfiesteria has now broken out in a major way on the east coast in the United States. In the United States, it's been spreading north. As you know, it attacks fish, shellfish, and human beings who inhale its aerosolized version. Every evidence indicates that it is being transported across the Atlantic in ballast water from vessels that dock in Port Wilmington, that's Wilmington, North Carolina. I don't know about Wilmington, Delaware. And that the Pfiesteria is here. The question now is, what will trigger it?
 
-[00:06:59] Linda Moulton Howe:  
+[00:06:59] Linda Moulton Howe (recording):  
 And the woman in Warwick, she is convinced that she has seen Pfiesteria in the North Sea waters under a microscope.
 
-[00:07:09] Tom Mangold:  
+[00:07:09] Tom Mangold (recording):  
 No, I don't think she's quite so much. What happened is she has seen. Excuse me. She's seen a confidential report that she can't talk about on air, which indicates that Pfiesteria exists on the German side of the North Sea. And now that's true. That's very interesting because the German side really is much colder and less hospitable than the British side.
 
-[00:07:36] Linda Moulton Howe:  
+[00:07:36] Linda Moulton Howe (recording):  
 And how did this come to be known on the German side?
 
-[00:07:41] Tom Mangold:  
+[00:07:41] Tom Mangold (recording):  
 Because, and I can't give this away. You'll have to get around to it yourself. Because somebody who cares commissioned an investigative report. Pfiesteria.
 
-[00:07:53] Linda Moulton Howe:  
+[00:07:53] Linda Moulton Howe (recording):  
 What's the attitude in the English government?
 
-[00:07:56] Tom Mangold:  
+[00:07:56] Tom Mangold (recording):  
 Well, the attitude here is very positive, which is that we're going to investigate and find out what you know what the problem is. It's quite interesting. The British, together with the Americans, proposed an investigation of water crossing the Atlantic, and they wanted the U.S. Coast Guard to fund it. It was an amazingly cheap trial. I think it would have come out at about 80,000 pounds. And sadly, the proposal was turned down by the U.S. Coast Guard.
 
-[00:08:38] Linda Moulton Howe:  
+[00:08:38] Linda Moulton Howe (recording):  
 Why?
 
-[00:08:39] Tom Mangold:  
+[00:08:39] Tom Mangold (recording):  
 Well, I don't know. You have to ask them, really. But it would have been a clinical trial to establish how much bacteria crosses the Atlantic, whether there's anything in the ballast water process that kills it. The answer is, I think, almost certainly, is nothing. And the extent of the danger, order to spread the Pfiesteria around the United States coastal shores, because once you've established that these vessels are picking up Pfiesteria and dumping it in the other ports, then you can immediately begin action to stop them taking in ballast water in the upwelling waters. And in those areas of the United States that one could technically call infected areas, you could then say, fine, ballast water must be exchanged out at sea, while we know there are no Pfiesteria.
 
 [00:09:36] Linda Moulton Howe:  
@@ -109,91 +109,91 @@ Well, the cinema people ought to try and borrow his title for the movie. It's a 
 [00:17:34] Linda Moulton Howe:  
 It is. Well, scientists think that bacteria has been around for a long time in a peaceful algae state until this decade. And as human populations, farms, and industries grew, more pesticides and fertilizers, including chicken and pig waste, were put onto lands near rivers and lakes. Those chemicals and waste seeped down into groundwater and into the rivers and lakes, and eventually in runoffs into the oceans, all of that pollution combined has apparently reached some kind of threshold concentration that has provoked the cilia into changing from its peaceful algae plant stage to its vicious amoeba animal form that attacks fish, crabs, and just about anything in the water around it. That same pollution is suspected in the disease and death of other water animals now, such as sea turtles, tropical fish, manatees, and perhaps now even coral reefs. Dr. James W. Porter, professor of ecology and marine sciences at the University of Georgia in Athens, spoke this weekend at Wellesley and Smith Colleges in Boston about his research into rapidly spreading and mysterious diseases among coral reefs from Key Largo to Key West, Florida. Both the number of diseases and the number of species affected has increased dramatically in less than two years. Here is Dr. Porter.
 
-[00:19:02] James Porter:  
+[00:19:02] James Porter (recording):  
 Over the last year, we've seen an alarming increase in the amount of disease amongst reef-building corals. For instance, of 160 stations that we're surveying annually, in 1996 there were 25 stations with disease, and in 1997 there were 94, which is a 276 percent increase in the number of locations exhibiting disease in the Florida Keys. One of the things that involved in this study is that I feel privileged in being able to take data in a way that will actually give the scientific community and the lay public the real facts about what is happening. That's why these numbers are so frightening, because there's no way to dismiss them and say, oh, they're just arm waving scientists, or to dismiss them by saying, well, the only reason you saw an increase in diseases is because you're more aware of them now. That's not what happened. We took the data in a way that precluded observational bias, and after we did that, and after we worked so hard, those were the hard numbers that we came up with
 
-[00:20:16] Linda Moulton Howe:  
+[00:20:16] Linda Moulton Howe (recording):  
 Over a 270 percent increase.
 
-[00:20:19] James Porter:  
+[00:20:19] James Porter (recording):  
 Well, and that's in the number of places exhibiting disease. You know, the numbers that you I haven't given you yet are about the number of species exhibiting disease are equally frightening. In 1996, we were only finding nine of 44 species exhibiting disease, but by 1997, there are 28 species of the 44 that we're monitoring. That's a 211 percent increase in the number of species exhibiting disease.
 
-[00:20:49] Linda Moulton Howe:  
+[00:20:49] Linda Moulton Howe (recording):  
 So the disease is spreading, and the number that it is affecting is increasing as well.
 
-[00:20:53] James Porter:  
+[00:20:53] James Porter (recording):  
 Exactly, and we need to find out whether those increases are continuing, and if possibly can, what the causes for those increases are.
 
-[00:21:04] Linda Moulton Howe:  
+[00:21:04] Linda Moulton Howe (recording):  
 Is it possible that all the coral could be wiped out?
 
-[00:21:08] James Porter:  
+[00:21:08] James Porter (recording):  
 That's very unlikely. Most natural populations of organisms contain at least some that are resistant to whatever diseases are coming through. This is truer than human populations, and as well. And again, I think the key is to know eventually if we can what the origin of these diseases are. So, for instance, some of these diseases are so new that we don't know whether it's a bacterium, a virus, a fungus, or a protozoan infected. And you know, until you know the origin of the disease, it's hard to propose either ways to stop it or to know even if it's a problem that we should attempt to stop.
 
-[00:21:57] Linda Moulton Howe:  
+[00:21:57] Linda Moulton Howe (recording):  
 So if you're seeing diseases that you've never seen before, we have to step back and assume for a moment that the coral may be also in the same predicament, or say that the sea turtle, that the immune systems are not geared up for what's attacking them. And if we are now in a vicious cycle in which there are new organisms that are attacking that the immune systems are not able to fend off, it seems to me like it's like a collapsing domino.
 
-[00:22:26] James Porter:  
+[00:22:26] James Porter (recording):  
 It is, and you know what's really fascinating here? We don't even know if the lower invertebrates that include sponge and coral have a functional immune system. We have no idea what the basic biology of these organisms is that would allow them to become susceptible to these new diseases. It's quite extraordinary. You know, it's easy to think of in terms of bacteria, which would eat the flesh of the coral, and as I say, we do see this in vibrio as an example of that. But one of the diseases we're following, which we're calling swelling disease, is a disease that seems to attack the osmoregulatory ability of the coral, that that is its ability to retain and process water. We don't know of any disease that that does anything like this with vertebrates. We're dealing with new classes of problems which we, as biologists, are unprepared to solve.
 
-[00:23:22] Linda Moulton Howe:  
+[00:23:22] Linda Moulton Howe (recording):  
 And how has this just suddenly emerged in the environment?
 
-[00:23:26] James Porter:  
+[00:23:26] James Porter (recording):  
 Well, one of the ideas is, as you articulated, which is that as the stresses to the nearshore environment build up, organisms' ability to resist these multiple assaults finally get to the point where healthy organisms are debilitated in their ability to fend off disease, and then they become susceptible. I'm not suggesting, of course, here that the diseases, these new diseases that we're seeing, are new to the planet. I think they've been here for a while, but they were in such low level that they've never been seen before. And now, all of a sudden, they're finding that that environmental conditions favor their expression.
 
-[00:24:11] Linda Moulton Howe:  
+[00:24:11] Linda Moulton Howe (recording):  
 And if the environment favors their expression, and we have more and more population and more and more industrial pollution, where do you project this into the next five years if we can't get this controlled?
 
-[00:24:24] James Porter:  
+[00:24:24] James Porter (recording):  
 We're in real trouble here. There's no doubt about this. So I don't know why federal government and the world government as a whole isn't being much more honest about problems that we humans face on planet Earth. Let's take a few numbers here. We've got 275,000 species of described marine organisms, and that's of a total maybe 1.5 million described species of marine animals on the Earth. Now some estimates are that it could be as many as 40 million on Earth. But if we, even if we take the 275,000 as our estimate of marine species, one one estimate puts 2,000 of these already extinct, and this process is only going to accelerate as we accelerate our assault on the nearshore environment.
 
-[00:25:20] Linda Moulton Howe:  
+[00:25:20] Linda Moulton Howe (recording):  
 What do we do to get this turned around?
 
-[00:25:24] James Porter:  
+[00:25:24] James Porter (recording):  
 Well, one of the things that we have to do is to protect the watersheds, both coastal and riverine watersheds that empty into the ocean. This has been proposed in what has turned out to be a very controversial suggestion by the federal government that we create for all of our major rivers and streams of a protected riparian zone. This, of course, addresses the issue of private land ownership and how it can be used. But we're talking about issues of clean water here and survivorship of coastal zones. So I think there are several goods that are achieved by this. I mean, we put guardrails on our highways. Why don't we put natural guardrails on our rivers?
 
-[00:26:09] Linda Moulton Howe:  
+[00:26:09] Linda Moulton Howe (recording):  
 It's an excellent question. To look at what happened in the state of North Carolina, they are still fighting the issue of even acknowledging that Pfiesteria exists and is a major problem.
 
-[00:26:20] James Porter:  
+[00:26:20] James Porter (recording):  
 I follow that controversy pretty closely, and from a scientific point of view, Dr. Burkholder has done a marvelous service for the state of North Carolina and for the United States in general. There is no doubt about the fact that most of the conservation measures that science recommends are going to create some economic hardship for some individuals. But the question here is whose jobs are being protected by doing nothing? You know, the fishermen are in North Carolina, particularly, are amongst the most proactive in saying these are estuaries where we have fished for generations. These are our jobs, and we want this river body cleaned up. So, if there's some inconvenience to people on land for creating these riparian zones, well, that's only one piece of the puzzle. I mean, we've got an environmental thing that has to be done here, and we just need to get on to doing it.
 
-[00:27:24] Linda Moulton Howe:  
+[00:27:24] Linda Moulton Howe (recording):  
 And isn't the bottom line on everything that we have been living a short-term environmental policy for so long because of political and industrial priorities that we are now facing the possibility that we've cut off our nose to spite our face? Because if we end up in a planet where no none of us can live, what have we accomplished?
 
-[00:27:44] James Porter:  
+[00:27:44] James Porter (recording):  
 That's right. Human beings have very short-term sort of attention spans. You know, I think the entire human race sometimes has attention deficit disorder. If you look at the rate at which species are going extinct on the Earth, one estimate, if you assume, let's say, now using the high estimate of 40 million species on Earth, that's both plants and animals, 40 million species. One estimate is that we're losing species at a rate of 25,000 a year. And the only time in the history of planet Earth that this kind of extinction rate has occurred is 65 million years ago when a giant asteroid hit the Earth.
 
-[00:28:28] Linda Moulton Howe:  
+[00:28:28] Linda Moulton Howe (recording):  
 And the dinosaurs were wiped
 
-[00:28:30] James Porter:  
+[00:28:30] James Porter (recording):  
 Right, the dinosaurs were wiped out, and it's awful to think that the impact of human beings on the earth is that of an asteroid smashing into the planet.
 
-[00:28:41] Linda Moulton Howe:  
+[00:28:41] Linda Moulton Howe (recording):  
 If you see another 270 percent increase in the destruction of the coral as they in '98 to '99, what is the worst case that you can see over the next three, four, five years for the keys in Florida?
 
-[00:28:55] James Porter:  
+[00:28:55] James Porter (recording):  
 I'm very concerned about this. We you know we need to know the other thing we need to know is what has what conditions have created the fact that so many new diseases have become so virulent at this point in time. So in addition to the environmental surveys that we're doing, we've initiated a host of water quality assessments that should help us understand whether it's something about the water column that is promoting this disease increase.
 
-[00:29:29] Linda Moulton Howe:  
+[00:29:29] Linda Moulton Howe (recording):  
 And the multi-legged and deformed amphibians that have affected the world, could that be connected or something?
 
-[00:29:38] James Porter:  
+[00:29:38] James Porter (recording):  
 Oh yes, I don't see that. That's a stretch. You know, the thing is, the natural environment is giving us these little cries and whispers. Oftentimes, what we see is the end result, which is the extinction of a species, such as the loss from the continental U.S. of the ivory-billed woodpecker, the loss of the passenger pigeon. Obvious examples. But before things get to that, before a species goes extinct, there's usually a period of stress, population reduction, and disease. And these are the early warning signs that should allow us humans to wake up, understand what's going on, and institute policies that will try to prevent that.
 
-[00:30:27] Linda Moulton Howe:  
+[00:30:27] Linda Moulton Howe (recording):  
 Our own fate could be hanging in the balance eventually.
 
-[00:30:31] James Porter:  
+[00:30:31] James Porter (recording):  
 Yes, it could. You know, I mean, I'd hate to think of a world in which only humans and cockroaches were left on Earth. It'd be rather dull diet. I think again we're back to the issue that we need to control population on the earth. For instance, right now there's 4.5, almost 5 billion people on planet Earth. It's been suggested that by 2050, which is really not that far away, that population size could rise to 12 billion. And no responsible thinker suggests that with 12 billion mouths to feed on the planet, that it's not going to stress the natural resources as well as the human resources of the planet to make that kind of population viable.
 
-[00:31:19] Linda Moulton Howe:  
+[00:31:19] Linda Moulton Howe (recording):  
 Because the next generations are either going to have an earth to live on or not.
 
-[00:31:23] James Porter:  
+[00:31:23] James Porter (recording):  
 Yes, a lot of college generation students whom I teach are quite cynical and upset about what our generation has done to the planet, and they're worried that we're leaving them with an empty house.
 
 [00:31:39] Linda Moulton Howe:  
