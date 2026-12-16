@@ -920,13 +920,13 @@ Hi, this is Hank. I'm calling you from Sherman Oaks, California.
 Yes, sir.
 
 [01:16:41] Caller 5 (Hank):  
-I'm listening to you on San Diego.
+I'm listening to you on San Diego radio.
 
 [01:16:44] Art Bell:  
 Yes, sir.
 
 [01:16:45] Caller 5 (Hank):  
-Radio. I had one question and an apology, but the question was: I saw a documentary where a little German robot went up a shaft.
+I had one question and an apology, but the question was: I saw a documentary where a little German robot went up a shaft.
 
 [01:16:52] Art Bell:  
 Yes.
