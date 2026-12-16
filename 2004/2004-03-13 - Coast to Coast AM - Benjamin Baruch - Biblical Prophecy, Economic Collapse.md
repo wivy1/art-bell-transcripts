@@ -2479,7 +2479,7 @@ I had a couple of questions for your guest, and maybe you can answer the first o
 You're making it awful easy on him, caller. He's going to say, well, if if all of us who say we're talking to God are saying that, then maybe you ought to be listening.
 
 [02:30:21] Caller 18:  
-Oh, I. I don't doubt that some people may.
+Oh, I. I don't doubt that some people may or may not.
 
 [02:30:25] Art Bell:  
 In other words, a common message must have some meaning.
