@@ -329,7 +329,7 @@ But do you say you've never had an OBE, but that's what-that's basically what yo
 Well, you're telling me that flying dreams are OBEs.
 
 [00:22:43] Rob MacGregor:  
-Quite often. They can be, and not necessarily. Do when you have these flying dreams, is there a sense to that you've done this before and that's easy, and how come you can't remember this? Has that ever occurred to you?
+Quite often. They can be, and not necessarily. But when you have these flying dreams, is there a sense that you've done this before and that it's easy, and how come you can't remember this? Has that ever occurred to you?
 
 [00:23:03] Art Bell:  
 I don't think so. Generally, I don't reference, for example, in one dream other dreams or the sense that I've done this before.
@@ -386,7 +386,7 @@ No. No. No, and I don't dream of lawyer jokes either.
 All right.
 
 [00:25:17] Caller 6:  
-Do you ever dream of being the bottom of the rating pile?
+Do you ever dream of being at the bottom of the ratings pile?
 
 [00:25:20] Art Bell:  
 All the time. Yes, it's a nightmare. Thank you very much. And MacGregors, hold on. We're at the bottom of the hour. I'm Art Bell, and from an area near Dreamland, this is Dreamland. Hey, let me give the MacGregors an opportunity to plug their book. It's a long book. It's a 288 pages long. And if somebody out there wanted to get it, where would they go?
@@ -404,10 +404,10 @@ Yeah, just about everywhere. And if stores sold out, they can just put in an ord
 So in other words, if they don't have it immediately available, it's going to be in the computer.
 
 [00:26:05] Trish MacGregor:  
-Right. Should be. And also, if they're on the internet, they can order it through `Amazon.com`.
+Right. Should be. And also, if they're on the internet, they can order it through `amazon.com`.
 
 [00:26:11] Art Bell:  
-Ah, yes. Yeah. `Amazon.com`. All right. Here we go, folks. First time caller line. You're on the air with the MacGregors. Hello.
+Ah, yes. Yeah. `amazon.com`. All right. Here we go, folks. First time caller line. You're on the air with the MacGregors. Hello.
 
 [00:26:18] Caller 7 (Richard):  
 Hi. Hi. This is Richard from Seneca, Missouri.
@@ -575,7 +575,7 @@ That was you talking, Rob. Say it.
 Oh, that's what happens to me when I have these flying dreams. That it's so obvious that it's so easy to do, and that but it's exactly it's that other part of ourselves the that the invisible part, the non-physical part of ourselves that we are in more fully at that point, and we're really-it's-it's almost like going home or something. And this is where we're from.
 
 [00:36:58] Caller 10:  
-Yeah, that makes a lot of sense to me. It's exactly how I feel too. I was just-I've never heard it expressed that way before. Thanks. What?
+Yeah, that makes a lot of sense to me. It's exactly how I feel too. I was just-I've never heard it expressed that way before. Thanks a lot.
 
 [00:37:05] Art Bell:  
 Keep flying. Thank you. Indeed. First-time caller line. You're on the air with the MacGregors. Where are you, please?
@@ -620,7 +620,7 @@ The window. Quite often in dreams, windows tend to symbolize, you know, the thin
 Yeah.
 
 [00:39:24] Trish MacGregor:  
-Has he had this dream since he was young? I mean, his.
+Has he had this dream since he was young? I mean, has it continued?
 
 [00:39:28] Caller 11:  
 I'm not sure if he has or not. He said he's had it like reoccurring dream about it.
@@ -632,7 +632,7 @@ Why do we have recurring dreams? Is it because we're trying to something is tryi
 I think there are a lot of reasons. You know, I mean, I think it can be, you know, something that needs to be worked out. Certainly, that's on a, you know, on a basic level. But also, it could be that some type of memory, some type of cellular memory or past life memory, is trying to come through at a particular point in our life where we need that knowledge.
 
 [00:40:09] Rob MacGregor:  
-These are also reference points. These are typical dreams. Using dreams of falling, flying, finding buried money, the college dream, losing money or a purse or luggage, taking a train or a bus trip, losing your teeth is another strange one, or the nude dream, finding yourself without any clothes in a public place. These are all recurring dreams that most of us have.
+These are also reference points. These are our typical dreams, you see. Dreams of falling, flying, finding buried money, the college dream, losing money or a purse or luggage, taking a train or a bus trip, losing your teeth is another strange one, or the nude dream, finding yourself without any clothes in a public place. These are all recurring dreams that most of us have.
 
 [00:40:31] Art Bell:  
 Mm-hmm. I actually did that. I'm told when I was young. My mom. I was taking a nap one day, and my mom tells me, and I just I crawled out of my crib.
