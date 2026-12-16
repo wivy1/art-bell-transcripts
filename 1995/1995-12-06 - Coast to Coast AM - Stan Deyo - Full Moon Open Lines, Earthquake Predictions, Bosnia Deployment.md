@@ -2793,13 +2793,7 @@ Yeah, really. Well, you know, they were preparing something. Also, CBC, get you 
 Wouldn't that be cool?
 
 [02:45:34] Caller 42 (Steve):  
-That would. I
-
-[02:45:35] Art Bell:  
-Think
-
-[02:45:35] Caller 42 (Steve):  
-I like that idea.
+That would. I think I like that idea.
 
 [02:45:38] Art Bell:  
 Well, you would.
@@ -2808,10 +2802,7 @@ Well, you would.
 I want them to.
 
 [02:45:41] Art Bell:  
-You
-
-[02:45:41] Caller 42 (Steve):  
-Do?
+You do?
 
 [02:45:42] Caller 42 (Steve):  
 Yeah, sure. That
