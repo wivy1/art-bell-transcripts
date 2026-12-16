@@ -1262,10 +1262,10 @@ I know.
 Fantastic. Keep on busy for weeks.
 
 [01:34:48] Art Bell:  
-Great deal. Okay.
+Great deal.
 
 [01:34:50] Caller 2:  
-Well, you know, if your program would be looking for, if they're already here, you'd be they'd be talking back home, wouldn't they?
+Okay. Well, you know, if your program would be looking for, if they're already here, you'd be they'd be talking back home, wouldn't they?
 
 [01:35:01] Seth Shostak:  
 Yeah. Well, you wouldn't pick them up if they were broadcasting from Earth because their antennas are
