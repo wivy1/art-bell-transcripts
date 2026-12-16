@@ -83,7 +83,7 @@ He did not like the part where the animals at the end, which had previously been
 Wouldn't it be nice if you know, if our planet came under threat and all those creatures that we normally eat decided to help us out?
 
 [00:19:18] Art Bell:  
-It would be yeah, that'd be great. Listen, there's a new survey. I read it at the beginning of the show. Twenty percent of those polled-that's about twenty-three thousand adults in twenty-two countries-believe, believe actually, that aliens are not only real, but here walking among us.
+It would be yeah, that'd be great. Listen, there's a new survey. I read it at the beginning of the show. 20% of those polled-that's about 23,000 adults in 22 countries-believe, believe actually, that aliens are not only real, but here walking among us.
 
 [00:19:40] David Grinspoon:  
 Yeah, I heard that, and you know, I mean, I have a few different reactions to that. One is, you know, when I hear that a large number of people believe something, usually it tells me more about something about you know humans than it does, and the human proclivity to believe things than it necessarily tells me about the reality of what they believe. Because of course, people believe all kinds of things, and just because a lot of people believe something doesn't necessarily sway me. If you look at, you know, you can look at polls of all kinds of things that people believe, and so, you know, that's a very interesting result. But I don't know if it's if it tells us something about aliens so much as it tells us about the human mind.
