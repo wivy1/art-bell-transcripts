@@ -524,7 +524,13 @@ It's a starting point.
 It is. All right, unity is hereby submitted. Remember, don't mail these to me. Email name suggestions to NASA. I'm sure there's a. I'll have to get you an email address for NASA. I hate starting these things because I'll see this in my email for the next year. West of the Rockies, you're on the air. Hello.
 
 [00:33:20] Caller 7 (Eleanor):  
-Hi, Art. Hello. Hi, this is Eleanor in San Diego.
+Hi, Art.
+
+[00:33:21] Art Bell:  
+Hello.
+
+[00:33:21] Caller 7 (Eleanor):  
+Hi, this is Eleanor in San Diego.
 
 [00:33:23] Art Bell:  
 Hi there.
