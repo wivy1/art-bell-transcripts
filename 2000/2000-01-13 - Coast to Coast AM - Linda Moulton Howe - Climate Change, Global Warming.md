@@ -922,8 +922,10 @@ Yeah, and that we can help you with new technologies that are not going to be pu
 [01:43:18] Art Bell:  
 Oh, I'll say. All right, east of the Rockies, you're on the air with Linda Moulton Howe. Good morning.
 
-This is east of the Rockies.
+[01:43:23] Caller 5:  
+Is this East of the Rockies?
 
+[01:43:24] Art Bell:  
 That's you, all right. Where are you?
 
 [01:43:26] Caller 5:  
