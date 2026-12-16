@@ -440,7 +440,7 @@ Hi. Hi. How are you?
 Just fine, sir.
 
 [00:34:25] Caller 13:  
-Oh, this is Art.
+Oh, this is Art?
 
 [00:34:26] Art Bell:  
 It is. Turn your radio all the way off, please.
