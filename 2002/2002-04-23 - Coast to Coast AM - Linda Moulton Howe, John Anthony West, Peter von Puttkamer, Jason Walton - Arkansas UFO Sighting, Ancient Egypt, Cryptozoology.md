@@ -1167,7 +1167,7 @@ Yes.
 [01:44:12] Art Bell:  
 All right, let's play that segment. Here on the chupacabra. Here is Bob.
 
-[01:44:18] Bob Buck:  
+[01:44:18] Bob Buck (recording):  
 Not an animal. I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
 [01:44:33] Unknown Speaker 12:  
