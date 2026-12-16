@@ -62,7 +62,7 @@ Like I said, it was almost an intuition when I first saw the face on Mars in the
 And the more you worked with it,
 
 [00:09:05] Mark Carlotto:  
-The more I've worked with it, the more I'm convinced there is something there because essentially every test and experiment that I've done has indicated that it is unusual. The one thing I did mention was the fractal analysis, and all his work is published through the journal, the methodology that evaluated it, and in fact, the methodology that has been applied other imagery, planetary as well as terrestrial imagery, but the fractal analysis showed the face to be the least natural object for an area about the size of the state of Rhode Island. This was really all the imagery I had available at the time.
+The more I've worked with it, the more I'm convinced there is something there because essentially every test and experiment that I've done has indicated that it is unusual. The one thing I did mention was the fractal analysis, and all this work is published in a peer-reviewed journal. The methodology that evaluated it, and in fact, the methodology that has been applied other imagery, planetary as well as terrestrial imagery, but the fractal analysis showed the face to be the least natural object for an area about the size of the state of Rhode Island. This was really all the imagery I had available at the time.
 
 What the fractal analysis does is it, if you will, it ranks the image by its degree of artificiality, and it uses fractals as a model for deciding whether something in an image is artificial or natural.
 
