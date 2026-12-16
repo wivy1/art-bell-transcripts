@@ -1027,7 +1027,7 @@ And you were saying I really would like to do a movie. I, you know, somebody wou
 Well, that was then. I mean, you know, if in other words, they were filming The Stand, and I was particularly interested in that. And if I had had an opportunity to be a part of the crowd or something in The Stand during that great last scene, you know, in Vegas, I would have loved it.
 
 [01:00:46] Caller 14 (Buzz):  
-Well, the way your show goes lately, what happened if somebody from the X Files approached you for you to do a either a voiceover or no as yourself or as a character to be part of it?
+Well, the way your show goes lately, what happened if somebody from the X-Files approached you for you to do a either a voiceover or no as yourself or as a character to be part of it?
 
 [01:00:59] Art Bell:  
 I've already been approached about two dozen times. No, and no.
