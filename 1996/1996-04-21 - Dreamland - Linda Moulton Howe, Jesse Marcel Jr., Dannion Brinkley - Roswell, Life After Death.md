@@ -556,10 +556,10 @@ Yes,
 And so if this is speeding up and this has happened, why? Because there is an energy form that is coming toward the Earth again that hasn't been around in a while. So between now and two thousand four, it's really the shakeout period. We will either take hold and recapture our lives, and recapture our own selves, and recapture our own healthcare, and recapture this government, and are and prepare to try to negotiate the end of wars, so that this golden age comes, or we will be at war. One of the key factors that I people talk, you know, they see the things that have come true and just recently. I said nineteen ninety ninety in nineteen eighty six would be a nuclear explosion, and then in nineteen ninety-five there would be another nuclear accident. All this is written down, and there's a thousand people who knew. You know, I've been here twenty years. I didn't just walk up and make this stuff up. I have a twenty-year history in newspaper articles and events in the early researchers. And when I didn't start out to be a prophet, I believe that I saw these events so that I would have nowhere to run, that I would have to stay, I would have to work on the centers, and at a certain point in time, I would have to be positioned and position myself to protect the rights of those people leaving this world.
 
 [00:59:05] Art Bell:  
-All right, Dannion, hold it right there. You're not going to run
+All right, Dannion, hold it right there.
 
 [00:59:07] Dannion Brinkley:  
-Me off, are you?
+You're not going to run me off, are you?
 
 [00:59:08] Art Bell:  
 No, no. We'll be right back. This is Dreamland.
