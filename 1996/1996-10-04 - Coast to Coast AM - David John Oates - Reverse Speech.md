@@ -2078,7 +2078,10 @@ Oh, totally. It doesn't fit into any field currently known. It's a whole new ind
 All right, west of the Rockies, you're on the air with David John Oates. Hi.
 
 [01:42:51] Caller 1 (Kevin):  
-Yes, I'm. This is I'm Kevin from Phoenix. Hi, Kevin.
+Yes, I'm. This is I'm Kevin from Phoenix.
+
+[01:42:54] Art Bell:  
+Hi, Kevin.
 
 [01:42:54] David John Oates:  
 Hi.
