@@ -1643,13 +1643,10 @@ So expect a prediction from Ed as the season progresses, sir. Your comment.
 My comment will is if if hopefully this is true, and I do believe in what you're saying, is that tomorrow morning, Monday morning, you definitely need to contact NOAA, contact the National Hurricane Center, and let them know because we're definitely you know we're only less than 70 days away.
 
 [01:56:08] Art Bell:  
-Yeah, that's right. And
+Yeah, that's right.
 
 [01:56:09] Caller 16:  
-The last thing we really need right now is
-
-[01:56:11] Art Bell:  
-Another hurricane.
+And the last thing we really need right now is another hurricane.
 
 [01:56:12] Caller 16:  
 So I mean, you know, I appreciate you you know, letting me get through. And it's my first time calling. I really enjoy your show, but it's something that's really important.
