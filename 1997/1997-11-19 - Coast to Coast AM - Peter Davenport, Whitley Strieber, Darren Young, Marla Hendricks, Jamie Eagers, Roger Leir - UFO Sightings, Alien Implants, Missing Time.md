@@ -304,13 +304,13 @@ If in fact these are from the extensive writings the government says are Ted Kac
 [00:44:46] Joe Vaughn (ABC News):  
 In papers filed by the defense, two psychiatrists portray Kaczynski as a tortured genius unwilling to acknowledge he's mentally ill. Seven new mouths to feed could soon fill the house of Bobbi and Kenny McCaughey in Carlisle, Iowa. Next door neighbor Jane Johnson says they'll be able to handle it.
 
-[00:45:00] Jane Johnson:  
+[00:45:00] Jane Johnson (recording):  
 Their faith in God is that's what got them through this, and that's what's going to get them through the rest of their years with these new babies.
 
 [00:45:12] Joe Vaughn (ABC News):  
 All the children, four boys and three girls, are reported in serious condition at Iowa Methodist Medical Center, but they're all doing better than anybody expected. And the doctor who headed the delivery team, Paula Mahone, is full of admiration for the mother.
 
-[00:45:24] Dr. Paula Mahone:  
+[00:45:24] Dr. Paula Mahone (recording):  
 Bobbi's attitude's been awesome. She is a miraculous. She's a tremendous woman. I'm really glad to know her.
 
 [00:45:30] Joe Vaughn (ABC News):  
