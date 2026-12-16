@@ -1264,7 +1264,10 @@ You swear on TV Guide?
 Well, I swear to you, that's a true story. I told my son this story. Me and my son went and stayed out in Pahrump also for about a week. And I've listened to you over the years, but actually, I stayed in Crystal, that little city just north of Pahrump.
 
 [01:54:41] Art Bell:  
-Oh, that is a little city indeed. Yeah, there's four rooms out there.
+Oh, that is a little city indeed.
+
+[01:54:43] Caller 18 (Chris):  
+Yeah, there's four rooms out there.
 
 [01:54:45] Caller 18 (Chris):  
 That's what we spent the money on. Was just hanging around out there.
