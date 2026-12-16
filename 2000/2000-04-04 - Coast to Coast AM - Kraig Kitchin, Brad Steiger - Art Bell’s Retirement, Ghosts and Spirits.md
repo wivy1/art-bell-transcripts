@@ -14,7 +14,7 @@ Good morning, Art.
 Good morning. It's great to have you on the air finally.
 
 [00:00:23] Kraig Kitchin:  
-It's nice to be with you and all your listeners. I have I've always sat and watched the audience statistics of the size of this audience, and to think that there are millions of people that are hearing my voice at the same volume level of yours is is quite an honor, actually.
+It's nice to be with you and all your listeners. I've always sat and watched the audience statistics of the size of this audience, and to think that there are millions of people that are hearing my voice at the same volume level of yours is quite an honor, actually.
 
 [00:00:40] Art Bell:  
 Thank you. People have no idea over the months and years, actually now, how you have helped me, and you have helped me tremendously through some of the ordeal that that I've been going through. And I think about that a little bit, Kraig, and then I think, you know, you're in charge of networks that not only carry my program, My Little World, but that of Rush Limbaugh, that of Dr. Laura Schlessinger, and of Mike Reagan, and on and on and on it goes. And so I was curious, how do you have a life?
@@ -86,13 +86,13 @@ Well, I will tell you that you are hearing my firsthand commitment to continue t
 And that's right.
 
 [00:08:56] Kraig Kitchin:  
-We'll have to get used to somebody else's sense of humor, but you have my commitment, and I hope, with my words to your audience tonight, that that I will have their commitment in your tradition and in your name to carry on. And we hope that you are tuned to a radio dial sometime in May, like a lot of us are, and I hope that you are.
+We'll have to get used to somebody else's sense of humor, but you have my commitment, and I hope, with my words to your audience tonight, that I will have their commitment in your tradition and in your name to carry on. And we hope that you are tuned to a radio dial sometime in May, like a lot of us are, and I hope that you are.
 
 [00:09:17] Art Bell:  
 You know, before I began doing talk radio, I was an avid talk radio listener. I mean, avid. I would spend hours actually listening to talk radio. I loved it, Kraig. And now that I'm going to be leaving it as from this side of the microphone, I'll be listening to it again. There's no way I'll be gone. I'll be there listening, and I'll be listening to Coast.
 
 [00:09:42] Kraig Kitchin:  
-Now, you know, a lot of us have a very secret ambition that upon the first week of your retirement, you actually fall into a deep, deep sleep, maybe for forty hours or so, and wake up one morning at eight a.m. and actually go through the course of a day until around eleven thirty when you and Ramona watch, you know, the Tonight Show where David Letterman, or and that of course is after listening to this program for an hour and a half, and then you fall asleep at about five minutes after midnight until eight a.m.
+Now, you know, a lot of us have a very secret ambition that upon the first week of your retirement, you actually fall into a deep, deep sleep, maybe for 40 hours or so, and wake up one morning at eight a.m. and actually go through the course of a day until around eleven thirty when you and Ramona watch, you know, the Tonight Show or David Letterman, or and that of course is after listening to this program for an hour and a half, and then you fall asleep at about five minutes after midnight until eight a.m.
 
 [00:10:11] Art Bell:  
 It could happen.
@@ -146,7 +146,7 @@ Yes, you know the issues, and there are just so many of them. I think there real
 So do I. I think that's a wonderful idea, and people should understand that you know all of this has, I don't know, it's kind of been a, an ongoing thing. I mean, lots of ideas were kicked around, but in the end, I think all the right ideas have been settled upon, and that is to keep the show exactly the way it is. In fact, to actually expand the program, and so I think we're doing the right thing, Kraig. I and I'm so happy for the program, and I'm so happy that the right decisions were made, and I know you've been deeply involved in that process, probably grinding your teeth late at night.
 
 [00:12:46] Kraig Kitchin:  
-The there's nothing that you know a visit to the dentist can't fix. You have a you have really contributed a great deal, and I know I don't have a I don't have a lot of time with your listeners tonight, and I know that you have precious little time left this month. I know that you have asked your listeners not to take too much of the open phone time and the wild card line and some of the others to express their heartfelt gratitude, and there are ways I know that they can do that through the website where I think that people can correspond with you. Is that that might be one way to do that this month?
+The there's nothing that you know a visit to the dentist can't fix. You have a you have really contributed a great deal, and I know I don't have a lot of time with your listeners tonight, and I know that you have precious little time left this month. I know that you have asked your listeners not to take too much of the open phone time and the wild card line and some of the others to express their heartfelt gratitude, and there are ways I know that they can do that through the website where I think that people can correspond with you. Is that that might be one way to do that this month?
 
 [00:13:26] Art Bell:  
 I think we're working on something so that I can directly correspond with those who wish it and keep them updated on program changes and what's happening and all the rest of it, and so that'll appear on the website. I don't know, probably in the next 24 hours.
@@ -521,16 +521,16 @@ Yeah, I again we can't be dogmatic in any of our answers, but at this point in m
 By the way, some things happened since we last talked. Did you see The Sixth Sense?
 
 [00:44:54] Brad Steiger:  
-Yes. For me, it was like seeing the story of my childhood, only I was never frightened. Well, I was at the beginning, but when I saw that they didn't hurt me, I mean, I really now that's not saying that I haven't had the hackles in the back of my neck rise more than once. I'm very whenever I go to investigate, I do not go alone. You know, I think when you're alone is when things can
+Yes. For me, it was like seeing the story of my childhood, only I was never frightened. Well, I was at the beginning, but when I saw that they didn't hurt me, I mean, I really now that's not saying that I haven't had the hackles in the back of my neck rise more than once. I'm very whenever I go to investigate, I do not go alone. You know, I think when you're alone is when things can get out of hand.
 
 [00:45:26] Art Bell:  
-Get out of hand.
+Yeah, yeah.
 
 [00:45:27] Brad Steiger:  
-Yeah, yeah, I think if you have even one other person, or preferably two that are sensitive and in balance and so forth, but no, no, that sort of experience, I guess for me, I didn't realize who I was seeing until many years later, when I saw the in a family album, that it would have been my great grandparents that were coming to see me when I was a little boy. I mean, I would first, you know, put the covers over my head and then look, and they're still there. And put the covers over my head and look, and they're still there. And then, and night after night, when all they did was stand and smile at me, I thought, well, you know, what's to worry? You know, they're
+I think if you have even one other person, or preferably two that are sensitive and in balance and so forth, but no, no, that sort of experience, I guess for me, I didn't realize who I was seeing until many years later, when I saw the in a family album, that it would have been my great grandparents that were coming to see me when I was a little boy. I mean, I would first, you know, put the covers over my head and then look, and they're still there. And put the covers over my head and look, and they're still there. And then, and night after night, when all they did was stand and smile at me, I thought, well, you know, what's to worry, you know?
 
 [00:46:15] Art Bell:  
-Smiling.
+They're smiling.
 
 [00:46:15] Brad Steiger:  
 Yeah. Well, they weren't really smiling. And when I saw a picture of them, they were kind of stern and you know, good hearty Scandinavian pioneer stock. So, but I felt they were smiling at me. I felt that there was the evidence, and I guess. I've always tried to maintain that positive attitude. Now, I've told the story on your program a number of times when I, you know, smart-mouthed that entity that knocked the door off and threw us up in the air.
@@ -545,10 +545,10 @@ Yeah, well, that that really caused me to reassess a lot of things, Art. I at th
 What's it like to actually be raised off the ground?
 
 [00:47:23] Brad Steiger:  
-I've had a couple experiences like that, and it is again for me. You know, I'm at that time. I mean, I was really pumping iron, and you know, I'm 230 pounds. So if someone's going to lift me in the air, you know, it takes a little bit of effort. And somehow,
+I've had a couple experiences like that, and it is again for me. You know, I'm at that time. I mean, I was really pumping iron, and you know, I'm 230 pounds. So if someone's going to lift me in the air, you know, it takes a little bit of effort.
 
 [00:47:47] Art Bell:  
-I don't think that weight is a real consideration.
+And somehow I don't think that weight is a real consideration.
 
 [00:47:50] Brad Steiger:  
 No, no, no. But I'm not generally used to having someone walk into a room and pick me up.
@@ -848,10 +848,10 @@ And you're not now.
 No, not at all.
 
 [01:17:02] Art Bell:  
-I appreciate the story, sir. Brad, God, that's what I mean. Stories like that. Oh, it's great.
+I appreciate the story, sir. Brad, God, that's what I mean. Stories like that.
 
 [01:17:09] Brad Steiger:  
-The book that we are working on, almost as we speak, is called " Dog Miracles," a sequel to our Animal Miracles, which did so very well, and stories, as he just told, I mean, they come in and they have the same effect on most people. It changes their viewpoint, their perspective, just as it did this gentleman. It changed his point of view.
+Oh, it's great. The book that we are working on, almost as we speak, is called "Dog Miracles," a sequel to our Animal Miracles, which did so very well, and stories, as he just told, I mean, they come in and they have the same effect on most people. It changes their viewpoint, their perspective, just as it did this gentleman. It changed his point of view.
 
 [01:17:33] Art Bell:  
 A hunter, no more.
@@ -935,7 +935,7 @@ I had three and a half more hours, which, when the minute I woke up and got out 
 That's really, my friend, the essence of shadow world. And I'm just fascinated by what you're sharing, and I really appreciate it. What you're talking about is this extended reality that we all can attain. Now, not everyone wants to, but it's obviously bringing you solace. It's bringing you a sense of we overuse the word closure, but it's really extending a reality that you choose to perpetuate, that gives you strength and sustenance to go on with your life. And I really appreciate you sharing that because this sort of thing is what many people do and talk about, but they weren't tested the way you were. It wasn't recorded, but they make the same claims.
 
 [01:21:30] Art Bell:  
-Here's a real quick fax from Hawaii. When Brad Steiger comes on, Art, would you please ask him to discuss human beings being able to create their own reality?
+Here's a real quick fax from Hawaii. "When Brad Steiger comes on, Art, would you please ask him to discuss human beings being able to create their own reality?"
 
 [01:21:40] Brad Steiger:  
 Well, that's a large part of the book too. And I should mention, I do have a chapter on animal spirits, just as we were discussing. But Bill, was it Bill your name?
@@ -1115,7 +1115,7 @@ I know you do. I know you do.
 I just do.
 
 [01:30:38] Brad Steiger:  
-And you're probably precipitating all kinds of mystical experiences.
+And you're probably precipitating all kinds of mystical experiences out there.
 
 [01:30:41] Art Bell:  
 I'm sure. East of the Rockies, you're on the air with Brad Steiger and Art Bell. Good morning.
@@ -1346,7 +1346,7 @@ Now, if you want to talk about IRS people, well, yeah, we all know we're talking
 No, you present an interesting philosophical observation that doesn't. I find it interesting. It's not what I'm talking about with spirit mimics because there's a definite exchange there, my friend, that seems designed. You know, whether it's to enlarge the universe or cause people to become more in tune to themselves, or maybe just to scare the heck out of them-I don't know-and that in itself is a revelation, isn't it?
 
 [01:43:37] Caller 6:  
-They need not be non-sentient beings; they just don't necessarily have to be fully human beings. You know, they perform a role like a classroom. They fill a role for us to learn in.
+But they need not be non-sentient beings; they just don't necessarily have to be fully human beings. You know, they perform a role like a classroom. They fill a role for us to learn in.
 
 [01:43:50] Brad Steiger:  
 That's closer to what I'm talking about, and you know, that's closer. Your other observation, I suppose, in a sense, you know.
@@ -1397,7 +1397,7 @@ All right, Brad. Hold on. We'll be right back. From the high desert, this is Coa
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:48:15] Art Bell:  
-Good morning. We're here. Brad Steiger's here. We're talking about yes, things that go bump in the night, huh? The new book by Brad Steiger is called Shadow World. You can catch it at `Amazon.com`.
+Good morning. We're here. Brad Steiger's here. We're talking about yes, things that go bump in the night, huh? The new book by Brad Steiger is called Shadow World. You can catch it at `amazon.com`.
 
 [01:48:29] Ross Mitchell:  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
@@ -1787,7 +1787,7 @@ Mother and child reunion is only a motion away. You know, it is said that that m
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:08:38] Art Bell:  
-Brad Steiger, with this author of Shadow World, available on `Amazon.com` and soon bookstores across America, I am sure. Brad, welcome back.
+Brad Steiger, with this author of Shadow World, available on `amazon.com` and soon bookstores across America, I am sure. Brad, welcome back.
 
 [02:08:48] Brad Steiger:  
 Thank you.
@@ -2018,7 +2018,7 @@ We'll be right back.
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:13] Art Bell:  
-Ah, there's never going to be another hour. Good morning, everybody. Brad Steiger is here, kind of the grandfather of the paranormal, and we're letting you tell stories this morning, and then just sort of commenting on them, maybe material for yet another book. So many, so prolific. Brad Steiger now, 149 books. 149 books. The latest of which is Shadow World, available now on, of course, `Amazon.com`, or even you may find in your local bookstore already. Anyway, it's worth checking.
+Ah, there's never going to be another hour. Good morning, everybody. Brad Steiger is here, kind of the grandfather of the paranormal, and we're letting you tell stories this morning, and then just sort of commenting on them, maybe material for yet another book. So many, so prolific. Brad Steiger now, 149 books. 149 books. The latest of which is Shadow World, available now on, of course, `amazon.com`, or even you may find in your local bookstore already. Anyway, it's worth checking.
 
 [02:28:02] Ross Mitchell:  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
@@ -2053,11 +2053,11 @@ West of the Rockies, you're on the air with Brad Steiger and Art Bell. Good morn
 [02:29:49] Caller 13 (Deb):  
 Oh, hi. Hi. Hi. Oh, Art, it's such an honor to talk to both you gentlemen.
 
-[02:29:53] Art Bell:  
+[02:29:53] Brad Steiger:  
 Thank you.
 
 [02:29:53] Caller 13 (Deb):  
-Art, just thank you so much for yourself and all you've done for all of us.
+And Art, just thank you so much for yourself and all you've done for all of us.
 
 [02:29:57] Art Bell:  
 Thank you.
@@ -2246,7 +2246,7 @@ Yeah, oh definitely. Well, I was just choosing to sit and thinking of getting hi
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:46:11] Art Bell:  
-Good morning, everybody. Brad Steiger is here and he's got a brand new book. It's called Shadow World. You'll find it on `Amazon.com` or in your favorite bookstore. It's all about all the things we've been talking about tonight. Now I blew my way right through that break, and you didn't get to hear the end of that story. It's coming up in a moment.
+Good morning, everybody. Brad Steiger is here and he's got a brand new book. It's called Shadow World. You'll find it on `amazon.com` or in your favorite bookstore. It's all about all the things we've been talking about tonight. Now I blew my way right through that break, and you didn't get to hear the end of that story. It's coming up in a moment.
 
 [02:46:41] Ross Mitchell:  
 Now, from the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
@@ -2561,7 +2561,7 @@ That'd be enough.
 Yeah, and then I ended up leaving because I just was freaking me out.
 
 [03:02:18] Art Bell:  
-And end of that summer job.
+And end of that summer job, huh?
 
 [03:02:20] Caller 19 (Robert):  
 Yeah, yeah, exactly.
