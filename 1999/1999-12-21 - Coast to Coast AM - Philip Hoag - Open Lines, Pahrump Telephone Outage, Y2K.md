@@ -11,16 +11,16 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Well, all right. Once again, to you in the blind. I'm Art Bell, and this is Coast to Coast AM. And I think we are indeed coast to coast. But the only people who can call us are here in Pahrump, Nevada. And I'm giving out two phone numbers for that right now: 727-1222 and 727-1295. Now, let's talk to a couple of Nevadans. That's all I can do right now. Hello there. First time callers, area code 775, 727-1222. We don't want you to give your number on the air.
 
 [00:07:26] Caller 1:  
-No, I'm not going- I was.
+No, I'm not going- I was. I'm talking.
 
 [00:07:31] Art Bell:  
-I'm talking. Oh, in other words, you're listening to 840.
+Oh, in other words, you're listening to 840.
 
 [00:07:32] Caller 1:  
-That's right. I usually listen to 770. That's K Bob or something. Well, anyway, I
+That's right. I usually listen to 770. That's K Bob or something.
 
 [00:07:38] Art Bell:  
-KKOB in Albuquerque is what.
+Well, anyway, I. KKOB in Albuquerque is what.
 
 [00:07:41] Caller 1:  
 Yeah, yeah, that's right. I get you all the time.
