@@ -1721,7 +1721,10 @@ Day by day, it said what he did.
 Okay, let me illustrate it with the first verse. Says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is *bereshit*. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
 
 [01:41:54] Art Bell:  
-But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this. That isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally in the King James Version.
+But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this. That isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally.
+
+[01:42:12] Richard C. Hoagland:  
+In the King James Version.
 
 [01:42:13] Richard C. Hoagland:  
 You better believe it. So
@@ -2188,7 +2191,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Yeah, you're going home, but where's home? Maybe that's the question. God, man and ET is what we're talking about with Mike Heiser and Richard C. Hoagland. We'll get right back to them. Once again, Richard C. Hoagland and Mike Heiser. I'm Art Bell, gentlemen. Before we launch back into this, because it's hard to stop once you start, go ahead and promo God, Man, and ET. When it's going to happen? How they get tickets? That kind of thing. One more time.
 
 [02:10:48] Michael Heiser:  
-Okay, it's October 25th, which is a Saturday. It's two weeks from now. Yep. Boy, doesn't seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is two six two five nine five two two zero zero. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is twenty-five dollars. Now this this is an all-day pass and two catered meals, so I mean you just can't beat it.
+Okay, it's October 25th, which is a Saturday.
+
+[02:10:52] Richard C. Hoagland:  
+It's two weeks from now.
+
+[02:10:53] Michael Heiser:  
+Yep. Boy, doesn't seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is two six two five nine five two two zero zero. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is twenty-five dollars. Now this this is an all-day pass and two catered meals, so I mean you just can't beat it.
 
 [02:11:30] Art Bell:  
 Okay. All right. All right.
@@ -2592,7 +2601,13 @@ No, not necessarily. What it means is that we came from Mars. We came from Mars.
 You haven't you haven't answered the question, of how we came from Mars.
 
 [02:37:34] Richard C. Hoagland:  
-No, all you've done with that question, Art. All you've done with that question is to move the who is the human species back one planet. It's the same question, which is historically been with us. It's just been moved one planet over.
+No, all you've done with that question, Art. All you've done with that question is to move the who is the human species back one planet.
+
+[02:37:43] Michael Heiser:  
+It's the same question.
+
+[02:37:45] Richard C. Hoagland:  
+Which is historically been with us. It's just been moved one planet over.
 
 [02:37:48] Art Bell:  
 Well,
