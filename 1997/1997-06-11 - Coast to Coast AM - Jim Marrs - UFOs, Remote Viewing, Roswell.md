@@ -1502,7 +1502,13 @@ Okay. Well, I found the photograph of that object that the fellow was holding up
 Yeah.
 
 [02:30:22] Art Bell:  
-Let's see. It's a Russian woman, Colonel Marina Popovich. Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you? Mm-hmm. I'll be doggone. I'm still looking. Oh, here it is. Yeah. Here it is. I'm going to see if I can get that. And get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that? The that photograph?
+Let's see.
+
+[02:30:22] Jim Marrs:  
+It's a Russian woman, Colonel Marina Popovich.
+
+[02:30:26] Art Bell:  
+Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you? Mm-hmm. I'll be doggone. I'm still looking. Oh, here it is. Yeah. Here it is. I'm going to see if I can get that. And get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that? The that photograph?
 
 [02:31:21] Jim Marrs:  
 Yes, sir. It was part of a news article that appeared in the I think the credits right here, San Francisco Chronicle, back in '91, I think it was.
@@ -1702,10 +1708,10 @@ Correct. But what would stop us from interpreting that as we did the canals on M
 [02:43:15] Jim Marrs:  
 Yeah, exactly.
 
-[02:43:16] Art Bell:  
+[02:43:16] Jim Marrs:  
 And then there would be the debunkers who said it's just a natural rock formation that just happened to get in that.
 
-[02:43:22] Jim Marrs:  
+[02:43:22] Art Bell:  
 That's right, and those rock formations like the Hundred Monkeys,
 
 [02:43:26] Art Bell:  
