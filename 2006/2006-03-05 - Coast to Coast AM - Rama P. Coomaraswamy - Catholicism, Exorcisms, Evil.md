@@ -1872,10 +1872,10 @@ How do you do that?
 Well, I think you you can often get someone to tell you the degree to which they have committed themselves to evil.
 
 [02:01:15] Art Bell:  
-Good point. I suppose then you'd know,
+Good point. I suppose then you'd know. Otherwise not.
 
 [02:01:17] Rama P. Coomaraswamy:  
-Otherwise not. You'd have some clue. I mean, you may not have you would may not know absolutely, but you certainly would have a good idea.
+You'd have some clue. I mean, you may not have you would may not know absolutely, but you certainly would have a good idea.
 
 [02:01:24] Art Bell:  
 All right, international line, you're on the air with Father Coomaraswamy. Hi.
