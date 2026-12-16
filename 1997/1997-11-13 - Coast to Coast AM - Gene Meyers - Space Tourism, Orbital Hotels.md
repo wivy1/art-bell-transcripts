@@ -1163,7 +1163,7 @@ USA Today is putting together a story for it that should run in the next week an
 Oh, no kidding!
 
 [02:02:59] Gene Meyers:  
-Yeah, I spoke with Paul Hoverson, their space writer. He's one of these guys that's been following me for years. This you know what I've been trying to do is bring this thing together.
+Yeah, I spoke with Paul Hoversten, their space writer. He's one of these guys that's been following me for years. This you know what I've been trying to do is bring this thing together.
 
 [02:03:08] Art Bell:  
 So is there a phone number which we could give out next hour, which the press could contact you at?
