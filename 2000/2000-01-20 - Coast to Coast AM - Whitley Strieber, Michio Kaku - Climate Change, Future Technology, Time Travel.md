@@ -1459,8 +1459,11 @@ Doctor, is there a way that anybody wanting to communicate with you can email yo
 [01:54:49] Michio Kaku:  
 Sure, I have a web page and an email address. Email address is m k a k u at aol dot com.
 
-[01:54:57] Art Bell:  
-And I have a scientific. Let me give that again: m k a k u at aol dot com.
+[01:54:57] Michio Kaku:  
+And I have a scientific.
+
+[01:54:58] Art Bell:  
+Let me give that again: m k a k u at aol dot com.
 
 [01:55:02] Michio Kaku:  
 Right, I have a scientific address, but please don't use that. I use that for my scientific correspondent. Well,
