@@ -1270,10 +1270,7 @@ I have a feeling that a significant UFO event is going to happen next year. That
 You know, having said that, that that would be such an interesting thing if, you know, pick on the Super Bowl. Why not? If if a UFO buzzed the Super Bowl and all the networks got you know close-up shots of it, and there was no question about it, how do you think this country and, in fact, the world would react?
 
 [01:43:25] Caller 31 (Bill):  
-Well, I think I think it'd be pretty tough to to you know to slide that one under the rug you know, and
-
-[01:43:30] Art Bell:  
-Say to swamp gas it. Yeah,
+Well, I think I think it'd be pretty tough to to you know to slide that one under the rug you know, and to swamp gas it, yeah.
 
 [01:43:32] Caller 31 (Bill):  
 Yeah. I mean, you know, there's just so many times you can do that. I think I just think that with the way things are going right now, I mean, I'm in the process of working on a book, and it involves UFO phenomena as well.
