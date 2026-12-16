@@ -1332,7 +1332,7 @@ Okay. All right. Real quick. We've tried to simplify everything. We've done so m
 No problem, folks. Remember, spend like there's no tomorrow.
 
 [02:20:12] Sean David Morton:  
-And also we have an e-version of the newsletter as well for $35 a year, so you don't have to wait for printing or mailing or whatever else. As soon as it's done, you'll get it delivered right to you. That's $35 a year. Also, we're now taking pre-orders for something that people have been begging me to do forever: a spiritual remote viewing guided meditation CD, and all this new stuff on the website. We've got Bible Code slides up there, a whole list of new exclusive slides from Joseph Noah, a table of contents listing all ten years of the newsletter. We have a CD-ROM called All Our Yesterday, so you can see every newsletter for the last ten years in print right there, and you can look back.
+And also we have an e-version of the newsletter as well for $35 a year, so you don't have to wait for printing or mailing or whatever else. As soon as it's done, you'll get it delivered right to you. That's $35 a year. Also, we're now taking pre-orders for something that people have been begging me to do forever: a spiritual remote viewing guided meditation CD, and all this new stuff on the website. We've got Bible Code slides up there, a whole list of new exclusive slides from Joseph Noah, a table of contents listing all ten years of the newsletter. We have a CD-ROM called *All Our Yesterdays*, so you can see every newsletter for the last ten years in print right there, and you can look back.
 
 [02:20:52] Art Bell:  
 And people would like to research Sean David. There, there, you have it.
