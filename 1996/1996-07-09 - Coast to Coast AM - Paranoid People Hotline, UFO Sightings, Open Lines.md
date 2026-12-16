@@ -3587,7 +3587,10 @@ I hardly think so. I was in radio for a number of years, just like yourself, the
 Yeah,
 
 [02:30:58] Art Bell:  
-It's better not to think about. It's neat, it's fun, but it's better not to think about because if you think about it, then you begin to get very nervous and paranoid, and paranoid, and you start sitting at paranoid phone lines, you know, and people start calling in and thinking that they're just as scared as you are to be talking to 12 million people.
+It's better not to think about. It's neat, it's fun, but it's better not to think about because if you think about it, then you begin to get very nervous and paranoid, and paranoid.
+
+[02:31:11] Caller 46:  
+And you start sitting at paranoid phone lines, you know, and people start calling in and thinking that they're just as scared as you are to be talking to 12 million people.
 
 [02:31:18] Caller 46:  
 How many people are listening right now, Art?
