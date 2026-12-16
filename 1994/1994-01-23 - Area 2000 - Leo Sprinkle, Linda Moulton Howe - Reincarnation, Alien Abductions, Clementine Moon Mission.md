@@ -760,7 +760,7 @@ How much do you think the government knows?
 [01:10:55] Leo Sprinkle:  
 I don't know. I wish I knew. I suspect, on the basis of rumors, that governments all over the planet have been interested.
 
-The Good's book, Above Top Secret, shows some copies of forms from various governments of Africa, Australia, Europe, America, and so forth-that indicates not only our government's interested, but keep a big communication series going in regard to UFO reports.
+Timothy Good's book, *Above Top Secret*, shows some copies of forms from various governments of Africa, Australia, Europe, America, and so forth-that indicates not only our government's interested, but keep a big communication series going in regard to UFO reports.
 
 I don't know if they have the final answer, but I suspect they have a lot better photographs.
 
