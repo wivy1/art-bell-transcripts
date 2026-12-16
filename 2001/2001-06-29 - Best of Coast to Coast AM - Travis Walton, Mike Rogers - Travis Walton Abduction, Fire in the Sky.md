@@ -1291,10 +1291,10 @@ They haven't said anything about it to this day since the major skeptics have ne
 Well, it is widely regarded as one of the best documented cases ever. There's no question about it. Let me go back just for a second to that moment when Travis phoned home, so to speak. And how did you get the news, Mike? I mean, it must have been pretty important to you. Here you are, missing a friend, probably accused in the minds of many of having committed murder, and all of a sudden, bang! Travis is back.
 
 [01:19:16] Mike Rogers:  
-It didn't happen like that with me. I wasn't the brother-in-law. He called again, like I said earlier. They they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. they they gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
+It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. they they gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
 
 [01:19:39] Art Bell:  
-Right. No, I understand that not the one called, but surely somebody at some point picked up the phone, called you, and said, " Guess what?" Right.
+Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, " Guess what?" Right.
 
 [01:19:45] Mike Rogers:  
 Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he he was actually had already been transported down to Phoenix and was beginning the process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him. I didn't even know that he was returned for almost a whole day it had actually been returned, nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and
@@ -2750,10 +2750,10 @@ Let me ask you the timber that was in the area that was unaffected by the by the
 I don't know specifically what you mean.
 
 [02:59:30] Travis Walton:  
-What were the size of the surrounding trees, Mike? The large
+What were the size of the surrounding trees, Mike? The large trees.
 
 [02:59:34] Mike Rogers:  
-Trees. Oh, the surrounding trees. You remember it was logged three or four years prior to this, and they'd taken out the bigger, the big, big trees. And but there were still very large trees there. I would say 50, 60 feet tall.
+Oh, the surrounding trees. You remember it was logged three or four years prior to this, and they'd taken out the bigger, the big, big trees. And but there were still very large trees there. I would say 50, 60 feet tall.
 
 [02:59:46] Art Bell:  
 How many years does it take to produce a tree that size?
