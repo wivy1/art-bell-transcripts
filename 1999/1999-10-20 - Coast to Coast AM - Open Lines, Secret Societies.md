@@ -379,7 +379,7 @@ I bet it's like a pyramid.
 Kind of not. Kind of not.
 
 [00:35:17] Art Bell:  
-I'm kind of not.
+Kind of not?
 
 [00:35:18] Caller 2:  
 No.
