@@ -1052,7 +1052,7 @@ Hi, how are you, Art?
 I'm fine.
 
 [01:49:19] Caller 2 (Wolfman):  
-It's Wolfman here from Wolf. Just wondering about this. I'm thinking if we take if there's two particles that can, like Dr. Larson said, are- like the one is reacts with the other one. So you send it to say another planet. Well, you could possibly use the quantum connection to telecommunicate or communicate. I mean, between the two.
+It's Wolfman here from Guelph. Just wondering about this. I'm thinking if we take if there's two particles that can, like Dr. Larson said, are- like the one is reacts with the other one. So you send it to say another planet. Well, you could possibly use the quantum connection to telecommunicate or communicate. I mean, between the two.
 
 [01:49:51] Art Bell:  
 You're absolutely right, sir. You're absolutely
