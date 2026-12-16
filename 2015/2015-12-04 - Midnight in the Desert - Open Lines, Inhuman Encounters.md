@@ -151,10 +151,10 @@ Well, he could probably sense we were up to no good, so I take some solace with 
 Maybe with its beady red eyes, it looked down, saw the beers, and thought, " Man, these guys are going to get in such trouble. Here, let me just scare the you know what out of them."
 
 [00:20:50] Caller 1 (Tim):  
-Well, either that, or maybe he wanted them for himself. It's hard to say.
+Well, either that, or maybe he wanted them for himself.
 
 [00:20:52] Art Bell:  
-All right, thank you very much for the call. That was a good, very good initiation of the inhuman encounter line. Once again, those of you who have had some kind of face-to-face encounter with something clearly not human-that could-that could include a lot, couldn't it? Let's go to. Is it? Pronounce it for me, Aisa?
+It's hard to say. All right, thank you very much for the call. That was a good, very good initiation of the inhuman encounter line. Once again, those of you who have had some kind of face-to-face encounter with something clearly not human-that could-that could include a lot, couldn't it? Let's go to. Is it? Pronounce it for me, Aisa?
 
 [00:21:25] Caller 2 (Aisa):  
 Aisa.
