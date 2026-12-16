@@ -661,13 +661,13 @@ Yeah, at least, and traveling at higher velocity. Now we're talking about an obj
 All right, here's another really good question for you, Jose. The person writes, "It is hard to see in the video, but is it possible with good shots to see, virtually see inside rods? Can you actually look through them? Are they semi-transparent? Do you see any structure within them?"
 
 [00:46:20] Jose Escamilla:  
-Okay, the shot that they see there with the door frame that was taken April 4th over at Adrian's house - that's definitely a rod that's translucent. It's a -
+Okay, the shot that they see there with the door frame that was taken April 4th over at Adrian's house - that's definitely a rod that's translucent. It's a dark streak.
 
 [00:46:31] Art Bell:  
 Dark streak.
 
 [00:46:32] Jose Escamilla:  
-A dark streak. It's a dark streak. It's translucent. You can see the, you know, the top of the doorjamb there, but they're definitely translucent. We feel that they are highly translucent. The membrane is translucent, and the way the sun shines on them, maybe sometimes they're against clouds or the blue sky, and they appear dark brown or something. But they're definitely translucent. I mean,
+It's a dark streak. It's translucent. You can see the, you know, the top of the doorjamb there, but they're definitely translucent. We feel that they are highly translucent. The membrane is translucent, and the way the sun shines on them, maybe sometimes they're against clouds or the blue sky, and they appear dark brown or something. But they're definitely translucent. I mean,
 
 [00:46:52] Art Bell:  
 Well, I think what the person wants to know is, in other words, if we're seeing a creature, then there would be some internal structure. So, is there anything like that that you see in the somewhat translucent ones?
