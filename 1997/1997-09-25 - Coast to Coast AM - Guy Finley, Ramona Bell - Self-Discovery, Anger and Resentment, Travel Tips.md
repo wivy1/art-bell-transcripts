@@ -565,7 +565,7 @@ I know people, Guy, who, and it doesn't matter what business they're in.
 Yes.
 
 [00:50:41] Art Bell:  
-If something bad happens to them, if a competitor clobbers them, if their luck turns bad and the IRS audits them and their life is miserable and things keep falling on them, their reaction to that is, well, it's kind of a cosmic thing, and I'm not going to let it worry me. Is just the way life is right now, and they let it happen to them. To me, these people are victims. They might as well victim tattooed right on their forehead.
+If something bad happens to them, if a competitor clobbers them, if their luck turns bad and the IRS audits them and their life is miserable and things keep falling on them, their reaction to that is, "Well, it's kind of a cosmic thing, and I'm not going to let it worry me. It's just the way life is right now." And they let it happen to them. To me, these people are victims. They might as well have "victim" tattooed right on their forehead.
 
 [00:51:15] Guy Finley:  
 All right, and that may be the case. I don't know these people, and that may be the case. Here's again, let me try this slightly different tack now.
@@ -811,7 +811,13 @@ Here's a specific example. We're sitting in a meeting. Here's two men, or a man 
 Yes.
 
 [01:11:12] Guy Finley:  
-Now, ordinarily, people will sit and they will nod like they understand when they don't. Do you have seen that? Yeah, sure. Okay. Now, when I sit and nod and say I understand something that I don't, I'm doing it because I'm afraid to appear like I don't know. There's no other reason why I would say I know when I don't, other than I don't want to appear like I don't know.
+Now, ordinarily, people will sit and they will nod like they understand when they don't. You have seen that, have you?
+
+[01:11:22] Art Bell:  
+Yeah, sure.
+
+[01:11:23] Guy Finley:  
+Okay. Now, when I sit and nod and say I understand something that I don't, I'm doing it because I'm afraid to appear like I don't know. There's no other reason why I would say I know when I don't, other than I don't want to appear like I don't know.
 
 [01:11:41] Art Bell:  
 Well, there could be many reasons. You could be afraid of retribution. You could be afraid to question the person who might, you know, can you, for example, if we're talking about a work situation, if you say no, I don't agree. Here's what I think, or if you say I don't understand, you're going to have to explain this in some other way, as I'm doing with you this morning.
@@ -1550,10 +1556,10 @@ Right, which had a very hard time following him because he jumped around a lot. 
 I think it basically, I interpreted it as a turn the other cheek policy.
 
 [01:58:10] Caller 6 (Don):  
-I didn't. I took it as if you're doing it out of revenge, or if you're doing it out of fear, or anything you do out of an emotion is wrong, which I would happen.
+I didn't. I took it as if you're doing it out of revenge, or if you're doing it out of fear, or anything you do out of an emotion is wrong, which I would have to say.
 
 [01:58:22] Art Bell:  
-Absolutely. The answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields with a quote by W. C. Fields: How to downright. "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
+Absolutely. The answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields with a quote by W. C. Fields: had it downright: "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
 
 [01:58:51] Caller 6 (Don):  
 Anything that would take you away from your goal would be destructive.
@@ -1586,10 +1592,10 @@ Right. There's a lot of people who be are very affected and go off way to the ri
 All right, I will give you yet another example of a destructive reaction. Let's say you get canned. I mean, I've been canned before. Believe me. In radio, anybody who hasn't been canned hasn't worked in radio. And there are various reactions you can have to it. You can get all sullen and sulky and self-defeating and go home and just sort of wallow, let your beard grow, become a bum for a while, go through a real crisis in life, or you can walk across the street, get a job with a competitor, and bury that SOB who canned you. My reaction is the latter, not the former. But I've seen a lot of people who have the former.
 
 [02:00:37] Caller 6 (Don):  
-Me think, 'Cause I'm with you. You know, I love listening to you because you always ask those kind of questions. I'm sitting here going, boy, I wish I'd. Hey, ask that guy that. And you do. It's like you ask really great questions. And with this Finley guy, is he like he makes me think. And well, that's good. No, that's
+You've made me think, 'Cause I'm with you. You know, I love listening to you because you always ask those kind of questions. I'm sitting here going, boy, I wish I'd. Hey, ask that guy that. And you do. It's like you ask really great questions. And with this Finley guy, is he like he makes me think. And well, that's good.
 
 [02:01:04] Art Bell:  
-Good. Anybody who makes you think, that's good.
+No, that's good. Anybody who makes you think, that's good.
 
 [02:01:06] Caller 6 (Don):  
 Oh, he does. Because I'm like you. I'm like, man, if somebody, like W. C. Fields, the quote you said, that's like, I understand where you're coming from. But then I think of like Buddhist monks and people who are, you know, really into enlightenment. And I always, that's the one question I wonder about. Are they, you know, are they right about this revenge thing? And when you say that Jesus, you know, could do it, but you're not Jesus. I'm not. That's my line too, you know. But then I wonder, you know, the teachings of Jesus, and I am not a Jesus freak.
@@ -1934,7 +1940,7 @@ I think what bothered me about him is he was using too many generalities about. 
 That's right. Well, that's what made the discussion somewhat difficult was the fact that it was being held in just generalities and. For me to understand it, I need specific situations that we can discuss.
 
 [02:26:15] Ross Mitchell:  
-Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:27:06] Art Bell:  
 It is, and you're welcome. I in a moment I'm going to bring I'm going to talk to this lady I've got on hold here in a moment. And then I'm going to do my commercial break. Then I'm going to bring Ramona on because we are headed off on a very extensive trip. She'll tell you about it. But really what she's going to tell you applies to any of you who get up and go to the other side of the world. There are a lot of hints and kinks and things you can do that will help. And so I think you'll enjoy that. She'll spend a few moments with those of you who are coming along on this massive trip. And you can either take or reject some of the ideas, but we've done it so many times now that she knows what she is doing. West of the Rockies, you're back on the air again. Thank you for holding.
@@ -2145,7 +2151,10 @@ And that's how I found that was the biggest the weakest link in his chain, so to
 Well, it's very important. I mean, when you're dealing with a vocal medium, you've got to be able to deliver the message in that medium well to be understood. Mm-hmm.
 
 [02:53:32] Caller 16:  
-And I found a few writers that I've met in my life have that problem. They're very good in choosing their words on paper, yes, sir, and not so well vocally expressing them.
+And I found a few writers that I've met in my life have that problem. They're very good in choosing their words on paper, yes, sir.
+
+[02:53:41] Art Bell:  
+And not so well at vocally expressing them.
 
 [02:53:44] Art Bell:  
 Yes, that's true.
@@ -2175,7 +2184,13 @@ And I went to his first seminar after surgery for cancer of the thyroid gland an
 Yes.
 
 [02:54:41] Caller 17 (Stan):  
-And I was extremely impressed with Nick, and have already read his book and I have his cassette. I was very very pleased at the way that you received him. I'm glad you enjoyed. I enjoyed it immensely. Since then I've had other surgeries and I'm cancer free at this moment in time. And this whole subject of religious fervor, dealing with God and His direct line, and what Nick Finley had to say about the angels interceding and giving him messages that were important for us to pay attention to, have really hit home with me.
+And I was extremely impressed with Nick, and have already read his book and I have his cassette. I was very very pleased at the way that you received him.
+
+[02:54:54] Art Bell:  
+Well, I'm glad you enjoyed it.
+
+[02:54:56] Caller 17 (Stan):  
+I enjoyed it immensely. Since then I've had other surgeries and I'm cancer free at this moment in time. And this whole subject of religious fervor, dealing with God and His direct line, and what Nick Bunick had to say about the angels interceding and giving him messages that were important for us to pay attention to, have really hit home with me.
 
 [02:55:27] Art Bell:  
 Well, I don't discount any of it. Thank you. It is entirely possible that what he says is exactly true, or perhaps it not. I don't know, but he did affect a very, very good interview. There was no question about it, and I think a lot of people were prepared to object strenuously to what he was going to say, and found it difficult to do because of the manner of his delivery, which reflects back to the previous caller. West of the Rockies, you're on the air.
@@ -2226,7 +2241,7 @@ No. No, although we are in the middle of a deal with British Radio, that wouldn'
 Okay, well keep my eye on the computer market then.
 
 [02:57:12] Art Bell:  
-All right. Thank you very much for the call. The internet pretty take pretty much takes care of things internationally, and as a matter of fact, is beginning to rapidly replace the need for shortwave, which of course is spotty at best. We're not in a good part of the sun cycle right now. Shortwave is a little difficult. The internet seems to be in effect replacing shortwave as a reliable means of international communications. First for broadcast, first time caller line. You're on the air. Hi.
+All right. Thank you very much for the call. The internet pretty much takes care of things internationally, and as a matter of fact, is beginning to rapidly replace the need for shortwave, which of course is spotty at best. We're not in a good part of the sun cycle right now. Shortwave is a little difficult. The internet seems to be in effect replacing shortwave as a reliable means of international communications. First for broadcast, first time caller line. You're on the air. Hi.
 
 [02:57:46] Caller 19 (Steve):  
 Art Bell, how you doing, buddy?
