@@ -446,7 +446,7 @@ Let me read to you from NASA's own history. August twenty sixth, nineteen eighty
 Yes,
 
 [00:32:18] Richard C. Hoagland:  
-Is see where am I here? Where am I here? It is SP-451.
+Is, let's see, where am I here? Where am I here? It is SP-451.
 
 [00:32:30] Art Bell:  
 Four five one.
