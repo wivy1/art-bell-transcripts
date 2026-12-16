@@ -1339,7 +1339,7 @@ That's not nice.
 You know, it seems to me like it's the male that lost the argument at the end there, and that's just frustration. I want to go maybe overseas. I'm not sure. I'm not great at adding stuff, but I believe Steve is here. Where are you calling from, Steve?
 
 [01:50:24] Caller 1 (Steve):  
-Hey Ross Mills, I'm calling from Germany. It's me again, Steve from Germany. I had you had a guy on about two weeks ago about Bigfoot, and I asked a question he couldn't answer, so I thought I'd ask these guys. It's about a Bigfoot that was captured, named Daisy, from the team Quantra. Is this a true story or is this just fabrication?
+Hey, Roswells. I'm calling from Germany. It's me again, Steve from Germany. I had you had a guy on about two weeks ago about Bigfoot, and I asked a question he couldn't answer, so I thought I'd ask these guys. It's about a Bigfoot that was captured, named Daisy, from the team Quantra. Is this a true story or is this just fabrication?
 
 [01:50:49] Art Bell:  
 Okay.
