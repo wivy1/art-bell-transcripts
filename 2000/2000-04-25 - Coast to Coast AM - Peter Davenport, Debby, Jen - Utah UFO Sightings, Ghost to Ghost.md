@@ -1682,7 +1682,13 @@ Those were fine. That's where the cold spot was. Yeah. And now, consequently, in
 Don't blame them a bit. Yep.
 
 [01:38:52] Caller 11 (Michael Coleman):  
-And I tried to see if I can get in there with the owners, and the owners had moved out of there, and another business had moved in, and two months later they moved out. And currently, that property is on the market. I contacted the local realtor that was selling that property. You want to buy it? It's actually haunted. You want to buy it? If I had the money, believe me, I would. There's not a whole lot of money in ghost hunting.
+And I tried to see if I can get in there with the owners, and the owners had moved out of there, and another business had moved in, and two months later they moved out. And currently, that property is on the market. I contacted the local realtor that was selling that property. You want to buy it? It's actually haunted.
+
+[01:39:10] Art Bell:  
+You want to buy it?
+
+[01:39:11] Caller 11 (Michael Coleman):  
+If I had the money, believe me, I would. There's not a whole lot of money in ghost hunting.
 
 [01:39:16] Art Bell:  
 Well, you know, I wonder if they're going to be required to notify the people who do buy it what's going on.
