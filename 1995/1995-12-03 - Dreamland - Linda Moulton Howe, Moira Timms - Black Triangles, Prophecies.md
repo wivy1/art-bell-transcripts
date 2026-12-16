@@ -884,7 +884,7 @@ Well, I'm sure you're aware of the new activity in all of the areas that we just
 Yes, I am.
 
 [01:28:11] Art Bell:  
-Sorry about that. Phone company has been very bad lately. I've got a fax here, Moira. Art, will you please ask Moira what her take on Hale-Bopp is, its significance and relationship within prophecy that she has been researching? Do you know of Hale-Bopp?
+Sorry about that. Phone company has been very bad lately. I've got a fax here, Moira. "Art, will you please ask Moira what her take on Hale-Bopp is, its significance and relationship within prophecy that she has been researching?" Do you know of Hale-Bopp?
 
 [01:28:29] Moira Timms:  
 I do, yes. I think it's extremely interesting that it's showing up right now, and that you know there's something about it that we haven't quite got a handle on. The means of pole shift has never been clearly understood, but when we look back at the historical record, it does seem like the major geological changes that came about, like the extinction of the dinosaurs and the great the changes of the great geological ages, like the Cretaceous-Tertiary boundary and things like that, were because of comet collisions. So, you know, many people in looking at the phenomenon of pole shift have wondered what could be the instrument that would cause it, and cometary bombardment is something that has been common to all the planets in the solar system, including ours. So all the votes aren't in yet as far as what this comet is, when it's, you know, if it's going to come significantly close to the Earth or not. One point. Definitely showing up at a time when we're thinking comets.
