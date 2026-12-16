@@ -1745,7 +1745,7 @@ Hello, right on. I'm glad I actually got through. I'm calling from the Yukon.
 From the oh Yukon territory.
 
 [01:59:37] Caller 40:  
-Yeah, I can get through with any of the other numbers.
+Yeah, I can't get through with any of the other numbers.
 
 [01:59:40] Art Bell:  
 Yeah, I've been there. It's beautiful. Just it's a gorgeous place.
