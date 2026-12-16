@@ -429,28 +429,28 @@ First recording from space station.
 [01:12:03] Unknown Speaker 2:  
 Ten, nine.
 
-[01:12:05] Chris Hadfield:  
+[01:12:05] Chris Hadfield (recording):  
 What is a spaceship but another form of ship.
 
-[01:12:07] Unknown Speaker 3:  
+[01:12:07] Chris Ferguson (recording):  
 For over 30 years, the space shuttle earned its place in history.
 
-[01:12:10] Chris Hadfield:  
+[01:12:10] Chris Hadfield (recording):  
 The whalers and the explorers and the merchant traders that were sailing all around the world.
 
 [01:12:14] Unknown Speaker 2:  
 Seven, six.
 
-[01:12:16] Unknown Speaker 4:  
+[01:12:16] Unknown Speaker 3:  
 Discovery, you have a go for... start on time.
 
-[01:12:17] Unknown Speaker 3:  
+[01:12:17] Rob Navias (recording):  
 One final time from the start of a sentimental journey into history.
 
-[01:12:20] Chris Hadfield:  
+[01:12:20] Chris Hadfield (recording):  
 They were in this little microcosm of humanity, and they understood their experience better because they sang the songs that describe it with each other. They wrote them as they went.
 
-[01:12:22] Unknown Speaker 2:  
+[01:12:22] George Diller (recording):  
 All three engines up and burning. Two, one.
 
 [01:12:34] Leo Ashcraft:  
