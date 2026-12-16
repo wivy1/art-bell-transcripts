@@ -587,7 +587,7 @@ Yes.
 But then, in recent years, we've found it over the Arctic and the northern areas as well, and that's where, of course, this frog problem seems to be coming from. Fortunately, that problem is curable. It takes time, but it's curable, and there is some evidence that some progress is being made, but we can't be complacent about this. We do have severe environmental problems, and the ozone layer happens to be one of them, and global warming happens to be another one. Although that's very highly controversial, and other such deforestation, depletion of renewable or non-renewable resources is are very severe issues.
 
 [00:52:11] Art Bell:  
-Let's see. David Hop, who is a state fin on a state finance team of scientists researching the problem of the frog, said, " Quote: There is a reasonable assumption that if there is an external substance influencing amphibian development, it could influence human development as well."
+Let's see. David Hoppe, who is a state fin- on a state-financed team of scientists researching the problem of the frog, said, " Quote: There is a reasonable assumption that if there is an external substance influencing amphibian development, it could influence human development as well."
 
 [00:52:28] Edgar Mitchell:  
 Absolutely. If it's influencing the lower level of the food chain, which is what it's doing, it can work right up the food chain. It can be influencing us directly in the same way, and we're quite well aware of what several of those things could be.
