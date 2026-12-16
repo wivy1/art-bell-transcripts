@@ -1715,10 +1715,10 @@ This is a little, pardon me, but it's a small definition. These are people.
 It's a Michio Kakuism about the advance of civilization. They are going.
 
 [02:22:15] Michael Horn:  
-They're beyond this. They're
+They're beyond this.
 
 [02:22:15] Art Bell:  
-Aren't beyond that. All right, caller, finish it off. Finish it off then. So he's saying yes. The answer is yes.
+They're beyond that. All right, caller, finish it off. Finish it off then. So he's saying yes. The answer is yes.
 
 [02:22:22] Caller 3:  
 Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why don't they just try to like like regrow Billy's arm?
