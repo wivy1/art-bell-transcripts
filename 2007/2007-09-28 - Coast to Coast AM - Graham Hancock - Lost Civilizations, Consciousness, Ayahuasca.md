@@ -400,7 +400,7 @@ Of course, there are there are a few issues that I would I would modify, but the
 I don't know if we're doing that well.
 
 [00:42:51] Graham Hancock:  
-Well, exactly. I don't think we're I don't think we're doing that well at all. But this is this this is the the view underpinning ideas about history that are that are taught in mainstream archaeology. So a central part of that view is the idea that all civilizations before ours must have been less advanced, much less advanced than we were than we are. That that somehow we're the end point of the
+Well, exactly. I don't think we're I don't think we're doing that well at all. But this is this this is the the view underpinning ideas about history that are that are taught in mainstream archaeology. So a central part of that view is the idea that all civilizations before ours must have been less advanced, much less advanced than we were than we are. That that somehow we're the end point of the evolution.
 
 [00:43:16] Art Bell:  
 Even even assuming that one was advanced in its own way and had built a large civilization. What kind of cataclysmic event could occur that would virtually not perhaps wipe out all traces, but nearly all traces? I mean, my God, look around us now. If if we were had a cataclysm in the world, one has to imagine that there would be artifacts that would be available for just millions and millions of years.
