@@ -974,7 +974,7 @@ Yeah, well, a bit. But in any case, and you find that well, every country has it
 I'll tell you though, it's beginning to move that way in this country. It really is.
 
 [01:30:36] Seth Shostak:  
-There's a certain complacency here.
+You think there's a certain complacency here?
 
 [01:30:38] Art Bell:  
 Well, no, I think that we were we are young, and as you mentioned, I can recall when I was young. Boy, I'll tell you what, Seth. When the FBI would come out, get in front of the microphone, and you know, announce something, you could take it to the bank. Today, when the government comes out and announces something, there's a pretty large group that automatically assumes it's a lie.
