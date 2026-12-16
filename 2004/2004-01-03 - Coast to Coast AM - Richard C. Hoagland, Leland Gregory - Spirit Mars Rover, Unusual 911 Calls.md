@@ -1166,10 +1166,10 @@ We'll play an AC/DC track.
 All right, mate. Hey, cool. Okay, now Mark, you're in the draw for the Harley Davidson 883 Sportster. It's all thanks to AC/DC's new album, Stiff Upper Lip, and Fraser Motorcycles. We'll draw that on Friday, March 17. Mark, good luck. Oh, fun with dyslexia.
 
 [00:53:48] Art Bell:  
-Oh God, that's that's really that's that's there aren't words for that. No,
+Oh God, that's that's really that's that's there aren't words for that.
 
 [00:53:55] Leland Gregory:  
-It's I could not figure that one out.
+No, it's I could not figure that one out.
 
 [00:54:00] Art Bell:  
 Know, you know what's really sad. I know people like that.
