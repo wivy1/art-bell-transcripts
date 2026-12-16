@@ -1000,10 +1000,10 @@ Exactly. Something you know, quantum physics is so complicated and just so bizar
 Well, they are. Where does your research go now? Where does it go from here, Doctor?
 
 [01:49:54] T. Lee Baumann:  
-Well, that's a good question. I am actually working on my first novel, which has given me a great deal of discomfort because it's just a new area. I'm used to writing nonfiction, not fiction, and I have a few other pies in the oven. But what
+Well, that's a good question. I am actually working on my first novel, which has given me a great deal of discomfort because it's just a new area. I'm used to writing nonfiction, not fiction, and I have a few other pies in the oven.
 
 [01:50:11] Art Bell:  
-Sort of novel, out of curiosity?
+But what sort of novel, out of curiosity?
 
 [01:50:13] T. Lee Baumann:  
 Well, it's going to be a science fiction novel dealing with with time delays attributable to near light speeds. Some people might call it almost time travel.
