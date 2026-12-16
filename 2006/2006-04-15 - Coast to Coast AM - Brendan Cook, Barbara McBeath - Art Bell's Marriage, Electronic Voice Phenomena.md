@@ -766,7 +766,10 @@ You know that sort of thing. And I'm sure that's what all hope. But listening to
 Very different than I think we look at, at it. The normal people look at it almost childlike.
 
 [00:55:38] Brendan Cook:  
-Well, and people have so many preconceived notions that you know this is Hollywood. This is, you know, what I've seen on on certain Hollywood movies, and but it's not.
+Well, and people have so many preconceived notions that you know this is Hollywood. This is, you know, what I've seen on on certain Hollywood movies, and
+
+[00:55:47] Art Bell:  
+But it's not.
 
 [00:55:48] Brendan Cook:  
 It's not anything like that. I mean, we have yet to encounter anything that matches something we've seen in some Hollywood movie. And once you get that notion out of your head that this isn't Hollywood,
