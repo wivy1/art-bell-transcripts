@@ -206,10 +206,10 @@ That could very well be true. I was at D-Day, Normandy, Southern France, Iwo Jim
 I appreciate your call, sir. Memories are very short. We have very short memories. Relatively, I mean, we have very short lives, relatively, but our memories within those lives are also short, and we tend to forget things like the rise of the Third Reich and Adolf Hitler. And so, yes, indeed, Saddam Hussein fits right into that, perhaps into that same category. West of the Rockies, you're on the air. Good morning. Hello.
 
 [00:32:59] Caller 4 (Kathy):  
-Hello, West. Hi. Yes, that's you, West. This is Kathy over the mountain from me in Henderson.
+Hello, West. Hi.
 
 [00:33:04] Art Bell:  
-Hi, Kathy.
+Yes, that's you, West. This is Kathy over the mountain from me in Henderson. Hi, Kathy.
 
 [00:33:05] Caller 4 (Kathy):  
 Hi. This morning, I went with my husband, and he had a meeting, and I just waited in the car, and I was on Lake Mead and close to Water Street, about one block up, and I kept seeing all these jets, just, and I got out of the car and I stood there. I was there. I watched them for over an hour, and I had never seen anything like this. They were just so many jets flying, chemtrails, back and forth, like over Black Mountain, back and forth. Well, heading towards Pahrump.
