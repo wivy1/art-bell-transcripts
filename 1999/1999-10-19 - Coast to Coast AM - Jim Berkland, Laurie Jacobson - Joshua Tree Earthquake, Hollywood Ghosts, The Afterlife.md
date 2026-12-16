@@ -1058,7 +1058,7 @@ Caped figure,
 Much like the Phantom, right? And most people believe it was it's Lon. Okay. That's that happens to be my favorite one. I'm trying to think. What is the movie where everyone sees the little boy looking through the window? Do you know what I'm talking about?
 
 [01:46:29] Art Bell:  
-The little boy looking.
+The little boy looking through the window.
 
 [01:46:30] Laurie Jacobson:  
 Oh, it's Three Men.
