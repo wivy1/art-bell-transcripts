@@ -708,7 +708,10 @@ Oh, I see. Well, ear problems. You know, pilots tell me that when you're flying 
 Well, the other thing I said earlier that I want to stress again is, it seems to me that the airlines, you know, I hate to be the enforcer of regulation because there's so much regulation already, but somebody ought to screen passengers who are sick, and keep them off flights. Offer them a later flight. Offer them some other alternative. But if they're sneezing, coughing, hacking, if they've got the flu or something more serious, for God's sakes, keep them off airplanes and save the rest of us. Or is that a violation of somebody's civil rights?
 
 [00:52:51] Diana Fairechild:  
-You know, I have a little story about this. I was on a New Zealand flight one night, which I think is about eight hours from Honolulu, where I was based. And about four or five hours into the flight, I had a severe sore throat just come on me. And I know you mentioned earlier that you had a seven days before. Did you say seven days before you came down with?
+You know, I have a little story about this. I was on a New Zealand flight one night, which I think is about eight hours from Honolulu, where I was based. And about four or five hours into the flight, I had a severe sore throat just come on me.
+
+[00:53:08] Art Bell:  
+And I know you mentioned earlier that you had a seven days before. Did you say seven days before you came down with?
 
 [00:53:14] Art Bell:  
 Seven days, yes.
