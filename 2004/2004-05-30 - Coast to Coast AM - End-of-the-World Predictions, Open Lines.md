@@ -1434,37 +1434,37 @@ And sometimes you have to abide by the other nation's agreements, and that's the
 [01:17:32] Art Bell:  
 Huh. Okay. Why don't you get in touch with me privately by email, and we'll have an ongoing discussion. Those are interesting people. East of the Rockies, you're on the air. Hello.
 
-[01:17:44] Caller 20 (Mark):  
+[01:17:44] Caller 20 (Mark, Tab Webmaster):  
 Hi, Art. This is Mark, A.K.A. Tab Webmaster from Fantastic Forum.
 
 [01:17:49] Art Bell:  
 Hey there, Mark. How you doing?
 
-[01:17:50] Caller 20 (Mark):  
+[01:17:50] Caller 20 (Mark, Tab Webmaster):  
 All right, calling from Lima, Ohio. I just had a follow-up for you on the on that show you did on broadband over power lines.
 
 [01:17:57] Art Bell:  
 Oh yes.
 
-[01:17:58] Caller 20 (Mark):  
+[01:17:58] Caller 20 (Mark, Tab Webmaster):  
 I wrote several emails to several different people, and I got one back from our state senator.
 
 [01:18:03] Art Bell:  
 And what did he say?
 
-[01:18:05] Caller 20 (Mark):  
+[01:18:05] Caller 20 (Mark, Tab Webmaster):  
 Well, he just basically said thanks for contacting me, and if the issue comes up on the Senate floor, that he would be sure to vote against it.
 
 [01:18:13] Art Bell:  
 Well, I wrote to Harry Reid, who is one of my senators here in Nevada, and I also got an answer. And Harry and I do know each other a little bit. I interviewed Harry on the air, and he gave me a pretty good answer. So I'm hoping, you know, it may be that BPL is inevitable, but it also may be that they will clean it up so that it doesn't clobber the public services that otherwise are going to be clobbered. So cross fingers, knock on wood, you know.
 
-[01:18:44] Caller 20 (Mark):  
+[01:18:44] Caller 20 (Mark, Tab Webmaster):  
 I just thought it was the stupidest thing I'd ever heard of.
 
 [01:18:47] Art Bell:  
 Well, it is stupid. It's absolutely idiotic. When you consider all of the possible ways that internet can be delivered, and what really should be going on, of course, is that we put fiber to people's homes, and then that's the end of the story. Period. Exactly. But no, and then there's microwave, and there's a cable will deliver internet, and there's a ISDN, and all these different ways you can get internet, and they've got to go radiated off the damn power lines. And destroy communications.
 
-[01:19:17] Caller 20 (Mark):  
+[01:19:17] Caller 20 (Mark, Tab Webmaster):  
 Yes. Would it be possible to get Jim Haynie back on?
 
 [01:19:20] Art Bell:  
