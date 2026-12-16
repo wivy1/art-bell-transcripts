@@ -1305,7 +1305,7 @@ I think that my dad was saying that hey, the old Dan is going to die in a year. 
 I've got you. I've got it.
 
 [01:41:08] Caller 22 (Chris):  
-Although what the other message was,
+I would like to know, though, what the other message was.
 
 [01:41:10] Art Bell:  
 I can imagine. Thank you for the call. Thank you for the story, and a good one it was. Yeah, there's lots of ways to die. Line one, you're on the air.
