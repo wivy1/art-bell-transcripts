@@ -308,13 +308,7 @@ Yeah, that's that's what's coming.
 Yeah, we save that to the end so we keep them on the line. Well,
 
 [00:41:38] Art Bell:  
-Yeah, you hook them. Look,
-
-[00:41:41] Dannion Brinkley:  
-I'm a very
-
-[00:41:42] Art Bell:  
-I'm a very good friend of Gordon Michael Scallion's.
+Yeah, you hook them. Look, I'm a very good friend of Gordon Michael Scallion's.
 
 [00:41:44] Dannion Brinkley:  
 Oh, he's terrific.
@@ -934,11 +928,8 @@ In Boulder, Colorado.
 [01:48:22] Unknown Speaker 1:  
 All right.
 
-[01:48:22] Unknown Speaker 10:  
-Hi,
-
-[01:48:23] Dannion Brinkley:  
-Brother.
+[01:48:22] Dannion Brinkley:  
+Hi, brother.
 
 [01:48:23] Caller 4 (Jack):  
 Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you you really do agree from what you've been saying on on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
@@ -1008,7 +999,7 @@ Hello, Dannion. I really enjoyed watching your movie on TV.
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
 
-[01:55:45] Unknown Speaker 11:  
+[01:55:45] Unknown Speaker 10:  
 Yeah.
 
 [01:55:46] Dannion Brinkley:  
