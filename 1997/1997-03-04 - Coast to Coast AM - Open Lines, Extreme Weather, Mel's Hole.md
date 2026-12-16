@@ -3862,7 +3862,13 @@ Well, actually, we don't. We we've never found a bottom, and this one's full of 
 What what could possibly have motivated you to go down?
 
 [02:46:18] Caller 58 (Peerless):  
-Well, I wanted to go swimming. In a hole? Well, yeah. There's pop cans and things floating around in there, and I decided to pull them out. So.
+Well, I wanted to go swimming.
+
+[02:46:21] Art Bell:  
+In a hole?
+
+[02:46:22] Caller 58 (Peerless):  
+Well, yeah. There's pop cans and things floating around in there, and I decided to pull them out. So.
 
 [02:46:27] Art Bell:  
 That's disgusting.
