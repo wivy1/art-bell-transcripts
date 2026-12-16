@@ -1304,13 +1304,7 @@ They grow.
 Yeah.
 
 [01:19:09] Art Bell:  
-They begin to discover something.
-
-[01:19:13] Brendan Cook:  
-That we wouldn't even
-
-[01:19:14] Art Bell:  
-Relate to.
+They begin to discover something that we wouldn't even relate to.
 
 [01:19:15] Brendan Cook:  
 Yeah,
@@ -2192,7 +2186,10 @@ Well, I think to me it sounded very familiar, but it didn't sound like a Western
 No, are you serious?
 
 [02:02:55] Caller 6 (Shannon):  
-Yeah, it really did. What number was that?
+Yeah, it really did.
+
+[02:02:58] Art Bell:  
+What number was that?
 
 [02:02:59] Barbara McBeath:  
 Number eleven.
