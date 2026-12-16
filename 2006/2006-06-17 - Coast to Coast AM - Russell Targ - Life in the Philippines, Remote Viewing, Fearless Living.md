@@ -480,7 +480,7 @@ Does that make sense? All right.
 [01:17:21] Art Bell:  
 It does. It's in my opinion not. It's not absolute proof.
 
-[01:17:26] Russell Targ:  
+[01:17:26] Art Bell:  
 It's not absolute proof.
 
 [01:17:28] Russell Targ:  
