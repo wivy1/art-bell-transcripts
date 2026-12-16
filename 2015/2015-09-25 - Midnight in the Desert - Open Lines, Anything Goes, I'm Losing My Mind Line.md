@@ -831,7 +831,7 @@ Yes, of the dents only. Okay. Yeah, I don't know if there was hair. We didn't se
 Some hair.
 
 [00:52:14] Caller 9:  
-I wanted proof. Yeah, that was that's something that you will never forget. And just to joke with me, this guy takes me over, boyfriend of mine, right? Two weeks later, he takes me over there on the bike and goes, " I know where Bigfoot lives." I go, yeah, right. So we go walking down this path, and I go, what is that smell? And it don't smell like anything you ever smelt before. It's almost like a skunk and a bear. I smelt bear, wet bear.
+I wanted proof. Yeah, that was that's something that you will never forget. And just to joke with me, this guy takes me over, boyfriend of mine, right? Two weeks later, he takes me over there on the bike and goes, " I know where Bigfoot lives." I go, "Yeah, right." So we go walking down this path, and I go, "What is that smell?" And it don't smell like anything you ever smelt before. It's almost like a skunk and a bear. I smelt bear, wet bear.
 
 [00:52:44] Art Bell:  
 Right.
@@ -2317,7 +2317,7 @@ You think people really going to remember that?
 Probably not.
 
 [01:56:20] Art Bell:  
-Yeah, probably. So everybody's rushing for a pen, and oh, the things that you're going to see there, folks! Give it one more time.
+Yeah, probably not. So everybody's rushing for a pen, and oh, the things that you're going to see there, folks! Give it one more time.
 
 [01:56:30] Caller 29 (Jazmunda):  
 It's `YouTube.com/c/ArtBell51`.
