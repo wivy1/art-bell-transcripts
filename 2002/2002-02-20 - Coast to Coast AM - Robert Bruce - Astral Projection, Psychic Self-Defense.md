@@ -1301,7 +1301,7 @@ M band. Yes.
 Non-verbal communication would be telepathy, intuition, something like that. I'm really not sure what you're asking there.
 
 [02:12:16] Art Bell:  
-All right. Well, if you were asked by somebody else to proffer this question, caller, then I guess you can elucidate for us, can you?
+All right. Well, if you were asked by somebody else to proffer this question, caller, then I guess you can't elucidate for us, can you?
 
 [02:12:23] Caller 10:  
 Yeah. Apparently, it's meant to be like sending emotions and yeah, energy.
