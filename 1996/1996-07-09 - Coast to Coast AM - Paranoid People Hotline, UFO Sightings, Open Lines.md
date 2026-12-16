@@ -1553,7 +1553,7 @@ What What have you done with Art?
 We can't talk about that on the air.
 
 [01:18:32] Caller 22:  
-Who Who Who is this?
+Who is this?
 
 [01:18:35] Art Bell:  
 This is three four seven.
