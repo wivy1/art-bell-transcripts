@@ -943,8 +943,8 @@ Actually, it's a good newspaper. We're on the air in Roswell too.
 [01:39:38] Stanton Friedman:  
 Okay, it is a good newspaper, and the people there have been most cooperative. But the article did appear in the Chicago Daily News headline, in the Spokane Chronicle, in the Sacramento Bee, probably in all those cities too.
 
-[01:39:51] Unknown Speaker 4:  
-Sure,
+[01:39:51] Art Bell:  
+Sure.
 
 [01:39:52] Stanton Friedman:  
 In the Los Angeles Herald Express, full width headline: Army finds flying saucer. It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July eighth, nineteen forty seven. The cover story went out five hours later from Fort Worth, Texas, from General Ramy. Next day's papers said, Ramy empties Roswell saucer, and that was the end until I got involved more than thirty years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
@@ -958,11 +958,8 @@ Is hardball. There was an article in the Enquirer, 1980, after Bill Moore and I 
 [01:41:21] Art Bell:  
 You
 
-[01:41:22] Unknown Speaker 4:  
-See, that would
-
 [01:41:22] Stanton Friedman:  
-Spoil the story.
+See, that would spoil the story.
 
 [01:41:23] Art Bell:  
 Yes,
@@ -1003,17 +1000,11 @@ Sure.
 [01:44:29] Stanton Friedman:  
 Obviously, he's not seeking attention. It's in my gray basket, maybe. Now, I better stress that there is one story about a piece of a crash saucer, which leads me to believe that there are pieces out there. One of the reasons I've approached these with kind of an open mind. There was a pilot at Roswell Army Airfield called Pappy Henderson. He was a World War II pilot. You know, more than fifty missions in Europe and all that stuff, and he was in charge of ferrying supplies to the nuclear weapons test conducted on Operation Crossroads, 1946. Five O Nine was involved in that, so he obviously was highly regarded. He even had to fly the VIPs who were out there for the test. There was a bomb let go underwater and one above the water out there. Nobody killed in these tests, and so Pappy in the early 80s saw an article in a newspaper about a crashed saucer at Roswell. This is because the first book, The Roswell Incident, was already out at a supermarket, and he tells his wife Saffo that you know he'd always wanted to tell her, but this was classified. But since there's an article in a newspaper, obviously some of it's been declassified. He flew some of that wreckage to Wright Patterson Air Force Base.
 
-[01:45:52] Unknown Speaker 4:  
-He
-
 [01:45:52] Stanton Friedman:  
-Also mentioned having seen bodies. Now, I his story was known by Len Stringfield, who's dead now. But this was one of fifty stories Len had about crashed saucers. And I managed to locate Pappy's wife. Len wouldn't give me the address to protect her identity, and she told me what he had told her. And she was on the Unsolved Mysteries program in 1989.
+He also mentioned having seen bodies. Now, I his story was known by Len Stringfield, who's dead now. But this was one of fifty stories Len had about crashed saucers. And I managed to locate Pappy's wife. Len wouldn't give me the address to protect her identity, and she told me what he had told her. And she was on the Unsolved Mysteries program in 1989.
 
-[01:46:17] Unknown Speaker 4:  
-After
-
-[01:46:18] Stanton Friedman:  
-The program, which was only seen by 28 million people, she found out that another old buddy of Pappy's. I mean, I'd already gotten the names of several of his people, and one of them had confirmed as World War II bombardier that Pappy had told them the story. But after the program was on, another one, a dentist, mind you, came forward. He, a mutual friend, and he told Saffo and I talked to him. Not only had Pappy told him the story in 1978 on his honor as a former Navy officer, not to talk about it, which he didn't, but in 1979 he actually handed him a piece of the material,
+[01:46:17] Stanton Friedman:  
+After the program, which was only seen by 28 million people, she found out that another old buddy of Pappy's. I mean, I'd already gotten the names of several of his people, and one of them had confirmed as World War II bombardier that Pappy had told them the story. But after the program was on, another one, a dentist, mind you, came forward. He, a mutual friend, and he told Saffo and I talked to him. Not only had Pappy told him the story in 1978 on his honor as a former Navy officer, not to talk about it, which he didn't, but in 1979 he actually handed him a piece of the material,
 
 [01:46:57] Unknown Speaker 4:  
 Which
@@ -1186,11 +1177,8 @@ Right
 [02:00:41] Stanton Friedman:  
 I will say this if he actually heard about this your source back in the early 70s, which is how the story goes, that was before I first talked to Marcel in 78. Even Lydia Slupsky's story about the the military or the FBI shutting down transmission of a story from Roswell to Albuquerque on this, that was I heard in the early 70s. That would make life a great deal easier and might make it simpler to get somebody to come forth with the money to do the job properly.
 
-[02:01:14] Unknown Speaker 4:  
-All
-
 [02:01:14] Art Bell:  
-Right,
+All right.
 
 [02:01:15] Stanton Friedman:  
 Source, if you're out there, give Art a hand here, please.
