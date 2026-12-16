@@ -391,10 +391,10 @@ It's true. It's really true. All right, George, relax a few moments. We'll do so
 [00:34:35] Unknown Speaker 2:  
 Talk 102.
 
-[00:35:38] Jim Metzner:  
+[00:35:38] Jim Metzner (recording):  
 To clean or not to clean? When it comes to preserving old buildings, that is the question. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of workers scrubbing a century of dirt and grime off of New York City's famous Dakota Apartments. Kate Burns Ottavino is director of preservation for the architectural firm of Ehrenkrantz and Eckstut.
 
-[00:36:08] Kate Burns Ottavino:  
+[00:36:08] Kate Burns Ottavino (recording):  
 When deciding whether or not to clean, you begin from just looking at the building overall for: What are the patterns of how the building is dirtying? Is the way the building's dirtying indicative of a larger problem at work on the building, like faulty gutters or you know location to an exhaust pipe from another building?
 
 Then, as you get closer to the surface, you begin to take samples of the dirt itself and the substrate that it's on, whether it's stone or brick, and you take those back to the laboratory and you look at them underneath a microscope to get a sense of what is the interface between the dirt and the substrate itself. At the same time we looked at what kind of natural state would the stone or the stucco be if it were in its original condition.
