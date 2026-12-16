@@ -1109,7 +1109,7 @@ That's the bottom of this wave.
 What about the Dow, which is you know hovering around 10,000 again?
 
 [01:42:07] Sean David Morton:  
-Well, it's that's it's exactly as expected. We just put out an issue. As a matter of fact, everybody that subscribes to the newsletter on this show, or they can subscribe to the website at `DelphiAssociates.org`, or call our number at 888-452-7999. We just did a money issue of the newsletter called Money Matters, and the headline for it is all about the Benjamins. And I gave you, I sent. I hope Daylani and the gang got you these, but did you get the three charts that I sent you to put up on the website?
+Well, it's that's it's exactly as expected. We just put out an issue. As a matter of fact, everybody that subscribes to the newsletter on this show, or they can subscribe to the website at `delphiassociates.org`, or call our number at 888-452-7999. We just did a money issue of the newsletter called Money Matters, and the headline for it is all about the Benjamins. And I gave you, I sent. I hope Daylani and the gang got you these, but did you get the three charts that I sent you to put up on the website?
 
 [01:42:41] Art Bell:  
 There were three charts on the website. They should be there
@@ -1124,7 +1124,7 @@ Not one to keep. Okay, well then they're probably. I'll tell you in about one se
 Okay, the first chart specifically was cycle 20- was cycle 23. This is the sunspot number prediction in March of 2002. This comes off the NASA website that actually directly shows you the range that they thought cycle 23 would go through, beginning in 1996, peaking in 2000, 2001, and then coming down the other side in approximately 2004.
 
 [01:43:13] Art Bell:  
-All right, Sean, those are not specifically on the website. What we have is your three books and website. Your website, `DelphiAssociates.org`. So
+All right, Sean, those are not specifically on the website. What we have is your three books and website. Your website, `delphiassociates.org`. So
 
 [01:43:23] Sean David Morton:  
 Okay, I'll also let you know.
@@ -1337,7 +1337,7 @@ Unfortunately, that does put big chunks of North and South Carolina, Florida, Lo
 Okay.
 
 [02:00:17] Sean David Morton:  
-On the `DelphiAssociates.org` website for anybody that wants to read it, and I can just say a hundred years from now in his time that most of that section of the United States is in fact underwater. We lose more actually the East Coast just through rising water levels than we do the West Coast through gigantic earthquakes or anything like that. Specifically, what's going on I think weatherwise with the United States is we're also and this is all just basically stuff that science is talking about now. I mean, the El Nino is building up steam to return again. We've had these savage storms across the Midwest, specifically the New York, Michigan, Wisconsin area.
+On the `delphiassociates.org` website for anybody that wants to read it, and I can just say a hundred years from now in his time that most of that section of the United States is in fact underwater. We lose more actually the East Coast just through rising water levels than we do the West Coast through gigantic earthquakes or anything like that. Specifically, what's going on I think weatherwise with the United States is we're also and this is all just basically stuff that science is talking about now. I mean, the El Nino is building up steam to return again. We've had these savage storms across the Midwest, specifically the New York, Michigan, Wisconsin area.
 
 [02:00:59] Art Bell:  
 Right.
@@ -1631,7 +1631,7 @@ Okay, thank you so much.
 We got so much stuff that we covered tonight. We almost haven't had time. So you do have a newsletter in which all of this and so much more is documented in the record you claim is just fine because it's documented in the newsletter. I mean, you can go back and actually underline the predictions, and the success rate, and all the rest of it, and that's done very carefully on your website for those who are skeptics. Anyway, tell them about your newsletter.
 
 [02:28:00] Sean David Morton:  
-If you check out the website at `DelphiAssociates.org`, `www.DelphiAssociates.org`.
+If you check out the website at `delphiassociates.org`, `www.delphiassociates.org`.
 
 [02:28:07] Art Bell:  
 The one we've got a link to.
