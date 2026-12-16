@@ -129,19 +129,19 @@ Yes, exactly.
 Well, is it your impression they would take less?
 
 [00:32:45] Caller 2:  
-Well, they were decided on 15 to 20 percent in that area.
+Well, they were decided on 15 to 20% in that area.
 
 [00:32:50] Art Bell:  
 All right. Well, thank you. Yes, I've heard of many schemes, of course, to have a flat tax. There are many candidates running on that platform, have a flat tax. But I don't think it's politically viable. Why not? Well, answer because it would remove the power of the people who we elect. That's where their power lies in the tax code. In other words, the power of the federal government is how they apply the tax code. Who gets the breaks? Who gets the encouragements? Who that is their power, their main power, and of course main source of income. But I've not heard of the government itself considering abolishing the IRS in favor of some system that would be at the state level. That's like shooting yourself in the foot. Wildcard line, you're on the air.
 
 [00:33:52] Caller 3:  
-Hi. All right.
+Hi.
 
 [00:33:54] Art Bell:  
-Yes.
+All right.
 
 [00:33:54] Caller 3:  
-Fantastic.
+Yes. Fantastic.
 
 [00:33:56] Art Bell:  
 Turn your radio off, please.
@@ -273,7 +273,7 @@ Exactly.
 See, there you are.
 
 [00:38:44] Caller 4 (Sammy):  
-What I hope you will do at some point is maybe put something like George O'Marauder in it or something. Well, you know what I mean. Nice. Well, what I call for is two points on Y2K.
+What I hope you will do at some point is maybe put something like Giorgio Moroder in it or something. Well, you know what I mean. Nice. Well, what I call for is two points on Y2K.
 
 [00:38:54] Art Bell:  
 Yes.
@@ -614,7 +614,7 @@ All right.
 The Psychical Society, the Society of Psychical Research, looks into paranormal dreams. There are telepathic dreams, and there are precognitive dreams. And one of the rules for precognition is that the person must have shared this precognitive dream with someone else before they knew what was going to come true. It must be very unlikely for the event to happen, and then the event must happen within a certain amount of time. You know, it can't be years later this happened.
 
 [01:11:04] Art Bell:  
-Now you're citing me the proof that is required to have it declared a precognitive dream, right? That that you have told somebody about it, that it occurs within a certain period, so forth
+Now you're citing me the proof that is required to have it declared a precognitive dream, right? That you have told somebody about it, that it occurs within a certain period, so forth
 
 [01:11:15] Katia Romanoff:  
 Right.
@@ -719,10 +719,10 @@ That's right.
 We had to do that to cope. So, you know, this is something I don't know that we'll ever understand while on this earth. But these things definitely happen.
 
 [01:18:31] Katia Romanoff:  
-What I find fascinating about your precognitive experience is that was while watching television. You know, the TV really does hypnotize us, and that may be what slowed your brain waves, allowed you to be receptive to this higher information. Suddenly you were able to interface with your psychic self.
+What I find fascinating about your precognitive experience is that it was while watching television. You know, the TV really does hypnotize us, and that may be what slowed your brain waves, allowed you to be receptive to this higher information. Suddenly you were able to interface with your psychic self.
 
 [01:18:53] Lauri Quinn Loewenberg:  
-There, I was going to ask you if perhaps you had the dishwasher on because that that monotonous rolling sound can put you in that hypnotic state.
+There, I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnotic state.
 
 [01:19:03] Art Bell:  
 No, I don't wash dishes. Oh, dishwasher. No, I was simply watching the evening news. I think it might have been NBC's evening news.
@@ -947,7 +947,7 @@ Yeah. Those are called shared dreams, right? And shared dreams happen more than 
 Now, now that's interesting. But I'd be a lot more interested if two people saw the same red Corvette.
 
 [01:33:53] Lauri Quinn Loewenberg:  
-Actually, yes, but someone else would might see a red chair. But there was always one significant thing that would make them all believe that that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
+Actually, yes, but someone else would might see a red chair. But there was always one significant thing that would make them all believe that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
 
 [01:34:12] Art Bell:  
 Do you believe that? Well, do you believe that actual out of body experiences are possible?
@@ -1211,7 +1211,7 @@ I've been getting to work. I've just been tired sometimes. But when I do sleep, 
 You are right. Yeah.
 
 [01:44:47] Caller 6 (Eric):  
-So I'm flying around above.
+So I'm flying around above the birds.
 
 [01:44:49] Art Bell:  
 I mean, are you a bird in every way?
@@ -1613,7 +1613,7 @@ He came up with a theory of relativity from a dream.
 Yeah. Yeah, and Edison. Edison confessed also. I've never heard them. Edison. Yeah, a lot of famous people.
 
 [02:05:03] Caller 8 (Jessie):  
-Thomas Edison kept a cot in his study so that when he was having a mental block, he could go to sleep and dream and quote grab an idea from space.
+Thomas Edison kept a cot in his study so that when he was having a mental block, he could go to sleep and dream and, quote, "grab an idea from space."
 
 [02:05:13] Art Bell:  
 Wow.
@@ -2111,10 +2111,13 @@ Okay.
 Was up until I was about 13, I used to be able to control my dreams at will. When I went to sleep, I could control it. Right when I went into the dream, I could control every single thing that would happen, except for the base plot of the dream.
 
 [02:44:53] Art Bell:  
-In other words, the plot would be random, but within that, you could control what you did.
+In other words, the plot would be random, but within that, you could control what you did?
 
 [02:45:00] Caller 13:  
-Correct. Cool.
+Correct.
+
+[02:45:00] Art Bell:  
+Cool.
 
 [02:45:01] Katia Romanoff:  
 Called lucid dreaming.
@@ -2243,10 +2246,10 @@ If they have a very stressful job or stressful life, their dreams are going to b
 Mm-hmm.
 
 [02:51:56] Lauri Quinn Loewenberg:  
-And so they wake up not feeling like they had a good night's sleep and just
+And so they wake up not feeling like they had a good night's sleep and just cranky.
 
 [02:52:00] Art Bell:  
-Cranky. Right. Right. Actually, that that that happens to me a lot. I've got a lot of stress in my life, more stress than most than ten people, and so that does happen to me.
+Right. Right. Actually, that happens to me a lot. I've got a lot of stress in my life, more stress than most than ten people, and so that does happen to me.
 
 [02:52:11] Katia Romanoff:  
 And your sleep thing-that two sleep periods a day-that's rough.
