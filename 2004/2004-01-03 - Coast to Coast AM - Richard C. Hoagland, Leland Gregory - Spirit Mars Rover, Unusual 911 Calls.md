@@ -1336,91 +1336,91 @@ And this is the type of call. This is from a woman, actual 911 call to a 911 dis
 [01:05:18] Art Bell:  
 Here we go.
 
-[01:05:18] Unknown Speaker 4:  
+[01:05:18] Unknown Speaker 4 (recording):  
 Hi, ma'am, can I help you?
 
 [01:05:20] 911 caller 8 (recording):  
 Yes. Would you tell me how to put batteries in my old fan here? It says I have a double A battery, but on here it says one double A plus, and then the bottom says plus double A one.
 
-[01:05:35] Unknown Speaker 4:  
+[01:05:35] Unknown Speaker 4 (recording):  
 Okay.
 
 [01:05:36] 911 caller 8 (recording):  
 How do I how do I do that?
 
-[01:05:38] Unknown Speaker 4:  
+[01:05:38] Unknown Speaker 4 (recording):  
 Did you open it up where the batteries go in?
 
 [01:05:40] 911 caller 8 (recording):  
 Yes.
 
-[01:05:40] Unknown Speaker 4:  
+[01:05:40] Unknown Speaker 4 (recording):  
 Okay. Is there any directions as far as which one? Because you see where the plus is.
 
 [01:05:44] 911 caller 8 (recording):  
 I see where. it's a little round, little round wires.
 
-[01:05:50] Unknown Speaker 4:  
+[01:05:50] Unknown Speaker 4 (recording):  
 Okay. Are you having trouble putting them in the right way?
 
 [01:05:54] 911 caller 8 (recording):  
 Yes, I am. I don't know how to put them in.
 
-[01:05:57] Unknown Speaker 4:  
+[01:05:57] Unknown Speaker 4 (recording):  
 Okay. Well, why don't you try putting them in? make sure that the see the part where the bump is.
 
 [01:06:03] 911 caller 8 (recording):  
 Right.
 
-[01:06:03] Unknown Speaker 4:  
+[01:06:03] Unknown Speaker 4 (recording):  
 That should be where it says plus.
 
 [01:06:05] 911 caller 8 (recording):  
 Right.
 
-[01:06:07] Unknown Speaker 4:  
+[01:06:07] Unknown Speaker 4 (recording):  
 Yeah. So wherever it says plus, that should be where the bump is.
 
 [01:06:09] 911 caller 8 (recording):  
 Okay. And the top one says one double A plus.
 
-[01:06:16] Unknown Speaker 4:  
+[01:06:16] Unknown Speaker 4 (recording):  
 Okay. Does it take one or two batteries?
 
 [01:06:18] 911 caller 8 (recording):  
 Two.
 
-[01:06:18] Unknown Speaker 4:  
+[01:06:18] Unknown Speaker 4 (recording):  
 Two batteries?
 
 [01:06:19] 911 caller 8 (recording):  
 Yes. And the one at the bottom says plus double A one. And the battery has a plus on it, and the other battery has a plus on it.
 
-[01:06:30] Unknown Speaker 4:  
+[01:06:30] Unknown Speaker 4 (recording):  
 Okay. Well, the plus is referring to the side of the battery, like the top part where the bump is.
 
 [01:06:36] 911 caller 8 (recording):  
 I see.
 
-[01:06:37] Unknown Speaker 4:  
+[01:06:37] Unknown Speaker 4 (recording):  
 Okay. Put them in the same way. Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
 
 [01:06:43] 911 caller 8 (recording):  
 Okay.
 
-[01:06:44] Unknown Speaker 4:  
+[01:06:44] Unknown Speaker 4 (recording):  
 Okay.
 
 [01:06:44] 911 caller 8 (recording):  
 Thank Thank you, ma'am.
 
-[01:06:46] Unknown Speaker 4:  
+[01:06:46] Unknown Speaker 4 (recording):  
 You're so welcome.
 
 [01:06:47] 911 caller 8 (recording):  
 God bless you.
 
-[01:06:48] Unknown Speaker 4:  
+[01:06:48] Unknown Speaker 4 (recording):  
 Okay. God bless you too. Okay. Bye bye.
 
 [01:06:49] 911 caller 8 (recording):  
@@ -1483,31 +1483,31 @@ Well, the next one is again an actual nine one one phone call from a very distra
 [01:09:51] Art Bell:  
 Really? Okay, let's let's let's take a listen.
 
-[01:09:54] Unknown Speaker 5:  
+[01:09:54] Unknown Speaker 5 (recording):  
 Nine one one emergency.
 
 [01:09:55] 911 caller 9 (recording):  
 Okay, mostly you people are a bunch of bull . But if you'd like to do something that's really worthwhile, get it on to under the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
 
-[01:10:21] Unknown Speaker 5:  
+[01:10:21] Unknown Speaker 5 (recording):  
 Butterflies?
 
 [01:10:22] 911 caller 9 (recording):  
 Yes. Where did they come from? Where did they come from?
 
-[01:10:28] Unknown Speaker 5:  
+[01:10:28] Unknown Speaker 5 (recording):  
 Do you have a problem that police officers Doesn't can help you with, sir?
 
 [01:10:31] 911 caller 9 (recording):  
 What's that?
 
-[01:10:32] Unknown Speaker 5:  
+[01:10:32] Unknown Speaker 5 (recording):  
 Do you have a problem that police officers can help you with?
 
 [01:10:36] 911 caller 9 (recording):  
 Yeah, well, no. I just want to know where all, and so does everybody else, where did all the butterflies come from today? Do you know little butterflies that fly through the air?
 
-[01:10:49] Unknown Speaker 5:  
+[01:10:49] Unknown Speaker 5 (recording):  
 I have no idea, sir.
 
 [01:11:06] Art Bell:  
@@ -2365,25 +2365,25 @@ One of the stupid calls that we talked about of people that are asking for dumb 
 [01:40:21] Art Bell:  
 Here it goes.
 
-[01:40:21] Unknown Speaker 12:  
+[01:40:21] Unknown Speaker 12 (recording):  
 Now on emergency.
 
 [01:40:23] Phone caller 16 (recording):  
 Hello. Hello. Yeah. Oh. I'm I need a taxi cab. I'm with the carnival.
 
-[01:40:35] Unknown Speaker 12:  
+[01:40:35] Unknown Speaker 12 (recording):  
 Sir, this is the 911 emergency line.
 
 [01:40:37] Phone caller 16 (recording):  
 Ma'am.
 
-[01:40:37] Unknown Speaker 12:  
+[01:40:37] Unknown Speaker 12 (recording):  
 This is 911.
 
 [01:40:40] Phone caller 16 (recording):  
 But every time I call the operator, some I can't get no operator.
 
-[01:40:46] Unknown Speaker 12:  
+[01:40:46] Unknown Speaker 12 (recording):  
 Sir, this is an emergency phone line. We can't call a taxi cab for you on this line.
 
 [01:40:49] Phone caller 16 (recording):  
@@ -3708,97 +3708,97 @@ Aww, it's cute. All right, here we go.
 [02:28:05] 911 caller 25 (recording):  
 I need some help.
 
-[02:28:07] Unknown Speaker 24:  
+[02:28:07] Unknown Speaker 24 (recording):  
 What's the matter?
 
 [02:28:08] 911 caller 25 (recording):  
 With my math.
 
-[02:28:10] Unknown Speaker 24:  
+[02:28:10] Unknown Speaker 24 (recording):  
 What's your math?
 
 [02:28:11] 911 caller 25 (recording):  
 No, it's my math. I have to do it. Will you help me?
 
-[02:28:16] Unknown Speaker 24:  
+[02:28:16] Unknown Speaker 24 (recording):  
 Sure. Where do you live?
 
 [02:28:18] 911 caller 25 (recording):  
 No, it's my math.
 
-[02:28:18] Unknown Speaker 24:  
+[02:28:18] Unknown Speaker 24 (recording):  
 Yeah, I know it. Where do you live, though?
 
 [02:28:23] 911 caller 25 (recording):  
 No, I want you to talk to me on the phone.
 
-[02:28:26] Unknown Speaker 24:  
+[02:28:26] Unknown Speaker 24 (recording):  
 No, I can't do that. I can send someone else to help you. What kind of math do you have that you need help with?
 
 [02:28:35] 911 caller 25 (recording):  
 I have I have takeaways.
 
-[02:28:38] Unknown Speaker 24:  
+[02:28:38] Unknown Speaker 24 (recording):  
 All you got to do is takeaways.
 
 [02:28:39] 911 caller 25 (recording):  
 Yeah.
 
-[02:28:39] Unknown Speaker 24:  
+[02:28:39] Unknown Speaker 24 (recording):  
 All right. What's the problem?
 
 [02:28:43] 911 caller 25 (recording):  
 You have to help me with my math.
 
-[02:28:46] Unknown Speaker 24:  
+[02:28:46] Unknown Speaker 24 (recording):  
 Okay. Tell me what the math is. Okay.
 
 [02:28:50] 911 caller 25 (recording):  
 Sixteen.
 
-[02:28:52] Unknown Speaker 24:  
+[02:28:52] Unknown Speaker 24 (recording):  
 Yeah.
 
 [02:28:53] 911 caller 25 (recording):  
 Take away eight.
 
-[02:28:54] Unknown Speaker 24:  
+[02:28:54] Unknown Speaker 24 (recording):  
 Uh huh.
 
 [02:28:55] 911 caller 25 (recording):  
 Guess what?
 
-[02:28:56] Unknown Speaker 24:  
+[02:28:56] Unknown Speaker 24 (recording):  
 You tell me. How much do you think it is?
 
 [02:28:57] 911 caller 25 (recording):  
 I know one.
 
-[02:29:00] Unknown Speaker 24:  
+[02:29:00] Unknown Speaker 24 (recording):  
 No. How old are you?
 
 [02:29:03] 911 caller 25 (recording):  
 I'm only four.
 
-[02:29:05] Unknown Speaker 24:  
+[02:29:05] Unknown Speaker 24 (recording):  
 Four.
 
 [02:29:05] 911 caller 25 (recording):  
 Yeah.
 
-[02:29:06] Unknown Speaker 24:  
+[02:29:06] Unknown Speaker 24 (recording):  
 Wow.
 
 [02:29:06] 911 caller 25 (recording):  
 Yeah.
 
-[02:29:06] Unknown Speaker 24:  
+[02:29:06] Unknown Speaker 24 (recording):  
 What's another problem? That was a tough one.
 
 [02:29:15] 911 caller 25 (recording):  
 Oh here's one five take away five
 
-[02:29:18] Unknown Speaker 24:  
+[02:29:18] Unknown Speaker 24 (recording):  
 Five take away five and how much do you think that is
 
 [02:29:23] 911 caller 25 (recording):  
