@@ -630,7 +630,7 @@ And we says, " Hey, let's go down-" And the place is called Spouting Horn.
 Spouting Horn.
 
 [00:35:53] Caller 6:  
-And it's like the blowhole where the waves that come in it goes up underneath the lava rock and it-
+And it's like the blowhole where the waves that come in it goes up underneath the lava rock and it blows the waves.
 
 [00:36:00] Art Bell:  
 Yes, yes, I've seen it.
