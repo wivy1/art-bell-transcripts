@@ -1867,7 +1867,7 @@ I wanted Richard to hear those and get Richard's reaction to those because they 
 [02:38:49] David John Oates:  
 Okay. We're moving to Cydonia, but so let's play the. Let's play the probably one of my favorites first. The we're involved with Cydonia. Yeah, we'll run that one shortly
 
-[02:39:04] NASA briefing (recording):  
+[02:39:04] Don Savage (recording):  
 After it got there when the mapping began that year. Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [02:39:16] David John Oates:  
@@ -1885,8 +1885,8 @@ That's well put, Richard.
 [02:39:41] David John Oates:  
 I've never heard the word Cydonia in reverse ever, except for this current tape on the Mars mission, now here's one of the reversals about the weapons.
 
-[02:39:52] NASA briefing (recording):  
-Yeah, that was, I guess, one of the original, I guess, Sea of the Pans estimates on what possibly caused the formation to look the way it does, and it did does sort of look like a face. You sort of see, which I don't have a picture here in front of me, but I'm sure a lot of people are familiar with it.
+[02:39:52] Don Savage (recording):  
+Yeah, that was, I guess, one of the original, I guess, seat-of-the-pants estimates on what possibly caused the formation to look the way it does, and it did does sort of look like a face. You sort of see, which I don't have a picture here in front of me, but I'm sure a lot of people are familiar with it.
 
 [02:40:14] David John Oates:  
 It has, and this reversal says, "Now found it safe, made the research save that gun." November first, May thirty first, the safe gun. November first, May thirty first, the safe gun. And there we go. Save the gun, Richard.
@@ -1940,7 +1940,13 @@ Well, I've got two or three on shielding. I'm not just one. Let's play one of th
 Well, I am. Of course it is. When you're talking about knowledge of a previous civilization on Mars, of course it just well, go ahead.
 
 [02:42:48] David John Oates:  
-Anyway, we're short on time, so I'm going to do the reversal. Again, the feature that's like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. I'm not going to play all the forwards on that, just a little bit. And the reversal is we're riding a shielded vessel. We're one shielded vessel.
+Anyway, we're short on time, so I'm going to do the reversal.
+
+[02:42:50] Ray Villard (recording):  
+Again, the feature that's like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution.
+
+[02:42:58] David John Oates:  
+I'm not going to play all the forwards on that, just a little bit. And the reversal is we're riding a shielded vessel. We're one shielded vessel.
 
 [02:43:09] Art Bell:  
 We're one shielded vessel. And once more, we're one shielded vessel. Richard, we're riding a shielded vessel.
