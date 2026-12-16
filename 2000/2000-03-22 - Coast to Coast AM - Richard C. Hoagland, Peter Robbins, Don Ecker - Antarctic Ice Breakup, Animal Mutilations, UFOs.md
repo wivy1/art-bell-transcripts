@@ -164,7 +164,7 @@ And I hope she calls you and reports in. Well, if see, what's interesting to me,
 Yeah, but I don't see the symbolism here
 
 [00:12:37] Richard C. Hoagland:  
-Because we haven't had time to develop the model. You can't do it in five.
+Because we haven't had time to develop the model. You can't do it in five minutes.
 
 [00:12:40] Art Bell:  
 Or if there is symbolism, I can't even imagine. I can't imagine what it would be now. I've interviewed so many people who say, no, no, no, human beings did not do this. You know, this was no ritualistic Satan-worshipping group or something.
