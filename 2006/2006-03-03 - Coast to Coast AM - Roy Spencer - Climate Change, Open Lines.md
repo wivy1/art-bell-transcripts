@@ -1654,10 +1654,7 @@ But I wanted to say, you know, I I was raised a Christian and everything, and an
 Sir, sir, many many Christians have the view that everything here is for our use, that God put everything here for our use. Don't worry about it. There'll be plenty of oil. Don't worry about it. There'll be plenty of species of this and that, and that all of all of
 
 [02:03:51] Caller 15 (Tom):  
-It's. I don't believe that. I believe that we need to take care of our resources and stuff like that. But you know, as far as this global warming and stuff, I I don't really believe that that
-
-[02:04:03] Art Bell:  
-It's real.
+It's. I don't believe that. I believe that we need to take care of our resources and stuff like that. But you know, as far as this global warming and stuff, I I don't really believe that that it's real.
 
 [02:04:05] Caller 15 (Tom):  
 Well, I believe that maybe there's something happening that there's changes and stuff, but I don't believe that we're affecting it. I believe that this is the the Earth's natural changes. I mean, look look through.
@@ -2214,10 +2211,10 @@ Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the inter
 Hello. Hi. Is it me?
 
 [02:24:32] Art Bell:  
-It well, it sounds like you, but we can't know for sure. It's
+It well, it sounds like you, but we can't know for sure.
 
 [02:24:37] Caller 25:  
-Someone else.
+It's someone else.
 
 [02:24:37] Art Bell:  
 Well, you could be possessed.
