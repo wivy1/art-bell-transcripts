@@ -914,7 +914,13 @@ Just as there are certain symbols that are over and over and over, which is a se
 Oh, you really mean the really old ones?
 
 [01:18:21] Robert Ghost Wolf:  
-The really old ones. And there's the Hebrew transcriptions and pieces that we found are just incredible. There's just a lot of them. And you'll see there on one page, I think it's number eight, we have a picture of a menorah, right? And what I did next to it was put an example of a menorah that just appeared and they're identical? I don't know. The other thing is that the symbols on a lot of the Hebrew stones seem to indicate that they come from Africa.
+The really old ones. And there's the Hebrew transcriptions and pieces that we found are just incredible. There's just a lot of them. And you'll see there on one page, I think it's number eight, we have a picture of a menorah, right? And what I did next to it was put an example of a menorah that just appeared in England. Which is, is somebody trying to tell us something? Why does that appear there and this appear here and they're identical?
+
+[01:18:55] Art Bell:  
+I don't know.
+
+[01:18:56] Robert Ghost Wolf:  
+The other thing is that the symbols on a lot of the Hebrew stones seem to indicate that they come from Africa.
 
 [01:19:13] Art Bell:  
 This just can't be.
