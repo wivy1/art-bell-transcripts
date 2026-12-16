@@ -2240,7 +2240,7 @@ And you know we're watching this seal, and again, that's the only way I could de
 She went on,
 
 [01:36:31] Mel Waters:  
-And then I felt, well, I just felt I was in the presence of something extraordinary, something beyond extraordinary, something like I don't know. It not a religious man, but it felt in that category of having a religious thing there. This was just such a stunning thing to witness.
+And then I felt, well, I just felt I was in the presence of something extraordinary, something beyond extraordinary, something like I don't know. I'm not a religious man, but it felt in that category of having a religious thing there. This was just such a stunning thing to witness.
 
 [01:36:52] Art Bell:  
 Well, something that far from our understanding would appear to be magic or religion or whatever you want to call it. I'm sure. Yeah. So what did what God's name happened to this thing?
