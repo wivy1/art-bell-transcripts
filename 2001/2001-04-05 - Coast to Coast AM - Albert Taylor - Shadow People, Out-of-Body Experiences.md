@@ -1437,7 +1437,19 @@ You're wrong about that. You're absolutely wrong. Yes, you are wrong.
 I spoke to this guy personally.
 
 [01:33:30] Art Bell:  
-No, no, no, no. You are wrong. No. At no, I'm telling you now, you're wrong because I did the program. At no time did he ever say that he worked at Lockheed. That was his background. That's always been his background. So you, sir, are just flat wrong. Haven't changed in a long time. No. When you came on my program, that was your background. Then he's just-he's just absolutely flat wrong. Wildcard line, you're on the air with Dr. Albert Taylor.
+No, no, no, no. You are wrong. No. At no, I'm telling you now, you're wrong because I did the program. At no time did he ever say that he worked at Lockheed. That was his background. That's always been his background.
+
+[01:33:43] Albert Taylor:  
+Haven't changed.
+
+[01:33:44] Art Bell:  
+So you, sir, are just flat wrong.
+
+[01:33:47] Albert Taylor:  
+I haven't changed in a long time.
+
+[01:33:50] Art Bell:  
+No. When you came on my program, that was your background. Then he's just-he's just absolutely flat wrong. Wildcard line, you're on the air with Dr. Albert Taylor.
 
 [01:34:01] Caller 5 (Joy):  
 Well, good evening, folks, or good morning.
