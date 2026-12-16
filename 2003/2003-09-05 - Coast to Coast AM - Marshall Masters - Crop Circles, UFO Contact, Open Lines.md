@@ -380,7 +380,13 @@ They're not going to lay down messages messages saying you die soon or something
 Well, they're going to say that, but you know, when I looked at the the message and the Crabwood 2002 message and the word " believe," keep in mind, you go to church on Sunday, and how many times do you hear from the pulpit?
 
 [00:36:03] Art Bell:  
-Lots of times. Oh, lots of times.
+Lots of times.
+
+[00:36:04] Marshall Masters:  
+Believe.
+
+[00:36:05] Art Bell:  
+Oh, lots of times.
 
 [00:36:06] Marshall Masters:  
 Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's maybe it's encouragement and saying, look, you're going through a tough time. If you look at Aborigines and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves get back on our feet. So we can we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
