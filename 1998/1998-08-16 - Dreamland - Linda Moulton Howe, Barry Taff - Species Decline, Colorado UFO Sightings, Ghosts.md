@@ -1229,10 +1229,10 @@ Well, I don't. Does he mean dead in terms of that's when you die? That's it. And
 No, but when he said that's as dead as you're ever going to be, the ecstasy that I felt that I still can't properly describe in words, honestly, this incredible, wonderful feeling that I felt is as dead as I'm ever going to be. In other words, death will mimic or go beyond even that.
 
 [02:20:00] Barry Taff:  
-Okay, I sort of mostly concur with what you're saying. When I was as I said when I was younger, I had a large amount of out-of-body experiences, and it was very pleasant once you've overcome the shock of it, the almost trauma. That's right. Tranquil experience because you can pretty much go anywhere, you know, by sheer thought. And once you realize that you're not in any jeopardy, it's a very sort of, I guess, it's a profound altered state that makes you really ponder yourself and who you are and
+Okay, I sort of mostly concur with what you're saying. When I was as I said when I was younger, I had a large amount of out-of-body experiences, and it was very pleasant once you've overcome the shock of it, the almost trauma. That's right. Tranquil experience because you can pretty much go anywhere, you know, by sheer thought. And once you realize that you're not in any jeopardy, it's a very sort of, I guess, it's a profound altered state that makes you really ponder yourself and who you are and where you're going.
 
 [02:20:34] Art Bell:  
-Where you're going. I know, I know, I know.
+I know, I know, I know.
 
 [02:20:37] Barry Taff:  
 The whole thing is when you leave your body, what is it that leaves the body, and what is it that perceives the information?
