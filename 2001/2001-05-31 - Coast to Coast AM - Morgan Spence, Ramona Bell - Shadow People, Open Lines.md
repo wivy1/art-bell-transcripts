@@ -569,7 +569,13 @@ Yes, I did, and would you believe that that was something I tried to tell my fat
 Yes.
 
 [00:51:07] Morgan Spence:  
-And they're my friends, and this sort of takes you back and makes you remember when you were a child. And they're my friends. Oh yes, yes. You know, you've heard of children having imaginary friends.
+And they're my friends, and this sort of takes you back and makes you remember when you were a child.
+
+[00:51:11] Art Bell:  
+And they're my friends?
+
+[00:51:13] Morgan Spence:  
+Oh yes, yes. You know, you've heard of children having imaginary friends.
 
 [00:51:18] Art Bell:  
 Oh yes.
