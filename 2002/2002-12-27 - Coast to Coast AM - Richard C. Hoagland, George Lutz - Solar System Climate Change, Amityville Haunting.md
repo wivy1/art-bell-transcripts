@@ -812,13 +812,13 @@ We didn't know this when we first went to see the house. We knew it after the re
 It was a pretty good price, right?
 
 [00:51:53] George Lutz:  
-The market it had been on the market for I believe $100,000 or so, and by then it had been reduced, if I remember correctly, to ninety. We made an offer of eighty, and they accepted it.
+The market it had been on the market for I believe $100,000 or so, and by then it had been reduced, if I remember correctly, to $90,000. We made an offer of $80,000, and they accepted it.
 
 [00:52:05] Art Bell:  
 Really? What do you think, George? What do you think market value was for that house then? Real market value.
 
 [00:52:13] George Lutz:  
-Well, it was the house was 4,000 feet. It had a boathouse that would take easily a 36-foot boat at the time. It had a two-car garage attached to that, a heated pool, a full basement. My guess would be then realistically one hundred twenty-five have been not unheard of.
+Well, it was the house was 4,000 feet. It had a boathouse that would take easily a 36-foot boat at the time. It had a two-car garage attached to that, a heated pool, a full basement. My guess would be then realistically $125,000 would have been not unheard of.
 
 [00:52:33] Art Bell:  
 All right, then. So at some point, you must have asked yourself, or the realtor, hey, how come? Maybe after you know you consummated the deal, how come it's so cheap? Or when did you find out six people had been murdered there?
