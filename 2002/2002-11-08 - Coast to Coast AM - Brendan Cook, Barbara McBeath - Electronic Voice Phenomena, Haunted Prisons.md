@@ -1960,8 +1960,11 @@ This one, you will hear Jenny. She recorded this in a mausoleum, and you will he
 [02:18:42] Art Bell:  
 Will you stay here? Huh? All right. Here we go.
 
+[02:18:45] Jenny (recording):  
+Will you please show yourself to us? Will you make a noise?
+
 [02:18:45] EVP recording:  
-Will you please show yourself to us? Will you make a noise? Will you stay here? Will you stay here?
+Will you stay here? Will you stay here?
 
 [02:19:05] Art Bell:  
 Will you stay here? Yeah, no, not only no, but hell no. Will you stay here? That's and you say that sounds like a mausoleum.
