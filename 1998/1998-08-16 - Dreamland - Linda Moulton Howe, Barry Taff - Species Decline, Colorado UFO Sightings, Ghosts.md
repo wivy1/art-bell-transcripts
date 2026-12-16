@@ -475,7 +475,7 @@ He publicly rails against Saddam Hussein when he gets up and he speaks, and then
 [00:54:54] Heather Scott:  
 In other news, 11 southern and southwestern states hardest hit by the heat wave are getting $50 million in aid. President Clinton has asked Congress not to kill the Low Income Home Energy Assistance Program that helps poor people beat the heat.
 
-[00:55:07] Bill Clinton:  
+[00:55:07] Bill Clinton (recording):  
 We'll do what we can, but I hate to put anything else on your legislative plate. But I need you to help me get this LIHEAP program continued. It looks like extreme weather will intensify, not abate, and America needs to be there to help our most vulnerable citizens.
 
 [00:55:22] Heather Scott:  
