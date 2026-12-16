@@ -1909,19 +1909,19 @@ Yeah. The first cut I would like to play is one of the first reports we got on t
 [02:12:14] Snohomish County witness (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail, and roughly twenty then it shot down across the sky at about a 45 degree angle and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
-[02:13:01] Peter Davenport:  
+[02:13:01] Peter Davenport (recording):  
 In what direction do you think it was going as it left your position?
 
 [02:13:04] Snohomish County witness (recording):  
 From my position, it was headed about south, I believe.
 
-[02:13:11] Peter Davenport:  
+[02:13:11] Peter Davenport (recording):  
 And where were you located at the time of your sighting, please?
 
 [02:13:14] Snohomish County witness (recording):  
 I was located about three miles south of Kenwanda Golf Course in the Hall of Fame.
 
-[02:13:20] Peter Davenport:  
+[02:13:20] Peter Davenport (recording):  
 Okay, so about roughly 20 miles north of Seattle.
 
 [02:13:23] Snohomish County witness (recording):  
