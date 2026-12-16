@@ -176,13 +176,19 @@ Rocket? It
 Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
 
 [00:15:43] Art Bell:  
-Major, are you familiar with another remote viewer named Courtney Brown? Courtney was one of my students. Yes. Oh, he was.
+Major, are you familiar with another remote viewer named Courtney Brown?
+
+[00:15:47] Edward A. Dames:  
+Courtney was one of my students. Yes.
+
+[00:15:48] Art Bell:  
+Oh, he was.
 
 [00:15:49] Edward A. Dames:  
-Yes, Courtney was trained
+Yes, Courtney was trained by me.
 
 [00:15:51] Art Bell:  
-By me. He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it it is reasonable to conclude that more advanced forms of life could easily have followed. And and you are suggesting they did. You you don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
+He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it it is reasonable to conclude that more advanced forms of life could easily have followed. And and you are suggesting they did. You you don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
 
 [00:16:31] Edward A. Dames:  
 Art, there is something that appears to be living below the surface. My company has has yet to to finger that. We're going to have to to devote another project to it. Right now, we're interested in hardware.
