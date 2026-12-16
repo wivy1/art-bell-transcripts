@@ -1400,10 +1400,10 @@ Huh. Now it goes on from there, including interest. You know, some of the more i
 You know, in the manner that you just described what turned out to be the power outage, I would have expected a very similar output, if you will, from a remote viewer. I mean, in almost the same language, in fact. Not quite, but almost the same language.
 
 [01:29:33] George Ure:  
-Yeah, the the difference is they had a hundred million dollars or whatever. Well, I
+Yeah, the the difference is they had a hundred million dollars or whatever.
 
 [01:29:37] Art Bell:  
-Know.
+Well, I know.
 
 [01:29:38] George Ure:  
 Yeah, I mean, this is like a you know a couple of wingnuts in a garage deal.
@@ -1556,7 +1556,7 @@ That's pretty much it.
 And once they found out you existed, there was hell to pay. In other words,
 
 [01:34:47] Clif High:  
-Let me say that even today, this was George. When was that we first encountered the Chinese?
+Let me say that even today, this was... George, when was that we first encountered the Chinese?
 
 [01:34:54] George Ure:  
 Let's see. That I think that was when we were right after we did Attack on House or Assembly. That
