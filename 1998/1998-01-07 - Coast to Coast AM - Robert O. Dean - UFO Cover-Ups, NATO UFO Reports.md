@@ -1713,13 +1713,13 @@ Hello. Yes. All right. Glad to be on the air. Yes, sir. Now, first of all, I'd l
 [01:36:14] Robert O. Dean:  
 Well, you've got a point. I won't tell you that I believe that, but my question is, who are the hell are we talking about when we talk about the government? I used to think it was Congress, the president, the House of Representatives, Senate. You know, I was taught years ago in school that we have three basic branches of government: the judicial, the legislative, and the executive. But we seem to be talking about something else, and I, that's the problem that I am angry about. When we talk about government, who in the hell are we talking about? Your point is well made. Who is making these decisions? Who's sitting at the top of this pyramid? That, that's the thing the Joint Chiefs, I think, are troubled about. That's what some of the major senators, like the chairman of the Appropriations Committee, is troubled about. We can't seem to get a handle on who these guys are. I know this: that it is indeed a multi-agency, multinational thing. But your idea about the big businesses and the banks of the world controlling it, I hope you're wrong.
 
-[01:37:29] Caller 2:  
+[01:37:29] Art Bell:  
 Then, Robert, why wouldn't FEMA be an arm of that?
 
 [01:37:34] Robert O. Dean:  
 Well, FEMA was created by the Senate and the House of Representatives. Actually, FEMA has its power as a result of an executive order that President Nixon gave a number of years ago.
 
-[01:37:48] Caller 2:  
+[01:37:48] Art Bell:  
 I know, but it would be an ideal agency.
 
 [01:37:50] Robert O. Dean:  
