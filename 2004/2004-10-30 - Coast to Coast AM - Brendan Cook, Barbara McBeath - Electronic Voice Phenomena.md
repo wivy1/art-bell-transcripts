@@ -1022,7 +1022,7 @@ All your own money. All your own time. I understand. Barbara McBeath, Brendan Co
 First-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:05:48] Art Bell:  
-And Brendan Cook and Barbara McBeath from the GIS, the Ghost Investigators Society. They do EVP work. They capture voices from what must be the other side on electronic media, Eve in San Francisco, California. Fast blast me the following. How can there be a hierarchy and a spirituality that is supposedly infinite? My greatest hope is that when I die, everything's done, just done, gone. No ego, no personality, just sweet oblivion. Well, Eve, maybe that's the way it works out for those who wish it. But I don't know. That'll be on the hopeful side, actually, Eve. If you listen carefully to the next two and a half hours, I think you'll hear what you've got to look forward to. Stay right where you are. I don't think that what you're about to hear should be sugar coated at all. And what you know, after all the years of listening to this, I think I would have to say that what you're about to hear generally comes from confused people. What you're about to hear comes from people in dark places, many times frightening places. There's been a little bit of humor, no reference or very little reference to God or heaven or Jesus or any of the following. So what you're about to hear is troubling. I mean, it really is troubling. If this is what becomes of some of us, then to me it's troubling. Do you two have any different reaction to it?
+And Brendan Cook and Barbara McBeath from the GIS, the Ghost Investigators Society. They do EVP work. They capture voices from what must be the other side on electronic media, Eve in San Francisco, California. Fast blast me the following: "How can there be a hierarchy and a spirituality that is supposedly infinite? My greatest hope is that when I die, everything's done, just done, gone. No ego, no personality, just sweet oblivion." Well, Eve, maybe that's the way it works out for those who wish it. But I don't know. That'll be on the hopeful side, actually, Eve. If you listen carefully to the next two and a half hours, I think you'll hear what you've got to look forward to. Stay right where you are. I don't think that what you're about to hear should be sugar coated at all. And what you know, after all the years of listening to this, I think I would have to say that what you're about to hear generally comes from confused people. What you're about to hear comes from people in dark places, many times frightening places. There's been a little bit of humor, no reference or very little reference to God or heaven or Jesus or any of the following. So what you're about to hear is troubling. I mean, it really is troubling. If this is what becomes of some of us, then to me it's troubling. Do you two have any different reaction to it?
 
 [01:07:29] Barbara McBeath:  
 No, I would agree with you completely, and I think a lot of it has to do with the state of mind that that being is in.
@@ -1186,13 +1186,13 @@ All right. This was in the same brewery lodge, and we were in the living room ar
 [01:15:54] Art Bell:  
 Oh, the children. Here we go.
 
-[01:15:55] Barbara McBeath:  
+[01:15:55] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
 
 [01:16:06] Art Bell:  
 Yeah. No question about that. That's a child's voice. One more time. Listen very carefully. It say it is saying, " Mother."
 
-[01:16:12] Barbara McBeath:  
+[01:16:12] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
 
 [01:16:23] Art Bell:  
