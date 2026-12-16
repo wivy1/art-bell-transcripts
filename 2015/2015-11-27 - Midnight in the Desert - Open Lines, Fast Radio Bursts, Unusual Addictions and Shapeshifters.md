@@ -525,10 +525,10 @@ Yeah, exactly. A few years later, we were doing something, and just randomly, I 
 Yes,
 
 [00:35:15] Caller 5 (Phantom):  
-And it just started bleeding, just a little hole in the back of my hand. It has since healed, but it left a very slight scar. And
+And it just started bleeding, just a little hole in the back of my hand. It has since healed, but it left a very slight scar.
 
 [00:35:22] Art Bell:  
-This just happened.
+And this just happened?
 
 [00:35:24] Caller 5 (Phantom):  
 It was about two years after the possession.
