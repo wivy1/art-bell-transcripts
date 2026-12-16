@@ -266,7 +266,13 @@ Yeah.
 Fire away. We don't have a lot of time, but go ahead.
 
 [00:36:38] Caller 6:  
-Okay. What I wanted to let you know about, we've got a radio station up here that doesn't operate anymore. It's called CFGM AM. Okay. And there's a gentleman that used to be on. His name was Ron Knight, and it was the Ron Knight radio show, and it was a late night talk show.
+Okay. What I wanted to let you know about, we've got a radio station up here that doesn't operate anymore. It's called CFGM AM.
+
+[00:36:47] Art Bell:  
+Okay.
+
+[00:36:48] Caller 6:  
+And there's a gentleman that used to be on. His name was Ron Knight, and it was the Ron Knight radio show, and it was a late night talk show.
 
 [00:36:55] Art Bell:  
 Yes.
