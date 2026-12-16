@@ -1673,7 +1673,7 @@ To, well, I wanted to come back and rear my children and live my life. But at th
 What about your when you were out of your body? What about your sense of time? Was there any difference? In other words, there was a linear amount of time that the operation went on, and a linear amount of time that you were dead.
 
 [01:20:16] Pamela Reynolds:  
-Sense of time or space whatsoever.
+There was no sense of time or space whatsoever.
 
 [01:20:18] Art Bell:  
 So it didn't coincide with what you felt when you were gone.
