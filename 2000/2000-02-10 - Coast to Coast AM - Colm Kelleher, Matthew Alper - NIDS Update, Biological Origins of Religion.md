@@ -1245,22 +1245,10 @@ I'm
 Still waiting. I've been gipped. Cheap
 
 [01:49:37] Art Bell:  
-Answer, Matthew.
-
-[01:49:39] Matthew Alper:  
-Come
-
-[01:49:39] Art Bell:  
-On. I know
-
-[01:49:41] Matthew Alper:  
-You
-
-[01:49:43] Art Bell:  
-Didn't sign it a month ago. If that were to
+Answer, Matthew. Come on. I know you didn't sign it a month ago. If that were to occur...
 
 [01:49:47] Matthew Alper:  
-Occur. Okay. Well, first of all, if the apparition did appear, and I had, you know, tested it and questioned my sanity, and it all seemed to be real,
+Okay. Well, first of all, if the apparition did appear, and I had, you know, tested it and questioned my sanity, and it all seemed to be real,
 
 [01:49:56] Art Bell:  
 Yes.
