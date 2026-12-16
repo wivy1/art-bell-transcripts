@@ -1193,7 +1193,7 @@ Yeah, sure, go ahead.
 Okay. Wow.
 
 [01:36:09] Unknown Speaker 8:  
-We're problems. The course of bygone decades, of thousands of earthly years, beings interested in human species, wait to decide on the continuation of the project.
+We're problems. The course of bygone decades, of thousands of earthly years, beings interested in the human species meet to decide on the continuation of the project.
 
 [01:36:45] Art Bell:  
 Holy smokes!
@@ -1550,7 +1550,7 @@ Absolutely.
 So you can see, you can, you won't be able to understand the conversation on the telephone with the gal, but they're speaking in Luxembourgish, I believe. But you can get the feel for the good feelings between them. All right, okay. But first of all, we'll play this section. I'm going to play now. I'll read it first so you know what he's saying. He says, "This is the seventh time that we accompany and guide you on your progress toward a free, wealthy, and sane future, a future in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to establish fruitful, durable relationships with the light, ethereal realms of existence. So what he's saying is, the whole intent of this is to enrich humanity with very high levels of spirit, where love and light exist. All right, I'll play that now.
 
 [02:22:58] Unknown Speaker 8:  
-This is the seventh time that I accompany and guide you in your progress toward the free, wealthy, and sane future, in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to
+This is the seventh time that we accompany and guide you in your progress toward the free, wealthy, and sane future, in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to
 
 [02:23:14] Art Bell:  
 Oh my! That has a that voice is very interesting. It has a tone to it that I'm not prepared to judge. It's not a man. It's not a woman. It's not a. That's really a puzzle to me. Okay. Anyway, go ahead.
