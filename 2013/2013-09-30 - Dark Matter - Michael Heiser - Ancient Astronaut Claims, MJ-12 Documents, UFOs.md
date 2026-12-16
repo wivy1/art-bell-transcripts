@@ -1516,12 +1516,12 @@ Yeah.
 All right, my friend. Thank you. Thank you very much. And you have a good night, Mike.
 
 [03:26:54] Michael Heiser:  
-Yep.
+Yep. You too.
 
 [03:26:55] Art Bell:  
-You too. Bye bye.
+Bye bye.
 
-[03:26:56] Unknown Speaker 2:  
+[03:26:56] Crystal Gayle (recording):  
 This is a song that we wrote for a late night talk show radio host, Art Bell, and we had a great time writing this one.
 
 [03:27:58] Art Bell:  
