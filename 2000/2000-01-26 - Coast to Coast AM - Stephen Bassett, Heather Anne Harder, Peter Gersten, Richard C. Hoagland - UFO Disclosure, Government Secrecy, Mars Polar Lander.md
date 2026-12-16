@@ -1336,7 +1336,7 @@ He's the one that took weeks to process the signals. Now it gets really interest
 Sure.
 
 [02:09:31] Richard C. Hoagland:  
-And find. I mean, he's in charge of a hundred sixty-five million dollar project that disappeared. You would think he would be kind of intrigued that maybe they found something. Let me let me quote you what he says. Our experience with this sort of thing is that there are a lot of things out there that causes type of signal. Basically, they're looking for a needle in a haystack. You can get all sorts of weird stuff. It's very difficult problem, and you can hear things which are not real. Does that sound like someone who really wants to find a spacecraft?
+And find. I mean, he's in charge of a hundred sixty-five million dollar project that disappeared. You would think he would be kind of intrigued that maybe they found something. Let me let me quote you what he says. "Our experience with this sort of thing is that there are a lot of things out there that can cause this type of signal. Basically, they're looking for a needle in a haystack. You can get all sorts of weird stuff. It's very difficult problem, and you can hear things which are not real." Does that sound like someone who really wants to find a spacecraft?
 
 [02:09:59] Art Bell:  
 That sounds like somebody from SETI.
@@ -2141,7 +2141,7 @@ Good morning. This is Dave from San Jose, and I live in the neighborhood of Stan
 By the way, it's an interesting neighborhood.
 
 [02:53:24] Caller 5 (Dave):  
-Yeah. Really. Richard, I'd like to get your comment on two things real quick, and I'm going to go in and out. The first thing was, what amazed me was with this last last shuttle launch, they were real quick. We had to get it done. We have to get this thing launched because we have to open the eye of Hubble. Now, there that was their words, not mine. The thing is, I sent you Mike Vera, and I sent Art, and even Whitley Strieber, and a little blip of an article that I found that said that on that shuttle mission they unfurled the Mars flag.
+Yeah. Really. Richard, I'd like to get your comment on two things real quick, and I'm going to go in and out. The first thing was, what amazed me was with this last last shuttle launch, they were real quick. We had to get it done. We have to get this thing launched because we have to open the eye of Hubble. Now, there that was their words, not mine. The thing is, I sent you, Mike Bara, and I sent Art, and even Whitley Strieber, and a little blip of an article that I found that said that on that shuttle mission they unfurled the Mars flag.
 
 [02:53:57] Richard C. Hoagland:  
 I remember that fact.
