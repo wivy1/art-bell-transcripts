@@ -31,23 +31,23 @@ That's what I'd like to do too. But to set the stage tonight, I know we have a g
 [00:04:51] Adamsville witness (recording):  
 My car and we were getting ready to pull out of the driveway, and all of a sudden I heard my mom say, "Look at that!" And I looked up in the sky, and the entire sky was like a light blue, like daytime.
 
-[00:04:59] Peter Davenport:  
+[00:04:59] Peter Davenport (recording):  
 Yeah.
 
 [00:04:59] Adamsville witness (recording):  
 And the entire sky turned really light colored blue, and all of a sudden this big white, oh yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared. It even had a sound to it. Kind of like, it kind of like, like, ding, like that. And then it just died out.
 
-[00:05:19] Peter Davenport:  
+[00:05:19] Peter Davenport (recording):  
 Yeah, okay.
 
 [00:05:20] Adamsville witness (recording):  
 It lit up the entire sky.
 
-[00:05:22] Peter Davenport:  
+[00:05:22] Peter Davenport (recording):  
 What time did this occur?
 
 [00:05:23] Adamsville witness (recording):  
-This just happened like five minutes ago. It was like 12:40 our time. About, mom's was about 10 seconds. It was going from north to south.
+This just happened like five minutes ago. It was like 12:40 our time. About, Mom says about 10 seconds. It was going from north to south.
 
 [00:05:34] Peter Davenport:  
 Now that was the first call we got on this incident, the first of many.
