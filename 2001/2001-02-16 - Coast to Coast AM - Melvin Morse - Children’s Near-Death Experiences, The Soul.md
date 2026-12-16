@@ -1082,10 +1082,13 @@ Absolutely, and remote viewing is well established. No one, you know, well, agai
 So now, do you think that your research, as you have articulated it tonight, removes the fear of dying?
 
 [01:21:19] Melvin Morse:  
-Oh, absolutely. I'm not afraid to die. First of all,
+Oh, absolutely. I'm not afraid to die.
 
-[01:21:22] Art Bell:  
-Why? I mean, if you think there's going to be a brief little a spurt of consciousness and then blackness,
+[01:21:21] Art Bell:  
+First of all, why?
+
+[01:21:22] Melvin Morse:  
+I mean, if you think there's going to be a brief little a spurt of consciousness and then blackness,
 
 [01:21:30] Melvin Morse:  
 Another one piece of information that I've learned from children that you know we haven't really talked about that is that something that is so important to you accompanies you and helps you with the dying experience and you know, with children, you see this so dramatically. You know, they'll tell you that either maybe it was their blankie, maybe it was a pet who died.
