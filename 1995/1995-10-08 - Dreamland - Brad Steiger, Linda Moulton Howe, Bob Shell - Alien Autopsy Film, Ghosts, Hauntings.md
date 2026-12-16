@@ -718,7 +718,7 @@ I've made a deal with Mr. Steiger. Thirty more minutes, he's all mine. Top of th
 All right, back now to the very much world famous Brad Steiger and Brad. We cut ourselves a little deal here. Your - I absolutely - I'm an animal lover. I love cats and I guess your wife has authored. Did she author or co-author with you a book on animals?
 
 [00:57:17] Brad Steiger:  
-Yes, we have co-authored Strange Powers of Pets or Strange Powers of Pets, and now the new one, The Mystery of Animal Intelligence. And she feels especially proud of this one because this was written for the teenage audience. It is - be a selection of Scholastic books, so you know the kids get that right in the school with their catalogs and so forth. Or it will be on in bookstores as well too. The myst- and this is all, 100 percent scientific research, The Mystery of Animal Intelligence, and then part of the deal.
+Yes, we have co-authored *Strange Powers of Pets*, *More Strange Powers of Pets*, and now the new one, *The Mystery of Animal Intelligence*. And she feels especially proud of this one because this was written for the teenage audience. It is - be a selection of Scholastic books, so you know the kids get that right in the school with their catalogs and so forth. Or it will be on in bookstores as well too. The myst- and this is all, 100 percent scientific research, The Mystery of Animal Intelligence, and then part of the deal.
 
 [00:57:53] Art Bell:  
 What is the - well, before you leave it? I want to understand a little bit about it. What is the premise? How does it approach trying to understand animal intelligence?
