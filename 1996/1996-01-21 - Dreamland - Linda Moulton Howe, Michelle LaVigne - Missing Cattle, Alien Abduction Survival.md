@@ -1691,7 +1691,7 @@ Did you
 Mention Contact Forum or IACI?
 
 [01:39:35] Art Bell:  
-I know, but listen, you've been a sweetheart, and we'll have you back. And I appreciate you staying up this late and you know being with us. So, what can I
+I know, but listen, you've been a sweetheart, and we'll have you back. And I appreciate you staying up this late and you know being with us. So, what can I say?
 
 [01:39:46] Michelle LaVigne:  
 Thank you. It was a lot of fun, art. I'm glad I did it.
@@ -1706,10 +1706,10 @@ It's gonna be good.
 Yeah, I know. See you later.
 
 [01:39:54] Michelle LaVigne:  
-Thank you, Art.
+Thank you, Art. Bye, bye.
 
 [01:39:54] Art Bell:  
-Bye, bye. Take care. That's it, folks. We are out of time. Again, my special edition book, one eight hundred eight six four seven nine nine one, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. mapped yet. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
+Take care. That's it, folks. We are out of time. Again, my special edition book, one eight hundred eight six four seven nine nine one, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. mapped yet. Things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
 
 [01:40:38] Unknown Speaker 20:  
 Dreamland.
