@@ -1469,13 +1469,13 @@ And her husband always had a hard time, you know, explaining who he was to her, 
 Right.
 
 [01:23:31] Caller 20 (Jack):  
-One day, I was just working out in my garage, and she was sitting on the porch. And I was testing the stuff I was working on, and I'd go back and I'd see she was still sitting there. And time and time throughout the day, she was still sitting there. So I finally went over to find out what's going on, and she said, " Well, I'm waiting for my husband.
+One day, I was just working out in my garage, and she was sitting on the porch. And I was testing the stuff I was working on, and I'd go back and I'd see she was still sitting there. And time and time throughout the day, she was still sitting there. So I finally went over to find out what's going on, and she said, "Well, I'm waiting for my husband."
 
 [01:23:49] Art Bell:  
 Yes.
 
 [01:23:50] Caller 20 (Jack):  
-Going to go out to breakfast. And what's taking him so long? Because I've seen you sit out here. Well, he's just getting ready. And she didn't realize how much time had gone by. So I went into the house to see what was going on, and I looked all over the house for him. Could not find him. Could not find him.
+"Going to go out to breakfast." "And what's taking him so long? Because I've seen you sit out here." "Well, he's just getting ready." And she didn't realize how much time had gone by. So I went into the house to see what was going on, and I looked all over the house for him. Could not find him. Could not find him.
 
 [01:24:06] Art Bell:  
 Right.
