@@ -825,9 +825,15 @@ Yeah, it looks like a little plastic thing in some water. No. generated.
 He brings up an interesting point, though. Do you think that our government, at any level, officially might be aware that there are these creatures?
 
 [00:58:45] Loren Coleman:  
-Well, I think it's very interesting what you said because if they would have any evidence, any you know biotechnical evidence of it, it's probably in some file someplace. And how many of us think about doing freedom of information request to the about this kind of about this kind of darn right? Have you done any? I when I wrote my book Tom Slick and the Search for the Yeti, I searched the FBI and CIA files for Tom Slick and Yeti information, and got a few things. But I have not specifically asked, you know.
+Well, I think it's very interesting what you said because if they would have any evidence, any you know biotechnical evidence of it, it's probably in some file someplace. And how many of us think about doing freedom of information request to the about this kind of about this kind of darn right?
 
-[00:59:22] Art Bell:  
+[00:59:07] Art Bell:  
+Have you done any?
+
+[00:59:09] Loren Coleman:  
+I, when I wrote my book Tom Slick and the Search for the Yeti, I searched the FBI and CIA files for Tom Slick and Yeti information, and got a few things. But I have not specifically asked, you know.
+
+[00:59:22] Loren Coleman:  
 The real problem is that you have to know what to ask for.
 
 [00:59:27] Loren Coleman:  
