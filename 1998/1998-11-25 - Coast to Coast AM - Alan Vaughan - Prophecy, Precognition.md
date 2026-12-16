@@ -24,8 +24,11 @@ I thought James made a particularly compelling case for Somewhere in Time, perha
 [00:24:16] Art Bell:  
 Okay, here we go. Unscreened talk radio. Expect anything. Oh, don't forget, we're going to tell ghost stories all night, Friday night, Saturday morning. I promised you I would do that. I'm about a week late, but I'm doing it. Friday night, Saturday morning. A good night for it. Incidentally, we will tell nothing but true ghost stories. If you have one, prepare it. First time caller line. You're on the air.
 
+[00:24:42] Art Bell:  
+Hi.
+
 [00:24:42] Caller 1 (Monty):  
-Hi. Hi. This is Monty in Linwood.
+Hi. This is Monty in Linwood.
 
 [00:24:44] Art Bell:  
 Hello, Monty.
