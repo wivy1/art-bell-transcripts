@@ -100,10 +100,10 @@ And well, the other thing to look at is we just assume they use radio. Maybe the
 Well, yeah,
 
 [00:12:25] Kevin D. Randle:  
-And of course I probably shouldn't say that to you that they don't use radio, but no,
+And of course I probably shouldn't say that to you that they don't use radio, but…
 
 [00:12:29] Art Bell:  
-I don't think they do, Kevin. They would be light years so to speak ahead of that.
+No, I don't think they do, Kevin. They would be light years so to speak ahead of that.
 
 [00:12:36] Kevin D. Randle:  
 Well, but the radio would be the radio signal would be coming from 1,480 years ago, and you know you look at it from our point of view. Also, we've been radiating radio signals for 120 years or so. The thing that's always scared me about this is an alien race picks up the radio signals we're radiating, and what they get is like Laverne and Shirley.
