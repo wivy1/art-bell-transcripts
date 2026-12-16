@@ -56,7 +56,7 @@ All right, very good.
 [00:07:40] Peter Davenport:  
 Here we go.
 
-[00:07:41] Scott Benson:  
+[00:07:41] Scott Benson (recording):  
 I had a UFO sighting Wednesday afternoon, about 1 p.m. Wednesday, 26 of May, westbound I-90 between Bellevue, approaching Mercer Island. A cylinder, a silvery cylinder, was accelerating in front of my vehicle, fairly close, less than half a mile, maybe a third of a mile, and it appeared about inch and a half long. If you held a ballpoint pen at arm's length, that shaft of the pen, about that width and about inch and a half long. Bright blue sky, high contrast, no tail visible, no wing visible. Obviously, it was not a plane. Could have seen such- any structures, such high contrast and closeness. I let-
 
 [00:08:22] Peter Davenport:  
@@ -437,7 +437,7 @@ Here we go. About 50 seconds, I think it is.
 [00:31:50] Unknown Speaker 2:  
 All right. I was taping the aircraft that followed the Derby and do the advertisements, and I saw a bright metallic, looked like a ball shape, go behind one of the like Cessna planes, come out the other side of it, and then about four seconds after that, as soon as it got in the center of the frame of my shot, it started to disappear in a puff of vapor, and reappear in different parts of the shot. It does this a total of nine times in about four seconds.
 
-[00:32:23] Peter Davenport:  
+[00:32:23] Peter Davenport (recording):  
 Oh, really?
 
 [00:32:24] Unknown Speaker 2:  
