@@ -204,7 +204,7 @@ Let me play just a brief report we took on the fifteenth of March this year. Thi
 [00:24:36] Art Bell:  
 All right. Now from Peter Davenport.
 
-[00:24:38] Unknown Speaker 2:  
+[00:24:38] Unknown Speaker 2 (recording):  
 This was at 11:27. Uh huh. And we were heading approximately two hundred fifty degrees on. were heading westbound on Route 123, approaching Chain Bridge Road in McLean, Virginia. Uh huh. And we saw this real bright object. We first noticed it about 35 degrees above the horizon. Okay. And it went all the way to the horizon. Mm hmm. It was white, and it looked like to us it had like a little grainy tint.
 
 [00:25:09] Peter Davenport:  
