@@ -2689,10 +2689,10 @@ Oh, I knew you were going to make a joke out of this.
 I'm not joking. I mean, that's kind of what you're describing.
 
 [02:11:47] Caller 31 (Doctor Strange):  
-Well, it was huge though, Art, and it was a sighting that was many people saw it, and it was very shocking to us. It was some kind of a serpent creature on the way out there, and there's all kinds of Indian legends from the natives that say that it'll take the children in, and we have a lot of people missing. You got to watch out for the undertow. They say it could be the undertow, but could be the monster. Because he's a monster as well.
+Well, it was huge though, Art, and it was a sighting that was many people saw it, and it was very shocking to us. It was some kind of a serpent creature on the way out there, and there's all kinds of Indian legends from the natives that say that it'll take the children in, and we have a lot of people missing. You got to watch out for the undertow. They say it could be the undertow, but it could be the monster.
 
 [02:12:22] Art Bell:  
-All right. Well, thank you very much. There is a commercial. I'm sure you've all seen it, where the golfer is grabbed. And anyway, here comes Fast Blast. Now, what I'm going to do is just keep taking calls as quick as I can. Are you ready? Hello there. You're on the air.
+It could be the monster as well. All right. Well, thank you very much. There is a commercial. I'm sure you've all seen it, where the golfer is grabbed. And anyway, here comes Fast Blast. Now, what I'm going to do is just keep taking calls as quick as I can. Are you ready? Hello there. You're on the air.
 
 [02:12:39] Caller 32:  
 Hey Art, I was wondering what your favorite film of all time is.
