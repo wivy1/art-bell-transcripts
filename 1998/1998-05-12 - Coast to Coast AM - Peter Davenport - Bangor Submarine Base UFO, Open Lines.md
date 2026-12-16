@@ -445,25 +445,25 @@ Yeah. The first cut is going to introduce our listeners to the first sighting of
 [00:50:36] Art Bell:  
 All right. Here we go.
 
-[00:50:36] Peter Davenport:  
+[00:50:36] Peter Davenport (recording):  
 And what did you see on the twenty second of April, Peter?
 
 [00:50:41] First witness (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a forty-five degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
-[00:51:22] Peter Davenport:  
+[00:51:22] Peter Davenport (recording):  
 And what direction do you think it was going as it left your position?
 
 [00:51:25] First witness (recording):  
 From my position, it was headed about south, I believe.
 
-[00:51:30] Peter Davenport:  
+[00:51:30] Peter Davenport (recording):  
 And where were you located at the time of your sighting, please?
 
 [00:51:34] First witness (recording):  
 I was located about three miles south of Kennewick, Washington.
 
-[00:51:40] Peter Davenport:  
+[00:51:40] Peter Davenport (recording):  
 Okay, so about roughly twenty miles north of Seattle.
 
 [00:51:42] First witness (recording):  
@@ -499,7 +499,7 @@ Here we go.
 [00:53:13] Poulsbo witness (recording):  
 Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35 degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
-[00:54:26] Peter Davenport:  
+[00:54:26] Peter Davenport (recording):  
 And what did you see on the bottom of it?
 
 [00:54:29] Poulsbo witness (recording):  
