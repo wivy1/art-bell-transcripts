@@ -488,7 +488,7 @@ Sue proof, and my wife had whatever assets we had, and there weren't very many o
 All right, so you put Bill Weber on the air, and what does Weber say?
 
 [00:39:14] Joel Martin:  
-Weber says we sat down over several bottles of alcohol, made it up, made the whole cockamamie story up. We just made it up, just like that. And he said I have to put this on the record because if I don't put this on the record, then I have no basis to go to court, you know, and maybe this will embarrass him, just as you said, and that's exactly what happened. He did make a settlement. He made a settlement for this the simple reason that he didn't want to have it.
+Weber says, "We sat down over several bottles of alcohol, made it up, made the whole cockamamie story up. We just made it up, just like that." And he said I have to put this on the record because if I don't put this on the record, then I have no basis to go to court, you know, and maybe this will embarrass him, just as you said, and that's exactly what happened. He did make a settlement. He made a settlement for this the simple reason that he didn't want to have it.
 
 [00:39:43] Art Bell:  
 You're talking. You're saying George Lutz made a settlement, or accepted a settlement. I don't know.
