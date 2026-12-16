@@ -1940,7 +1940,7 @@ So how is it he parted the sea?
 I don't know. I didn't ask after that. I asked a simple point.
 
 [01:32:33] Art Bell:  
-So in other words, you accepted that as an answer? Jesus was nothing but the greatest con artist on the face of the planet.
+So in other words, you accepted that as an answer? "Jesus was nothing but the greatest con artist on the face of the planet."
 
 [01:32:40] Caller 13:  
 I asked a very very simple. I want to know the whole truth, nothing but the truth. They said you're never going to.
