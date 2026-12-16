@@ -243,7 +243,7 @@ You know, our our prime one came in. She had all big models of DNA and charts an
 Same, just like the OJ trial.
 
 [00:28:15] Ray Crowe:  
-And the other the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too, which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew from Los Angeles to be our prosecuting attorney.
+And the other the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew from Los Angeles to be our prosecuting attorney.
 
 [00:28:38] Art Bell:  
 Wasn't Marcia?
@@ -761,10 +761,7 @@ No.
 No. Okay, maybe I'm misunderstanding it then.
 
 [01:35:53] Art Bell:  
-All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First time caller line, you're on the
-
-[01:36:24] Caller 6 (Peter):  
-Air.
+All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First time caller line, you're on the air.
 
 [01:36:24] Art Bell:  
 Hi. Hello.
@@ -1218,13 +1215,7 @@ Well, this is that's true, but he, you know, you got to play the game to some de
 Yeah, but I think the man was rising in the polls precisely because he didn't play the game, or at least I didn't think he did.
 
 [02:03:24] Caller 12 (Alan):  
-Well, yeah, it may be. I'm not real sure. I'm I I like Buchanan. I'm still going to stay behind him, although I do agree with you. I just clearly there is no question. He's won that. He was just he just he was talking
-
-[02:03:38] Art Bell:  
-To
-
-[02:03:38] Caller 12 (Alan):  
-Me.
+Well, yeah, it may be. I'm not real sure. I'm I I like Buchanan. I'm still going to stay behind him, although I do agree with you. I just clearly there is no question. He's won that. He was just he just he was talking to me.
 
 [02:03:38] Art Bell:  
 Yeah,
@@ -1946,7 +1937,7 @@ Don't know.
 That's possible. Do you know who's going to be on Dreamland Sunday?
 
 [02:42:34] Art Bell:  
-I do. If I look, yeah. Let me see. Can I get to it? It's going to be. It's going to be Raymond Fowler, Raymond Doctor Fowler, author of Watchers II and Betty Andreasson Luca together, and I'm sure you're familiar with both those names.
+I do. If I look, yeah. Let me see. Can I get to it? It's going to be Raymond Fowler, Raymond Doctor Fowler, author of Watchers II and Betty Andreasson Luca together, and I'm sure you're familiar with both those names.
 
 [02:42:56] Caller 23:  
 Oh yeah. Okay, thanks.
