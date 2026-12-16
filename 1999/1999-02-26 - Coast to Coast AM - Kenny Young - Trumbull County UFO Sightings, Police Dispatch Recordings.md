@@ -350,13 +350,13 @@ Well, actually, what you've got there is something that I've received when they 
 When they sent you the tape,
 
 [00:24:25] Kenny Young:  
-Exactly. So I got an email that said, " Check your mailbox.
+Exactly. So I got an email that said, "Check your mailbox."
 
 [00:24:29] Art Bell:  
 Right,
 
 [00:24:30] Kenny Young:  
-Something is on its way." And I was, I kept my eyes on the mailbox for a day or two, and then, you know, there it was. The tape came, and I listened to it, and it just-I was thunderstruck by what I heard.
+"Something is on its way." And I was, I kept my eyes on the mailbox for a day or two, and then, you know, there it was. The tape came, and I listened to it, and it just-I was thunderstruck by what I heard.
 
 [00:24:41] Art Bell:  
 And this little joke headline that they put together, people in 911 centers. I used to do it myself. At the right time, they've got a lot of time on their hands, and then of course get frantic. But you do have moments, and so they pasted this thing together out of headlines, which came with a tape that says what, Kenny?
