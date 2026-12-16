@@ -539,7 +539,7 @@ Yes.
 For a return to a more spiritual connection with Earth.
 
 [00:46:14] James Redfield:  
-Right. You know, I think that it has to begin with each individual, and I think if you know what I've sought to do with my work, but The Celestine Prophecy and The Tenth Insight and as novels and The Celestine Vision, which is a nonfiction book that was out last fall, I've really tried to create an understanding of this framework, and I think it begins, as I said, with the individual, and it's it comes back to a perceived new state of awareness that I've defined as synchronicity or an alert expectation, and it has to be based on a connection, experiential connection with higher self and with a sense of waiting for guidance, and watching for the synchronicity, and using intuition to guide our actions. Now, you know that all that we've heard before, but you know what? What I'm trying to stress, I believe, is that this is a state of awareness that can be achieved, and it has to be practiced. One has to wake up in the morning and find that state of mind in which this alert expectation in which one's you know the events of the day respond. In other words, if one expects a synchronistic happen happening to occur right outside one's door, you know, as one starts one's day, you know, it's that sense of watching and waiting that opens up to this experience. And I think again, each of us have to take have to realize number one that that experience is available, and then number two, go looking for it and try to find it and do everything possible to get in that state of awareness and stay with it because that's the state of the sacred. And I think there's something about the energy of that awareness and many many people being in that awareness that heals the disruptive energy that I think mass society is creating.
+Right. You know, I think that it has to begin with each individual, and I think if you know what I've sought to do with my work, with The Celestine Prophecy and The Tenth Insight and as novels and The Celestine Vision, which is a nonfiction book that was out last fall, I've really tried to create an understanding of this framework, and I think it begins, as I said, with the individual, and it's it comes back to a perceived new state of awareness that I've defined as synchronicity or an alert expectation, and it has to be based on a connection, experiential connection with higher self and with a sense of waiting for guidance, and watching for the synchronicity, and using intuition to guide our actions. Now, you know that all that we've heard before, but you know what? What I'm trying to stress, I believe, is that this is a state of awareness that can be achieved, and it has to be practiced. One has to wake up in the morning and find that state of mind in which this alert expectation in which one's you know the events of the day respond. In other words, if one expects a synchronistic happen happening to occur right outside one's door, you know, as one starts one's day, you know, it's that sense of watching and waiting that opens up to this experience. And I think again, each of us have to take have to realize number one that that experience is available, and then number two, go looking for it and try to find it and do everything possible to get in that state of awareness and stay with it because that's the state of the sacred. And I think there's something about the energy of that awareness and many many people being in that awareness that heals the disruptive energy that I think mass society is creating.
 
 [00:48:51] Art Bell:  
 All right, here's what worries me. Let's see if you can respond to this. I agree with you completely. I see that there is a move toward this spirituality understanding among some, but the forces allied against it would appear to be insurmountable. And by that I mean oil companies. By that I mean simple human nature. People want homes. They want VCRs. They want a couple of cars. They want a couple and a half kids. They want you know they want they want they want. Those are very very powerful forces allied against the kind of spirituality that we're talking about, and so I have some pessimism about whether we're going to make it.
@@ -551,7 +551,7 @@ Well, yeah. The only thing I can say about that is that the, you know, the we do
 Right.
 
 [00:50:22] James Redfield:  
-And there was a the Republicans, the people who like to sponge off our national forests, both Democrats and Republicans, got together and they decided that they would create a new bill and try to push it through Congress, saying that the multinational corporations, the big the timber industry, go into our national forests and cut in places, much of those places, unspoiled virgin forest, ancient forest, and be exempt from all environmental laws. That means being able to clear cut right up to the salmon streams and so on.
+And there was a the Republicans, the people who like to sponge off our national forests, both Democrats and Republicans, got together and they decided that they would create a new bill and try to push it through Congress, saying that the multinational corporations, the big the timber industry, could go into our national forests and cut in places, much of those places, unspoiled virgin forest, ancient forest, and be exempt from all environmental laws. That means being able to clear cut right up to the salmon streams and so on.
 
 [00:51:06] Art Bell:  
 Sure.
@@ -629,7 +629,7 @@ I think that I think it's going to start slowly and build, and I think that how 
 A lot of people have kind of come to the conclusion with our current political process that they cannot make a difference. There are a lot of people who have given up on voting, and the whole political process because they think it runs without them and they have no effect on it.
 
 [01:01:41] James Redfield:  
-Absolutely, and that's a shame. And you know, everybody is. But see, that's up right now. The very fact that's the case is coming into consciousness, and I think that's going to be the impetus to do something about that. I think what we're going to have is new networks of people getting together and creating huge blocks of votes that they can then go to Washington with and say, you know, here you know, hundred thousand people that believe this and you know, want to stop clear cutting on our national forests, or want to stop the illegal dumping that's still going on in the oceans, and want the environmental laws really enforced instead of everybody looking the other way.
+Absolutely, and that's a shame. And you know, everybody is. But see, that's up right now. The very fact that's the case is coming into consciousness, and I think that's going to be the impetus to do something about that. I think what we're going to have is new networks of people getting together and creating huge blocks of votes that they can then go to Washington with and say, you know, here are, you know, 100,000 people that believe this and you know, want to stop clear cutting on our national forests, or want to stop the illegal dumping that's still going on in the oceans, and want the environmental laws really enforced instead of everybody looking the other way.
 
 [01:02:27] Art Bell:  
 Have you done a lot of world travel?
@@ -689,7 +689,7 @@ I think they would try to hide it.
 Yeah,
 
 [01:08:20] James Redfield:  
-I think if the Vatican got its hands on it would try to. Try to use that. I think you know there, you know, large institutions coming from a lot of different places. If they got their hands on that information, will try to hide it. And I'm sure there's a lot more information out there about our early origins than that's being hidden now. You know, but I think again, it's you know somewhere there's a heroic individual who will have his mind changed or his mind will change. That's deep within some of these organizations that'll begin to leak this information. But see, it won't come out in my view until we can until we ourselves reach a kind of state of awareness in which it makes sense. In other words, I think there are a lot of abilities that people had in early civilizations that we've totally lost.
+I think if the Vatican got its hands on it, it would try to hide it. I think you know there, you know, large institutions coming from a lot of different places. If they got their hands on that information, will try to hide it. And I'm sure there's a lot more information out there about our early origins that's being hidden now. You know, but I think again, it's you know somewhere there's a heroic individual who will have his mind changed or his mind will change. That's deep within some of these organizations that'll begin to leak this information. But see, it won't come out in my view until we can until we ourselves reach a kind of state of awareness in which it makes sense. In other words, I think there are a lot of abilities that people had in early civilizations that we've totally lost.
 
 [01:09:18] Art Bell:  
 No doubt.
@@ -887,7 +887,7 @@ That's right, and the information is getting out there, you know, in wider and w
 We have a link up, you know.
 
 [01:33:04] James Redfield:  
-That's right, and it's `CelestineVision.com`, and we'll try to also have what's going on out there in terms of people getting together and having networking and starting to have these intentional prayer moments in which we really try to beam some positive energy into situations.
+That's right, and it's `celestinevision.com`, and we'll try to also have what's going on out there in terms of people getting together and having networking and starting to have these intentional prayer moments in which we really try to beam some positive energy into situations.
 
 [01:33:30] Art Bell:  
 Yeah, I can tell you try to remain very positive. So let me ask you this: Do you have days? Do you have days when you listen to the radio news or turn on the television news or read the newspaper and you go? We seem to be losing.
@@ -980,7 +980,7 @@ Well, all right, back now to James Redfield. And James, I've got a tough one for
 Well, you know, I really don't. I mean, I think I must travel in circles now, where it's pretty much among people who are open, you know, and may not have a frame of reference, but they truly are open to the possibility of spiritual reality that they can explore. And but you know, I get some letters, and you know, I know I hear other stories, especially in various professions of people running into which into people who really are just paradigm bound. You know, it's not even really a healthy skepticism. It's just a reliance on well, that's on common sense when the common sense is behind the times.
 
 [01:40:26] Art Bell:  
-All right. Well, here's I see he doesn't say where he's writing this from. Facts of getting million faxes. This one says, " Dear Art, I have a copy of Celestine Prophecy near my night reading stand in bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
+All right. Well, here's I see he doesn't say where he's writing this from. Getting a million faxes. This one says, " Dear Art, I have a copy of Celestine Prophecy near my night reading stand in bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
 
 [01:41:09] James Redfield:  
 Well, yeah, just to a person like that, I would just say, hey, you know, just leave it on the shelf, and maybe later on look it over again, and it may sound a lot different.
@@ -1277,7 +1277,7 @@ I don't know. This came over WNDU, which is you know on the Vatican, which is th
 Gotcha.
 
 [02:14:38] Caller 10 (Lizard the Fiddler):  
-All of a sudden, the veterinarian said, " Well, gee, it must be coyotes are well well done."
+All of a sudden, the veterinarian said, " Well, gee, it must be coyotes or wild dogs."
 
 [02:14:44] Art Bell:  
 All right, all right. Thank you very much. I will try and follow up on that. Just by your getting that on the air, we will follow up on it. Fourteen animals with small puncture wounds that they originally thought to be a small caliber gun, but then they began talking about dog attacks in a petting zoo. Sounds a little fishy to me. How about you? So, if anybody can help us follow up on that, please. First-time caller line, you're on the air.
@@ -1811,7 +1811,7 @@ Yes. Good evening, Art.
 Good evening.
 
 [02:34:41] Caller 19 (Fred):  
-Good morning, I should say. Fred in Chula Vista and KOGO.
+Good morning, I should say. Fred in Chula Vista on KOGO.
 
 [02:34:44] Art Bell:  
 Yes, sir.
@@ -1853,7 +1853,7 @@ I've been thinking about doing that, just to see what I would get on you know si
 You will experience about a 300% improvement.
 
 [02:35:43] Caller 19 (Fred):  
-Okay, I only have to try that, though. But I tell you though, the commercial does not do the radio justice.
+Okay, I'm going to have to try that, though. But I tell you though, the commercial does not do the radio justice.
 
 [02:35:49] Art Bell:  
 I try.
