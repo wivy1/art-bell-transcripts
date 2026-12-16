@@ -1131,7 +1131,10 @@ How would you like a better life?
 And what did she say?
 
 [01:07:23] Kathleen A. Keating:  
-No, thank you. And that was about all she. She knew exactly who she was dealing with.
+No, thank you. And that was about all she said.
+
+[01:07:26] Art Bell:  
+She knew exactly who she was dealing with.
 
 [01:07:28] Kathleen A. Keating:  
 Yeah, yeah. You can feel it, Art. There is just, unfortunately, the package is very attractive, and very alluring. But you can feel that something is definitely wrong.
