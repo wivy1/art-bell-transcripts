@@ -1013,13 +1013,13 @@ An astronomer would be not at all very likely to necessarily see a UFO, would th
 They may not be looking with their instrumentation, most of them, but there's a crew of people who are looking at near Earth phenomena for purely astronomical or geophysical reasons? Who would?
 
 [01:06:04] Art Bell:  
-Okay, so for example, if a spaceship or the some something the size of a spaceship, I don't know what that would be, bigger say than the space station or as big as the space station, just as a reference.
+Okay, so for example, if a spaceship or the some something the size of a spaceship, I don't know what that would be, bigger say than the space station or as big as the space station, just as a reference...
 
 [01:06:19] William R. Alschuler:  
 Right. Right.
 
 [01:06:20] Art Bell:  
-Were coming toward Earth. How long would it take to see it? Or is it likely?
+...were coming toward Earth, how long would it take to see it? Or is it likely?
 
 [01:06:25] William R. Alschuler:  
 Well, that depends, I guess. I think that there is equipment in the world if it was pointed right at the object that could see it out as far as the moon. But you'd have to know where to look.
