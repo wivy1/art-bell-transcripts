@@ -121,11 +121,8 @@ For those who don't know, how big a town is Ely today?
 [00:24:22] Jeremy Meador:  
 It's between 2,500 and 4,000, depending on who you talk to and who you ask exactly.
 
-[00:24:29] Art Bell:  
-I think
-
 [00:24:30] Jeremy Meador:  
-Wikipedia says 3,500. I think.
+I think Wikipedia says 3,500. I think.
 
 [00:24:32] Art Bell:  
 3,500. And back at the time of the alleged crash, how big?
