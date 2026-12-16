@@ -1089,10 +1089,10 @@ Oh come on!
 This is the honest to God truth.
 
 [01:18:54] Art Bell:  
-Now, how how can you receive retroactive pay for a job that you cannot prove you were going to go be interviewed for in the first place? That seems patently ridiculous, dear. Well,
+Now, how how can you receive retroactive pay for a job that you cannot prove you were going to go be interviewed for in the first place? That seems patently ridiculous, dear.
 
 [01:19:07] Caller 19 (Diane):  
-I know it does, but let me tell you what happens.
+Well, I know it does, but let me tell you what happens.
 
 [01:19:10] Art Bell:  
 Well, there's not going to be time because we're coming up to the top of the hour. Sheesh! What is the matter with people out there, anyway? This is one strange night. Do you feel it? Maybe whatever caused the power grid to fail is now going to work on my callers. I don't know.
