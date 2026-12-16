@@ -298,7 +298,7 @@ Quantum jumping.
 I'm one thing since Janet mentioned your taste in music, which I can relate to because we're of the same generation. That perhaps as music evolves, we're actually doing the process of quantum jumping because we find ourselves in a very peculiar sounding kind of music these days, and to try to figure it out is beyond me. But is it? Well,
 
 [00:26:48] Art Bell:  
-You know, look, I I wonder if we're just not, you know, I know what's said. We're just getting old, right? And because I remember my dad when I liked rock and roll, my dad said, " How can you listen to that trash? And and I did too at great volume. So, but I don't think it's true. I really, I really don't think it's true. I mean, it was good then. It's mostly junk now. Not all, but the majority of it's kind of junk.
+You know, look, I I wonder if we're just not, you know, I know what's said. We're just getting old, right? And because I remember my dad when I liked rock and roll, my dad said, "How can you listen to that trash?" And and I did too at great volume. So, but I don't think it's true. I really, I really don't think it's true. I mean, it was good then. It's mostly junk now. Not all, but the majority of it's kind of junk.
 
 [00:27:15] Caller 6 (Anne Marie):  
 But yet, right? Indoors, because every time I hear your show and I hear these songs, I'm always brought back to that time, and and that amazes me. I I remember clearly as if I was experiencing those moments with every song. I can remember faces and people and and what we were doing.
