@@ -385,14 +385,20 @@ All right. Well, this track and this was recorded using the digital recorder, an
 [00:55:41] Art Bell:  
 Come enjoy the light. All right, let's see if that's what we hear. Here you go.
 
-[00:55:47] EVP recording:  
-Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan. Come enjoy the light. Come enjoy the light. Come enjoy the light.
+[00:55:47] Barbara McBeath (recording):  
+Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan.
+
+[00:55:55] EVP recording:  
+Come enjoy the light. Come enjoy the light. Come enjoy the light.
 
 [00:56:10] Art Bell:  
 Oh, come enjoy the light. Clearly said, "Come enjoy the light." Now, did you all hear that? If not, I what I do is I play these twice because I know a lot of people are straining to hear them and may not hear them the first time. Therefore, once again,
 
-[00:56:26] EVP recording:  
-Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan. Come enjoy the light. Come enjoy the light. Come enjoy the light. Come enjoy the light.
+[00:56:26] Barbara McBeath (recording):  
+Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan.
+
+[00:56:36] EVP recording:  
+Come enjoy the light. Come enjoy the light. Come enjoy the light. Come enjoy the light.
 
 [00:56:50] Art Bell:  
 Now, that's pretty interesting, isn't it? Considering that those who die, those that we get back, you know, the near death experiences rather than the full affair, all talk about the light.
