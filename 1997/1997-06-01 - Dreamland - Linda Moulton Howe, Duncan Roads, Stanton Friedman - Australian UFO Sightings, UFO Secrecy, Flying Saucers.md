@@ -527,16 +527,22 @@ All right, look, I'm trying. I'm going to lead you away from your field of exper
 Sure.
 
 [01:27:34] Art Bell:  
-The weather clearly seems to be changing. The ozone problems we're having in the Antarctic. There's now reports of simple single cells multicelled organisms that are undergoing actual genetic change. There's an ice field that's about to slip into the ocean. They say shortly. In other words, things in the environment seem to be on the move. Stan, that flood that was in the Red River Valley, the Canadian side of that-that's a 500-year flood.
+The weather clearly seems to be changing. The ozone problems we're having in the Antarctic. There's now reports of simple single cells multicelled organisms that are undergoing actual genetic change. There's an ice field that's about to slip into the ocean. They say shortly. In other words, things in the environment seem to be on the move, Stan.
 
-[01:28:11] Stanton Friedman:  
+[01:28:05] Stanton Friedman:  
+That flood that was in the Red River Valley, the Canadian side of that-that's a 500-year flood.
+
+[01:28:11] Art Bell:  
 Yes, sir.
 
-[01:28:12] Art Bell:  
+[01:28:12] Stanton Friedman:  
 You don't expect one like that except every 500 years.
 
+[01:28:15] Art Bell:  
+Yes, sir.
+
 [01:28:16] Stanton Friedman:  
-Yes, sir. And so there have been more weather extremes, if you will, hot, cold, you know, winds, all kinds of things.
+And so there have been more weather extremes, if you will, hot, cold, you know, winds, all kinds of things.
 
 [01:28:25] Art Bell:  
 A lot of wind.
