@@ -1371,7 +1371,13 @@ In other words, the modeling is set up on known information from when we did do 
 Well, it was set up on yeah, and probably when they went into the equations, I haven't seen the papers or literature, but probably then was put into the equations to see with a certain size bomb what type of wave you could generate. And it yeah, that was used as a going to be used as a weapon in the Cold War.
 
 [02:35:47] Art Bell:  
-Ted, you have been one incredible guest. That's all I've got to say. And you know our program is ending, but my guess is a lot of people are going to buy your books, and you're going to hear a lot about this program. Thank you. Believe me, the students tonight paid rapt attention. I guarantee it. Thank you, Ted.
+Ted, you have been one incredible guest. That's all I've got to say. And you know our program is ending, but my guess is a lot of people are going to buy your books, and you're going to hear a lot about this program.
+
+[02:35:58] Ted Bryant:  
+Thank you.
+
+[02:35:58] Art Bell:  
+Believe me, the students tonight paid rapt attention. I guarantee it. Thank you, Ted.
 
 [02:36:05] Ted Bryant:  
 Thank you, Art.
