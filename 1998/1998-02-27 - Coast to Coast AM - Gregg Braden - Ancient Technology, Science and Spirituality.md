@@ -17,7 +17,7 @@ Good morning, Art. It's a pleasure to be here this morning.
 I'm very happy to have you. With your background, perhaps you would take a moment. You were, after all, an aerospace engineer. I take it you have followed the Mars story and the Cydonia story and the face and the controversy and all the rest of it.
 
 [00:05:38] Gregg Braden:  
-Well, I have, Art. Actually, I, 1990, I left the corporation that actually built the probes that are doing the photography. They, the Martin Marietta Aerospace, had built the Viking probes back in the '70s, right? In '76, and they're playing a key role in this most recent mission. And what I have to confess is, from my location, I was unable to find this last hour's interview, so I'm kind of curious now, just from listening to you, what kind of what was the gist of the interview? What was happening with this latest?
+Well, I have, Art. Actually, in 1990, I left the corporation that actually built the probes that are doing the photography. They, the Martin Marietta Aerospace, had built the Viking probes back in the '70s, right? In '76, and they're playing a key role in this most recent mission. And what I have to confess is, from my location, I was unable to find this last hour's interview, so I'm kind of curious now, just from listening to you, what kind of what was the gist of the interview? What was happening with this latest?
 
 [00:06:12] Art Bell:  
 Well, Dr. Malin indicated that it would be for him a high point in his career were he able to image Cydonia and prove, for example, that the face on Mars is not a natural thing, and that he would boy get it out automatically like this. He said, in my opinion, it's going to be about one in fifty million that it's a not natural, and he said that'd be like hitting the $50 million lottery. Now, when you listen to other scientists, Gregg, they come up with numbers almost as strong on the other side, you know, indicating that the work they have done, very extensive with what we have, indicates there's a very little chance that these objects are natural at all.
@@ -65,7 +65,7 @@ Right.
 Is that accurate?
 
 [00:10:27] Gregg Braden:  
-Subtext that suggests that the there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last fifty thousand years or so, prior to its closing around the ice age about ten thousand five hundred years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
+There are subtexts that suggest that there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last fifty thousand years or so, prior to its closing around the ice age about ten thousand five hundred years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
 
 [00:11:00] Art Bell:  
 Oh yes.
@@ -266,7 +266,7 @@ There you go.
 That have evolved over time. What I'm saying now, Art, is that you and me and our listeners in this generation, we have a choice now because we have the opportunity to rise above what that means and find a more positive way to acknowledge it. Say, okay, it happened 1,700 years ago. This is now. Let's bring this wisdom into our lives now. Let's integrate it into our societies responsibly, into our technologies, and let's take humanity to places that we've only dreamed of in conscious memory. Because we've already been angry. We've already chastised those who, you know, have kept this from us before. I think we have the choice now to move in a new direction and to do this a new way. And again, maybe that's just my the optimist in me. I've seen this happen before in smaller groups.
 
 [00:24:41] Art Bell:  
-I am going to be going on a cruise in May Doctor Zahi Hawass, who is the Antiquities Director at Giza, and Graham Hancock, Robert Bauval, Dannion Brinkley, and I'm going to be moderating a debate between these gentlemen. Every prospect, some one of them, or even me, may be going into the sea. That was a comment made, by the way, by Doctor Hawass.
+I am going to be going on a cruise in May with Doctor Zahi Hawass, who is the Antiquities Director at Giza, and Graham Hancock, Robert Bauval, Dannion Brinkley, and I'm going to be moderating a debate between these gentlemen. Every prospect, some one of them, or even me, may be going into the sea. That was a comment made, by the way, by Doctor Hawass.
 
 [00:25:07] Gregg Braden:  
 It's cold water up there, Art.
@@ -1906,7 +1906,7 @@ Oh, thank you.
 All right, first time caller line. You're on the air with Gregg Braden. Hi.
 
 [02:16:50] Caller 8:  
-You're so art. It's so refreshing to hear a guest just tonight who is so positive about the future, and spare me from the haters of the world who can only spread fear. And you know that emotion that that emotion does to our
+You're so art. It's so refreshing to hear a guest just tonight who is so positive about the future, and spare me from the Dames of the world who can only spread fear. And you know that emotion that that emotion does to our
 
 [02:17:08] Art Bell:  
 Well, I'm kind of against attacking people who are not here to defend themselves.
@@ -1936,7 +1936,7 @@ Art, if you'd asked me that 15 years ago, I would have said it's a race, and wha
 Yes, although you are suggesting that if enough people cling to that obsolete belief system, as you call it, that that we are doomed.
 
 [02:20:33] Gregg Braden:  
-If that were the case, Art, and what I see is an overwhelming support. I have the opportunity to travel globally, and I can go to a little village in the Andes Mountains. We were just in Egypt in January. We'll be in Tibet in April, and back in Peru and Bolivia. And I can speak to people who know nothing about the face on Mars. Who don't know anything about the shift of the ages, and they say something's changed in their village. Something changed in their family. Something's changed in the way they feel about life. And to me, that's exciting and that's positive. I believe that we're making the shift right now, and that evenings like this, people listen to this and they won't agree with what's being heard, and that's great because what happens is they say, I don't agree with this. I think this is happening, and that sets them on a course of discussion and opening to the realm of possibilities. And then you and I have done our jobs really well, really well together.
+If that were the case, Art, and what I see is an overwhelming support. I have the opportunity to travel globally, and I can go to a little village in the Andes Mountains. We were just in Egypt in January. We'll be in Tibet in April, and back in Peru and Bolivia. And I can speak to people who know nothing about the face on Mars. Who don't know anything about the shift of the ages, and they say something's changed in their village. Something changed in their family. Something's changed in the way they feel about life. And to me, that's exciting and that's positive. I believe that we're making the shift right now, and evenings like this, people will listen to this and they won't agree with what's being heard, and that's great because what happens is they say, I don't agree with this. I think this is happening, and that sets them on a course of discussion and opening to the realm of possibilities. And then you and I have done our jobs really well, really well together.
 
 [02:21:32] Art Bell:  
 In my case, as I've listened to you, Gregg, I cannot embrace all that you say is so, but on the other hand, I absolutely don't reject it as a definite possibility.
@@ -2137,7 +2137,7 @@ Yeah. One thing that I was thinking of earlier, and you made the point that I wa
 Yes.
 
 [02:31:36] Caller 11 (Rick):  
-Well, just the fact of writing a letter means that a certain level they're aware. They're being exposed to it, so there's hope for change. And the two questions I have are basically one for you, Gregg, and that would be we're talking a lot about kind of raising the spiritual awareness and the vibratory level, you know, through teachings and writings, perhaps some of them that we've lost. What about the external possibility that we're going to a different area of space with a vibratory level of space itself is different and might change us?
+Well, just the fact of writing a letter means that at a certain level they're aware. They're being exposed to it, so there's hope for change. And the two questions I have are basically one for you, Gregg, and that would be we're talking a lot about kind of raising the spiritual awareness and the vibratory level, you know, through teachings and writings, perhaps some of them that we've lost. What about the external possibility that we're going to a different area of space with a vibratory level of space itself is different and might change us?
 
 [02:32:05] Art Bell:  
 I think the vibratory level of the Earth, actually, the Schumann resonance, you believe is going up, moving up, don't you, Gregg?
@@ -2146,10 +2146,10 @@ I think the vibratory level of the Earth, actually, the Schumann resonance, you 
 Well, we didn't get into that tonight. There's a lot of controversy. It's Earth vibration, which now is being measured as something different than Schumann out of the atmosphere.
 
 [02:32:24] Art Bell:  
-All right, we're not going to have time to get into this. We've that material here for a good dozen shows at least.
+All right, we're not going to have time to get into this. We've got material here for a good dozen shows at least.
 
 [02:32:31] Gregg Braden:  
-Can I? I'd like just in response to that. Where I'd like to say, and again, Rick is your name?
+Can I? I'd like just in response to that. What I'd like to say, and again, Rick is your name?
 
 [02:32:36] Art Bell:  
 He's already off. Okay, we're out.
