@@ -191,7 +191,7 @@ Right. Well, I chose the word beast because even right from the beginning, I was
 Well, I can see what you described being upright and very furry could be described as Bigfoot, really. And what you described also was tall, and so there's a lot of similarity there.
 
 [00:28:56] Linda S. Godfrey:  
-There is some right, but anybody who gets a good look at it is usually quite quite sure that it's one or the other because there are also some really big differences. The Bigfoot, for instance, is usually not only taller but weighs probably two or three times as much. It's much more muscular. got the long arms that come down much farther than a human's or a dog would. You don't see the ears. It's usually, you know, you might see the the crest on the head or the round head covered with fur all over. It does not have that long muzzle. Some of them have a slightly prognathic jaw or or slight protrusion, but you can see that in some humans too. You know, it's but people describe with the dogman is this long jaw full of canine teeth fangs. Whereas people that I know that have seen a Bigfoot mouth up close, an open Bigfoot mouth up close, have described teeth that look more like really big human teeth. You know, they're they're the flat right flat type. So that's different. The biggest difference is probably in their legs. The Bigfoot is some sort of primate. We don't know what kind for sure, but it walks flat-footed. That much we know. Its footprints are very much like a human's, very large. Whereas the canine walks. I guess the official term is digitigrade on its toe pads, and people will say this is. I still hear it continually with almost every case report. People will say, you know, it ran or it walked really well on its hind legs, except its legs were facing backwards. Legs were turned backwards, and by that they're meaning that they observed that this was walking on its toe pads, and then there's the little thin leg area leading up to what would be analogous to the human heel and ankle area, which we would call the hock in an animal.
+There is some right, but anybody who gets a good look at it is usually quite quite sure that it's one or the other because there are also some really big differences. The Bigfoot, for instance, is usually not only taller but weighs probably two or three times as much. It's much more muscular. It's got the long arms that come down much farther than a human's or a dog would. You don't see the ears. It's usually, you know, you might see the the crest on the head or the round head covered with fur all over. It does not have that long muzzle. Some of them have a slightly prognathic jaw or or slight protrusion, but you can see that in some humans too. You know, it's but people describe with the dogman is this long jaw full of canine teeth fangs. Whereas people that I know that have seen a Bigfoot mouth up close, an open Bigfoot mouth up close, have described teeth that look more like really big human teeth. You know, they're they're the flat right flat type. So that's different. The biggest difference is probably in their legs. The Bigfoot is some sort of primate. We don't know what kind for sure, but it walks flat-footed. That much we know. Its footprints are very much like a human's, very large. Whereas the canine walks. I guess the official term is digitigrade on its toe pads, and people will say this is. I still hear it continually with almost every case report. People will say, you know, it ran or it walked really well on its hind legs, except its legs were facing backwards. Legs were turned backwards, and by that they're meaning that they observed that this was walking on its toe pads, and then there's the little thin leg area leading up to what would be analogous to the human heel and ankle area, which we would call the hock in an animal.
 
 [00:30:56] Art Bell:  
 Right.
@@ -338,7 +338,7 @@ Pretty good proof, actually. All right, Linda, hold tight. We'll be right back.
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:22] Art Bell:  
-We will get the telephones. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, " I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore. I guess.
+We will get the telephones. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, " I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore." I guess.
 
 [00:48:09] Linda S. Godfrey:  
 Is he? I'm sorry. Did he say about a show? I'm. I didn't quite understand.
@@ -425,7 +425,7 @@ Well, I experiment myself in smaller ways, but I've been working on a larger stu
 Like what? Like what, Linda?
 
 [00:56:06] Linda S. Godfrey:  
-Well, the only dog man encounter that I've had, and I believe that it was, although I can't totally prove it, it starts out my book, *The Michigan Dogman*, titled *The Michigan Dogman*. I was on site with a History Channel cameraman on a very remote gravel road in Michigan, kind of near the huge Manistee National Forest, with a couple of witnesses. And it was about 2:00 a.m., 2:30 a.m. It was like 90 degrees and almost 100% humidity. We were just, you know, drenched in sweat, and we kept hearing sounds like some large dog shaking its fur out, like 30 feet away in the bushes. We kept seeing yellow eyes shine. We kept hearing things trotting around us, and finally, we had a spotlight set up on the road, and finally, I happened to look one way and saw something start to run across the road. And its fur was just the edge of its spine. The fur was caught in that spotlight. It was gray fur. I could see very clearly. I wasn't that far away from it, and it was vertical. And we know that it was at least seven feet tall because it momentarily blotted out a reflective road sign when it crossed to the other side of the road. And one of the other witnesses saw it too. Of course, the cameraman had his camera aimed the opposite direction during the few moments it took for that thing to cross. And at that point, the witnesses just started trembling because they'd had one of them. They'd seen a tall gray one and a shorter, dark brown one, and wanted to chase their car, and they insisted we leave at that point.
+Well, the only dog man encounter that I've had, and I believe that it was, although I can't totally prove it, it starts out my book, *The Michigan Dogman*, titled *The Michigan Dogman*. I was on site with a History Channel cameraman on a very remote gravel road in Michigan, kind of near the huge Manistee National Forest, with a couple of witnesses. And it was about 2:00 a.m., 2:30 a.m. It was like 90 degrees and almost 100% humidity. We were just, you know, drenched in sweat, and we kept hearing sounds like some large dog shaking its fur out, like 30 feet away in the bushes. We kept seeing yellow eyes shine. We kept hearing things trotting around us, and finally, we had a spotlight set up on the road, and finally, I happened to look one way and saw something start to run across the road. And its fur was just the edge of its spine. The fur was caught in that spotlight. It was gray fur. I could see very clearly. I wasn't that far away from it, and it was vertical. And we know that it was at least seven feet tall because it momentarily blotted out a reflective road sign when it crossed to the other side of the road. And one of the other witnesses saw it too. Of course, the cameraman had his camera aimed the opposite direction during the few moments it took for that thing to cross. And at that point, the witnesses just started trembling because they'd had one of them. They'd seen a tall gray one and a shorter, dark brown one, and one had chased their car, and they insisted we leave at that point.
 
 [00:57:49] Art Bell:  
 My God, you have one actual, real, no question sighting. The History Channel there with the cameraman; he's pointing the other way.
@@ -452,7 +452,7 @@ Then your camera was gone.
 And
 
 [00:58:37] Linda S. Godfrey:  
-Yeah, I finally ran out of battery and film, and I placed it inside the the van, the History Channel van, where nobody would have been able to get it. If either the two witnesses had had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
+Yeah, I finally ran out of battery and film, and I placed it inside the the van, the History Channel van, where nobody would have been able to get it. If either of the two witnesses had had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
 
 [00:59:08] Art Bell:  
 Here's Greg from Aldonia. He says, " Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing. Bray Road thing. A lot of them.
@@ -707,7 +707,7 @@ At least it wasn't your sister-in-law. There you go. Okay, let's go. Let's go to
 Hello, Linda. Hello, Art. Hi. Hi. I saw a creature when I was camping in Pennsylvania. I don't know if you're familiar with that area at all.
 
 [01:22:02] Linda S. Godfrey:  
-Somewhat. I get a lot of I get a lot of reports from there.
+Somewhat. I get a lot of reports from there.
 
 [01:22:06] Caller 3:  
 Okay, great. Well, I was with a couple friends of mine, and they saw it as well. And it it had yellow eyes. It had almost like a human face with very long, very big, almost kind of wrinkly ears that had hair on their fur on that as well, and on their faces, like all all the way on its face, it had very large hands, but very skinny arms. Mhm. And it also had. I noticed that its legs were, you know, like the the knees bent backwards, like hyperextending, you know, in a way. And
@@ -737,7 +737,7 @@ That's the usual reaction. I actually have had two sheriff's deputies from a nea
 Wow. Okay. And another thing, I heard it. I I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a like a scream, and and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
 
 [01:26:38] Linda S. Godfrey:  
-Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email, report this, I'd really appreciate it because it really might make it in a book.
+Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email report of this, I'd really appreciate it because it really might make it in a book.
 
 [01:27:04] Linda S. Godfrey:  
 Absolutely,
@@ -890,13 +890,13 @@ Yeah, I've read some of those, and I I am fairly familiar with them. Not everyon
 Was just that because he talks about the being able to become a creature, and you know I I somewhat tie that to that, and just talking to my family and what I've got them on camera talking in Spanish about what they see, I you know just started doing my own research. I also came upon an author known as Daniel Britton Garrison from the eighteen hundreds. I don't know if you're familiar with his works as well.
 
 [01:36:29] Linda S. Godfrey:  
-No, that one doesn't ring a bell. Interesting.
+No, that one doesn't ring a bell. It's interesting.
 
 [01:36:31] Art Bell:  
 Are there legends in Spanish about humans that can become creatures?
 
 [01:36:39] Caller 5:  
-Oh yes, it's a it's something that's like like she said the tribes don't talk about it because come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera. Then telling about it in Spanish, and it goes pre prehistoric times.
+Oh yes, it's a it's something that's like like she said the tribes don't talk about it because it'll come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera. Then telling about it in Spanish, and it goes pre prehistoric times.
 
 [01:37:10] Linda S. Godfrey:  
 So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
@@ -1277,7 +1277,7 @@ EVPs scare me even more than mountain lions. And I've heard some really good one
 Okay, James on Skype. Hello there, you're on the air with Linda Godfrey.
 
 [02:08:31] Caller 11 (James):  
-Hello, Art and Linda. I just wondered if Linda ever heard the story of the Wooly Burger in Ohio, Central Ohio.
+Hello, Art and Linda. I just wondered if Linda had ever heard the story of the Wooly Burger in Ohio, Central Ohio.
 
 [02:08:40] Linda S. Godfrey:  
 The Wooly Bear. Wooly Burger. Burger. Wooly.
@@ -1463,7 +1463,7 @@ Yes.
 And they got out of the the car and it turned around and looked at them. Came back. I'm saying or he's saying three feet away. This thing comes up to him and he it's it stinks like so bad. He can't even you know he he's like the only thing I could describe is a dirty dog like he would get from a pound.
 
 [02:15:17] Art Bell:  
-I've got it. Listen, our show our show is ending here. I
+I've got it. Listen, our show is ending here. I
 
 [02:15:20] Caller 13 (Chris):  
 Yeah,
