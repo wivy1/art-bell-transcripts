@@ -644,16 +644,16 @@ Yeah, yeah, big big explosion, and we're still riding it out right now.
 All right. I have a great variety of guests on this program, John, from people who believe that man has only been here six thousand years, to guests who believe man has been here again and again and again, that civilizations have come and gone and man has come and gone through events like the one you're talking about and others. Where do you fit in? How old? How long do you think man's been walking around?
 
 [01:13:10] John Cogan:  
-Oh, as as as a hominoid, that is bipedal on her back legs and all that sort of stuff.
+Oh, as as as a hominoid, that is bipedal on our back legs and all that sort of stuff.
 
 [01:13:17] Art Bell:  
 Yes,
 
 [01:13:17] John Cogan:  
-A couple million years before that, we drift off into the ape family and then down to little tiny things that ran around under the trees. We were.
+A couple million years. Before that, we drift off into the ape family and then down to little tiny things that ran around under the trees. We were underfoot.
 
 [01:13:27] Art Bell:  
-So you're underfoot. You're an evolutionist.
+So you're an evolutionist.
 
 [01:13:29] John Cogan:  
 Oh yes, I sure am.
