@@ -1912,8 +1912,11 @@ Yeah, well, a lot of people do. If you pick up a copy of Shadow World, you see s
 [02:21:54] Caller 11:  
 And I do thank you, Coach Jonas, so much for you know providing a format for this because you know these are things that a lot of people, I think, as you said, we all have it as a child, but we somehow lose it as an adult.
 
-[02:22:02] Art Bell:  
-That's right. Good night, my friend, and thank you. Thanks.
+[02:22:02] Brad Steiger:  
+That's right.
+
+[02:22:03] Art Bell:  
+Good night, my friend, and thank you. Thanks.
 
 [02:22:05] Brad Steiger:  
 Thanks for sharing that.
