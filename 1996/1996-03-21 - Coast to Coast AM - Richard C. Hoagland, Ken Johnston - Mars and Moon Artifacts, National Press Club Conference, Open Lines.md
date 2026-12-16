@@ -471,11 +471,8 @@ All right. So, you had coverage by Telemundo worldwide.
 [00:40:56] Richard C. Hoagland:  
 We had Australian television. We had German television. I did interviews. We were mobbed with cameras. Ken was mobbed with cameras. Alex was mobbed with cameras. Fox did a very good interview here, which ran coast to coast at various times on the Fox Network. Very balanced coverage, right, Ken? Right. Absolutely.
 
-[00:41:13] Art Bell:  
-Well, they were
-
-[00:41:13] Unknown Speaker 3:  
-Fair.
+[00:41:13] Ken Johnston:  
+Well, they were fair.
 
 [00:41:14] Art Bell:  
 Oh, they were fair. I'm glad to hear it. Well, maybe this will be enough of a spark to ignite yet more massive coverage. Ken, what's your attitude about that? Do you think NASA will begin looking hard at this now? I
@@ -520,10 +517,7 @@ We have with us Richard C. Hoagland, and we have a contractor to NASA. He is Ken
 Right. As we go back to our two guests, this report of coverage by KABC Television in Los Angeles tonight at 11:30, actually after we went on the air, female anchor. Well, the man that once said he found a human-like face in a photograph on Mars tonight claims he's spotted signs of an ancient civilization on the moon. Richard C. Hoagland held a news conference, displaying magnified portions of pictures taken by the Apollo astronauts on the lunar surface. Now he sees a Grecian-like temple, a mile and a half high formation, and what he calls a glass dome. Apollo 12 astronaut Alan Bean says not true. He took many of those photos. Says he doesn't see any signs of civilizations, or little moon condos, or anything else. Other anchor, maybe he needs new glasses. Female, maybe. That was the essence of a newscast that ran at 11:30 on KABC Television in Los Angeles. Richard, do you want to react to that?
 
 [00:46:11] Richard C. Hoagland:  
-It's interesting about Alan Bean. We have a film that was released by NASA in 1969 called Apollo 12: Pinpoint for Science, which was the half-hour official NASA PR film on the Apollo 12
-
-[00:46:26] Unknown Speaker 1:  
-Mission.
+It's interesting about Alan Bean. We have a film that was released by NASA in 1969 called Apollo 12: Pinpoint for Science, which was the half-hour official NASA PR film on the Apollo 12 mission.
 
 [00:46:27] Richard C. Hoagland:  
 And we have had that film analyzed frame by frame. There are some remarkable sequences from that film, and I have to describe how the film was made because when when when the Apollo program was underway, what people have to understand is there was this incredible demand for time. Ken, how many hours a day were you putting in on Apollo when you were there?
@@ -639,13 +633,13 @@ Right and you you could actually see some of these right there in fact that my w
 [00:54:17] Richard C. Hoagland:  
 There's something else all right
 
-[00:54:18] Unknown Speaker 4:  
+[00:54:18] Unknown Speaker 3:  
 Yes
 
 [00:54:20] Richard C. Hoagland:  
 Yes two years ago when Alan Bean and it's interesting that Alan Bean has has been picked you know obviously he's been picked because we cited him at the press conference this morning is one of the guys that we've got photographs up standing in front of these things we also have the lunar module parked right in front of one of these step tiered buttresses which is identical to the same kind of buttressing we see on the Apollo 14 data 122 miles away but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
-[00:54:59] Unknown Speaker 5:  
+[00:54:59] Unknown Speaker 4:  
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
@@ -831,7 +825,7 @@ Susan was very good.
 [01:07:09] Art Bell:  
 The
 
-[01:07:09] Unknown Speaker 6:  
+[01:07:09] Unknown Speaker 5:  
 Evidence
 
 [01:07:10] Richard C. Hoagland:  
@@ -939,7 +933,7 @@ Will come forward
 [01:15:01] Richard C. Hoagland:  
 And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
-[01:15:09] Unknown Speaker 7:  
+[01:15:09] Unknown Speaker 6:  
 All right.
 
 [01:15:10] Richard C. Hoagland:  
@@ -1047,7 +1041,7 @@ And this is part of the.
 [01:20:13] Richard C. Hoagland:  
 This is part of the
 
-[01:20:13] Unknown Speaker 8:  
+[01:20:13] Unknown Speaker 7:  
 Evidence. Yes,
 
 [01:20:14] Art Bell:  
