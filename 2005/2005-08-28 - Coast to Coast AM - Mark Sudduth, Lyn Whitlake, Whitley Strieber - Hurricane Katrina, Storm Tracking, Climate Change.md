@@ -941,7 +941,13 @@ Right?
 Hopefully, maybe we'll get it down to a category three, if all goes well.
 
 [01:19:35] Art Bell:  
-Yes, prayer is in order. Absolutely in order. Indeed, it is. And frankly, at this moment, that's about all that's left. Whitley is prayer. Well, it is. What's going to happen is going to happen. It's right there. So, Whitley, you and I have written a lot about climate, climate change, rapid climate change.
+Yes, prayer is in order. Absolutely in order. Indeed, it is. And frankly, at this moment, that's about all that's left, Whitley, is prayer.
+
+[01:19:45] Whitley Strieber:  
+Well, it is.
+
+[01:19:45] Art Bell:  
+What's going to happen is going to happen. It's right there. So, Whitley, you and I have written a lot about climate, climate change, rapid climate change.
 
 [01:19:59] Whitley Strieber:  
 And this is part of it. It is exactly the sort of thing that I was afraid and you were afraid would start to happen, and it is happening. And the National Weather Service is saying this is only the beginning for this year. That there are going to likely be even stronger storms or more storms between now and the end of the season, which probably won't come until mid or late October. So we could be back on the air in a few weeks with another storm. Hopefully, we won't be. Unfortunately, unfortunately, New Orleans. The situation there is it's almost unimaginable if this does not drop back to the point where the storm surge is under 15 feet, and if the levees are breached. Right now, they are looking at estimates predicting 60 to 80 percent of the city's houses destroyed by the wind, and with flood damage, in addition to that, homeless American city, a million people without homes.
