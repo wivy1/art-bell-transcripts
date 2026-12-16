@@ -1600,115 +1600,115 @@ Good signal.
 [02:05:08] Art Bell:  
 Well, twenty is all right. Trouble with twenty meters is it's so damn crowded, and I'm kind of hanging out for when 15 and 10 begin to open back up. That's ham talk about frequencies. So, one of these days, when things get better on the higher bands, you'll see me up there. I used to favor 10 meters a lot, and I'm waiting for it to open back up again. All right. So that that news conference is now underway on C-SPAN 2. At the very least, you've got to get there and roll a tape. It is historic. Trust me, you'll want to keep it. West of the Rockies, you're on the air.
 
-[02:05:46] Caller 25 (Ardick):  
-Hi, Ardick Planita from North Vancouver, British Columbia.
+[02:05:46] Caller 25 (Juanita):  
+Hi, Art. It's Juanita from North Vancouver, British Columbia.
 
 [02:05:49] Art Bell:  
 Well, good morning.
 
-[02:05:50] Caller 25 (Ardick):  
+[02:05:50] Caller 25 (Juanita):  
 Good morning. I talked to you a little while ago, and you were mentioning that you had heard that some people were trying to get you off the radio up here.
 
 [02:05:59] Art Bell:  
 Oh yes,
 
-[02:06:00] Caller 25 (Ardick):  
+[02:06:00] Caller 25 (Juanita):  
 Yes. Well, I called CFUN and talked to their program director, and he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at ten o'clock.
 
 [02:06:23] Art Bell:  
 Oh, they are. Mm-hmm.
 
-[02:06:25] Caller 25 (Ardick):  
+[02:06:25] Caller 25 (Juanita):  
 They are ran a little blurb on their radio that due to the demand, they're starting you at ten.
 
 [02:06:33] Art Bell:  
 Well, thank you, thank you, thank you, CFUN.
 
-[02:06:37] Caller 25 (Ardick):  
+[02:06:37] Caller 25 (Juanita):  
 Yeah, I'm.
 
 [02:06:38] Art Bell:  
 There was a rumor. I got several emails, and you know when I begin hearing from several sources. Then I pay attention that there was a certain Canadian talk host who's on during similar hours and was making a protest, having people call stations saying that I should be taken off because of Canadian content laws or something or another. I something like that.
 
-[02:07:04] Caller 25 (Ardick):  
+[02:07:04] Caller 25 (Juanita):  
 Yeah, he was saying he wished he knew who started the rumor because if that was true, they couldn't have like Dr. Laura on and a couple other people they have on that are all from the states.
 
 [02:07:14] Art Bell:  
 Have they been relaxing the Canadian content rule a little bit, or what's going on up there?
 
-[02:07:22] Caller 25 (Ardick):  
+[02:07:22] Caller 25 (Juanita):  
 I don't necessarily know if they've been relaxing it, but I know they're going to get a lot of angry people because most Canadians watch everything American on TV, I can give you one example. You probably don't know about Country Music Television station. They took that off up here and put a Canadian national country music station, and everybody complained. So they finally had to go back and put CMT back on. So I don't think you have anything to worry about.
 
 [02:07:53] Art Bell:  
 Canadian country music, huh?
 
-[02:07:56] Caller 25 (Ardick):  
+[02:07:56] Caller 25 (Juanita):  
 Yeah, more like more. I mean, there are some Canadian country singers that are singing, you know, out of Nashville, but they were doing more stuff that was absolutely lousy.
 
 [02:08:08] Art Bell:  
 Are there Canadian cowboys?
 
-[02:08:12] Caller 25 (Ardick):  
+[02:08:12] Caller 25 (Juanita):  
 Yeah, we have cowboys that here. Yeah, we do, and we had quite a joke this morning. We had an earthquake up here.
 
 [02:08:20] Art Bell:  
 Oh,
 
-[02:08:21] Caller 25 (Ardick):  
+[02:08:21] Caller 25 (Juanita):  
 7:41, a 4.5.
 
 [02:08:25] Art Bell:  
 Oh, that'll get your attention.
 
-[02:08:26] Caller 25 (Ardick):  
+[02:08:26] Caller 25 (Juanita):  
 Yes, it felt like somebody rammed a car into my house, and my windows were all rattling. And I've lived in California long enough to recognize them. It scared quite a few people.
 
 [02:08:36] Art Bell:  
 Yeah, this earthquake was predicted by Mr. Berkland. I mean, right on the nose. So anyway, listen, I want to thank you, and I want to thank CFUN particularly for beginning us at ten o'clock and putting a squash to that rumor.
 
-[02:08:52] Caller 25 (Ardick):  
+[02:08:52] Caller 25 (Juanita):  
 Well, I'm sure they'll be glad it got on the air. As I say, they probably got a lot of calls.
 
 [02:08:57] Art Bell:  
 All right, folks, stop calling CFUN. They get the point.
 
-[02:09:00] Caller 25 (Ardick):  
+[02:09:00] Caller 25 (Juanita):  
 I did not see that program you're talking about today on Roswell.
 
 [02:09:05] Art Bell:  
 Yes,
 
-[02:09:06] Caller 25 (Ardick):  
+[02:09:06] Caller 25 (Juanita):  
 But I think we'll eventually see it on Dick Clark's Duper program.
 
 [02:09:10] Art Bell:  
 Well, as I say, it's running right now, right this minute.
 
-[02:09:14] Caller 25 (Ardick):  
+[02:09:14] Caller 25 (Juanita):  
 I don't have these down. I don't know if we can get that up here, but
 
 [02:09:18] Art Bell:  
 Yeah, that's the one thing Canadians might not even care about is C-SPAN. Americans barely care about it, but I can understand it would really bore Canadians.
 
-[02:09:26] Caller 25 (Ardick):  
+[02:09:26] Caller 25 (Juanita):  
 I don't know. I've never seen it, so I don't know what their programs would be like. But no, I don't think it necessarily would. As I said, we watch mostly. If we watch TV, it's mostly all American programs that we watch.
 
 [02:09:39] Art Bell:  
 Well, C-SPAN, as a rule, I mean, they do other things, but they generally cover Congress and the Senate.
 
-[02:09:44] Caller 25 (Ardick):  
+[02:09:44] Caller 25 (Juanita):  
 Ah, I see.
 
 [02:09:45] Art Bell:  
 So I wouldn't think that.
 
-[02:09:46] Caller 25 (Ardick):  
+[02:09:46] Caller 25 (Juanita):  
 Probably, we don't even want to listen to our stuff. I don't think we want to listen to yours either.
 
 [02:09:52] Art Bell:  
 I don't blame you. All right, thank you.
 
-[02:09:54] Caller 25 (Ardick):  
+[02:09:54] Caller 25 (Juanita):  
 Thank you.
 
 [02:09:55] Art Bell:  
