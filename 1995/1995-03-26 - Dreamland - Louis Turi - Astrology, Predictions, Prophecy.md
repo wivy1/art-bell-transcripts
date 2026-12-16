@@ -954,7 +954,7 @@ Yes.
 [00:56:37] Louis Turi:  
 Basically, this is what it is. Yes. Plus, you have also you have to respect the universal law, which is based on the moon fluctuations.
 
-The moon control our psyche. When she is waxing, like the farmers used to do, they use the crops. They use the moon fluctuations to for their crops. So if you put your endeavors, invest when the moon is waxing. Chances are your outcome will be positive. Anything after the full moon, obviously, is going against the energy or the ladder of the universe, so to speak. Again, I cannot explain this in detail. It cannot be done in my book.
+The moon control our psyche. When she is waxing, like the farmers used to do, they use the crops. They use the moon fluctuations to for their crops. So if you put your endeavors, invest when the moon is waxing. Chances are your outcome will be positive. Anything after the full moon, obviously, is going against the energy or the ladder of the universe, so to speak. Again, I cannot explain this in detail. It can all be done in my books.
 
 [00:57:08] Art Bell:  
 All right, East of the Rockies, you're on the air with Dr. Turi. Where are you calling from, please?
