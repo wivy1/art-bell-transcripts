@@ -983,10 +983,10 @@ And I have a material comment about blackouts in the the coast, both coasts, and
 Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First time caller line, you're on the air with John Rhodes. Hi.
 
 [01:24:14] Caller 7:  
-Hi, Art. Congratulations for a great show. This is New Orleans calling. New
+Hi, Art. Congratulations for a great show. This is New Orleans calling.
 
 [01:24:19] Art Bell:  
-Orleans, yes sir.
+New Orleans, yes sir.
 
 [01:24:19] Caller 7:  
 Yes, sir. Art, several weeks ago you had a UFO guest on that talked about UFOs, and he brought up a particular incident where the United States military had surrounded a downed craft, went on board, discovered that the occupants were reptilian type occupants on board, and when apparently in a alcove of this spaceship, discovered human remains, human bones, and I was wondering if your guest had any knowledge of that incident or any similar incidents.
