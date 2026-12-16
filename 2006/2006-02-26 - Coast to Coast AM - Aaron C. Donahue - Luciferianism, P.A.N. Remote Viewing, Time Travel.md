@@ -1751,7 +1751,13 @@ I, in fact, before I call, I came to this conclusion after I called and as I was
 Yeah, so
 
 [02:08:36] Caller 13:  
-You made your decision before you called. I came with the question. Thank you, caller next. I came with the question about the.
+You made your decision before you called. I came with the question.
+
+[02:08:38] Aaron C. Donahue:  
+Thank you, caller. Next.
+
+[02:08:39] Caller 13:  
+I came with the question about the-
 
 [02:08:42] Aaron C. Donahue:  
 Yeah, great.
