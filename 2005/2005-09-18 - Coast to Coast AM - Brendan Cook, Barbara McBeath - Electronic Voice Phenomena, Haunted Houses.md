@@ -1490,10 +1490,10 @@ I think people create their own hell.
 Yes, but children.
 
 [01:55:05] Barbara McBeath:  
-The children I can't explain. I don't know. The only thing I can think of.
+The children I can't explain. I don't know.
 
-[01:55:11] Art Bell:  
-Maybe we need another name for this place. Do you have a name for it? Is there something you call it privately?
+[01:55:08] Art Bell:  
+The only thing I can think of. Maybe we need another name for this place. Do you have a name for it? Is there something you call it privately?
 
 [01:55:18] Barbara McBeath:  
 I kind of refer to it as like a. At well, now I can't think of the word.
