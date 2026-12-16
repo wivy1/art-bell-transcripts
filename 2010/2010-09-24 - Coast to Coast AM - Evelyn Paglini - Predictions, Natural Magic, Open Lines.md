@@ -922,7 +922,7 @@ Don't do it. I'm not saying that there are not people out there who have not had
 Right.
 
 [01:43:12] Evelyn Paglini:  
-In a seance, it has followed them home. It has infested them, their home, and their family. You opened up a door.
+In a seance, it has followed them home. It has infested them, their home, and their family. You might open up a door.
 
 [01:43:21] Art Bell:  
 Yeah, I'm not a gambler, and that's what it seems like. It is. It's a gamble. Once you open the door, it's a gamble. You don't know who's a knocking.
