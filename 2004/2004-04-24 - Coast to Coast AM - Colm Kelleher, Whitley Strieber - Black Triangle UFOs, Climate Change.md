@@ -634,7 +634,7 @@ Especially using the scientific method, we have a science advisory board that do
 Where- so NIDS is on a straight line, continuing to do as it always has done, or have there been changes in policy and direction for the organization of recent days?
 
 [01:34:34] Colm Kelleher:  
-Well, we've had actually we've had a new staff member come on in the last couple of months. Dr. Bruce Cornett is now the oh
+Well, we've had actually we've had a new staff member come on in the last couple of months. Dr. Bruce Cornet is now the oh
 
 [01:34:42] Art Bell:  
 Yes
