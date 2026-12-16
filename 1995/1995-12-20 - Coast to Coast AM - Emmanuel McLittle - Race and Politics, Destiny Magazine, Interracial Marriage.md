@@ -706,28 +706,25 @@ Where are you?
 I'm in Los Angeles.
 
 [01:11:18] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [01:11:19] Caller 2:  
-I've lived about half my life in Los Angeles, half
-
-[01:11:21] Emmanuel McLittle:  
-In Detroit.
+And I've lived about half my life in Los Angeles, half in Detroit.
 
 [01:11:22] Caller 2:  
 I'm from Detroit.
 
-[01:11:24] Emmanuel McLittle:  
-And I'm 54 years old. And by
+[01:11:24] Caller 2:  
+And I'm 54 years old. And by the way, how old is Emmanuel?
 
-[01:11:27] Caller 2:  
-The
+[01:11:29] Emmanuel McLittle:  
+Forty-seven.
 
-[01:11:27] Emmanuel McLittle:  
-Way, how old is Emmanuel?
+[01:11:29] Art Bell:  
+Forty-seven.
 
 [01:11:29] Caller 2:  
-47\. 47. Oh, okay, good.
+Oh, okay, good.
 
 [01:11:31] Emmanuel McLittle:  
 I understand.
