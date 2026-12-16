@@ -2328,6 +2328,15 @@ Yes, sir.
 [03:12:13] Caller 6 (Dan):  
 I was wondering if you could please explain what rods are. I've heard about them, but I'm not really quite sure.
 
+[03:12:21] Art Bell:  
+Okay, I don't think Richard is up on rods, are you?
+
+[03:12:24] Richard C. Hoagland:  
+I didn't even hear what he said.
+
+[03:12:26] Art Bell:  
+Rods. He asked if you would explain rods.
+
 [03:12:30] Art Bell:  
 It's something that another researcher is looking into, named Jose Escamilla.
 
