@@ -338,10 +338,10 @@ And we record a lot of voices that are whispery. That's very common.
 Any idea why?
 
 [00:43:38] Brendan Cook:  
-You know, I almost wonder if it takes so much energy for them to produce a voice. And again, this goes back to what we've been trying to figure out all this time. We've been doing this. How do they do this? I mean, how are they putting these voices on tapes or recorders or however it's getting recorded? You know, how do they do it? Without
+You know, I almost wonder if it takes so much energy for them to produce a voice. And again, this goes back to what we've been trying to figure out all this time. We've been doing this. How do they do this? I mean, how are they putting these voices on tapes or recorders or however it's getting recorded? You know, how do they do it?
 
 [00:44:00] Barbara McBeath:  
-The voice box, you know,
+Without the voice box, you know?
 
 [00:44:02] Brendan Cook:  
 Right? Because we're not audibly hearing these at the time. These just show up on the recording. We go back home after an investigation, listen to the recording at our house, and hey, there's a voice that wasn't there.
@@ -550,10 +550,10 @@ No, I don't think so. I don't think if they're fully on the other side, I person
 Do you have any indication that any voice you've ever recorded has proceeded to the other side?
 
 [00:57:12] Barbara McBeath:  
-No.
+No. Well, I don't.
 
 [00:57:13] Brendan Cook:  
-Well, I don't. You know, the one thing I can think of is, and it's a voice we played on your show years ago. We were in a cemetery, and we were just doing our normal thing, asking if anybody's there, and we recorded this really old woman. She just sounded upset and sad, and I can't. Barbara had asked something. I can't remember what it was. And then all of a sudden, this old woman just says, "I'm completely dead," and it was just like almost the self-realization that she had had, and we had recorded her voice before. And once we recorded that, that I'm completely dead. We never heard from her again. It's almost like she just suddenly realized they're looking for me when they're out here asking for people to talk to.
+You know, the one thing I can think of is, and it's a voice we played on your show years ago. We were in a cemetery, and we were just doing our normal thing, asking if anybody's there, and we recorded this really old woman. She just sounded upset and sad, and I can't. Barbara had asked something. I can't remember what it was. And then all of a sudden, this old woman just says, "I'm completely dead," and it was just like almost the self-realization that she had had, and we had recorded her voice before. And once we recorded that, that I'm completely dead. We never heard from her again. It's almost like she just suddenly realized they're looking for me when they're out here asking for people to talk to.
 
 [00:58:05] Art Bell:  
 All right, one example, sort of maybe. Can we fit one in? Yeah, I think we can. We'll try number seven.
@@ -1813,7 +1813,13 @@ Everybody at least once over the years.
 Okay, all right, right there in Utah, along with you all, Red. Hello, Red.
 
 [02:30:19] Caller 10 (Red):  
-Good morning. How you guys doing? Good. I have a question and a quick logical theory, but the question is: I just caught the last part of the clip, the last clip, and that transmission there, that sound, crash sound-the ones that you can't make out. Have you ever thought about turning it around and running it backwards, playing it backwards?
+Good morning. How you guys doing?
+
+[02:30:20] Barbara McBeath:  
+Good.
+
+[02:30:21] Caller 10 (Red):  
+I have a question and a quick logical theory, but the question is: I just caught the last part of the clip, the last clip, and that transmission there, that sound, crash sound-the ones that you can't make out. Have you ever thought about turning it around and running it backwards, playing it backwards?
 
 [02:30:44] Brendan Cook:  
 No. We've had people suggest that, and I know there's a theory about reverse speech and all that. But to me, that goes along with the psychics and things like that, where you're trying to use something that's already unproven to prove something that's already unproven.
