@@ -94,7 +94,7 @@ That. The mark will be so close on your right hand or forehead.
 Mm-hmm.
 
 [00:22:39] Caller 1:  
-One other thing I wanted to mention. At Jack Kennedy's funeral yesterday.
+One other thing I wanted to mention. At Jackie Kennedy's funeral yesterday.
 
 [00:22:45] Art Bell:  
 Yes.
@@ -2459,7 +2459,7 @@ The trouble is, this healthcare thing is it's wanted and it's wishful thinking. 
 That's right.
 
 [02:22:00] Caller 29 (Leonard):  
-When I was a boy, I read a book called " Looking Backward" by Edward Bellamy. Did you ever read that book?
+When I was a boy, I read a book called "Looking Backward" by Edward Bellamy. Did you ever read that book?
 
 [02:22:06] Art Bell:  
 No.
@@ -2741,10 +2741,10 @@ Kodiak, Alaska. Hi, Dave.
 Yeah.
 
 [02:34:06] Caller 32 (Dave):  
-Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the in the Old Testament in our in the New Testament in our.
+Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the Old Testament in art and the New Testament in art.
 
 [02:34:24] Art Bell:  
-And wait a minute. You tore. Well, you tore. You're saying you tore open the the seals. All seven sealed. All seven of them.
+And wait a minute. You tore. Well, you tore. You're saying you tore open the the seals. All seven seals? All seven of them?
 
 [02:34:31] Caller 32 (Dave):  
 Yes, I took.
