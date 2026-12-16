@@ -272,7 +272,7 @@ I assure you, there was no way we could have photographed those five lights not 
 [00:31:26] Art Bell:  
 Well, at least there were trained observers there, and perhaps when you in your frustration ask somebody, "Did you get a picture?" And you'll think back on this little adventure and remember that the best in the world were there, all staring at the sky, going, wow, gee, where's my camera?
 
-[00:31:48] Peter Davenport:  
+[00:31:48] Roger Leir:  
 Well, I'll tell you this: these things are indelibly photographed in my mind. I shall never forget them.
 
 [00:31:55] Art Bell:  
