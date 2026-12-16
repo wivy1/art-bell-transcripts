@@ -776,7 +776,9 @@ The next two years.
 The next two years.
 
 [01:02:23] Art Bell:  
-All right, we'll come back to that. Associated Press, today. This is today's story. A disease that attacks the bone structure of young fish has now wiped out 90 percent of Colorado's wild rainbow trout in six of the state's best trout streams. The study by the Colorado Division of Wildlife also found that whirling disease, you've heard of that, has reached now 12 of the state's 15 trout hatcheries, threatening the state's $420 million-a-year fishing industry. They said, quote, "It's like getting pounded by a sledgehammer," end quote. That's it. I mean, animals of all sorts at the lower end of the chain, albeit, but nevertheless, creatures of the earth are beginning to die out. There's got to be a big, big message there.
+All right, we'll come back to that. Associated Press, today. This is today's story. A disease that attacks the bone structure of young fish has now wiped out 90 percent of Colorado's wild rainbow trout in six of the state's best trout streams. The study by the Colorado Division of Wildlife also found that whirling disease (you've heard of that) has reached now 12 of the state's 15 trout hatcheries, threatening the state's $420 million-a-year fishing industry. They said, quote, "It's like getting pounded by a sledgehammer," end quote.
+
+That's it. I mean, animals of all sorts at the lower end of the chain, albeit, but nevertheless, creatures of the earth are beginning to die out. There's got to be a big, big message there.
 
 [01:03:19] Robert Ghost Wolf:  
 There's a big message. What are people going to hear it? This goes on now with the sun. Two years ago, essentially two years ago, there was an alignment, and the alignment happened between the planets and the constellations. And basically, somehow the sun didn't get into the right position the way it should have been, which is an important thing I think to bring out as we go through prophecies, people very often confuse prophet, psychic,
