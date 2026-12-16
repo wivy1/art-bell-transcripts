@@ -3166,7 +3166,7 @@ Listen, listen. I got a story about a date from hell.
 All right.
 
 [02:34:32] Caller 34 (Joe):  
-All right. This is the Bronx, brother. I was 17 years old. Went into Times Square. It's a different kind of date because I was actually soliciting a prostitute.
+All right. This is the Bronx Brother. I was 17 years old. Went into Times Square. It's a different kind of date because I was actually soliciting a prostitute.
 
 [02:34:41] Art Bell:  
 Okay. In the there in the Bronx.
