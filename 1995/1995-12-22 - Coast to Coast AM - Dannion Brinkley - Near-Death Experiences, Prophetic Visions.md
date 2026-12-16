@@ -519,10 +519,10 @@ I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smok
 [01:07:16] Unknown Speaker 6:  
 A message from this station and the American Cancer Society. If you keep up with the country's leading financial publications, you've probably noticed these headlines: Term life insurance rates are ready to rise. Say farewell to level insurance premiums. Grab a good deal on term insurance while you can. In 1996, prices for level premium term policies could increase dramatically because of pending new regulations. The financial experts are urging everyone to act now to lock in the lowest possible rates. Fortunately, there's an organization called Best Quote that continually compares premiums from over 150 of the country's highest rated life insurance companies to determine the best values in term policies for the least amount of money. When you call their 24 hour toll free number, they'll mail you a free comparison of the five policies that represent their best value for you. Best Quote can save you up to 70 on your premiums. So get a jump on all the rate increases by calling Best Quote for your free comparison right now. Call one eight hundred three four one six six nine nine. That's one eight hundred three four one six six nine nine. Coverage is available in most states.
 
-[01:08:21] Danielle Lin:  
-This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these PRN radio affiliates.
+[01:08:21] Danielle Lin (recording):  
+This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these TRN radio affiliates.
 
-[01:08:37] Unknown Speaker 6:  
+[01:08:37] Unknown Speaker 6 (recording):  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
 [01:09:00] Unknown Speaker 7:  
