@@ -1966,10 +1966,10 @@ And-
 Yes.
 
 [02:28:13] Caller 30 (John):  
-Explained a lot more. Kind of like a
+Explained a lot more.
 
 [02:28:16] Art Bell:  
-Randomness versus non-randomness.
+Kind of like a... randomness versus non-randomness.
 
 [02:28:19] Caller 30 (John):  
 Yeah.
