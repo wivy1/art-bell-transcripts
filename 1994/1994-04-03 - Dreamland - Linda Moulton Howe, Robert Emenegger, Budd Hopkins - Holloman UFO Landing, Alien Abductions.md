@@ -10,7 +10,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:42] Art Bell:  
 Good evening, everybody. Welcome to yet another Dreamland. Very, very enjoyable series for me to do, as most of you know. We barely made it, but I guess we did. And we connected with Linda Moulton Howe, who is, believe it or not, at Philadelphia Airport, where I guess she just zoomed in. And that was a nail biter. And our guest, of course, is going to be Budd Hopkins. Been looking forward to this one. UFO investigator, extraordinaire, author of Intruders and Missing Time. So it should be, say the least, quite an evening. I'm Art Bell. This is a sort of an unusual program. And if it is your first listen, I suggest you sit back in an armchair and prepare yourself, because this is some pretty fascinating stuff.
 
-Now all the way to Philadelphia, literally I guess, at the airport, and Linda Moulton Howe. And hi, Linda. You're at the airport, actually.
+Now all the way to Philadelphia, literally I guess, at the airport, and Linda Moulton Howe. And hi, Linda. You're at the airport, actually?
 
 [00:01:38] Linda Moulton Howe:  
 Yeah, Art. I'm in a relatively noisy phone booth out here. I'm going to hope that we're going to be able to transmit all this well. And if you hear what sounds like the loudspeakers or the music of an airport behind me, that's because that's where I am.
@@ -128,7 +128,7 @@ That maybe what I ought to do is just give you a quick summary on this, and then
 All right, let's do that, Linda. Give me a summary because it sounded fascinating. What was the essence of the report?
 
 [00:08:54] Linda Moulton Howe:  
-This is the very first time that Bob Emenegger has described the any detail and using the terms Sumerian, he said this was the context within which they were described. The same kind of pleated headdress that rose over a bulging head. He said the eyes did have vertical pupils. He referred to them as cat eyes. They were holding a rod in the left hand, which is in the drawing that had a coil roping around it. That he said the our people understood to be both a communicator and something that they could use as a paralyzer if they were threatened in some way.
+This is the very first time that Bob Emenegger has described the beings in any detail and using the terms Sumerian, he said this was the context within which they were described. The same kind of pleated headdress that rose over a bulging head. He said the eyes did have vertical pupils. He referred to them as cat eyes. They were holding a rod in the left hand, which is in the drawing that had a coil roping around it. That he said the our people understood to be both a communicator and something that they could use as a paralyzer if they were threatened in some way.
 
 [00:09:39] Art Bell:  
 All right, this is this is fascinating, Linda, but I'm a little bit lost. Exactly where and when did this occur?
@@ -191,7 +191,7 @@ Well, on a summer afternoon in 1964, Budd Hopkins and two others watched a small
 Good evening, Art.
 
 [00:15:23] Art Bell:  
-Are you able to hear me? Okay.
+Are you able to hear me okay?
 
 [00:15:24] Budd Hopkins:  
 I certainly can. I hope you can hear me.
