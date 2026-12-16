@@ -625,7 +625,7 @@ Yeah. All right.
 Thank you for the call and take care. And you are on the air wherever you are. Hello. Hello. What? Yes. Hello. Yes, hello.
 
 [00:56:14] Caller 9:  
-Oh, it me?
+Oh, is it me?
 
 [00:56:16] Art Bell:  
 Only you know that for sure, but it sounds like it might be you.
