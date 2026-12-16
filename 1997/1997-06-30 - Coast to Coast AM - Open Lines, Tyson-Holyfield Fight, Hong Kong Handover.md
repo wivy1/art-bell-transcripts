@@ -395,7 +395,7 @@ Hello. Hello, Art Bell.
 Yes, sir.
 
 [00:38:26] Caller 7 (Marcelo):  
-Oh my God, I can't believe I got through. I think it's easier to talk to President instead of you. Art Bell, this is Marcelo. I'm calling from WFDL Studios. I'd like to congratulate you because you're being aired now an hour extra. You're starting at one o'clock through six o'clock in the morning.
+Oh my God, I can't believe I got through. I think it's easier to talk to President instead of you. Art Bell, this is Marcelo. I'm calling from WFTL Studios. I'd like to congratulate you because you're being aired now an hour extra. You're starting at one o'clock through six o'clock in the morning.
 
 [00:38:44] Art Bell:  
 Well, how about that?
