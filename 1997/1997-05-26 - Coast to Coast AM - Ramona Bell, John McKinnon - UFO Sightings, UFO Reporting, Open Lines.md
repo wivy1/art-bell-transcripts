@@ -1697,50 +1697,56 @@ Hold on, I'm on the radio. Hold on a second. Okay. Also, I would like to say to 
 [01:50:25] Art Bell:  
 All right. See you later. You never know. You just never know. She said she'd let me smoke. That's a serious concession. He has been right about Silver Charm twice in a row now, and twice in a row I have neglected to go and lay money down, which I can do legally here in Nevada. Even got a sports book right downtown, Pahrump. You watch. I'll go down and make the bet, and it'd be the third time, and it won't be the charm. West of the Rockies, you're on the air. Good morning.
 
-[01:51:09] Caller 26:  
+[01:51:09] Caller 26 (D Man):  
 Hey, how you doing, Art?
 
 [01:51:10] Art Bell:  
 I'm doing all right. Where are you?
 
-[01:51:12] Caller 26:  
+[01:51:12] Caller 26 (D Man):  
 This is the D-man from San Luis Obispo County, KPRL.
 
 [01:51:17] Art Bell:  
 Yes, sir.
 
-[01:51:17] Caller 26:  
+[01:51:17] Caller 26 (D Man):  
 Yeah.
 
 [01:51:19] Art Bell:  
 Turn it off.
 
-[01:51:20] Caller 26:  
+[01:51:20] Caller 26 (D Man):  
 Yeah. I had a experience happen about one year ago, sometime about this time of the year, in fact, and that's when I started listening to you. By the way, because it was strange and unusual, but I was out outside about two in the morning, and I'm in the military. I've seen all kinds of things: flash and flares and missiles and all kinds of stuff. You know, almost every type of plane, jet, helicopter there is. I've never seen anything so fast, and it was pretty darn close too. And well, it was green. The it was the brightest green light I've ever seen.
 
 [01:52:16] Art Bell:  
 Count yourself among the millions.
 
-[01:52:18] Caller 26:  
+[01:52:18] Caller 26 (D Man):  
 I mean, is that sound out of the question from some of the reports you've heard?
 
 [01:52:26] Art Bell:  
 What question?
 
-[01:52:27] Caller 26:  
+[01:52:27] Caller 26 (D Man):  
 Like this green light. It's the strangest looking green, I've ever seen. They don't even use it. They ought to because it's almost semi-stealth. You know, it's if you're at a far distance or flying low, that would be like the perfect color. I mean.
 
 [01:52:45] Art Bell:  
 Yeah, but you saw it at night, right?
 
-[01:52:46] Caller 26:  
+[01:52:46] Caller 26 (D Man):  
 Yes, I did.
 
 [01:52:47] Art Bell:  
 Well, that means it must have been lit up. So that's not very stealthy.
 
-[01:52:51] Caller 26:  
-Well, it was flying low, and there was a lot of mountains and stuff around, and it passed through them. And passed through them? Yes, and I thought it was like a meteor or something. I go, no, meteors are not that color.
+[01:52:51] Caller 26 (D Man):  
+Well, it was flying low, and there was a lot of mountains and stuff around, and it passed through them.
+
+[01:53:00] Art Bell:  
+And passed through them?
+
+[01:53:01] Caller 26 (D Man):  
+Yes, and I thought it was like a meteor or something. I go, no, meteors are not that color.
 
 [01:53:07] Art Bell:  
 Well, it may have passed behind them and not through them. Count yourself among the millions, just like- like me, just like my wife, millions of Americans that have seen things in the sky, for which there is no rational, nor conventional explanation. Period. They are there. That's not to say they're not ours. I cannot come to that conclusion, but I can tell you this: either way, it's a big, big story. In other words, either we have things so far advanced that you would be shocked, surprised, and we all would, in our arsenal, or they are from somewhere else, or some time else, or you know, who knows? God, who knows? All I know is that millions and millions of Americans, in fact, even a majority, have either seen or definitely believe these things exist. Eternally, I suppose we're going to have to wonder what they are. First time caller line, you're on the air. Hi.
