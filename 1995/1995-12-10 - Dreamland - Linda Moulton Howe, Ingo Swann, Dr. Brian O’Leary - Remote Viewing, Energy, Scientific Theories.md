@@ -501,10 +501,10 @@ So you're saying it is it is going to happen?
 Oh yes, but the problem is
 
 [01:00:05] Caller 1:  
-Now. I've always heard that these free energy devices and so forth, if they were to ever become available, that they would wreak havoc with the economy and cause all kind of economic problems. Is there any reality to that? Of
+Now. I've always heard that these free energy devices and so forth, if they were to ever become available, that they would wreak havoc with the economy and cause all kind of economic problems. Is there any reality to that?
 
 [01:00:18] Art Bell:  
-Course, Doctor.
+Of course, Doctor.
 
 [01:00:20] Dr. Brian O'Leary:  
 Yeah. Oh, absolutely. And that's an excellent question. In fact, I made a technical presentation to my cousin in Albuquerque, who is the president of the largest bank there, and he was in absolute agreement with the technical feasibility of it and the fact that we may be able to have it technically within, let's say, five years, especially if the Japanese develop it as they are. But he said that America's economy is designed to not be able to allow for anything that revolutionary for at least 20 years.
@@ -621,13 +621,7 @@ Hi, Art Bell. Great show. Thank you. Just one question for your guests or commen
 Maybe you could comment. I'll hang up. All right, thank you. Yeah, it's the eternal question. I don't understand it either. While you understand there are a lot of energy producing industries that would probably come and run you off the road and make you go over a cliff or something if you really had something, there are enough other industries and people with money, and entrepreneurs and people who want to get rich that somehow these devices would would make it.
 
 [01:08:45] Dr. Brian O'Leary:  
-Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up. Why? Why not here? Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the the good old Apollo days when
-
-[01:09:08] Art Bell:  
-We had
-
-[01:09:08] Dr. Brian O'Leary:  
-Goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
+Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up. Why? Why not here? Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the the good old Apollo days when we had goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
 
 [01:09:33] Art Bell:  
 By the way, do you have a a favorite of the two theories? These beings, assuming for the sake of our discussion, they exist. Would you think be more likely to say they're interdimensional, or actually have come here through space.
@@ -714,10 +708,10 @@ Well, I think it's certainly not the hard sciences, such as we know them and hav
 Well, it would sure be fun to have you and Doctor Sagan on the same show.
 
 [01:16:46] Dr. Brian O'Leary:  
-Oh yeah, that that would be most welcome. Would
+Oh yeah, that that would be most welcome.
 
 [01:16:50] Art Bell:  
-You enjoy that?
+Would you enjoy that?
 
 [01:16:52] Dr. Brian O'Leary:  
 Yeah, I'd be very pleased to.
