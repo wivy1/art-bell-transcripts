@@ -405,13 +405,13 @@ Hi, Mr. Keegan. This is Ottawa County 911 calling. Yeah, how you doing? Guys hav
 [00:40:45] Recorded dispatcher:  
 An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says, looks like three to four of them.
 
-[00:40:52] Recorded radar operator:  
+[00:40:52] Jack Bushong (recording):  
 I'm seeing three. I'm seeing three, and they're separated by. They look like a triangle on my scope. I'm looking one around down by. Let's see. I'm seeing one down near South Haven. I'm seeing another one over Lake Michigan, about northwest of Benton Harbor, and another one over well west of or east of Benton Harbor, which would be near looks like Decatur. I'm seeing three of those. Very strong. I'm getting another one down in Marion County. These are huge returns. I've never seen anything like this. Not even when I'm doing storms. These aren't storms. They're like they're just popping up all over the place. This is strange.
 
 [00:41:40] Recorded dispatcher:  
 Yeah, because the officer says it's green and red lights. It does not look like an airplane. Okay. They come together and then they separate and they just keep doing this all the time. And you see that?
 
-[00:41:51] Recorded radar operator:  
+[00:41:51] Jack Bushong (recording):  
 Yeah, I'm seeing three returns. They move positions now. South Haven. Looks like... I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
 
 [00:43:06] Michigan Tape (recording):  
