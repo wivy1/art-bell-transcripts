@@ -158,13 +158,13 @@ I don't.
 I don't like computers.
 
 [00:28:54] Art Bell:  
-You don't. No,
+You don't, huh?
 
 [00:28:56] Caller 3 (Joe):  
-I can't see it. You know what
+No, I can't see it. You know what I mean?
 
 [00:28:57] Art Bell:  
-I? Well, you know, the problem with computers is they don't care whether you like them or not.
+Well, you know, the problem with computers is they don't care whether you like them or not.
 
 [00:29:01] Caller 3 (Joe):  
 Well, how do you record all your shows? You must have an awfully
