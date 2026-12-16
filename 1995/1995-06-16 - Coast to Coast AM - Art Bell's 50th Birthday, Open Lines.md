@@ -10,13 +10,13 @@ Now we'll get to the news in a second. I've got a couple of things I want to say
 
 Er, now you guys, you know, I'm tied tightly to the information superhighway. We've got a bulletin board service up. I utilize heavily online services, the internet. I'm just all over the place, and these accesses require, of course, a computer. I've also undertaken to write a book, as you know, that process is underway. So the demands, as you can imagine, on my one computer have been overwhelming. Everybody wants a piece of it. Everybody always wants to be on it. 
 
-So for some time, I have very much wanted a laptop computer, and I went to Hong Kong, and every time I got the opportunity, I went when I was there. I would go into a store and I would look at these beautiful laptop computers. Many of them running possibly as much as it seemed like a thousand dollars less than I could get them for here. The problem was, of course, they all had names that were indecipherable, and my thinking, and I believe I'm correct, was that do not buy a computer, no matter how good it looks, with a company name that is indecipherable, because when you get it back to the United States, nobody would be able to decipher it. So if you ever had a problem with it, you would be up the proverbial creek without a paddle. And in other words, it'd be a piece of junk if it broke. So I didn't buy one. 
+So for some time, I have very much wanted a laptop computer, and I went to Hong Kong, and every time I got the opportunity, I went when I was there. I would go into a store and I would look at these beautiful laptop computers. Many of them running possibly as much as it seemed like $1,000 less than I could get them for here. The problem was, of course, they all had names that were indecipherable, and my thinking, and I believe I'm correct, was that do not buy a computer, no matter how good it looks, with a company name that is indecipherable, because when you get it back to the United States, nobody would be able to decipher it. So if you ever had a problem with it, you would be up the proverbial creek without a paddle. And in other words, it'd be a piece of junk if it broke. So I didn't buy one. 
 
 So then I came back here to the States, and because of the actually increased pressure on the computer time, I spent time looking for a computer back here. And they have some beauts. Oh, they've got some beauts. But I looked at the price tag and you know I'm comfortable. I'm not I'm by the way, in case you're curious, I'm not rich. I looked at the price tags and I just couldn't bring myself to do it. I mean, yes, I actually had the money and I could have done it, but I couldn't bring myself to do it. I mean, it's a lot of money for a good laptop, and I wanted a good laptop. 
 
 So my network on the occasion of my fiftieth, and I need to thank Alan, of course, at the network. I need to thank everybody who had anything to do with this at the network. how they could have known? Maybe through my wife, who agonized over my watching endlessly going down rows of laptops, shaking my head, trying to figure out what to do. I don't know, but Alan Corbeth and company at the network sent me a laptop computer, not just any laptop computer, mind you, but the laptop of one's dreams. 
 
-You know, we're talking for those of you who know about computers. We're talking about hundred megahertz clock speed here. We're talking about a 540 meg hard drive. We're talking about an 11 something or another inch screen in full blazing, 640 by 480 times 256 color, and you know just the top of the line modem connections. I could go on and on and on and on, but a top of the line laptop. So there you have it, ladies and gentlemen. That is my big present, which sits in the other room presently, charging, waiting for me to begin cracking the manuals open and trying to figure it out. Of course, that's half the fun of it. So that's my big birthday present, and it is a biggie, and I love it. So I have been, shall we say, taken care of. 
+You know, we're talking for those of you who know about computers. We're talking about 100 megahertz clock speed here. We're talking about a 540 meg hard drive. We're talking about an 11 something or another inch screen in full blazing, 640 by 480 times 256 color, and you know just the top of the line modem connections. I could go on and on and on and on, but a top of the line laptop. So there you have it, ladies and gentlemen. That is my big present, which sits in the other room presently, charging, waiting for me to begin cracking the manuals open and trying to figure it out. Of course, that's half the fun of it. So that's my big birthday present, and it is a biggie, and I love it. So I have been, shall we say, taken care of. 
 
 In addition, my wife has seen fit for some reason. This will tell you something about my wife's sense of humor. The entire studio, when I came in here, is draped in black crape. Black crape, and there's a little normally where my picture of Shannen Doherty would reside. That too is hung in black crape, and in front of it is a little cutout of a tombstone, which says appropriately, "R.I.P. Arthur William Bell, June 17, 1945." Dash question mark. See ya on the other side. So that's my wife for you. Plus, then she took all the birthday cards that you have sent and has pasted them up all over the place. Thank you all. It's wonderful. So I'm sitting in this black crape studio. Oh boy, it's great to be alive. 
 
@@ -293,7 +293,7 @@ Oh yes,
 And now you got me with the fax. What do you This stuff, this Sanyo fax is great.
 
 [00:30:49] Art Bell:  
-All right, sir. Thank you. I, you know, he's very happy with that, and for good reason. I, I keep saying it in the advertisement. Of course, I'm right. That Sanyo machine is the best there is. I mean, there's nothing that even comes close for the money. And I say that about the 818CS radio too. And it's also true about that. 
+All right, sir. Thank you. I, you know, he's very happy with that, and for good reason. I keep saying it in the advertisement. Of course, I'm right. That Sanyo machine is the best there is. I mean, there's nothing that even comes close for the money. And I say that about the 818CS radio too. And it's also true about that. 
 
 So, you can get them from the C. Crane Company at 1-800-522-8863. I think they've got some Sanyo fax machines in stock. I certainly hope so. They're hard to get hold of. It's you know the brand new SFX-33. So hopefully it is in stock right now. 
 
@@ -554,7 +554,7 @@ Happy birthday to you. Happy birthday to you. Happy birthday dear heart. Happy b
 [00:43:08] Art Bell:  
 Ah, thank you all. That's wonderful. And there are two little cakes. Each. Well, this just really is wonderful. And one says older than dirt, and it has a candle, which I guess I should blow them both out at once. And the other says fifty and fantastic. Well, that one, that's nice, older than dirt. All right, there they go. Thank you. 
 
-That's it. I'm 50, and here we have a barrage of here we have a barrage of presents. Holy mackerel! Well, now now holy mackerel! I just cannot open all these on the air. No, I can't. I can't take that much time. I can't open them all. I'll tell you what. I'll open them as the evening goes on. How's that? 
+That's it. I'm 50, and here we have a barrage of presents. Holy mackerel! Well, now now holy mackerel! I just cannot open all these on the air. No, I can't. I can't take that much time. I can't open them all. I'll tell you what. I'll open them as the evening goes on. How's that? 
 
 Well, now there's something. It's a very long present of some kind, and now I'm being handed cartridges. Let's see. Oh no, kidding. Oh no, really? This I'm going to have to check out. So we will check out some of these cartridge. I'll tell you what. Let me do this first. 
 
@@ -1054,7 +1054,7 @@ I truly do. I truly do have a wife with a sense of humor, don't I? Do you hear t
 And what do you have? Happy birthday in twenty one twenty minutes.
 
 [01:07:48] Art Bell:  
-Yes, I'm like that.
+Yes, something like that.
 
 [01:07:49] Caller 14 (Bob):  
 Okay. two items to discuss with you. First of all, I I'm confused about this freedom of speech business. Is it liberals only who have freedom of speech?
@@ -2215,7 +2215,7 @@ It would take a psychologist many years and I'm sure thousands and thousands of 
 Thank you, and hurry up with that book.
 
 [02:01:09] Art Bell:  
-Yeah, yeah, yeah, yeah. Yeah, see, that's the trouble. Once you start a book, it’s like hurry up with that book, hurry up with that book. Well, you can't hurry up with book. It's one of those things that has to be done. No book before its time, right? I've made the decision. I'm going to do it. So and so now I'm going to try and do it right. And I'll tell you, it's going to be something. It will be fun.
+Yeah, yeah, yeah, yeah. Yeah, see, that's the trouble. Once you start a book, it’s like, "Hurry up with that book, hurry up with that book." Well, you can't hurry up with book. It's one of those things that has to be done. No book before its time, right? I've made the decision. I'm going to do it. So and so now I'm going to try and do it right. And I'll tell you, it's going to be something. It will be fun.
 
 [02:02:15] Art Bell:  
 It's been a it really is a wonderful birthday. Thank you from Nostra Babus of San Diego, otherwise known as Bob. This cheery little note that he says appeared in the USA Today 6/12/95. Russian generals also confess that thirty or more warheads have vanished from their nuclear arsenals. Right from the USA Today, huh?
