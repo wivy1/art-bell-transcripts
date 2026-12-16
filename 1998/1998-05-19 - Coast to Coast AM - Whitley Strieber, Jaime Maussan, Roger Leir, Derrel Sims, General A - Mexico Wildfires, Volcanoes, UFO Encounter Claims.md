@@ -1617,10 +1617,7 @@ I could not agree more. Thank you so very much. And even though I think that Lar
 Yeah, my name's Ed.
 
 [02:36:02] Art Bell:  
-Ed, okay, Ed. You sent me a fax, and I.
-
-[02:36:05] Caller 8 (Ed):  
-We're going to quote the fax, basically.
+Ed, okay, Ed. You sent me a fax, and I'm going to quote the fax, basically.
 
 [02:36:07] Art Bell:  
 Okay, and I called you. So stay good and close to the phone. You'll have to kind of yell at us. You're not too strong.
