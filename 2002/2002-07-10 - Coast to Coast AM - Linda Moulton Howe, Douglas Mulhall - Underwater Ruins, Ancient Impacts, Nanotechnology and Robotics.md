@@ -64,124 +64,124 @@ And you will hear in this upcoming interview where Paulina says that polished gr
 [00:07:12] Art Bell:  
 Okay, here we go. Some think perhaps Atlantis.
 
-[00:07:16] Paulina Zelitsky:  
+[00:07:16] Paulina Zelitsky (recording):  
 Samples that we recovered from ocean bottom just beside our structure, we call the megalithic structure, are granite stone, completely polished of fossils, fossils of organic creatures that normally live on the surface, not on sea, on ocean bottom. Which is very interesting because it's evidence that the whole surface sank to the depth of 700 meters. And what we find on the ocean bottom is abysmal fractures from which probably the magma and volcanic ash came out. And from these fractures. able to delineate a configuration of the Lambda tank because you can see them clearly. Lambda tank is very obvious from our image of the ocean bottom, and you can see bays like harbors, and it's all at the depth of you know 900, 700 meters.
 
-[00:08:47] Linda Moulton Howe:  
+[00:08:47] Linda Moulton Howe (recording):  
 Geologically, does Dr. Iturralde and the others have any idea volcanically? Was it one large eruption or series of eruptions that caused
 
-[00:09:02] Paulina Zelitsky:  
+[00:09:02] Paulina Zelitsky (recording):  
 Serious eruptions, and as he he is saying, it is still active. It is still active. Serious eruptions that produced tectonic movement, major tectonic movement to a such a degree that land is sinking, and that was long ago geologically. Now, what happened recently, recently geologically, is that land, the region in the Yucatán, islands between Yucatán and Cuba, they sank recently. Also geologically and botanically, in terms of all organic life, Yucatán and Cuba, this northeast extreme of Cuba, which is Peninsula Guanahacabibes, are completely identical. Completely identical. It's the same stone, limestone, and the same organic life, and the same botanic and animal represented.
 
-[00:10:21] Paulina Zelitsky:  
+[00:10:21] Paulina Zelitsky (recording):  
 So, it's very obvious that land that was joining is what we found on ocean bottom that this land was joining Yucatán in Cuba, but this land was sinking because of tectonic movements, which were occurring very rapidly.
 
-[00:10:44] Linda Moulton Howe:  
+[00:10:44] Linda Moulton Howe (recording):  
 Right.
 
-[00:10:44] Paulina Zelitsky:  
+[00:10:44] Paulina Zelitsky (recording):  
 And and of course earthquakes and volcanoes were accompanying these tectonic movements. Tectonic movement is not something you know that moves softly.
 
-[00:11:01] Linda Moulton Howe:  
+[00:11:01] Linda Moulton Howe (recording):  
 Right.
 
-[00:11:02] Paulina Zelitsky:  
+[00:11:02] Paulina Zelitsky (recording):  
 It it it always accompanied by dramatic volcano and earthquake activity.
 
-[00:11:08] Linda Moulton Howe:  
+[00:11:08] Linda Moulton Howe (recording):  
 Right. And
 
-[00:11:10] Paulina Zelitsky:  
+[00:11:10] Paulina Zelitsky (recording):  
 And and and so what we saw on ocean base and the coastal line of the island that sank, and we think there was a series of islands.
 
-[00:11:25] Linda Moulton Howe:  
+[00:11:25] Linda Moulton Howe (recording):  
 A series of islands, and until you discovered these megalithic structures a half mile down, no one, no one had understood that that there were a series of volcanic eruptions that caused a large landmass to sink straight down.
 
-[00:11:44] Paulina Zelitsky:  
+[00:11:44] Paulina Zelitsky (recording):  
 Correct. Yes. Yes. That's that's the most fascinating part of it. One area between the fractures, not on the fractures, is between the fractures was left undisturbed and just sank flat Without fractures, and on this area we can observe those megalithic structures or constructions, and they have completely different and independent alignment from geological faults, from a geology of the sunken land or geology of Ireland, Cuba. Completely independent alignment of their own,
 
-[00:12:30] Linda Moulton Howe:  
+[00:12:30] Linda Moulton Howe (recording):  
 As if they are something that was used to construct, but came from someplace else.
 
-[00:12:37] Paulina Zelitsky:  
+[00:12:37] Paulina Zelitsky (recording):  
 We don't know yet, but it obviously didn't come from Cuba. That's one thing. The stone that we recovered from ocean bottom is very polished granite, and all of the peninsula Guanahacabibes, that's northeast part of Cuba, all of this peninsula is limestone, very fractured limestone. So it's geologically, geologically, it's totally foreign to Cuba.
 
-[00:13:13] Linda Moulton Howe:  
+[00:13:13] Linda Moulton Howe (recording):  
 Totally foreign.
 
-[00:13:14] Paulina Zelitsky:  
+[00:13:14] Paulina Zelitsky (recording):  
 It's also foreign, yes. But it's also, but but it's also not known in Yucatán because Yucatán is also limestone and not granite. Granite is somewhere only in the center of Mexico.
 
-[00:13:29] Linda Moulton Howe:  
+[00:13:29] Linda Moulton Howe (recording):  
 And these granite, these polished granite megalithic structures, in the sampling you've been doing so far, they are covered with several feet of volcanic ash.
 
-[00:13:45] Paulina Zelitsky:  
+[00:13:45] Paulina Zelitsky (recording):  
 They're covered with several meters, meters, not feet, of volcanic ash.
 
-[00:13:53] Linda Moulton Howe:  
+[00:13:53] Linda Moulton Howe (recording):  
 And it covers the whole several square kilometers that.
 
-[00:13:58] Paulina Zelitsky:  
+[00:13:58] Paulina Zelitsky (recording):  
 It covers approximately beautiful, beautiful flat, clean area. Nothing else in this area, and it covers approximately twenty square kilometers of this area. And so it's flat, completely flat. field, white silicon field, and in the middle of all of that, there are these megalithic structures, you know, surfacing out of it,
 
-[00:14:29] Linda Moulton Howe:  
+[00:14:29] Linda Moulton Howe (recording):  
 And this covers 20 square kilometers.
 
-[00:14:33] Paulina Zelitsky:  
+[00:14:33] Paulina Zelitsky (recording):  
 Yes, ma'am.
 
-[00:14:34] Linda Moulton Howe:  
+[00:14:34] Linda Moulton Howe (recording):  
 Does Dr. Iturralde and other geologists, do they have a hypothesis about how 20 square kilometers could drop straight down?
 
-[00:14:46] Paulina Zelitsky:  
+[00:14:46] Paulina Zelitsky (recording):  
 The island sank, and the whole thing sank. Probably, but we think before it really happens that Cuba and Yucatán at one time, at one historical time, both joined, but little by little this land was fractured and sank to the ocean bottom.
 
-[00:15:09] Linda Moulton Howe:  
+[00:15:09] Linda Moulton Howe (recording):  
 What in your own mind is the very next most important thing that you could do to collect some kind of sample from the megalithic structure area?
 
-[00:15:21] Paulina Zelitsky:  
+[00:15:21] Paulina Zelitsky (recording):  
 I wouldn't be able to do any serious work without a robot that is working on ocean floor because I need stability in order to be able to make an opening in a massive megalithic structure. Okay, and we need to make an opening in order to enter Also, National Geographic were interested in investigating this side with submersible.
 
-[00:15:54] Linda Moulton Howe:  
+[00:15:54] Linda Moulton Howe (recording):  
 Right.
 
-[00:15:55] Paulina Zelitsky:  
+[00:15:55] Paulina Zelitsky (recording):  
 So that might be another good opportunity.
 
-[00:15:58] Linda Moulton Howe:  
+[00:15:58] Linda Moulton Howe (recording):  
 Do the submersibles have the ability to drill into stone?
 
-[00:16:04] Paulina Zelitsky:  
+[00:16:04] Paulina Zelitsky (recording):  
 No, submersibles don't. They just have ability to observe with human eyes.
 
-[00:16:10] Linda Moulton Howe:  
+[00:16:10] Linda Moulton Howe (recording):  
 Okay, and videotape.
 
-[00:16:11] Paulina Zelitsky:  
+[00:16:11] Paulina Zelitsky (recording):  
 Not video camera, yeah, and videotape, but also it's done by human.
 
-[00:16:16] Linda Moulton Howe:  
+[00:16:16] Linda Moulton Howe (recording):  
 And if you can get this robot made and down there, that costs about $2 million, you would be able to photograph, and the robot would show light so that you could photograph better. But it would also be able to drill into the megalithic structure.
 
-[00:16:33] Paulina Zelitsky:  
+[00:16:33] Paulina Zelitsky (recording):  
 Oh yes, I would be able to make openings and to enter inside the structures. What I'm the most interested is to enter inside because if there are some artifacts, they should be inside the structures and not outside.
 
-[00:16:47] Linda Moulton Howe:  
+[00:16:47] Linda Moulton Howe (recording):  
 If National Geographic can get this funding together, then you then you might be able to go forward full time and get the robot down there that can both photograph and collect samples.
 
-[00:17:02] Paulina Zelitsky:  
+[00:17:02] Paulina Zelitsky (recording):  
 Yes, that's right, and discover a completely new page in our history.
 
 [00:17:11] Linda Moulton Howe:  
 Today, I was also able to talk with geologist Dr. Manuel Iturralde from the Cuban Museum of Science and Natural History in Havana. Dr. Iturralde presented a scientific paper about the deep water megalithic structures a couple of months ago in London at the May 2002 International Geophysical Meeting. Dr. Iturralde.
 
-[00:17:33] Manuel Iturralde-Vinent:  
+[00:17:33] Manuel Iturralde-Vinent (recording):  
 I have been working with the data provided by Paulina already for three months, and I have been observing the five times sonar images, also the video images, plus some samples recovered from different places within the area where the megalithic are, and also from an area located to the south of this region. My impression is first that the structures that are in the megalithic area at this 600 to 700 meter depth, I cannot explain these structures by any geological means right now. So I am not sure that I can find a geological explanation for the origin of these structures.
 
-[00:18:38] Linda Moulton Howe:  
+[00:18:38] Linda Moulton Howe (recording):  
 So the structures, excuse me, just so it's unclear, the structures don't fit into any natural explanation currently.
 
-[00:18:48] Manuel Iturralde-Vinent:  
+[00:18:48] Manuel Iturralde-Vinent (recording):  
 Yeah, this is that geologically, I mean naturally, I cannot give a logical explanation now. So I am not telling that they are artificial, but what I say is that right now I don't have a good explanation as to the origin by natural cause of these structures.
 
 [00:19:15] Art Bell:  
@@ -241,43 +241,43 @@ And he and his wife were afraid that the farmer was going to cut this down becau
 [00:31:06] Art Bell:  
 Okay, here we go. Listen carefully.
 
-[00:31:08] Charles Mallett:  
+[00:31:08] Charles Mallett (recording):  
 When we saw it, it was like, " Quick, Jesus!" You know, that is something really amazing there in the field. You can actually see Stonehenge in a picture. It's actually is adjacent and across the A303 and a couple of fields back, half a mile maybe, up a dirt track. So what we were looking at was like a formation that it was eleven tramlines wide, huge. We did a rough calculation and it's between seven hundred and twenty and seven hundred and fifty feet, approximately. But I mean, from a purely aesthetic point of view, it is absolutely stunning, and I would say something absolutely very interesting. In fact, we only determined this ourselves, like fifteen minutes ago, sitting around our kitchen table. Which is, do you remember the formation from Hackpen Hill, nineteen ninety nine, Linda?
 
-[00:32:07] Linda Moulton Howe:  
+[00:32:07] Linda Moulton Howe (recording):  
 Absolutely.
 
-[00:32:09] Charles Mallett:  
+[00:32:09] Charles Mallett (recording):  
 Hackpen Hill, nineteen ninety nine, happened on the fourth of July. So essentially, what we're looking at is an aesthetically amazing elaboration on the Hackpen Hill for me. I mean the geometry is essentially the same at the centre. So we're looking at almost like the completing of the task. It's as if it's like an opened up version of the same thing. Okay, where Hackpen Hill 99 turned in on itself and kind of finished in a dead end, a little path, which is folded into the main main body of the design. This one is as if the ends have been tweaked, pulled out to produce huge three dimensional ribbons splaying out across the field. You know for for going on for 800 feet or so, which is and it is absolutely stunning from the air. It actually looks like it's flapping in the wind. You know, really effective.
 
-[00:33:01] Linda Moulton Howe:  
+[00:33:01] Linda Moulton Howe (recording):  
 What What were your very first impressions as you moved along the soil and in the plant?
 
-[00:33:08] Charles Mallett:  
+[00:33:08] Charles Mallett (recording):  
 For the preceding few days, at least three or four days, it's been. I mean, the weather, typical English summer, has been absolutely dismal. It's been raining every day essentially, and and practically every night. So the conditions out there on the ground are horrific, wet, boggy, muddy, you know, terrible conditions. So we stepped into the formation, and you know, obviously all this mud was dropping off our boots everywhere and leaving obvious and really ugly traces. You know, clearly, clearly apparent that two people had just stepped into the formation, and apart from this, okay. Apart from one other person that we know that has visited the formation, as we made our way into the formation, there was no other mud. The whole formation is absolutely clean, and you know I can assure you when I say clean, I mean this was clean. It was smooth, consistent, no, no footprints, no mud, none of that. You know, it was as if the thing had just arrived there and then, and we had stepped in. So that was pretty, you know, pretty impressive and fairly amazing in itself. Essentially, the whole formation looks as if it started in the middle as a swirl and just spread out in in in six elaborate directions to create something pretty spectacular, which is absolutely beyond our comprehension in terms of construction.
 
-[00:34:34] Linda Moulton Howe:  
+[00:34:34] Linda Moulton Howe (recording):  
 Anything unusual in terms of the plants themselves? Did you see anything in the nodes, or the soil, or the seeds, or anything?
 
-[00:34:45] Charles Mallett:  
+[00:34:45] Charles Mallett (recording):  
 What would be expected of a genuine formation was present, i.e., expansion and expulsion in the nodes. It may primarily in the grove nodes on the plants, which is consistent with the work of Levengood. To actually walk within that is like quite staggering. You know, any I would challenge anybody to walk in such an event and and really conclude that two old farts come out of the pub and made that. You know, not a chance. I mean, just its positioning alone, adjacent to Stonehenge, and as you would have seen from the aerial shot, actually sat amongst three megalithic round barrows, burial mounds, essentially. I mean, it it could have actually been positioned out in the main body of the field, much much easier than it. I mean, just positioning that huge formation in amongst such a tight area is is quite a feat of engineering in itself. And I mean, you know, why would it happen amongst three ancient burial mounds? You know, so I mean, it's clearly relating now the entire formation to the land in some some way. You know.
 
-[00:35:52] Linda Moulton Howe:  
+[00:35:52] Linda Moulton Howe (recording):  
 Right. And what might the relationship be between those burial mounds, that particular field near Stonehenge, and the field at Hackpen Hill.
 
-[00:36:01] Charles Mallett:  
+[00:36:01] Charles Mallett (recording):  
 Yeah, I wish I knew, but I would say that I mean, typically this area and the area in very close proximity has received, you know, unbelievably sophisticated formations in the past. You'll probably remember 1996. Julia Set, highly sophisticated mathematical design of an order, you know, barely comprehensible to the you know the average person. Just just creating that single curve on a piece of paper is difficult, and learning doing it six or seven hundred feet across a wheat field. So this this current formation has happened in very close proximity to that side where that formation. I think it's actually one field out from that particular location, but this time it seems to have chosen to lay itself down amongst the ancient sites, as if to say, this is you know this is part of the land as well as part of everything else. You know, it almost seems like a connection thing with the earth.
 
-[00:37:01] Linda Moulton Howe:  
+[00:37:01] Linda Moulton Howe (recording):  
 And does anybody archaeologically know what was buried inside of those particular round barrows?
 
-[00:37:07] Charles Mallett:  
+[00:37:07] Charles Mallett (recording):  
 I don't know, but in I mean, it was fashionable in the 16th, 17th century for the English gentry to actually excavate these mounds in the hope of finding treasure, and more often not, they you know they would find a a corpse in a or skeleton in a fetal position and a few personal treasures. So I don't know. I mean, the positioning of these sites, the positioning of these mounds in relation to the larger landscape, I feel is probably far more significant than just having somewhere to bury a body. You know, it's like the you know it's like the positioning of Silbury Hill. You know, that's regarded as a burial mound, even though it's never been proven to be so. I'm sure that's there for a very good reason. And the way the crop circles appear in in connection with these sites makes me think that this is very much an earth and sky deal. You know, it is not just aliens coming here and chopping big patterns in cornfields. is is very much related to the to the human consciousness, the earth and something else. I'm just not quite sure what that something else is yet. But it's, you know, quite possibly an interdimensional communication.
 
-[00:38:23] Linda Moulton Howe:  
+[00:38:23] Linda Moulton Howe (recording):  
 Yes, and Gerald Hawkins, the mathematician, is convinced that it has to do with those that have passed on of a particular intellect coming back to say or do something that it would be other dimensional from our point of view, but from its point of view would be interacting with the Earth with great knowledge about our past.
 
-[00:38:48] Charles Mallett:  
+[00:38:48] Charles Mallett (recording):  
 It's entirely possible that these are almost reflections of our past, if you will. Or it's as if we're coming full circle, you know, and the crop circles are kind of appearing because of that, almost, you know.
 
 [00:39:07] Art Bell:  
