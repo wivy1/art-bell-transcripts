@@ -2521,7 +2521,13 @@ Okay. All right. The last one, number twenty.
 This was recorded in a cemetery, and I was talking to the other GIS members about a previous investigation that we had been on, and you're going to hear me say, and I walked into the kitchen and said, " Is there anything, or is there something that we can do to help you?" And this voice was recorded that says, " They followed you."
 
 [02:48:44] Art Bell:  
-Okay. Here you go. Wow! Is that ever clear? They followed you. They followed ya. Is absolutely clear. Listen yourself. Some are quite unambiguous. This is one of those. They followed you is quite clear. Oh, that's very clear. That's very clear. When you come home from, oh, I don't know, a prison or a mausoleum or something, how many hours typically do you spend evaluating what you've got?
+Okay. Here you go.
+
+[02:48:59] Art Bell:  
+Wow! Is that ever clear? They followed you. They followed ya. Is absolutely clear. Listen yourself. Some are quite unambiguous. This is one of those. They followed you is quite clear.
+
+[02:49:26] Art Bell:  
+Oh, that's very clear. That's very clear. When you come home from, oh, I don't know, a prison or a mausoleum or something, how many hours typically do you spend evaluating what you've got?
 
 [02:49:41] Brendan Cook:  
 Ooh. Well, you know, if you figure, especially in the case of a prison, where we spend, you know, an entire night and you know, countless hours on digital recorder, and then couple that with videotape, you double the time at least. Yeah. And then with videotape, you triple it. So you're spending that much time again listening to the audio, and then you're spending that much time again watching the video.
