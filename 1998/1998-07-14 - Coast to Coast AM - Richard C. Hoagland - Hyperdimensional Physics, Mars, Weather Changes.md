@@ -604,7 +604,7 @@ Well, there are no plates on the east coast, and there are no plates under the M
 But they have with lasers, for example, measured the movement of plates against each other.
 
 [00:50:35] Richard C. Hoagland:  
-The plates are not moving. I'm just saying that that's not the ultimate answer to all earthquakes and all geophysical activity.
+I'm not saying the plates are not moving. I'm just saying that that's not the ultimate answer to all earthquakes and all geophysical activity.
 
 [00:50:41] Art Bell:  
 Okay.
