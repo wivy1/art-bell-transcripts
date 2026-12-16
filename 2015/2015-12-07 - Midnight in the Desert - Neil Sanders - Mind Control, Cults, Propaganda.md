@@ -1376,7 +1376,7 @@ I really can't help you guys. I usually use halftime for bladder relief.
 Then you missed Janet Jackson's nipple.
 
 [02:20:14] Art Bell:  
-You know, I didn't because they replayed that a million times. No, I
+You know, I didn't because they replayed that a million times. No, I didn't.
 
 [02:20:20] Caller 6 (David):  
 Right, right. Well, anyway, thank you, Art. I am over the two drink maximum, so I'm out of here.
@@ -1409,7 +1409,7 @@ Oh, you're talking about the Billy Shears replacing Paul McCartney thing?
 Yeah.
 
 [02:21:29] Neil Sanders:  
-All right. Again, I've heard. I've heard about it. I don't. I don't know. I've seen the various bits about it. There's a gentleman called oh, his name's escaping me, Nicholas Kollerstrom, who's apparently bringing out a book about it. But I'd have to read that to sort of pass comment. I could now. Here's the thing, right? Okay, I don't hold a strong opinion one way or the other. To be quite honest, I could understand why there was a there's a television program in England called Blue Peter, right? Okay, it was for children, and they had a dog on there called Petra, and this dog died. And rather than like you know traumatise the children of the nation, they replaced it with a lookalike dog to you know to maintain the brand of Blue Peter for want of a better explanation. So I could kind of see because obviously the Beatles is a far bigger brand than Blue Peter, so I could see how that they might work as to whether that that's true. And I mean, yourself, you seem very very sure of it. I don't know.
+All right. Again, I've heard. I've heard about it. I don't. I don't know. I've seen the various bits about it. There's a gentleman called oh, his name's escaping me, Nicholas Kollerstrom, who's apparently bringing out a book about it. But I'd have to read that to sort of pass comment. I could now. Here's the thing, right? Okay, I don't hold a strong opinion one way or the other. To be quite honest, I could understand why there was a there's a television program in England called Blue Peter, right? Okay, it was for children, and they had a dog on there called Petra, and this dog died. And rather than like you know traumatise the children of the nation, they replaced it with a lookalike dog to you know to maintain the brand of Blue Peter for want of a better explanation. So I could kind of see because obviously the Beatles is a far bigger brand than Blue Peter, so I could see how that they might work. As to whether that that's true or not, and I mean, yourself, you seem very very sure of it. I don't know.
 
 [02:22:39] Art Bell:  
 I don't know either. So I'm just going to move on. Hello there, David. Your turn with Neil. Hello. Going once, going twice, gone. People, you cannot leave your devices on like that. If all we hear when you know when you call is that, it's very very bad. Hi on the phone, you're on the air. Hello there. Going once, going twice, gone. Hi on the phone, you're on the air.
