@@ -1320,19 +1320,19 @@ Why not?
 [01:22:37] Giles Hudson:  
 USA Radio Network News. This is Giles Hudson. President Clinton takes time to give thanks as he and his family wrap up a series of inaugural balls in Washington.
 
-[01:22:47] Bill Clinton:  
+[01:22:47] Bill Clinton (recording):  
 Hillary and Chelsea and I have had a wonderful day. We got up and went to that magnificent church service, and then we had the inaugural, and there was a great and happy crowd there. And then we had the congressional luncheon and a fabulous parade. And then of course we're going to these balls.
 
 [01:23:08] Giles Hudson:  
 Fifteen of them in all, ending with the one hosted by Texas Democrats. The hustle and bustle of the night prompting this lament from First Lady Hillary Clinton.
 
-[01:23:16] Hillary Clinton:  
+[01:23:16] Hillary Clinton (recording):  
 The only downside of going to all 15 balls is we don't get to stay at any one of them for a very long time, and it's a little bit frustrating.
 
 [01:23:28] Giles Hudson:  
 Earlier in the day, Mr. Clinton launched his second term with a grand vision for America in the new millennium and an appeal to the Republican Congress to help him build a land of new promise. An Alaska Airlines plane on its way to Seattle has been slightly damaged after it was struck by lightning last night, according to an airline spokesman. The McDonnell Douglas MD-80 was on its descent into San Jose International Airport when the lightning strike took place. None of the 85 passengers or five crew members aboard, though, were said to be hurt. It was Alaska Flight 293. This is USA Radio News. Monday's inaugural may well be the last for evangelist Billy Graham. The event marked the eighth time he has been asked to participate in inaugural festivities. It dates back to the Eisenhower administration. During his prayer of invocation, Mr. Graham, it's a time to give thanks.
 
-[01:25:19] Billy Graham:  
+[01:25:19] Billy Graham (recording):  
 We praise you for the peaceful continuity of government that this inauguration represents. We recall that the Bible says, "Except the Lord build the house, they labor in vain that build it." You also said that to whom much has been given, much shall be required.
 
 [01:25:37] Giles Hudson:  
