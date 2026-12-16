@@ -160,7 +160,7 @@ And I was tremendously impressed by the scientific care taken by Mr. Torun, who 
 And as I got further and further into it, I began phoning the different researchers, talking with them, thinking, well, maybe this will turn into a paper of 30 or 40 pages. And as you see, and perhaps you have it there in your hands, it ended up being a book, almost 200 pages. So that was how I got into it.
 
 [00:22:29] Art Bell:  
-All right. The Viking photos, how good was our imagery, or what imagery did we even have prior to Viking? Anything?
+All right. Prior to the Viking photos, how good was our imagery, or what imagery did we even have prior to Viking? Anything?
 
 [00:22:40] Stanley McDaniel:  
 I think there were Mariner 9 images of Mars and even of that area, and I believe the resolution was around 300 meters per pixel, if I'm not mistaken. Maybe I may be not quite right about that because I didn't devote a lot of time to that. And that would have been such a poor resolution; you couldn't really tell much at all.
