@@ -1502,7 +1502,7 @@ And as you crawl up out of that tunnel, that's right about the year 1900 or so. 
 All right, here come the calls. Wildcard line, you're on the air with Sean David Morton. Hi.
 
 [02:05:27] Caller 11 (John):  
-Hi, Art. This is John from Golden, Minnesota.
+Hi, Art. This is John from Goodland, Minnesota.
 
 [02:05:29] Art Bell:  
 Hi, John.
