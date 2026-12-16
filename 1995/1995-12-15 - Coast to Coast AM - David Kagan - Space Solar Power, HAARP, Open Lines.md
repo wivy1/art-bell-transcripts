@@ -2295,16 +2295,16 @@ Not ev- not every day, okay?
 Okay, well, just every night.
 
 [02:43:42] Caller 17 (Mike):  
-But I'm, I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they
+But I'm, I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
 
 [02:43:58] Art Bell:  
-Can do that. I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
+I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
 
 [02:44:08] Caller 17 (Mike):  
-You'd have to be pretty asleep, I imagine. Well,
+You'd have to be pretty asleep, I imagine.
 
 [02:44:12] Art Bell:  
-A lot of times you are. I mean, have you ever, not ever, sort of been in bed and it's like you're asleep, right?
+Well, a lot of times you are. I mean, have you ever, not ever, sort of been in bed and it's like you're asleep, right?
 
 [02:44:19] Caller 17 (Mike):  
 Yeah.
