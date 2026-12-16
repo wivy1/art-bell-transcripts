@@ -1863,7 +1863,7 @@ Wow, that one counts. That sounds like a prior life to me.
 Like I said, that's the craziest one I've had. I've had a lot of experiences that I believe were due to past lives, but that's the craziest one I've had.
 
 [01:39:25] Art Bell:  
-Well, we appreciate the craziest. That's for sure. There, there's really got to be something to all this, right? All this other life experience that people talk about or think represents a prior life, and yet I'm kind of biting on the whole thing. I think that reincarnation is probably the way that it is, and that's-I know it's going to disappoint a lot of people, and I've already got a lot of people on the computers suggesting to me that I have my religious views in a place where they shouldn't be. I'll leave it at that. Hello there, you're on the air.
+Well, we appreciate the craziest. That's for sure. There's really got to be something to all this, right? All this other life experience that people talk about or think represents a prior life, and yet I'm kind of biting on the whole thing. I think that reincarnation is probably the way that it is, and that's-I know it's going to disappoint a lot of people, and I've already got a lot of people on the computers suggesting to me that I have my religious views in a place where they shouldn't be. I'll leave it at that. Hello there, you're on the air.
 
 [01:40:08] Caller 27 (Millie):  
 Ah, good evening, Art. This is your buddy Millie. I got another good, scary one or weird one for you here. I'm not sure if this is past lives or what it was, but I'm going to explain it here. You be the judge.
@@ -2343,7 +2343,7 @@ Hi, Jackie.
 Oh, hi. This-that's my name in this life, and my last one-it was Catherine.
 
 [02:02:30] Art Bell:  
-Really? Now, I-I'm very interested in how I-you know-you can possibly know that.
+Really? Now, I'm very interested in how I-you know-you can possibly know that.
 
 [02:02:36] Caller 35 (Jackie):  
 I can't. Well, here's how it all started. When I was a teenager, I had a dream.
