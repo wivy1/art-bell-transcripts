@@ -1235,7 +1235,7 @@ Hi, I have a question for your guest. I haven't. I'm not familiar with any of hi
 Between himself and Mr. Clark. Well,
 
 [01:19:01] Jerry Pournelle:  
-I wrote Lucifer's Hammer before Arthur Clark wrote his his comet novel last year. I've known Arthur for a very long time. He is a very dear and splendid man. I don't know comparing contrast very fair. He's won more awards than I have.
+I wrote Lucifer's Hammer before Arthur Clarke wrote his his comet novel last year. I've known Arthur for a very long time. He is a very dear and splendid man. I don't know comparing contrast very fair. He's won more awards than I have.
 
 [01:19:21] Caller 8 (Mark):  
 Well, it sounds like both your writing is based more in science. Your fiction is based around science.
@@ -1247,7 +1247,7 @@ Yes.
 Is that is that fair?
 
 [01:19:28] Jerry Pournelle:  
-Now that's very yeah. No, Arthur and I-I mean, I have been called the successor to Arthur Clark. Whether or not that's true is is not for me to say. Arthur, of course, has been at it a lot longer than I have.
+Now that's very yeah. No, Arthur and I-I mean, I have been called the successor to Arthur Clarke. Whether or not that's true is is not for me to say. Arthur, of course, has been at it a lot longer than I have.
 
 [01:19:43] Caller 8 (Mark):  
 He stopped writing, though, hasn't he?
