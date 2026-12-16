@@ -570,27 +570,27 @@ And a friend of his staying overnight with him tonight. Casey is here. Casey, an
 Oh well, you're welcome. I just wanted to tell you that what you have in your hand is birthday greetings that I put together myself. It took me the better part of two days to do. I masterminded all of this, except for the card that you're going to play in the one o'clock hour from the CBC Radio Network. We wanted to let you know how we felt from the heart, and there's a very special birthday greeting to you that I hope you listen to and remember that it's been a long time since I've been behind a studio board, so mixing wasn't my best. No out cues, no time. Sorry about that.
 
 [00:45:07] Art Bell:  
-All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it fifty. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere
+All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it fifty. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere here.
 
-[00:45:28] Art Bell's Mother:  
-Here. This is certainly a happy and auspicious occasion. Your fiftieth birthday.
+[00:45:28] Art Bell's Mother (recording):  
+Hi, honey. This is certainly a happy and auspicious occasion. Your fiftieth birthday.
 
 [00:45:34] Art Bell:  
 My mom.
 
-[00:45:35] Art Bell's Mother:  
+[00:45:35] Art Bell's Mother (recording):  
 I find it almost impossible to believe that you're fifty years old today.
 
 [00:45:39] Art Bell:  
 Me too.
 
-[00:45:41] Art Bell's Mother:  
+[00:45:41] Art Bell's Mother (recording):  
 But I can't really question the fact when I was there at the launching. Mothers have the privilege of saying it seems like only yesterday, don't they? Well, it does seem like only yesterday that I found the plug of my new toaster oven missing. The trail led straight to you, my two-year-old, who had fashioned his first radio from a grocery carton, and what else?
 
 [00:46:07] Art Bell:  
 I took her appliance.
 
-[00:46:08] Art Bell's Mother:  
+[00:46:08] Art Bell's Mother (recording):  
 My toaster oven plug. Your grandmother memorialized the occasion by saying, "I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio. It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father kindly allowed you to have. 
 
 It's a strange but wonderful experience to awaken to the sound of your voice wafting across the airwaves from the high desert of Nevada to the eastern tip of Long Island. Needless to say, we're all bursting with pride at your phenomenal success, well deserved after 30 years of hard, hard work. Parents do tend to reminisce, and I'd like to share one anecdote with your listeners. Remember the mountain house in Blue Ridge Summit?
