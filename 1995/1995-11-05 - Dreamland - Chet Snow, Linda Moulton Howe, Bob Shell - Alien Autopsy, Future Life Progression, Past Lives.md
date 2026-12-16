@@ -608,10 +608,10 @@ How's that? That's something to think about, and it would account for the increa
 Well, not souls, but increasing number of humans here.
 
 [00:58:02] Art Bell:  
-Humans. Well, a
+Humans.
 
 [00:58:05] Chet Snow:  
-Soul sharing several bodies.
+Well, a soul sharing several bodies.
 
 [00:58:07] Art Bell:  
 I've ruminated about this, and at times I thought there are people roaming the planet now who damn near seem soulless. In other words, the human life is worth nearly nothing. People who would go into a 7-Eleven and take what money was there now will take the money, and just for the pure joy of it, or because they want to take life, or because they don't care about life, they'll shoot the guy. They'll take his money, and then they'll shoot the guy when they don't need to. These are people, it seems to me, almost without souls, as I think of them.
