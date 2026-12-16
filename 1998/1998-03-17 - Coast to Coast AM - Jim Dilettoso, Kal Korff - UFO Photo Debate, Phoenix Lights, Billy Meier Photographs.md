@@ -2264,7 +2264,19 @@ Yeah, but you used that letter. You used that letterhead.
 I mean, well, it says here by Jim Dilettoso, director of the Computer Graphics Lab, and that's years after he no longer worked there.
 
 [02:41:08] Jim Dilettoso:  
-Yeah, three years. But I had done the Jim three years. I had done the testing. Three years. I had done the testing during my tenure.
+Yeah, three years. But I had done the testing.
+
+[02:41:09] Kal Korff:  
+So you admit it, Jim. Three years.
+
+[02:41:11] Jim Dilettoso:  
+I had done the testing.
+
+[02:41:12] Kal Korff:  
+Three years.
+
+[02:41:13] Jim Dilettoso:  
+I had done the testing during my tenure.
 
 [02:41:16] Kal Korff:  
 Well, that's not what this says, Jim.
@@ -2273,7 +2285,13 @@ Well, that's not what this says, Jim.
 I had done the testing during my tenure, so I.
 
 [02:41:22] Kal Korff:  
-That's not what they say. Anybody who doesn't know your, pardon the phrase, excuse for doing this, said it would say, "Hey, it's by Jim Dilettoso, Director, Computer Graphics Lab, NASA Industrial Applications Center." Yes. They would assume because you put Wendell's name on here too that G, a former Air Force colonel's involved in this, and Jim Dilettoso, who's director of the Computer Graphics Lab, years after he left.
+That's not what they say. Anybody who doesn't know your, pardon the phrase, excuse for doing this, said it would say, "Hey, it's by Jim Dilettoso, Director, Computer Graphics Lab, NASA Industrial Applications Center."
+
+[02:41:35] Jim Dilettoso:  
+Yes.
+
+[02:41:36] Kal Korff:  
+They would assume because you put Wendell's name on here too that G, a former Air Force colonel's involved in this, and Jim Dilettoso, who's director of the Computer Graphics Lab, years after he left.
 
 [02:41:47] Jim Dilettoso:  
 Yeah, I think that was a mistake. I would take issue with it being a con or being a sole issue that.
@@ -2468,7 +2486,13 @@ Of course. As a matter of fact, it's on the website. I mentioned his book quite.
 Yes, probably in the first hour, and I didn't catch that, and I apologize.
 
 [03:00:14] Art Bell:  
-It's called The Billy Meier Story: Spaceships of the Pleiades by Kal K. Korff. The Billy Meier Story: Spaceships of the Pleiades by Kal K. Korff.
+It's called The Billy Meier Story: Spaceships of the Pleiades by Kal K. Korff.
+
+[03:00:21] Caller 3 (Pat):  
+Billy Meier Story.
+
+[03:00:23] Art Bell:  
+The Billy Meier Story: Spaceships of the Pleiades by Kal K. Korff.
 
 [03:00:28] Caller 3 (Pat):  
 Thank you so much.
