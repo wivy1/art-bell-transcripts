@@ -742,7 +742,7 @@ It's remarkable, Lynne. We've got a better connection right now than I get with 
 Well, it comes from the zero point field, which was what I concluded was the thing that was tying everything together. I mean, from the material I looked at with many of these physicists, they found that this ground state of energy, which is the explosive energy in the space between things, this thing called the zero-point field, is the energy field that unites us like an invisible web. It is, as you say, like the force in Star Wars.
 
 [00:47:37] Art Bell:  
-It is really this energy that we're talking about, Lynne. I know it's speculated about, but has physics actually proven that it really exists?
+It is, really. This energy that we're talking about, Lynne, I know it's speculated about, but has physics actually proven that it really exists?
 
 [00:47:48] Lynne McTaggart:  
 Oh yeah, it's been around for forty or fifty years. I mean, the frustrating thing is that scientists, anybody knowing about quantum physics, is known about the zero point field, but it messes up their scientific equations. It makes them not fit. So physicists, for many years, have subtracted it out. You know, it's a process called renormalizing. And in my mind, it's so important. It's you know, it's been like subtracting out God.
