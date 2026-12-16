@@ -417,10 +417,10 @@ Oh, it was horrid, horrid, horrid, horrid. And I guess my question to you is: Wi
 Well, I'm not an actual prediction business myself. Most of this information is things that are being passed along by me from people who I call my teachers. I mean, a number of gentlemen who've shown up at different times in my life and kind of passed along this information to me. I would say that we are beginning to see some hints. The number of earthquakes worldwide has about doubled every decade since the 50s, and we haven't seen too much in the way of these very, very large earthquakes. And that, I think, is what we're going to be starting to see more of.
 
 [00:50:17] Art Bell:  
-Will it be you? You expect a pole reversal? I am told. Is that no?
+Will it be you? You expect a pole reversal? I am told. Is that-
 
 [00:50:24] Richard Kieninger:  
-That's not. That's not what I've been told. The principal thing is that the Earth will stay pretty much the same. It might change very slightly insofar as a pole tilt relative to the plane of the ecliptic.
+No. That's not. That's not what I've been told. The principal thing is that the Earth will stay pretty much the same. It might change very slightly insofar as a pole tilt relative to the plane of the ecliptic.
 
 [00:50:40] Art Bell:  
 Well, that'd be a well, okay, a pole tilt. In other words,
