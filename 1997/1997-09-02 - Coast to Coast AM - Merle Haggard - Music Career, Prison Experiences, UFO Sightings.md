@@ -875,10 +875,10 @@ I'll get you… I'll get you a tape.
 I'd love to hear it. All right, hang tight. We're at the bottom of the hour, and I've got a good question for you when we come back. From the high desert where the weather is weird, this is Coast to Coast AM. Back now to Merle Haggard. Merle, I'm going to ask you a real direct question. You by now you probably made a lot of money. So you must be rich.
 
 [01:37:37] Merle Haggard:  
-Well, now let me say this to you. I've made a lot of money. I've spent a lot of money. I've invested in a resort in Northern California that cost me about fourteen million dollars.
+Well, now let me say this to you. I've made a lot of money. I've spent a lot of money. I've invested in a resort in Northern California that cost me about $14 million.
 
 [01:37:59] Art Bell:  
-Fourteen million.
+$14 million.
 
 [01:38:01] Merle Haggard:  
 Yeah, it's out there in the middle of Lake Shasta somewhere. But I'm not broke. My time has been better as far as airplay goes, we've come upon bad times. People like Willie Nelson and I, and Johnny Cash, we're not being played in America. I think the way we should be, because I think we've earned the right to be part of the playlist in America.
@@ -959,7 +959,7 @@ I love radio the same way as a listener, And I loved what I do for a living as m
 Well, that's very kind of you. Yeah, you're right. I love it, and I do. And money is a byproduct. Now it's byproduct. But I tell you what, I starved to death for a lot of years.
 
 [01:43:57] Merle Haggard:  
-Oh yeah, I did too. You know, it was I didn't come out of San Quentin with fifteen dollars shoes and you know and walk into the Hall of Fame. It wasn't you know wasn't anything like that.
+Oh yeah, I did too. You know, it was I didn't come out of San Quentin with $15 shoes and you know and walk into the Hall of Fame. It wasn't you know wasn't anything like that.
 
 [01:44:13] Art Bell:  
 But you knew it was going to happen, your experience that you're having here with book.
@@ -1619,13 +1619,16 @@ Yes, you are.
 Yes. Well, it's a pleasure. Show art. Thank you. Show, I'm a musician also. I've been since I was 14. I'm 41 now, and if anyone doesn't realize what a would be to Merle Haggard is got the most pure and original voice I've ever heard. Incredible. And my question for you, Merle, is: Do you have a couple of Telecasters? Were they made special for you? Before there was a Fender Custom Shop, the pearl or have an inlay on the headstock?
 
 [02:29:02] Merle Haggard:  
-You're talking about. They're doing a new kind of guitars with Fender. Fender out of my special guitar, and that's called a dog Telly.
+You're talking about. They're doing a new kind of guitars with Fender. Fender out of my special guitar, and that's called a Dog Tele.
 
 [02:29:13] Caller 6:  
 Oh, okay.
 
-[02:29:13] Merle Haggard:  
-And you've had probably maybe ten or fifteen years, or maybe ten years. It's a design that I came about after, you know, all the tearing and they're just tested. You know, all the years of doing it, it's all in that one guitar.
+[02:29:23] Caller 6:  
+And you've had probably maybe ten or fifteen years, or maybe ten years.
+
+[02:29:27] Merle Haggard:  
+It's a design that I came about after, you know, all the tearing and they're just tested. You know, all the years of doing it, it's all in that one guitar.
 
 [02:29:40] Caller 6:  
 Yeah, well, I tell you, the music that you wrote and sang and this is just incredible. I tell you, and there's nobody now that has any amount of soul, or I mean, the stuffs writing and your singing altogether as a pack to me the be you know for rock and roll. Much, it's often been an inspiration.
@@ -1646,7 +1649,7 @@ That's right.
 Fender factory in Nashville.
 
 [02:31:03] Merle Haggard:  
-The factory at Bruce Bowden and I think the setup name.
+The factory at Bruce Bolen and I think the setup name.
 
 [02:31:11] Art Bell:  
 Is that in Nashville?
