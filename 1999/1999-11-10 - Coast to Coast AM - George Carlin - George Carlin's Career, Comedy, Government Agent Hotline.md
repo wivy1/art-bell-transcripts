@@ -2006,13 +2006,7 @@ Hello. Hello.
 Hi. Who did I got here?
 
 [02:05:22] Art Bell:  
-Who
-
-[02:05:22] George Carlin:  
-Do
-
-[02:05:22] Art Bell:  
-You suppose?
+Who do you suppose?
 
 [02:05:23] George Carlin:  
 Or I don't know.
@@ -2024,10 +2018,10 @@ Well, who were you calling?
 No, I'm George.
 
 [02:05:27] Art Bell:  
-Oh, no, I meant the call. Oh, the caller is gone. We somehow lost the caller. I was too busy. Somebody
+Oh, no, I meant the call. Oh, the caller is gone. We somehow lost the caller. I was too busy.
 
 [02:05:32] George Carlin:  
-Just picked him off.
+Somebody just picked him off.
 
 [02:05:33] Art Bell:  
 That's right. West of the Rockies, you're on the air with George Carlin and Art Bell.
