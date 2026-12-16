@@ -1077,7 +1077,7 @@ Thank you, sir.
 You bet.
 
 [01:30:00] Caller 14 (Roland):  
-I have an experience. It's a lot of story. This happened to me, so it's very, very disturbing, unsettling. But happened in one of my dreams. It came to me, and I was asleep. And at the time, I was living and working in Phoenix about ten years ago or so. And in my dream, I woke up, and I was in a unknown city to me, anyways, because it was kind of like New York or Chicago style. A lot of people downtown, you know, going to work, all dressed up in suits.
+I have an experience. It's not a story. This happened to me, so it's very, very disturbing, unsettling. But happened in one of my dreams. It came to me, and I was asleep. And at the time, I was living and working in Phoenix about ten years ago or so. And in my dream, I woke up, and I was in a unknown city to me, anyways, because it was kind of like New York or Chicago style. A lot of people downtown, you know, going to work, all dressed up in suits.
 
 [01:30:29] Art Bell:  
 You're saying you, in essence, woke up in a strange city.
