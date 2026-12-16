@@ -2314,37 +2314,37 @@ Through the rest of the world, and I think that his comment there about differen
 [02:17:51] Art Bell:  
 Yeah, I'm not onto the prison planet thing either, and it wasn't so much any one thing that he said that contributed to my decision to halt the interview at that point. It was sort of a combination of all of the things and the way they were, or more accurately, in my opinion, not put together. In other words, it didn't come out in a coherent. I can track this kind of basis, and that's exactly what caused me to terminate the interview. West of the Rockies, you're on the air. Hello.
 
-[02:18:21] Caller 27 (Gorm Worm):  
-Hello. Hi. This is Gorm Worm from the Fantastic Forum.
+[02:18:21] Caller 27 (Gormworm):  
+Hello. Hi. This is Gormworm from the Fantastic Forum.
 
 [02:18:25] Art Bell:  
 Welcome.
 
-[02:18:25] Caller 27 (Gorm Worm):  
+[02:18:25] Caller 27 (Gormworm):  
 Yeah. Hi. Listen, the reason I'm calling, I'm just kind of curious concerning your emails involving paranormal sexual encounters.
 
 [02:18:34] Art Bell:  
 Yes.
 
-[02:18:34] Caller 27 (Gorm Worm):  
+[02:18:34] Caller 27 (Gormworm):  
 Well, I'm remembering that a few years back, Whitley Strieber, who was running that wonderful Communion Foundation, he had this vast collection of letters and material that he wasn't quite sure what to do with, and he wound up producing that marvelous book, the Communion Letters.
 
 [02:18:53] Art Bell:  
 That's right.
 
-[02:18:54] Caller 27 (Gorm Worm):  
+[02:18:54] Caller 27 (Gormworm):  
 And I'm just wondering the quantity and the quality and the volume of the letters that you've been getting involving these paranormal sexual encounters. Does that seem like something that could be developed into a book at some point?
 
 [02:19:09] Art Bell:  
 Oh, I guess it could. Really, I'm asking you. You know, I haven't given any thought, and frankly, I haven't saved them all. I, you know, that would be thousands to save. I was just struck by the enormity of it. I mean, just one mention of one email, and you're just blinded by emails, and so it's a big deal. And I'm not exactly sure what we do with it. We need, you know, some sort of mainstream investigator to head into this topic. I think.
 
-[02:19:37] Caller 27 (Gorm Worm):  
+[02:19:37] Caller 27 (Gormworm):  
 Well, I was-I've always sort of felt that there is some kind of relationship between the folklore and stories and everything that's been going on with the, you know, extraterrestrial human genetic experimentation and these paranormal, spiritual, sexual things. I'm wondering if one isn't a blind for another, or you know, there's all kinds of possible things that could be going on.
 
 [02:20:02] Art Bell:  
 There really are. You're right. Listen, say hello to all the pirates for me.
 
-[02:20:08] Caller 27 (Gorm Worm):  
+[02:20:08] Caller 27 (Gormworm):  
 Hello to all the pirates for Art Bell.
 
 [02:20:10] Art Bell:  
