@@ -1680,7 +1680,13 @@ Only it's about thin, like a worm, like a think of a just a worm, and they're mo
 Well, I'm trying to picture in my mind how a worm gets purchase to be vertical.
 
 [02:03:04] Caller 15:  
-I don't know. Don't know what it was. All I know is I looked up and there were like four or five to the left of me, and the other ones were in front of me, and I was scared to death. Yeah, it's a pretty ugly thought. Am I asleep? And I thought, no, I couldn't move my body, could not move. And I thought, oh God, don't hurt me, don't hurt me. And I didn't hear the voice. I just knew they said, we're not going to hurt you. You're going to just feel like you're flying. And I looked over to the. I couldn't move my head, but I could move my eyes. And the clock said 2:23. And I thought, oh please, just don't hurt me. Oh dear God.
+I don't know. Don't know what it was. All I know is I looked up and there were like four or five to the left of me, and the other ones were in front of me, and I was scared to death.
+
+[02:03:17] Art Bell:  
+Yeah, it's a pretty ugly thought.
+
+[02:03:18] Caller 15:  
+Am I asleep? And I thought, no, I couldn't move my body, could not move. And I thought, oh God, don't hurt me, don't hurt me. And I didn't hear the voice. I just knew they said, we're not going to hurt you. You're going to just feel like you're flying. And I looked over to the. I couldn't move my head, but I could move my eyes. And the clock said 2:23. And I thought, oh please, just don't hurt me. Oh dear God.
 
 [02:03:41] Art Bell:  
 You know, I mean, that sounds just like something a dentist would tell you just before he puts a drill down on the porcelain, right? This is going to pinch a little bit.
