@@ -1580,7 +1580,7 @@ Then you remove the evolution of man.
 Oh boy, do we need more time, Father? I'm sorry, we're out of time. We are going to look into your computer problems, or you are, or he will, and then we'll do this again. I guarantee. Father, thank you.
 
 [02:17:18] Jack Ashcraft:  
-God bless.
+God bless. Good night.
 
 [02:17:19] Art Bell:  
-Good night. Good night. Not enough. Not enough time. Absolutely fascinating topics. No question about that. From the high desert and the great American Southwest. Sorry, we don't have more time. And across all the time zones of the world. Good night.
+Good night. Not enough. Not enough time. Absolutely fascinating topics. No question about that. From the high desert and the great American Southwest. Sorry, we don't have more time. And across all the time zones of the world. Good night.
