@@ -1117,7 +1117,7 @@ Yeah,
 Yeah, SETI is gone. In fact, the news that that I hear is that the House and Senate conference committee that killed it has given it $1 million in essence to phase itself out, which is an absolute tragedy.
 
 [01:34:15] Art Bell:  
-Well, that and the super collider, which gets about 600- of 670 or 80 million dollars to do the same thing, fill the hole back up and forget it.
+Well, that and the super collider, which gets about 600- $670 million or $680 million to do the same thing, fill the hole back up and forget it.
 
 [01:34:26] George Knapp:  
 Exactly. You know, it's just it's politicians trying to throw the public a bone to show that they're cutting government waste when in essence they're spending so much money on other ridiculous projects, that throwing a little bit of money to answer the fundamental questions of where we are in the universe whether or not we're alone, I mean which even somebody like Carl Sagan would admit is the most fundamental question of our time and which would which would be the biggest scientific discovery in human history if contact were ever made, it's a small price to pay for such big possible returns and I'm really bothered by it.
