@@ -709,7 +709,7 @@ Yeah, there is. And I mentioned this to one of my undergraduate classes, and the
 10% of U.S. power.
 
 [01:47:08] Peter Ward:  
-Just, I said, get rid of your iPods and your flat screens, and you will do a whole lot for cooling the Earth. And they go, well, not those. So yeah, the simplest thing is certainly just reducing the power plants. It's not automobiles. It's the power plants that make automobiles. I've heard that there are about one in one hundred Chinese and Indians who own cars. They want cars. Building the power plants to build the cars is why China and India are building coal fired plants, and all that coal goes somewhere. And it is probably the greatest single problem we have now are all the new coal fired plants all around the world.
+Just, I said, "Get rid of your iPods and your flat screens, and you will do a whole lot for cooling the Earth." And they go, "Well, not those." So yeah, the simplest thing is certainly just reducing the power plants. It's not automobiles. It's the power plants that make automobiles. I've heard that there are about one in one hundred Chinese and Indians who own cars. They want cars. Building the power plants to build the cars is why China and India are building coal fired plants, and all that coal goes somewhere. And it is probably the greatest single problem we have now are all the new coal fired plants all around the world.
 
 [01:47:52] Art Bell:  
 Why aren't we going to nuclear facilities?
