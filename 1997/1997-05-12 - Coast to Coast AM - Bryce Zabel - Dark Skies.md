@@ -325,10 +325,10 @@ All right. Well, wonderful.
 Thank you.
 
 [00:28:19] Art Bell:  
-Thank you. I must say, Bryce, my one experience in being down there and being
+Thank you. I must say, Bryce, my one experience in being down there and being on one of the shows.
 
 [00:28:25] Bryce Zabel:  
-On one of the shows, playing a network executive, I might mention.
+Playing a network executive, I might mention.
 
 [00:28:27] Art Bell:  
 Yes, indeed, Mister Paley.
