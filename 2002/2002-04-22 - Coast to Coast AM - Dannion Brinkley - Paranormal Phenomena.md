@@ -640,7 +640,7 @@ Yeah,
 I could understand what in that physical life it would have taken me three years to figure out what I knew in only minutes about the life of the physical world that we now live in. And over the next 28 minutes, I could comprehend centuries. You know, I could comprehend and understand things and how they developed. And once the boxes of knowledge came into play, you know. Okay,
 
 [00:44:56] Art Bell:  
-Then I want to understand as much as I can about that 28 and and obviously you became more aware and aware and aware as more time went on. Yeah. Which I guess indicates that when you talk to people about NDEs who have just had very short NDEs, maybe they don't collect near the, you know, the depth of knowledge that somebody who was away as long as you were.
+Then I want to understand as much as I can about that 28 minutes and and obviously you became more aware and aware and aware as more time went on. Yeah. Which I guess indicates that when you talk to people about NDEs who have just had very short NDEs, maybe they don't collect near the, you know, the depth of knowledge that somebody who was away as long as you were.
 
 [00:45:25] Dannion Brinkley:  
 Right. I mean, you know, it's become what made Daniel the legend is I have a good memory, and I was trying to figure out what the hang this was and how to survive it. You know how to survive it, even on the other side, Art. It was you know it was always to come back and build centers. You know this has always been the mission. Why I keep coming back? You know, it goes. It's not just an event where I come back and I'm lost and I don't know what I'm supposed to do and all that. But it's always been to understand these things.
