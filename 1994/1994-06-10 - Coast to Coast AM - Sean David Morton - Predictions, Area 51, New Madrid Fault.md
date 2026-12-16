@@ -1955,19 +1955,19 @@ And this begins, and I and I can I can guarantee you that the Black Pope is goin
 [02:37:50] Art Bell:  
 All right, let me bring another caller on Wildcard Line. You're on the air with Sean Morton.
 
-[02:37:56] Caller 14:  
+[02:37:56] Caller 14 (Kate):  
 Hello. Hello. Hi. Is it? I'm calling from K H.
 
 [02:38:01] Sean David Morton:  
 What's your name?
 
-[02:38:01] Caller 14:  
-Ah, K.
+[02:38:01] Caller 14 (Kate):  
+Ah, Kate.
 
 [02:38:04] Sean David Morton:  
-Hi, K.
+Hi, Kate.
 
-[02:38:04] Caller 14:  
+[02:38:04] Caller 14 (Kate):  
 I have a question to ask you. do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign a thousand years.
 
 [02:38:33] Art Bell:  
