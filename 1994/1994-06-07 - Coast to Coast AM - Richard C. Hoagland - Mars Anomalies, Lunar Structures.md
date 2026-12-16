@@ -1754,7 +1754,7 @@ What they did was they would direct the third stages, the S-IVB stage, the upper
 Yes.
 
 [01:35:09] Richard C. Hoagland:  
-If you don't slow down, you will impact the moon at something like 6,000 thousand miles an hour. Now, what do you think a 23-ton vehicle impacting at 6,000 miles an hour would do in the way of creating a big sound wave?
+If you don't slow down, you will impact the moon at something like 6,000 miles an hour. Now, what do you think a 23-ton vehicle impacting at 6,000 miles an hour would do in the way of creating a big sound wave?
 
 [01:35:24] Art Bell:  
 Oh, big sound wave!
