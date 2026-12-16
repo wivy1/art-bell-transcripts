@@ -2950,7 +2950,7 @@ Yeah.
 I really think what we've heard tonight is really good evidence of something that just is very disturbing, and I don't know what it is, but it's certainly disturbing. Listen, guys, do you have the website? Do you have a website up? You do, right?
 
 [03:26:51] Brendan Cook:  
-Yes. Yeah, yeah. We've got what is it? We've got each one. We've got Ghostpix. dot com. G H O S T P dot com.
+Yes. Yeah, yeah. We've got what is it? We've got each one. We've got ghostpix.com. G-H-O-S-T-P-I-X dot com.
 
 [03:27:02] Jimmy Chunga:  
 Lots of lots of EVPs there that you can also go to Jimmy Chunga dot com. You can follow us on Twitter DJ Jimmy Chunga, the Deviant Cook on Twitter, and we're constantly talking about things going on with regard to investigating and and the paranormal.
@@ -2959,7 +2959,10 @@ Lots of lots of EVPs there that you can also go to Jimmy Chunga dot com. You can
 All right. Well, I want to thank both of you for being here tonight. You're leaving the lines completely full. I'm sorry. We're doing that for those of you on hold. I'm sorry. So, gentlemen, thank you.
 
 [03:27:27] Jimmy Chunga:  
-Thank you. Have us back. Thank you.
+Thank you. Have us back.
+
+[03:27:29] Brendan Cook:  
+Thank you.
 
 [03:27:30] Art Bell:  
 Oh, we definitely will. All right. Later. Yeah, we've got calls and calls and calls and calls. All right, everybody, take care. It has been kind of spooky, frankly, really spooky, and I was glad to be able to present it to you, with the clarity of satellite radio. Now I don't know if that served you to to be more informed, or perhaps a little a little more scared than you were previously. But it is clear. Don't forget we've got the Art's Parts, Art's Parts. That's coffee mugs, t-shirts, that kind of thing. Just got it start the other day, but it's at `artbell.com`. Once again, it's called Art's Parts, and it's `artbell.com`. Between now and tomorrow, I hope you all recover and have a great night. It's been my pleasure. Ciao.
