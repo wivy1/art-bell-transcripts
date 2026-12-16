@@ -1199,10 +1199,10 @@ Yeah, yeah, yeah. But when you go too deep with not enough pixels, you're the on
 Yeah, but there is enough pixels, and we've been able to look at the ball joints themselves, how they're configured, and this is not imaginary. This thing is braced.
 
 [01:28:35] Art Bell:  
-All right, send it to me. Send it to me. Send it to me. Okay,
+All right, send it to me. Send it to me. Send it to me.
 
 [01:28:39] Caller 8 (Plasmon Polariton):  
-I will promise to send it to you, and I'll send it to Seth as well.
+Okay? I will promise to send it to you, and I'll send it to Seth as well.
 
 [01:28:42] Art Bell:  
 All right, excellent. Thank you. I do think that's what happens when you go too deep with not enough pixels. You begin to see, frankly, what you want to see, or your imagination can run. It's like looking at clouds, kind of. Do you agree with that, Seth?
