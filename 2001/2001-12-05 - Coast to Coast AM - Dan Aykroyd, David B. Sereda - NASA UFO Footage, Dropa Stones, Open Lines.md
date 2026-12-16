@@ -1531,10 +1531,10 @@ That's the Brookings Report. You're talking about the Brookings,
 Yes, of course.
 
 [02:28:48] Dan Aykroyd:  
-Yeah, what are we all? We're supposed to respect the teacher, the cop on the street, the military man, and the president when there's a higher being and a higher force out there. Wait a minute, hold on, get out of the way, get out of the. We want to talk to him. We want to talk to that entity.
+Yeah, what are we all? We're supposed to respect the teacher, the cop on the street, the military man, and the president when there's a higher being and a higher force out there. Wait a minute, hold on, get out of the way, get out of the. We want to talk to him.
 
 [02:29:01] Art Bell:  
-That's right.
+We want to talk to that entity. That's right.
 
 [02:29:02] Dan Aykroyd:  
 And you'd have that breakdown in society and that disrespect for authority. People not going to work. People not going to church. Well, this is the theory, anyway. I think humankind at this point today, in the year 2001, with all that's happening on the planet, with 50% of the people in polls taken all the time believing in paranormal and supernatural events, that there is much more beyond the four dimensions that we live in, much more than we see. I think people are ready to handle it, and I think that Brookings Report was done in you know a half a century ago, and times have changed, technologies changed, and I think people are ready for a revelation.
