@@ -122,7 +122,7 @@ That's correct. There is substantial, a very strong El Niño already out there i
 Right.
 
 [00:31:05] Kevin Trenberth:  
-So the certainly very warm sea temperatures out there that invigorates all of the storms that do come into California, and then there's a real risk that there will be a major storm track come in with heavy rains and a real risk of flooding. So suddenly you may have too much of a good thing, too much rainfall, and the question will be whether you can manage that water adequately.
+So there's certainly very warm sea temperatures out there. That invigorates all of the storms that do come into California, and then there's a real risk that there will be a major storm track come in with heavy rains and a real risk of flooding. So suddenly you may have too much of a good thing, too much rainfall, and the question will be whether you can manage that water adequately.
 
 [00:31:32] Art Bell:  
 So the mud-
