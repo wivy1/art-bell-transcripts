@@ -911,7 +911,7 @@ Phaedra is my favorite loser Greek goddess. When all the books you look at about
 Well, the way Nancy sings, her name is Phaedra will stand the hairs up on the back of your neck. I mean that's some special song.
 
 [01:00:33] Lee Hazlewood:  
-It's supposed to be eerie. I think the arrangement helps it, and of course Nancy helped it too. As Nancy always says, I did all those damn songs that Lee wrote, but I never knew what any of them was about. You know, and God loved her for it.
+It's supposed to be eerie. I think the arrangement helps it, and of course Nancy helped it too. As Nancy always says, "I did all those damn songs that Lee wrote, but I never knew what any of them was about." You know, and God loved her for it.
 
 [01:00:45] Art Bell:  
 Well, maybe we're going to talk to her. I'll ask her, and I guess that's the answer I'm going to get, huh?
@@ -923,7 +923,7 @@ That's no, that's it.
 On Phaedra.
 
 [01:00:52] Lee Hazlewood:  
-By the way, Phaedra is something else special to me. Phaedra is my youngest daughter's. My she's my granddaughter. Phaedra Don Stewart is her name, and oh yeah, and she lives in Phoenix, and she's one of the loves of my life.
+By the way, Phaedra is something else special to me. Phaedra is my youngest daughter's. My she's my granddaughter. Phaedra Dawn Stewart is her name, and oh yeah, and she lives in Phoenix, and she's one of the loves of my life.
 
 [01:01:12] Art Bell:  
 Wow. You named your.
@@ -1097,7 +1097,7 @@ Yeah, I'd like to, you know, recommend that if someone wants to find a group of 
 Okay.
 
 [01:20:07] Mark Hazlewood:  
-Also, there's another website.
+Also, there's another website on the board.
 
 [01:20:08] Art Bell:  
 So you've been in this group for quite a while now, huh?
@@ -1403,7 +1403,7 @@ That is my conclusion, and I don't necessarily disagree with how they're handlin
 But if all of this is true, and you're out there spoiling their little secret, then they're not going to regard you well.
 
 [01:43:10] Mark Hazlewood:  
-No, I don't think so because you know it's easy to go after me. I don't hold any weight in the scientific community. I'm simply a musician's son, you know, a 45-year-old crazy grandfather. I mean, it's easy to discount me. Also, they know something for sure, even if they announced it on normal TV day after day, most people wouldn't even take it seriously until they saw it. The majority of the public out there do not would not even pay attention if it if they shouted it from the street corners day after day. Really, that is the level of our society.
+No, I don't think so because you know it's easy to go after me. I don't hold any weight in the scientific community. I'm simply a musician's son, you know, a 45-year-old crazy grandfather. I mean, it's easy to discount me. Also, they know something for sure, even if they announced it on normal TV day after day, most people wouldn't even take it seriously until they saw it. The majority of the public out there would not even pay attention if it if they shouted it from the street corners day after day. Really, that is the level of our society.
 
 [01:43:46] Art Bell:  
 Not the Art Bell audience. Well, for one thing, the people don't care. For one thing, people have been shouting it from you know streets for quite a while.
@@ -1940,16 +1940,16 @@ But from my hometown, she came from my hometown Orlando to that specific spot wh
 Well, I don't think that Planet X is the only message of its kind out there by a long shot. We've discussed many of them tonight, so yeah. I mean, I've heard of people doing this. I've heard of it, and I wouldn't be one of them, Mark. I wouldn't be one of them.
 
 [02:32:22] Mark Hazlewood:  
-You would not be one to build a dome home.
+You would not be one to build a dome home?
 
 [02:32:24] Art Bell:  
 No, no, I don't think so. I absolutely love it where I am. It's been great to me, and if it's going to be an ocean for a while, then I'll go with the fishes.
 
 [02:32:39] Mark Hazlewood:  
-You know, my father, he will, he would not make a decision based on anything I've done. In fact, even before I read this book, he decided he was probably more than likely going to move up into a rural area, maybe in Wyoming, Montana, and I believe now he's made his decision to do that, and it wasn't based on you know anything that I've written, but he wants to build a log cabin. He doesn't care about no.
+You know, my father, he would not make a decision based on anything I've done. In fact, even before I read this book, he decided he was probably more than likely going to move up into a rural area, maybe in Wyoming, Montana, and I believe now he's made his decision to do that, and it wasn't based on you know anything that I've written, but he wants to build a log cabin. He doesn't care about no.
 
 [02:33:02] Art Bell:  
-Well, he sounds like a Montana kind of guy when you talk to. Yeah. Anyway.
+Well, he sounds like a Montana kind of guy when you talk to him. Yeah. Anyway.
 
 [02:33:08] Mark Hazlewood:  
 Right. A log cabin, Montana kind of guy. Now is what he's become. I guess in his early seventies. Well, that's okay.
@@ -1973,7 +1973,7 @@ Well, I don't know. Is it that? Is it going to be that challenging? Yeah, we can
 I was thinking that you know, if you tie all of this together, there's also that situation with the Antichrist. You know, the supposedly the Earth is going to go or in be in such a terrible way, and then someone is going to come along and solve all the problems.
 
 [02:34:03] Art Bell:  
-Right. Right. Well, or offer to, or convince everybody that he can. Yes.
+Right. Right. Well, or offer to, or convince everybody that he can. Yes, the Antichrist.
 
 [02:34:09] Caller 13:  
 Exactly. So, I mean, that sounds like the scenario that would be set up for someone to present himself as the savior.
