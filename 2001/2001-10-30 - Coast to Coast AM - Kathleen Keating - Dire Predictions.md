@@ -110,7 +110,7 @@ Hi, this is Max from Globe, Arizona.
 Hello, Max.
 
 [00:14:35] Caller 3 (Max):  
-I'm listening on KKOB on my Ukraine.
+I'm listening on KKOB on my C. Crane.
 
 [00:14:37] Art Bell:  
 Yes, sir.
