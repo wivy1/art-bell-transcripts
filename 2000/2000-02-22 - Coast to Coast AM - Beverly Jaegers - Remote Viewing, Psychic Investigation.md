@@ -1299,16 +1299,16 @@ Yep.
 Eight hundred pound gorillas.
 
 [01:16:00] Art Bell:  
-All right. They certainly are. They're
+All right. They certainly are.
 
 [01:16:03] Beverly Jaegers:  
-Going to love that.
+They're going to love that.
 
 [01:16:07] Art Bell:  
-I know. These are
+I know.
 
 [01:16:08] Beverly Jaegers:  
-Serious people doing serious work.
+These are serious people doing serious work.
 
 [01:16:10] Art Bell:  
 Huh.
