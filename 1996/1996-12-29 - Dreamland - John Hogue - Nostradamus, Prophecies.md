@@ -131,7 +131,7 @@ I'm in Seattle.
 Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has been.
 
 [00:18:17] John Hogue:  
-I've never seen this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the the freeways or rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
+I've never seen this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
 And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly.
@@ -313,7 +313,7 @@ And I would like to ask. He was talking about the seven plagues.
 Yes.
 
 [00:44:22] Caller 1:  
-From the Revelation. And I was wondering if you're going to consider that true, then that means that I would like to ask if he considers the entire content of the Book of Revelation to be true, and if he does, then what does that really?
+From the Revelation. And I was wondering if you're going to consider that true, then that means that I would like to ask if he considers the entire content of the Book of Revelation to be true, and if he does, then what does that really say?
 
 [00:44:40] John Hogue:  
 Well, it is a it's the question of the cart or the horse. Although the Book of Revelation has the seven final plagues, there's a wealth of other religions that also had their scriptures concerning these seven final plagues. So, depending where your bias is, you could equally well, the Book of Revelations matches the Hindu prophecies of the Purana, or it matches the Dhammapada, or and so on. So it's in my case, I look at them all, and I try through meditation to look at my own biases and the biases of prophets, their hopes, their fears, and projections that they kind of cloud the magic mirror, if you will, with dust. Yes, we have to brush off those politically correct ideas and religiously correct ideas, and have a fresh look at the prophecies. And when that is done, I see the correlations beyond the agendas, the essential visions. For instance, there are so many traditions that are looking for a new Messiah to come, not just the second coming of Christ, but in my book, the Millennium Book of Prophecy, I have a whole page full of just a an example of dozens of different Messiahs that are coming.
