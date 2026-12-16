@@ -942,10 +942,10 @@ Yeah.
 But you know, such is life, and in time, I think it'll eventually come out what's happened, and I'm still pushing to see what avenues I can take to get it out there, and if any of you listeners out there have contacts with the media and would love a great story about idea theft, and I have all the emails to prove everything that I would say, come and get me.
 
 [01:13:20] Art Bell:  
-Maybe some
+Maybe.
 
 [01:13:21] Matthew Alper:  
-Story to tell.
+I have a story to tell.
 
 [01:13:22] Art Bell:  
 Maybe some attorney will say, hey,
