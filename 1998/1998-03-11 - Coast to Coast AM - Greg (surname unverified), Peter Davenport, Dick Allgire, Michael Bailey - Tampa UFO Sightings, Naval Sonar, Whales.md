@@ -208,9 +208,6 @@ Apparently, even one of the U.S. senators from the state of Florida was involved
 [00:24:34] Art Bell:  
 So, well,
 
-[00:24:34] Danny Oakes:  
-It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of air attack in this world. I've never seen anything like it. They recorded everything on radar, and the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
-
 [00:24:35] Art Bell:  
 Nevertheless a mystery. I mean, here you've got a Black Hawk helicopter dumping a very large mammal into the ocean way the hell out at sea. It was a genuinely good question, and the photographs made it a very good question.
 
@@ -253,8 +250,8 @@ All right.
 [00:28:47] Peter Davenport:  
 And then we'll come back, and I'll talk about some of the significance of this and the things we found out over subsequent days. But here's Colonel Danny Oakes, Okeechobee, Florida. It's about two minutes long or so.
 
-[00:29:00] Danny Oakes:  
-All right. In my yard, and as I stepped outside, I could see coming towards us. It looked like out of the Vero Beach area, Fort Pierce area, coming basically from the east northeast. I could see two lights, and these were not like aircraft lights. They looked like diamonds. If you look at the diamonds, it's glittery and sparkly. As they were coming towards us, they began to separate. You could tell from just watching how very, very, very fast these things were moving. The next thing we beheld is that they began to separate, and as they separated, you could see formations of them, and then they come back together, and then they're still coming towards us at a tremendous speed. As they come towards us, they begin to move in another formation, like a divergent vector, and then they move towards us. And when they get almost close, as we can see them, they're no longer looking like diamonds, but they're looking like diamonds, but they're bigger than moons. And they go immediately straight up, and then I mean they just disappear. They disappear. It was way a flare.
+[00:29:00] Danny Oakes (recording):  
+All right. In my yard, and as I stepped outside, I could see coming towards us. It looked like out of the Vero Beach area, Fort Pierce area, coming basically from the east northeast. I could see two lights, and these were not like aircraft lights. They looked like diamonds. If you look at the diamonds, it's glittery and sparkly. As they were coming towards us, they began to separate. You could tell from just watching how very, very, very fast these things were moving. The next thing we beheld is that they began to separate, and as they separated, you could see formations of them, and then they come back together, and then they're still coming towards us at a tremendous speed. As they come towards us, they begin to move in another formation, like a divergent vector, and then they move towards us. And when they get almost close, as we can see them, they're no longer looking like diamonds, but they're looking like diamonds, but they're bigger than moons. And they go immediately straight up, and then I mean they just disappear. They disappear. It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of air attack in this world. I've never seen anything like it. They recorded everything on radar, and the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
 
 [00:30:31] Peter Davenport:  
 Mm-hmm.
@@ -325,43 +322,43 @@ Now please do. Again, I say, folks, picture it in your mind. Submarine off the F
 [00:34:32] Peter Davenport:  
 This is the next voice we'll hear is that of Mr. Danny Racine. He's allowed us to identify him. He lives in Vero Beach, Florida. That's right on the east coast, north of Miami. It's sort of northeast of Lake Okeechobee. He and his wife live in a home there that is very, very close to the shore. They were looking due east Saturday night, the seventh of March, due east, and this is what Mr. Racine has to describe. He and his wife witnessed Saturday night. Here we go. It's about oh a minute or a minute and a quarter. Okay.
 
-[00:35:07] Danny Racine:  
+[00:35:07] Danny Racine (recording):  
 Both were pretty much going the same speed and direction. We didn't. No sound was coming from the lights or anything. And then the one on the right, the lower right hand side, it almost it looked like it turned a little bit, like a pivot, like a ninety degree pivot.
 
-[00:35:25] Peter Davenport:  
+[00:35:25] Peter Davenport (recording):  
 Going back to what you said, you think the objects were coming straight at you, and you were in Vero Beach, correct?
 
-[00:35:31] Danny Racine:  
+[00:35:31] Danny Racine (recording):  
 Yeah, I was. Yeah, I'm very north Indian River County.
 
-[00:35:34] Peter Davenport:  
+[00:35:34] Peter Davenport (recording):  
 Okay, and you think that the objects were coming directly at you at first? Is that correct?
 
-[00:35:40] Danny Racine:  
+[00:35:40] Danny Racine (recording):  
 Yeah, they were heading in our general direction
 
-[00:35:42] Peter Davenport:  
+[00:35:42] Peter Davenport (recording):  
 From the east?
 
-[00:35:43] Danny Racine:  
+[00:35:43] Danny Racine (recording):  
 From the east, they were coming at us, heading in a westerly direction.
 
-[00:35:47] Peter Davenport:  
+[00:35:47] Peter Davenport (recording):  
 Uh-huh. So can you tell me how much time it took for this object to make its change of direction of flight? The pivot.
 
-[00:35:56] Danny Racine:  
+[00:35:56] Danny Racine (recording):  
 Hey, the pivot wasn't more than kind of turned and was gone.
 
-[00:36:04] Peter Davenport:  
+[00:36:04] Peter Davenport (recording):  
 Okay.
 
-[00:36:04] Danny Racine:  
+[00:36:04] Danny Racine (recording):  
 And the second one continued at the same direction, same speed, and that's what kind of freaked me out because it looked like it was something on an angle, you know, at about a thirty degree, and was coming straight at us because they were both moving the same exact speed, direction. One left, left the signatures.
 
-[00:36:22] Peter Davenport:  
+[00:36:22] Peter Davenport (recording):  
 Yeah.
 
-[00:36:22] Danny Racine:  
+[00:36:22] Danny Racine (recording):  
 And then the other one kept moving for about fifteen seconds, and that one did the same exact turn and left the same exact-
 
 [00:36:33] Peter Davenport:  
