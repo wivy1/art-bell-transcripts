@@ -1182,7 +1182,13 @@ All right. Yeah, I know, but for some reason he's not going on the air. Hold on 
 He's one of the. He's probably that ET that we had. You were talking about in that tape that was interrogated.
 
 [02:00:10] Art Bell:  
-Yeah, he's there, but doggone it, I can't hear him. I don't understand this. Let me try one of their lines. What is your name? No, hold on. Wildcard line, are you there? Hello there. Yeah, you're there too, but you're not going on the air. Let me see. Immediate diagnosis of what could be wrong. Let's try it again. Let's go back to this first caller. Caller, are you there?
+Yeah, he's there, but doggone it, I can't hear him. I don't understand this. Let me try one of their lines.
+
+[02:00:18] Dannion Brinkley:  
+What is your name?
+
+[02:00:19] Art Bell:  
+No, hold on. Wildcard line, are you there? Hello there. Yeah, you're there too, but you're not going on the air. Let me see. Immediate diagnosis of what could be wrong. Let's try it again. Let's go back to this first caller. Caller, are you there?
 
 [02:00:38] Caller 1:  
 Hello.
