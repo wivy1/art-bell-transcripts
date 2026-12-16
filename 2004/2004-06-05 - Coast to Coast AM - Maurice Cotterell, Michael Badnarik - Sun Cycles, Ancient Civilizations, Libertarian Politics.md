@@ -886,7 +886,10 @@ Hi, Art and Maurice. Thank you for taking my call.
 You bet.
 
 [02:21:56] Caller 2:  
-It's been such a long time since I've heard anyone speak about King Tut, and in the late '70s, I had a vision of King Tut when I was a teenager, and I've never spoken to it about to anyone. And when I heard you speak about it, I had chills, and to the point of almost crying, that King Tut has been reborn, and what you speak of is the correct truth. It's all enlightening. Yes, to listen to this is jarring, actually, in a lot of ways. Quite jarring.
+It's been such a long time since I've heard anyone speak about King Tut, and in the late '70s, I had a vision of King Tut when I was a teenager, and I've never spoken to it about to anyone. And when I heard you speak about it, I had chills, and to the point of almost crying, that King Tut has been reborn, and what you speak of is the correct truth. It's all enlightening.
+
+[02:22:20] Art Bell:  
+Yes, to listen to this is jarring, actually, in a lot of ways. Quite jarring.
 
 [02:22:29] Art Bell:  
 And I- I don't. Again, Maurice, I almost, you know, I use the word religion very loosely here. But when I said, hasn't it become a religion for you? How could you understand all you have explained to us, believe it to be true, and not have it? Allow me the loose use of the word religion as your new religion, as your new entire belief system.
