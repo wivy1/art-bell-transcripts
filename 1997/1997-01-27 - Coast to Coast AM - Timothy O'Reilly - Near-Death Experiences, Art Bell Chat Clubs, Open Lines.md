@@ -1202,10 +1202,10 @@ Yeah, you you were on my phone forever. We were both like getting really mad. I'
 Hey, Danielle.
 
 [01:57:16] Caller 12 (Danielle):  
-What? Get off my
+What?
 
 [01:57:17] Art Bell:  
-Phone. I remember that. I remember when that happened. What are you talking about, dream?
+Get off my phone. I remember that. I remember when that happened. What are you talking about, dream?
 
 [01:57:21] Caller 12 (Danielle):  
 Really? Yeah. When did it happen?
@@ -1808,10 +1808,10 @@ Well, I hope some amateur astronomers will do that because I'd sure love to watc
 It. So do I. It's a hell of an idea. Thank you. Very, very, very good idea. We have this quick cam set up now. God, computers are wonderful, aren't they? And yes, yes, indeed, some amateur astronomer out there who's also computer wise could put together something on the web that would be a real knockout, and you know, we'll get a link to it like that. So you could sit out there and watch. Hale-Bopp. First-time caller line, you're on the air. Hello.
 
 [02:33:55] Caller 23 (Judy):  
-I'm going to
+I'm going to turn the radio down.
 
 [02:33:57] Art Bell:  
-Turn the radio down. Oh, turn it off, please.
+Oh, turn it off, please.
 
 [02:33:58] Caller 23 (Judy):  
 Oh, okay. It'll even work better. Thanks.
@@ -2098,11 +2098,9 @@ Okay.
 All right.
 
 [02:43:13] Caller 27 (Jack):  
-Thank you very
+Thank you very much.
 
 [02:43:13] Art Bell:  
-Much.
-
 Thank you very much. There is no other way presently I can think of to share this with everybody, and if there was, I'd be doing it. I realize everybody does not have a computer by a long shot, so this is the first effort. The second level of effort is to get it into the newsletter, and we will of course discuss it this coming weekend. West of the Rockies, you're on the air.
 
 [02:43:39] Caller 28:  
