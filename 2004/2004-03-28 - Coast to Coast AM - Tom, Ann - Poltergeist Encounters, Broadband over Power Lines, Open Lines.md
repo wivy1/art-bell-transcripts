@@ -2936,8 +2936,11 @@ What are we going to do? Like, I know satcoms are nice to have, but you know, I 
 [02:47:10] Art Bell:  
 Well, you should sit back and say, does this make real good sense, but we're not doing that, and so we're going to have to encourage our lawmakers to slow down and take a look.
 
+[02:47:23] Art Bell:  
+What do you think?
+
 [02:47:23] Caller 32:  
-What do you think? Obviously,
+Obviously,
 
 [02:47:24] Art Bell:  
 I then you do that, write that letter. I don't care if it's a postcard or a letter to your congressman or senator. It's the only thing that's going to work. And I'm not even saying don't do it. There may be alternatives, like running it at a couple of gigahertz or whatever, and get it not wiping out the whole shortwave band and emergency communications. The whole mess they're talking about. There's got to be a better way. Let's take the time to find it. West of the Rockies, you're on the air.
