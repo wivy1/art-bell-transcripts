@@ -2117,7 +2117,7 @@ Oh, absolutely. You know, the laptop computer is really modern.
 How do you do it though? I mean, there's not all that much reliable out there.
 
 [02:49:43] Warren Faidley:  
-Well, believe it or not, with a laptop and a really good cell phone company that has a nationwide type, you know, plant, you can use in any location. I can get data. Last year, for example, there were only one or two times, and we're talking about you know, Chase area covers the Chaseville area of Twentymile Valley covers like two hundred and fifty some hundred thousand miles of area. Right. There were only one or two times when I was in the absolute middle of nowhere where I couldn't acquire data.
+Well, believe it or not, with a laptop and a really good cell phone company that has a nationwide type, you know, plant, you can use in any location. I can get data. Last year, for example, there were only one or two times, and we're talking about you know, Chase area covers the Chaseville area of Tornado Alley covers like two hundred and fifty some hundred thousand miles of area. Right. There were only one or two times when I was in the absolute middle of nowhere where I couldn't acquire data.
 
 [02:50:10] Art Bell:  
 And you get data rates that are useful.
