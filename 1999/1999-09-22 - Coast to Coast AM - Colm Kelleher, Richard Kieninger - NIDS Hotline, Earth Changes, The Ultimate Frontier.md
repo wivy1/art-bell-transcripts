@@ -792,7 +792,13 @@ Well, you know, how would you like to be in a prediction business? No, a few tho
 Well, I would.
 
 [01:20:30] Richard Kieninger:  
-Precisely, I don't like being in the prediction business. Well, either why? So I'm. I try to play that down because I don't profit. You know,
+Precisely.
+
+[01:20:31] Art Bell:  
+I don't like being in the prediction business.
+
+[01:20:32] Richard Kieninger:  
+Well, either why? So I'm. I try to play that down because I don't profit. You know,
 
 [01:20:38] Art Bell:  
 Hold on, Richard. We'll be right back. This is Coast to Coast AM.
