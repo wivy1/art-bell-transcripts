@@ -2008,10 +2008,10 @@ Well, I think that's because basically they're not getting the word out enough. 
 Well, first of all, it takes a hell of a lot more than C-SPAN. C-SPAN is the political junkie's place, but that's that's all. The average American person doesn't ever see C-SPAN, sir. They see NBC, CBS, ABC, Fox. That's what they see.
 
 [01:44:01] Caller 30 (Gordon):  
-Well, I understand that, but I still believe in Harry Brown, and I believe in his message. I think he has the right message concerning drugs too, because of the fact that if if drugs are illegal, then the price inflated to where it's like 25 times the amount it would normally be. Most people are not drug addicts.
+Well, I understand that, but I still believe in Harry Browne, and I believe in his message. I think he has the right message concerning drugs too, because of the fact that if if drugs are illegal, then the price inflated to where it's like 25 times the amount it would normally be. Most people are not drug addicts.
 
 [01:44:23] Art Bell:  
-Let me tell you something, sir. I like Harry Brown better than anybody else who's running for president right now, and that's quite a statement to make. However, I can't get next to his drug policy, and I can't get next to his open borders policy. Well, were it not for those two, I'd be voting for Harry Brown.
+Let me tell you something, sir. I like Harry Browne better than anybody else who's running for president right now, and that's quite a statement to make. However, I can't get next to his drug policy, and I can't get next to his open borders policy. Well, were it not for those two, I'd be voting for Harry Browne.
 
 [01:44:45] Caller 30 (Gordon):  
 Can I answer or answer that?
@@ -2041,7 +2041,7 @@ Welfare or not, sir, we remain an economic magnet. And if you doubt that, do a l
 Oh, I don't. I but I believe in free trade, and I believe that this country was founded on it. And I believe the best way to turn around, even as far our enemies go, if we completely open up this country with free trade and we open the borders, I do not believe I believe that if we turn off the spigot for the handouts, that it will be okay to open up the borders. And if we keep free trade going, even if the rest of them are protectionists, back in 1903, Winston Churchill and Britain they were number one as far as exporters.
 
 [01:46:11] Art Bell:  
-Well, you are faithfully relaying Harry's ideology and the libertarian ideology, and I appreciate that, but I just do not agree with it in those two areas. Were it not for those two areas, I would be voting for Harry Brown. How's that? Those two areas, but they're real gotchas. I mean, they are non-trivial things. One, it is my feeling that freely available cheap drugs would ruin this nation, ruin it. I know what crack does. I know what heroin does. Freely available, it would be a nightmare. Completely open borders, a total nightmare. You've really got to do a little travel. Go to Mexico. Go to some Central American, South American countries, and look at the economic deprivation that is there. To completely throw our borders open with the economic disparity would be an absolute disaster. So in those two areas, I just cannot agree. West of the Rockies, you're on the air.
+Well, you are faithfully relaying Harry's ideology and the libertarian ideology, and I appreciate that, but I just do not agree with it in those two areas. Were it not for those two areas, I would be voting for Harry Browne. How's that? Those two areas, but they're real gotchas. I mean, they are non-trivial things. One, it is my feeling that freely available cheap drugs would ruin this nation, ruin it. I know what crack does. I know what heroin does. Freely available, it would be a nightmare. Completely open borders, a total nightmare. You've really got to do a little travel. Go to Mexico. Go to some Central American, South American countries, and look at the economic deprivation that is there. To completely throw our borders open with the economic disparity would be an absolute disaster. So in those two areas, I just cannot agree. West of the Rockies, you're on the air.
 
 [01:47:22] Caller 31 (Charlie):  
 Yeah, Charlie, mad as hell, liberal.
@@ -3206,10 +3206,10 @@ Yeah, Art.
 Hello.
 
 [02:34:50] Caller 46:  
-Hi. Why don't we sometime have a program where we go down down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Brown. Well,
+Hi. Why don't we sometime have a program where we go down down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne. Well,
 
 [02:35:09] Art Bell:  
-Well, yeah, but see, dear, there's. I like everything else about Harry Brown. So, what else do you want to talk about? I I would vote for the guy if it weren't for those two very important critical items.
+Well, yeah, but see, dear, there's. I like everything else about Harry Browne. So, what else do you want to talk about? I I would vote for the guy if it weren't for those two very important critical items.
 
 [02:35:20] Caller 46:  
 Maybe you could have him on again, and we could just talk about those two, you know, more in depth.
