@@ -971,10 +971,10 @@ Well, I want to say something about that too. Everybody had me scared of Dr. Haw
 I would go down. I think you find the well fascinating. That trip up to those chambers is a hairy expedition. Let me tell you.
 
 [01:51:07] Art Bell:  
-So, I'll bear that in mind. Thank you. So my impression of Doctor Hawass is certainly changed, and he seems very, very open to me. Well, he's open to me too. I don't know where he got this rap.
+So, I'll bear that in mind. Thank you. So my impression of Doctor Hawass is certainly changed, and he seems very, very open to me.
 
-[01:51:21] Boris Said:  
-As I say, all I ever heard about Doctor Hawass was from John West, and he and John have a grudge that go back a long way. I guess.
+[01:51:18] Boris Said:  
+Well, he's open to me too. I don't know where he got this rap. As I say, all I ever heard about Doctor Hawass was from John West, and he and John have a grudge that go back a long way. I guess.
 
 [01:51:28] Art Bell:  
 Well, I guess there was a little something that I heard. Maybe you can confirm this or deny it, Boris, regarding Bauval and Hancock. There was something about Doctor Hawass allegedly saying that if they showed up at Giza, he would have them thrown in a deep pit, beheaded, and I think you may know the rest of the quote.
