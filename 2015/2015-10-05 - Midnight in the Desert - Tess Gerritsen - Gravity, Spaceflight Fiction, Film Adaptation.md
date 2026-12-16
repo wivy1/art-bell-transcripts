@@ -1552,10 +1552,10 @@ No, no, no, no, no, no. That was the only instance of that ever happening to me.
 Well, that's one of those instances where I can just say I have no idea how that happened, and isn't it wonderful that we still have these unexplained mysteries?
 
 [01:57:07] Art Bell:  
-Yes, it's wonderful, I guess, that we have them. But it's indicative of something beyond
+Yes, it's wonderful, I guess, that we have them. But it's indicative of something beyond, something beyond what we've-
 
 [01:57:15] Tess Gerritsen:  
-Something beyond what we've. Yes. Well, you know what? As a doctor, I saw a lot of things I could not explain. When I was working in the hospital, I had a patient who was getting ready. You know, he was recovered. He was about to be discharged the next day.
+Yes. Well, you know what? As a doctor, I saw a lot of things I could not explain. When I was working in the hospital, I had a patient who was getting ready. You know, he was recovered. He was about to be discharged the next day.
 
 [01:57:32] Art Bell:  
 Yes.
