@@ -1271,7 +1271,7 @@ Good evening, Art.
 Evening.
 
 [01:53:47] Caller 3 (Howard):  
-This is Howard, and I'm listening to you on KXL 101 and out of Portland, Oregon.
+This is Howard, and I'm listening to you on KXL 101 out of Portland, Oregon.
 
 [01:53:54] Art Bell:  
 Thank you. I keep wanting people to mention the affiliates they're listening to, and that's a monster.
