@@ -1726,8 +1726,11 @@ Uh huh. So he does what the courts are unable to accomplish.
 [02:05:08] Caller 22 (Alan):  
 Yeah.
 
-[02:05:09] Art Bell:  
-Okay, sir. Well, thank you, and take care, and good night. Yes, good night indeed from South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
+[02:05:09] Caller 22 (Alan):  
+Okay, sir. Well, thank you, and take care, and good night.
+
+[02:05:12] Art Bell:  
+Yes, good night indeed from South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
 
 [02:05:23] Caller 23 (Greg):  
 Good morning, Art. This is.
