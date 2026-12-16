@@ -404,7 +404,8 @@ Interesting. Scientists for the first time ever detected a strong X-ray emission
 [00:46:55] Robert Ghost Wolf:  
 Correct.
 
-And I stood up at that one and said, " And you're saying that was not a comet.
+[00:46:56] Art Bell:  
+And I stood up at that one and said, "Hmm." And you're saying that was not a comet?
 
 [00:47:01] Robert Ghost Wolf:  
 No, it's a ship. It's a ship. There's another comet, a red comet, that they reported recently. That comet is what the Hopi call the Red Kachina, and that is part of what will prophecies of the comet striking the Earth. Now, I'm not going to say that the whole Earth is going to be destroyed. What I'm going to say is that a piece of that is going to break off and cause things to change here.
