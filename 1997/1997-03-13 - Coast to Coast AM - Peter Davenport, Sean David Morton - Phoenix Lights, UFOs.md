@@ -800,13 +800,13 @@ No, speaker of the house.
 Of the speaker of the house, so it is Newt Gingrich. The the second aspect of this is is that if if Clinton does in fact step down and Gore steps up, it has been my prediction for many years that it would be Jay Rockefeller who would then become the vice president of the United States, and then something would then happen to Gore and Jay Rockefeller. Then, under the influence of Laurance Rockefeller, would then have something to do with the with the the federal bankruptcy, and that bankruptcy would then consolidate the Rockefellers' power over the United States, Canada, and South America, which has a lot to do with the new currency.
 
 [01:38:58] Art Bell:  
-So you see a gigantic financial crisis ahead with the implosion of the stock market.
+So you see a gigantic financial crisis ahead?
 
 [01:39:03] Sean David Morton:  
-That's very likely, and of course that would then be used as an excuse to renew the currency. Because what they want to do is now bankrupt Canada, so they can have one currency literally from pole to pole, all the way up to the North Pole to the South Pole, and they would all be Federal Reserve notes.
+With the implosion of the stock market, that's very likely, and of course that would then be used as an excuse to renew the currency. Because what they want to do is now bankrupt Canada, so they can have one currency literally from pole to pole, all the way up to the North Pole to the South Pole, and they would all be Federal Reserve notes. Pretty frightening, eh?
 
 [01:39:18] Art Bell:  
-Pretty frightening, eh? Yeah, pretty frightening is right. So,
+Yeah, pretty frightening is right. So,
 
 [01:39:21] Sean David Morton:  
 And of course now they're introducing the ECU, the European currency unit in Europe. By the way, if you have some of your listeners, this would be a fascinating thing to actually put on your website. Have you actually seen the design for the European currency unit?
@@ -950,7 +950,10 @@ Three months ago.
 Three months ago. Who's got it now?
 
 [02:02:48] Sean David Morton:  
-Jeff Broadstreet is the man who's actually doing the documentary on this. When do we get to see it?
+Jeff Broadstreet is the man who's actually doing the documentary on this.
+
+[02:02:51] Art Bell:  
+When do we get to see it?
 
 [02:02:53] Sean David Morton:  
 It'll be out I think next month. Next month. So you get the you get the preview on the show now. The only other person that's actually been allowed to see it Chris Criswell, who was a special effects artist, and he was brought in to judge it. And Bob Dean.
