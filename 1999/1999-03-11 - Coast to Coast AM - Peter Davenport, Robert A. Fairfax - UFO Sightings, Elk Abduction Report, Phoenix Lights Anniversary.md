@@ -594,13 +594,13 @@ Go ahead.
 [00:47:23] Unknown Speaker 1:  
 I was told the crew was out planting trees. About noon, they looked up and saw what they thought it was a parachute coming down. Except as they got closer to the ground, it stopped and started doing some maneuvering, which got the attention of more of the crew members. And they were standing there within 500 yards of eyes. They noticed it was a machine rather than a parachute. After a little bit, it went over. There was a herd of elk in the circuit next to them, and it went over, hovered above the elk, and actually picked one of them up and took it. I'm assuming into the machine. They said it then acted like the weight of that thing was almost too much for them, and it started wobbling. Trying to gain altitude, it was moving over towards the edge of the clear cut, and they thought it was going to crash into the trees, but it stopped, moved back over into the middle of the clear cut, hovered for a minute, and went out of sight vertical.
 
-[00:48:30] Peter Davenport:  
+[00:48:30] Peter Davenport (recording):  
 And it took the elk with it, did it?
 
 [00:48:32] Unknown Speaker 1:  
 Yeah.
 
-[00:48:32] Peter Davenport:  
+[00:48:32] Peter Davenport (recording):  
 Mm-hmm. And when did this occur, please? Do you happen to know?
 
 [00:48:36] Unknown Speaker 1:  
