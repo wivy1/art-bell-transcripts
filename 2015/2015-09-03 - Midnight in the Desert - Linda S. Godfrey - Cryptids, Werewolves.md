@@ -737,10 +737,7 @@ That's the usual reaction. I actually have had two sheriff's deputies from a nea
 Wow. Okay. And another thing, I heard it. I I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a like a scream, and and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
 
 [01:26:38] Linda S. Godfrey:  
-Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email, report this, I'd really appreciate it because it really
-
-[01:27:03] Art Bell:  
-Might make it in a book.
+Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email, report this, I'd really appreciate it because it really might make it in a book.
 
 [01:27:04] Linda S. Godfrey:  
 Absolutely,
