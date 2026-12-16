@@ -94,7 +94,7 @@ Mm-hmm. But they actually stayed on a little longer after I left, and eventually
 All right, my friend. Thank you. Thank you so much for calling because you have been on my mind so heavily the last few days. I was hoping the phone would ring and there you are.
 
 [00:12:51] Lyn Whitlake:  
-Well, I sure appreciate the thought. I don't think I don't. I really do.
+Well, I sure appreciate the thought. Don't think I don't. I really do.
 
 [00:12:54] Art Bell:  
 All right, take care and remember, if you need a longer term place, it's here for you.
@@ -172,7 +172,7 @@ They interviewed him, and I never seen, never heard his name, and I didn't catch
 Well, let me get this straight. When it was suggested that the hot water caused the hurricane to grow in strength, he went berserk.
 
 [00:26:08] Caller 2:  
-Yeah, he says. He says, "What causes the Niño? The hurricanes not to form is if the Niño warms up the upper atmosphere. You got warm on the bottom and warm on the top, and it says it just can't form."
+Yeah, he says. He says, "What causes the hurricanes not to form is if the Niño warms up the upper atmosphere. You got warm on the bottom and warm on the top, and it says it just can't form."
 
 [00:26:22] Art Bell:  
 Well, sir, there seem to be as many theories as there are belly buttons. So, I thanks for passing that along. But I'm not surprised. Now, clearly, in my mind, anyway, the amount of heat in the water clearly, will tell you how vicious a hurricane is going to get, how bad a hurricane is going to get, and the warm of the water. In fact, I thought the meteorologist on CNN was very good. He's the one during the first hurricane who got kind of testy at one of the anchors, and I don't blame him, by the way. And threw the papers on the floor and said, "If you'll just let me talk." He is excellent. Really, really good at explaining the scientific dynamics of what's going on with the storm and exactly where the warmer waters are and why the hurricane at one point increased drastically, almost mystically and magically in strength as it went through a very warm portion of water, and then why it degraded as it went through the cooler water. He really had it together all the way through. Kudos to that guy. Wildcard line, you're on the air.
