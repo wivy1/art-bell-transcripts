@@ -359,7 +359,7 @@ What's that?
 You thought you were dying.
 
 [00:58:06] James Gilliland:  
-Oh, pretty much I did. Yeah, you have to breathe eventually, even if you're underwater. That's right. You can only hold it so long. And I, you know, I went through the tunnel that everybody that everybody else sees, but mine was a little different. I saw many, many levels, and I was blasting through them, you might say. And I didn't stop to talk. And ended up in this just brilliant golden light, you might say, which was the most loving, joyous, blissful energy you can imagine, and at that point,
+Oh, pretty much I did. Yeah, you have to breathe eventually, even if you're underwater. That's right. You can only hold it so long. And I, you know, I went through the tunnel that everybody that everybody else sees, but mine was a little different. I saw many, many levels, and I was blasting through them, you might say. And I didn't stop to talk. And ended up in this just brilliant golden light, you might say, which was the most loving, joyous, blissful energy you can imagine, and at that point, I'm not sure.
 
 [00:58:36] Art Bell:  
 If I can stop you, when you say you went through many levels,
