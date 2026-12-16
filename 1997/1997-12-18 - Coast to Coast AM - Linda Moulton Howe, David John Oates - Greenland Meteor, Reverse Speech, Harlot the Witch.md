@@ -1427,7 +1427,7 @@ Indeed, what starship? I mean, there's a whole bunch of questions here that need
 All right, go right ahead.
 
 [01:52:03] Mars Pathfinder Briefing (recording):  
-Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hob.
+Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
 
 [01:52:19] David John Oates:  
 Two reversals here. The first one says, "Reveal the dark city." Reveal the dark city. Reveal the dark city.
