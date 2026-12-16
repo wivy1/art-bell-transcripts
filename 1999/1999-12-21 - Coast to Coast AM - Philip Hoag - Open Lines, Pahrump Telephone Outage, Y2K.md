@@ -287,7 +287,13 @@ That wouldn't even work.
 You must be in some kind of weird dead spot.
 
 [00:16:05] Caller 4:  
-I, you know, just my luck. You know, I mean, but we got a computer this for this Christmas for my daughter, and we're going to get on the net here next week. So I guess what I'll do is just because I get tired of you know chasing you down on the AM, you know, it keeps fading in and out and in and out. And I'm wondering if they're doing some little Y2K test that didn't go quite right. I don't know. I don't know. But I figure when I get the computer and the internet, I'll just dial you in there.
+I, you know, just my luck. You know, I mean, but we got a computer this for this Christmas for my daughter, and we're going to get on the net here next week. So I guess what I'll do is just because I get tired of you know chasing you down on the AM, you know, it keeps fading in and out and in and out.
+
+[00:16:26] Art Bell:  
+And I'm wondering if they're doing some little Y2K test that didn't go quite right.
+
+[00:16:30] Caller 4:  
+I don't know. I don't know. But I figure when I get the computer and the internet, I'll just dial you in there.
 
 [00:16:38] Art Bell:  
 Well, that's one way. But as the last fellow said, you really ought to be able to get us over a wide swath of stations if you've got a good radio. But apparently, you're in some sort of extremely weird dead area because it's
@@ -296,7 +302,10 @@ Well, that's one way. But as the last fellow said, you really ought to be able t
 It's real it's really strange because that, the one Bob Crane's radio that should have been it.
 
 [00:16:58] Art Bell:  
-Oh, absolutely, should have been the end of the story right there.
+Oh, absolutely.
+
+[00:16:58] Caller 4:  
+That should have been the end of the story right there.
 
 [00:17:01] Caller 4:  
 And I don't know.
