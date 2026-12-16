@@ -395,55 +395,55 @@ Okay. Good luck with your child.
 [01:02:25] Art Bell:  
 Okay. Thank you, buddy. And take care. Yeah, the Playboy Mansion. It'd be worth roaming around in there a little bit. I mean, you know, invisibility. There would be a fun side to it, wouldn't there? Haven't you ever thought about it being invisible? The Memoirs of an Invisible Man were very interesting in that his invisibility, for example, did not hide when he would eat certain things. The food could be seen going down, you know, esophagus on down into the stomach where it mixed in some disagreeable kind of way and looked pretty bad until it was digested. That was one problem he had. Another was that when it would rain, it would indeed sort of show his invisibility or the outline of his person for a short time. And I can see that sort of thing happening. Now, this is not just idle chat. We're talking about invisibility because scientists are actually very close to it. You can read the story if you wish on `coasttocoastam.com`. But what a mixed up world it would be if invisibility actually came to pass. West of the Rockies, you're on the air. Hello there.
 
-[01:03:37] Caller 6:  
+[01:03:37] Caller 6 (Mister Bill):  
 Hello, Art.
 
 [01:03:38] Art Bell:  
 Yes. Hi.
 
-[01:03:39] Caller 6:  
+[01:03:39] Caller 6 (Mister Bill):  
 Hi, Mister Bill. Calling from
 
 [01:03:41] Art Bell:  
 Mr. - Mr. Bill
 
-[01:03:44] Caller 6:  
+[01:03:44] Caller 6 (Mister Bill):  
 From Tucson, Arizona.
 
 [01:03:45] Art Bell:  
 Okay,
 
-[01:03:46] Caller 6:  
+[01:03:46] Caller 6 (Mister Bill):  
 You're in the Philippines tonight. You're a long ways away from Tucson.
 
 [01:03:51] Art Bell:  
 Yes.
 
-[01:03:51] Caller 6:  
+[01:03:51] Caller 6 (Mister Bill):  
 I wanted to ask you, Art. I know that from hearing from George that you're going to be doing the Halloween show on Tuesday night.
 
 [01:04:00] Art Bell:  
 Ghost to Ghost.
 
-[01:04:01] Caller 6:  
+[01:04:01] Caller 6 (Mister Bill):  
 Ghost to Ghost. And I had to ask you because you are halfway across the earth from where I'm at here in Arizona. Do you see a phenomenon happening in the Philippines concerning Halloween? And the reason I ask that is because I took my daughter out to dinner the other night. We had a little simple Mexican meal, and we drove to all the neighborhoods here in Southern Arizona. We took a three and a half hour drive, and we noticed something that was I thought was phenomenal and kind of extraordinary. It seemed like neighborhood after neighborhood, house upon house, was decorated with extravagant lights and presentations, and you could tell these people had spent a lot of money presenting the spirit of Halloween. And we've never seen this in Tucson except for the time of the year which is called Christmas, because we have a special neighborhood here in town.
 
 [01:05:05] Art Bell:  
 Well, are you sure they're not actually decorating for Christmas? They start that earlier and earlier now.
 
-[01:05:10] Caller 6:  
+[01:05:10] Caller 6 (Mister Bill):  
 Right, right. Is the phenomenon in the Philippines? Because I know that people around the world do celebrate Halloween, otherwise known as Samhain. Have you noticed anything extraordinary going on there? Because here in Tucson, things are just-we've never seen this before.
 
 [01:05:31] Art Bell:  
 Well, maybe Tucson has turned to the dark side.
 
-[01:05:38] Caller 6:  
+[01:05:38] Caller 6 (Mister Bill):  
 Well, that's why I was wondering because you know you're on the other side of the Earth, and I thought, well, this would be a great time to call Art. And I've talked to my brother in Apache Junction, and also my sisters in Houston, and they've also noticed the same thing.
 
 [01:05:54] Art Bell:  
 Maybe like in the Body Snatchers, you're one of the only ones not affected, but all of those around you have turned to the dark side. And if I were you, I wouldn't go to sleep.
 
-[01:06:07] Caller 6:  
+[01:06:07] Caller 6 (Mister Bill):  
 Well, thanks, Art. I was hoping to get a little more of an in-depth question, but you know what? I'll take that.
 
 [01:06:14] Art Bell:  
