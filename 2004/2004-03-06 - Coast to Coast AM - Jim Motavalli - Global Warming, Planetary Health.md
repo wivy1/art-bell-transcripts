@@ -1253,10 +1253,10 @@ It means that we're having a profound effect on our environment in a way that we
 And the the ultimate effect on somebody in New York City, Chicago, Los Angeles, San Francisco, you know, major cities. What?
 
 [01:45:50] Jim Motavalli:  
-Well,
+Well, are they going to be hungry?
 
 [01:45:51] Art Bell:  
-Are they going to be hungry? Are they going to be starving? Are they going to be without goods and services they can buy? Eventually, where is it going?
+Are they going to be starving? Are they going to be without goods and services they can buy? Eventually, where is it going?
 
 [01:45:59] Jim Motavalli:  
 Well, for one thing, right now we're using oil to produce food. I mean, a great deal of the oil we produce. There was just an excellent article on this in Harper's Magazine. But a lot of the oil we produce is used to create the food we use. If we get to the point where we realize we can't keep using oil at the rate that we are currently doing it, because of the effect on climate, and also because oil is a finite resource that is beginning to get scarce, and I don't think it's about to run out, but it is getting scarce. If we find that, we're going to have to figure out new ways of raising food. We can't use the highly fuel-dependent, oil-dependent means of raising food. We're going to have to come up with a more sustainable model, and we're going to-we we know that we're going to have to switch from an oil-based economy. There's nine different reasons why that is so.
