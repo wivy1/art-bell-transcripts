@@ -894,11 +894,8 @@ Not possibly has been.
 
 Also, in Canada, we don't have any tram lines like they do in England. Sort of tractor marks. There's no way to get into the field without leaving a trail. You'd have to be dropped by helicopter.
 
-[01:31:49] Art Bell:  
-What a
-
 [01:31:49] Chad Deetken:  
-What other way to get in there?
+No other way to get in there.
 
 [01:31:50] Art Bell:  
 Yeah, what a puzzle. All right, Chad, let's keep moving. Line one. Good evening. You're on the air with Chad Deetken.
