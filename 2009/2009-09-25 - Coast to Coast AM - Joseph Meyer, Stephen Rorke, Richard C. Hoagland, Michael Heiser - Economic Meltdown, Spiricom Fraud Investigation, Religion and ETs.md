@@ -951,7 +951,7 @@ Well, Mike ought to know something about this. The way people are when they writ
 Given that we've got a scientifically defensible data set, the stuff from NASA, this extraordinary stuff on Mars that screams for answers, and given that the centerpiece of it looks hauntingly like us, and by both the religious perspective and the scientific perspective in the 21st century, it shouldn't be there. We thought it would be a heck of a thing to get a discussion going around, and this is going to be a test model.
 
 [01:46:42] Art Bell (recording):  
-Well, it may be the first year, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
+Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [01:47:00] Michael Heiser (recording):  
 I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else agree in toto. We do agree, I think in principle that hey we want to know we want the truth to be known, the people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right, it's on the one hand you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
