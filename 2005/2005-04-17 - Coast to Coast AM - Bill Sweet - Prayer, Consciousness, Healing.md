@@ -1026,7 +1026,10 @@ And I can see also, Bill, how this could be almost considered a new religion. A 
 Well, some people are upset that people got together in a laboratory and tried to test people praying on plants. I think it's kind of funny that they think it's a religion.
 
 [01:48:24] Art Bell:  
-Well, they do think it's a religion, and they believe that religion belongs in a church, just like the one they go to, not in a laboratory with little plants and stuff like that. That's the argument.
+Well, they do think it's a religion, and they believe that religion belongs in a church, just like the one they go to, not in a laboratory with little plants and stuff like that.
+
+[01:48:34] Bill Sweet:  
+That's the argument.
 
 [01:48:35] Art Bell:  
 That's perverting the whole thing they believe in.
