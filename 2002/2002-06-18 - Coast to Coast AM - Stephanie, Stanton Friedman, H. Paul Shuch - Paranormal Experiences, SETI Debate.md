@@ -1610,22 +1610,10 @@ Stan and I have some disagreements also. I think SETI, like all science, demands
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway. That is why, and
 
 [01:47:05] H. Paul Shuch:  
-Precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are there are in the SETI field as well. So we have to be very careful when we analyze data. Hey, what did you just say?
+Precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are there are in the SETI field as well. So we have to be very careful when we analyze data.
 
 [01:47:24] Stanton Friedman:  
-What
-
-[01:47:24] H. Paul Shuch:  
-Did you
-
-[01:47:25] Stanton Friedman:  
-Just say?
-
-[01:47:26] H. Paul Shuch:  
-You mean there are
-
-[01:47:26] Stanton Friedman:  
-Charlatans?
+Hey, what did you just say? You mean there are charlatans?
 
 [01:47:27] H. Paul Shuch:  
 There, you said yourself that there are charlatans in the U F O field.
