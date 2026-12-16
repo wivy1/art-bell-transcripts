@@ -1412,7 +1412,7 @@ And that event actually, you know, made CBS Evening News.
 I know, and you know, though they they're very reluctant to ever admit that that happens. How come?
 
 [01:50:10] Ramon E. Lopez:  
-Well, it's really hard to determine. First of all, why a satellite fails I should can go out and grab it and bring it back. The scientific community is fairly convinced that Telstar 401 and Galaxy 4 and a few of these others are space weather related. But insurance companies often have a clause about acts of God and things like that. Space weather is still considered to be an act of God. It's a lot safer to claim it's engineering issues rather than than the environment because you want your insurance company to pay up.
+Well, it's really hard to determine, first of all, why a satellite fails unless you can go out and grab it and bring it back. The scientific community is fairly convinced that Telstar 401 and Galaxy 4 and a few of these others are space weather related. But insurance companies often have a clause about acts of God and things like that. Space weather is still considered to be an act of God. It's a lot safer to claim it's engineering issues rather than than the environment because you want your insurance company to pay up.
 
 [01:50:42] Art Bell:  
 I see. Speaking of God, as I sort of mentioned coming out of the break, when we find these isolated little pockets that have never been touched by modern civilization, a lot of times we find they worship the sun. Now, as much effect as the sun has on the Earth, and its inhabitants, they might not be too far off the mark, huh? Or do you not want to answer that?
