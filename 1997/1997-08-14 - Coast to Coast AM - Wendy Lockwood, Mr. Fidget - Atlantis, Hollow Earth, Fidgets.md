@@ -3476,7 +3476,7 @@ No, no, I mean two nights.
 You're talking about two nights ago. Well, you know that could be a local station thing. That could be any one of a million things.
 
 [02:40:09] Mr. Fidget:  
-K O H, K O H, K P N W, and also K N R Y.
+KOH, KOH, KPNW, and also KNRY.
 
 [02:40:14] Art Bell:  
 Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first time caller line, you're on the air with Mr. Fidget. Hello.
