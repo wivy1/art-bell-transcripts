@@ -1060,7 +1060,7 @@ Well, you know, Jaime Maussan has some just phenomenal footage right now of prob
 All right, east of the Rockies, you're on the air with James Gilliland. Hello, hello there. East of the Rockies, going once. East of the Rockies, going twice. East of the Rockies, gone. West of the Rockies, you're on the air with James Gilliland. Hello,
 
 [02:13:03] Caller 9 (James Burton):  
-Hello, hi. Hi, this is James Burton in Ottawa, Ontario.
+Hello, hi. Hi, this is James Burton in Oshawa, Ontario.
 
 [02:13:07] Art Bell:  
 Right.
