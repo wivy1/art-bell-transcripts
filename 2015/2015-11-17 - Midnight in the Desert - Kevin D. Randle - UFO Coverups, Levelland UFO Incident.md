@@ -700,7 +700,7 @@ Simply because that's their mission.
 Right.
 
 [01:24:59] Kevin D. Randle:  
-But Project Blue Book closed in 1969, and they said we're all done. We don't investigate UFOs anymore. This is something they'd done before. Originally, it was Project Sign in 1947. They said, " Well, we studied this. We couldn't find anything. We've closed Project Sign." What they did was change the name to Project Grudge and keep on investigating. In the early 1950s, they did the same thing. Said, " Well, we've had this big report. There's nothing to it. We're not investigating." They changed the name, named it Blue Book, and kept right on investigating.
+But Project Blue Book closed in 1969, and they said, "We're all done. We don't investigate UFOs anymore." This is something they'd done before. Originally, it was Project Sign in 1947. They said, " Well, we studied this. We couldn't find anything. We've closed Project Sign." What they did was change the name to Project Grudge and keep on investigating. In the early 1950s, they did the same thing. Said, " Well, we've had this big report. There's nothing to it. We're not investigating." They changed the name, named it Blue Book, and kept right on investigating.
 
 [01:25:27] Art Bell:  
 So you think it's still going on today?
