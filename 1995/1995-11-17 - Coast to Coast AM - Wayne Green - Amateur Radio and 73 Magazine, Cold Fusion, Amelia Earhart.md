@@ -625,7 +625,7 @@ And all of the people that are trying to contact every country in the world didn
 Sure.
 
 [00:39:46] Wayne Green:  
-So I took a lot of the load off by doing that, and we would sit up all night long at the ham radio, and he just loved it and had a wonderful time with it. And I got to talking with him, and I said, " Gee, you know, I've been talking with some of your people here, and you need to get your youngsters interested in amateur radio. It would be a wonderful thing for your country, because right now when they want to string any telephone wires or do any electronic work, they have to bring in engineers from Germany or Switzerland or Sweden, and these people are costing you five hundred to a thousand dollars a day to have in here to do simple things like that. And if you can get your kids interested, you'll have a whole bunch of engineers, technicians, and scientists, as a result,
+So I took a lot of the load off by doing that, and we would sit up all night long at the ham radio, and he just loved it and had a wonderful time with it. And I got to talking with him, and I said, " Gee, you know, I've been talking with some of your people here, and you need to get your youngsters interested in amateur radio. It would be a wonderful thing for your country, because right now when they want to string any telephone wires or do any electronic work, they have to bring in engineers from Germany or Switzerland or Sweden, and these people are costing you $500 to $1,000 a day to have in here to do simple things like that. And if you can get your kids interested, you'll have a whole bunch of engineers, technicians, and scientists, as a result,
 
 [00:40:34] Art Bell:  
 An asset to your whole nation, sure.
@@ -765,7 +765,7 @@ Now, they tapped out in Sarasota, Florida. Doctor Patterson, Doctor Jim Patterso
 Wow!
 
 [00:49:53] Wayne Green:  
-So things are progressing very rapidly, particularly in Russia and Japan. And Japan is the big one; they're spending about two hundred million dollars a year on research. In the United States, the leading researcher was a professor from a small college in Vernon, Texas, doing it at home in his garage, and had spent about five thousand dollars total on it.
+So things are progressing very rapidly, particularly in Russia and Japan. And Japan is the big one; they're spending about $200 million a year on research. In the United States, the leading researcher was a professor from a small college in Vernon, Texas, doing it at home in his garage, and had spent about $5,000 total on it.
 
 [00:50:17] Art Bell:  
 All right. Well, then I repeat my question: What is wrong with us? We are supposed to be the individuals. We're supposed to be the entrepreneurs. We're supposed to be the rebels. What happened to us?
@@ -1287,7 +1287,7 @@ Yep.
 Got it.
 
 [01:23:33] Wayne Green:  
-And that's by J. Allen Boone, published by Harper in nineteen fifty four. A ten dollar book and worth a hundred.
+And that's by J. Allen Boone, published by Harper in nineteen fifty four. A $10 book and worth $100.
 
 [01:23:41] Art Bell:  
 Do you think? Do you think that it would still be available through Harper?
