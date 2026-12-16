@@ -62,7 +62,7 @@ Hey, Art, I didn't realize I had this much pull on your show.
 To be to be what?
 
 [00:21:55] Caller 1 (Owen):  
-No, I called last night, asked about the alien line. This is Owen from Princeville, Minnesota.
+No, I called last night, asked about the alien line. This is Owen from Princeton, Minnesota.
 
 [00:21:59] Art Bell:  
 Oh, Owen, yes. Well, remember last night, Owen? I told you that it was a good idea, but then the more I thought about it, I thought, you know, Friday night, Saturday morning is a better time to do that. A. B. The people in L.A. and San Francisco, which come online in about 22 minutes, have never heard it. It will be a very shocking experience for them. And number three, we head into the weekend of the broadcast on Monday, so it, it all fits in.
@@ -1521,7 +1521,7 @@ Yes. All right, thank you very much for the call. We'll be right back.
 Right back to the phones east of the Rockies. You're on the air. Hi.
 
 [01:13:43] Caller 21 (Tim):  
-Good morning, Art. This is Tim calling from Peacock, Illinois.
+Good morning, Art. This is Tim calling from Pekin, Illinois.
 
 [01:13:46] Art Bell:  
 Yes, sir.
@@ -1679,7 +1679,7 @@ There was a very interesting story about the only one that was really interestin
 Now my alien line is open, dangerously, unexpectedly open. And so, if you are an alien, only if you are an alien, and you better be a good one too, or I'm out of there quick. You call area code 702-727-1222. That's aliens that are here on Earth. Or of course, if you can communicate from wherever you are, I mean, if you can call from some other place, that'd be all right too. 702-727-1222. West of the Rockies, you're on the air.
 
 [01:27:01] Caller 23 (Bob):  
-Hi, Art. Hello. Yeah, this Bob from Most Like Washington.
+Hi, Art. Hello. Yeah, this is Bob from Moses Lake, Washington.
 
 [01:27:05] Art Bell:  
 Hi, Bob.
