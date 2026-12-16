@@ -380,10 +380,22 @@ Growth. This is what I wanted to address earlier. And if we're at a loss as to h
 But before you have the new, the old must go out.
 
 [00:50:02] John Major Jenkins:  
-True, but and I know that the old must go because it's just illusions. What will die will be the illusions that we've been holding on to, and that has been suffocating us as a civilization.
+True.
+
+[00:50:03] Art Bell:  
+And I know that.
+
+[00:50:04] John Major Jenkins:  
+But the old must go because it's just illusions. What will die will be the illusions that we've been holding on to, and that has been suffocating us as a civilization.
 
 [00:50:14] Art Bell:  
-All right, let's try taking a couple of calls. First time caller line. You're on the air with John Major Jenkins. Hi. Hi. Hi there. Where are you?
+All right, let's try taking a couple of calls. First time caller line. You're on the air with John Major Jenkins. Hi.
+
+[00:50:20] Caller 1 (Laura):  
+Hi.
+
+[00:50:20] Art Bell:  
+Hi there. Where are you?
 
 [00:50:22] Caller 1 (Laura):  
 This is Laura in Daytona, Florida.
