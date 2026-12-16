@@ -359,7 +359,10 @@ That takes about twenty minutes.
 Well, I suppose to get a reliable five minutes, you're going to have to spend a little time. But basically, Wayne's right. It virtually eliminates the code speed requirement for any serious class of license.
 
 [00:50:07] Wayne Green:  
-Well, that has been a major obstacle. Not that it's that difficult to learn the code, but it's the perception, and people have been afraid of it, and oh, I, you know, it's like learning. Who can learn the code? I can't learn the code.
+Well, that has been a major obstacle. Not that it's that difficult to learn the code, but it's the perception, and people have been afraid of it, and oh, I, you know, it's like learning.
+
+[00:50:18] Art Bell:  
+Who can learn the code? I can't learn the code.
 
 [00:50:20] Art Bell:  
 I hear it again and again and again. Now, to be fair, I learned the code when I was 12. Wayne, things are easy to learn at 12. If you're trying to get a license at 40 or 50, learning the code isn't so easy.
