@@ -209,7 +209,13 @@ That might have been because you actually had a successful experiment, and it wo
 You're very welcome. Thank you. Yes, he's quite correct. About two weeks prior to the major occurrence in Arizona, we did. That was back during the time that I was doing these mind experiments, and that was one of the early on ones. And so you could either connect it or not. I chose because there was a two-week interval, not to necessarily connect it. But looking back on it, timeline-wise, why? Maybe. East of the Rockies, you're on the air. Hello.
 
 [00:32:43] Caller 6 (Joe):  
-Hi, Art. Hi. Hi, my name's Joe. We're in Zanesville, Ohio.
+Hi, Art.
+
+[00:32:43] Art Bell:  
+Hi.
+
+[00:32:44] Caller 6 (Joe):  
+Hi, my name's Joe. We're in Zanesville, Ohio.
 
 [00:32:47] Art Bell:  
 All right.
