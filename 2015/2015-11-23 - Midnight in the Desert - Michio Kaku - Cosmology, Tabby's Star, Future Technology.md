@@ -956,7 +956,7 @@ Sure.
 I've called a couple times in the past about this. I just have two brief questions and then one comment. My first question is if Professor, if you're familiar with simulation theory, and if you have any thoughts, particularly about that.
 
 [02:15:23] Michio Kaku:  
-Well, simulation theory is a huge area. Specifically, what kind of simulation you're talking about?
+Well, simulation theory is a huge area. Specifically, what kind of simulation are you talking about?
 
 [02:15:29] Caller 9:  
 Oh, I guess the idea that our universe could possibly be the creation of some other entity, similar to The Sims or something like that. And I think, obviously, it's a bit beyond me. But broad evidence would be quasar alignment on large filaments in our universe, or the kind of way that physics seems to break down on the massive scale in that sense, or in the incredibly you know small scale when you get down to like Planck length.
