@@ -1356,8 +1356,11 @@ Absolutely.
 [02:04:58] Art Bell:  
 People die within years of retirement. That's certainly true.
 
-[02:05:02] Sylvia Browne:  
-All of that is true. Take the passion away from a human being, and there's nothing left. See, if we lose our passion, and that doesn't mean we always have to be, but the passion of what our belief system is, or the passion of getting something across, or a message, or a mission, or I don't care if you're a ferocious underwater basket weaver. I don't care what it is, if you're ferocious about it. If we lose our passion, we lose our life.
+[02:05:02] Art Bell:  
+All of that is true.
+
+[02:05:03] Sylvia Browne:  
+Take the passion away from a human being, and there's nothing left. See, if we lose our passion, and that doesn't mean we always have to be, but the passion of what our belief system is, or the passion of getting something across, or a message, or a mission, or I don't care if you're a ferocious underwater basket weaver. I don't care what it is, if you're ferocious about it. If we lose our passion, we lose our life.
 
 [02:05:30] Art Bell:  
 So onward you will go.
