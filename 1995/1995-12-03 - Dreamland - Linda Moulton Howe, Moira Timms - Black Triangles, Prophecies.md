@@ -179,7 +179,7 @@ Yes.
 You'd see that there's just a labyrinth underneath the ocean depths of trenches and core spreading, tectonic plate ruptures, all of this kind of thing, and it's like a freeway map. So I'm looking at this particular trench here. It's the Kuril Trench. It's a very straight area that goes across the northwest from just above Japan, where Hokkaido is the northern part of the island chain, yes, of course,
 
 [00:25:21] Moira Timms:  
-Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as the case is said, would be the most turmoil, and to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
+Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as Edgar Cayce said, would be the most turmoil, and to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
 
 [00:25:45] Art Bell:  
 Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my facters suggested, the beginning of Gordon Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon Michael Scallion.
