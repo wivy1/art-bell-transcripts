@@ -1193,10 +1193,10 @@ The press does not lean our way, and many Beltway pundits confidently dismiss my
 [01:06:11] David John Oates:  
 Okay, now backwards we hear a slightly different story, and he says in reverse, " Those jerks have they now finally done him?" Here we go, three speed.
 
-[01:06:25] Unknown Speaker 11:  
+[01:06:25] Unknown Speaker 11 (recording):  
 The jerks have been now finally done Him.
 
-[01:06:29] Unknown Speaker 3:  
+[01:06:29] Unknown Speaker 3 (recording):  
 The jerks have been now finally done him. The jerks have been now finally done him.
 
 [01:06:37] Unknown Speaker 1:  
@@ -1226,7 +1226,7 @@ The press does not lean our way, and many beltway pundits confidently dismiss my
 [01:07:12] David John Oates:  
 Now backwards.
 
-[01:07:15] Unknown Speaker 11:  
+[01:07:15] Unknown Speaker 11 (recording):  
 The jerks have been out. I'm down here.
 
 [01:07:17] David John Oates:  
@@ -1334,7 +1334,7 @@ Okay.
 [01:09:59] David John Oates:  
 Okay. So run it back again.
 
-[01:10:02] Unknown Speaker 11:  
+[01:10:02] Unknown Speaker 11 (recording):  
 My arm gets stuck down over the center. The jerk is in now. Slowly down here. The jerk is in
 
 [01:10:12] Art Bell:  
