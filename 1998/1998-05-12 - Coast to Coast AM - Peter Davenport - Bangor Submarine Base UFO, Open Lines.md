@@ -1214,7 +1214,7 @@ It really is. But the thing is, this is that this is how we discover a lot of th
 All right. Well, let me give you my take on it. I don't think that that heaven is a planet. That's just my take. I don't think heaven is a planet. I don't think heaven is a physical place as we understand it. Returning every 10,000 years or any amount of years, if there is a heaven, a place where souls disembodied souls reside, if there is such a place, I don't think that it's in the physical plane. But then again, what do I know? West of the Rockies, you're on the air. Hello.
 
 [01:35:58] Caller 11 (Dr. Singh):  
-Hi, Art Bell. Did you talk to Singh?
+Hi, Art Bell. This is Dr. Singh.
 
 [01:36:00] Art Bell:  
 Hello.
