@@ -1937,7 +1937,16 @@ Hi, my name's John. I'm calling from 610 WTVN listening area in Columbus.
 Hey, John.
 
 [02:08:03] Caller 9 (John):  
-Hi. Well, it's kind of a two part question. Given the brain's capacity for for storing information, it seems like forever, and the way the universe goes on forever. I was wondering if anyone had thought that maybe they were complementary creations. I'm not sure what complementary creation means. I'm not either. Well, coming from a biblical standpoint, I don't. I don't have much of another one, but I feel like we're supposed to live forever, given the capacity of our brain and the universe seems to be almost infinite. And I asked Art, " What if it? What if we're quarantined to this planet until we get rid of the the way we destroy things?
+Hi. Well, it's kind of a two part question. Given the brain's capacity for for storing information, it seems like forever, and the way the universe goes on forever. I was wondering if anyone had thought that maybe they were complementary creations.
+
+[02:08:22] Stanton Friedman:  
+I'm not sure what complementary creation means.
+
+[02:08:26] Art Bell:  
+I'm not either.
+
+[02:08:27] Caller 9 (John):  
+Well, coming from a biblical standpoint, I don't. I don't have much of another one, but I feel like we're supposed to live forever, given the capacity of our brain and the universe seems to be almost infinite. And I asked Art, " What if it? What if we're quarantined to this planet until we get rid of the the way we destroy things?
 
 [02:08:46] Art Bell:  
 Oh, what
