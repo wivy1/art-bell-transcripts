@@ -2385,8 +2385,11 @@ Yes, and
 [01:47:31] Caller 46:  
 They're going to start fighting back and saying it's time. You know, we're in the majority. We're the older people. We're the boomers, and we've always set things that
 
-[01:47:43] Art Bell:  
-We are the older people, and we rule. And you youngsters will lick our boots and do our bidding.
+[01:47:43] Caller 46:  
+We are the older people, and we rule.
+
+[01:47:47] Art Bell:  
+And you youngsters will lick our boots and do our bidding.
 
 [01:47:51] Caller 46:  
 Yes, and we are tired of a culture ruled by idiotic youth who don't know what they're talking about.
