@@ -340,7 +340,7 @@ Oh, pretty good.
 Wait. No. No. No. No. No. Where are you?
 
 [00:30:34] Caller 7:  
-Oh, Powell River is kind of like you know, near Victoria.
+Oh, Powell River is kind of like, you know where Victoria is?
 
 [00:30:38] Art Bell:  
 Yes.
