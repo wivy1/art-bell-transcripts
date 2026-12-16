@@ -285,7 +285,7 @@ You have these little pops that are happening.
 Absolutely.
 
 [00:23:24] Dean Radin:  
-Pops are timed randomly. So we're recording noise from the diodes. We're recording these little random pops, and you can they're happening so quickly that you can't see them very well at 44 kilohertz, which is our recording rate. But you do see is a very random looking trace.
+Pops are timed randomly. So we're recording noise from the diodes. We're recording these little random pops, and you can they're happening so quickly that you can't see them very well at 44 kilohertz, which is our recording rate. But what you do see is a very random looking trace.
 
 [00:23:42] Art Bell:  
 Oh, isn't that interesting? Diodes, folks, just it's a little device that allows electrons to flow in one direction, not the other, normally.
@@ -340,7 +340,7 @@ As I mentioned, there could well be a connection, and you just made it
 Right.
 
 [00:29:53] Art Bell:  
-Possibly. Yeah, you're absolutely right. The mere power or the effect of observation is astounding, and that could be wrapped right into consciousness and the whole thing that you've been investigating. So, I personally think, Doctor Radin, that the work you're doing and looking into all of this is perhaps one of the most interesting aspects of. You know, I don't want to. It's unfair to use the word paranormal connected to this because it's not really paranormal. It's just an investigation into what is, and science will eventually make it par- a fact.
+Possibly. Yeah, you're absolutely right. The mere power or the effect of observation is astounding, and that could be wrapped right into consciousness and the whole thing that you've been investigating. So, I personally think, Doctor Radin, that the work you're doing and looking into all of this is perhaps one of the most interesting aspects of. You know, I don't want to. It's unfair to use the word paranormal connected to this because it's not really paranormal. It's just an investigation into what is, and science will eventually make it para-fact.
 
 [00:30:38] Dean Radin:  
 Yeah, paranormal is just a placeholder word, meaning we don't understand yet what we're looking at.
@@ -439,7 +439,7 @@ Well, what we're doing is last year we had ten of these new type of random numbe
 Right.
 
 [00:37:32] Dean Radin:  
-So this year we're taking between thirty and fifty generators and scattering them all around the playa, the desert, and again we're going to look at phase changes and among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
+So this year we're taking between 30 and 50 generators and scattering them all around the playa, the desert, and again we're going to look at phase changes and among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
 
 [00:38:01] Art Bell:  
 Yes,
@@ -448,7 +448,7 @@ Yes,
 It's as though the minds go into phase coherence. Well, we're going to look at that and see if the same thing happens in the matter. In this case, the matter is the random noise.
 
 [00:38:14] Art Bell:  
-Doctor, is there any difference geographically? In other words, Burning Man is a relatively tiny event from a geographic point of view, and you're going to have these generators close, very close in. So, let's see. How am I going to phrase this? Would it matter if these detectors were in Moscow? Could they still measure Burning Man the same way, or should I conclude that there is geographic nearness effect?
+Doctor, is there any difference geographically? In other words, Burning Man is a relatively tiny event from a geographic point of view, and you're going to have these generators close, very close in. So, let's see. How am I going to phrase this? Would it matter if these detectors were in Moscow? Could they still measure Burning Man the same way, or should I conclude that there is a geographic nearness effect?
 
 [00:38:55] Dean Radin:  
 That's a very interesting question. It doesn't have a good answer yet at this point.
@@ -541,7 +541,7 @@ Okay, so first I need to make a distinction between supernatural and supernormal
 Oh, sure.
 
 [00:42:54] Dean Radin:  
-So supernatural has a connotation of the divine. This is a gift from God. It's something that is beyond human. In the yoga tradition, supernormal is the term that I selected is because it is assumed that these abilities are an inherent capacity of human beings, and actually not just humans, but any sentient has this natural capacity to do certain things. So the certain things that are listed in classical yoga are mostly clairvoyance, various forms of clairvoyance from the macroscopic to microscopic, and some forms of psychokinetic influence, and then a whole bunch of things having to do with your own body. So, those are the supernatural capacities we're talking about: levitation, becoming very light, and gravitation, which is the opposite, becoming very heavy. About inedia, meaning you don't have to eat or drink anything. We're talking about invisibility, things that you'd expect to see in comic books. So those are described. They're considered to be rare, even among the adepts. Extremely rare to find anybody in today's world who can do these things, or at least is willing to show it, and by far what's much more common are what we consider plain vanilla psychic experiences, clairvoyance, precognition, that sort of thing.
+So supernatural has a connotation of the divine. This is a gift from God. It's something that is beyond human. In the yoga tradition, supernormal is the term that I selected is because it is assumed that these abilities are an inherent capacity of human beings, and actually not just humans, but any sentience has this natural capacity to do certain things. So the certain things that are listed in classical yoga are mostly clairvoyance, various forms of clairvoyance from the macroscopic to microscopic, and some forms of psychokinetic influence, and then a whole bunch of things having to do with your own body. So, those are the supernormal capacities we're talking about: levitation, becoming very light, and gravitation, which is the opposite, becoming very heavy. About inedia, meaning you don't have to eat or drink anything. We're talking about invisibility, things that you'd expect to see in comic books. So those are described. They're considered to be rare, even among the adepts. Extremely rare to find anybody in today's world who can do these things, or at least is willing to show it, and by far what's much more common are what we consider plain vanilla psychic experiences, clairvoyance, precognition, that sort of thing.
 
 [00:44:25] Art Bell:  
 Right. Okay. Boy, that's a long list. I don't even know where to pick up. With this list that you just gave me, have you scientifically concluded that there really are people that can do this, these various things? I mean, levitation. I'm very interested in psychokinetic ability. Have you actually seen it demonstrated?
@@ -754,7 +754,7 @@ And some of them probably will.
 So, nothing wrong with that attitude about it as you enter into it.
 
 [01:01:25] Dean Radin:  
-Well, from a classical yoga perspective, you're told to not put a lot of attention on the siddhis, because you'll be seduced by the power, and if and by the way you actually don't need to reach samadhi in order to have these abilities. That some of them are going to spontaneously arise pretty quickly, but if you get just overjoyed with having occasional telepathy, you might stop doing your practice, and that's the warning in classical yoga that you're that's not the goal. The goal is go way beyond that.
+Well, from a classical yoga perspective, you're told to not put a lot of attention on the siddhis, because you'll be seduced by the power, and if and by the way you actually don't need to reach samadhi in order to have these abilities. That some of them are going to spontaneously arise pretty quickly, but if you get just overjoyed with having occasional telepathy, you might stop doing your practice, and that's the warning in classical yoga that you're that's not the goal. The goal is to go way beyond that.
 
 [01:01:55] Art Bell:  
 Doctor Dean Radin is the chief scientist at the Institute of Noetic Sciences. He is my guest tonight, and boy, we are in the deep stuff here. No question about that.
@@ -1068,7 +1068,7 @@ It lies elsewhere.
 That's almost what I just asked, Doctor.
 
 [01:26:31] Dean Radin:  
-Yeah, that is certainly one of the possibilities. Mind is a filter of consciousness out there, or a receiver of consciousness, and actually, it's very similar to what I talk about in my book, Supernormal. That yoga philosophy, at least one form of yoga philosophy, is called Sankhya. It actually postulates that the universe consists of actually three things. One is pure consciousness. Just fundamentally out there. It's just something that's there. It's part of the fabric of reality. The other thing is the physical world is there. It's like a real thing. It's what science studies. You can't deny it. But the mind is the thing that connects the two. So, and interestingly, in yoga, the mind is considered to be partly pure consciousness, pure awareness, and also pure partly physical. So, actually, it's interesting that these ideas are thousands of years old, and how they came up with it-who knows? But it actually kind of fits what we're beginning to learn from a combination of neuroscience and the kinds of research that I do. Suggests that the mind is both physical. It's partially brain, but it's not completely brain. It's also something else, which we can call consciousness.
+Yeah, that is certainly one of the possibilities that mind is a filter of consciousness out there, or a receiver of consciousness, and actually, it's very similar to what I talk about in my book, Supernormal. That yoga philosophy, at least one form of yoga philosophy, is called Sankhya. It actually postulates that the universe consists of actually three things. One is pure consciousness. It's just fundamentally out there. It's just something that's there. It's part of the fabric of reality. The other thing is the physical world is there. It's like a real thing. It's what science studies. You can't deny it. But the mind is the thing that connects the two. So, and interestingly, in yoga, the mind is considered to be partly pure consciousness, pure awareness, and also pure partly physical. So, actually, it's interesting that these ideas are thousands of years old, and how they came up with it-who knows? But it actually kind of fits what we're beginning to learn from a combination of neuroscience and the kinds of research that I do. Suggests that the mind is both physical. It's partially brain, but it's not completely brain. It's also something else, which we can call consciousness.
 
 [01:27:50] Art Bell:  
 Help you, caller?
@@ -1344,7 +1344,7 @@ Oh, man! I've been a fan of you for so long.
 Thank you.
 
 [01:50:00] Caller 6 (Blake):  
-It's amazing to finally be able to be on the air. I wanted to ask Dr. Radin, though, if he had read anything or knows anything about like Hermeticism or The Kybalion, because I've always found that has like a really cool correlation with science, like with the principle of vibration and correspondence, and mentalism, and I've always thought that like this Eastern philosophy kind of like stemmed from the stuff that I read about in The Kybalion. Just wanted to know if he had done any research into it, and I'll take my answer off the air.
+It's amazing to finally be able to be on the air. I wanted to ask Dr. Radin, though, if he had read anything or knows anything about like Hermeticism or The Kybalion, because I've always found that it has like a really cool correlation with science, like with the principle of vibration and correspondence, and mentalism, and I've always thought that like this Eastern philosophy kind of like stemmed from the stuff that I read about in The Kybalion. Just wanted to know if he had done any research into it, and I'll take my answer off the air.
 
 [01:50:30] Art Bell:  
 Okay,
@@ -1523,7 +1523,7 @@ And you had some pretty remarkable results, if I remember correctly.
 I know. Actually, scary. So-
 
 [02:04:29] Caller 9 (Johnny):  
-Okay, so here's my question for both of you, and it's an opinion question. If we believe that, and if we don't think it's coincidence, because I don't, and if you know you can do something and you can make a positive result as an individual, don't you have sort of an obligation to or responsibility to sort of go through life making those positive changes in your world?
+Okay, so here's my question for both of you, and it's an opinion question. If we believe that, and if we don't think it's a coincidence, because I don't, and if you know you can do something and you can make a positive result as an individual, don't you have sort of an obligation to or a responsibility to sort of go through life making those positive changes in your world?
 
 [02:04:53] Art Bell:  
 I-
@@ -1583,7 +1583,7 @@ I'm sorry.
 Sorry.
 
 [02:07:57] Caller 11 (Marcus):  
-So, Doctor Radin, when you were talking about these supernatural powers and psychic powers tending to be the strongest in young children, it sort of gave me chills because I have very strong memories from as a young child of repeatedly being able to levitate in my bedroom, and after all this time, I'd sort of forgotten about it for a while, and I had just started thinking about it again recently, and convinced myself, well, these must have been recurring dreams or something, my imagination getting away with me, that convinced me that this was actually happening. And in light of what you said, I'm starting to reconsider and wonder if this actually happened.
+So, Doctor Radin, when you were talking about these supernormal powers and psychic powers tending to be the strongest in young children, it sort of gave me chills because I have very strong memories from as a young child of repeatedly being able to levitate in my bedroom, and after all this time, I'd sort of forgotten about it for a while, and I had just started thinking about it again recently, and convinced myself, well, these must have been recurring dreams or something, my imagination getting away with me, that convinced me that this was actually happening. And in light of what you said, I'm starting to reconsider and wonder if this actually happened.
 
 [02:08:50] Art Bell:  
 That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate, Doctor Radin.
