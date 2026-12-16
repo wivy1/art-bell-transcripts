@@ -703,7 +703,7 @@ You are basically asking the American people to believe, if I understand you cor
 I'm not asking the American people to believe anything. I want to move on a little bit.
 
 [01:02:47] Art Bell:  
-Before you move on, before you move on, Richard, I've got something to say to you. You, in effect, Richard, are asking the American people to believe that every bit as large a conspiracy occurred with as many people. The artifacts that are on the moon.
+Before you move on, before you move on, Richard, I've got something to say to you. You, in effect, Richard, are asking the American people to believe that every bit as large a conspiracy occurred with as many people to hide from us the artifacts that are on the moon.
 
 [01:03:04] Richard C. Hoagland:  
 Not at all, because the number of people who were on the moon were twelve, and the number of people who handled the photographs in Houston were two or three. So we're talking fifteen people versus four hundred thousand.
