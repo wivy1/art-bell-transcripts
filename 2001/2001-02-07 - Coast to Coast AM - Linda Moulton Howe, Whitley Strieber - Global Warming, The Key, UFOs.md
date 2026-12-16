@@ -709,7 +709,7 @@ Well, I do. I know it like it lays. I know what he's saying. Are you another? Ye
 Yeah, in sort of the dramatic soap opera fashion.
 
 [01:30:45] Whitley Strieber:  
-Sort of? Did I actually have? Absolutely. Final answer, and then I'm holding back. I'm not holding anything back, believe me, Mister. You get what I got, and if I don't, if I can't offer you closure, if I can only offer you questions, right? It's what I have.
+That I have some sort of, that I actually have that final answer and that I'm holding back. I'm not holding anything back, believe me, Mister. You get what I got, and if I don't, if I can't offer you closure, if I can only offer you questions, right? It's what I have.
 
 [01:31:03] Caller 2:  
 Okay, fair enough. Fair enough, Whitley. That's all he was asking. I was just. I don't.
