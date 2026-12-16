@@ -1006,11 +1006,8 @@ Because you they travel time like you would work a remote control. In fact, if y
 [02:24:43] Art Bell:  
 Okay,
 
-[02:24:44] Caller 7:  
-But
-
 [02:24:45] Art Bell:  
-There's something else I want to quickly ask. You mentioned that the man-I think it was the man with the arm-that you became friends with this man, and you even gave us his name, right?
+But there's something else I want to quickly ask. You mentioned that the man-I think it was the man with the arm-that you became friends with this man, and you even gave us his name, right?
 
 [02:24:56] Jim Sparks:  
 Sure,
@@ -1233,13 +1230,13 @@ Oh well, there was tricks. The you know they're again they're masters of decepti
 [02:47:03] Art Bell:  
 Makes you a very good observer. Right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First time caller line, Annie from Kansas, you're on with Jim Sparks.
 
-[02:47:17] Caller 8 (Annie):  
+[02:47:17] Caller 7 (Annie):  
 Hi, Jim.
 
 [02:47:18] Jim Sparks:  
 Hi, Annie.
 
-[02:47:19] Caller 8 (Annie):  
+[02:47:19] Caller 7 (Annie):  
 I was wondering, have you had any family members abducted, parents, or any relatives? And I did have two questions. The second one was, why do they say tell no one? They threaten family members. They threaten people not to say anything, but yet they've told you that your voice will be heard.
 
 [02:47:41] Jim Sparks:  
@@ -1365,13 +1362,13 @@ Well, you know, when I explain these things, I like to go into how they flowered
 [03:01:56] Art Bell:  
 We signed you an impossible mission. My God, that's exactly right. Listen, we're you don't have a lot of time. Wildcard line. I think it's Michael in Columbus, Ohio. You're on the air with Jim.
 
-[03:02:08] Caller 9:  
+[03:02:08] Caller 8:  
 Thank you, Art. Hello, Mr. Sparks. How you doing?
 
 [03:02:11] Jim Sparks:  
 Hi. Pretty good. How about yourself?
 
-[03:02:14] Caller 9:  
+[03:02:14] Caller 8:  
 I'm doing all right. Security officer in the middle of the night. I have two two questions connecting. The first one is, you've been dealing with these beings now for eighteen twenty years, and I I've been listening to you over the night. And my my my major question is, how accessible are they? You know, do you know what planetary system they're coming from? How accessible are they to us, and and us to them? And the second part of my question is, since you've been in the ships, you've seen them and everything else. Do you have any idea of the propulsion system that they're using to go back and forth, and how how fast that that that area is? And I'll listen off on the radio to your.
 
 [03:03:01] Art Bell:  
@@ -1401,13 +1398,13 @@ Well, mean when I say that, as a chameleon, a chameleon can be you know you can 
 [03:06:43] Art Bell:  
 I understand. Yeah, I'm clear on the difference. Thank you. First-time caller line, Teresa in Colorado. You're on with Jim.
 
-[03:06:51] Caller 10 (Teresa):  
+[03:06:51] Caller 9 (Teresa):  
 Hello, Art. Hello, Jim.
 
 [03:06:52] Art Bell:  
 Hi, Teresa.
 
-[03:06:56] Caller 10 (Teresa):  
+[03:06:56] Caller 9 (Teresa):  
 I didn't see. I didn't hear the whole show, so I, I might have missed this part. But I was curious if the aliens gave you any information about what we can do as individuals. It feels rather overwhelming, especially when our government is in denial or suppression about the whole subject. Sure, sure.
 
 [03:07:15] Art Bell:  
@@ -1446,25 +1443,25 @@ Simple, double what they want. Double it, buy it, double it.
 [03:10:45] Art Bell:  
 Maybe we better start doing that. I, you know, I don't know what it's going to take. It's going to take, probably, Jim, some kind of crisis. Our government, I don't know about other governments of the world, but the American government operates from crisis to crisis to crisis. The problem is that when this environmental crisis gets to that point, that tipping point that the scientists say we're close to, it'll be too damn late. East of the Rockies, Donna, you're on. I'm sorry, Donnie. You're on from Missouri with Jim.
 
-[03:11:17] Caller 11 (Donnie):  
+[03:11:17] Caller 10 (Donnie):  
 Hi, Art. It's an honor to speak to you.
 
 [03:11:20] Art Bell:  
 Thank you.
 
-[03:11:21] Caller 11 (Donnie):  
+[03:11:21] Caller 10 (Donnie):  
 Jim. Did you say earlier that you had spells of blanking out when you encountered the ETs?
 
 [03:11:29] Jim Sparks:  
 Yes, blackout periods would be when when you're being pulled. Blackout periods would occur when I would be doing things that they absolutely didn't want me to do, and there was no other way to stop it but to you know put me down, so to speak, which would be render me unconscious.
 
-[03:11:52] Caller 11 (Donnie):  
+[03:11:52] Caller 10 (Donnie):  
 Well, is it possible that while you were out, that they were doing experiments or trying to implant you with chips?
 
 [03:11:57] Jim Sparks:  
 Oh, sure. You know, sure.
 
-[03:12:01] Caller 11 (Donnie):  
+[03:12:01] Caller 10 (Donnie):  
 Well, that's not good.
 
 [03:12:02] Art Bell:  
@@ -1482,7 +1479,7 @@ I don't want anybody to find anything. I, you know, you know, if it meant someth
 [03:13:48] Art Bell:  
 You you do, Gary in San Antonio, Texas. Time's short. Jim Sparks is all yours.
 
-[03:13:54] Caller 12 (Gary):  
+[03:13:54] Caller 11 (Gary):  
 Our first time to talk with you. Always a pleasure to listen to you, Mister Sparks. If those creatures are so concerned about this planet that they gave our government the technology to cure the world's ills to share with the rest of us, and our government, you say, won't do that, then why haven't those creatures given you the technology or someone else to share with us? And question two: Did those creatures instruct you that they created or modified our DNA? Thanks.
 
 [03:14:22] Art Bell:  
