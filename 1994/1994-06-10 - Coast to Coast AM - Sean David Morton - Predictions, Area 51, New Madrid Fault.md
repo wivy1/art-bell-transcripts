@@ -28,7 +28,7 @@ Let me. I just have to just say, for the record, I was not the first person to i
 And you did it for film, correct?
 
 [00:05:46] Sean David Morton:  
-We did it for a TV series called UFO Contactees, which is still in the work. And all of the, we, I was an associate producer and a co-director on the series where we traveled all around the world and put together nearly 600 hours of video footage for the series, and then we basically now we have a magazine called the UFO Library Magazine, which I think is probably the hottest and slickest of the new publications. And I'm a monthly writer and contributor for that magazine, and you can order all the videos of all of the interviews that we did from out of the back of that magazine.
+We did it for a TV series called UFO Contactees, which is still in the works. And all of the, we, I was an associate producer and a co-director on the series where we traveled all around the world and put together nearly 600 hours of video footage for the series, and then we basically now we have a magazine called the UFO Library Magazine, which I think is probably the hottest and slickest of the new publications. And I'm a monthly writer and contributor for that magazine, and you can order all the videos of all of the interviews that we did from out of the back of that magazine.
 
 [00:06:21] Art Bell:  
 What what can you tell me? Let me let me try something here. I'm hearing a little bit of something or another, so let me try something here. Okay, that may be better. Anyway, Sean, what can you tell me about the Billy Meier case?
