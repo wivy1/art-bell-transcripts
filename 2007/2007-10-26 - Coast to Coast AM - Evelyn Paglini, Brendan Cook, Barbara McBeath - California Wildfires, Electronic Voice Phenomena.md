@@ -2332,7 +2332,7 @@ Oh man, that's a good one. I really like that. All right, I would like to allow 
 Yeah, definitely, and I think we'll definitely bring them on the show. We've had some in German, some in Spanish.
 
 [02:13:19] Barbara McBeath:  
-What sounds like German? I don't know if it's German or not, and we've had many people respond that know German, saying what they believe it is, and there's been several different things that have come in on these German ones.
+It sounds like German. I don't know if it's German or not, and we've had many people respond that know German, saying what they believe it is, and there's been several different things that have come in on these German ones.
 
 [02:13:33] Art Bell:  
 Wouldn't it be interesting? And well, I suppose EVPs are done all over the world, so the Germans, as for the most part, get German EVPs, right?
