@@ -1093,7 +1093,7 @@ Remember that.
 [01:10:17] David John Oates:  
 Yeah. Okay. This is a fairly tame example.
 
-[01:10:20] Bill Clinton:  
+[01:10:20] Bill Clinton (recording):  
 All charter air travel from the United States to Cuba will be suspended indefinitely.
 
 [01:10:27] David John Oates:  
@@ -1147,13 +1147,13 @@ And I mean you know I've got a whole bunch of stuff here. I mean you know there'
 [01:12:19] Art Bell:  
 All right.
 
-[01:12:20] Bill Clinton:  
+[01:12:20] Bill Clinton (recording):  
 When we were little bitty kids, he was a remarkable man, and
 
-[01:12:24] Unknown Speaker 18:  
+[01:12:24] Unknown Speaker 18 (recording):  
 I'm listening. The special counsel says he's going to look into that too. Is that fair game?
 
-[01:12:30] Bill Clinton:  
+[01:12:30] Bill Clinton (recording):  
 Well, I think you know because he had some files that were relevant to it. I think he has to look into what was there, and he'll just whatever he wants to do is you know let him do that. That's not my
 
 [01:12:42] David John Oates:  
@@ -1210,7 +1210,7 @@ Yeah, look, here's the yeah. I know which ones are pretty easily heard. This loo
 [01:15:15] Art Bell:  
 All right.
 
-[01:15:17] Steve Forbes:  
+[01:15:17] Steve Forbes (recording):  
 I want abortions to disappear in America. I feel they're a tragedy. I think we can get a consensus today on banning them in late pregnancy.
 
 [01:15:25] David John Oates:  
@@ -1222,7 +1222,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 21:  
+[01:16:03] Unknown Speaker 21 (recording):  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign
 
 [01:16:08] David John Oates:  
