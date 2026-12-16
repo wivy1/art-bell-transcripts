@@ -1214,7 +1214,13 @@ And I actually and it was painful at first. I went all the way back. I mean, you
 Can you remember Jimmy when from the time the rapid eye movement began until you began to experience something that was detached from this reality? How quick was it? Was it a fast thing?
 
 [01:35:02] Caller 9 (Jimmy):  
-Fast, yes, it was. Very fast.
+Fast, yes, it was.
+
+[01:35:03] Art Bell:  
+It was fast.
+
+[01:35:04] Caller 9 (Jimmy):  
+Very fast.
 
 [01:35:05] Art Bell:  
 And you were there.
