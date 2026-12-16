@@ -770,7 +770,13 @@ So he introduced himself to me as Gus, and I thought that I was there for an exa
 And so you're asking at this point, " Why am I here?"
 
 [00:55:37] Phillip H. Krapf:  
-Yes, yes, and he says, "No examination." No, no examination for you. And they. By the way, I appeared there in my underwear, and they provided me with a kind of a robe that the same kind of robes that they were wearing. Now, the people on the table they were wearing like hospital gowns, you know, they opened in the back.
+Yes, yes.
+
+[00:55:38] Art Bell:  
+And he says, "No examination."
+
+[00:55:40] Phillip H. Krapf:  
+No, no examination for you. And they. By the way, I appeared there in my underwear, and they provided me with a kind of a robe that the same kind of robes that they were wearing. Now, the people on the table they were wearing like hospital gowns, you know, they opened in the back.
 
 [00:55:59] Art Bell:  
 Oh, brother!
