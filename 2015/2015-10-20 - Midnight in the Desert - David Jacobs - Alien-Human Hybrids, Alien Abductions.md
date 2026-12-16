@@ -286,7 +286,7 @@ They put her back on the other side of the Delaware River on the Philadelphia si
 All right, hold on, professor. Stay right there. We're at a break point. It's short one, two minutes. We'll be right back. It must be in our political and business structure very deeply now, right? Wonderful, just wonderful. This is Midnight in the Desert. I'm Art Bell.
 
 [00:45:44] Ross Mitchell:  
-Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1 952-CALL-ART. That's 1 952 225-5278.
+Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:45:59] Art Bell:  
 Oh, I know how to move in the darkness, all right. My guest is Professor David Jacobs, and I would say he's putting a lot on the line. He's telling us that Earth is being invaded. Right. No joke. Earth being invaded by these hybrids, these creatures, if you will, that look like us, cannot be identified as not being us, and have the ability to control minds. What an interesting way to take control of a planet. Now, I said as we were leaving, or yeah, as we were leaving and headed to this last break, that by now they would be, I think, deeply infiltrated into our business and political community. In fact, in virtually everything, but no doubt in the important areas, right, Professor?
@@ -538,7 +538,7 @@ No, not look like that. He looks just like an average Joe, but he is his only th
 All right, Professor, hold it right there. We're going to break, and this really is a good place to take a very deep breath. He said the most terrifying thing that he's ever faced, and I think we're pretty close to that. So, Professor David Jacobs, and we'll find out all about it when we return.
 
 [01:14:49] Ross Mitchell:  
-Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225 5278. That's 1-952-CALL-ART.
+Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:04] Art Bell:  
 Oh, you are on the wild side of midnight, all right. Professor David Jacobs is my guest, and I want to straighten something out. Joy, in Santa Cruz, writes on the computer through the Wormhole. "Art, he lost me at the tinfoil hats." Joy, he's not the one who said that. I was, Joy. I was trying to inject a little humor into all of this. Same with Green Bay reference. Joy, I'm. Come on now, listen to who says something. It was not the professor that said that. He mentioned hats, not tinfoil hats. I'm the one who said that. It was. You know, sometimes when you're hearing something really, really rough, and that's just me. Maybe I'm trying to prove I'm not a hybrid, right? Attempting humor a little bit, professor. There was an apparent abductee-not abductee-I'm wrong-a hybrid found dead in a car. It was in the news recently. Do you know anything about that?
