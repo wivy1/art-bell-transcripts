@@ -1880,10 +1880,10 @@ It's the best untruth. Let me go back to the very beginning of that. I have neve
 But all right, look, instead of belaboring this, you have admitted you misrepresented that, Kal. As you made a mistake and admitted it, Jim's now saying the same thing that he misrepresented, made a mistake and has now corrected it. Do you accept that?
 
 [02:20:17] Kal Korff:  
-Yes, in fact, I want to commend Jim for telling the truth regarding the issue because I think it's been a long time coming. My book does cite three. Let me finish, Jim. All right. My book does cite three instances in which he did it.
+Yes, in fact, I want to commend Jim for telling the truth regarding the issue because I think it's been a long time coming. My book does cite three. Let me finish, Jim. All right. My book does cite three instances in which he did it, by the way.
 
 [02:20:29] Jim Dilettoso:  
-By the way, all circumstances connected to you.
+All circumstances connected to you.
 
 [02:20:33] Kal Korff:  
 No, because you had a conversation that is quoted in my book verbatim. I'll be happy to read it to you. Where you had collaborator Jim. Don't interrupt me, please.
