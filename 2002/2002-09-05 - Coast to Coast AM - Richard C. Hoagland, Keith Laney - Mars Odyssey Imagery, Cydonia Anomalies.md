@@ -2033,7 +2033,7 @@ That's right.
 Let me just concede that, and let me now go on to say, Richard, imagine this: that somebody within NASA, perhaps an individual somewhere, hates you enough to set your ass up.
 
 [01:30:24] Richard C. Hoagland:  
-Then why would they give me the image? Why would they go?
+Then why wouldn't they give me the image? Why would they go?
 
 [01:30:30] Art Bell:  
 Because you are the hated Hoagland.
