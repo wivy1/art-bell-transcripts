@@ -496,10 +496,7 @@ Well, that came about not through my own theorizing. It actually came about thro
 Well, certainly, light. We all know light. Well, I guess most of us know light is affected by, for example, gravity. It can bend light, right?
 
 [00:53:10] T. Lee Baumann:  
-Yes.
-
-[00:53:10] Unknown Speaker 1:  
-Yes.
+Yes, yes.
 
 [00:53:11] T. Lee Baumann:  
 Exactly.
