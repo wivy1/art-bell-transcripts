@@ -382,80 +382,80 @@ Thank you very much, and so there you've got it from the Caribbean.
 
 And I just got this: scientists from the University of West Indies, Guadeloupe, U.K., and the U.S. Geological Survey now estimate, here it is, an 80% chance of a possible major eruption. Evacuees, including those from the capital, remain in northern parts of the island. Government offices have also now been moved to the same parts. So there you have it. And here you've got. I want you to hear this. We may have to. We're going to have to break it up possibly in two parts. But this is a recent interview that I did with Gordon-Michael, Gordon-Michael Scallion. I want you to hear it.
 
-[00:51:46] Art Bell:  
+[00:51:46] Art Bell (recording):  
 Where are you? Where are you, Gordon? Hello, Gordon.
 
-[00:51:48] Gordon-Michael Scallion:  
+[00:51:48] Gordon-Michael Scallion (recording):  
 Yes.
 
-[00:51:49] Art Bell:  
+[00:51:49] Art Bell (recording):  
 Okay, Gordon-Michael Scallion. Good morning.
 
-[00:51:51] Gordon-Michael Scallion:  
+[00:51:51] Gordon-Michael Scallion (recording):  
 Good morning.
 
-[00:51:52] Art Bell:  
+[00:51:52] Art Bell (recording):  
 Gordon. I've been getting a raft of faxes. The audience is tremendously concerned. I just got a a fax from the Matrix Institute. Sum it up. What's going on?
 
-[00:52:07] Gordon-Michael Scallion:  
+[00:52:07] Gordon-Michael Scallion (recording):  
 The third event in my predicted four quake scenario just occurred in South America, in Chile. The scenario states that there would be four quakes that would start the scenario in May or June, and it would start it with a a quake that would be greater than seven. Each of the quakes in the scenario will be seven. The average will probably be 7.5 when it's all done. The first quake occurred in a Russian island north of the island of Japan that borders on the Sea of Japan. That was the the first event that occurred, and that occurred on May 27th, and it was a magnitude 7.6. The scenario predicted was that within weeks, rather than months, the second event in the four quake scenario would occur, and that would take it down somewhere in the, in the South Pacific region. on July 3rd at 1950 UTC time, a magnitude 7.1 occurred in the in New Zealand or off of off New Zealand in one of the islands.
 
-[00:53:31] Art Bell:  
+[00:53:31] Art Bell (recording):  
 Right.
 
-[00:53:32] Gordon-Michael Scallion:  
+[00:53:32] Gordon-Michael Scallion (recording):  
 The next event predicted to occur would be a quake again greater than seven that would occur within weeks rather than months in South America. And earlier I had posted warnings for the areas around Chile and and of course on Sunday a quake and the magnitude is still being updated, but it exceeds eight on the magnitude scale.
 
-[00:54:01] Art Bell:  
+[00:54:01] Art Bell (recording):  
 Oh, it does. I had heard seven point eight. It's up over eight now.
 
-[00:54:04] Gordon-Michael Scallion:  
+[00:54:04] Gordon-Michael Scallion (recording):  
 It changes and it may change again. It's the latest report that I had was it's been upgraded to a an eight point one. And so much of it depends upon what scales they're using to record these quakes. And at our at Matrix Institute and through the Earth Changes Report, we use the magnitude scale to keep everything consistent. Now the prediction goes on to say that within weeks, again rather than months, and what that means is that up to seven weeks is within weeks. Once we get eight weeks, we're really talking about two months. So I I have my understanding of my prediction is that it would be, again, within weeks, up to, up to eight. There would be a quake, again, greater than seven, and that would occur somewhere in the west coast of America. Now, it may be a single quake or it may be multiple quakes. The the epicenter of that quake under this particular scenario is unknown. I do have a a long term running prediction for the west coast, which has not occurred yet. The prediction was that there would be three quakes in the Los Angeles area. Now, we have had three quakes in the general vicinity, each fulfilling the magnitude and that I had predicted. However, the the large quake that I have seen is in Southern California, in Palm Springs, and that does this scenario does not necessarily mean it will be there. So that that that's one there. I have different predictions running around similar events. What I try to do is to provide early warning signs, and this four quake scenario is is just that. It's an early warning sign. So from now until the next seven or eight weeks, I would say we we are into a time period where quake activity in the West Coast, which means anywhere from from Vancouver, BC, all the way down into the Baja, the entire West Coast, I would say, in my scenario, is on alert, and especially with all this heat we've had, my my observations and my visions have indicated that when we have a lot of heat, we tend to have larger release of quakes.
 
-[00:56:30] Art Bell:  
+[00:56:30] Art Bell (recording):  
 Well, we have a lot of heat not just in the West Coast on the West Coast, but all over the country right now. If this cycle completes with a quake on the West Coast, what does that bode for the next year? Say,
 
-[00:56:44] Gordon-Michael Scallion:  
+[00:56:44] Gordon-Michael Scallion (recording):  
 If if this if this next quake occurs and and it does fire off and hit, and again the the statistics of all four of these events happening on magnitude, time frame, and epicenter is is staggering. So I don't I don't claim to always get them. The first scenario, of course, as you know, we did predict all four of them. It doesn't mean this one will go all the way. So I want a caution on that. I, I have not seen a vision that says it's assured that this West Coast will occur. It's just a warning sign. If it does occur, what it, what it indicates, based on 14 years of predictions about the West Coast, is that we have entered that time frame of unprecedented release of quakes, and that in '96 and '97 we will literally fracture California. So we have to watch this carefully. Now, if, if, if we have a blessing and nothing happens in the West Coast, then the next cycle begins itself in December. So each time the cycle runs, the quakes get bigger, and and and the release of energy becomes stronger. So we have another another window, the third window, which would be December and then January.
 
-[00:57:57] Art Bell:  
+[00:57:57] Art Bell (recording):  
 All right, so there it is. I guess, how do you feel about this when you see what you have predicted begin to come true? It must stand the hair on the back of your neck up too.
 
-[00:58:11] Gordon-Michael Scallion:  
+[00:58:11] Gordon-Michael Scallion (recording):  
 Usually, what happens is that when when there's a large quake that I predicted, or in the case of the hurricanes which I I have predicted that are may be unfolding right now, is that I'm usually away. In this case, we were so exhausted, physically and mentally exhausted, we took a couple days to go to up to the Cape area, and and I was away. I just arrived, in fact, and when I did, they immediately tracked me down. My staff and said, " Your third event just happened, and it was like someone had punched me right in the stomach."
 
-[00:58:43] Art Bell:  
+[00:58:43] Art Bell (recording):  
 I thought so.
 
-[00:58:43] Gordon-Michael Scallion:  
+[00:58:43] Gordon-Michael Scallion (recording):  
 And I just turned to to my wife Cynthia and I said, " I said we've got to we've got to cut this short and get back." I said, " I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and and and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
 
-[01:00:01] Art Bell:  
+[01:00:01] Art Bell (recording):  
 All right, an addendum. What's going on near Martinique? Something, some sort of volcanic activity?
 
-[01:00:08] Gordon-Michael Scallion:  
+[01:00:08] Gordon-Michael Scallion (recording):  
 Yes, I wanted everybody to know that. Perhaps the greatest seer of all times, and our times, modern times, was Edgar Cayce, and one of his predictions was that he talked about the Pelée, which is a volcano that is not active, but had been at the turn of the century, on the island of Martinique, and he said the watch for that becoming active. I've had visions that talked about Vesuvius, Etna, and a series of islands around Martinique, all being connected underneath the ground with lava vents. In other words, the lava flows and the tunnels connect these things together. And my visions have said that if if any of these become active in the circle, that we have to watch out. And that indeed, if we get two of them active, two different points, such as Etna and Pelée, or Vesuvius and Pelée, or Vesuvius and Etna, that it was a prelude to massive earth changes that would occur. And we have just been notified. We've been watching it carefully, but the islands, the island north and south of Martinique, and they're they're very small island. Both these islands on either side have volcanically come to bear. In other words, the volcanoes that were dormant no longer are dormant. They're they're both active, which would indicate to me that the whole structure, the magma structure under these islands, is all active, and that Pelée needs to be watched very very carefully. My visions have indicated that when Pelée or or Vesuvius, either one, becomes active, then then literally within days we start to see major earth movements. Now so far we have no activity on Vesuvius and we have nothing on Pelée, but the islands north and south of them are active, extremely so, and and we've also having all kinds of other phenomena in the world that's going on now.
 
 85% of Alaska is literally melting, and we have we have temperatures in the Pacific that have just risen so high. And they don't know why my long running scenario has been that that would happen, and it's due to undersea volcanism. So what we're seeing now is is in key points of the world is there's great magma movement forcing itself to the surface, and that that in turn will will trigger and release quakes.
 
 So we can watch these things very carefully, and if they start to unfold, then we have a a form of an early warning sign, just like with the the hurricane out of Florida. We can we can we can do things. We can get bottled water. We can watch it. We can we can at least be prepared on a mental and a and a spiritual level. The physical level, we're going to have to make individual decisions of what to do about where we are.
 
-[01:03:10] Art Bell:  
+[01:03:10] Art Bell (recording):  
 Gordon, I know you've got the national press descending on you right now, and you've got to go. I appreciate the update. Let's stay very close.
 
-[01:03:18] Gordon-Michael Scallion:  
+[01:03:18] Gordon-Michael Scallion (recording):  
 Okay.
 
-[01:03:19] Art Bell:  
+[01:03:19] Art Bell (recording):  
 All right.
 
-[01:03:19] Gordon-Michael Scallion:  
+[01:03:19] Gordon-Michael Scallion (recording):  
 My best, everyone.
 
-[01:03:21] Art Bell:  
+[01:03:21] Art Bell (recording):  
 Take care.
 
-[01:03:21] Gordon-Michael Scallion:  
+[01:03:21] Gordon-Michael Scallion (recording):  
 Okay. Blessing.
 
 [01:03:22] Art Bell:  
