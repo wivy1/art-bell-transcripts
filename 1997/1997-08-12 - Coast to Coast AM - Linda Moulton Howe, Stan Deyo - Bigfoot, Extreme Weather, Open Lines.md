@@ -1450,16 +1450,16 @@ All right. I'll bear that advice in mind. How far I wonder? Maybe just a short j
 [01:50:09] Art Bell:  
 A report coming up from Linda Moulton Howe in just a moment about Bigfoot. Stand by, it'll be coming up next. Then you can go to the website and see the photograph that she's talking about. So Linda Moulton Howe coming up next.
 
-[01:50:50] Art Bell:  
+[01:50:50] Art Bell (recording):  
 All right, from Philadelphia, Pennsylvania, with a very, very serious report this evening regarding the ongoing Pfiesteria problem and more. Here is Linda Moulton Howe. Linda, welcome to the program.
 
-[01:51:04] Linda Moulton Howe:  
+[01:51:04] Linda Moulton Howe (recording):  
 Hi, Art.
 
-[01:51:05] Art Bell:  
+[01:51:05] Art Bell (recording):  
 Hi.
 
-[01:51:05] Linda Moulton Howe:  
+[01:51:05] Linda Moulton Howe (recording):  
 Well, the fish kills by the Pfiesteria dinoflagellate organism that I've been reporting about this summer in North Carolina have now apparently extended to the Potomac River in Maryland. Which, if you recall, last week and the week before, when I was interviewing Dr. JoAnn Burkholder and others, they were afraid that this was going to happen. Millions of fish have been dying in North Carolina rivers over the last three weeks, and now last Wednesday and Thursday in Maryland, thousands of dead fish with bleeding round lesions were found along a five-mile stretch of the lower Potomac River near Shelltown, Maryland. Officials closed the Maryland waterway to swimmers and fishermen, and have gathered fish and water samples to send to Dr. JoAnn Burkholder in North Carolina and another research lab in Florida. Ten people who recently swam or fished in the Pocomoke have reported flu-like symptoms and open lesions on their bodies. The Pfiesteria organism has also been identified in Virginia rivers, and officials in that state have been asked to close the extreme eastern side of the river near the Pocomoke Sound in Virginia. And I'm going to keep updating that story. But my feature story tonight is the mystery of a tall primate-looking creature reported by several people near Ochopee, Florida, in the Big Cypress National Preserve in the Everglades at the end half of July. This is in an area near Ochopee, Florida, in what is called the Big Cypress National Preserve. It's a big swampy area, as people have been there know. And one witness who actually took a photograph of the Bigfoot creature was Vince Dore. He is a respected fire chief in Ochopee. He's worked there for twenty years. Mr. Dore's photograph can be seen on the Naples Daily News internet website at `www.naplesnews.com`. It is a blowup from his long photograph. He did a zoom on this creature. Now, Mr. Dore, like many other eyewitnesses, prefers to caution that the sighting could be someone dressed up in a gorilla costume. However, when you listen to what the eyewitnesses say, it's hard to imagine anyone being able to survive such a costume in 100 degree heat and three feet of swamp water all day with mosquitoes for several days in July. One of the tour guide eyewitnesses was Steve Goodbread, who works for Pelican Tours in the Everglades. Around the same day in July that Vince Dore took his photograph, Steve had 12 tourists in his van on Turner River Road at about 2:15 in the afternoon when the tourists spotted a tall primate creature. This is Steve Goodbread.
 
 [01:54:04] Steve Goodbread (recording):  
@@ -1648,16 +1648,16 @@ So about two o'clock, I tried to go back to sleep, but it just kept getting loud
 [02:06:59] Linda Moulton Howe (recording):  
 And Art, I asked him what happened. He said that the helicopters then cut off their searchlights, flew away in the distance, and I asked him if he was able to go to that area where they converged. He said it is impossible. It's all government property. The government has restricted the use of airboats even there. The only way people can get in is to walk, and there's three feet of water, and nobody can get there.
 
-[02:07:24] Art Bell:  
+[02:07:24] Art Bell (recording):  
 All right, Linda. We'll get some information out in a minute. My God.
 
-[02:07:28] Linda Moulton Howe:  
+[02:07:28] Linda Moulton Howe (recording):  
 Yeah.
 
-[02:07:28] Art Bell:  
+[02:07:28] Art Bell (recording):  
 Bigfoot, men in black and helicopters.
 
-[02:07:31] Linda Moulton Howe:  
+[02:07:31] Linda Moulton Howe (recording):  
 I know.
 
 [02:07:33] Art Bell:  
