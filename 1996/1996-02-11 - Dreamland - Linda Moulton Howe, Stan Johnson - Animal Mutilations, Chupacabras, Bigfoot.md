@@ -1109,7 +1109,13 @@ Sort of the same rules as one has with the microwave. All right, Stan, stand by,
 Back to the lines for you and let what they have to say. East of the Rockies, you're on the air. Hello.
 
 [00:50:41] Caller 4:  
-Yeah, how you doing, Art? This is Louisiana. Yes, sir. Yeah, I wanted to know. I wanted to ask two quick questions. What's the most he's ever seen of these beings at one time? And are their sexual organs similar to humans?
+Yeah, how you doing, Art? This is Louisiana.
+
+[00:50:43] Art Bell:  
+Yes, sir.
+
+[00:50:44] Caller 4:  
+Yeah, I wanted to know. I wanted to ask two quick questions. What's the most he's ever seen of these beings at one time? And are their sexual organs similar to humans?
 
 [00:50:53] Art Bell:  
 All right. Both good questions. Are they as pop? Is their world as populated? How many have you ever seen at one time?
@@ -1686,8 +1692,17 @@ Succinctly succinctly laid out for you. Yes. All right. Thank you very much. On 
 
 First-time caller line, you're on the air. Hello. Hello there. Wild card line, you're on the air. Good morning. Evening. Hello. Hello.
 
+[01:22:21] Art Bell:  
+Yeah.
+
 [01:22:21] Caller 17:  
-Yeah. Art. Yes. Okay, am I on?
+Art?
+
+[01:22:22] Art Bell:  
+Yes.
+
+[01:22:23] Caller 17:  
+Okay, am I on?
 
 [01:22:24] Art Bell:  
 You're on.
