@@ -374,7 +374,19 @@ Now I, you know, I'll tell you when I discover something, Art. I do not announce
 So you don't go barging in like Indiana Jones. Exactly. All right, on camera again. You explained that you wanted to excavate this passage further and explore where it might lead. Considering this statement, one would assume that the only thing preventing you from digging now might be your own government. So the sixty-four thousand dollar question is, who's stopping you from digging? An Egyptian official, President Mubarak, perhaps himself.
 
 [00:27:49] Zahi Hawass:  
-No, no, no, no one, no one really stopped us of digging anything. It's in a time that we did not do anything around the Sphinx because the Sphinx was sick. You know, the Sphinx is the symbol of the world. The Sphinx is the symbol of for everyone, and therefore I'm the person who is supposed to take care of it. That I do not waste my time, you know, to open something. There is a time to open it. The Sphinx will never go away from this place. It is there. Yes. But what's important, art, is to keep it safe. And therefore, for the last ten years, I was so busy in the Sphinx are in a good shape, we finished it now. You have done that; it's beautiful. But no one can stop me on working in anything at the Giza Plateau. I am the director of the site. I have the right by the law to excavate anything in any time in any place.
+No, no, no, no one, no one really stopped us of digging anything. It's in a time that we did not do anything around the Sphinx because the Sphinx was sick. You know, the Sphinx is the symbol of the world. The Sphinx is the symbol of for everyone, and therefore I'm the person who is supposed to take care of it. That I do not waste my time, you know, to open something. There is a time to open it. The Sphinx will never go away from this place.
+
+[00:28:19] Art Bell:  
+It is there.
+
+[00:28:20] Zahi Hawass:  
+Yes. But what's important, art, is to keep it safe. And therefore, for the last ten years, I was so busy in the Sphinx are in a good shape, we finished it now.
+
+[00:28:35] Art Bell:  
+You have done that; it's beautiful.
+
+[00:28:36] Zahi Hawass:  
+But no one can stop me on working in anything at the Giza Plateau. I am the director of the site. I have the right by the law to excavate anything in any time in any place.
 
 [00:28:48] Art Bell:  
 All right, you have said the idea of a Hall of Records under the Sphinx is so much quote New Age fantasy end quote. Further, you have publicly discounted the work of John Anthony West, DuBey, Bauval, Hancock. So the question is this: You've told us what you believe. The Sphinx is an ancient wonder facing the sun, a monument carved during the time of Chephren. It's antiquity's voice in stone, but nothing more. There are no chambers beneath the Sphinx, the paws of the Sphinx. There are no buried records from the people of Atlantis. And I know that's a word that usually gets you going. But what if you're wrong? Is it possible?
