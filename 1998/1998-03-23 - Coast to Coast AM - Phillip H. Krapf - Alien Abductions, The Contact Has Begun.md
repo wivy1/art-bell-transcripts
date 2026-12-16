@@ -878,7 +878,13 @@ Well, I would have thought the same thing, and I don't blame people for thinking
 Yep. Now, have you done a very careful examination of all this in your own mind, with regard to that? In other words, you are absolutely, positively convinced that this was not a delusion. This was not some quirk of the mind that has been so stable for so many years, suddenly slipping.
 
 [01:04:53] Phillip H. Krapf:  
-I have considered that. I know my memories are there. I believe in them. At the same time, I want to keep an open mind. It's been suggested by other researchers who have talked to me. They talk about strange things that I knew nothing about, since I'm not in the field, they talk about memory screens, and they're talking about oh, some other esoteric things that I didn't know what they were talking about, and suggested they suggested various things. The memories are there in my mind, and there was no attempt. How do they get there?
+I have considered that. I know my memories are there. I believe in them. At the same time, I want to keep an open mind. It's been suggested by other researchers who have talked to me. They talk about strange things that I knew nothing about, since I'm not in the field, they talk about memory screens, and they're talking about oh, some other esoteric things that I didn't know what they were talking about, and suggested they suggested various things. The memories are there in my mind.
+
+[01:05:33] Art Bell:  
+And there was no attempt.
+
+[01:05:34] Phillip H. Krapf:  
+How do they get there?
 
 [01:05:35] Art Bell:  
 Yeah, there was no attempt on their part to screen or cause you to forget. I think that it might be suggested that in the early stages, the ones you talked about, where humans were simply abducted for medical purposes, you could understand why there would be a suggestion or a screen put there to cause the person to forget the details under those conditions. But now, of course, you were abducted for a very different reason, and so your memories, of course, are left intact.
