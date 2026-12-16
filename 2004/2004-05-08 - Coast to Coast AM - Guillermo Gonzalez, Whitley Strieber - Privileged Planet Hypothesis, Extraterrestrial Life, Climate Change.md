@@ -1384,10 +1384,10 @@ I have a small comment and a question for your guest.
 Okay, go ahead.
 
 [01:57:24] Caller 1 (George):  
-Okay, the comment is: How come your guest, being an individual who has gone from both sides of the spectrum, being a ufologist and not a scientist, he was very quick, or should I say, was determined to, you know, advise the government into removing funding from the SETI programs and other
+Okay, the comment is: How come your guest, being an individual who has gone from both sides of the spectrum, being a ufologist and now a scientist, he was very quick, or should I say, was determined to, you know, advise the government into removing funding from the SETI programs and all that?
 
 [01:57:45] Art Bell:  
-On a second. First of all, he didn't say he was a ufologist so much as he said he looked at ufology for a while. Isn't that correct, Professor?
+Okay, hold on a second. First of all, he didn't say he was a ufologist so much as he said he looked at ufology for a while. Isn't that correct, Professor?
 
 [01:57:55] Guillermo Gonzalez:  
 That's correct.
