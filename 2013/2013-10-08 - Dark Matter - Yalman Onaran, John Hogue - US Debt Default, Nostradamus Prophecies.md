@@ -820,7 +820,7 @@ Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll
 Right.
 
 [02:15:41] John Hogue:  
-I made a point to wait until twenty was over, and then I wrote my book, Nostradamus 2012: The End of End Times, a month afterwards to say what happened.
+I made a point to wait until 2012 was over, and then I wrote my book, Nostradamus 2012: The End of End Times, a month afterwards to say what happened.
 
 [02:15:52] Caller 2 (Kelly):  
 Sure, that makes sense. So, so I guess going a little bit further into my question, being a sensitive, I've been feeling some really strong energies. I guess is basically the only way to put it. About something is going to happen here pretty soon. Yes, it could be you know the the global the global warming. It could be anything. It could be a culmination of all of the things together. So here's my question: What do you think Will happen in the next, say, ten to fifteen years when it comes to people becoming enlightened, people understanding what's really going on, the fact that we're really destroying the only planet that we live on, and what do you think we can do to fix it?
