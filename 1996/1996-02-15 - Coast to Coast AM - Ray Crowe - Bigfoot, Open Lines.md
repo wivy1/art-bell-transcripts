@@ -185,23 +185,20 @@ One. That's right.
 [00:19:21] Ray Crowe:  
 Yeah, the thing has breast, and that's my main thing from it. There's a lot of other. One of the arguments, you know, well, if it's an early man, why is it hairy? Because early men were great brave hunters, and they chased antelope over the plains until they dropped, and therefore they lost their hair and became man. But now science is beginning to look just exactly to the opposite. He thinks those early people were scavengers and not hunters. Very well, they might be hairy. The size, Bigfoot's are reported to be pretty good size. That one there in California was seven foot three, I believe. But then Homo erectus is a pretty good guy.
 
-[00:19:59] Art Bell:  
-Leakey has
-
-[00:20:01] Ray Crowe:  
-Uncovered one in Africa, Nariokotome Boy, I think they call it. He was a six footer, and generally they're six footers.
+[00:19:59] Ray Crowe:  
+Leakey has uncovered one in Africa, Nariokotome Boy, I think they call it. He was a six footer, and generally they're six footers.
 
 [00:20:09] Art Bell:  
-Well, I'm six feet. Okay,
+Well, I'm six feet.
 
 [00:20:11] Ray Crowe:  
-Right, huh? And which isn't really when you consider our average human span from some of our basketball players and their feet, you can see well. There's no big stretch of the imagination to get a
+Okay, right, huh? And which isn't really when you consider our average human span from some of our basketball players and their feet, you can see well. There's no big stretch of the imagination to get a Bigfoot out of it.
 
 [00:20:28] Art Bell:  
-Bigfoot out of it. It's seven foot. Interesting. I, you you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that? Yes and
+It's seven foot. Interesting. I, you you describe them then really as humans. In other words, I almost imagine that a bigfoot could either be part of society or just be a human being, not caring one bit for society and living in the wild as other animals live in the wild. Could that?
 
 [00:20:52] Ray Crowe:  
-No, but we're talking about two different species.
+Yes and no, but we're talking about two different species.
 
 [00:20:55] Art Bell:  
 All right.
@@ -713,10 +710,10 @@ None.
 I'm sorry about that.
 
 [01:34:59] Art Bell:  
-I I am too. I'd like to understand what it is you're trying to say. Circles and numbers and relationships. You're not being very clear. Okay,
+I I am too. I'd like to understand what it is you're trying to say. Circles and numbers and relationships. You're not being very clear.
 
 [01:35:06] Caller 5 (Steve):  
-I'm sorry. Maybe I can help you out. The way that numbers fit into the world that we are living today. Play a major role.
+Okay, I'm sorry. Maybe I can help you out. The way that numbers fit into the world that we are living today. Play a major role.
 
 [01:35:20] Art Bell:  
 You said that.
