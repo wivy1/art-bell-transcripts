@@ -698,7 +698,7 @@ Fritz from Phoenix.
 [01:07:09] Caller 1 (Fritz):  
 Gentlemen, the questions come up constantly. Why are they here? What? Why? What's the reason why there are so many sightings over the 46, 47 years? Obviously, it's the cosmic connection.
 
-Now, Michael, you have nothing to lose. You have no credentials to use. You have a good reputation. But I must say this: if you - the UFO community actually has no leadership. There's no guidance, no coordination, no clearinghouse. In short, it's staking around like the four blind men and the elephant.
+Now, Michael, you have nothing to lose. You have no credentials to use. You have a good reputation. But I must say this: if you - the UFO community actually has no leadership. There's no guidance, no coordination, no clearinghouse. In short, it's staggering around like the four blind men and the elephant.
 
 Now the E.T.s over the last 40 years have used various kinds of conditioning processes, but mankind keeps refusing their calling cards. All right, media is to blame.
 
