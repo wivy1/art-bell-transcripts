@@ -387,7 +387,7 @@ There could be significant disruption. You know, that as a result of a magnetic 
 We definitely depend on it.
 
 [00:56:43] Nassim Haramein:  
-Yes, that's right. You know, but I think overall we would survive the event quite well. You know, you can think of it as our Sun, for instance, which is some 90% the mass of our solar system. Every 11 years, our sun flips its poles. Some people may not be aware of that.
+Yes, that's right. You know, but I think overall we would survive the event quite well. You know, you can think of it as our Sun, for instance, which is some 99.8% the mass of our solar system. Every 11 years, our sun flips its poles. Some people may not be aware of that.
 
 [00:57:11] Art Bell:  
 Well, it's true,
