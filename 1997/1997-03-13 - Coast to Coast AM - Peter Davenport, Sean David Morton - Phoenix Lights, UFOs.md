@@ -1457,7 +1457,7 @@ Hello, King Arthur.
 Yes.
 
 [02:59:56] Caller 10 (Magic Christian):  
-Tish, the Magic Christian.
+Mitch, the Magic Christian.
 
 [02:59:58] Art Bell:  
 How you doing?
