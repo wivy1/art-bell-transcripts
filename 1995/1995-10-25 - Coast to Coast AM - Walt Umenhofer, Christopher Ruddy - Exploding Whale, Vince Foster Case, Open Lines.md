@@ -202,7 +202,7 @@ Oh no!
 [00:16:39] Walt Umenhofer:  
 And the people I bought it from was Dunham's Oldsmobile in Eugene here, and their slogan, by the way, is a whale of a deal.
 
-[00:16:46] Art Bell:  
+[00:16:46] Walt Umenhofer:  
 That thing
 
 [00:16:47] Walt Umenhofer:  
@@ -555,14 +555,17 @@ A what?
 [00:37:08] Walt Umenhofer:  
 A Oldsmobile Regency.
 
-[00:37:11] Art Bell:  
+[00:37:11] Caller 7:  
 A Regency.
 
-[00:37:12] Walt Umenhofer:  
+[00:37:12] Art Bell:  
 A brand new one, too.
 
-[00:37:13] Art Bell:  
-Yeah, a brand a brand new smelly Regency.
+[00:37:13] Walt Umenhofer:  
+Yeah.
+
+[00:37:15] Caller 7:  
+A brand a brand new smelly Regency.
 
 [00:37:17] Caller 7:  
 Okay, thank you.
