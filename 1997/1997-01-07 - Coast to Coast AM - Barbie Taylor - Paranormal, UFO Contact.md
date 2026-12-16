@@ -1685,22 +1685,10 @@ So, where are we going with this?
 Okay, okay. Now, this guy. Okay, now I get in here with the priest. He asked me where I'm going. Tell him I was going to Monmouth. He says, " Oh, so am I." I said, " Oh, great." Then, so I'm kind of silent, and he just keeps looking over at me. He's not saying anything. He just keeps, you know, looking at me. He smiles and just kind of keeps going. And tried to make some conversation. I don't recall what it was. I was a little freaked out about the whole situation, just everything that had happened to me to me in this short period of time, and I and he says, so where abouts in Monmouth? And I and I told him, and he said, oh, he says, well, I'm going about about a block away from there, so I drop you off right in front of your house. You know, so I so I'm thinking, boy, this is really weird. And he pulls over in front of my house, and before I get out, I mean, I was thinking this is fairly strange. And he looks at me and he says, stranger things have happened. And then he drives off. That was it. That was it. But it was the strangest run of events.
 
 [02:17:05] Art Bell:  
-I understand. Just a whole sequence of really weird one
+I understand. Just a whole sequence of really weird things.
 
 [02:17:09] Caller 19 (Ray):  
-After the other
-
-[02:17:09] Art Bell:  
-After
-
-[02:17:10] Caller 19 (Ray):  
-The other.
-
-[02:17:10] Art Bell:  
-I
-
-[02:17:11] Caller 19 (Ray):  
-Mean, within a matter of about 20 minutes.
+One after the other after the other. I mean, within a matter of about 20 minutes.
 
 [02:17:13] Art Bell:  
 All right. Well, what may have happened to you, and may have happened to an earlier caller, is sort of a slip. I think every now and then things slip. Haven't you all felt it when things are not quite in sync? Things are not quite right. Remember the fellow who called earlier, who was shot several times and went home, and things were all out of place. People were not quite right. Things were not quite right. About in real time, six weeks later, he came out of a coma. Have you any of the rest of you ever felt that that you've slipped into a sort of a an alternative, not quite right reality? and then back in again. Have you ever felt that? Wild card line, you're on the air.
