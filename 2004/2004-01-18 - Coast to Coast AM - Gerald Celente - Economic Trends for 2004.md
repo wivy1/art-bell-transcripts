@@ -554,7 +554,7 @@ Oh yeah.
 All right.
 
 [00:46:08] Gerald Celente:  
-Very much looking forward to being.
+Very much looking forward to being on.
 
 [00:46:10] Art Bell:  
 Did you hear what I just said about really? You make predictions.
