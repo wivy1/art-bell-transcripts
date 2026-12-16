@@ -1178,11 +1178,8 @@ Once again, Dr. Dean Radin. Dr. Radin, I'm going to ask this. I think I know the
 [02:22:47] Dean Radin:  
 Well, there there are two universities. Gary Schwartz, of course, at the University of Arizona in Tucson, has a small program on mediumship research, and Bruce Greyson at the University of Virginia in Charlottesville has a program on survival research, including things like reincarnation and near-death experience.
 
-[02:23:12] Art Bell:  
-But
-
-[02:23:13] Dean Radin:  
-That's that's it, as far as I know.
+[02:23:12] Dean Radin:  
+But that's that's it, as far as I know.
 
 [02:23:15] Art Bell:  
 Well, that's sad.
