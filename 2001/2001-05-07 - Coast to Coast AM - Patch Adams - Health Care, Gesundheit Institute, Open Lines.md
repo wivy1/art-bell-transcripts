@@ -890,7 +890,7 @@ I'm, you know, I'm kind of a film buff. I've made eighty hours or seventy hours 
 I agree with that.
 
 [01:09:53] Patch Adams:  
-About having fun. That, and the thing is, the movie was beginner. Real compassion, real humor in medicine is so much more elaborate and sweet. And the movie has also made it help. I mean, one of the things I need to ask the listening audience is that our first donation came 14 years into the project. No one helped us. We had to pay to practice medicine. And oh, for 1,400 in foundation grants. No government agency, no corporation, no no foundation has ever tried to support the only project in America addressing the problems of care delivery. Why do you?
+About having fun. That, and the thing is, the movie was beginner. Real compassion, real humor in medicine is so much more elaborate and sweet. And the movie has also made it help. I mean, one of the things I need to ask the listening audience is that our first donation came 14 years into the project. No one helped us. We had to pay to practice medicine. And 0 for 1,400 in foundation grants. No government agency, no corporation, no no foundation has ever tried to support the only project in America addressing the problems of care delivery. Why do you?
 
 [01:10:35] Art Bell:  
 Why do you think that is?
