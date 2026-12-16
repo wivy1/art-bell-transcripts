@@ -1423,7 +1423,7 @@ Yeah.
 That really is an accurate portrayal?
 
 [01:32:15] Gary North:  
-I think it is. Let's assume they do it by hand. Let's assume somehow you can do it by hand. I can't imagine how you're going to do it.
+I think it is. Let's assume they do it by hand. Let's assume somehow you can do it by hand. I can't imagine how you're going to do it by hand.
 
 [01:32:24] Art Bell:  
 I don't believe that because when I go to the bank and the computers are down,
