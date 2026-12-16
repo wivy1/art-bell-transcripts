@@ -1603,7 +1603,7 @@ Yes. And Barbara will actually, you can hear on this recording explaining that r
 [01:25:01] Art Bell:  
 All right, let's see if that's what we get.
 
-[01:25:03] EVP recording:  
+[01:25:03] Barbara McBeath (recording):  
 We must observe strict silence. Or is marching? No conversation allowed except by permission of the officer in charge. Or is marching? Or is marching?
 
 [01:25:20] Art Bell:  
