@@ -1531,7 +1531,7 @@ All right. Well, what you're going to hear is me say, "Is anyone here?" And then
 [01:41:56] Art Bell:  
 Oh my! Here we go.
 
-[01:41:57] EVP recording:  
+[01:41:57] Brendan Cook (recording):  
 Is anyone here? No
 
 [01:44:03] Ross Mitchell:  
