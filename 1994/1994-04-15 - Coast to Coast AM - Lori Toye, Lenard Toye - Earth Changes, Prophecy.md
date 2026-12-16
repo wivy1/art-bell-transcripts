@@ -1160,7 +1160,7 @@ It's a natural function, and and we limit it by our labels, and and like I said 
 All right, well, let us try another one of them here on our toll free line. You're on the air with Lori Toye.
 
 [01:17:39] Caller 9:  
-Hello. I saw your program on TV, and I'm up here in Truckee. We listen to K L H, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and and perish?
+Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and and perish?
 
 [01:17:59] Art Bell:  
 I'd probably more like drowning looking at the map, but we'll ask Lori about it. Thank you, Lori. Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
