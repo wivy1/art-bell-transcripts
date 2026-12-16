@@ -1577,22 +1577,22 @@ Yeah, and I just don't understand what the full story is there.
 [02:28:42] Art Bell:  
 All right, west of the Rockies, you're on the air with Whitley Strieber. Hi.
 
-[02:28:46] Caller 13 (T-Man):  
+[02:28:46] Caller 13 (D-Man):  
 How you doing, Art?
 
 [02:28:47] Art Bell:  
 All right.
 
-[02:28:48] Caller 13 (T-Man):  
-Thanks for taking my phone call. This is the T-Man from KPRL, San Luis Obispo, California.
+[02:28:48] Caller 13 (D-Man):  
+Thanks for taking my phone call. This is the D-Man from KPRL, San Luis Obispo, California.
 
 [02:28:55] Art Bell:  
 Yes, sir.
 
-[02:28:58] Caller 13 (T-Man):  
+[02:28:58] Caller 13 (D-Man):  
 A question for Whitley. after the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the the stars and the heavens. Question: How many stars in the in our oh, what do they call it? Out there in what do they call our galaxy?
 
-[02:29:37] Caller 13 (T-Man):  
+[02:29:37] Caller 13 (D-Man):  
 Yes, thank you. Are possible or could be have planets that may
 
 [02:29:44] Art Bell:  
