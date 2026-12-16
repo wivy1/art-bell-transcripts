@@ -1619,7 +1619,7 @@ Yes, and in the ground track for that particular craft, the lights on the edges 
 Oh my gosh, doctor, how many how many people saw something of that magnitude? Because you know that's first for me. I had not heard the window part and beings. How many did you talk to? Who said that?
 
 [01:55:31] Michael Tanner:  
-There were probably four sets of witnesses that saw it, and I believe we're talking about two separate craft.
+There were probably four sets of witnesses that saw it, and I believe we're talking about two separate craft in that instance.
 
 [01:55:57] Art Bell:  
 Once again, Peter Davenport, and of course, Dr. Michael Tanner. That stopped me cold, doctor, when you said you talked to witnesses who saw windows and beings behind the windows. Was there any description of them? I mean, how much detail was there?
