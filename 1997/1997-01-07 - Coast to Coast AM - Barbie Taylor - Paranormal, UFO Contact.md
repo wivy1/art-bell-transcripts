@@ -35,16 +35,13 @@ Exactly yeah okay. This is exactly what I'm asking. In other words, we have a bi
 There's certainly years, and it's a it's kind of like a a whole frontier that we're exploring. I think it's the most exciting frontier.
 
 [00:09:24] Art Bell:  
-So
+So how much of the...
 
 [00:09:25] Barbie Taylor:  
-How
+We're going internally now?
 
-[00:09:25] Art Bell:  
-Much
-
-[00:09:25] Barbie Taylor:  
-Are going internally now? Right.
+[00:09:26] Art Bell:  
+Right.
 
 [00:09:27] Art Bell:  
 How much of the brain have we actually mapped? Do we know everything that goes on in there? A little bit of what goes on, or how much do we know about the brain?
@@ -52,11 +49,8 @@ How much of the brain have we actually mapped? Do we know everything that goes o
 [00:09:37] Barbie Taylor:  
 I really wouldn't be able to answer that. When I was in graduate school, my my minor was psychophysiology,
 
-[00:09:43] Art Bell:  
-But
-
 [00:09:43] Barbie Taylor:  
-That was I graduated in 1978. There's so much that has been done since then, and I just don't feel that my expertise is in the physiology of the brain.
+But that was... I graduated in 1978. There's so much that has been done since then, and I just don't feel that my expertise is in the physiology of the brain.
 
 [00:09:53] Art Bell:  
 All right, well,
