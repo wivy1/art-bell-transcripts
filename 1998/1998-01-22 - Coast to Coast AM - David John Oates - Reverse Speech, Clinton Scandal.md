@@ -431,7 +431,7 @@ So go right ahead.
 Okay. Now this reversal one. This gets into you could take this reversal two ways. Either legitimately or metaphorically, this gets into this is not the actual sexual allegation itself, but it either gets into his emotional state or what he might be planning to do in the future.
 
 [00:25:29] Bill Clinton (recording):  
-But all but of all the others, a lot of them were about serious matters. They just faded away. I'm not suggesting that they weren't. I don't mean I did. All I can tell you is, I'll do my best to help them get to the bottom of it.
+But all but of all the others, a lot of them were about serious matters. They just faded away. I'm not suggesting that they weren't serious. I don't mean... I just... All I can tell you is, I'll do my best to help them get to the bottom of it.
 
 [00:25:42] David John Oates:  
 Okay. Now.
