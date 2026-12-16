@@ -353,7 +353,7 @@ That's right.
 In its Philippine eruption, was that the 80s, 90s? I'm with you.
 
 [01:08:57] Art Bell:  
-That would be. I think it was the-
+That would be, I think it was the '80s.
 
 [01:09:00] Peter Ward:  
 I thought, and it just was big enough. It was way worse than St. Helens.
