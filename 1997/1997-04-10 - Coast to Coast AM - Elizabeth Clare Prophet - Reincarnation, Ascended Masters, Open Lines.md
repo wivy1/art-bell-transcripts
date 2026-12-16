@@ -596,10 +596,10 @@ So, you are not what happened in Rancho Santa Fe. You are not a group of people 
 That's right, and that's what Moses said on his deathbed. He said to the children of Israel, " Choose life, not death."
 
 [00:59:47] Art Bell:  
-You are going to be speaking, I think, in San Diego shortly, aren't you? Yes,
+You are going to be speaking, I think, in San Diego shortly, aren't you?
 
 [00:59:52] Elizabeth Clare Prophet:  
-I am speaking in San Diego,
+Yes, I am speaking in San Diego.
 
 [00:59:55] Art Bell:  
 April 12th and 13th at the, let's see, Wyndham Emerald Plaza Hotel. Is that correct?
