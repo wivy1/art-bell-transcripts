@@ -188,7 +188,7 @@ Yeah.
 I mean it's just that was the very first two reversals off of him on this apology, and the next one we're going to look at is it's really, and we're just going to pull up the next file now, and he's got several on this whole trend, and the next one we're pulling up. My computer's just taking a little while here, and this is the next one in the trend, and here we go forward.
 
 [00:08:01] Mike Tyson (recording):  
-And I accept the Nevada State Athletic Commission to hand down a severe penalty, and I am here today to say I will not fight it. I only ask that it's not a penalty for life.
+And I expect the Nevada State Athletic Commission to hand down a severe penalty, and I am here today to say I will not fight it. I only ask that it's not a penalty for life.
 
 [00:08:15] David John Oates:  
 And moving on from the rubber duck reversal, he says, "Yes, I'm not brave."
@@ -227,7 +227,7 @@ Yes.
 Yeah. And see, that's how reverse speech occurs. You've got these quite short, sharp, incredible, quite short, sharp phrases in reverse. That is embedded amongst the backwards run tape, and that's literally how reverse speech works. Once every ten or fifteen seconds, you get these very clear and precise reversals mixed in amongst the backwards tapes. That is, my claim is a reflection of what the person is thinking and feeling at the time of speaking. And let's run just two more on Mike Tyson to see how genuine his apology is.
 
 [00:09:41] Mike Tyson (recording):  
-To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I had made mistakes this far because I had no other way.
+To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
 
 [00:09:57] David John Oates:  
 And he says in reverse, "Money get our funds. I shall be rewarded."
@@ -248,7 +248,7 @@ I heard that, but not as clearly.
 Right. He's got a slight lift forwards, and you can actually hear this lift in reverse. Let me run the forwards again.
 
 [00:10:21] Mike Tyson (recording):  
-To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I had made mistakes this far because I had no other way.
+To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
 
 [00:10:32] David John Oates:  
 And we'll run the reversal again. Money, get our funds. I shall be rewarded.
