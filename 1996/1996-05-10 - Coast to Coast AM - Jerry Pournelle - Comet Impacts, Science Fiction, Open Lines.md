@@ -199,11 +199,8 @@ Oh, what a great flick that was on television! But I'm more concerned with reali
 [00:29:35] Jerry Pournelle:  
 Yeah, there there are a bunch of them. I used to be on the board of directors of the Lowell Observatory, and we'd get briefings on what they know of out there. It is about every ten million years something big hits the Earth. It's in that range, and by big I mean big compared to meteor crater is small.
 
-[00:29:54] Art Bell:  
-I
-
-[00:29:55] Jerry Pournelle:  
-Mean big. I mean like the Gulf of Mexico type big or Hudson's Bay type big.
+[00:29:54] Jerry Pournelle:  
+I mean big. I mean like the Gulf of Mexico type big or Hudson's Bay type big.
 
 [00:30:01] Art Bell:  
 What would that do to the Earth? I mean, generally, aside from make a
