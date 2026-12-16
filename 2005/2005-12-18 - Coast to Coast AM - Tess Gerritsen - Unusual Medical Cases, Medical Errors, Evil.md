@@ -337,7 +337,7 @@ Oh, exactly.
 Yeah, whether things are either cold or hot or yin or yang, and it's all you get sick when things are out of balance. I think that's really kind of what summarizes, as far as I know, about Chinese medicine.
 
 [00:42:32] Art Bell:  
-Upfront, doctor, and there aren't very many doctors I interview. Countless doctors and scientists, and I ask many of them, "Do you believe in God?" And most don't. Some are very concerned to even begin an answer to that, and you're welcome not to answer it. But being so immersed in science, there aren't too many physicians that that express publicly a belief in God, are there?
+Upfront, doctor, and there aren't very many doctors. I interview countless doctors and scientists, and I ask many of them, "Do you believe in God?" And most don't. Some are very concerned to even begin an answer to that, and you're welcome not to answer it. But being so immersed in science, there aren't too many physicians that that express publicly a belief in God, are there?
 
 [00:43:02] Tess Gerritsen:  
 I think that probably there are fewer physicians who believe in God than the general population. I mean, when you look at the poll numbers for Americans in particular, they say about 90 to 95 percent believe in a supreme being, whether you know it's God or some other form.
