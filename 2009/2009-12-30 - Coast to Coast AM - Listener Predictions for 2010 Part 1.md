@@ -933,7 +933,7 @@ Yes,
 Turn the radio down.
 
 [01:10:36] Caller 20 (Scott):  
-Yes, I'm calling from Charlottesville, Virginia. This is Scott. Listen to you on WCHV.
+Yes, I'm calling from Charlottesville, Virginia. This is Scott, listening to you on WCHV.
 
 [01:10:40] Art Bell:  
 Yes, sir.
