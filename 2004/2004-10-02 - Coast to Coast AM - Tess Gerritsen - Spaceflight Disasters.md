@@ -937,11 +937,8 @@ I wonder what NASA does when they just get a call saying, " Look, we're overwork
 [01:19:05] Tess Gerritsen:  
 Well, in that particular case, they couldn't do anything about it. It was only for a day.
 
-[01:19:09] Art Bell:  
-It was only
-
 [01:19:09] Tess Gerritsen:  
-For a day of rest.
+It was only for a day of rest.
 
 [01:19:11] Art Bell:  
 Fascinating. That's history. I've never heard. That's absolutely fascinating.
