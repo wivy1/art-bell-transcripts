@@ -2827,10 +2827,10 @@ Oh, you were down there?
 Yes, it was a long drive.
 
 [02:40:54] Art Bell:  
-And
+And a long line too.
 
 [02:40:55] Caller 41 (Sandman):  
-A long line too. Oh, yeah. About four and a half hours, I think.
+Oh, yeah. About four and a half hours, I think.
 
 [02:40:58] Art Bell:  
 Oh my God.
