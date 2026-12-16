@@ -722,7 +722,7 @@ I was about to say, I wonder if they're getting letters back. I wrote to my bank
 It's pretty scary, isn't it? Now this is what's going on all across the land right now. General Motors has 100,000 suppliers, and they've sent a similar letter out, and only half of their suppliers have even and of the ones who did, something like 25 percent provided totally unacceptable answers along the lines of what you said. Don't worry, be happy. We're thinking about it.
 
 [01:19:40] Art Bell:  
-Oh yeah. By the way, our car is going to start.
+Oh yeah. By the way, are cars going to start?
 
 [01:19:45] Edward Yourdon:  
 Well, I'll give you the direct answer to that as best I know, but that really is not the right question.
@@ -1565,7 +1565,7 @@ Track me down. You've got a link to me, I think, from your site.
 We do. Otherwise, what is your web address? Just give it up.
 
 [02:30:30] Edward Yourdon:  
-It's `www.yourdon-` Well, now my pleasure. I hope I've gotten some people alerted to something. Everybody has to realize is that all this stuff is out in the open. Get on the internet and type Y2K your search engine, and you're going to hit. That's all there.
+It's `www.yourdon.com`. Well, now my pleasure. I hope I've gotten some people alerted to something. Everybody has to realize is that all this stuff is out in the open. Get on the internet and type Y2K your search engine, and you're going to hit. That's all there.
 
 [02:30:49] Art Bell:  
 That's it. Thanks, Ed.
