@@ -1872,10 +1872,10 @@ Uh huh. We'll pick it up right there when we get back. I'm Art Bell.
 Very different, separate energies.
 
 [02:17:44] Art Bell:  
-Maybe it was the same,
+Maybe.
 
 [02:17:47] Caller 14 (Barbara):  
-And it was just playing tricks on me because you know that's what they do. And I hadn't been drinking.
+Maybe it was the same, and it was just playing tricks on me because you know that's what they do. And I hadn't been drinking.
 
 [02:17:52] Art Bell:  
 I'm with you. All right, thank you very much. It seems to happen to those who drink and snort and smoke, as well as those who are stone cold sober. So make of that what you will. West of the Rockies, you're on the air. Good morning.
