@@ -733,22 +733,10 @@ Way, how old is Emmanuel?
 I understand.
 
 [01:11:32] Caller 2:  
-Manuel, I, I, you
-
-[01:11:34] Emmanuel McLittle:  
-Know, Detroit being 80
-
-[01:11:36] Caller 2:  
-Percent
+Emmanuel, I, I, you know, Detroit being 80 percent Black and having lived in Detroit,
 
 [01:11:36] Emmanuel McLittle:  
-Black and having lived in Detroit, well, you know, you can vary the numbers. I don't know how much your estimate
-
-[01:11:44] Caller 2:  
-Is
-
-[01:11:44] Emmanuel McLittle:  
-Of the black population there, but
+Well, you know, you can vary the numbers. I don't know how much your estimate is of the black population there, but
 
 [01:11:50] Caller 2:  
 It was almost, you know, one thought a town. And in my estimation, it became almost backwards after the '60s, you know.
