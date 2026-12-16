@@ -902,10 +902,10 @@ No, it's just a modeled sound. It just sounds like something a radio that you ca
 Lawrence, this is such an amazing story. Do you want to tell us what town you're in there in West Virginia?
 
 [00:50:17] Lawrence Notts:  
-Well, my address is. No,
+Well, my address is...
 
 [00:50:19] Art Bell:  
-No, no! Don't give me your address. Just tell me what town you're in.
+No, no, no! Don't give me your address. Just tell me what town you're in.
 
 [00:50:24] Lawrence Notts:  
 Moatsville.
