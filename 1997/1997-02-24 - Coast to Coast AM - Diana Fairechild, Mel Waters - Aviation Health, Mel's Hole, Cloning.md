@@ -2459,10 +2459,10 @@ Mm
 They know about the hole.
 
 [02:28:14] Mel Waters:  
-They've been there.
+They've been there. They put their trash in it.
 
 [02:28:15] Art Bell:  
-They put their trash in it. They put their trash in it. Would any of your neighbors talk, or do you think they're scared now too?
+They put their trash in it. Would any of your neighbors talk, or do you think they're scared now too?
 
 [02:28:22] Mel Waters:  
 I I'd be happy to talk to them and see if they want to talk to you.
