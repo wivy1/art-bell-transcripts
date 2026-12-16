@@ -3304,7 +3304,7 @@ This is Bob and Linda from Fairbanks, Alaska.
 Why?
 
 [02:33:44] Caller 58 (Bob and Linda):  
-K seventy.
+K-970.
 
 [02:33:46] Art Bell:  
 Bob and Linda.
