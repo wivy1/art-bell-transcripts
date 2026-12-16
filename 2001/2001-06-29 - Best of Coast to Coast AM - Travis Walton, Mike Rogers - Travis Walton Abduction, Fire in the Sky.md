@@ -378,10 +378,10 @@ So you're saying the craft, and you were how far from it? Still a quarter?
 Quarter of a mile away.
 
 [00:20:14] Art Bell:  
-Quarter a mile away, and you saw it lift up and streak away. At this point,
+Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:20:16] Mike Rogers:  
-Right? It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can you can see through the foliage. You can see this this light a quarter of a mile away raise up and streak away.
+Right. It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can you can see through the foliage. You can see this this light a quarter of a mile away raise up and streak away.
 
 [00:20:36] Art Bell:  
 Wow.
