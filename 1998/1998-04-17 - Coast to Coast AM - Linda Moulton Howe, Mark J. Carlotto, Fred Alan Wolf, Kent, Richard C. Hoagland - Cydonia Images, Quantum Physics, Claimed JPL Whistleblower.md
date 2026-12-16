@@ -200,7 +200,7 @@ All right, that'll be coming up shortly. I want to ask you about one other thing
 Yes, and I think that's an extraordinary piece of news. It was only about a year ago that you and I were on Coast for about five hours, and I was talking about global warming, and I was talking about all of the scientific data from tree rings and Arctic conditions and all of the various data points that have been saying that the temperature is increasing incrementally each year, and that one of the targets to be watched was the Larsen ice shelf.
 
 [00:32:55] Art Bell:  
-The additional statement here is the British Antarctic Survey has predicted the Larsen Ice Shelf, which covers more than 4,000 square miles, is nearing its limit of stability.
+The additional statement here is the British Antarctic Survey has predicted the entire Larsen Ice Shelf, which covers more than 4,000 square miles, is nearing its limit of stability.
 
 [00:33:06] Linda Moulton Howe:  
 And when it starts totally falling apart, they know that's going to cause some kind of sea rise. It's going to means melting and dislodging. What exactly the consequences are going to be on the sea level, I don't know. But this has been one of the markers. This has been one of the areas that has been predicted as if global warming kept up the trend that the Larsen Ice Shelf would be one of these places that would begin to deteriorate exactly as it's doing, and
