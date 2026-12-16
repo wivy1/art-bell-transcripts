@@ -360,7 +360,7 @@ Yes, this is Michael from Indio, California. How you doing tonight?
 I'm fine, Michael.
 
 [00:39:35] Caller 11 (Michael):  
-Well, it's not nighttime in the Philippines. I understand. I wanted to tell you there was this TV show on last night, A Weird Travel from the Travel Channel, and they were discussing UFOs, and there's parts of the world where they're considered UFO hotspots. I've seen some video camera footage of what they call a flying humanoid that was reported in Mexico. Are you aware of the flying humanoids?
+Well, it's not nighttime in the Philippines. I understand. I wanted to tell you there was this TV show on last night, Weird Travels from the Travel Channel, and they were discussing UFOs, and there's parts of the world where they're considered UFO hotspots. I've seen some video camera footage of what they call a flying humanoid that was reported in Mexico. Are you aware of the flying humanoids?
 
 [00:40:05] Art Bell:  
 No, I'm not. Flying humanoids, flying people, in other words.
