@@ -224,7 +224,7 @@ Yeah, there is. Okay, so what really bothers me about this, and I don't scare ea
 Yeah, because it's not what we're accustomed to seeing, you know, and the the eye shine at night is scary enough if it's green or yellow or white, ever, you know, because you know you're looking at something that can see you while you can't see it.
 
 [00:33:51] Art Bell:  
-That's not enough. That's right. But red, oh, red is bad, Linda.
+That's bad enough. That's right. But red, oh, red is bad, Linda.
 
 [00:33:55] Linda S. Godfrey:  
 Yeah, and you know, I do get. I mean, I've been at this now for 23 years, and I started getting reports, all types of things, right from the beginning. And one thing I've noticed, and I try to go not by my own thoughts, but by what the reports are telling me. And when I started sorting these out and really looking, after I'd amassed quite a few, what connections were between eye color? I realized that anyone who was sure they were seeing a Bigfoot and it was giving off eyeshine was seeing a red color. Skinwalker types that seemed to be somewhat more on the supernatural, if you will, for lack of a better word, side, had invariably had red eye shine, and the other upright canines that just seemed like maybe a strange wolf that got up and started walking one day would invariably have the yellow, yellow, green normal canine eye shine color.
