@@ -911,10 +911,10 @@ Please make your presence known to us.
 Oh boy, that one is really really really good and clear. I don't know if it means good, but clear anyway.
 
 [01:16:24] Patrick Burns:  
-Right.
+Right. Do you ever...
 
 [01:16:24] Art Bell:  
-Do you ever let me ask? Do you ever get Interactive comments? Have you ever? I've heard that some people can do that. They actually they say something and they get a response that is meaningful. You know, it continues or projects the conversation or whatever. In other words, it actually is relative to what's being said.
+Let me ask. Do you ever get Interactive comments? Have you ever? I've heard that some people can do that. They actually they say something and they get a response that is meaningful. You know, it continues or projects the conversation or whatever. In other words, it actually is relative to what's being said.
 
 [01:16:53] Patrick Burns:  
 Sure, sure. I mean, let me look through my collection here. If I have anything, oh, this is this next one coming up is a perfect lead into that.
