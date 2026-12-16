@@ -437,7 +437,7 @@ We kind of think, Art, that they were maybe having a confrontation over some foo
 Oh, that could be it.
 
 [00:43:02] Ron Morehead:  
-Originally, we thought the sounds were towards us. The aggression was towards, and they could have been towards us. But we were leaving food out, our leftovers. That's what originally got them started coming in. It's a family of them up there in the Sierras.
+Originally, we thought the sounds were towards us. The aggression was towards us, and they could have been towards us. But we were leaving food out, our leftovers. That's what originally got them started coming in. It's a family of them up there in the Sierras.
 
 [00:43:15] Art Bell:  
 What did you leave for them?
@@ -449,7 +449,7 @@ Well, originally we were leaving Spam. We'd fry Spam and leave it out. But whate
 I see.
 
 [00:44:00] Ron Morehead:  
-Think too much of that.
+I don't think too much of that.
 
 [00:44:02] Art Bell:  
 Yeah, apparently not. Scott, if you had the opportunity to go along with Ron up into the deep woods where you're liable to encounter these creatures, would you go or would you wait for the tape?
