@@ -1511,7 +1511,7 @@ Yes, sir.
 And I was-I heard about the that crop circle.
 
 [01:55:33] Art Bell:  
-Yeah. Oh, by the way, Mark in Port Washington, Wisconsin says, " Hey, Art, Art, I just checked out the new crop circle pic. First thing came to my mind was the sun with huge flares coming off it. Now we've had these incredible flares lately, and this man connects it to to sun flares. My wife looked at it and saw a rose. I take it you've seen the picture, right?
+Yeah. Oh, by the way, Mark in Port Washington, Wisconsin says, " Hey, Art, Art, I just checked out the new crop circle pic. First thing came to my mind was the sun with huge flares coming off it." Now we've had these incredible flares lately, and this man connects it to to sun flares. My wife looked at it and saw a rose. I take it you've seen the picture, right?
 
 [01:55:58] Caller 14 (Eric):  
 Yeah.
