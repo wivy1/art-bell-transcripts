@@ -961,7 +961,7 @@ Well, yes, but they, you know, there are some people who just terribly opposed t
 Well, Stephan, as you put it, who was on last night, said to be sure and ask you this night about the parrot experiments. What did he mean?
 
 [01:55:31] Rupert Sheldrake:  
-Aha. Well, he's referring to some experiments I've been doing with a psychic parrot. A lot of parrots are psychic, as it turns out, especially African greys. And there's one I've been working with in particular that lives in New York, belongs to someone called Aimée Morgana, and the parrot's called Nkisi, N K I S I, and this parrot is currently the animal with the largest vocabulary in the world of any animal. It has a vocabulary of over a thousand words now, and the parrot uses. I mean, the phenomenal thing about this parrot is it has this incredible linguistic ability. It speaks in sentences. Aimée has sort of conversations with it. It understands what she's saying. It knows what words mean.
+Aha. Well, he's referring to some experiments I've been doing with a psychic parrot. A lot of parrots are psychic, as it turns out, especially African greys. And there's one I've been working with in particular that lives in New York, belongs to someone called Aimée Morgana, and the parrot's called N'kisi, N K I S I, and this parrot is currently the animal with the largest vocabulary in the world of any animal. It has a vocabulary of over a thousand words now, and the parrot uses. I mean, the phenomenal thing about this parrot is it has this incredible linguistic ability. It speaks in sentences. Aimée has sort of conversations with it. It understands what she's saying. It knows what words mean.
 
 [01:56:22] Art Bell:  
 Now, wait a moment. I thought that parrots only parroted, that parrots only repeated sounds that they had learned randomly or might associate with a cracker, maybe, or something like that. But they didn't actually think. You're telling me they speak sentences?
@@ -973,7 +973,7 @@ Oh yes, they can. This is not just the work I've been doing with Aimée. This ha
 What might that parrot have said that implied, you know, a thinking process?
 
 [01:57:39] Rupert Sheldrake:  
-Well, the what I think about Nkisi, what implies a thinking process is that he comments appropriately on things that are actually happening, and either happens. You know, if somebody comes in the room with a necklace on, for example, he says, " That's a pretty necklace." I mean, in an appropriate way, not just to anyone, but only if they're wearing a necklace. So he, that's the kind of thing. I mean, it's sort of remarks that are relevant and appropriate.
+Well, the what I think about N'kisi, what implies a thinking process is that he comments appropriately on things that are actually happening, and either happens. You know, if somebody comes in the room with a necklace on, for example, he says, " That's a pretty necklace." I mean, in an appropriate way, not just to anyone, but only if they're wearing a necklace. So he, that's the kind of thing. I mean, it's sort of remarks that are relevant and appropriate.
 
 [01:58:12] Art Bell:  
 That would be very unnerving.
