@@ -470,7 +470,7 @@ They can. I mean, I know of you at least in one other dimension where you host. 
 Basically, you know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
 
 [00:21:27] Caller 3 (Larry):  
-Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Canada. Actually, territory that isn't even actually Canada.
+Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto. Actually, territory that isn't even actually Canada.
 
 [00:21:36] Caller 2 (Robert):  
 That's right. To my present, there is there is an Ontario. It's just another flag in the United States.
