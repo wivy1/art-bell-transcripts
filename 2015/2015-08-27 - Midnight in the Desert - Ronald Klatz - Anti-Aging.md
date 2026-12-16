@@ -1009,10 +1009,10 @@ Okay
 Seem like a fun thing to say.
 
 [01:03:49] Art Bell:  
-It is, it is.
+It is, it is. I can imagine all kinds of things.
 
 [01:03:52] Ronald Klatz:  
-I can imagine all kinds of things. It's possible, and there has I've read a couple of things on the internet where they say that they're you know they found some evidence of people with more than double stranded DNA. I can't say that I've confirmed that, and it's really not. You know, I'm not that kind of researcher. But it would be interesting if it was true, wouldn't it?
+It's possible, and there has I've read a couple of things on the internet where they say that they're you know they found some evidence of people with more than double stranded DNA. I can't say that I've confirmed that, and it's really not. You know, I'm not that kind of researcher. But it would be interesting if it was true, wouldn't it?
 
 [01:04:12] Art Bell:  
 Oh yes, it sure would.
