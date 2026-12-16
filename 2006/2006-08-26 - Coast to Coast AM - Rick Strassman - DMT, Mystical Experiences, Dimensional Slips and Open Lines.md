@@ -1598,7 +1598,13 @@ Out of the different rooms, and
 Listen, listen to me. Hold, hold on, hold on, hold on, hold on. We're running out of time. The show is ending, so I'm going to have to go. What brings you out of this very quickly?
 
 [02:36:04] Caller 32 (Nancy):  
-Awe. Awe. Yeah, I am so enamored and so thankful to the universe to allow me to have the experience in the first place.
+Awe.
+
+[02:36:07] Art Bell:  
+Awe?
+
+[02:36:08] Caller 32 (Nancy):  
+Yeah, I am so enamored and so thankful to the universe to allow me to have the experience in the first place.
 
 [02:36:19] Art Bell:  
 And that pops you right out of it. All right, listen, we've got to go. Open lines once again tomorrow night. So I'm getting my wish and doing lots of open lines tomorrow night. We'll be discussing much the same sort of thing. That is, travel to other universes from Manila in the Philippines to the world. I'm Art Bell. Good night.
