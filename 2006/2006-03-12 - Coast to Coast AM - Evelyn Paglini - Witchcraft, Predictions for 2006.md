@@ -1883,10 +1883,10 @@ Yeah, like I said in England, any person out there in the audience that is of En
 Okay, all right, that's astounding, and I didn't know it. Listen, you promised to do something kind of interesting tonight to give people in the audience the ability to contact their spirit guides.
 
 [01:45:22] Evelyn Paglini:  
-That is
+That is correct.
 
 [01:45:22] Art Bell:  
-Correct. As some kind of experiment, what what do you have in mind before you do it, please?
+As some kind of experiment, what what do you have in mind before you do it, please?
 
 [01:45:28] Evelyn Paglini:  
 Well, first of all, sir, I would like to give a warning. I want no one that is driving an automobile or a truck or operating any machinery to be going into an altered state of consciousness. I would like them to listen, but to not partake.
