@@ -426,7 +426,7 @@ To talk with Art Bell in the Kingdom of Nye from East of the Rockies. Dial 1-800
 Good morning everybody. Wow, what a wild night this has been. First night back from vacation and we have been experiencing wild times with power. Indeed, Y2K, question mark? I don't know, but it's been wild here. We'll find out eventually what's causing all this. In the meantime, we'll try as best we can to stay on the air. Well, this would at least serve as a pretty good example of just a very little example of what can happen when everything is not just so. I mean, I have computers. I had to reestablish ISDN connections. I had computers coming up in safe modes. I've got all kinds of things going on here. We depend rather heavily on our services, you know. Once again, here's Terence McKenna. Terence, how much of a loner are you there on your volcano?
 
 [01:10:15] Terence McKenna:  
-Well, I'm somewhat of a hermit. I live up here with my girlfriend up a four-wheel-drive road that's pretty hairy, and we try to go to town on Mondays and Fridays, and that's the lifestyle. When I'm out on the road, I feel like I'm running for president. So it's always a pleasure to get back here.
+Well, I'm somewhat of a hermit. I live up here with my girlfriend up a four-wheel-drive road that's pretty hairy, and we try to go to town on Mondays and Fridays, and that's the lifestyle when I'm not out on the road. When I'm on the road, I feel like I'm running for president. So it's always a pleasure to get back here.
 
 [01:10:41] Art Bell:  
 What takes you on the road?
