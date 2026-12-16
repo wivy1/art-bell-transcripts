@@ -1979,7 +1979,10 @@ I think it's going to crash. I think they're printing too much of it, and I thin
 Well, I share your concern for the dollar. You know, they've printed so much money that nothing good can come of it that I can see. But you know, if I had been in their place, I don't know what else they could have done. I think if they hadn't done it, if they hadn't gone ahead and printed all this currency and done all this bailing, or at least a lot of the bailing, that we would have had a severe depression.
 
 [02:06:55] Caller 43:  
-Yeah, I agree. I think that's so.
+Yeah, I agree.
+
+[02:06:56] Art Bell:  
+I think that's so.
 
 [02:06:58] Art Bell:  
 Yeah, I kind of think all they did was buy time, though. So I'm on the same page with you. Thank you very much for the call, number 41. That is what I think that the powers that be really had no choice. They had to do these bailouts, obnoxious as it was, and they had to do. But all they did was buy time. They bought time, and that will make some of you nervous, and you should be. Think that there is another financial problem coming as a result of what's been printed. I don't know how deep, and how big it'll be. Whether it'll be as she imagines, in prediction number forty-one. But I do think there are big problems ahead in that area. West of the Rockies, you're on the air. Good morning,
