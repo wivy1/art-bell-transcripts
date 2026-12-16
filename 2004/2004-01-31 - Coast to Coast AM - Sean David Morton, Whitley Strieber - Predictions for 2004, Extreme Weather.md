@@ -1260,13 +1260,13 @@ Yes.
 Really? Now, how did he come to this?
 
 [02:13:12] Sean David Morton:  
-He was saying that the Great Pyramid, the outer section of the pyramid itself, is not 2.5 million blocks, but is only a million five blocks, because he claims that they've discovered either a stone superstructure of some kind, in other words, something solid, or some kind of hill, if you will, or some older structure underneath the pyramid itself, which I thought, which just blew me away.
+He was saying that the Great Pyramid, the outer section of the pyramid itself, is not 2.5 million blocks, but is only 1.5 million blocks, because he claims that they've discovered either a stone superstructure of some kind, in other words, something solid, or some kind of hill, if you will, or some older structure underneath the pyramid itself, which I thought, which just blew me away.
 
 [02:13:38] Art Bell:  
 That is quite remarkable. Quite open for Zahi.
 
 [02:13:41] Sean David Morton:  
-Now saying that it only took a million five blocks because there's apparently some, as I said, some kind of stone superstructure or some kind or something underneath the pyramid. That's the first thing.
+Now saying that it only took 1.5 million blocks because there's apparently some, as I said, some kind of stone superstructure or some kind or something underneath the pyramid. That's the first thing.
 
 [02:13:51] Art Bell:  
 Okay.
