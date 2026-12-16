@@ -2439,16 +2439,19 @@ You can't say.
 [02:16:19] Art Bell:  
 All right. Fine. That that brings up something else. How much of what you get could we not air?
 
-[02:16:26] Brendan Cook:  
-Quite a bit. Yeah. Yeah.
+[02:16:26] Barbara McBeath:  
+Quite a bit.
+
+[02:16:27] Brendan Cook:  
+Yeah. Yeah.
 
 [02:16:28] Art Bell:  
-Really.
+Really?
 
 [02:16:29] Brendan Cook:  
 There was actually a really
 
-[02:16:30] Art Bell:  
+[02:16:30] Brendan Cook:  
 Lot of cussing. Lot of cussing going on over there.
 
 [02:16:32] Brendan Cook:  
