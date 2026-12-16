@@ -292,7 +292,7 @@ The new movie Selfless, released this month, is a provocative psychological scie
 It will take a few days, but it gets easier.
 
 [00:32:08] Ryan Reynolds (film clip, as young Damian):  
-Has a new body smell.
+It has that new body smell.
 
 [00:32:14] Matthew Goode (film clip, as Albright):  
 Death has some side effects.
