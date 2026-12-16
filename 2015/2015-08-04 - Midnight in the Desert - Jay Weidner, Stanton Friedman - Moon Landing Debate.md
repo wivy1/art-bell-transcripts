@@ -105,10 +105,10 @@ I mean, just a few years before the Saturn V was finished, Wernher von Braun tol
 Well, it was pretty big.
 
 [00:19:03] Jay Weidner:  
-Well, it wasn't the size of the Empire State.
+Well, it wasn't the size of the Empire State Building.
 
 [00:19:05] Art Bell:  
-No, but what all I'm asking is a straight out question. The Saturn V that we saw lifting men ultimately to the moon, that was fake?
+No, but all I'm asking is a straight out question. The Saturn V that we saw lifting men ultimately to the moon, that was fake?
 
 [00:19:14] Jay Weidner:  
 It was a real rocket, and it really went off, and everything. But where did it go? I don't know where they went. I'm not going to speculate on where they went. All I can speculate on, all I can do is not speculate and tell you that you know about the filming techniques and also Stanley's confession in The Shining. Yeah, the entire film.
@@ -301,7 +301,7 @@ Yep.
 And I asked him.
 
 [00:41:25] Jay Weidner:  
-Remember the show?
+I remember the show.
 
 [00:41:26] Art Bell:  
 Oh, you do.
@@ -322,7 +322,7 @@ And he said, " You know what? It's a funny thing. I don't remember much of it. "
 I hadn't heard that. As a matter of fact, Edgar wrote the foreword to my book, Flying Saucers and Science, and certainly I don't consider him a liar. Now you're not calling him a liar,
 
 [00:42:08] Art Bell:  
-No. I'm not calling anybody.
+No. I'm not calling anybody a liar.
 
 [00:42:10] Jay Weidner:  
 Nor am I calling him a liar.
@@ -463,7 +463,7 @@ No, no, no. Wait. Do you mean they were impressed? Do you mean they were impress
 They were. They were impressed that they thought it was faked, but they were impressed, and they weren't sure how we did it. None of the articles ever say how they faked it. They just say, " Oh, look at the shadows; they're uneven," and they point out all these other things. But nobody knew about the front screen projection until I uncovered it, only because I'm an expert in front screen projection, and that's when I found the tool that was used to create the fakery. And the lines are undoubt-there's no doubt-they're unmistakable. There's a line where the granularity of the ground actually changes along a straight line, and that is the telltale signal of front screen projection.
 
 [00:56:07] Art Bell:  
-Well, this is okay. This is a little unfair, Stanton, because he's not a film expert. If it gets right down to the technical aspects of the film, then we should have somebody on who could dispute that if you're wrong. But certainly I can't, and I don't think Stanton can.
+Well, this is okay. This is a little unfair to Stanton because he's not a film expert. If it gets right down to the technical aspects of the film, then we should have somebody on who could dispute that if you're wrong. But certainly I can't, and I don't think Stanton can.
 
 [00:56:28] Jay Weidner:  
 Even the idea that you can take 70 millimeter Ektachrome film through the Van Allen belts and be on the moon when you can't even take it through an airport detector without it getting fogged, the whole idea is just kind of absurd. I mean,
@@ -565,7 +565,7 @@ Well, you know, there's an old not enough data. I have a big gray basket, a very
 Right?
 
 [01:03:19] Stanton Friedman:  
-And not a maybe. And I like often have to say, look, I don't know enough to be able to come down on one side or the other. It's up in the air in space.
+And not a maybe. And I like often have to say, look, I don't know enough to be able to come down on one side or the other. It's up in the air or in space.
 
 [01:03:30] Art Bell:  
 Yeah, I remember your gray basket, indeed. So you're almost ready to put this into that basket.
@@ -1432,7 +1432,7 @@ An asset, yeah. I am an asset. Yes.
 So.
 
 [02:22:52] Caller 10 (Tim):  
-Okay, so this question for Jay. Jay, I know you're a filmmaker, and I'm aware of your stance in the world, which is amazing. We need that actually. People need to hear what Jay has to say. He's got a lot of great things to say, and it's not just him. It's information that's on this planet that he has in him, and many people have in them, but they're keeping quiet.
+Okay, so this question is for Jay. Jay, I know you're a filmmaker, and I'm aware of your stance in the world, which is amazing. We need that actually. People need to hear what Jay has to say. He's got a lot of great things to say, and it's not just him. It's information that's on this planet that he has in him, and many people have in them, but they're keeping quiet.
 
 [02:23:17] Art Bell:  
 Okay. Do you have a question?
@@ -1447,7 +1447,7 @@ Oh, The Last Avatar. Yeah, Last Avatar opened yesterday on Vimeo, and you just g
 Okay. It is a story of what?
 
 [02:23:40] Jay Weidner:  
-It's a story of a guy who is pretty much a failure in life, who realizes that he's actually a dynamic, special human being that, and he tries to change the world, which is what I think all of us should be trying to do right now, because the world's in pretty bad shape.
+It's a story of a guy who is pretty much a failure in life, who realizes that he's actually a dynamic, special human being, and he tries to change the world, which is what I think all of us should be trying to do right now, because the world's in pretty bad shape.
 
 [02:23:57] Art Bell:  
 That it is.
