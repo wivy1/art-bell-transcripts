@@ -1602,7 +1602,7 @@ You know, that's just the way it is with people. People pick a different kind of
 So in other words, you had to have medical knowledge, right?
 
 [02:02:54] Bonnie Crystal:  
-Yeah, that makes sense. And that made me kind of get beyond it, but still, there's that little twinge back inside me, you know, that says, [unclear].
+Yeah, that makes sense. And that made me kind of get beyond it, but still, there's that little twinge back inside me, you know, that says, "Ooh, don't."
 
 [02:03:04] Art Bell:  
 What are the hardships when you descend really far into the earth? We hear a lot about you know the glamorous side of it. What about the hardship side of it?
