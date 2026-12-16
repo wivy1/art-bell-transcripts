@@ -31,19 +31,19 @@ That's exactly the case, and we not only have we deleted the location there, Art
 [00:08:49] Airline Crew Member (recording):  
 What we saw was three bright lights show up at about our 11 o'clock, about 37,000 feet altitude, which was our current altitude, and they're extremely bright, perfect triangular formation. You could you can see a faint light in between a line actually, in between the lights. And as we watched it moving from west to east, then this is over. The lights all of a sudden started fading and disappeared out of nowhere. And just as they appeared, they disappeared. And we asked ATC, Hey, is there anybody here? And there was nobody there except that about a hundred miles away from us. And these lights were too bright to be any other airplane, especially from the rear end because moving east, you we have no lights that bright. So it was overtaking. It was actually about our ten o'clock position, and it was moving east, pretty moving east pretty quick. By the time it faded, it was probably about our eleven thirty position. It appeared to be right at our altitude, maybe slightly above it. Uh huh. We had to have watched it for at least a good minute, minute and a half.
 
-[00:10:06] Peter Davenport:  
+[00:10:06] Peter Davenport (recording):  
 Uh huh. And it disappeared from your sight just by fading out at your eleven thirty position.
 
 [00:10:10] Airline Crew Member (recording):  
 That's right. The lights just from the brightness they were. All of a sudden, they started dimming rapidly, and then it disappeared. It was gone.
 
-[00:10:18] Peter Davenport:  
+[00:10:18] Peter Davenport (recording):  
 Yeah. Did you pick up anything on TCAS at all?
 
 [00:10:22] Airline Crew Member (recording):  
 No, I had it up. Our TCAS is good to forty miles out, and so I had it up, pulled it up instantly to see if there was anything there, and there was nothing on our scope, and so I couldn't tell. Well, if it's not within 40 miles, it's pretty large to be outside of 40 miles with lights that bright, then
 
-[00:10:42] Peter Davenport:  
+[00:10:42] Peter Davenport (recording):  
 Or else it didn't have a transponder on it.
 
 [00:10:43] Airline Crew Member (recording):  
@@ -61,13 +61,13 @@ Uh-huh.
 [00:10:52] Airline Crew Member (recording):  
 And since 95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But yeah, I've never ever seen anything like this.
 
-[00:11:04] Peter Davenport:  
+[00:11:04] Peter Davenport (recording):  
 Yeah. What's your piece?
 
 [00:11:05] Airline Crew Member (recording):  
 I flew F-16s because we're going .8, so we're doing .8 Mach, and over the ground we're probably doing 555 ground speed, and for it to move from our 10 to 11:30 at the short time, had to be either a fighter moving at that speed or something else. The thing that got me was the size of it. The lights were so bright and the size of whatever it was so large.
 
-[00:11:37] Peter Davenport:  
+[00:11:37] Peter Davenport (recording):  
 Think it was as big as your clenched fist at arm's length.
 
 [00:11:40] Airline Crew Member (recording):  
@@ -133,7 +133,7 @@ Mhm.
 [00:16:21] Mississippi Witness (recording):  
 And we had time to go in and get the binoculars and come back out. And it had, it looked like rows of smaller white lights.
 
-[00:16:29] Peter Davenport:  
+[00:16:29] Peter Davenport (recording):  
 Rows of small lights on it, and you had one large blinking light,
 
 [00:16:32] Mississippi Witness (recording):  
