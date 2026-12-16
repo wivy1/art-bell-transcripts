@@ -2326,7 +2326,13 @@ Absolutely not.
 I understand. Yeah. Once you've seen something kicked in from the inside, then you're going to realize that either it is now with you, or it has escaped, or it's laying for you. That would be easily enough for one night. First-time caller line, you're on the air.
 
 [02:03:03] Caller 27 (Jack):  
-Hello, Art. Hello, Jack. And I'm calling from Fairborn, Ohio.
+Hello, Art.
+
+[02:03:04] Art Bell:  
+Hello.
+
+[02:03:04] Caller 27 (Jack):  
+Jack, and I'm calling from Fairborn, Ohio.
 
 [02:03:06] Art Bell:  
 Yes, sir.
@@ -2887,7 +2893,7 @@ You don't- broken in half. You don't. I appreciate the call. You don't hear abou
 Hi, Art. Happy Halloween. Halloween.
 
 [02:31:00] Art Bell:  
-And you, as
+And to you, as well.
 
 [02:31:01] Caller 33 (Brian):  
 I am, Brian.
