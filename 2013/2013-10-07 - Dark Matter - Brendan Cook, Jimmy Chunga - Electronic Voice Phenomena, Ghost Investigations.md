@@ -2012,7 +2012,7 @@ I mean, and think the consequence of that. I mean, that they're on the other sid
 [02:16:27] Art Bell:  
 Yeah. That's weird. Here we go.
 
-[02:16:30] Brendan Cook:  
+[02:16:30] Brendan Cook (recording):  
 Can you tell us what it's like where you're at?
 
 [02:16:43] Art Bell:  
