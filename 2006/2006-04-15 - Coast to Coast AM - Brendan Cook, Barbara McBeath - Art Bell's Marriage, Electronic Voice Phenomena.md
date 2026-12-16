@@ -2653,10 +2653,10 @@ Was I?
 Yes, and it was about an investigative team and the executive assistant being so excited about it. You're really excited about this. He said, " Yes, this is really great stuff." That get me Art Bell on the phone kind of stuff. I must have reran that thing at least ten times the first night. But no, my question is, I have a answering machine, old time answering machine, in the kitchen.
 
 [02:23:25] Art Bell:  
-Oh yes. It's
+Oh yes.
 
 [02:23:27] Caller 19 (Cat):  
-Plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And I'm like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listen to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a a rollover, or could I put that into another piece of equipment?
+It's plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And I'm like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listen to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a a rollover, or could I put that into another piece of equipment?
 
 [02:24:14] Art Bell:  
 Okay, well, it could be. Look, the reason they say use a blank tape is obvious. A lot of times, when an erase head hits a tape, it doesn't completely erase what was on it. So you always you have the obvious risk of having something like that, particularly with a telephone answering machine that's probably been recorded over five million times.
