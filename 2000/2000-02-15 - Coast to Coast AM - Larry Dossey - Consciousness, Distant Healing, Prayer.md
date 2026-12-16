@@ -659,7 +659,7 @@ Yeah, there really are some interesting studies going on right now, which I thin
 How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the the physical manifestations we've talked about, but but time itself.
 
 [01:12:11] Larry Dossey:  
-Well, let me give an example of a paper that was published just this January in a journal which I serve as executive editor, a journal called Alternative Therapies in Health and Medicine. This was published by Professor and Research Director at the Institute of Transpersonal Psychology in Palo Alto, Dr. William Braud, and he looked at all of the experiments that have been done on living things, from human beings to bacteria and test tubes, in which there was something that he calls a backward time displaced retro temporal influence. Now that yeah,
+Well, let me give an example of a paper that was published just this January in a journal of which I serve as executive editor, a journal called Alternative Therapies in Health and Medicine. This was published by a professor and research director at the Institute of Transpersonal Psychology in Palo Alto, Dr. William Braud, and he looked at all of the experiments that have been done on living things, from human beings to bacteria and test tubes, in which there was something that he calls a backward time displaced retro temporal influence. Now that yeah,
 
 [01:12:47] Larry Dossey:  
 That's a that's a bunch of verbiage, which means that consciousness can operate into the past and affect and affect events which we presume have already happened.
