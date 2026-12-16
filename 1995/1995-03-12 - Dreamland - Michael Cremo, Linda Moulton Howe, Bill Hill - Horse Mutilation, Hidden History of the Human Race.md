@@ -384,7 +384,7 @@ What evidence is there for that? I think we get in where that evidence comes fro
 Ah, that's exactly where I was going a little bit earlier.
 
 [00:32:54] Michael Cremo:  
-This is showing a physical evidence for creatures a little bit-
+This is showing a physical evidence for creatures a little bit higher up.
 
 [00:33:00] Art Bell:  
 Okay, is that, in your opinion, evidence then that those who created us of extraterrestrial origin continue to monitor not just us, but the animals and all of their creations here on Earth?
