@@ -413,7 +413,7 @@ I think when he finally put together a model explanation that basically highligh
 Of course,
 
 [00:40:39] Roy Spencer:  
-He assumes there are certain positive feedbacks going on in the climate system, and then you know you you run these models out into the future to see how much it's going to warm. Well, you know, depending on what you put in for the feedbacks, you can get warming from anywhere from two degrees Fahrenheit to you know twelve degrees Fahrenheit by the end of this century. It's a huge range.
+He assumes there are certain positive feedbacks going on in the climate system, and then you know you you run these models out into the future to see how much it's going to warm. Well, you know, depending on what you put in for the feedbacks, you can get warming from anywhere from 2 degrees Fahrenheit to you know 12 degrees Fahrenheit by the end of this century. It's a huge range.
 
 [00:41:00] Art Bell:  
 Well, let's talk about feedbacks a little bit. I mentioned the one with the water melting at the North Pole. What other possible feedbacks would be considered in in that kind of modeling, Doctor?
@@ -509,7 +509,7 @@ Yeah, well, that's also typically a warmer ocean. The Western Pacific is typical
 Is it? Is it fair to characterize hurricanes and typhoons as the Earth's air conditioner? In other words, they they convert warm ocean water and toss it into the atmosphere. In essence, and the whole and it's a kind of a cooling process.
 
 [00:49:24] Roy Spencer:  
-It's basically one of the modes by which the excess heat that builds up at the surface of the Earth is transported away from the surface and up into the atmosphere, where that excess energy can then be lost to outer space in the form of heat radiation. So, yeah, it's like part of the air conditioning process, like you said. If you want to put it in those terms, it's one of the modes by which the atmosphere moves heat away from the surface and keeps the surface of the Earth at a habitable temperature for us. If it weren't for weather, the effects of weather and water, especially water vapor evaporating from the surface, the average surface temperature over the whole Earth, averaged over the whole Earth, poles and to the tropics, the average would be about 135 to 140 Fahrenheit.
+It's basically one of the modes by which the excess heat that builds up at the surface of the Earth is transported away from the surface and up into the atmosphere, where that excess energy can then be lost to outer space in the form of heat radiation. So, yeah, it's like part of the air conditioning process, like you said. If you want to put it in those terms, it's one of the modes by which the atmosphere moves heat away from the surface and keeps the surface of the Earth at a habitable temperature for us. If it weren't for weather, the effects of weather and water, especially water vapor evaporating from the surface, the average surface temperature over the whole Earth, averaged over the whole Earth, poles and to the tropics, the average would be about 135 to 140 degrees Fahrenheit.
 
 [00:50:16] Art Bell:  
 Wow!
