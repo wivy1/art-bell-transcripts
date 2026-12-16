@@ -61,7 +61,7 @@ For example, you cannot order EVPs to happen. However, they are a repeatable phe
 I completely agree with you. And as I'm not sure if you knew this from my bio, my current position down here in Savannah is I do lead a walking tour as a tour guide here, and I take folks on a historic ghost tour throughout the historic district of Savannah. I tell people the local lore, the ghost stories, and then I add an extra dimension, an element, a twist on my tour that most of the other tour companies aren't doing. And I pull out the recorders. We try to actually document activity. And even though
 
 [00:12:42] Art Bell:  
-Why is the American South more- it's seemingly more haunted than other parts of the country. The American South, I don't know, Charleston, Savannah, you guys down there, just seem to have a lot of paranormal stuff going for you.
+Why is the American South, Patrick, seemingly more haunted than other parts of the country? The American South, I don't know, Charleston, Savannah, you guys down there, just seem to have a lot of paranormal stuff going for you.
 
 [00:13:00] Patrick Burns:  
 Absolutely, Charleston, Savannah, St. Augustine, Key West, New Orleans. It's like the whole southeastern seaboard seems to be littered with these little paranormal active hot spots. Why? I've definitely noticed that. I'm not sure. I don't know if it's because people in the South are more open-minded to this sort of thing than they are elsewhere in the United States. Ghost stories are part of Southern folklore here. They always have been, and I think Southerners maybe embrace their haunted heritage a little bit more than other places. You know, and in Savannah, you know, we lay claim, we call ourselves America's most haunted city. It's believed to be just the amazing things that have happened here. You know, a lot there's a lot of history that took place in Savannah over its almost 300 years of existence. Some good things happened here. A lot of not so good things happened. But Savannah, in particular, is known throughout the paranormal circles as the city built on its dead. And
@@ -161,7 +161,7 @@ I know, I know. I attribute my scratches mostly to demons. Some of them are just
 Yes, they were.
 
 [00:24:40] Art Bell:  
-Okay. Yes, they were. What modality do you use to record them? About it. What do you use?
+Okay. What modality do you use to record them? Tell me about it. What do you use?
 
 [00:24:48] Patrick Burns:  
 I use, of all things, you know, is as you probably know, and as many of your listeners know, recording EVP. It's not the actual process of recording these, making these recordings, is not difficult at all. It involves pressing record on an audio recorder and asking questions.
@@ -554,7 +554,7 @@ I guess so. I think a lot of people would hear this kind of thing, and it might 
 Well, and I think also what we're suffering through here is, you know, the connection, the audio connection, retransmitting it over. What I do is I make these recordings on the spot, and then I have a pretty high quality speaker that I external speaker that I plug the device into and I play them back. And I think maybe you know we're getting some if it's not coming through.
 
 [00:52:59] Art Bell:  
-Oh, trust me, look, trust me, it's coming through very clearly. Okay. This is digital radio all the way to the listener's ear, so it's coming through very clearly. That's not the problem. I'm just saying that unless you were listening for it. You listen back to a recording that you, you know, you were, I don't know, making a recording for whatever reason, you're, you'd hear that. Your brain would hear that as noise, wouldn't necessarily register it as what it is.
+Oh, trust me, look, trust me, it's coming through very clearly. Okay. This is digital radio all the way to the listener's ear, so it's coming through very clearly. That's not the problem. I'm just saying that unless you were listening for it, if you listen back to a recording that you, you know, you were, I don't know, making a recording for whatever reason, you're, you'd hear that. Your brain would hear that as noise, wouldn't necessarily register it as what it is.
 
 [00:53:29] Patrick Burns:  
 Sure. Absolutely.
@@ -578,7 +578,7 @@ All right, fine. Let's try another. Yet another. All right. Are these all at the
 Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, do you ever get actual vocalizations of an actual voice? We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here. 18th at 11:05 p.m. Standing outside 432 Abercorn. Who wants to sleep?
 
 [00:55:38] Art Bell:  
-That you know. That sounded. I did. That sound like a kind of an interesting kind of laugh, actually. Go ahead, do it again, please. I'm not getting it. Hello. Not getting Patrick now either. Hello, Patrick. My goodness. Oh, there is an interesting little sign that says there's trouble with this call. Skype is. Test something very quickly. He just totally went away, and I mean, totally went away. Let's see what we've got here. I think everything is okay on this end. Yes, it is. So what do we do? Let's end this call and call him back. This time I'll call Patrick, and we'll see if we have any better luck. So that was kind of a strange laugh. I wanted to hear it again, and I'm sure I will. And it's indicating there's a problem with the internet connection between myself and Patrick. So it looks like Patrick may be offline. That's what I'm getting at the moment. He's not trying to call me back, so. Well yes he is. Let's give it a shot. All right, Patrick. It seems you went away there.
+That you know. That sounded. What did that sound like? A kind of an interesting kind of laugh, actually. Go ahead, do it again, please. I'm not getting it. Hello. Not getting Patrick now either. Hello, Patrick. My goodness. Oh, there is an interesting little sign that says there's trouble with this call. Skype is. Test something very quickly. He just totally went away, and I mean, totally went away. Let's see what we've got here. I think everything is okay on this end. Yes, it is. So what do we do? Let's end this call and call him back. This time I'll call Patrick, and we'll see if we have any better luck. So that was kind of a strange laugh. I wanted to hear it again, and I'm sure I will. And it's indicating there's a problem with the internet connection between myself and Patrick. So it looks like Patrick may be offline. That's what I'm getting at the moment. He's not trying to call me back, so. Well yes he is. Let's give it a shot. All right, Patrick. It seems you went away there.
 
 [00:57:06] Patrick Burns:  
 I'm back.
@@ -617,7 +617,7 @@ I do not.
 Because I'm getting a an echo. An echo. Big echo.
 
 [00:58:10] Patrick Burns:  
-Still getting an echo.
+Are you still getting an echo?
 
 [00:58:11] Art Bell:  
 I am.
@@ -764,7 +764,7 @@ Try it again then.
 Okay.
 
 [01:06:55] Art Bell:  
-Oh. You're right. Yeah, he's right. It says go. Oh my God. I don't like that one. That one is creepy.
+Oh. You're right. Yeah, you're right. It says go. Oh my God. I don't like that one. That one is creepy.
 
 [01:07:06] Patrick Burns:  
 One of the most active locations in Atlanta, Georgia. I've done investigations there countless times, and we've always gotten weird, weird stuff there. Weird stuff. It's an old, old plantation house from Washington, Georgia, that was moved there, brick by brick, back in the 1960s.
@@ -1223,7 +1223,7 @@ I don't know. I'm not hearing it here.
 Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. Looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
 
 [01:34:33] Art Bell:  
-Okay. Well, here on Apple's got four and a half stars. Looks pretty good to me. So, Ghost Radar Connect, and yeah, I'm hearing a little bit of echo too. Do you still have that turned up? Turned.
+Okay. Well, here on Apple, it's got four and a half stars. It looks pretty good to me. So, Ghost Radar Connect, and yeah, I'm hearing a little bit of echo too. Do you still have that turned up? Turned.
 
 [01:34:46] Patrick Burns:  
 Didn't change my settings here, so I don't know what's going on.
@@ -1376,7 +1376,7 @@ Yeah. I definitely-
 How did you get camera out of that?
 
 [01:42:37] Patrick Burns:  
-It's clipped off. I had to, increase the volume on it a little bit, and raising the volume that also raises the noise floor. Yeah. So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think this is "Go away, Chuck."
+It's clipped off. I had to, increase the volume on it a little bit, and raising the volume that also raises the noise floor. Yeah. So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it, it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think this is "Go away, Chuck."
 
 [01:43:08] Art Bell:  
 Yeah, I don't even think that's a close call. We'll see what the audience thinks.
@@ -1856,7 +1856,7 @@ Skype. Yes. Skype. Yeah.
 Hey, Mark.
 
 [02:01:03] Caller 5 (Mark):  
-Oh, oh, hey. My first Skype call. Never had this happen. Welcome back, Art.
+Oh, oh, hey. My first Skype call. I've never had this happen. Welcome back, Art.
 
 [02:01:07] Art Bell:  
 And you sound fine.
@@ -1892,7 +1892,7 @@ You know, another approach to that is that you have one person asking questions,
 Yeah, even then you're listening to something down into the noise, and so it's going to be tough. Yes. By the way, hold this on Ghost Radar Connect. I bought the thing for two bucks. Now I might be sorry I did. It looks like it's for video, and I wanted audio, so ah, that's the way it goes. All right, Mountain Home, Idaho. Hello.
 
 [02:03:41] Caller 6:  
-Yes, sir. I had to come in on your show, and I have a question for the man.
+Yes, sir. I had a comment on your show, and I have a question for the man.
 
 [02:03:45] Art Bell:  
 Sure.
