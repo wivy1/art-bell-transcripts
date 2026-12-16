@@ -1100,10 +1100,10 @@ Yeah, here we're headed down that line again,
 Right? Well, yeah, and I'm headed down the same line where I'm, you know, I'm going to hedge my bets. I mean, again, I think people do experience these things, and they, you know, for this, they experience them as being real. I have done that, and most people who have had psychedelic experiences have done that, but what do you mean by real? That's the problem. See, because we live in this.
 
 [01:50:22] Art Bell:  
-Well, I think he was asking whether you're encountering an intelligence
+Well, I think he was asking whether you're encountering an intelligence which appears not to be you.
 
 [01:50:29] Dennis McKenna:  
-Which appears not to be you. That's right,
+That's right,
 
 [01:50:31] Art Bell:  
 Right, exactly, yes.
