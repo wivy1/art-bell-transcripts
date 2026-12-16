@@ -889,7 +889,7 @@ No, with Willey's.
 [00:46:59] David John Oates:  
 Okay. Well, let's look at the one on Hillary Clinton. You know, and maybe we could talk about metaphors more as we go along, because it's really been the thrust of my career has been a whole metaphoric development of reverse speech. So, and here's this one on Hillary Clinton I want to look at.
 
-[00:47:15] Hillary Clinton:  
+[00:47:15] Hillary Clinton (recording):  
 You know, initially when this first started, and I would be accused of something, or my husband would be accused of something, I would be really upset.
 
 [00:47:22] David John Oates:  
@@ -1050,13 +1050,13 @@ All right. I guess that's your cue, David.
 [01:16:30] David John Oates:  
 Okay, well I'm going to go through these reversals one by one. I have about ten of them to play, and I'm going to get Richard to help me with interpretation. Go right ahead, because he's far more knowledgeable than I am. Here's the first one.
 
-[01:16:42] Michael Malin:  
+[01:16:42] Michael Malin (recording):  
 When the spacecraft is in its far or most of the orbit, it's pointed towards the sun. What we do is we try to take a picture as the spacecraft goes from that orientation where the camera is looking backwards to the orientation where the spacecraft is looking at the sun.
 
 [01:17:02] David John Oates:  
 Okay, talk about the process of taking the pictures. Now backwards on this one, the reversal is her ship will get the dust. Her ship will get
 
-[01:17:10] Michael Malin:  
+[01:17:10] Michael Malin (reversed recording):  
 The dust. Her ship will get the dust.
 
 [01:17:13] David John Oates:  
@@ -1074,13 +1074,13 @@ Her ship will get the dust, Richard.
 [01:17:45] Richard C. Hoagland:  
 Let's just take that at face value and move on quickly. They're much more interesting.
 
-[01:17:48] Michael Malin:  
+[01:17:48] Michael Malin (recording):  
 During the heating, the camera is not looking at looking away from the direction of motion, so it doesn't feel the full force of the atmospheric friction.
 
 [01:17:58] David John Oates:  
 And reverse on this one is her ships carry survivor, and there's the ship once again. The ship carries
 
-[01:18:07] Michael Malin:  
+[01:18:07] Michael Malin (reversed recording):  
 Survivor. The ship carries survivor.
 
 [01:18:13] David John Oates:  
@@ -1107,13 +1107,13 @@ Let's keep on going, shall we?
 [01:18:41] Art Bell:  
 Okay.
 
-[01:18:41] Michael Malin:  
+[01:18:41] Michael Malin (recording):  
 But I can't be any more specific than that, any more than you could, you know, predict what the stock market's going to be in three years.
 
 [01:18:53] David John Oates:  
 Now this gets down to your storm comment, Art. This reversal says between the dome in the land they give us the storm we need. Now who is they? What is the dome in the land that they are talking about? Let's run this and then we'll discuss it.
 
-[01:19:09] Michael Malin:  
+[01:19:09] Michael Malin (reversed recording):  
 Between you don't mean it and the universe it's all we need. Between you don't mean it and the universe it's all we need.
 
 [01:19:16] David John Oates:  
@@ -1146,7 +1146,7 @@ All right. Play the forward one on that, and then we'll play the reversal.
 [01:21:12] David John Oates:  
 I actually wasn't going to play that one because I thought it was too metaphoric. So there we go. No, let's go for it. But Rich is quite right. You cannot understand reverse speech fully with understanding the entire metaphoric content of it. And this is primarily the major topic of my classes: is understanding the metaphors of the unconscious.
 
-[01:21:30] Michael Malin:  
+[01:21:30] Michael Malin (recording):  
 Occurs from about eight to about twenty minutes after the closest approach to the planet. Now, the latitude at which that heating pulse occurs, that pass through the occurs, started out about 35 degrees north latitude and has been migrating northwards very slowly.
 
 [01:21:53] David John Oates:  
@@ -1197,13 +1197,13 @@ I was hoping for a yes or no answer, Richard.
 [01:24:28] David John Oates:  
 All right. This is a reversal Richard's talking about. Let's just run a small section forward. That contains a set of basically discrete motion commands. Now this is a very unusual reversal in a scientific context. Did you accept the goddess? Is back in the.
 
-[01:24:49] Michael Malin:  
+[01:24:49] Michael Malin (reversed recording):  
 Did you accept the goddess? Did you accept the goddess?
 
 [01:24:53] David John Oates:  
 Now let me run you another reversal now on Malin. That's a very very similar theme, and I'm just talking a little bit while I pull this one up. And the overall thing with all these Mars missions that I have done is this undercurrent of a spiritual mission in this whole thing, and this reversal is remarkable. Well, the thing I normally tell them is I'll certainly give it a try, but I can't guarantee that I'm going to get a picture of it. Now this reversal says going to meet your new father in the light. Notice the whole religious spiritual context behind this. Going to meet your new father in the light.
 
-[01:25:33] Michael Malin:  
+[01:25:33] Michael Malin (reversed recording):  
 Did ever heal his father in the light? Did ever heal his father in the light? Did ever heal his father in the light?
 
 [01:25:40] David John Oates:  
@@ -1347,19 +1347,19 @@ David, do the one about Satellite Seven.
 [01:33:56] David John Oates:  
 Okay, I had the Father Light queued up again, so let's just go to that one. And when I finish talking with Richard, before we get to Ed Dames, I just want to briefly have a final word on this, on the whole metaphors and how I think that we can help solve this. This is clearly a big issue in reverse speech that needs to be resolved. All right, here we go. The next reverse.
 
-[01:34:18] Michael Malin:  
+[01:34:18] Michael Malin (recording):  
 You know, to their concern and their upset that it's not going to go. All I can say is, I'm sorry. That's you know that's the reality of the thing.
 
 [01:34:26] David John Oates:  
 Now this reversal says, hear the lie with Satellite Seven.
 
-[01:34:31] Michael Malin:  
+[01:34:31] Michael Malin (reversed recording):  
 You know I hear a satellite. You know I hear a satellite.
 
 [01:34:35] David John Oates:  
 And again.
 
-[01:34:36] Michael Malin:  
+[01:34:36] Michael Malin (reversed recording):  
 You know I hear a satellite.
 
 [01:34:38] Art Bell:  
@@ -1368,7 +1368,7 @@ All right, I hear the lie, and I hear satellite seven, and I hear a little somet
 [01:34:44] David John Oates:  
 And let's do it again.
 
-[01:34:46] Michael Malin:  
+[01:34:46] Michael Malin (reversed recording):  
 You know I hear a satellite. You know I hear a satellite. Why? You know I hear a satellite.
 
 [01:34:53] Art Bell:  
@@ -1407,7 +1407,7 @@ Well, Art, it is interestingly coincidental that the seventh mission to Mars was
 [01:37:46] David John Oates:  
 Okay, let's move on.
 
-[01:37:47] Michael Malin:  
+[01:37:47] Michael Malin (recording):  
 For example, there are a lot of people are interested in whether or not you know there's life on planets around other solar systems, other stars, and so on.
 
 [01:37:57] David John Oates:  
@@ -1515,13 +1515,13 @@ I live with it. All right, so give us the forward and reverse.
 [01:43:34] David John Oates:  
 Here we go.
 
-[01:43:35] Ray Villard:  
+[01:43:35] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing too.
 
 [01:43:47] David John Oates:  
 Kind of neat things about the face of Mars, and back was very clearly we're involved with Cydonia.
 
-[01:43:53] Ray Villard:  
+[01:43:53] Don Savage (reversed recording):  
 Very loud to Cydonia.
 
 [01:43:54] Art Bell:  
