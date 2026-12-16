@@ -1306,10 +1306,16 @@ Uh-huh.
 And it sounds like a man, and he says, " Well, Brendan hears I'm about three." When I listen to it, I hear I'm above six.
 
 [01:20:52] Art Bell:  
-Really? That's not not even close, right? Let's see what we hear. How old are you? I can't make either one out. Let me try again. I couldn't get either one really. How
+Really? That's not not even close, right? Let's see what we hear.
+
+[01:20:57] Brendan Cook (recording):  
+How old are you?
+
+[01:21:05] Art Bell:  
+I can't make either one out. Let me try again. I couldn't get either one really.
 
 [01:21:09] Brendan Cook (recording):  
-Old are you?
+How old are you?
 
 [01:21:14] Art Bell:  
 I could hear perhaps I be about three.
