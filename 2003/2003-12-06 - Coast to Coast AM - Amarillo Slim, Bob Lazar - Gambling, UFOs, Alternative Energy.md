@@ -2534,4 +2534,10 @@ And maybe next time you're here, I'll give you the Lear test. Anyway, listen. Th
 Hey, thanks again, Art.
 
 [02:50:41] Art Bell:  
-Take care and good night. Thanks. He always he's a totally excellent interview. Anytime you talk to him, Bob Lazar from the high desert in the middle of the night. I'm Art Bell. See you tomorrow night. Bye.
+Take care and good night.
+
+[02:50:42] Bob Lazar:  
+Thanks.
+
+[02:50:45] Art Bell:  
+He always he's a totally excellent interview. Anytime you talk to him, Bob Lazar from the high desert in the middle of the night. I'm Art Bell. See you tomorrow night. Bye.
