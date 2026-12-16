@@ -1091,7 +1091,7 @@ From July of 1998, AD forward.
 Yeah.
 
 [01:25:06] Caller 11 (Steve):  
-The most important thing is to realize the unusual media control of political issues. Apparently, all you seem to need is a media perspective, and everyone seems to say, "Well, this must be the way it is." But you must realize what will change most in the future, starting in for example, is that as more time goes on, it will be clear that the media is creating the false sense that Bill Clinton, for example, or the United States is in control of the world, when in fact they never have been, and it will ultimately be revealed that in fact the British Empire never even ended in the first place, and it still continues to this day, with London, of course, being the center where the Illuminati is actually located today.
+The most important thing is to realize the unusual media control of political issues. Apparently, all you seem to need is a media perspective, and everyone seems to say, "Well, this must be the way it is." But you must realize what will change most in the future, starting in 1999, for example, is that as more time goes on, it will be clear that the media is creating the false sense that Bill Clinton, for example, or the United States is in control of the world, when in fact they never have been, and it will ultimately be revealed that in fact the British Empire never even ended in the first place, and it still continues to this day, with London, of course, being the center where the Illuminati is actually located today.
 
 [01:26:05] Art Bell:  
 The Illuminati
