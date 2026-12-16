@@ -1374,16 +1374,10 @@ No, a trade deficit cannot exist exist in reality. It cannot exist in isolation.
 That is true, Harry, because they came and bought a lot of real estate and buildings in New York, and they took a bath. We got a lot.
 
 [02:52:18] Harry Browne:  
-They sure did. We
+They sure did.
 
 [02:52:18] Art Bell:  
-Got
-
-[02:52:18] Harry Browne:  
-A
-
-[02:52:18] Art Bell:  
-Lot of our money back.
+We got a lot of our money back.
 
 [02:52:20] Harry Browne:  
 Everybody was scared to death of the Japanese buying Rockefeller Center, as though they were going to take it back to Tokyo with them. Yeah,
