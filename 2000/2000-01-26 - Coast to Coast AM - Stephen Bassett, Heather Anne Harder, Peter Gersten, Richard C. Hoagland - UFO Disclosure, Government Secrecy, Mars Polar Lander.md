@@ -820,7 +820,13 @@ All right, with all due respect to Joe, and it's a very good response to what we
 Sure.
 
 [01:34:08] Richard C. Hoagland:  
-Sure. The fact of the matter is that there is a trend, and the press are going to say, " Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education. It's even entertaining, and they'll like that, of course.
+Sure. The fact of the matter is that there is a trend, and the press are going to say, " Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education."
+
+[01:34:20] Art Bell:  
+It's even entertaining, and they'll like that.
+
+[01:34:22] Richard C. Hoagland:  
+Of course.
 
 [01:34:24] Richard C. Hoagland:  
 And I am sure there are very innovative people who are listening tonight who have their own experiences, who had their own experiences in the military where they were told to shut up, or who are airline pilots and were told you don't want to report that, et cetera, et cetera, et cetera. Let me let me turn the subject here a little bit differently. I want I want to ask Stephen a question. When you define disclosure, Stephen, you define it very carefully that the government officially admits the UFO presence in our midst right now.
