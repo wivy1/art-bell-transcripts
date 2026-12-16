@@ -176,7 +176,7 @@ I have indeed. In fact, you have posted on your website an article from the Derr
 Okay, excellent. And we're going to talk about a bunch of cases here in a moment. But one more time, back to Mr. Shostak. You know, he is suggesting, and you can't rule out the possibility that aliens have certainly been observing us, and maybe Peter, they watched us, and they watched us, and they watched us, especially beginning as we exploded an atomic weapon. That certainly would make sense to me, but as they watched us, they grew to well not like us.
 
 [00:30:08] Peter Davenport:  
-Yeah, I think they've been watching us for a long, long time. Art in my PowerPoint presentation, a couple of the slides that I include are slides of cave paintings that go back thousands of years, eight thousand years in France and Italy, twelve or thirteen thousand years in North Africa.
+Yeah, I think they've been watching us for a long, long time. Art in my PowerPoint presentation, a couple of the slides that I include are slides of cave paintings that go back thousands of years, 8,000 years in France and Italy, 12,000 or 13,000 years in North Africa.
 
 [00:30:34] Art Bell:  
 Good point.
@@ -956,7 +956,7 @@ And then you have another antenna pointing in the direction that you would like 
 That's right.
 
 [02:04:48] Caller 1:  
-You do the mathematical process of cross correlation, and it gives you a lag. That is how much time occurs between the reference signal and the signal that you've just picked up, and then of course that corresponds to range. That's how you passive radar normally operates. And what I was going to propose to Peter was I think there are several ways. I believe in your paper, you estimated it would take eight million dollars to get a system going, wasn't that right, Peter?
+You do the mathematical process of cross correlation, and it gives you a lag. That is how much time occurs between the reference signal and the signal that you've just picked up, and then of course that corresponds to range. That's how you passive radar normally operates. And what I was going to propose to Peter was I think there are several ways. I believe in your paper, you estimated it would take $8 million to get a system going, wasn't that right, Peter?
 
 [02:05:22] Peter Davenport:  
 No, no. The outside expense of the prototype would be seven hundred and fifty thousand, and it could be as little as a third of that, two hundred and fifty thousand, to build a prototype. If we could partner with somebody who has access to good programmers.
