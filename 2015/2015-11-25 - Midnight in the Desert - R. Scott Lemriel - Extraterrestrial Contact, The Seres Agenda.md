@@ -1922,7 +1922,7 @@ I am willing, sir. I'm willing. Stuff,
 But
 
 [02:19:19] Art Bell:  
-Nothing like he's talking about. Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, " Hey, look, this is real."
+Nothing like he's talking about. Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, "Hey, look, this is real."
 
 [02:19:39] R. Scott Lemriel:  
 If you begin to send out the hue under your own efforts, of your own will, you'll get that proof. There isn't any other way I know. I
