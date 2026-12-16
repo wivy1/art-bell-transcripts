@@ -160,7 +160,7 @@ Well, because even if something, let's say there's an intrusion, you know, a psy
 Yes, okay. Let's talk a little about children under five. My daughter is now six, and she's had some pretty bad dreams, but not what I would describe as night terrors. Is it particularly common for children under five to have these?
 
 [00:26:08] Nicole Sebastian:  
-Absolutely, and there's a valid reason why. And you know, children under the age of five remember and recall their past lives, and often when a child under the age of five is having a nightmare or a nightmare, the child is recalling an actual past life experience.
+Absolutely, and there's a valid reason why. And you know, children under the age of five remember and recall their past lives, and often when a child under the age of five is having a nightmare or night terror, the child is recalling an actual past life experience.
 
 [00:26:29] Art Bell:  
 Wow!
