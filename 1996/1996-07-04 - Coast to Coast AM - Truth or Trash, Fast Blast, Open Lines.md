@@ -3141,13 +3141,19 @@ The what now? The kubakabra.
 Yeah.
 
 [02:11:10] Art Bell:  
-The kubakabra. First time caller line. You're on the air. What did one
+The kubakabra. First time caller line. You're on the air.
 
-[02:11:14] Caller 104:  
-Earthquake say to the
+[02:11:13] Caller 104:  
+What did one earthquake say to the other earthquake?
 
-[02:11:14] Art Bell:  
-Other earthquake. I don't know. Wasn't my fault. Wildcard line, you're on the air.
+[02:11:17] Art Bell:  
+I don't know.
+
+[02:11:18] Caller 104:  
+Wasn't my fault.
+
+[02:11:22] Art Bell:  
+Wildcard line, you're on the air.
 
 [02:11:23] Caller 105:  
 Yes, the bees are gone. However, so are the mosquitoes.
