@@ -1813,7 +1813,13 @@ Hi, my name is Boone, and I'm in Klamath Falls, Oregon.
 Ah.
 
 [01:49:22] Caller 6 (Boone):  
-And if my anybody's life is as weird as mine, I would like to swap stories with them. All right. Well, we were. I came down from Alaska, and my girlfriend. We went to this little campsite, and I would swear. And I would swear to this, we had a Bigfoot living about 20 feet from us. He did not like me at all, but he liked my girlfriend. I knew it. And they definitely have ESP powers. They are definitely.
+And if my anybody's life is as weird as mine, I would like to swap stories with them. All right. Well, we were. I came down from Alaska, and my girlfriend. We went to this little campsite, and I would swear. And I would swear to this, we had a Bigfoot living about 20 feet from us. He did not like me at all, but he liked my girlfriend.
+
+[01:49:53] Art Bell:  
+I knew it.
+
+[01:49:56] Caller 6 (Boone):  
+And they definitely have ESP powers. They are definitely.
 
 [01:50:02] Art Bell:  
 You know, I asked that half in humor when I couldn't resist playing Wild Thing and all the rest of that. But is there? Does there seem to be any preference with regard to human beings, the different sexes? Do they react differently to women than to men?
