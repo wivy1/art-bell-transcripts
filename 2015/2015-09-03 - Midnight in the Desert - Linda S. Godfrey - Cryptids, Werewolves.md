@@ -1040,13 +1040,13 @@ That's that's really true. And I have such a great respect for all the people wh
 We've had actually a pretty good number of pretty good reports. Short the Italian tonight, they've been very good.
 
 [01:49:51] Linda S. Godfrey:  
-I I agree, yeah, and I mean especially when I'm sitting there, I I can't get over the the man talking about the head movement, and then I just happen to have one out because it's very very recent. But yeah, I was afraid she was going to say that the doctor changed into
+I I agree, yeah, and I mean especially when I'm sitting there, I I can't get over the the man talking about the head movement, and then I just happen to have one out because it's very very recent. But yeah, I was afraid she was going to say that the doctor changed into-
 
 [01:50:07] Art Bell:  
-No
+No.
 
 [01:50:08] Linda S. Godfrey:  
-The creature, but it you know it's interesting because again I have gotten some transformation type of experiences which I usually don't, and enough for me to kind of devote a whole chapter to them in my forthcoming book.
+-the creature. But it, you know, it's interesting because again I have gotten some transformation type of experiences which I usually don't, and enough for me to kind of devote a whole chapter to them in my forthcoming book.
 
 [01:50:23] Art Bell:  
 Can you relate one of those? I mean, of course, that stuff of the movies, but you have witnesses who have seen humans transform into something else.
