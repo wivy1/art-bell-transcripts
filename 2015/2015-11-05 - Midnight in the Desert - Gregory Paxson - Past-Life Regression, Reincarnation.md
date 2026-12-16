@@ -184,7 +184,7 @@ You know, just like that whole aspect of how does life work? Where are we in rel
 Yeah, where is a bigger question ultimately than that? There is none. That is the big 'un.
 
 [00:18:50] Gregory Paxson:  
-As a being, you know, what is the nature of my existence, and what is it for? Is it well? First, my first question was: Is my being for anything in particular? You know, an existentialist, which I guess I was at the time, would say that life is absurd, and we find purpose by saying, nevertheless, I shall live as fully as possible.
+As a being, you know, what is the nature of my existence, and what is it for? Is it well? First, my first question was: Is my being for anything in particular? You know, an existentialist, which I guess I was at the time, would say that life is absurd, and we find purpose by saying, "Nevertheless, I shall live as fully as possible."
 
 [00:19:15] Art Bell:  
 Yeah, that makes sense.
