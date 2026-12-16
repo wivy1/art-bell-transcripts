@@ -588,7 +588,7 @@ Well, remember, we have a 30-year track record of knowing they're really, really
 Well, that's what they were claiming when Cassini came by.
 
 [00:40:59] Richard C. Hoagland:  
-The same kind of-
+The same kind of navigation…
 
 [00:41:00] Art Bell:  
 Good track record. We don't make mistakes in this kind, sort of area.
