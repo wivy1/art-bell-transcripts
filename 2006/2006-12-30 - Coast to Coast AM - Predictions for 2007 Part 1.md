@@ -343,7 +343,7 @@ Yes.
 Any idea what will precipitate it?
 
 [00:36:20] Caller 9 (Robin):  
-I believe that the sunspots on the sun will definitely have something to do with the cell phones. I don't know if it's alien interaction or what, but I know that I see the major communication letdown, and that'll be good for Ceaseband and C. Crane because they're going to want to get their walkie-talkies out, and people will definitely want that. They'll be in high demand because there is definitely going to be a shutdown of communication.
+I believe that the sunspots on the sun will definitely have something to do with the cell phones. I don't know if it's alien interaction or what, but I know that I see the major communication letdown, and that'll be good for C-SPAN and C. Crane because they're going to want to get their walkie-talkies out, and people will definitely want that. They'll be in high demand because there is definitely going to be a shutdown of communication.
 
 [00:36:58] Art Bell:  
 Well, I hope that doesn't come true. All right, your prediction is now is now recorded officially as number nine. Thank you very much. All right, thank you very much, and I certainly hope that one does not come true. By the way, I think I mentioned to you on the air from the Philippines that Airyn and I got these new Sony phones, which are really cool. If you have G three, you can actually see, you know, they're picture phones. You can see them, but there is no G three here. It's coming. We'll have G three in the next year or so. They're beginning to they're beginning to build it out right now, so it's coming. Karen, in Arizona, you're on the air. Hi,
