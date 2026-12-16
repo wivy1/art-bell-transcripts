@@ -878,7 +878,7 @@ You're welcome. And thanks for having me on, Art.
 Sure.
 
 [01:12:38] Caller 8 (Gary):  
-I was wondering your book and Betty Eadie's book were so similar in certain light and the box of knowledge and stuff, how many other people do you know through you know association that have the near death experiences that seen that same stuff?
+I was wondering your book and Betty Eadie's book were so similar in certain ways with the beings of light and the box of knowledge and stuff, how many other people do you know through you know association that have the near death experiences that seen that same stuff?
 
 [01:12:58] Dannion Brinkley:  
 Yes, impression. Hundreds, hundreds.
@@ -941,7 +941,13 @@ What is that number?
 1-800-888-5509. That's Sebastian Demon. He's kind of coordinating all that kind of stuff. Where we go, what we're doing, and what we're trying to figure out about that.
 
 [01:18:36] Art Bell:  
-Yeah, that's the number I've got. 1-800-888-5509. That's right. People can still come along on the cruise in May if they wish, with us and plan for next year also. And if you're in California, you've got to call area code 310-568-0138. Love to have you come along. It's going to be wild, absolutely wild. Doctor Zahi Hawass is going to be there. And Graham and Robert. You're going to be there. By the way, we are going to. I'm still. We all be there, and we're going to do a Dreamland when the cruise is over and the debate is over, and hopefully we're all still alive. We're going to land in Vancouver and stay another day in Vancouver, and you are going to do a Dreamland program with me from Vancouver, right?
+Yeah, that's the number I've got. 1-800-888-5509. That's right. People can still come along on the cruise in May if they wish, with us and plan for next year also. And if you're in California, you've got to call area code 310-568-0138. Love to have you come along. It's going to be wild, absolutely wild. Doctor Zahi Hawass is going to be there.
+
+[01:19:03] Dannion Brinkley:  
+And Graham and Robert.
+
+[01:19:04] Art Bell:  
+You're going to be there. By the way, we are going to. I'm still. We all be there, and we're going to do a Dreamland when the cruise is over and the debate is over, and hopefully we're all still alive. We're going to land in Vancouver and stay another day in Vancouver, and you are going to do a Dreamland program with me from Vancouver, right?
 
 [01:19:26] Dannion Brinkley:  
 Absolutely.
