@@ -659,7 +659,13 @@ Correct. Absolutely.
 All right.
 
 [00:50:05] Richard C. Hoagland:  
-What Fred discovered was that he basically simply recopied his original scan and reduced it by half scale. They lied to us. They lied. It's that simple-an outright lie. Now, what's really shocking is I have been talking with national media for the last couple of days about this, and tonight I won't tell you who, but I got a report from one of my sources at one of the major networks talking to one of the key network correspondents.
+What Fred discovered was that he basically simply recopied his original scan and reduced it by half scale.
+
+[00:50:13] Art Bell:  
+They lied to us.
+
+[00:50:14] Richard C. Hoagland:  
+They lied. It's that simple-an outright lie. Now, what's really shocking is I have been talking with national media for the last couple of days about this, and tonight I won't tell you who, but I got a report from one of my sources at one of the major networks talking to one of the key network correspondents.
 
 [00:50:34] Art Bell:  
 I know who you're talking about.
