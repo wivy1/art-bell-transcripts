@@ -2261,7 +2261,7 @@ Sure.
 If remote viewing is possible, as we are having this conversation right now, could you remote view me talking to you, and the next time you're on the show, you can describe me and my surroundings.
 
 [02:33:52] Stephan A. Schwartz:  
-Okay, I'm not principally a remote viewer, Keith. I'm a researcher. Don't have done a lot of remote viewing, and so yes, the answer is yeah, yeah. I mean I wouldn't my performance as a remote viewer. I would not let the whole issue stand or fall on that. If you are a skeptic, but not that I'm not backing away from your thing. I'll do it, but if you're interested in looking at it, I really encourage you to look at a study that was done by Jessica Utts that's published in Statistical Science. In fact, if you send me an email, I will send you a list of papers that have been published in journals like Nature and IEEE, and that you may take a look at. That will answer your question.
+Okay, I'm not principally a remote viewer, Keith. I'm a researcher. I've done a lot of remote viewing, and so yes, the answer is yeah, yeah. I mean, I wouldn't... My performance as a remote viewer, I would not let the whole issue stand or fall on that. If you are a skeptic, but not that I'm not backing away from your thing. I'll do it, but if you're interested in looking at it, I really encourage you to look at a study that was done by Jessica Utts that's published in Statistical Science. In fact, if you send me an email, I will send you a list of papers that have been published in journals like Nature and IEEE, and that you may take a look at. That will answer your question.
 
 [02:34:38] Caller 18 (Keith):  
 Okay, can I ask another?
