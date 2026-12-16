@@ -1180,10 +1180,10 @@ Well, it's quite possible. I think it's quite possible. And whatever the governm
 They don't.
 
 [01:58:18] Paul Stonehill:  
-They don't trust us.
+They don't trust us. But we have to trust them.
 
 [01:58:20] Art Bell:  
-But we have to trust them. Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first time caller line. You're on the air with Paul Stonehill. Where are you, please?
+Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first time caller line. You're on the air with Paul Stonehill. Where are you, please?
 
 [01:58:33] Caller 1 (Paul):  
 Art. My name is Paul. I'm from Pomona.
