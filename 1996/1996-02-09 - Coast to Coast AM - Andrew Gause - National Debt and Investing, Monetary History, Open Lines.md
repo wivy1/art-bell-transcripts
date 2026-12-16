@@ -1749,25 +1749,22 @@ Yes, sir.
 Which one would be a better investment, Howard Stern or Baba Booey? Baba Booey.
 
 [01:54:36] Art Bell:  
-There you go. A straight, much
+There you go. A straight-
 
 [01:54:38] Andrew Gause:  
-More
-
-[01:54:38] Caller 20:  
-Intelligent,
+Much more intelligent.
 
 [01:54:38] Art Bell:  
-A straight-on answer. First-time caller line. You're on the air with Andrew Gause. Hi.
+A straight-on answer. First-time caller line. You're on the air with Andrew Gause.
 
 [01:54:42] Caller 21:  
-Good morning. How
+Hi.
 
 [01:54:44] Art Bell:  
-You doing? Okay.
+Good morning. How you doing?
 
 [01:54:44] Caller 21:  
-I'm calling from Detroit, Michigan.
+Okay. I'm calling from Detroit, Michigan.
 
 [01:54:46] Art Bell:  
 Yes, sir.
