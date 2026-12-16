@@ -580,7 +580,7 @@ Hello. Hello. Oh, am I on here?
 Yes, you are.
 
 [00:59:12] Caller 3:  
-Okay, I'm calling from Vancouver, British Columbia. I'm talking to SASS. Please slow me down because I got a lot to say here, but I got questions. We have a lot of contrails happening here, and yet most people don't realize because they're so high up. I wanted to just, the Learjet really enjoyed your program with Wayne Green last night. Art Bell. Thank you. And thank you for your other side of the story, Mike Castle. Jimmy Pattison was mentioned on Wayne Green's program last night. He has a Learjet. He loves Vancouver. He's from Vancouver. We're concerned about Vancouver. Get a hold of Jimmy Pattison. I bet you he's in Palm Springs there, and Frank Sinatra's old house. We hear.
+Okay, I'm calling from Vancouver, British Columbia. If I'm talking too fast, please slow me down because I got a lot to say here, but I got questions. We have a lot of contrails happening here, and yet most people don't realize because they're so high up. I wanted to just, the Learjet really enjoyed your program with Wayne Green last night. Art Bell. Thank you. And thank you for your other side of the story, Mike Castle. Jimmy Pattison was mentioned on Wayne Green's program last night. He has a Learjet. He loves Vancouver. He's from Vancouver. We're concerned about Vancouver. Get a hold of Jimmy Pattison. I bet you he's in Palm Springs there, and Frank Sinatra's old house. We hear.
 
 [00:59:58] Art Bell:  
 Okay, well, it's a good guess that somebody will volunteer their services with an aircraft that can get to altitude.
