@@ -881,13 +881,19 @@ So, so then, what do the miners usually do with the evidence?
 That's a good story. I'm glad many of them write letters and send me photographs of them, but I don't know. I suppose they go into museums in the area, or whatever. But some of the accounts that I have received from miners are just astonishing. The things they have found-pots and pans and pot-bellied stoves-and again, things that we don't really know what they are. Plus impressions, impressions of of skeletal remains in coal mines.
 
 [01:15:25] Art Bell:  
-All right, and you've-I guess there's also something about an Indian mound where 68
+All right, and you've-I guess there's also something about an Indian mound where 68 men-
 
 [01:15:32] Brad Steiger:  
-men-right,
+Right.
 
 [01:15:32] Art Bell:  
-That's a lot-of over seven feet in height-right were found, and they had horns,
+That's a lot. Of over seven feet in height-
+
+[01:15:35] Brad Steiger:  
+Right.
+
+[01:15:36] Art Bell:  
+Were found, and they had horns,
 
 [01:15:40] Brad Steiger:  
 Yes,
