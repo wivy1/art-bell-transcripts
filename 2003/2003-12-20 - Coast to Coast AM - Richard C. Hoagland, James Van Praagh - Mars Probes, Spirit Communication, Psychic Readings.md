@@ -2048,10 +2048,10 @@ All right. Do you think, as Simon and Garfunkel sang there, that God keeps His e
 I don't believe in a God that is a person. Throwing our human traits onto that.
 
 [02:11:40] Art Bell:  
-Okay. All right. That's worthy of pursuit. How do you think of what
+Okay. All right. That's worthy of pursuit. How do you think of God?
 
 [02:11:46] James Van Praagh:  
-That God is?
+What God is?
 
 [02:11:48] Art Bell:  
 Well, or the Creator, if you wish.
