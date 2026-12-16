@@ -1592,7 +1592,16 @@ Did you hear that, sir?
 Oh, that's correct. San Diego is one of the few California California towns that do remain after the times of changes. The Baja Peninsula does break up south of San Diego, but San Diego is one of the few California cities that remains intact after the times of changes.
 
 [02:10:21] Art Bell:  
-Did you hear that, sir? Yes I did. Yes I did. So in other words, you're going to stick around.
+Did you hear that, sir?
+
+[02:10:22] Lori Toye:  
+Yes, I did.
+
+[02:10:23] Caller 12:  
+Yes, I did.
+
+[02:10:23] Art Bell:  
+So in other words, you're going to stick around.
 
 [02:10:26] Unknown Speaker 5:  
 Oh
