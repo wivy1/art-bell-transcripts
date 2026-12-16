@@ -635,7 +635,7 @@ Is that better?
 It is. Do you think that we should be describing you as a contactee or an abductee, or in what sort of category would you fall?
 
 [00:45:46] George Green:  
-Well, you put me as an investigator who became in contact by default. I think that's the best way to look. I'm not an abductee.
+Well, why don't you put me as an investigator who became in contact by default? I think that's the best way to look. I'm not an abductee.
 
 [00:45:54] Art Bell:  
 In other words, you weren't taken anywhere.
