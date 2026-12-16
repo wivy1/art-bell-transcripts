@@ -340,7 +340,7 @@ See, that we don't know because you see I don't do that. We don't.
 [00:36:02] Art Bell:  
 All right, I understand, Doctor. We've got a hold right there. Fascinating point too, Doctor Bruce Goldberg is my guest. Good evening, everybody. You're listening to Dreamland on a Sunday night from the CBC Radio Network. And I wish to say good evening to everybody. I am Art Bell. My guest is Doctor Bruce Goldberg. He'll be back in a moment.
 
-Another fax in. Dear Art, Anchorage, Alaska. We felled it to at least a six pointer. P.S. Gurgle, gurgle. Obviously a a little chilled Alaskan humor there from Rocky and Pam. Thanks, thanks very much, folks. Very encouraging. Very positive. Maybe if everybody feels that way, we are doomed, according to Dr. Goldberg. Actually, according to according to Dr. Goldberg, we're not at all.
+Another fax in. “Dear Art, Anchorage, Alaska. We felt it, too. At least a six-pointer. P.S. Gurgle, gurgle.” Obviously a a little chilled Alaskan humor there from Rocky and Pam. Thanks, thanks very much, folks. Very encouraging. Very positive. Maybe if everybody feels that way, we are doomed, according to Dr. Goldberg. Actually, according to according to Dr. Goldberg, we're not at all.
 
 I want to take a second out. We've got a pretty heavy commercial load. We're booked tight. Actually, with a waiting list to get on this program to give you some idea of its popularity.
 
