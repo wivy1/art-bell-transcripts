@@ -1169,7 +1169,7 @@ That was about Yellowstone. I am doing something about this job.
 Well, you know what? We can make it about this if you want, because really, what can you do about volcanoes?
 
 [01:52:56] Robert Felix:  
-Not that-
+Not that I know of.
 
 [01:52:57] Art Bell:  
 Not much. Nothing.
