@@ -1189,7 +1189,7 @@ You bet.
 You know, broadcast quality, and this rod zipped in. The editor caught it, and he brought the producers in. What happens is the rod goes in a semicircle in front of these people that are right there. They didn't even notice it. I mean, it's just right there. So it didn't go through the guy's head.
 
 [01:20:40] Art Bell:  
-All right, second, we don't apparently see any shots of more than one rod at a time. Untrue.
+All right, second, we don't apparently see any shots of more than one rod at a time. Untrue?
 
 [01:20:47] Jose Escamilla:  
 That's untrue. Yes, I've got footage that's going to come out on the Rods Three video of multitudes of rods. As a matter of fact, I've got hordes of them coming out of the skies. It looks like it. You've heard the expression, "The sky is falling."
