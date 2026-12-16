@@ -1565,7 +1565,7 @@ Well, interestingly, there have there's been quite a bit of work done just in th
 Now, of course, I have a slightly different take. I think that the untapped potentials of the hyperdimensional model not only will explain planets blowing up, but also supernova and you know nova and other extraordinary energetic events that we just don't have enough. I mean, we got interesting models, but the models are more and more have to be tweaked and pushed and pulled and pummeled to make them fit the evidence coming in, particularly from things like Hubble and some of the high energy, you know, observatories in orbit. So I don't think the jury is anywhere near in yet on what will cause planets to explode. But the very fact that they can, and the evidence now supports it, should give one great pause before dismissing that it could happen again.
 
 [02:26:33] Art Bell:  
-Richard, I'd like to let you know that probably as a result of the movie, the shows we've been doing, and all the interest, your book, The Monuments of Mars: A City on the Edge of Forever, is now ranked 877 at `Amazon.com`. Amazing. 877. So congratulations. Thank you guys.
+Richard, I'd like to let you know that probably as a result of the movie, the shows we've been doing, and all the interest, your book, The Monuments of Mars: A City on the Edge of Forever, is now ranked 877 at `amazon.com`. Amazing. 877. So congratulations. Thank you guys.
 
 [02:26:52] Richard C. Hoagland:  
 Well, it doesn't hurt for Time Magazine to say that it's an echo. You know, my book is an echo of what De Palma has put on the screen.
