@@ -933,49 +933,49 @@ All right.
 [01:11:17] Unknown Speaker 2:  
 And it wasn't moving. It was just sitting there in the sky. And I was driving towards it. And I wanted to make a turn, and it was coming closer. And then it was right above me, and it was triangular shaped, and it had lights on, like on the end of the like the wings of it.
 
-[01:11:33] Peter Davenport:  
+[01:11:33] Peter Davenport (recording):  
 Mm-hmm.
 
 [01:11:34] Unknown Speaker 2:  
 And it was going really slow.
 
-[01:11:36] Peter Davenport:  
+[01:11:36] Peter Davenport (recording):  
 Okay.
 
 [01:11:37] Unknown Speaker 2:  
 It was really low too.
 
-[01:11:38] Peter Davenport:  
+[01:11:38] Peter Davenport (recording):  
 How long did you witness it? Do you estimate? And what time did you see it, please?
 
 [01:11:41] Unknown Speaker 2:  
 It was around 10:30 p.m.
 
-[01:11:45] Peter Davenport:  
+[01:11:45] Peter Davenport (recording):  
 Okay. And what direction was it going? Could you estimate that?
 
 [01:11:49] Unknown Speaker 2:  
 It was going east.
 
-[01:11:50] Peter Davenport:  
+[01:11:50] Peter Davenport (recording):  
 It was going east, huh?
 
 [01:11:52] Unknown Speaker 2:  
 Yeah.
 
-[01:11:52] Peter Davenport:  
+[01:11:52] Peter Davenport (recording):  
 Okay.
 
 [01:11:53] Unknown Speaker 2:  
 And then later when we saw it, it was going south. It like turned.
 
-[01:11:58] Peter Davenport:  
+[01:11:58] Peter Davenport (recording):  
 Okay.
 
 [01:11:59] Unknown Speaker 2:  
 No, I came in the house, and I said, "Mom, you gotta come out here. There's something in the sky."
 
-[01:12:04] Peter Davenport:  
+[01:12:04] Peter Davenport (recording):  
 Mm-hmm. Okay.
 
 [01:12:05] Art Bell:  
@@ -1002,13 +1002,13 @@ Sure.
 [01:13:16] Unknown Speaker 3:  
 I saw it was triangular shaped, but it was not flying very high. But I think higher by the time I saw it than one said. And seemed to be flying as though it was going.
 
-[01:13:31] Peter Davenport:  
+[01:13:31] Peter Davenport (recording):  
 Okay.
 
 [01:13:31] Unknown Speaker 3:  
 Where the point was, okay, probably around 10:35. There were lights all around it. There was one light in the center, underneath. And I can't remember if it was red or it was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
 
-[01:13:59] Peter Davenport:  
+[01:13:59] Peter Davenport (recording):  
 Have you
 
 [01:13:59] Unknown Speaker 3:  
@@ -1050,7 +1050,7 @@ This is from a young gal who was out driving with a young friend of hers, a male
 [01:16:37] Unknown Speaker 4:  
 First, we seen a really bright light, and we followed it. We went up. We got up to 85 miles per hour. Got up right underneath it, and it was up in the sky. And we thought it was a big bright star. And we're like, no, that is not a star. That's huge. So we got up right underneath it. And back pyramid with three circular lights. And we got underneath it, and it was there for about a good few minutes. And it shot up into the sky, like you see a shooting star fall down. It was like a shooting star going up into the sky. I mean, it was crazy.
 
-[01:17:07] Peter Davenport:  
+[01:17:07] Peter Davenport (recording):  
 And what time did you see it? And where were you located in Ohio at the time, please?
 
 [01:17:11] Unknown Speaker 4:  
@@ -1191,19 +1191,19 @@ It gets interesting towards the end. Here we go. It's actually in La Mirada, whi
 [01:26:15] Unknown Speaker 5:  
 On the seventh of March at 5:20 in the morning, in suburban Los Angeles, my husband was leaving. He's a police motor officer to go to work. Under heavy cloud cover, he was standing in the driveway. He called me up to see. We were wondering if it was going to rain. Under the clouds was a large, yellow, round-shaped something. At first we thought it might be a planet. Realized it was under the cloud cover. We then got the binoculars, came out. As I came out, he said, "Look, a smaller portion pulled away or broke off, and at a measured pace took off in a southeasterly direction and disappeared into the clouds." After that disappeared, the larger and by this time I was looking through the binoculars. It was not a solid yellow or light as it would be with a star or a planet. Light and dark, light and dark, light and dark, and it then took off at also a measured pace and went in a northeasterly direction. We thought it might be something going to Edwards Air Force Base. There has been nothing in any of the papers or on TV. Frequently things like that are called into TV stations and they mention it on air.
 
-[01:27:33] Peter Davenport:  
+[01:27:33] Peter Davenport (recording):  
 Yeah. Yeah.
 
 [01:27:33] Unknown Speaker 5:  
 But with me, this has really sort of bugged me. What is this? And we have always thought, well, we don't disbelieve. We don't believe. We just have opened and when we saw this, when we talked about it, why we thought this is something unusual, and it has to be a. It's not a natural. If it were, it would not show through the cloud cover. It was under the cloud cover.
 
-[01:27:53] Peter Davenport:  
+[01:27:53] Peter Davenport (recording):  
 Yep, I presume.
 
 [01:27:54] Unknown Speaker 5:  
 It couldn't be showing through the cloud. There were no stars, no anything else showing, and it disappeared into the clouds. That was the other thing. When it did go into this northeasterly direction, it went away and then just slid into the clouds.
 
-[01:28:08] Peter Davenport:  
+[01:28:08] Peter Davenport (recording):  
 How long do you estimate you watched it, please?
 
 [01:28:09] Unknown Speaker 5:  
@@ -1473,37 +1473,37 @@ Yep. Let me play a little cut here, Art. It's just a short piece, about 30, 40 s
 [01:47:55] Unknown Speaker 6:  
 Well, I was outside with my wife and my two boys, and we were looking to the almost west at about eight twenty, and there was a it's like a diamond formation, and five red lights, pretty good spread. The very front craft had a white light, like a landing light. So I went and got my binoculars to look at them, and they had solid lights, and they were moving very slow. And so I thought at first it was helicopters, but then because I've seen them do the dusting at night in L.A. and things like that, yeah, they're moving as slow as that. Then they came overhead. They still had their solid red lights on. Each one, each there were five of them. Each one had a solid red light, so for the nose one, and didn't make a sound. And they came by very slow, and they stayed in perfect formation.
 
-[01:48:44] Peter Davenport:  
+[01:48:44] Peter Davenport (recording):  
 Yeah,
 
 [01:48:45] Unknown Speaker 6:  
 And they passed us and they banked to the southeast, almost sideways, and stayed in perfect formation.
 
-[01:48:52] Peter Davenport:  
+[01:48:52] Peter Davenport (recording):  
 Uh huh.
 
 [01:48:53] Unknown Speaker 6:  
 It was amazing.
 
-[01:48:54] Peter Davenport:  
+[01:48:54] Peter Davenport (recording):  
 I think it may have been one object you were looking at.
 
 [01:48:56] Unknown Speaker 6:  
 Well, I could see stars.
 
-[01:48:58] Peter Davenport:  
+[01:48:58] Peter Davenport (recording):  
 Uh huh.
 
 [01:48:59] Unknown Speaker 6:  
 You know, I had my binoculars out-not very powerful binoculars.
 
-[01:49:01] Peter Davenport:  
+[01:49:01] Peter Davenport (recording):  
 Yeah.
 
 [01:49:02] Unknown Speaker 6:  
 I couldn't make out any shapes.
 
-[01:49:04] Peter Davenport:  
+[01:49:04] Peter Davenport (recording):  
 Uh huh.
 
 [01:49:05] Unknown Speaker 6:  
@@ -1599,19 +1599,19 @@ I'm sure of that. It's finally beginning to break. There's been some very good c
 [01:53:46] Unknown Speaker 7:  
 About 10 minutes ago, I saw in the northeastern sky over Phoenix a formation of lights that gave the brilliance and size of stars.
 
-[01:53:56] Peter Davenport:  
+[01:53:56] Peter Davenport (recording):  
 Uh huh.
 
 [01:53:57] Unknown Speaker 7:  
 However, it was in a formation of a triangle. There were five lights.
 
-[01:54:01] Peter Davenport:  
+[01:54:01] Peter Davenport (recording):  
 Uh huh.
 
 [01:54:02] Unknown Speaker 7:  
 At the top point of the triangle, there were three lights. One at the tip, and then one on either side.
 
-[01:54:08] Peter Davenport:  
+[01:54:08] Peter Davenport (recording):  
 Huh.
 
 [01:54:08] Unknown Speaker 7:  
