@@ -3850,16 +3850,22 @@ This one I'll remember for a while. Will I follow up with Mark? You bet. Listen,
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of The number to subscribe is 1-888-727-5505. Or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Unknown Speaker 15:  
+[03:52:57] Unknown Speaker 15 (recording):  
 I'm with a society. Sorry, it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
 
-[03:53:04] Art Bell:  
-And you lying sucker, the Mystical Order of the Declawed Gerbil. My eye. I don't believe it for a second. Oh really? Declawed Gerbil. no such thing.
+[03:53:04] Art Bell (recording):  
+And you lying sucker, the Mystical Order of the Declawed Gerbil. My eye. I don't believe it for a second.
 
-[03:53:15] Unknown Speaker 15:  
+[03:53:13] Unknown Speaker 15 (recording):  
+Oh really?
+
+[03:53:14] Art Bell (recording):  
+Declawed Gerbil. no such thing.
+
+[03:53:15] Unknown Speaker 15 (recording):  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
-[03:53:21] Art Bell:  
+[03:53:21] Art Bell (recording):  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here, Mister Porter. The declawed gerbil. My butt.
 
 [03:53:33] Art Bell (recording):  
