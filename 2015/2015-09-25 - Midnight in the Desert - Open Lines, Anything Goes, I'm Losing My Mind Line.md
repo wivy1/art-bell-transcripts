@@ -1117,7 +1117,7 @@ Hey, remember when you had Dan Aykroyd on?
 Do I? Did I have Dan?
 
 [01:03:29] Caller 13 (Chris):  
-You Dan Aykroyd on? He had like a documentary on about.
+You had Dan Aykroyd on. He had like a documentary on about.
 
 [01:03:32] Art Bell:  
 It was a very short. I think it was a very short appearance.
