@@ -524,7 +524,7 @@ Yeah, I'm ready. I'm ready. Let me grab the right phone. All right, I'm back. No
 All right, I have no idea what lies ahead, but there's only one way to find out, and I guess this would be East of the Rockies. East of the Rockies. If it's you, you're on the air.
 
 [01:41:14] Caller 1 (Jeff):  
-Yes, this is the Rockies, Jeff, calling from Ferguson, Missouri.
+Yes, this is East of the Rockies, Jeff calling from Ferguson, Missouri.
 
 [01:41:19] Art Bell:  
 Okay, welcome.
