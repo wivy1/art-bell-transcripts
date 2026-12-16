@@ -2419,7 +2419,7 @@ I've got a story for you. I don't know what it is. Time travel, space travel. I 
 Whoa!
 
 [02:57:36] Caller 54:  
-And I said, " What are you talking about?" She says, " Well, you were here last night, remember?" And I go, " What?" She said, " I was I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me. And I said, Rhonda, I'm at home. I'm 400 miles away. Right. No, no, no, no, no. You're pulling my leg. She said. Now I'm mad at you because now you you're telling me you know you don't believe me and you were here. Anyway, she moved back to my home city.
+And I said, " What are you talking about?" She says, " Well, you were here last night, remember?" And I go, " What?" She said, " I was I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me." And I said, "Rhonda, I'm at home. I'm 400 miles away." Right. No, no, no, no, no. You're pulling my leg. She said. Now I'm mad at you because now you you're telling me you know you don't believe me and you were here. Anyway, she moved back to my home city.
 
 [02:58:12] Art Bell:  
 Yes.
