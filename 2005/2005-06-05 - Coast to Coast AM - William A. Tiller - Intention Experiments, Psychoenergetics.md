@@ -2302,7 +2302,10 @@ Imprinting the devices that you noted two, four, and six individuals partaking t
 Yeah, but I had I haven't studied odd numbers.
 
 [02:23:40] Caller 17:  
-Yeah, I was wondering if there was a particular significance to the even numbers.
+Yeah, I was wondering if there was a particular reason.
+
+[02:23:42] Art Bell:  
+Significance to the even numbers?
 
 [02:23:46] William A. Tiller:  
 There were really only- That was just happenstance.
