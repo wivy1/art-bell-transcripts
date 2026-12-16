@@ -1405,7 +1405,7 @@ I know you're going through some growing pains a little bit with the technical a
 Okay, sir. Our our time is very nearly up. We're at a break,
 
 [01:33:09] Caller 9:  
-So my my my two quick questions. First of all, you said you asked her, you asked your guest about how witchcraft works.
+So my two quick questions. First of all, you said you asked her, you asked your guest about how witchcraft works.
 
 [01:33:17] Art Bell:  
 Yes,
