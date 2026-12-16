@@ -2054,7 +2054,13 @@ Hey, Dr. Anderson, how are you doing?
 I'm doing fine tonight. How about yourself?
 
 [02:19:35] Caller 4:  
-Thank you. Oh, not bad. Yeah, I wonder if you could explain to me. Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is is like the time present today, or did I misunderstand that? I'm not sure of what you just said. Okay, he said that that the explanation for time that there was no explanation for time as far as. Some parts of physics,
+Thank you. Oh, not bad. Yeah, I wonder if you could explain to me. Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is is like the time present today, or did I misunderstand that?
+
+[02:20:04] Art Bell:  
+I'm not sure of what you just said.
+
+[02:20:06] Caller 4:  
+Okay, he said that that the explanation for time that there was no explanation for time as far as. Some parts of physics,
 
 [02:20:18] Art Bell:  
 Yes.
