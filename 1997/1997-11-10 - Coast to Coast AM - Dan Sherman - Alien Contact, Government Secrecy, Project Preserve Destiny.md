@@ -1196,7 +1196,13 @@ Okay, good. Good, finally. Somebody else is on. Do you remember the very end of 
 Jodie Foster.
 
 [01:50:19] Art Bell:  
-Jodie Foster about the entire experience she had had. Remember that, and they were saying things like, "Do you have one shred of proof, anything tangible whatsoever, that could help us believe your story?" And guess what her answer was. I know what her answer was. I'm wondering what yours is.
+Jodie Foster about the entire experience she had had. Remember that, and they were saying things like, "Do you have one shred of proof, anything tangible whatsoever, that could help us believe your story?"
+
+[01:50:40] Dan Sherman:  
+And guess what her answer was?
+
+[01:50:42] Art Bell:  
+I know what her answer was. I'm wondering what yours is.
 
 [01:50:47] Dan Sherman:  
 It's a very very good correlation to it, and of course they touched on the I think a lot in the spiritual aspect of equating it to it and faith and all that stuff.
