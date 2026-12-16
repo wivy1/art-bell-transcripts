@@ -1255,10 +1255,7 @@ Well, even stay with this shot for just a second, SOHO One. It's very clear. It'
 Right?
 
 [01:43:01] Art Bell:  
-And they come through quite clearly. I see no other artifacts. What would be called artifacts, but this object to the left of the sun,
-
-[01:43:12] Robert Ghost Wolf:  
-Which looks like the rear end of an Edsel,
+And they come through quite clearly. I see no other artifacts. What would be called artifacts, but this object to the left of the sun, which looks like the rear end of an Edsel.
 
 [01:43:15] Art Bell:  
 It well, or you know, some would say a flying saucer. It kind of looks like a flying saucer, frankly, Robert. A ship.
