@@ -399,7 +399,7 @@ Well, I don't. I'm not certain whether he really saw an object or not. I I think
 [00:53:04] Art Bell:  
 All right, let's play it. Let's let the audience decide for themselves. It is an odd beeping sound. The audio level was very low. I hope you'll be able to hear it. Here is the sound.
 
-[00:53:16] Unknown Speaker 4:  
+[00:53:16] Unknown Speaker 4 (recording):  
 Again, the the object is quite close by. The compass is steady.
 
 [00:53:49] Art Bell:  
