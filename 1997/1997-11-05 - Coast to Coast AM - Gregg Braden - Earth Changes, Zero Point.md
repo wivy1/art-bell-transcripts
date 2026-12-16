@@ -713,7 +713,7 @@ Now, where we're going with this is as we're barreling down this road toward the
 [01:02:49] Art Bell:  
 It will be preceded by obvious emotional changes. Now, I just threw that in because we're out of time, so hold tight. We'll come back after the top of the hour. Oh my,
 
-Gregg Braden is my guest. You're listening to Coast AM.
+Gregg Braden is my guest. You're listening to Coast to Coast AM.
 
 [01:03:08] Ross Mitchell:  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
