@@ -928,25 +928,25 @@ Historically, it's been an instantaneous process, and so what I'm thinking, and 
 [01:34:20] Art Bell:  
 All right, we don't have a lot of time, so let's see how many calls we can get in. East of the Rockies, you're on the air with Moira Timms. Hi.
 
-[01:34:27] Caller 5:  
+[01:34:27] Caller 5 (Stephen):  
 Ah, how you doing? Ah, I wanted to backtrack a little bit, if I may. You may. Where are
 
 [01:34:32] Art Bell:  
-Where are you, sir? I'm
+Where are you, sir?
 
-[01:34:33] Caller 5:  
-In Baton Rouge, Louisiana. All right,
+[01:34:33] Caller 5 (Stephen):  
+I'm in Baton Rouge, Louisiana. My name is Stephen.
 
 [01:34:35] Art Bell:  
-Stephen.
+All right, Stephen.
 
-[01:34:36] Caller 5:  
-All right, Stephen. back. I believe it. I believe it was in the last hour. You were talking about the tombs underneath the Sphinx.
+[01:34:36] Caller 5 (Stephen):  
+Back. I believe it. I believe it was in the last hour. You were talking about the tombs underneath the Sphinx.
 
 [01:34:43] Art Bell:  
 Yes.
 
-[01:34:44] Caller 5:  
+[01:34:44] Caller 5 (Stephen):  
 I've been very interested in that, and there was a couple of things I was wondering, and I wanted to touch on. First of all, I wanted to know if there was any way, you know, you could tell me how I could follow that. Where would I go to get information on that?
 
 [01:35:00] Art Bell:  
