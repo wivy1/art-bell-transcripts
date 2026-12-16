@@ -1470,12 +1470,15 @@ Mm-hmm.
 Yeah. Seemingly, yes. But we have, we can't just say, hey, well, today we're going to find the Mars explorer. Somebody has to have a reason, or someone needs to ask.
 
 [01:25:01] Art Bell:  
-No, that certainly makes sense. All right, let's go to the phones. First-time caller line, you're on the air with Beverly Jaegers. Hi.
+No, that certainly makes sense. All right, let's go to the phones. First-time caller line, you're on the air with Beverly Jaegers.
 
-[01:25:09] Unknown Speaker 4:  
+[01:25:07] Caller 1:  
+Hi.
+
+[01:25:09] Art Bell:  
 Hello.
 
-[01:25:09] Caller 1:  
+[01:25:09] Beverly Jaegers:  
 Hello.
 
 [01:25:10] Art Bell:  
@@ -1511,7 +1514,7 @@ Yes, I, I, to be honest with you, my dear, I cannot think of a single profession
 [01:26:18] Caller 1:  
 Really, I find everything so interesting. Like I, I chose biochemistry because I like physics and math and biological functions and everything. So I'm really interested in knowing about everything. And it seems like this really gives you an opportunity to touch on things that you can't, you know, always get from the book.
 
-[01:26:37] Unknown Speaker 5:  
+[01:26:37] Unknown Speaker 4:  
 Well,
 
 [01:26:38] Art Bell:  
@@ -1670,7 +1673,7 @@ Yes, I was wanting to know earlier. She said something about they looked at calc
 [01:32:52] Beverly Jaegers:  
 That's right.
 
-[01:32:52] Unknown Speaker 6:  
+[01:32:52] Unknown Speaker 5:  
 Yes.
 
 [01:32:53] Caller 3:  
@@ -1964,7 +1967,7 @@ Probably just as well.
 [01:48:22] Beverly Jaegers:  
 Yeah, actually, right. All
 
-[01:48:27] Unknown Speaker 7:  
+[01:48:27] Unknown Speaker 6:  
 Right,
 
 [01:48:27] Art Bell:  
@@ -2110,7 +2113,7 @@ I guess we could put it another way. How bad will the environmental degradation 
 [01:53:52] Caller 8 (Donald):  
 Yeah,
 
-[01:53:53] Unknown Speaker 8:  
+[01:53:53] Unknown Speaker 7:  
 That's not hard to answer.
 
 [01:53:54] Art Bell:  
@@ -2422,7 +2425,7 @@ Oh yeah, and I know in in a few years he probably would cut our taxes, but
 [02:10:11] Art Bell:  
 No, he means it. I I mean he's talking about restructuring the whole damn tax thing, and that's exactly what
 
-[02:10:17] Unknown Speaker 9:  
+[02:10:17] Unknown Speaker 8:  
 He.
 
 [02:10:17] Caller 12:  
@@ -2596,7 +2599,7 @@ I don't think crazy. I don't. Do you? I I guess the question that I have is: Is 
 [02:15:05] Art Bell:  
 Yes, sir. I think there is. I'll tell you what you do. You listen tomorrow night. Tonight, actually. Is it real? Yes, it is. In other words, are ghosts real? Yes, they are. They sure are. And if you'll listen tomorrow night, you'll. By the time it's over, you won't have any doubts. It's a really, really important topic. On top of being really scary to listen to, and some people like it just for that part alone. And it's scary. It's. It's a proof. if you listen carefully, that we exist beyond the physical, and that's why I do those programs. I think that's why they're so popular. I don't know. It seems such a universal thing that people like you experience things like that associated with death. That so many times we get stories of people who have just passed giving signals. I know, I know. You can argue sometimes, or you can try that. Well, it's just the human mind grieving. But what did the man who was just on the line have to grieve about that night? Or is he just connecting an event and a weird feeling with something that occurred the next day, creating his own sort of coincidence. I don't know, but I definitely lean toward the side that what you're going to hear tomorrow night, and you've heard on other shows like it, is simply as real in its own way as the life that we lead consciously right now. Does that make sense? It does to me. A half-hour break. We will be right back.
 
-[02:17:14] Unknown Speaker 10:  
+[02:17:14] Unknown Speaker 9:  
 As the old saying goes, don't touch that dial.
 
 [02:18:24] Ross Mitchell:  
@@ -3085,7 +3088,7 @@ Yes, it
 
 Does.
 
-[02:34:22] Unknown Speaker 11:  
+[02:34:22] Unknown Speaker 10:  
 Places you wouldn't think.
 
 [02:34:24] Art Bell:  
