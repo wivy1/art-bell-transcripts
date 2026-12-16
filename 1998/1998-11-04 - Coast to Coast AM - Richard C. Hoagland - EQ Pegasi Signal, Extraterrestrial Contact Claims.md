@@ -1068,10 +1068,7 @@ Dumb question: Would this, whatever it is, be too far away to be optically obser
 Oh, I mean the physical size of this thing is, you know, what, 30 feet, 50 feet, 100 feet?
 
 [01:06:56] Art Bell:  
-Who knows?
-
-[01:06:56] Richard C. Hoagland:  
-You're not going to see it in an optical telescope.
+Who knows? You're not going to see it in an optical telescope.
 
 [01:06:58] Art Bell:  
 Okay.
