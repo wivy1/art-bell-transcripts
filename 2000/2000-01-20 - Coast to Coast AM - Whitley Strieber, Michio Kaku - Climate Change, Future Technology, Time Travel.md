@@ -323,10 +323,10 @@ At once it was.
 And once it was, but commodity prices have been dropping for seventy years, and commodity prices will continue their slow decline into the twenty-first century. And there's a shift now away from commodity capital to intellectual capital. So those nations that invest in education, science, technology, cyberspace, the internet, they're going to reap tremendous rewards. Three months ago, I was in Singapore. In fact, I was in Singapore twice last year. And you know, in the 1940s, Singapore was a sleepy port for sailors, prostitutes, and drunks. Now, Singapore is a fantastic leader in cyberspace with glass buildings and skyscrapers everywhere you go in Singapore. And it's because they invested in intellectual capital.
 
 [00:28:51] Art Bell:  
-Not everybody applauds a change, by
+Not everybody applauds a change, by the way.
 
 [00:28:53] Michio Kaku:  
-The way. That's right. Of course, you don't want to spit on the street. You might get a whip if you spit on the streets of Singapore.
+That's right. Of course, you don't want to spit on the street. You might get a whip if you spit on the streets of Singapore.
 
 [00:28:59] Art Bell:  
 Yes, that's right.
