@@ -767,7 +767,7 @@ I can only say probably because the only thing that Bob read in the document is 
 Let me give you this to chew on. I interview a really bright guy who annoys the hell out of my audience when I have him on. His name is Matthew Alper, and it is his contention, John, that we are wired to worship, wired to worship. That there is some aspect of the human brain, and sure enough, you know, you can go find some tribe that hasn't been touched by man, and they worship something: the sun, the moon, the wind, whatever. They worship something. In some cases, making sacrifices. In other words, everybody is wired to this belief that we cannot deal with the concept of mortality, and so the brain, in its own defense, is wired to worship, and he takes a lot of flak for that. But doesn't that kind of make sense with what you just said about our creators and the experiment and all the rest? Wired to worship.
 
 [01:43:56] John Lear:  
-I would agree that we're wired, but we certainly have to. I mean, we have to hold on to something.
+I wouldn't agree that we're wired, but we certainly have to. I mean, we have to hold on to something.
 
 [01:44:02] Art Bell:  
 Yes, yes, we have to hold on to something. Well, if you were our creators and you were setting up the experiment, you might wire your experiment to have religious to tend toward having to have religious belief for the whole control thing.
