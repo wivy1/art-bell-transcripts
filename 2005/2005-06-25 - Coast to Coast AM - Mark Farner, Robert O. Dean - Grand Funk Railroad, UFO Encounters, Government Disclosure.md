@@ -65,7 +65,13 @@ Every word of it's true, huh? No kidding.
 Yeah.
 
 [00:07:23] Art Bell:  
-That's. I've got to ask you about that. Actually, playing rock and roll music in the years I did, being a DJ, it had its- it's, you know, we had our own groupies. Oh yeah, had a pretty good number of groupies, but nothing, nothing like you guys must have experienced. What was it like?
+That's. I've got to ask you about that. Actually, playing rock and roll music in the years I did, being a DJ, it had its- it's, you know, we had our own groupies.
+
+[00:07:35] Mark Farner:  
+Oh, yeah.
+
+[00:07:35] Art Bell:  
+We had a pretty good number of groupies, but nothing, nothing like you guys must have experienced. What was it like?
 
 [00:07:43] Mark Farner:  
 It was a beautiful thing. I mean, you know, for all that male energy within a young man to be have the focal of you know thousands of women at one time. I mean, the guys were there too, brother. But
