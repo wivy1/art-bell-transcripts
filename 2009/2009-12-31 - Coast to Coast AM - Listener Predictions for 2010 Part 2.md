@@ -1443,7 +1443,13 @@ We've ever had. Yeah.
 Yeah.
 
 [01:39:39] Caller 32 (Chris):  
-And there's a reason for that. And that would be. I mean, well, I think that because of the kinds of things that are happening in the world, it's everybody is thinking and everybody is concentrating more on those events and those, for want of a better word, call them confluence of eventuality. Okay, and when people start doing that, they I think we're all connected, but we're most of the time we're just distracted and we don't even know it. But in and you know, and you can call it intuition, you can call it common sense, or you can call it a lot of things. But I think that we're we are more aware of what's going on, and we and I think the predictions are going to be more right on than ever before.
+And there's a reason for that.
+
+[01:39:42] Art Bell:  
+And that would be?
+
+[01:39:43] Caller 32 (Chris):  
+I mean, well, I think that because of the kinds of things that are happening in the world, it's everybody is thinking and everybody is concentrating more on those events and those, for want of a better word, call them confluence of eventuality. Okay, and when people start doing that, they I think we're all connected, but we're most of the time we're just distracted and we don't even know it. But in and you know, and you can call it intuition, you can call it common sense, or you can call it a lot of things. But I think that we're we are more aware of what's going on, and we and I think the predictions are going to be more right on than ever before.
 
 [01:40:32] Art Bell:  
 Yeah, I agree with you. I agree. What is yours?
