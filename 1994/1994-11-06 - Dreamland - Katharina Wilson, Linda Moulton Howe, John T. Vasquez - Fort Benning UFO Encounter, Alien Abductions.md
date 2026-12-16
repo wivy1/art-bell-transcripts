@@ -35,51 +35,51 @@ This is John Vasquez now speaking in his own firsthand eyewitness testimony abou
 [00:03:42] Art Bell:  
 Okay, excellent. Here comes the report.
 
-[00:03:46] John T. Vasquez:  
+[00:03:46] John T. Vasquez (recording):  
 And by this time it was already coming down to Charlie Company, and it was just this one ball of light, and it was about 15 feet in the air, maybe 10, and, and, and I didn't know what that thing was. I thought it was still a truck or jeep, and and when I pulled myself backwards, I looked up at the guy who was in front of me, and, and he was standing there asleep, with his head bowed, and his eyes closed. Eyes closed. He was asleep, so I pulled myself backwards, leaned backwards a little, and by this time I don't know what happened, but I guess I became unconscious or something.
 
-[00:04:31] Linda Moulton Howe:  
+[00:04:31] Linda Moulton Howe (recording):  
 Do you remember going to black, or your body moving, or did you?
 
-[00:04:34] John T. Vasquez:  
+[00:04:34] John T. Vasquez (recording):  
 No, it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness. I mean, crossly, somehow falling asleep.
 
-[00:04:49] Linda Moulton Howe:  
+[00:04:49] Linda Moulton Howe (recording):  
 And the sound of your commander's voice as he was speaking from the podium?
 
-[00:04:54] John T. Vasquez:  
+[00:04:54] John T. Vasquez (recording):  
 I, I didn't hear him at all.
 
-[00:04:56] Linda Moulton Howe:  
+[00:04:56] Linda Moulton Howe (recording):  
 Okay.
 
-[00:04:56] John T. Vasquez:  
+[00:04:56] John T. Vasquez (recording):  
 I was fixed on this light.
 
-[00:04:58] Linda Moulton Howe:  
+[00:04:58] Linda Moulton Howe (recording):  
 Right.
 
-[00:04:59] John T. Vasquez:  
+[00:04:59] John T. Vasquez (recording):  
 And I had, and I was, you know, moving backwards. By this time, when I saw this light and saw this guy's face, and standing asleep, so I moved back, and this time became real unconscious a little bit.
 
 And I don't know how long that was, but when I came to, I couldn't move. My feet were frozen, or I couldn't move my legs. I tried to move my legs, but I couldn't move.
 
-[00:05:23] Linda Moulton Howe:  
+[00:05:23] Linda Moulton Howe (recording):  
 And what were you seeing?
 
-[00:05:25] John T. Vasquez:  
+[00:05:25] John T. Vasquez (recording):  
 I was looking at my foot.
 
-[00:05:27] Linda Moulton Howe:  
+[00:05:27] Linda Moulton Howe (recording):  
 So your, your head is down-
 
-[00:05:29] John T. Vasquez:  
+[00:05:29] John T. Vasquez (recording):  
 And when I came to, I looked at my foot, both my feet, and I tried to move, and I couldn't. So when I looked looked up, I turned my right body, and I noticed that there's about 30 people still standing around, and the CO was standing there behind a podium, and I saw my buddy who was standing right next to me, to my right, running, and a lot of other guys are running into the trees and underneath the building.
 
-[00:06:05] Linda Moulton Howe:  
+[00:06:05] Linda Moulton Howe (recording):  
 And the commander, was he asleep, paralyzed, or what?
 
-[00:06:09] John T. Vasquez:  
+[00:06:09] John T. Vasquez (recording):  
 When when I couldn't move, I had to call my buddy to come back to help me, and he did come back. And he had to physically pull me away from where I was standing at. And when he did that, we we pulled. I pulled out out of that place where I was standing, and we started to run.
 
 And I I called my buddy who was on my left hand side now that I wanted to see the CO, and and he was screaming something, but I I didn't understand what he was saying. I wanted to see. I was screaming. I was screaming too, and and I was I wanted to see the CO. So we ran over to the CO, and he was standing behind a podium, asleep, with his eyes closed. Yeah, yeah, eyes closed, and his head was partially bowed, and he's standing there asleep. And I screamed, I know I screamed, "Wake up," out loud, out loud, and he wouldn't.
@@ -90,22 +90,22 @@ And what and by this time, this ball of light, huge ball light, just showed up i
 
 and and at this time we saw the four people that was underneath the building, the first building, and we started screaming for them to to tell us what what was what was going on, what was this this ball light, and they were out, unconscious.
 
-[00:08:44] Linda Moulton Howe:  
+[00:08:44] Linda Moulton Howe (recording):  
 Really?
 
-[00:08:45] John T. Vasquez:  
+[00:08:45] John T. Vasquez (recording):  
 They didn't move. I know we were screaming out loud for that same guy who just just talked to us, but there were only four of them underneath there, and they were all out, lying there, just out, didn't move or anything.
 
-[00:08:59] Linda Moulton Howe:  
+[00:08:59] Linda Moulton Howe (recording):  
 And did the light seem to respond in any way to the sound of your yell?
 
-[00:09:03] John T. Vasquez:  
+[00:09:03] John T. Vasquez (recording):  
 No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of the the thing, and it was so bright, I I I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
 
-[00:09:34] Linda Moulton Howe:  
+[00:09:34] Linda Moulton Howe (recording):  
 Sure, yeah, it's like looking right into one of them.
 
-[00:09:37] John T. Vasquez:  
+[00:09:37] John T. Vasquez (recording):  
 Yeah, it was that bright, and it was coming around, and and my buddy shook. My buddy was laying next to me to my to my left, and he shook me and he yanked me and shook me and says, "John, what is it? What is it?" And I kind of, I guess, I can't stop looking at this. I can't, and I I turn to my my friend and I tell him, "Whatever it is, it's coming this way."
 
 About this time, I started to feel a pressure on my forehead, a real pressure, and it was kind of a squeezing type pressure. And and I was going, I was screaming, screaming out loud, the pain, the pain, and I felt this this pain on my left forehead, and I heard, "Don't be afraid."
