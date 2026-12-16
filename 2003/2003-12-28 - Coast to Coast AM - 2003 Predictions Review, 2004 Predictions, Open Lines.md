@@ -514,7 +514,13 @@ Yeah.
 I think it's going to be something in the range of the 10,500 to 12,000 BC range. Wow. But then again, I'm getting images of a possible, you know,
 
 [00:26:48] Art Bell:  
-You know what? All right, it seems likely, doesn't it? It does seem likely that there could be such a thing because life is here now. Life could have been here and erased for some reason at an earlier time. It's likely. Yeah, many times. The only thing is, you know, if there had been, and I said this, I someone the other night, if there had been an ancient civilization that achieved space travel, you know, something that magnificent, right? Right. There would be. Where the hell are the artifacts?
+You know what? All right, it seems likely, doesn't it? It does seem likely that there could be such a thing because life is here now. Life could have been here and erased for some reason at an earlier time. It's likely.
+
+[00:27:02] Caller 6 (AJ):  
+Many times.
+
+[00:27:03] Art Bell:  
+Yeah, many times. The only thing is, you know, if there had been, and I said this, I someone the other night, if there had been an ancient civilization that achieved space travel, you know, something that magnificent, right? Right. There would be. Where the hell are the artifacts?
 
 [00:27:23] Caller 6 (AJ):  
 Well, that's a good one. I think that some of them are out there.
