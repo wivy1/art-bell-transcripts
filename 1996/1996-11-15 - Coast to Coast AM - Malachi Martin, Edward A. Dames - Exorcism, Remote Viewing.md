@@ -358,22 +358,10 @@ Major, you've no idea. I've looked forward to this very much. Art made me his co
 Huh?
 
 [00:38:32] Malachi Martin:  
-Really? Two
+Really?
 
 [00:38:32] Edward A. Dames:  
-Of us. I hope we have
-
-[00:38:34] Malachi Martin:  
-The
-
-[00:38:34] Edward A. Dames:  
-Same key. Had
-
-[00:38:35] Malachi Martin:  
-A
-
-[00:38:35] Edward A. Dames:  
-Ball around our foot.
+Two of us. I hope we have the same key. Had a ball around our foot.
 
 [00:38:37] Malachi Martin:  
 Yes, we have. Well, tell me this. I feel like follow my leader in this matter because I'm purely and simply a non-technician as regards psychiatry or psychology or therapy or anything like that.
