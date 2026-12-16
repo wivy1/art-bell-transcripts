@@ -445,115 +445,115 @@ About. Yeah, it's irrelevant. This isn't about me. Then how can you come down an
 [00:52:00] Art Bell:  
 Well, all right, I have some comments. That of course is true. My comment about Di is that she had a very tragic life. I mean, here is a woman basically who entered into what was basically an arranged marriage that was loveless. She was hounded by photographers. Yes, she used them as well. She tried good things. She seemed to be a gracious person, and I would not speak ill of her because I don't know anything to say ill of her. So I can't imagine why anybody would spend a lot of time raging against her on the radio. Why? To what end? That's just baloney. First time caller line, you're on the air. Hi. Hi. Where are you?
 
-[00:53:02] Caller 8 (Hank):  
+[00:53:02] Caller 8 (Hank Mann):  
 This is Hank calling from Silverdale, Washington.
 
 [00:53:04] Art Bell:  
 Yes, Hank.
 
-[00:53:05] Caller 8 (Hank):  
+[00:53:05] Caller 8 (Hank Mann):  
 I want to talk to you about your KENI trip.
 
 [00:53:06] Art Bell:  
 All right.
 
-[00:53:08] Caller 8 (Hank):  
+[00:53:08] Caller 8 (Hank Mann):  
 You and I worked there together.
 
 [00:53:10] Art Bell:  
 We did.
 
-[00:53:11] Caller 8 (Hank):  
+[00:53:11] Caller 8 (Hank Mann):  
 In the seventies, I was the general manager.
 
 [00:53:13] Art Bell:  
 This would be Hank Mann.
 
-[00:53:15] Caller 8 (Hank):  
+[00:53:15] Caller 8 (Hank Mann):  
 Right.
 
 [00:53:16] Art Bell:  
 Oh, God. Hi, Hank.
 
-[00:53:17] Caller 8 (Hank):  
+[00:53:17] Caller 8 (Hank Mann):  
 Well, you sure brought up some names, evoked some names with Gene Shedlock and Steve London and Charlie Gray.
 
 [00:53:24] Art Bell:  
 I drove around Anchorage with Steve and Gene, and they're doing fine. And Charlie Gray is doing even better. I mean, this guy's seventy-six years old now, and he's still climbing the
 
-[00:53:37] Caller 8 (Hank):  
+[00:53:37] Caller 8 (Hank Mann):  
 Towers. I can't believe it. I remember used to climb those towers and work out there in that sixty below zero weather for the Fur Rendezvous and the Midnight Sun Six Hundreds race up to Fairbanks.
 
 [00:53:46] Art Bell:  
 Yeah, I remember sitting out at the checkpoint shivering,
 
-[00:53:50] Caller 8 (Hank):  
+[00:53:50] Caller 8 (Hank Mann):  
 Right?
 
 [00:53:50] Art Bell:  
 Describing the dog sled teams coming by. Yeah, Charlie Gray evokes. You'll see a current photograph of him on the website if you can get up there, Hank.
 
-[00:54:01] Caller 8 (Hank):  
+[00:54:01] Caller 8 (Hank Mann):  
 I'm not computer literate yet.
 
 [00:54:03] Art Bell:  
 Well, all right, then get someone who is and get the fish, and you'll see, Charlie. It looks like he hasn't aged. I think the cold preserves you. Preserves me, something like that. Anyway, I remember Charlie from K E N I. Charlie was a very unusual engineer. You'd be sitting there doing a show, and if Charlie thought something had to be replaced, I mean, those were the days we used turntables, right? Charlie would come in and he would take remove the turntable, and you'd say, Charlie, I'm on the air, and he'd say, Well, then talk.
 
-[00:54:37] Caller 8 (Hank):  
+[00:54:37] Caller 8 (Hank Mann):  
 Oh, that's Charlie.
 
 [00:54:41] Art Bell:  
 That's right.
 
-[00:54:42] Caller 8 (Hank):  
+[00:54:42] Caller 8 (Hank Mann):  
 It really is Charlie, or he would just come in and be banging around and making noise while you're doing a newscast. That's that's right,
 
 [00:54:50] Art Bell:  
 That's right. You're not important. This engineering work has to go forward.
 
-[00:54:54] Caller 8 (Hank):  
+[00:54:54] Caller 8 (Hank Mann):  
 Well, is the studio still at the Forest Park Drive location where the last day I saw you drove off?
 
 [00:54:59] Art Bell:  
 No, sir.
 
-[00:54:59] Caller 8 (Hank):  
+[00:54:59] Caller 8 (Hank Mann):  
 Car and your long hair.
 
 [00:55:01] Art Bell:  
 No, sir. No, sir. That is now a monument. The building is a monument. It's a private residence, but it has been declared a monument. And I went by and took a photograph of it. I've got it. I didn't put it up on the website, but I've got a photograph of the building. They've got a brand new building. Everything is now computers. You know the big change.
 
-[00:55:24] Caller 8 (Hank):  
+[00:55:24] Caller 8 (Hank Mann):  
 Well, yeah. One of the things I wanted to mention to you too is I read in your book is you don't remember how you got to Vietnam. Did I bring the orphans out?
 
 [00:55:31] Art Bell:  
 Oh, I don't remember how I got there.
 
-[00:55:35] Caller 8 (Hank):  
+[00:55:35] Caller 8 (Hank Mann):  
 Yeah, I remember you flew on Alaska Airlines. We arranged that.
 
 [00:55:38] Art Bell:  
 That's correct
 
-[00:55:39] Caller 8 (Hank):  
+[00:55:39] Caller 8 (Hank Mann):  
 Through their Anchorage and their Seattle office. But it was in conjunction with the the Anchorage JCs.
 
 [00:55:46] Art Bell:  
 That's right.
 
-[00:55:46] Caller 8 (Hank):  
+[00:55:46] Caller 8 (Hank Mann):  
 Chamber of Commerce.
 
 [00:55:47] Art Bell:  
 Well, did you know, Hank, that a couple of those children who were you know just tights when we brought them out later came back and tried to find out how they got here, and they went up and made a trek to Anchorage and went to the newspaper and went through the archives, got my name, had KENI get hold of me, and I got to talk to some of these used to be youngsters who are now became straight A college students and have graduated and have families and it was rather emotional and the Anchorage paper about four or five years ago ran a front page story about that reunion.
 
-[00:56:32] Caller 8 (Hank):  
+[00:56:32] Caller 8 (Hank Mann):  
 Well, you did a wonderful thing there, Arthur.
 
 [00:56:35] Art Bell:  
 Thank you, my friend.
 
-[00:56:35] Caller 8 (Hank):  
+[00:56:35] Caller 8 (Hank Mann):  
 You've always been a humanitarian. One of the things I admired about you is the way you dealt with people and like somebody asked you the other night on your show, they want to know how do you learn all the things you learn and how do you know all the things you know. You continue to amaze me after twenty some years of knowing you and I listen to you every single day and I just day is not complete without the Art Bell show.
 
 [00:56:58] Art Bell:  
