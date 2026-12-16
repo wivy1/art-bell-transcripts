@@ -1562,19 +1562,22 @@ Hi. This is Stan and Krista from Esperance, Washington.
 [01:21:11] Art Bell:  
 Welcome to the program.
 
-[01:21:12] Caller 21 (Stan and Krista):  
+[01:21:12] Caller 21 (Stan):  
 Hi. Thank you, Roswells, and this is Stan J. on BellGab. My wife has a story about a ghost that she encountered that she's going to tell you about.
 
 [01:21:28] Art Bell:  
 All right. So you made the call and then she gets to do the talk. We're-
 
-[01:21:32] Caller 21 (Stan and Krista):  
-I'm coaching her through it. I've been listening to you for years. And she's a newbie. Well, I grew up listening to you, actually.
+[01:21:32] Caller 21 (Stan):  
+I'm coaching her through it. I've been listening to you for years. And she's a newbie.
+
+[01:21:40] Caller 21 (Krista):  
+Well, I grew up listening to you, actually.
 
 [01:21:42] Art Bell:  
 Really?
 
-[01:21:43] Caller 21 (Stan and Krista):  
+[01:21:43] Caller 21 (Krista):  
 Yes, I grew up like through my grandparents. My grandparents listened to you, and I like.
 
 [01:21:51] Art Bell:  
@@ -1676,13 +1679,13 @@ Yes.
 [01:25:12] Art Bell:  
 So as you look at each other, I mean, really examine each other. Is there anything somewhat alien about the other?
 
-[01:25:24] Caller 21 (Stan and Krista):  
+[01:25:24] Caller 21 (Stan):  
 I don't know. This is not a joke. My wife might have a more interesting answer to that question.
 
 [01:25:36] Art Bell:  
 All right.
 
-[01:25:37] Caller 21 (Stan and Krista):  
+[01:25:37] Caller 21 (Krista):  
 He definitely.
 
 [01:25:40] Art Bell:  
