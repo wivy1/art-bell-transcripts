@@ -630,14 +630,20 @@ And we never have children at a place when we're doing it. If they have children
 [00:57:52] Art Bell:  
 Makes sense to me because I wouldn't be there myself. All right, here we go. Listen.
 
+[00:57:55] Jenny (recording):  
+Thank you.
+
 [00:57:55] EVP recording:  
-Thank you. Hi, buddy. Hi, buddy. Hi, buddy.
+Hi, buddy. Hi, buddy. Hi, buddy.
 
 [00:58:03] Art Bell:  
 Oh, there it is. Now I'm going to let you hear this again. It is really quite clear. It does. You can hear the thank you, and then you can quite hear clearly hear the bye bye, and it does sound like a child's voice. Listen again.
 
+[00:58:17] Jenny (recording):  
+Thank you.
+
 [00:58:17] EVP recording:  
-Thank you. Hi, buddy. Hi, buddy. Hi, buddy.
+Hi, buddy. Hi, buddy. Hi, buddy.
 
 [00:58:25] Art Bell:  
 That one's a little clear, guys. Oh, sorry, guys and gals. That one's a little clear for my taste, and that does sound like a child.
@@ -897,8 +903,11 @@ And this voice comes in and says, nap cat, and there's a whistle and a meow.
 [01:16:51] Art Bell:  
 What? Really? All right, let's listen to this.
 
+[01:16:53] Barbara McBeath (recording):  
+Take a little cat nap for a little while.
+
 [01:16:53] EVP recording:  
-Take a little cat nap for a little while. Now, Calvin. Now, Calvin. Now, Calvin.
+Now, Calvin. Now, Calvin. Now, Calvin.
 
 [01:17:08] Art Bell:  
 Whoa, that's pretty weird. How long do you and in what way do you decide what is being said during these short receptions from the other side? Do you sit down as a committee? Is there a kind of a committee that decides? Well, all right. Here's what we believe is said, and we'll present this and see what the audience thinks.
@@ -1053,7 +1062,7 @@ Yes, I was. You'll hear me ask if is anyone here, and this voice is quite low. I
 [01:29:33] Art Bell:  
 And says no. All right, here we go.
 
-[01:29:35] EVP recording:  
+[01:29:35] Barbara McBeath (recording):  
 Anyone here?
 
 [01:29:42] Art Bell:  
@@ -1119,7 +1128,7 @@ I believe they were in the car with us.
 [01:34:06] Art Bell:  
 Oh, great! Here we go.
 
-[01:34:12] EVP recording:  
+[01:34:12] Barry (recording):  
 Well, no hitchhikers.
 
 [01:34:32] Barbara McBeath:  
@@ -1206,7 +1215,7 @@ This was recorded by Roger in a cemetery. Him and Brendan were walking down one 
 [01:40:23] Art Bell:  
 Really? All right, here we go.
 
-[01:40:25] EVP recording:  
+[01:40:25] Roger (recording):  
 Born a year after the other guy.
 
 [01:40:33] Art Bell:  
@@ -1383,13 +1392,13 @@ Yes.
 [01:51:17] Art Bell:  
 And the answer was, "Of course" or "Colette." Let's see what people hear.
 
-[01:51:22] EVP recording:  
+[01:51:22] Roger (recording):  
 Are you close to me?
 
 [01:51:29] Art Bell:  
 I'm going to have to listen to that again. I didn't get much out of that one myself. Let's try it again.
 
-[01:51:33] EVP recording:  
+[01:51:33] Roger (recording):  
 Are you close to me?
 
 [01:51:39] Art Bell:  
@@ -1467,13 +1476,13 @@ We are told that periodically to get out of a place we're investigating.
 [01:53:58] Art Bell:  
 Really. Mm-hmm. All right. We'll pick up on that in a second. Let's hear this.
 
-[01:54:02] EVP recording:  
+[01:54:02] Jenny (recording):  
 The window's open.
 
 [01:54:10] Art Bell:  
 Yeah, that's clear. All right, and it did come over. Let's listen one more time. That voice definitely said "get out."
 
-[01:54:16] EVP recording:  
+[01:54:16] Jenny (recording):  
 The window's open.
 
 [01:54:22] Art Bell:  
@@ -1521,7 +1530,7 @@ And what's interesting is Raudive, who is one of the founders of all this. There
 [01:55:51] Art Bell:  
 Wow. Wow. All right, let's listen. Here we go.
 
-[01:55:56] EVP recording:  
+[01:55:56] Barbara McBeath (recording):  
 I gotta put some spray on. I'm getting eaten alive.
 
 [01:56:11] Art Bell:  
