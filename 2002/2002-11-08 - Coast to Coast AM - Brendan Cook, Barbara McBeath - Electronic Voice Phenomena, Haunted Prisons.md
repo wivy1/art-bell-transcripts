@@ -464,7 +464,13 @@ Yes, we did.
 Yeah, I've got that whole story here. What was that, Associated Press or what?
 
 [00:48:14] Brendan Cook:  
-Actually, it was Denver Post, and it did go over. Denver Post, the Associated Press. Actually, a long story. Actually, three or four of the voices from tonight's show are from the Rawlins Penitentiary.
+Actually, it was Denver Post, and it did go over. Denver Post, the Associated Press.
+
+[00:48:19] Art Bell:  
+It's a long story, actually.
+
+[00:48:21] Brendan Cook:  
+Actually, three or four of the voices from tonight's show are from the Rawlins Penitentiary.
 
 [00:48:25] Art Bell:  
 From that penitentiary, yeah. Here you are packing up your tape recorders, getting your microphones ready, getting these blank tapes that are brand new, and unwrapping the plastic and putting them in so that you're sure you're not getting anything from anywhere else. I mean, it's all quite reasonable to me and to the audience. But how do we know these voices are not coming from the id? How do we know these voices are not coming from people who want to hear them so badly that, with their conscious living brains, they're not projecting these voices?
@@ -2228,7 +2234,13 @@ Yeah. Yeah, it's because.
 You've seen, you've heard children. I mean, I have. I've heard children that sound just like that.
 
 [02:34:36] Art Bell:  
-Yeah, I have too. And that's why they're so bothersome. Yeah, I think so. Wildcard line, you're on the air with the GIS. Hello.
+Yeah, I have too.
+
+[02:34:37] Barbara McBeath:  
+Maybe that's why they're so bothersome.
+
+[02:34:39] Art Bell:  
+Yeah, I think so. Wildcard line, you're on the air with the GIS. Hello.
 
 [02:34:44] Caller 9:  
 Hi, Art. Hello. I was growing up in Northeast Ohio. My principal's name was Art Bell. A few years ago, my buddy told me to listen to you, and I thought you were him for a while, but he didn't have no tea in.
