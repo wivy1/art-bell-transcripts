@@ -89,7 +89,7 @@ Yeah, again, what are your expectations? They're talking about New Orleans being
 Exactly. Well, that's just one of those things, you know, that you have to deal with when you live down here. And when you can't get out because we weren't going to get stuck in gridlock, like God.
 
 [00:12:31] Art Bell:  
-Yeah, I know. I know. There's a lot of gridlock out there, but there's a reason.
+Yeah, I know. I know. There's a lot of gridlock out there, but there's a reason to do it.
 
 [00:12:36] Caller 1 (Scott):  
 I'm thinking maybe safer in the house than in the car. Well, we got the boat in the front yard. Right, and we got a boat moored. So just in case, we you know, we got
@@ -1229,7 +1229,7 @@ Yeah, yeah, that's right. I saw the statement from Senator McCain. That's what h
 Unfortunately the administration has made a commitment from before, long before Bush was even in office, that this isn't happening, and the fact that it is happening is just you know too bad for them. I mean, they, you know, I always say nature is numbers.
 
 [01:45:59] Art Bell:  
-I shouldn't laugh, but I mean, you can politically say, sorry, this is not happening. I mean, it's like I don't know. It's like having your wife come home, find you in bed with another woman, and just telling her you don't see this, hon. You're not seeing this.
+I shouldn't laugh, but I mean, you can politically say anything you want. Sorry, this is not happening. I mean, it's like I don't know. It's like having your wife come home, find you in bed with another woman, and just telling her you don't see this, hon. You're not seeing this.
 
 [01:46:16] Whitley Strieber:  
 It's not happening.
