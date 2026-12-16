@@ -530,19 +530,19 @@ Well, I'm divorced.
 Divorced, okay.
 
 [01:07:44] Ralph Sarchie:  
-And I have two daughters, and I have two grandsons. And Do
+And I have two daughters, and I have two grandsons. And…
 
 [01:07:48] Art Bell:  
-You worry about bringing something to your house?
+Do you worry about bringing something to your house?
 
 [01:07:52] Ralph Sarchie:  
-No. No, I don't worry about that because I've reached a different understanding than I had years ago. On what it is that I should be doing, and what's been made very clear to me is that the Blessed Mother is very important in all of this. He plays a very important role, and I know my Protestant friends aren't going to like this, but you know, the Blessed Mother is basically our protection here on earth. Jesus left her here when he is sented up into heaven on Ascension Thursday, and she is our first line of defense down here, and she protects her son Jesus protects us through his mother, and he also gives us graces through his mother because he's going to judge us, so he gives us his mother to give to be the mother of mercy, and I go to her for my protection, and I pray my rosary every day, and I wear my scapular every day, and
+No. No, I don't worry about that because I've reached a different understanding than I had years ago. On what it is that I should be doing, and what's been made very clear to me is that the Blessed Mother is very important in all of this. She plays a very important role, and I know my Protestant friends aren't going to like this, but you know, the Blessed Mother is basically our protection here on earth. Jesus left her here when he ascended up into heaven on Ascension Thursday, and she is our first line of defense down here, and she protects her son Jesus protects us through his mother, and he also gives us graces through his mother because he's going to judge us, so he gives us his mother to give to be the mother of mercy, and I go to her for my protection, and I pray my rosary every day, and I wear my scapular every day, and
 
 [01:09:02] Art Bell:  
 You really are-you really are Catholic to the core, aren't you?
 
 [01:09:06] Ralph Sarchie:  
-I live a chase life. I lead my life. I live my life basically as a priest, but outside the church, you know, I have friendships. There are people that I love, but I cannot, you know, do certain things in life, and I want to live according to the way God wants me to live, in order for me to be effective, and for Him to hear my prayers and to protect myself, my family, my investigators, and the people that I'm there helping. I need to be doing it right, and if I'm not, I won't be effective, and He will not hear my prayers. So I needed. I need to actually walk the walk in order to do what needs to be done, and I'm trying to do the best that I can.
+I live a chaste life. I lead my life. I live my life basically as a priest, but outside the church, you know, I have friendships. There are people that I love, but I cannot, you know, do certain things in life, and I want to live according to the way God wants me to live, in order for me to be effective, and for Him to hear my prayers and to protect myself, my family, my investigators, and the people that I'm there helping. I need to be doing it right, and if I'm not, I won't be effective, and He will not hear my prayers. So I needed. I need to actually walk the walk in order to do what needs to be done, and I'm trying to do the best that I can.
 
 [01:09:54] Art Bell:  
 Are there people, Ralph, who actually want to be possessed?
