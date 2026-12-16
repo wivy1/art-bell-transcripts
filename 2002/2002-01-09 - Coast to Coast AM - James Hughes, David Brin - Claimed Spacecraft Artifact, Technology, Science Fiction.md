@@ -2332,12 +2332,16 @@ Hello. This is Steve in Idaho.
 Yes, Steve.
 
 [02:27:23] Caller 5 (Steve):  
-I'm listening to KDIO. KIDO, actually, I think.
+I'm listening to KDIO.
 
-KIDO.
+[02:27:26] Art Bell:  
+KIDO, actually, I think.
+
+[02:27:28] Caller 5 (Steve):  
+KIDO, yes.
 
 [02:27:29] Art Bell:  
-Yes. Yes, sir.
+Yes, sir.
 
 [02:27:30] Caller 5 (Steve):  
 Yes, and I'm a longtime fan of both of you.
