@@ -703,8 +703,11 @@ How far, roughly, away from us are they? They
 [01:37:47] Michio Kaku:  
 Are about what seven, eight thousand light years, and so we're within the kill radius of the gamma ray burst. So a gamma ray burst, first of all, an ordinary supernova would have to be maybe within ten light years of the Earth to cause damage. However, a gamma ray burster is the second largest explosion known to science, other than the Big Bang itself. The energy output will outshine an entire galaxy, and so the energy output he just calculated would be enough to incinerate anything in its path for thousands of light years. And so we are in the kill zone of WR 104. That's why we're tracking it. That's why we're looking at it, and that's why scientists write papers trying to estimate the angle at which the beam is going to come out when it comes out, and whether or not we are in the beam or slightly outside the beam.
 
-[01:38:44] Art Bell:  
-This is a matter of scientific debate, and we're mostly in it.
+[01:38:44] Michio Kaku:  
+This is a matter of scientific debate.
+
+[01:38:47] Art Bell:  
+And we're mostly in it.
 
 [01:38:49] Michio Kaku:  
 Well, a few years ago, the thinking was that we were maybe a few degrees outside. The paper was just published saying that no, no, no, we are smack in the middle. So it goes back and forth, but it's a decidable question. You know, the more data we get from W one hundred and four, the more data we'll be able to analyze. And there could be others. There could be other gamma ray bursts.
