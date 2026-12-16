@@ -451,193 +451,193 @@ I mean, we're not unibombing either. Thank you very much for the call. That is a
 [00:38:48] Art Bell:  
 A warning: Get your tape recorders ready. I'm about to repeat the segment by popular demand, overwhelming popular demand with Major Dames. Get your tape recorders ready. It's about to come up, and also a warning: what you're about to hear is very, very disturbing. If this kind of thing disturbs you, prophetic things, then now would be a time to turn off the radio. I got a fax a little while ago from Major Ed Dames. He is president of Psi Tech. They do remote viewing. It was the subject of Nightline. You'll recall the government, over many years now, has dumped a lot of money and time and effort into remote viewing, so it's not as crazy as it might seem. The fax from Major Dames says the jet stream is beginning to shift and writhe. In several years, it will sporadically drop down near the deck. We are the deck here. Look forward to catastrophic weather changes and very dark skies within the next few years. 125 mile per hour microbursts, 300 mile per hour grazing winds pick up lots of dust. And he says I'll save the really grim environmental stuff for later. And I managed to get him on the line. I know it's very very late, Major. Welcome to the program.
 
-[00:40:28] Edward A. Dames:  
+[00:40:28] Edward A. Dames (recording):  
 Ah, thank you.
 
-[00:40:32] Art Bell:  
+[00:40:32] Art Bell (recording):  
 See where to begin. This is a pretty serious fax, but you know it's backed up by another little news item I've got. People saying that suddenly that the weather we've been having is unusual, is not normal, is not cyclical. That something is going on, and that seems to be exactly what you're saying. What can you tell us?
 
-[00:40:56] Edward A. Dames:  
+[00:40:56] Edward A. Dames (recording):  
 Well, we have the company Psi Tech. In addition to our training and our high-level contracts that we perform for various agencies and corporations, we have two in-house projects. One is an in-house study, an environmental study, and the other is a project that we call Project Starman. These are our own project, initiative projects, if you will. The environmental study has been ongoing for about two years now. We'll it'll probably take us another year to finalize our results if we have another year. And basically, using technical remote viewing, the same methods we use to track terrorists for the government and to find hostages and to cross cue other intelligence systems during the Gulf War, we use these methods for peaceful purposes. Psi Tech civilianized the technology.
 
-[00:41:52] Art Bell:  
+[00:41:52] Art Bell (recording):  
 Right.
 
-[00:41:53] Edward A. Dames:  
+[00:41:53] Edward A. Dames (recording):  
 We began to download data indicating that human babies would be dying soon. Many human babies, and so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the planet in a couple of years.
 
-[00:42:36] Art Bell:  
+[00:42:36] Art Bell (recording):  
 I've seen stories about disappearing frogs.
 
-[00:42:39] Edward A. Dames:  
+[00:42:39] Edward A. Dames (recording):  
 Yeah, what's happening? Our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is allegorically like the planet is administering its own antibiotics to take off or to take out something that is ailing its surface.
 
-[00:43:27] Art Bell:  
+[00:43:27] Art Bell (recording):  
 Us.
 
-[00:43:28] Edward A. Dames:  
+[00:43:28] Edward A. Dames (recording):  
 Yeah, and Ultraviolet's a good way of accelerating that, so you'll see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who will use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer. But this bovine AIDS will become a toxicological insult. That's the terminology in toxicology human babies whose immune systems are nascent, and they will die in relatively large numbers. So, not something to look forward to. But sometimes, you know, the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes.
 
-[00:44:43] Art Bell:  
+[00:44:43] Art Bell (recording):  
 Ooh!
 
-[00:44:43] Edward A. Dames:  
+[00:44:43] Edward A. Dames (recording):  
 And we're looking at some other problems too: broken reactors, atomic reactors in the former East Bloc countries. The maintenance is not being pulled the way it used to be, so we're going to stress ourselves out radiation-wise too, from both ends: ionizing radiation from above. That's because the ozone layer holes, and from below, our own problems.
 
-[00:45:06] Art Bell:  
+[00:45:06] Art Bell (recording):  
 What about the climate? You know, arguably the hurricane season and now the tornado season have been horrible. I mean, absolutely horrible.
 
-[00:45:15] Edward A. Dames:  
+[00:45:15] Edward A. Dames (recording):  
 Yeah, we're looking at that. Before our study, we did not realize how delicately balanced the Earth's environment was. We assumed that it could reestablish homeostasis or equilibrium quite easily after drastic changes, but that was not true. I was amazed at how delicately balanced the planet was, the ecosphere, and the geophysics.
 
-[00:45:39] Art Bell:  
+[00:45:39] Art Bell (recording):  
 Right.
 
-[00:45:39] Edward A. Dames:  
+[00:45:39] Edward A. Dames (recording):  
 And looks like the atmosphere is degrading very rapidly at timelines that we thought were out in the decades are now less than a decade, and that is resulting in the jet stream. Specifically, one of the things that we looked at was the jet stream over North America, and we're predicting that the jet stream will begin to, as I mentioned in the fax, twist and writhe and start to drop down and graze the surface of the Earth or come near it. Jet stream moves about 300 miles an hour, but it will produce chaotic effects. Among those, probably microbursts and other things. Eventuating, it will pick up a lot of dust. There'll be a lot of dust in the air, very dark skies. The vicissitudes of these weather changes will preclude growing crops the way we have grown them before. Either you grow them underground or in very solid buildings or in hermetically sealed units.
 
-[00:46:40] Art Bell:  
+[00:46:40] Art Bell (recording):  
 How close? How close to this are we?
 
-[00:46:44] Edward A. Dames:  
+[00:46:44] Edward A. Dames (recording):  
 Again, my company is one year out from a final report, but I'd say we're looking at from four to six years between where the stuff really hits the fan. That means that you're going to have to start going indoors for long periods of time because of the high winds. And you know, we'll have water and crop problems to boot.
 
-[00:47:07] Art Bell:  
+[00:47:07] Art Bell (recording):  
 And what is this all related? Now you talked about babies dying, immunological changes, our immune systems weakening or being weakened, and the climate changes-is this all being produced or done by? Is the same effect behind it somewhere?
 
-[00:47:28] Edward A. Dames:  
+[00:47:28] Edward A. Dames (recording):  
 It, I'm not certain. I'm not certain if the two are correlated. All I'm saying is that when we work the way that we work, we see this parallel, these parallel tracks: the degradation of the atmosphere in conjunction with very rapid mutations and extremely serious epidemics and pandemics, mostly bacteriological, to the point where the Center for Disease Control, along with many laboratories, will not be able to keep up with vaccines. The bacteriological mutations and their subsequent epidemics, epidemiologically speaking, will run ahead of our ability to counter them, producing very serious epidemics, and particularly third-world countries, Africa, and even developed countries like China.
 
-[00:48:14] Art Bell:  
+[00:48:14] Art Bell (recording):  
 Major, what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
 
-[00:48:27] Edward A. Dames:  
+[00:48:27] Edward A. Dames (recording):  
 No, no. The answer is no. I wouldn't be talking on the phone. When I speak about Psi Tech studies, I put my company's reputation on the line. Here we just have general and cursory results, and there's no my signature is not on a report to the public yet. But it's the confidence factors are high enough to tell you that this is what is going to occur. As far as we're concerned in the company, the timelines have not been established. But as far as we're concerned, and we have double checked this, it's too late. There's there is no remedial action.
 
-[00:49:02] Art Bell:  
+[00:49:02] Art Bell (recording):  
 What advice do you give to individuals? If somebody called you and said, " All right, I believe you. All this is going to happen. I think you're right. What can I do?"
 
-[00:49:15] Edward A. Dames:  
+[00:49:15] Edward A. Dames (recording):  
 All right, you need to move to a cold climate. The colder the better. Here are the parameters. Cold climates will stay the introduction of tropical diseases. African equine encephalitis, chikungunya, Ebola, a number of other orphan diseases are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are very will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lot have lots of fresh water, so that's one thing. The winds that will be predominant in the mid latitudes of the Earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very very serious problem, and
 
-[00:50:14] Art Bell:  
+[00:50:14] Art Bell (recording):  
 So in other words, store food.
 
-[00:50:17] Edward A. Dames:  
+[00:50:17] Edward A. Dames (recording):  
 Well, yeah, store food, but we're going to have to, as a country, start really rethinking the way we grow food. It's ridiculous to think that we can continue to grow crops the way we do now, subject to the changes in the weather that we see right now. Not to mention in a few years where we'll have no food. You know, our wheat crop's gone for the first time, and I think in history.
 
-[00:50:38] Art Bell:  
+[00:50:38] Art Bell (recording):  
 It's true. There's a horrendous drought in the Midwest. What can you forecast for that? Is there going to be relief, or it just continues to worsen?
 
-[00:50:47] Edward A. Dames:  
+[00:50:47] Edward A. Dames (recording):  
 The crop shortages and the price of food is going. They're both going to become aggravated by this situation to the point where we are either going to have to grow food underground or in hermetically sealed above ground units, crops need light, so we're going to have. They're going to have light. We're running. We're going to run into some serious problems. We'll probably have to, in a number of years, import food from climates that are not covered, that are not dust clouded or dust enshrouded, and that's north, predominantly the southern hemispheres. But they'll have their own problems because you know the dust is both a blessing and a curse. The ozone as the ozone holes. I say not just one hole, but holes begin to occur. This is kind of a metastasis and the a cancer that's eating away at the upper levels of the atmosphere that I don't think scientists have detected yet. When this begins to occur, the dust cover in North America and in Europe and in the mid latitudes will prevent us from receiving the deleterious effects of UVB. But the light, all the light that's required to grow crops, normally will be in the southern latitudes, and there, those crops will be exposed to UVB high levels of ionizing radiation. And it's kind of a " damned if you do, damned if you don't" situation. The very bottom of the food chain will begin to die off in those latitudes because of the ionizing radiation. So we're in for some grim times.
 
-[00:52:22] Art Bell:  
+[00:52:22] Art Bell (recording):  
 Major, when did you begin coming to these conclusions? When did this data begin to harden for you?
 
-[00:52:30] Edward A. Dames:  
+[00:52:30] Edward A. Dames (recording):  
 We actually the military remote viewing team. I was the operations officer, and one of the remote viewers for that team began to pick up the dying babies about ten years ago.
 
-[00:52:43] Art Bell:  
+[00:52:43] Art Bell (recording):  
 Ten years ago.
 
-[00:52:44] Edward A. Dames:  
+[00:52:44] Edward A. Dames (recording):  
 About ten years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
-[00:52:58] Art Bell:  
+[00:52:58] Art Bell (recording):  
 So it was really then when you moved into the civilian sector that you began to concentrate on this.
 
-[00:53:03] Edward A. Dames:  
+[00:53:03] Edward A. Dames (recording):  
 That's correct. When I civilianized the military technology and founded Psi Tech, we began to look at this, and another project that we call Project Starman that that we keep pretty close to our chest. These are our two in-house projects that are our initiative Psi Tech projects, where we essentially do the studies and provide the public with the outcome.
 
-[00:53:27] Art Bell:  
+[00:53:27] Art Bell (recording):  
 Major, as you as all right, as you look ahead, this grim outlook. Can you tell how long it will last? Whether there will be any relief, or does it just keep getting worse?
 
-[00:53:40] Edward A. Dames:  
+[00:53:40] Edward A. Dames (recording):  
 We've looked out in the out years pretty far, and in fact, we did a study for the Institute of for the Human Potential Foundation in Washington D.C. a number of years ago. Psi Tech did this study, and as a result of that, saw that these effects last quite a while. But I'm not ready to put timelines on it yet. I will say, however, that the effect that we're beginning to experience now started about a year ago, and they're going to become catastrophic sooner than we think. In ballpark, I'd say four and a half to six years max. That's when people will spend a lot of time indoors.
 
-[00:54:19] Art Bell:  
+[00:54:19] Art Bell (recording):  
 There's a lot of there's a lot of people out there who would say this is just sort of millennium madness. Not so, huh?
 
-[00:54:28] Edward A. Dames:  
+[00:54:28] Edward A. Dames (recording):  
 I would like. I mean, it's very attractive for all of us to think that, and I'm not here trying to fuel any paranoia. But it's more than millennial madness. I kind of I think that maybe the Bible pinned it down and that's we're it called it right years ago.
 
-[00:54:54] Art Bell:  
+[00:54:54] Art Bell (recording):  
 I've called it. You know, I'm just a talk host, Major, and I observe and I watch the news and I dissect the news and pick it apart for what's controversial and interesting. And I've done that for a dozen years, just doing this program alone. And I have come to call it the what I call it the quickening. I know that you've heard me say that. And that's all I can say, that things are changing and rapidly and at a very much accelerating pace. I don't know where it's going. I don't know where it's headed. But you apparently do, and it certainly is a grim outlook. No escape, huh?
 
-[00:55:28] Edward A. Dames:  
+[00:55:28] Edward A. Dames (recording):  
 No, there isn't. Doesn't appear to be an escape. We can't evolve as a race unless we survive. So that's one of the reasons. That's the predominant reason why Psi Tech is conducting this environmental study, to attempt at least get survival information out on the streets. Because we simply can't evolve as a race unless we survive. And so that's watch for despeciation and sterilization. That many many species will start to die out. All the multi the multitude of species of birds that you normally see from season to season, you'll see fewer and fewer species as the years go go by.
 
-[00:56:09] Art Bell:  
+[00:56:09] Art Bell (recording):  
 What will Major Dames and Company do? What are you doing? Can you even tell us? I mean, you must with the knowledge you have, you've got to be personally and from a corporate point of view, preparing yourself to survive.
 
-[00:56:21] Edward A. Dames:  
+[00:56:21] Edward A. Dames (recording):  
 That's correct. Personally and from a corporate point of view, we are preparing ourselves to survive.
 
-[00:56:26] Art Bell:  
+[00:56:26] Art Bell (recording):  
 Well, you're in Beverly Hills, California.
 
-[00:56:30] Edward A. Dames:  
+[00:56:30] Edward A. Dames (recording):  
 Not for long.
 
-[00:56:31] Art Bell:  
+[00:56:31] Art Bell (recording):  
 Well, that that was the name. So, in other words, you're going to follow your own advice, and you're going to be getting out of there pretty soon.
 
-[00:56:44] Edward A. Dames:  
+[00:56:44] Edward A. Dames (recording):  
 Within two years.
 
-[00:56:46] Art Bell:  
+[00:56:46] Art Bell (recording):  
 Within two years, and can you tell us where you'll be headed?
 
-[00:56:51] Edward A. Dames:  
+[00:56:51] Edward A. Dames (recording):  
 I think I'll be heading for points west and south.
 
-[00:56:55] Art Bell:  
+[00:56:55] Art Bell (recording):  
 What west and south?
 
-[00:56:56] Edward A. Dames:  
+[00:56:56] Edward A. Dames (recording):  
 Yeah.
 
-[00:56:59] Art Bell:  
+[00:56:59] Art Bell (recording):  
 West and so well, you go west of Beverly Hills and you're in the water.
 
-[00:57:02] Edward A. Dames:  
+[00:57:02] Edward A. Dames (recording):  
 That's right.
 
-[00:57:05] Art Bell:  
+[00:57:05] Art Bell (recording):  
 So you're headed for an island somewhere.
 
-[00:57:07] Edward A. Dames:  
+[00:57:07] Edward A. Dames (recording):  
 That's a good guess.
 
-[00:57:11] Art Bell:  
+[00:57:11] Art Bell (recording):  
 God, this is horrible news, and it is a how many team how many people have with you come to these conclusions? How big is the team?
 
-[00:57:24] Edward A. Dames:  
+[00:57:24] Edward A. Dames (recording):  
 It's thirty now.
 
-[00:57:26] Art Bell:  
+[00:57:26] Art Bell (recording):  
 Thirty people?
 
-[00:57:26] Edward A. Dames:  
+[00:57:26] Edward A. Dames (recording):  
 Yeah, thirty. And these people are trained at standards as good or better than the technical remote viewing team that I employed for the for military operations.
 
-[00:57:39] Art Bell:  
+[00:57:39] Art Bell (recording):  
 Who? Well, you've I'm sure you've scared a lot of people this morning. What I guess I better do is ask you if on another night we can schedule a program with you at an earlier hour to begin at an earlier hour.
 
-[00:57:55] Edward A. Dames:  
+[00:57:55] Edward A. Dames (recording):  
 We can do that. Again, keep in mind though that these are in-house studies. Studies will require this particular study, this environmental study, will require another year of work before we before I sign my name to the report. So we're talking about preliminary interim results here.
 
-[00:58:13] Art Bell:  
+[00:58:13] Art Bell (recording):  
 All right. So in other words, consider what you have just told us to be preliminary information.
 
-[00:58:19] Edward A. Dames:  
+[00:58:19] Edward A. Dames (recording):  
 That's correct,
 
-[00:58:20] Art Bell:  
+[00:58:20] Art Bell (recording):  
 Major. I want to thank you very much for being here this morning, and we will schedule a program with you. Thank you, my friend.
 
-[00:58:28] Edward A. Dames:  
+[00:58:28] Edward A. Dames (recording):  
 Ah, the pleasure's mine.
 
 [00:58:29] Art Bell:  
