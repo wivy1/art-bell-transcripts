@@ -879,13 +879,10 @@ Yet what I was clearly seeing was not that at all. I was seeing the things that 
 What you are-
 
 [01:31:33] Gordon-Michael Scallion:  
-Good news is that I do not see the site.
+The good news is that I do not see the site tampered with.
 
 [01:31:36] Art Bell:  
 Then I hope you're right.
-
-[01:31:37] Gordon-Michael Scallion:  
-Tampered with.
 
 [01:31:38] Art Bell:  
 I hope you're right. I really hope you're right. And the late news is you might be right. They're getting prepared to exercise eminent domain to save it. It's been the most remarkable story, and we've been on it every single day. Now, Egypt, the pyramids, the 31st of December at midnight, they're going to put the gold capstone back on the Great Pyramid. That should be a rather interesting moment, I would think.
