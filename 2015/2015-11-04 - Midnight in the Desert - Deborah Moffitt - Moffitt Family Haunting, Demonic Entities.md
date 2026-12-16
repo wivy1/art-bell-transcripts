@@ -1766,7 +1766,7 @@ Right. Here's what happened, Doctor Paglini. Like I told you, she told us how po
 Yes.
 
 [01:46:42] Deborah Moffitt:  
-She said to me, she said, " Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives a permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, ' I said, well, who is it?' She said, ' We'll find out tonight.' She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
+She said to me, she said, " Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives a permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, I said, "Well, who is it?" She said, "We'll find out tonight." She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
 
 [01:47:11] Art Bell:  
 Yes.
