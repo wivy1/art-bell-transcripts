@@ -239,10 +239,10 @@ One of my contracts I had was working for a paymaster who was Austrian, and he w
 Wait, wait a minute, you really should not be mentioning company names. I
 
 [00:30:20] Caller 4 (James):  
-Okay, sorry about that. Anyway, let's just say
+Okay, sorry about that.
 
 [00:30:22] Art Bell:  
-You were working for a company in Indonesia, right?
+Anyway, let's just say you were working for a company in Indonesia, right?
 
 [00:30:26] Caller 4 (James):  
 That's right.
