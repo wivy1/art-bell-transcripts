@@ -2028,10 +2028,10 @@ No, ma'am. It would not have been a ham radio operator. That would have been a s
 Okay. Well, also, I have heard spirits talking to me through these these the sound, the ocean thing I hear.
 
 [02:47:02] Art Bell:  
-Well, actually, you're really onto something, Ed. It's just another delivery of a kind of a white noise in a way, isn't
+Well, actually, you're really onto something, Ed. It's just another delivery of a kind of a white noise in a way, isn't it?
 
 [02:47:12] Edward A. Dames:  
-It? It's an audio output, and it uses a and it's got an oscillator in it. In order for us to, as a remote viewer, in fact, anybody that's trained in this, even to an intermediate stage, my students could take a particular event. It would have to be a specific event, like for instance that one. Can anybody hear me? Event in connection with with you and that device, and track it back, establish connectivity quite quite easily, and determine whether it was something ambiguous or or enigmatic as opposed to a CB operator or somebody.
+It's an audio output, and it uses a and it's got an oscillator in it. In order for us to, as a remote viewer, in fact, anybody that's trained in this, even to an intermediate stage, my students could take a particular event. It would have to be a specific event, like for instance that one. Can anybody hear me? Event in connection with with you and that device, and track it back, establish connectivity quite quite easily, and determine whether it was something ambiguous or or enigmatic as opposed to a CB operator or somebody.
 
 [02:47:46] Art Bell:  
 Well, yes, but but still, it it's generating a sound and it could be it could be modulated in the same way a radio signal coming out of a speaker or anything else could be right.
