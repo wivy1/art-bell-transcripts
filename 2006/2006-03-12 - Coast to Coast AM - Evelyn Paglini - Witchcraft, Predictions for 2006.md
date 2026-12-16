@@ -2567,10 +2567,10 @@ Changes that are coming. Wildcard line, you're on the air with Dr. Paglini. Hell
 Hi, Mr. Bell. Thank you very much for taking my call. It's a pleasure to speak with you.
 
 [02:18:43] Art Bell:  
-Good to have
+Good to have you.
 
 [02:18:44] Caller 25:  
-You. I. yes. Actually, my question is: you guys were talking about natural disasters and volcanoes and whatnot in the U.S., and I was just wondering if she might have seen anything for Canada by any chance. Is anything? By the way, I'm calling from Calgary. I forgot.
+I. yes. Actually, my question is: you guys were talking about natural disasters and volcanoes and whatnot in the U.S., and I was just wondering if she might have seen anything for Canada by any chance. Is anything? By the way, I'm calling from Calgary. I forgot.
 
 [02:18:59] Art Bell:  
 Calgary, Canada. All right, Evelyn, our neighbor to the north.
@@ -2690,10 +2690,10 @@ And they are now understanding not only the power of the mind, but as I had ment
 Well, that's great. Yeah, that's all true. I mean, that's going on at Princeton. Thank you very much for the call, East of the Rockies. You're on the air with Dr. Paglini. Good morning.
 
 [02:24:35] Caller 29:  
-Hello, is it
+Hello, is it I?
 
 [02:24:36] Art Bell:  
-I? It is you.
+It is you.
 
 [02:24:38] Caller 29:  
 Yes. Just to save time, I'm 87 years old, and since I was nine, my father died, and I've had death, death, death, including four of my children, my husband, my brother, my uncle, everybody. Why?
