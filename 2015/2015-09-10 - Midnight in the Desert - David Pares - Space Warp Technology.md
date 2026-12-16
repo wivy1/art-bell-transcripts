@@ -21,10 +21,10 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 All right, here we go. Professor Pares, welcome to Midnight in the Desert.
 
 [00:11:39] David Pares:  
-Thank you, Art.
+Thank you, Art. It's good to talk to you.
 
 [00:11:41] Art Bell:  
-It's good to talk to you. Yeah, it's great to have you here. I mean, this look-if I saw this in a newspaper headline somewhere, warp drive invented-I guess probably I would, you know, think of Star Trek real quick, and then chuckle to myself, and I would expect to find it on one of those websites where I don't know they talk about you know human women having alien babies and stuff like that. I mean it's pretty wild stuff, right?
+Yeah, it's great to have you here. I mean, this look-if I saw this in a newspaper headline somewhere, warp drive invented-I guess probably I would, you know, think of Star Trek real quick, and then chuckle to myself, and I would expect to find it on one of those websites where I don't know they talk about you know human women having alien babies and stuff like that. I mean it's pretty wild stuff, right?
 
 [00:12:11] David Pares:  
 Of course, it's definitely outside the box. That's that was that's for sure.
@@ -651,7 +651,7 @@ Yeah, we need to get it down to $1.50, less than $10 a pound, to get it to space
 Professor, a quick question: is there is there a way to slow down the speed? In other words, every everything we've talked about is like a very fast instantaneous transfer. Would there be a way to essentially damn near hover using the same technology? And before you answer that, this is where we have to break. So consider that answer. The craft you saw was, I think you said, doing 20, 25 miles an hour. All the previous instances of this kind of thing have been very fast and very instantaneous. So how would you modulate that? I wonder. We'll be right back.
 
 [01:08:14] Ross Mitchell:  
-To initiate a dialogue sequence with Art Bell, please coordinate your volantes and call 1-952-225-5278. That's 1-952-CALL-ART.
+To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:08:25] Art Bell:  
 I know. For some of you, this is very technical, and you're probably rolling your eyes and going, I don't get it. So get this. What we're talking about here is real. Now, presently, we use giant rockets to get into space. We go to the moon. It costs a fortune, so much that we don't want to do it anymore. Apparently, we dream of going to Mars and beyond, but that will not happen with present technology. Certainly not economically. If we made a statement that we wanted to go to Mars, we'd be cutting a lot of budgets to do it. So what the professor is talking about, the implications of what he's talking about, are so incredible that it's a it's a real stopper, a world stopper. And if DARPA or somebody or NASA isn't knocking on his door, they damn well ought to be. I guess I'll go back to the question I had, and that is the craft you saw, of course, was going very slowly. So would there be some way, professor, conceivably, to modulate this so that you could either be stationary or you could be going from here to Japan in about a second?
