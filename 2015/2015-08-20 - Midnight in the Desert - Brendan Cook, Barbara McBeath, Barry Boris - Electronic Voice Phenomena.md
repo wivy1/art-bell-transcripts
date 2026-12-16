@@ -1159,8 +1159,11 @@ Correct.
 [00:58:42] Art Bell:  
 Here it comes.
 
+[00:58:44] Barbara McBeath (recording):  
+We were out for a long time. We're still out.
+
 [00:58:44] EVP recording:  
-We were out for a long time. We're still out. Let me go. Let me go. Let me go.
+Let me go. Let me go. Let me go.
 
 [00:58:58] Art Bell:  
 Well, that's awfully clear. Awfully clear, isn't it?
@@ -1192,8 +1195,11 @@ We probably would go through what twenty over twenty hours to get one voice that
 [00:59:52] Art Bell:  
 Now there you have it, and here you have it one more time.
 
+[00:59:54] Barbara McBeath (recording):  
+We were out for a long time. We're still out.
+
 [00:59:54] EVP recording:  
-We were out for a long time. We're still out. Let me go. Let me go. Let me go.
+Let me go. Let me go. Let me go.
 
 [01:00:08] Art Bell:  
 I don't suppose you want to speculate on what " Let Me Go" means.
@@ -1345,8 +1351,11 @@ Well, I will. You'll hear me say, " Please come and talk with us," and it sounds
 [01:05:54] Art Bell:  
 Well, here we go again with a child's voice. All right, listen carefully, everybody, and I have to play this more than once. Here we go.
 
+[01:06:05] Barbara McBeath (recording):  
+Please come and talk with us.
+
 [01:06:05] EVP recording:  
-Please come and talk with us. Be careful. Be careful. Be careful.
+Be careful. Be careful. Be careful.
 
 [01:06:18] Art Bell:  
 Well, that is a child's voice. There's absolutely no question about it. That's a child's voice. And I wonder what the child meant. You should be careful of. Barbara, Any thoughts at all?
@@ -1357,8 +1366,11 @@ No. I. The only time I would take any kind of thing like that would be from if t
 [01:06:44] Art Bell:  
 Boy, I hear that. All right, one more time. Listen very carefully, folks. You tell me the age of the person saying this.
 
+[01:06:52] Barbara McBeath (recording):  
+Please come and talk with us.
+
 [01:06:52] EVP recording:  
-Please come and talk with us. Be careful. Be careful. Be careful.
+Be careful. Be careful. Be careful.
 
 [01:07:07] Art Bell:  
 Be careful. Be careful. Yeah, that's
@@ -1461,14 +1473,20 @@ No.
 [01:13:51] Art Bell:  
 Okay, here it comes.
 
+[01:13:54] Barbara McBeath (recording):  
+If anyone's in the car, please get out.
+
 [01:13:54] EVP recording:  
-If anyone's in the car, please get out. We want to go too. We want to go too. We want to go too.
+We want to go too. We want to go too. We want to go too.
 
 [01:14:05] Art Bell:  
 Okay, we're going to hear this again and again. Barbara says, the child says we want to go too. So here you go. Listen very carefully. No, no, no, no! That's wrong. That's wrong. That's wrong.
 
+[01:14:21] Barbara McBeath (recording):  
+If anyone's in the car, please get out.
+
 [01:14:21] EVP recording:  
-If anyone's in the car, please get out. We want to go too. We want to go too. We want to go too.
+We want to go too. We want to go too. We want to go too.
 
 [01:14:33] Art Bell:  
 Wait, I don't get that out of it. It almost sounds like we can't or something. That's hard to make out.
@@ -1485,8 +1503,11 @@ Mm-hmm.
 [01:14:48] Art Bell:  
 All right. I'm sorry, folks. Again.
 
+[01:14:50] Barbara McBeath (recording):  
+If anyone's in the car, please get out.
+
 [01:14:50] EVP recording:  
-If anyone's in the car, please get out. We want to go too.
+We want to go too.
 
 [01:14:55] Art Bell:  
 Oh yeah.
@@ -1653,14 +1674,17 @@ Yeah. So this one again is Rawlins prison. Not the same night, though. I believe
 [01:23:01] Art Bell:  
 Really? You'll see in a little bit. All right, let's listen to that. Here we go.
 
-[01:23:08] EVP recording:  
+[01:23:08] Barry Boris (recording):  
 Flash is gonna do.
 
 [01:23:09] Art Bell:  
 Wait a minute. Let me stop that and do it again from the beginning.
 
+[01:23:15] Barry Boris (recording):  
+Okay. Wonder what the flash is going to do. We'll see.
+
 [01:23:15] EVP recording:  
-Okay. Wonder what the flash is going to do. We'll see. You'll see in a little bit.
+You'll see in a little bit.
 
 [01:23:28] Art Bell:  
 Mm.
@@ -1794,8 +1818,11 @@ So yeah, I say, hey, let's go see if Barb's upstairs, and this child says, and i
 [01:29:36] Art Bell:  
 All right, and that's what you're listening for, folks.
 
+[01:29:40] Brendan Cook (recording):  
+All right, let's see if Barb's upstairs.
+
 [01:29:40] EVP recording:  
-All right, let's see if Barb's upstairs. I can't see.
+I can't see.
 
 [01:29:45] Art Bell:  
 Mm.
@@ -1821,8 +1848,11 @@ Children.
 [01:30:28] Art Bell:  
 All right, one more time. Here we go.
 
+[01:30:33] Brendan Cook (recording):  
+All right, let's see if Barb's upstairs.
+
 [01:30:33] EVP recording:  
-All right, let's see if Barb's upstairs. I can't see. I can't see. I can't see.
+I can't see. I can't see. I can't see.
 
 [01:30:46] Art Bell:  
 You know what else it is? It's the plaintive. It's kind of a plaintive tone. It's a very young child, and it obviously is a plaintive tone, almost crying, saying, " I can't see." Very distressed. Very distressed. Yes, I would agree with that completely. That makes it so hard to take. You two, hold on. Listen to this. A man checked into a hotel. There was a computer in his room, so he decided to send mail to his wife. He accidentally typed in the wrong email address, and without realizing it, he sent that mail to a widow who had just returned from her husband's funeral. The woman decided to check her mail, expecting condolence messages from relatives and friends. After reading the first message, she passed out, fainted. The son rushed into the room, found his mom on the floor, saw the computer screen which read, " To my loving wife, I know you're surprised to hear from me. They have computers here, and we are allowed to send mails to loved ones. I've just been checked in. How are you and the kids? The place is really nice, but I'm lonely here. I've made necessary arrangements for your arrival tomorrow. Expecting you, darling. Can't wait to see you." Oh God. Oh well, I had to lighten it up somehow. My wife actually showed that to me earlier. Incredible. All right, well, back to the bad stuff or the good stuff, depending on how you look at it.
@@ -1908,8 +1938,11 @@ This was in a cemetery, and Jenny recorded it, and she's saying who is present, 
 [01:35:04] Art Bell:  
 Okay, here we go. You're listening for you guys dead. See if you hear it. Come on, go.
 
+[01:35:12] Jenny (recording):  
+Me, Brendan, Barbara, and Roger.
+
 [01:35:12] EVP recording:  
-Me, Brendan, Barbara, and Roger. You guys dead? You guys dead? You guys dead?
+You guys dead? You guys dead? You guys dead?
 
 [01:35:25] Art Bell:  
 Oh yeah, that's what it says. All right, you guys dead.
@@ -1926,8 +1959,11 @@ Yes, I think it's asking a question. You guys dead?
 [01:35:38] Art Bell:  
 Huh.
 
+[01:35:39] Jenny (recording):  
+Me, Brendan, Barbara, and Roger.
+
 [01:35:39] EVP recording:  
-Me, Brendan, Barbara, and Roger. You guys dead?
+You guys dead?
 
 [01:35:45] Art Bell:  
 Yeah.
@@ -1977,8 +2013,11 @@ Okay. We're leaving a local funeral home, and Brendan says, " I can hear from ba
 [01:37:08] Art Bell:  
 Meaning they're not done, I guess. All right, here it comes.
 
+[01:37:13] Brendan Cook (recording):  
+I can hear it from back here.
+
 [01:37:13] EVP recording:  
-I can hear it from back here. We're not done.
+We're not done.
 
 [01:37:17] Art Bell:  
 Oh yeah.
@@ -2004,8 +2043,11 @@ That are loud and where they aren't so whispery. She has a good strong determina
 [01:37:56] Art Bell:  
 Yes, one last time.
 
+[01:38:00] Brendan Cook (recording):  
+I can hear it from back here.
+
 [01:38:00] EVP recording:  
-I can hear it from back here. We're not done. We're not done. We're not done.
+We're not done. We're not done. We're not done.
 
 [01:38:10] Art Bell:  
 We're not done. So the clear implication, I guess, was there if you could have heard that at the time, you probably would have stuck around because you would figured there's more to go.
@@ -2055,8 +2097,14 @@ We were at a mausoleum, and you can hear Jenny. She recorded this, and she's ask
 [01:39:56] Art Bell:  
 Okay, here we go.
 
+[01:39:59] Jenny (recording):  
+Can I see the light, Brendan?
+
+[01:39:59] Brendan Cook (recording):  
+Here.
+
 [01:39:59] EVP recording:  
-Can I see the light, Brendan? Here. Meet me out back. Meet me out back. Meet me out back.
+Meet me out back. Meet me out back. Meet me out back.
 
 [01:40:12] Art Bell:  
 Oh, that's a very whispered thing, huh? Very whispered.
@@ -2067,14 +2115,23 @@ Yeah, and a lot of them are like that. They're hard to know for sure what they'r
 [01:40:26] Art Bell:  
 Ah well. Nevertheless, we went from one that was very clear. That one to one that was hard.
 
+[01:40:32] Jenny (recording):  
+Can I see a light, Brendan?
+
+[01:40:32] Brendan Cook (recording):  
+Here.
+
 [01:40:32] EVP recording:  
-Can I see a light, Brendan? Here. Meet me out back. Meet me out back. Meet me out back.
+Meet me out back. Meet me out back. Meet me out back.
 
 [01:40:44] Art Bell:  
 And for clarity, let's do this one again. Let's see.
 
+[01:40:52] Brendan Cook (recording):  
+I can hear it from back here.
+
 [01:40:52] EVP recording:  
-I can hear it from back here. We're not done. We're not done. We're not done.
+We're not done. We're not done. We're not done.
 
 [01:41:03] Art Bell:  
 Quite a difference between them, huh?
