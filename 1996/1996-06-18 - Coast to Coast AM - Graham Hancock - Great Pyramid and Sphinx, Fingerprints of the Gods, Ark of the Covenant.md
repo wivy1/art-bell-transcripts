@@ -610,10 +610,10 @@ It is possible that the mine will be salted,
 And what with
 
 [01:29:04] Graham Hancock:  
-The individual who it is possible. I'm saying it's possible that it will be
+The individual who it is possible. I'm saying it's possible that it will be salted.
 
 [01:29:06] Art Bell:  
-Salted. And what would
+And what would
 
 [01:29:07] Graham Hancock:  
 You yes? And
