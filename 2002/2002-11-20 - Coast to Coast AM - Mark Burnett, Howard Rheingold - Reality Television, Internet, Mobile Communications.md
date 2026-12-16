@@ -1806,7 +1806,19 @@ And you know, I haven't heard about that one yet, but it makes sense to me. That
 Hello. Hi. Can you hear me?
 
 [02:42:10] Art Bell:  
-Hi. Can you hear me? Can you hear me? Can you hear me now? Yes. Are you there, sir?
+Hi. Can you hear me?
+
+[02:42:12] Caller 4:  
+Can you hear me?
+
+[02:42:13] Art Bell:  
+Can you hear me now?
+
+[02:42:14] Howard Rheingold:  
+Yes.
+
+[02:42:14] Art Bell:  
+Are you there, sir?
 
 [02:42:15] Caller 4:  
 Okay. I wanted to ask your guest. Can you pull up all websites on a wireless device?
