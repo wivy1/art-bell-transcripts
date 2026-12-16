@@ -661,17 +661,15 @@ Well, the folks in Seattle knew what to do. All right, the folks in Seattle took
 Yep.
 
 [01:02:22] Richard C. Hoagland:  
-I mean, you had Longshoremen out there with Tom Hayden, and you had young hippies out there with old hippies, and you had people protesting in the in the neatest and best American tradition with their bodies in the streets peacefully, telling the world on television that this is too important any longer to sit still for. Now, am I calling for people to get out in the streets on this? Yeah, but you know
+I mean, you had Longshoremen out there with Tom Hayden, and you had young hippies out there with old hippies, and you had people protesting in the in the neatest and best American tradition with their bodies in the streets peacefully, telling the world on television that this is too important any longer to sit still for. Now, am I calling for people to get out in the streets on this? No.
 
 [01:02:47] Art Bell:  
-What that affects? That affects their pocketbook. We're talking about pocketbook issues here. Input to an otherwise bottom line oriented trade organization that isn't going to get two tigers. You're
+Yeah, but you know what that affects? That affects their pocketbook. We're talking about pocketbook issues here. Input to an otherwise bottom line oriented trade organization that isn't going to get two tigers.
 
 [01:02:59] Richard C. Hoagland:  
-Telling me that people only care about their pocketbooks, and I'm telling you that's
+You're telling me that people only care about their pocketbooks, and I'm telling you that's not true.
 
 [01:03:03] Art Bell:  
-Not true.
-
 Well, I'm telling you they primarily care about it.
 
 [01:03:05] Richard C. Hoagland:  
