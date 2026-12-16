@@ -1096,7 +1096,7 @@ Probably not. No, not with the way the current funding levels are going. But you
 Good point.
 
 [01:28:38] Jennifer Ouellette:  
-I mean, Brookhaven was almost had to shut down because of the you know there was budget problems in Congress and they were kind of saved at the last minute. But it's hat that's the second time in the year second year in a row that they've come like this close to having to shut down for six months. And that's a major physics facility. That's right here on Earth. So obviously, going to the moon is just not high on anyone's priority when things like that are so pressing.
+I mean, Brookhaven was almost had to shut down because of the you know there was budget problems in Congress and they were kind of saved at the last minute. But it's the second time in the year, second year in a row that they've come like this close to having to shut down for six months. And that's a major physics facility. That's right here on Earth. So obviously, going to the moon is just not high on anyone's priority when things like that are so pressing.
 
 [01:29:05] Art Bell:  
 And we're not really pointing our children toward science anymore, or they don't want to be pointed toward science. I'm not sure what's going on, but in America, science sure is taking a back seat, and it scares me to death.
