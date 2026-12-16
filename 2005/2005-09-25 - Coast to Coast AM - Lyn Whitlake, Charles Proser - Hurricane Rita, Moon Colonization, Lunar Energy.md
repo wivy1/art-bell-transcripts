@@ -472,7 +472,10 @@ According to this, these scientists, you know, we can ameliorate things. Everyth
 Right.
 
 [00:46:41] Charles Proser:  
-Right now we're using 12 terawatts of power a year. They're projecting that we'll need 30. Now the problem is, you know, in our developed nations.
+Right now we're using 12 terawatts of power a year. They're projecting that we'll need 30.
+
+[00:46:49] Art Bell:  
+Now the problem is, you know, in our developed nations.
 
 [00:46:53] Art Bell:  
 Wow, let's actually consider that for just a moment.
