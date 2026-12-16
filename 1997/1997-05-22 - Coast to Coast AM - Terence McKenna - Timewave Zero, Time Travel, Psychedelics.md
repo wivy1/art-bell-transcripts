@@ -2021,37 +2021,37 @@ Exactly, but it would give the observer the experience or the impression of trav
 [02:50:19] Art Bell:  
 Okay, fair enough, but that is not to say that is what you are doing, and that that is a very important thing to delineate. West of the Rockies, you're on the air. Hi.
 
-[02:50:29] Caller 24 (Mitch):  
+[02:50:29] Caller 24 (Mitch, the Magic Christian):  
 Good morning, Art.
 
 [02:50:30] Art Bell:  
 Good morning,
 
-[02:50:30] Caller 24 (Mitch):  
+[02:50:30] Caller 24 (Mitch, the Magic Christian):  
 Mitch, the Magic Christian, calling you from Ventura, California.
 
 [02:50:33] Art Bell:  
 Uh-huh.
 
-[02:50:34] Caller 24 (Mitch):  
+[02:50:34] Caller 24 (Mitch, the Magic Christian):  
 Yeah, I just wanted to drop my two cents in on this Christian versus it seems to be shaping up Christian versus the lion of Terence McKenna. Terence is a monster, and I mean that in my lexicon. That's high praise. He's right up there in the troika with Richard C. Hoagland and Standale, as far as I'm concerned. He's awesome.
 
 [02:50:58] Art Bell:  
 Yeah.
 
-[02:50:59] Caller 24 (Mitch):  
+[02:50:59] Caller 24 (Mitch, the Magic Christian):  
 And one of the things I wanted to get to before I mean just jump in was how does Ramona know about the hits of acid? Your wife sounds like she might be a little hipper than you, huh?
 
 [02:51:09] Art Bell:  
 Use your imagination. I mean, come on.
 
-[02:51:13] Caller 24 (Mitch):  
+[02:51:13] Caller 24 (Mitch, the Magic Christian):  
 Anyway, concerning
 
 [02:51:14] Art Bell:  
 What do you think we've been living here in a vacuum?
 
-[02:51:16] Caller 24 (Mitch):  
+[02:51:16] Caller 24 (Mitch, the Magic Christian):  
 Yeah, well, okay. Anyway, getting back to the condemnation thing on Terence, you know, I want you guys out there that are listening, my brothers and sisters in Christ, to concentrate on the love of Jesus. You know, there is now no condemnation, that kind of thing. And I also want to talk about substances and things. After an acid trip that I had back during my teens, I realized that there were no evil things. You know, you don't give a child a gun, right? Because it's a dangerous object. Yes. And so you don't give people who are full of fear things like LSD or DMT or any of the other psychedelic drugs, because they're going to have, like Ted called her a couple callers ago, bad experiences. You got to be well grounded to, you know, what do you call it, the ally.
 
 [02:52:06] Art Bell:  
