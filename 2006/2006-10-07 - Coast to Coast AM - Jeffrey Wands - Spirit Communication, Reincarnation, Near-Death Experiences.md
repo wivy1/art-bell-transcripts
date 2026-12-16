@@ -1146,7 +1146,7 @@ Yes, I am.
 So you charge people to do what you do.
 
 [01:52:38] Jeffrey Wands:  
-Yes, they do.
+Yes, I do.
 
 [01:52:40] Art Bell:  
 And I'm sure that alone makes people skeptical about what you do.
