@@ -1489,10 +1489,16 @@ Maybe it'll just say, " If you can read this, you're dead."
 Yeah, exactly. That that would be.
 
 [01:43:38] Art Bell:  
-I don't know why I'm laughing. I don't know. I have no idea why I'm laughing. I'm sorry. That would be a sick message, wouldn't it?
+I don't know why I'm laughing. I don't know. I have no idea why I'm laughing. I'm sorry.
+
+[01:43:41] David Darling:  
+That would be a sick message, wouldn't it?
+
+[01:43:44] Art Bell:  
+Yes.
 
 [01:43:44] David Darling:  
-Yes. Yeah.
+Yeah.
 
 [01:43:46] Art Bell:  
 You've obviously advanced technologically to the point where you can now read this, which means you have done the following, and your ice is melting, and your oceans are swelling, and your hurricanes are getting bigger. Basically, bye bye.
