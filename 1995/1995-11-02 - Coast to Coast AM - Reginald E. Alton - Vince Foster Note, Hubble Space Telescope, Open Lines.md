@@ -1729,7 +1729,7 @@ I was calling from Fort Myers, Florida.
 Yes, sir.
 
 [01:54:29] Caller 19:  
-To let you know that I was able to pick up radio station from where was it 1180.
+To let you know that I was able to pick up the radio station from, where was it, 1180?
 
 [01:54:37] Art Bell:  
 Oh, you're kidding! You can hear Rochester, New York, down in Fort Myers.
