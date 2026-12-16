@@ -456,34 +456,13 @@ Right, doctor, we're going to have to hold it there for a moment. We're at the b
 That's great. I appreciate that, Art. Well, the Miracle in the Void. The subtitle is Free Energy, UFOs, and Other Scientific Revelations. And it's a number of things. It's about the coming energy revolution, free energy and what it means to our planet. It's about existing devices currently and secretly being developed worldwide. And this is based on my well, it's also in a way it's like your book a little bit. It's both a personal odyssey and a journalistic look at the state of the art, based on my journey all over the world and visiting dozens of free energy inventors and theoreticians and other people. But it's also a concise examination relationship between free energy and the UFO question.
 
 [00:51:03] Art Bell:  
-Well,
-
-[00:51:03] Dr. Brian O'Leary:  
-It
-
-[00:51:03] Art Bell:  
-Sure as hell isn't establishment stuff. So this,
+Well, it sure as hell isn't establishment stuff. So this,
 
 [00:51:06] Dr. Brian O'Leary:  
-No, it
-
-[00:51:07] Art Bell:  
-Isn't. In
-
-[00:51:08] Dr. Brian O'Leary:  
-Fact,
-
-[00:51:08] Art Bell:  
-I
-
-[00:51:08] Dr. Brian O'Leary:  
-I find myself, if anything, and this is very sad, but very often ridiculed for what I consider very detailed photojournalistic work. But then again, we're talking. Yeah, you know, there's a great Bertrand Russell quote. I love this one. Is is that the the resistance to a new idea is is proportional to the square of its importance?
-
-[00:51:30] Art Bell:  
-And
+No, it isn't. In fact, I I find myself, if anything, and this is very sad, but very often ridiculed for what I consider very detailed photojournalistic work. But then again, we're talking. Yeah, you know, there's a great Bertrand Russell quote. I love this one. Is is that the the resistance to a new idea is is proportional to the square of its importance?
 
 [00:51:31] Dr. Brian O'Leary:  
-So, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a two trillion dollar highly polluting energy infrastructure, mostly the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, more as Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well. Dennis Weaver, the actor.
+And so, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a two trillion dollar highly polluting energy infrastructure, mostly the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, more as Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well. Dennis Weaver, the actor.
 
 [00:52:41] Art Bell:  
 Oh, here let me put in a plug. It says Whitley said, and I had him on here a couple of weeks ago. Whitley said, " I love this brilliantly conceived, wise and wonderful book." That's that's quite a wonderful quote from Whitley.
