@@ -602,13 +602,13 @@ Yeah, Travis has a direct mailing for that. Why don't you go ahead and?
 Okay. How much is the book, by the way?
 
 [00:43:37] Travis Walton:  
-The book is 24.95.
+The book is $24.95.
 
 [00:43:39] Art Bell:  
-24.95,
+$24.95,
 
 [00:43:40] Travis Walton:  
-And then five dollars shipping and handling.
+And then $5 shipping and handling.
 
 [00:43:42] Art Bell:  
 To Travis Walton, Post Office Box 1072, Snowflake, Arizona. That's a neat name. Zip code 85937. Boy, absolutely excellent. All right. Now let us pick up. There you are, scooting down a corridor, going by one open room that you didn't even bother to, and I wouldn't either, to stop and look. And you keep going. Then what?
