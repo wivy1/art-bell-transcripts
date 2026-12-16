@@ -797,7 +797,7 @@ Well, in the UFO business, it probably does actually help. You know, it helps to
 So, from a government's point of view, why dissuade some poor soul who thinks he just saw something from Venus?
 
 [00:57:26] Dean Radin:  
-Exactly. Of course, there is another side to that story. I was once speaking to a friend of mine who works at the CIA, and in a sense, is the real life Mulder from X Files, the person who is given the crazy things to track down.
+Exactly. Of course, there is another side to that story. I was once speaking to a friend of mine who works at the CIA, and in a sense, is the real life Mulder from X-Files, the person who is given the crazy things to track down.
 
 [00:57:45] Art Bell:  
 Really,
