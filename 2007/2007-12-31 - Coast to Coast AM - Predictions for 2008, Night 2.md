@@ -220,7 +220,7 @@ No, wait a minute! I just screwed that up. It's already in the Midwest, headed t
 61\. It's a business prediction, and I think a lot of people will make this, but I'm going to predict RIM, Research In Motion, the makers of the BlackBerry, will hit $2 billion in sales revenue in 2008.
 
 [00:14:08] Art Bell:  
-Wow. BlackBerry, 2 billion sales in - wow.
+Wow. BlackBerry, $2 billion sales in - wow.
 
 [00:14:15] Caller 3 (Bill):  
 2008\. Yeah. Okay.
