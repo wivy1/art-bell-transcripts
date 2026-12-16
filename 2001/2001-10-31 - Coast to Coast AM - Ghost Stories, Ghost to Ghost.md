@@ -1957,7 +1957,7 @@ You think the devil helped you?
 He was offering to help. He something came walking down the stairs, and I absolutely prayed for it to go away. I just, I.
 
 [01:43:16] Art Bell:  
-I see. So, so, so that what you asked for help was the devil, and when it began to-
+I see. So, so, so that what you asked for help was the devil, and when it began to appear...
 
 [01:43:20] Caller 21 (Mark):  
 When it started walking down the stairs, I got completely scared.
