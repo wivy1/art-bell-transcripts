@@ -1215,7 +1215,7 @@ Good.
 Okay. Listen, George Noory had a gentleman on his program, and he had written a book, and title had something to do with magic. And he had made some kind of a oh, some kind of a little motor or something, and he put it like a couple thousand miles apart. And I guess what this did, it would put some kind of a energy into a room, and he was able to change the pH in water, which they tested over thousands of miles. I wondered if you heard anything about that.
 
 [02:36:43] Stephan A. Schwartz:  
-Can a little more about that? I didn't quite have enough information to respond.
+Can you say a little more about that? I didn't quite have enough information to respond.
 
 [02:36:49] Caller 23 (Jerry):  
 Yeah, they made some kind of a little motor or something where they would kind of put their consciousness into this motor, and then they would they set it all around the country. In fact, I think they even put it overseas, and they were able to concentrate on that, and that would send the signal to change the pH in water, and it didn't matter how far away it was.
