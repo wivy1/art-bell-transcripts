@@ -176,22 +176,22 @@ Hey Art, how you doing? I want to congratulate you.
 Thank you.
 
 [00:25:32] Caller 4:  
-And I have a few questions, and I'm disappointed you're getting rid of those cats. I'd keep
+And I have a few questions, and I'm disappointed you're getting rid of those cats. I'd keep them.
 
 [00:25:36] Art Bell:  
-Them. Well, I'm not, sir. Are you giving
+Well, I'm not, sir.
 
 [00:25:37] Caller 4:  
-Them?
+Are you giving them?
 
 [00:25:37] Art Bell:  
-I I can't take five cats to the Philippines. Can
+I I can't take five cats to the Philippines.
 
 [00:25:40] Caller 4:  
-You take
+Can you take three?
 
 [00:25:40] Art Bell:  
-Three? I'm going to be. I'm going to take two. I'm going to take a Yeti and Abydos.
+I'm going to be. I'm going to take two. I'm going to take a Yeti and Abydos.
 
 [00:25:47] Caller 4:  
 Yep.
