@@ -57,7 +57,7 @@ Top of the morning, welcome in everybody. This is the Coast to Coast AM/PM porti
 Isn't that terrible? That's Ouija board, and actually, it's just a little song I found that was relevant. Stoker Hunt, author of Ouija: The Most Dangerous Game, is going to be here on Sunday.
 
 [00:22:24] Art Bell:  
-And then April seventeenth, it'll be Mark McCandlish on UFO technologies. April twenty fourth, Richard C. Hoagland, author of *Monuments of Mars*. May first, Stanton Friedman, the flying saucer physicist, debating Philip J. Class, of UFO Skeptics Newsletter. That one will be like a fireworks display. Then it's John Ronner, author of *Do You Have a Guardian Angel?* And Mike Rigby, on May fifteenth, publisher of *Life in the World Unseen*, researched scores of near-death experiences and will report to us.
+And then April seventeenth, it'll be Mark McCandlish on UFO technologies. April twenty fourth, Richard C. Hoagland, author of *Monuments of Mars*. May first, Stanton Friedman, the flying saucer physicist, debating Philip J. Klass, of *UFO Skeptics Newsletter*. That one will be like a fireworks display. Then it's John Ronner, author of *Do You Have a Guardian Angel?* And Mike Rigby, on May fifteenth, publisher of *Life in the World Unseen*, researched scores of near-death experiences and will report to us.
 
 Oh, incidentally, this coming Sunday we'll add yet another Dreamland affiliate. That would be KSUB in Cedar City, Utah.
 
