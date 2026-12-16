@@ -444,7 +444,7 @@ I think Moore's law is still in effect. Yeah. Right. Intel just announced anothe
 Moore himself expressed some doubt about whether his law was going to be around much longer, but apparently it's still going strong.
 
 [00:50:12] Daniel H. Wilson:  
-Yeah, it eventually you know has to but we'll see.
+Yeah, it eventually, you know, has to end, but we'll see.
 
 [00:50:17] Art Bell:  
 Well, maybe, and then maybe there'll be a big breakthrough of some sort.
