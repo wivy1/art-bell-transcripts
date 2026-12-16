@@ -729,7 +729,7 @@ Yeah, they're devils, right? Okay, sir. Linda, it's not just the religious angle
 [01:12:31] Linda Moulton Howe:  
 Yes, and I could recommend that people who are very serious about trying to understand this issue of, could we possibly be dealing with something out there, not the whole story, but something that is- to use a quote from a communication to me- is "neither neutral nor benign"?
 
-Now there is a book called Messengers of Deception that was written by Jean Baudrillard, approximately 1980. Period. Right. It is a book that I would recommend many people to reread.
+Now there is a book called Messengers of Deception that was written by Jacques Vallée, approximately 1980. Period. Right. It is a book that I would recommend many people to reread.
 
 I think that we are dealing with at least one aspect of the phenomenon that is using deceit and manipulation of the human population as to further its goal, whatever its goal is. Now, if if a communication is pointing in a direction, suggesting that part of the phenomena is neither neutral or benign, that's kind of a nice way of saying that whatever its goal is may not be in the interests of humans. The problem all of us have is that no one is providing hard proof of information from inside the government that says, "This is what we're dealing with. This is what it wants. This is why it's here." Nothing is that clear, and that's what we would all like.
 
