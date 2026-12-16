@@ -1130,7 +1130,13 @@ You've been a middle person for me, and I really want to thank you because getti
 It is very difficult, Art, because you now are experiencing what for the last sixteen years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal death was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
 
 [01:26:58] Art Bell:  
-All right, how much can you? How much can you tell us about the scientist? He's well credentialed, who examined this wreckage, possible wreckage.
+All right, how much can you? How much can you tell us about the scientist? He's well credentialed.
+
+[01:27:04] Linda Moulton Howe:  
+Yes, he is.
+
+[01:27:05] Art Bell:  
+Who examined this wreckage, possible wreckage.
 
 [01:27:08] Linda Moulton Howe:  
 Yes, and he is in a major midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifact that you received last month.
