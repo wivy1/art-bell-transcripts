@@ -582,7 +582,7 @@ Oh, it's
 It's powerful. It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful thing in the universe, I suspect. Oh, my God. than a single mind at that attempt?
 
 [01:10:29] R. Leo Sprinkle:  
-Yes, Erin and Erin's book, The Maharishi Effect, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
+Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
 
 [01:10:53] Art Bell:  
 Yes,
