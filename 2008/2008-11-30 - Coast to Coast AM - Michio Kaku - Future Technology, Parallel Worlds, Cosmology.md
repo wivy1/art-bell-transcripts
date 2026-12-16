@@ -707,7 +707,13 @@ Don't remember that? It did look identical, as a matter of fact, to our space sh
 It flew once, and then it was mothballed as the Soviet Union broke up. But it just goes to show that we don't really need humans up there. The Buran was fully automatic, with no pilots whatsoever, and full a complete mission with no pilots on it. It was fully automatic.
 
 [01:46:22] Art Bell:  
-Okay, let me come back for a moment to the sun. Again, we've had this period of absolute inactivity. Two hundred days with no sunspots is absolutely astounding. It's amazing, and yet there have been some incredible solar winds that have come from elsewhere, not from our sun. They've come from elsewhere, and I guess when our sun is so quiet, we notice these other external events more easily. You once talked about the possibility of a sun or some other disturbance that could occur, creating essentially the death of everything in its path. Yes.
+Okay, let me come back for a moment to the sun. Again, we've had this period of absolute inactivity. Two hundred days with no sunspots is absolutely astounding.
+
+[01:46:31] Michio Kaku:  
+It's amazing.
+
+[01:46:32] Art Bell:  
+And yet there have been some incredible solar winds that have come from elsewhere, not from our sun. They've come from elsewhere, and I guess when our sun is so quiet, we notice these other external events more easily. You once talked about the possibility of a sun or some other disturbance that could occur, creating essentially the death of everything in its path. Yes.
 
 [01:47:00] Michio Kaku:  
 Well, if the sun were to ever quote lose its temper unquote, we would be in big
@@ -1139,16 +1145,13 @@ I have a feeling, probably not, but I mean, we can ask. Well,
 Look at it this way: if another being were very advanced, in principle, they could become invisible. In which case, you would not know they were present. We're getting to that capability very quickly ourselves. A major breakthrough was made just a few months ago at the University of California at Berkeley, where I got my PhD years ago, showing that visible light can now bend in a way consistent to make an object invisible, like Harry Potter. So some people think that if aliens from outer space or beings from another dimension came, we wouldn't even know because they would have the option of becoming invisible. Second of all, we do believe that there are other dimensions beyond length, width, and height, and we hope to prove that with the Large Hadron Collider. We hope to actually pick up evidence of eleven dimensions coming from the Large Hadron Collider, but it's temporarily shut down right now. We hope to prove something called string theory, which is what I do for a living. I'm the co-founder of string field theory, one of the main branches of string theory, and all the subatomic particles are nothing but vibrations on a tiny little rubber band. And as the rubber band changes frequency, it becomes a different subatomic particle. The twist of string theory is that these strings can only vibrate in hyperspace. These strings cannot vibrate in four dimensions or three dimensions; they have to vibrate in ten, eleven dimensions, which means that there could be these other dimensions out there. And we physicists are constructing experiments to prove that these other dimensions exist. The Large Hadron Collider is one device. Another way is to look for slight deviations to the inverse square law. When we were children, we learned that gravity diminishes as the square of the distance. You double the distance, gravity goes down by two times two or four. But why the square? Why not the cube? Why not the quartic or the quintic? It's because our universe is in three dimensions. In a three-dimensional universe, the surface of a sphere is 4 pi r squared. If you live in a hyper universe, the volume of a hypersphere is not 4 pi r squared. It would go as r cubed or r to the fourth. Therefore, Newton's laws of gravity would be slightly wrong at small distances. So we're now beginning to measure Newton's laws of gravity not over the solar system, but in your backyard, in a laboratory. We're looking for tiny little deviations from the inverse square law. This experiment was done at the University of Colorado. It turns out that no deviation was found, which just means that there's no parallel universe in Colorado. But maybe their parallel universes elsewhere. So we're still continuing that experiment. So you cannot rule out the fact that other dimensions exist, and they exist on the scale of maybe a few inches.
 
 [02:24:59] Art Bell:  
-There are those who think that string theory is in trouble now. Mark writes from Maine, from Fort Fairfield, Maine. He says it's in trouble because it just doesn't seem plausible because there simply are too many solutions to verify in any way at all. How do you respond to
+There are those who think that string theory is in trouble now. Mark writes from Maine, from Fort Fairfield, Maine. He says it's in trouble because it just doesn't seem plausible because there simply are too many solutions to verify in any way at all. How do you respond to that?
 
 [02:25:19] Michio Kaku:  
-That? Yeah, well, the multiverse is the conclusion that many cosmologists are coming to as to the nature of the origin of the universe. String theory has the weird feature that it predicts a multiverse of universes. If our universe is a soap bubble, there are other soap bubbles out there, other bubble universes that are expanding and contracting.
-
-[02:25:43] Art Bell:  
-And
+Yeah, well, the multiverse is the conclusion that many cosmologists are coming to as to the nature of the origin of the universe. String theory has the weird feature that it predicts a multiverse of universes. If our universe is a soap bubble, there are other soap bubbles out there, other bubble universes that are expanding and contracting.
 
 [02:25:44] Michio Kaku:  
-So, string theory does seem to predict a multiverse, and that's where cosmology is also going. Cosmologists are becoming more and more familiar and comfortable with the fact that our universe is not alone, and the Big Bang was caused probably because two soap bubbles collided, or perhaps a soap bubble budded into two smaller soap bubbles. And the multiverse theory is getting more and more experimental verification from our satellite data. That doesn't prove it, But more and more, cosmologists and physicists are warming up to the idea of the multiverse of universes, and that's why this gentleman refers to these many solutions of string theory. String theory does seem to predict an infinite number of universes, and I'm comfortable with that.
+And so, string theory does seem to predict a multiverse, and that's where cosmology is also going. Cosmologists are becoming more and more familiar and comfortable with the fact that our universe is not alone, and the Big Bang was caused probably because two soap bubbles collided, or perhaps a soap bubble budded into two smaller soap bubbles. And the multiverse theory is getting more and more experimental verification from our satellite data. That doesn't prove it, But more and more, cosmologists and physicists are warming up to the idea of the multiverse of universes, and that's why this gentleman refers to these many solutions of string theory. String theory does seem to predict an infinite number of universes, and I'm comfortable with that.
 
 [02:26:32] Art Bell:  
 Okay, to Vancouver, British Columbia, and Vinny, you're on with Dr. Kaku. Hi.
@@ -1175,10 +1178,10 @@ And you begin to realize that no two scientists have the same definition, or any
 Consciousness has quite a reach.
 
 [02:30:08] Michio Kaku:  
-Well, it depends on how you define it. If you define consciousness as
+Well, it depends on how you define it. If you define consciousness as self-awareness.
 
 [02:30:11] Art Bell:  
-Self-awareness, pretty loosely.
+Pretty loosely.
 
 [02:30:13] Michio Kaku:  
 A self-awareness. Let's take a definition. Then there are levels of self-awareness. But if you take different definitions of consciousness, then of course you can narrow it down to just humans. It depends on how you define it. Okay. If I define consciousness as being self-awareness, then even machines can monitor their environment and be aware of things. And even animals have a certain amount of self-awareness. You put an animal in front of a mirror, and dogs and cats understand that they are looking at a mirror, but lower organisms do not. They will actually fight with the mirror image of themselves because they don't understand the concept of self. Right? They're aware of their surroundings, but understanding of self is not there. But then there's also the consciousness problem in quantum mechanics. Some people think that quantum mechanics requires cosmic consciousness or God in order to make observations. So it depends on how you define consciousness.
@@ -1211,10 +1214,10 @@ Actually, crocodiles very interesting. Many times they're not at all active; the
 Mm-hmm.
 
 [02:35:02] Art Bell:  
-And I wonder if that might have something to do with
+And I wonder if that might have something to do with it.
 
 [02:35:04] Michio Kaku:  
-It. Maybe caloric restriction is one way in which you can almost double the lifespan of every organism that we've ever tested.
+Maybe caloric restriction is one way in which you can almost double the lifespan of every organism that we've ever tested.
 
 [02:35:11] Art Bell:  
 So I've heard
