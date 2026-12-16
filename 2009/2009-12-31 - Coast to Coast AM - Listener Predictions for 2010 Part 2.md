@@ -1709,10 +1709,10 @@ Pahrump, Nevada.
 And listening to
 
 [01:59:40] Caller 39 (John):  
-K N I.
+KNYE.
 
 [01:59:43] Art Bell:  
-Okay, there you go. KNY E.
+Okay, there you go. KNYE.
 
 [01:59:47] Caller 39 (John):  
 Yeah.
