@@ -802,7 +802,7 @@ No, they aren't. And it's the people that are eighty or ninety that feel that th
 And well, you said people who may have committed unspeakable acts. What are you referring to? Are you talking about everything up to and including murder?
 
 [01:51:47] Ryan S. Wood:  
-Oh yeah! For example, in my book, Majic Eyes Only, I have the closing chapter sort of discusses Thomas Cantwell, which is the guy who leaked the majority of the documents directly to Tim Cooper, and in his closing final page memo, saying, "You know, I'm about ready. By the time you read this, I'll be dead of cancer. Blah blah blah. But I've done countless unspeakable acts in the name of UFO secrecy." He didn't specifically state I murdered people, but it was clearly implied. And the Special Operations Manual clearly authorizes, you know, deadly force.
+Oh yeah! For example, in my book, Majic Eyes Only, I have the closing chapter sort of discusses Thomas Cantwheel, which is the guy who leaked the majority of the documents directly to Tim Cooper, and in his closing final page memo, saying, "You know, I'm about ready. By the time you read this, I'll be dead of cancer. Blah blah blah. But I've done countless unspeakable acts in the name of UFO secrecy." He didn't specifically state I murdered people, but it was clearly implied. And the Special Operations Manual clearly authorizes, you know, deadly force.
 
 [01:52:36] Art Bell:  
 Mm-hmm. Well, while we're on that subject, coming back to you, your own situation, Ryan, aren't you a little bit concerned at times for your own safety?
