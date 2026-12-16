@@ -2733,10 +2733,10 @@ I don't know.
 Be honest here.
 
 [01:54:18] Art Bell:  
-About maybe a dozen. Do
+About maybe a dozen.
 
 [01:54:20] Art Bell:  
-You know how many we have?
+Do you know how many we have?
 
 [01:54:21] Caller 38 (Wayne):  
 How many?
@@ -2763,7 +2763,7 @@ Well, actually, we've got county officials that don't listen to anybody, and
 They don't even listen to their own constituents, right? No, no. All right. We really do have county officials that. In fact, there was a picture in the newspaper. West of the Rockies, you're on the air. Hello.
 
 [01:55:02] Caller 39 (Tim):  
-We're having fun now. Aren't?
+We're having fun now, aren't we?
 
 [01:55:04] Art Bell:  
 I guess we are. Yeah.
