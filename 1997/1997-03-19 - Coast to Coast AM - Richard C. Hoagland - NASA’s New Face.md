@@ -401,7 +401,7 @@ You need an energy source. Now, I strongly believe that what we're seeing out of
 Yes,
 
 [00:40:47] Richard C. Hoagland:  
-Which shows some astonishing things cavorting around in Earth orbit that NASA's party line says are ice crystals, and all the independent analyses say are spaceships operating some kind of anti gravity technology. And those range from our own analysis to Mark Carlalo's analysis to the physicist in the University of Nebraska, John Casher, to others that have come on board. Yeah, NASA. NASA says it's
+Which shows some astonishing things cavorting around in Earth orbit that NASA's party line says are ice crystals, and all the independent analyses say are spaceships operating some kind of anti gravity technology. And those range from our own analysis to Mark Carlotto's analysis to the physicist in the University of Nebraska, John Kasher, to others that have come on board. Yeah, NASA. NASA says it's
 
 [00:41:17] Art Bell:  
 Balderdash.
@@ -2482,7 +2482,7 @@ Okay. If there was such a thing as a global axis tilt,
 Yes,
 
 [03:04:58] Richard C. Hoagland:  
-Which would be the whole axis in inertial space in our physics, like an atom flipping. All right. Not the crust sliding over the core as half good has proposed, but the whole axis tilting.
+Which would be the whole axis in inertial space in our physics, like an atom flipping. All right. Not the crust sliding over the core as Hapgood has proposed, but the whole axis tilting.
 
 [03:05:13] Art Bell:  
 Gotcha.
