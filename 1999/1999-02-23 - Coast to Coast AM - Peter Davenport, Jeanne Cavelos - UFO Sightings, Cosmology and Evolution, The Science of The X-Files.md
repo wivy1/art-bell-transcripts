@@ -260,7 +260,7 @@ All right, I've got a lot on Y2K tonight. But you ever wonder what would happen 
 
 On Friday, this is from Will in Denton, Texas. I guess it's Texas. On Friday, Art, I phoned the 1-800-I-GOT-FLU number, and a man answered. He said, " Thank you for calling." He said, " Thank you for calling 1-800-I-GOT-FLU." What is your zip code? Asked he. So I gave it, and he said, " Thank you." We're no longer taking the survey, and hung up on me. Just hung up. So I called back, and I said, " You don't hang up on me like that again." Thank you very much. I want to talk to a supervisor right now. So the supervisor comes on, and I say, " Look, I want to know what it is and why you're gathering this zip code information for what?" He said, " I can't tell you that." I said, " Why not?" He said, " It's confidential." I said, " Is it the military?" He said, " Our information on that is confidential," and hung up. That made me very angry and suspicious. And now the recording says, " The research has ended," and so I thought I'd check this guy's act out. And so I'm going to call it right now. Let's see what we get. See if I can put this on the air. I think I can.
 
-[00:38:04] Unknown Speaker 5:  
+[00:38:04] Unknown Speaker 5 (recording):  
 Hello, and thank you for calling toll free the National Influenza Treatment Call Center at 1-800-I-GOT-FLU. That's 1-800-446-8358. We appreciate your interest in this study, but the call center is no longer screening patients for enrollment. Thank you again, and we appreciate your call. Have a very pleasant day.
 
 [00:38:32] Art Bell:  
