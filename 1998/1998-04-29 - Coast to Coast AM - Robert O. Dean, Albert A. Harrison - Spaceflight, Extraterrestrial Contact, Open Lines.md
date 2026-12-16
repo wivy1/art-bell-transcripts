@@ -611,10 +611,10 @@ It is,
 And that not,
 
 [00:55:11] Art Bell:  
-Not though among radio astronomers, I think the SETI effort is pretty well considered to be fringy, isn't
+Not though among radio astronomers, I think the SETI effort is pretty well considered to be fringy, isn't it?
 
 [00:55:20] Albert A. Harrison:  
-It? Well, that may be. I think that the you know with people like Phil Morrison at MIT, Frank Drake, formerly of Santa Cruz, and many other places, Carl Sagan. I think the giggle factor is what we refer to it, and I think that's been reduced substantially. My understanding is that if you pick up an introductory astronomy book these days, you're quite likely to find a whole chapter on SETI. But yes, I suspect compared to some physicists, it's seen as fringy, and I've certainly, when I've talked about it to some of my physicist friends on campus, I certainly got different reactions from different physicists, ranging from enthusiasm to " Wouldn't we rather talk about golf?"
+Well, that may be. I think that the you know with people like Phil Morrison at MIT, Frank Drake, formerly of Santa Cruz, and many other places, Carl Sagan. I think the giggle factor is what we refer to it, and I think that's been reduced substantially. My understanding is that if you pick up an introductory astronomy book these days, you're quite likely to find a whole chapter on SETI. But yes, I suspect compared to some physicists, it's seen as fringy, and I've certainly, when I've talked about it to some of my physicist friends on campus, I certainly got different reactions from different physicists, ranging from enthusiasm to " Wouldn't we rather talk about golf?"
 
 [00:56:03] Art Bell:  
 Mm-hmm. Well, one of the reasons for that, I suspect, is that if extraterrestrial life was actually confirmed, it would thoroughly upset you and I talked, and I know that you have never read the Brookings report. It was done; it has to the government. But basically, the Brookings report concluded that the first group and the biggest group to become more upset than any other over the discovery of extraterrestrial life would be, guess who? Scientists. They would be more upset than any other group. Now we're at the bottom of the hour, Professor. See, I called you Professor.
