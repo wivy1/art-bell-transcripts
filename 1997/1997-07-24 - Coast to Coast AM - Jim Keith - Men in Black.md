@@ -413,9 +413,12 @@ Really?
 Yeah.
 
 [00:49:30] Art Bell:  
-Oh, thanks. That that reinforces something to wonder about. That leaves us in a heck of a position, doesn't it?
+Oh, thanks. That that reinforces something to wonder about.
 
-[00:49:36] Jim Keith:  
+[00:49:34] Jim Keith:  
+That leaves us in a heck of a position, doesn't it?
+
+[00:49:36] Art Bell:  
 Yes, it does.
 
 [00:49:38] Art Bell:  
