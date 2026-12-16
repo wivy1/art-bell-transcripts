@@ -62,13 +62,13 @@ Oh, is that right? I'm from Cape Breton Island originally,
 Uh huh.
 
 [00:12:00] Caller 1:  
-Scotia,
+Nova Scotia.
 
 [00:12:01] Art Bell:  
 Yes, sir.
 
 [00:12:01] Caller 1:  
-Yeah. Anyhow, my cousin put me onto you because of things I've been saying. I was wondering if you had anything you could add to it. I've been seeing the same numbers. I know it sounds crazy, but seeing 11, 22, 33, 44, 55, 66, 77.
+Yeah. Anyhow, my cousin put me onto you because of things I've been saying. I was wondering if he had anything you could add to it. I've been seeing the same numbers. I know it sounds crazy, but seeing 11, 22, 33, 44, 55, 66, 77.
 
 [00:12:17] Art Bell:  
 Keep going.
@@ -80,10 +80,10 @@ All the time.
 Let's see how far you can go. 77.
 
 [00:12:22] Caller 1:  
-Yeah. I see the mile double numbers. Coincidence in life, I guess. I guess it is. But seems like it's happening. So then
+Yeah. I see the mile double numbers. Coincidence in life, I guess. I guess it is. But it seems like it's happening.
 
 [00:12:29] Art Bell:  
-You can only get to 77?
+So then you can only get to 77?
 
 [00:12:32] Caller 1:  
 Well, that's I'm pretty much on the clock type of thing. I see it. I'll strike me to look at my clock, and every time it's one of those times.
@@ -1097,7 +1097,7 @@ Right.
 I have had experiences when I was in Sedona, Arizona, once, where we went out looking for UFOs, and we did see many of them. And at least they were lots different colors in that sky, and they were all seemed to be in some kind of systematic form. And I felt an energy all around me, different energies, and I started tuning myself to that energy. And I was told that these beings were from the Pleiades, these particular beings, and they said, you know, "We don't understand the human beings. You have an element around you called love, yet you don't use it." And that was all they said. That was all they said.
 
 [01:12:37] Art Bell:  
-By the way, what is it about Sedona and other similar areas that appear very, very powerful special areas. What is it about them? What's
+By the way, what is it about Sedona and other similar areas that appear very, very powerful special areas? What is it about them? What's-
 
 [01:12:49] James Van Praagh:  
 Well, my understanding, and of course I'm limited with this knowledge, but from what I've been told and what I've researched, that there seems to be some kind of mineral deposits in certain places on the earth.
@@ -1106,13 +1106,13 @@ Well, my understanding, and of course I'm limited with this knowledge, but from 
 Yes,
 
 [01:13:00] James Van Praagh:  
-That seems to work with these. I know the instruments that they're using, or that they need this these minerals, and they seem to be concentrated in these areas. And that's what I've been told. And I mean that's what I've, from my experience and my research, I have found that there seems to be much more phenomena around heavy ore mineral deposits in certain places on the earth.
+That seems to work with these. I know the instruments that they're using, or that they need these minerals, and they seem to be concentrated in these areas. And that's what I've been told. And I mean that's what I've, from my experience and my research, I have found that there seems to be much more phenomena around heavy ore mineral deposits in certain places on the earth.
 
 [01:13:26] Art Bell:  
 That would make sense. It surely would make sense. When it comes to psychic ability, James, are we all created equal?
 
 [01:13:37] James Van Praagh:  
-Very good question. I think that, and I write this in my book. I think that every single one of us is born with that sixth sense, our instinct. We have five senses, but yet now we have one more-the sixth sense. So we are all born with this sense of knowingness. Now there are those just like who are born who can. Everyone is able to play the piano. Every single one of us can play the piano, but there are those that are born with a little bit more skill.
+Very good question. I think that, and I write this in my book. I think that every single one of us is born with that sixth sense, our instinct. We have five senses, but yet, no, we have one more - the sixth sense. So we are all born with this sense of knowingness. Now there are those just like who are born who can. Everyone is able to play the piano. Every single one of us can play the piano, but there are those that are born with a little bit more skill.
 
 [01:14:02] Art Bell:  
 Yeah.
@@ -1169,7 +1169,7 @@ Okay, on the positive side of things, are we now beginning to become generally, 
 Yes, I think that the consciousness of this planet, I do believe, especially United States, I think is starting to open themselves up to the realm of possibility that we all are intuitive.
 
 [01:17:23] Art Bell:  
-You see, so then things may be getting better. That's a bit of good news for tonight, for that caller in my first hour. James Van Praagh is my guest. He talks to the other side, and we're going to talk to him about that this evening. Stay right where you are in the dark. This is Coast to Coast AM. You know, eventually we're all going back where we started from. I think my guest is James Van Praagh, and his new book is Heaven and Earth: Making the Psychic Connection. Let me read a little bit from the back of the book. It says, "For years, I've been teaching that death is not the end of existence, nor is it something to be feared. There is indeed life beyond this physical world. Earth is only one part of a vast, multi-dimensional universe. Spirit beings from other worlds are around us all the time. These spirits serve the human population in many ways as teachers, companions, creative inspiration, and protection. It takes courage to look beyond our three-dimensional world and know that something greater exists. The more deeply involved you become with the spirit world, the more your habits and conditioning will change, and the more your life will become focused. Let this book be your guide in developing your natural psychic gifts to experiencing spirit contact firsthand, and to empowering yourself to live a better life. It is my desire that everyone experience the profound connection between heaven and earth, and that this book will help you do so." If you'll check my website and my webcam, you will see a smiling picture of me holding James' new book, Heaven and Earth: Making the Psychic Connection. Where I'm sure you can go to a connection on the internet, say at one of these great book-selling discount places like `Amazon.com`, and grab it inexpensively. Again, James Van Praagh, Heaven and Earth, and we'll get back to James in a moment. Once again, James Van Praagh, welcome back, James.
+You see, so then things may be getting better. That's a bit of good news for tonight, for that caller in my first hour. James Van Praagh is my guest. He talks to the other side, and we're going to talk to him about that this evening. Stay right where you are in the dark. This is Coast to Coast AM. You know, eventually we're all going back where we started from, I think. My guest is James Van Praagh, and his new book is Heaven and Earth: Making the Psychic Connection. Let me read a little bit from the back of the book. It says, "For years, I've been teaching that death is not the end of existence, nor is it something to be feared. There is indeed life beyond this physical world. Earth is only one part of a vast, multi-dimensional universe. Spirit beings from other worlds are around us all the time. These spirits serve the human population in many ways as teachers, companions, creative inspiration, and protection. It takes courage to look beyond our three-dimensional world and know that something greater exists. The more deeply involved you become with the spirit world, the more your habits and conditioning will change, and the more your life will become focused. Let this book be your guide in developing your natural psychic gifts to experiencing spirit contact firsthand, and to empowering yourself to live a better life. It is my desire that everyone experience the profound connection between heaven and earth, and that this book will help you do so." If you'll check my website and my webcam, you will see a smiling picture of me holding James' new book, Heaven and Earth: Making the Psychic Connection. Where I'm sure you can go to a connection on the internet, say at one of these great book-selling discount places like `Amazon.com`, and grab it inexpensively. Again, James Van Praagh, Heaven and Earth, and we'll get back to James in a moment. Once again, James Van Praagh, welcome back, James.
 
 [01:19:54] James Van Praagh:  
 Thanks, Art.
