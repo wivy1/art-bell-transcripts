@@ -629,7 +629,13 @@ All right, Whitley, hold it. We'll come back and we'll talk with Dr. Roger Leir 
 First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:03:27] Art Bell:  
-My guests, Whitley Strieber, coming up. Doctor Roger Leir, buckle in. Doctor Roger Leir is the first person to ever remove an alien implant from human being. That's who Dr. Leir is. He's a podiatrist, and he's about to be on the air. In the meantime, we've got Whitley on a brand new telephone, sounding much better, right, Whitley? Well, let's hope so. Yep, much better. Great. I can hear the timber of your full timber of your voice now. So, any more setting up, or do you want to bring Dr. Leir on?
+My guests, Whitley Strieber, coming up. Doctor Roger Leir, buckle in. Doctor Roger Leir is the first person to ever remove an alien implant from human being. That's who Dr. Leir is. He's a podiatrist, and he's about to be on the air. In the meantime, we've got Whitley on a brand new telephone, sounding much better, right, Whitley?
+
+[01:03:54] Whitley Strieber:  
+Well, let's hope so.
+
+[01:03:55] Art Bell:  
+Yep, much better. Great. I can hear the timber of your full timber of your voice now. So, any more setting up, or do you want to bring Dr. Leir on?
 
 [01:04:04] Whitley Strieber:  
 No, let's go straight to Roger at this point.
