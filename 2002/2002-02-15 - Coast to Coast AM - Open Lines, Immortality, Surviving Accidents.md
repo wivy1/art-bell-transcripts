@@ -2860,7 +2860,13 @@ Ah, yes, sir.
 You have kept me awake for the last six years.
 
 [02:45:40] Art Bell:  
-Six years? You've been awake for six years. Six years, and I've had no sleep. Well, you must be in truly pathetic condition.
+Six years? You've been awake for six years?
+
+[02:45:42] Caller 39 (Jim):  
+Six years, and I've had no sleep.
+
+[02:45:44] Art Bell:  
+Well, you must be in truly pathetic condition.
 
 [02:45:47] Caller 39 (Jim):  
 No, I'm not actually. I've had five air crashes. I've been shot once in the head.
