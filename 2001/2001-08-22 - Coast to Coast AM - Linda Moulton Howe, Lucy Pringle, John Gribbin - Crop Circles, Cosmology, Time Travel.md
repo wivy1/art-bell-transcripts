@@ -1391,11 +1391,8 @@ Ah.
 [02:20:14] Caller 8 (Stan):  
 I had handed her my piece of paper, and she opened it up, and we both had a gleam in her eye.
 
-[02:20:20] Art Bell:  
-So definitely,
-
-[02:20:21] Caller 8 (Stan):  
-It does work.
+[02:20:20] Caller 8 (Stan):  
+So definitely, it does work.
 
 [02:20:21] Art Bell:  
 I suppose you had a little stick figure with a nightie on, huh?
