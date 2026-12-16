@@ -30,7 +30,7 @@ I will call her Mrs. Smith, and here now our excerpt from this week's interview.
 All right, Mrs. Smith.
 
 [00:03:06] Mrs. Smith (recording):  
-I listened to your recording and I just thought, well that's interesting. I've heard that before on the tape. Okay, that I had a friend given to me years ago, and I thought no more of it. Then we went to our property and we were just working around there. And that evening we went to bed and it was about eleven o'clock and we heard this sound. And I thought I recognized it, but then I paid no attention to it and we just went about our business and went to bed. And this creature, whatever he is, whatever it is, squealed all night long into the morning. And so then morning came, and I told my husband asking if he had heard the sound, and he said yes, and it went all night. And I said, well, that was Bigfoot, wasn't it?
+I listened to your recording and I just thought, well that's interesting. I've heard that before on the tape. Okay, that I had a friend given to me years ago, and I thought no more of it. Then we went to our property and we were just working around there. And that evening we went to bed and it was about eleven o'clock and we heard this sound. And I thought I recognized it, but then I paid no attention to it and we just went about our business and went to bed. And this creature, whatever he is, whatever it is, squealed all night long into the morning. And so then morning came, and I called my husband, asked him if he had heard the sound, and he said yes, and it went all night. And I said, well, that was Bigfoot, wasn't it?
 
 [00:03:54] Linda Moulton Howe:  
 In that same central Utah area three years ago, a family of five that she knows had a face-to-face encounter with a Bigfoot-looking creature while deer hunting. The family doesn't want to be interviewed either for radio, but Mrs. Smith remembers what happened.
@@ -346,7 +346,7 @@ I didn't go anywhere for the first five years. People came to me, and I went out
 All right. Has Max been? I mean, he probably has bad dreams. If Max has dreams about closets, I mean, have you elevated him out of the closet?
 
 [00:32:14] JoAnn Parks:  
-Oh yes, absolutely. He's out of the closet, and everybody's heartening. We're going to stay.
+Oh yes, absolutely. He's out of the closet, and in everybody's heart. We're going to stay.
 
 [00:32:18] Art Bell:  
 All right. I would like to begin opening a couple of lines and taking a couple of questions. I am not exactly what you would call an expert in skulls, so I don't even know the right questions.
