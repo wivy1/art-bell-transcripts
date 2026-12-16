@@ -200,13 +200,13 @@ Well, if you intuitively feel like it is, yes. There, I mean, there's a lot of p
 Well, I understand that. That. I surely understand that.
 
 [00:18:01] Wendy Lockwood:  
-Indeed, and the Great Pyramids, by the way, were built by the Atlanteans, and the Sphinx.
+Indeed, and the Great Pyramids, by the way, were built by the Atlanteans, and the Sphinx. By Thoth.
 
 [00:18:07] Art Bell:  
 Not the Romans.
 
 [00:18:09] Wendy Lockwood:  
-Not the Romans. Phaoph built the Great Pyramids, and the Sphinx. And the Great Pyramid is over a great gateway that goes into the inner world. All Great Pyramids, all the greater pyramids, are over gateways that goes into the inner Earth.
+Not the Romans. Thoth built the Great Pyramids, and the Sphinx. And the Great Pyramid is over a great gateway that goes into the inner world. All Great Pyramids, all the greater pyramids, are over gateways that goes into the inner Earth.
 
 [00:18:26] Art Bell:  
 When, inner Earth.
@@ -278,7 +278,7 @@ Once again, here I am. Good morning, everybody. My guest is Dr. Wendy Lockwood, 
 Yes, I'm here.
 
 [00:22:06] Art Bell:  
-Let me read you the rough ones, all right? Because that'll cause you to respond. Very good. This is from James in Nashville, who said I paraphrased what he said. He says, " Aren't this is all convoluted BS? She has done nothing more than take similar elements of both Western and Eastern mysticism and incorporated them into a set of beliefs to fit her fancy." What we need here is proof in any form or fashion. How do you respond to that?
+Let me read you the rough ones, all right? Because that'll cause you to respond. Very good. This is from James in Nashville, who said I paraphrased what he said. He says, "Art, this is all convoluted BS. She has done nothing more than take similar elements of both Western and Eastern mysticism and incorporated them into a set of beliefs to fit her fancy. What we need here is proof in any form or fashion." How do you respond to that?
 
 [00:22:33] Wendy Lockwood:  
 Okay, I did give methods of proof. I told you to get out there and research, and you're going to find the correlating.
@@ -644,16 +644,16 @@ I hear you. All right, thank you very much.
 That's all right. Small bites at a time.
 
 [00:38:22] Art Bell:  
-Small bites at a time, huh? Well, you've given us a big bite though. No, but God, I've laid it
+Small bites at a time, huh? Well, you've given us a big bite though. No, but God—
 
 [00:38:29] Wendy Lockwood:  
-All out there, and you just pick what you want out of it.
+I've laid it all out there, and you just pick what you want out of it.
 
 [00:38:37] Art Bell:  
 See, that's hard for me too. That's like somebody saying, " Here's Catholicism. Take what you want. You reject the rest. " Most Catholics will say, " You can't do that. That's cherry picking. You can't do that either. You believe or you don't believe. " But you're easier than that, huh?
 
 [00:38:54] Wendy Lockwood:  
-Oh, definitely, because life is is is supposed to flow and is supposed to be very flexible, and we take only what fits into our sense of reasoning. And in the beginning, when we first start to learn things, like now, a lot of people out there are beginning to learn this. No, they can't. They can't believe it, and I didn't either when I first heard about it. We can't believe anything until we learn more about it. We can't make any sense out of anything until we learn more about it.
+Oh, definitely, because life is supposed to flow and is supposed to be very flexible, and we take only what fits into our sense of reasoning. And in the beginning, when we first start to learn things, like now, a lot of people out there are beginning to learn this. No, they can't. They can't believe it, and I didn't either when I first heard about it. We can't believe anything until we learn more about it. We can't make any sense out of anything until we learn more about it.
 
 [00:39:21] Art Bell:  
 That's absolutely correct.
@@ -1292,7 +1292,7 @@ You wouldn't believe it, Art. I met Anthony Robbins. I gave him a fidget.
 No, I'm sorry. Who's Anthony Robbins?
 
 [01:16:47] Mr. Fidget:  
-Anthony Robbins is a real powerful motivator. Guy does seminars and stuff. I gave him a fidget. I could go through a list of musicians that would blow your mind, Art. Oh, Jerry Garcia, the Dead, David Wilcox, Floyd, Pondering, Acoustic Junction, the Samples, Merle Saunders, George Thorogood, Pat Hannon shook his hand, gave him a fidget.
+Anthony Robbins is a real powerful motivator. Guy does seminars and stuff. I gave him a fidget. I could go through a list of musicians that would blow your mind, Art. Oh, Jerry Garcia, the Dead, David Wilcox, Poi Dog Pondering, Acoustic Junction, the Samples, Merle Saunders, George Thorogood, Pato Banton shook his hand, gave him a fidget.
 
 [01:17:04] Art Bell:  
 Really?
@@ -2396,10 +2396,10 @@ Oh, I'm doing fine. And listening to you, I've come up with a few thoughts that 
 Mm-hmm.
 
 [02:00:25] Caller 17 (Karen):  
-And the psychomanteum that Dr. Raymond Moody is it? Yep, Dr. Put together that seems to be a key, and all of their traveling, unstress seems to be a secret, an element of it. It could
+And the psychomanteum that Dr. Raymond Moody is it? Yep, Dr. Put together that seems to be a key, and all of their traveling, unstress seems to be a secret, an element of it. It could be.
 
 [02:00:39] Mr. Fidget:  
-Be. I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove thirty miles to come. They're traveling.
+I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove thirty miles to come. They're traveling.
 
 [02:00:52] Art Bell:  
 Yeah, out of fidgets too.
@@ -2411,7 +2411,7 @@ Terry just showed up after thirty minutes.
 Hello, Terry. All right, so.
 
 [02:00:58] Caller 17 (Karen):  
-So there is something to this unstraining and being able to go into a different place. And I've known that since I was a little kid. And I first went to school and I learned my one two threes. Whenever my mind gets busied out, it's like the networks, the circuitry. My mind gets busy. I go like two four six one three five. You know the numbers keep busying me out.
+So there is something to this unstressing and being able to go into a different place. And I've known that since I was a little kid. And I first went to school and I learned my one two threes. Whenever my mind gets busied out, it's like the networks, the circuitry. My mind gets busy. I go like two four six one three five. You know the numbers keep busying me out.
 
 [02:01:22] Mr. Fidget:  
 Exactly.
@@ -3554,7 +3554,7 @@ Someday, in my absolutely rapid tone of voice, in which I can speak almost quick
 All right, I'd love to do that. In the meantime, you, Mr. Fidget, get the honors tonight. So let's see what you can do in about thirty seconds.
 
 [02:41:26] Mr. Fidget:  
-Good night, America, and all the fidgets that seek. I'd like to thank you for tuning into the Art Bell broadcast and the commensary moment in which fidgets were known to the world.
+Good night, America, and all the fidgets that seek. I'd like to thank you for tuning into the Art Bell broadcast and the commensurate moment in which fidgets were known to the world.
 
 [02:41:36] Art Bell:  
 That'll do it. Good night, my friend. God bless. Go home. Radio from the high desert. Good night.
