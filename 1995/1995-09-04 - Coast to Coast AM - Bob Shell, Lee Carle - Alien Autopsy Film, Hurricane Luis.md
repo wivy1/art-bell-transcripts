@@ -1909,13 +1909,16 @@ Clearly, the, the doctor seems to understand that it is just some sort of coveri
 It was not chronologically. It was the second chronologically.
 
 [01:53:53] Art Bell:  
-Second chronologically. So it's quite possible he knew what it was because of the first autopsy.
+Second chronologically.
+
+[01:53:55] Bob Shell:  
+So it's quite possible he knew what it was because of the first autopsy.
 
 [01:53:58] Bob Shell:  
 Huh.
 
 [01:53:59] Bob Shell:  
-But it's also possibly knew what it was because he put it there, and that, that is yet to be resolved.
+But it's also possible he knew what it was because he put it there, and that, that is yet to be resolved.
 
 [01:54:06] Art Bell:  
 All right, east of the Rockies, you're on the air with Bob Shell in Washington, D.C. Hi, where are you, please?
