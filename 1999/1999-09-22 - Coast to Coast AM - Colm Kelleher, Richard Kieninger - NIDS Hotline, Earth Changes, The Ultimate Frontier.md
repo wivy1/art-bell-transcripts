@@ -744,7 +744,10 @@ Well, a lot of people say that the word of the Bible is the word. In other words
 Well, I it's been tampered with. I mean, matter of fact, just trying to translate from one to another language is a difficult enough process. But it's also been, you know, consciously tampered with to make it fit in with what?
 
 [01:18:46] Art Bell:  
-For what reason? For what reason? Or reasons? In other words, why change the word to make it fit theology?
+For what reason? For what reason? Or reasons? In other words, why change the word?
+
+[01:18:56] Richard Kieninger:  
+To make it fit the theology.
 
 [01:18:59] Richard Kieninger:  
 One of the big problems that happen and happens with most beliefs that are developed by say very very intelligent founders, if you would, it's become institutionalized, and then in order to preserve it, they have to say, well, this is the truth, and any variation from that is from the devil. So you better believe it, or you know you're going to go to hell.
