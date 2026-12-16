@@ -1819,7 +1819,7 @@ I especially like how you maintain the professionalism, especially with guests t
 Okay,
 
 [02:16:49] Caller 14:  
-Going to say that about tonight's guest, Jim. At least not until I hear what you have to say about the two things I'd like you to comment on.
+I'm not going to say that about tonight's guest, Jim. At least not until I hear what you have to say about the two things I'd like you to comment on.
 
 [02:16:55] Art Bell:  
 Which are?
