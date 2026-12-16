@@ -3739,7 +3739,7 @@ No, I can't do that. I can send someone else to help you. What kind of math do y
 I have I have takeaways.
 
 [02:28:38] Unknown Speaker 24 (recording):  
-All you got to do is takeaways.
+Oh, you got to do the takeaways?
 
 [02:28:39] 911 caller 25 (recording):  
 Yeah.
@@ -4092,7 +4092,7 @@ Yes, please, because I don't have any equipment here that seems to handle that k
 Well, listen, I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment, then, and I'll send him up to the apartment. What's your phone number?
 
 [02:38:50] 911 caller 27 (recording):  
-Well, I take a look at it. It's a new one and I don't remember it very well. Well, if I can hardly see it, it's all blotted and blurred. It looks like a I can't see it without a magnifying.
+Well, I take a look at it. It's a new one and I don't remember it very well. Well, if I can hardly see it, it's all blotted and blurred. It looks like a I can't see it without a magnifying glass.
 
 [02:39:02] Unknown Speaker 26 (recording):  
 Okay, you can't see it without a magnifying glass. That's okay that I don't know your phone number now.
