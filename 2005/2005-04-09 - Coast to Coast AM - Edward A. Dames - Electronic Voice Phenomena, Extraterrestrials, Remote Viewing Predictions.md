@@ -898,10 +898,10 @@ And
 That was very strange. So maybe the electronic structure of that has something to do with with maybe by studying that we can gain some more insight.
 
 [01:25:47] Art Bell:  
-Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster than light reaction. The quantum, you know, this thing of of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't
+Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster than light reaction. The quantum, you know, this thing of of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
 
 [01:26:11] Edward A. Dames:  
-It, Ed? The the effects are very similar, whether or not we're the quantum theory is explaining what's going on, I do not know. I mean, quantum theory is thrown around pretty loosely these days.
+The the effects are very similar, whether or not we're the quantum theory is explaining what's going on, I do not know. I mean, quantum theory is thrown around pretty loosely these days.
 
 [01:26:23] Art Bell:  
 Well, it is, but I mean, two molecules doing the same thing at the same time, no matter how far separated they are.
