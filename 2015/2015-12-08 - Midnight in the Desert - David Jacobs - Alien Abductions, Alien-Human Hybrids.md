@@ -1109,7 +1109,7 @@ So, but they have to figure out a way to protect abductees, and that would mean 
 Well, doctor, I'll see if I can find an abductee to help you with that tooth problem. You're on the air with Doctor Jacobs. Hello. Okay, well, I don't need to hear that.
 
 [02:01:37] David Jacobs:  
-He's bright, but who cares?
+He's right, but who cares?
 
 [02:01:39] Art Bell:  
 Yeah. Hi there. You're on the air with Doctor Jacobs.
@@ -1121,7 +1121,7 @@ Yes. Hello.
 Hello.
 
 [02:01:46] Caller 9:  
-Yes. Great show.
+Yes. Great show, Art.
 
 [02:01:48] Art Bell:  
 Thank you.
@@ -1231,7 +1231,7 @@ It's been suggested to me that, as far as mind control is concerned, that they u
 Okay.
 
 [02:14:42] David Jacobs:  
-I have not. Not heard. I've not heard anything at all about that. About future decisions and future events to happen. I don't know why they would want to do that if they're moving in and they go to Walmart and they buy a television, you know, with an abductee.
+I have not. I've not heard anything at all about that, about future decisions and future events to happen. I don't know why they would want to do that if they're moving in and they go to Walmart and they buy a television, you know, with an abductee.
 
 [02:14:57] Art Bell:  
 Okay. All right. Let me add something. I interviewed a number of people about the HAARP project, Doctor, and there was a mind control aspect to it. They were convinced, and I think they perhaps even proved that they could bounce a signal off the ionosphere and cause an opposing army to be confused, cause an opposing army to be basically dysfunctional, and obviously an easy kill at that point. So, you know, our government certainly has played in that arena. Very quickly, I think Indio, California. Hello.
