@@ -1229,7 +1229,7 @@ You know, that's a heck of a distance. That's that's farther away. That's that's
 Oh no!
 
 [01:30:31] Seth Shostak:  
-So it's still got you know twenty thousand nine hundred and you know seventy four.
+So it's still got you know twenty thousand nine hundred and you know seventy-four to go.
 
 [01:30:36] Art Bell:  
 Oh no!
@@ -1976,7 +1976,7 @@ Well, that's why everybody's getting excited.
 Sure.
 
 [02:13:40] Seth Shostak:  
-And in fact, at that point, Jill was looking through her Rolodex, looking for the phone numbers of people at other observatories, figuring on whether she should call them up. All right. Now, as I say, it turned out to be the South Atlantic. This went on for close to a day. Now, the interesting thing was that clearly, people in our organization knew about this. We weren't calling up the you know the local radio stations, or we didn't even call you about this because, of course, we weren't 100 sure. Even after a day, we weren't sure.
+And in fact, at that point, Jill was looking through her Rolodex, looking for the phone numbers of people at other observatories, figuring on whether she should call them up. All right. Now, as I say, it turned out to be the SOHO satellite. This went on for close to a day. Now, the interesting thing was that clearly, people in our organization knew about this. We weren't calling up the you know the local radio stations, or we didn't even call you about this because, of course, we weren't 100% sure. Even after a day, we weren't sure.
 
 [02:14:13] Art Bell:  
 Right.
