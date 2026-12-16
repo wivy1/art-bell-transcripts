@@ -99,7 +99,7 @@ Can John, can you hold on a sec? We've got to do a break. Stand by. We'll get ba
 Good morning, everybody. Welcome back to the best talk radio in the night time from the great American Southwest. I'm Art Bell with John Lear, and we're going to be talking UFOs and other strange things this morning. So back to it we go, and John, John, that was a big rock. I mean, a two mile wide asteroid that passed right by.
 
 [00:16:57] John Lear:  
-I mean, let me tell us right after. I think that happened about six months ago, but
+Well, they always tell us right after it. I think that happened about six months ago, but
 
 [00:17:01] Art Bell:  
 Yes, it did. Yes, it did. That's what I'm recalling, and it's been a series of these, John. Are we just going to sort of not wake up one day?
