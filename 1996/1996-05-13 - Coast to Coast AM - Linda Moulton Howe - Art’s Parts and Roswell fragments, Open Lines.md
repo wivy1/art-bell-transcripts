@@ -200,13 +200,19 @@ Hi, Art. This is Fred in Tacoma.
 Hi, Fred.
 
 [00:32:17] Caller 6 (Fred):  
-Hi. Hey, I know you're not a fan of the new Star Trek series, but it might be interesting to note that two weeks from now, an episode of DS9 will will air. It's called The Quickening. Oh, you're kidding? No, I'm not. I just about died when I saw the slate.
+Hi. Hey, I know you're not a fan of the new Star Trek series, but it might be interesting to note that two weeks from now, an episode of DS9 will will air. It's called The Quickening.
+
+[00:32:28] Art Bell:  
+Oh, you're kidding?
+
+[00:32:29] Caller 6 (Fred):  
+No, I'm not. I just about died when I saw the slate.
 
 [00:32:33] Art Bell:  
-Well, you know, I've got a lot of listeners in Hollywood. I'm
+Well, you know, I've got a lot of listeners in Hollywood.
 
 [00:32:38] Caller 6 (Fred):  
-Sure you do.
+I'm sure you do.
 
 [00:32:38] Art Bell:  
 So don't be surprised. You'll probably see a lot of that.
@@ -242,10 +248,10 @@ Well, guess what?
 What?
 
 [00:33:10] Caller 7 (Mike):  
-It hasn't showed up
+It hasn't showed up yet.
 
 [00:33:11] Art Bell:  
-Yet. Well, you should have it within days.
+Well, you should have it within days.
 
 [00:33:14] Caller 7 (Mike):  
 Did it go out late this month?
