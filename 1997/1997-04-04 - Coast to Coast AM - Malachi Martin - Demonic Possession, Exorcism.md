@@ -2842,61 +2842,61 @@ To the
 [03:14:56] Art Bell:  
 Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
 
-[03:15:01] Caller 14:  
+[03:15:01] Caller 14 (Mitch, the Magic Christian):  
 King Arthur. Mitch, the Magic Christian.
 
 [03:15:03] Art Bell:  
 How you doing?
 
-[03:15:04] Caller 14:  
+[03:15:04] Caller 14 (Mitch, the Magic Christian):  
 From Ventura, California.
 
 [03:15:05] Art Bell:  
 Yes, sir.
 
-[03:15:06] Caller 14:  
+[03:15:06] Caller 14 (Mitch, the Magic Christian):  
 Good morning, Malachi. Good
 
 [03:15:07] Malachi Martin:  
 Morning, Mitch.
 
-[03:15:08] Caller 14:  
+[03:15:08] Caller 14 (Mitch, the Magic Christian):  
 My question is, I wanted to know if you were familiar with the story that came by at least to me by Hal Lindsey, the evangelical author and yes, prophetical scholar.
 
 [03:15:20] Malachi Martin:  
 I like Hal very much.
 
-[03:15:22] Caller 14:  
+[03:15:22] Caller 14 (Mitch, the Magic Christian):  
 Yeah, he's. I think
 
 [03:15:23] Malachi Martin:  
 He's godlike.
 
-[03:15:24] Caller 14:  
+[03:15:24] Caller 14 (Mitch, the Magic Christian):  
 He's on the ball.
 
 [03:15:25] Malachi Martin:  
 Yeah,
 
-[03:15:25] Caller 14:  
+[03:15:25] Caller 14 (Mitch, the Magic Christian):  
 On the ball. Are you familiar with his claim that that the invention of the Xerox machine
 
 [03:15:31] Malachi Martin:  
 Yes
 
-[03:15:31] Caller 14:  
+[03:15:31] Caller 14 (Mitch, the Magic Christian):  
 Has demonic origins?
 
 [03:15:34] Malachi Martin:  
 Well, you know, I don't know the the details of all that. I know it was invented way back in the last century, by the way, the Xerox machine, although we didn't commercialize it until this century. I don't know about the the demonic origin of it.
 
-[03:15:49] Caller 14:  
+[03:15:49] Caller 14 (Mitch, the Magic Christian):  
 Yeah, he claims that a disembodied voice gave the inventor-I can't remember his name right now-word for word plans, and not only that, he said that the Xerox Corporation founded and is funding in perpetuity the parapsychology department of Duke University.
 
 [03:16:06] Malachi Martin:  
 Ah. Yes, I-I-I'm
 
-[03:16:08] Caller 14:  
+[03:16:08] Caller 14 (Mitch, the Magic Christian):  
 Not
 
 [03:16:09] Malachi Martin:  
