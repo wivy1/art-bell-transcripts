@@ -2059,13 +2059,13 @@ Fsphys, flying saucer physicist that stands for, at Rogers, R-O-G-E-R-S dot com.
 And of course you offer your book, and you're willing to sign copies of your book. People, of course, love that.
 
 [02:27:42] Stanton Friedman:  
-Yeah, I sign, and the $17 at Post Office Box 958, Houlton H O U L T O N Maine ME 04730 958.
+Yeah, I sign, and the $17 at Post Office Box 958, Houlton H O U L T O N Maine ME 04730-0958.
 
 [02:27:58] Art Bell:  
 All right, give it again quickly.
 
 [02:28:00] Stanton Friedman:  
-A Post Office Box 958, Houlton H O U L T O N Maine M E. That's Maine ME 04730 958.
+A Post Office Box 958, Houlton H O U L T O N Maine M E. That's Maine ME 04730-0958.
 
 [02:28:14] Art Bell:  
 I'm curious. Typically, after a program like this, obviously your phone rings off the hook.
