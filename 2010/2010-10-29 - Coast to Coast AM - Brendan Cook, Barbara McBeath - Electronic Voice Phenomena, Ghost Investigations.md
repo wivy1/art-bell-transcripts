@@ -218,7 +218,7 @@ Really?
 Now, in this clip, there's been. You're actually going to hear in a clip a little bit later talking. Barbara says something about a man in a felt hat, and that's one of the ghosts that have been seen in this location, is this old man that wears a felt hat that just kind of walks through walls in the basement.
 
 [00:24:00] Barbara McBeath:  
-Also been seen on the main floor. He's been seen by different people, and he's always wearing this felt hat, this gray felt hat.
+And he's also been seen on the main floor. He's been seen by different people, and he's always wearing this felt hat, this gray felt hat.
 
 [00:24:09] Art Bell:  
 Well, did either one of you on the occasion of the taping see anything this time?
@@ -1747,7 +1747,7 @@ Okay.
 Yeah, that's kind of how I took it.
 
 [02:09:59] Art Bell:  
-Well, okay, we're getting a lot of very individual comments on these recordings. I'm hoping to get some more generalized comments about what you think of the whole EVP recording thing. I mean, do you think we're you know somebody here is on crack, or do you think there's really something to it? And if so, what do you think it is? Do you think we're actually hearing voices from the other side? Jason in Santa Rosa, California? Hi, you're on the -
+Well, okay, we're getting a lot of very individual comments on these recordings. I'm hoping to get some more generalized comments about what you think of the whole EVP recording thing. I mean, do you think we're you know somebody here is on crack, or do you think there's really something to it? And if so, what do you think it is? Do you think we're actually hearing voices from the other side? Jason in Santa Rosa, California? Hi, you're on the air.
 
 [02:10:30] Caller 5 (Jason):  
 Hi, hi Brendan. Hi Barbara. Hi, hello Art.
