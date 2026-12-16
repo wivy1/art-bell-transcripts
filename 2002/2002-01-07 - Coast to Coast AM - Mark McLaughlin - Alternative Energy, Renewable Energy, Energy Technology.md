@@ -506,7 +506,7 @@ First of all, just maybe a little bit of background information. I work for the 
 Yeah, I said why? Why did you get?
 
 [00:40:31] Mark McLaughlin:  
-Why did I do it personally? Well, first of all, I'm an environmentally concerned person, and I think that's what's the most compelling issue about energy today. It's polluted the biosphere. The U.S. spends between fifty a hundred billion dollars a year on the health costs from air pollution. But just from the very beginning, even as a young person to see the rivers polluted, I grew up back east, and the rivers were polluted, and the refineries and everything, and it's just ugly business.
+Why did I do it personally? Well, first of all, I'm an environmentally concerned person, and I think that's what's the most compelling issue about energy today. It's polluted the biosphere. The U.S. spends between $50 billion and $100 billion a year on the health costs from air pollution. But just from the very beginning, even as a young person to see the rivers polluted, I grew up back east, and the rivers were polluted, and the refineries and everything, and it's just ugly business.
 
 [00:41:06] Art Bell:  
 And all right, what is your? In other words, I guess I want to understand the depth of your feeling about this. If everything continues as is, how much environmental trouble are we in, and are we causing with what we're doing?
@@ -2447,7 +2447,7 @@ Well, some people call it stupid.
 They do. It's called exploiting.
 
 [02:26:38] Art Bell:  
-Yeah, they call it stupid. In other words, California says, "Oh, we're not going to do that here, not in our backyard." But they buy it from people who are doing it in their backyard. So the net effect is the same. It's just stupid for California because they have a crisis and end up with 300 more of an electric bill than they had.
+Yeah, they call it stupid. In other words, California says, "Oh, we're not going to do that here, not in our backyard." But they buy it from people who are doing it in their backyard. So the net effect is the same. It's just stupid for California because they have a crisis and end up with 300% more of an electric bill than they had.
 
 [02:26:56] Caller 20:  
 Right. I agree.
