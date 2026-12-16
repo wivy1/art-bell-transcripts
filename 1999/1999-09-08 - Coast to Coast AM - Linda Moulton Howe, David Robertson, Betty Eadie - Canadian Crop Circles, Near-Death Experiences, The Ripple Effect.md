@@ -22,97 +22,97 @@ Hi there.
 [00:09:17] Linda Moulton Howe:  
 Well, when I talked with you on Coast the end of July from Wiltshire, England, about all the crop formations there, none of us researching the mystery realized that at the same July time back in Canada, two large formations were discovered in wheat fields outside Hagersville, Ontario. Hagersville is southwest of Toronto on the north side of Lake Erie. The largest was a 303-foot pictogram made up of circles, corridors, and rings, including what looks like a human stick figure above a circle. The other smaller pictogram in another field was about 75 feet long, made up of several corridors connecting two circles. Farmer Larry Powell was renting the land from owner Clynt King. Beginning July 11th, Powell started swathing the field, cutting the wheat down to about eight inches above the ground for harvest. He doesn't remember the precise day after July 11th, but he came upon the circles and corridors and became very angry, assuming that vandals had been in his wheat. So he drove his swathing machine over the formation. He didn't tell anyone until around July 22nd, when the farm's owner Clynt King was shown the odd designs. Since much of the wheat was laid flat to the ground beneath the eight-inch stubble, aerial and ground photographs still show some of the pictograms, and you can see both drawings and photographs at my website `earthfiles.com` starting tomorrow. As refined drawings, surveys, and photographs are coming in as we speak tonight, so bookmark `earthfiles.com` to keep up with this unfolding story in which there are new developments daily so far. Now, the farm owner Clynt King, who also founded the First Nations Environmental Network for North American Indian tribes living in Canada, told me that he was stunned to see wheat stems delicately braided and interwoven with other braids of wheat. Here is Clynt King.
 
-[00:11:32] Clynt King:  
+[00:11:32] Clynt King (recording):  
 Okay. You know how you see weaving for fabric to make some kind of material, right? That's how interwoven it was. It wasn't just simply laid down flat. It was actually woven. And it was really clear in the middle of the largest circle. There was a crisscross pattern like a medicine wheel. With - and right in the middle, it was very complex weaving going on there.
 
-[00:11:59] Linda Moulton Howe:  
+[00:11:59] Linda Moulton Howe (recording):  
 And when you say braid and interwoven, is it accurate for us to think about the braid of a girl's hair?
 
-[00:12:07] Clynt King:  
+[00:12:07] Clynt King (recording):  
 Yeah, that's exactly what it looked like. Yeah.
 
-[00:12:10] Linda Moulton Howe:  
+[00:12:10] Linda Moulton Howe (recording):  
 So that the wheat was actually braided, one over one stem, another over another stem, and so forth.
 
-[00:12:17] Clynt King:  
+[00:12:17] Clynt King (recording):  
 Yeah, yeah, that's how it was.
 
-[00:12:19] Linda Moulton Howe:  
+[00:12:19] Linda Moulton Howe (recording):  
 Have you, in your life, ever seen anything like this before?
 
-[00:12:23] Clynt King:  
+[00:12:23] Clynt King (recording):  
 No, this has really surprised me. I never thought I'd ever see anything like this.
 
-[00:12:32] Linda Moulton Howe:  
+[00:12:32] Linda Moulton Howe (recording):  
 And upon walking through and examining all of these physical complexities and the actual braiding and weaving and the repetitions in numbers, what kind of thought have you been left with about what intelligence made this?
 
-[00:12:59] Clynt King:  
+[00:12:59] Clynt King (recording):  
 A force that has a very high intelligence and skill, greater than anything a person would have, simply because the wheat wasn't broken. I'm just struck with wonder. Besides, like, and how incredible, incredibly beautiful it looks, yet so simple. I'm just struck by that, you know, just to see wheat laying over in a field, one strand at a time, and then to look at them all together, to show such a stunning message, so simple yet so complex.
 
-[00:13:45] Linda Moulton Howe:  
+[00:13:45] Linda Moulton Howe (recording):  
 Do you think any human could have done that?
 
-[00:13:48] Clynt King:  
+[00:13:48] Clynt King (recording):  
 No, no, it was too complex for a person to have done. They might have been able to draw it, like on a graph or on a piece of paper, but even that would have taken a lot of skill just to draw it out.
 
 [00:14:05] Linda Moulton Howe:  
 I talked with one of Clynt King's neighbors who lives about a mile south of the fields containing the pictograms. Carl Salt said one night in the middle of July he was up reading around 3 a.m. He looked out the window toward King's farm and saw a glowing object, the color of a red traffic light, moving up and down like an elevator above the trees between his property and Clynt King's.
 
-[00:14:31] Carl Salt:  
+[00:14:31] Carl Salt (recording):  
 Like I'm looking at the back window now and over the tree lines. These trees are quite tall. They'd have to be probably 50, 60 feet in the air. And that object, from where I'm looking at now, would have to be pretty big. Like I would imagine, at least I don't know, 20 feet, 20 to 30 feet in height. So.
 
-[00:14:51] Linda Moulton Howe:  
+[00:14:51] Linda Moulton Howe (recording):  
 And was it circular or oval?
 
-[00:14:53] Carl Salt:  
+[00:14:53] Carl Salt (recording):  
 No, I really couldn't distinguish. It was sort of like a arresting glow around this object, whatever it was. And it was like a light bulb almost. It was just like red light bulb going up and down again.
 
-[00:15:04] Linda Moulton Howe:  
+[00:15:04] Linda Moulton Howe (recording):  
 And so it went up and down again like an elevator?
 
-[00:15:07] Carl Salt:  
+[00:15:07] Carl Salt (recording):  
 Yes, and then it hovered around like around the tree line, just like going across the tree line.
 
-[00:15:12] Linda Moulton Howe:  
+[00:15:12] Linda Moulton Howe (recording):  
 So it moved horizontally?
 
-[00:15:13] Carl Salt:  
+[00:15:13] Carl Salt (recording):  
 Yes, I thought the object was pretty large because I'm looking right at the trees now, and now to see it in the daytime, and actually, I mean, to put my fingers up against the window here and put the tree line, it must - the object must have been pretty big.
 
-[00:15:24] Linda Moulton Howe:  
+[00:15:24] Linda Moulton Howe (recording):  
 But if you extend your hand at an arm's length distance like you're doing,
 
-[00:15:29] Carl Salt:  
+[00:15:29] Carl Salt (recording):  
 Yes.
 
-[00:15:30] Linda Moulton Howe:  
+[00:15:30] Linda Moulton Howe (recording):  
 And you compare it against the trees, how would you-
 
-[00:15:33] Carl Salt:  
+[00:15:33] Carl Salt (recording):  
 Well, if you put your fingers up against a window now, I would say to be about the width of my two fingers, which is almost the width of the canopy of one of these large trees I can see now. So-
 
-[00:15:43] Linda Moulton Howe:  
+[00:15:43] Linda Moulton Howe (recording):  
 Okay.
 
-[00:15:43] Carl Salt:  
+[00:15:43] Carl Salt (recording):  
 It would have to be at least maybe 20 feet wide too.
 
-[00:15:48] Linda Moulton Howe:  
+[00:15:48] Linda Moulton Howe (recording):  
 So it's the width of two of your fingers, and at approximately a mile?
 
-[00:15:54] Carl Salt:  
+[00:15:54] Carl Salt (recording):  
 Yes, yeah.
 
-[00:15:54] Linda Moulton Howe:  
+[00:15:54] Linda Moulton Howe (recording):  
 That is pretty big.
 
-[00:15:55] Carl Salt:  
+[00:15:55] Carl Salt (recording):  
 That is large. Yes, it is. It almost covers the top of the canopy of that tree that I'm looking at right now. Just went over the canopy of the tree and then came back and then started going down again. And then it went down and I didn't see the light again.
 
-[00:16:11] Linda Moulton Howe:  
+[00:16:11] Linda Moulton Howe (recording):  
 And going down behind the trees, what would be behind those trees?
 
-[00:16:14] Carl Salt:  
+[00:16:14] Carl Salt (recording):  
 Well, behind those trees would be Clynt's field.
 
 [00:16:19] Linda Moulton Howe:  
@@ -126,25 +126,25 @@ Listening to the Canadians, Linda, and the British talk about crop circles. Cana
 [00:20:11] Linda Moulton Howe:  
 Yes, that's true. Well, now we're going to hear Melody, who lives up in Whitefish, Montana, describe how the plants are laid down in this amazing ring. Here is Melody Watts.
 
-[00:20:30] Melody Watts:  
+[00:20:30] Melody Watts (recording):  
 In the ring itself, half of the ring was going clockwise, and the other half, right next to it, in the same six feet or eight, whatever, was going the opposite direction. The wheat was laid clockwise, and right next to it, it was laid counterclockwise.
 
-[00:20:47] Linda Moulton Howe:  
+[00:20:47] Linda Moulton Howe (recording):  
 So the ring-
 
-[00:20:47] Melody Watts:  
+[00:20:47] Melody Watts (recording):  
 In the complete circle.
 
-[00:20:49] Linda Moulton Howe:  
+[00:20:49] Linda Moulton Howe (recording):  
 So the ring itself was made up of two completely opposite flows of wheat?
 
-[00:20:55] Melody Watts:  
+[00:20:55] Melody Watts (recording):  
 Yes, it was amazing, and also the forks and the lines going through the forks, and all the lines were going directly towards the middle. There was no - they were pulled into the middle from the outside. The forks and the straight lines.
 
-[00:21:10] Linda Moulton Howe:  
+[00:21:10] Linda Moulton Howe (recording):  
 So the plants are all laying from the trident forks at the quadrant are pointing into the center of the ring?
 
-[00:21:19] Melody Watts:  
+[00:21:19] Melody Watts (recording):  
 Yes, like it was very odd. I couldn't believe it. And then when it got to the center, it was in a circle. It was a swirled like a swirly bob in the middle, in the very middle.
 
 [00:21:30] Linda Moulton Howe:  
