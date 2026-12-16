@@ -1406,7 +1406,7 @@ Oh yeah,
 It does. In other words, you can go to the passport people and the customs people, and you can say, " Look, it's against my religion." Sorry.
 
 [01:30:41] Wayne Green:  
-Exactly. No kidding. Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, " Oh, baloney! Don't believe everything that they tell you." And his other book was called NASA Moon America, and in there he claims that NASA never went to the moon.
+Exactly. No kidding. Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, " Oh, baloney! Don't believe everything that they tell you." And his other book was called *NASA Mooned America!*, and in there he claims that NASA never went to the moon.
 
 [01:31:09] Art Bell:  
 Really?
@@ -1724,7 +1724,7 @@ Well, the government is pretty good at keeping secrets. At times, I know that I'
 Wasn't there a news item? They believed they had found her remains or remains of the airplane on a South Pacific island.
 
 [01:40:02] Wayne Green:  
-There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just thirty years ago by Fred Gorner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
+There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just thirty years ago by Fred Goerner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
 
 [01:40:29] Art Bell:  
 Well, I'll buy it. What happened to her?
