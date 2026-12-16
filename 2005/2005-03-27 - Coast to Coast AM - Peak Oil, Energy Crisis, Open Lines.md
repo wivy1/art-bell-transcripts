@@ -97,16 +97,16 @@ Right?
 It'll be a different world. All right, thank you very much for your responses. I appreciate it. Be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as as Kunstler is in this article. He is pretty pessimistic, and and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this this would be what could could do it. Wildcard line, you're on the air.
 
 [00:28:21] Caller 2 (Robert):  
-Hi. Hi. Excellent topic of tonight. Art's Robert from Los Angeles.
+Hi. Hi. Excellent topic of tonight. Art, it's Robert from Los Angeles.
 
 [00:28:24] Art Bell:  
 Yes, sir.
 
 [00:28:25] Caller 2 (Robert):  
-Yeah, I mean this is this is sort of a no brainer. Our government's being run by the oil corporations. I mean, Ronald Reagan was funded by our oil, and the Bush administration, the Mobil, ExxonMobil, that's tied in deep with, and all this is just just taking advantage
+Yeah, I mean this is this is sort of a no brainer. Our government's being run by the oil corporations. I mean, Ronald Reagan was funded by our oil, and the Bush administration, the Mobil, ExxonMobil, that's tied in deep with, and all this is just just taking advantage of us.
 
 [00:28:44] Art Bell:  
-Of us. Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.
+Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.
 
 [00:28:53] Caller 2 (Robert):  
 You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only $21 a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, " Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
