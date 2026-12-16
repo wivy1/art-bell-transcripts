@@ -549,10 +549,10 @@ There's just something about the. I don't even know what words to use, but there
 Well, I, we really don't mean to scare people. We are merely presenting what we have recorded. And I think that is not our intent to scare.
 
 [01:00:43] Art Bell:  
-Well, it's the effect, though, and I, you know, I think that what you're doing is important work. I think, though, that I have a very different view of it than you do. For one thing, if that's the other side, if these indeed are the voices of the dead, and I can't imagine there's anything else, Barbara, then I'm not so wild about the other side. I mean, it just is not that it doesn't sound that appealing, to be honest with you. When I think of heaven, I think of the traditional clouds and angels. It's almost a
+Well, it's the effect, though, and I, you know, I think that what you're doing is important work. I think, though, that I have a very different view of it than you do. For one thing, if that's the other side, if these indeed are the voices of the dead, and I can't imagine there's anything else, Barbara, then I'm not so wild about the other side. I mean, it just is not that it doesn't sound that appealing, to be honest with you. When I think of heaven, I think of the traditional clouds and angels.
 
 [01:01:21] Barbara McBeath:  
-Childlike view, though, Art. I mean,
+It's almost a childlike view, though, Art. I mean,
 
 [01:01:24] Art Bell:  
 Intense joy, oneness with the universe. If you want to get a little more sophisticated with it, but not what we're hearing here.
