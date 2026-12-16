@@ -2619,7 +2619,13 @@ Right.
 And it is an agenda that is very real.
 
 [02:53:33] Art Bell:  
-Right. All right. Hold it. We've got to hold it right there, Albert. Always wonderful to have you on the program. Our time is up. Then a pleasure. Tell everybody: go to your bookstore or go to `Amazon.com` where they sell real cheap and get his book, Soul Traveler. And soon to come, Soul Traveler Two: To Hell and Back. That'll be the summer of 2001. Right now, you want to get Soul Traveler or email Dr. Albert Taylor at Soul Traveler. That's S-O-L, common spelling traveler, at aol dot com. Albert.
+Right. All right. Hold it. We've got to hold it right there, Albert. Always wonderful to have you on the program. Our time is up.
+
+[02:53:33] Dr. Albert Taylor:  
+It's been a pleasure.
+
+[02:53:33] Art Bell:  
+Tell everybody: go to your bookstore or go to `Amazon.com` where they sell real cheap and get his book, Soul Traveler. And soon to come, Soul Traveler Two: To Hell and Back. That'll be the summer of 2001. Right now, you want to get Soul Traveler or email Dr. Albert Taylor at Soul Traveler. That's S-O-L, common spelling traveler, at aol dot com. Albert.
 
 [02:54:05] Art Bell:  
 Been a blast.
