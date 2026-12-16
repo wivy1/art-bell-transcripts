@@ -292,7 +292,13 @@ Sure, sure, sure.
 In other words, from your chip to the computer to another person's chip.
 
 [00:23:17] Kevin Warwick:  
-Yeah, yeah, that's right. So it's literally thinking to each other. I mean, all the basics are there. There are basic research results that indicate that all of that is quite possible in some form or another. So you're looking at completely changing the way that humans communicate. Now that is a big question, but it's a difficult one. Should we go the route? Shouldn't we? Some people maybe say no, that's not the right way we should go. Others, well, fine, if we can do it, let's try it. Let's see. You would be in that category, obviously. I'm in the category that says, well, let's have a look. At the moment, scientifically, let's look and see what's possible. But I really think there these questions are far far greater than the whole genetic questions that perhaps people are talking about. They're tinkering at the edges of humanity. This is really looking at changing it completely.
+Yeah, yeah, that's right. So it's literally thinking to each other. I mean, all the basics are there. There are basic research results that indicate that all of that is quite possible in some form or another. So you're looking at completely changing the way that humans communicate. Now that is a big question, but it's a difficult one. Should we go the route? Shouldn't we? Some people maybe say no, that's not the right way we should go. Others, well, fine, if we can do it, let's try it.
+
+[00:23:47] Art Bell:  
+Let's see. You would be in that category, obviously.
+
+[00:23:50] Kevin Warwick:  
+I'm in the category that says, well, let's have a look. At the moment, scientifically, let's look and see what's possible. But I really think there these questions are far far greater than the whole genetic questions that perhaps people are talking about. They're tinkering at the edges of humanity. This is really looking at changing it completely.
 
 [00:24:13] Art Bell:  
 Yes, yes,
