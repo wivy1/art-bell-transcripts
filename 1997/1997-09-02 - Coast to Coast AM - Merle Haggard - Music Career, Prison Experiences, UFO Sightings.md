@@ -956,7 +956,7 @@ I wasn't all that surprised, I'll put it to you like that. I felt like that when
 You Well, it's a funny thing. I. It's like this is my second book. I wrote a book about myself, which was interesting, and about radio and all that sort of thing. But then the second book wrote itself, sort of. I didn't.
 
 [01:45:11] Merle Haggard:  
-That's way good songs, dude.
+That's the way good songs do.
 
 [01:45:14] Art Bell:  
 Is that right?
