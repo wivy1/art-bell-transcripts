@@ -818,10 +818,10 @@ Absolutely, easily done.
 Easily?
 
 [01:14:48] William R. Forstchen:  
-Easily done. Already, the North Koreans have demonstrated with its Unha-3 rocket. The Iranians have actually gone into orbit. Hold
+Easily done. Already, the North Koreans have demonstrated with its Unha-3 rocket. The Iranians have actually gone into orbit.
 
 [01:14:59] Art Bell:  
-Tight, Professor. Hold tight. We're at a break point. Take a nice, deep breath. Maybe a cup of coffee. We'll talk about what they're doing. To
+Hold tight, Professor. Hold tight. We're at a break point. Take a nice, deep breath. Maybe a cup of coffee. We'll talk about what they're doing. To
 
 [01:15:07] Ross Mitchell:  
 Initiate a dialogue sequence with Art Bell, please. Bell. Please coordinate your volanjes and call one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
