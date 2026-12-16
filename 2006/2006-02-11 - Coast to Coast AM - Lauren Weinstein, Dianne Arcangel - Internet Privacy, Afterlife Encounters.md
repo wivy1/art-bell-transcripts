@@ -1301,7 +1301,7 @@ You do? Huh. I found, my God, that was interesting stuff. I listened to some tap
 Well, there again, I wrote in my book.
 
 [01:49:37] Art Bell:  
-Oh, we're at a break here. Okay, hold on just a moment. Dianne Arcangel is here, and her book is " Afterlife Encounters: Ordinary People, Extraordinary Experiences, Life After Loss." And it's a pretty good size book. I would heartily recommend to any of you who really are curious about this, since it deals in hard evidence, and I know that these are the major questions most of us. One, it certainly it would classify as in the top three things that anybody would want to know should they have an audience with God and be able to ask a question. Though I suppose the audience itself would answer the question, wouldn't? All right, Dianne, welcome back.
+Oh, we're at a break here. Okay, hold on just a moment. Dianne Arcangel is here, and her book is " Afterlife Encounters: Ordinary People, Extraordinary Experiences." Life After Loss. And it's a pretty good size book. I would heartily recommend to any of you who really are curious about this, since it deals in hard evidence, and I know that these are the major questions most of us. One, it certainly it would classify as in the top three things that anybody would want to know should they have an audience with God and be able to ask a question. Though I suppose the audience itself would answer the question, wouldn't? All right, Dianne, welcome back.
 
 [01:50:41] Dianne Arcangel:  
 Thank you, Art.
