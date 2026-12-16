@@ -842,13 +842,7 @@ Amazing.
 Okay. Now, the last Apollo flight. I'm sorry. The last Apollo flight was on the 17th of 1972. The first one was obviously in 1969. So I apologize for that. From the last Apollo flight, it has been 29 years to where we are now. So not only have we not gone past the Moon, we have gone back in time because we can't get any higher than LEO or low Earth orbit. We cannot get back to the Moon with a human payload.
 
 [01:27:25] Richard C. Hoagland:  
-And instead of our costs going down,
-
-[01:27:27] David Livingston:  
-We have gone up. They've gone up by a
-
-[01:27:29] Richard C. Hoagland:  
-Factor of 10.
+And instead of our costs going down, we have gone up. They've gone up by a factor of 10.
 
 [01:27:30] David Livingston:  
 Now, what has happened since 1972 in other fields of technology? Well, you don't need a rocket scientist's brain to know what's happened in computers and electronics.
