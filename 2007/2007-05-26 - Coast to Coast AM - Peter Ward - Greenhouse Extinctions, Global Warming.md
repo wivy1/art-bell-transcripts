@@ -419,7 +419,7 @@ Hello, Art. Hello. Hello.
 Hello.
 
 [00:34:21] Caller 11 (Ron):  
-Hi, I'm the Ghost Brother, and I'm here to cause death and destruction. I'm just kidding. This is Ron. I'm calling from Barroco, New York.
+Hi, I'm the Ghost Brother, and I'm here to cause death and destruction. I'm just kidding. This is Ron. I'm calling from Far Rockaway, New York.
 
 [00:34:29] Art Bell:  
 Yes.
