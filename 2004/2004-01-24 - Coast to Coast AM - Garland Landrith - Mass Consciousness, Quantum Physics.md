@@ -1950,10 +1950,10 @@ They would. They don't believe it.
 They don't believe it. You think they don't believe it?
 
 [02:08:26] Garland Landrith:  
-No, I don't. I have talked to lots of scientists and I've talked to people in the military.
+No, I don't. I have talked to lots of scientists and I've talked to people in the military. They don't believe it.
 
 [02:08:31] Art Bell:  
-They don't believe it. They don't believe it.
+They don't believe it.
 
 [02:08:33] Garland Landrith:  
 They absolutely do not believe it.
