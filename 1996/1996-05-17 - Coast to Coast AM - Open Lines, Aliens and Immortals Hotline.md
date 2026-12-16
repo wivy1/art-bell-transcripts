@@ -2082,7 +2082,13 @@ Thank you.
 See you later. Yeah, keep the light on. East of the Rockies, you're on the air. Hello.
 
 [01:53:08] Caller 31:  
-Hello. Hi. Where are you? I'm in Nashville, Tennessee.
+Hello.
+
+[01:53:09] Art Bell:  
+Hi. Where are you?
+
+[01:53:10] Caller 31:  
+I'm in Nashville, Tennessee.
 
 [01:53:12] Art Bell:  
 Nashville, Tennessee. Yes, sir.
