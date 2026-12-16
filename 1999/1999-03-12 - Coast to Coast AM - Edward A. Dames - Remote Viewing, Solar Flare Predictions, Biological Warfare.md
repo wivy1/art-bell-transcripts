@@ -1553,7 +1553,7 @@ And you're recommending other guests now. That's fine.
 She worked at Stanford Research Institute with Russell Targ and Harold Puthoff, and I think she would have a very different take on remote viewing than Major Dames or other guests.
 
 [01:57:38] Art Bell:  
-Loved, Doctor. Get me some numbers.
+I would love to talk to her. Get me some numbers.
 
 [01:57:41] Caller 4 (Patrick):  
 Well, as I did, as I said, I did present these people to you.
