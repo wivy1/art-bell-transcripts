@@ -563,10 +563,10 @@ Well, coming up then pretty soon because there's a lot of really heavy duty stuf
 Thank you so much for inviting me, Art. Especially at this time of your life, I really appreciate it.
 
 [00:41:10] Art Bell:  
-How does somebody like you get a last name like Arcangel? I mean, you to have taken a lot of ribbing about that.
+How does somebody like you get a last name like Arcangel? I mean, you've had to have taken a lot of ribbing about that.
 
 [00:41:19] Dianne Arcangel:  
-I haven't actually. It's very common in Italy. It was my husband's name, and by the way, you and I have that in common. My husband also died two years ago unexpectedly.
+I haven't. Actually, it's very common in Italy. It was my husband's name, and by the way, you and I have that in common. My husband also died two years ago unexpectedly.
 
 [00:41:32] Art Bell:  
 I'm so sorry.
