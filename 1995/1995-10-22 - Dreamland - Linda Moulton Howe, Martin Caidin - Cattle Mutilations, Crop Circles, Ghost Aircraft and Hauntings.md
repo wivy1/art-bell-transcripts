@@ -415,7 +415,7 @@ Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to 
 [00:42:58] Bob Hirshon (recording):  
 A mystery of missing meteors. I'm Bob Hirshon, and this is *Why Is It?* In popular legend, some craters are rumored to have been caused by alien spacecraft crashing into the Earth. In fact, the craters do come from objects crashing in from outer space, comets and meteorites. But what Isler Coats of Metairie, Louisiana, wants to know is
 
-[00:43:19] Unknown Speaker 4:  
+[00:43:19] Unknown Speaker 4 (recording):  
 Why is it there are no meteors? What happens to the meteors when they make the crater?
 
 [00:43:24] Bob Hirshon (recording):  
