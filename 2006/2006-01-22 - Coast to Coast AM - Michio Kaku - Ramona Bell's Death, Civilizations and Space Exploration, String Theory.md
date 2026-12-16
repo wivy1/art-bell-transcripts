@@ -84,7 +84,7 @@ Well, that is sort of the essence of the anthropic principle, which is gaining a
 Right,
 
 [00:49:20] Michio Kaku:  
-The earth were too close, the oceans would have boiled. If the earth were too far, the oceans would have frozen. Well, I was quite shocked being in second grade because that was the first time I'd ever heard of this principle, that life is just right to make us all possible. The Earth, the formation of the Sun, the solar system is tuned just right to make life possible.
+If the earth were too close, the oceans would have boiled. If the earth were too far, the oceans would have frozen. Well, I was quite shocked being in second grade because that was the first time I'd ever heard of this principle, that life is just right to make us all possible. The Earth, the formation of the Sun, the solar system is tuned just right to make life possible.
 
 [00:49:41] Art Bell:  
 But that sounds as though there was someone doing the tuning.
