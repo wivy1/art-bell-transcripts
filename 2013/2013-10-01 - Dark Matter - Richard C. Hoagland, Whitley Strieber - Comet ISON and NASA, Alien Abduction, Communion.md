@@ -707,10 +707,7 @@ It would have? It would no. I would have been going like beat sixty if I'd been 
 Well, that sounds paralyzing.
 
 [01:05:26] Whitley Strieber:  
-Absolutely, could not do that. And the the
-
-[01:05:32] Art Bell:  
-Phone is ringing.
+Absolutely, could not do that. And the the phone is ringing.
 
 [01:05:35] Whitley Strieber:  
 Yeah, I'm sorry, Art. I don't know how that happened. I must apologize.
