@@ -332,7 +332,7 @@ And when I was getting to the area of what's called an epilogue in a book, where
 
 And I want to share with our listeners right now what I think is a very cogent and perceptive summary of the condition of our planet in relationship to this phenomenon. And this is from my friend Michael Lindemann.
 
-The inescapable profundity of the alien presence has become a source of social pathology in our time. As a culture, we have not yet learned how to tell the truth about something so huge, so strange, and so unexpected. Individuals who make an honest effort to deal with it often discover that their personal stability is at risk. Consequently, the alien presence requires us all to grow. It becomes stronger and clearer, and to help one another to find our way in a genuinely new world.
+The inescapable profundity of the alien presence has become a source of social pathology in our time. As a culture, we have not yet learned how to tell the truth about something so huge, so strange, and so unexpected. Individuals who make an honest effort to deal with it often discover that their personal stability is at risk. Consequently, the alien presence requires us all to grow, to become stronger and clearer, and to help one another to find our way in a genuinely new world.
 
 [00:28:54] Art Bell:  
 You wrote? Well, that's wonderful.
