@@ -617,7 +617,7 @@ Yeah,
 It's a pretty sobering thing for an awful lot of Americans, because of course, America completely depends on its oil. Everything runs on oil. We go to work on oil. The factories. Oh gosh, everything runs on oil. So this is not a minor matter. This is our future as a nation that we're talking about. And I presume you understood that gravity when you wrote this book, right?
 
 [01:07:48] Richard Heinberg:  
-That's right. Yeah, we get about 40 percent of our total energy from oil, but when you break that down, that's responsible for about 97 percent of our transportation energy. And what's even more troubling is that agriculture is heavily reliant on oil and other fossil fuels. So you know, it's possible to imagine maybe driving a few fewer miles, but when it comes to food, that's we're talking about something really serious.
+That's right. Yeah, we get about 40% of our total energy from oil, but when you break that down, that's responsible for about 97% of our transportation energy. And what's even more troubling is that agriculture is heavily reliant on oil and other fossil fuels. So you know, it's possible to imagine maybe driving a few fewer miles, but when it comes to food, that's we're talking about something really serious.
 
 [01:08:22] Art Bell:  
 Indeed, so. Your book, how's it been received? Who reads it? What kind of feedback do you get?
@@ -785,7 +785,7 @@ Perhaps so. I again, I we're talking in the realm of theory and rumor here, and 
 All right, where is most of the oil? Is it the Middle East?
 
 [01:24:15] Richard Heinberg:  
-Well, Middle East on paper has over 60 percent of it. Now I say on paper because what is officially reported by the OPEC countries, particularly in the Middle East, is a matter of some controversy. Back in the 1980s, they changed their policies of reporting so that countries could base their exports on what they said they had in the ground on their reported reserves. So it was in their interests to report larger reserves, so that they could export more and earn more income. So within a couple of years of this change in the rules, all of these Arab oil exporting countries reported reserve increases on the order of 50 to 100 percent.
+Well, Middle East on paper has over 60% of it. Now I say on paper because what is officially reported by the OPEC countries, particularly in the Middle East, is a matter of some controversy. Back in the 1980s, they changed their policies of reporting so that countries could base their exports on what they said they had in the ground on their reported reserves. So it was in their interests to report larger reserves, so that they could export more and earn more income. So within a couple of years of this change in the rules, all of these Arab oil exporting countries reported reserve increases on the order of 50% to 100%.
 
 [01:25:04] Art Bell:  
 Oh, that's cooking the books.
@@ -959,7 +959,7 @@ Yeah. Well, with oil, as I was saying, probably within the next two to ten years
 Really?
 
 [01:38:29] Richard Heinberg:  
-Yeah. Natural gas is our second most important energy source. We get about 40 percent of our total energy from oil and about 25 percent from natural gas.
+Yeah. Natural gas is our second most important energy source. We get about 40% of our total energy from oil and about 25% from natural gas.
 
 [01:38:40] Art Bell:  
 And natural gas has it already peaked?
