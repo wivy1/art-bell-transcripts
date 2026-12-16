@@ -342,7 +342,7 @@ He didn't. He just said he said. Well, then can you fly back right now to open t
 Huh?
 
 [00:50:18] Patrick Combs:  
-Yeah, I thought it was craziest thing I ever heard. It's like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the the person who wrote the check. It was probably other money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
+Yeah, I thought it was craziest thing I ever heard. It's like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the the person who wrote the check that was probably out the money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
 
 [00:50:56] Art Bell:  
 Right.
