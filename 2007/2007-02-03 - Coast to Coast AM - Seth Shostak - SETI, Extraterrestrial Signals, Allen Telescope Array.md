@@ -1406,10 +1406,10 @@ Well, Jim, I'm with you. In fact, not just I, there are other people in the SETI
 Yes, I had been a member of that for a number of years. I'm also a member of your Team SETI group. I in a very good group out there.
 
 [02:09:22] Seth Shostak:  
-Well, that's great. That's the SETI Institute's membership organization. Okay.
+Well, that's great. That's the SETI Institute's membership organization.
 
 [02:09:26] Caller 12 (Jim):  
-Well, it's been good talking to you.
+Okay, well, it's been good talking to you.
 
 [02:09:27] Art Bell:  
 Okay. Thank you very much for the call. And I've got a question for you, Seth. Amateurs, ham radio operators, use for the most part frequencies in the HF range, right?
