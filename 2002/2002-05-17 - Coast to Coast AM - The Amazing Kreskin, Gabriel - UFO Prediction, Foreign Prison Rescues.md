@@ -266,7 +266,13 @@ In some ways, Kreskin, it always happens in the darkest days for America when we
 Someone told me, and I've worked in England a great deal, and someone who had worked with him and traveled with him. I could go on for two hours with stories about it. But anyway, they said one night, and you remember in the we study history in the early forties, in 1941, there were bombs falling every night. I mean, every night. And his war officers said to the prime minister, "It's too dangerous. We got to close the cinema. We got to close the nightclubs and everything." He jumped up, rammed his fist, and almost broke his hand, rammed the table, and with language won't say. Said, "Damn it! What do you think we're fighting for? Life is going to go on. We must never cower to any anything. Fear is the most paralyzing thing of all." And but I got to tell you something on the lighter side. There was one other time.
 
 [00:27:59] Art Bell:  
-Do you think this will be perceived as a very fearful event? No, no. Well, you use the word. But I, you use the word panic.
+Do you think this will be perceived as a very fearful event?
+
+[00:28:04] The Amazing Kreskin:  
+No, no.
+
+[00:28:07] Art Bell:  
+Well, you use the word. But I, you use the word panic.
 
 [00:28:09] The Amazing Kreskin:  
 Well, that's another thing.
