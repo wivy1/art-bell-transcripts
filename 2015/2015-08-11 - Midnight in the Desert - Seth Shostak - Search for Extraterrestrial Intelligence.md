@@ -351,7 +351,7 @@ That's right.
 [00:34:56] Art Bell:  
 All right. Something I want you to hear. Hold on, just a second, and you'll get a chance to respond to it. This is a Dr. Steven Greer, and I know that you know that name. So, what I want you to do is listen very carefully.
 
-[00:35:14] Steven Greer:  
+[00:35:14] Steven Greer (recording):  
 Now I'm going to say something here because this is enough years after it happened. A few years ago, there was a show called Coast to Coast with Art Bell, and it was on the cover of Time magazine. And I was one of his favorite guests. And when I'd be on that show, it really lit things up at certain agencies. And one time I was on his show, and a few years back, towards the end of his career there, and this issue came up, and I said, "Well, you know, I have a source high up in SETI that confirms to me that they in fact have received interplanetary signals, but in a kind of phased, not normal array. It was kind of a pulsed Array, and that it was kept secret and covered up." And the SETI people were furious. Subsequently, Seth Shostak got on the show and just said, "Well, Dr. Greer, what he's talking about, he probably talked to some volunteer computer operator because we have all this network of volunteers." What Art Bell didn't know, and which Seth Shostak didn't know, and which I'm going to say now because it's enough water gone under the bridge, is that the guy who told me that was the founder of the SETI project and the Drake Equation, Dr. Drake. He told me that they had had that contact. Moreover, a man who had been one of Carl Sagan's best friends, the best man at his wedding, confirmed it, and he had been present when the Wow signal came in at Harvard.
 
 [00:37:03] Art Bell:  
@@ -1537,7 +1537,7 @@ Well, let's hear a little bit of it.
 [01:46:35] Caller 12 (Masam):  
 Okay.
 
-[01:46:37] Seth Shostak:  
+[01:46:37] Voice attributed to Seth Shostak (recording):  
 Example of how this might not have happened if the asteroid that wiped out the dinosaurs and about two-thirds of all other land-dwelling life forms 65 million years ago had arrived ten hours earlier.
 
 [01:46:54] Art Bell:  
