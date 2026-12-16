@@ -242,7 +242,13 @@ That's where it was.
 We centered our whole grid system on that, and ran. And I asked him, "Well, how much uncertainty is there in this location?" And he said, "Possibly as much as 200 feet." So we went 200 feet on either side as well. In any event, when Mr. Heineman was done with his geophysical prospecting and the conductivity, and he called me, he said, "Well, I've got hot spots, and they looked to me like they're right along the alignment of the furrow." So we dug the first test pits. We did were in those anomalies because he actually did the conductivity survey first. He did the metal detection survey later, and so we put test pits into those. And later we put backhoe trenches into them. And yeah,
 
 [00:31:45] Art Bell:  
-I saw the shot of the big backhoe trench when it was finished, and they showed you pointing to an exact area in that trench. Right. What were you pointing to? What was that?
+I saw the shot of the big backhoe trench when it was finished, and they showed you pointing to an exact area in that trench.
+
+[00:31:54] William H. Doleman:  
+Right.
+
+[00:31:55] Art Bell:  
+What were you pointing to? What was that?
 
 [00:31:56] William H. Doleman:  
 I was pointing to what I what just totally surprised me.
