@@ -300,7 +300,7 @@ Yeah, Sopelia. Yeah, Sopelia Lookout Station. Yeah.
 Right. So it was that kind of station where these photographs were taken.
 
 [00:38:45] Greg Long:  
-Well, one of the photographs was taken by a fire lookout from from Theta Peak Lookout Station. It was a daylight photograph. I think you can see that in the book.
+Well, one of the photographs was taken by a fire lookout from from Satus Peak Lookout Station. It was a daylight photograph. I think you can see that in the book.
 
 [00:38:52] Art Bell:  
 Yes.
