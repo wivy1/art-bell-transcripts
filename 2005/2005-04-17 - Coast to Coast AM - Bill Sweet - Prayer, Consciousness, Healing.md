@@ -1093,7 +1093,7 @@ There's a resonance.
 Well, the the the one line about someday we'll track this love and hate, kind of like we do weather patterns now.
 
 [01:55:20] Bill Sweet:  
-Yes, this is what will need to be coming because the more we learn about thought, them all are. There is an article you and your listeners have to read, and it's the cover story on the February twenty eighth U.S. News and World Report on how the unconscious mind works. And we take it; it's not about the paranormal, but Spindrift has taken some of these things that go on in the unconscious mind and made them into non-local issues. But it shows how our unconscious thinking shapes everything, and that virtually we do almost no original thinking, run by our unconscious mind, and things that are put into it. It's unbelievable.
+Yes, this is what will need to be coming because the more we learn about thought, them all are. There is an article you and your listeners have to read, and it's the cover story on the February twenty eighth U.S. News and World Report on how the unconscious mind works. And we take it; it's not about the paranormal, but Spindrift has taken some of these things that go on in the unconscious mind and made them into non-local issues. But it shows how our unconscious thinking shapes everything, and that virtually we do almost no original thinking. We're run by our unconscious mind, and things that are put into it. It's unbelievable.
 
 [01:55:59] Art Bell:  
 Almost no original thinking, huh?
