@@ -1935,7 +1935,13 @@ Very large. But no, there are no sort of intriguing experiments where it looks l
 Okay, here's a question for you: If something were out there traveling faster than light, would we see it?
 
 [03:21:38] Seth Shostak:  
-Yeah, we would. Yes, it depends. I suppose it depends, but yes, the assumption is we would, because people have looked for tachyons, right? And tachyons were sort of a hypothesized kind of particle that their slowest speed was the speed of light. Somewhat like what the last caller was saying, that you know they could only go faster than the speed of light. They couldn't go any slower than the speed of light. But nobody's ever found any evidence for tachyons. So presumably there was a way to look for them.
+Yeah.
+
+[03:21:40] Art Bell:  
+We would?
+
+[03:21:41] Seth Shostak:  
+Yes, it depends. I suppose it depends, but yes, the assumption is we would, because people have looked for tachyons, right? And tachyons were sort of a hypothesized kind of particle that their slowest speed was the speed of light. Somewhat like what the last caller was saying, that you know they could only go faster than the speed of light. They couldn't go any slower than the speed of light. But nobody's ever found any evidence for tachyons. So presumably there was a way to look for them.
 
 [03:22:09] Art Bell:  
 Well, it might well be that when things go faster than light, we don't see them.
