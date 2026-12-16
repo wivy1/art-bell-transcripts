@@ -626,8 +626,11 @@ Oh, yes.
 [01:10:02] Art Bell:  
 I have not come out and talked. It's actually a little more than a month, but the rumors are rife across the internet and in some scientific circles. I've had people on the air who have alluded to it, and do you know more about it than you're saying, Richard?
 
-[01:10:29] Richard Kieninger:  
-Know, this is something that's hard to talk about. Yeah, it really is because it's pretty scary, and I think people are going to have enough to deal with when you know Earth changes occur. And the problem is that when things start shifting around, you know, as land moves towards the poles, it tends to decompress mainly because of the diameter. There's a bulge, you know, at the diameter of the equator is about 14 miles greater than it is through the poles.
+[01:10:30] Art Bell:  
+You know, this is something that's hard to talk about, I guess.
+
+[01:10:33] Richard Kieninger:  
+Yeah, it really is because it's pretty scary, and I think people are going to have enough to deal with when you know Earth changes occur. And the problem is that when things start shifting around, you know, as land moves towards the poles, it tends to decompress mainly because of the diameter. There's a bulge, you know, at the diameter of the equator is about 14 miles greater than it is through the poles.
 
 [01:11:05] Art Bell:  
 Yes.
