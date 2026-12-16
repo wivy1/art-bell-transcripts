@@ -402,13 +402,13 @@ Well, what I would like to do, I see our time is running out here very quickly.
 I know.
 
 [00:26:17] Peter Davenport:  
-I was listening to the program a couple nights ago, I think it was, and you mentioned that you have a new affiliate up in Fresno, California, K M
+I was listening to the program a couple nights ago, I think it was, and you mentioned that you have a new affiliate up in Fresno, California.
 
 [00:26:25] Art Bell:  
-J in Fresno, yes.
+KMJ in Fresno, yes.
 
 [00:26:26] Peter Davenport:  
-M J. You know that brought to mind an incident that we had reported to us just about oh ten or twelve days ago. This was a very very bizarre sighting over northeastern Fresno, California, about 9:30 p.m. on Friday night, I guess it was the 21st of January this year. Woman went out to have last smoke for the evening. She is a medical professional, a no nonsense woman, and she looked up to the north and saw two intensely bright lights, apparently pointed at her from the north, and moving towards her. She assumed it was an airliner with its landing lights on, setting up for landing in Fresno. But it turned out to be something different, quite different, and it turned out to be below the clouds. What I would like to do is allow this woman on this audio cut to describe in her own words what she saw. It's about a seventy-second cut.
+KMJ. You know that brought to mind an incident that we had reported to us just about oh ten or twelve days ago. This was a very very bizarre sighting over northeastern Fresno, California, about 9:30 p.m. on Friday night, I guess it was the 21st of January this year. Woman went out to have last smoke for the evening. She is a medical professional, a no nonsense woman, and she looked up to the north and saw two intensely bright lights, apparently pointed at her from the north, and moving towards her. She assumed it was an airliner with its landing lights on, setting up for landing in Fresno. But it turned out to be something different, quite different, and it turned out to be below the clouds. What I would like to do is allow this woman on this audio cut to describe in her own words what she saw. It's about a seventy-second cut.
 
 [00:27:24] Art Bell:  
 Go for
