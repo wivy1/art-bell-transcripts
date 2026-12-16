@@ -2921,7 +2921,13 @@ One of the y'all could still put them in place. We did.
 Well, what are we doing wrong?
 
 [02:28:05] Caller 18 (D):  
-They're there. They're sitting in the reserves. The boats are there. The Navy offered them. I'm sure they offered them here. They offered them at home. And you think about five weeks ago, the timeline changed. About five weeks ago, I found that the timeline had changed. Somewhere between December, about the 15th, and about as far as I've been able trace, it's somewhere between the 15th and the 5th of January. My timeline changed.
+They're there. They're sitting in the reserves. The boats are there. The Navy offered them. I'm sure they offered them here. They offered them at home.
+
+[02:28:14] Art Bell:  
+And you think about five weeks ago, the timeline changed?
+
+[02:28:18] Caller 18 (D):  
+About five weeks ago, I found that the timeline had changed. Somewhere between December, about the 15th, and about as far as I've been able trace, it's somewhere between the 15th and the 5th of January. My timeline changed.
 
 [02:28:36] Art Bell:  
 And your law enforcement there near Atlanta, huh?
