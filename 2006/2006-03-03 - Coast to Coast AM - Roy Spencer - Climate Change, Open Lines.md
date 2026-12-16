@@ -8,7 +8,7 @@
 In fact, before I knew that Dr. Spencer was going to be on this evening, I had a question for you concerning the environmental situation. Kind of an overall question that I'm going to ask in open lines whenever we get to that, and we will. But this was way, way too good an opportunity to pass up. So the last moment, Dr. Spencer became available, and we grabbed him. Now, George, thank you for a nice night to fill in. Hope you enjoy the time off, and good evening, everybody. Roy Spencer, Dr. Spencer, is a principal research scientist at the University of Alabama in Huntsville. He has been senior scientist for climate studies at NASA's Marshall Space Flight Center in Huntsville, Alabama. He directs research into the development and application of satellites' passive microwave remote sensing techniques for measuring global temperature, water vapor, and precipitation. Dr. Spencer is the recipient of NASA's Medal for Exceptional Scientific Achievement and the American Meteorological Society's Special Award for his satellite-based temperature monitoring work. He is the author of numerous scientific articles that have appeared in Science, Nature, Journal of Climate, Monthly Weather Review, Journal of Atmospheric and Oceanic Technology, Journal of Climate and Applied Meteorology, Remote Sensing Reviews, Advances in Space Research, and climate change. Dr. Spencer received his Ph.D. in meteorology from the University of Wisconsin in 1981. In a moment, you will meet Dr. Spencer.
 
 [00:01:46] Art Bell:  
-I've got a really nice long article here on the dustup that Dr. Hansen just had, and you all have heard about with Dr. Hansen, who's been warming about warning about global warming now for in an alarming way for some time, not much to the displeasure, I might add, of NASA. And so, what an opportunity to have Dr. Spencer here. Welcome, Doctor.
+I've got a really nice long article here on the dustup that Dr. Hansen just had, and you all have heard about with Dr. Hansen, who's been warming about warning about global warming now for in an alarming way for some time, much to the displeasure, I might add, of NASA. And so, what an opportunity to have Dr. Spencer here. Welcome, Doctor.
 
 [00:02:26] Roy Spencer:  
 Hey, Art, how you doing?
@@ -20,7 +20,7 @@ I'm doing very well, thank you. And I I'm really appreciative of this opportunit
 Yes, I well, I've been working with NASA either as a contractor or as a NASA employee for the last 20 years. 14 of those years was where as a NASA employee, and then four years ago, I resigned from NASA and took a position at the local university here. But I still do all the same work that I used to do when I was a NASA employee,
 
 [00:03:00] Art Bell:  
-mm-hmm. You, I'm sure you've followed very closely the problems Dr. Hansen has had recently. Since you did work for NASA, perhaps you can sympathize with what he's been through, or how do you?
+mm-hmm. You, I'm sure you've followed very closely the problems Dr. Hansen has had recently. Since you did work for NASA, perhaps you can sympathize with what he's been through, or how do you feel?
 
 [00:03:16] Roy Spencer:  
 Well, to some extent, but also I sympathize with NASA's side of this whole thing. You see, federal employees are under quite a few rules that you have to abide by, and in fact, those rules are one of the reasons that I resigned from NASA.
