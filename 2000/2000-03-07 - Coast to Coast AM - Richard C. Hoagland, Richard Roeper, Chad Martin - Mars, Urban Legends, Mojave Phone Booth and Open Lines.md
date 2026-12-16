@@ -1877,10 +1877,10 @@ Yes.
 Well, that you know the phone company is a big company, and you can imagine the bureaucracy in a phone company would send this poor slob up in the middle of nowhere to replace the phone and upgrade it. I
 
 [02:01:06] Chad Martin:  
-Finally wonder what the hell am I doing this for? I'm sure
+Finally wonder what the hell am I doing this for?
 
 [02:01:09] Art Bell:  
-He was. So so there's actually a modern push button phone there.
+I'm sure he was. So, so there's actually a modern push button phone there?
 
 [02:01:12] Chad Martin:  
 Yes, there is.
@@ -1994,13 +1994,13 @@ Yeah, and then I so I packed up, on two weeks, three weeks worth of food, about 
 So then, did you actually begin all of this? I mean, this is almost. We talked about urban legends before I got you on the phone. This is almost in the category of the urban legend. You know, the phone booth out in the middle of the desert with a guy who talks to people from around the world.
 
 [02:07:04] Chad Martin:  
-Yeah. But you're saying it's no legend.
+Yeah.
 
 [02:07:07] Art Bell:  
-It's
+But you're saying it's no legend. It's really true?
 
 [02:07:07] Chad Martin:  
-Really true. It is really true. It is there. I live in that thing.
+It is really true. It is there. I live in that thing.
 
 [02:07:12] Art Bell:  
 You live in it.
@@ -2039,10 +2039,10 @@ They're not going to like it.
 Yeah, I read an article in the L.A. Times not long ago. It said ‘Mojave Rangers declare war on the booth.’ War on the booth. War on the booth. What? The Rangers I have met have been very nice to me.
 
 [02:08:24] Art Bell:  
-Why? Why would they? Why would they not? Well,
+Why? Why would they? Why would they not? Well, because they don't want people spoiling the area environmentally?
 
 [02:08:27] Chad Martin:  
-Because they don't want people spoiling the area environmentally. Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if if people start crowding there, that means they have to go out of their way to drive fifteen miles up that road just to make sure things are right. At least fifteen miles. Well, I'm sure. Yeah, it's fifteen miles from the nearest paved road.
+Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if if people start crowding there, that means they have to go out of their way to drive fifteen miles up that road just to make sure things are right. At least fifteen miles. Well, I'm sure. Yeah, it's fifteen miles from the nearest paved road.
 
 [02:08:45] Art Bell:  
 What? That would not be easy to find.
@@ -2144,10 +2144,10 @@ I get, it goes in waves. I get a lot of female callers from France, and then all
 Drunken guys from Scotland?
 
 [02:12:43] Chad Martin:  
-Yeah, I get a lot of guys that calls from bars, and but but occasionally you
+Yeah, I get a lot of guys that calls from bars, and...
 
 [02:12:48] Art Bell:  
-Do get the female, right?
+But, but occasionally you do get the female, right?
 
 [02:12:49] Chad Martin:  
 Oh yeah, I get lots of females.
@@ -2573,10 +2573,10 @@ And I I take it that you've at least told your sisters what you do.
 Oh yeah, they don't. Every time I leave the house, they they can't they can't believe what I'm going to do. When I came back from Japan, they cannot believe I mean what I told them I did over there. It was just for real.
 
 [02:31:05] Art Bell:  
-Yeah,
+Yeah, I have some Japan stories myself.
 
 [02:31:05] Chad Martin:  
-I have some Japan stories myself. Yeah,
+Yeah,
 
 [02:31:07] Art Bell:  
 And anyway, but but they they don't think you're unbalanced.
