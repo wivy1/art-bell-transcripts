@@ -29,7 +29,7 @@ All right. When did you discover this hole?
 Well, the hole has always been there. We've been out there for a couple of years now, and you know the hole has been there since we've been there. It's been there since the previous owner was there, and previous owner there was quite elderly, and I'd say he was there for good thirty forty years before we moved in.
 
 [00:03:52] Art Bell:  
-Wow! And then and so there's been a thing of throwing stuff down this hole for a long.
+Wow! And then and so there's been a thing of throwing stuff down this hole for a long time.
 
 [00:03:56] Mel:  
 Oh yeah, it's been going on you know, for as long as the hole has been there, I assume.
