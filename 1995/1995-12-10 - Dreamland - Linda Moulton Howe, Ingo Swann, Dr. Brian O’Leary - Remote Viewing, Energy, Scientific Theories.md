@@ -133,19 +133,19 @@ Yes, hi Art. How are you doing? I
 Am. I'm well indeed. Thank you. I spent six months on Maui. It's a beautiful place to live.
 
 [00:13:59] Dr. Brian O'Leary:  
-Yes, it is, and I just moved here a few months ago, so I'm just getting acclimated. And actually, most of that time I've been on the mainland anyway, going on a tour of my new book. So I'm glad to be back here, and glad to be relaxed, and glad to be on a show with an
+Yes, it is, and I just moved here a few months ago, so I'm just getting acclimated. And actually, most of that time I've been on the mainland anyway, going on a tour of my new book. So I'm glad to be back here, and glad to be relaxed, and glad to be on a show with an intelligent interviewer for a change.
 
 [00:14:14] Art Bell:  
-Intelligent interviewer for a change. That's very kind of you. I take it you've heard the program.
+That's very kind of you. I take it you've heard the program.
 
 [00:14:20] Dr. Brian O'Leary:  
 Oh yes. Well, I was on Area Two Thousand a few years ago, so I remember the interview very well.
 
 [00:14:25] Art Bell:  
-Well, you're also able to you're also able to hear it there in Hawaii. I don't know if you knew that or not, but it's on KHVH. Oh, I
+Well, you're also able to you're also able to hear it there in Hawaii. I don't know if you knew that or not, but it's on KHVH.
 
 [00:14:33] Dr. Brian O'Leary:  
-Didn't know that.
+Oh, I didn't know that.
 
 [00:14:34] Art Bell:  
 Oh yes, you can hear it right there. At any rate, so you were an astronaut, eh?
