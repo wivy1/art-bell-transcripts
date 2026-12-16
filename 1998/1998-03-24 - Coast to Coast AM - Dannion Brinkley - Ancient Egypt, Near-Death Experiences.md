@@ -629,7 +629,7 @@ Yeah,
 I read this really interesting story about this poor guy, Dannion. You wouldn't believe it. And I'll see if I can dig it out during the break. I've got it here somewhere. Absolutely unbelievable. In the meantime, East of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [00:54:38] Caller 5:  
-Hello. Hello. Oh, hi. I was on.
+Hello. Hello. Oh, hi. I didn't know if I was on.
 
 [00:54:40] Art Bell:  
 Yep, you're on.
