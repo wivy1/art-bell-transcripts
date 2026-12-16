@@ -2864,7 +2864,13 @@ But my question has to do more with something that happened today with where I a
 Oh.
 
 [03:17:08] Caller 20 (Joe):  
-It's nothing to do with UFOs. I guess in a way it is UFO sighting, but I was just- I live on the penthouse of an apartment building. It's about 20 floors, 19 floors up. Well, lucky you. Yes, and not too far from the airport, so I could see the traffic coming and going. So I see many planes and stuff like that. Sure. I was just changing on changing a CD, putting a CD on, and from my peripheral vision, there came- it was like a camera flash. And at first, I just looked, and I- it seemed kind of strange because it wasn't coming from the apartment across. It was like it seemed like to just be happening, like about eight or so feet from the window. And I just kind of forgot about it for about five. So I was thinking about. I was thinking, what was that? And my girlfriend was coming from the kitchen towards me, and it happened again. And she said, "What was that?" And all I really want to know is, we try. You know, we can't figure out what it is. We know it's not from the apartment across from us. It seems by triangulation where she was looking from, she sees the sky on the other side. She doesn't see the apartment building like I do. So it seems like it couldn't have come from there from her point of view either.
+It's nothing to do with UFOs. I guess in a way it is UFO sighting, but I was just- I live on the penthouse of an apartment building. It's about 20 floors, 19 floors up.
+
+[03:17:22] Art Bell:  
+Well, lucky you.
+
+[03:17:23] Caller 20 (Joe):  
+Yes, and not too far from the airport, so I could see the traffic coming and going. So I see many planes and stuff like that. Sure. I was just changing on changing a CD, putting a CD on, and from my peripheral vision, there came- it was like a camera flash. And at first, I just looked, and I- it seemed kind of strange because it wasn't coming from the apartment across. It was like it seemed like to just be happening, like about eight or so feet from the window. And I just kind of forgot about it for about five. So I was thinking about. I was thinking, what was that? And my girlfriend was coming from the kitchen towards me, and it happened again. And she said, "What was that?" And all I really want to know is, we try. You know, we can't figure out what it is. We know it's not from the apartment across from us. It seems by triangulation where she was looking from, she sees the sky on the other side. She doesn't see the apartment building like I do. So it seems like it couldn't have come from there from her point of view either.
 
 [03:18:38] Art Bell:  
 So it was just a gigantic flash of light, like
