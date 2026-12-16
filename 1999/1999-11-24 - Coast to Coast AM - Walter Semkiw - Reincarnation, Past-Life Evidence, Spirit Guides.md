@@ -1643,7 +1643,13 @@ Yeah. This was an appearance in Redondo Beach at a restaurant about 12 years ago
 I, sir, how did you handle that?
 
 [02:21:36] Caller 8 (Robert):  
-I didn't quite know what to think about it. I just said, " Excuse me, miss. I have to go." And so what happened after that? I had contact with her several times, where she and a few of her other friends have tried to contact me, and I finally had to call the police. But I couldn't get out of my mind, and I've been researching precognition, especially the biological process which I believe is involved in the precognition, which I believe is tied up with reincarnation. Now, some background on this: is J. Edgar Hoover worked in the Library of Congress as a researcher before he took over any federal agency. He had all kinds of people come to him to ask him to do research for him. This is when he was in law school. This is about the time a philosopher wrote down that it is impossible for the soul to occupy another body.
+I didn't quite know what to think about it. I just said, " Excuse me, miss. I have to go."
+
+[02:21:43] Walter Semkiw:  
+And so what happened after that?
+
+[02:21:44] Caller 8 (Robert):  
+I had contact with her several times, where she and a few of her other friends have tried to contact me, and I finally had to call the police. But I couldn't get out of my mind, and I've been researching precognition, especially the biological process which I believe is involved in the precognition, which I believe is tied up with reincarnation. Now, some background on this: is J. Edgar Hoover worked in the Library of Congress as a researcher before he took over any federal agency. He had all kinds of people come to him to ask him to do research for him. This is when he was in law school. This is about the time a philosopher wrote down that it is impossible for the soul to occupy another body.
 
 [02:22:33] Art Bell:  
 All right. Well, we'll leave it there. Boy, I'll tell you, to have somebody come across the ocean from Europe or wherever, and to search you out and to find you and to suggest you what was suggested to that man, and then and then to have it end the way it did by calling the police, just wouldn't seem like a satisfactory result in the long term. I would think such a thing would haunt you for the rest of your life if you didn't at least listen. Remarkable. East of the Rockies, you're on the air with Dr. Walter Semkiw. Hello.
