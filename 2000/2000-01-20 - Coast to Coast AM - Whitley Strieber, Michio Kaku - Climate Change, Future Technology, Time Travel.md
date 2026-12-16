@@ -1472,7 +1472,7 @@ I have a web page address.
 All right.
 
 [01:55:13] Michio Kaku:  
-That's www dot dorsai dot org. That's d o r s a i dot org.
+That's `www.dorsai.org`. That's D-O-R-S-A-I dot org.
 
 [01:55:21] Art Bell:  
 We've got a link to that on my website.
