@@ -2405,10 +2405,10 @@ Right.
 So
 
 [02:57:17] Art Bell:  
-Landfall is landfall expected near New Orleans? CNN is saying so. Sevenish,
+Landfall is landfall expected near New Orleans? CNN is saying so.
 
 [02:57:24] Caller 21 (John):  
-I think.
+Sevenish, I think.
 
 [02:57:24] Art Bell:  
 The eye is going to apparently come very, very close to New Orleans.
