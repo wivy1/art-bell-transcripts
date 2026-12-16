@@ -1051,10 +1051,10 @@ Yeah. Well, he was the reporter was picking through the data, and you know, it k
 So wait a minute now. The reporter noticed the reporter was going over the raw data and noticed the same signal repeating himself.
 
 [01:02:30] David Darling:  
-Well, not necessarily the raw data, but they list the candidate signals on their website. I
+Well, not necessarily the raw data, but they list the candidate signals on their website.
 
 [01:02:35] Art Bell:  
-See.
+I see.
 
 [01:02:35] David Darling:  
 And if one is repeated, then
