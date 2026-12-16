@@ -143,7 +143,7 @@ Well, I do support. I'm very, I'm very, very pleased that that you've have discu
 You must have discussed.
 
 [00:24:34] Richard C. Hoagland:  
-Let me make a couple of points. One of the things that I was apprehensive of concerning conversations that you and I had had in England is that that there would be some kind of documents that I would be asked to sign, or agreements I would be asked to make that would curtail the freedom of inquiry, Graham? That I totally concur should be a part of any investigation of something of this of this nature. And I am very pleased to report tonight that there have been absolutely zero conditions attached to my involvement, participation, witnessing, presence, broadcasting live from the plateau of whatever I see, or in terms of discussions and looking at evidence prior to the actual opening that we are supposed to be you know in in involved in at some level prior to my going, or what I do when I get there, and if there had any conditions, if I had been asked to sign documents, for instance, not acknowledging that, you know, I've been a strong supporter of John Anthony West. I extraordinarily acknowledge that his his historical perspective and all this, and his his place in history, for having had the tenacity for 15 years to pursue the truth, that ultimately wound up with real serious geological redating of the Sphinx itself, with the assistance of Bob Schoch and others. And if I've been asked to sign a document, you know, claiming that I don't know John, I obviously wouldn't have signed it.
+Let me make a couple of points. One of the things that I was apprehensive of concerning conversations that you and I had had in England is that that there would be some kind of documents that I would be asked to sign, or agreements I would be asked to make that would curtail the freedom of inquiry, Graham? That I totally concur should be a part of any investigation of something of this of this nature. And I am very pleased to report tonight that there have been absolutely zero conditions attached to my involvement, participation, witnessing, presence, broadcasting live from the plateau of whatever I see, or in terms of discussions and looking at evidence prior to the actual opening that we are supposed to be you know in in involved in at some level prior to my going, or what I do when I get there, and if there had any conditions, if I had been asked to sign documents, for instance, not acknowledging that, you know, I've been a strong supporter of John Anthony West. I extraordinarily acknowledge that his his historical perspective and all this, and his his place in history, for having had the tenacity for 15 years to pursue the truth, that ultimately wound up with real serious geological redating of the Sphinx itself, with the assistance of Bob Schoch and others. And if I'd been asked to sign a document, you know, claiming that I don't know John, I obviously wouldn't have signed it.
 
 [00:26:07] Art Bell:  
 All right, Richard. I asked Graham and Robert about John Anthony West. Why he was given the big boot? now let me ask you why.
@@ -158,7 +158,7 @@ I can't frame your words for you, Richard.
 Thank you, thank you. John, John, we all know that John is.
 
 [00:26:38] Graham Hancock:  
-Has anybody frame our thoughts for us? You just frame your words, Richard.
+No, don't frame our thoughts for us. You just frame your words, Richard.
 
 [00:26:41] Richard C. Hoagland:  
 Has anyone here heard of a hair shirt? Do you know what a hair shirt is?
