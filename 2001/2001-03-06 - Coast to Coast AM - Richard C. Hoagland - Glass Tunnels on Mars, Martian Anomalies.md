@@ -239,7 +239,7 @@ There will be more, Art. A model is only as good as its predictions. So let me m
 Absolutely.
 
 [00:20:02] Richard C. Hoagland:  
-Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur, call our attention to all these amazing things. Damn it, there's not some bizarre stuff down there. We got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
+Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur, call our attention to all these amazing things. Damn it if there's not some bizarre stuff down there. We got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
 
 [00:20:41] Art Bell:  
 I'll buy it. I'll buy it.
