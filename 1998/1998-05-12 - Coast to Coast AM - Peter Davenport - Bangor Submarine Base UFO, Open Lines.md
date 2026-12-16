@@ -1679,7 +1679,7 @@ Yes.
 Okay.
 
 [01:55:07] Caller 17 (Wolf):  
-I'm not real happy about it, but hey. Hey. Anyway, what I'd like to do can I talk to you about something besides the interplanetary? You know what?
+I'm not real happy about it, but hey. Hey. Anyway, what I'd like to do can I talk to you about something besides the interplanetary you-know-what?
 
 [01:55:16] Art Bell:  
 What, Wolf? Anything that's on your fanged? Yes. Go right ahead.
