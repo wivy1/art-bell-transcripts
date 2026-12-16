@@ -83,51 +83,51 @@ And one of the lead investigators, Dr. Heidi Hammel, she's an astronomer at MIT 
 [00:09:16] Art Bell:  
 All right. She may be the one that for a while we called Heidi.
 
-[00:09:21] Heidi Hammel:  
+[00:09:21] Heidi Hammel (recording):  
 We've had some tantalizing hints of interesting things on Jupiter. We've, some of the way that the material is spreading, particularly in ultraviolet wavelengths, is very interesting. We're seeing spreading in latitude, things migrating across the normal lines of latitude. You know, when you look at Jupiter, you see these bands, and you know normally the winds blow along the bands, so that's what we think of as the winds. But when we take some of this high altitude material, it looks like it's just drifting across the bands.
 
-[00:09:56] Linda Moulton Howe:  
+[00:09:56] Linda Moulton Howe (recording):  
 And that would suggest what? No atmospheric motion at the upper?
 
-[00:10:01] Heidi Hammel:  
+[00:10:01] Heidi Hammel (recording):  
 Well, it suggests different atmospheric motion at those upper levels. It's not blowing. The winds aren't blowing the same way high up as they are deep down. And we didn't really have any way to measure that before, and now we're starting to think that we can actually see that motion happening, which is one of the things that we were all very excited about beforehand. We thought, man, we might be able to do this, and now we're starting to actually believe we really can.
 
-[00:10:27] Linda Moulton Howe:  
+[00:10:27] Linda Moulton Howe (recording):  
 And how long do you think at point are these brighter spots on the surface of Jupiter going to last? Will it be a permanent mark?
 
-[00:10:35] Heidi Hammel:  
+[00:10:35] Heidi Hammel (recording):  
 Well, that's a that's a good question, and I don't think I can really answer that in any detail. We know the features are still there now. We just had some new data from the Hubble Telescope come down yesterday, and you can very clearly see them, and we can see them in ground-based images too. You don't need the Hubble to see them.
 
 So we know that the stuff is still hanging around there now, a month more than a month afterwards. As to whether or not it's going to be permanent, we really don't know. We won't know that for a while. Maybe you know next year, if we see these things are fading rapidly, we'll be able to say yeah they're going to go away.
 
 It's pretty clear they're not forming a new red spot. Some people thought, oh, this is how the Great Red Spot was formed, but that doesn't seem to be true. We're not seeing giant new vortices or hurricanes forming at these latitudes. We're really seeing a band of material. So it's just a question of how long it takes that band to fade. It might take a year. Might take two. Mhm.
 
-[00:11:39] Linda Moulton Howe:  
+[00:11:39] Linda Moulton Howe (recording):  
 And somebody with like a normal telescope, let's say a four-inch Dynascope reflector or something like that, can they still see these impact places clearly?
 
-[00:11:51] Heidi Hammel:  
+[00:11:51] Heidi Hammel (recording):  
 Someone with a small telescope who knows what to look for can probably still see them. It's a little bit harder than it was months ago, though, and here's why. A month ago, these features were very localized. They were spots, and it's easy to see a dark spot. But when you then take that spot and you spread it out, as is happening, its contrast drops quite a bit. And so, if you don't know where to look, it's not as easy to see the spots.
 
 So it's, it's a question of how familiar a person is with Jupiter. If they know where Jupiter normally does not have dark band here, and they see the band, then they know that's from the impact site. But it doesn't have these very obvious big dark blotches like it did a month ago.
 
-[00:12:43] Linda Moulton Howe:  
+[00:12:43] Linda Moulton Howe (recording):  
 So the remaining mystery is, why was the substance black where these impacts were?
 
-[00:12:54] Heidi Hammel:  
+[00:12:54] Heidi Hammel (recording):  
 Yeah, that's, that's one of the questions. Another question that we're all still very curious about is how deep did these pieces really penetrate before they exploded?
 
-[00:13:08] Linda Moulton Howe:  
+[00:13:08] Linda Moulton Howe (recording):  
 Right.
 
-[00:13:08] Heidi Hammel:  
+[00:13:08] Heidi Hammel (recording):  
 Well, that's something that was very interesting because that tells us a lot about the comet. It tells us a lot about Jupiter, and we really don't know the answer to that yet. We, we, we think it didn't penetrate down to the water cloud layer because we didn't see any Jovian water, just like we saw no comet water.
 
 At the meeting in Holland, we were talking about the fact that we did not see the bright flashes as these pieces went in, the meteor phase. Most of what we saw was the fireballs blowing out after the pieces had exploded. And the fact that we didn't see them on the way in suggests to many of us that they went relatively deep, above- below the ammonia cloud decks, which is really the top cloud layer that we see at visible wavelengths. But we're not sure about that.
 
-[00:14:09] Linda Moulton Howe:  
+[00:14:09] Linda Moulton Howe (recording):  
 And if it did go deep, then it would again be the question: Why not see water?
 
-[00:14:14] Heidi Hammel:  
+[00:14:14] Heidi Hammel (recording):  
 Yeah, that's right.
 
 [00:14:19] Linda Moulton Howe:  
