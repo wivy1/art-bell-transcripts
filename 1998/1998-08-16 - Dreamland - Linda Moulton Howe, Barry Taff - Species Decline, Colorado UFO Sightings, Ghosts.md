@@ -203,7 +203,7 @@ To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies,
 Once again, here I am. Boy, do you have a treat coming up? Probably the most interesting guest that I've ever had on the subject of ghosts and things that go bump in the night, and maybe sometimes during the day as well, is Dr. Barry Taff. He is a remarkable interview, and he'll be coming right up. Don't move. Well, all right. I know that Dr. Taff was the principal investigator in what we know as the Entity case. A truly, truly frightening, a case of manifestation. I guess actually attack by some sort of manifestation would be more like it. The good doctor's book coming out is Aliens Above, Ghosts Below: Explorations of the Unknown. And there are so many of you on the web that if you go to the web, you will now find a link, Dr. Taff's name, and a link, and you can actually purchase on the net the book. You can read an excerpt from the book for free, and you can read about Dr. Taff. But this time, I think we're going to let Dr. Taff. Dr. Taff, welcome to the program. For some reason, your audio's down a little bit.
 
 [00:33:02] Barry Taff:  
-Just because someone just I'm trying to beep in. That's all. It'll click off and stuff.
+Just because someone just I'm trying to beep in. That's all. It'll click off in a second.
 
 [00:33:07] Art Bell:  
 No, but I mean the actual level of the audio is down. It was quite good a moment ago when I was talking to you on the phone, and now it's gone bad. I wonder what's happened.
@@ -245,13 +245,13 @@ That's all it is.
 Boy, I'll say it does. All right. What I would like you to do, if you would, is to tell us about yourself this time. Sort of your life story, including your professional career and how you got into all this.
 
 [00:34:00] Barry Taff:  
-Well, the reason I'm into this field, I should. Well, actually, my background is I've been a parapsychologist for working this field for approximately thirty years. I worked out of UCLA's former parapsychology laboratory from 1969 through 1978, when it was formally terminated. I was working there as a research associate. I hold a doctorate in psychophysiology from UCLA, and during my thirty years, I've investigated more than 3,500 cases of ghost hauntings, poltergeists, as such, conducted extensive studies in telepathic precognition, remote viewing. Some of the work I did was the, if you call it, the initial protocol development for what was now called remote viewing. This was done in the early 1970s before SRI picked it up and the military took it over. I was also myself investigated as a psychic subject, which was published in a medical journal back 23 years ago.
+Well, the reason I'm into this field, I should. Well, actually, my background is I've been a parapsychologist for, I've worked in this field for approximately thirty years. I worked out of UCLA's former parapsychology laboratory from 1969 through 1978, when it was formally terminated. I was working there as a research associate. I hold a doctorate in psychophysiology from UCLA, and during my thirty years, I've investigated more than 3,500 cases of ghost hauntings, poltergeists, as such, conducted extensive studies in telepathy, precognition, and remote viewing. Some of the work I did was the, if you call it, the initial protocol development for what was now called remote viewing. This was done in the early 1970s before SRI picked it up and the military took it over. I was also myself investigated as a psychic subject, which was published in a medical journal back 23 years ago.
 
 [00:34:56] Art Bell:  
 Now that's one I didn't know about.
 
 [00:34:57] Barry Taff:  
-Right. It was called a laboratory investigation of telepathy, the study of a psychic. That's what got me into all this. When I was growing up as a child, I was having a profound number of what called telepathic, clairvoyant, precognitive experiences, out of body experiences.
+Right. It was called *A Laboratory Investigation of Telepathy: The Study of a Psychic*. That's what got me into all this. When I was growing up as a child, I was having a profound number of what called telepathic, clairvoyant, precognitive experiences, out of body experiences.
 
 [00:35:13] Art Bell:  
 Can you? That's really interesting, and this is a side of you I had no idea about. Can you describe what happened to you as a child?
@@ -305,7 +305,7 @@ Well, I tended not to listen to what other people said because I know what I exp
 Right,
 
 [00:39:11] Barry Taff:  
-It's not like they, it's definitely they said you couldn't have done it. They just thought that I there was some alternative explanation for it. After these things happen hundreds, if not thousands, of times, varying type of experiences in this area, you begin to either assume that you're, you know, having emotional problems, you're, you know, delusional, or something beyond the scope of our current understanding is occurring. And of course, I pick the latter.
+It's not like they said you couldn't have done it. They just thought that there was some alternative explanation for it. After these things happen hundreds, if not thousands, of times, varying type of experiences in this area, you begin to either assume that you're, you know, having emotional problems, you're, you know, delusional, or something beyond the scope of our current understanding is occurring. And of course, I pick the latter.
 
 [00:39:34] Art Bell:  
 Well, delusional would be you're saying there's a bag on this girl, and there isn't, and then there isn't one. Then you'd have to wonder about delusional. But when there is one, then even a ten-year-old mind has got to begin to conclude, why do I know this and everybody else does not?
@@ -566,7 +566,7 @@ Sure.
 And you know, go to any psychiatric journal; it's full of people who claim they're hearing voices in their head.
 
 [01:09:08] Art Bell:  
-Well, here is, in my opinion, the sixty-four million dollar question, or maybe with inflation, billion now, and that is, do we continue to exist after physical death, and in what form?
+Well, here is, in my opinion, the $64 million question, or maybe with inflation, billion now, and that is, do we continue to exist after physical death, and in what form?
 
 [01:09:22] Barry Taff:  
 Right. I think that's the probably the greatest single question facing the human condition.
@@ -590,7 +590,7 @@ Okay, but is this an ability that we have while we're alive and ends with physic
 That's that.
 
 [01:11:55] Art Bell:  
-The sixty-four billion dollar question. You've got it. I was in Paris, France, recently. I had, in all my life, I've never had an OBE. I had a real beaut. None of the classic. It was while I was on vacation. None of the classic, humming and buzzing and paralyzing. None of that. It was instant. In an instant, in just an instant, I accelerated straight up out of my body, up above Paris. And I don't even say that I physically was particularly aware of what was below me. I was in the most joyful, ecstatic condition. A person. I mean, there aren't words to describe it. It's so shocked me, that I immediately, or at least I think immediately, time reference is very difficult. I slammed back into my body, and I woke my wife up, and I started to tell her about all of this. Honey, you wouldn't believe what just happened to me. You know, she was really happy to be awakened for all that, but it was I didn't expect it. I was out of my natural element. You know, when I'm here doing a show every day, I've got a very set routine. That was broken. I was in a different place. Maybe that had something to do with it, but there was no warning. There was nothing. Boom! It just happened. And there's no question about it. I've had flying dreams, and I know when I wake up, they're dreams. I knew what I just had. I was out of my body. What the hell happened to me? And where? Better yet, where was I?
+The $64 billion question. You've got it. I was in Paris, France, recently. I had, in all my life, I've never had an OBE. I had a real beaut. None of the classic. It was while I was on vacation. None of the classic, humming and buzzing and paralyzing. None of that. It was instant. In an instant, in just an instant, I accelerated straight up out of my body, up above Paris. And I don't even say that I physically was particularly aware of what was below me. I was in the most joyful, ecstatic condition. A person. I mean, there aren't words to describe it. It's so shocked me, that I immediately, or at least I think immediately, time reference is very difficult. I slammed back into my body, and I woke my wife up, and I started to tell her about all of this. Honey, you wouldn't believe what just happened to me. You know, she was really happy to be awakened for all that, but it was I didn't expect it. I was out of my natural element. You know, when I'm here doing a show every day, I've got a very set routine. That was broken. I was in a different place. Maybe that had something to do with it, but there was no warning. There was nothing. Boom! It just happened. And there's no question about it. I've had flying dreams, and I know when I wake up, they're dreams. I knew what I just had. I was out of my body. What the hell happened to me? And where? Better yet, where was I?
 
 [01:13:38] Barry Taff:  
 Right. The question is, even beyond that, Art, is what is it of us that externalizes itself from the body?
@@ -635,7 +635,7 @@ Right. I, but of course, people, I mean, us human beings, try to give reasons to
 Yeah.
 
 [01:16:19] Barry Taff:  
-I don't think it's as simple as that. When your body stops, you physically die. But depending on who you are, the conditions upon under which you die, and perhaps some other variables may determine if you hang if part of your consciousness hangs around here, and you start appearing as a ghost during operation, or you transit to transition to wherever it is we go when we leave this physical domain.
+I don't think it's as simple as that. When your body stops, you physically die. But depending on who you are, the conditions upon under which you die, and perhaps some other variables may determine if you hang if part of your consciousness hangs around here, and you start appearing as a ghost or an apparition, or you transition to wherever it is we go when we leave this physical domain.
 
 [01:16:42] Art Bell:  
 All right. So I'm wishing, hoping, even praying that there is an existence after the physical one, because we're not here very long. So that leads us into ghosts as a primary area of investigation regarding whether or not there is an afterlife. Now you've done a lot of investigation into ghosts. What have you concluded? What is a ghost?
@@ -902,7 +902,7 @@ But also it's the one that affects the human condition the most profoundly, beca
 What do you think would be the effect on the human condition, doctor, if we had conclusive evidence that there was no existence after death? Have you ever contemplated that?
 
 [01:44:15] Barry Taff:  
-Actually, more the inverse of the reverse of that. But I think if it was, you know, objectively established that when we died, that's it. You know, we rot in the grave, and that's the end of it. I think what it would do would defameate religious and spiritual beliefs. That I think most people who adhere to a greater spiritual perspective wouldn't accept it too readily. I think, and I don't think that's going to happen. I don't think in our lifetimes, let's say in the next fifty, sixty years, seventy years, there's going to be any hard data coming out one way or the other. And if there is any data at all, it'll probably end up supporting the existence of another reality that sort of reinforces the notion that life exists. Once the
+Actually, more the inverse of the reverse of that. But I think if it was, you know, objectively established that when we died, that's it. You know, we rot in the grave, and that's the end of it. I think what it would do would decimate religious and spiritual beliefs. But I think most people who adhere to a greater spiritual perspective wouldn't accept it too readily. I think, and I don't think that's going to happen. I don't think in our lifetimes, let's say in the next fifty, sixty years, seventy years, there's going to be any hard data coming out one way or the other. And if there is any data at all, it'll probably end up supporting the existence of another reality that sort of reinforces the notion that life exists. Once the
 
 [01:44:58] Art Bell:  
 I hope and I pray that you are correct, but I must be absolutely honest with you and my audience. I don't know that to be the case. I don't know that to be the case. On the other hand, believe me, if I'd been in a room where pennies started to fall out of a ceiling until they got ankle deep, I'd feel very differently. East of the Rockies, you're on the air with Dr. Barry Taff. Hi.
@@ -1307,7 +1307,7 @@ Right. That's you know that's one of the real main gripes or put forth by skepti
 Ah, I'm glad you brought that up because several times, Doctor, I have put photographs up of things that I knew to be absolutely authentic, either because I took them myself, or because they occurred to me, and I, you know, I put them up, and I and even totally authentic things, you will get somebody who will say, "I took out my Photoshop number six or whatever, and I went down pixel number 597 and I saw a gray shaded area on the right. Your photograph is a fake." Now that comes even when the photographs are genuine. So we have this day and age where nothing is believed.
 
 [02:36:07] Barry Taff:  
-Oh yeah, I mean there are you know the people out there who say that you get captured in the anomalous you know luminous activity, and they say well obviously it's computed CG or it's you know done with some type of optical printing process.
+Oh yeah, I mean there are you know the people out there who say that you capture any anomalous luminous activity, and they say well obviously it's computed CG or it's you know done with some type of optical printing process.
 
 [02:36:19] Art Bell:  
 Yeah, exactly.
