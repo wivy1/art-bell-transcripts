@@ -8,7 +8,7 @@
 From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's time zones, covered by all one way or the other. This is Coast to Coast AM, and I'm Art Bell. Great to be here tonight. In the first hour is Linda Moulton Howe. Was there a human abduction case in Brazil? You decide for yourself. She's got the latest. Linda Moulton Howe, a investigative reporter, a science reporter for this program for years and years and years. She does environmental documentaries. Author of several books on the strange and unusual. She'll be here in a moment with a report on what. Well, what happened? I guess what happened in Brazil, and then in the next hour, Sylvia Browne, an internationally recognized psychic. Good time of the year, right at the end of the year, with visions for what's coming in the next year or so. Sylvia Browne, in the next hour, should be quite a night. Stay right where you are. Well, all right. Here from Philadelphia, Pennsylvania, with more of what she does, and that's investigation and reporting. This is the reporting part. Is Linda Moulton Howe? Hi, Linda.
 
 [00:01:40] Linda Moulton Howe:  
-Hi, Art. You know, in the middle of November, just about four weeks ago, a Brazilian businessman named Felipe Castello Bronco emailed to various UFO researchers a brief description of an alleged human abduction in the Campo Grande region, west of Rio de Janeiro. And what made this email unusual were the photographs attached. One shows the imprint of a human body on a bedsheet. Another shows dark scorch marks on the wood ceiling above the bed, also in the pattern of a human body.
+Hi, Art. You know, in the middle of November, just about four weeks ago, a Brazilian businessman named Felipe Castelo Branco emailed to various UFO researchers a brief description of an alleged human abduction in the Campo Grande region, west of Rio de Janeiro. And what made this email unusual were the photographs attached. One shows the imprint of a human body on a bedsheet. Another shows dark scorch marks on the wood ceiling above the bed, also in the pattern of a human body.
 
 [00:02:13] Art Bell:  
 Scorch marks in the pattern of a human body.
@@ -20,186 +20,186 @@ Yep, dark scorches. You can see these photographs right now at my website `www.e
 Oh, brother.
 
 [00:03:43] Linda Moulton Howe:  
-Yeah. Then in October 1998, his second alleged abduction occurred in the Campo Grande region, and then his third abduction was allegedly on Sunday, September 15th, also at the Campo Grande site. The event with the body prints on the bedsheet and the ceiling. And Mr. Oliveira does not speak English, but Felipe Bronco does. Mr. Bronco, an executive at Castello Bronco Limited, was educated at the University of London, and he runs businesses now for his family's ranches and holding companies in Rio de Janeiro, Italy, and Campo Grande. Mr. Bronco was driving to see Mr. Oliveira, who he has befriended since 1996, and this date on September 15th, he was coming along a road, could see the house, and as he neared the house, small round rocks fell from the sky onto Mr. Bronco's car, and the surrounding ground. And what happened next, Mr. Bronco is going to tell us in his own words. But first, there is now controversy about what happened. In early December, Brazil's Mutual UFO Network director A.J. Gevaerd, who publishes and edits Brazilian UFO magazine, told me on the phone that the alleged Oliveira abduction was a hoax perpetrated for publicity in order to scam money from people and make Mr. Oliveira and his followers rich. On December 13th,
+Yeah. Then in October 1998, his second alleged abduction occurred in the Campo Grande region, and then his third abduction was allegedly on Sunday, September 15th, also at the Campo Grande site. The event with the body prints on the bedsheet and the ceiling. And Mr. Oliveira does not speak English, but Felipe Branco does. Mr. Branco, an executive at Castello Bronco Limited, was educated at the University of London, and he runs businesses now for his family's ranches and holding companies in Rio de Janeiro, Italy, and Campo Grande. Mr. Branco was driving to see Mr. Oliveira, who he has befriended since 1996, and this date on September 15th, he was coming along a road, could see the house, and as he neared the house, small round rocks fell from the sky onto Mr. Branco's car, and the surrounding ground. And what happened next, Mr. Branco is going to tell us in his own words. But first, there is now controversy about what happened. In early December, Brazil's Mutual UFO Network director A.J. Gevaerd, who publishes and edits Brazilian UFO magazine, told me on the phone that the alleged Oliveira abduction was a hoax perpetrated for publicity in order to scam money from people and make Mr. Oliveira and his followers rich. On December 13th,
 
 [00:05:12] Art Bell:  
 May I stop you and ask a question? Yeah. Is there any sign that that in fact has been occurring? That there's been solicitation of funds for any reason surrounding this that we know about?
 
 [00:05:21] Linda Moulton Howe:  
-No. And when you hear Mr. Bronco, I think you will understand this is a very rural area, and he explains to some extent how an association to research this area got started, and they raised funds to build a facility where they could have some kind of just basic housing with people being out there in this rural area where there's nothing else there. And outside of that, the so far the indications of everything that I know is that this is not a man who is wealthy, and that this I don't think is a scam. But in fairness to Mr. Gevaerd, we should at least quote what in an email that he sent to quote the international UFO community by email on December 13th. And the email begins, quote, please be informed that the story of a man abducted in Brazil with dramatic photos of the scenario is a campaign to promote overseas the biggest UFO hoaxer of all time in Brazil, Urandir Fernandes de Oliveira, who has actually created a sect of fanatics around him, composed of people who blindly believe in his alleged ET contacts and healing powers, none of them ever confirmed by anyone. The man has been repeatedly exposed as a hoaxer by dozens of UFO researchers and many people, even from his sect, after waking up to reality, have come forward to describe Urandir's tricks and scheme. Unquote. Now, Felipe Bronco had also received A.J. Gevaerd's email when I reached him by telephone on December 13th at his Campo Grande office.
+No. And when you hear Mr. Branco, I think you will understand this is a very rural area, and he explains to some extent how an association to research this area got started, and they raised funds to build a facility where they could have some kind of just basic housing with people being out there in this rural area where there's nothing else there. And outside of that, the so far the indications of everything that I know is that this is not a man who is wealthy, and that this I don't think is a scam. But in fairness to Mr. Gevaerd, we should at least quote what in an email that he sent to quote the international UFO community by email on December 13th. And the email begins, quote, please be informed that the story of a man abducted in Brazil with dramatic photos of the scenario is a campaign to promote overseas the biggest UFO hoaxer of all time in Brazil, Urandir Fernandes de Oliveira, who has actually created a sect of fanatics around him, composed of people who blindly believe in his alleged ET contacts and healing powers, none of them ever confirmed by anyone. The man has been repeatedly exposed as a hoaxer by dozens of UFO researchers and many people, even from his sect, after waking up to reality, have come forward to describe Urandir's tricks and scheme. Unquote. Now, Felipe Branco had also received A.J. Gevaerd's email when I reached him by telephone on December 13th at his Campo Grande office.
 
 [00:07:09] Art Bell:  
 Before you just before you play that, Linda, it seems to me that for you to even be proceeding past the point of that email, you must have some doubts about that. Otherwise, what are we talking about?
 
 [00:07:21] Linda Moulton Howe:  
-That's right, and one of the things, one of the first things Mr. Bronco said was, " How can this man make these accusations, Mr. Gevaerd, if he has never been here to even research the phenomena?" That was his first-
+That's right, and one of the things, one of the first things Mr. Branco said was, " How can this man make these accusations, Mr. Gevaerd, if he has never been here to even research the phenomena?" That was his first-
 
 [00:07:36] Art Bell:  
 Quite a good point.
 
 [00:07:37] Linda Moulton Howe:  
-And here, in his own voice, is Mr. Bronco now with his reaction to the hoax allegation and his description of what he says he saw and heard himself on September 15, 2002, at the alleged abduction location.
+And here, in his own voice, is Mr. Branco now with his reaction to the hoax allegation and his description of what he says he saw and heard himself on September 15, 2002, at the alleged abduction location.
 
 [00:07:57] Art Bell:  
 Here we go.
 
-[00:07:58] Felipe Castello Bronco:  
+[00:07:58] Felipe Castelo Branco:  
 Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research. We perform it for six years.
 
 [00:09:08] Linda Moulton Howe:  
 Does Mr. Oliveira speak English?
 
-[00:09:11] Felipe Castello Bronco:  
+[00:09:11] Felipe Castelo Branco:  
 No, he doesn't. He's a man of a simple background.
 
 [00:09:16] Linda Moulton Howe:  
 What kind of background?
 
-[00:09:21] Felipe Castello Bronco:  
+[00:09:21] Felipe Castelo Branco:  
 He's done, let's say, high school only. Has only his education limits to high school studies, and you know he used to be involved in construction and stuff like that. He's a very simple man.
 
 [00:09:32] Linda Moulton Howe:  
 What do you know about the beginning of strange phenomena at this area in Campo Grande where Mr. Oliveira lives?
 
-[00:09:41] Felipe Castello Bronco:  
+[00:09:41] Felipe Castelo Branco:  
 It was a very shocking experience.
 
 [00:09:44] Linda Moulton Howe:  
 Explain.
 
-[00:09:45] Felipe Castello Bronco:  
+[00:09:45] Felipe Castelo Branco:  
 I've been, I was already doing research in Campo Grande with energy. I've seen their ship, everything, beings. I've done many encounters there. Incredible stuff, you know. But I was very afraid, you know, because I could never see myself involved directly with this, you know. Because it's very difficult to believe, even though you see them in front of you and all that. It's strange, you know. It's like a dream, you know. It's like you're in Disneyland. I don't know. It's very strange. It's very difficult to accept this reality. This last abduction that he suffered, let's say. He, when he was in the ship, he said he saw many of them there. He saw the red, the blonde, the short one, others you know with olive skin, chocolate kind of skin, not black, a chocolate, cinnamon kind of tone, the tone of the skin, and they are working together. These people, I think they more or less doing a joint venture. Let's say here.
 
 [00:10:50] Linda Moulton Howe:  
 Why did they take Mr. Oliveira, leaving that imprint on the bed and on the ceiling of the room?
 
-[00:10:57] Felipe Castello Bronco:  
+[00:10:57] Felipe Castelo Branco:  
 The imprint. They decided. Well, Mr. Oliveira, he was aware that he was going to be abducted for a third time. They had warned him. In fact, he called a few researchers there. We were like I could count 28, but there were more. And we were staying there and waiting for this to happen, no. But he did not know that they would these marks would be left. He did not know that. We discovered that.
 
 [00:11:24] Linda Moulton Howe:  
 Now, can you please explain again why it was that you and the 27 other people were there with Mr. Oliveira?
 
-[00:11:35] Felipe Castello Bronco:  
+[00:11:35] Felipe Castelo Branco:  
 Because he wanted witnesses. Because the this ET said we're gonna come and pick you up. You're gonna stay with us for some time. While we will pick you up, there's going to be we're going to materialize the stones as if they were raining. You know those round stones.
 
 [00:11:51] Linda Moulton Howe:  
 Right.
 
-[00:11:53] Felipe Castello Bronco:  
+[00:11:53] Felipe Castelo Branco:  
 And we want witnesses. So he said. So he warned all members of the association. Said all those that can be, That they do not have work engagements, they can be here in Campo Grande for this event. Please come. So they came, and we stayed there the whole week waiting because he did not know the window of time was one week. We did not know when, so we stayed there, and it happened exactly as he said.
 
 [00:12:23] Linda Moulton Howe:  
 Okay, on that particular day of September 15.
 
-[00:12:27] Felipe Castello Bronco:  
+[00:12:27] Felipe Castelo Branco:  
 Yeah.
 
 [00:12:29] Linda Moulton Howe:  
 What were you doing that evening, and where were you, and what exactly happened leading up to these dramatic photographs?
 
-[00:12:43] Felipe Castello Bronco:  
+[00:12:43] Felipe Castelo Branco:  
 He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see this stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of, you know, very strange.
 
 [00:14:17] Linda Moulton Howe:  
 And you're saying sour like vinegar?
 
-[00:14:24] Felipe Castello Bronco:  
+[00:14:24] Felipe Castelo Branco:  
 Not really. I don't know how to describe. I would say sour is the closest description I can give of the smell. The ozone smell was very strong, but there was also this kind of sour, strange smell that I cannot identify. And we're like all this bunch of people, you know, walking inside the room, and the hair of our bodies, you know, was were raised, you know.
 
 [00:14:50] Linda Moulton Howe:  
 And what was the first thing you saw inside the room?
 
-[00:14:52] Felipe Castello Bronco:  
+[00:14:52] Felipe Castelo Branco:  
 I saw the marks. I looked, and I was like, my! I was shocked. I was totally shocked. None of us expected this. We were like, " My God, what's going on?" We were very people were very like afraid and surprised at the same time because we were like, " My God, did he? Did he? Was he disintegrated? Did he die?" I mean, very.
 
 [00:15:14] Linda Moulton Howe:  
 And what you're talking about are the marks on the sheet. Can you talk? Can you talk about those more? Because you were the one there. Describe it more.
 
-[00:15:23] Felipe Castello Bronco:  
+[00:15:23] Felipe Castelo Branco:  
 They were not scorch marks. It was not scorch.
 
 [00:15:28] Linda Moulton Howe:  
 Did you touch the sheet?
 
-[00:15:29] Felipe Castello Bronco:  
+[00:15:29] Felipe Castelo Branco:  
 Yes, I did.
 
 [00:15:30] Linda Moulton Howe:  
 What did it feel like?
 
-[00:15:31] Felipe Castello Bronco:  
+[00:15:31] Felipe Castelo Branco:  
 Yeah, it felt strange. It didn't feel hot. There was no smoke involved. Nothing. Just this strong ozone smell and this sour type of smell. I may be coming out from the mattress.
 
 [00:15:49] Linda Moulton Howe:  
 Okay. Now in the photo, it almost looks wet. Did it feel wet?
 
-[00:15:54] Felipe Castello Bronco:  
+[00:15:54] Felipe Castelo Branco:  
 No, they were not wet.
 
 [00:15:57] Linda Moulton Howe:  
 But you can-
 
-[00:15:58] Felipe Castello Bronco:  
+[00:15:58] Felipe Castelo Branco:  
 It looked like a stain. More like a stain, not wet.
 
 [00:16:02] Linda Moulton Howe:  
 And you touched it with your fingers.
 
-[00:16:03] Felipe Castello Bronco:  
+[00:16:03] Felipe Castelo Branco:  
 Oh yes, I touched it.
 
 [00:16:04] Linda Moulton Howe:  
 So you did not feel moisture, and you did not feel
 
-[00:16:07] Felipe Castello Bronco:  
+[00:16:07] Felipe Castelo Branco:  
 No moisture whatsoever.
 
 [00:16:08] Linda Moulton Howe:  
 And no heat.
 
-[00:16:10] Felipe Castello Bronco:  
+[00:16:10] Felipe Castelo Branco:  
 No heat.
 
 [00:16:11] Linda Moulton Howe:  
 And did it feel though where the leg and the body imprints and the sheet were? Did the texture of the sheet feel different there than it did where the body had not marks were not?
 
-[00:16:24] Felipe Castello Bronco:  
+[00:16:24] Felipe Castelo Branco:  
 Yes, they felt different. They felt rougher. The texture felt rougher.
 
 [00:16:31] Linda Moulton Howe:  
 Where the body marks were.
 
-[00:16:32] Felipe Castello Bronco:  
+[00:16:32] Felipe Castelo Branco:  
 Yes.
 
 [00:16:37] Linda Moulton Howe:  
 And you all stayed in that room until how long? I mean, and you could look up to the ceiling.
 
-[00:16:45] Felipe Castello Bronco:  
+[00:16:45] Felipe Castelo Branco:  
 Yes, when you looked up the ceiling, that was the craziest because it was like a mirror image, you know. We're like, my God! We went through the ceiling and the roof. We're very very impressed. We stayed like for like half an hour taking photos, filming, and then we locked the room.
 
 [00:17:02] Art Bell:  
 It is a mirror image.
 
-[00:17:03] Felipe Castello Bronco:  
+[00:17:03] Felipe Castelo Branco:  
 We locked the room, and we put padlock so that no one would come in because we were waiting for this American scientist. He came, he collected samples, and he took back to the United States to do research.
 
 [00:17:17] Linda Moulton Howe:  
 Now, how long was Mr. Oliveira gone?
 
-[00:17:20] Felipe Castello Bronco:  
+[00:17:20] Felipe Castelo Branco:  
 He left on Sunday around 7 p.m. He came back on Tuesday around 9 p.m.
 
 [00:17:26] Linda Moulton Howe:  
 And when he came back, what was that? Were you there, and what happened?
 
-[00:17:30] Felipe Castello Bronco:  
+[00:17:30] Felipe Castelo Branco:  
 No, I was not there. They called me from the from there and said, " Please come because he just arrived." And it was funny because the room was locked with padlocks. No, we all locked the room so to protect, you know, the thing. And he returned to the same room. They dropped him there in the same place, and he was locked there. It was like, my God, what's going on? They locked me inside here, and he had to call and said, " Please come and pick me up." So people could not believe, Ran and said, " My God, he was there!" They opened the door. He was there. Walked inside the bedroom.
 
 [00:18:06] Linda Moulton Howe:  
 And he actually called people on a telephone to say, " Come and open up my bedroom and let me out."
 
-[00:18:12] Felipe Castello Bronco:  
+[00:18:12] Felipe Castelo Branco:  
 It's an internal line. It's not a telephone.
 
 [00:18:15] Linda Moulton Howe:  
@@ -227,81 +227,81 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, certainly isn't difficult to see why Linda's pursuing this. You've got to see the photographs at `earthfiles.com`. There's an imprint on the sheet, and then identical flipped imprint on the ceiling. It's totally awesome. Obviously, something happened there. Rocks from the clouds off the roof of the house. Back into the fray once again from Philadelphia, Pennsylvania. Here is Linda Moulton Howe. Linda, welcome back. Obviously, you know after seeing this, a lot of people going to want to know what kind of information was imparted.
 
 [00:21:51] Linda Moulton Howe:  
-That's right, and what I've got now is an excerpt about what Mr. Oliveira told Mr. Bronco and all of those other researchers there after they got into through the locked door and found him inside of his bedroom, wanting to get out. Here now is Mr. Bronco about what Mr. Oliveira said.
+That's right, and what I've got now is an excerpt about what Mr. Oliveira told Mr. Branco and all of those other researchers there after they got into through the locked door and found him inside of his bedroom, wanting to get out. Here now is Mr. Branco about what Mr. Oliveira said.
 
-[00:22:19] Felipe Castello Bronco:  
+[00:22:19] Felipe Castelo Branco:  
 He said that he was laying on his bed. He was reading this book, and then the room filled with this violet light, and he felt a fevered type of sensation, you know, like his body heating up. And then he saw himself being lifted, and then through the ceiling, through the roof, and into inside the ship. There, when he got there, there was this beam. They showed him to this cylinder, this transparent cylinder that he had to lay down inside there. And then the cylinder closed, and there was this smoke. He said the smoke filled the cylinder, and then there was as if this jumpsuit materialized on him. It's more or less like this. Then he came out of the cylinder. Then they brought him to this big room with other beings there, and they were telling him things, showing him things on a screen.
 
 [00:23:16] Linda Moulton Howe:  
 Okay, now let's talk about that in a second. But what type of beings were these?
 
-[00:23:21] Felipe Castello Bronco:  
+[00:23:21] Felipe Castelo Branco:  
 They were. He said they were the blonds, the red hairs. There was this chocolate skin, the small, hairy one. And there were all these sorts of beings there.
 
 [00:23:33] Linda Moulton Howe:  
 And they were all mixed up together in this large room.
 
-[00:23:35] Felipe Castello Bronco:  
+[00:23:35] Felipe Castelo Branco:  
 Yes.
 
 [00:23:36] Linda Moulton Howe:  
 And when they take him into that large room, where do they put Mr. Oliveira?
 
-[00:23:41] Felipe Castello Bronco:  
+[00:23:41] Felipe Castelo Branco:  
 He was standing there, just standing there with them, and they were showing him stuff, and different things, you know.
 
 [00:23:48] Linda Moulton Howe:  
 Oh, what did he say that they showed him on the screen and told him?
 
-[00:23:52] Felipe Castello Bronco:  
+[00:23:52] Felipe Castelo Branco:  
 They showed him how is supposed to, let's say, give information in the in certain times, you know, about the things that are going to happen, and how supposed to aid in this, and showed him images of this. But what he told me is that between 2003 and 2012, he said there's this not a meteor, but there's a that's coming inside our solar system that's going to affect our electromagnetic field. That's going to affect the polar, like the pole shift type of thing, you know.
 
 [00:24:33] Art Bell:  
 Planet X.
 
-[00:24:33] Felipe Castello Bronco:  
+[00:24:33] Felipe Castelo Branco:  
 But he said it's not as dramatic as people are saying, you know. It's much lighter. The event is going to be much lighter, not really as dramatic as people are saying there. And he said that is going to be like he said like ice rocks falling to the earth.
 
 [00:24:49] Linda Moulton Howe:  
 Blocks of ice.
 
-[00:24:51] Felipe Castello Bronco:  
+[00:24:51] Felipe Castelo Branco:  
 Yes, blocks of ice.
 
 [00:24:52] Linda Moulton Howe:  
 Well, that sounds-
 
-[00:24:53] Felipe Castello Bronco:  
+[00:24:53] Felipe Castelo Branco:  
 He calls them ice rocks.
 
 [00:24:55] Linda Moulton Howe:  
 Ice rocks. That sounds like possibly an encounter with a comet. Maybe.
 
-[00:25:02] Felipe Castello Bronco:  
+[00:25:02] Felipe Castelo Branco:  
 And there is going to affect certain cities, but he could not recognize the cities. He said they showed me in the screen, this rocks falling, and hitting this cities, but I could not recognize them. I do not know where. And he said that, and he said about this not a bacteria. He says this. How do you call biological war?
 
 [00:25:28] Linda Moulton Howe:  
 Yeah.
 
-[00:25:29] Felipe Castello Bronco:  
+[00:25:29] Felipe Castelo Branco:  
 He said it's already going on secretly. Let's say it's already going on a certain bacterial war, a biological chemical war. It's going on already. He did not explain. I did not understand very well what he meant by that. But he said it's already happening in a let's say in a light way, and it will become very very serious after 2004.
 
 [00:26:01] Linda Moulton Howe:  
 In other words, as if it is going to be out of control. What you're saying is that there will be more illnesses on the earth that will not have a cure for.
 
-[00:26:10] Felipe Castello Bronco:  
+[00:26:10] Felipe Castelo Branco:  
 Yes, and he said that later on, these beings they will provide information to certain people around the planet to heal this because we will not have technology to deal with this disease.
 
 [00:26:25] Linda Moulton Howe:  
 And if the extraterrestrials know all this is coming and know that there is biological warfare now and it will get worse, why don't they stop it?
 
-[00:26:39] Felipe Castello Bronco:  
+[00:26:39] Felipe Castelo Branco:  
 I asked that to him many times. He said, " Has to do with direct intervention. You cannot directly intervene. You know, they can help in a certain way, and also the interaction between us and them is difficult. You have to have your energetic fields. You know, your personal vibrational frequency very balanced, you know, in order to sustain a contact and interact with them, it's very difficult interaction.
 
 [00:27:07] Linda Moulton Howe:  
 Does Mr. Oliveira say to you, these blonde and red-haired beings, and the ones that are dark-skinned and short and all that this whole group, they are taking me because? Does he explain why a focus on him?
 
-[00:27:28] Felipe Castello Bronco:  
+[00:27:28] Felipe Castelo Branco:  
 On him, he said that he said like this. They are doing this to many people, but he did not specifically explain why him. He did not. He did not. He did not say that. I don't know if he knows it.
 
 [00:27:47] Linda Moulton Howe:  
@@ -335,13 +335,13 @@ Yeah. What is that about? And another very interesting part of this story that I
 Well, certainly, Linda. As I look at the bed, for example, there are areas darker than other areas. That would seem to indicate to me that there's some recoverable mass of some kind of material that would cause this. I don't know whether you want to call it a stain, a burn, or whatever it is. It obviously is thicker in some areas. There would be something recoverable here to test, right?
 
 [00:30:40] Linda Moulton Howe:  
-Yeah, and that Mr. Bronco said that the American scientist who remains anonymous did collect from the bed and from the ceiling and rocks and various things, and there is also more research underway on the study of these rocks. A.J. Gevaerd said that a geologist in Brazil claims that the rocks are normal. However, Mr. Bronco, his family has ranched in that area for three or four generations, and he said that in his own experiences around the country, that the only place that he has ever seen the quantity of these round stones is in this Campo Grande area, where this flat-topped mesa. I have couple of photos at `earthfiles.com`. It reminds me almost of Devils Tower in Wyoming, only shorter and fatter. And this is a valley where these events have happened. And these experiences have not been confined to Mr. Oliveira. Mr. Felipe Bronco, he's had his own firsthand, face-to-face with a very strange creature. There is a photograph that he sent me that is enhanced, and it is quite odd. I looked at the original photograph. I have dealt with the enhancement, and I've got it at `earthfiles.com`. This was a small, dark-skinned humanoid with intense yellow eyes, wearing some kind of a blue-colored garment, and he, Mr. Bronco, and his colleague Flavio Mori, came face to face with this. They've also had encounters alongside with Mr. Oliveira, in which the Felipe Bronco, Mori, and others have watched Mr. Oliveira's forehead suddenly seem to glow in a pulsing light, in total in sync or reaction to tall, red-haired, and tall blonde-haired beings that Mr. Bronco and others have watched through binoculars, watching the faces and the foreheads of the beings close through binoculars, seeing their foreheads seem to pulse with light, and watching Mr. Oliveira's. And Mr. Oliveira doesn't know what is exactly happening, except that when this does occur, he is left with a residue of thought. And Mr. Oliveira explains that it has something to do with telepathic communication with these particular beings. And it made me wonder, you know, in the various ancient texts and religious literatures of the planet, there periodically have been descriptions of the tall beings with the glowing faces.
+Yeah, and that Mr. Branco said that the American scientist who remains anonymous did collect from the bed and from the ceiling and rocks and various things, and there is also more research underway on the study of these rocks. A.J. Gevaerd said that a geologist in Brazil claims that the rocks are normal. However, Mr. Branco, his family has ranched in that area for three or four generations, and he said that in his own experiences around the country, that the only place that he has ever seen the quantity of these round stones is in this Campo Grande area, where this flat-topped mesa. I have couple of photos at `earthfiles.com`. It reminds me almost of Devils Tower in Wyoming, only shorter and fatter. And this is a valley where these events have happened. And these experiences have not been confined to Mr. Oliveira. Mr. Felipe Branco, he's had his own firsthand, face-to-face with a very strange creature. There is a photograph that he sent me that is enhanced, and it is quite odd. I looked at the original photograph. I have dealt with the enhancement, and I've got it at `earthfiles.com`. This was a small, dark-skinned humanoid with intense yellow eyes, wearing some kind of a blue-colored garment, and he, Mr. Branco, and his colleague Flavio Mori, came face to face with this. They've also had encounters alongside with Mr. Oliveira, in which the Felipe Branco, Mori, and others have watched Mr. Oliveira's forehead suddenly seem to glow in a pulsing light, in total in sync or reaction to tall, red-haired, and tall blonde-haired beings that Mr. Branco and others have watched through binoculars, watching the faces and the foreheads of the beings close through binoculars, seeing their foreheads seem to pulse with light, and watching Mr. Oliveira's. And Mr. Oliveira doesn't know what is exactly happening, except that when this does occur, he is left with a residue of thought. And Mr. Oliveira explains that it has something to do with telepathic communication with these particular beings. And it made me wonder, you know, in the various ancient texts and religious literatures of the planet, there periodically have been descriptions of the tall beings with the glowing faces.
 
 [00:33:45] Art Bell:  
 Sure, you know Americans should realize we are but 260 million or whatever the current figure is of the world's population, and so these incidences would naturally occur around the world. And here is a prime example of one.
 
 [00:34:01] Linda Moulton Howe:  
-And you know, another interesting thing in terms of physical evidence, I would personally like to work with some geologists in this area, one way or another. And Felipe Bronco would welcome that kind of help. There is a photograph at `earthfiles.com` of these circular depressions in stone. Now, now Felipe Bronco says that there have been eyewitnesses who have seen pulsing lights set down on this hard stone that is associated with this mesa, this wide sort of Devils Tower-like,
+And you know, another interesting thing in terms of physical evidence, I would personally like to work with some geologists in this area, one way or another. And Felipe Branco would welcome that kind of help. There is a photograph at `earthfiles.com` of these circular depressions in stone. Now, now Felipe Branco says that there have been eyewitnesses who have seen pulsing lights set down on this hard stone that is associated with this mesa, this wide sort of Devils Tower-like,
 
 [00:34:37] Art Bell:  
 Creating these impressions.
@@ -353,7 +353,7 @@ And making these impressions in the stone. And if so, that would involve some ki
 One wonders why these hot spots develop. The ranch, you know about that. That's right. You know, Billy Meier. If there's anything to all of that, and these other various places around the globe all of a sudden get really hot, and you've got to ask yourself why.
 
 [00:35:21] Linda Moulton Howe:  
-Yes, and Mr. Bronco said that Mr. Oliveira refers to a vortex, at least in the Portuguese to the English translation, because Mr. Oliveira speaks Portuguese.
+Yes, and Mr. Branco said that Mr. Oliveira refers to a vortex, at least in the Portuguese to the English translation, because Mr. Oliveira speaks Portuguese.
 
 [00:35:35] Art Bell:  
 Right.
