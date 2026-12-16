@@ -613,13 +613,13 @@ All right, Dannion, hold on, rest. We'll be back after the top of the hour. My g
 [01:53:59] Russ Roth:  
 USA Radio Network News. This is Russ Roth. The United Parcel Service chairman Jim Kelly appeared on CBS Face the Nation and said while he's optimistic, firing the workers may be an option.
 
-[01:54:08] Jim Kelly:  
+[01:54:08] Jim Kelly (recording):  
 The last thing I want to do is replace UPS workers. We want UPS workers back on the job, and if they have the right to vote to be back on the job today, unfortunately, that's being denied. As we go further and further down the road, we'll have to consider all options, but it certainly isn't something that I want to do.
 
 [01:54:24] Russ Roth:  
 Also on the program, AFL-CIO president John Sweeney. He believes the labor movement is succeeding.
 
-[01:54:29] John Sweeney:  
+[01:54:29] John Sweeney (recording):  
 I'm pretty confident that the labor movement has bottomed out in terms of their numbers, and with the organizing successes that we're having, and all of the other parts of our organizing program, I think that you're going to see some growth.
 
 [01:54:44] Russ Roth:  
