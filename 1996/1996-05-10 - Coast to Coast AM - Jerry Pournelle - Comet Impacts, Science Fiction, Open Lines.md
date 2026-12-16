@@ -851,7 +851,7 @@ Doctor, I wanted to ask about
 First time callers area 702-727-1222.
 
 [01:04:39] Jerry Pournelle:  
-Read any of Howard Stern's books? I listened to him on the radio a couple of times when I was in New York to do speeches and things, but really I am not very familiar with Howard.
+I haven't read any of Howard's current books. I listened to him on the radio a couple of times when I was in New York to do speeches and things, but really I am not very familiar with Howard.
 
 [01:04:51] Art Bell:  
 Good answer. West of the Rockies, you're on the air with Doctor Pournelle. Hi.
