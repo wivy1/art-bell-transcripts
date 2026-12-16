@@ -2570,7 +2570,7 @@ Hi, Art. This is Kathleen. I'm in Middle Georgia.
 Hi, Kathleen.
 
 [02:33:29] Caller 27 (Kathleen):  
-I'm actually listening to you on WLC out of Nashville on my BayGen Freeplay radio.
+I'm actually listening to you on WLAC out of Nashville on my BayGen Freeplay radio.
 
 [02:33:33] Art Bell:  
 Way to go!
