@@ -274,7 +274,7 @@ And and because it feels very discomforting, I mean, with the breathing, the par
 You're darn right.
 
 [00:32:46] Albert Taylor:  
-I can tell you that through the experiences that I've had, and I also teach this down at the Learning Life Foundation in Anaheim.
+I can tell you that through the experiences that I've had, and I also teach this down at the Learning Light Foundation in Anaheim.
 
 [00:32:52] Art Bell:  
 Oh, you do.
