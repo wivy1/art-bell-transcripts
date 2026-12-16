@@ -20,10 +20,10 @@ Hi, Art.
 Oh boy, it's great to have you on the air.
 
 [00:05:46] Crystal Gayle:  
-It's great to be with you.
+It's great to be with you. It really is.
 
 [00:05:49] Art Bell:  
-It is. That song really, you know, I think people do that, Crystal. I guess they attach their own meanings to a song like that. But it wasn't hard for me to attach to that one really hard,
+That song really, you know, I think people do that, Crystal. I guess they attach their own meanings to a song like that. But it wasn't hard for me to attach to that one really hard,
 
 [00:06:02] Crystal Gayle:  
 You know that that song holds a lot of meaning for me too, in so many different ways. You know, it was a song that was my mother's favorite of mine that I recorded, and every time I sing it, you know, I have these feelings. And as you were saying, music it affects me a lot in just the tones that come out.
@@ -71,7 +71,7 @@ I can only go by how long your hair was.
 It wasn't all the way down there.
 
 [00:08:55] Art Bell:  
-It is now to the point where you're if you're not careful you trip on it, can't you?
+It is now to the point where if you're not careful, you can trip on it, can't you?
 
 [00:08:59] Crystal Gayle:  
 Well, you know, I have been cutting it back, and I get people that after the show they'll come and say, "You've cut your hair." So,
@@ -147,7 +147,7 @@ All right, folks. There she is, Crystal Gayle, that gal I've talked about so muc
 
 All right. Well, let's see. I didn't do a commercial break yet, did I? So I guess I better do one of those. Here comes a commercial break.
 
-All right, now comes the successor designate for this program. He, as you all know it by now, Mike Siegel, and there are maybe a few things you don't know about Mike Siegel. He's a lawyer, and he has a doctorate in communications. So technically, he's Doctor Siegel, actually. And I know that he doesn't talk about that. He never talks about that. But he is all that. Mike, welcome.
+All right, now comes the successor designate for this program. He is, as you all know it by now, Mike Siegel, and there are maybe a few things you don't know about Mike Siegel. He's a lawyer, and he has a doctorate in communications. So technically, he's Doctor Siegel, actually. And I know that he doesn't talk about that. He never talks about that. But he is all that. Mike, welcome.
 
 [00:11:59] Mike Siegel:  
 Art, it's absolutely an honor to be here with you on your final program, and I, with everyone else, is feeling kind of a void and a loss because you'll be leaving us.
@@ -182,9 +182,9 @@ Well, I agree with you, Art, and I think had you stayed with it, and I know you'
 Oh, sure, sure. This is a completely different kind of talk radio, and that's why it has come to where it is right now, there was a void waiting, I guess, and you know when I modified the program years and years and years ago, it just slipped into that void, and America, I guess, has figured out that there's more to talk radio than just is the president a good guy or a bad guy. Pretty much that's what it boils down to, you know, on political talk radio, and so there's room for so much more, and lately the talk shows that have been succeeding are the ones that have been going out there and looking for something else. So that's what you've got is something else, but it's no neat little formula. In fact, I'm not exactly sure I know what the hell the show is night to night.
 
 [00:15:48] Mike Siegel:  
-Maybe that's the best part of it. You know, that the fact that it unfolds with you, and actually, that's what I thought when I filled in for you in the last several weeks and in doing the programs. And what I will do in an ongoing way is number one, as you said, stay in the genre, but number two, let the program take its own course.
+Maybe that's the best part of it. You know, the fact that it unfolds with you, and actually, that's what I thought when I filled in for you in the last several weeks and in doing the programs. And what I will do in an ongoing way is number one, as you said, stay in the genre, but number two, let the program take its own course.
 
-And I once worked at a radio station for a very competent and wonderful broadcaster, general manager who had been around this business for about forty years, and the station became very successful. And all the way through the process, and I was there as it grew. He said, "We're going to let this radio station take us where it goes, and we're not going to force it anywhere." And I think that's what you've done.
+And I once worked at a radio station for a very competent and wonderful broadcaster, a general manager who had been around this business for about 40 years, and the station became very successful. And all the way through the process, and I was there as it grew. He said, "We're going to let this radio station take us where it goes, and we're not going to force it anywhere." And I think that's what you've done.
 
 [00:16:30] Art Bell:  
 I guess it is, and you know, that's what you're going to do. In other words, there are going to be changes in the program. There'll be changes in the website. Hell, there's changes in life. Everything changes, but you'll have some new roads, some new interesting roads to go down, and you've got a lot of really cool stuff to explore.
@@ -469,15 +469,15 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-82
 [00:59:26] Art Bell:  
 Ah, indeed it is. Well, there is one person I forgot to mention. Dr. Kaku will be, of course, back in just a moment. But there is one person I forgot to mention. And he's Bob Crane, Bob and Sue Crane. Who Bob, as a sponsor, has been also a very best friend to me, and has meant a lot to me over the years.
 
-Bob started with me back before the network days, back in the days when if we sold one select antenna, they started to have a party up in Fortuna. I mean, he was operating from his kitchen table, and now, of course, the C. Crane Company has gone to become a multi-million-dollar, many multi-million-dollar operation, big company. But when it began, I was small. Bob was small. He was on his kitchen table with select antennas, and he's chosen to say something a little different in one of his commercial spots tonight. And he sent me a CD and said, "Play this." So, in a moment, you'll hear from Bob Crane coming right up.
+Bob started with me back before the network days, back in the days when if we sold one Select-A-Tenna, they started to have a party up in Fortuna. I mean, he was operating from his kitchen table, and now, of course, the C. Crane Company has gone to become a multi-million-dollar, many multi-million-dollar operation, big company. But when it began, I was small. Bob was small. He was on his kitchen table with Select-A-Tennas, and he's chosen to say something a little different in one of his commercial spots tonight. And he sent me a CD and said, "Play this." So, in a moment, you'll hear from Bob Crane coming right up.
 
-[01:00:43] Bob Crane:  
-This is Bob Crane from C. Crane Company. Art, I know the first thing you'd say is, "What are you doing this for?" When you should be running an ad. Well, the fact is, I can't run an ad the last time. Not appropriate. Art, you and me go back a long time. You were with me the only time we got kicked out of a bar. In fact, it's one of the only time I was in a bar.
+[01:00:43] Bob Crane (recording):  
+This is Bob Crane from C. Crane Company. Art, I know the first thing you'd say is, "What are you doing this for when you should be running an ad?" Well, the fact is, I can't run an ad the last time. Not appropriate. Art, you and me go back a long time. You were with me the only time we got kicked out of a bar. In fact, it's one of the only time I was in a bar.
 
-[01:01:08] Sue Crane:  
+[01:01:08] Sue Crane (recording):  
 Hi, Art. This is Sue Crane, and it's been wonderful listening to your shows at night. And I'm going to miss you on air. But remember, this is just the beginning of a new era.
 
-[01:01:21] Bob Crane:  
+[01:01:21] Bob Crane (recording):  
 Art, I personally want to thank you, and actually, our company would like to thank you for the many great years and wish you and Ramona well. The memories of your best radio shows will go down in radio history as some of the best content of any radio show in the history of broadcasting. What you did with your radio show has created something out of nothing. Nothing existed in the nighttime, and you took nothing and grew into the top talk show host ever in the nighttime radio. And I would not be surprised if 100 years from now, people were listening to the Art Bell show. So I want to thank you for your contribution to radio history. Certainly, you will be one of the top broadcasters in the history of radio, and lastly, please take care of your family and yourself. Get out and do some things and have some fun. So some day, some place, we hope to hear you again.
 
 [01:02:32] Art Bell:  
