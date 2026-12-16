@@ -1126,10 +1126,10 @@ Yeah. If every male after their first child was required to have a vasectomy, ei
 Okay, Professor. Comments on any or all of that?
 
 [02:26:15] Peter Ward:  
-No, I'll just pass on these.
+No, I'll just pass on these, I think.
 
 [02:26:16] Art Bell:  
-I think population control, though, is something you might want to comment on. I mean, we've been sitting here discussing what the world can tolerate, what kind of numbers it can tolerate before we're at a non sustainable level.
+Population control, though, is something you might want to comment on. I mean, we've been sitting here discussing what the world can tolerate, what kind of numbers it can tolerate before we're at a non sustainable level.
 
 [02:26:32] Peter Ward:  
 Well, it is the elephant in the room, and certainly it must be addressed. The trouble is, politically, how do you address it? The Chinese took a crack at it, and they did actually pretty well, but they did it through an authoritarian government. I personally would rather live in freedom, and I don't want people telling me how many kids to have or not have. However, in the '70s, there was a great group called Zero Population Growth, and that organization and its very good goals. It just seemingly disappeared. We don't. We just don't talk about it. I don't know why it isn't part of the public discussion. And your listener is correct in bringing up that this should be talked about.
