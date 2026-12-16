@@ -893,10 +893,10 @@ It's progressed that way, but I don't think it's natural in the sense that it's 
 No, we don't. Oh, which means that we have progressed, right?
 
 [01:42:56] John Zerzan:  
-Well, we've progressed to wage slavery. That involves another question.
+Well, we've progressed to wage slavery.
 
 [01:43:02] Art Bell:  
-Now, now, come on now, now be fair.
+That involves another question. Now, now, come on now, now be fair.
 
 [01:43:04] John Zerzan:  
 Not fundamental enough a change.
