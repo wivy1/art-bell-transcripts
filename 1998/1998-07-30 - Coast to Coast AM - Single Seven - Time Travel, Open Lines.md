@@ -65,7 +65,10 @@ And the MIM want to cool the planet, as in ice ages that we have had before, to 
 That's what you call them here. Yes. Is, it's our parsecs of space is in a third dimension. You have to look at it like maybe a tabletop. It's the whole universe, and our part of it is in a bowl. We're very unique in our universe. We found out the rest of the universe they exist in somewhat of a fourth dimension. The Big Bang happened all at once. Their history has happened all at once, and the universe all collapsed at once. And they're trying to get into the third dimension here, and that's why they have problems staying here. But you've seen them all through history. To them, it's not all through history. It happens simultaneously many times. They've been trying to change it.
 
 [00:03:02] Art Bell:  
-All right. Kind of a strange concept to grasp.
+All right.
+
+[00:03:02] Single Seven:  
+It's kind of a strange concept to grasp.
 
 [00:03:04] Single Seven:  
 I've tried to explain this to other people, and this is my biggest stumbling block.
