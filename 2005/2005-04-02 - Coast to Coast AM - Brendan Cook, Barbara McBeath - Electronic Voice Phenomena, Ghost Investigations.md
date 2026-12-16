@@ -1304,13 +1304,13 @@ All right. This one was recorded at Brendan and Jenny's house. I was listening t
 [01:42:07] Art Bell:  
 Let me go? Okay, here we go.
 
-[01:42:10] Barbara McBeath:  
+[01:42:10] Barbara McBeath (recording):  
 We were out for a long time.
 
 [01:42:14] Art Bell:  
 Oh yeah. That's that's very clear. Let me go is very clear, and the implications of it are a little scary. I think. Let me go. Let me go.
 
-[01:42:31] Barbara McBeath:  
+[01:42:31] Barbara McBeath (recording):  
 We were out for a long time.
 
 [01:42:41] Art Bell:  
