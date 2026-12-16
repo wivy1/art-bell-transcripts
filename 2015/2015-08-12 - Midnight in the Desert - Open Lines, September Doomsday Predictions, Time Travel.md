@@ -2103,10 +2103,10 @@ It does. It would be a scaly way to go.
 I mean, at 30, I've never considered like children, marriage, college, career. Like it almost just is like I just know that it's not going to be the way that we think it's going to be in at least 10 years. It feels like.
 
 [01:41:11] Art Bell:  
-Okay, I want to ask you, in view of the way you feel about that, how does that? It must affect every aspect of your life. You would think
+Okay, I want to ask you, in view of the way you feel about that, how does that? It must affect every aspect of your life.
 
 [01:41:24] Caller 18 (Janice):  
-That it does.
+You would think that it does.
 
 [01:41:25] Art Bell:  
 Every decision you make,
