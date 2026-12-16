@@ -2396,10 +2396,10 @@ In some cases, certainly that is true. But I must say that I've seen a lot of pe
 I think a lot of those are probably men, and they're probably waiting until they get home with their wife, and they're trying to see how the argument's going to go.
 
 [02:19:12] Art Bell:  
-Yeah, well, there is that possibility too. Thank you.
+Yeah, well, there is that possibility too.
 
 [02:19:14] Caller 28:  
-Oh, one more thing.
+Thank you. Oh, one more thing.
 
 [02:19:15] Art Bell:  
 Yes, sir.
