@@ -2426,7 +2426,13 @@ Well, the thing with the earthquakes. Yeah. And he thought if it was a big one.
 You mean he'd like to see a disaster?
 
 [02:29:54] Caller 11:  
-Yeah. Bigger the better. Yeah, that's kind of. What? That sounds kind of strange to me.
+Yeah.
+
+[02:29:55] Art Bell:  
+Bigger the better.
+
+[02:29:56] Caller 11:  
+Yeah, that's kind of. What? That sounds kind of strange to me.
 
 [02:30:00] Art Bell:  
 Well, there are people like that, though. I mean, they feel that things are so screwed up right now that something needs to come along, and you know, it's like everybody out of the pool and start again.
