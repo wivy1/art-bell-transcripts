@@ -551,19 +551,13 @@ Between twenty and fifty percent of the calls we're getting are, I estimate, hoa
 Well, there you are. The problem is more homework, or the answer is more homework, or lots more homework.
 
 [00:44:58] Peter Davenport:  
-We're going to become very unpopular before this program is over, or more supervision. That
+We're going to become very unpopular before this program is over. Or more supervision.
 
 [00:45:06] Art Bell:  
-More supervision and more homework.
-
-[00:45:08] Peter Davenport:  
-That's it,
-
-[00:45:09] Art Bell:  
-Kids. Keep calling. There goes our
+More supervision and more homework. That's it, kids. Keep calling.
 
 [00:45:13] Peter Davenport:  
-Listener base. Now,
+Well, there goes our listener base now.
 
 [00:45:14] Art Bell:  
 Well, our listener base just got wiser. That's all.
