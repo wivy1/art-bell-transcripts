@@ -1067,7 +1067,7 @@ Oh, I guess the caller is already gone. I'd like to hear it. Go ahead.
 Here we go. This is New Mexico. This is seven o'clock last Friday night, about 50 hours ago. Hang on.
 
 [01:14:28] Unknown Speaker 5:  
-Calling from Albuquerque, New Mexico, the Flight Control Center for the Federal Aviation Administration of Albuquerque [unclear: International] gave me this number. 7:26 this evening on State Highway 44, approximately ten miles west of Bernalillo, New Mexico, approximately forty miles northwest of Albuquerque, New Mexico, on a dark strip of highway.
+Calling from Albuquerque, New Mexico, the Flight Control Center for the Federal Aviation Administration of Albuquerque International gave me this number. 7:26 this evening on State Highway 44, approximately ten miles west of Bernalillo, New Mexico, approximately forty miles northwest of Albuquerque, New Mexico, on a dark strip of highway.
 
 Myself and three other vehicles were paralleled by a dark, unlit flying object that took a bank turn, well enough that we could see it was a circular disk. It banked away from us, then banked back towards us, and shot in front of us. And I would estimate it went from around 50 miles per hour to over a couple hundred miles per hour in the tenth of a second. It left a streamer of a phosphorescent green light behind it. I feel really stupid for reporting this because I've never done this before in my life.
 
