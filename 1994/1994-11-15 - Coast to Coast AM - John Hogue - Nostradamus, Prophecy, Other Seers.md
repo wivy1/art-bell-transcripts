@@ -134,7 +134,7 @@ I've been watching it build for about ten years, and I've also tried to find cor
 
 2012 is also the end of the Mayan calendar, the most accurate calendar of the ancients, a calendar that does not have a loss of a day or a leap day or something for three hundred twenty thousand years. It's so accurate.
 
-The expanding on this theme, there are not only the Christian millennial timekeepers coming to an end of the thousand years that always comes in Christian thought, but most of the time cycles of the ancients are all coming to an end and resuming again around this time, and that only happens every 26,000 years. So this is very significant time. The millennial hysteria of the 1990s was a very localized experience. The millennial hysteria that we're about to enter will, will I probably not be experienced again in known human history. It's quite significant crossroads at the end of time as we know it.
+The expanding on this theme, there are not only the Christian millennial timekeepers coming to an end of the thousand years that always comes in Christian thought, but most of the time cycles of the ancients are all coming to an end and resuming again around this time, and that only happens every 26,000 years. So this is very significant time. The millennial hysteria of the 990s was a very localized experience. The millennial hysteria that we're about to enter will, will I probably not be experienced again in known human history. It's quite significant crossroads at the end of time as we know it.
 
 [00:16:43] Art Bell:  
 Could it be the end of time? Is that is that anybody's prediction?
