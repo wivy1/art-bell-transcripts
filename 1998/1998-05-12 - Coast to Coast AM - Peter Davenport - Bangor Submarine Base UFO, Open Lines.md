@@ -1892,7 +1892,13 @@ So generally, the calls, the international calls, come from areas where people c
 So, do you think if
 
 [02:00:52] Art Bell:  
-Now, now, now, maybe we could do this? New Yorkers are so different that maybe we could make them eligible for the international line. Listen on that note, I've got to go. Thank you very much. Good hearing from you again, and we are happy indeed about, of course, being number one in New York and so many other places. I'm so in love with this song. It goes out to Ramona from me. We'll be right back. This is Coast to Coast AM on a very strange, I think, full moon night up there behind the clouds somewhere.
+Now, now, now, maybe we could do this? New Yorkers are so different that maybe we could make them eligible for the international line. Listen on that note, I've got to go.
+
+[02:01:07] Caller 18 (Bronx Brother):  
+Thank you very much.
+
+[02:01:08] Art Bell:  
+Good hearing from you again, and we are happy indeed about, of course, being number one in New York and so many other places. I'm so in love with this song. It goes out to Ramona from me. We'll be right back. This is Coast to Coast AM on a very strange, I think, full moon night up there behind the clouds somewhere.
 
 [02:03:26] Art Bell:  
 Good morning, everybody. Great to be here. Open lines. We're doing whatever you want to do this night. All right, back to open lines. We go west of the Rockies. You're on the air. Hi.
@@ -2345,7 +2351,13 @@ We've got birds here in the Pahrump Valley where I live that are big enough to c
 Gee.
 
 [02:21:08] Art Bell:  
-And I thought that was bad. That's a big bird. But I'm with you. I'm canceling my next vacation.
+And I thought that was bad.
+
+[02:21:10] Caller 25 (Kurt):  
+That's a big bird.
+
+[02:21:12] Art Bell:  
+But I'm with you. I'm canceling my next vacation.
 
 [02:21:15] Caller 25 (Kurt):  
 I had a comment on your last night show.
