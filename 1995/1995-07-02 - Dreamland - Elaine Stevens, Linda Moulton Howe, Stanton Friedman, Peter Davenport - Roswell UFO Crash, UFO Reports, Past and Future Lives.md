@@ -15,87 +15,87 @@ We all know that information is important. Information really is what it's all a
 
 And now, as I told you, actually Linda Moulton Howe is right now in the air, flying in the air. But she has gone over to our affiliate KBIM in Roswell, New Mexico, and recorded a very, very interesting report for us. So here it is.
 
-[00:05:15] Linda Moulton Howe:  
+[00:05:15] Linda Moulton Howe (recording):  
 Hi, Art. I'm in Roswell, New Mexico, this Fourth of July weekend to participate in the first annual Roswell UFO Encounter. There's everything here from parades and art fairs to a laser show and some serious discussions about what happened here nearly 50 years ago that grabbed the world's attention.
 
 Back in 1947, on July 8th, then Army Air Force bombardier and public information officer Walter Haut delivered an official Roswell Army Air Force press release to the media, which said that a quote flying saucer unquote had crashed on a ranch northwest of Roswell, New Mexico, and that headline made evening newspapers, including the Chicago Daily News and the Los Angeles Herald-Express, but by the next morning headlines, a new story emerged that what fell on that ranch was only a weather balloon, not a flying disc.
 
 Today, nearly fifty years later, the issue of a government cover-up still rages. And with me is nuclear physicist Stanton Friedman, who has been investigating this case since 1978. Welcome to Dreamland again.
 
-[00:06:27] Stanton Friedman:  
+[00:06:27] Stanton Friedman (recording):  
 I'm glad to be on again, Linda.
 
-[00:06:29] Linda Moulton Howe:  
+[00:06:29] Linda Moulton Howe (recording):  
 Well, what is the latest on New Mexico Congressman Steven Schiff's request for the Government Accounting Office to investigate the Roswell crash and make a report?
 
-[00:06:38] Stanton Friedman:  
+[00:06:38] Stanton Friedman (recording):  
 Well, rumors for weeks were that yesterday we would get the GAO report finally. Thank goodness was the thought. You know, a year and a half.
 
 Now, my inside sources tell me it probably won't be ready until August. What's going to be in it? I don't know. Nobody else seems to know. We do know that Congressman Schiff gave specific instructions to the GAO not long ago as to what things they must cover. So whether it's going to be a little report, a big report, whether it's going to have anything useful that they might have found, I do know that the GAO stirred up a lot of government agencies about going through old records.
 
 And I know that, for example, out of the blue, I get a letter from the Army Counterintelligence, the Army Freedom of Information Act office, requesting I had made several years ago for counterintelligence corps stuff on UFOs, where I was told they had nothing. Out of the blue, oh, we did another search years later, and we found all this stuff here. You can have copies free. Nothing terribly exciting.
 
-[00:07:36] Linda Moulton Howe:  
+[00:07:36] Linda Moulton Howe (recording):  
 But all about flying discs?
 
-[00:07:37] Stanton Friedman:  
+[00:07:37] Stanton Friedman (recording):  
 All about flying discs. In 1947, the U.S. government was asking all over Germany for people to find anything about German technology that might be related to this. Find these investigators. Find those investigators. So at least, and I know from talking to the GAO that they had stirred up the counterintelligence corps people. So who knows how many boxes of good stuff are sitting around in somebody's junkyard, so to speak.
 
-[00:08:01] Linda Moulton Howe:  
+[00:08:01] Linda Moulton Howe (recording):  
 And how much we might get that's really serious in this GAO report, and that leads to: could this delay be related to the now very controversial emergence of alleged 16-millimeter film of quote unquote non-human bodies in an autopsy that has been screened at least partly by some people in London in May. There's supposed to be another screening of more footage in August, and a release on at least English television sometime in late August. Could this be why this GAO report has been delayed?
 
-[00:08:38] Stanton Friedman:  
+[00:08:38] Stanton Friedman (recording):  
 It certainly could be one of the reasons because that's gotten an awful lot of attention. Other ones might be that, for example, the rumor is that the Air Force is ready to strike again with another attempted preemptive strike. You remember last September they came out with that 24-page paper saying it was just Mogul balloon. Now there were so many lies and misrepresentations in that paper. I don't know how they could look themselves in the face. Specific ones, I've done a 27-page paper on it, and it may well be that they're trying to cover all bases with this thing.
 
 But the English footage has stirred things up, and there are documentaries being made. There's an enormous amount of junk on the internet. You know, we have this great contrast. Modern technology is wonderful. I just recently finished a CD-ROM disc, and it's more information than you could put in five videos and ten books. It's great to have it in one little disc if you've got the equipment to play it.
 
-[00:09:33] Linda Moulton Howe:  
+[00:09:33] Linda Moulton Howe (recording):  
 But what's on the internet is not always truth.
 
-[00:09:35] Stanton Friedman:  
+[00:09:35] Stanton Friedman (recording):  
 No, much of what's on the internet isn't truth. And I've been the victim of some of these lies. They said I saw the footage. I didn't. Did meet with the owner, Mr. Santilli, twice in London. I did not see the footage.
 
-[00:09:47] Linda Moulton Howe:  
+[00:09:47] Linda Moulton Howe (recording):  
 But we have seen some photos here.
 
-[00:09:49] Stanton Friedman:  
+[00:09:49] Stanton Friedman (recording):  
 Oh yeah, people have seen chunks of footage, and there are new ones that have been released. Still, they're playing this game beautifully. If you want, of course, in public relations, how to tout something to try to get a lot of money out of it, they played it wonderfully. And the most recent thing was that they were going to show it to ten senators two days ago. Since Senate is in session, it seems very unlikely, and there's no indication that that actually happened.
 
-[00:10:12] Linda Moulton Howe:  
+[00:10:12] Linda Moulton Howe (recording):  
 But it could be why this postponement on the GAO report. Maybe someone in Washington is looking at the Santilli film.
 
-[00:10:20] Stanton Friedman:  
+[00:10:20] Stanton Friedman (recording):  
 Yes, but one thing that's clear here: the certainly the Air Force attack and some subsequent statements that have been made by others. The government seems still bound and determined to keep their secrets. That was a vicious, strong response from the Air Force. It was in violation of all the rules that the GAO had laid down. The Air Force was supposed to make their stuff available to the GAO, and we hear scuttlebutt from other places that people have been threatened. One witness that I had talked to years ago said he can't talk. He got phone calls.
 
-[00:10:52] Linda Moulton Howe:  
+[00:10:52] Linda Moulton Howe (recording):  
 After the release of the Santilli film?
 
-[00:10:55] Stanton Friedman:  
+[00:10:55] Stanton Friedman (recording):  
 No, just before that. Just after the release of last fall's Air Force thing.
 
-[00:11:00] Linda Moulton Howe:  
+[00:11:00] Linda Moulton Howe (recording):  
 About Project Mogul being the answer to what was first reported as the crash of a flying saucer.
 
-[00:11:07] Stanton Friedman:  
+[00:11:07] Stanton Friedman (recording):  
 Yeah, and the Mogul explanation doesn't hold up, and people who look at the cases know that it doesn't hold up. Now, one hope and the kind of thing that could happen as a result of this festival, down here, is that new witnesses will finally come forward. Hearing that so many other people are talking, why shouldn't they? One of the things that worries me, of course, is that could mean that new phony witnesses come forward. Just as the police have people who only confess the crimes, so how to sort this out when you don't have a budget becomes very difficult.
 
-[00:11:38] Linda Moulton Howe:  
+[00:11:38] Linda Moulton Howe (recording):  
 And if the government is perpetuating yet a second lie over the first lie, it raises an even bigger question: Why, fifty years later, would the government still have a policy of silence on something that would seem so fundamental to a democracy, which would be sharing at least information about contact with something other than humans?
 
-[00:11:58] Stanton Friedman:  
+[00:11:58] Stanton Friedman (recording):  
 And you know, the pictures of the bodies don't look frightening. That's the strange thing. There's nothing threatening about that.
 
 And the latest word is that this stuff was really sort of counterintelligence footage prepared for the U.S. government. And you really want a strange story? Apparently, somebody from Republic of China, that is Taiwan, I'm sorry, in Japan, went to Mr. Santilli and said, "Hey, they'd seen this footage before. They'd gotten it in exchange for supplying good UFO footage to the CIA." And along with this is the word that maybe this was prepared many years ago as a backup, just in case something happened that the story broke, that they could put out this garbage. And once it was exposed, that would kill the whole thing, just like the Hitler diaries. You know, it was a terrible disaster for the media, and they kept their hands off that stuff.
 
-[00:12:45] Linda Moulton Howe:  
+[00:12:45] Linda Moulton Howe (recording):  
 I too have received some information from an alleged inside government source who has warned me, saying, "Be careful of this film." Not denying that there was a crash, not denying that there were bodies in a disc, but to be careful about the current emergence of film, and that what may follow in the next year or two may be emergence of really more accurate, more valid information, and this may be a test of public waters right now.
 
 And I think what we all have to do is stand back and watch. And over the next few weeks on Dreamland, depending upon what kind of report comes from the GAO and any other sources, we'll be reporting on Dreamland, and we'll be coming back to you, Stanton, for the latest and the update.
 
-[00:13:30] Stanton Friedman:  
+[00:13:30] Stanton Friedman (recording):  
 I'll look forward to it.
 
-[00:13:31] Linda Moulton Howe:  
+[00:13:31] Linda Moulton Howe (recording):  
 Thanks. And, Art, Walter Haut told me that he's going to keep doing these UFO encounters here at least through July 1997, the 50th year after this alleged crash of a flying saucer. And between now and then, let's hope that finally we're going to see real photographs, real film, and maybe finally an admission by the United States government about something that did happen on that ranch outside of Corona near Roswell in July of 1947 that will finally begin to crack open this whole big issue. If we're not alone in the universe, what is out there, and why is it interacting with our planet?
 
 [00:14:14] Art Bell:  
