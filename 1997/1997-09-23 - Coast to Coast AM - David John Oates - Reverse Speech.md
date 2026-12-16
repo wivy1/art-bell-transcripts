@@ -2186,7 +2186,7 @@ Backwards, he says, we're involved with Cydonia. Very modest, aren't you? Very m
 Oh, that is so clear, so unambiguous.
 
 [02:20:17] David John Oates:  
-It speaks totally for itself, you know. And I get back to the conference that JPO, the Richard and I did, and there is no doubt in my mind that there is great interest in Mars.
+It speaks totally for itself, you know. And I get back to the conference that JPL, that Richard and I did, and there is no doubt in my mind that there is great interest in Mars.
 
 [02:20:29] Art Bell:  
 And all right, David, hold tight. We'll be right back.
