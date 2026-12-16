@@ -721,7 +721,10 @@ And and then then he says to me, he looks at me, dumbfounded, and he says, " I c
 Right.
 
 [01:30:21] Caller 6 (Mel):  
-And I couldn't believe it. And I did have a nice three months off and rest, and went back to work. And I'm back at work. And one day, my boss says to me, " says a guy outside wants to talk to you." And I walked out, and it was an ambulance driver sitting there. And they come through all the time, and sometimes stop and have coffee at our garage. And he looked at me; he turned white as a ghost. I said, " What's wrong with you?" He said, " I'm the guy that picked you up dead and took you to the hospital." He said, " You was alive. I don't believe it."
+And I couldn't believe it. And I did have a nice three months off and rest, and went back to work. And I'm back at work. And one day, my boss says to me, " says a guy outside wants to talk to you." And I walked out, and it was an ambulance driver sitting there. And they come through all the time, and sometimes stop and have coffee at our garage. And he looked at me; he turned white as a ghost. I said, " What's wrong with you?" He said, " I'm the guy that picked you up dead and took you to the hospital." He said, "You was alive."
+
+[01:30:49] Art Bell:  
+I don't believe it.
 
 [01:30:51] Art Bell:  
 That's absolutely an astounding story, and it kind of puts a exclamation point on what I just said. We are not just the physical beings that we are at the moment. Those of you listening to me, we are much more than that. There's more to us than all of that, and these are the stories that prove it. And over the 20 plus years that I've been doing, you know, the national show right now, I've proven it to myself. And I wonder how many of the rest of you who are long term listeners could say the same thing. Listening to this program, listening to the people call in with stories like that, and the voice that talked to this man and told him that he would be all right. Individually, they might not mean much. Collectively, they mean everything. Okay, well, let's move to Jim in Lakewood, Ohio. You're on the air, Jim.
