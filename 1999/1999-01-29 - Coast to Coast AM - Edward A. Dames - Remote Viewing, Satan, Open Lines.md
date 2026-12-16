@@ -533,7 +533,7 @@ Tape that's just basic training,
 And that one is how much?
 
 [01:21:03] Edward A. Dames:  
-That is forty nine ninety five, but it's we provided free when people buy the whole package now plus another tape, background on the company.
+That is $49.95, but it's we provided free when people buy the whole package now plus another tape, background on the company.
 
 [01:21:13] Art Bell:  
 All right, and if they go on to the full package, then it's a it's so that everybody gets this in perspective. It was once true that you could only attend remote viewing classes with Ed or any of the other major remote viewers who do them over a period of time. You had to physically go there, and very
