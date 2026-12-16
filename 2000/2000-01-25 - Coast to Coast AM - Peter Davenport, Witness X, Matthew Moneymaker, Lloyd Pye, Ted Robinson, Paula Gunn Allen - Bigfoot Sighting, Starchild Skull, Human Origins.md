@@ -1187,7 +1187,7 @@ Well, that's correct, Art. I have been practicing as a plastic surgeon now, incl
 Oh,
 
 [01:32:20] Ted Robinson:  
-And also I've been a bit of a bug on paleontology and anthropology. And in the year 1968, I taught for a year at the University of London in London, England. And I worked beside Michael Day, who is a physical anthropologist. To us at that time, receiving Richard Leakey's specimens from Lake Rudolf. And at that time, of course, I became quite fascinated in the whole subject, and I followed it ever since.
+And also I've been a bit of a bug on paleontology and anthropology. And in the year 1968, I taught for a year at the University of London in London, England. And I worked beside Michael Day, who is a physical anthropologist, who was at that time receiving Richard Leakey's specimens from Lake Rudolf. And at that time, of course, I became quite fascinated in the whole subject, and I followed it ever since.
 
 [01:32:50] Art Bell:  
 All right, so you're familiar with human evolution.
