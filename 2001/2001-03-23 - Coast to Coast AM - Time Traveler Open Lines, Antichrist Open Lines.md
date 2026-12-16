@@ -4069,7 +4069,7 @@ Yes. Hello, Art.
 Are you in fact the claiming to be the Antichrist?
 
 [02:57:37] Caller 33:  
-Yes, longtime listener, first time caller from Big Rapids, Michigan. I am the Antichrist. I'd like to say hello to my evil twin brother Andy in Lubbles, Michigan.
+Yes, longtime listener, first time caller from Big Rapids, Michigan. I am the Antichrist. I'd like to say hello to my evil twin brother Andy in Lovells, Michigan.
 
 [02:57:47] Art Bell:  
 You wouldn't think the Antichrist would have a lot of friends to say hello to like that, but okay.
