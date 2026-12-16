@@ -688,10 +688,10 @@ And I was I was right on the verge of a wakefulness and sleep because that white
 Can Can you recall? Were they distinct words? Did you hear it actually say anything?
 
 [01:12:39] Edward A. Dames:  
-I can't remember, to be honest with you, at that time. My subsequent work with it, yes, there were distinct voices. Three, three separate voices. Do
+I can't remember, to be honest with you, at that time. My subsequent work with it, yes, there were distinct voices. Three, three separate voices.
 
 [01:12:49] Art Bell:  
-You ever recall it actually speaking a word that you remember?
+Do you ever recall it actually speaking a word that you remember?
 
 [01:12:54] Edward A. Dames:  
 No, I don't. No, I don't. I was so nonplussed by the experience that I wanted to forget it really quickly.
@@ -1276,10 +1276,10 @@ I was not aware of that, Ed. But I guess
 Park Service was not really happy with me.
 
 [01:57:57] Art Bell:  
-No. I don't remember the what was a prediction or whatever associated with that. What did you say? Do you
+No. I don't remember the what was a prediction or whatever associated with that. What did you say? Do you remember?
 
 [01:58:07] Edward A. Dames:  
-Remember? Well, I said that for at least four years, all of our recordings, and I led I led some pretty prominent scientists to this to this area.
+Well, I said that for at least four years, all of our recordings, and I led I led some pretty prominent scientists to this to this area.
 
 [01:58:16] Art Bell:  
 Yes.
