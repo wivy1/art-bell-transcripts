@@ -2271,10 +2271,10 @@ They're going to be the rule rather than the exception. Yeah. Just as I can't ve
 Those are big planets. Smaller ones they haven't been able to detect yet.
 
 [02:37:19] Art Bell:  
-Yeah, we're finding Jupiter-sized planets right now, but but that's an
+Yeah, we're finding Jupiter-sized planets right now.
 
 [02:37:22] H. Paul Shuch:  
-Artifact of the instrumentation.
+But that's an artifact of the instrumentation.
 
 [02:37:23] Art Bell:  
 Exactly.
