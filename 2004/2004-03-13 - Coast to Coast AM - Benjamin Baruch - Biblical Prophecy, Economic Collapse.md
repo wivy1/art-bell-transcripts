@@ -580,7 +580,7 @@ How many?
 Holy mackerel!
 
 [00:48:44] Benjamin Baruch:  
-So yeah, I had pick the right stocks out of my career, and I was on my way to becoming.
+So yeah, I had picked the right stocks at the start of my career, and I was on my way to becoming.
 
 [00:48:50] Art Bell:  
 How do you, by the way, how do you get the rep? I mean, how do you get the rep of being so good? Where does that come from? Do when you when you pick winners, do you somehow advertise it? Do people start to realize who you are and that you're picking them right, or how does it, you know?
