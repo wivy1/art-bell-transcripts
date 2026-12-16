@@ -1088,7 +1088,13 @@ With all we've covered this morning, you have no risk in this area. Go right ahe
 But what I have, and this is what's in the movie now, and it's not in the book. What I did is I answered a lot of questions that are left open in the book because I didn't know the answers at that time. But it's in the movie, and it's also going to be in my new book, Soul Traveler Two: The Meaning of Life. And what it is is my numerous encounters with my higher self. And I'm not talking about something that's out there that I have this mental link with, and that's about it. I'm talking about really encountering a being that is is you in a way, but is a lot more than you. And it's not about. I had to be convinced that it was me. I knew it beyond a shadow of a doubt. So that's something else that I have found that is around me, and a lot of people may have found a similar thing. Dannion did because he was one of he was the first person that I ever asked about this, and I had to say, Dannion, when you have these experiences, I've never heard you say it on the radio, but did you find yourself a higher aspect of yourself? And he said yes.
 
 [02:01:40] Art Bell:  
-All right, I'm going to turn you over to the masses. Are you ready? Uh huh. All right, here they come. First time caller line, you're on the air with Albert Taylor. Hello.
+All right, I'm going to turn you over to the masses. Are you ready?
+
+[02:01:44] Albert Taylor:  
+Uh huh.
+
+[02:01:45] Art Bell:  
+All right, here they come. First time caller line, you're on the air with Albert Taylor. Hello.
 
 [02:01:50] Caller 1 (Keith):  
 Good morning, Las Vegas. The first time that I heard Albert, I was kind of doing things around the house and half heard it and half didn't. And when I went to bed, I decided that, well, at least I'd try to remember my dreams this night. And I got up in the middle of the night to go to the bathroom and went back to bed. And as I laid back down and went back to sleep, what I thought I was going back to sleep, I reinforced the idea to remember my dreams. And I heard a female voice, not audibly, but in my mind, just as clear as a bell, say, "It's natural to levitate up."
