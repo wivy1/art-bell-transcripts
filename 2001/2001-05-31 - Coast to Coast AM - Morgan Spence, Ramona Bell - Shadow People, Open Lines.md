@@ -434,7 +434,13 @@ I'm doing okay, sir. Where are you?
 Iron Mike from Minnesota.
 
 [00:41:39] Art Bell:  
-Iron Mike. Iron Mike. Yes. All right. I've been trying to get a hold of you for months. Well, Iron Mike, we better proceed because we're coming up on the top of the
+Iron Mike. Iron Mike. Yes. All right.
+
+[00:41:42] Caller 6 (Iron Mike):  
+I've been trying to get a hold of you for months.
+
+[00:41:44] Art Bell:  
+Well, Iron Mike, we better proceed because we're coming up on the top of the
 
 [00:41:47] Caller 6 (Iron Mike):  
 Yeah, the end of the hour. Yeah. Well, no, I got two things for you.
