@@ -734,7 +734,7 @@ Yeah, there are two doomsday scenarios. Again, you have to take this with a cert
 Yes, that's the one I'd heard about. That there's a lot of methane trapped at the
 
 [01:16:53] Michio Kaku:  
-Bottom. Down there, right? And if temperatures reach a certain point, you may have a bubbling of enormous amount methane gas coming out of the coming out of the oceans, and that could happen again very abruptly. And if that triggers, you are talking about you know Chicken Little talking about the sky is falling. You're talking about doomsday scenarios now.
+Bottom. Down there, right? And if temperatures reach a certain point, you may have a bubbling of enormous amount methane gas coming out of the coming out of the oceans, and that could happen again very abruptly. And if that triggers, you aren't talking about, you know, Chicken Little talking about the sky is falling. You're talking about doomsday scenarios now.
 
 [01:17:15] Art Bell:  
 What would actually occur if either one of these scenarios you just described actually came to be? What would we in North America? What would we experience?
