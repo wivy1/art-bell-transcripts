@@ -439,10 +439,10 @@ All right, now stop right there. Do you have any proof of that? I used
 The film.
 
 [00:51:13] James Collier:  
-Do you have any documented proof that your friend made specifications that Kodak built for
+Do you have any documented proof that your friend made specifications that Kodak built for him?
 
 [00:51:20] Richard C. Hoagland:  
-Him? Yes, he has the spec. He has.
+Yes, he has the spec. He has.
 
 [00:51:22] James Collier:  
 Can I get that documentation? Because you told me, and the laboratory was
