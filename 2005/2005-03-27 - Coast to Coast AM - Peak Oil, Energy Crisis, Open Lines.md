@@ -695,43 +695,43 @@ Yeah,
 [00:58:27] Art Bell:  
 That's right. Well, okay, that is right. And so I'm not sure that that I'm not sure that's going to work. West of the Rockies, you're on the air. Good morning.
 
-[00:58:35] Caller 9:  
-Good morning, Scott. And I'm California. Yes. I myself believe that it is a conspiracy. I'm not one of those people to think that everything's a conspiracy, but three years ago, as I stated, I'm a resident of California. Three years ago, when we were having those rolling blackouts and brownouts.
+[00:58:35] Caller 9 (Scott):  
+Good morning. Scott, Anaheim, California. Yes. I myself believe that it is a conspiracy. I'm not one of those people to think that everything's a conspiracy, but three years ago, as I stated, I'm a resident of California. Three years ago, when we were having those rolling blackouts and brownouts.
 
 [00:58:51] Art Bell:  
 Oh, I know.
 
-[00:58:53] Caller 9:  
+[00:58:53] Caller 9 (Scott):  
 And and all of a sudden, if you would have told me, do you think it's conspiracy? I would have said no and fought tooth and nail on it.
 
 [00:58:58] Art Bell:  
 Yeah.
 
-[00:58:58] Caller 9:  
+[00:58:58] Caller 9 (Scott):  
 And then the Enron tapes came out.
 
 [00:59:00] Art Bell:  
 I know.
 
-[00:59:01] Caller 9:  
+[00:59:01] Caller 9 (Scott):  
 They're talking about shutting down a grid.
 
 [00:59:03] Art Bell:  
 I know.
 
-[00:59:04] Caller 9:  
+[00:59:04] Caller 9 (Scott):  
 For the sole purpose of raising the price.
 
 [00:59:06] Art Bell:  
 Yep.
 
-[00:59:06] Caller 9:  
+[00:59:06] Caller 9 (Scott):  
 And from that point on, yeah, absolute conspiracy. It really is.
 
 [00:59:10] Art Bell:  
 Well, I'm not sure. I'm not sure that the Enron debacle, and I read all the same stuff you did. It was sickening, but I'm not sure that that means that we're not eventually going to run out of oil.
 
-[00:59:20] Caller 9:  
+[00:59:20] Caller 9 (Scott):  
 Well, that you know, these I did in the ' 70s, and again, I was 16, 15, 15, living in Pennsylvania at that time. But I've seen the news reports, the long lines right around the corner, and everything.
 
 [00:59:31] Art Bell:  
@@ -743,25 +743,25 @@ Yeah.
 [00:59:39] Art Bell:  
 I'm asking about a different question. What if it doesn't exist? What if we actually are running out of oil to the point where it's going to get so expensive that people start beating the hell out of each other and worse?
 
-[00:59:51] Caller 9:  
+[00:59:51] Caller 9 (Scott):  
 Right, indeed. And then the question is, would I would you or steal? Oh, indeed. Provided that that is the common norm, and you got to understand, in in an anarchy society that if that's a common norm, let's be forget. You know there was people before guns came out. We were out there with big huge swords slicing them up.
 
 [01:00:11] Art Bell:  
 So
 
-[01:00:11] Caller 9:  
+[01:00:11] Caller 9 (Scott):  
 In a in
 
 [01:00:11] Art Bell:  
 A Mad Max world, you'd be Maxite.
 
-[01:00:14] Caller 9:  
+[01:00:14] Caller 9 (Scott):  
 Absolutely, sir. Yes, sir. Absolutely.
 
 [01:00:17] Art Bell:  
 What about what about the whole U.S. would would a war be justified if we need to go get oil because we're
 
-[01:00:24] Caller 9:  
+[01:00:24] Caller 9 (Scott):  
 No? The United States will never do that. Oh, really? Try to understand. What have we look at the common trend of the United States? We're the world's police. We are the world's keeper. We are the you know we're all virgins in United States. Are we? You know, indeed. And and so for us to go out and we would have to be the martyr. We would have to be the. We want oil. We're going to take your land. We should have taken Mexico a long time ago. Everyone says that we should have taken Iraq a long time ago. Okay, we leveled Japan, as you well Hiroshima and Nagasaki, and then again, you know, we're giving a bunch of money to build. Now they're a threat to us in the marketplace. So we should have done a lot of things for years. The United States has done nothing but the world police, nothing but a world's passing. You know that we were supposed to be in God and land, and then boy, you know, like this. So I cannot imagine a United States going to war over oil. I mean, it'll it'll it'll set us back years and years for what we try to do. know, mean how how great we are.
 
 [01:01:31] Art Bell:  
@@ -1376,7 +1376,7 @@ Appreciate your call, sir. Thank you very much. Most people are going to stick i
 [01:39:39] Caller 18 (Larry):  
 Hi. Hi, Art.
 
-It's Larry from Connecticut, New York.
+It's Larry from Schenectady, New York.
 
 [01:39:41] Art Bell:  
 Hi, Larry.
