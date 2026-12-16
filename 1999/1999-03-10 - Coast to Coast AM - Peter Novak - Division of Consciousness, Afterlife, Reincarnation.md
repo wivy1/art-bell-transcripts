@@ -780,10 +780,10 @@ So you would imagine panic.
 I think that this is another piece of evidence suggesting that their unconscious, the half of their mind that produces emotion, has been separated from them at that point.
 
 [01:12:59] Art Bell:  
-But in the case of people who have NDEs, there is a recombination of the unconscious and the conscious at a later point.
+But in the case of people who have NDEs, there is a recombination of the unconscious and the conscious.
 
 [01:13:08] Peter Novak:  
-I believe that that recombination seems to occur at the time of the memory review.
+At a later point, I believe that that recombination seems to occur at the time of the memory review.
 
 [01:13:17] Art Bell:  
 You mean as like the past people call it, experiencers call it the life review. Dannion, I know. I'm sure you know of Dannion Brinkley.
