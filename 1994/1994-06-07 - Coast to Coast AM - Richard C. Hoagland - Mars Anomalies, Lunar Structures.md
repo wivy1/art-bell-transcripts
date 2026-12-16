@@ -897,7 +897,7 @@ So anyway, I got this catalog from one of our Mars mission members, and in going
 Yes.
 
 [00:54:57] Richard C. Hoagland:  
-And you know, you've got data on the Zeiss lenses. You've got data on the film types. You have data on the electric rewind, on the transmission. I mean, everything any photographer would ever want to know is in these manual.
+And you know, you've got data on the Zeiss lenses. You've got data on the film types. You have data on the electric rewind, on the transmission. I mean, everything any photographer would ever want to know is in these manuals.
 
 [00:55:11] Art Bell:  
 So much information.
@@ -938,7 +938,7 @@ And I began to compare that mission with the previous catalog from Apollo 8, whe
 Yes.
 
 [00:57:06] Richard C. Hoagland:  
-In November of '69. Yes. Lunar landing mission.
+In November of '69, the second lunar landing mission.
 
 [00:57:09] Art Bell:  
 I recall.
