@@ -228,11 +228,8 @@ Oh, I definitely will.
 [00:30:07] Art Bell:  
 All right.
 
-[00:30:07] Unknown Speaker 1:  
-You're
-
 [00:30:07] Caller 3:  
-Open.
+You're open.
 
 [00:30:08] Art Bell:  
 Thank you very much for the call. There are a lot of people doing this kind of thing out there, or claim to be. Scallion is one of the few, the very few, that that I regard as the real McCoy, if there is such a thing. This is no doubt going to bring a million faxes to saying there is no real McCoy. Except the way the Bible says. Well, maybe that's right. But I find it difficult to ignore a hit rate of 87-point-something percent. And I've been watching now since we interviewed him about a year ago. Was it a year ago? More. About a year ago, I would guess very carefully, and I'm sorry, but I'm chilled every time I get the next report that underscores something he said. And the latest good chill came with Etna and Vesuvius, and he mentioned both of them. So, you know, as I said, take it for what- whatever you want, and/or disregard it.. East of the Rockies, you're on the air. Hello.
@@ -684,7 +681,13 @@ All right. Thank you very much for the call, and maybe you'll- maybe ought to be
 West of the Rockies, you're on the air. Hi.
 
 [00:46:22] Caller 9:  
-Hi. How are you? Okay. Yeah. I guess I'd like to talk to the gal who just hung up because I didn't.
+Hi. How are you?
+
+[00:46:23] Art Bell:  
+Okay.
+
+[00:46:24] Caller 9:  
+Yeah. I guess I'd like to talk to the gal who just hung up because I didn't talk.
 
 [00:46:30] Art Bell:  
 Well, now think about it, sir. How can I let you talk to the guy who just hung up?
@@ -1929,7 +1932,7 @@ That that takes care of that.
 [02:06:40] Art Bell:  
 Okay. It does. It does. And if you wouldn't mind, I'd like you to take a few questions on the phones.
 
-[02:06:46] Unknown Speaker 2:  
+[02:06:46] Unknown Speaker 1:  
 Great stuff.
 
 [02:06:46] Art Bell:  
@@ -1944,7 +1947,7 @@ Where are you, sir?
 [02:07:04] Caller 17:  
 I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble.
 
-[02:07:14] Unknown Speaker 3:  
+[02:07:14] Unknown Speaker 2:  
 Right.
 
 [02:07:14] Caller 17:  
@@ -2063,7 +2066,7 @@ Well, since you let me read out my web page address over the air few minutes ago
 [02:22:35] Art Bell:  
 Yeah, see there you go. Amazing,
 
-[02:22:36] Unknown Speaker 4:  
+[02:22:36] Unknown Speaker 3:  
 It
 
 [02:22:37] Art Bell:  
