@@ -602,7 +602,7 @@ People come from all around and get together in a parking lot or in a vacant are
 Yeah, why wouldn't the FCC come to these? You know, come visit one of these shootouts. I mean, these people are only running.
 
 [01:00:56] Bonnie Crystal:  
-I'm surprised if they do turn up occasionally. But this is sort of, you know, under. It's almost like a little black world of itself where they talk to each other and they get together and decide to do it. It's almost like a secret organization, so to speak. You know, amongst them.
+I'm not surprised if they do turn up occasionally. But this is sort of, you know, under. It's almost like a little black world of itself where they talk to each other and they get together and decide to do it. It's almost like a secret organization, so to speak. You know, amongst them.
 
 [01:01:15] Art Bell:  
 Really?
