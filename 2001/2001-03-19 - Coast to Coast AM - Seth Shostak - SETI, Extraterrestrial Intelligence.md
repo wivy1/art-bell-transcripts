@@ -179,16 +179,16 @@ Now, in order to build up the sensitivity of a SETI receiver, we don't do that. 
 Yeah, I assume that you guys have all of the Clark Belt stuff-you don't make mistakes in that area. I mean, they're all fixed relative to Earth, so you don't stumble across those, do you?
 
 [00:15:07] Seth Shostak:  
-Well, things that are fixed, no. We make a big inventory of all the fixed sources the first day or two. So you get those
+Well, things that are fixed, no. We make a big inventory of all the fixed sources the first day or two.
 
 [00:15:13] Art Bell:  
-Out of the way right away.
+So you get those out of the way right away.
 
 [00:15:14] Seth Shostak:  
-We get those out of the way. We have, as I say, big database. So
+We get those out of the way. We have, as I say, big database.
 
 [00:15:18] Art Bell:  
-The only one really that could fool you would be one of the orbiters, and that's apparently what you got, huh?
+So the only one really that could fool you would be one of the orbiters, and that's apparently what you got, huh?
 
 [00:15:22] Seth Shostak:  
 Yeah, and there are a lot of those. There are a lot of them. Oh, tons of them. GPS guys go by. Oh yeah. And there's all sorts of stuff, and you know, people say, well, I mean, you know, what about the secret military satellites? Well, they're going by too.
@@ -1583,10 +1583,10 @@ Okay. So somebody, now where are these guys located? Are they in downtown San Ju
 Oh, I think probably the Miami office could get somebody to you pretty quickly.
 
 [01:40:51] Seth Shostak:  
-Okay. Let's say they're in Miami, so they're you know they're like three or four hours away if they can. You know, they don't have to wait to. And being number twelve for takeoff at Miami International. Somehow
+Okay. Let's say they're in Miami, so they're you know they're like three or four hours away if they can. You know, they don't have to wait to. And being number twelve for takeoff at Miami International.
 
 [01:41:01] Art Bell:  
-I don't think so, Seth.
+Somehow I don't think so, Seth.
 
 [01:41:02] Seth Shostak:  
 Okay. All right. They got their own jet. Yeah. Right. It's parked on the driveway in front of their homes, and they're down there in four hours. I don't think they can do it much sooner than that because you have to drive. You can't land a plane there.
