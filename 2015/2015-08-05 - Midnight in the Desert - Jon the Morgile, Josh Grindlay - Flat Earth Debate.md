@@ -2317,13 +2317,13 @@ You got it,
 [02:24:57] Art Bell:  
 And I'll play it. Yes, and you're right in stereo. Look, everybody, do me a favor. Tomorrow, Bob Crane has these amazing earbuds. When I say amazing, I really mean amazing. I don't know what they're made out of at the end, but they conform to your ear. And when you plug in earbuds to your, you know, I don't know what, your phone or your iPad or whatever, it's like you came into a new universe with this program. It'll sound so good. They're like $9.95, which I think cheats Bob Crane. Call him in the morning. Tell him Bell told you to call. Get a pair of those on the way, and then you can review them on the air for me. They're amazing. Call him at 1-800-522-8863. I've done those commercials for years, so I actually know his number: 1-800-522-8863. All right, now let me see. I'm going to have to manipulate a little bit here, and I'm going to have to clear that, and I'm going to have to bring up the statement by Dr. Greer. This is astounding to me.
 
-[02:26:07] Steven Greer:  
+[02:26:07] Steven Greer (recording):  
 Now I'm going to say something here because this is enough years after it happened.
 
 [02:26:11] Art Bell:  
 Steven Greer.
 
-[02:26:11] Steven Greer:  
+[02:26:11] Steven Greer (recording):  
 A few years ago, there was a show called Coast to Coast with Art Bell, and it was on the cover of Time magazine. And I was one of his favorite guests. And when I'd be on that show, it really lit things up at certain agencies. And one time I was on his show, and a few years back, towards the end of his career there, and this issue came up. And I said, well, you know, I have a source high up in SETI that confirms to me that they in fact have received interplanetary signals, but in a kind of phased, not normal array. It was kind of a pulsed array, and that it was kept secret and covered up. And the SETI people were furious. Subsequently, Seth Shostak got on the show and just said, "Well, Dr. Greer knows what he's talking about, and he probably talked to some volunteer computer operator because we have all this network of volunteers." What Art Bell didn't know, and which Seth Shostak didn't know, and which I'm going to say now because it's enough water gone under the bridge, is that the guy who told me that was the founder of the SETI project and the Drake Equation, Dr. Drake. He told me that they had had that contact. Moreover, a man who had been one of Carl Sagan's best friends, the best man at his wedding, confirmed it, and he had been present when the Wow signal came in at Harvard.
 
 [02:27:57] Art Bell:  
