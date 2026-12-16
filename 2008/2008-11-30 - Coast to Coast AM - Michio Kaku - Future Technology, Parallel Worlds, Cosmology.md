@@ -1193,7 +1193,7 @@ Interesting. I have a 18-month-old professor, and when she looks in the mirror, 
 I see.
 
 [02:31:26] Art Bell:  
-I wonder what she's thinking when she does that. Uh huh. Thinking that I'm enjoying my own image, or is she thinking I've found another one like myself? And I don't know. Interesting, anyway. I don't know when we attain that magic consciousness. I don't know if that if what I'm seeing when she does that is a reflection of that, or not. And I guess maybe we'll never know. Brooklyn brings Jan. Hi, you're on with Dr. Kaku.
+I wonder what she's thinking when she does that. Uh huh. Is she thinking that I'm enjoying my own image, or is she thinking I've found another one like myself? And I don't know. Interesting, anyway. I don't know when we attain that magic consciousness. I don't know if that if what I'm seeing when she does that is a reflection of that, or not. And I guess maybe we'll never know. Brooklyn brings Jan. Hi, you're on with Dr. Kaku.
 
 [02:31:57] Caller 13 (Jan):  
 Howdy! Thanks so much for making coast to coast so great. Thank you so much. My question is this: Have you ever checked the DNA of like a parrot? Like parrots can talk, and like but caterpillars turn into butterflies, and they even well. This you probably didn't do this, but reptilians supposed to become humans, vice versa. Have you ever done? Have different experiments done with the DNA of these things?
