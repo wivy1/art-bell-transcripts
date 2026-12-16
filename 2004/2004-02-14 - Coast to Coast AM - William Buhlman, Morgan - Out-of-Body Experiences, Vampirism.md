@@ -2447,7 +2447,10 @@ Sure.
 And you direct your consciousness away from your body. In other words, you don't even think about your body. That's the number one rule. Actually, the only rule is
 
 [01:57:29] Art Bell:  
-Actually you're you're saying, if I'm hearing this right, that you you you roll. You said as though you're rolling out of your body. You're separating. That's exactly it, and that's what many people experience. It sounds silly almost, but it works.
+Actually you're you're saying, if I'm hearing this right, that you you you roll. You said as though you're rolling out of your body. You're separating.
+
+[01:57:36] William Buhlman:  
+That's exactly it, and that's what many people experience. It sounds silly almost, but it works.
 
 [01:57:42] Art Bell:  
 Okay.
