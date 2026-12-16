@@ -1317,8 +1317,12 @@ All right, so there you are, Doctor. There's one that that's really.
 I thought they had a a bad cop, good cop routine.
 
 [02:42:54] Art Bell:  
-I almost said that myself. So a lot of different things apparently can happen to you. Thank you very much for that story, sir.
+I almost said that myself. So a lot of different things apparently can happen to you.
 
+[02:42:56] Raymond Moody:  
+Thank you very much for that story, sir.
+
+[02:42:58] Art Bell:  
 The intriguing part of that was that he didn't even see the accident coming. He was just
 
 [02:43:07] Raymond Moody:  
