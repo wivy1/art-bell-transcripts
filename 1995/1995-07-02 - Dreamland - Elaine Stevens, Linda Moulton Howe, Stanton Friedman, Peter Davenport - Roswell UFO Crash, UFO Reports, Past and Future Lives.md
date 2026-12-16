@@ -1019,13 +1019,13 @@ Don't forget, you've got to order this newsletter by midnight to get the next is
 [01:15:49] Unknown Speaker 1:  
 Talk 102.
 
-[01:15:52] Bob Tebow:  
+[01:15:52] Bob Tebow (recording):  
 This is Frontiers, a space and aeronautics report. Every fifteen years, something strange happens to Saturn's rings. They disappear for a few minutes when they turn edge-on to us. It happened again this past May and will repeat twice more in the coming year, giving astronomers a unique chance to study the rings and hunt for tiny moons. The new information helps scientists plan NASA's 1997 Cassini mission, which will visit Saturn in 2004. Unlike the quick Voyager flybys of the 1980s, Cassini will stay around Saturn for four years and drop a probe onto the large moon Titan. Linda Spilker is Cassini's mission scientist.
 
-[01:16:34] Linda Spilker:  
+[01:16:34] Linda Spilker (recording):  
 Kind of think of it as going on vacation and driving through a small town, just snapping pictures, versus actually staying for a while and learning more about what the location is like.
 
-[01:16:45] Bob Tebow:  
+[01:16:45] Bob Tebow (recording):  
 This has been Frontiers for NASA. I'm Bob Tebow.
 
 [01:16:54] Lyle Dean:  
