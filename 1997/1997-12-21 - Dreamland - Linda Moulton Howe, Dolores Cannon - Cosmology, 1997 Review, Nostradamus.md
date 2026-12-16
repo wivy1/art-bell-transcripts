@@ -932,7 +932,7 @@ Hi, Miss Cannon. Do you think it would be possible that these lives that people 
 Well, this question is asked to me a lot. A lot of people say it could be genetic memory, just you know, from the cellular memory, or could it be from the great collection out there? I've delved into that, but really, I don't think so because when I do the therapy, the person will go to a lifetime that has great importance in this life that will explain their problems, sometimes physical problems, you know, and phobias. And I think, and it's always very specific that they know it relates to them. And I don't think it is cellular memory because of the one case, for instance, that I had where the girl was a Japanese man, and now she's a blonde American living here. And in the Japanese life, him and all his family died in the atomic bomb, so there's no way it could be cellular memory there.
 
 [01:17:58] Caller 2:  
-Well, as it was part of the collective consciousness. Wouldn't everything be remembered by everyone? And maybe it's not just that specific person remembering that other life that I thought was there. It was part of the collective consciousness, and maybe that's why we're able to speak to Nostradamus because we're all part of that.
+Well, if it was part of the collective consciousness, wouldn't everything be remembered by everyone? And maybe it's not just that specific person remembering that other life that I thought was there. It was part of the collective consciousness, and maybe that's why we're able to speak to Nostradamus because we're all part of that.
 
 [01:18:18] Dolores Cannon:  
 Well, like I said in the beginning, when I'm speaking to Nostradamus, he is not dead. He is alive, living his life.
