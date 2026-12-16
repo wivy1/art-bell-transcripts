@@ -503,18 +503,21 @@ Yeah.
 It's the same thing as the theory of the Area 51 being the real deal and NASA being for the public.
 
 [00:55:12] Art Bell:  
-I've got a picture Area 51 up on my website, the non-existent Area 51. I wonder how long it's going to be able to remain there. But you can see all the buildings, the whole site there. And I'm just you know over the hill from it here. And we have seen some pretty strange things. Have you ever seen which is a got funny little airplane. It's got prop on the front, a UFO? Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pilot since 1969. I've flown probably more commercial hours than most people. I've been flying them since about 1963, and one night coming out of Vandenberg Air Force Base, I played there, and we were in a little 206 Cessna, which prop on the back. Huh? And we're flipping trucking along here about 200 miles an hour, and I'm not flying the plane. I've got this guy hired, and I'm laying with my head over against the right-hand door, sleeping. It and uh we've been cleared to come out through that restricted air space there from vandenberg because there was no activity in other words we've been cleared to fly through there
+I've got a picture Area 51 up on my website, the non-existent Area 51. I wonder how long it's going to be able to remain there. But you can see all the buildings, the whole site there. And I'm just you know over the hill from it here. And we have seen some pretty strange things. Have you ever seen a UFO?
 
-[00:56:38] Merle Haggard:  
-Sure.
+[00:55:33] Merle Haggard:  
+Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pilot since 1969. I've flown probably more commercial hours than most people. I've been flying them since about 1963, and one night coming out of Vandenberg Air Force Base, I played there, and we were in a little 206 Cessna, which is a funny little airplane. It's got prop on the front, prop on the back. Huh? And we're flipping trucking along here about 200 miles an hour, and I'm not flying the plane. I've got this guy hired, and I'm laying with my head over against the right-hand door, sleeping. It and uh we've been cleared to come out through that restricted air space there from vandenberg because there was no activity in other words we've been cleared to fly through there
 
 [00:56:38] Art Bell:  
+Sure.
+
+[00:56:38] Merle Haggard:  
 So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, brother, my nephew and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about ten minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
 
-[00:57:41] Merle Haggard:  
+[00:57:41] Art Bell:  
 Yeah, it couldn't have been another aircraft conventional.
 
-[00:57:47] Art Bell:  
+[00:57:47] Merle Haggard:  
 No, we called the center there and the tower at the Air Force Base, Vandenberg, and said, "Hey, did you guys shoot something at us?" And they said, "We don't have anything working there." And I said, "Well, did you get anything on radar?" And they said, "You know, they said no, we didn't see anything." Huh.
 
 [00:58:12] Merle Haggard:  
