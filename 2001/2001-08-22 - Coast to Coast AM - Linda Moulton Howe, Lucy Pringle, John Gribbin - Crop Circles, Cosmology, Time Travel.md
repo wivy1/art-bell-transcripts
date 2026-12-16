@@ -174,19 +174,19 @@ Yes, and you can see some of your photographs and make a direct link to your web
 [00:27:02] Land Surveyor (recording):  
 To stake something out like this in the field, from a surveying perspective, would it's probably going to take the better part of a day and a half to two days' work, because you've got 400 points you'd have to lay out the radius point of every circle in that formation to get it perfectly symmetrical, and the office calculations that you'd need for something like that would probably take also the better part of a half a day with a computer. The way that this would be laid out would probably be with an electronic distance meter and a data collector that would already have the coordinates of all the points stored into it, so that's how it would be laid out in the field.
 
-[00:27:51] Linda Moulton Howe:  
+[00:27:51] Linda Moulton Howe (recording):  
 And a two-man team working with those conditions, with the most advanced surveying computer knowledge, would take maybe up to two days in order to even lay it out.
 
 [00:28:04] Land Surveyor (recording):  
 That's correct. Certainly, would be a difficult task to lay this thing out and a costly one. I mean, in the United States, here survey crews generally run anywhere from $800 to $1,000 a day. And I showed this to a couple of my colleagues at work, and I said, "Yeah, it would be a big big job." And also, I'm speaking of doing this work in the daytime. It would be very very difficult to do this surveying work at nighttime.
 
-[00:28:35] Linda Moulton Howe:  
+[00:28:35] Linda Moulton Howe (recording):  
 Would it be almost impossible to lay this 409 circles out at night?
 
 [00:28:40] Land Surveyor (recording):  
 It would be extremely difficult. You'd have to have some type of surveying equipment with an optical laser sight on board. That does exist, but it's pretty expensive, and most people aren't using it because it's not necessary for a lot of the current construction layout work. Another possibility would be laying it out with GPS equipment, global positioning. Once again, that's even more costly equipment, but that works by utilizing satellites to determine your position on Earth, and you would have to have the time to lay out those using satellite positioning.
 
-[00:29:28] Linda Moulton Howe:  
+[00:29:28] Linda Moulton Howe (recording):  
 Do you know how long it might take? Could you just give an estimated guess of how long using GPS it would take to lay out that 409 circle formation?
 
 [00:29:38] Land Surveyor (recording):  
@@ -245,7 +245,7 @@ This is a guy who has made crop formations. Yeah. Said to you about Milk Hill. T
 [00:38:24] Andreas Mueller (recording):  
 Yeah. The basic thing I want to tell is that the night was covered with rain, and people were first in the formation, say that the lay was nice and clean and with no footprints on it, and everybody who knows what it is to walk in a wet field, I mean you know this from England, you it's not possible to avoid that your feet and your shoes get clumpy with tons of earth and with mud, and you spread this all over in the formation, and nothing was there.
 
-[00:39:00] Linda Moulton Howe:  
+[00:39:00] Linda Moulton Howe (recording):  
 Are you at this point left with any sense inside yourself of what could be behind something like Milk Hill 2001?
 
 [00:39:12] Andreas Mueller (recording):  
