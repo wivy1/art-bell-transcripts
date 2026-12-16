@@ -860,13 +860,13 @@ Yes.
 Did there since you knew these people, I guess to some degree, if you were to have judged them from what you knew of them, would would you be surprised that they went to hell and came back?
 
 [01:30:38] T. Lee Baumann:  
-From from the stories that I have heard, yes, and you know, I think you could argue why that might or might not be the case. Wait a
+From from the stories that I have heard, yes, and you know, I think you could argue why that might or might not be the case.
 
 [01:30:50] Art Bell:  
-Minute. Yes, you were surprised,
+Wait a minute. Yes, you were surprised, or...
 
 [01:30:52] T. Lee Baumann:  
-Or yes, I was surprised.
+Yes, I was surprised.
 
 [01:30:54] Art Bell:  
 So they were basically good people who shouldn't have been going.
