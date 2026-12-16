@@ -1715,10 +1715,10 @@ Hi. Hi.
 Yes.
 
 [02:28:24] Caller 35 (Joyce):  
-My name is Joyce, but I'm from
+My name is Joyce, but I'm from Nashville, too.
 
 [02:28:26] Art Bell:  
-Nashville too. Okay. I'm good. Turn your radio off if you would, please.
+Okay. I'm good. Turn your radio off if you would, please.
 
 [02:28:30] Caller 35 (Joyce):  
 I didn't think I was going to get through.
