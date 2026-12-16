@@ -412,19 +412,19 @@ All right, Martin, hold on. We'll do our news break here at the top of the hour 
 [00:42:29] Unknown Speaker 3:  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
-[00:42:58] Bob Hirshon:  
+[00:42:58] Bob Hirshon (recording):  
 A mystery of missing meteors. I'm Bob Hirshon, and this is why is it. In popular legend, some craters are rumored to have been caused by alien spacecraft crashing into the Earth. In fact, the craters do come from objects crashing in from outer space, comets and meteorites. But what Isler Coats of Metairie, Louisiana, wants to know is
 
 [00:43:19] Unknown Speaker 4:  
 Why is it there are no meteors? What happens to the meteors when they make the crater?
 
-[00:43:24] Bob Hirshon:  
+[00:43:24] Bob Hirshon (recording):  
 Good question. I mean, they just didn't get up and walk away, did they? I asked astronomer Andrew Fraknoi, a consultant for the Astronomical Society of the Pacific, he explained that comets, which are mostly ice, usually just evaporate before they hit the ground. All that's left to hit the Earth is a big shock wave, and that's still powerful enough to blast out a good-sized crater. Meteorites, on the other hand, have more rock than ice in them. Dr. Fraknoi explains that parts of them actually make it to the ground.
 
-[00:43:52] Andrew Fraknoi:  
+[00:43:52] Andrew Fraknoi (recording):  
 The less icy and more rocky it is, the more of it is likely to be found. But again, you have to remember, even if they make it down to the ground, the impact will break them apart, vaporize a lot of them, so that it's very rare that the chunk that comes to the Earth from space resembles its original form by the time we see it on the ground.
 
-[00:44:13] Bob Hirshon:  
+[00:44:13] Bob Hirshon (recording):  
 So you might find fragments of the meteorites that caused a crater. Just don't expect to be too impressed. And if you've got a science question, just dial one eight hundred. Why is it? We'll try to impress you with our answer. For the American Association for the Advancement of Science, I'm Bob Hirshon on the Mutual Broadcasting System.
 
 [00:44:32] Ross Mitchell:  
