@@ -13,7 +13,13 @@ Ash.
 [00:07:12] Art Bell:  
 Yes, how are you?
 
-I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening, about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on, when you came on the program, you said that there would be three to four craft involved in the biggest. No, no, no. Let me finish. No, let me let me finish. Yeah. A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then, and then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what. How long did you have the camera out? Out. Oh, we had the camera until gee whiz, past midnight. But anyway, let's let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
+I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening, about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on, when you came on the program, you said that there would be three to four craft involved in the biggest. No, no, no. Let me finish. No, let me let me finish. Yeah. A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then, and then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
+
+[00:08:04] The Amazing Kreskin:  
+How long did you have the camera out?
+
+[00:08:07] Art Bell:  
+Oh, we had the camera until, gee whiz, past midnight. But anyway, let's let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
 
 [00:08:18] The Amazing Kreskin:  
 Right?
