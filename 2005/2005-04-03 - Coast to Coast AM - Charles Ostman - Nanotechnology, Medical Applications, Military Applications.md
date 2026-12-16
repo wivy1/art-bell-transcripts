@@ -309,10 +309,10 @@ Hello, Art.
 Yes.
 
 [00:28:20] Caller 7 (Dave):  
-This is Dave from Springfield, Illinois, on 1240 at
+This is Dave from Springfield, Illinois, on 1240 at WTAX.
 
 [00:28:25] Art Bell:  
-WTAX. Yes, sir.
+Yes, sir.
 
 [00:28:26] Caller 7 (Dave):  
 My question has to do with the Terri Schiavo
