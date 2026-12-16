@@ -448,8 +448,11 @@ I'm not at all sure we really want to trip that wire.
 [00:58:44] Whitley Strieber:  
 No, I don't think. I don't think so. If there's a possibility of opening a door that we can't close, then we need to do this in such a way that we don't do that, and that is exactly what I'm about.
 
-[00:58:56] Whitley Strieber:  
-On balance, I want to understand it without having it come at us out of a door we can't close.
+[00:58:56] Art Bell:  
+On balance,
+
+[00:58:57] Whitley Strieber:  
+I want to understand it without having it come at us out of a door we can't close.
 
 [00:59:04] Art Bell:  
 With everything that you know about the Grays, Whitley, would you err on the side of caution, saying that they may not at all be our friends and have our best interests in heart, or do you think they're the warm fuzzies that a lot of people believe they are?
