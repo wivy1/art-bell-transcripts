@@ -1068,10 +1068,7 @@ Yeah.
 So they just sort of use payphones or neighbors' phones when they had to. Yes. There was no other choice.
 
 [01:41:56] Eric Brende:  
-Right, and that was a that created tension and there were discussions going on when I was there
-
-[01:42:02] Art Bell:  
-About whether it was a breach of a very closely held belief.
+Right, and that was a that created tension and there were discussions going on when I was there about whether it was a breach of a very closely held belief.
 
 [01:42:10] Eric Brende:  
 Well, not that they believed again that telephones were evil in themselves, but that because people were running back and forth to use the telephone, it was becoming a kind of rat race, and they were always very critical of what they called the rat race, and they wanted the slow and leisurely pace.
@@ -1631,16 +1628,22 @@ Well, apparently you have not yet let go of it because here is that one thing. Y
 Well, we allow phones.
 
 [02:20:38] Art Bell:  
-Oh, I see. Okay. Business. Sorry.
+Oh, I see. Okay.
+
+[02:20:39] Caller 2:  
+Business.
+
+[02:20:39] Art Bell:  
+Sorry.
 
 [02:20:40] Caller 2:  
 Yes.
 
 [02:20:41] Art Bell:  
-So the other things
+So...
 
 [02:20:41] Caller 2:  
-I had let go with TV and a lot of other things though, like TV entertainment, computer, net, you know, things that go along with technology that your guest has been speaking about.
+The other things I had let go with TV and a lot of other things though, like TV entertainment, computer, net, you know, things that go along with technology that your guest has been speaking about.
 
 [02:20:55] Art Bell:  
 Well, how are you faring without those things?
