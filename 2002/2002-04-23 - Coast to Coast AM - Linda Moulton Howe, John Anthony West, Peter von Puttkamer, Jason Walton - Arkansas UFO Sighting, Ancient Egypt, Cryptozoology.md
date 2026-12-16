@@ -2666,7 +2666,7 @@ Oh well, Peter gave me a call, and he was doing a documentary, and he said he wo
 Are there any photographs in existence, or just sightings?
 
 [03:36:07] Jason Walton:  
-The two best photographs we have are from a book called "Whalers No More" from Captain Hagelin, and they were two very clear photographs in 1937 off the Queen Charlotte Islands of a specimen, a dead specimen that was pulled out of a stomach of a sperm whale, and these guys got really excited about it. And unfortunately, it was one of these things that was sent to someone who was unqualified, dismissed it as something else.
+The two best photographs we have are from a book called "Whalers No More" from Captain Hagelund, and they were two very clear photographs in 1937 off the Queen Charlotte Islands of a specimen, a dead specimen that was pulled out of a stomach of a sperm whale, and these guys got really excited about it. And unfortunately, it was one of these things that was sent to someone who was unqualified, dismissed it as something else.
 
 [03:36:38] Art Bell:  
 Yes, I think we heard about that earlier.
