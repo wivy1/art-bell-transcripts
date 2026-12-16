@@ -2037,7 +2037,7 @@ At that point, let me finish the thought. At that point, all of the pent up weir
 Predict for me, Richard. How close are we? When will all the blocks come tumbling down?
 
 [01:49:00] Richard C. Hoagland:  
-Well, given that we're getting about 99 of the scientists to see this data jumping up and down and freaking out and saying, " Oh my God, look at that!"
+Well, given that we're getting about 99% of the scientists who see this data jumping up and down and freaking out and saying, " Oh my God, look at that!"
 
 [01:49:08] Art Bell:  
 Right.
