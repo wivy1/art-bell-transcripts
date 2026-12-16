@@ -1504,133 +1504,133 @@ What I put together from it.
 [01:25:05] Art Bell:  
 Gotcha. Thank you so very much, and take care. Wow. You know, this is why people believe in this sort of thing because it does happen, and it happens again and again and again and again. So, yes, after a while, you begin to believe that there are things beyond our physical, material existence. There are, and that's why we do the show. Those are the big questions-the really, really, really big questions. Don't you think? Let's go to Denver, Colorado, and say hello. You're on the air.
 
-[01:25:42] Caller 21:  
+[01:25:42] Caller 21 (Matt):  
 Hey, Art.
 
 [01:25:43] Art Bell:  
 Hey.
 
-[01:25:43] Caller 21:  
+[01:25:43] Caller 21 (Matt):  
 This is your undefeated atheist from Denver, Colorado.
 
 [01:25:47] Art Bell:  
 Yes, sir.
 
-[01:25:49] Caller 21:  
+[01:25:49] Caller 21 (Matt):  
 I'm going to go ahead and let you in. Like I know that you know. There's a lot of people here that they honestly do hate me for my skepticism on majority of the shows, but I will.
 
 [01:26:03] Art Bell:  
 Why would anybody hate anybody for skepticism?
 
-[01:26:07] Caller 21:  
+[01:26:07] Caller 21 (Matt):  
 Well, you know.
 
 [01:26:08] Art Bell:  
 Now you're in. Wait, wait, wait. Okay. You're an atheist.
 
-[01:26:12] Caller 21:  
+[01:26:12] Caller 21 (Matt):  
 I am.
 
 [01:26:13] Art Bell:  
 So that's not just being a skeptic. That's sort of a religion of disbelieving.
 
-[01:26:19] Caller 21:  
+[01:26:19] Caller 21 (Matt):  
 Yes. Yes, but don't call it a religion because not stamp collecting is not a you know hobby.
 
 [01:26:27] Art Bell:  
 It's pretty close. It's pretty close.
 
-[01:26:29] Caller 21:  
+[01:26:29] Caller 21 (Matt):  
 I will tell you. Would you like to actually hear the story that made me question? The only thing that made me question my atheism, because there was one time I had, which I believe was a haunting, that actually made me question my atheism.
 
 [01:26:45] Art Bell:  
 Well, I should hope.
 
-[01:26:47] Caller 21:  
+[01:26:47] Caller 21 (Matt):  
 Okay, so.
 
 [01:26:49] Art Bell:  
 You're hearing from the other side. So.
 
-[01:26:50] Caller 21:  
+[01:26:50] Caller 21 (Matt):  
 It's a good story, Art. I'm not going to lie.
 
 [01:26:54] Art Bell:  
 Well, it can't be a very. It cannot be such a hot story if you're still an atheist.
 
-[01:27:00] Caller 21:  
+[01:27:00] Caller 21 (Matt):  
 I well, I it made me question it. I was kind of in the middle at the time,
 
 [01:27:06] Art Bell:  
 And then give me the story.
 
-[01:27:07] Caller 21:  
+[01:27:07] Caller 21 (Matt):  
 Then it made me become an atheist even more when I went ahead and dealt with it. But I will tell you the story.
 
 [01:27:13] Art Bell:  
 Lay it on me.
 
-[01:27:13] Caller 21:  
+[01:27:13] Caller 21 (Matt):  
 All right, here is my story. I used to live in Iowa, and in 2007, I moved to Greeley, Colorado. And when I moved there, I moved to my brother's house, and I lived in his spare bedroom that he had for his child. But his child wouldn't sleep in that bedroom because he was acting out. He was about three to four years old, and he really had a problem sleeping in his own room. But before that, he had no problem. And they moved to this house, and I didn't believe their claims of the things that happened there.
 
 [01:27:56] Art Bell:  
 Okay, what is it that happened?
 
-[01:27:58] Caller 21:  
+[01:27:58] Caller 21 (Matt):  
 Well, because of the fact that they were both, you know, they're both potheads, and before that, they had both done methamphetamine. So I didn't believe it. I was straight edge. I didn't believe any of that because of the fact that they had done drugs before that. I thought that it had ruined their mind.
 
 [01:28:15] Art Bell:  
 Okay, so in other words, you thought their haunting was in their pot.
 
-[01:28:19] Caller 21:  
+[01:28:19] Caller 21 (Matt):  
 Exactly. Yes.
 
 [01:28:20] Art Bell:  
 Okay. And so, what happened?
 
-[01:28:22] Caller 21:  
+[01:28:22] Caller 21 (Matt):  
 Well, when I moved there, I was watching a DVD on their DVD player, and I was sitting there with a friend. I was laying on the love seat. He was sitting there in the recliner, and during that fact, it was the third season of The Office, and I heard something, and it actually really shocked me.
 
 [01:28:48] Art Bell:  
 What?
 
-[01:28:48] Caller 21:  
+[01:28:48] Caller 21 (Matt):  
 I was sitting there, and I heard something say in a whispering, deep kind of whisper voice, saying, " I'm sitting here," and that made me like kind of sit up. And I had one of those moments where I had a lump in my throat, and you can't speak, kind of deal. Like you're that scared.
 
 [01:29:11] Art Bell:  
 Yes. Yes, we can all relate.
 
-[01:29:13] Caller 21:  
+[01:29:13] Caller 21 (Matt):  
 You're that scared. The person next to me said to me, " Oh my God, what was that?" And then they said back to me. They said, " I heard some something scared," and I said, " Yeah, I was like, I'm sitting here. They kind of heard it as well."
 
 [01:29:34] Art Bell:  
 Okay, that's your story.
 
-[01:29:36] Caller 21:  
+[01:29:36] Caller 21 (Matt):  
 No, no, no. It gets even further into it, and I can go into it like for about thirty more seconds, and I can go ahead and make you a believer because it actually made me want.
 
 [01:29:46] Art Bell:  
 Thirty seconds. Twenty nine.
 
-[01:29:48] Caller 21:  
+[01:29:48] Caller 21 (Matt):  
 Okay, here. So I'm sitting there, and nothing's happening. And my brother comes home one night, and my sister is working over the Kodak area over there in Windsor, and she comes back and says, " Hey, we've heard that this area is actually kind of a big haunting area."
 
 [01:30:12] Art Bell:  
 Ten seconds, sir.
 
-[01:30:14] Caller 21:  
+[01:30:14] Caller 21 (Matt):  
 Oh, sorry, Art.
 
 [01:30:15] Art Bell:  
 No problem.
 
-[01:30:16] Caller 21:  
+[01:30:16] Caller 21 (Matt):  
 Because of the fact that there's actually, you know, there was a internment camp that was held here for all the people who lived here, you know, during World War II who were, you know, Jewish, and
 
 [01:30:31] Art Bell:  
 And so you're thinking it was one of them.
 
-[01:30:34] Caller 21:  
+[01:30:34] Caller 21 (Matt):  
 Well, yeah, we actually had to deal with a few of them.
 
 [01:30:39] Art Bell:  
