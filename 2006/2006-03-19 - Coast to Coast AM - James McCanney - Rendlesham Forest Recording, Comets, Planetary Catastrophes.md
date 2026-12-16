@@ -2337,7 +2337,13 @@ Is that really right?
 That's that's correct. We have oil all over the planet. We have large pools under the ocean, and it came from outer space.
 
 [02:28:01] Art Bell:  
-All right. And on that note, buddy, we're out of time. Okay. We have done it. What a blast it was, James. Thank you, and of course we'll have you back again. But it's been a total pleasure.
+All right. And on that note, buddy, we're out of time.
+
+[02:28:04] James McCanney:  
+Okay, Art.
+
+[02:28:04] Art Bell:  
+We have done it. What a blast it was, James. Thank you, and of course we'll have you back again. But it's been a total pleasure.
 
 [02:28:11] James McCanney:  
 Well, Art, it's great being on your show always.
