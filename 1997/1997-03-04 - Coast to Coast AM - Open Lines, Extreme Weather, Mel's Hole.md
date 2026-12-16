@@ -4599,7 +4599,7 @@ Bye bye.
 Thank you. Take care. Well, yeah, I guess that applies, you know, to my geographic location. I guess depends where you are. Guess it does. We'll ask Alan Hale about that. But for me, in this part of the country in the Southwest, clearly to the east, then to the north a bit, and up about 20 degrees or so, and there she is. And it generally gets a little higher in the sky as the morning wears on before the sun comes up. Wildcard line, you're on the air. Hi.
 
 [03:05:59] Caller 67 (David):  
-Hello, Art. This is David in Hermosa, South Carolina.
+Hello, Art. This is David in Irmo, South Carolina.
 
 [03:06:01] Art Bell:  
 Hello, David.
@@ -4905,7 +4905,7 @@ No.
 Wildcard line, you're on the air, huh?
 
 [03:16:37] Caller 70 (Dan):  
-I are Dan in the district.
+Hi, I'm Dan in the U District.
 
 [03:16:39] Art Bell:  
 Hello, Dan.
