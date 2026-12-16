@@ -1038,7 +1038,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Peter Ward is my guest. I love getting computer messages during the program. That's a lot of fun. Laura, in Hell's Canyon, Washington. There's a name for you, Hell's Canyon. Says, "Art, yes, When Planets Go Bad would be a great title for a book or a movie." You want to write it or should I? Ha ha ha ha ha ha. When Planets Go Bad, but that's what we're talking about. Well, here's something interesting. Peter mentions specifically, as he did a little while ago, the scenario of the Andromeda Strain connected with the cometary material that we're going to bring back to Earth, and we are doing that. I'm curious, though, Peter. Why would you reference the possibility of an Andromeda Strain type of horrible whatever with respect to bringing back cometary material? I mean, after all, things are smashing into the Earth all the time, perhaps with all sorts of seeds. Or would you postulate that you know they're virtually sterilized as they enter the atmosphere, and therefore bringing back something unmolested from a comet might be a really poor idea? Is that the scheme here, or what?
 
 [01:50:57] Peter Ward:  
-Well, I'm also worried about Stardust. The cometary material coming back is coming from a, as you say, a pretty sterile environment. Although there are a small few who do believe that you could get the formation of certainly complex organic molecules in comets, and we know that there are amino acids in space, and so one could see where some of these do link together. But when we bring stuff back from Mars, I think we have to be really pretty careful about it. And there's a terrible, as you had said already, two-edged sword to this. Let's say we find on the sample returns from Mars that are coming back in 2011 or so that we find microbial life. Now, is it Mars life or is it Earth life that got there and then got to Mars through our space probes? And really, one of the great bombshell discoveries of recent times, in a way, may have been made yesterday. Art, I don't know if you saw the methane on Mars story.
+Well, I'm not so worried about Stardust. The cometary material coming back is coming from a, as you say, a pretty sterile environment. Although there are a small few who do believe that you could get the formation of certainly complex organic molecules in comets, and we know that there are amino acids in space, and so one could see where some of these do link together. But when we bring stuff back from Mars, I think we have to be really pretty careful about it. And there's a terrible, as you had said already, two-edged sword to this. Let's say we find on the sample returns from Mars that are coming back in 2011 or so that we find microbial life. Now, is it Mars life or is it Earth life that got there and then got to Mars through our space probes? And really, one of the great bombshell discoveries of recent times, in a way, may have been made yesterday. Art, I don't know if you saw the methane on Mars story.
 
 [01:51:52] Art Bell:  
 Oh yes.
@@ -1371,7 +1371,7 @@ Hi. Hi. Have y'all either one of y'all read the Book of Enoch or read the Sumeri
 Yes.
 
 [02:18:34] Caller 9:  
-And there we were brought here for being years ago, according to Bible codes.
+And we were brought here 4 billion years ago, according to Bible codes.
 
 [02:18:40] Art Bell:  
 Right. Gold miners, right?
