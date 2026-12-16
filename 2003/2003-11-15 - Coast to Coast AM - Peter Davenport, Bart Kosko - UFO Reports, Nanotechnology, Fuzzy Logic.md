@@ -545,7 +545,10 @@ Well, professor, I went to the Super Bowl. I was lucky to have done that, and af
 You're onto it. And the FBI now, which used to take days to do a fingerprint scan, does it now? Promises a result now to police in less than two hours. That kind of power. I mean, someone looked at you folks in the stadium, probably had a lot of fun in the security room, and I believe the folks in Florida are trying to prevent that in local councils. But increasingly, we live in a world where surveillance is going up. You know, we're only putting more cameras in at traffic lights. We're not taking them out, and increasingly in public spaces. It started in private spaces and shopping malls and places like that, but on streets. And the fact is, like it or not, it does tend to decrease crime, or at least crime committed in the public. And so I think you'll see a lot more of it, and be much more powerful. And we really don't have the kind of laws we need to protect us from it.
 
 [01:23:31] Art Bell:  
-Well, at some point, once we get a machine of that magnitude, then the possibility of transferring what's in a human brain into a machine can't be that far from that, right? From that point.
+Well, at some point, once we get a machine of that magnitude, then the possibility of transferring what's in a human brain into a machine can't be that far from that, right?
+
+[01:23:48] Bart Kosko:  
+From that point?
 
 [01:23:49] Bart Kosko:  
 That's exactly right. So keep in shape, stay alive with the brain active, live as long as you can,
