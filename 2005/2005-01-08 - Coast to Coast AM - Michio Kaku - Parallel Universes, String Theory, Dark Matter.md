@@ -1122,7 +1122,7 @@ Well, my friend Sir Martin Rees, who's the Royal Astronomer of England, tried to
 Oh,
 
 [01:38:48] Michio Kaku:  
-I think is a little bit generous.
+I think it's a little bit generous.
 
 [01:38:49] Art Bell:  
 Oh,
