@@ -1156,7 +1156,7 @@ Well, the truth is the truth. I mean, we could put blinders on and prefer not to
 Okay. All right, John in Washington, you're on with Major Ed Dames.
 
 [02:04:15] Caller 14 (John):  
-Hi. Hi. This is John from Bonneville, Washington.
+Hi. Hi. This is John from Bonney Lake, Washington.
 
 [02:04:19] Art Bell:  
 Right.
