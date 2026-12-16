@@ -1747,7 +1747,13 @@ Hey, no problem. Have a good night.
 All right. Take care. Didn't sound schizophrenic. Of course, I don't know how you sound when you're schizophrenic, but he sounded pretty level. So China, but you know that makes sense. I mean, China is really going to need oil, and they currently are looking very hard at the Spratlys, as are I must say, a number of other nations that could make for quite a fight out there eventually. But if that doesn't pan out, then I wonder where China will next look. Perhaps Iraq. East of the Rockies, you're on the air. Hello.
 
 [01:53:48] Caller 27 (Marnie):  
-Hello, Art. Hi. Marnie in Kansas.
+Hello, Art.
+
+[01:53:49] Art Bell:  
+Hi.
+
+[01:53:49] Caller 27 (Marnie):  
+Marnie in Kansas.
 
 [01:53:50] Art Bell:  
 Yes.
