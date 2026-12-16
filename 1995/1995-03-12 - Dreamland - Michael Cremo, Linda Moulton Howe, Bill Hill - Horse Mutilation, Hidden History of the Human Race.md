@@ -68,31 +68,31 @@ Now this past week, I also received a call from a retired police officer named B
 
 He was very frustrated. He did not know that there were people like myself and Dr. Altshuler and others investigating cases like this. And he finally contacted me this week because he, the law enforcement there, and the veterinarian who examined the horse are completely baffled. This is Mr. Hill's eyewitness account.
 
-[00:04:51] Bill Hill:  
+[00:04:51] Bill Hill (recording):  
 When I saw the horse laying there, I saw a large wound in the side of his neck with blood on it. And the blood was still steaming, and the snow was still melting on the horse, so he was fairly warm. So I told her not to go near it, and I backtracked. I didn't go within 10, 15 feet of the horse.
 
-[00:05:12] Linda Moulton Howe:  
+[00:05:12] Linda Moulton Howe (recording):  
 Could you see any tracks on that moist ground?
 
-[00:05:15] Bill Hill:  
+[00:05:15] Bill Hill (recording):  
 It was a fresh snow, and the other horses hadn't been down in that lower pasture, and there were no tracks down there, and there was no tracks when I walked up to it.
 
 So we went back to the phone, called the sheriff's department, and a deputy came out. And when he came out, we got our flashlights and we walked a little closer. And at that time, I also observed there was a large patch of skin off the belly towards the the rear end, and it was probably a foot, a foot and a half in diameter, and it went around behind the base of the penis, and there wasn't any skin on his penis either.
 
-[00:05:57] Linda Moulton Howe:  
+[00:05:57] Linda Moulton Howe (recording):  
 So it was as if the hide had been removed, hide-deep, down to the surface of the muscle, and that the surface hide of the penis was removed also.
 
-[00:06:05] Bill Hill:  
+[00:06:05] Bill Hill (recording):  
 Right. It was just- the, the stomach hadn't been penetrated, hadn't gone into the stomach cavity or anything. It just took the the outside layer of skin off there.
 
 So, my first impression when I saw the the hole was that somebody shot it from the highway. And he's a buckskin horse and an elk colored. And during hunting season, we have a lot of accidents where cattle and horses are are shot, or sometimes it's just vandalism. So, when I saw the damage done to the horse, I thought it was strange that whoever, if somebody had shot it from a distance, that they would come up this close to our house and do what they did to the horse.
 
 This is only about 300 feet from my house. It's out in plain sight, out in the pasture, and it's right across my neighbor, right across the road from me. It's approximately the same distance. We live on a dead-end road, and the road ends about 300 feet up before where the horse was.
 
-[00:07:01] Linda Moulton Howe:  
+[00:07:01] Linda Moulton Howe (recording):  
 So, if anybody had been out there an hour before you arrived, which was broad daylight since the horse was still steaming, you would think that it would have been obvious for someone to be in that pasture with that horse.
 
-[00:07:15] Bill Hill:  
+[00:07:15] Bill Hill (recording):  
 They would have had to walk several hundred feet in in the open to walk up to this area, and if anybody would have been at our house or at the neighbor's home, would have seen it. Why, it would have been obvious, and they obviously spent some time down there skinning it, and to take the skin off of it for the job that they did.
 
 So we walked, made a big circle around the area where the horse was. We walked into the neighbor's pasture between the highway and our place, which the highway is about five, six hundred feet away. And we made a big, big loop all the way around, and we walked down into a pasture behind us, and we found no tracks at all, no evidence where anybody had been on the property at all.
@@ -101,10 +101,10 @@ It probably had been snowing, maybe an hour, two hours. There was a couple inche
 
 When I looked at it, I I didn't really realize it till I went up to the sheriff's office and got the pictures of it today. There was snow underneath the horse, and there was snow in a place, in places where it couldn't- the horse couldn't have been laying there, and it snowed snowed over him. There had to been snow on the ground where the horse was was laid down. It was pretty obvious to us that he died right where he right where he dropped. But the only wound that we could see was a hole in the neck.
 
-[00:08:44] Linda Moulton Howe:  
+[00:08:44] Linda Moulton Howe (recording):  
 And this removal of the hide.
 
-[00:08:46] Bill Hill:  
+[00:08:46] Bill Hill (recording):  
 Plus the the removal of the hide. So my first thought was that it had been shot in the neck, and the head was taken to a veterinarian here, and they cut it off to examine it. And they X-rayed it, and they could find no bullet fragments or wadding from a shotgun shell or anything inside it.
 
 The veterinarian that autopsy that said that she'd never seen anything like it. It definitely wasn't a gunshot wound. It only went into the neck about two to three inches, and the X-ray didn't show any lead fragments or anything where a bullet would have done any damage or broken up inside the neck.
