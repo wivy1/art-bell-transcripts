@@ -89,10 +89,10 @@ You do you have any Do you have any recollection? How much do you remember of th
 Actually, I'm not sure if it was a dream or a memory or what happened. But if it was, it was not too bad. Because I didn't, I didn't ever see them working on me or anything like you hear most of the other people did.
 
 [00:25:57] Art Bell:  
-Yes, I
+Yes.
 
 [00:25:58] Caller 2:  
-Kind of woke up like in a park, and it was a park I grew up in. The only thing was, everybody was that was there was somebody who had died before me.
+I kind of woke up like in a park, and it was a park I grew up in. The only thing was, everybody was that was there was somebody who had died before me.
 
 [00:26:07] Art Bell:  
 Well, that's a pretty big hint.
@@ -894,10 +894,10 @@ Well, you know, maybe one of the reasons that we don't know is that if we can im
 Yes.
 
 [01:58:28] Raymond Moody:  
-Then maybe that that would that would dissolve the very distinction. I mean, it would be kind of embarrassing to sit around and go through your daily activities with a certain knowledge in your head that there's another dimension. You know, I mean, then it would it would kind of like it's kind if it would be that we we we would be aware that our current existence is dreamlike, which is which it is anyway. So, is
+Then maybe that that would that would dissolve the very distinction. I mean, it would be kind of embarrassing to sit around and go through your daily activities with a certain knowledge in your head that there's another dimension. You know, I mean, then it would it would kind of like it's kind if it would be that we we we would be aware that our current existence is dreamlike, which is which it is anyway.
 
 [01:58:59] Art Bell:  
-It necessary for the world to function to not be able to answer that question?
+So, is it necessary for the world to function to not be able to answer that question?
 
 [01:59:04] Raymond Moody:  
 You know, I've often puzzled about that very thing. It it it may be that there's something deep within us that people really don't want to know whether there's life after death because if they realize that if they did know, then it would make this this whole existence we're in kind of illusory.
