@@ -2822,13 +2822,13 @@ Let me tell you, there is a there's a photograph that's incredible, and it's in 
 Very quickly, because we're running out of time.
 
 [03:14:03] Tricia McGill:  
-Yeah, there's actually a photograph of a body leaving a body. The astral body, is actually.
+Yeah, there's actually a photograph of a body leaving a body. The astral body is actually-
 
 [03:14:08] Art Bell:  
 Oh, that I've got to see.
 
 [03:14:09] Tricia McGill:  
-Harding, I've got that.
+Parting. I've got that.
 
 [03:14:11] Art Bell:  
 Do you have that photograph? Would you send me a copy of that?
