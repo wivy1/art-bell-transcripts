@@ -404,10 +404,10 @@ All right, my guest is Budd Hopkins, and if you've been listening, you well unde
 We got to take some calls tonight.
 
 [00:36:09] Art Bell:  
-Yes, we are
+Yes, we are.
 
 [00:36:10] Budd Hopkins:  
-Interested in that.
+If you are interested in that.
 
 [00:36:10] Art Bell:  
 Yes. Well, they're coming up in the next hour, Bud. Uh huh.
