@@ -195,10 +195,10 @@ Good morning, everybody. I want to quote just a little bit here from the Nationa
 Yeah, fool's paradise. Right. Well, you know, I was thinking when you were reading the story about the National Science Foundation that people must be wondering, well, what is the signal? Is there anything that can give us some kind of warning? And actually, there is.
 
 [00:22:54] Art Bell:  
-Well, for one thing, I'd say the first story that I read, you know, that increasing exponentially at the moment-that's certainly got to happen just prior to some large event of this sort. It's like, you know, the Earth rattling before a volcano goes kapow.
+Well, for one thing, I'd say the first story that I read, you know, it's increasing exponentially at the moment-that's certainly got to happen just prior to some large event of this sort. It's like, you know, the Earth rattling before a volcano goes kapow.
 
 [00:23:13] Whitley Strieber:  
-Well, what worries me about the way they this has changed, and it has changed a lot in two years. It's easy enough for them to say, " Oh, well, we always knew this," but boy, when you and I were out there, they surely didn't seem to know it.
+Well, what worries me about the way this has changed, and it has changed a lot in two years. It's easy enough for them to say, " Oh, well, we always knew this," but boy, when you and I were out there, they surely didn't seem to know it.
 
 [00:23:26] Art Bell:  
 No, not then.
@@ -225,13 +225,13 @@ That's right. And why would the upper atmosphere be changing temperature? One bi
 Well, right.
 
 [00:24:31] Art Bell:  
-The sun is going through some pretty interesting cycles.
+The sun is going through some pretty interesting cycles with-
 
 [00:24:34] Whitley Strieber:  
-With very unusual stuff is going on.
+Very unusual stuff is going on.
 
 [00:24:38] Art Bell:  
-You bet. We should be way on the downside side now of the cycle, but it's going berserk up there. Had another giant X-class flare the other day, and I associate a great deal of human behavior, frankly, with the activity on the sun.
+You bet. We should be way on the downside now of the cycle, but it's going berserk up there. Had another giant X-class flare the other day, and I associate a great deal of human behavior, frankly, with the activity on the sun.
 
 [00:24:52] Whitley Strieber:  
 The sunspot level is at 210 right now.
@@ -975,7 +975,7 @@ All right, let's listen. Here it is, folks. Yes, yes. It sounds like it's saying
 This hotel, they've had so much activity. The general manager started documenting the activities reported at the hotel by staff and guests there.
 
 [01:20:14] Art Bell:  
-Think that they welcome that and then sort of try to turn it into a tourist attraction? I know a lot of hotels don't want a damn thing to do with it. They just don't want anything to do with anything like that, and they think that it will keep you know customers, potential customers, away and scare them, and they'll go somewhere else. I mean, how do they feel about it?
+Do you think that they welcome that and then sort of try to turn it into a tourist attraction? I know a lot of hotels don't want a damn thing to do with it. They just don't want anything to do with anything like that, and they think that it will keep you know customers, potential customers, away and scare them, and they'll go somewhere else. I mean, how do they feel about it?
 
 [01:20:36] Brendan Cook:  
 You know, I don't know if they're using it so much as a tourist attraction, but I do know that they are quite proud of the ghost that they have there, and they're very willing to talk about it.
@@ -1728,7 +1728,7 @@ I think that some someone was trying to get our attention.
 Yeah, that could easily be. Could easily be. All right, eighteen.
 
 [02:09:03] Barbara McBeath:  
-This one was in the same theater, and Jenny recorded this one, and it's it. Brendan has it down that it says I'm scared, but I think it says Are you scared?
+This one was in the same theater, and Jenny recorded this one, and Brendan has it down that it says "I'm scared," but I think it says "Are you scared?"
 
 [02:09:20] Art Bell:  
 All right, here we go. Oh, now that one is really, really, really, really bizarre. One more time. Well, I clearly hear it saying, " Are you scared?" I'm with you. I think Barbara, are you scared? It could not be more clear to me.
@@ -1851,7 +1851,7 @@ Well, it just sounds like a stereotype ghost. What's in ghost movies in B rated,
 Oh, I see.
 
 [02:16:07] Barbara McBeath:  
-Of ghosts, it just sounds like a stereotype ghost moaning and groaning, like it's something trying to scare us. And at the very end, I don't know if you can hear it on the over the radio, but you can barely hear Jenny say, " Hear that?".
+Of ghosts, it just sounds like a stereotype ghost moaning and groaning, like it's something trying to scare us. And at the very end, I don't know if you can hear it over the radio, but you can barely hear Jenny say, "Hear that?"
 
 [02:16:26] Art Bell:  
 All right, here we go. The worst one I've ever heard. Isn't that horrible? Yeah, so that's horrible. In other words, not not not. I don't react quite in the same way you do. I didn't get cheesy out of it. I just got. Oh, that's not good. Whatever it is,
@@ -2136,7 +2136,7 @@ Hi, this is Matt from Tucson, Arizona.
 Yes, Matt.
 
 [02:31:37] Caller 4 (Matt):  
-And I was just wondering, why do they think that the that they are being communicated with? Or I mean, this kind of goes back to the last question, but I mean, are they trying to get are they trying for to get help, or they are they just eager to communicate like any living human being?
+And I was just wondering, why do they think that they are being communicated with? Or I mean, this kind of goes back to the last question, but I mean, are they trying to get help, or are they just eager to communicate like any living human being?
 
 [02:31:53] Art Bell:  
 Okay.
@@ -2163,7 +2163,7 @@ Hear it, and so do I. Okay. So I think you know one other aspect is we find most
 Throughout an investigation, I continually invite them to talk with us.
 
 [02:33:45] Art Bell:  
-Caller?
+Anything else, caller?
 
 [02:33:46] Caller 4 (Matt):  
 No, thanks, Art.
