@@ -221,7 +221,7 @@ That's the story. Yes.
 You believe that?
 
 [00:38:46] Boris Said:  
-Let's put it this way: I know there's a chamber there because I've seen it on two different scientific instruments. In 1991, Dr. Dobecki documented 30 by 40 foot rectangular anomaly, about 35 feet below the surface, under the paws of the Sphinx, and he did that with seismic technology. We went back there in the spring of 1996, and Dr. Dobecki with ground penetrating radar confirmed that there was in fact a rectangular anomaly under the paws.
+Let's put it this way: I know there's a chamber there because I've seen it on two different scientific instruments. In 1991, Dr. Dobecki documented a 30-by-40-foot rectangular anomaly, about 35 feet below the surface, under the paws of the Sphinx, and he did that with seismic technology. We went back there in the spring of 1996, and Dr. Dobecki with ground penetrating radar confirmed that there was in fact a rectangular anomaly under the paws.
 
 [00:39:24] Art Bell:  
 This was part of the Schor Expedition, or not?
@@ -611,19 +611,19 @@ Yes, I mean we were beside ourselves, and so we took we then we immediately we s
 Uh-huh.
 
 [01:09:24] Boris Said:  
-What he did find under this sarcophagus lid was a two and a half meter wide quote anomaly unquote with a domed ceiling.
+What he did find under this sarcophagus lid was a 2.5-meter-wide, quote, anomaly, unquote with a domed ceiling.
 
 [01:09:38] Art Bell:  
 What, a two and a half meter
 
 [01:09:40] Boris Said:  
-Wide like a tunnel. He said that it was impossible for it to be a natural anomaly because it was quote steeply dipping unquote I'm quoting Tom Dobecki now steeply dipping, it descended at an angle of about 25 degrees, it started out about two and a half meters below the sarcophagus lid, and descended directly in the direction of the Sphinx, 275 yards away.
+Wide like a tunnel. He said that it was impossible for it to be a natural anomaly because it was quote steeply dipping unquote I'm quoting Tom Dobecki now steeply dipping, it descended at an angle of about 25 degrees, it started out about 2.5 meters below the sarcophagus lid, and descended directly in the direction of the Sphinx, 275 yards away.
 
 [01:10:08] Art Bell:  
 Headed right for the Sphinx?
 
 [01:10:09] Boris Said:  
-Yes, it is two and a half meters wide, and it has a domed ceiling.
+Yes, it is 2.5 meters wide, and it has a domed ceiling.
 
 [01:10:13] Art Bell:  
 All right, so in other words, if I'm guessing, and I talked to you earlier about this, you said they frequently would use sarcophagus lids to hide things.
