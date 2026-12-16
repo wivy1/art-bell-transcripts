@@ -1486,10 +1486,10 @@ Only you know that for absolute certain, but it sounds like you.
 Oh, okay. Well, I didn't know. You know, I've been holding a little bit through some other people, but longtime listener and first time caller.
 
 [02:20:48] Art Bell:  
-Well, thank you. It's great to have you. We don't screen calls here, obviously. So, well,
+Well, thank you. It's great to have you. We don't screen calls here, obviously. So,
 
 [02:20:53] Caller 17:  
-I see that. But the reason I'm calling tonight is about lightning rods.
+Well, I see that. But the reason I'm calling tonight is about lightning rods.
 
 [02:20:59] Art Bell:  
 Oh yes.
