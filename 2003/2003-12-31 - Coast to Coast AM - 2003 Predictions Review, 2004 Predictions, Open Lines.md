@@ -3061,10 +3061,10 @@ In January, okay, yes.
 And in gleaning the information, we go to a source to get information. Although this wasn't remote viewed, I'm also a healer and trained in other modalities.
 
 [02:21:18] Art Bell:  
-All right, we don't have a lot of time here, so be real quick.
+All right, we don't have a lot of time here.
 
 [02:21:20] Caller 49 (David):  
-The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to the tsunami.
+I'll be real quick. The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to the tsunami.
 
 [02:21:34] Art Bell:  
 I mean, it's like you're calling me up to tell me a prediction that you can't tell me about.
