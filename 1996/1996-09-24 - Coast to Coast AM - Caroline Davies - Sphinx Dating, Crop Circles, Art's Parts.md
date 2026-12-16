@@ -2585,11 +2585,8 @@ Right.
 [02:31:42] Caller 36:  
 What was that?
 
-[02:31:43] Unknown Speaker 13:  
-Tells
-
-[02:31:44] Caller 36:  
-Me a lot about the archaeologists.
+[02:31:43] Caller 36:  
+Tells me a lot about the archaeologists.
 
 [02:31:45] Art Bell:  
 It was in the Seattle Times, sir. It was about the age of man in Australia. They seem to have found evidence of modern man estimated to be about 176,000 years old.
@@ -3005,7 +3002,7 @@ I do. I do. Really? Of course I do.
 [02:50:38] Art Bell:  
 Really?
 
-[02:50:39] Unknown Speaker 14:  
+[02:50:39] Unknown Speaker 13:  
 You know. So.
 
 [02:50:40] Art Bell:  
@@ -3035,7 +3032,7 @@ I promise that I will use common sense and I will not lie to the American public
 [02:51:27] Art Bell:  
 Well, that's a hell of a promise.
 
-[02:51:29] Unknown Speaker 14:  
+[02:51:29] Unknown Speaker 13:  
 Yeah, isn't it, Dole?
 
 [02:51:30] Art Bell:  
@@ -3170,7 +3167,7 @@ It seems like your show would have more on reincarnation.
 [02:55:39] Art Bell:  
 Do
 
-[02:55:39] Unknown Speaker 15:  
+[02:55:39] Unknown Speaker 14:  
 You ever
 
 [02:55:40] Caller 47 (John):  
@@ -3245,7 +3242,7 @@ Mm-hmm. That's what it sounds like to me.
 [02:59:18] Art Bell:  
 Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed kissed a six-year-old on the cheek, and sexual harassment.
 
-[02:59:31] Unknown Speaker 16:  
+[02:59:31] Unknown Speaker 15:  
 God,
 
 [02:59:33] Caller 48 (Keith):  
@@ -3299,7 +3296,7 @@ Yeah.
 [03:03:24] Caller 49:  
 How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
 
-[03:03:40] Unknown Speaker 17:  
+[03:03:40] Unknown Speaker 16:  
 Oh my God.
 
 [03:03:44] Art Bell:  
