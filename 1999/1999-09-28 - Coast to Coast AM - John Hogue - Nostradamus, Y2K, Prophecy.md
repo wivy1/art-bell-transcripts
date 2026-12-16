@@ -37,7 +37,7 @@ That's Fritz. Yes. Well, we're going to have predictions again, and we have been
 That's right. That's right. Yes.
 
 [00:19:00] Caller 1 (Fritz):  
-Now the metaphysical Erwiner, who's the granddaddy of earthquake, I mean of earth changes, it's Cayce, of course, right?
+Now, in the metaphysical arena, who's the granddaddy of earthquake, I mean of earth changes, it's Cayce, of course, right?
 
 [00:19:08] Art Bell:  
 Ah, Edgar Cayce, yes.
