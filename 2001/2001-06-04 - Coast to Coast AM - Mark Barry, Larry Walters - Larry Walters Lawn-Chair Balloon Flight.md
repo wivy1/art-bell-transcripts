@@ -293,259 +293,259 @@ All right, he did. He did a little error on his calculations, but for the most p
 [00:19:48] Art Bell:  
 All right, so okay, folks, here we go.
 
-[00:19:52] Larry Walters:  
+[00:19:52] Larry Walters (recording):  
 You read me, anyone? Ron, the Inspiration, you read me, over. Right now, I can hear you. Okay, evidently I lost my glasses.
 
-[00:20:10] Carol:  
+[00:20:10] Carol (recording):  
 Ron, cut him down. You gotta cut him down if you can't see. Cut him down.
 
-[00:20:14] Larry Walters:  
+[00:20:14] Larry Walters (recording):  
 I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc. You copy over.
 
-[00:20:29] Carol:  
+[00:20:29] Carol (recording):  
 I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
 
-[00:20:36] Larry Walters:  
+[00:20:36] Larry Walters (recording):  
 I'm okay. Going through a thin fog layer, over.
 
-[00:20:39] Carol:  
+[00:20:39] Carol (recording):  
 Oh God, keep talking, Larry. So everybody can see you. We're an airplane.
 
-[00:20:45] Larry Walters:  
+[00:20:45] Larry Walters (recording):  
 Okay, I'm, yeah, I'm okay. I'm rising. My altitude's 1,500 feet.
 
-[00:20:52] Carol:  
+[00:20:52] Carol (recording):  
 No, you're heading for the ocean. You do not want to go over the ocean, so you're gonna have to come down too.
 
-[00:20:57] Larry Walters:  
+[00:20:57] Larry Walters (recording):  
 I don't want to go over the ocean, Sylvie.
 
-[00:20:58] Carol:  
+[00:20:58] Carol (recording):  
 You're going to have to come down soon. Listen to me.
 
-[00:21:01] Larry Walters:  
+[00:21:01] Larry Walters (recording):  
 I'm coming over the fog. Over.
 
-[00:21:04] Carol:  
+[00:21:04] Carol (recording):  
 I don't want you to get over the fog. And if you're heading towards the ocean, are you going to go or are you going to land?
 
-[00:21:08] Larry Walters:  
+[00:21:08] Larry Walters (recording):  
 I'll land. Don't worry.
 
-[00:21:10] Carol:  
+[00:21:10] Carol (recording):  
 You're going to land. Let us know so we can come pick you up. We'll hurry you exactly where you are. We'll be over. Larry? He's talking. Yeah.
 
-[00:21:27] Larry Walters:  
+[00:21:27] Larry Walters (recording):  
 I'm okay. Everything's fine.
 
-[00:21:28] Carol:  
+[00:21:28] Carol (recording):  
 Can you see?
 
-[00:21:29] Larry Walters:  
+[00:21:29] Larry Walters (recording):  
 Yeah.
 
-[00:21:30] Carol:  
+[00:21:30] Carol (recording):  
 Are you in clear sky?
 
-[00:21:30] Larry Walters:  
+[00:21:30] Larry Walters (recording):  
 I'm in clear blue skies.
 
-[00:21:33] Carol:  
+[00:21:33] Carol (recording):  
 You can see perfectly. Everything's clear. Okay,
 
-[00:21:36] Larry Walters:  
+[00:21:36] Larry Walters (recording):  
 Everything's clear, over.
 
-[00:21:37] Carol:  
+[00:21:37] Carol (recording):  
 Are you heading towards the ocean still, or I have a guy you having any better wind?
 
-[00:21:42] Larry Walters:  
+[00:21:42] Larry Walters (recording):  
 I'm headed towards, uh, I can see Marineland right now.
 
-[00:21:45] Carol:  
+[00:21:45] Carol (recording):  
 So you can see Marineland, so you're heading towards, oh my God, you're going towards the ocean already. Okay, here, have you called up, have you, okay, have you, um, if you get towards the ocean, land over by Marineland.
 
-[00:21:57] Larry Walters:  
+[00:21:57] Larry Walters (recording):  
 Wait, I'm stuck.
 
-[00:21:59] Carol:  
+[00:21:59] Carol (recording):  
 Are you okay?
 
-[00:22:00] Larry Walters:  
+[00:22:00] Larry Walters (recording):  
 I'm making a turn, I'm going inland. Notify LAX, over.
 
-[00:22:07] Carol:  
+[00:22:07] Carol (recording):  
 Altitude, right now, what's your altitude?
 
-[00:22:10] Larry Walters:  
+[00:22:10] Larry Walters (recording):  
 2,300 feet.
 
-[00:22:13] Carol:  
+[00:22:13] Carol (recording):  
 2,300. 2,300. We now can see your clusters. We can't see you, but we see your clusters.
 
-[00:22:24] Larry Walters:  
+[00:22:24] Larry Walters (recording):  
 Okay. Notify. Is someone notify LAX? Notify LAX.
 
-[00:22:27] Carol:  
+[00:22:27] Carol (recording):  
 I asked them. Larry, talk again.
 
-[00:22:34] Larry Walters:  
+[00:22:34] Larry Walters (recording):  
 Elevation 2,500. Everything's A-OK.
 
-[00:22:42] Carol:  
+[00:22:42] Carol (recording):  
 Hey, everybody down here says to come down and get down now. Cut your doors and come down now. Everyone wants you down now. Can you please?
 
-[00:22:49] Larry Walters:  
+[00:22:49] Larry Walters (recording):  
 It would be unsafe. There's houses. It's not safe. If I get to a safe terrain, yes.
 
-[00:22:55] Carol:  
+[00:22:55] Carol (recording):  
 Yes. He said if he gets to a safe terrain, he will, but now he's come down in front of the houses and needs a flat land. Okay, if there's any flat land, please tell us where you are and come down immediately. Please, can you hear me?
 
-[00:23:09] Larry Walters:  
+[00:23:09] Larry Walters (recording):  
 Yes, I can read you, over.
 
-[00:23:13] Carol:  
+[00:23:13] Carol (recording):  
 You have to can keep talking. I mean, just constantly talk for me when we stop, okay? Larry, what's under you right now?
 
-[00:23:24] Larry Walters:  
+[00:23:24] Larry Walters (recording):  
 Okay, I can. I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current, over.
 
-[00:23:42] Carol:  
+[00:23:42] Carol (recording):  
 Okay. As soon as you get over some level terrain, come on and start descending. Larry, what direction are you headed right now?
 
-[00:23:53] Larry Walters:  
+[00:23:53] Larry Walters (recording):  
 Around the airport right now. I am headed I'm headed, uh, north, north, slightly east.
 
-[00:24:05] Carol:  
+[00:24:05] Carol (recording):  
 We can see your balloons, but not you. You're over, you're like north of our house right now. Can you try to find some kind of? You see anything below yours? It all falls.
 
-[00:24:15] Larry Walters:  
+[00:24:15] Larry Walters (recording):  
 Negative. I'm over residential areas. Over.
 
-[00:24:18] Carol:  
+[00:24:18] Carol (recording):  
 Okay, you're over Palos Verdes. What direction are you heading right now?
 
-[00:24:23] Larry Walters:  
+[00:24:23] Larry Walters (recording):  
 Let's see. I'm east of Palos Verdes. I'm almost just kind of right now. I'm just immobile. I'm kind of stabilized right here.
 
-[00:24:36] Carol:  
+[00:24:36] Carol (recording):  
 It's moving. You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house. Can you see anything besides just houses only?
 
-[00:24:54] Larry Walters:  
+[00:24:54] Larry Walters (recording):  
 Has the airport been notified, over?
 
-[00:24:57] Carol:  
+[00:24:57] Carol (recording):  
 No, they told us, but they need a lot of questions. Just keep telling us your directions when you move and exactly your operator every time you change. Roll through, over. Your alternative, every time you change.
 
-[00:25:07] Larry Walters:  
+[00:25:07] Larry Walters (recording):  
 Will do, over.
 
-[00:25:08] Carol:  
+[00:25:08] Carol (recording):  
 We can see you now. We see you right over north of us. We can see the whole craft. You are. You look like you're moving south towards yeah, towards San Pedro. So.
 
-[00:25:18] Larry Walters:  
+[00:25:18] Larry Walters (recording):  
 So what it comes down to is, be very hazardous. Even if I wanted There are houses, there are open fields, over.
 
-[00:25:30] Carol:  
+[00:25:30] Carol (recording):  
 There's no open fields, only houses? Okay, if you keep coming this way, we're heading this way. If you slowly release the balloons, they can track you with the truck, and they can help you, the people down here can help you come down safely in the city. Can you hear me? Over.
 
-[00:25:53] Larry Walters:  
+[00:25:53] Larry Walters (recording):  
 Yes, I can hear you, over.
 
-[00:25:54] Carol:  
+[00:25:54] Carol (recording):  
 Well, you try to come down slowly, and you can always, if you start coming down and it's not working, you can always kind of go off a little bit if you get coming too fast. To track you.
 
-[00:26:07] Larry Walters:  
+[00:26:07] Larry Walters (recording):  
 Altitude, four thousand seven hundred fifty feet. All systems are normal up here.
 
-[00:26:24] Carol:  
+[00:26:24] Carol (recording):  
 You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many balloons are there in the area?
 
-[00:26:33] Larry Walters:  
+[00:26:33] Larry Walters (recording):  
 Forty-four? I believe forty-four, yeah. Forty-two, I think, or forty-four.
 
-[00:26:38] Carol:  
+[00:26:38] Carol (recording):  
 What's the distance? Okay, 42. Over. Keep talking.
 
-[00:26:43] Larry Walters:  
+[00:26:43] Larry Walters (recording):  
 Altitude 5,000 feet.
 
-[00:26:52] Carol:  
+[00:26:52] Carol (recording):  
 Can you cut a few so you can cut it? Start coming down a little more, and then see if it can track you, over.
 
-[00:26:58] Larry Walters:  
+[00:26:58] Larry Walters (recording):  
 It'd be very hazardous if I did right now, over.
 
-[00:27:03] Carol:  
+[00:27:03] Carol (recording):  
 We got the glasses, is that right? We got the glasses and they're okay, nothing wrong with the glasses down here, over.
 
-[00:27:10] Larry Walters:  
+[00:27:10] Larry Walters (recording):  
 Well, that's good news.
 
-[00:27:12] Carol:  
+[00:27:12] Carol (recording):  
 Good news is here, good news will be when you land, if you please. Oh, we can see you over here coming right over us now. Try to, can you see me, can you see us down here, over.
 
-[00:27:22] Larry Walters:  
+[00:27:22] Larry Walters (recording):  
 Am I directly over you?
 
-[00:27:24] Carol:  
+[00:27:24] Carol (recording):  
 You're coming in, you're going to be directly over, so in a minute or two, you can look down and see if you can see us. Over.
 
-[00:27:33] Larry Walters:  
+[00:27:33] Larry Walters (recording):  
 Okay, I'll be looking for you.
 
-[00:27:40] Carol:  
+[00:27:40] Carol (recording):  
 We can only see your balloons, but maybe when you get over, you're going to go into a blue star. Can you see us down there?
 
-[00:27:45] Larry Walters:  
+[00:27:45] Larry Walters (recording):  
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
-[00:27:52] Carol:  
+[00:27:52] Carol (recording):  
 When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? Your whole house? That's it now. Over. Mary, can you hear me? Are you enjoying it? Over.
 
-[00:28:12] Larry Walters:  
+[00:28:12] Larry Walters (recording):  
 Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
 
-[00:28:23] Carol:  
+[00:28:23] Carol (recording):  
 Alrighty.
 
-[00:28:25] REACT Operator:  
+[00:28:25] REACT Operator (recording):  
 KLW 91602, this is Santiago REACT, KBW 8882, unit 66, sir, have you identified your location? Unit six six sir, you identify your location at this time.
 
-[00:28:35] Larry Walters:  
+[00:28:35] Larry Walters (recording):  
 Ah, I can from my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over, they should have me on radar. Over.
 
-[00:28:47] REACT Operator:  
+[00:28:47] REACT Operator (recording):  
 Roger. What kind of assistance can I obtain for you? This location isn't equipped with VHF and also landline radio. Call.
 
-[00:28:58] Larry Walters:  
+[00:28:58] Larry Walters (recording):  
 Ah, I'm down into a gradual descent, and we're on the descent. I don't know, and I can see a few. I believe I see the interchange of the. I can see the ports of Los Angeles. I can see a freeway, which is probably a four or five. So that would make it to Long Beach Freeway. I mean, the Long Beach Airport. Hold on.
 
-[00:29:27] REACT Operator:  
+[00:29:27] REACT Operator (recording):  
 KLW-91602, say again your point of departure.
 
-[00:29:32] Larry Walters:  
+[00:29:32] Larry Walters (recording):  
 My point of departure was 1633 West 7th Street, San Pedro.
 
-[00:29:41] REACT Operator:  
+[00:29:41] REACT Operator (recording):  
 Sir, if you're at 13,000 feet in the air, what airport did you take off from?
 
-[00:29:49] Larry Walters:  
+[00:29:49] Larry Walters (recording):  
 This is KLW-91602. I'm having difficulty picking up your signal. Over. Could you please repeat?
 
-[00:29:57] REACT Operator:  
+[00:29:57] REACT Operator (recording):  
 KLW-91602, do you have sideband capability?
 
-[00:30:02] Larry Walters:  
+[00:30:02] Larry Walters (recording):  
 I'm talking with a 5-watt portable CB handheld unit. Over.
 
-[00:30:09] Ground Crew:  
+[00:30:09] Ground Crew (recording):  
 Breaking into conversation, this is KRR 91405, ground control of, [unclear: craft], of- Am I being copied, over?
 
-[00:30:25] REACT Operator:  
+[00:30:25] REACT Operator (recording):  
 What airport did you depart from?
 
-[00:30:27] Larry Walters:  
+[00:30:27] Larry Walters (recording):  
 The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.
 
 [00:30:39] Mark Barry:  
@@ -587,73 +587,73 @@ Yeah, go ahead.
 [00:31:45] Mark Barry:  
 Okay.
 
-[00:31:45] REACT Operator:  
+[00:31:45] REACT Operator (recording):  
 Say again the name of the airport?
 
-[00:31:47] Larry Walters:  
+[00:31:47] Larry Walters (recording):  
 Torrance. Torrance Airport.
 
-[00:31:48] REACT Operator:  
+[00:31:48] REACT Operator (recording):  
 Roger, that's Torrance. Sir, can you give me the direction of your drift
 
-[00:31:58] REACT Operator:  
+[00:31:58] REACT Operator (recording):  
 In the winds aloft? Over.
 
-[00:32:03] Larry Walters:  
+[00:32:03] Larry Walters (recording):  
 This is KLW-91602, [unclear].
 
-[00:32:12] Larry Walters:  
+[00:32:12] Larry Walters (recording):  
 I can make out a path. I can make out what appears to be a cluster of maybe about 12, maybe like oil storage tanks. Over.
 
-[00:32:21] REACT Operator:  
+[00:32:21] REACT Operator (recording):  
 Roger, sir, and what is the direction of your drift? North, east, south, west?
 
-[00:32:27] Larry Walters:  
+[00:32:27] Larry Walters (recording):  
 Right now, I'm going approximately northwest.
 
-[00:32:34] REACT Operator:  
+[00:32:34] REACT Operator (recording):  
 Roger, sir, that's northwest.
 
-[00:32:36] Larry Walters:  
+[00:32:36] Larry Walters (recording):  
 That's correct, northwest.
 
-[00:32:40] REACT Operator:  
+[00:32:40] REACT Operator (recording):  
 I still have you on voice contact sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
-[00:32:46] Ground Crew:  
+[00:32:46] Ground Crew (recording):  
 This is the ground crew. Can anybody copy? I am KRR 91405. Over.
 
-[00:32:54] REACT Operator:  
+[00:32:54] REACT Operator (recording):  
 Could you please repeat?
 
-[00:32:57] Ground Crew:  
+[00:32:57] Ground Crew (recording):  
 This is KRR nine one four zero five on the ground at the launch point. Do you copy?
 
-[00:33:03] Larry Walters:  
+[00:33:03] Larry Walters (recording):  
 2-3-8-4-4.
 
-[00:33:07] REACT Operator:  
+[00:33:07] REACT Operator (recording):  
 Roger, sir. Is that a 213 area code?
 
-[00:33:10] Larry Walters:  
+[00:33:10] Larry Walters (recording):  
 Yes, sir.
 
-[00:33:13] REACT Operator:  
+[00:33:13] REACT Operator (recording):  
 What information can I disseminate to that telephone number at this time?
 
-[00:33:19] Larry Walters:  
+[00:33:19] Larry Walters (recording):  
 Could you please repeat?
 
-[00:33:21] REACT Operator:  
+[00:33:21] REACT Operator (recording):  
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
-[00:33:28] Larry Walters:  
+[00:33:28] Larry Walters (recording):  
 The difficulty is, this is an unauthorized balloon launch. And I'm sorry, I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority. But just to call them and tell them that I'm okay.
 
-[00:33:49] REACT Operator:  
+[00:33:49] REACT Operator (recording):  
 Roger, that is a man-virus frequency. I'll stay on the frequency, over. Okay. All right, that is somebody standby this frequency. I'll stand by this frequency, over.
 
-[00:34:01] Larry Walters:  
+[00:34:01] Larry Walters (recording):  
 Okay.
 
 [00:34:02] Art Bell:  
