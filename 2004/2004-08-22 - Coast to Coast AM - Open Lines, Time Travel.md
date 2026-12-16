@@ -2200,7 +2200,7 @@ Yeah, my friend and I, we've been outside a few times, and we look up in the sky
 Well, you know, it's kind of like Canada has had the biggest UFO year in its all of its history this year, and a lot of America doesn't realize that. Yeah, there've been a number of news stories about it. Canada is having a gigantic UFO year, and that it could occur so close to us, and we barely get you know wind of it is kind of strange.
 
 [02:47:53] Caller 28 (Corey):  
-Yeah. Well, when we look up in the sky, like the first night that we did this, we just kind of looked up in the sky and said, "Hey, what's that little dot up there? And it moved right across the sky really fast. And I said, "Is that a plane?" And my friend was like, "I don't know." And then after a while, we were looking at the sky. Went to his backyard, sat there for a while, watched all these UFOs doing all kinds of weird things. Then we went to the front, and then a few minutes later, we saw this thing that's kind of like you know those cigar-shaped type things.
+Yeah. Well, when we look up in the sky, like the first night that we did this, we just kind of looked up in the sky and said, "Hey, what's that little dot up there?" And it moved right across the sky really fast. And I said, "Is that a plane?" And my friend was like, "I don't know." And then after a while, we were looking at the sky. Went to his backyard, sat there for a while, watched all these UFOs doing all kinds of weird things. Then we went to the front, and then a few minutes later, we saw this thing that's kind of like you know those cigar-shaped type things.
 
 [02:48:25] Art Bell:  
 Yes.
