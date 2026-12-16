@@ -2083,7 +2083,13 @@ That- well, that's what I found in the child that I had a chance to talk to, is 
 Wonderful. Thank you for your time.
 
 [02:22:22] Art Bell:  
-Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor. Hi. Hello.
+Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor.
+
+[02:22:26] Caller 11 (John):  
+Hi.
+
+[02:22:27] Art Bell:  
+Hello.
 
 [02:22:29] Caller 11 (John):  
 Hi.
