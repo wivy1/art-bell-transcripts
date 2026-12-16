@@ -1556,10 +1556,16 @@ Yes, sir.
 That's really what it is. Love. Yeah, love brings together. Love combines. Fear separates. And that's really what it is.
 
 [01:42:44] Art Bell:  
-Again, with the other side being so different and no time reference, still, I guess we want to know. You mentioned you began to tell us that there was a sort of a lower or a beginning level where if you died of a you know protracted illness, you might actually wake up in a hospital. That's right. Or if not, you might wake up in a neighborhood or a house or with relatives or you know with worldly references around you.
+Again, with the other side being so different and no time reference, still, I guess we want to know. You mentioned you began to tell us that there was a sort of a lower or a beginning level where if you died of a you know protracted illness, you might actually wake up in a hospital.
+
+[01:43:04] James Van Praagh:  
+That's right.
+
+[01:43:05] Art Bell:  
+Or if not, you might wake up in a neighborhood or a house or with relatives or you know with worldly references around you.
 
 [01:43:12] James Van Praagh:  
-Or, Art, you might wake up if you have a heart attack sitting in a chair. You might wake up or just be aware that you're standing up, looking over your body and saying what's going on there. And then you might have someone come to greet you who you know who passed over a parent or teacher, a friend or whatever, and say hi. What are you doing here? And they'll say you're dead. I mean I'm dead. I feel wonderful. I feel fine. Never felt so better in my life. Yes, but you're dead. You've left your physical body, and they have a hard time adjusting to that reality. So many times they're forced to go back to their funerals to really see that they've died because they're unaware.
+Or, Art, you might wake up if you have a heart attack sitting in a chair. You might wake up or just be aware that you're standing up, looking over your body and saying what's going on there. And then you might have someone come to greet you who you know who passed over a parent or teacher, a friend or whatever, and say hi. What are you doing here? And they'll say you're dead. What do you mean I'm dead? I feel wonderful. I feel fine. Never felt so better in my life. Yes, but you're dead. You've left your physical body, and they have a hard time adjusting to that reality. So many times they're forced to go back to their funerals to really see that they've died because they're unaware.
 
 [01:43:44] Art Bell:  
 Or I might just suddenly be still doing my show.
