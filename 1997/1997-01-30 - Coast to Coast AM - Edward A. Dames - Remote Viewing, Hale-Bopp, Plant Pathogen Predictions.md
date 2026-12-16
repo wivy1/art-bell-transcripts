@@ -986,7 +986,7 @@ Better find it wrong. I trained them. I trained his professionals, and I trained
 Imagination.
 
 [01:36:53] Ed Dames:  
-Imagination is just one part of it. Imagination, your preconceived notions start to come in, and you'll you'll say that if something is long and appears to be cylindrical and metallic, well then it must be alien, and if it's alien, it must be a spaceship. That's what I mean about analysis. Whereas imagination, if it comes as as people who who purchase Psi Tech's tapes will know in the introductory tape, which I think is being sold for forty nine ninety five, and I think it's free if you buy the home study package. That tape shows you that if you have a clear picture in your mind. Because not all the information is visual. A clear, static, non-moving picture in your mind that you can return to time and again. That is always imagination, every single time.
+Imagination is just one part of it. Imagination, your preconceived notions start to come in, and you'll you'll say that if something is long and appears to be cylindrical and metallic, well then it must be alien, and if it's alien, it must be a spaceship. That's what I mean about analysis. Whereas imagination, if it comes as as people who who purchase Psi Tech's tapes will know in the introductory tape, which I think is being sold for $49.95, and I think it's free if you buy the home study package. That tape shows you that if you have a clear picture in your mind. Because not all the information is visual. A clear, static, non-moving picture in your mind that you can return to time and again. That is always imagination, every single time.
 
 [01:37:42] Art Bell:  
 Really.
