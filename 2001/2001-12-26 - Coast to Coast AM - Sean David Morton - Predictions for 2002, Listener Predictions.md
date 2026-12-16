@@ -628,7 +628,19 @@ Hi, live from Caesar's Palace, Nevada.
 Is that where you are, Caesar's?
 
 [00:42:54] Sean David Morton:  
-Caesar's Palace here, real style. We, it's very very nice. We came out here actually because USC and the University of Utah were actually playing what became the Las Vegas Bozo Bowl out here. I see. Because my fiance Melissa actually went to the University of Utah, and of course I went to USC, so we came out here to see this horrible football game.
+Caesar's Palace here.
+
+[00:42:55] Art Bell:  
+Real style.
+
+[00:42:57] Sean David Morton:  
+We, it's very very nice. We came out here actually because USC and the University of Utah were actually playing what became the Las Vegas Bozo Bowl out here.
+
+[00:43:07] Art Bell:  
+I see.
+
+[00:43:07] Sean David Morton:  
+Because my fiance Melissa actually went to the University of Utah, and of course I went to USC, so we came out here to see this horrible football game.
 
 [00:43:17] Art Bell:  
 So you're going to get married, huh?
