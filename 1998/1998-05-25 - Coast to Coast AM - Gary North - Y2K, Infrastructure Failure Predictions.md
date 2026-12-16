@@ -1412,7 +1412,7 @@ Come on, man. All right. That's a no-win situation for me. If I'm right, you can
 Yeah, that's pretty serious. He has no answer for that. And every time I tried to get him to answer that, he simply wanted to ask you another question. So there you are. We are at the top of the hour. You've got a break, and I'm sure you need one, Gary. So hold on, and we'll be back to you after the break at the top of the hour. I'm Art Bell, and of course this is Coast to Coast AM, and we are absolutely swamped with requests for copies of this program already. So let me give you the number, and if you can't get through now because they are swamped, just keep trying. It will be by the time it's over. It's going to be a four-hour program, and it's probably a program that you want to get and to a friend, or give to a business, or give to your business associates. I would think. The number to get a copy is 1-800-917-4278. That is a 24-hour number, but right now it's going into utter log jam. That number again is 1-800-917-4278. We'll take a break, check out the news at the top of the hour, and be right back. I'm Art Bell, and this is a very thought-provoking Coast to Coast-
 
 [01:59:46] Art Bell:  
-Let me try one other question with Gary. Gary, welcome back. Thank you for staying up so late. I think when I first tried to book you for the program, you said you have been up this late since you were nineteen.
+Let me try one other question with Gary. Gary, welcome back. Thank you for staying up so late. I think when I first tried to book you for the program, you said you haven't been up this late since you were nineteen.
 
 [01:59:57] Gary North:  
 That's probably about right.
