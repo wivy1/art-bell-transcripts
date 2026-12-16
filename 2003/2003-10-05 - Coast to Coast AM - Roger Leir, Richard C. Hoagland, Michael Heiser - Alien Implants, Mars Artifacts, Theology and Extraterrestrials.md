@@ -2041,7 +2041,7 @@ Yeah, don't worry, they'll show up.
 But if if if people show up and and the tapes sell out and we can get other institutions like Georgetown, I would love to hold this in Washington at Georgetown, because among the people that we could get in the audience would be congressional people and congressional staff people to listen to other real people responding and debating and discussing this third rail of this issue, which is the theological implications of man created only here.
 
 [02:00:59] Art Bell:  
-Well, it may be the first here really, because until this gets settled or dealt with in some way or another, it it it potentially is stopping everything. Richard, missions to Mars and a lot other things that I can think about.
+Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it it it potentially is stopping everything. Richard, missions to Mars and a lot other things that I can think about.
 
 [02:01:16] Michael Heiser:  
 I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in in his line of
