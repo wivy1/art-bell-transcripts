@@ -653,10 +653,10 @@ No, and they were running and they were headed west. So now what in the world?
 And so you ran and got your friend and said, " Oh my God, check out the herd of buffalo!" And your friend said, " Sparrow."
 
 [01:40:14] Caller 3 (Sparrow):  
-He couldn't see it. I've got cars.
+He couldn't see it.
 
 [01:40:16] Art Bell:  
-You've got buffalo, but you think it might be other things?
+I've got cars, you've got buffalo, but you think it might be other things?
 
 [01:40:20] Caller 3 (Sparrow):  
 I have since I've had all of these MRIs. I have experienced a new connectedness, and it's kind of a quantum physics as that affects biological beings tenfold from what I had ever experienced before.
