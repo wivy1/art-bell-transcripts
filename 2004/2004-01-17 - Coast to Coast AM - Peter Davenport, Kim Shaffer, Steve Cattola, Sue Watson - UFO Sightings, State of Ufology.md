@@ -1870,7 +1870,7 @@ She's always sat in the front row there and has given hard questions to every pr
 That's right.
 
 [02:40:56] Caller 7 (Roland):  
-On CBS the night on the Now Show with David Brancaccio, he interviewed her, and when the current president at the first press meeting, she asked him a hardball question about separation of church and state regarding you know they're going to use a church to put out some of the charity money, and as a result, she no longer sits in the front row as the common courtesy. She's now in the back row. So this is how.
+On PBS the other night on the NOW show with David Brancaccio, he interviewed her, and when the current president at the first press meeting, she asked him a hardball question about separation of church and state regarding you know they're going to use a church to put out some of the charity money, and as a result, she no longer sits in the front row as the common courtesy. She's now in the back row. So this is how.
 
 [02:41:25] Art Bell:  
 Not only that, but she generally earned the chuckles of her colleagues, the derisive chuckles when she would ask a question. East of the Rockies, you're on the air with Peter Davenport. Hi.
