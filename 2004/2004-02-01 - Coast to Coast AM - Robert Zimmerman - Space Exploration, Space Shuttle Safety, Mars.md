@@ -2261,9 +2261,12 @@ Well, if it's volcanic,
 Water as volcano.
 
 [02:41:09] Art Bell:  
-Well, if it's volcanic, then there could be life down there somewhere because we've got it way down at the bottom of our oceans, all around these weird volcanic vents. There is life.
+Well, if it's volcanic, then there could be life down there somewhere because we've got it way down at the bottom of our oceans, all around these weird volcanic vents.
 
-[02:41:22] Robert Zimmerman:  
+[02:41:20] Robert Zimmerman:  
+There is life.
+
+[02:41:22] Art Bell:  
 That's right.
 
 [02:41:23] Art Bell:  
