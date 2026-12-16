@@ -959,7 +959,7 @@ Hi. Hi. This is Leslie in Portland.
 Hi, Leslie.
 
 [01:29:02] Caller 1 (Leslie):  
-I just actually I've been I read a lot about Egypt. I'm really interested in that ancient Egypt, and I do know they found a couple of boats buried there that are about you know 143 feet, I believe, long. Anyways, I've read a little bit, and I've heard that they can, they would actually be seaworthy. The prows are high enough, and they could actually be sailed on the sea. So I thought that might, you know, kind of go along with what you were saying about how the information is spread out so far.
+I just actually I've been I read a lot about Egypt. I'm really interested in that ancient Egypt, and I do know they found a couple of boats buried there that are about you know 143 feet, I believe, long. Anyways, I've read a little bit, and I've heard that they can, they would actually be seaworthy if the prows are high enough, and they could actually be sailed on the sea. So I thought that might, you know, kind of go along with what you were saying about how the information is spread out so far.
 
 [01:29:43] Art Bell:  
 Doctor,
