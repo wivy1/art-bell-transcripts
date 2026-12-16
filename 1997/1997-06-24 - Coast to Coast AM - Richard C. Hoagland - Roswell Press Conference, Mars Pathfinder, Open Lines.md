@@ -116,7 +116,13 @@ No.
 With John Travolta. Oh, I just thought you'd like to know they do play " It's a Wonderful World." You know, by Louis Armstrong, the Willie Nelson version of that in that movie, which oh, it's wonderful. Yeah, and it's a really good movie. But well, this is off the subject. But I just thought you might like to know that.
 
 [00:31:50] Art Bell:  
-All right, Robin. Yeah, it's good to talk to you. Thank you. Take care. Wildcard line, you're on the air. Good morning.
+All right, Robin.
+
+[00:31:50] Caller 2 (Robin):  
+Yeah, it's good to talk to you.
+
+[00:31:52] Art Bell:  
+Thank you. Take care. Wildcard line, you're on the air. Good morning.
 
 [00:31:55] Caller 3 (Raymond):  
 Hi, Art. It's Raymond from Michigan.
