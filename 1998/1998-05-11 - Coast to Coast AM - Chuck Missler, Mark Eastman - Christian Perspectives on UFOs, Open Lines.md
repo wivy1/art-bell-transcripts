@@ -584,7 +584,7 @@ That's great.
 Hey, you guys, come on, send me an expensive fax. Pardon me. They did. Yeah, somebody sent me a fax earlier. They can send a fax actually from the ship is just really expensive to make phone calls or fax from the ship. Oh boy!
 
 [00:34:36] Caller 7 (Eleanor):  
-Did you ever get any more questions on or answers on that the picture of the woman that you had in that magazine in the magazine?
+Did you ever get any more questions or answers on the picture of the woman that you had on that magazine, in your magazine?
 
 [00:34:46] Art Bell:  
 Oh, you mean who is this?
@@ -719,7 +719,7 @@ But how do you reconcile, doctor, all of the scientific evidence for creation? I
 Well, we have to. When we talk about evolution, we have to define our terms. I believe that there is such a thing as evolution within the species. In other words, within the populations of, say, Darwin's finches, we do see natural selection working on existing gene pools to cause certain genes to be expressed and be more predominant in certain environments as opposed to others. So evolution within a species is indeed something that I believe in, and we see evolutionists refer to it as microevolution.
 
 [00:49:34] Art Bell:  
-I was going to ask macro. Are you talking about macro?
+I was going to ask macro. Are you talking about macroevolution?
 
 [00:49:37] Mark Eastman:  
 I'm talking about micro. Micro evolution within a species. I prefer to call it not microevolution, but variation within a kind. If you, for example, if you take two medium brown mutt dogs found out in the wild, in one man's lifetime, you can take those two dogs and by selective breeding, you can create a species of you know five foot tall black dogs or one foot tall white dogs by simply and if we were to line up the bones of all the forms in between and bury them in the sediment, people would look at that and say, look, it's proof of evolution. Well, it's proof of no such thing. It's simply proof that within the gene pool of what they call the wild type or a mutt, as we would refer to it, there is the capability to produce a wide variety of body types, skeletal types, skin types, et cetera. And we see the same thing within Darwin's finches.
@@ -1298,7 +1298,7 @@ And I won't go through the whole medical history, but turns out in recent years 
 Okay, but this goes back to my original theory, extended from the good doctors, and that was that if our DNA is deteriorating, then somebody, somebodies may well have, in effect, seeded us here, and made an early, albeit somewhat clumsy attempt, to strengthen their own DNA by actually physically mixing with us. When that didn't work out so well, they, or God, as you will, flooded the planet and got rid of the mistakes, and just barely got started all over again. I mean, the whole thing kind of makes sense. If, and if you look at present-day abductions, again, they seem oriented toward genetics and toward reproduction. It seems like a more sophisticated attempt at once what once was a Neville.
 
 [01:52:25] Chuck Missler:  
-Well, I think see, all of this is really tiptoeing around the record that we have, in other words, part of our dynamic is the recognition that we're in possession of a message from that creator, and you can prove it in the sense that we have sixty-six books that we call the Bible that we now have discovered is an integrated message on the one hand, and the second point is that it-you can prove its origin had to be outside the time dimension, the dimensionality of time, and that lays out both the history, but also gives us a clue as to what's really going on, and we're the pawns or prizes, however you want to look at it, of a cosmic conflict, and that's also the interesting conclusion, in effect, of guys like David Jacobs in his way with his recent publication called Threat. That's John Mack.
+Well, I think see, all of this is really tiptoeing around the record that we have, in other words, part of our dynamic is the recognition that we're in possession of a message from that creator, and you can prove it in the sense that we have sixty-six books that we call the Bible that we now have discovered is an integrated message on the one hand, and the second point is that it-you can prove its origin had to be outside the time dimension, the dimensionality of time, and that lays out both the history, but also gives us a clue as to what's really going on, and we're the pawns or prizes, however you want to look at it, of a cosmic conflict, and that's also the interesting conclusion, in effect, of guys like David Jacobs in his way with his recent publication called *The Threat*. That's John Mack's conclusion.
 
 [01:53:18] Art Bell:  
 Yes.
@@ -1418,7 +1418,7 @@ By these aliens,
 Yes. And the purpose of that deception?
 
 [02:01:10] Chuck Missler:  
-Well, that gets into a whole. I think the fundamental purpose of that deception is to thwart the plan of God, and that opens a whole other issue in terms of what is God's plan, and that's a biblical issue. But I think the fact that these beings appear to present themselves as something they're not, that they're from Pleiades or wherever, all of us on?
+Well, that gets into a whole. I think the fundamental purpose of that deception is to thwart the plan of God, and that opens a whole other issue in terms of what is God's plan, and that's a biblical issue. But I think the fact that these beings appear to present themselves as something they're not, that they're from Pleiades or wherever, is all a facade.
 
 [02:01:31] Art Bell:  
 Well, yeah, but according to everything you have said, I don't see how you can be sure these beings are not, in fact, our creators. In other words, you make an argument up to a certain point, and then you suggest they are deceivers. But is it not equally possible they are our creators?
@@ -1703,7 +1703,7 @@ Yeah, no, no, that wasn't my question, by the way. I'd heard this theory about s
 Leffler's on my staff. He's a great guy.
 
 [02:21:30] Caller 12 (Roger):  
-I've been reading your books for about five years, and I have The Creator Beyond Time and Space, or I'm using it for creation science class.
+I've been reading your books for about five years, and I have *The Creator Beyond Time and Space* here. I'm using it for creation science class.
 
 [02:21:36] Chuck Missler:  
 Well, great, thank you.
@@ -1745,7 +1745,7 @@ Hi. How you doing? My name is Martin. I'm in Wasilla, Alaska.
 Yes, sir.
 
 [02:23:40] Caller 13 (Martin):  
-Hey. I'm well in line with all this stuff. I've kind of fallen along these lines. What? What? I, Art, you seem to have a problem with the when you go. Geez, I'm getting excited. I'm terribly sorry.
+Hey. I'm well in line with all this stuff. I've kind of followed along these lines. What? What? I, Art, you seem to have a problem with the when you go. Geez, I'm getting excited. I'm terribly sorry.
 
 [02:23:59] Art Bell:  
 That's quite all right. Just and say what you want to say.
@@ -1820,7 +1820,7 @@ That's a you know conjecture, but now all the world scientists are presently wor
 No, there's lots of stoppers. There's lots of ways to assume that the biblically prescribed scenario might not happen. Except I think it will, and I think there will. In fact, this is interesting. The Book of Revelation does talk about, you know, hailstones of very very large rocks, but obviously not like the kind in the movie, or the kind of asteroids that some of the scientists are concerned about.
 
 [02:31:35] Art Bell:  
-No, we watch some things slam into Jupiter. Why were we sure? I hear not long ago that would have ended all life on Earth. I guarantee.
+Well, we watched some things slam into Jupiter here not long ago that would have ended all life on Earth. I guarantee.
 
 [02:31:41] Chuck Missler:  
 Shoemaker-Levy, you bet that was quite that was impressive.
@@ -1859,7 +1859,7 @@ Ah. In other words, what is their motive? Is what you're really asking?
 Well, not only what is their motive, but are they do they think of themselves as being like soldiers of Satan? Or, I mean, what?
 
 [02:33:07] Chuck Missler:  
-Well, that's Jason. That's a good question because part we obviously only know what we think we know is from these encounters. They do seem to try to convey messages, and the messages are almost universally anti-biblical. Most of the messages, in either openly or subtly, attempt to undermine the biblical view. Now, the question is are they doing this? You know, are they just minions of some higher malevolent power? Or one of the questions that's implied by aspects that inquired by one of the aspects that's implied by your question is are they free agents or are they really somehow, you know, part of a you know a broader system? And no one really knows because we have rather scanty and highly garbled information about them through all these encounters. But we do. It's interesting that even the secular scientists, and I'll use Jacques Vallée and J. Allen Hynek as perhaps the top examples, have come to the conclusion that they indulge in deceit. And one of the things, one of the first questions that we wrestle with, and there's a lot of controversy about, is are they good guys and bad guys? Are there some that are good and some that are bad? You know, there's a lot of people that tend to look to them as the solution for all our world problems. And tragically, there's little substantial evidence of that. Quite the contrary, we get the impression that they pose as benefactors, but in fact carry messages of deceit. So that's one of the reasons those of us that have a biblical view are so quick to tag them or recognize them as being malevolent, either overtly or covertly.
+Well, that's Jason. That's a good question because part we obviously only know what we think we know is from these encounters. They do seem to try to convey messages, and the messages are almost universally anti-biblical. Most of the messages, in either openly or subtly, attempt to undermine the biblical view. Now, the question is are they doing this? You know, are they just minions of some higher malevolent power? Or one of the questions that's implied by your, one of the aspects that's implied by your question is, are they free agents or are they really somehow, you know, part of a you know a broader system? And no one really knows because we have rather scanty and highly garbled information about them through all these encounters. But we do. It's interesting that even the secular scientists, and I'll use Jacques Vallée and J. Allen Hynek as perhaps the top examples, have come to the conclusion that they indulge in deceit. And one of the things, one of the first questions that we wrestle with, and there's a lot of controversy about, is are they good guys and bad guys? Are there some that are good and some that are bad? You know, there's a lot of people that tend to look to them as the solution for all our world problems. And tragically, there's little substantial evidence of that. Quite the contrary, we get the impression that they pose as benefactors, but in fact carry messages of deceit. So that's one of the reasons those of us that have a biblical view are so quick to tag them or recognize them as being malevolent, either overtly or covertly.
 
 [02:34:46] Art Bell:  
 All right, first time caller line. You're on the air with Chuck Missler and Dr. Mark Eastman. Hi,
