@@ -250,7 +250,7 @@ I think James was in the final preparations for his book, and he and I talked, a
 James? Is is your book out?
 
 [00:29:38] James Collier:  
-No, the book is not. So let's start from here. I started to do a book called " Was It Only a Paper Moon" for my publishing the company I work for in New York called Victoria House Press, which is the same one that did Vote Scam. And the way I got that was a
+No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a
 
 [00:29:54] Art Bell:  
 Great title, by the way.
