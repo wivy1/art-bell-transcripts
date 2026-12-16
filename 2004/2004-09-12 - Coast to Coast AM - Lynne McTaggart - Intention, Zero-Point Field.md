@@ -1612,7 +1612,10 @@ Okay. Well, I got to tell you that if you got to, this is hard to get your mind 
 Right. But on one level, Lynne, it just doesn't seem like it's happening. I mean, we sit here and talk about it on this program with people who are probably basically in sympathy with it, but all of society is going-or most of it, anyway-the other way. It's a busy world where these sorts of things are not thought about. It's an increasingly complex technical world where we're attached to computers, and so we're just going schoom in the other direction.
 
 [02:49:11] Lynne McTaggart:  
-Well, we're going in the other direction, but you know, pockets of resistance are coming up all over the place. Your audience being one giant one-a big pocket of resistance.
+Well, we're going in the other direction, but you know, pockets of resistance are coming up all over the place. Your audience being one giant one.
+
+[02:49:18] Art Bell:  
+A big pocket of resistance.
 
 [02:49:20] Lynne McTaggart:  
 You know, and you know, people are saying there's something more out there than the lonely view of ourselves that we're given, and that people. This is why know, so many people are working. The whole new age view of how to, you know, recreate, you know, what we think about ourselves is happening in so many different ways. And, you know, we're finding it. As I say, we're having little groups are forming all over Britain and the UK, Britain and the US, of people trying to create, you know, field communities where they are working on this together. And, you know, for anybody interested, please do, you know, visit our website and tap into this because this is what we're trying to promote is people's greater understanding of how to live a better and more unified life.
