@@ -43,7 +43,7 @@ I did. I called. I couldn't get through. Begged him, and then, but I-I'm so glad
 Oh, this is just what I need to hear.
 
 [00:15:40] Caller 2 (Billy):  
-Well, I'm just telling you. I've been trying to get through to you because when you told about the little cat, I cried and I said, " Oh dear God, we got to get him out of there." And it was like something said, " Call and tell him." I said, " I can't just call and predict a big earthquake that he ain't going to listen to me." I said, and then I said, "
+Well, I'm just telling you. I've been trying to get through to you because when you told about the little cat, I cried and I said, " Oh dear God, we got to get him out of there." And it was like something said, " Call and tell him." I said, " I can't just call and predict a big earthquake that he ain't going to listen to me." I said, and then I said, "I can't."
 
 [00:15:58] Art Bell:  
 Well, I appreciate your concern for my little Philippine cat, but what about?
