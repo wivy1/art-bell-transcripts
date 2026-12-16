@@ -371,10 +371,10 @@ That's where they seen. That's where they have seen the aliens, the living alien
 Okay. All right. So that's not the actual crash site.
 
 [00:47:36] Jeremy Meador:  
-No,
+No, I haven't got the actual crash site.
 
 [00:47:36] Art Bell:  
-I haven't got the actual crash site. Okay. Don't worry about it, Jeremy. Go ahead and tell the story, and maybe during breaks or whatever, if you can find GPS coordinates, I would love to give it to the audience. You know, because some people might want to go out there and look around, and they might find something. Jeremy, you get enough people going through an area, you might turn something up.
+Okay. Don't worry about it, Jeremy. Go ahead and tell the story, and maybe during breaks or whatever, if you can find GPS coordinates, I would love to give it to the audience. You know, because some people might want to go out there and look around, and they might find something. Jeremy, you get enough people going through an area, you might turn something up.
 
 [00:47:57] Jeremy Meador:  
 Well, I know that one of the girls still lives on the base of the mountain, still in the same house. So I was going to say, I don't know if she wants people to be out there because that's her actual backyard. She said part of it is that they go down low enough.
