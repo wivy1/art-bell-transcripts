@@ -575,13 +575,13 @@ I'm very glad to be here.
 We have many space-related matters to discuss. However, before we do, 60 Minutes did a real walloper tonight. It was, I believe, their third segment, and it was on climate change. Now, in the past, when you've been on the show, you've been kind of a skeptic. Skeptic on climate change. Skeptic, certainly, on man's part in it. Skeptically, as a general rule, you've been skeptical on the whole issue. A lot's happened between then and now.
 
 [00:39:35] Robert Zimmerman:  
-Yeah. Yeah.
+Yeah.
 
 [00:39:36] Art Bell:  
-Any comments on you know? I mean, the whole Hansen business, the 60 Minutes, all the reports that have been in since we last spoke. Have you moved?
+Yeah. Any comments on you know? I mean, the whole Hansen business, the 60 Minutes, all the reports that have been in since we last spoke? Have you moved?
 
 [00:39:47] Robert Zimmerman:  
-Well, you know, this actually ties to space a little bit with James Hansen's uproar with NASA and their public relations department weeks ago, and it ties into where my skepticism always comes from. Any journalist who is honest about these facts, when you dig into the facts closely, you recognize sometimes how slim the conclusions you often hear, such as on CBS tonight, how slim the facts are that they base those conclusions on. In the last, I'd say, two years, there has been. I don't know how to say this without making it sound like the evidence is too strong. There's been an increasing preponderance, and that's too strong, even. But there's been more evidence implying or suggesting that there has there is increasing temperatures on Earth. But once again, if you study the situation very closely and you look talk to the scientists who are doing the actual research, a lot of them, you get a sense from them that yeah, maybe that's happening. But they're the real down and dirty guys. They're more skeptical. They're willing to say, well, we need to do more research.
+Well, you know, this actually ties to space a little bit with James Hansen's uproar with NASA and their public relations department a few weeks ago, and it ties into where my skepticism always comes from. Any journalist who is honest about these facts, when you dig into the facts closely, you recognize sometimes how slim the conclusions you often hear, such as on CBS tonight, how slim the facts are that they base those conclusions on. In the last, I'd say, two years, there has been. I don't know how to say this without making it sound like the evidence is too strong. There's been an increasing preponderance, and that's too strong, even. But there's been more evidence implying or suggesting that there has there is increasing temperatures on Earth. But once again, if you study the situation very closely and you look talk to the scientists who are doing the actual research, a lot of them, you get a sense from them that yeah, maybe that's happening. But they're the real down and dirty guys. They're more skeptical. They're willing to say, well, we need to do more research.
 
 [00:41:09] Art Bell:  
 Well, actually, one of them that was there tonight said, "Listen, we really want to particularly thank the skeptics, because they've forced us to check and recheck and be damn sure of what we're saying before we say it."
