@@ -1861,7 +1861,7 @@ In other words, there is- how do I say? The ancient church taught that from Adam
 Of course.
 
 [02:08:04] Stewart Best:  
-Because a lot of the other prophecies talk about the thousand-year reign, and the emphatic- I tell you how strong this impression was that it was over and done. It was almost like ancient Babylon. You have been found weighed in the balances, and you have been found wanting. And that America, through its congressmen and through its legislatures and the executive department and the Supreme Court and their decisions, have irritated the Lord to the point where He is going to act.
+Because a lot of the other prophecies talk about the thousand-year reign, and the emphatic- I cannot tell you how strong this impression was that it was over and done. It was almost like ancient Babylon. You have been found weighed in the balances, and you have been found wanting. And that America, through its congressmen and through its legislatures and the executive department and the Supreme Court and their decisions, have irritated the Lord to the point where He is going to act.
 
 [02:08:47] Art Bell:  
 Well, I understand His point of view. Actually, first-time caller line, you're on the air with Stewart Best. Hi.
