@@ -474,7 +474,7 @@ You may be interested to know the biggest effect that they've ever seen was not 
 Yes.
 
 [00:48:23] Russell Targ:  
-What people watch, what scientists like Dean Radin and Roger Nelson watch, is a change in the noise of 30 or 40 random number generators all over the world. And what it appears is that when some momentous, world-class event takes place, then the noise output the random number generators diminishes as they become coherent, as though they are becoming entrained or coherent with the worldwide consciousness.
+What people watch, what scientists like Dean Radin and Roger Nelson watch, is a change in the noise of 30 or 40 random number generators all over the world. And what it appears is that when some momentous, world-class event takes place, then the noise output of the random number generators diminishes as they become coherent, as though they are becoming entrained or coherent with the worldwide consciousness.
 
 [00:48:56] Art Bell:  
 That's right.
@@ -486,7 +486,7 @@ Is one way of looking at it. Now, events like tsunamis, for example, start slowl
 Sure.
 
 [00:49:24] Russell Targ:  
-The very very long time event. So it's tough for a scientist to say in my strip chart that's running, when did the event occur?
+It's a very, very long time event. So it's tough for a scientist to say in my strip chart that's running, when did the event occur?
 
 [00:49:33] Art Bell:  
 Well, according to this article, they began registering the spike about 30 minutes before the actual earthquake itself. You're familiar, of course, with the 9/11 results, and there are so many more
