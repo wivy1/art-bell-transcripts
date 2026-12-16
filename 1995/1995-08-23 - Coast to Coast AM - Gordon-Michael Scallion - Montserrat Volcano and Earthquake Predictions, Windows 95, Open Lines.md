@@ -1688,13 +1688,13 @@ Yes, I did actually have a problem with my video card.
 Oh, your video card?
 
 [02:23:27] Caller 30:  
-Yeah. A conflict?
+Yeah.
 
 [02:23:28] Art Bell:  
-Oh. Well, it wasn't
+A conflict? Oh.
 
 [02:23:30] Caller 30:  
-A conflict. It's one of those 16 million color cards.
+Well, it wasn't a conflict. It's one of those 16 million color cards.
 
 [02:23:34] Art Bell:  
 Right.
