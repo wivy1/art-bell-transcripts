@@ -765,7 +765,10 @@ All right, I I now would like to take a few calls, see what people have to say. 
 Hey, Art. It's Marty. How you doing tonight? I know you're doing great. So I hate to ask that. It's a pleasure to speak to you. Welcome back to the States, Art.
 
 [02:08:29] Art Bell:  
-Thank you. Thank you.
+Thank you.
+
+[02:08:30] Caller 10 (Marty):  
+Thank you.
 
 [02:08:31] Caller 10 (Marty):  
 Sure. My question for Graham. I studied, took a few archaeology classes in college about ten years ago before I got my degree in something else. But professor of mine stated once that the pyramids were covered in marble. That they were actually smooth and they were looted along with all the gold and and everything to to build Cairo. Is there any truth in the fact that there might have been marble,
