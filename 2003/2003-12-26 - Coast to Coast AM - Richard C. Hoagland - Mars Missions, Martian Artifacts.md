@@ -2900,7 +2900,13 @@ Oh, you found it.
 1-800-350-4639. 1-800-350-4639, and you can still go to Enterprise and copy it down at your leisure. And as I said during the month of January, I will finish editing with Laurie Hockola, who is my editor, who is a stunningly talented guy. This thirteen hours, and I guarantee you will not be disappointed.
 
 [02:49:52] Art Bell:  
-All right, I tell you what I would like to do, Richard. In addition to that, now I give you a great big fat plug, right? Thank you. I'd like to get Dr. Hugh Ross on the air on the program, along with you.
+All right, I tell you what I would like to do, Richard. In addition to that, now I give you a great big fat plug, right?
+
+[02:49:57] Richard C. Hoagland:  
+Thank you.
+
+[02:49:57] Art Bell:  
+I'd like to get Dr. Hugh Ross on the air on the program, along with you.
 
 [02:50:04] Richard C. Hoagland:  
 Sure.
