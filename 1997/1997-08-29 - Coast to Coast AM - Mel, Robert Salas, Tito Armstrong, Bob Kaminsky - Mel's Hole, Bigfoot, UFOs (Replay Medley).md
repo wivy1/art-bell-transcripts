@@ -2036,7 +2036,7 @@ All right. Well, I'm not an attorney, but from what you've told me, you didn't c
 I don't know what I considered it. I just being cautious is more than anything. We didn't know what would happen or what would go on, and it was just better that we just bury it. We took photographs.
 
 [01:47:26] Art Bell:  
-Oh, that's the other question. You took it says here ten polarized photographs, right? Do you have those?
+Oh, that's the other question. You took it says here ten Polaroid photographs, right? Do you have those?
 
 [01:47:32] Caller 15 (Bugs):  
 I don't have my three. They burned in my house, burned in 1979. My friends still have theirs.
