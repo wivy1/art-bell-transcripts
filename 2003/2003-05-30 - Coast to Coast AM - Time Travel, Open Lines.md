@@ -1754,10 +1754,10 @@ That doesn't seem fair. They've got you taking the pictures, and then they keep 
 Well, maybe so, but at the time it didn't seem to matter. And finally, I was going down. I'm going to zip through some time here. They told me to go to a park, and I went to this. Involved in this was a girl that was this girl with green eyes, and I told her that she had to stay away from me because I couldn't focus on anything when she was around because she gave me the willies, frankly. So I went out one night by myself without these people, to see what would happen if I went by myself and I took another friend with me,
 
 [01:51:50] Art Bell:  
-And very quickly, and
+And very quickly.
 
 [01:51:52] Caller 19 (Steve):  
-Right in the middle of the field, I was standing there, and I saw a little green ball about the size of a baseball, and it started to enlarge until it got about three feet wide, and then as it settled down to the ground, there was this woman in her living flesh, the girl with the green eyes,
+And right in the middle of the field, I was standing there, and I saw a little green ball about the size of a baseball, and it started to enlarge until it got about three feet wide, and then as it settled down to the ground, there was this woman in her living flesh, the girl with the green eyes,
 
 [01:52:11] Art Bell:  
 Bette Davis, yeah,
