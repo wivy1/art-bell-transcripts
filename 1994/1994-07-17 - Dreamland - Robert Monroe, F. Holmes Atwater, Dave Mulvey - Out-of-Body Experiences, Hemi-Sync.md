@@ -771,7 +771,13 @@ Of course,
 And that is to shake the hands of the creator and say, " It's a great job." Not prostrating and in adoration, but just to say, " You're a real smart one."
 
 [01:09:39] Art Bell:  
-Wow. All right, Mr. Monroe. Let's go to the phones. Every one of them's locked up and wants to talk to you. All right, go ahead. Let's do it. On the wild card line, you're on the air with Robert Monroe. Good good evening.
+Wow. All right, Mr. Monroe. Let's go to the phones. Every one of them's locked up and wants to talk to you.
+
+[01:09:44] Robert Monroe:  
+All right, go ahead.
+
+[01:09:45] Art Bell:  
+Let's do it. On the wild card line, you're on the air with Robert Monroe. Good good evening.
 
 [01:09:49] Caller 2 (Fritz):  
 Hello, this is Fritz calling.
