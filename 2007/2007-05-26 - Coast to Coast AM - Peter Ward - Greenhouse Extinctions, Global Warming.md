@@ -1636,8 +1636,11 @@ Okay.
 [02:28:02] Caller 28 (Sam):  
 And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It's just days that things aren't around, and I was just wondering if if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
 
-[02:28:21] Art Bell:  
-I don't fair comment. That's fair comment. People don't buy happy books, Professor.
+[02:28:21] Peter Ward:  
+I don't know.
+
+[02:28:22] Art Bell:  
+That's fair comment. That's fair comment. People don't buy happy books. Professor?
 
 [02:28:29] Peter Ward:  
 They don't even buy my unhappy books. San Bernardino Strait, seven and a half miles deep. That's news to me. That's pretty deep. It
