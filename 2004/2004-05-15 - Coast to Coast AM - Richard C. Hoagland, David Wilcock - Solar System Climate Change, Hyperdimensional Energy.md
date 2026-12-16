@@ -2053,10 +2053,10 @@ Very quickly,
 Fox has invited Robin and me to be with you at the premiere.
 
 [02:50:55] Art Bell:  
-All right, we will see you in New York, my friend. All right. Congratulations, Richard. See you in New York. All right. Good night. Good night, Richard.
+All right, we will see you in New York, my friend. All right. Congratulations, Richard. See you in New York. All right. Good night.
 
-[02:51:05] Richard C. Hoagland:  
-Good night, Arnie.
+[02:51:03] David Wilcock:  
+Bye, Richard. Good night, Art.
 
 [02:51:06] Art Bell:  
-Good night, Richard C. Hoagland, David Wilcock, and there you have it. Well, everybody, see you tomorrow night. And tomorrow night, another advocate of multiple dimensions, the incredible Dr. Michio Kaku. For me, and for all those who help bring this program to you from the High Desert Night Hall.
+Good night. Richard C. Hoagland, David Wilcock, and there you have it. Well, everybody, see you tomorrow night. And tomorrow night, another advocate of multiple dimensions, the incredible Dr. Michio Kaku. For me, and for all those who help bring this program to you from the High Desert Night Hall.
