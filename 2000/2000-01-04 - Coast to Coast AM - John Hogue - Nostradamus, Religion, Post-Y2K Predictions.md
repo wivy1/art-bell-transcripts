@@ -616,7 +616,13 @@ Yes, but he's buried, as are many people who we later call messiahs and avatars 
 Do you believe he arose from the dead?
 
 [01:02:16] John Hogue:  
-Literal sense, and it has not been proven. Neither has it been disproven. But you know, people. One of the things that is difficult in the case of religions is that many of the, especially the Western religions, base a lot of what they look at on faith, which is fine. But technically speaking, if you base yourself on a faith, it means that you have not actually proven what you believe. To believe is not to know, but to trust in what you don't know. You trust that someone else who has told you that it's so, it has made it so.
+Not in a literal sense, and it has not been proven. Neither has it been disproven. But you know, people. One of the things that is difficult in the case of religions is that many of the, especially the Western religions, base a lot of what they look at on faith, which is fine. But technically speaking, if you base yourself on a faith, it means that you have not actually proven what you believe.
+
+[01:02:42] Art Bell:  
+To believe is not to know.
+
+[01:02:44] John Hogue:  
+But to trust in what you don't know. You trust that someone else who has told you that it's so, it has made it so.
 
 [01:02:50] Art Bell:  
 Faith.
