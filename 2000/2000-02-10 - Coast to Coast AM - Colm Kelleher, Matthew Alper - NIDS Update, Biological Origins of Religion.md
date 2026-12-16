@@ -1131,13 +1131,13 @@ All right, we'll get to that. We're here at the bottom of the hour. I suppose yo
 I don't like to use the word silly. It's just the way we're wired.
 
 [01:38:35] Art Bell:  
-Just not true, in other
+Just not true, in other words.
 
 [01:38:36] Matthew Alper:  
-Words. Right, not
+Right.
 
 [01:38:37] Art Bell:  
-Real.
+Not real.
 
 [01:38:37] Matthew Alper:  
 A misperception, an inherited misperception. All
