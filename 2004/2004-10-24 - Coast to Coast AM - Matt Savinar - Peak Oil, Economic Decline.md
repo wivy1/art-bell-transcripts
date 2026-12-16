@@ -2201,13 +2201,19 @@ Yeah. Well, there will be people living in abandoned gas stations in 50 years st
 Yeah.
 
 [02:52:29] Matt Savinar:  
-You have other people saying, "Well, hey, shale oil is about to come online, and we're going to be back to the good old days."" You know, so you know.
+You have other people saying, "Well, hey, shale oil is about to come online, and we're going to be back to the good old days." You know, so you know.
 
 [02:52:37] Art Bell:  
-All right, look, your message is clear. Our program is over. Your website is `www.lifeaftertheoilcrash.net`. Folks, go there, buddy. Thank you for being here.
+All right, look, your message is clear. Our program is over. Your website is `www.lifeaftertheoilcrash.net`. Folks, go there. Buddy, thank you for being here.
 
 [02:52:47] Matt Savinar:  
-Thank you for having me. And good night.
+Thank you for having me.
+
+[02:52:50] Art Bell:  
+And good night.
+
+[02:52:51] Matt Savinar:  
+Good night.
 
 [02:52:52] Art Bell:  
-Good night. All right. This is Crystal Gayle, and she has just the right words to end this weekend. See you next weekend, everybody. Good night.
+All right. This is Crystal Gayle, and she has just the right words to end this weekend. See you next weekend, everybody. Good night.
