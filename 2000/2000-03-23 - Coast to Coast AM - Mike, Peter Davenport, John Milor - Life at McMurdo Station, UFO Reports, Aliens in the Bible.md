@@ -575,7 +575,7 @@ Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who
 Huh.
 
 [00:52:24] Memphis witness (recording):  
-Anyway, I was going west on Goodland Road. I saw this orange red fireball just going right under it. Looked like it's going, I don't know, probably a thousand miles an hour, not real, real, real fast, but pretty good speed. And it had a at the top of it, it had a real, real bright white light. I mean, real bright white light. This ain't like it. This everything around it was brightened because of that white light at the front of it.
+Anyway, I was going west on Goodman Road. I saw this orange red fireball just going right under it. Looked like it's going, I don't know, probably a thousand miles an hour, not real, real, real fast, but pretty good speed. And it had a at the top of it, it had a real, real bright white light. I mean, real bright white light. This ain't like it. This everything around it was brightened because of that white light at the front of it.
 
 [00:52:57] Peter Davenport:  
 Huh.
