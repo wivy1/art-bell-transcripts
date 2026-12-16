@@ -436,19 +436,19 @@ Shane was in Chesapeake, West Virginia, and it was in a public meeting in a scho
 [00:45:04] Art Bell:  
 All right, let's do it. Here it is.
 
-[00:45:08] Bob Larson:  
+[00:45:08] Bob Larson (recording):  
 So I do.
 
 [00:45:12] Shane (recording):  
 I do.
 
-[00:45:13] Bob Larson:  
+[00:45:13] Bob Larson (recording):  
 Renounce. Say I renounce.
 
 [00:45:17] Shane (recording):  
 So I renounce.
 
-[00:45:24] Bob Larson:  
+[00:45:24] Bob Larson (recording):  
 I renounce all claims. All claims. All claims. To shame.
 
 [00:45:36] Shane (recording):  
@@ -535,31 +535,31 @@ Yes,
 [00:52:46] Art Bell:  
 And a lot of which we can't broadcast. Here it is.
 
-[00:52:52] Bob Larson:  
+[00:52:52] Bob Larson (recording):  
 Who are you?
 
 [00:52:53] Jeff (recording):  
 Who do you think I am?
 
-[00:52:54] Bob Larson:  
+[00:52:54] Bob Larson (recording):  
 I'm asking the questions here. Do you have legal authority? Yes or no?
 
 [00:53:00] Jeff (recording):  
 I was born into him.
 
-[00:53:01] Bob Larson:  
+[00:53:01] Bob Larson (recording):  
 Do you still have remaining legal authority? He's renounced all that. Do you have any remaining legal authority? Yes or no?
 
 [00:53:08] Jeff (recording):  
 No.
 
-[00:53:09] Bob Larson:  
+[00:53:09] Bob Larson (recording):  
 What is your name? Who are you?
 
 [00:53:11] Jeff (recording):  
 I am anger, and I am lies. I am cheat. I am steal, and I am murder.
 
-[00:53:18] Bob Larson:  
+[00:53:18] Bob Larson (recording):  
 I bind all those functions of cheating, lying, stealing, murdering, and all those parts. I bind them together right now. I bind them together. See, I anger. I anger. Murder and the rest. Murder and the rest. Remove the curse. Remove the curse from this man. From this man and his children. And his children and all future generations.
 
 [00:53:47] Art Bell:  
@@ -673,7 +673,7 @@ Yes.
 [01:06:22] Art Bell:  
 Here it is.
 
-[01:06:24] Bob Larson:  
+[01:06:24] Bob Larson (recording):  
 Who are you, anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Who are Yes or no? Yes. What is it? What is it? What legal authority do you have?
 
 [01:06:54] Kevin Thornton (recording):  
@@ -694,7 +694,7 @@ No, he wasn't. I did not know who he was. He was in the audience of about 1,600 
 [01:07:50] Art Bell:  
 One more time, this one I want to hear one more time. This is not a human voice.
 
-[01:07:56] Bob Larson:  
+[01:07:56] Bob Larson (recording):  
 Who are you, Anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Do you? Do you? Yes or no? Yeah. What is it? What is it? What legal authority do you have?
 
 [01:08:26] Kevin Thornton (recording):  
@@ -772,13 +772,13 @@ I. Well, let's play this, and then I'll ask.
 [01:14:40] Chris (recording):  
 What would you have of me? What judgment? Of course.
 
-[01:14:48] Bob Larson:  
+[01:14:48] Bob Larson (recording):  
 Who are you? Who else is there?
 
 [01:14:59] Chris (recording):  
 Generations. Generations. Lust is here.
 
-[01:15:13] Bob Larson:  
+[01:15:13] Bob Larson (recording):  
 What do you mean generations?
 
 [01:15:14] Chris (recording):  
@@ -820,13 +820,13 @@ All right, one more time. Listen very, very carefully to the quality of the voic
 [01:16:52] Chris (recording):  
 What would you have of me? What judgment? Of course.
 
-[01:17:01] Bob Larson:  
+[01:17:01] Bob Larson (recording):  
 Who are you? Who else is there? Did you say pornography?
 
 [01:17:23] Chris (recording):  
 Generations. Lust is here.
 
-[01:17:26] Bob Larson:  
+[01:17:26] Bob Larson (recording):  
 What do you mean generations?
 
 [01:17:27] Chris (recording):  
@@ -925,55 +925,55 @@ This took place in Flagstaff, Arizona, in a conference. Mary was just seated in 
 [01:30:25] Art Bell:  
 Sweet lady, all right. Here is Mary.
 
-[01:30:28] Bob Larson:  
+[01:30:28] Bob Larson (recording):  
 Go right there. Go right there. I confront the spirit of hate right there. I command that spirit. Face me, face me, Jesus. I don't want to run with you. You thought you'd ever, forever. Yeah, didn't you? Didn't you?
 
 [01:30:44] Mary (recording):  
 Yes. Yes, yes, yes! I honor.
 
-[01:30:47] Bob Larson:  
+[01:30:47] Bob Larson (recording):  
 Is that how you got this? With the hatred.
 
 [01:30:49] Mary (recording):  
 Deception. Deception. Deception.
 
-[01:30:52] Bob Larson:  
+[01:30:52] Bob Larson (recording):  
 What kind of deception? Are you part of a curse?
 
 [01:30:55] Mary (recording):  
 Yes, hundreds of years, hundreds of years, hundreds. Yeah,
 
-[01:30:59] Bob Larson:  
+[01:30:59] Bob Larson (recording):  
 Came down through the family line through her brother, didn't it? Passed on to you, didn't it? Did you deceive her?
 
 [01:31:04] Mary (recording):  
 Yes. Yes.
 
-[01:31:05] Bob Larson:  
+[01:31:05] Bob Larson (recording):  
 How did you deceive her? What did you make her believe?
 
 [01:31:07] Mary (recording):  
 Nobody would find out.
 
-[01:31:09] Bob Larson:  
+[01:31:09] Bob Larson (recording):  
 Who is chief among?
 
 [01:31:10] Mary (recording):  
 Herman.
 
-[01:31:11] Bob Larson:  
+[01:31:11] Bob Larson (recording):  
 Herman is the man who put the curse on the family, isn't he?
 
 [01:31:15] Mary (recording):  
 Yes. Yes.
 
-[01:31:16] Bob Larson:  
+[01:31:16] Bob Larson (recording):  
 What nationality?
 
 [01:31:17] Mary (recording):  
 German.
 
-[01:31:17] Bob Larson:  
+[01:31:17] Bob Larson (recording):  
 Who?
 
 [01:31:18] Mary (recording):  
@@ -1012,55 +1012,55 @@ No? We just happen to, I think, to have chosen these examples because men, the d
 [01:34:23] Art Bell:  
 Huh. Ah, okay. One more time, folks, with Mary. She's the only example of a woman we have tonight.
 
-[01:34:30] Bob Larson:  
+[01:34:30] Bob Larson (recording):  
 I confront the spirit of hate right there. I command that spirit. Face me, face me under Jesus. You thought you'd have her forever, didn't you? Didn't you?
 
 [01:34:46] Mary (recording):  
 Yes, yes, yes, yes, I had her.
 
-[01:34:49] Bob Larson:  
+[01:34:49] Bob Larson (recording):  
 Is that how you got this with the hatred?
 
 [01:34:50] Mary (recording):  
 Deception, deception, deception.
 
-[01:34:54] Bob Larson:  
+[01:34:54] Bob Larson (recording):  
 What kind of deception? Are you part of a curse?
 
 [01:34:56] Mary (recording):  
 Yes, yes, hundreds of years, hundreds of years, hundreds. Yeah,
 
-[01:35:00] Bob Larson:  
+[01:35:00] Bob Larson (recording):  
 Came down through the family line through her brother, didn't it? Passed on to you, didn't it? Did you deceive her?
 
 [01:35:05] Mary (recording):  
 Yes. Yeah.
 
-[01:35:06] Bob Larson:  
+[01:35:06] Bob Larson (recording):  
 How did you deceive her? What did you make her believe?
 
 [01:35:08] Mary (recording):  
 Nobody would find out.
 
-[01:35:10] Bob Larson:  
+[01:35:10] Bob Larson (recording):  
 Who is chief of?
 
 [01:35:11] Mary (recording):  
 Herman.
 
-[01:35:12] Bob Larson:  
+[01:35:12] Bob Larson (recording):  
 Herman is the man who put the curse on the family, isn't he?
 
 [01:35:16] Mary (recording):  
 Yes, yes.
 
-[01:35:17] Bob Larson:  
+[01:35:17] Bob Larson (recording):  
 What nationality?
 
 [01:35:18] Mary (recording):  
 German.
 
-[01:35:19] Bob Larson:  
+[01:35:19] Bob Larson (recording):  
 Good is he, though?
 
 [01:35:22] Mary (recording):  
@@ -1105,19 +1105,19 @@ Very, very interesting. You know, a lot of times people think that oh, if I'm go
 [01:40:04] Art Bell:  
 Here it is.
 
-[01:40:05] Bob Larson:  
+[01:40:05] Bob Larson (recording):  
 Get the spirit of murder. You sneaked right in there, didn't you? When nobody was looking, you sneaked in, didn't you? Then you murder.
 
 [01:40:13] Tony (recording):  
 Yeah.
 
-[01:40:15] Bob Larson:  
+[01:40:15] Bob Larson (recording):  
 Well, it wasn't fair, was it? You guys don't play fair, do you?
 
 [01:40:18] Tony (recording):  
 Don't have to.
 
-[01:40:18] Bob Larson:  
+[01:40:18] Bob Larson (recording):  
 You don't have to, do you?
 
 [01:40:21] Art Bell:  
@@ -1171,49 +1171,49 @@ It's a sanitized version.
 [01:46:14] Art Bell:  
 All right, here we go.
 
-[01:46:15] Bob Larson:  
+[01:46:15] Bob Larson (recording):  
 He claimed you, did you?
 
 [01:46:18] Brent (recording):  
 No.
 
-[01:46:18] Bob Larson:  
+[01:46:18] Bob Larson (recording):  
 Twenty-five generations.
 
 [01:46:20] Brent (recording):  
 Yes. We've been here a long time.
 
-[01:46:24] Bob Larson:  
+[01:46:24] Bob Larson (recording):  
 Must not want to give up this body, huh?
 
 [01:46:25] Brent (recording):  
 No.
 
-[01:46:25] Bob Larson:  
+[01:46:25] Bob Larson (recording):  
 But he's a child of God. You don't have legal right anymore, do you?
 
 [01:46:30] Brent (recording):  
 No. Now, blasphemy!
 
-[01:46:34] Bob Larson:  
+[01:46:34] Bob Larson (recording):  
 I put an angel on your left, on your right, behind you, and in front of you, stronger than your angels.
 
 [01:46:46] Brent (recording):  
 Blasphemy!
 
-[01:46:47] Bob Larson:  
+[01:46:47] Bob Larson (recording):  
 What is the key to this curse? Come!
 
 [01:46:49] Brent (recording):  
 He was dedicated to Satan for future generations.
 
-[01:46:57] Bob Larson:  
+[01:46:57] Bob Larson (recording):  
 Twenty-five generations ago?
 
 [01:46:59] Brent (recording):  
 Yes.
 
-[01:46:59] Bob Larson:  
+[01:46:59] Bob Larson (recording):  
 The bloodline was dedicated to the devil.
 
 [01:47:05] Art Bell:  
