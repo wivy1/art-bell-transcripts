@@ -151,7 +151,19 @@ Used to get in bed with me.
 Oh, that's the worst. Now, if there's any sanctuary in the world, we all know it's the bed where you can pull the covers over you.
 
 [00:30:32] Caller 2 (Mary Ann):  
-Well, you know, sleeping with sisters, of course. You know, when someone gets up in the night and they're walking back in the bed, and you can hear them breathing funny and walking up, trying to get back into bed. Yeah. And I would wake up and I would see this, and the bed would go down, and something would get into bed with me. There would be a depression in the bed next. Yes, yes, and then something would get into bed with me, and I could feel it moving, just getting cozy.
+Well, you know, sleeping with sisters, of course. You know, when someone gets up in the night and they're walking back in the bed, and you can hear them breathing funny and walking up, trying to get back into bed.
+
+[00:30:41] Art Bell:  
+Yeah.
+
+[00:30:42] Caller 2 (Mary Ann):  
+And I would wake up and I would see this, and the bed would go down, and something would get into bed with me.
+
+[00:30:47] Art Bell:  
+There would be a depression in the bed next to you.
+
+[00:30:49] Caller 2 (Mary Ann):  
+Yes, yes, and then something would get into bed with me, and I could feel it moving, just getting cozy.
 
 [00:30:55] Art Bell:  
 Cozy.
