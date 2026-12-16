@@ -3306,10 +3306,10 @@ The panic?
 Worst?
 
 [02:34:40] Art Bell:  
-Yeah, absolutely.
+Yeah.
 
 [02:34:41] Alex Heard:  
-That's always possible. I tend to think we're going to muddle through without major dramas and upheavals. But I can't. I couldn't really back that up. That's just the way I feel about it right now.
+Absolutely. That's always possible. I tend to think we're going to muddle through without major dramas and upheavals. But I can't. I couldn't really back that up. That's just the way I feel about it right now.
 
 [02:34:53] Art Bell:  
 Too bad Orson Welles is not still alive. Wildcard line, you're on the air with Alex Heard and Art Bell. Hi.
