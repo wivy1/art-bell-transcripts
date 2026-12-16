@@ -2004,7 +2004,7 @@ Yeah, maybe,
 Gillian.
 
 [02:13:13] Gillian Holloway:  
-Well, real quickly, how long have you been having it? Couple years.
+Well, real quickly, how long have you been having it? Couple years?
 
 [02:13:16] Caller 16 (Andrew):  
 So I've got that.
