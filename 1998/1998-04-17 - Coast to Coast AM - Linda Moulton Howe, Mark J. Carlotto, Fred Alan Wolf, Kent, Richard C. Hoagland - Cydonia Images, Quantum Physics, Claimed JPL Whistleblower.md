@@ -191,7 +191,7 @@ Yeah, and I think that Dr. Carlotto's point about some of those radar images ove
 You had an opportunity to talk to the young man I'm about to interview within the last couple of hours, and your comment to me was you thought he was solid as a rock.
 
 [00:31:49] Linda Moulton Howe:  
-Yes, because you can get a sense of when somebody has not very little academic knowledge, but they know what they've seen and they know what they've heard. Precisely.
+Yes, because you can get a sense of when somebody has very little academic knowledge, but they know what they've seen and they know what they've heard. Precisely.
 
 [00:31:59] Art Bell:  
 All right, that'll be coming up shortly. I want to ask you about one other thing, since you are and have been for so many years an environmental reporter. There is a piece of breaking news from the New York Times that a 75 mile square mile, a piece of the Larsen B ice shelf has broken off at in the Antarctic.
