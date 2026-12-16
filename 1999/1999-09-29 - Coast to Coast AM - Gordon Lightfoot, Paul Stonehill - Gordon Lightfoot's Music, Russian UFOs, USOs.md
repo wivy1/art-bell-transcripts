@@ -107,13 +107,13 @@ So the melody came first, the inspiration for the melody first, and then later t
 Usually, yeah, usually it's that way.
 
 [00:11:07] Art Bell:  
-Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement. Betty loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was "The Watchman's Gone." Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's "The Watchman's Gone" came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on.
+Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement. Betty loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was "The Watchman's Gone." Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's "The Watchman's Gone" came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
 
 [00:12:24] Gordon Lightfoot:  
 Oh my goodness! Yeah. Oh, oh dear.
 
 [00:12:29] Art Bell:  
-During that song, and that was the song that he had fallen in love with."
+During that song, and that was the song that he had fallen in love with.
 
 [00:12:34] Gordon Lightfoot:  
 That particular song is one that we enjoy playing very much on stage too. It stood the test of time. I know that that music is good for people who are having distress. It is very helpful. I've heard about the.
