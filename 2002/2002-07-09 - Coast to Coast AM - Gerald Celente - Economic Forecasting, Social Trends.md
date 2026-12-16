@@ -1431,7 +1431,7 @@ You're probably right, but you know, didn't they just I think decriminalize it i
 Did they really? Yeah, I'm holding on to a story about the attempt to decriminalize up to three ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to three ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but but here you go, Nevada of all places.
 
 [01:57:22] Gerald Celente:  
-Yeah, if this war on drugs is a real loser, as I said, two hundred and fifty billion dollars a year spent, and it's just getting worse. It's you know,
+Yeah, if this war on drugs is a real loser, as I said, $250 billion a year spent, and it's just getting worse. It's you know,
 
 [01:57:32] Art Bell:  
 Of all that we have discussed thus far, Gerald, what is your worst fear?
@@ -1764,7 +1764,7 @@ Yes, I'd like to ask the guest. He seemed to have left out the military threat, 
 Okay. There's China. There's Cuba. There's North Korea, and then there's the the terror mongers. But yeah, okay. You wanna you wanna talk about China or even even even Russia for that matter?
 
 [02:19:25] Gerald Celente:  
-Well, you know, they're minimal threats compared to you know who we are and what we have, and we have a military budget around four hundred billion dollars. You know, I think China's is around seventeen to twenty billion now, maybe thirty-five, depending on whose number you look at. And Russia, of course, is probably down in under ten billion. I mean, they're no match. And I always get a kick out of you know, like you know, the North Korea has missiles. So what? You know, we got the thirty thousand of them, and we can make the country dust in six seconds.
+Well, you know, they're minimal threats compared to you know who we are and what we have, and we have a military budget around $400 billion. You know, I think China's is around seventeen to twenty billion now, maybe thirty-five, depending on whose number you look at. And Russia, of course, is probably down in under ten billion. I mean, they're no match. And I always get a kick out of you know, like you know, the North Korea has missiles. So what? You know, we got the thirty thousand of them, and we can make the country dust in six seconds.
 
 [02:20:01] Art Bell:  
 Well, the ones that would worry about that would be the South Koreans.
