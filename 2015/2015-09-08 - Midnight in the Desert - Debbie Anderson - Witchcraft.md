@@ -2221,7 +2221,7 @@ Then that's greed, and that is definitely wrong.
 I see. All right. Very, very, very, very interesting. Let's let's go to the phone and whoever is next looks like Pocatello. Hi, Pocatello, Idaho. You've got about three seconds. One, two, three. Buffalo, New York. It's your turn. Hi.
 
 [02:16:06] Caller 20 (Marlene):  
-Hi, Art. Hi, Debbie. Hi, Art. I just wanted real quick tell you that Marlene from Buffalo and I'm the one that called you the first week you were on the air and I told you to surround yourself with white light.
+Hi, Art. Hi, Debbie. Hi, Art. I just wanted real quick tell you that I'm Marlene from Buffalo, and I'm the one that called you the first week you were on the air and I told you to surround yourself with white light.
 
 [02:16:19] Art Bell:  
 I I tried it.
