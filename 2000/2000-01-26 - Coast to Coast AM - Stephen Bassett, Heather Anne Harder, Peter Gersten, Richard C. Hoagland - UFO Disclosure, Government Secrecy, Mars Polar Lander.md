@@ -1958,10 +1958,10 @@ Right.
 So if it responded and they got a successful detection this afternoon, it means there's nothing wrong with the X band receiver on the spacecraft.
 
 [02:42:29] Art Bell:  
-Well, if there's nothing wrong with the X band receiver,
+Well, if there's nothing wrong with the X band receiver, then what Cook said is a lie.
 
 [02:42:33] Richard C. Hoagland:  
-Then what Cook said is a lie. Because remember, we have a broken antenna on on Galileo.
+Because remember, we have a broken antenna on on Galileo.
 
 [02:42:39] Art Bell:  
 Wait a minute. That would imply I didn't realize what you had said. Apparently, before you're saying we transmitted on X band and commanded it to transmit to us on UHF.
