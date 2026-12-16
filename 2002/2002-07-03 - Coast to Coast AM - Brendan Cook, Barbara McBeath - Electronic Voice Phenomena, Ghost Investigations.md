@@ -2080,8 +2080,8 @@ And you still hear the same thing, caller?
 [02:03:01] Caller 13:  
 I still hear the same thing. My friend is still outside.
 
-[02:03:04] Unknown Speaker 18:  
-I'm now. I'm hearing out by the south side.
+[02:03:04] Barbara McBeath:  
+Now I'm hearing out by the south side.
 
 [02:03:06] Caller 13:  
 I'm going to listen and try to hear my friend.
@@ -2107,11 +2107,8 @@ Very carefully.
 [02:03:27] Brendan Cook:  
 It's extremely easy. As I've mentioned, I started out as a skeptic. I didn't. I mean, I believed in ghosts, but I did not believe in the EVP phenomenon. And it really all it took was me taking a little ten dollar tape recorder out with a brand new tape and trying it. And it probably took me three times until I received a voice, and ever since then I've just been fascinated. Okay,
 
-[02:03:51] Caller 13:  
-It
-
-[02:03:52] Unknown Speaker 18:  
-Really doesn't matter whether it's an expensive recorder or a cheap one. Oh, okay. You can record EVP on any tape recorder.
+[02:03:52] Barbara McBeath:  
+It really doesn't matter whether it's an expensive recorder or a cheap one. Oh, okay. You can record EVP on any tape recorder.
 
 [02:04:02] Caller 13:  
 On any tape, then. Okay. Oh, thank you. I think I'll give that a whirl.
@@ -2137,13 +2134,13 @@ Yeah, I was I was wondering, have they ever decided to go into like a place wher
 [02:04:31] Art Bell:  
 Yeah, battlefields, battlefields. That's question you two. Have you ever gone to like Gettysburg, whatever?
 
-[02:04:38] Unknown Speaker 19:  
+[02:04:38] Unknown Speaker 18:  
 We haven't gone to Gettysburg. We've gone up to areas where there have been
 
 [02:04:44] Brendan Cook:  
 Massacres,
 
-[02:04:44] Unknown Speaker 20:  
+[02:04:44] Unknown Speaker 19:  
 Massacres, and things like that in in the old west days.
 
 [02:04:51] Art Bell:  
@@ -2233,7 +2230,7 @@ Is your is your name Randy?
 [02:07:47] Caller 15 (Randy):  
 Yes, it is.
 
-[02:07:49] Unknown Speaker 21:  
+[02:07:49] Unknown Speaker 20:  
 That's one thing that I've noticed when we've when we have audibly heard them. It sounds like it comes from nowhere. I mean, you can't pinpoint where this where it's coming from. It sounds like it's all around you.
 
 [02:08:01] Caller 15 (Randy):  
@@ -2248,7 +2245,7 @@ Oh, it, it, THX and all has nothing on it. It was amazing.
 [02:08:18] Art Bell:  
 Well,
 
-[02:08:19] Unknown Speaker 22:  
+[02:08:19] Unknown Speaker 21:  
 Your recorder and go out into your garage again.
 
 [02:08:21] Brendan Cook:  
@@ -2269,7 +2266,7 @@ I am interested. Thank you.
 [02:08:54] Art Bell:  
 Good night, you two.
 
-[02:08:56] Unknown Speaker 23:  
+[02:08:56] Unknown Speaker 22:  
 Good night.
 
 [02:08:57] Art Bell:  
