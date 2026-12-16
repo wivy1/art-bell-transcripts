@@ -35,7 +35,7 @@ Three feet above sea level, and what is the projected storm surge there?
 Anywhere from maybe 12 to 15 feet.
 
 [00:09:34] Art Bell:  
-12 and to 15 feet. So in other words, you could get as much as 12 feet of water right there.
+12 to 15 feet. So in other words, you could get as much as 12 feet of water right there.
 
 [00:09:44] Mark Sudduth:  
 Yes, we can have twelve, maybe fifteen feet of water rising in here, coming in rapidly. That'll have some waves on top of it, perhaps, and it's just not a good thing to be in. I learned that. Seeing the damage after Katrina.
@@ -77,7 +77,7 @@ What happened?
 Southwest Florida coast will get storm surge.
 
 [00:11:54] Art Bell:  
-Yeah, Mark. What if you can? What happened to this hurricane to cause it to suddenly grow like this. Was it the warm waters of the Gulf? I mean, they just didn't expect it to be a three. They were forecasting originally one, maybe right two at the most, and here it is three already.
+Yeah, Mark, if you can, what happened to this hurricane to cause it to suddenly grow like this? Was it the warm waters of the Gulf? I mean, they just didn't expect it to be a three. They were forecasting originally one, maybe right two at the most, and here it is three already.
 
 [00:12:12] Mark Sudduth:  
 Correct. That just goes to show that the intensity forecasting for a hurricane is very difficult to understand that thermodynamic relationship between the hurricane's interface with the ocean and the atmosphere. They were hoping that the shearing winds would tear it apart and keep it from strengthening, but the hurricane was moving with the flow, so the shear was not as bad.
