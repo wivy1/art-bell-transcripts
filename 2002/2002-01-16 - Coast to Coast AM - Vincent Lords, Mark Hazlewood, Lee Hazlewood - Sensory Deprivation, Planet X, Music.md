@@ -1682,7 +1682,19 @@ Right. That is true. But it all boils down to the individual. I mean, if you cha
 All right, well, okay. I see you meet that far. Wildcard line, you're on the air with Mark Hazlewood. Hello.
 
 [02:04:02] Caller 7 (Kat):  
-Good evening, gentlemen. Or good morning, as it may be. Probably morning for most. This is Kat near San Francisco. Yes, sir. I will probably ignore any mass exodus. First of all, I'm older than you, Art, and I'm an old warhorse. Well, sustained much damage to the body, not much use to anybody but myself and my cats.
+Good evening, gentlemen. Or good morning, as it may be.
+
+[02:04:05] Art Bell:  
+Probably morning for most.
+
+[02:04:08] Caller 7 (Kat):  
+This is Kat near San Francisco.
+
+[02:04:11] Art Bell:  
+Yes, sir.
+
+[02:04:13] Caller 7 (Kat):  
+I will probably ignore any mass exodus. First of all, I'm older than you, Art, and I'm an old warhorse. Well, sustained much damage to the body, not much use to anybody but myself and my cats.
 
 [02:04:34] Art Bell:  
 So I think you and your cats are going to ride it out.
