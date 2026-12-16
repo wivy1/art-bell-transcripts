@@ -3129,7 +3129,7 @@ So maybe that isn't what he wanted, or maybe he couldn't do it, or maybe, as Ted
 On the toll-free line, you're on the air. Hello, where are you calling from, please?
 
 [03:15:38] Caller 48:  
-I'm calling from Yell, Washington. And good morning to you.
+I'm calling from Yelm, Washington. And good morning to you.
 
 [03:15:40] Art Bell:  
 Well, good morning to you. But we're holding this open for for Ohio.
