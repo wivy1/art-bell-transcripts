@@ -743,10 +743,10 @@ Four hours out of Denver.
 And good sixty, good 160 200 miles
 
 [00:35:08] Art Bell:  
-Away. And that's as close as you can identify it. Were you going north, south, east, west? No, the
+Away. And that's as close as you can identify it. Were you going north, south, east, west?
 
 [00:35:13] Caller 5:  
-Way they transported all the workers, they they said that the only trucks they could rent were these huge moving buses. They were like buses, but no wind with no windows.
+No, the way they transported all the workers, they they said that the only trucks they could rent were these huge moving buses. They were like buses, but no wind with no windows.
 
 [00:35:23] Art Bell:  
 No windows, so you didn't know where you were going.
