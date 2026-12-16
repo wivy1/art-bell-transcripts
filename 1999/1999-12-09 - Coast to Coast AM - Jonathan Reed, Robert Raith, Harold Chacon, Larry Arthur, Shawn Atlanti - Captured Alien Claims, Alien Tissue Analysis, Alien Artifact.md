@@ -1327,7 +1327,7 @@ Why?
 Well, the proposition that was presented to us was to basically let this tape be put into another program similar to the one that Bob Kiviat had produced, and I did not want the the sanctity and the quality of this to be cut up compromised, and if that was going to be the case, then I wouldn't sell it. I would produce it myself and let the public see it and decide for themselves in in its true form.
 
 [01:53:28] Robert Raith:  
-There was also from a gentleman in Japan.
+There was an offer from a gentleman in Japan.
 
 [01:53:33] Art Bell:  
 Oh, who is this?
