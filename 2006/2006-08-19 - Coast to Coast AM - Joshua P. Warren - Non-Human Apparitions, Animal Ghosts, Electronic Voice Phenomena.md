@@ -969,7 +969,7 @@ Okay.
 Great. Well, first I want to say I'm a longtime listener, first time caller, so it's great to finally get through. I have just two quick things to say, and then a question. One is, I wanted to say, as far as when we were talking, you were talking about the animal ghosts. I firmly, you know, have had experiences with a dog from my childhood that had passed away, and actually, the dog was very sick while I was out of town attending a summer program at a college when I was 16, and I truly believe the dog waited to die until I got home because the dog was very old and sick, and it was about three years after that, I literally saw a dent in my bed where the dog used to lay, and could just feel the presence of the dog. That's the only time I've ever felt the presence of that particular dog. But
 
 [02:20:26] Art Bell:  
-Had thousands of emails like that, huh?
+You had thousands of emails like that, huh?
 
 [02:20:28] Caller 17 (Amy):  
 Yeah, I mean, and since then, never felt the presence of her. But it was about a year or two after she passed away. You know, firmly believe that she was there that night. But
