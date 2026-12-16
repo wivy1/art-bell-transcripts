@@ -77,7 +77,7 @@ Sure. What is the state- the cutting edge of the path toward artificial intellig
 Okay, so that requires a long answer. So I could talk about the various application domains where we have made significant progress, and I already mentioned a couple of them, like speech recognition, face recognition, chess, car driving, and so on. So then I could also talk about various approaches towards AI, and maybe I should concentrate first on that. And there is, for instance, the neural network approach, where we are heavily inspired by nature. So the human brain is a neural network. We try to understand it as well as possible, and then simulate something closely or loosely inspired on a computer. That's a huge area across many disciplines, and a lot of progress has been done in this area, and for instance, two years ago, the European Union has announced the biggest research project ever in history in Europe. It's one billion euro invested in, I think, eighty or so research institutes to simulate a whole human brain within the next ten years.
 
 [00:11:36] Art Bell:  
-You think that is possible?
+Do you think that is possible?
 
 [00:11:39] Marcus Hutter:  
 I don't think they will get there within the ten years. They will make significant progress. Maybe it takes twenty or thirty years. Eventually, I think we will be able to get there. Ten years is a bit over ambitious. Yeah, but I like the goal in principle. So that's the neural network approach. I can talk more about that, but that's actually not my area of research, or I now tell you a little bit about the other approaches.
@@ -836,7 +836,7 @@ Yes, that is right. I don't know what it is, right? I mean, maybe you can, if yo
 Okay. Here's a question for you: Are- if a brain is downloaded into a computer, would it actually still be that person or simply a good clone? Or does is it we're just talking about the same thing? It is that person, right, professor?
 
 [01:36:42] Marcus Hutter:  
-So, people diverge on this question, so it's not that we scientists or philosophers all agree on that. I believe, because of several philosophical and psychological arguments, that it's still this person. Although we have to define what it does it mean to be this person. I gave you the analogy: if I go to bed and sleep and wake up in the morning, right? Am I still the same person?
+So, people diverge on this question, so it's not that we as scientists or philosophers all agree on that. I believe, because of several philosophical and psychological arguments, that it's still this person. Although we have to define what it does it mean to be this person. I gave you the analogy: if I go to bed and sleep and wake up in the morning, right? Am I still the same person?
 
 [01:37:10] Art Bell:  
 Right.
@@ -1110,7 +1110,7 @@ Yep, that's right. Okay. Hey, Art. Hey, Art. Thinking of you, Ben's family. May 
 Thank you,
 
 [02:04:16] Caller 7 (Blackthorne):  
-Professor Hutter. Let's say 20 years down the road, your work in and all your goals are achieved, and you create this being that is self-conscious, self-aware, can make decisions on its own, and let's say in 20 years down the road, let's say you're working with Google, and this being that you've created decided that it wants to be free, is it going to? Just thinking in the future, do you picture these beings that you're going to create in the future? Once you achieve your goals, they'll be able to make these decisions and break away from the companies, or will they be like these corporate slaves?
+Professor Hutter. Let's say 20 years down the road, you're working and all your goals are achieved, and you create this being that is self-conscious, self-aware, can make decisions on its own, and let's say in 20 years down the road, let's say you're working with Google, and this being that you've created decided that it wants to be free, is it going to? Just thinking in the future, do you picture these beings that you're going to create in the future? Once you achieve your goals, they'll be able to make these decisions and break away from the companies, or will they be like these corporate slaves?
 
 [02:04:58] Marcus Hutter:  
 I don't think that it's easy to enslave a system. Whoops, what was that? A system which is more intelligent than yourself. There are some fun experiments, sort of the boxing experiment. You put an AI in a box, and it tries to convince you to let it out by all kinds of means, and usually, you know, it will work and it will solve the problem. So I think once machines achieve human level intelligence, they have the capacity to free themselves easily. Maybe they don't have the motivation to do so. I think it's likely that they will be motivated to do so. But you could think of you know individuals which are very happy. You know, where the goal of their life is to serve others, even if they're more intelligent than their masters. So that could be. I think it's less likely than the other scenario that they free themselves. Yeah, I think that answers your question.
