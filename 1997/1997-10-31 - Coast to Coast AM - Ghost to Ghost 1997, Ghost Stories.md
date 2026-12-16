@@ -808,7 +808,7 @@ Taking your calls on the wildcard line at area code 702-727-1295. That's area co
 It is good morning. We are telling ghost stories this night as Coast to Coast AM continues in overtime because of the way Halloween is arrayed on a Friday going into a Saturday. It was absolutely irresistible. All right, back to the phones we go, and the ghost stories continue. First time caller line, you're on the air. Good morning.
 
 [01:33:38] Caller 10 (Cindy):  
-Good morning, Art. Hi, Cindy. Calling from Salt Lake.
+Good morning, Art. Hi. Cindy, calling from Salt Lake.
 
 [01:33:42] Art Bell:  
 It's interesting, Cindy. Apparently, you just had a snowstorm in Salt Lake. Is that correct?
@@ -1075,10 +1075,10 @@ No, no, big bang on my door. Yes.
 Yes. Yeah. What time was that approximately? Think it was 12:30, 1:30 over there in Nevada.
 
 [01:51:00] Art Bell:  
-It seems to me it was like between twelve thirty and one, but I don't remember precisely. It scared the hell
+It seems to me it was like between twelve thirty and one, but I don't remember precisely. It scared the hell out of me.
 
 [01:51:05] Caller 13:  
-Out of you. That night, something happened to me. I was in my shop. I like to work on rocks and jewelry and stuff, you know. When I'm off in the evening, sure. I like listening to you once in a while,
+That night, something happened to me. I was in my shop. I like to work on rocks and jewelry and stuff, you know. When I'm off in the evening, sure. I like listening to you once in a while,
 
 [01:51:15] Art Bell:  
 Sure.
