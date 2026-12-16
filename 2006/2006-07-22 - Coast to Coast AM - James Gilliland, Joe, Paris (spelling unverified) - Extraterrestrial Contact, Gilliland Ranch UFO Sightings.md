@@ -661,10 +661,10 @@ Absolutely, the other guy is also a pilot, and my background is in aviation, als
 Okay, is the other gentleman also there?
 
 [01:28:19] Joe:  
-Yes, put them on.
+Yes.
 
 [01:28:21] Art Bell:  
-Put them on by all means. Put them on. This really helps. I don't know what you can say, folks. This is
+Put them on. Put them on by all means. Put them on. This really helps. I don't know what you can say, folks. This is
 
 [01:28:29] Paris:  
 Hi, Art.
