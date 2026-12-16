@@ -350,10 +350,10 @@ No, I do not.
 Ah, you believe the universe then was created by others?
 
 [00:31:02] William Henry:  
-A far more magnificent being than the jealous and hateful God that is described in the Old Testament and carried through into the New Testament. I mean, the God that's presented in the Old Testament is a totally fallible being. It seems to me that the all beneficent creator of the universe would be more of a of being of perfection and purity.
+A far more magnificent being than the jealous and hateful God that is described in the Old Testament and carried through into the New Testament. I mean, the God that's presented in the Old Testament is a totally fallible being. It seems to me that the all beneficent creator of the universe would be more of a of being of perfection and purity. A lot of what is called hatred or fear of God, though, is read into all of that by man.
 
-[00:31:31] Art Bell:  
-A lot of what is called hatred or fear of God, though, is read into all of that by man. I too have always felt that this fear of God is silliness. There should not be a fear of God, if God is the being that we imagine him to be. There would be no need for fear. So I agree with that, but I'm not sure that I agree with your leap to believe that. It sounds like you've got a disturbed cat in the background. Thank you.
+[00:31:40] Art Bell:  
+I too have always felt that this fear of God is silliness. There should not be a fear of God, if God is the being that we imagine him to be. There would be no need for fear. So I agree with that, but I'm not sure that I agree with your leap to believe that. It sounds like you've got a disturbed cat in the background. Thank you.
 
 [00:32:08] William Henry:  
 I'm so sorry. That is my sister's cat Opie. He's normally very polite, but tonight he decided he had something to say.
