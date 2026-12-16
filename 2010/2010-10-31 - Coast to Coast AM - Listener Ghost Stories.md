@@ -558,7 +558,7 @@ Sounds like you're off on another planet right now. You need to get closer to th
 All right, how's this? Better?
 
 [01:10:31] Art Bell:  
-Little better, little better.
+Little better.
 
 [01:10:32] Caller 13 (Robert):  
 Okay, let me try that there. All right, ah, my three-year-old, by the way, is a huge fan of the show. He refers to you as the Boo Man or the Boo Guy. He loves. First time he ever heard your show was the Halloween one, the ghost stories.
