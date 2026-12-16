@@ -955,7 +955,13 @@ But can another person do the kind of work you're doing without having experienc
 Oh, absolutely! You can. It's-it's like getting all the benefits from what I went through, and not have to pay the medical bill. You know, I don't recommend. I have what I call the Dannion Long Course and the Dannion Short Course. Right. The Dannion Long Course is listen to three hours of you and I talk. The Dannion Short Course is pick a screwdriver and a 440 outlet. Any way you want to learn it, it suits me, and we'll all just stand around. I'll wait for you to get up. I don't have a problem about it. I want people to say, " Okay, let's see what happened to this fool, and let's listen to what he's done with it, and let's look at that." And then let's, if it's really done this stuff, and he's been doing this for twenty years, and you know he's been really doing this, then why not? Let's try to find out. He's taking twenty years to figure out what good it is to know that there's a life after death. Not be caught up in that. It is because anybody who's listening or who's not listening that thinks it's not a life after death-that's a fool.
 
 [01:51:31] Art Bell:  
-All right, a personal hard question for you, Daniel. And then this is: Have you ever examined your own reason for doing the work with the dying? All this hospice work. Are you certain that you are not trying to confirm what you believe to be true through your true experiences? In other words, the camp of your work is for you.
+All right, a personal hard question for you, Daniel.
+
+[01:51:34] Dannion Brinkley:  
+No, I love it.
+
+[01:51:35] Art Bell:  
+And then this is: Have you ever examined your own reason for doing the work with the dying? All this hospice work. Are you certain that you are not trying to confirm what you believe to be true through your true experiences? In other words, the camp of your work is for you.
 
 [01:51:58] Dannion Brinkley:  
 Oh, I would say that all of it's for me. That's not the reason, but it's just as selfish as you can possibly be. I honestly admit, and I write in the book that I miss the other side so much. But the closest when I first started doing hospice work, after the first one or two people, which were friends of my father, I started hospice work. With my father asked me to go see somebody that was a friend of his that was in his eighties, and that I had watched through the years the friendship between my father and this person, and because I had helped a bunch of people, you know, deal with this. Sure, he said, " Would you go and talk to the friends of his?" And I went, and that's how I started hospice. But I got, as I got into it, I realized that I missed that place so much. But that's why I did it. I like to be around that place because I can experience a lot of what I experienced. Must be a great comfort for a lot of people.
