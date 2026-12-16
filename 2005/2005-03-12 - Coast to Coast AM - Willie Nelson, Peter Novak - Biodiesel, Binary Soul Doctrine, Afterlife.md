@@ -370,7 +370,7 @@ Yeah, we're actually working on a campaign right now to get the university to pu
 I think so. I couldn't agree more. Thank you very much. It is, yeah, it is, and it's something we can do right now. It's something we can do with no change, and even if you're forced to buy regular diesel at the next stop, for example, you've begun the process. So when you find these locations as are available on that website, where did I put it? `Biodiesel.org` will document the locations for you. Then let's do it now. Let's rock. First-time caller line. You're on the air. Hello.
 
 [00:33:43] Caller 7 (Larry):  
-Hi, Art. This is Larry, Florida. The signal on my cell phone died while I was talking to you during the break.
+Hi, Art. This is Larry again, Florida. The signal on my cell phone died while I was talking to you during the break.
 
 [00:33:50] Art Bell:  
 Yes, sir.
