@@ -558,10 +558,10 @@ Did did any part of your book include a stunt like this?
 You know the there's one part in my book that reminds me. There's two there's there's two parts of my book that remind me this. Is I put a line in my book, in a chapter called Bold Decisions that does say some of the most exciting, adventurous things in your life will happen because you made a bold and irrational decision. And it was my way of saying to people that we all get inspiration. But if you try and think out every decision as if you're buying a home, sometimes you talk yourself out of a good thing.
 
 [00:59:23] Art Bell:  
-It's true. In other words, take a chance every now and then in life, right? Yeah,
+It's true. In other words, take a chance every now and then in life, right?
 
 [00:59:28] Patrick Combs:  
-Exactly.
+Yeah, exactly.
 
 [00:59:28] Art Bell:  
 And have a little fun in life too.
@@ -1038,10 +1038,10 @@ How old are you now, by the way?
 Yeah,
 
 [01:24:45] Art Bell:  
-Still a kid. I
+Still a kid.
 
 [01:24:47] Patrick Combs:  
-Don't think of myself as a kid, but I think of myself as youthful.
+I don't think of myself as a kid, but I think of myself as youthful.
 
 [01:24:50] Art Bell:  
 Well, I mean, it was kind of a thing that a kid would do. In a way, it was youthful. It was kind of a prank. It was. It began innocently enough, really.
