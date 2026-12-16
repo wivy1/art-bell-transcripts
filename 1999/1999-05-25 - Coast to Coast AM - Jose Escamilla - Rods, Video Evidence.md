@@ -1560,8 +1560,11 @@ Yes.
 [01:35:58] Caller 10:  
 So if a rod has very little mass, then the only thing that would allow it to do that would be to be able to go through the void between the atom parts and molecules.
 
-[01:36:14] Jose Escamilla:  
-Yeah, I agree with you. I agree, hundred percent.
+[01:36:14] Art Bell:  
+Yeah, I agree with you.
+
+[01:36:15] Jose Escamilla:  
+I agree, hundred percent.
 
 [01:36:16] Caller 10:  
 Would be the only thing that would allow it to do it.
