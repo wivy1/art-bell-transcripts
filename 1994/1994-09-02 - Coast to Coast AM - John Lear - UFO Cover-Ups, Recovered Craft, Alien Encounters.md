@@ -3114,7 +3114,7 @@ I. I, I, I know, but what is it? Oh, the Masonic Lodge. Oh, the. No, but I can t
 How about the CIA, John? Let's cover them all. KGB. NSA. No.
 
 [03:06:19] John Lear:  
-I'm just a poor old airline pilot.
+No, I'm just a poor old airline pilot.
 
 [03:06:21] Art Bell:  
 All right. Okay. Okay, caller.
