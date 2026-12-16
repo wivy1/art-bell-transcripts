@@ -423,7 +423,7 @@ Well, when you were talking about thousands of people being having to move out o
 Yes, and unfortunately, I feel that in the coming years, it's going to happen again.
 
 [00:39:33] Art Bell:  
-Okay. Well, here we've got, of course, environmental disaster unfolding in front of our very faces. I think in a report that's coming out next week, the scientist is quoted as saying something like, " Not that I think the projections aren't that good, meaning that the projections of doom are good." But he goes on to say, " But because we just can't be that stupid, meaning to let it happen, can we?"
+Okay. Well, here we've got, of course, environmental disaster unfolding in front of our very faces. I think in a report that's coming out next week, the scientist is quoted as saying something like, "Not that I think the projections aren't that good," meaning that the projections of doom are good. But he goes on to say, "But because we just can't be that stupid," meaning to let it happen, can we?
 
 [00:40:03] Evelyn Paglini:  
 I don't think we want to let it happen, but it's going to happen. I think we're not prepared. We still have not reinforced our infrastructure, and it is going to happen again. We're going to have an increase in hurricanes, not only this year but in the coming years. We have a countdown effect coming between now and 2012, and so there's going to be a lot of catastrophes and major devastations that are going to hit the United States as well as around the world,
