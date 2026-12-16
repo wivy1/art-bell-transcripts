@@ -778,7 +778,7 @@ So the short answer is, I think the correct answer may well be all of the above:
 [01:22:01] Art Bell:  
 Oh, good. All right, on the toll-free line, you're on the air with Dr. Richard Boylan. Where are you calling from, please?
 
-[01:22:06] Caller 7:  
+[01:22:06] Caller 7 (Peter Davenport):  
 I'm calling from Seattle, and I've come into the program somewhat late, but I thought I would call to amplify just a bit what you're talking about there. I call because I am the relatively new director of the National UFO Reporting Hotline based in Seattle. I took over that position just about 30 days ago, and I just thought I would call to share with you and with your listeners, the fact that what has come over this hotline in the last 30 days or so is just nothing short of astonishing. And I speak as a relatively experienced ufologist.
 
 I have taken probably at least four calls in the last 30 days. Point of fact, more like the last 15 days, from people who have had, it would appear, if we can believe what they say over the telephone, and in most cases I think we can, appear to have had personal interaction with either ships or beings. And I think it's very important to share with the American, your listeners, the American people, the fact that something clearly is going on that our government is not even talking about. Thought I'd just call to share that with you.
@@ -795,7 +795,7 @@ Oh, yes.
 [01:23:34] Richard Boylan:  
 You know, it was all over the Michigan papers. But I was up in Dayton, Ohio, last weekend at a UFO conference, and asked the audience there how many people heard about the Michigan flap, and Ohio touches borders with Michigan.
 
-[01:23:47] Caller 7:  
+[01:23:47] Caller 7 (Peter Davenport):  
 Doctor,
 
 [01:23:48] Richard Boylan:  
@@ -1113,4 +1113,4 @@ Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you wou
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
 [01:56:20] Unknown Speaker 6:  
-WTAZ, Fort Myer.
+WTAZ, Morton-Peoria.
