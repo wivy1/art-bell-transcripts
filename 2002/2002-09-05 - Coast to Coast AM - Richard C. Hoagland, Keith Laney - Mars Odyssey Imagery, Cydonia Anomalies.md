@@ -2048,7 +2048,7 @@ Well, I'm not sure it doesn't hold water. And could, in other words, the questio
 Of course, it's imaginable. But then, why not give me the image? Why not get it to me?
 
 [01:30:50] Art Bell:  
-Because that would be too direct and too.
+Because that would be too direct and too sensitive.
 
 [01:30:52] Richard C. Hoagland:  
 Well, now it's getting more. If that's Occam's razor, Art, you know, you're sounding a little conspiratorial here.
