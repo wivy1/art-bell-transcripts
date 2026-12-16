@@ -1529,7 +1529,7 @@ Yeah.
 Yes, sir. You're on the air.
 
 [02:19:56] Caller 9 (Vern):  
-My name's Vern. I'm from Astoria, Oregon, and Eugene. I must say, I am very impressed with what I'm hearing from you, intelligence and the whole nine yards. I just want to know if there's any websites or anything I can go to get informed about the stuff you're talking about,
+My name's Vern. I'm from Astoria, Oregon. And Eugene, I must say, I am very impressed with what I'm hearing from you, intelligence and the whole nine yards. I just want to know if there's any websites or anything I can go to get informed about the stuff you're talking about,
 
 [02:20:19] Art Bell:  
 Well, of course, yes. As I mentioned, caller, we have links on my website, and of course,
