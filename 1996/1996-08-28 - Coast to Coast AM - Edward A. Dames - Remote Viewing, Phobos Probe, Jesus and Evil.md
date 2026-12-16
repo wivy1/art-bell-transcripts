@@ -26,13 +26,19 @@ Sure.
 Remote viewing was a government-sponsored project beginning in the late seventies and culminating in the about two years ago with the announcement that the the CIA announcement that it had dropped the program over that almost decade and a half period most of that period, I was the operations and training officer for a unit that did this at the Department of Defense level, and the protocols that we used, the techniques that we used, evolved over that time. And in that in that interim, there was a particular breakthrough discovery that came about as a result of government funding at Stanford Research Institute that led to what, in 1983, when this breakthrough occurred, was termed coordinate remote viewing. What this technique allowed us military intelligence officers to do was learn how natural psychics, gifted natural psychics, use their unconscious to communicate ideas, accurate information about distant targets, a target being a person, a place, a thing, or an event, to their conscious awareness. But the set of protocols, this way that the this natural syntax and grammar for the way in which that communication takes place, was really the the discovery itself. It became a model that allowed those of us who are not gifted psychics, including myself, to be trained to be a gifted natural psychic. And when this training was completed, the team that we had put together became better and more consistent than the best natural psychics in history.
 
 [00:03:05] Art Bell:  
-May I stop you for just one second, Major? Do you have two telephones there? Do you have another telephone by any chance? I do. Can we give it a try? This one sounds kind of strange.
+May I stop you for just one second, Major? Do you have two telephones there? Do you have another telephone by any chance?
+
+[00:03:12] Edward A. Dames:  
+I do.
+
+[00:03:13] Art Bell:  
+Can we give it a try? This one sounds kind of strange.
 
 [00:03:20] Edward A. Dames:  
-Okay. Well, there could be a pretty good reason for that. A lot of people listen to
+Okay. Well, there could be a pretty good reason for that. A lot of people listen to my lines.
 
 [00:03:26] Art Bell:  
-My lines. I'm sure they do. As a matter of fact, I'm sure they do. So if you have another phone with the same number, I mean, can you just easily switch phones, or is that something we have to do at a break?
+I'm sure they do. As a matter of fact, I'm sure they do. So if you have another phone with the same number, I mean, can you just easily switch phones, or is that something we have to do at a break?
 
 [00:03:36] Edward A. Dames:  
 Let me try to do it right now.
