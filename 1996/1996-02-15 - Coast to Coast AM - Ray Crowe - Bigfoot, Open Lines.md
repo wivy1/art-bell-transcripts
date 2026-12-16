@@ -1832,19 +1832,16 @@ It's not a tendency. It's just large population. I
 Know. I know.
 
 [02:35:51] Caller 22 (Mike):  
-And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean just off the top of your head, in terms of an English meaning, not necessarily regarding
+And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
 
 [02:36:04] Art Bell:  
-Marriage. To to seal to. That's the best I can come up with for the moment. To seal to to seal a bargain, to seal a relationship.
+To to seal to. That's the best I can come up with for the moment. To seal to to seal a bargain, to seal a relationship.
 
 [02:36:20] Caller 22 (Mike):  
-Cement, you
-
-[02:36:20] Art Bell:  
-Know,
+Cement, you know, make make solid something like that.
 
 [02:36:21] Caller 22 (Mike):  
-Make make solid something like that. Yeah. Okay. Okay. I was going to suggest a domestic partnership change in the law, such that responsibility for children, responsibility for other family members, would somewhat be separated from two people who just wanted to live together, and it would solve, I think, a whole lot of controversy over the tax code and over, let's say, special privileges, special classes, special categories of. Well,
+Yeah. Okay. Okay. I was going to suggest a domestic partnership change in the law, such that responsibility for children, responsibility for other family members, would somewhat be separated from two people who just wanted to live together, and it would solve, I think, a whole lot of controversy over the tax code and over, let's say, special privileges, special classes, special categories of. Well,
 
 [02:36:55] Art Bell:  
 Right now, right now, with our present tax code the way it is, there's actually a penalty to the partnership that we have that we call marriage, heterosexual marriage.
