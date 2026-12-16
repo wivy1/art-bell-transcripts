@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 We talked to her out in the Pacific Ocean. I think she was about oh, I don't know, 200 miles from Hilo, Hawaii, something along those lines. In fact, here's a little bit of it, so you might remember. This is by amateur radio, the only method of communication she had, and she's on the line right now, so she can hear it. Here we go.
 
-[00:00:21] Susan Meckley:  
+[00:00:21] Susan Meckley (recording):  
 Well, let's see. I'm a 72-year-old great-grandmother. Been a lifelong ambition to take a boat and sail off in the Pacific, and I found that at this age I can no longer safely handle my 46-foot sailboat offshore. It just was too much boat for me, so I traded down to a 32-foot. And although this is like a little toy with not that much room on it, I can handle it. So I left Oakland, California, a couple of years ago, sailed down, spent two years cruising in Mexico, all over, and now I have left Mexico, Puerto Vallarta actually, and heading for Hilo. And I am told that if you do a circumnavigation, the Panama or Mexican mainland to Hilo is the longest open water passage. So far it's been I think 31 or 32 days. I should be there in another two, two and a half days.
 
 [00:01:30] Art Bell:  
