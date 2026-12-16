@@ -752,7 +752,7 @@ Again, another very interesting thing. He says he's been given permission to tal
 Really?
 
 [01:04:58] Glenn Campbell:  
-Now, what does that mean? Does that mean that?
+Now, what does that mean? Does that mean that you're not going to be able to do that?
 
 [01:05:02] Art Bell:  
 Well, I I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
