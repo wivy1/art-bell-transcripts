@@ -475,8 +475,17 @@ Prior to the question.
 [01:01:07] Art Bell:  
 Prior to the question. All right, here we go.
 
+[01:01:10] Barbara McBeath (recording):  
+Can you tell me who you are? My name is Barbara, and this is Brendan.
+
 [01:01:10] EVP recording:  
-Can you tell me who you are? My name is Barbara, and this is Brendan. Three. How old are you? Three. Three.
+Three.
+
+[01:01:10] Brendan Cook (recording):  
+How old are you?
+
+[01:01:10] EVP recording:  
+Three. Three.
 
 [01:01:28] Art Bell:  
 Oh man. On top of the fact that I that's clearly a child's voice.
@@ -622,13 +631,19 @@ On this one, me and Brendan were down in the basement of the house, and we're in
 [01:12:36] Art Bell:  
 Leave us out there. Leave us out there. Okay, here we go.
 
-[01:12:41] EVP recording:  
-What's in front of me, Barb? I don't think anything, Brendan. Of me, Barb?
+[01:12:41] Brendan Cook (recording):  
+What's in front of me, Barb?
+
+[01:12:41] Barbara McBeath (recording):  
+I don't think anything, Brendan.
+
+[01:12:41] Brendan Cook (recording):  
+Of me, Barb?
 
 [01:13:06] Art Bell:  
 No, no, no! Wait a minute! Remember, folks, this is in the dark. In the dark, in a mortician's basement.
 
-[01:13:12] EVP recording:  
+[01:13:12] Brendan Cook (recording):  
 What's in front of me, Barb? You don't think anything.
 
 [01:13:29] Art Bell:  
@@ -724,14 +739,20 @@ In this clip, you're going to hear Brendan. He was up in the funeral director's 
 [01:18:14] Art Bell:  
 Here you go.
 
+[01:18:15] Brendan Cook (recording):  
+Is anyone in here?
+
 [01:18:15] EVP recording:  
-Is anyone in here? Not alive.
+Not alive.
 
 [01:18:29] Art Bell:  
 Wow. Not alive. Not alive. I absolutely agree. That man is saying, "Not alive." Is anyone in here? Not alive. And it's responded to in that way, in that sense, as if you were answering, "Yeah, we're here, but baby, we're not alive." Listen.
 
+[01:18:45] Brendan Cook (recording):  
+Anyone in here?
+
 [01:18:45] EVP recording:  
-Anyone in here? Alive. Alive. Alive.
+Alive. Alive. Alive.
 
 [01:18:57] Art Bell:  
 I can just about picture somebody in an 18-wheeler hanging about 75 miles an hour down one of the freeways here in the West, listening to this, and totally creeping out in the middle of the night. Now, you know, not alive. That seemed to be an answer. We were talking about that a minute ago. He seemed to be responding directly to you, didn't he?
