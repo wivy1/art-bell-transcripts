@@ -2126,7 +2126,7 @@ Yeah, they have some really nice systems. I'll send you an email about it with s
 Please do.
 
 [02:23:23] Caller 15:  
-Yeah, because the other advantage here in Reno, and I'm sure where you're at, the humidity is like 20 most of the time.
+Yeah, because the other advantage here in Reno, and I'm sure where you're at, the humidity is like 20% most of the time.
 
 [02:23:28] Art Bell:  
 Humidity's during the summer here when it's really outrageously hot is down actually in the single digits.
