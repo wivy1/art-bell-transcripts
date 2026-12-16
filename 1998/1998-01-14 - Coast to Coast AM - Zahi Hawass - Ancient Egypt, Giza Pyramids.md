@@ -596,7 +596,7 @@ Oh, hello.
 Yes, you're on the air.
 
 [00:52:27] Caller 1 (Mary):  
-I realize I was on.
+I didn't realize I was on.
 
 [00:52:28] Art Bell:  
 Yeah, turn your radio off.
