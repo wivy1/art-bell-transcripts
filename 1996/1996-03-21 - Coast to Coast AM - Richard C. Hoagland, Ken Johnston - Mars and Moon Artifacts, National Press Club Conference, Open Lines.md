@@ -1085,14 +1085,11 @@ Yes, indeed.
 [01:21:43] Richard C. Hoagland:  
 Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised this on the phone; they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, " I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, " Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
 
-[01:22:07] Art Bell:  
-And
-
 [01:22:08] Richard C. Hoagland:  
-We had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau. Well,
+And we had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau.
 
 [01:22:19] Art Bell:  
-Sure.
+Well, sure.
 
 [01:22:19] Richard C. Hoagland:  
 Which means booking satellite time. We have these huge murals and blowups that we had created for the Press Club that are physical, you know, enlargements of photographs, several feet across, both in black and white and color, unenhanced and enhanced to compare that I'll be able to do in the studio. And barring that, he said he wants to talk to Ken later at some point, and he wants me to send discs, the same disc I'm going to be sending or the same images electronically to your website. I'm going to be sending to Atlanta to John Holliman.
@@ -1104,22 +1101,22 @@ All right.
 So if people want to see this on CNN, you might just give John Holliman a call or send him a fax and encourage him to follow his nose for news.
 
 [01:23:00] Art Bell:  
-Wonderful, Ken. You're a brave man, Richard. So are you. I want to thank you both for being here this morning. We are too
+Wonderful, Ken. You're a brave man, Richard. So are you. I want to thank you both for being here this morning.
 
 [01:23:08] Richard C. Hoagland:  
-Tired, man.
+We are too tired, man.
 
 [01:23:09] Art Bell:  
-I know it's got to be what coming up on four o'clock in Washington, and I
+I know it's got to be what coming up on four o'clock in Washington,
 
 [01:23:12] Richard C. Hoagland:  
-Have a nine o'clock interview tomorrow morning.
+And I have a nine o'clock interview tomorrow morning.
 
 [01:23:14] Art Bell:  
-Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And well, you
+Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And-
 
 [01:23:34] Richard C. Hoagland:  
-Know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you if you if you question me, you know, just you know, don't be shy. The fact that Sara McClendon was there, that she's invited me back, that she wants to introduce me to more people.
+Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you if you if you question me, you know, just you know, don't be shy. The fact that Sara McClendon was there, that she's invited me back, that she wants to introduce me to more people.
 
 [01:23:54] Art Bell:  
 Absolutely.
