@@ -1856,7 +1856,13 @@ That's right. One word. MKaku dot org.
 And we'll propel a few more that way. All right. I've got to let some people ask questions. And on the wildcard line, you're on the air with Professor Kaku. Hello.
 
 [02:36:19] Caller 1:  
-Hi there. Hi. I don't want to sound like a dork because I'm not a college guy, but I have a friend that I guess does the same thing that the doctor does, and he was telling me that things have a tendency to change their properties once they're viewed, and I don't know what that it's called. The doctor may know what I'm talking about, but I'm wondering if our satellites, when we're looking at our universe, if they actually change our properties once we look at them,
+Hi there.
+
+[02:36:20] Art Bell:  
+Hi.
+
+[02:36:21] Caller 1:  
+I don't want to sound like a dork because I'm not a college guy, but I have a friend that I guess does the same thing that the doctor does, and he was telling me that things have a tendency to change their properties once they're viewed, and I don't know what that it's called. The doctor may know what I'm talking about, but I'm wondering if our satellites, when we're looking at our universe, if they actually change our properties once we look at them,
 
 [02:36:45] Art Bell:  
 Well, is that basically correct, Professor? That things tend to change as they are viewed. I've never heard of that.
