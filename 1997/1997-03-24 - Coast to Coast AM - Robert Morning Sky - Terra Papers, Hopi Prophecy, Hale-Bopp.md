@@ -2020,10 +2020,10 @@ Yes, Art.
 Yes,
 
 [03:03:04] Caller 29 (Francis):  
-Francis from
+Francis from Carmichael. I'm tired.
 
 [03:03:06] Art Bell:  
-Carmichael. I'm tired. Are you sound tired, Francis?
+You sound tired, Francis.
 
 [03:03:11] Caller 29 (Francis):  
 I wanted to know your book that's coming out.
