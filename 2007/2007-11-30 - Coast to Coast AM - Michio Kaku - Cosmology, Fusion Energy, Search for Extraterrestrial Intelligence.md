@@ -869,10 +869,10 @@ And searching for signals, right?
 Right. So in other words, we're entering the golden age of SETI. Before it was, you know, a bunch of amateurs, you know, pattering around in their basement. We're entering the golden age, where a) we have the Allen Telescope Array going online, b) Kepler goes up in orbit, we'll know precisely where these Earth-like planets are. We'll look for evidence of liquid water on these planets and amino acids and oxygen. We'll focus the SETI project on precisely these Earth-like twins in outer space, and we could very well hit the jackpot.
 
 [01:35:04] Art Bell:  
-Well, again, I'm going to come right back to this question: What are the odds of detecting relatively incidental transmissions? I
+Well, again, I'm going to come right back to this question: What are the odds of detecting relatively incidental transmissions?
 
 [01:35:11] Michio Kaku:  
-Would give it a few percent. Okay, Given the fact that there are a lot of stars to look for, I would say that for the first time we have a shot now. The probability is no longer point zero zero zero one of finding evidence of intelligent life. I think it's a few percent. That doesn't mean we're going to find it, right?
+I would give it a few percent. Okay, Given the fact that there are a lot of stars to look for, I would say that for the first time we have a shot now. The probability is no longer point zero zero zero one of finding evidence of intelligent life. I think it's a few percent. That doesn't mean we're going to find it, right?
 
 [01:35:32] Art Bell:  
 Even looking at our own incidental transmissions, how far out do you suppose it's realistic to imagine somebody could be receiving signals from Earth?
@@ -995,10 +995,10 @@ Oh, excellent.
 You know, chances are they are carnivorous. You know, predators are smarter than prey. You know, foxes are smarter than rabbits. Rabbits are not too smart. All they have to do is know how to run. But predators-tigers, lions, cats, foxes-are all smarter than prey. And chances are, intelligent life in outer space is sent from predators, just like us. Our eyes are to the front, right?
 
 [01:45:13] Art Bell:  
-Really? You don't imagine that a race of beings millions of years ahead of us would have evolved into peaceful, benevolent, technology-sharing folk. There's a good chance
+Really? You don't imagine that a race of beings millions of years ahead of us would have evolved into peaceful, benevolent, technology-sharing folk?
 
 [01:45:31] Michio Kaku:  
-That they have, but you know, it's not 100%. And well, first of all, they're not going to want to eat us because our DNA is going to be totally different from their DNA.
+There's a good chance that they have, but you know, it's not 100%. And well, first of all, they're not going to want to eat us because our DNA is going to be totally different from their DNA.
 
 [01:45:41] Art Bell:  
 Besides, too far to travel for food. I don't imagine that either.
