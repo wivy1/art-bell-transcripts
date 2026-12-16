@@ -1191,7 +1191,7 @@ Well, there's your picture on the left or the right?
 On the right. I've got several pictures.
 
 [01:37:05] Art Bell:  
-Well, I'm explore the world of Bonnie Crystal. Bonnie Crystal, 21st century exploring technologist, the Underground World of Bonnie Crystal. Your picture on the right. Let me click on it at all.
+Well, I'm explore the world of Bonnie Crystal. Bonnie Crystal, 21st century exploring technologist, the Underground World of Bonnie Crystal. Your picture on the right won't let me click on it at all.
 
 [01:37:16] Bonnie Crystal:  
 Okay. Do you see where it says go thousands of feet under the earth? You're on `telegen.com/crystal.html`.
