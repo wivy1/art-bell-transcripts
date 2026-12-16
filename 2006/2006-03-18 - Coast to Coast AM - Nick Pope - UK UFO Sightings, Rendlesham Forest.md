@@ -1380,10 +1380,10 @@ There are some hints and clues, and certainly I've subsequently seen some interv
 With the recorder,
 
 [01:26:32] Nick Pope:  
-Yes. Where are
+Yes.
 
 [01:26:34] Art Bell:  
-These recordings?
+Where are these recordings?
 
 [01:26:36] Nick Pope:  
 Again, they're all in the public domain.
