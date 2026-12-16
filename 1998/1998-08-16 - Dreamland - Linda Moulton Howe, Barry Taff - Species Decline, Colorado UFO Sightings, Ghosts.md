@@ -479,7 +479,7 @@ In other news, 11 southern and southwestern states hardest hit by the heat wave 
 We'll do what we can, but I hate to put anything else on your legislative plate. But I need you to help me get this LIHEAP program continued. It looks like extreme weather will intensify, not abate, and America needs to be there to help our most vulnerable citizens.
 
 [00:55:22] Heather Scott:  
-In the meantime, the White House continues to dispute reports that President Clinton may admit to a limited physical encounter with former White House intern Monica Lewinsky. The Dow closed 34 points. This is USA Radio News. Six Americans and 12 other activists won't have to do hard labor in the Asian nation formerly known as Burma. USA Today's Connie Lawn reports the government will deport the group instead.
+In the meantime, the White House continues to dispute reports that President Clinton may admit to a limited physical encounter with former White House intern Monica Lewinsky. The Dow closed 34 points. This is USA Radio News. Six Americans and 12 other activists won't have to do hard labor in the Asian nation formerly known as Burma. USA's Connie Lawn reports the government will deport the group instead.
 
 [00:56:48] Connie Lawn:  
 The White House has pleased the American students will be expelled from Burma or Myanmar, but White House spokesman Mike McCurry says the arrest should not have happened in the first place. The White House official says the situation points to the general lack of democracy and human rights in that country. The U.S. has been calling for improvements and greater liberty. Connie Lawn, USA Radio News, the White House.
