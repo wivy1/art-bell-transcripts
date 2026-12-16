@@ -286,7 +286,7 @@ I think it's important that the committee lay out the facts that it can, give de
 [00:57:11] Russ Rothman:  
 Thompson was on ABC this week. His probe starts Tuesday. And in the House, Indiana Republican Dan Burton's committee is looking into foreign contributions.
 
-[00:57:19] Dan Burton:  
+[00:57:19] Dan Burton (recording):  
 We believe that there's a real possibility that China and the Riadys and the Lippo Group were helping set our foreign policy regarding Vietnam and other things, and that's something we can't tolerate. This country should be run by Americans and not by foreign policy and foreign interests.
 
 [00:57:34] Russ Rothman:  
