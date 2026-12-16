@@ -1829,7 +1829,7 @@ And
 [01:54:18] Caller 6:  
 But the ability to move from dead zero to blinding zigzaggy speed is just to me it smacks of magnetism.
 
-[01:54:31] Art Bell:  
+[01:54:31] Brad Steiger:  
 Where did you see this? Where were you?
 
 [01:54:32] Caller 6:  
