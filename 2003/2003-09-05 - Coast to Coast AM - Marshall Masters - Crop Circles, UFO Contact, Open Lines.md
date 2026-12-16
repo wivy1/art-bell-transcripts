@@ -767,10 +767,10 @@ Fine. Which was come with us, come along with us, be with us. And I was very, ve
 Why? I mean, this is what you wanted.
 
 [00:59:32] Caller 4:  
-Because I saw, I fully saw their craft. It was huge, triangular, red, glowing like the sun. Three. But
+Because I saw, I fully saw their craft. It was huge, triangular, red, glowing like the sun. Three.
 
 [00:59:43] Art Bell:  
-You went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
+But you went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
 
 [00:59:47] Caller 4:  
 But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I I firmly know and believe this. We are visited, being visited by multitudes of race races. They are they are very interested in the goings on of Earth.
