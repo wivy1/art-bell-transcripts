@@ -422,7 +422,7 @@ Before, and this was Prentice Hall, big hardcover Prentice Hall book. I intervie
 Oh no!
 
 [00:43:02] Brad Steiger:  
-And he was told to write this book, but he's a musician. He didn't know how to do it. What I did, I on that second morning when I awakened, I called my editor, Prentice Hall, and I said, " Damn, I have a fabulous idea for a book, the Contemporary Revelatory Experience." And he went, " Wow, let's do it." The musician, you know, if he had heard music, spiritual music, he could have put it down. So, art, I think the answer is. Many, many people are contacted, to get certain ideas and concepts out, and they already care. They didn't care if I did it. And how many others? How many others had that same experience? Maybe
+And he was told to write this book, but he's a musician. He didn't know how to do it. What I did, I on that second morning when I awakened, I called my editor, Prentice Hall, and I said, "Tam, I have a fabulous idea for a book, the contemporary revelatory experience." And he went, " Wow, let's do it." The musician, you know, if he had heard music, spiritual music, he could have put it down. So, art, I think the answer is. Many, many people are contacted, to get certain ideas and concepts out, and they already care. They didn't care if I did it. And how many others? How many others had that same experience? Maybe
 
 [00:43:47] Art Bell:  
 He was given a pre-print courtesy copy because they knew he couldn't do it. Yeah, yeah. I mean, think of that. I
