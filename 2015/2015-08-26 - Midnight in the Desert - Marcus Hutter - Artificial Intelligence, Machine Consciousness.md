@@ -812,7 +812,7 @@ Okay, so that's a good question: whether sort of digital computers are enough to
 Most plausibly, it is not different, right?
 
 [01:34:15] Marcus Hutter:  
-Yes, I agree. Most plausible is not because there's no experiment, no motivation. I mean, there's the concept of consciousness. You could argue. I mean, some people do that. You know that, well, or maybe humans have a soul and the brain- the brain has consciousness, and this is something very non-physical, and this cannot be copied into a digital computer. But there's no real support for this hypothesis from all of science.
+Yes, I agree. Most plausible is not because there's no experiment, no motivation. I mean, there's the concept of consciousness. You could argue. I mean, some people do that. You know that, well, or maybe humans have a soul and the brain has consciousness, and this is something very non-physical, and this cannot be copied into a digital computer. But there's no real support for this hypothesis from all of science.
 
 [01:34:42] Art Bell:  
 Well, professor, you brought up the word, not me. Soul.
