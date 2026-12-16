@@ -56,7 +56,13 @@ Fair, of course.
 So there could be something there that I would have certainly missed. I am sure of that. Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
 
 [00:05:20] Zahi Hawass:  
-Oh, do you mean that maybe something like this would be found? Yes. You know, as I told you last time when we meet, that of course, you know, I am a person really who have an open mind. I always try to investigate anything, and even if anyone will talk to me about something, I try to look for that. You know, the only objection that you know maybe this fight that happened for the last two years that I never really respond at all. It's because I thought that try to respond maybe it's wasting of a time. Then what I did for the last three years is working, excavating, trying to reveal the secrets from the sand. And therefore, you know, this time when I decided really to attend this debate, after this long fight, I call it really fight. It was like a war,
+Oh, do you mean that maybe something like this would be found?
+
+[00:05:26] Art Bell:  
+Yes.
+
+[00:05:26] Zahi Hawass:  
+You know, as I told you last time when we meet, that of course, you know, I am a person really who have an open mind. I always try to investigate anything, and even if anyone will talk to me about something, I try to look for that. You know, the only objection that you know maybe this fight that happened for the last two years that I never really respond at all. It's because I thought that try to respond maybe it's wasting of a time. Then what I did for the last three years is working, excavating, trying to reveal the secrets from the sand. And therefore, you know, this time when I decided really to attend this debate, after this long fight, I call it really fight. It was like a war,
 
 [00:06:18] Art Bell:  
 Like a war.
