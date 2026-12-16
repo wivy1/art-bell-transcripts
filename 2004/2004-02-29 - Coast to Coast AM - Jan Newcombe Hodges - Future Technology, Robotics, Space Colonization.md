@@ -1302,10 +1302,10 @@ But until you've done it, how do you really know that you could do it?
 Well, I guess you just have to go on faith.
 
 [01:15:09] Art Bell:  
-Yeah, this so this is
+Yeah.
 
 [01:15:10] Jan Newcombe Hodges:  
-It's what keeps us inventors going.
+This is what keeps us inventors going.
 
 [01:15:11] Art Bell:  
 Yeah, this is all based on on the same base technology, antigravity, teleportation. So far that we've discussed, all based on your central concept of of the frequency of virtually everything. Is that correct?
