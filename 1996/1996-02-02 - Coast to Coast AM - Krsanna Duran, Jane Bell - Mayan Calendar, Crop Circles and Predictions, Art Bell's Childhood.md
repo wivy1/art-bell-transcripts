@@ -2375,7 +2375,7 @@ Wouldn't want to meet that in Long Island, would you?
 No, I wouldn't want to meet it anywhere. But I was just wondering how many people who are just drifting off to sleep listening to that thing came,
 
 [01:56:16] Art Bell:  
-Yeah, we know all the tricks here. East, east to the Rockies. You're on the air with Ma Bell. Hi.
+Yeah, we know all the tricks here. East, east of the Rockies. You're on the air with Ma Bell. Hi.
 
 [01:56:21] Caller 29 (Jeff):  
 Good morning, Mrs. Bell.
