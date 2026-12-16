@@ -260,7 +260,13 @@ Yeah, the aura has an electromechanical aspect to it, and that is able to be pho
 All right, but these photographs we see, Mark, of people with great red or green or around them,
 
 [00:24:22] Mark Smith:  
-I don't want to rain on anybody's parade, but when you see a photograph of somebody, you know, nice smiling face, and they've got their this kind of fuchsia color or something swirling around, that really that might be galvanic skin response, that might be ionization of the atmosphere, but that's not your aura. That's not an aura. It really isn't, and all you have to do is once you learn how to see the aura with your own unaided eyes. This is not third eyesight. You know the third eye. There's supposed to be between the you know the two eyes and the forehead. Right. This is two eyesight. This is not metaphysics. Physics.
+I don't want to rain on anybody's parade, but when you see a photograph of somebody, you know, nice smiling face, and they've got their this kind of fuchsia color or something swirling around, that really that might be galvanic skin response, that might be ionization of the atmosphere, but that's not your aura.
+
+[00:24:43] Art Bell:  
+That's not an aura.
+
+[00:24:44] Mark Smith:  
+It really isn't, and all you have to do is once you learn how to see the aura with your own unaided eyes. This is not third eyesight. You know the third eye. There's supposed to be between the you know the two eyes and the forehead. Right. This is two eyesight. This is not metaphysics. Physics.
 
 [00:25:02] Art Bell:  
 Physics.
