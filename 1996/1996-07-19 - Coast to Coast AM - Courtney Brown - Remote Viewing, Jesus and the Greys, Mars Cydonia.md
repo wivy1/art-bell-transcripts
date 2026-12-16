@@ -1065,7 +1065,7 @@ Believe me, we will. And if you knew how much what you just said sounds like wha
 Courtney
 
 [02:08:32] Art Bell:  
-Well, once again, here I am. My guest is Professor Courtney Brown, and oh my, what a program, huh? We're going to get back to the professor in a moment. He is a tenured PhD professor at Emory University. Dr. Brown heads a group of remote viewers at the Farside Institute, and I have many questions, and I'm sure you do. And I will try my best to get phones open sometime this hour. I think.
+Well, once again, here I am. My guest is Professor Courtney Brown, and oh my, what a program, huh? We're going to get back to the professor in a moment. He is a tenured PhD professor at Emory University. Dr. Brown heads a group of remote viewers at the Farsight Institute, and I have many questions, and I'm sure you do. And I will try my best to get phones open sometime this hour. I think.
 
 [02:09:27] Art Bell:  
 Back now to Professor Brown. Professor, suppose somebody were to go to New Mexico with big digging equipment and explosives and test your your your your theory.
