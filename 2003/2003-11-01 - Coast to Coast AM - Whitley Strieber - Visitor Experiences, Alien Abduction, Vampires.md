@@ -2348,7 +2348,7 @@ Listen to something. This is from the description of their book.
 Fire away.
 
 [02:49:08] Whitley Strieber:  
-We were apropos of us talking about whether or not these people could actually be in human form and among us. This is apparently something from *Sight Unseen*. Three young women, unknown to each other, are mysteriously summoned to "quote unquote" job interviews in ordinary office settings. They encounter human-looking beings who lead them into baffling UFO abduction experiences. And I just thought to myself, is that a statement about the future?
+We were apropos of us talking about whether or not these people could actually be in human form and among us. This is apparently something from *Sight Unseen*: "Three young women, unknown to each other, are mysteriously summoned to 'quote unquote' job interviews. In ordinary office settings, they encounter human-looking beings who lead them into baffling UFO abduction experiences." And I just thought to myself, is that a statement about the future?
 
 [02:49:39] Art Bell:  
 Yeah, maybe.
