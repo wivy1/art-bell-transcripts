@@ -1497,10 +1497,10 @@ I was about 40 miles west on I-40 a quarter after three this morning.
 Yes, sir.
 
 [01:33:03] Art Bell:  
-Okay, I
+Okay.
 
 [01:33:04] Caller 20 (John):  
-Seen something.
+I seen something.
 
 [01:33:07] Art Bell:  
 What did you see?
@@ -1509,10 +1509,10 @@ What did you see?
 You got to excuse me. I'm a little bit excited.
 
 [01:33:10] Art Bell:  
-I understand. Just, just be calm and explain. Were you driving? Well,
+I understand. Just, just be calm and explain. Were you driving?
 
 [01:33:14] Caller 20 (John):  
-I was driving. I drive a truck. And first of all, I hesitated calling because I have a lot of friends that listen to this show.
+Well, I was driving. I drive a truck. And first of all, I hesitated calling because I have a lot of friends that listen to this show.
 
 [01:33:21] Art Bell:  
 I hear you.
