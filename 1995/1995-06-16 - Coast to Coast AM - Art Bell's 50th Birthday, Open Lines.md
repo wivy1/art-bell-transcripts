@@ -3188,7 +3188,7 @@ All right. Let's hear it. Oh my God! Thank you. That was not only excellent. Tha
 Wildcard line, you're on the air. Hello.
 
 [02:39:12] Caller 45 (Jeff):  
-Hello, Art. I wanted to call and wish you happy birthday. This is Jeff from near Clam Lake, Oregon. I'm listening to the mighty 1190 KEX Portland.
+Hello, Art. I wanted to call and wish you happy birthday. This is Jeff from near Klamath Falls, Oregon. I'm listening to the mighty 1190 KEX Portland.
 
 [02:39:20] Art Bell:  
 Well, I'll tell you, it is a mighty one too. KEX is a big station.
