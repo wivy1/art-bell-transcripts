@@ -35,7 +35,7 @@ Yes, I am.
 Okay, and where are you? How how far away?
 
 [00:03:10] Sonny Nestor:  
-Just about five miles, Nesterville.
+Just about five miles, Nestorville.
 
 [00:03:12] Art Bell:  
 Five miles away. All right. What I heard earlier today, when I talked to you, Lawrence, I thought was horrifying. You said you told me. I guess you listen to me at night because you can't sleep at night anyway. Is that right?
