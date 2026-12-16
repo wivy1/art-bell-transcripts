@@ -354,6 +354,12 @@ The issue of time, Dr. Sitchin. It has been a great honor to have you on the pro
 Thank you very much.
 
 [00:38:22] Art Bell:  
-Take care, my friend. Bye bye. Dr. Zecharia Sitchin. And we got- fortunately we were able to cover a lot of things that I wanted to cover, not nearly as much as I wanted to cover, but many of the current events that I'm sure you wanted answers from Dr. Sitchin about. So there you've got it.
+Take care, my friend.
+
+[00:38:23] Zecharia Sitchin:  
+Bye bye.
+
+[00:38:24] Art Bell:  
+Dr. Zecharia Sitchin. And we got- fortunately we were able to cover a lot of things that I wanted to cover, not nearly as much as I wanted to cover, but many of the current events that I'm sure you wanted answers from Dr. Sitchin about. So there you've got it.
 
 Again, he's going to be in Las Vegas on Saturday, November 18th, and the pre-register number is 1-800-332-0099. In some markets, it's arrivederci. For the rest of you, we'll be right back.
