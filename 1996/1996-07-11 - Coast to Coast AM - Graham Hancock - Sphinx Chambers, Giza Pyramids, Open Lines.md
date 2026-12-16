@@ -1411,7 +1411,7 @@ I would just like for you to tell some of your skeptics that if they will take t
 Look, I, sir, sir, sir, I don't mind skeptics. I, I like intelligent conversation, intelligent discourse, even intelligent dissent. It's all fine, and we can sit here and fight intellectually about things, but I know who you're referring to, and I've had it with that guy. I'm not putting up with that kind of stuff anymore. Skeptics, fine. Idiots, not.
 
 [02:23:27] Caller 22:  
-He's a pain in the neck. I tell you, I didn't listen to him. That's the first time I've ever heard him tonight. I listen to you every now and then, and I had never heard of Graham Hancock until I listened to your program. It's been about three weeks ago, and I went right out and got the got the books, and I didn't. I haven't got the Secret of the Sphinx yet, but I intend to get it.
+He's a pain in the neck. I'll tell you, I did listen to him. That's the first time I've ever heard him tonight. I listen to you every now and then, and I had never heard of Graham Hancock until I listened to your program. It's been about three weeks ago, and I went right out and got the got the books, and I did. I haven't got the Secret of the Sphinx yet, but I intend to get it.
 
 [02:23:46] Art Bell:  
 *The Message of the Sphinx*, actually. It's actually called *The Message of the Sphinx*.
