@@ -791,7 +791,7 @@ Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's somethin
 Doctor Dobecki wants to go down twelve meters. Twelve meters. Yes, twelve meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
 
 [01:06:44] Zahi Hawass:  
-I, you know I told you the reason I believe when the committee discussed it, I told you it wasn't a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
+I, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
 
 [01:07:08] Art Bell:  
 Why was Doctor Schor's permit cancelled?
