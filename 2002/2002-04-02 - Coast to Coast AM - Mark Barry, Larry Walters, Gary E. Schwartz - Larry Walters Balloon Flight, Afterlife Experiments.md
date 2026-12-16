@@ -11,250 +11,250 @@ Listen, I'm well aware that our website is approaching a hundred million hits. T
 
 All right. Well, anyway, here it comes. You've never heard anything like this in your life. If you have a recorder, I urge you to roll it about right now. And what you are about to hear is not the urban legend, but the true story of what a man named Larry Walters did. He hooked up balloons to his lawn chair, and oh boy, did he go flying! And I just I would not have believed it until one day a man got hold of me and said that he had the documentation in the form of two-way radio communications that went on between this man and his wife on the ground and authorities on the ground and all the rest of this. And I it was a true mind blower. And I've meant for a long time to repeat it. So tonight I'm going to do so. So at the network, if you would please, segment number one, roll it. My guest on at the last minute is Mark Barry. Mark, welcome to the program.
 
-[00:04:23] Mark Barry:  
+[00:04:23] Mark Barry (recording):  
 Well, welcome. Thank you. I'm in Houston, Texas, and glad to be on your show.
 
-[00:04:28] Art Bell:  
+[00:04:28] Art Bell (recording):  
 Houston, huh? All right. How did- first of all, most people, as I've said, I you know I've read the story of Larry Walters to my audience a couple of times, the man who attached balloons to his wheelchair or wheelchair lawn chair. But a lot of people, I think, don't believe it's a real story for starters. How did you get onto this? And it is a real story, isn't it?
 
-[00:04:51] Mark Barry:  
+[00:04:51] Mark Barry (recording):  
 It is. And for those who are not familiar with the lawn chair pilot, you know, when we explain this incredible, controversial story, most of your listeners probably will not believe what we're about to tell them. I mean, it's just a crazy story. But give you a little history. The reason why I put together and dedicated some research and a website for Larry Walters was a few years ago. I had an aviation website and I kind of stuck an article on there about Larry Walters. Next thing I knew, I was getting a bunch of emails from people from all over the world, basically saying, "Oh, come on, this is one of those urban legends, and you know, this is not true." And-
 
-[00:05:36] Art Bell:  
+[00:05:36] Art Bell (recording):  
 Well, it does sound like one.
 
-[00:05:37] Mark Barry:  
+[00:05:37] Mark Barry (recording):  
 Well, of course, but it was documented in many newspapers and magazines and so on. And so, after I started getting all these emails, I decided to do a little research and found out that there was an audio file from a CB organization out in California called REACT, and they're a nonprofit organization that basically monitors the CB community, and they just happened to be recording what was going on back in 1982, and so they had this audio file. Well, they had never let anybody do anything with it. When I told them that I had been in communication with Larry's family, and that I had done extensive research, and I was doing this out of respect for Larry and his family, I was not doing anything to make Larry look like a psycho. He was a very professional man. I say that in past tense because he's passed away, and they agreed to let me take the audio file and turn it into digital audio- audio, excuse me, and now it's on my website. Okay, even now, people still kind of have a little hard time believing it's true, but it's true.
 
-[00:06:53] Art Bell:  
+[00:06:53] Art Bell (recording):  
 Before the hour's out, we will give the website URL, but I don't want to do it right now.
 
-[00:06:56] Mark Barry:  
+[00:06:56] Mark Barry (recording):  
 That's fine.
 
-[00:06:57] Art Bell:  
+[00:06:57] Art Bell (recording):  
 It'll crash your site.
 
-[00:06:59] Mark Barry:  
+[00:06:59] Mark Barry (recording):  
 Yeah, so that's okay. That's a good problem.
 
-[00:07:01] Art Bell:  
+[00:07:01] Art Bell (recording):  
 You'll learn where your bandwidth limits are.
 
-[00:07:04] Mark Barry:  
+[00:07:04] Mark Barry (recording):  
 Yeah, I'm sure I'll hear from my ISP tomorrow.
 
-[00:07:06] Art Bell:  
+[00:07:06] Art Bell (recording):  
 I you know first of all I don't think what he did, and that this may be a comment on me, but I don't think what he did was so crazy. I've had the dream, all my life, of flight. Broke my arm trying to hang glide. Actually, crashing is when I broke my arm. But I've had this dream all my life, and so I kind of think what he did was neat, really neat, really. And what do you know about his motivation? Do you know anything at all about what he was thinking when he lashed all this together?
 
-[00:07:39] Mark Barry:  
+[00:07:39] Mark Barry (recording):  
 Yeah, that's and that's a very good point because I was thinking about that right before the show this evening. That you know, everybody has some type of fantasy, and a lot of us guys have this fantasy of doing something crazy like going out and you know flying a balloon or something. And Larry did what a lot of us just haven't done, and he actually went out and did it. And to answer your question, Larry, from what I know from my research, he attempted to join the Air Force and could not get in for I believe reasons of poor vision and so he said, as a child, he would watch these airplanes go over his house all the time. And so he decided one day he was going to build his own craft, and that was his inspiration. And-
 
-[00:08:28] Art Bell:  
+[00:08:28] Art Bell (recording):  
 But his craft, of course, was his lawn chair.
 
-[00:08:30] Mark Barry:  
+[00:08:30] Mark Barry (recording):  
 His lawn chair and some weather balloons.
 
-[00:08:33] Art Bell:  
+[00:08:33] Art Bell (recording):  
 And some weather balloons. A little unorthodox. I've often wondered how many weather balloons it would take to lift a lawn chair.
 
-[00:08:42] Mark Barry:  
+[00:08:42] Mark Barry (recording):  
 Well, we know it took forty, thirty-five or forty to get him up.
 
-[00:08:47] Art Bell:  
+[00:08:47] Art Bell (recording):  
 Really?
 
-[00:08:48] Mark Barry:  
+[00:08:48] Mark Barry (recording):  
 Yes, but that shot him up pretty quick.
 
-[00:08:51] Art Bell:  
+[00:08:51] Art Bell (recording):  
 In other words, he what? Off the ground?
 
-[00:08:55] Mark Barry:  
+[00:08:55] Mark Barry (recording):  
 Oh yeah, he sailed so quick that he lost his glasses on launch.
 
-[00:09:00] Art Bell:  
+[00:09:00] Art Bell (recording):  
 Oh my!
 
-[00:09:01] Mark Barry:  
+[00:09:01] Mark Barry (recording):  
 And went up to 16,000 feet before leveling off.
 
-[00:09:04] Art Bell:  
+[00:09:04] Art Bell (recording):  
 This would be a few balloons too many.
 
-[00:09:07] Mark Barry:  
+[00:09:07] Mark Barry (recording):  
 Yeah, I'd say so.
 
-[00:09:08] Art Bell:  
+[00:09:08] Art Bell (recording):  
 But see, my dream was always to sort of hover, maybe a hundred feet above the trees, or something like fifty feet above the tree level, something like that.
 
-[00:09:17] Mark Barry:  
+[00:09:17] Mark Barry (recording):  
 That was his intentions. In fact, if you read my website, it talks exactly about that. How he his plan was to lazily float around the L.A. area.
 
-[00:09:26] Art Bell:  
+[00:09:26] Art Bell (recording):  
 Oh, I'm meant to ask you that. Where was Larry?
 
-[00:09:29] Mark Barry:  
+[00:09:29] Mark Barry (recording):  
 Larry was in a suburb outside of Los Angeles when this whole thing occurred.
 
-[00:09:36] Art Bell:  
+[00:09:36] Art Bell (recording):  
 Now, I'm not a big expert on airports, but I know LAX is really really controlled airspace.
 
-[00:09:45] Mark Barry:  
+[00:09:45] Mark Barry (recording):  
 Oh yeah.
 
-[00:09:46] Art Bell:  
+[00:09:46] Art Bell (recording):  
 Along with Chicago, you know O'Hare and Kennedy, and some of the other big ones, they're really severely controlled.
 
-[00:09:53] Mark Barry:  
+[00:09:53] Mark Barry (recording):  
 Oh yeah.
 
-[00:09:54] Art Bell:  
+[00:09:54] Art Bell (recording):  
 And so they get really nervous when they see things like lawn chairs going to that sort of altitude.
 
-[00:10:00] Mark Barry:  
+[00:10:00] Mark Barry (recording):  
 Well, I'm a pilot myself, oh, and I know that there are many rules and regulations you have to follow to the T, and if you do just the slightest thing wrong in airspace, especially around LAX, you are going to hear about it. And so Larry really did some things wrong. In fact-
 
-[00:10:20] Art Bell:  
+[00:10:20] Art Bell (recording):  
 Had he thought of all this before?
 
-[00:10:23] Mark Barry:  
+[00:10:23] Mark Barry (recording):  
 Had he? Of course.
 
-[00:10:24] Art Bell:  
+[00:10:24] Art Bell (recording):  
 In other words, the fact that he was going to be in LAX airspace.
 
-[00:10:27] Mark Barry:  
+[00:10:27] Mark Barry (recording):  
 Absolutely. In fact, he had- his ground crew had notified the FAA authorities and told them what was going on after launch. He couldn't do it beforehand because obviously they would stop him.
 
-[00:10:38] Art Bell:  
+[00:10:38] Art Bell (recording):  
 But wait a minute. He had a ground crew?
 
-[00:10:39] Mark Barry:  
+[00:10:39] Mark Barry (recording):  
 Oh yes, yeah. In fact, what's really funny, what you're hearing on the tape, is the authorities were contacting him and they kept asking, "What airport did you take off from?" And they're like, "We didn't take off from an airport. We took off at my girlfriend's house." So they're trying to get a little idea of what's going on here.
 
-[00:11:00] Art Bell:  
+[00:11:00] Art Bell (recording):  
 Okay, so then the communication, at least at the beginning, was I take it between Larry in the chair and his girlfriend.
 
-[00:11:09] Mark Barry:  
+[00:11:09] Mark Barry (recording):  
 Yes, there's several characters involved. Larry Walters is the lawn chair pilot, as we refer to him, Carol is Larry's girlfriend. She dominates the conversation. She's basically freaking out on the audio tape because things didn't start out very well because he prematurely launched before. And then you'll hear the ground crew. There's a gentleman named Ron Richland, and they're based at Carol's house. And then you'll hear the authorities. But one thing I will say, you get your audience to imagine this: you've got a guy in a lawn chair with these 40 helium balloons, probably going up 100 plus feet above the lawn chair. It's an incredible sight. He's floating over LAX.
 
-[00:11:55] Art Bell:  
+[00:11:55] Art Bell (recording):  
 Wait a minute. His 40 helium balloons were how far up above him?
 
-[00:12:01] Mark Barry:  
+[00:12:01] Mark Barry (recording):  
 I would say close to a hundred feet above him.
 
-[00:12:03] Art Bell:  
+[00:12:03] Art Bell (recording):  
 Wow!
 
-[00:12:04] Mark Barry:  
+[00:12:04] Mark Barry (recording):  
 Yeah, if you look at the photos on the website, you'll see the pictures taken during and before flight. So you got this guy. He's got a balloon. He's got a gun in his hand because-
 
-[00:12:14] Art Bell:  
+[00:12:14] Art Bell (recording):  
 What kind of gun?
 
-[00:12:15] Mark Barry:  
+[00:12:15] Mark Barry (recording):  
 Well, I think it was a BB or a pellet gun because his intentions was to shoot the balloons one at a time so he can descend. And so you've got this guy with the sodas, the sandwiches. You got a gun, and he's prepared. So he even brought a second pair of glasses, which he did need because he lost the first pair when he launched. So he drifts over LAX. Okay, and a TWA pilot spots him, and you can imagine the conversation that went on in the cockpit, and so what was reported was the TWA pilot reports to LAX saying, "LAX, we've got a guy up here in a lawn chair and balloons, and he's got a gun." And so, like, you want to repeat that?
 
-[00:13:05] Art Bell:  
+[00:13:05] Art Bell (recording):  
 Good powers of observation on the part of a pilot who must have been passing the lawn chair, right? Fairly quickly.
 
-[00:13:12] Mark Barry:  
+[00:13:12] Mark Barry (recording):  
 Exactly. So you can imagine they wanted to report that or not. Well, he caused quite a bit of trouble with the FAA at that time. They went crazy.
 
-[00:13:19] Art Bell:  
+[00:13:19] Art Bell (recording):  
 Did Larry manage? Well, first of all, he assumed what would happen. Do you know offhand? He must have had a plan. In other words, he thought these balloons would take him how high?
 
-[00:13:30] Mark Barry:  
+[00:13:30] Mark Barry (recording):  
 Oh, he only wanted to lift off a couple hundred feet, like you said, and he had no intentions on going over LAX, nor did he plan on shooting up to 16,000 feet.
 
-[00:13:39] Art Bell:  
+[00:13:39] Art Bell (recording):  
 Now at 16,000 feet-
 
-[00:13:41] Mark Barry:  
+[00:13:41] Mark Barry (recording):  
 There is oxygen.
 
-[00:13:42] Art Bell:  
+[00:13:42] Art Bell (recording):  
 Well, there is oxygen, but not very much above about 12,000 or 13,000 feet. When I was in the Air Force, we put on masks.
 
-[00:13:50] Mark Barry:  
+[00:13:50] Mark Barry (recording):  
 Right, and that's the way it is today in the civilian world as well. But at 16,000 feet, you do have enough, but you'll start feeling kind of wheezy. But he wasn't up there for that long. He went up and down, and in fact, when you listen to the audio tape, you'll hear him reporting his altitude. One time he's at eight, next thing he's at six, next time he's at 10,000.
 
-[00:14:09] Art Bell:  
+[00:14:09] Art Bell (recording):  
 How did he know how high he was?
 
-[00:14:10] Mark Barry:  
+[00:14:10] Mark Barry (recording):  
 I believe he had an altimeter with him.
 
-[00:14:12] Art Bell:  
+[00:14:12] Art Bell (recording):  
 I see.
 
-[00:14:13] Mark Barry:  
+[00:14:13] Mark Barry (recording):  
 Hey, he was prepared.
 
-[00:14:15] Art Bell:  
+[00:14:15] Art Bell (recording):  
 It sounds like it. What was his girlfriend's attitude about this?
 
-[00:14:20] Mark Barry:  
+[00:14:20] Mark Barry (recording):  
 Well, she was him and Carol. Larry and Carol planned this quite detailed. They had the maps out. I've got photos of them laying out everything, and they went over everything with a fine tooth comb. And she was really into it. And I think his friends didn't think he was going to do it, but Larry was determined, and it's just an incredible story.
 
-[00:14:45] Art Bell:  
+[00:14:45] Art Bell (recording):  
 There's not too many people who would plan and then actually execute something like this. They would dream of it, but to actually get right down there in the pits and start filling the balloons and
 
-[00:14:56] Mark Barry:  
+[00:14:56] Mark Barry (recording):  
 You're right.
 
-[00:14:56] Art Bell:  
+[00:14:56] Art Bell (recording):  
 And all the rest of that. There's not too many people.
 
-[00:14:58] Mark Barry:  
+[00:14:58] Mark Barry (recording):  
 And that's why Larry is seen as a hero to many people. I've gotten emails from people in Europe that said, you know, there is actually a lawn chair balloon now that they have over in Europe, where there's several little balloons strapped to a lawn chair, and they're selling them like hotcakes over there. They just think Larry is the greatest inspiration to many of us.
 
-[00:15:20] Art Bell:  
+[00:15:20] Art Bell (recording):  
 Now, how did he get back down? Did he manage to, in fact, shoot the balloons one by one?
 
-[00:15:25] Mark Barry:  
+[00:15:25] Mark Barry (recording):  
 And that's a great question. What you're not going to hear on the tape is the descent. And I'll tell you what happens. Larry is now descending. He realizes he's endangering himself, and so he starts shooting these balloons. Right. And the story goes, and this is what his sister had told me over the phone when I talked to her that Larry's descending and he's going over this suburb of L.A. and he's going over this old man's yard and this old man is in the backyard reading the newspaper on a lawn chair. He looks up. He sees Larry.
 
-[00:16:02] Art Bell:  
+[00:16:02] Art Bell (recording):  
 Here comes Larry.
 
-[00:16:03] Mark Barry:  
+[00:16:03] Mark Barry (recording):  
 Yeah, here comes Larry. Boom, right in front of him.
 
-[00:16:08] Art Bell:  
+[00:16:08] Art Bell (recording):  
 What happened to Larry? So, in other words, his plan did work. Then he was descending at a good slow rate. If he could sort of drift over this guy's yard and then plop down.
 
-[00:16:19] Mark Barry:  
+[00:16:19] Mark Barry (recording):  
 Yeah, he landed safely and he was surrounded by kids and the kids took the lawn chair from him and he said to this day he regrets it because he said the Smithsonian wanted the lawn chair. So.
 
-[00:16:31] Art Bell:  
+[00:16:31] Art Bell (recording):  
 I'm astounded that there is any audio of this. I had no idea such a thing existed. You know, and that'll be most of the country as well. They'll be all hearing this for the very first time. Apparently, it's not out much elsewhere, is it?
 
-[00:16:47] Mark Barry:  
+[00:16:47] Mark Barry (recording):  
 Well, no, it is not anywhere. In fact, I've been given exclusive rights to post this on my personal website, and nobody has done it before. And I'm the only one who's been allowed to do that because I've done it. I've done a lot of research. I've done it all in good taste for Larry's memory and his family. And there are some big fans of Larry Walters who are quite familiar with this audio tape, but there are many people who don't even know the story.
 
-[00:17:17] Art Bell:  
+[00:17:17] Art Bell (recording):  
 I'm kind of one of them. The authorities, I take it, after the children, the authorities probably found Larry.
 
-[00:17:24] Mark Barry:  
+[00:17:24] Mark Barry (recording):  
 I'm sorry. What was that?
 
-[00:17:25] Art Bell:  
+[00:17:25] Art Bell (recording):  
 I said after the children took the lawn chair, I assume the authorities found Larry.
 
-[00:17:30] Mark Barry:  
+[00:17:30] Mark Barry (recording):  
 Yes, yes, they found him quite quick, and at first the FAA didn't know what he had done. They knew he had done something wrong. They knew he had violated some rules, but they actually could not do anything to him until they figured out, and he was fined. And but it really really wasn't that big of a deal. And later he went on a little touring circuit and went on David Letterman.
 
-[00:17:54] Art Bell:  
+[00:17:54] Art Bell (recording):  
 I would imagine even the FAA would have some bit of sense of humor about this.
 
-[00:18:00] Mark Barry:  
+[00:18:00] Mark Barry (recording):  
 Yeah, I think privately they snickered about it, and you know, only did what they had to do because, well, that's the FAA.
 
-[00:18:07] Art Bell:  
+[00:18:07] Art Bell (recording):  
 All right. So coming up after the break, at the bottom of the hour, you're going to hear what nobody else has ever heard-the actual voice of Larry Walters and his girlfriend and others as he did what he said he was going to do up in a lawn chair. I'm Art Bell. This is Coast to Coast AM.
 
 Well, all right. So we're back live, and if that was part number one, part number two is the compelling, incredible, actual evidence-the audio evidence of this flight-and you're going to want to listen very carefully to the wife, who is, you know, like totally freaking out, even though she helped plan this for Larry. Now I should also tell you I'm working on a guest right now, who makes some pretty wild claims. He claims, now he's got this contraption, that I'm not sure about yet. I'm not sure about it at all. Using a Briggs and Stratton engine, and he apparently doesn't have a large enough engine to power a man. But he claims that just a little bit bigger Briggs and Stratton engine, and this device would provide personal flight. You know, like a it would be a backpack kind of deal. And you know me, I'm absolutely riveted, fascinated with all of this sort of thing, and so I may pursue him as a guest. I'm not sure yet. I may pursue him as a guest. At any rate, I will continue to pursue these stories. And if you have not yet turned on your tape recorder, you should have. You know, for the background that I just gave you in the first segment, then you're going to want to get it on during the break because I'm telling you folks, this audio is just it's beyond anything you've ever heard in your whole life. So, crank out a tape recorder, and you'll have a little bit of history by the time the hour is over. At any rate, this half hour is over, and when we get back, we'll go right into the audio of what Larry Walters did-the actual communications by radio, of course.
@@ -262,25 +262,25 @@ Well, all right. So we're back live, and if that was part number one, part numbe
 [00:21:56] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
-[00:22:46] Art Bell:  
+[00:22:46] Art Bell (recording):  
 Once again, here we go. Here comes Mark Barry. Mark, are you there?
 
-[00:22:51] Mark Barry:  
+[00:22:51] Mark Barry (recording):  
 I am here.
 
-[00:22:52] Art Bell:  
+[00:22:52] Art Bell (recording):  
 Okay, so this where we hear this tape begin is when?
 
-[00:22:56] Mark Barry:  
+[00:22:56] Mark Barry (recording):  
 Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off, but what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're going to that's where we're going to start the tape, and it's going to go about 12, 14.
 
-[00:23:37] Art Bell:  
+[00:23:37] Art Bell (recording):  
 All right, sounds like he had about 20 balloons too many, and he took off like a rocket.
 
-[00:23:41] Mark Barry:  
+[00:23:41] Mark Barry (recording):  
 All right, he did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen to.
 
-[00:23:48] Art Bell:  
+[00:23:48] Art Bell (recording):  
 All right, so okay, folks, here we go.
 
 [00:23:52] Larry Walters (recording):  
@@ -532,43 +532,43 @@ What airport did you depart from?
 [00:34:27] Larry Walters (recording):  
 The closest airport would be... [unclear] Torrance would be the closest. Torrance Airport would be closest from my departure.
 
-[00:34:39] Mark Barry:  
+[00:34:39] Mark Barry (recording):  
 Mr. Bell.
 
-[00:34:41] Art Bell:  
+[00:34:41] Art Bell (recording):  
 Yes.
 
-[00:34:41] Mark Barry:  
+[00:34:41] Mark Barry (recording):  
 I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
 
-[00:34:59] Art Bell:  
+[00:34:59] Art Bell (recording):  
 Yeah, they just couldn't get it through their heads, could they? No, that he didn't take off from any airport, and he's sitting up there in his lounge chair trying to figure out the closest airport he could name that would make them happy.
 
-[00:35:12] Mark Barry:  
+[00:35:12] Mark Barry (recording):  
 Right, and they're going okay. What kind of avionics do you have? You know? Do you have this type of frequency? And he's like, No, you don't understand. I've got a CB in my hand. And he goes, Well, what's the color of your balloon? He goes, It's not a balloon, sir. It's multiple balloons. He goes, Are you telling me? And he goes on and on and on. And so it's just hilarious.
 
-[00:35:33] Art Bell:  
+[00:35:33] Art Bell (recording):  
 Actually, why don't you go ahead and let us hear about the last two or three minutes of?
 
-[00:35:37] Mark Barry:  
+[00:35:37] Mark Barry (recording):  
 Okay, is it sound okay?
 
-[00:35:38] Art Bell:  
+[00:35:38] Art Bell (recording):  
 Yeah, I can hear it.
 
-[00:35:39] Mark Barry:  
+[00:35:39] Mark Barry (recording):  
 I'm holding my phone up to the speaker.
 
-[00:35:40] Art Bell:  
+[00:35:40] Art Bell (recording):  
 No, no, no. I can hear it fine. You, you, you go right ahead.
 
-[00:35:43] Mark Barry:  
+[00:35:43] Mark Barry (recording):  
 Okay, I'll play a couple more minutes.
 
-[00:35:44] Art Bell:  
+[00:35:44] Art Bell (recording):  
 Yeah, go ahead.
 
-[00:35:45] Mark Barry:  
+[00:35:45] Mark Barry (recording):  
 Okay.
 
 [00:35:46] Radio operator (recording):  
@@ -640,97 +640,97 @@ I'll stay on the frequency. Over.
 [00:37:57] Larry Walters (recording):  
 Okay.
 
-[00:38:02] Art Bell:  
+[00:38:02] Art Bell (recording):  
 So he just wanted everybody notified that he's an unauthorized balloon launch, right? And let him know I'm okay. And how long from that point until he drifted over this other fellow sitting in his lawn chair who looked up and saw Larry drifting along.
 
-[00:38:16] Mark Barry:  
+[00:38:16] Mark Barry (recording):  
 Oh, I think it went on for another hour or more, even. I don't know the exact time, but you know what amazes me is is his calmness in the whole thing. Here, his ground crew is freaking out; nothing is going right, and he's just enjoying the view.
 
-[00:38:31] Art Bell:  
+[00:38:31] Art Bell (recording):  
 Yeah, his girlfriend was really losing it there.
 
-[00:38:34] Mark Barry:  
+[00:38:34] Mark Barry (recording):  
 Oh yeah, she's just is freaking out. I get this for his safety; she's concerned about his safety. But
 
-[00:38:39] Art Bell:  
+[00:38:39] Art Bell (recording):  
 Of course.
 
-[00:38:40] Mark Barry:  
+[00:38:40] Mark Barry (recording):  
 You know what's funny too is Larry took a camera with him, and he was so into the view he never took any pictures.
 
-[00:38:46] Art Bell:  
+[00:38:46] Art Bell (recording):  
 Oh no, really?
 
-[00:38:48] Mark Barry:  
+[00:38:48] Mark Barry (recording):  
 Yeah.
 
-[00:38:49] Art Bell:  
+[00:38:49] Art Bell (recording):  
 But at least the ground crew got photos.
 
-[00:38:51] Mark Barry:  
+[00:38:51] Mark Barry (recording):  
 We got- there's a few photos on my website that shows right before he launched and right after he launched.
 
-[00:38:55] Art Bell:  
+[00:38:55] Art Bell (recording):  
 All right, we have now put up a link, so prepare to test your bandwidth, but on my site, for those who want to know how to find it, go to `artbell.com`, go to program tonight's guest info, and there you will see now in the ten o'clock position the name Mark Barry, and you will see Larry Walters' lawn chair trip audio recordings, and the website link is right there. So we'll see now how well your website holds up.
 
-[00:39:23] Mark Barry:  
+[00:39:23] Mark Barry (recording):  
 And we're just a humble little website, just a little personal website I put together. It's nothing professional, but you know if they can't get to it tonight, then just they can check back the next day.
 
-[00:39:32] Art Bell:  
+[00:39:32] Art Bell (recording):  
 That's right. They can try tomorrow or something. Anyway, all turned out well at least in the short run for Larry. He had to pay a fine, but I take it he didn't do any jail time.
 
-[00:39:45] Mark Barry:  
+[00:39:45] Mark Barry (recording):  
 No, in fact, he not that I know of. But he did get a lot of publicity. He went on a tour. He went on David Letterman. He went on the Tonight Show. He did. He did Timex commercials.
 
-[00:39:55] Art Bell:  
+[00:39:55] Art Bell (recording):  
 I bet they never had this audio, though.
 
-[00:39:59] Mark Barry:  
+[00:39:59] Mark Barry (recording):  
 Not that I know of. They were- REACT was very possessive of that audio tape, and as far as I know, you just did the exclusive on national radio. So-
 
-[00:40:12] Art Bell:  
+[00:40:12] Art Bell (recording):  
 Well, I'm glad that it exists, and now from now on, when people tell this story or hear this story, at least my listeners will be there to say, "Hey, I know it's real. I heard it."
 
-[00:40:23] Mark Barry:  
+[00:40:23] Mark Barry (recording):  
 Right.
 
-[00:40:24] Art Bell:  
+[00:40:24] Art Bell (recording):  
 Now, what's his family's attitude? He, of course, has passed away since. Well, is his family still contacted about this?
 
-[00:40:31] Mark Barry:  
+[00:40:31] Mark Barry (recording):  
 You know, I don't know that- I know when I contacted them, they were a little bit reluctant, but they were the nicest people I've ever spoke with. They gave me plenty of information. They wanted to make sure that what I was doing was, you know, nothing negative, which it wasn't, no.
 
-[00:40:46] Art Bell:  
+[00:40:46] Art Bell (recording):  
 Of course not.
 
-[00:40:47] Mark Barry:  
+[00:40:47] Mark Barry (recording):  
 Yeah, and I was letting people know, hey, this is not a myth, and there were a lot of myths out there about he was some psycho, and my website says this guy was not a psycho. He was professional. He worked for the movie studios.
 
-[00:40:57] Art Bell:  
+[00:40:57] Art Bell (recording):  
 Oh, he did?
 
-[00:40:58] Mark Barry:  
+[00:40:58] Mark Barry (recording):  
 Oh yeah. He did some kind of delivery and with the films or something like that, but he was a very professional guy, and you can tell by just listening to him that the guy was- just had everything planned out and very organized, and he never ever did this for the publicity. He never did it for anything like that. He just did it to fulfill a dream. And-
 
-[00:41:19] Art Bell:  
+[00:41:19] Art Bell (recording):  
 No, I think that was obvious. I mean, they would have had the media-
 
-[00:41:22] Mark Barry:  
+[00:41:22] Mark Barry (recording):  
 Of course.
 
-[00:41:22] Art Bell:  
+[00:41:22] Art Bell (recording):  
 Right there, and they didn't. Right. All they wanted to do was make sure the authorities were notified and that he could find himself a safe place to land. Is what it sounded like to me.
 
-[00:41:30] Mark Barry:  
+[00:41:30] Mark Barry (recording):  
 Exactly, and you can tell he wasn't really in a hurry to get down. He was enjoying the view.
 
-[00:41:35] Art Bell:  
+[00:41:35] Art Bell (recording):  
 Question. How was his landing, by the way?
 
-[00:41:38] Mark Barry:  
+[00:41:38] Mark Barry (recording):  
 Like I said, it was pretty nominal. He came down in that guy's backyard and landed pretty safely. And you know, when they interviewed him later, they said, "Larry, why'd you do it?" He said, "You know, a man's got to do what a man's got to do."
 
-[00:41:55] Art Bell:  
+[00:41:55] Art Bell (recording):  
 Well, there you've got it. That's the story of Larry Walters. That's the actual audio. Pretty historical, in my opinion. Pretty historical stuff. And I think Larry Walters is absolutely a hero in my book. My kind of guy. We'll be right back with Dr. Gary Schwartz.
 
 [00:43:57] Ross Mitchell:  
