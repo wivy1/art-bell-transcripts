@@ -1672,11 +1672,14 @@ Ah, yes, that'd be good. Or okay, show us how you control people, or do somethin
 [02:10:10] R. Scott Lemriel:  
 Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So
 
-[02:10:18] Art Bell:  
-I'm not the one who calls the shots on people being picked up in a crowd. I get that. Yep, I get that.
+[02:10:18] R. Scott Lemriel:  
+I'm not the one who calls the shots on people being picked up in a crowd.
+
+[02:10:23] Art Bell:  
+I get that. Yep.
 
 [02:10:24] R. Scott Lemriel:  
-No, I wouldn't claim that. I mean, I'm in touch with such people. If they're going to make that decision, they're extremely careful, from my experience with them, in dealing with the sanctity of an individual, not to imbalance their life here, which means people need to be a little prepared for such experiences, or it will really shock them and imbalance their life because of what's in their subconscious. Still, they know how this stuff works, and they know how to neutralize it. For instance, if one was to come to you, say out where you live, they have a little device that can shut down the effect of implants on a person, so your true nature can make the right decision in say going further to learn more about this.
+I get that. No, I wouldn't claim that. I mean, I'm in touch with such people. If they're going to make that decision, they're extremely careful, from my experience with them, in dealing with the sanctity of an individual, not to imbalance their life here, which means people need to be a little prepared for such experiences, or it will really shock them and imbalance their life because of what's in their subconscious. Still, they know how this stuff works, and they know how to neutralize it. For instance, if one was to come to you, say out where you live, they have a little device that can shut down the effect of implants on a person, so your true nature can make the right decision in say going further to learn more about this.
 
 [02:11:07] Art Bell:  
 All right.
