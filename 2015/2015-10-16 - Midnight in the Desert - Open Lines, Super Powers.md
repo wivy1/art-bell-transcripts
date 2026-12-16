@@ -733,7 +733,7 @@ All right. Well, this happens every once in a while, but this time is the strong
 Wow!
 
 [00:53:08] Caller 13 (Thomas):  
-And I roll down the window and say, No, thank you, man. And he said, How the heck do you know what I'm about to ask you? I said I ain't. I ain't interested. And I just-it's just boggled my mind ever since that's happened.
+And I roll down the window and say, "No, thank you, man." And he said, "How the heck do you know what I'm about to ask you?" I said, "I ain't. I ain't interested." And I just-it's just boggled my mind ever since that's happened.
 
 [00:53:20] Art Bell:  
 Wow. Has it only happened once, or is it recurring?
