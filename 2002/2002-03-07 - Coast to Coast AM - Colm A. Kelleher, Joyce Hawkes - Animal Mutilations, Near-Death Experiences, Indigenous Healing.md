@@ -1595,10 +1595,16 @@ Okay, so now how do you handle it? I mean, you've got to have people talk to peo
 I have had a philosophy all these years, and this has been the way I state it. I just ask, may the people I can actually help find me, and I've never advertised. This is the most outlandish thing I've ever done.
 
 [02:02:46] Art Bell:  
-Going on national radio. National radio.
+Going on national radio?
+
+[02:02:47] Joyce Hawkes:  
+National radio.
+
+[02:02:48] Art Bell:  
+Uh-huh.
 
 [02:02:49] Joyce Hawkes:  
-Uh-huh. And so over the years, it's-
+And so over the years, it's-
 
 [02:02:52] Art Bell:  
 Liable to bring an outlandish response too. And I don't know how you're going to handle that.
