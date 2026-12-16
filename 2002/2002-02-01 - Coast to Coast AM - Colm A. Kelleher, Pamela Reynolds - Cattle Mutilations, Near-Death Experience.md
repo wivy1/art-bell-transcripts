@@ -887,7 +887,7 @@ You know, really, we didn't spend a lot of time with that because, with the surg
 No, no decision
 
 [01:00:15] Pamela Reynolds (recording):  
-On the table,
+Death on the table.
 
 [01:00:15] Art Bell (recording):  
 No decision to make. You were just going to go for it, right?
