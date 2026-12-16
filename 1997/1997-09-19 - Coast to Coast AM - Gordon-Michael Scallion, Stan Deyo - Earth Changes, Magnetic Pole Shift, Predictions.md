@@ -710,7 +710,7 @@ Never, never. I was, you know, I don't know if you've been sailing, but I had a 
 Sure.
 
 [00:52:37] Gordon-Michael Scallion:  
-My technical background and then you know then it really started at about 11 11 30 at night that's when the phenomena really started
+My technical background and then you know then it really started at about 11:30 at night. That's when the phenomena really started
 
 [00:52:47] Art Bell:  
 Which was?
