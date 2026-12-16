@@ -263,7 +263,7 @@ Yes.
 And then there were these lights everywhere, and everyone just started running, and no matter where you hid, the they were bright white, bright red, bright blue, and bright green, and they could penetrate through anything.
 
 [00:33:34] Art Bell:  
-Do you think? No matter any chance that this dream, so called, was not a dream.
+Do you think there was any chance that this dream, so-called, was not a dream?
 
 [00:33:40] Caller 4:  
 I don't know. The reason I called because I heard Mr. Noory the other night, saying or maybe there was a guest that had said that oftentimes that these dreams are not actually dreams, and it was very frightening because the types of aliens that filtered in there were lots and lots of them.
@@ -344,7 +344,7 @@ It has become the National Academy of Sciences is weighed in. It has what was ou
 Yeah, I know.
 
 [00:46:06] Whitley Strieber:  
-And I wish it had.
+And I wish it hadn't.
 
 [00:46:07] Art Bell:  
 I wonder. I was sort of musing the other last week on the air about that. You know, to write something and then to have it begin to unfold in front of your eyes. That's pretty eerie stuff. I mean, how have you done with it? I was going to ask you here on the air.
