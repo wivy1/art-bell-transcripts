@@ -786,7 +786,7 @@ Well, the answers get so incredibly interesting. It's an enigma that slowly unra
 Yes.
 
 [01:15:51] David B. Sereda:  
-Okay. Now that's a little auspicious in the beginning, but it gets more auspicious when we go further. In 19 sorry, last year 2000, when I was working with Robert Kiviat, the producer of Evidence 2000, sorry, "UFOs: The Best Evidence Caught on Tape 2," a researcher named David Bowerd came to me and he said, "Mr. Sereda, have you ever seen a Dropa stone?" And
+Okay. Now that's a little auspicious in the beginning, but it gets more auspicious when we go further. In 19 sorry, last year 2000, when I was working with Robert Kiviat, the producer of Evidence 2000, sorry, "UFOs: The Best Evidence Caught on Tape 2," a researcher named David Ballard came to me and he said, "Mr. Sereda, have you ever seen a Dropa stone?" And
 
 [01:16:16] Art Bell:  
 Ah, what?
