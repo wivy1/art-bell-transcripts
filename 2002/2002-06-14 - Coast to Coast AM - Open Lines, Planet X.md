@@ -923,7 +923,10 @@ What do I do?
 I don't know. I think you don't know what you do. I don't know what the whole idea. You don't. You don't know what you do.
 
 [01:11:56] Caller 14 (Chris):  
-What do I do right now? I work at I work at Daimler Chrysler. Daimler Chrysler. Mm-hmm. You might live. Yeah, maybe. I mean, you work for one of the big car companies. You know, they'd be okay.
+What do I do right now? I work at I work at Daimler Chrysler. Daimler Chrysler. Mm-hmm. You might live. Yeah, maybe.
+
+[01:12:06] Art Bell:  
+I mean, you work for one of the big car companies. You know, they'd be okay.
 
 [01:12:10] Caller 14 (Chris):  
 Yeah, I pay enough taxes.
@@ -1361,13 +1364,7 @@ Well, for me myself, financially, I you know don't have a lot of money, so I jus
 Maybe you could find a real good burned out area in that fire that's going on right now.
 
 [01:31:18] Caller 21:  
-And there's plenty
-
-[01:31:19] Art Bell:  
-Of land up there
-
-[01:31:20] Caller 21:  
-Now,
+And there's plenty of land up there now.
 
 [01:31:21] Art Bell:  
 Exactly.
@@ -1532,10 +1529,10 @@ Hello,
 David.
 
 [01:38:18] Caller 24 (David):  
-David, what are you doing
+David.
 
 [01:38:19] Art Bell:  
-With your phone?
+What are you doing with your phone?
 
 [01:38:20] Caller 24 (David):  
 I'm having a little problem here.
