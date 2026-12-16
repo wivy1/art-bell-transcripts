@@ -636,11 +636,8 @@ Right.
 [01:01:09] Matthew Alper:  
 So obviously these same people, separated, raised in completely different environments, when raised to adulthood, ended up having a much a 50% higher likelihood of having the same type of religious conviction or belief. Now that doesn't mean religious conviction is in like you know they believed in the same religion. They just were asked to like write out like in a number of pick you know out of one to ten how strongly religious you are how often you attend church how often you pray etc. And so they found that there is a genetic there's obviously a connection through our genes you know that correlates to our sense of religiosity and spirituality.
 
-[01:01:49] Art Bell:  
-And a 50% greater
-
-[01:01:54] Matthew Alper:  
-You know corollary to as compared to fraternal twins that were given the same study.
+[01:01:49] Matthew Alper:  
+And a 50% greater, you know, corollary as compared to fraternal twins that were given the same study.
 
 [01:01:59] Art Bell:  
 Yeah, that'd be a wow. Okay. Okay,
