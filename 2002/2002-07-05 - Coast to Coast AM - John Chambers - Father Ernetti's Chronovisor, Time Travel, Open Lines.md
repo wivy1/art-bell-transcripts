@@ -1849,10 +1849,16 @@ Yes.
 How you doing? It's Don from Georgia.
 
 [02:11:36] Art Bell:  
-Georgia, all right. Yes, sir.
+Georgia, all right.
 
 [02:11:38] Caller 17 (Don):  
-I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from six in the evening to six in the morning. My kind of job. Well, I usually got home around six thirty, and I usually did the same thing. When I walked through the door, I would put my lunch container on the counter, go to front door and turn the porch light off. Go in and kiss my wife and take my shower. Uh huh. The routine. Yeah, routine. Just about every day. And this particular morning, when I got home, I went through the routine and I went to go kiss my wife and she wasn't there. I said, So I went to the den and she was behind the door, and she looked she looked very frightened. And I thought, what was wrong with her?
+Yes, sir. I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from six in the evening to six in the morning.
+
+[02:11:46] Art Bell:  
+My kind of job.
+
+[02:11:49] Caller 17 (Don):  
+Well, I usually got home around six thirty, and I usually did the same thing. When I walked through the door, I would put my lunch container on the counter, go to front door and turn the porch light off. Go in and kiss my wife and take my shower. Uh huh. The routine. Yeah, routine. Just about every day. And this particular morning, when I got home, I went through the routine and I went to go kiss my wife and she wasn't there. I said, So I went to the den and she was behind the door, and she looked she looked very frightened. And I thought, what was wrong with her?
 
 [02:12:22] Art Bell:  
 Yeah.
