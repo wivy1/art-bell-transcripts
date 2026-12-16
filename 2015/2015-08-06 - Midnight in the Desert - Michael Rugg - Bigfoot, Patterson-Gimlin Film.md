@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 All right, from the Anomalist (I watch them daily), dot com. the complete Patterson-Gimlin film footage. Now we've got some hot stuff up there tonight. Reference Bigfoot, and Anomalist says be sure not to miss it because this is an absolute must-see as Bigfoot evidence explains. Very few people have ever watched the entire film, the Patterson film, ever before. Already, some people are seeing some inconsistencies or anomalies. Most notably, the presence of another person at 53 seconds into the footage to the far left. The film jumps a bit, and the figure changes position, which rules out it being a tree stump, obviously. Patterson and Gimlin have always insisted they were alone on the trip. So, if that is a third person, who is it? That's kind of an obvious duh, I would say. We definitely have the right man to be talking about this with tonight. His name is Michael Rugg. That's R U G G. He is co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Discovery Museum located in the Santa Cruz Mountains of California. The purpose of this museum is to educate the public at large about the probability of Bigfoot and the current best guesses as to its inhabitants and its place in the natural world. He's been collecting information and artifacts while studying known bipedal primates since the early 1950s. So he's been at this a while. When the first photos of unknown tracks on Mount Everest appeared in Western newspapers. Since 2003, he's dedicated his full-time attention to the mystery primate phenomenon via the Bigfoot Discovery Museum that he runs. And I think we've got him on the line with us on the phone. Hello there, Mike.
 
 [00:04:47] Michael Rugg:  
-Hey, how you doing, Art?
+Hey, how are you doing, Art?
 
 [00:04:49] Art Bell:  
 Really well, Mike, and really glad to have you on the program.
@@ -22,7 +22,7 @@ Oh well, I am honored to be on your program.
 Thank you.
 
 [00:04:57] Michael Rugg:  
-Listened to you years ago, and always loved your work.
+I listened to you years ago, and always loved your work.
 
 [00:05:00] Art Bell:  
 Thank you. So, Bigfoot. I guess I would like to ask you because I've never met you. I don't think we've ever talked, have we?
@@ -424,7 +424,7 @@ Well, that mandible, like I said, comes from an animal that's been labeled Megan
 Well, well, could they from the size of the mandible project the size of the creature?
 
 [00:40:37] Michael Rugg:  
-Well, yes, they have done that, and if I didn't put the picture up, but there is a cranium that's been reconstructed that goes with it. The whole skull is is has been reconstructed by Grover Krantz, and they had a complete occipital bone, so that means they had a very good indication of the cranium size. The cranium is nearly as big as a human cranium. It has the beginnings of a sagittal crest, a little bit of a bump down the center of the forehead, and that bony ridge around the eyes that you see on the Patterson creature.
+Well, yes, they have done that, and I didn't put the picture up, but there is a cranium that's been reconstructed that goes with it. The whole skull has been reconstructed by Grover Krantz, and they had a complete occipital bone, so that means they had a very good indication of the cranium size. The cranium is nearly as big as a human cranium. It has the beginnings of a sagittal crest, a little bit of a bump down the center of the forehead, and that bony ridge around the eyes that you see on the Patterson creature.
 
 [00:41:10] Art Bell:  
 Right,
@@ -478,7 +478,7 @@ Mm-hmm. Yes. What's really interesting is the most recent find, which is on the 
 Wow.
 
 [00:44:08] Michael Rugg:  
-The people there, the Nage people, have been telling scientists for quite some time about the little hairy people that live in the forest. They're described as being, you know, three feet in height, completely grown, running around on two legs, and having no apparent signs of culture of any kind. And they call them the Ebu Gogo. So this is another typical Bigfoot myth, because the Bigfoot around the world come in different sizes. Not only are they described as being particularly large and robust, but there are also gracile varieties, little ones, little foots, and those are spotted in Africa, Central America, North America, and most particularly on islands. And so here's an island, and some scientists went there from Australia, and of course they ignored the tales of the little wildmen in the forest. They didn't go looking for living beings, but they did find a big cave that interested them. So they dug down in this cave, and lo and behold, here's thirteen little skeletons of three foot tall diminutive people. And these people have skulls that look like miniature Homo erectus people. And some of the bones are 90,000 years old. Some of the bones are only 13,000 or 12,000.
+The people there, the Nage people, have been telling scientists for quite some time about the little hairy people that live in the forest. They're described as being, you know, three feet in height, completely grown, running around on two legs, and having no apparent signs of culture of any kind. And they call them the Ebu Gogo. So this is another typical Bigfoot myth, because the Bigfoot around the world come in different sizes. Not only are they described as being particularly large and robust, but there are also gracile varieties, little ones, little foots, and those are spotted in Africa, Central America, North America, and most particularly on islands. And so here's an island, and some scientists went there from Australia, and of course they ignored the tales of the little wildmen in the forest. They didn't go looking for living beings, but they did find a big cave that interested them. So they dug down in this cave, and lo and behold, here's 13 little skeletons of three foot tall diminutive people. And these people have skulls that look like miniature Homo erectus people. And some of the bones are 90,000 years old. Some of the bones are only 13,000 or 12,000 years old.
 
 [00:45:25] Art Bell:  
 Do Bigfoot creatures die?
@@ -592,7 +592,7 @@ Bigfoot would have exited this place a long time ago. And then, as soon as the w
 Isn't that interesting? You think just the power of suggestion, or is it possible that the thing you talked about earlier, the sort of invitation, is what produces the experience?
 
 [00:50:11] Michael Rugg:  
-Well, you know, there's a lot of ways of looking at this. Yes, some someone say that oh, it's mass hysteria caused by the existence of your museum. But I would also say, well, the museum is immediately recognized as a safe harbor for people who have had experiences like this, who normally get ridiculed by everyone they try to share that with. And almost to the person, people who come in this museum and tell me their Bigfoot event and their encounter, they preface it by saying, you know, I don't talk about this much because when I do, I get ridiculed.
+Well, you know, there's a lot of ways of looking at this. Yes, some would say that oh, it's mass hysteria caused by the existence of your museum. But I would also say, well, the museum is immediately recognized as a safe harbor for people who have had experiences like this, who normally get ridiculed by everyone they try to share that with. And almost to the person, people who come in this museum and tell me their Bigfoot event and their encounter, they preface it by saying, you know, I don't talk about this much because when I do, I get ridiculed.
 
 [00:50:42] Art Bell:  
 I totally get it, Mike. Of course they do. Of course they get ridiculed, and that keeps people, Mike, from not just not talking about Bigfoot, but not talking about all kinds of paranormal experiences that they have. They're afraid they're gonna. I mean, whether it's a business problem, you know, or they're worried about people coming to gently put on a little restraining white thing and take them away, one way or the other, they don't talk about it. Mike, hold tight, we'll be right back. Mike Rugg is my guest, co-founder of Bigfoot Discovery Project, curator of the Bigfoot Museum in the Santa Cruz Mountains, where I hear tell that Bigfoot's been seen. From the High Desert and the Great American Southwest. This is Midnight in the Desert, rocking the night away.
@@ -772,7 +772,7 @@ No, no, because I've heard so many stories like that.
 Oh, okay.
 
 [01:01:59] Michael Rugg:  
-And it turns out to be you know it really has nothing to do with what people do is they reach for things that they can bring up about the film that will cause you to have doubts about the credibility of the two witnesses Patterson and Gimlin. Well, the thing is that the two witnesses, Patterson and Gimlin, their story has never changed. And even though they have contradicted each other a couple of ways here and there, it's only human nature because no two people see anything the same way.
+And it turns out to be you know it really has nothing to do with it. What people do is they reach for things that they can bring up about the film that will cause you to have doubts about the credibility of the two witnesses Patterson and Gimlin. Well, the thing is that the two witnesses, Patterson and Gimlin, their story has never changed. And even though they have contradicted each other a couple of ways here and there, it's only human nature because no two people see anything the same way.
 
 [01:02:26] Art Bell:  
 That's right.
@@ -2012,7 +2012,7 @@ Yes.
 How does he compare that to 30 years later in 1990 when the technology was much further along, when you had people saying not only can you not make that suit or that special effect, you can't even fake the film. And you and I both know that that has at least the alien stuff, the alien autopsy stuff has all been shown to be you know it was all fake.
 
 [02:26:43] Michael Rugg:  
-Well, in the first place, you're talking about alien autopsy movies, and I'm talking about the Patterson-Gimlin film. So I really can't speak to the alien thing. I never believe that. You know that's beside the point.
+Well, in the first place, you're talking about alien autopsy movies, and I'm talking about the Patterson-Gimlin film. So I really can't speak to the alien thing. I never believed that. You know that's beside the point.
 
 [02:26:56] Caller 18 (Duke):  
 No, no, but Mike, what I'm-
