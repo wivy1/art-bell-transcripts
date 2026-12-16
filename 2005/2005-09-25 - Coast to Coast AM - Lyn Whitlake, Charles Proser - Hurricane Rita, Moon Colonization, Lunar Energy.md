@@ -1720,7 +1720,10 @@ But even so, you're saying human beings have enough arm power to put wings on wh
 Well, we do it with hang gliders right now.
 
 [02:16:52] Art Bell:  
-We glide. We don't fly. There's a big difference.
+We glide. We don't fly.
+
+[02:16:54] Charles Proser:  
+There's a big difference.
 
 [02:16:55] Charles Proser:  
 Yeah, but you know, imagine that all you have to lift is one sixth of your body weight. You know, so that'll be a sport on the moon. People believe flying Olympic flying.
