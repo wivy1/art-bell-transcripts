@@ -164,7 +164,13 @@ Yes, Rex from New Orleans.
 Hello, Rex.
 
 [00:29:42] Caller 3 (Rex):  
-WSMB. Yes, sir. Down here, and we also I also get you on WLAC out of Nashville.
+WSMB.
+
+[00:29:44] Art Bell:  
+Yes, sir.
+
+[00:29:44] Caller 3 (Rex):  
+Down here, and we also I also get you on WLAC out of Nashville.
 
 [00:29:48] Art Bell:  
 Ah, yes.
