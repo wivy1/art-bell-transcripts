@@ -206,7 +206,7 @@ Okay, now you're talking, baby. Here's number nine. Here's number nine. You know
 Yeah, Keith didn't put them up on this page tonight, but it's on the previous page from my previous show. We have three images of number nine, two taken within minutes of each other, and then the one that I've got listed tonight, taken 13 days before they moved the rover a little closer, so we got a stereo view. I will have Keith, you know, tonight put up the images or the image links on this page so they click right on the image link underneath.
 
 [00:26:57] Art Bell:  
-Is my producer? He was astounded by this, but and so astounded that he refused, I think, to buy into it until he got the original NASA photograph and did his own imaging, you know, of that photograph. So there you go.
+He's my producer. He was astounded by this, but and so astounded that he refused, I think, to buy into it until he got the original NASA photograph and did his own imaging, you know, of that photograph. So there you go.
 
 [00:27:11] Richard C. Hoagland:  
 So now number nine has two suitors.
