@@ -482,10 +482,10 @@ Yeah. All right. Oh.
 Whatever you were doing, we don't
 
 [00:24:22] Art Bell:  
-Want to know. I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure. I'm
+Want to know. I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure.
 
 [00:24:31] Richard C. Hoagland:  
-Extremely suspicious.
+I'm extremely suspicious.
 
 [00:24:31] Art Bell:  
 You don't think that's the reason, huh?
@@ -530,16 +530,13 @@ Right.
 And I have said on your show over and over again that the physics is changing. Like the variability on the sun, it goes up and down in the long period of time.
 
 [00:25:54] Art Bell:  
-Okay, but no matter which model, what effect would that have on
+Okay, but no matter which model, what effect would that have on the shuttle?
 
 [00:25:58] Richard C. Hoagland:  
-The shuttle? Well, here's what things get really interesting. In the standard model, it would be impossible to really predict accurately when one of these flares was going to occur.
+Well, here's what things get really interesting. In the standard model, it would be impossible to really predict accurately when one of these flares was going to occur.
 
-[00:26:07] Art Bell:  
-But
-
-[00:26:08] Richard C. Hoagland:  
-In the hyperdimensional model, you
+[00:26:07] Richard C. Hoagland:  
+But in the hyperdimensional model, you
 
 [00:26:10] Art Bell:  
 Can predict it.
