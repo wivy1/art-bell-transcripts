@@ -1889,7 +1889,13 @@ I didn't move the last time. Anyways, I'm driving. I see something. I'm followin
 Oh Lordy!
 
 [03:19:32] Caller 14:  
-And where that came from, I have no idea. Another thing, I saw an entity last year, a rather frightening entity. Oh. It entered my house and walked down my hallway and walked between my children's room and. As I went to go after it, my wife told me not to. Meaning she must have seen it too. She did see it. Well, the thing is, is the first time I'd ever seen it scared me to death. And I asked her afterwards what it was I saw, and she described to me exactly what I saw, and she didn't see it.
+And where that came from, I have no idea. Another thing, I saw an entity last year, a rather frightening entity. Oh. It entered my house and walked down my hallway and walked between my children's room and. As I went to go after it, my wife told me not to.
+
+[03:19:54] Art Bell:  
+Meaning she must have seen it too.
+
+[03:19:56] Caller 14:  
+She did see it. Well, the thing is, is the first time I'd ever seen it scared me to death. And I asked her afterwards what it was I saw, and she described to me exactly what I saw, and she didn't see it.
 
 [03:20:09] Art Bell:  
 Well, ask me how happy I am about hearing you just driving this big tanker and then suddenly ending up in a rest area, waking up. I suppose, huh?
