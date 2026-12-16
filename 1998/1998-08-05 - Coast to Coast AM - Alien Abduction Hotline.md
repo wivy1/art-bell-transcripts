@@ -1254,7 +1254,7 @@ Only thing we can do is try to Beat it and hope it doesn't rain anymore. But loo
 [01:42:48] Dorothy McIntyre:  
 That's Marion resident Flenny Williams. This is the day Monica Lewinsky goes before the federal grand jury investigating her relationship with President Clinton. She spent Wednesday with prosecutors reviewing what she's going to say. Mr. Clinton did some fundraising Wednesday night, speaking at a dinner in Washington. He pounded the podium as he talked about the pact he and Vice President Gore made with their top staffers right after they were reelected.
 
-[01:43:10] Bill Clinton:  
+[01:43:10] Bill Clinton (recording):  
 I want us to drive the agenda of this country until the last hour of the last day of my term in January of 2001.
 
 [01:43:20] Dorothy McIntyre:  
