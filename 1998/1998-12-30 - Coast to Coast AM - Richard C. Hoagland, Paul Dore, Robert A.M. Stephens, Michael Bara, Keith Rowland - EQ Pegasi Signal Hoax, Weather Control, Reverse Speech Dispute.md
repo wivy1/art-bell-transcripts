@@ -962,7 +962,7 @@ All right, all right, all right. Paul, Paul, let me give you the answer. It's si
 Totally, but it's totally irrelevant to who Paul Dore is.
 
 [00:42:15] Paul Dore:  
-It's totally irrelevant because the same story is on the same page. You can get the speed from the shift in frequency, but you got to know how far away, know when it's going to land.
+It's not irrelevant because the same story is on the same page. You can get the speed from the shift in frequency, but you got to know how far away, know when it's going to land.
 
 [00:42:25] Art Bell:  
 Okay, but this is any this is something that it's elemental physics, and anybody would come up with the same conclusion. I think.
