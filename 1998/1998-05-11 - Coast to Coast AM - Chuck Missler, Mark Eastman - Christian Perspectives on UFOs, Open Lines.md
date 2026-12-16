@@ -1733,7 +1733,7 @@ Well, only the obvious. I think that they're again, they're generally without ha
 Well, of the legitimate crop circles, they do seem to be becoming more complex. I mean, we can look at the last decade, and arguably, they're definitely becoming more complex.
 
 [02:23:20] Chuck Missler:  
-And you sort of wonder, you know, why? You know, what? Obviously, I haven't seen anyone that can't has come up with any kind of motivation or purpose or teleology to the thing.
+And you sort of wonder, you know, why? You know, what? Obviously, I haven't seen anyone that has come up with any kind of motivation or purpose or teleology to the thing.
 
 [02:23:31] Art Bell:  
 All right. First-time caller line. You're on the air with Chuck Missler and Dr. Mark Eastman. Hi.
