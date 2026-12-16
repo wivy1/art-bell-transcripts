@@ -1365,7 +1365,19 @@ Yep.
 Thank you very much. Well, that comes from years of having cradle to grave care, cradle to grave coverage, cradle to grave mediocrity. Apparently, it is preferenced over some rough times because you got to go through it. You know, freedom is not free. It actually is quite costly, and they're paying that cost right now. I wonder if they will continue to. Well, West of the Rockies, you're on the air. Hi.
 
 [02:09:39] Caller 12 (Chris):  
-Hey, how's it going, Art? Okay. It's good to have you back. This is Chris in Eugene. Listen to you on 1120 KPNW. Yes, sir. Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four wheel drive vehicles all around, and the weather is kind of weird. And I I live between two rivers, the Willamette and the McKenzie.
+Hey, how's it going, Art?
+
+[02:09:40] Art Bell:  
+Okay.
+
+[02:09:41] Caller 12 (Chris):  
+It's good to have you back. This is Chris in Eugene. Listen to you on 1120 KPNW.
+
+[02:09:46] Art Bell:  
+Yes, sir.
+
+[02:09:46] Caller 12 (Chris):  
+Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four wheel drive vehicles all around, and the weather is kind of weird. And I I live between two rivers, the Willamette and the McKenzie.
 
 [02:10:14] Art Bell:  
 Right.
