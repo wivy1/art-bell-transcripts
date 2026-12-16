@@ -313,37 +313,37 @@ Wow, long time.
 [00:53:23] Mr. Berg (recording):  
 Fall of 1936, at 27 miles out of Anchorage, at a place called Eklutna, and another fellow and I were hitchhiking to town. Uh huh. Kind of stupid, since the temperature was below 20. Uh huh. However, we were six miles at least away from the camp. We saw this light, and we said, "Oh boy, a truck's coming." Well, anyway, all of a sudden we realized this thing was up in the air, and we couldn't figure out what it was. And before we knew it, it was right above us, and it had kind of a blue-green light in it, and it made a sound, and I never heard that sound again until I heard the first jet engine shut down, kind of a low whining sound. And this fellow, his name was Peterson. Him and I dove into a snowbank, and we watched it. It passed overhead, and it looked like it was going to run right into the mountain to our right. Uh huh. When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a iron.
 
-[00:54:46] Peter Davenport:  
+[00:54:46] Peter Davenport (recording):  
 Uh huh.
 
 [00:54:47] Mr. Berg (recording):  
 You know, it was wider at the back than it was at the front.
 
-[00:54:50] Peter Davenport:  
+[00:54:50] Peter Davenport (recording):  
 Okay. Could you?
 
 [00:54:51] Mr. Berg (recording):  
 Oh, I'm sure that we had that in our sights over three minutes.
 
-[00:54:56] Peter Davenport:  
+[00:54:56] Peter Davenport (recording):  
 Okay.
 
 [00:54:57] Mr. Berg (recording):  
 Because it was not moving very fast, and it was less than a thousand feet. And this is the part that really frightened us.
 
-[00:55:04] Peter Davenport:  
+[00:55:04] Peter Davenport (recording):  
 Yeah.
 
 [00:55:05] Mr. Berg (recording):  
 Absolutely. When I think about it, there may have been more than one light, but it was one blue-green light, or maybe a couple of them, either on the sides or on the top. Like I was too rattled to really, you know.
 
-[00:55:19] Peter Davenport:  
+[00:55:19] Peter Davenport (recording):  
 Yeah.
 
 [00:55:20] Mr. Berg (recording):  
 And my response was to Peterson was, "God, dive into the snow! I think it's going to crash."
 
-[00:55:26] Peter Davenport:  
+[00:55:26] Peter Davenport (recording):  
 Uh huh.
 
 [00:55:27] Mr. Berg (recording):  
@@ -1523,7 +1523,7 @@ Here we go, Rhode Island, June 22nd of last year.
 [02:32:00] Commercial pilot (recording):  
 It was approximately 9:30 p.m., maybe a little earlier. The sun had already gone down, but the horizon to the west was still orange. And the aircraft I was in had taken off out of Nantucket, Massachusetts, and we were headed westbound, diverting around some weather, and I was looking forward out the windscreen and saw what appeared to be at first I thought it was a bird, and I reached to disconnect the autopilot to avoid a collision with the bird or just get the maneuver away from it. When my eye discerned that there was going to be no collision, but the object moved at high speed, what appeared to be probably 50 feet above us and just over the right wing of the aircraft, and the object was only in sight for maybe four to five seconds, but it appeared to be black against the sky, no lights on it, and the best I can describe it without drawing is that it was an egg standing upright, and that's the way it moved through the air, and the top of the egg was had three points on it, kind of like W-shaped, and the bottom of the object was the same way, a mirror image of the top of it.
 
-[02:33:09] Peter Davenport:  
+[02:33:09] Peter Davenport (recording):  
 Yep.
 
 [02:33:10] Commercial pilot (recording):  
@@ -1619,25 +1619,25 @@ Let me share with our audience tonight the first really serious, really intrigui
 [02:41:55] Australian physicist (recording):  
 January the second at about 21:20. Perfectly clear conditions, full night sky. This is about 50 miles north of Sydney. Well, now I'm quite familiar with sky watching and so on, and I saw what I first thought was a simply a satellite. You know, you often see satellites moving overhead, or perhaps a space station.
 
-[02:42:16] Peter Davenport:  
+[02:42:16] Peter Davenport (recording):  
 Sure.
 
 [02:42:17] Australian physicist (recording):  
 Well, I had a glance at it, and I realised it was heading from north to south, rather than a more conventional track. And I figured, you know, wow, I've seen sort of my first polar satellite flying overhead, or whatever.
 
-[02:42:28] Peter Davenport:  
+[02:42:28] Peter Davenport (recording):  
 Yes.
 
 [02:42:29] Australian physicist (recording):  
 Well, now the object it looked exactly like when you see a typical small satellite moving across, as you often do when you're sky watching. But it was travelling a little faster. I'd say about roughly one and a half times the typical speed of a lower satellite, did you see?
 
-[02:42:45] Peter Davenport:  
+[02:42:45] Peter Davenport (recording):  
 Yes.
 
 [02:42:47] Australian physicist (recording):  
 Well, now I was watching it. There was nothing remarkable about that except that it was heading on a north-south track. But it stopped. It simply stopped, which was, you know, needless to say, probably the most interesting thing I've ever seen. Well, now I looked at it and obviously alerted everyone and looked at it for some about 30 seconds. And intriguingly, I then saw another identical object or light source, in fact, coming in the opposite direction from south to north, about oh two degrees away from it. Well, now as it as the second object sort of passed, if you will, the first one came up to. It was in Orion, by the way. I was looking. It was right in the middle of Orion. From my position, the first one again started moving, and they both headed north at similar speeds. And I kept track of them for oh, maybe 15 seconds, and I simply lost them.
 
-[02:43:45] Peter Davenport:  
+[02:43:45] Peter Davenport (recording):  
 Mm-hmm.
 
 [02:43:45] Australian physicist (recording):  
@@ -1847,13 +1847,13 @@ Okay.
 [03:05:08] Salem witness (recording):  
 I was traveling home approximately 4:05 in the afternoon. It was February 1st, 2001. I noticed something in the sky and took quick note of it, noting that it was something very abnormal. It was high, much higher than birds, because I seen a line of birds traveling over the Route 93 from 111 where I was. And as I looked up to get a closer or a more a longer impression of these objects, there was four to five objects darting in and out of clouds. There was a there wasn't a complete cloud cover. It had there was gray ominous clouds floating in a blue sky background, and these objects were darting in and out with the sun brightly shone from them, I would call them luminescent, if not silver. Having flown myself, these things were at least 20,000 to 25,000 feet in the air, and they had to be of good size, even though they were very, very small, darting in and out of clouds and going around the clouds at the speeds they had to have been traveling. They were good-sized objects.
 
-[03:06:24] Peter Davenport:  
+[03:06:24] Peter Davenport (recording):  
 How long did you witness these, please?
 
 [03:06:26] Salem witness (recording):  
 For a duration of about five minutes. When I finally got to stop, I seen them for another minute following that duration, and then they went behind the clouds. I didn't see them again, and I strained my eyes to see.
 
-[03:06:37] Peter Davenport:  
+[03:06:37] Peter Davenport (recording):  
 And this is what state and town were you in?
 
 [03:06:39] Salem witness (recording):  
