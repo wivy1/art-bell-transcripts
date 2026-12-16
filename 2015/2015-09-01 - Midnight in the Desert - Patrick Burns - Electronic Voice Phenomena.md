@@ -1004,10 +1004,10 @@ Yeah, and I have said that many times in the past, Art. EVP many times is in the
 Sure,
 
 [01:20:08] Patrick Burns:  
-It's really funny, as you know, one person will hear one thing, and then some somebody else hears something. And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod. That's right.
+It's really funny, as you know, one person will hear one thing, and then some somebody else hears something. And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod.
 
 [01:20:38] Art Bell:  
-Did they nod?
+That's right. Did they nod?
 
 [01:20:38] Patrick Burns:  
 It. That's right. They were like, yeah.
