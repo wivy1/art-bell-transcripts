@@ -44,7 +44,7 @@ Well, what people say is, if there was such a thing as werewolves, this would be
 Well, then what what are they like? Really, are they? Would you describe them more like some sort of canine variation, or what?
 
 [00:13:38] Linda S. Godfrey:  
-Well, that's what I thought for a very long time, and I still, when I look at my reports, I have to say probably at least ninety percent of them show nothing more than what could be some kind of large adaptation of a timber wolf with slightly elongated paws. That's the only thing that's really different than most of them. But they have the natural canine color biotin, which is the yellow, yellow, green.
+Well, that's what I thought for a very long time, and I still, when I look at my reports, I have to say probably at least ninety percent of them show nothing more than what could be some kind of large adaptation of a timber wolf with slightly elongated paws. That's the only thing that's really different than most of them. But they have the natural canine color of eyeshine, which is the yellow, yellow, green.
 
 [00:14:06] Art Bell:  
 Right.
