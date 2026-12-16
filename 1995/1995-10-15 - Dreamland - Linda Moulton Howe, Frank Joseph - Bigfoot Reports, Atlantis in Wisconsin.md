@@ -10,7 +10,7 @@ Sunday once again, and welcome to Dreamland. I am Art Bell, and we've got a numb
 [00:02:37] Linda Moulton Howe:  
 Hi, Art. Hi. Well, since I did that Bigfoot story with the audio tape of the eerie screams recorded near Snohomish, Washington, in the 1970s, I have received several more encounter reports, including your fax last week. And I want to share excerpts from two of them tonight, along with a replay of that Bigfoot scream. The first story is from Ted Fraley of Carson City, Nevada, who has been haunted by an encounter he had while deer hunting with a friend, 35 miles east of Redding, California, in the fall of 1956. He said it is in his memory etched as if it happened yesterday. It frightened him so much. It was around 10 p.m. and the two men were shining flashlights around to see.
 
-[00:03:28] Ted Fraley:  
+[00:03:28] Ted Fraley (recording):  
 And right to the back of the meadow, I would say this had to be about 60, maybe 60 yards or so across the meadow, back into the bushes. My my light fell on the strangest set of incandescent eyes that I've ever seen. These eyes were almost like they had lights behind them. They were grayish blue in color and they were very, very bright. They weren't like a deer. They certainly weren't any bear. They certainly weren't a mountain lion. They were like none I've ever seen before. And I, Richard, saw him right away, and he says, " What the hell is that?" Says, " I don't know. You think I ought to shoot it? We'll find out. I mean, maybe it's a huge mountain lion." And I, then I said, " No, it can't be a mountain lion. It just didn't. They don't reflect like that." Richard says, " I plug it. Well, I'm ashamed to say that that's exactly what I did. I got out of the truck. Of course, the engine was off. We had both the spotlights on this thing. The eyes weren't moving. They were looking right at us. And I leveled that 30-30 Winchester across the hood, and I squeezed off a round, aiming just a little bit above the eyes, but right between the eyes. And I squeezed off a round, and the woods came alive. I've never heard a scream. That tape recording that you played on Art Bell that night was very, very similar. Art said it made the hairs stand up up on the back of his head when he heard it. But in real life, only sixty yards from this thing, incidentally, the bushes were just flailing. The bushes were totally moving. I couldn't see what was bouncing around in there. But the scream started at a low ebb, got higher and higher and higher. And I swear the trees vibrated. The decibel range was so high, it was totally incredible. I looked over at Richard. He looked at me. The first and last time in my life that I've ever seen a man's hair stand straight up on end.
 
 [00:06:27] Linda Moulton Howe:  
@@ -22,43 +22,43 @@ Got it.
 [00:06:30] Linda Moulton Howe:  
 Oh, well, that's not the end. Well, recently in July 1989, Skip Holmbach of Seattle was visiting a mining claim near Darrington, Washington, a logging town in the foothills of the North Cascade Mountain Range, and he heard sounds that he said were like somebody pounding with a hammer, like building something in the forest. And then something came down from the mountain.
 
-[00:07:00] Skip Holmbach:  
+[00:07:00] Skip Holmbach (recording):  
 Fell off an 80 foot cliff, down through the trees, busting branches on its way. Hit the ground, fell on a pile of granite boulders that were covered with, I'd say, a two inch layer of moss. Bounced off those boulders and rolled 150 feet down a hillside and landed at my feet. It was just laying there in a heap. I had, and all I had with me was a 22 caliber pistol. a hillside with a bear laying there dead on the ground or unconscious on the ground, and I'm wondering what I'm going to do next. Right. If I'm going to die, if I'm going to be mauled to where I can't make it back to the car, and while all these things are going through my head and I'm making amends with my maker, the thing starts to move, and then I'm forced into a decision of what to do next. Trying to stay rational, I decided the best move I could make would be to fire a shot over its head. Hopefully that would scare it, and in the instant that it ran one way, I would run downhill and escape it. Well, it didn't work that way. When I fired the shot over its head, it was almost completely vertical. What I saw happen there was I saw a hand go out from its left side. It rolled kind of slightly onto its right side as that hand came out. Then it rolled over to its left side a little bit, put another hand out to its other side, and it stood up vertically, just like a man would do in a helping manner from a laying down position, kind of like a push up almost. Stood straight up, turned around. It had its back toward me this whole time. Turned looked me straight in the eye, then turned back around after the shot went off, and walked down the trail away from me, like I wasn't even there.
 
-[00:09:10] Linda Moulton Howe:  
+[00:09:10] Linda Moulton Howe (recording):  
 Good heavens! What exactly did you see when it turned around?
 
-[00:09:14] Skip Holmbach:  
+[00:09:14] Skip Holmbach (recording):  
 What I saw, and here is the part that really has me concerned. This creature, when it rolled onto its left side and put its arm out, now I was seeing the right side of the back of its head. I could have swore that I heard like a servo type whine. You know what that sounds like? That kind of sound that a servo makes. It's actuating an electric device.
 
-[00:09:44] Linda Moulton Howe:  
+[00:09:44] Linda Moulton Howe (recording):  
 Right.
 
-[00:09:45] Skip Holmbach:  
+[00:09:45] Skip Holmbach (recording):  
 Could have swore that I saw, or heard that sound, and that I saw a silver cone come out of the side of that thing's head. But now there's the problem. I can't remember if that was actually on the hillside, or if that was one of the dreams that I had because I had nightmares for three years over this thing. Huh? And anyway, to finish the story, it got up, walked away.
 
-[00:10:11] Linda Moulton Howe:  
+[00:10:11] Linda Moulton Howe (recording):  
 Wait, what did you see when it turned around?
 
-[00:10:14] Skip Holmbach:  
+[00:10:14] Skip Holmbach (recording):  
 Oh, when it turned around. Okay, I'll give you a full description of the creature. From the backside, the hair on the back of its head grew into a tapered cape down to about the middle of its back, and I would say that that hair looked to long, and it it of course grew from different areas down its neck, but it was 24 inches long as it grew down.
 
-[00:10:40] Linda Moulton Howe:  
+[00:10:40] Linda Moulton Howe (recording):  
 What color?
 
-[00:10:41] Skip Holmbach:  
+[00:10:41] Skip Holmbach (recording):  
 A completely dark, shiny black. It looked synthetic to me when I first saw it. Over the rest of its body, the hair was about three inches long. Its face was completely hair covered, except for the area right around its eyes and the area on the bridge of its nose had a little bit of skin showing, and that skin was kind of a ruddy brown pinecone color. And it had very deep wrinkles under its eyes and across the bridge of its nose, quite a bit like some of the orangutans or the apes, the bigger ape.
 
-[00:11:16] Linda Moulton Howe:  
+[00:11:16] Linda Moulton Howe (recording):  
 Mhm. What about the eyes?
 
-[00:11:21] Skip Holmbach:  
+[00:11:21] Skip Holmbach (recording):  
 Its eyes were very deep set and as just like coal black marbles in its head. Very deep, dark and sinister looking, I guess you'd say. Anyway, it walked out of sight, and I was standing there thinking, well, I'm no better off now, even though it's gone, because the only way I know off of this mountain is the way it went, which means I'm going to have to go that way also. And I walked down the trail in the direction that it had left. And now it was about five minutes after I had seen this thing.
 
-[00:11:59] Linda Moulton Howe:  
+[00:11:59] Linda Moulton Howe (recording):  
 Mhm.
 
-[00:12:02] Skip Holmbach:  
+[00:12:02] Skip Holmbach (recording):  
 Got farther down the trail, I was breathing a sigh of relief because I figured, well it's gone. There's no sign of it here anywhere. I just turned around and looked, and I saw it break over the crest of the hill and run toward me. Came down at about a 45 degree angle on the hillside toward me, and ran as fast as it could through those bushes. I saw trees pushed aside. I saw trees float in the air. I saw rocks fly in my direction. Moss, sticks, twigs, everything seemed to be floating in the air behind me as this thing came towards me. And I ran with every inch of my life down that hillside, I slipped, slid down on a fairly flat sloped rock, went down underneath the vegetation and down into a clay type pit, small cave type thing, in the ground. By the time I climbed back out of the inside of that through a small opening in the underbrush, I looked behind me and I could still see the trees moving along the hillside as this thing ran back and forth in a zigzag pattern along the hillside looking for me.
 
 [00:13:23] Linda Moulton Howe:  
