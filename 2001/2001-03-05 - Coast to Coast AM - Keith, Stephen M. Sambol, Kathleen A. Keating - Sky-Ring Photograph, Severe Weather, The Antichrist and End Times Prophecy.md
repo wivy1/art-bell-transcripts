@@ -3586,25 +3586,25 @@ Yeah, I'm just hoping he's good for this country to give us a little more time.
 [03:17:14] Art Bell:  
 I hope he is too. All right, wildcard line. You're on the air with Kathleen Keating. Hi.
 
-[03:17:19] Caller 26 (Mike and Randy):  
+[03:17:19] Caller 26 (Mike):  
 Morning, Art. Morning, Kathleen.
 
 [03:17:20] Art Bell:  
 Morning,
 
-[03:17:21] Caller 26 (Mike and Randy):  
-Mike and Randy, Redondo Beach, listening on KFI.
+[03:17:21] Caller 26 (Mike):  
+Mike in rainy Redondo Beach, listening on KFI.
 
 [03:17:24] Art Bell:  
 Yes, indeed.
 
-[03:17:25] Caller 26 (Mike and Randy):  
+[03:17:25] Caller 26 (Mike):  
 I want to ask you. You know, it's interesting that of all the books of the Bible, Revelation is the only one that promises a special blessing if you read it. And my specific question in regards to Revelation is, it mentions that the beast will have the number 666. And how do you tie that into maybe either confirmation of who the Antichrist is, or maybe that'll tie into the fact that Revelation discusses that we'll have to take the mark of the beast to trade. You know, do you see that tying into social security numbers or anything? Where do you see that 666?
 
 [03:18:08] Kathleen A. Keating:  
 Well, the Antichrist name in the gematria code does add up to 666, if it's spelled the way that it normally is. I do see that any number of any kind being assigned is a danger. We're seeing it in Russia now that the barcodes being handed out and people are going crazy. They won't go to church if their priest or pastor has taken the number. So we're going to see a lot of that. I think we're not going to be able to buy or sell, and I think the Bible predicts it. So gold and silver will eventually be worthless.
 
-[03:18:43] Caller 26 (Mike and Randy):  
+[03:18:43] Caller 26 (Mike):  
 Gold and silver worthless?
 
 [03:18:45] Kathleen A. Keating:  
