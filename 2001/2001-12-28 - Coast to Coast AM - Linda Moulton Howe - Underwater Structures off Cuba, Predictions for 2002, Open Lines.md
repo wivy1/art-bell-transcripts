@@ -3112,10 +3112,10 @@ Well, the other part of it.
 No, no, no. Don't give me the other part of it. I appreciate it. Thank you very much. I already didn't air the first part, so the second part, you just know, I wouldn't. First time caller line, you are on the air. Hello.
 
 [02:39:44] Caller 38 (Matt):  
-Hey, Art Bell, this is Matt, Alaska.
+Hey, Art Bell, this is Matt in Alaska.
 
 [02:39:47] Art Bell:  
-Hello Matt Alaska, how you doing?
+Hello, Matt in Alaska, how you doing?
 
 [02:39:48] Caller 38 (Matt):  
 Yeah, the weather up here in Wasilla, where I'm from. Yeah. It's been negative 15 for the last month and a half until Christmas, and then it jumped up to about 40 degrees.
