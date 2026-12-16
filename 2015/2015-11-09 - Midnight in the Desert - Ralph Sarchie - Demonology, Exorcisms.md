@@ -910,10 +910,10 @@ Hope so. I tried to pick up this person on Skype before, and they weren't there.
 [01:45:28] Caller 8:  
 You got it. Yep. Good evening, Art.
 
-[01:45:29] Art Bell:  
+[01:45:29] Caller 8:  
 Good evening, Ralph.
 
-[01:45:30] Ralph Sarchie:  
+[01:45:30] Art Bell:  
 Good evening.
 
 [01:45:31] Caller 8:  
@@ -1325,10 +1325,10 @@ Oh, that's ugly. All right, let's go to the. Okay,
 It's a family show, so I don't want to go there.
 
 [02:15:22] Art Bell:  
-Yeah. Oh, absolutely. Okay, so on Skype, you're on the air. Hello. Hello. Art,
+Yeah. Oh, absolutely. Okay, so on Skype, you're on the air. Hello.
 
 [02:15:29] Caller 16:  
-How you doing?
+Hello. Art, how you doing?
 
 [02:15:30] Art Bell:  
 I'm well. A little differently than when I began the show. Go ahead.
