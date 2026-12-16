@@ -148,7 +148,7 @@ Okay. Thanks a lot. I appreciate it, and and I'm sure you guys will enjoy that a
 Well, great area. Yes, thank you very much, and that's exactly what I'm going to do. I mean, there are wonders of the world to show Airyn. The Grand Canyon, for example, Boulder Dam, Las Vegas itself. I have not yet other than you know coming in at the airport and driving at night. She didn't get to see much of Las Vegas, so she hasn't seen that yet. And of course, I've had to be here on the air, so she's not seen a whole lot. She's just sort of been adjusting and sleeping. And as you know, we both have a cold. You can probably hear the cold in my voice. It is not possible to take plane flights of the magnitude that I've been taking, and not get a cold. That's what I figured out. Not possible. East of the Rockies, Michael. I believe in Boonsboro, Maryland. You're on the air.
 
 [00:17:27] Caller 4 (Michael):  
-Listening to you on 630 W M A L.
+Listening to you on 630 WMAL.
 
 [00:17:30] Art Bell:  
 Yes, sir.
