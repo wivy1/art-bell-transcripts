@@ -1036,7 +1036,7 @@ CBC Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland
 Now, here again, Art Bell.
 
 [00:52:55] Art Bell:  
-Once again, here I am. Steven Gibbs is my guest. If you want to know about his time machine, there's an article in Strange Strange Magazine. I think that's what it's called, Strange Magazine. And you can get to it by going to my web page right now, and you can read all about it and read all about Steven Gibbs. `www.www.artbell.com` is my website. You'll see the the link to the the Gibbs article right at the top of the page. And we'll get back to Steven Gibbs. And I have so many questions about time travel. Kind of like an earthquake, he said. When you go. All right, Steven Gibbs is my guest, and he is at a farm at a remote location. We may tell you more here shortly. Steven, if I had your mom on the phone right now, can I ask you, Steven, how old are you?
+Once again, here I am. Steven Gibbs is my guest. If you want to know about his time machine, there's an article in Strange Strange Magazine. I think that's what it's called, Strange Magazine. And you can get to it by going to my web page right now, and you can read all about it and read all about Steven Gibbs. `www.artbell.com` is my website. You'll see the the link to the the Gibbs article right at the top of the page. And we'll get back to Steven Gibbs. And I have so many questions about time travel. Kind of like an earthquake, he said. When you go. All right, Steven Gibbs is my guest, and he is at a farm at a remote location. We may tell you more here shortly. Steven, if I had your mom on the phone right now, can I ask you, Steven, how old are you?
 
 [00:53:48] Steven Gibbs:  
 I'm 39.
