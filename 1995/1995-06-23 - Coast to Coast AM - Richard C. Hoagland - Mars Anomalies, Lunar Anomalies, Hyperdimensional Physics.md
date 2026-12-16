@@ -547,7 +547,7 @@ Right. You know, yeah, it would be difficult in order to guarantee photographing
 Right.
 
 [00:35:46] Richard C. Hoagland:  
-If you take pictures of any of the streets, you know, Westhennega, the Hollywood and Vine, whatever, you prove there's life on Earth, intelligent life, because it's got this crisscross geometric pattern. We were saying that around the face and pyramids on Mars, there would be, if you had sufficient pictures to show it, that kind of geometry that would unquestionably be an indication that somebody had once been down there doing intelligent things. Just take a strip of pictures almost anywhere in the vicinity, and more than likely you'll find it.
+If you take pictures of any of the streets, you know, La Cienega, the Hollywood and Vine, whatever, you prove there's life on Earth, intelligent life, because it's got this crisscross geometric pattern. We were saying that around the face and pyramids on Mars, there would be, if you had sufficient pictures to show it, that kind of geometry that would unquestionably be an indication that somebody had once been down there doing intelligent things. Just take a strip of pictures almost anywhere in the vicinity, and more than likely you'll find it.
 
 And they would not do that, Art. They bent themselves like pretzels out of shape to not do it. And then when McDaniel's document hit the fan at headquarters, a few hours later the whole thing just went away. It disappeared.
 
