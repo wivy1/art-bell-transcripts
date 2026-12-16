@@ -100,7 +100,7 @@ All right. So at
 It is beautiful,
 
 [00:17:12] Linda Moulton Howe:  
-And it is not fractal, and we all assumed that it was. And now, as the people who are measuring things mathematically are getting into it, and you'll hear more in the second half hour, these are the arcs of circles, and there is symmetry in it. And one thing, Lucy, one of the rumors batting around in the United States is that this may have been made for this science movie that M. Night Shyamalan in the United States is working on the East Coast.
+And it is not fractal, and we all assumed that it was. And now, as the people who are measuring things mathematically are getting into it, and you'll hear more in the second half hour, these are the arcs of circles, and there is symmetry in it. And one thing, Lucy, one of the rumors batting around in the United States is that this may have been made for this *Signs* movie that M. Night Shyamalan in the United States is working on the East Coast.
 
 [00:17:45] Lucy Pringle:  
 Yeah, that's very interesting because I've heard a great many rumors going around. I think once you get such an absolutely daunting circle as this one, you get people who want to jump on the bandwagon and destroy it as being man made?
