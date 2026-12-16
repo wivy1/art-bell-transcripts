@@ -923,10 +923,10 @@ I'm actually contacted Mufon and they weren't interested. I already sent them fo
 Really,
 
 [01:36:18] Jeremy Meador:  
-They haven't showed any interest. Did they
+They haven't showed any interest.
 
 [01:36:21] Art Bell:  
-Say? Did they say why?
+Did they say? Did they say why?
 
 [01:36:24] Jeremy Meador:  
 I just don't. I don't really know. I don't know if they don't believe me or what. I know I talked to Stanton Friedman and him all. I talk to him all the time about it. He finds it really interesting. I guess. I don't know. I'm not exactly. I don't recall what the chapter, the Nevada chapter's leader, what his name is, but I sent him a couple emails. There's like a secondary email on their website I wrote them, and they never really replied back. So I don't know. It seems like they're not very interested, or I don't know exactly what's going on.
