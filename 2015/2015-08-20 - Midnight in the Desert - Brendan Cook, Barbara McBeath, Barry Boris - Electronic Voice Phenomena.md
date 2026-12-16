@@ -1758,11 +1758,8 @@ Help, I'm in here.
 [01:26:30] Art Bell:  
 Oh yeah.
 
-[01:26:33] Brendan Cook (recording):  
-Is anybody in here?
-
 [01:26:33] EVP recording:  
-Help, I'm in here. Help, I'm in here.
+Is anybody in here? Help, I'm in here. Help, I'm in here.
 
 [01:26:45] Art Bell:  
 Oh, gee. That's, I guess, what you would expect to hear from somebody in a jail, right?
@@ -1795,13 +1792,7 @@ So, I mean, I would imagine a lot of prisoners. That's all they know. You know, 
 Well, here is a little hell for you then, repetition.
 
 [01:27:48] EVP recording:  
-Help, I'm in here.
-
-[01:27:48] Brendan Cook (recording):  
-Is anybody in here?
-
-[01:27:48] EVP recording:  
-Help, I'm in here. Help, I'm in here.
+Help, I'm in here. Is anybody in here? Help, I'm in here. Help, I'm in here.
 
 [01:28:05] Art Bell:  
 A little hellish repetition. The two of you. Do you think? You don't think that all people, when they die, become stuck here? Do you?
