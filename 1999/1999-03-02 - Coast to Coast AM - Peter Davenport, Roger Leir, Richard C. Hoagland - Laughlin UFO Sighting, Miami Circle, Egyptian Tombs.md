@@ -135,7 +135,7 @@ Suddenly decelerate. That's what these two objects, I should call them, were doi
 Right.
 
 [00:17:01] Peter Davenport:  
-And then I looked behind me, and there was Dr. Leir off to my right. Dr. Leir, of course, billed as the world's only UFO surgeon. Off to my right was Peter Gersten, billed as the world's only UFO investigator. Close to him was Steven Bassett, whom you've had as a guest as well, the world's only UFO lobbyist. So I was in pretty lofty company here, together with the other, I estimate thirty, perhaps even forty witnesses standing there. All of us looking at these lights. At that point, they started moving slowly to the southwest.
+And then I looked behind me, and there was Dr. Leir off to my right. Dr. Leir, of course, billed as the world's only UFO surgeon. Off to my right was Peter Gersten, billed as the world's only UFO investigator. Close to him was Stephen Bassett, whom you've had as a guest as well, the world's only UFO lobbyist. So I was in pretty lofty company here, together with the other, I estimate thirty, perhaps even forty witnesses standing there. All of us looking at these lights. At that point, they started moving slowly to the southwest.
 
 [00:17:35] Art Bell:  
 And on that note, hold it right there, Peter. We'll be right back. Peter Davenport and Dr. Roger Leir, who had an experience at the Experiencers' Conference.
