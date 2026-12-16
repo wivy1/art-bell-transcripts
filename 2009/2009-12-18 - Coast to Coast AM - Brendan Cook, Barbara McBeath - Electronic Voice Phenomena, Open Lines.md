@@ -472,7 +472,7 @@ And I don't hear that.
 [00:52:31] Art Bell:  
 All right, let's see what all of us hear. Cut five.
 
-[00:52:38] Paulina:  
+[00:52:38] Paulina (recording):  
 Are you ready to go to bed?
 
 Tired. Tired. Talking to us.
@@ -486,8 +486,8 @@ No, that sounds like she's very strained, almost.
 [00:53:12] Art Bell:  
 Yeah, you know the other side is supposed be, you know. I mean, the classic. You're supposed to be happy. I mean, it's supposed to be paradise or something close to it. But again, we're probably talking about this middle area that hopefully is not what the other side is all about. I mean, the real other side. We'll do cut five one more time. See what you all hear. Listen carefully.
 
-[00:53:47] Paulina:  
-Are you ready to go there? You're hired. Are you talking to us?
+[00:53:47] Paulina (recording):  
+Are you ready to go to bed? Are you tired? Are you talking to us?
 
 [00:53:53] Unknown Speaker 10:  
 Follow you. Follow you. Follow you.
@@ -513,7 +513,7 @@ This is in the same bed and breakfast, and one of their members, Charles, asks, 
 [00:54:46] Art Bell:  
 Okay. Okay. Six.
 
-[00:54:48] Charles:  
+[00:54:48] Charles (recording):  
 Can you move the door?
 
 [00:54:51] Unknown Speaker 11:  
@@ -1318,7 +1318,13 @@ I can't either.
 But at that point, the radio was off, if not broken. In previous EVPs that you've presented to us, you've never had a radio with you, and it surprises me that you had one this time. What was up with that?
 
 [01:48:56] Brendan Cook:  
-Well, it was because of the size, the location we were investigating. People being spread out over a long, large area. Like I said, there was a total of over fifty buildings to investigate. So we had people ten, twenty houses away from where other members were at. So just to get communication with everybody, we had to have a radio.
+Well, it was because of the size, the location we were investigating.
+
+[01:49:00] Barbara McBeath:  
+People being spread out over a long, large area.
+
+[01:49:03] Brendan Cook:  
+Like I said, there was a total of over fifty buildings to investigate. So we had people ten, twenty houses away from where other members were at. So just to get communication with everybody, we had to have a radio.
 
 [01:49:14] Art Bell:  
 Yep, gotcha. Do you think that what you were hearing on the radio in those small snippets was just a malfunction of people trying to talk to you, or do you think you were hearing EVPs on the radio?
