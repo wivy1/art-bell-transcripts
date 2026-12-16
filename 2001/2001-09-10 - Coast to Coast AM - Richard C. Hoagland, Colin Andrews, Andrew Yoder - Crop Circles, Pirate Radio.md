@@ -1092,157 +1092,157 @@ This is from the Voice of Laryngitis, and this is a pirate that broadcasted thro
 [01:24:02] Art Bell:  
 They did this all on their own. Very creative stuff, folks. Listen very carefully. This is pretty wild stuff. Let's see, it's number five. Okay, here we go. You can tell they love the FCC.
 
-[01:24:23] Piratebusters Narrator:  
+[01:24:23] Piratebusters Narrator (recording):  
 Now, Piratebusters presents the case of the radio pusher who destroys young American lives for his own gain. Piratebusters presented in cooperation with Federal Communication Commission field offices in every city of the United States of America, the land of the free, home of the brave. Piratebusters, the only national program to bring you authentic FCC case histories. Piratebusters, an American crusade against criminal radio communications. Local FCC field office in Anytown, USA, where Tommy, the kid next door, is discussing a matter of life and death with FCC field office director J. Eager Heaver.
 
-[01:25:53] Tommy (Piratebusters):  
+[01:25:53] Tommy (Piratebusters) (recording):  
 Gee, Mister Heaver, I don't know where to begin.
 
-[01:25:57] J. Eager Heaver (Piratebusters):  
+[01:25:57] J. Eager Heaver (Piratebusters) (recording):  
 We have a saying here at the FCC, Tommy. Begin at the very beginning.
 
-[01:26:02] Tommy (Piratebusters):  
+[01:26:02] Tommy (Piratebusters) (recording):  
 Yes, sir. At first, the universe was one big atom. Then, and that was called the Big Bang.
 
-[01:26:14] J. Eager Heaver (Piratebusters):  
+[01:26:14] J. Eager Heaver (Piratebusters) (recording):  
 Yes, we picked up the radio signals from that on our super heterodyne electric radio wave detector and direction finder, the SERWDADF for short. This device can pinpoint the location of a child's walkie-talkie as far away as Planet X. We've determined the location to be at the exact center of the universe.
 
-[01:26:34] Tommy (Piratebusters):  
+[01:26:34] Tommy (Piratebusters) (recording):  
 Wow.
 
-[01:26:35] J. Eager Heaver (Piratebusters):  
+[01:26:35] J. Eager Heaver (Piratebusters) (recording):  
 We believe this to be a natural phenomenon and have closed the books on the Big Bang broadcaster after seventeen years of intensive investigation.
 
-[01:26:44] Tommy (Piratebusters):  
+[01:26:44] Tommy (Piratebusters) (recording):  
 But Mr. Heaver, can I tell you about Bob now?
 
-[01:26:48] J. Eager Heaver (Piratebusters):  
+[01:26:48] J. Eager Heaver (Piratebusters) (recording):  
 That's what I'm here for, kid.
 
-[01:26:52] Tommy (Piratebusters):  
+[01:26:52] Tommy (Piratebusters) (recording):  
 One day after school, Bob and I were walking to football practice. Bob, I hope I can be an all-state quarterback like you.
 
-[01:27:05] Bob (Piratebusters):  
+[01:27:05] Bob (Piratebusters) (recording):  
 Keep taking those steroids, kid.
 
-[01:27:07] Tommy (Piratebusters):  
+[01:27:07] Tommy (Piratebusters) (recording):  
 Hey, isn't that the guy that hangs around the schoolyard? I bet he sells pornography or cigarettes.
 
-[01:27:15] Uncle Mouth (Piratebusters):  
+[01:27:15] Uncle Mouth (Piratebusters) (recording):  
 All right, get down. I'm your friend, Uncle Mouth, and I want to show you what's happening.
 
-[01:27:21] Tommy (Piratebusters):  
+[01:27:21] Tommy (Piratebusters) (recording):  
 Just ignore him, Bob. Maybe he'll go away.
 
-[01:27:24] Uncle Mouth (Piratebusters):  
+[01:27:24] Uncle Mouth (Piratebusters) (recording):  
 Ah, don't be such a square, Tommy. You guys into radio?
 
-[01:27:30] Tommy (Piratebusters):  
+[01:27:30] Tommy (Piratebusters) (recording):  
 Yeah, we listen to it all the time.
 
-[01:27:34] Uncle Mouth (Piratebusters):  
+[01:27:34] Uncle Mouth (Piratebusters) (recording):  
 Listening is out of it. What is cool is broadcasting. Feast your eyes on this.
 
-[01:27:41] Tommy (Piratebusters):  
+[01:27:41] Tommy (Piratebusters) (recording):  
 What is it?
 
-[01:27:43] Uncle Mouth (Piratebusters):  
+[01:27:43] Uncle Mouth (Piratebusters) (recording):  
 What it is is a Mr. Microphone, my friend. Just tune your radio to an empty frequency, turn it on, and instant DJ.
 
-[01:27:55] Bob (Piratebusters):  
+[01:27:55] Bob (Piratebusters) (recording):  
 Wow, let me try.
 
-[01:27:56] Tommy (Piratebusters):  
+[01:27:56] Tommy (Piratebusters) (recording):  
 I don't think you should, Bob.
 
-[01:27:59] Bob (Piratebusters):  
+[01:27:59] Bob (Piratebusters) (recording):  
 Hey baby, feels like wow. This is great.
 
-[01:28:02] Uncle Mouth (Piratebusters):  
+[01:28:02] Uncle Mouth (Piratebusters) (recording):  
 Like it, Bob? You keep it. Just remember your friend Uncle Mouth when you need batteries or something with a little more power. If you know what I mean.
 
-[01:28:22] Tommy (Piratebusters):  
+[01:28:22] Tommy (Piratebusters) (recording):  
 Then something really awful started happening to Bob, Mr. Heaver.
 
-[01:28:26] Piratebusters Narrator:  
+[01:28:26] Piratebusters Narrator (recording):  
 Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, ten watts, one hundred watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
 
-[01:29:13] Tommy (Piratebusters):  
+[01:29:13] Tommy (Piratebusters) (recording):  
 Then he quit the football team, started wearing really strange clothing, and he even uses bad grammar. He doesn't want to be called Bob anymore. He claims his name is Doctor Hot Dog. He's so far gone. To support his habit, he shoplifts, steals, and drugs. Even sells advertising.
 
-[01:29:39] J. Eager Heaver (Piratebusters):  
+[01:29:39] J. Eager Heaver (Piratebusters) (recording):  
 Tommy, your friend is sick. From the sounds of it, he may spend years, maybe the rest of his life in a sanitarium. That's if we get to him in time.
 
-[01:29:50] Piratebusters Narrator:  
+[01:29:50] Piratebusters Narrator (recording):  
 Meanwhile, on the other side of the tracks.
 
-[01:30:04] Bob (Piratebusters):  
+[01:30:04] Bob (Piratebusters) (recording):  
 Okay, just just let me borrow the electronics. I just gotta make a broadcast.
 
-[01:30:09] Uncle Mouth (Piratebusters):  
+[01:30:09] Uncle Mouth (Piratebusters) (recording):  
 I told you, bunking no money, no tube.
 
-[01:30:14] Bob (Piratebusters):  
+[01:30:14] Bob (Piratebusters) (recording):  
 Please, please, I've given you all the money I saved for college. I've given you my car. I've even given you my leather jacket. I have nothing left.
 
-[01:30:25] Uncle Mouth (Piratebusters):  
+[01:30:25] Uncle Mouth (Piratebusters) (recording):  
 You haven't given me your sister Margaret.
 
-[01:30:28] Piratebusters Narrator:  
+[01:30:28] Piratebusters Narrator (recording):  
 There was still one shred of decency left in Bob's radio desecrated mind.
 
-[01:30:36] Bob (Piratebusters):  
+[01:30:36] Bob (Piratebusters) (recording):  
 No, you scumbag!
 
-[01:30:39] Piratebusters Narrator:  
+[01:30:39] Piratebusters Narrator (recording):  
 Bob picked up the heaviest thing he could find: the current volume of FCC regulations and Uncle Mouth fell dead.
 
-[01:30:48] Bob (Piratebusters):  
+[01:30:48] Bob (Piratebusters) (recording):  
 I got my 6146 electron tube.
 
-[01:30:55] Tommy (Piratebusters):  
+[01:30:55] Tommy (Piratebusters) (recording):  
 But Mr. Heaver, it took several hours.
 
-[01:31:14] J. Eager Heaver (Piratebusters):  
+[01:31:14] J. Eager Heaver (Piratebusters) (recording):  
 All that paperwork is necessary because it's the law. And if it wasn't for paperwork, the FCC wouldn't be what it is today.
 
-[01:31:21] Tommy (Piratebusters):  
+[01:31:21] Tommy (Piratebusters) (recording):  
 I never thought about it like that before. Hey, there's Bob Town.
 
-[01:31:27] J. Eager Heaver (Piratebusters):  
+[01:31:27] J. Eager Heaver (Piratebusters) (recording):  
 Look at all those illegal radio antennas, disgusting. Hand me that machine gun, kid.
 
-[01:31:35] Tommy (Piratebusters):  
+[01:31:35] Tommy (Piratebusters) (recording):  
 Machine gun, you're not gonna shoot, Bob.
 
-[01:31:38] J. Eager Heaver (Piratebusters):  
+[01:31:38] J. Eager Heaver (Piratebusters) (recording):  
 Maybe the kindest thing.
 
-[01:31:41] Piratebusters Narrator:  
+[01:31:41] Piratebusters Narrator (recording):  
 Then suddenly, from within the house, that's Margaret, Bob's sister. Tommy and Field Director Heaver followed the scream into Bob's bedroom. They were not prepared for what they saw.
 
-[01:31:58] J. Eager Heaver (Piratebusters):  
+[01:31:58] J. Eager Heaver (Piratebusters) (recording):  
 No matter how many times I see something like this, I'm never prepared for what I see.
 
-[01:32:09] Piratebusters Narrator:  
+[01:32:09] Piratebusters Narrator (recording):  
 On the carpet lay the smoldering corpse of Bob, to the bloody body of Fluffy.
 
-[01:32:18] J. Eager Heaver (Piratebusters):  
+[01:32:18] J. Eager Heaver (Piratebusters) (recording):  
 His radio desecrated mind must have thought that Fluffy the cat was his radio transmitter. Look, he split the cat's head open trying to force that 6146B tube in it. The blood must have gushed all over, soaking Bob. And then when the blood hit the power transformer, his real transmitter, the electricity cremated the outer five layers of his skin and caused his head to explode, brain brains all over. What a horrible way to die.
 
-[01:32:57] Tommy (Piratebusters):  
+[01:32:57] Tommy (Piratebusters) (recording):  
 Oh Bob. Oh Fluffy.
 
-[01:33:01] Piratebusters Narrator:  
+[01:33:01] Piratebusters Narrator (recording):  
 So ends the career of Uncle Mouth, the radio pusher. This is a true story, but it could happen to your son, your daughter, or your cat. Know and watch for the four radio addict warning signs: one, clothes that smell like burnt solder; two, a sudden interest in electronics; three, spending an abnormal amount of money at Radio Shack; four, asking for a tape recorder for Christmas. If you notice any or all of the warnings, call the FCC field office nearest you, and call your minister and pray, Mom and Dad, that it's not too late.
 
-[01:33:53] J. Eager Heaver (Piratebusters):  
+[01:33:53] J. Eager Heaver (Piratebusters) (recording):  
 Hi kids, this is FCC Field Officer Jay Eager Heaver. You can be a pirate buster too. Here's how.
 
-[01:34:02] Pirate Busters Announcer:  
+[01:34:02] Pirate Busters Announcer (recording):  
 Calling all Junior Pirate Busters. Calling all Junior Pirate Busters. Be on the lookout for public radio enemy number one, the so-called Voice of America, also known as Radio Free Europe and AFRTS. This illegal broadcaster claims to be a legitimate outlet of the United States Information Services. It is rumored that they broadcast information about the United States to the commies and other enemies of United States. The Voice of America uses several different frequencies to try to avoid capture. The first broadcast noted by the FCC was February sixteenth of this year. Do not attempt to apprehend. I repeat, do not attempt to apprehend. Suspect is high powered and very boring. If you hear the Voice of America, contact the FCC field office nearest you. That is all.
 
-[01:34:52] Piratebusters Narrator:  
+[01:34:52] Piratebusters Narrator (recording):  
 Anyway, tune in next time when Pirate Busters presents the case of the one thousand mile cordless telephone.
 
 [01:35:21] Art Bell:  
