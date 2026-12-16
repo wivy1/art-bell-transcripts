@@ -1860,10 +1860,10 @@ A good job, perhaps, for a model, considering we model everything else. So why n
 Yeah, I could find that out actually. About two days, I'll get back to you.
 
 [02:05:33] Art Bell:  
-Really, I
+Really?
 
 [02:05:33] Peter Ward:  
-Send you an email. That one's easy to figure out.
+I'll send you an email. That one's easy to figure out.
 
 [02:05:36] Art Bell:  
 I'd I'd absolutely love that. All right. How how frequently do these size things pass by and and close make close calls?
