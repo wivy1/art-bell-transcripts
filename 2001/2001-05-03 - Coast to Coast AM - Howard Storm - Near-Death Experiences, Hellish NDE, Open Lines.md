@@ -1897,37 +1897,37 @@ All right, I just was wondering.
 [02:39:14] Art Bell:  
 I wish I could live the standard, but I couldn't agree more. And I think that is ultimately true. It's probably all about love. What else is there? It's all about love. Sure, and so many say it in so many different ways. Some of them, as I said, depending on your belief system, will strike you as mumbo jumbo. Some will make you angry. Some will make you happy. Some will make you understand. It will just hit you in all kinds of different ways. East of the Rockies, you're on the air. Hi.
 
-[02:39:46] Caller 20:  
-Hi, Art. This is Maggie's grandfather. Pretty good, calling from Northern Minnesota.
+[02:39:46] Caller 20 (Pretty Good Ed):  
+Hi, Art. This is Maggie's grandfather, Pretty Good Ed, calling from Northern Minnesota.
 
 [02:39:51] Art Bell:  
 Welcome.
 
-[02:39:52] Caller 20:  
+[02:39:52] Caller 20 (Pretty Good Ed):  
 I have never heard you say anything about any metaphysical experiences you yourself have experienced.
 
 [02:39:59] Art Bell:  
 Well, then you haven't been listening long enough.
 
-[02:40:01] Caller 20:  
+[02:40:01] Caller 20 (Pretty Good Ed):  
 I know I haven't.
 
 [02:40:02] Art Bell:  
 No, I've had quite a bit to say.
 
-[02:40:04] Caller 20:  
+[02:40:04] Caller 20 (Pretty Good Ed):  
 Also, you never mentioned. You did mention about a week ago that you have never piloted a small airplane.
 
 [02:40:10] Art Bell:  
 Ah, well, not by myself.
 
-[02:40:14] Caller 20:  
+[02:40:14] Caller 20 (Pretty Good Ed):  
 And so I just thought a catalyst I had for metaphysical experience was taking lessons on a small little Cessna airplane.
 
 [02:40:23] Art Bell:  
 Yes.
 
-[02:40:24] Caller 20:  
+[02:40:24] Caller 20 (Pretty Good Ed):  
 After about three hours, when I was capable of doing horizontal figure eights at a 60-degree bank. That night, when I was going to sleep, I had memories of astral travel pre-birth, which is very interesting.
 
 [02:40:42] Art Bell:  
