@@ -1232,7 +1232,7 @@ No, no, you don't have to. No, it's curious about you. It's just curious about y
 Oh, come on.
 
 [01:51:28] Michael Lynch:  
-Let's look over his- Let's look over his shoulder and see what he's looking at. And you know, curiosity on the other side is very curious. We used to go to this one place which was incredibly haunted, and we would open the door. We'd have to start videotaping when we opened the door, and as we opened the door, the two little balls of light would be sitting right there, waiting for us. And then, within a few minutes, they were gone. They didn't care about us anymore. We weren't exciting enough for them, or whatever. And so, they'll meet you at the door. They're curious.
+Let's look over his shoulder and see what he's looking at. And you know, curiosity on the other side is very curious. We used to go to this one place which was incredibly haunted, and we would open the door. We'd have to start videotaping when we opened the door, and as we opened the door, the two little balls of light would be sitting right there, waiting for us. And then, within a few minutes, they were gone. They didn't care about us anymore. We weren't exciting enough for them, or whatever. And so, they'll meet you at the door. They're curious.
 
 [01:52:08] Art Bell:  
 All right, we're in the final hour here. Let's take a call, Spartanburg, South Carolina. Believe.
