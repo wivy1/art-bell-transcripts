@@ -314,7 +314,13 @@ Einstein used to call it spooky action at distance. It's basically this thing ha
 Well, I I believe it's going to happen. I believe that time travel will come to pass, and I don't know why I believe that, but but but I just do. Thank you very much for the call, the way from Britain. It's something I've been giving a great deal of thought to, and if should I ever write another book, that will be the subject: time travel. There have been time travel books written, some good, not some some not so good, but you know I've got a few ideas on the subject, and there is nothing, as most of you know, that fascinates me like the prospect and possibility of time travel. West of the Rockies, you are on the air. Hello.
 
 [00:39:31] Caller 6:  
-Yeah. Hi, Art. Hi. Calling from a low desert in Arizona.
+Yeah. Hi, Art.
+
+[00:39:32] Art Bell:  
+Hi.
+
+[00:39:33] Caller 6:  
+Calling from a low desert in Arizona.
 
 [00:39:35] Art Bell:  
 Yes, sir.
