@@ -64,7 +64,7 @@ Oh my God, the winds! It has. For those who don't know, it was a very hot summer
 Oh, I tell you, when the winds get going out here, I mean, people look and they might look at the weather and think, " Oh, it's thirty or forty in Vegas, and that's not too bad where they're at." But
 
 [00:11:15] Art Bell:  
-That it's thirty or forty miles an hour of wind too.
+Yeah, except that it's thirty or forty miles an hour of wind too.
 
 [00:11:18] Caller 1:  
 I know, I know, it's terrible.
@@ -73,7 +73,7 @@ I know, I know, it's terrible.
 All right, so tornadoes in the Midwest. Got it. Everybody, get to your basements. All right, that's a perfectly reasonable, a kind of prediction to be making, in my opinion, and very likely to come true with global warming. And that's exactly the kind of thing I'm talking about. Instead of predicting California falling into the ocean or a nine point earthquake somewhere, while these things might happen, they're pretty unlikely. So try and come up, you know, with something that your mind tells you really will happen. On the other hand, if you come with the nine pointers or California going into the ocean I'll not turn you away. East of the Rockies. You are on the air. Hello.
 
 [00:12:06] Caller 2 (Bob):  
-Hello, Adel.
+Hello, Art Bell.
 
 [00:12:08] Art Bell:  
 Howdy, where are you, sir?
