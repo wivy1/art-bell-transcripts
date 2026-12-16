@@ -946,7 +946,10 @@ Well, I...
 Just whisper it in my ear here.
 
 [01:53:43] Paul F. Eno:  
-Well, maybe, maybe if we we meet sometime, I can read between those lines.
+Well, maybe, maybe if we we meet sometime.
+
+[01:53:47] Art Bell:  
+I can read between those lines.
 
 [01:53:49] Paul F. Eno:  
 When when there's money to be made, science is right is right there to make the money. So they'll believe in it when there's money to be made. I don't mean to denigrate science and scientists. There are plenty of outstanding thinkers and and seekers out there among scientists, but again, you know, if you want your funding, you have to toe the line.
