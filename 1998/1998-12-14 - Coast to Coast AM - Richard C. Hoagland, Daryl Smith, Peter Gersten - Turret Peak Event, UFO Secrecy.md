@@ -2724,7 +2724,7 @@ And I happen to have the book 11:11, and when you open the front cover, it says 
 Who? Who? Pardon me. Who wrote the book?
 
 [02:56:58] Caller 19:  
-A woman named Solara. And she has a website, and it's `NVisible.com` with an N, N-V-I-S-I-V-L-E dot com, and she has a series of books out, and what she's all about is to remind people that have been reincarnating here on Earth for the last series of 26,000 years that our time, the people that see the 11:11, is up, and that we are supposed to hold the light on Earth while the ascension happens, and that's what the 11:11 is all about.
+A woman named Solara. And she has a website, and it's `nvisible.com` with an N, N-V-I-S-I-V-L-E dot com, and she has a series of books out, and what she's all about is to remind people that have been reincarnating here on Earth for the last series of 26,000 years that our time, the people that see the 11:11, is up, and that we are supposed to hold the light on Earth while the ascension happens, and that's what the 11:11 is all about.
 
 [02:57:40] Art Bell:  
 All right, Peter, had you heard that?
