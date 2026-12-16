@@ -126,7 +126,7 @@ The
 KLN.
 
 [00:09:35] Art Bell:  
-Yeah, a lot of the prophecy regarding Earth change paralleled exactly what I see on this map, and that unnerved me a little bit. detailed were your dreams?
+Yeah, a lot of the prophecy regarding Earth change paralleled exactly what I see on this map, and that unnerved me a little bit. How detailed were your dreams?
 
 [00:09:49] Lori Toye:  
 Very detailed, and in fact, later on in 1988, when we worked to compile all the information through the process of meditation and channeling, people were just amazed because they said, "This is the most detailed information we have ever seen brought forth in this manner."
