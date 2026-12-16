@@ -59,7 +59,7 @@ A pessimist thinks they're going to get worse.
 That's correct.
 
 [00:05:54] Barbara Marx Hubbard:  
-A potentialist says, " Well, there's a possibility in here that if we see it, we have a better chance, and if we don't see it,
+A potentialist says, "Well, there's a possibility in here that if we see it, we have a better chance than if we don't see it."
 
 [00:06:02] Art Bell:  
 Okay,
