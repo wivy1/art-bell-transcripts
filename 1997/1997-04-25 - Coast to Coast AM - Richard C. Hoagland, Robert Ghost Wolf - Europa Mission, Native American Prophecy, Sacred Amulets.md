@@ -699,10 +699,10 @@ Their hands were crossed; they're touching each other, and they were both wearin
 All right, this first stone shows an image of what looks to me like, you know, it's really hard to say, but some kind of bird. I would say some sort of winged creature. Is that is that yes?
 
 [01:11:31] Robert Ghost Wolf:  
-Yes. And they're the winged beings. Ken Carey wrote about them in a book called "
+Yes. And they're the winged beings. Ken Carey wrote about them in a book called the *Return of the Bird Tribes*.
 
 [01:11:38] Robert Ghost Wolf:  
-The Return of the Bird Tribes." And what will if if they go into those pictures? I also have petroglyphs that tell of ancient sightings where these figures are again duplicated. They're all over the place. I mean, there's I can take you to Central Idaho. I can take you to Illinois. I can take you up to Minnesota. I can take you to parts of New Mexico and down to South America where these wing beings appear. There are many carvings and petroglyphs in the stones of these wing beings, all throughout the St. Louis area where the mounds are, and they're just very interesting. The reason why I have them up on the web is because someone like me, who could be considered another recruit, and I talk about a lot of things, but a lot of people don't see where these stories are coming from. A lot of people don't see where the Native American stories are coming from.
+And what will if if they go into those pictures? I also have petroglyphs that tell of ancient sightings where these figures are again duplicated. They're all over the place. I mean, there's I can take you to Central Idaho. I can take you to Illinois. I can take you up to Minnesota. I can take you to parts of New Mexico and down to South America where these wing beings appear. There are many carvings and petroglyphs in the stones of these wing beings, all throughout the St. Louis area where the mounds are, and they're just very interesting. The reason why I have them up on the web is because someone like me, who could be considered another recruit, and I talk about a lot of things, but a lot of people don't see where these stories are coming from. A lot of people don't see where the Native American stories are coming from.
 
 [01:12:41] Art Bell:  
 I appreciate you're doing this. It really does help, and you're right. Adding some visual aspect to what you're talking about helps a lot. That's why we have the website there. It's invaluable, and of course, then if it's okay with you, we will publish those in the newsletter as well.
