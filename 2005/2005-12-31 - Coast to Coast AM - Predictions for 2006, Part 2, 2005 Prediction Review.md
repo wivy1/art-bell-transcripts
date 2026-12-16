@@ -767,7 +767,7 @@ They told him to let him go,
 Let him go. All right, you know I would hate to believe what you're just saying, but I want to back up what you're saying with another story. This was a rather interesting. I thought CNN the other day was running quite a serious story about Bin Laden, and the fact that he had never, of course, has not been caught. But they had a situation where our forces were within two-way handheld radio distance of Bin Laden. They actually heard him on a handheld radio. Now that would have meant that well, he was probably in a cave somewhere or in hiding, and he had to be very, very, very close, and they didn't get him. They did call in airstrikes, but for whatever reason, they didn't get him. But that's how close we were. Now there was a book written about it, and that was what the interview was all about. They were interviewing the author of the book, but he absolutely verified that they were listening to him pray and instructing his followers. All of this in the open on a two-way radio near the Afghan-Pakistan border, and we didn't get him. So I don't know about how we end up not being caught, and what you know the story that caller just told. But indeed, on CNN the other day, what I just told you transpired. East of the Rockies, you're on the air. Hi.
 
 [00:36:48] Caller 15 (Paul):  
-Hi, Art Paul in Cincinnati.
+Hi, Art. Paul in Cincinnati.
 
 [00:36:50] Art Bell:  
 Yo, Paul.
