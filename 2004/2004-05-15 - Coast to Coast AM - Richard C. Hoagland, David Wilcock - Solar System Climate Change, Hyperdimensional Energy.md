@@ -2053,7 +2053,13 @@ Very quickly,
 Fox has invited Robin and me to be with you at the premiere.
 
 [02:50:55] Art Bell:  
-All right, we will see you in New York, my friend. All right. Congratulations, Richard. See you in New York. All right. Good night.
+All right.
+
+[02:50:56] Richard C. Hoagland:  
+We will see you in New York, my friend.
+
+[02:50:59] Art Bell:  
+All right. Congratulations, Richard. See you in New York. All right. Good night.
 
 [02:51:03] David Wilcock:  
 Bye, Richard. Good night, Art.
