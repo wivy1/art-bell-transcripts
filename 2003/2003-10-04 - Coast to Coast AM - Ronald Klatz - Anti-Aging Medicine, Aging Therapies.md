@@ -1109,8 +1109,11 @@ Wow.
 [01:36:28] Ronald Klatz:  
 It's only a question of time, and that's why it's so critical that the American public stands up for their own future, and that they get behind biomedical research that can really change the world in a very meaningful way. In America, we're spending a trillion and a half dollars a year on health care, and we sure as heck ain't getting our money's worth.
 
-[01:36:48] Art Bell:  
-Let me tell you, nobody is happy with the health care system as I know it, as it works today. You told me about Viagra, and so let's try this one out. This is from Richard in Toronto, and he says, "Are there anti-aging methods out there that mainstream medicine does not acknowledge?" Question mark. If a breakthrough drug should come out, what chance is there that mainstream medicine might keep it suppressed?
+[01:36:48] Ronald Klatz:  
+Let me tell you, nobody is happy with the health care system as I know it, as it works today.
+
+[01:36:53] Art Bell:  
+You told me about Viagra, and so let's try this one out. This is from Richard in Toronto, and he says, "Are there anti-aging methods out there that mainstream medicine does not acknowledge?" Question mark. If a breakthrough drug should come out, what chance is there that mainstream medicine might keep it suppressed?
 
 [01:37:16] Ronald Klatz:  
 It all depends on where the drug is coming from. If it's coming from Dr. Moskowitz and his small startup biotech company, the chances of it being suppressed are great. If it comes out of a mainstream,
