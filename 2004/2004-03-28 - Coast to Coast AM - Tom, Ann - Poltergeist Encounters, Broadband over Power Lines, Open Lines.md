@@ -2599,7 +2599,7 @@ Hi.
 Hi.
 
 [02:27:12] Caller 27 (Ann):  
-I'm Ann from Richmond, Washington, and I had an experience with-I guess it would be a sexual experience with an entity.
+I'm Ann from Richland, Washington, and I had an experience with-I guess it would be a sexual experience with an entity.
 
 [02:27:21] Art Bell:  
 You did.
