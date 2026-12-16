@@ -203,7 +203,7 @@ Yes.
 But I found out that they were begun in the thirties, late thirties, because of the depression. FDR wanted people to have something to focus on and distract them from their troubles and help them be creative.
 
 [00:40:33] Art Bell:  
-Do you watch? Do you watch soaps?
+Do you watch soaps?
 
 [00:40:34] Caller 5 (Janae):  
 No, I don't watch daytime soaps because I said they're not reality. But now with the OJ case, I guess they're not any more outlandish than that.
@@ -609,7 +609,7 @@ I want to tell you two more things, and then let me tell you in all sincerity.
 All right.
 
 [01:01:48] Patrick Combs:  
-You. This is the best. This is the best radio interview that I've done yet. In in that I feel that you are a very attentive, intelligent questioner.
+You. This is the best radio interview that I've done yet. In in that I feel that you are a very attentive, intelligent questioner.
 
 [01:01:59] Art Bell:  
 Thank you.
