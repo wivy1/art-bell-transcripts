@@ -1626,10 +1626,10 @@ I've got one for you.
 You spent some time in the Philippines, right?
 
 [02:35:19] Matthew Alper:  
-Yes.
+Yes. Very Catholic.
 
 [02:35:20] Art Bell:  
-Very Catholic. Never in my life have I seen a group of people, Matthew, who are they're very, as you know, very Catholic. I think the country is like I don't know, 90% Catholic, something tremendous like that. But they are dirt poor. These folks are dirt poor, and what I'm talking about now is happiness. I'm telling you, brother, I've seen these people in such poor situations, hungry, not able to get a full belly every day by a long shot, flooded out, wading through water, but happy as can be, and they attribute it to what do you think?
+Never in my life have I seen a group of people, Matthew, who are they're very, as you know, very Catholic. I think the country is like I don't know, 90% Catholic, something tremendous like that. But they are dirt poor. These folks are dirt poor, and what I'm talking about now is happiness. I'm telling you, brother, I've seen these people in such poor situations, hungry, not able to get a full belly every day by a long shot, flooded out, wading through water, but happy as can be, and they attribute it to what do you think?
 
 [02:36:04] Matthew Alper:  
 I'm going to guess God. Look, I'm not. Well, that's why we evolved this function because it comforts us because life is painful and life is full of misery and suffering and pain.
@@ -2055,7 +2055,10 @@ Okay, so basically, you all kind of came to the realization. Whoops! He's now de
 Yeah.
 
 [03:02:18] Matthew Alper:  
-Yeah. But I don't, you know. I, I guess that kind of happens, right? We're trying to figure it out.
+Yeah. But I don't, you know. I, I guess that kind of happens, right?
+
+[03:02:22] Art Bell:  
+We're trying to figure it out.
 
 [03:02:24] Art Bell:  
 I'm gonna, I can take it another notch.
