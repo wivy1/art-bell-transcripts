@@ -607,7 +607,10 @@ Look, I was in Bangkok, and in Bangkok the air is so bad that it hurts to take a
 But the thing is, Art, this is a really good point to make that there have been reports recently about whether Saudi Arabia is actually capable of increasing oil supply at the level to meet the demand. That's why some people think we're reaching a peak of oil production, and after that, prices are going to go up dramatically. It's not like we're going to run out of oil tomorrow.
 
 [00:59:52] Art Bell:  
-They're going up right now. They're going up right now.
+They're going up right now.
+
+[00:59:53] Jim Motavalli:  
+They're going up right now.
 
 [00:59:54] Art Bell:  
 The price here is kind of scary, and this is before summer, the normal summer rise that we get. It's already well above $2 a gallon for regular.
@@ -646,7 +649,7 @@ Right. So if the world, the United States, and the world continues to move the w
 Well, I'm not sure if there's really a point where it's like flicking a switch. Right now, we're at the point where I think that small island nations in the Pacific or in the Caribbean face total annihilation. I mean, for their world, it's like already a switch, right? It's catastrophic for them.
 
 [01:02:43] Art Bell:  
-Yeah, already happening. But the the people in this country don't pay a lot of attention. I mean, if if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on.
+Yeah, already happening. But the the people in this country don't pay a lot of attention. I mean, if if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on them.
 
 [01:02:56] Jim Motavalli:  
 Yeah, what's on TV, right?
