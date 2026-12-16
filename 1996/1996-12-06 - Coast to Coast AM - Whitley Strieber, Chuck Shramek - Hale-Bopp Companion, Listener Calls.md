@@ -526,13 +526,13 @@ It's also the time when the Minoan civilization was destroyed by a catastrophe.
 But anyway, and Mr. Sitchin discusses the Book of Job, which states the arrival of Nibiru from Sagittarius, which Hale-Bopp came from Sagittarius.
 
 [00:33:39] Art Bell:  
-All right. Well, we'll leave it there. But the caller is right. If you average it out, look at about thirty-five hundred years, timeline is just right. It
+All right. Well, we'll leave it there. But the caller is right. If you average it out, look at about thirty-five hundred years, timeline is just right.
 
 [00:33:47] Whitley Strieber:  
-Is just right. Yes, that's
+It is just right. Yes, that's correct.
 
 [00:33:48] Art Bell:  
-Correct. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
+West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:33:53] Caller 5:  
 Good morning, Art and Whitley.
