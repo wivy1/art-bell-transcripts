@@ -590,7 +590,7 @@ Yes.
 And if I have one objective tonight, it is to bring to our listeners here on coast the evidence that they will need, I believe, that will be adequate for them to conclude whether the Phoenix lights can be ascribed to a handful of flares 60 miles southwest of Phoenix or whether they cannot.
 
 [00:47:01] Art Bell:  
-Well, they couldn't use swamp gas in the Phoenix area. That wouldn't go to fly right. So it had to be flares or something else.
+Well, they couldn't use swamp gas in the Phoenix area. That wasn't going to fly, right? So it had to be flares or something else.
 
 [00:47:08] Peter Davenport:  
 Yes.
