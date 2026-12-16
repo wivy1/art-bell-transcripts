@@ -370,7 +370,7 @@ Yeah. You know what? Oh, yeah, it is. I mean, very often people are mortified by
 All right, a lot of people believe in reincarnation. Is there probably nothing in NDEs to suggest either way with respect to reincarnation? Because it seems like it would be later in the full experience, so to speak. But I'll ask anyway.
 
 [01:04:05] Jeffrey Long:  
-Yeah, well, you know what? That's a real good question. And in my most recent survey, we start to delve into questions like that. Gosh, great minds think alike. If I might flatter myself, Art, but I actually ask directly the question. The survey question I ask of near-death experiencers is: During your experience, did you encounter any specific information or awareness that you did or did not exist prior to this lifetime?
+Yeah, well, you know what? That's a real good question. And in my most recent survey, we start to delve into questions like that. Gosh, great minds think alike. If I might flatter myself, Art, but I actually ask directly the question. The survey question I ask of near-death experiencers is: "During your experience, did you encounter any specific information or awareness that you did or did not exist prior to this lifetime?"
 
 [01:04:32] Art Bell:  
 Yes.
