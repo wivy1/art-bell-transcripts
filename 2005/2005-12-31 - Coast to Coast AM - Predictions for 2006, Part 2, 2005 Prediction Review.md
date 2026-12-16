@@ -1262,55 +1262,55 @@ Yes.
 [00:59:13] Art Bell:  
 All right. I appreciate the call, and I've recorded it as number eighty-six. So there would be aurora in South America. That certainly would be an indicator that something really, really, really gigantic had happened on the sun. In order to get aurora, you know, with that to that sort of southern latitude, it just doesn't happen. Wildcard line, you're on the air. Hello.
 
-[00:59:38] Caller 23 (Tab):  
+[00:59:38] Caller 23 (Tab Webmaster):  
 Hi, Art.
 
 [00:59:39] Art Bell:  
 Hi.
 
-[00:59:39] Caller 23 (Tab):  
+[00:59:39] Caller 23 (Tab Webmaster):  
 Is a technology prediction out of the question?
 
 [00:59:42] Art Bell:  
 No.
 
-[00:59:43] Caller 23 (Tab):  
+[00:59:43] Caller 23 (Tab Webmaster):  
 All right. I predict that AMD will release a six gigahertz chip before the end of the year.
 
 [00:59:50] Art Bell:  
 AMD releases six gig chip.
 
-[00:59:54] Caller 23 (Tab):  
+[00:59:54] Caller 23 (Tab Webmaster):  
 Not based on what they currently make them with, but probably something like carbon nanotubes or something like that.
 
 [01:00:00] Art Bell:  
 Do you think that they're up against it right now? Do you think that in order to get to say six gigahertz, there's going to have to be carbon nanotubes or something extraordinary to get us over the hump we appear to be at right now?
 
-[01:00:17] Caller 23 (Tab):  
+[01:00:17] Caller 23 (Tab Webmaster):  
 Yeah, do I think they're at their limit? I think nitro cooling is probably the only way to go to increase any further the way they're going.
 
 [01:00:24] Art Bell:  
 I was kind of hoping they'd stay at their limit for a while. I mean, you know, three three point two gigs-that's pretty good. And frankly, I'm tired of buying computers.
 
-[01:00:35] Caller 23 (Tab):  
+[01:00:35] Caller 23 (Tab Webmaster):  
 Yeah.
 
 [01:00:35] Art Bell:  
 And so if they get stalled out for a while, it'd be cool. It'd be all right.
 
-[01:00:40] Caller 23 (Tab):  
+[01:00:40] Caller 23 (Tab Webmaster):  
 I could live with it. Hey, this is Tab Webmaster from Lima, Ohio. By the way.
 
 [01:00:45] Art Bell:  
 I see. All right. Nevertheless, here it comes. Six gigs, huh?
 
-[01:00:49] Caller 23 (Tab):  
+[01:00:49] Caller 23 (Tab Webmaster):  
 Yep.
 
 [01:00:49] Art Bell:  
 All right, my friend. Thank you.
 
-[01:00:51] Caller 23 (Tab):  
+[01:00:51] Caller 23 (Tab Webmaster):  
 Thanks.
 
 [01:00:51] Art Bell:  
