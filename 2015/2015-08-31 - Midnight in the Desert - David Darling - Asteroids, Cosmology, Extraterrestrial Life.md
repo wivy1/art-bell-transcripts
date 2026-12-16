@@ -734,7 +734,7 @@ Well, thank you. Thank you.
 I have just a thought. I'll say I was going to say a theory, but it's not a theory. Now, first of all, before I express it, I am very much in agreement with your discussions on, you know, the possibilities of us being watched or other, you know, whatever may be going on out there in the vastness of the universe. Let's say, but I have always had a thought that maybe, just maybe, we, because we're aware of ourselves and we have our egos and what's up, with all the vastness out there, why would there be an interest in us unless possibly we were transplants or something we were placed here, maybe, but in all that vastness, I always thought, isn't it a little egotistical of us to think that they'd be interested in us? What are your thoughts?
 
 [01:31:38] David Darling:  
-My thoughts are it would be the same if it were not for the fact that we can and we are developing the means to look at other planets and possibly detect life on those worlds. Now, if we do in the future, over the next few years, we start looking at exoplanets and we see some that have life on them, they will become natural focuses of interest for us, and therefore we will tend to zero in on them.
+My thoughts would be the same if it were not for the fact that we can and we are developing the means to look at other planets and possibly detect life on those worlds. Now, if we do in the future, over the next few years, we start looking at exoplanets and we see some that have life on them, they will become natural focuses of interest for us, and therefore we will tend to zero in on them.
 
 [01:32:08] Art Bell:  
 Hold it right there, doctor. We've got a break. We'll be right back. I'm Art Bell.
@@ -1043,7 +1043,7 @@ Well, that's an opinion of that group or you know a few people that were involve
 Well, you mentioned yourself. Governments cover things up, and that sounds like one they might want to cover up.
 
 [01:53:38] David Darling:  
-It's a possibility. It's a possibility. Yes, but I don't think the information would be able to be kept secret. I think it would get out anyway. If it's something that big, but who knows? No, I don't know everything.
+It's a possibility. It's a possibility. Yes, but I don't think the information would be able to be kept secret. I think it would get out anyway if it was something that big. But who knows? No, I don't know everything.
 
 [01:53:51] Caller 10 (Tom):  
 Well, or to the contrary, create something to put us in fear in one more way.
