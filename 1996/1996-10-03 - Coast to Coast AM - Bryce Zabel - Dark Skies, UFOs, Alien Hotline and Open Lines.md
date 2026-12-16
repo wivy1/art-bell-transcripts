@@ -77,10 +77,10 @@ Oh, it certainly has.
 Yeah. So you know, the journalism was my my, you know, first foray into having to write, you know, for television, writing words and pictures together to match. About ten years ago, my wife suggested I give screenwriting a try, and I'd never even seen a screenplay at the time. And got a couple of them and said, this looks okay. You don't have to know that many adjectives and adverbs to write a screenplay. So I gave it a shot, and the first two scripts I wrote became TV series, which is incredibly fortuitous and lucky. But
 
 [00:12:07] Art Bell:  
-So you're going to encourage a million people to give it all up and go to Hollywood, and that just doesn't happen, does it? No, it
+So you're going to encourage a million people to give it all up and go to Hollywood, and that just doesn't happen, does it?
 
 [00:12:13] Bryce Zabel:  
-It really doesn't, and you know I I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
+No, it really doesn't, and you know I I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
 
 [00:12:37] Art Bell:  
 When you guys walked in the door at NBC and they said, okay, what have you got? And you said, well, we've got this thing on UFOs.
