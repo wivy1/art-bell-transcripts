@@ -2482,10 +2482,10 @@ Yep.
 That's not a trivial -
 
 [02:22:31] Richard C. Hoagland:  
-All right, this was damage control. I think that's part of the price for him being back at work. That's my speculation, admittedly, but he was not truthful with us - -ense of being consistent.
+All right, this was damage control. I think that's part of the price for him being back at work. That's my speculation, admittedly, but he was not truthful with us in the sense of being consistent.
 
 [02:22:44] Art Bell:  
-Well, he didn't. Confused, Richard. Wildcard line, you're on the air with Richard C. Hoagland and Art Bell. Hi.
+Well, he didn't. He sounded confused, Richard. Wildcard line, you're on the air with Richard C. Hoagland and Art Bell. Hi.
 
 [02:22:51] Caller 2 (Charlie):  
 Hi, Art. This is Charlie out of Las Vegas.
