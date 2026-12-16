@@ -1151,7 +1151,7 @@ You've never been a smoker, I take it.
 No, I haven't. Well, I can take a few deep breaths and start hallucinating, or so I just. It's kept me clean, but there are people who say that the vitamins that one would take to take care of your nervous system, you know, the B vitamins and so forth, will help you with your dreaming process. I've never experienced that, but that's what I hear from people.
 
 [01:26:57] Art Bell:  
-So, vitamin B, as in boy you got that?
+So, vitamin B, as in boy? Jaz, you got that?
 
 [01:27:01] Caller 4 (Jazmunda):  
 I got that. I'll try tonight.
