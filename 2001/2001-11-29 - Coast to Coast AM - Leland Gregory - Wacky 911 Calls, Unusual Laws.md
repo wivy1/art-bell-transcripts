@@ -752,7 +752,7 @@ Are you proud of that?
 You notice where it is on my bookcase.
 
 [00:42:47] Art Bell:  
-It goes on and on. It's a long article here, but I that stopped me. I was looking up while you read it. That stopped me cold. What was that guy? Did you work with him?
+It goes on and on. It's a long article here, but I that stopped me. I was looking up while you read it. That stopped me cold. Ernest and the Great Pizza Race. What was that guy? Did you work with him?
 
 [00:42:58] Leland Gregory:  
 I hung Jim Varney. Yeah. The movie was written. I got paid for it, and it was never produced. I see. Simply because he well he passed away before it was made.
