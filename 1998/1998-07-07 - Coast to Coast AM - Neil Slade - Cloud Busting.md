@@ -2758,49 +2758,49 @@ Yes.
 [03:07:59] Art Bell:  
 Okay, good. There you are. Wildcard line, you're on the air with Neil. First-time callers, call area 702-727-1222.
 
-[03:08:09] Caller 23:  
+[03:08:09] Caller 23 (Mom USA):  
 Because Florida.
 
 [03:08:10] Art Bell:  
 Okay, hold on a sec. You're not allowed to give your last name on the air, so we're going to have to start all over again, and it's the only rule we have: no last name. So your first name is
 
-[03:08:19] Caller 23:  
+[03:08:19] Caller 23 (Mom USA):  
 Mom USA.
 
 [03:08:22] Art Bell:  
 Okay. In Florida, in the fires. All right.
 
-[03:08:27] Caller 23:  
+[03:08:27] Caller 23 (Mom USA):  
 So my question is, if I'm right here with the fires, and I think really hard about this, along with everyone in Palm Coast,
 
 [03:08:36] Art Bell:  
 Right,
 
-[03:08:37] Caller 23:  
+[03:08:37] Caller 23 (Mom USA):  
 Who are probably sleeping right now, so I don't think that's going to be highly. They're dreaming of
 
 [03:08:42] Neil Slade:  
 Rain.
 
-[03:08:43] Caller 23:  
+[03:08:43] Caller 23 (Mom USA):  
 Rain?
 
 [03:08:44] Neil Slade:  
 They're probably dreaming of rain.
 
-[03:08:47] Caller 23:  
+[03:08:47] Caller 23 (Mom USA):  
 Oh, good. That's very reassuring. I'm having a hard time finding anyone to talk to at this hour, and I'm a night owl, and am keeping fire watch while my children and husband sleep.
 
 [03:09:00] Art Bell:  
 Okay.
 
-[03:09:01] Caller 23:  
+[03:09:01] Caller 23 (Mom USA):  
 So I just had to take a ride to talk to a policeman to find out if we should be evacuating because you can't get anything on the news here. It's incredible. There's no phone number to call, so it's just been living in fear for the two days that we've been back from the first evacuation. And there's a fire a mile away from our house.
 
 [03:09:25] Art Bell:  
 Oh, brother.
 
-[03:09:27] Caller 23:  
+[03:09:27] Caller 23 (Mom USA):  
 So my husband thinks I'm being paranoid because it was a beautiful day and there was no smoke and the wind must have been blowing the other way. And I'm saying, let's get the hell out of here because we were stuck in traffic for eight hours trying to evacuate the other day. I have no faith in the authorities to keep me informed, and the evacuation effort really was unorganized, unprofessional. Emergency vehicles were roaring up and down the shoulders of A1A as we sat there in gridlock. You could get on the news: firestorm is happening, gridlock on A1A.
 
 [03:10:09] Art Bell:  
