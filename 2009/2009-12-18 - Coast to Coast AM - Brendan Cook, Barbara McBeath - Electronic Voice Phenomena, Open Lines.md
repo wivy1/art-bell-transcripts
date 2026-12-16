@@ -707,7 +707,13 @@ Okay. All right. Cut nine.
 [01:06:45] Answering machine (recording):  
 Four, Wednesday, eight, twelve a.m.
 
-[01:06:52] Art Bell:  
+[01:06:53] Voice on answering machine (recording):  
+They're coming home.
+
+[01:06:57] Voice on answering machine (recording):  
+They're coming home.
+
+[01:07:02] Art Bell:  
 Oh my God! See, if I found that on my answering machine, I would be.
 
 [01:07:12] Barbara McBeath:  
