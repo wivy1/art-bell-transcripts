@@ -1753,7 +1753,7 @@ And right, my take on that is simply: first of all, we're presuming, we're proje
 Okay.
 
 [02:43:46] Matthew Alper:  
-But just because things are here, I also don't make the presumption that there must be some humanoid-like, human-like conscious designer out there who made things. That's that to me is just a
+But just because things are here, I also don't make the presumption that there must be some humanoid-like, human-like conscious designer out there who made things. That's that to me is just a short-sided vision.
 
 [02:44:00] Art Bell:  
 But why don't you well, why don't you allow for the possibility, though, and go back one step from atheist to agnostic? West of the- wildcard line, I'm sorry, you're on the air with Matthew Alper.
