@@ -2156,7 +2156,13 @@ Okay,
 Wildcard line. You're on the air with the GIS. Hi. Hello.
 
 [02:38:37] Caller 8 (Clayton):  
-Hey, Art. Yes. Thanks. Thanks for taking my call.
+Hey, Art.
+
+[02:38:38] Art Bell:  
+Yes.
+
+[02:38:38] Caller 8 (Clayton):  
+Thanks. Thanks for taking my call.
 
 [02:38:40] Art Bell:  
 Sure.
