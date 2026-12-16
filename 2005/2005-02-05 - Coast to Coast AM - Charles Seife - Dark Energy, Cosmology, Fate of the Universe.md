@@ -348,10 +348,10 @@ Or you don't spend enough hours at the gym. How would you feel if your boss has 
 Well, he only has the control that I give him. In other words, if I'm unwilling to abide by those rules, then I'll go find somewhere else to work. And that, I think, still today, sir, even in what 2005, even today, I think that would be the case with more than not. So I don't think an employer would get away with that. And I know you're really referring to the guy who fired people for smoking, right?
 
 [00:34:14] Caller 4 (Andy):  
-Yes.
+Yes. Even smoking at home.
 
 [00:34:15] Art Bell:  
-Even smoking at home, even smoking at home.
+Even smoking at home.
 
 [00:34:19] Caller 4 (Andy):  
 Yeah.
