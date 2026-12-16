@@ -641,10 +641,10 @@ It buys things. It buys protection if that's what you need. It buys a lot of thi
 No, I don't mean that it's not necessary here because that's what everybody is conditioned to accept as value.
 
 [01:02:55] Art Bell:  
-There you have
+There you have it.
 
 [01:02:55] R. Scott Lemriel:  
-It. I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal. They don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number
+I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal. They don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number
 
 [01:03:19] Art Bell:  
 One. Very rare. I would imagine it would be a lot easier to be able to leave your body if you were conditioned to do so young.
