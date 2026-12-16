@@ -2258,11 +2258,8 @@ We've got a link on our site for you right now.
 [02:52:39] Katia Romanoff:  
 Oh, how nice!
 
-[02:52:41] Art Bell:  
-So, what's
-
-[02:52:42] Katia Romanoff:  
-Your website, Art?
+[02:52:41] Katia Romanoff:  
+So, what's your website, Art?
 
 [02:52:43] Art Bell:  
 Oh, it's really complicated. `www.artbell.com`.
