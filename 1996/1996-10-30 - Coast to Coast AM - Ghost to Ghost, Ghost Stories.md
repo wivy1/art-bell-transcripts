@@ -3779,7 +3779,7 @@ It was astounding.
 Thank you. Take care. There's no doubt about it. Violent death. Unexpected death. Suicides. Murders. They definitely have. They have things that remain. Wildcard line, you're on the air. Good morning.
 
 [03:08:59] Caller 45 (Mike):  
-Hi, Art. This is Mike and KFX.
+Hi, Art. This is Mike and KEX.
 
 [03:09:02] Art Bell:  
 Hi, Mike.
