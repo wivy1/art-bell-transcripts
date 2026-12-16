@@ -23,7 +23,7 @@ The wall.
 Brand new. As my seven
 
 [00:19:29] Ross Mitchell:  
-It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:20:00] Art Bell:  
 Just once more with a warning. What we're about to do, as we get into it, is going to be scary, actually frightening. So if you can't handle it, tune to another channel. they come, Brendan Cook. We've got two guests tonight. Brendan Cook is one of them. He's one of the founding members, as you know, and key spokesperson of the GIS. He's been on the forefront of EVP-that's Electronic Voice Phenomena Research, ghost photography, and the use of modern technological devices to capture what goes on in the spirit world for 15 years now. He's done this by being on a number of TV shows, documentaries, and lectures. His knowledge and, at times, skeptical nature have also been important in giving real people comfort or the advice they need to delve deeper into what's going on at their homes or businesses, but most of all, he's done this being a sought-after guest. By being a sought-after guest with his radio partner Barbara McBeath, and that's been for 14 years. His perseverance to challenge what we know about the spirit world and people's mindset has made him a pioneer in ghost investigating. People have changed their perception of what is real-ghosts from the GIS core beliefs. They're just people. His research with Chunga, he's our second guest. Jimmy Chunga has brought forth new concepts and ideas of what could be possible. Chunga and Brendan have been working together to bring this research to the public for 14 years. We've never heard from Jimmy Chunga, birth name Brett Smith. He's been conducting paranormal investigations all over the globe for the past 22 years, and has become one of the nation's leading paranormal experts. We should have heard from him already. He's sensitive and uses this strange ability to aid in his paranormal research. Chunga performs almost all of his investigations with two of the country's most veteran and frankly skeptical investigators. First is Brendan, Brendan Cook, an EVP expert, longtime partner of Chunga's in the Ghost Investigator Society. The second is Ben Hansen, the star of Fact or Faked on the Sci-Fi Network. Ah ha! Chunga was taught by these two experts to trust and believe in the technology of paranormal investigating, and in turn, Chunga taught them how to trust their own bodies and the instincts they feel. Somehow, this odd matchup has produced incredible data in the world of the paranormal. And by the way, Chunga has been a member of the Ghost Investigators Society since 1999. Even though we've never heard from him on the air. So there's more, but I'm going to jump to my guests. And the very first thing I'm going to do is say hello there to both of you.
@@ -449,7 +449,7 @@ Yeah.
 I guess here comes a question. Well, you know what? I have to take a break. You guys relax for a moment, and we'll be right back to you. We're going to be playing these cuts for you shortly, and I do warn you, these really are scary, seriously scary things. But that's what we do. It's called Dark Matter. I'm Art Bell.
 
 [00:46:26] Ross Mitchell:  
-Of 51, this is Dark Matter with Art Bell. To join the show, please call one eight five five real UFO. That's one eight five five seven three two five eight three six.
+Of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:46:38] Art Bell:  
 Well, okay. Brendan Cook, Jimmy Chunga, are my guests from the GIS. I'm Art Bell, and this is Dark Matter. During the break, I did exactly as requested and looked up the SB seven, as I'm sure many of you did, and learned quite a bit. And it is interesting, I must say. And actually, they recommend scanning from seventy six megahertz to eighty seven point nine, so it really does keep it out of the FM band. And it has what's called a proprietary white noise enhancement, and really there have been a lot of ghost investigations conducted by people using white noise. That's just you know like you turn on a radio to no radio station and you just get noise, right? That's white noise. Or TV white noise, and apparitions and EVPs have been all around white noise. There was a movie called White Noise, you may recall. Okay, gentlemen, welcome back.
@@ -841,7 +841,7 @@ Yeah, it's not exactly the ball crawl at McDonald's, you know.
 Oh, you can talk light about that. All right, hang loose, guys. We're going to take a break here. I was pretty sure it said you need to hang me, now that isn't what I wanted to hear because, well, who wants to hear that? But that's what I heard. This is Dark Matter.
 
 [01:13:12] Ross Mitchell:  
-Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:21] Art Bell:  
 Don't leave me this way, is right. And if you do, I'll be nearby with a recorder. This is EVP, Electronic Voice Phenomena, folks, and what you're hearing has been recorded on digital recorders for the most part, and we'll notify you when it's otherwise. Not the Spirit Box. Spirit Box is a good subject for another show. Spirit Box allows contemporary, real-time communication with spirits. These are hard. What you're hearing tonight are really are hard to do, hard to get, hard to listen to, hard to talk about. But that's what we're doing. Brendan Cook, Jimmy Chunga, my guests. Welcome back, gentlemen.
@@ -1236,7 +1236,7 @@ That's pretty grim.
 Here it is again. Ah, you know, if I was in an eighteen wheeler in the middle of the night driving across the country and I heard that, I would be a mess, an absolute mess. Gentlemen, hold on. EVP, the G I S are here tonight.
 
 [01:37:33] Ross Mitchell:  
-Matter, much like Sirius XM, is all around you. To beam up with us, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:37:44] Art Bell:  
 The music just works, doesn't it? Not as long as I'm a ghost. You can see we're talking about EVP, electronic voice phenomena, voices from the other side. Let's face it, smartphones and tablets really are cool, right? They're wonderful, actually, except the audio that comes out of them is marginal at best and mostly terrible. And that's because it's not really possible to make a tiny speaker that sounds really good. They try their best, and they're good for what they are. But look here, you need to get the the Senta, Senta. I've got to learn to say that correctly. The Senta Ally speaker, a Bluetooth speaker. Now this is a device that's about nine inches in length. It's oval cylinder shaped, and it's a speaker. It's very small. It's lightweight. It's one of the best speakers for the human voice and great quality audio for playing your favorite music. That's right, it's great for music. So here's what you do. You receive the Ally when you order it. Yes, you have to pony up sixty nine dollars and ninety five cents, but when you get it, you hook it up by Bluetooth in about five seconds to your smartphone, and every song that you play on your smartphone comes out of the Senta, which has batteries in it that last for ten hours, and it sounds like a I don't know Radio City Music Hall presentation. I mean, it's really good. This device is amazing, simply out of this world. So Bluetooth hookup means you can hook it up to anything you want that has Bluetooth, as in your iPad, as in your iPhone, or the the equivalent on the other side. Whatever doesn't matter. Includes a an FM radio inside. It has all kinds of inputs and outputs, and it's sixty nine dollars and ninety five cents. How do you get that kind of technology for that kind of money? I don't know. C. Crane does it though. You can order one. Trust me, get one, then everybody you show it to, all your friends will go, I want one. That's simple. You can order now. Operators are sitting around waiting. The number is eight hundred five two two eight eight six three. That's eight hundred five two two eight eight six three. And if you want to visit them online and actually see it, just go to `ccrane.com`. That's `ccrane.com`. Also available at Amazon dot com. All right, here come my guests again, Brendan Cook and Jimmy Chunga. Welcome back, gentlemen. Thank you.
@@ -1991,7 +1991,7 @@ Can you tell us what it's like where you're at?
 All right. I didn't eat today. I think I'm overtime for a break here, so let me do that. You're listening to Dark Matter and Voices from the Other Side. Clearly, I believe that.
 
 [02:19:27] Ross Mitchell:  
-Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, very large signal. Please call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, very large signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:19:42] Art Bell:  
 Very large signal is certainly correct. Hi everybody across the Americas. Great to be here. You're hearing voices from the other side. This is the GIS, the Ghost Investigators Society. They've been with me for years. Haven't been around for some time. We're just laying it out for you. These are recorded on digital recorders for the most part, with microphones and nobody around, so that there's no mistaking what's being recorded. All right, gentlemen, welcome back. I blew right through a break. I got so interested. Here we are, and we're going Victorian, I guess, huh?
@@ -2222,7 +2222,7 @@ All right, remember that little voice there. I need to take a break. More ways t
 Somebody
 
 [02:35:14] Ross Mitchell:  
-Be part of Dark Matter this night, please direct your finger digits to dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:35:43] Art Bell:  
 Well, how are you doing? Hanging in there? Here's the deal. We've got about four more EVPs to do. However, we could indeed. We're going to open the phone lines now. My God, Sirius XM is wonderful, isn't it? A nice, clear signal, so you can hear this, all of this, all the better.
@@ -2384,7 +2384,7 @@ How old are you?
 All right, there you've got it. We're gonna go to the phones. So eight five five real UFO. Come get it.
 
 [02:49:39] Ross Mitchell:  
-Dark Matter with Art Bell. For you to really matter, please dial one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:49:49] Art Bell:  
 Well, all right. Several have noted that we have played some of these EVPs previously. There's no question about it. I asked specific for a very specific reason that they be a mixture of old and new. The reason for that is simple. Everybody has to remember that we're now on Sirius XM. We now have a new audience of I don't know twenty million people, something like that. So obviously, in trying to get some up to speed and allow the audience to enjoy some of what has transpired in previous years, I wanted a little bit of both, and that's what we got. Was kind of a mixture of the old and the new. Gentlemen, welcome back.
@@ -2905,7 +2905,7 @@ Know, it's very interesting that a lot of those audible EVPs that you can hear w
 Okay, gotcha. Hold it right there. We we've got a final break and then more questions and what a show. GIS on Dark Matter. Sirius XM in action.
 
 [03:22:17] Ross Mitchell:  
-We're very serious. To call Art Bell, please manipulate your communication device and call one eight five five Real UFO. That's one eight five five seven three two five eight three six.
+We're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:22:29] Art Bell:  
 It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure. Dark Matter, you're on the air.
