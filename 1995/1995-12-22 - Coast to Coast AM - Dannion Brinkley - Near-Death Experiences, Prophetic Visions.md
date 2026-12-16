@@ -377,19 +377,16 @@ This is a twenty-year-old.
 Well, I was going to just ask. Gordon Michael has a newsletter. I haven't followed your life well enough to know the predictions that you made, and they're not really predictions. I'm sorry.
 
 [00:48:37] Dannion Brinkley:  
-Well, this is what I saw. The
+Well, this is what I saw.
 
 [00:48:39] Art Bell:  
-Visions.
+The visions.
 
 [00:48:39] Dannion Brinkley:  
-Yeah, they're not predictions. Yeah, were
+Yeah, they're not predictions. Yeah.
 
-[00:48:42] Art Bell:  
-They in some way?
-
-[00:48:45] Dannion Brinkley:  
-Similar to what he was experiencing?
+[00:48:42] Dannion Brinkley:  
+Were they in some way similar to what he was experiencing?
 
 [00:48:48] Art Bell:  
 No, documented.
