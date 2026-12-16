@@ -414,13 +414,13 @@ So he wasn't lucid.
 Yeah, I get it. I would like to try this lucidity that you say is possible during a dream. And is there any trick when you're dreaming to switching yourself into a lucid state?
 
 [00:34:36] Gillian Holloway:  
-Sure, there are a lot of tricks, and one thing you can do is set up a signal. Whether it's a lot of people are looking at their hands or looking at their feet or trying to read something, because often you can't read very well in dreams. So if you pick up something to read and you can't read it, you know you're dreaming. Set up a trigger that's likely to be pretty easy for you, or something that you frequently dream about. Especially if you have a recurring dream. The next time I dream about the radio or producing a show, going to become lucid and know that I'm dreaming. You can just set up a trigger for yourself,
+Sure, there are a lot of tricks, and one thing you can do is set up a signal. Whether it's a lot of people are looking at their hands or looking at their feet or trying to read something, because often you can't read very well in dreams. So if you pick up something to read and you can't read it, you know you're dreaming. Set up a trigger that's likely to be pretty easy for you, or something that you frequently dream about. Especially if you have a recurring dream. The next time I dream about the radio or producing a show, I'm going to become lucid and know that I'm dreaming. You can just set up a trigger for yourself,
 
 [00:35:19] Art Bell:  
 And then at that point, you can do what sort of stand back from the unwinding dream and observe it from a distance, or what?
 
 [00:35:28] Gillian Holloway:  
-Well, you can do whatever you want to do. I mean, the dream will likely unfold the way it is. It's not. It's like you're in a movie, and you suddenly know you're in a movie, but the movie still runs and the plot still going on, unfolding.
+Well, you can do whatever you want to do. I mean, the dream will likely unfold the way it is. It's not. It's like you're in a movie, and you suddenly know you're in a movie, but the movie still runs and the plot's still going on, unfolding.
 
 [00:35:41] Art Bell:  
 Can you get in and mess with the story?
@@ -938,7 +938,7 @@ Here's the talk. Are you ready? Yes, we're going to take calls, and so if you wo
 [01:14:02] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. Authorities in Friendship, Wisconsin, have found the owner of a casket which mysteriously appeared on an Adams County highway. The mystery casket's owner said that it had disappeared after transporting it in a boat. The coffin is said to be one used in a Halloween hayride by a nonprofit organization. The original posts on social media by Adams County Sheriff's Office read, " If this fell off the back of your truck over the weekend, get in touch with us. It's a little creepy, and we'd like to get it back to you." The pristine casket seemed to be undamaged, with locking mechanisms still intact, though it was missing its fabric and other lining. Astronomers have discovered a new Venus-like planet in a neighboring star system, located just 39 light years away. GJ 1132b orbits a red dwarf star, only one fifth the size of our sun. The star is also cooler and much fainter than our own sun, emitting just one two hundredth as much light. GJ 1132b circles its star every 1.6 days at a distance of 1.4 million miles, which is much closer than the 36 million mile orbit of Mercury in our own solar system. It also has a mass 60 percent larger than Earth's and is 16 percent larger, with a diameter of 9,200 miles. Though extremely hot, scientists speculate that it could still house some sort of an atmosphere. David Charbonneau of the Harvard Smithsonian Center for Astrophysics said in a press briefing, " Our ultimate goal is to find a twin Earth, but along the way, we found a twin Venus." The team has requested follow-up observations with both Hubble and Spitzer telescopes to see if the new world may even have undetected sister planets.
 
-Scientists have discovered a new species of duck-billed dinosaur, Probrachylophosaurus, given the nickname Super Duck, is said to have lived 79 million years ago, according to PLOS ONE. The previously undiscovered species of dinosaur showcases an evolutionary transition from an earlier duck-billed species to other dinosaur descendants. Evidence of the new dino was first uncovered in 2007 as a crew excavated an area of north-central Montana. After returning from the dig, they had discovered most of the skull and postcranium of the new dinosaur species. According to one of the paleontologists, "The Late Cretaceous of western North America is the only place in the world where we can do these kinds of intense paleobiological studies on dinosaurs. Nowhere else combines the precise dating of rocks coupled with an exceptional fossil record that has been so extensively collected." Read more about this new discovery on `ScienceDaily.com`. This has been Amy Martin for Dark Matter Network News.
+Scientists have discovered a new species of duck-billed dinosaur, Probrachylophosaurus, given the nickname Super Duck, is said to have lived 79 million years ago, according to PLOS ONE. The previously undiscovered species of dinosaur showcases an evolutionary transition from an earlier duck-billed species to other dinosaur descendants. Evidence of the new dino was first uncovered in 2007 as a crew excavated an area of north-central Montana. After returning from the dig, they had discovered most of the skull and postcranium of the new dinosaur species. According to one of the paleontologists, "The Late Cretaceous of western North America is the only place in the world where we can do these kinds of intense paleobiological studies on dinosaurs. Nowhere else combines the precise dating of rocks coupled with an exceptional fossil record that has been so extensively collected." Read more about this new discovery on `sciencedaily.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:01] Art Bell:  
 Dr. Gillian Holloway is here. She is a dream interpreter and knows a whole lot more about dreams. So, if you have questions, yes, now would be the time. And I guess let's begin with Chelsea on Skype. You're on the air with Doctor Holloway.
@@ -1336,7 +1336,7 @@ But if I don't, and sometimes they're not the best dreams. You know, you have a 
 [01:35:33] Art Bell:  
 I'm sorry to interrupt you, but I've got a break. You can both hold on. We'll be right back. This is Midnight in the Desert.
 
-I know everybody is hitting me on the wormhole about yeah, yeah, yeah. You had an OBE in Paris, and of course I did. But as amazing and wonderful as it was, I don't consider it that. In other words, it was so instantaneous, so fast. I know it was an OBE, but I have never been able to A to replicate it, and B I've never been able to stay in the state at all. I mean, that was the one time. So, what I would like to do is to be able to stay in that state, and that's kind of the point of this morning's program: to learn how to do something you don't know how to do. So, once again, Doctor Gillian Holloway and our caller, caller.
+I know everybody is hitting me on the wormhole about yeah, yeah, yeah. You had an OBE in Paris, and of course I did. But as amazing and wonderful as it was, I don't consider it that. In other words, it was so instantaneous, so fast. I know it was an OBE, but I have never been able, A, to replicate it, and B, I've never been able to stay in the state at all. I mean, that was the one time. So, what I would like to do is to be able to stay in that state, and that's kind of the point of this morning's program: to learn how to do something you don't know how to do. So, once again, Doctor Gillian Holloway and our caller, caller.
 
 [01:36:35] Caller 7 (Dino):  
 Yeah, Gillian.
@@ -1411,7 +1411,7 @@ All right, can you hear me?
 Yeah, but you're kind of broken up.
 
 [01:39:50] Caller 8 (Mitch):  
-Hopefully, fixes itself. I was calling about my recent lucid dream,
+Hopefully it fixes itself. I was calling about my most recent lucid dream,
 
 [01:39:56] Art Bell:  
 Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch. But you were just sort of here and gone on the phone line. You're on the air.
@@ -1854,7 +1854,7 @@ Hello.
 Yes, hello, Alex.
 
 [02:09:02] Caller 15 (Alex):  
-Hi, how you doing?
+Hi, how are you doing?
 
 [02:09:03] Art Bell:  
 I'm doing okay.
@@ -2193,7 +2193,7 @@ Oh my God!
 Write the phone number down.
 
 [02:23:49] Art Bell:  
-Listen, my friend, I am so sorry to do this to you, but we are out of time. Hold on the line, though. Don't go anywhere. Stay right there, okay?
+Listen, my friend, I am so sorry to do this to you, but we are out of time. Hold on the line now. Don't go anywhere. Stay right there, okay?
 
 [02:23:58] Caller 19 (David):  
 Okay. Thanks.
@@ -2223,10 +2223,10 @@ Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right. I've decid
 What am I listening to? Oh, my iPhone.
 
 [02:24:46] Art Bell:  
-Your iPhone. Okay. What I'd like you to do is say, " Good night, all twenty-five time zones and the world."
+Your iPhone. Okay. What I'd like you to do is say, " Good night, all 25 time zones and the world."
 
 [02:24:55] Caller 19 (David):  
-Good night, all twenty-five time zones and the world.
+Good night, all 25 time zones and the world.
 
 [02:24:59] Art Bell:  
 All right, brother. Thank you all, and yeah, have a good night. Oh, oh! Don't forget tomorrow night. Open lines. Anything goes.
