@@ -2803,7 +2803,7 @@ This Art.
 Yes. Turn your radio off.
 
 [02:56:00] Caller 49 (Eileen):  
-I am. I'm turning off right now, Art. Okay. I'm Eileen. I'm calling from New York.
+I am. I am. I'm turning off right now, Art. Okay. I'm Eileen. I'm calling from New York.
 
 [02:56:05] Art Bell:  
 Yes.
