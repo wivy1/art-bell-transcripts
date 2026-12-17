@@ -743,7 +743,7 @@ That's right. That there's a correspondence between the movements of the planets
 Is it changing?
 
 [00:53:07] Richard Tarnas:  
-Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England. There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance -
+Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England. There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance liberal -
 
 [00:53:42] Art Bell:  
 So what's old is -
@@ -884,7 +884,7 @@ He did.
 And he also not only treated them as, you know, worthy of being listened to, but he also let their messages somehow transform his sense of what the universe was about. I mean, he -
 
 [01:07:33] Art Bell:  
-Learning from. In other words, put another way, Richard, he bought it.
+Learning from. In other words, put it another way, Richard, he bought it.
 
 [01:07:37] Richard Tarnas:  
 That's right.
@@ -1001,7 +1001,7 @@ I think she contributed to a successful presidency.
 I thought you might think that.
 
 [01:15:45] Richard Tarnas:  
-I mean, actually, even before anyone knew that she was publicly, anyone knew that she was having these consultations, a lot of astrologers were writing in the journals. I remember reading the British Astrological Journal that there was an uncanny skillfulness to the timing of Reagan's actions and statements, as if he knew when to do it to kind of correlate with the best, you know, planetary alignments. And so, but in addition, there was that you probably know about this. There was that interesting, the astrologer, what was her name? Joan.
+I mean, actually, even before anyone knew that she was publicly, anyone knew that she was having these consultations, a lot of astrologers were writing in the journals. I remember reading in the British Astrological Journal that there was an uncanny skillfulness to the timing of Reagan's actions and statements, as if he knew when to do it to kind of correlate with the best, you know, planetary alignments. And so, but in addition, there was that you probably know about this. There was that interesting, the astrologer, what was her name? Joan.
 
 [01:16:30] Art Bell:  
 I don't recall.
@@ -1070,10 +1070,10 @@ Well, in most ways, other ways, Nancy Reagan was an extremely strong, sensible, 
 I think it comes from the years that she spent in Hollywood. I mean, Hollywood and California was generally much more California generally, and Hollywood in particular was a place where astrology flourished. And in the years in which she was, you know, in her younger years, she consulted astrologers, as did many actresses and actors.
 
 [01:22:12] Art Bell:  
-Why do you think it's of specific interest to Hollywood? Why do you think it's of great interest to Hollywood? That is curious.
+And why do you think it's of specific interest to Hollywood? Why do you think it's of great interest to Hollywood? That is curious.
 
 [01:22:21] Richard Tarnas:  
-Yeah, I think good question. Maybe I think just generally speaking, there was a kind of larger of metaphysical flexibility out here in the West Coast.
+Yeah, I think good question. Maybe I think just generally speaking, there was a kind of larger kind of metaphysical flexibility out here in the West Coast.
 
 [01:22:34] Art Bell:  
 Well, yes, I suppose yes.
@@ -1163,7 +1163,7 @@ Well, there's two, there's several things going on at once. But one of the bigge
 Yes.
 
 [01:31:20] Richard Tarnas:  
-Pluto Uranus conjunction. Saturn opposite Neptune is this is about a three or four year transit. It began in late 2004. It's been very strong. 2005 and '06. We'll go on for another year.
+Pluto Uranus conjunction. Saturn opposite Neptune is this is about a three or four year transit. It began in late 2004. It's been very strong. 2005 and '06. It will go on for another year or so.
 
 [01:31:36] Art Bell:  
 And its meaning for the world?
@@ -1352,7 +1352,7 @@ So yeah, you're beginning to get a little bit of help, maybe.
 Yeah, I think so. The whole idea of non-locality, for example, ah, comes out of quantum physics, is you know very relevant to us. And also, I think if you let's think now here, let's go back to the primal cultures and the shaman that we were talking about. When they see two eagles cross the horizon, and a baby is born at that time. They see that as being significant.
 
 [01:51:21] Art Bell:  
-By the way, my thanks to a listener in Petaluma, said, "Hey, Art. Contact info- here's contact info for the NASA client, or rather, climate scientist you wanted to interview, Dr. James E. Hansen, at the NASA Goddard Institute for Space Studies." He's the one, all right. I really would like to interview him. There's something about a long-form talk radio interview, and you know, three or four hours, you can really get to the bottom of someone. And boy, wouldn't he be worth getting to the bottom of? He's the one colliding with NASA right now on what he wants to say and what they don't want him to say. At least that's the alleged difference. Pretty controversial, and that means to me that you know, after a couple of hours of an interview with somebody like that, he wouldn't be able to help himself. He'd say exactly what he thought. Richard Tarnas, welcome back to the program. Your books are available. You're supposed to plug where they're available. Can you get them on Amazon, places like that?
+By the way, my thanks to a listener in Petaluma who said, "Hey, Art. Contact info- here's contact info for the NASA client, or rather, climate scientist you wanted to interview, Dr. James E. Hansen, at the NASA Goddard Institute for Space Studies." He's the one, all right. I really would like to interview him. There's something about a long-form talk radio interview, and you know, three or four hours, you can really get to the bottom of someone. And boy, wouldn't he be worth getting to the bottom of? He's the one colliding with NASA right now on what he wants to say and what they don't want him to say. At least that's the alleged difference. Pretty controversial, and that means to me that you know, after a couple of hours of an interview with somebody like that, he wouldn't be able to help himself. He'd say exactly what he thought. Richard Tarnas, welcome back to the program. Your books are available. You're supposed to plug where they're available. Can you get them on Amazon, places like that?
 
 [01:52:22] Richard Tarnas:  
 Yeah, they're available on Amazon. You can just go to `cosmosandpsyche.com`. That's got information about it, and you can get it straight from Amazon, or even better, at your independent bookstore, which needs all the support we can give them.
@@ -1481,7 +1481,7 @@ It's possible. There's a lot behind the scenes that we don't know about.
 So, oh, tell me about it.
 
 [02:02:09] Richard Tarnas:  
-So, but I would just guess that it's probably it not played a major factor in recent centuries, though it played an enormous role in earlier centuries. But let me just answer one other.
+So, but I would just guess that it's probably it not played a major factor in recent centuries, though it played an enormous role in earlier centuries. But let me just answer one other question.
 
 [02:02:23] Art Bell:  
 I'd be more suspicious.
@@ -1646,7 +1646,7 @@ I know that's not yes or no, but.
 In part, okay.
 
 [02:11:48] Caller 4 (Brody):  
-Okay. Let me ask you this then: Do you put any stock into newspaper or website horoscopes based on -
+Okay. Let me ask you this then: Do you put any stock into a newspaper or website horoscopes based on -
 
 [02:11:55] Art Bell:  
 Okay, you're almost going to get electrocuted, but yeah, go ahead and answer it if you want, Richard.
@@ -1916,7 +1916,7 @@ West of the Rockies. You're on the air with Richard Tarnas. Hello.
 Well, good evening. It's such a pleasure to speak with both of you. I'm a long time listener, but a first time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question.
 
 [02:25:12] Art Bell:  
-Coming to the end of the show, so real quick.
+We're coming to the end of the show, so real quick.
 
 [02:25:15] Caller 11:  
 I will be very fast.
@@ -1937,7 +1937,7 @@ And then, for a doctor, Michel Gauquelin was a French scientist who did statisti
 Okay, yeah, I think. And my research has focused on the outer planet alignments and also what are called transits to the natal chart. I believe that there is a great deal of value in studying eclipses, as you were saying, and you also brought up the Gauquelin evidence, which is their research was quite extraordinary, using thousands and thousands of birth charts in a very rigorous way, and it has withstood numerous replications. So that's the one set of statistical, quantitative method experiments that has stood up to time over and over again, and it stands as a kind of anomaly for the mainstream scientific community as it's tried to reject it because it's very good science, it's very rigorously done, and has continued to be replicated.
 
 [02:27:26] Art Bell:  
-Richard, have you noticed that through the whole night? Because show's over now, I haven't asked you once what happens when all the planets align. We'll save that for the next program. Richard, it's been a pleasure.
+Richard, have you noticed that through the whole night? Because the show's over now, I haven't asked you once what happens when all the planets align. We'll save that for the next program. Richard, it's been a pleasure.
 
 [02:27:38] Richard Tarnas:  
 Thank you for having me on this extraordinary evening.
