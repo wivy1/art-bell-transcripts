@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Ghost Stories, Ghost to Ghost  
 
-[00:00:32] Ross Mitchell:  
+[00:00:32] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:08] Art Bell:  
@@ -345,7 +345,7 @@ Bye-bye.
 [00:18:54] Art Bell:  
 I could not have handled that. Not at all. From the high desert, this is Ghost to Ghost AM.
 
-[00:19:54] Ross Mitchell:  
+[00:19:54] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:29] Art Bell:  
@@ -689,7 +689,7 @@ Okay, and she's seen the spirit behind him, and till today. You know that spirit
 [00:40:16] Art Bell:  
 Wow. All right. From Hawaii, where lots of that kind of stuff happens.
 
-[00:41:02] Ross Mitchell:  
+[00:41:02] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:37] Art Bell:  
@@ -1037,7 +1037,7 @@ Okay.
 [00:57:57] Art Bell:  
 All right. Stay right- Click. Click. Bones in a box. Irving taking me to visit. You've got to be kidding. You're listening to Ghost to Ghost AM. I'm Art Bell.
 
-[01:00:50] Ross Mitchell:  
+[01:00:50] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:36] Art Bell:  
@@ -1451,7 +1451,7 @@ Yeah, and I guess these three little kids were killed, you know, in the house fi
 [01:18:01] Art Bell:  
 Well, it is strange, sir. Thank you. And again, red eyes. I told you, red eyes. Red eyes are not good. Red eyes are not good. All right. Listen. Two things, folks. Number one, you may now begin checking my website because as he receives them, Keith Rowland, my webmaster, is putting the ghost photographs that you're sending, the good ones, up on the website. Now we'll see what little section he has prepared for that. But no doubt you'll find a link on the front page. If you have a ghost photograph, a spirit photograph, or a demon photograph, this is the night we are not only collecting but immediately posting them as we do Ghost to Ghost AM. Now, you may send them to `webmaster@artbell.com`. That's `webmaster@artbell.com`. A quick Terence McKenna update for you. Terence is now away with his lady friend for a couple of days. It's a location unknown, and I feel quite confident that next week we are going to talk a bit with Terence McKenna. He has a rather grim prognosis with a malignant brain tumor in his frontal lobe area, but he believes he is not doomed. Those are his words. I spoke with him on the phone. He said, " I am not. I don't feel doomed." He is a unique individual, and I imagine he has perhaps a different outlook on life right now. Something I would love to explore with him on the air, and I think we will in this next week. At any rate, coming back soon with more Ghost to Ghost AM from the High Desert. Touch not that dial.
 
-[01:20:43] Ross Mitchell:  
+[01:20:43] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:21:19] Art Bell:  
@@ -1781,7 +1781,7 @@ And from then on-
 [01:39:54] Art Bell:  
 I get the picture. Believe me, sir. Thank you. Killed herself on the stage. Somebody sent me this. Hey, Art. Some ghosts are connected to the work they did during their lives. This being so, when you move on to the other side, hopefully long from now, will we be able to hear you on the radio dial? I'll tell you what, folks. After I'm gone, check it out. Maybe up in the expanded portion of the band one night, you'll hear me saying something about Coast to Coast, Ghost to Ghost AM.
 
-[01:41:44] Ross Mitchell:  
+[01:41:44] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell on the Premiere Radio Networks.
 
 [01:42:21] Art Bell:  
@@ -2177,7 +2177,7 @@ I had a visitor.
 [02:01:35] Art Bell:  
 Well, I'm afraid we're going to have to hold that for another time because we are out of time for this hour. That's Kathy from Woodbridge, New Jersey. Well, at least it wasn't. I was afraid that story was going to Curtis somehow, but it didn't. I'm Art Bell. Don't touch that dial.
 
-[02:02:59] Ross Mitchell:  
+[02:02:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:03:39] Art Bell:  
@@ -2525,7 +2525,7 @@ Okay, Art.
 [02:20:10] Art Bell:  
 Oh man, scratching at the window, let me in. Oh.
 
-[02:21:31] Ross Mitchell:  
+[02:21:31] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:22:05] Art Bell:  
