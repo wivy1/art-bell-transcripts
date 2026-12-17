@@ -2723,7 +2723,7 @@ I see. And what type of music is that? What is it?
 Well, it sounds very Peruvian.
 
 [03:16:32] Caller 37:  
-Peruvian, well, it's not exactly exact, but
+Peruvian, well, it's not exactly Aztec, but
 
 [03:16:36] Art Bell:  
 Well, very close.
