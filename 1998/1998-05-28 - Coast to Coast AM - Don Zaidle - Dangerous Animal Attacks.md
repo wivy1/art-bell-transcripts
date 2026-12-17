@@ -221,7 +221,7 @@ Bambi would kill you in a heartbeat.
 Bambi would kill me. Hold on, where you are? We're at the bottom of the hour. I think he said Bambi would kill you in a heartbeat. That's what I think he said. God, it can't be true. Disney said it, so it just-it can't be true. Don Zaidle is my guest. His book, American Man-Killers. We'll be right back.
 
 [00:20:21] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:20:36] Art Bell:  
 Once again, here I am. Don Zaidle is my guest. His book is American Man-Killers, and he's very, very serious about what he's saying. A lot of people who have disappeared, children particularly, may well not have disappeared in whatever way you might imagine. They may now simply be part of the food chain. Actually. Horrible to contemplate, but it is what happens in nature, you know. It really is. So many of us have been ensconced in concrete and buildings for so long that we've kind of lost touch with nature. In some cases, it hasn't lost touch with us. We'll get back to it in a moment. Here's Don Zaidle. Don, did you, by any chance, see a movie called The Edge with Anthony Hopkins?
@@ -1634,7 +1634,7 @@ All right, that's entirely up to you. You're skinning this cat. I'm just holding
 I don't skin cats. But I will certainly keep you on for another hour, Don. So stay right where you are. All right. Don Zaidle is my guest. His book is American Man-Killers. And if you want to check out my studio cam, you'll see a copy of it there. You can get an autographed copy by calling 940-748-2048. We'll be right back.
 
 [02:01:16] Ross Mitchell:  
-From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:01:52] Art Bell:  
 Once again, words of love with animals. Soft words of love seem to work. I have a feeling Don may argue with that. We'll talk about it. Good morning, everybody. Don Zaidle is my guest. American Man-Killer is his book, and we'll get back to him in a moment. From time to time, I have Native Americans on the program, and they have a different attitude about animals. And Don, here's what somebody writes. Elizabeth writes the following: "Aren't under what rock did you find this guy? Did your talk with the Ghost Children, representatives of the Great Elders, fall on deaf ears? Aren't you just a bit too polite? Mother Earth will be served well when some beautiful creature who has every right to be here finally sinks its teeth into this poor soul's red neck." Otherwise, it was a favorable fax.
