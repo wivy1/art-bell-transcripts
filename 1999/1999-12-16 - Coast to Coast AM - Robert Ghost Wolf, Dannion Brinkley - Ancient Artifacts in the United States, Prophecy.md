@@ -497,7 +497,7 @@ It's a the numbers 1-800. Oh God, I love it so much. 646, 646-7770, and they can
 They can order right now. We have fourteen people standing in line. All right, 1-800-646-4, or 7770, and then there's the fax line. Oh really?
 
 [00:37:14] Robert Ghost Wolf:  
-Which is 1-888 -690-3970.
+Which is 1-888-690-3970.
 
 [00:37:21] Art Bell:  
 All right. Actually, through the eyes of the shaman is your third book, and I guess the fourth, a manuscript which is just beautiful. Days of Destiny, both are now available. And Days of Destiny, of course, is going to lay all of this out. This secret you're just letting. I've got a fax here that I want to ask both of you about. From Ohio, is from Ed in Cincinnati, listening to KRC. "Dear Art, I was a student of the Cayce readings for about twenty years, and I distinctly remember a reading which stated that Atlantis existed as far west in the United States as the Mississippi River. Are these remains from the Atlantean culture?"
