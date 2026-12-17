@@ -116,7 +116,7 @@ You know, I have to say that this whole thing has been very interesting to me. W
 All right, we'll hold it there. Kal Korff responds when we get back, and we're going to let this be as interactive as we can get it. I suggest it will get that way as time goes on. We're discussing the Billy Meier case. Kal Korff thinks the early photographs, even the early ones, were a blatant hoax. He'll tell us how he determined that. Jim Dilettoso thinks they're legit. We'll be right back.
 
 [00:16:18] Ross Mitchell:  
-Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:16:31] Art Bell:  
 Well, all right. Good morning, everybody. We are just beginning a debate that is occurring between Jim Dilettoso and Kal Korff. We'll get right back to them. Have you got nothing to lose but the pain? Once again, Jim Dilettoso of Village Labs, Kal Korff, back on the air again. All right, Kal, you're saying that the Meier photographs are a hoax, an obvious hoax. Based on what?
@@ -1040,7 +1040,7 @@ And Art, I will say this for what I hope is the last time, because I hope it's v
 All right. Now that's where we're going to break here at the half hour, when we come back, we'll try and settle this. We'll see if we have the audio immediately available, and then we'll move on from there because there is a lot more material. There are allegations that Kal Korff made against Jim Dilettoso that I have here on paper. So we'll come back with that in a moment as the debate continues. Reminding my audience, you can vote on the website with regard to who you believe. I think it's called AF.
 
 [01:34:30] Ross Mitchell:  
-Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:34:51] Art Bell:  
 It is good morning, everybody. Jim Dilettoso and Kal Korff are locked in debate. With us as well right now is Peter Davenport from the UFO Reporting Center, and we'll get back to all of them in a moment and settle this. Well, all right. Back now to my guests, Kal Korff, Jim Dilettoso, and with us now Peter Davenport. And let us quickly try and set up. Peter, are you online?
