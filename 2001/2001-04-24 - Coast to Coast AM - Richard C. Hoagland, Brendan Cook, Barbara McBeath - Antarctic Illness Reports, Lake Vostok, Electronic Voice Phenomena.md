@@ -749,7 +749,7 @@ If talk radio was school, we'd be recess. KOMO AM 1000, talk radio with personal
 A nightly journey into the unexplained, Coast to Coast with Art Bell on KOMO AM 1000, talk radio with personality.
 
 [01:00:33] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code seven twelve twenty two, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code seven twelve twenty two, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:01:49] Art Bell:  
 And yes, ladies and gentlemen, you can do this at home. I think the question is, do you want to do it at home? In other words, do you want to know what you've got around you? Maybe you don't, and if you do find something, then what? What do you do? Yes, you can take a brand new tape and a tape recorder and just let it run in a quiet room, or maybe in the basement because we all know things like this go to the basement immediately, and then you can play it back and see if you have anything. You might have to do this a number of times. But the question is, in my mind, if you find something, then what?
