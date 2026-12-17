@@ -176,7 +176,7 @@ Impossible, because I had just finished drinking an energy drink.
 Uh huh.
 
 [00:24:22] Caller 4 (Eric):  
-So that's
+So that's -
 
 [00:24:22] Art Bell:  
 Well, yes, but you probably drank the energy drink because you were feeling drained and tired, right?
@@ -194,7 +194,7 @@ No, I mean nothing has. I mean, with me physically, nothing wrong. But I have be
 What kind of things?
 
 [00:24:54] Caller 4 (Eric):  
-Strange noises in the night, but that's with all graveyard security guards. So.
+Strange noises in the night, but that's with all graveyard security guards. So -
 
 [00:25:02] Art Bell:  
 Well, gee, I hope you find another job, or perhaps you already have.
@@ -230,7 +230,7 @@ I do have some comments about shadow people.
 Yes.
 
 [00:26:03] Caller 5 (Mike):  
-I've been bothered by them all my life, and you guys have put the name to them. But I just knew them as the powers that run in lights. And lately, I've found out that they. They're inorganic beings who feed off our emotions, and you know this is what everybody, why they're close to people. They're actually like huge lumps, very heavy. You know, Carlos Castaneda mentions in his books.
+I've been bothered by them all my life, and you guys have put the name to them. But I just knew them as the powers that run in lights. And lately, I've found out that they exist. They're inorganic beings who feed off our emotions, and you know this is what everybody, why they're close to people. They're actually like huge lumps, very heavy. You know, Carlos Castaneda mentions them in his books.
 
 [00:26:36] Art Bell:  
 Are you sure it's not the TPJ part of your brain over there on the left part of you know left side?
@@ -284,7 +284,7 @@ Oh, okay. Well, I'm a listener of yours. I got turned on to you. Went back to wh
 That's it.
 
 [00:31:07] Caller 7:  
-And I never got, I never found out what happened. Was this just a hoax, or did we just never hear from this?
+And I never got, I never found out what happened. Was this just a hoax, or did we just never hear from him?
 
 [00:31:15] Art Bell:  
 No, I would have no way of saying it was a hoax. It could have been a hoax, but if so, it was a damn well done hoax. And the last we heard, he had been shot down. I mean, he was going down in flames. The last we heard from him, and no kidding, I guess you didn't get to hear the end of it. Yeah, he was going down in flames. I mean, that lasted a long time. I tried to dissuade him from flying into an area where I knew damn well he'd get shot down.
@@ -338,7 +338,7 @@ Well, we was out in a small aluminum boat fishing in the middle of the night. Th
 Right.
 
 [00:34:17] Caller 8 (Jesse):  
-Well, we kept hearing this noise, sounding like a large fish turning over, you know, hitting the top of the water and splashing. And the sun came up, and we heard the noise again, and we looked over, and my goodness, there was the, I don't know what it was, it was about like I say, I took a picture of it, and it's on your website, and I can only describe it as an eel-like creature. It didn't.
+Well, we kept hearing this noise, sounding like a large fish turning over, you know, hitting the top of the water and splashing. And the sun came up, and we heard the noise again, and we looked over, and my goodness, there was the, I don't know what it was, it was about like I say, I took a picture of it, and it's on your website, and I can only describe it as an eel-like creature. It didn't appear.
 
 [00:34:48] Art Bell:  
 Is it still on the website right now?
@@ -350,7 +350,7 @@ Yes, sir.
 Okay, let me take a look.
 
 [00:34:53] Caller 8 (Jesse):  
-And you can see its head sticking out. It's apparent it's belly up. It's playing, and it's got its belly up, and it's and you can see the end of its tail sticking out. Away, there was no fins that I could make out. So apparently, it was just a eel-like creature.
+And you can see its head sticking out. It's apparent it's belly up. It's playing, and it's got its belly up, and it's and you can see the end of its tail sticking out a ways. There was no fins that I could make out. So apparently, it was just an eel-like creature.
 
 [00:35:12] Art Bell:  
 But 45 feet long.
@@ -368,10 +368,10 @@ I'm not sure. I just I was just pulled up your website earlier, and the picture 
 Okay, I've got it.
 
 [00:35:41] Caller 8 (Jesse):  
-Yeah. If you
+Yeah. If you -
 
 [00:35:43] Art Bell:  
-Now I've enlarged the picture. Let me see if I can. Okay. Well, it's just sort of a black thing sticking out of the water from
+Now I've enlarged the picture. Let me see if I can. Okay. Well, it's just sort of a black thing sticking out of the water from -
 
 [00:35:50] Caller 8 (Jesse):  
 Right. Can you see tail way to the right?
@@ -389,7 +389,7 @@ That is. Yeah. That is. That's really big.
 That's really big, and you can take that from a Texas fisherman. I know what big is.
 
 [00:36:08] Art Bell:  
-Yeah, that's big. All right, good Lord. Well, okay. I appreciate the stories certainly to go along with it.
+Yeah, that's big. All right, good Lord. Well, okay. I appreciate the story, certainly, to go along with it.
 
 [00:36:16] Caller 8 (Jesse):  
 I have another story if I could, more on a ghost type thing.
@@ -476,7 +476,7 @@ At some time or other, yes, yes, I have myself. Why? Why do we stick it out? Thi
 Mm. What do you think is the best evidence for life after death? Is it NDEs? Is it the sightings of ghosts? Is it paranormal research? I mean, what do you think is the best evidence?
 
 [00:55:19] Jon Klimo:  
-Well, if channeling is receiving information coming to or through a person from some source outside of that person that isn't physically based. That is some kind of transcending communication from another being, entity, source, presence, mind, consciousness. If that's channeling, the nature of mediumship is a subset of channeling. In other words, mediumship is normally defined as receiving information from deceased human spirits, discarnate human spirits from afterlife place. So that's a subset of channeling because channeling is more than just communication with deceased spirits. It can be extraterrestrials, nature spirits, gods, universal consciousness. Some people claiming channel God or Christ or who knows what. So
+Well, if channeling is receiving information coming to or through a person from some source outside of that person that isn't physically based. That is some kind of transcending communication from another being, entity, source, presence, mind, consciousness. If that's channeling, the nature of mediumship is a subset of channeling. In other words, mediumship is normally defined as receiving information from deceased human spirits, discarnate human spirits from afterlife place. So that's a subset of channeling because channeling is more than just communication with deceased spirits. It can be extraterrestrials, nature spirits, gods, universal consciousness. Some people claim they can channel God or Christ or who knows what. So -
 
 [00:56:10] Art Bell:  
 I was going to say collective consciousness. There's so much incredible work going on now with consciousness. I'm sure you're aware of most of the work. And who's to say that channeled information is simply not information gleaned from the collective consciousness?
@@ -488,7 +488,7 @@ Well, look at my worldview. This may have to be for another time, but that the w
 All right, doctor, hold it there for a second. We're at a break point. This is going to be a very very interesting show. Doctor Jon Klimo is my guest. We're going to be talking about what happens to you should you decide to take your own life. Good morning, good afternoon, good evening, whatever the case may be, wherever you are. We've got a good one on our hands here. Doctor Jon Klimo is my guest, and actually, he has a doctorate, a number of doctoral programs in the past 32 years. He's quite a guy. He's compiled a very great deal of material. Yes, much of it coming from channeling about what happens to us if we commit suicide. And in this, we're also discussing, of course, whether or not we actually have a life that extends beyond the physical one we're leading right now. And this is a very very important topic to me. And I'm glad that we've come up with a very good guest on the subject because well, I got pretty close myself. Pretty close, I guess, doesn't even describe it. We'll talk about. I will talk about some of that here in a moment with Doctor Jon Klimo, I'm Art Bell. Once again, Doctor Jon Klimo, Doctor, one of the other things that has led me over the years to believe that there really is some sort of life after death or existence after death is I've done I don't know how many shows now on EVP electronic voice phenomena, and I have tried to shoot holes in that unsuccessfully now for years. This EVP thing, there's something to it, Doctor. There's really, truly something to it. There's no question in my mind about it. There's something to it now. Whether we're hearing the voices of the dead or we're hearing voices from the collective unconscious or conscious or whatever it is we're hearing, we're hearing something and it's real. I know you've investigated this for years, EVP, that is to say. What have you found?
 
 [00:59:43] Jon Klimo:  
-Well, you before the break you asked me what do I think is the best evidence of survival of physical death, and I wanted to make a distinction that if current science says everything is basically physical, physical reductionism at the heart, and I believe it's the other way around that physicality emerges from consciousness and that everything is basically living consciousness field, which is not a very popular view, but it's the way I see the universe and move and have my being in it. Given that, then mediumship and channeling is sort of somewhat difficult to pin down. If we're all in a big kind of universal mind and there's compartmentalizations, and some of it looks like it's holding still and being more physical, and some of it's more kind of living and conscious and self-aware, it's a great big multidimensional co-ant, you know, mystery. And so to put your trust in mediumship or channeling and say that's another entity over there and that's one here because this one's associated with a body and that one doesn't have a body and can you not have a body and still have consciousness? Well, if you believe everything is made out of consciousness essentially, then you can have consciousness without a body. Talking to consciousnesses within a body, and two consciousnesses talking-one as a body and one doesn't-and so that's kind of the way my thinking goes. But you said EVP, electronic voice phenomenon, or instrumental transcommunication. Yeah, for four years, I received private funding. I think I was about the only person around getting money to study EVP.
+Well, you - before the break you asked me what do I think is the best evidence of survival of physical death, and I wanted to make a distinction that if current science says everything is basically physical, physical reductionism at the heart, and I believe it's the other way around that physicality emerges from consciousness and that everything is basically living consciousness field, which is not a very popular view, but it's the way I see the universe and move and have my being in it. Given that, then mediumship and channeling is sort of somewhat difficult to pin down. If we're all in a big kind of universal mind and there's compartmentalizations, and some of it looks like it's holding still and being more physical, and some of it's more kind of living and conscious and self-aware, it's a great big multidimensional co-ant, you know, mystery. And so to put your trust in mediumship or channeling and say that's another entity over there and that's one here because this one's associated with a body and that one doesn't have a body and can you not have a body and still have consciousness? Well, if you believe everything is made out of consciousness essentially, then you can have consciousness without a body talking to consciousnesses within a body, and two consciousnesses talking - one has a body and one doesn't, and so on. So that's kind of the way my thinking goes. But you said EVP, electronic voice phenomenon, or instrumental transcommunication. Yeah, for four years, I received private funding. I think I was about the only person around getting money to study EVP.
 
 [01:01:05] Art Bell:  
 Did you really? Do you mind telling us where that came from? Can you tell us?
@@ -524,10 +524,10 @@ And we hooked electrodes to the leaves of a plant, and then we kind of meditated
 Right.
 
 [01:05:11] Jon Klimo:  
-And so the spirit or whatever it was could spell things out, and I'd be damned if it didn't spell some things out out of the background kind of gobbledygook of nonsense letters. And some of the things were did correlate with somebody who had a friend who recently died and communicated something about that she needed to know as the executor of his will, and that came across out of the damn plant. Now, what you can't control for, if it's big conscious universe, is did that come from her unconscious? Did it come from kind of a universal mind or some kind of a holographic data source? And there is no survival of death. Did it come from him somewhere? Who knows? That's the problem with this. That's why a lot of times-
+And so the spirit or whatever it was could spell things out, and I'd be damned if it didn't spell some things out out of the background kind of gobbledygook of nonsense letters. And some of the things were did correlate with somebody who had a friend who recently died and communicated something about that she needed to know as the executor of his will, and that came across out of the damn plant. Now, what you can't control for, if it's big conscious universe, is did that come from her unconscious? Did it come from kind of a universal mind or some kind of a holographic data source? And there is no survival of death. Did it come from him somewhere? Who knows? That's the problem with this. That's why a lot of times -
 
 [01:05:52] Art Bell:  
-In your investigation of EVP, Doctor, did you look into the work of George Meek and all?
+In your investigation of EVP, Doctor, did you look into the work of George Meek at all?
 
 [01:05:58] Jon Klimo:  
 Sure. Oh, yeah. I corresponded with him. Actually, I think I might have gotten some funding at one point a long time ago from MetaScience when it was still in existence.
@@ -536,7 +536,7 @@ Sure. Oh, yeah. I corresponded with him. Actually, I think I might have gotten s
 Right.
 
 [01:06:09] Jon Klimo:  
-Oh yeah, I've been familiar with his work and with the you know I have recordings of his guy, his assistant, his colleague who was mainly did the EVP work. And I'm very, very familiar with EVP research. I've worked with researchers around the world. Ernst Senkowski is probably one of the very best scientists involved with EVP work. And you know, then there's stuff like the Harsch-Fischbach work, you know, which is so good, it's sort of like the Billy Meier photographs, you know, it's too damn good, so people.
+Oh yeah, I've been familiar with his work and with the - you know, I have recordings of his guy, his assistant, his colleague who was - mainly did the EVP work. And I'm very, very familiar with EVP research. I've worked with researchers around the world. Ernst Senkowski is probably one of the very best scientists involved with EVP work. And you know, then there's stuff like the Harsch-Fischbach work, you know, which is so good, it's sort of like the Billy Meier photographs, you know, it's too damn good, so people -
 
 [01:06:42] Art Bell:  
 I'm telling you, some of the Meek stuff stood my hair on end.
@@ -545,10 +545,10 @@ I'm telling you, some of the Meek stuff stood my hair on end.
 Oh yeah, yeah, yeah. And so I agree with you that a percentage of the EVP evidence is absolutely arresting. Gives you goosebumps. There's no easy hypothesis to explain it away.
 
 [01:07:01] Art Bell:  
-That's right. All right. Let's get to the meat of this. I really want to know. I've I recently
+That's right. All right. Let's get to the meat of this. I really want to know. I've - I recently -
 
 [01:07:09] Jon Klimo:  
-For some of the-
+For some of the -
 
 [01:07:09] Art Bell:  
 Yeah. I recently lost my wife of 16 years. We were so close. I mean, every day, 24 hours a day, we were together. We were best friends. We were so in love. It was the best marriage that ever happened. In one day, doctor, I lost her. She was an asthmatic, and anyway, one day I lost her, and for about a week or two weeks, I really, really, really got close to suicide, Doctor. I, you know, I had a mouthful of pills, and I got that close. I mean, that close. And I, the only thing things that stopped me were I remember my wife Ramona had told me many times, suicide was wrong, and that she knew without a doubt that you were supposed to play out the hand you were dealt. Those that's actually her exact words. That, and I'm not a really religious person, although perhaps now a little more so than I've been for all the rest of my life and since her death, but you know, given the possibility that religion is correct and suicide is a sin, and I'm told you might not ever get to see your loved one if you commit suicide, there's all kinds that stop those two things, I guess, are what stopped me, but I'm telling you, just barely, it was so close. So I'm very curious in the information you've received and correlated by channeling. What do you know about the results of suicide for people on the other side?
@@ -782,10 +782,10 @@ You're asking me that?
 I am.
 
 [01:58:24] Jon Klimo:  
-Okay. Well, I could think of no more rich place to get therapy, get healing, get alternative and complementary medicine for the soul, chicken soup for the complex spirits that we are than over there because there's such limitation and constraint and density and Three Stooges poking each other's eyes out over here on this earth plane that when you get over there there's you know there's beings that have been around quite a while and don't even need physical bodies anymore necessarily, and there's a lot of people ready to help and to heal and to point out meanings and to help one make one's own meanings in ways that it's hard to find people on here. You don't just turn to on the bar stool in the bar and start of a conversation with someone and hope to get a lot of help. And if you are physiologically imbalanced, the brain chemistry or organic limitation to your information processing and your capacity to function psychologically and neurologically, you get over to the other side and you really you're you don't carry all that over with you. You had that in this lifetime. That was the what you were saddled with to experience and learn from. You get over there. You can look back on you do that life review again and look back on it and see. Okay, I was bipolar there. I was Down syndrome there. Now I'm here. What have I learned from that? What can I have to teach others now, and what do I want to do next?
+Okay. Well, I could think of no more rich place to get therapy, get healing, get alternative and complementary medicine for the soul, chicken soup for the complex spirits that we are than over there because there's such limitation and constraint and density and Three Stooges poking each other's eyes out over here on this earth plane that when you get over there there's, you know, there's beings that have been around quite a while and don't even need physical bodies anymore necessarily, and there's a lot of people ready to help and to heal and to point out meanings and to help one make one's own meanings in ways that it's hard to find people on here. You don't just turn to on the bar stool in the bar and start of a conversation with someone and hope to get a lot of help. And if you are physiologically imbalanced, the brain chemistry or organic limitation to your information processing and your capacity to function psychologically and neurologically, you get over to the other side and you really you're you don't carry all that over with you. You had that in this lifetime. That was the what you were saddled with to experience and learn from. You get over there. You can look back on you do that life review again and look back on it and see. Okay, I was bipolar there. I was Down syndrome there. Now I'm here. What have I learned from that? What can I have to teach others now, and what do I want to do next?
 
 [02:00:03] Art Bell:  
-All right, doctor, let's do it. First time caller line, you're on the air with Doctor Jon Klimo.
+All right, doctor, let's do it. First-time caller line, you're on the air with Doctor Jon Klimo.
 
 [02:00:09] Caller 9 (Kay Wilson):  
 Hi, Bell Art Bell.
@@ -799,7 +799,7 @@ Hi, I'm Kay Wilson. I'm from Manchester, Connecticut. Now I'm 64 and a half. I w
 But later on, I said to him, you know, I tried to figure out why Willie McCool would come to me. I'm a person who's been agoraphobic for about 20 years. Please pray for me in the name of God. I don't spend the rest of my life like this. But anyway, and you know, I said, you know, maybe God was trying to tell me that there's life after death, and maybe God wanted me to tell my brother-in-law to please tell his parents that he is alive and well. And you know, when astronauts come down, they don't always shave. That little glint of blondish stubble, the glint. You know what I'm saying?
 
 [02:03:23] Jon Klimo:  
-Oh yeah, those little, little, little kind of super surreal, super real piece of evidence. That boy, this really is has a convincing quality to it. What you're describing is a classic textbook case of what happens to probably millions of people, or we don't always hear from each other about it, but certainly hundreds of thousands that we are visited in the discrete altered state, naturally occurring discrete altered state of consciousness called sleep, called dream sleep. That's a perfect window to be contacted, even if we're not naturally psychic or naturally channels. In this altered state of consciousness, we come out in another floor of the elevator. We're tuned to another frequency domain where experiences can happen and where communication can happen and meetings can happen. And so I think that you are describing having- He- Why he came to you if you didn't know him, you might have been just it might have been opportune. The light might have been on in your house so to speak figuratively speaking, and he came there. We- I don't know the fine tuning on that, but I believe you from the sound of it you did experience him, and you know you might not write a book about it or get out of the agoraphobic, get out of the house and get out of the agoraphobia. But maybe something, or you'll at least contact the, you know, the thing about the brother-in-law, whatever. You might be moved to do something that that dream starts a domino effect with because there's something that you know in your bones is exceptionally real and convincing that you know from your own lived experience, and that's how most people who experience the paranormal and the non-ordinary, they don't need data, they don't need evidence, they have personal experience and that's it. And you're a good example of that.
+Oh yeah, those little, little, little kind of super surreal, super real piece of evidence. That boy, this really is has a convincing quality to it. What you're describing is a classic textbook case of what happens to probably millions of people, or we don't always hear from each other about it, but certainly hundreds of thousands that we are visited in the discrete altered state, naturally occurring discrete altered state of consciousness called sleep, called dream sleep. That's a perfect window to be contacted, even if we're not naturally psychic or naturally channels. In this altered state of consciousness, we come out in another floor of the elevator. We're tuned to another frequency domain where experiences can happen and where communication can happen and meetings can happen. And so I think that you are describing having - He - Why he came to you if you didn't know him, you might have been just it might have been opportune. The light might have been on in your house so to speak figuratively speaking, and he came there. We - I don't know the fine tuning on that, but I believe you from the sound of it you did experience him, and you know you might not write a book about it or get out of the agoraphobic, get out of the house and get out of the agoraphobia. But maybe something, or you'll at least contact the, you know, the thing about the brother-in-law, whatever. You might be moved to do something that that dream starts a domino effect with because there's something that you know in your bones is exceptionally real and convincing that you know from your own lived experience, and that's how most people who experience the paranormal and the non-ordinary, they don't need data, they don't need evidence, they have personal experience and that's it. And you're a good example of that.
 
 [02:05:06] Art Bell:  
 Okay, Doctor. Wildcard line, you're on the air with Doctor Jon Klimo. Hi.
@@ -874,9 +874,9 @@ Well, did you know the person?
 I'm sorry, he's gone. Apparently, so it sounded as though he did. Yes.
 
 [02:10:04] Jon Klimo:  
-Well, I mean, this sounds kind of clear that he was being engaged in a communication. He tuned into somebody who was waiting for you know for someone to join him. Sounded like and why he was the recipient of it if he may not might not know the spirit or the still living person I don't know. Just like the earlier one, the agoraphobic woman with the astronaut dream, but the that there's not really anything to explain there. Particularly, I don't think except again in a somewhat altered state of consciousness, we open ourselves to tuning to other channels, other frequencies, other wavelengths of the multidimensional universes, possibilities and communicative interactionism and presences of other consciousnesses and seats of consciousness. And once you've experienced that, it's very hard to have somebody disabuse you of the fact that God damn that happened and it's realer than real very often. And it does seem to attest to the fact that some of us are on this side and some of us on the other side, and he seemed to be privy to one person communicating to him about another person, and then it seemed to be verified afterwards that there was a smooth death into it to join.
+Well, I mean, this sounds kind of clear that he was being engaged in a communication. He tuned into somebody who was waiting for you know for someone to join him. Sounded like and why he was the recipient of it if he may not might not know the spirit or the still living person I don't know. Just like the earlier one, the agoraphobic woman with the astronaut dream, but the that there's not really anything to explain there. Particularly, I don't think except again in a somewhat altered state of consciousness, we open ourselves to tuning to other channels, other frequencies, other wavelengths of the multidimensional universes, possibilities and communicative interactionism and presences of other consciousnesses and seats of consciousness. And once you've experienced that, it's very hard to have somebody disabuse you of the fact that God damn that happened and it's realer than real very often. And it does seem to attest to the fact that some of us are on this side and some of us are on the other side, and he seemed to be privy to one person communicating to him about another person, and then it seemed to be verified afterwards that there was a smooth death into it to join.
 
-But by the way, it just made me think that with the extraterrestrial connection and the channeling and so on, that as you know, Art, and many of your listeners know, that the communicative modality of choice for most extraterrestrials in abduction and contactee cases is telepathy. And even though we're not normally psychic abductees and contactees, we seem to in that sphere of influence, we seem to be able to automatically be telepathic, and so we all potentially have this capacity. So whether it's a telepathy, telepathic connection across dimensionality, or between life and death, or between different kinds of beings, or densities, or modes of consciousness, like with extraterrestrials, I think it's just part of a larger picture that of reality that enough of us are experiencing, and more and more of us are experiencing that sooner or later it's going to contribute to a paradigm shift that eventually will back into slowly and reluctantly our sciences and our academic and intelligentsia community who will have to admit that there's something to all these anomalies, these inexplicable things, because too many people are experiencing them at a level that is so so meaningful and so undeniable. I mean,
+But by the way, it just made me think that with the extraterrestrial connection and the channeling and so on, that as you know, Art, and many of your listeners know, that the communicative modality of choice for most extraterrestrials in abduction and contactee cases is telepathy. And even though we're not normally psychic abductees and contactees, we seem to in that sphere of influence, we seem to be able to automatically be telepathic, and so we all potentially have this capacity. So whether it's a telepathy, telepathic connection across dimensionality, or between life and death, or between different kinds of beings, or densities, or modes of consciousness, like with extraterrestrials, I think it's just part of a larger picture that of reality that enough of us are experiencing, and more of us are experiencing that sooner or later it's going to contribute to a paradigm shift that eventually will back into slowly and reluctantly our sciences and our academic and intelligentsia community who will have to admit that there's something to all these anomalies, these inexplicable things, because too many people are experiencing them at a level that is so, so meaningful and so undeniable. I mean,
 
 [02:12:40] Art Bell:  
 Clearly, clearly, Doctor, that gap is closing. East of the Rockies, you're on the air with Doctor Jon Klimo. Hi.
@@ -969,34 +969,34 @@ Well, I think you it's very important that you have people to talk with. In me t
 Doctor, how do people get hold of you? You must have some sort of email address.
 
 [02:15:07] Jon Klimo:  
-Yeah, yeah. I've got a website. Just `www.jonklimo.com`. There's no H in Jon. J O N K L I M O.
+Yeah, yeah. I've got a website. Just `www.jonklimo.com`. There's no H in Jon. J-O-N K-L-I-M-O.
 
 [02:15:15] Art Bell:  
-Right. J O N K L I M O. Right.
+Right. J-O-N K-L-I-M-O. Right.
 
 [02:15:19] Jon Klimo:  
-`Www.jonklimo.com`. And there's email on that too.
+`www.jonklimo.com`. And there's email on that too.
 
 [02:15:24] Art Bell:  
-There's a way to okay. There's email there, right?
+There's a way to - okay. There's email there, right?
 
 [02:15:27] Jon Klimo:  
 Yeah. W.
 
 [02:15:28] Art Bell:  
-Let me give that again. And nobody ever gets it right away. `www.jon`, J O N.
+Let me give that again. And nobody ever gets it right away. `www.jon`, J-O-N.
 
 [02:15:32] Jon Klimo:  
 Yes.
 
 [02:15:33] Art Bell:  
-No H. Just J O N Klimo, K L I M O dot com.
+No H. Just J-O-N Klimo, K-L-I-M-O dot com.
 
 [02:15:38] Jon Klimo:  
 Correct.
 
 [02:15:38] Art Bell:  
-You get there, and then you can. There'll be an email contact point there.
+You get there, and then you can - there'll be an email contact point there.
 
 [02:15:42] Jon Klimo:  
 Right.
@@ -1158,7 +1158,7 @@ Yes. Hey, thanks for taking my call.
 Sure.
 
 [02:32:58] Caller 17:  
-By the way, that Highwaymen album-it's a great album. The whole thing is. I especially like that song, except for that last line where Johnny says he could come back as a single drop of rain. I talk about an existential tangent there.
+By the way, that Highwaymen album - it's a great album. The whole thing is. I especially like that song, except for that last line where Johnny says he could come back as a single drop of rain. I talk about an existential tangent there.
 
 [02:33:13] Art Bell:  
 Well, there are those who believe that anyway.
@@ -1167,7 +1167,7 @@ Well, there are those who believe that anyway.
 Right. I wanted to ask the doctor. He said back in the beginning of the interview there were some he experienced some channeling instances that he believed to be authentic, and I guess the rest of his experiences of channeling instances he couldn't really put them in the file of as authentic. But I wanted to ask, Doctor, what specifically led you to your belief that these instances were authentic?
 
 [02:33:42] Art Bell:  
-Okay. In other words, all right. We don't have any more time, so. But that's a very good question, Doctor.
+Okay. In other words, all right. We don't have any more time, so - but that's a very good question, Doctor.
 
 [02:33:47] Jon Klimo:  
 Yeah, evidential messages, messages that seem to be evidence that they're from the sources that they claim to be from, which is normally mediumistic. Because how do you know whether it's a Pleiadian that's really talking or not? How are you ever going to know that, really? At least at present. But with a discarnate human spirit, if it identifies itself and you knew it when it was alive, or it gives you detailed information that only it could know, and nobody else could know, maybe you didn't even know, that seems to be rather evidential that it's a mediumistic form of channeling that has proof of survival of physical death. But a great deal of channeling, I think the jury just stays out, as I put it. I say agnostic about it. I'm not going to say it isn't or it is, and we don't have the ultimate litmus test to prove it one way or the other.
