@@ -1357,10 +1357,16 @@ In other words, that that unfulfilled need is a power in itself that can be dire
 That is absolutely right on. You're getting it.
 
 [02:22:01] Art Bell:  
-You're getting it. I'm afraid. Wildcard line, you're on the air with Dr. Evelyn Paglini.
+You're getting it. I'm afraid. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:22:07] Caller 10 (Dan):  
-Hello. Hello. This is Dan in Virginia. Yes, sir. Dr. Paglini, we have a big event that's being referred to that's supposed to happen July 20th, and you know, with the pyramids lining up, you know, Mars and so forth, and then a sacred ceremony that's supposed to take place, I think, in the pyramid itself. And I'm just wondering if you have any. Insight into that, or what is your sense of what's going to happen here in the next week?
+Hello. This is Dan in Virginia.
+
+[02:22:10] Art Bell:  
+Yes, sir.
+
+[02:22:11] Caller 10 (Dan):  
+Dr. Paglini, we have a big event that's being referred to that's supposed to happen July 20th, and you know, with the pyramids lining up, you know, Mars and so forth, and then a sacred ceremony that's supposed to take place, I think, in the pyramid itself. And I'm just wondering if you have any insight into that, or what is your sense of what's going to happen here in the next week?
 
 [02:22:36] Art Bell:  
 Are there sacred days and times?
