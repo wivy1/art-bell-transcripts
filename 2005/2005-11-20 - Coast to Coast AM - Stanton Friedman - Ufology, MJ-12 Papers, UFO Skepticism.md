@@ -905,10 +905,10 @@ Yes.
 When we each gave three lectures on the Queen Elizabeth II back a couple years ago. I listened carefully to his. He attended two of mine. I think he was signing books for the third one. When it came time to being on the program, was as if I hadn't said anything. You will if you read his. I read two of his books. He didn't read anything of mine. And if you look at the referencing at the back of his books and Jill Tarter and the other SETI people, you won't find any mention of the large-scale scientific studies. All they can say is there is no evidence.
 
 [01:18:19] Art Bell:  
-I must admit, having interviewed Seth many times, do you know -
+I must admit, having interviewed Seth many times, do you know
 
-[01:18:23] Stanton Friedman:  
-Anything about UFOs?
+[01:18:23] Art Bell:  
+anything about UFOs?
 
 [01:18:25] Art Bell:  
 By the end of the program, Stanton, I generally almost had to beg him to read some things, to see a few videos, so that he could comment. Because his comment was always, "Sorry, don't know a thing about it. Haven't heard about it. Don't know anything about it. You'd have to show me." And so, yeah, that's been his attitude. That's fair to say.
