@@ -311,10 +311,10 @@ Or flowing around it rather, and it appeared to be a sun and planets, you know, 
 Yes,
 
 [00:35:57] Caller 1 (Rob):  
-Resize the capsule, all they got was a recording about a civilization ten million years old, and basically, what the message said was, you know, the original, the founders of the civilization. I guess his son and daughter-in-law were Alan and Ava. It kind of made me think of Adam and Eve.
+Resize the capsule, all they got was a recording about a civilization 10 million years old, and basically, what the message said was, you know, the original, the founders of the civilization. I guess his son and daughter-in-law were Alan and Ava. It kind of made me think of Adam and Eve.
 
 [00:36:21] Art Bell:  
-Ah, y'all indeed. All right, well, I appreciate the call, sir. That's really interesting. Contemplating the nature of it all. That's what, of course, Michio Kaku and company do. They contemplate the nature of everything that is. Well, I see the phone company's left us with a nice little residual hum. As you know, we had desperate phone problems last week, and I have never seen so many phone company trucks in my entire life. We've had phone company trucks here, more phone company trucks in my area than Domino's has pizza trucks on a busy night. You know, I mean they're everywhere, and still the phone lines have hum. Hopefully they'll stay intact, but they obviously have hum. Hum. West of the Rockies, you're on the air. Hello.
+Ah, yeah, indeed. All right, well, I appreciate the call, sir. That's really interesting. Contemplating the nature of it all. That's what, of course, Michio Kaku and company do. They contemplate the nature of everything that is. Well, I see the phone company's left us with a nice little residual hum. As you know, we had desperate phone problems last week, and I have never seen so many phone company trucks in my entire life. We've had phone company trucks here, more phone company trucks in my area than Domino's has pizza trucks on a busy night. You know, I mean they're everywhere, and still the phone lines have hum. Hopefully they'll stay intact, but they obviously have hum. Hum. West of the Rockies, you're on the air. Hello.
 
 [00:37:17] Caller 2 (Brett):  
 Yes, Art. This is Brett in Boise, Idaho.
@@ -449,7 +449,7 @@ Didn't walk. She kind of floated away.
 That was a shadow person, sir. I'm sorry, but we're coming up on the top of the hour. You encountered a shadow person. Don't forget Harvest Festival right here in my little town this weekend, Saturday, Sunday. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:42:35] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:58] Art Bell:  
 My guest coming up is Major Ed Dames. Now, what can I tell you about Ed? Ed was in the U.S. military's CIA's secret remote viewing project, the one funded by the government, carried on by the government for years, admitted to on Nightline a few years ago, and then all of a sudden the world learned about remote viewing. Well, Ed was squarely in the middle of that program. I, as a matter of fact, have a copy of his service record in connection with that program. So there's no doubt about it. Ed is exactly who he says he is. The things, I don't want to say predicted because that's wrong. You don't predict things with remote viewing. You see them, you describe them, you understand them. What's to come, but you don't predict them because they are going to come true. Just a matter of when. Wait, we have a lot of topics to hit on tonight. It's not one for the children. It never is, and so I always issue this standard warning. Send the kids to bed. This is going to be scary stuff. Now you can absorb it as you will as an adult, and you can say, "What a horseradish," or you can choose to believe it based on Ed's record. And despite what many claim, he has an incredibly good record with regard to so many things that have shown up in the Quickening in the years that we've been doing this program. That's some years now.
@@ -463,7 +463,7 @@ Yeah, I'm older, not necessarily wiser, but I did make the silver screen. I am.
 That is so neat, Ed. That is so neat. How do you feel about it?
 
 [00:46:38] Edward A. Dames:  
-Well, it was a lot of fun. It's fun to do. I'm not going to quit my day job, but
+Well, it was a lot of fun. It's fun to do. I'm not going to quit my day job, but-
 
 [00:46:44] Art Bell:  
 We're all glad to hear that.
@@ -475,7 +475,7 @@ Yeah, I started out as a technical consultant on the film and was and got pulled
 Oh yes.
 
 [00:47:37] Edward A. Dames:  
-So I had to train the cast write some lines and help out the producer Jonathan Sanger who produced Elephant Man so the and but most of all I enjoy working with the director and training him Elias Merhige. He was director for Shadow of a Vampire and
+So I had to train the cast, write some lines and help out the producer, Jonathan Sanger, who produced Elephant Man. So the, and, but most of all I enjoy working with the director and training him, Elias Merhige. He was director for Shadow of the Vampire and-
 
 [00:47:55] Art Bell:  
 When might we all be able to see this? Next year? Next year it'll touch the silver screen, huh?
@@ -487,7 +487,7 @@ It will, and I have to thank the executive director, Michael Ryan, for coaching 
 Yeah, I hear that. I sure hear that. I've been in a few TV series, and oh my God, I thought I was going to drive those poor people to madness.
 
 [00:48:26] Edward A. Dames:  
-Well, one of us was. There can only be one that came out of the room, and I think was me. Poor Michael was pretty beaten up, but he did a great job coaching myself. This is the first time that remote viewing, the term and the semblance of it, is actually featured in a feature film, and
+Well, one of us was. There can only be one that came out of the room, and I think was me. Poor Michael was pretty beaten up, but he did a great job coaching myself. This is the first time that remote viewing, the term and the semblance of it, is actually featured in a feature film, and-
 
 [00:48:47] Art Bell:  
 Well, it's high time. I'll say that, high time.
@@ -502,19 +502,25 @@ Oh no, Ben Kingsley is perfect.
 Wait till you see him. He is an incredible actor. It was just. It was one of the highlights of my career to be able to train and work with him.
 
 [00:49:15] Art Bell:  
-Well, congratulations, and thank you. This marks what your seventh year, seven years now on this program with me.
+Well, congratulations, and-
+
+[00:49:17] Edward A. Dames:  
+Thank you.
+
+[00:49:18] Art Bell:  
+This marks, what, your seventh year, seven years now on this program with me?
 
 [00:49:24] Edward A. Dames:  
-It does indeed seven years on Coast to Coast. This month, seven years.
+It does indeed. Seven years on Coast to Coast. This month, seven years.
 
 [00:49:28] Art Bell:  
 And it would be fair, I suppose, to look back on your record, and we could do that. But so many things that you have over the years said have come to pass, from the frogs to the ozone to God, I you know just to even sit down and go through them all. The people who are not threatened by you, and there's quite a few of those, and don't want to get angry at you, they know what your hits are. I guess we'll call them hits. That sounds like something you attribute to a psychic, and it's not the same, is it? Remote viewing is not a psychic hit, is it? Or you know, in a way, it is, but not quite the same, eh?
 
 [00:50:12] Edward A. Dames:  
-No, it avails itself of the same this innate faculty that all of us have, and that I and my colleagues teach. But it is not; it's very systematic, very rigorous. I'm hitting the road and sit with in the west, western part of the United States, or in the first quarter of next year to teach with my colleagues workshops in Portland and San Diego and San Francisco, Albuquerque, Seattle, Phoenix, Denver, Dallas, Fort Worth, so that one-on-one instruction and people will get to see what this is and what you're
+No, it avails itself of the same this innate faculty that all of us have, and that I and my colleagues teach. But it is not; it's very systematic, very rigorous. I'm hitting the road and sit with in the west, western part of the United States, or in the first quarter of next year to teach with my colleagues workshops in Portland and San Diego and San Francisco, Albuquerque, Seattle, Phoenix, Denver, Dallas, Fort Worth, so that one-on-one instruction and people will get to see what this is and what it is.
 
 [00:50:49] Art Bell:  
-Hitting the road, as it were.
+You're hitting the road, as it were.
 
 [00:50:51] Edward A. Dames:  
 I am. I am. I've decided to break away from some of my institutional level of courses, professional vocational courses, and take the workshops away from the remote viewing campus in El Segundo Research Park in California, and there's such a demand for training. And although the numbers of trainees will never be as many as we would want, because it's still you can't provide one-on-one instruction in a workshop environment with more than 40 or 50 people, we're going to do it anyway. We're going to hit the road because what we teach people in a weekend workshop, they can teach others in return. Everything, everything that they learn in the workshop, they can teach.
@@ -559,13 +565,13 @@ Yes, but the think of a plasma, a very light, diaphanous plasma that would be in
 Oh, listen, animals recognize them right away.
 
 [00:54:47] Edward A. Dames:  
-Yeah, an animal will pick a dog, for instance. As I mentioned before, if you're sitting alone one night by the fireplace and your dog or your cat all of a sudden looks up and tracks something across the room, and you might say, "What the heck was that?" The dog will put its head back down. Some animals can see into the ultraviolet. Humans can't. And you just shake your head and you go, you know, what is that dope seeing?
+Yeah, an animal will pick a dog, for instance. As I mentioned before, if you're sitting alone one night by the fireplace and your dog or your cat all of a sudden looks up and tracks something across the room, and you might say, "What the heck was that?" The dog will put its head back down. Some animals can see into the ultraviolet. Humans can't.
 
-[00:55:10] Art Bell:  
-But they are seeing something, and it's beyond our spectrum.
+[00:55:04] Art Bell:  
+And you just shake your head and you go, you know, what is that dope seeing?
 
-[00:55:15] Edward A. Dames:  
-They're seeing a shape, a form that has to think of it as a very, very light plasma, very, very light, and yet, think of it as a balloon or a clear balloon. If I took a transparent balloon put it in the middle of your room, okay? No strings attached. You would probably not notice it at all, even its outline, okay? Even if I shone a light through it, you probably would not see it, and yet it would cast a big shadow against the wall behind you, okay? Now your dog may be looking at the shadow as well, not just the presence of the of this form, but that when ghosts do that and they and use what we can see very very clearly. In fact, in the case of the balloon, which is a good example to use, you do see a very large shadow on the wall moving, but you can't see that balloon in front of you because it's so clear, and yet if it blocks some light, and so casts the shadow, that's what shadow people, the so-called shadow people, are. They're shadows of ghosts.
+[00:55:10] Edward A. Dames:  
+But they are seeing something, and it's beyond our spectrum. They're seeing a shape, a form that has to think of it as a very, very light plasma, very, very light, and yet, think of it as a balloon or a clear balloon. If I took a transparent balloon put it in the middle of your room, okay? No strings attached. You would probably not notice it at all, even its outline, okay? Even if I shone a light through it, you probably would not see it, and yet it would cast a big shadow against the wall behind you, okay? Now your dog may be looking at the shadow as well, not just the presence of the of this form, but that when ghosts do that and they and use what we can see very very clearly. In fact, in the case of the balloon, which is a good example to use, you do see a very large shadow on the wall moving, but you can't see that balloon in front of you because it's so clear, and yet if it blocks some light, and so casts the shadow, that's what shadow people, the so-called shadow people, are. They're shadows of ghosts.
 
 [00:56:24] Art Bell:  
 What is it, Ed, that's letting us get more of a glimpse of them? In some cases, even a solid look at them, than once was. I mean, this was not as big. This is much bigger than it once was, and so something is changing in us or in our environment or something that's letting us.
@@ -616,16 +622,16 @@ You mean a reincarnated soul?
 Something like that. Something like that. But we can't be sure. And so the answer to your the short answer to your question is nothing. I don't know anything more than what I knew before. I'm sure it'll become clear when I die. But right now, I just use this tool to for stuff down here where the rubber meets the road.
 
 [00:59:29] Art Bell:  
-Well, it'll become clear to you and Udavi. You can't tell us. And if you can, be sure to call my show. Right. All right. Well, then that's a good segue. Then I suppose to UFOs. I mean,
+Well, it'll become clear to you when you die, but you can't tell us. And if you can, be sure to call my show. Right. All right. Well, then that's a good segue. Then I suppose to UFOs. I mean,
 
 [00:59:40] Edward A. Dames:  
 Now, now, Art, you have to realize that my profession, my current profession, this I deal with a powerful mind tool, very powerful mind tool. Yes. Once the brain decays, that tool doesn't work anymore. Okay. We're dealing with something that deals with the brain, that organic computer up there in our noggin, it has nothing to do with spirituality. Nothing, okay. It's a different thing. That's a different topic, Art. That's a different part of us. I explained this to Malachi Martin when he was alive on your show.
 
 [01:00:13] Art Bell:  
-I remember, yes, of course. It's a good segue to UFOs. I mean, you in a you know you just sort of you mentioned the possibility of alien presence in a way a moment ago, and oh God, we see hundreds of thousands, millions of sightings of these UFOs in all
+I remember, yes, of course. It's a good segue to UFOs. I mean, you in a you know you just sort of you mentioned the possibility of alien presence in a way a moment ago, and oh God, we see hundreds of thousands, millions of sightings of these UFOs.
 
 [01:00:38] Edward A. Dames:  
-Different forms and varieties and species.
+In all different forms and varieties and species.
 
 [01:00:40] Art Bell:  
 Oh, cigars and round ones and square ones and bumpy ones and bubbled ones, and we see all these flying things that are not conventional. Clearly can't be from Earth. We've got all these stories of abductions and all the rest of it. This has to be something that you've looked at over the years, one way or the other.
@@ -793,10 +799,10 @@ Yes, they belong to life forms, but the life forms aren't really here too often.
 So these are like they're like drones, then.
 
 [01:09:19] Edward A. Dames:  
-Very much so, yes. But think of them as very intelligent drones,
+Very much so, yes. But think of them as very intelligent drones. Very, very intelligent.
 
 [01:09:24] Art Bell:  
-Very very intelligent. And do you have any idea the purpose behind these projections?
+And do you have any idea the purpose behind these projections?
 
 [01:09:30] Edward A. Dames:  
 A little bit. We're working on the agenda now. Before we work on contact, we'd like to know what the agenda is. But we're gaining some insight. It took us a long, long time to get behind what you know. What were the triangular craft? What are these kinds of things? What's even some of the Bigfoot?
@@ -811,13 +817,13 @@ Well, it does. It's also a projection. It has temporary mass. That's why it can 
 Couldn't the motivation for this be preparation, Ed?
 
 [01:10:09] Edward A. Dames:  
-No, no. It's more like a conundrum. It's like the Wizard of Oz playing with us. It's they're toying with us. They're playing with us. But more than that, the entire phenomenon. And now I'm going to lump everything into this as a phenomenon. Bigfoot, the Chupacabras, the triangle of the craft. Yes. The entire thing is presented as a conundrum, a puzzle to be solved. It always changes to keep the viewer interest up. Novelty acts as a stimulus. It's well known in psychology.
+No, no. It's more like a conundrum. It's like the Wizard of Oz playing with us. It's they're toying with us. They're playing with us. But more than that, the entire phenomenon. And now I'm going to lump everything into this as a phenomenon. Bigfoot, the Chupacabras, the triangular craft. Yes. The entire thing is presented as a conundrum, a puzzle to be solved. It always changes to keep the viewer interest up. Novelty acts as a stimulus. It's well known in psychology.
 
 [01:10:38] Art Bell:  
-Yeah, does that well known in Hollywood and on Madison Avenue too.
+Yeah, it does that.
 
 [01:10:41] Edward A. Dames:  
-And so it always changes. If they kept, if the system out there keeps projecting flying saucers decade after decade, no one will pay any attention anymore. So it changes, shape shifts. The agenda? It's offered up as a problem to be solved.
+It's well known in Hollywood and on Madison Avenue too. And so it always changes. If they kept, if the system out there keeps projecting flying saucers decade after decade, no one will pay any attention anymore. So it changes, shape shifts. The agenda? It's offered up as a problem to be solved.
 
 [01:11:00] Art Bell:  
 And the prize? The prize at the end of the rainbow?
@@ -1438,16 +1444,16 @@ I would love to see a lifeform on Europa.
 Oh, it's very, very, very interesting, very strange.
 
 [01:54:34] Art Bell:  
-And you're saying that all remote viewers, or that's pretty sweeping statement, but all the
+And you're saying that all remote viewers, or that's a pretty sweeping statement, but-
 
 [01:54:38] Edward A. Dames:  
-Professionals.
+All the professionals.
 
 [01:54:40] Art Bell:  
 Uh-huh.
 
 [01:54:41] Edward A. Dames:  
-There's a lot of there's a lot of you know that I created a gym, Chris. I created a circus of remote viewers. And ten years ago, when I took this, when I started teaching, some of my students, after a week of training, set up their own institutes. I've got others who have just been trained at intermediate skills, looking for missing persons, and that requires advanced skills, and they've never been trained to the advanced level, so they don't have the analytical capability to do that.
+There's a lot of, you know, that I created a gym, Chris. I created a circus of remote viewers. And ten years ago, when I took this, when I started teaching, some of my students, after a week of training, set up their own institutes. I've got others who have just been trained at intermediate skills, looking for missing persons, and that requires advanced skills, and they've never been trained to the advanced level, so they don't have the analytical capability to do that.
 
 [01:55:08] Art Bell:  
 And do you understand that there are, and one source of the reason that a lot of people get angry at you, perhaps not on the air, but you know, I get angry little blasts and emails about you, and I think one of the reasons is because there are a lot of people who are fearful. They have fear of knowing the future, particularly if it's not one that seems particularly rosy, and when they hear about it, their reaction is converted immediately into anger. When they hear these things.
@@ -1918,10 +1924,10 @@ It's not that smart.
 It isn't that smart. No, no. And even if you take Ebola and you modify it, or you take smallpox and you modify it, yes. Okay. It will still have the traits of the original species, but it will not be as viable as the original species. It'll do its job.
 
 [02:24:29] Art Bell:  
-That's really interesting. So you're saying we do not modify as efficiently as nature is able to do what would be the right word evolve to meet circumstances to take advantage of
+That's really interesting. So you're saying we do not modify as efficiently as nature is able to do what would be the right word? Evolve?
 
 [02:24:46] Edward A. Dames:  
-Correct. That's correct. I'm suggesting one other thing to you as well, that this idea of Gaia, that the Earth as a conscious entity,
+Evolve to meet circumstances. To take advantage of circumstances. Correct. That's correct. I'm suggesting one other thing to you as well, that this idea of Gaia, that the Earth as a conscious entity,
 
 [02:24:56] Art Bell:  
 Yes,
@@ -2044,7 +2050,7 @@ How much work have you done in correlating what you see as a remote viewer with 
 Yeah, the true biblical prophets and some of the latter day prophets in the 14th, 15th, 16th century who are really dead on. The two things that are consistent with really gifted psychics
 
 [02:32:39] Art Bell:  
-Yes
+Yes.
 
 [02:32:41] Edward A. Dames:  
 Are starvation, pestilence, and including this. This is what they mean by pestilence, not just grasshoppers and rats, but the food crops being blighted. That plus this idea of this of the earth, the sun rising twice in one day, and the earth standing still-that kind of thing. Both those ideas, where in fact biblical prophets talk about a point where everybody on Earth falls down and can't stand up. Those two events, this confluence of events, are pretty much consistent with all the best prophets looking ahead at these two huge things, in the future.
@@ -2074,10 +2080,10 @@ No, I can't. Well, maybe I can. In other words, if one of our nuclear reactors w
 Something happens to cause economic collapse. It could be catalyzed by a minor event, but it's what we're seeing is not a massive war or a biological warfare attack that isolates only the United States and not Canada. It's for all intents and purposes appears to be strictly economic, and virtually in the blink of an eye, the economy collapses. It was a bad decision on the leaders' part.
 
 [02:35:38] Art Bell:  
-I've watched this slow collapse, you know, this terrible bear market, but it's just hard to imagine, sort of, what could precipitate that. But I guess
+I've watched this slow collapse, you know, this terrible bear market, but it's just hard to imagine, sort of, what could precipitate that. But I guess-
 
 [02:35:48] Edward A. Dames:  
-Well, both the debts came out and said they can no longer pay the interest, or not to mention the principal back on, let's say, U.S. bonds, Treasury bonds.
+Well, suppose the Feds came out and said they can no longer pay the interest, or not to mention the principal back on, let's say, U.S. bonds, Treasury bonds.
 
 [02:35:57] Art Bell:  
 That would do it.
@@ -2173,10 +2179,10 @@ Oh, I would love to see what's out there in the matrix. If we mine the matrix fo
 Oh my God! Oh my God!
 
 [02:40:09] Edward A. Dames:  
-So it isn't just
+So it isn't just that.
 
 [02:40:09] Art Bell:  
-That I just did what I was talking about. I went to Yahoo and put in God return date.
+I just did what I was talking about. I went to Yahoo and put in God return date.
 
 [02:40:16] Edward A. Dames:  
 Yeah.
