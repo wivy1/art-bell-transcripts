@@ -1490,7 +1490,7 @@ Oh no kidding!
 And I borrowed a pair of welding goggles from a kid and wrapped myself up in a winter jacket. You can imagine it was 115. Of course, when you're a kid, you don't care.
 
 [01:48:54] Art Bell:  
-I can't imagine chasing dust.
+I can't imagine chasing dust devils.
 
 [01:48:56] Warren Faidley:  
 And we would sit out. I had a group of three, four kids, and we would sit out in the corner of this giant, vacant dirt lot, out in 110, 115 degree temperature, waiting for the right dust devil, and off we'd go, riding into the center. And it was a couple of occasions I actually got into the middle of them, and I remember the interior. The first thing was it was as hot as a blast furnace, so you could barely breathe. I don't know exactly what physics are involved in there, but the inside temperature was even hotter than the outside.
@@ -1832,10 +1832,10 @@ Now this should be getting to get very interesting, Warren. You mentioned a phra
 You know, the elements that help create the large storm systems, like the Perfect Storm, for example, it's really a timing of elements coming together at the right time. Whether you're talking about your the wind you had today, or the perfect storm, you know it's like a machine. Everything has to work the right time and come together the right place to create,
 
 [02:33:09] Art Bell:  
-Or the wrong way depending on your the wrong way
+Or the wrong way, depending on your-
 
 [02:33:11] Warren Faidley:  
-Correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Actually, it would be today. It would be Tuesday for portions of across Minnesota, western Wisconsin, northwestern Iowa.
+The wrong way, correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Actually, it would be today. It would be Tuesday for portions of across Minnesota, western Wisconsin, northwestern Iowa.
 
 [02:33:28] Art Bell:  
 So all that heat is about to explode.
@@ -2369,22 +2369,22 @@ Yes, I don't know if you're aware. I had a comment and then a question. First of
 That sounds correct.
 
 [03:17:27] Caller 19 (Dr. Bishop):  
-Yes. Okay. And my question was concerning tornadoes. We had a paper that came around; everybody read, and I think they sent it originally to NASA. That were telling everybody that was written by a an aeronautical engineer, and he was postulating that a tornado was actually where it gets its power is where it intersects the Earth's magnetic field and actually turns itself into an electric motor.
+Yes. Okay. And my question was concerning tornadoes. We had a paper that came around; everybody read, and I think they sent it originally to NASA. That were telling everybody that was written by an aeronautical engineer, and he was postulating that a tornado was actually where it gets its power is where it intersects the Earth's magnetic field and actually turns itself into an electric motor. Have you heard that before?
 
 [03:17:59] Art Bell:  
-Have you heard that before? No, I don't think I have. But it's interesting, Warren.
+No, I don't think I have. But it's interesting. Warren?
 
 [03:18:06] Warren Faidley:  
-Never heard that before, and I don't know if there's any scientific, you know, fact to it. I personally, I from what I know and what I've seen, I would doubt that would have any effect on it because the scientists have nailed down probably you know better than 50, maybe 60 percent of what's happening. But again, you know, who knows?
+Never heard that before, and I don't know if there's any scientific, you know, fact to it. I personally, I from what I know and what I've seen, I would doubt that would have any effect on it because the scientists have nailed down probably you know better than 50%, maybe 60% of what's happening. But again, you know, who knows?
 
 [03:18:27] Art Bell:  
-You say they've nailed down 50 or 60 percent.
+You say they've nailed down 50% or 60%.
 
 [03:18:31] Warren Faidley:  
 I would say so. You know, there's
 
 [03:18:32] Art Bell:  
-So that means there's 40 or 50 percent they don't understand.
+So that means there's 40% or 50% they don't understand.
 
 [03:18:35] Warren Faidley:  
 Absolutely, because there's still a lot of tornadoes that are produced in storms that you wouldn't think so.
