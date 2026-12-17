@@ -1109,7 +1109,7 @@ It isn't. On that scenario, I mean, that's basically what I started talking abou
 Yes. Oh yes.
 
 [01:04:21] Richard C. Hoagland:  
-I looked into the camera and said, "We are the Martians." Yes. Based on the twenty-some years I've been at this, God, it seems that long. Gosh, that's my conclusion. That the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by how ever many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
+I looked into the camera and said, "We are the Martians." Yes. Based on the twenty-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
 
 [01:04:50] Art Bell:  
 Yes.
@@ -1121,7 +1121,7 @@ If that's true, then there will be all kinds of interesting connections that we 
 Here's a really good place to talk about Brookings, isn't it?
 
 [01:05:06] Richard C. Hoagland:  
-Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life. And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial life forms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
+Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life. And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting it on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial life forms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
 
 [01:06:39] Art Bell:  
 Might be able to get there,
@@ -1148,7 +1148,7 @@ Because they can't take it. All right. Well, let me tell you something. Last nig
 Heard the show.
 
 [01:07:15] Art Bell:  
-A very fundamentalist Catholic, and she came right out and said it that in fact if that were proven to be the case, and she was all wrong about everything she believed and has faith in, she would go crackers. And so,
+A very fundamentalist Catholic, and she came right out and said it: that, in fact, if that were proven to be the case, and she was all wrong about everything she believed and has faith in, she would go crackers. And so,
 
 [01:07:30] Richard C. Hoagland:  
 Well, I think she's a minority.
@@ -1202,7 +1202,7 @@ Well, maybe.
 Some comments are part of the plan.
 
 [01:10:12] Art Bell:  
-Richard, Bill in Hawaii, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they? You said glass. Couldn't they as easily be ice with that kind of reflectivity?
+Richard, Bill in Hawaii, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they, you said glass, couldn't they as easily be ice with that kind of reflectivity?
 
 [01:10:30] Richard C. Hoagland:  
 Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: 50, 60, 70 degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
@@ -1232,7 +1232,7 @@ Yes, absolutely.
 Okay. Why did I pick glass as the substance that would get milky? Because the Viking data, the one data point we have from the surface of Mars. Actually, we have two of them, two spacecraft. The soil chemistry analyses revealed a very high percentage of silicon and oxygen, and that's glass.
 
 [01:11:44] Art Bell:  
-All right. Well, Kevin in Bakersfield says the glass worm suggests to me a real worm with irregular ring segments. Rick in Oakland, Rhode Island, says, "What would Richard think of the idea of the glass tube actually being virtually a snake with its skin shedding?"
+All right. Well, Kevin in Bakersfield says, "The glass worm suggests to me a real worm with irregular ring segments." Rick in Oakland, Rhode Island, says, "What would Richard think of the idea of the glass tube actually being virtually a snake with its skin shedding?"
 
 [01:12:04] Richard C. Hoagland:  
 Okay, I'm very glad these guys brought this up because this is the major conundrum of the biology model. Okay.
