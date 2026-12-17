@@ -4638,10 +4638,10 @@ Yes, sir, just about.
 Yeah.
 
 [04:58:28] Caller 39:  
-No, usually we live in Kalih Kaliki Valley, but we're afraid of all the smoke. From you ever spend New Year's out here? Do I
+No, usually we live in Kalih- Kalihi Valley, but we're afraid of all the smoke from... You ever spend New Year's out here?
 
 [04:58:34] Art Bell:  
-Understand what?
+Do I understand what?
 
 [04:58:35] Caller 39:  
 You ever spend New Year's out here?
@@ -4665,31 +4665,22 @@ Have you been watching the fireworks around the world?
 Ah, yes, but this is all individual.
 
 [04:58:56] Art Bell:  
-In other words, everybody has
+In other words, everybody has their own.
 
 [04:58:59] Caller 39:  
-Their own. Everyone has their own. That's why we came to Waikiki. So we're in the middle of Waikiki right now because we couldn't handle the smoke and all the noise in Kaliki Valley.
+Everyone has their own. That's why we came to Waikiki. So we're in the middle of Waikiki right now because we couldn't handle the smoke and all the noise in Kalihi Valley.
 
 [04:59:09] Art Bell:  
 Well, I would think Waikiki would be worse.
 
 [04:59:11] Caller 39:  
-No, because it's mostly tourists, and it's all there's
-
-[04:59:15] Art Bell:  
-So
-
-[04:59:15] Caller 39:  
-Many police around.
+No, because it's mostly tourists, and it's all there's so many police around.
 
 [04:59:16] Art Bell:  
 I see. So you you you're comfortable with the protection of all the police?
 
-[04:59:20] Unknown Speaker 50:  
-Well,
-
-[04:59:22] Caller 39:  
-I wasn't worried at home either, but it's nice to get away. Don't have a nice air-conditioned room, but it's just wild here. Just everyone's running around. There's fireworks everywhere.
+[04:59:20] Caller 39:  
+Well, I wasn't worried at home either, but it's nice to get away. Don't have a nice air-conditioned room, but it's just wild here. Just everyone's running around. There's fireworks everywhere.
 
 [04:59:34] Art Bell:  
 As a matter of fact, I can hear some of it.
@@ -4707,16 +4698,16 @@ Oh, there is some more going now.
 Yep, I heard it
 
 [04:59:47] Caller 39:  
-Over the hills of Makiki. Mm-hmm. We're right between Kuhio Avenue and Kalakala with. Are the are the trade winds? I'm
+Over the hills of Makiki. Mm-hmm. We're right between Kuhio Avenue and Kalakala with.
 
-[04:59:55] Art Bell:  
-Sorry.
+[04:59:52] Art Bell:  
+Are the, are the trade winds?
 
 [04:59:55] Caller 39:  
-Are
+I'm sorry.
 
 [04:59:56] Art Bell:  
-The trade winds blowing?
+Are the trade winds blowing?
 
 [04:59:58] Caller 39:  
 No, everything is quiet.
@@ -4743,12 +4734,48 @@ Is that a prediction or a wish?
 Both, sir.
 
 [05:00:21] Art Bell:  
-All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. Why? Okay. Well, we'll see. First time caller line. You're on the air. Hello. Yes, hi. I wanted to attempt the challenge. Oh, you want the challenge? I want the challenge. Are you up to it? so. Now ask yourself this before you really take the challenge. When I was playing these earlier, were you naming them as quickly? I knew it was the world without love, Peter Corden. You did. All right, all right. What the hell? Here we go. You really think you're
+All right, I got you.
 
-[05:01:29] Art Bell:  
-I got my fortunes. Oh, you're scaring me here. He's exactly right.
+[05:00:23] Caller 39:  
+Well, God bless.
 
-[05:01:39] Unknown Speaker 51:  
+[05:00:24] Art Bell:  
+Thank you, and take care. Outlaw fireworks in Hawaii. Okay. Well, we'll see. First time caller line. You're on the air. Hello. Yes, hi.
+
+[05:00:37] Caller 40:  
+I wanted to attempt the challenge.
+
+[05:00:40] Art Bell:  
+Oh, you want the challenge?
+
+[05:00:43] Caller 40:  
+I want the challenge.
+
+[05:00:44] Art Bell:  
+Are you up to it?
+
+[05:00:45] Caller 40:  
+I think so.
+
+[05:00:46] Art Bell:  
+Now ask yourself this before you really take the challenge. When I was playing these earlier, were you naming them as quickly? I knew it was the World Without Love, Peter and Gordon. You did. All right, all right. What the hell? Here we go. You really think you're that good?
+
+[05:01:07] Caller 40:  
+Well, we'll wait to find out.
+
+[05:01:16] Caller 40:  
+I Can See for Miles.
+
+[05:01:17] Art Bell:  
+I Can See for Miles. He's right. All right. Here comes the next one.
+
+[05:01:29] Caller 40:  
+You Got Your Troubles, I Got Mine. Fortunes.
+
+[05:01:33] Art Bell:  
+Oh, you're scaring me here. He's exactly right.
+
+[05:01:39] Unknown Speaker 50:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -4767,7 +4794,19 @@ That's a yes.
 I can't identify that one.
 
 [05:02:07] Art Bell:  
-All right. Man, I play it all the time. Yeah. Well, sir. Well, it was amazing. See you later. I don't know if I'm going to do this anymore. I mean, I'm already halfway through this thing, and I've blown away five people. I'm going to have to think about it. Let me find another CD here. Something that I can really trick you up.
+All right. Man, I play it all the time.
+
+[05:02:12] Caller 40:  
+Yeah.
+
+[05:02:13] Art Bell:  
+Well, good try, sir.
+
+[05:02:15] Caller 40:  
+Well, it was amazing. See you later.
+
+[05:02:21] Art Bell:  
+I don't know if I'm going to do this anymore. I mean, I'm already halfway through this thing, and I've blown away five people. I'm going to have to think about it. Let me find another CD here. Something that I can really trick you up.
 
 [05:02:37] Art Bell:  
 Let's see. Get something old,
@@ -4879,7 +4918,7 @@ All right. Listening
 [05:06:30] Art Bell:  
 To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
 
-[05:06:36] Unknown Speaker 52:  
+[05:06:36] Unknown Speaker 51:  
 Okay, here we go. Ricky Nelson traveling in.
 
 [05:06:42] Art Bell:  
@@ -5086,7 +5125,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 53:  
+[05:22:36] Unknown Speaker 52:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -5128,7 +5167,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 54:  
+[05:24:14] Unknown Speaker 53:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -5287,7 +5326,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 55:  
+[05:28:40] Unknown Speaker 54:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5296,7 +5335,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 56:  
+[05:29:04] Unknown Speaker 55:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5601,7 +5640,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 57:  
+[05:49:37] Unknown Speaker 56:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5682,7 +5721,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 58:  
+[05:57:06] Unknown Speaker 57:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5691,7 +5730,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 59:  
+[05:59:03] Unknown Speaker 58:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5829,7 +5868,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 60:  
+[06:04:19] Unknown Speaker 59:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5901,7 +5940,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 61:  
+[06:07:37] Unknown Speaker 60:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -6180,13 +6219,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 62:  
+[06:18:23] Unknown Speaker 61:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 62:  
+[06:18:27] Unknown Speaker 61:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
