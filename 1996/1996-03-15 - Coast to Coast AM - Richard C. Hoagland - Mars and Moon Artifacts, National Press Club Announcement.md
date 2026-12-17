@@ -2057,25 +2057,25 @@ But your but your question is very appropriately timed because it's now time to 
 That wouldn't make sense. I had seen a a show about a guy who went into a a cave for a while and and it changed his his internal clock and his I happened to just be thinking about it and looked at the the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
 
 [02:24:59] Richard C. Hoagland:  
-Yeah the human circadian rhythm which is the natural biological clock right when you when you put when you isolate people from day night cycles their clock tends to drift so that it's closer to twenty five hours
+Yeah, the human circadian rhythm, which is the natural biological clock, right, when you, when you put, when you isolate people from day-night cycles, their clock tends to drift so that it's closer to 25 hours.
 
 [02:25:11] Caller 7:  
-Which is closer to the Martian
+Which is closer to the Martian day.
 
 [02:25:12] Richard C. Hoagland:  
-Which is the Martian day
+Which is the Martian day.
 
 [02:25:13] Caller 7:  
-That's fascinating curious yeah how
+That's fascinating. Curious, yeah.
 
 [02:25:15] Richard C. Hoagland:  
-Does a human animal a human organism evolved on planet Earth happen to have a biological clock that's equivalent to the Martian spin rate and
+How does a human animal, a human organism evolved on planet Earth, happen to have a biological clock that's equivalent to the Martian spin rate? And
 
 [02:25:22] Caller 7:  
-I happened to notice that too secondly
+I happened to notice that too. Secondly,
 
 [02:25:25] Richard C. Hoagland:  
-Just one of many questions Mr. Sulzberger doesn't seem to be intrigued with we being hard on Arthur Sulzberger tonight?
+Just one of many questions Mr. Sulzberger doesn't seem to be intrigued with. Are we being hard on Arthur Sulzberger tonight?
 
 [02:25:34] Art Bell:  
 Yes, you are.
