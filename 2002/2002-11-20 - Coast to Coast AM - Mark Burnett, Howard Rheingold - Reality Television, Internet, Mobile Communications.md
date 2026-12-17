@@ -377,7 +377,7 @@ It's a totally difficult experience in both cases, and in fact, in Eco-Challenge
 I'll bet.
 
 [00:34:01] Mark Burnett:  
-Which means they're just so immersed in nature and the triumph of the spirit and this incredible expedition, they're forgotten about the modern world. You know, there's no newspapers, TV, anything to distract you. You just deal with nature in the raw, and coming back to the modern world or our own is modern, but our own world is difficult on the senses.
+Which means they're just so immersed in nature and the triumph of the spirit and this incredible expedition, they've forgotten about the modern world. You know, there's no newspapers, TV, anything to distract you. You just deal with nature in the raw, and coming back to the modern world or our own is modern, but our own world is difficult on the senses.
 
 [00:34:25] Art Bell:  
 In either one of the two programs, Mark, have you developed any really favorite contestants or favorite teams that you just sort of you're rooting for personally?
@@ -753,7 +753,7 @@ I think so.
 But you know, in other words, folks, so many people are sharing these files. You can get any song you want on the internet for free. Why go buy it in a record store? And it's a big fight I know they're having. And like they got Napster, but they're not going to get them all, Howard. So that does mean it's got to change or else, right?
 
 [01:14:47] Howard Rheingold:  
-Yes, and you know, I think that most people, if there's an easy way and a decent price, they will pay for music. You click a button and you can pay 5¢ to hear it once, and 25¢ to hear it twice, and you can buy it for $1. People will do it, and I think that's really.
+Yes, and you know, I think that most people, if there's an easy way and a decent price, they will pay for music. You click a button and you can pay 5¢ to hear it once, and 25¢ to hear it twice, and you can buy it for $1. People will do it, and I think that's really easy.
 
 [01:15:08] Art Bell:  
 You think they'll do it even though they can get it for free?
@@ -1191,10 +1191,10 @@ Yes,
 It's all out there.
 
 [01:54:47] Howard Rheingold:  
-Yes. The question is, which of that information can you trust? Well, that's true.
+Yes. The question is, which of that information can you trust?
 
 [01:54:54] Art Bell:  
-Yeah, that's a big problem.
+Well, that's true. Yeah, that's a big problem.
 
 [01:54:56] Howard Rheingold:  
 Now, what's interesting about Google is, unlike Yahoo, who first started kind of cataloging the web, when Yahoo started, they actually had groups of people sitting in rooms, going to websites and deciding which ones were the most important.
@@ -1800,10 +1800,16 @@ Yeah,
 A million and a half of these Wi-Fi cards are sold every month, and it's just starting. We've got this grassroots communication network that's bringing up, sort of the way the internet did. That's challenging these spectrum auctions. The FCC they're faced with these companies that have invested billions of dollars, and the government is taking in this money versus new technologies that are thousands or maybe even millions of times more efficient. So I have a chapter in Smart Mobs called Wireless Quilts. That talks about some of the people who are challenging this. You know, we have 450 sovereign nations within North America that are not governed by the FCC. They're called Indian reservations, and on those Indian reservations, it's hard to get telephone lines. It's not cost effective for the phone companies to run them there. Some of these folks who are challenging these regulations are setting up new radio technologies on the Indian reservations, and we're going to see conflicts emerge there.
 
 [02:41:44] Art Bell:  
-And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First time caller line. You're on the air with Howard Rheingold. Hello.
+And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First time caller line. You're on the air with Howard Rheingold.
+
+[02:42:07] Howard Rheingold:  
+Hello.
+
+[02:42:08] Art Bell:  
+Hello.
 
 [02:42:09] Caller 4:  
-Hello. Hi. Can you hear me?
+Hi. Can you hear me?
 
 [02:42:10] Art Bell:  
 Hi. Can you hear me?
