@@ -193,7 +193,7 @@ I have no idea. First, I thought it was thunder, but then I got thinking, no, th
 [00:20:54] Art Bell:  
 Yeah, well, actually, also across the Midwest, very close to you, so a lot of strange things going on lately. A very great deal of volcanic activity, earthquake activity, magma moving beneath the ground, and earthquakes sort of a threatening. And then we've got these EGGs apparently going berserk at Princeton. I wonder if that's real. I'd like a check on that. Any of you have access to the information? Fast blast me what you know. From the high desert in the middle of the night. You're listening to Coast to Coast AM.
 
-[00:22:45] Ross Mitchell:  
+[00:22:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:28] Art Bell:  
@@ -633,7 +633,7 @@ All right, bud.
 [00:43:05] Art Bell:  
 All right, take care. Shooting cats and dogs, and oh yeah, we can tell the difference because the law would be that you'd have to have a collar. If it didn't have a collar, that would make it fair game to be shot. Really bad idea. From the high desert in the middle of the night. This is Coast to Coast AM. I'm Art Bell.
 
-[00:44:53] Ross Mitchell:  
+[00:44:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  
@@ -927,7 +927,7 @@ But the Moon is dead. It doesn't have really a liquid core, active volcanoes, or
 [01:04:12] Art Bell:  
 Huh. No doubt. Well, all right. Listen, in a moment, I want to talk to you about animals. I know it's one of your favorite subjects, and I'm getting a lot of emails from people who are saying that their animals are behaving oddly. There's been quite a bit of that in the last few days, so if you will hang on, we'll get back to you and we'll find out where you are with watching animals and their reaction. I mean, after all, remember the big story about the big quake, the wave and the animals, not a one of which was found. Remember that? We'll talk about it.
 
-[01:07:03] Ross Mitchell:  
+[01:07:03] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:44] Art Bell:  
@@ -1173,7 +1173,7 @@ National Geographic flew me up to Seattle back a couple months ago. It's going t
 [01:26:50] Art Bell:  
 All right, hold it right there. We'll be right back. Top of the hour. I'm Art Bell with Jim Berkland.
 
-[01:28:51] Ross Mitchell:  
+[01:28:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:32] Art Bell:  
@@ -1434,7 +1434,7 @@ Right on down. So good money after bad, and people could accept fires because th
 [01:48:38] Art Bell:  
 There's something weird with these death tolls, Jim. Hold tight, we're at the bottom of the hour. Jim Berkland is my guest, and we're talking about the earth below us-the earth we all walk on. Have you ever been in a really big earthquake? As I said earlier, it is the most hard to deal with event you'll ever go through because you have totally, absolutely, no control over it whatsoever. None. It's going to happen to you.
 
-[01:50:13] Ross Mitchell:  
+[01:50:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:35] Art Bell:  
@@ -1746,7 +1746,7 @@ He says we have a tracer on it. Sure, a year later, they still had a tracer on i
 [02:10:35] Art Bell:  
 All right, Berkland and the USGS. Who is he? Nothing but a heartache. Good morning, everybody. I'm Art Bell.
 
-[02:12:45] Ross Mitchell:  
+[02:12:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:26] Art Bell:  
@@ -2121,7 +2121,7 @@ Easy enough. Jim Berkland. Spell it any way you want. P. O. Box 1926 in the litt
 [02:32:07] Art Bell:  
 All right. Well, that's certainly fair enough. And also, there are going to be many people who just heard that and said, "Damn it! I didn't have a pencil or something." So I'll tell you what, folks. We'll take a break right here, and when we come back, we'll repeat that information for you. So that will give you an opportunity to go and get a pen, pencil, and paper because I know you didn't have it ready. Now you will have no excuse. Get that pencil. Get that paper right now.
 
-[02:34:34] Ross Mitchell:  
+[02:34:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:15] Art Bell:  
