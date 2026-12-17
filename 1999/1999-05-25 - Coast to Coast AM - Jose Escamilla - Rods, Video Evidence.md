@@ -142,7 +142,7 @@ I mean, it's incredible. We finally know more things about these things than we 
 Man, you know I'm totally blown away. What can I say? Now, the rods that you've been capturing of late have taken on a very - there appear to be two different kinds of rods, or maybe there aren't. There's rods that look just exactly like what it sounds - a rod, a straight rod, or even one that curls a little bit as it moves. But then we've got these newer rods that - can you describe the shape of them and how they apparently move?
 
 [00:11:22] Jose Escamilla:  
-Well, you know, we used to think that these things flew, and they had tiny little wings along the torso that propelled them. And you know, we - or we thought they were globes of energy because you know, some of them we thought they were actual craft. But you know, we found out that they possess an undulatory membrane that runs along both sides of the torso and undulates much like the membrane of a cuttlefish in the ocean. And these things - that's the way they seem to propel themselves. And I've given up the notion that they fly through the air. I say now they swim through the air. They - undulatory wave fins.
+Well, you know, we used to think that these things flew, and they had tiny little wings along the torso that propelled them. And you know, we - or we thought they were globes of energy because you know, some of them we thought they were actual craft. But you know, we found out that they possess an undulatory membrane that runs along both sides of the torso and undulates much like the membrane of a cuttlefish in the ocean. And these things - that's the way they seem to propel themselves. And I've given up the notion that they fly through the air. I say now they swim through the air because of the undulatory wave fin.
 
 [00:12:03] Art Bell:  
 They swim through the air. In other words, it -
@@ -208,7 +208,7 @@ Around him, and you know the little boy is singing, and he raises his right hand
 Well, of course, in the beginning of your research, a lot of people said these are either birds or insects, correct?
 
 [00:15:19] Jose Escamilla:  
-And that's exactly true. I mean, MUFON from Arizona - I remember when I was on your show the first time in '96. They said, you know, when Jose Escamilla got here, nothing but insects. You know, but you know, people have to realize when I first jumped in on this investigation, I thought they were insects and birds too. It wasn't until I started using my professional, you know, ability at looking at video and film in different perspectives that I realized. Look, here's an insect. Here's a bird. What the heck is this? And that's where it started changing for me, you know. And I'm telling you, you know, right now, the way the investigations have gone, now we've eliminated all the possibilities.
+And that's exactly true. I mean, MUFON from Arizona - I remember when I was on your show the first time in '96. They said, "You know what Jose Escamilla has got here? Nothing but insects." You know, but you know, people have to realize when I first jumped in on this investigation, I thought they were insects and birds too. It wasn't until I started using my professional, you know, ability at looking at video and film in different perspectives that I realized. Look, here's an insect. Here's a bird. What the heck is this? And that's where it started changing for me, you know. And I'm telling you, you know, right now, the way the investigations have gone, now we've eliminated all the possibilities.
 
 [00:16:00] Art Bell:  
 I know.
@@ -847,7 +847,7 @@ Her name was Kathy Hernandez, and this was at a haunted house in San Pedro. She 
 And that's why they were taping.
 
 [01:00:46] Jose Escamilla:  
-That's why they were taping. That shot was taken by Barry Conrad and Dr. Barry Taff, who you've had on your show, and they thought they were ghost lights at first. And I said, "Guys, what you filmed were rods, man. You know." So she was seeing these things. I mean, she didn't see them. They were zipping around her face, and she didn't see it.
+That's why they were taping. That shot was taken by Barry Conrad and Dr. Barry Taff, who you've had on your show, and they thought they were ghost lights at first. And I said, "Guys, what you filmed were rods, man." You know, so she was seeing these things. I mean, she didn't see them. They were zipping around her face, and she didn't see it.
 
 [01:01:21] Art Bell:  
 Yeah.
@@ -928,7 +928,7 @@ Okay.
 Look, folks, you know on a long trip you end up with a gazillion bugs smashed on your window, but you also end up with tiny, tiny little streaks of something. And how do you know that all those little teeny ones are bugs? Maybe they're rods.
 
 [01:04:11] Jose Escamilla:  
-Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's a biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it precipitated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood. There was no feathers. I mean, who -
+Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's a biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it dissipated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood. There was no feathers. I mean, who -
 
 [01:04:59] Art Bell:  
 Rods, we don't know what they are, but they don't appear to have blood, do they?
@@ -1579,7 +1579,7 @@ I agree, hundred percent. But we only have one shot. The only thing - the only o
 In other words, as a researcher, I understand you're trying to - anything that is not repeatable in terms of observation and video, you put into your gray basket.
 
 [01:36:42] Jose Escamilla:  
-Sure, because it will not make sense any scientific investigation.
+Sure, because it will not make sense to any scientific investigation.
 
 [01:36:46] Art Bell:  
 All right. Well, in your gray basket, sorry, Jose, in your gray basket, do you or do you not have shots of rods going behind objects or people?
@@ -1762,7 +1762,7 @@ Yeah. Yeah. In other words, the evidence is so strong in this video that it does
 It demands scientific study.
 
 [01:47:03] Art Bell:  
-Where are they?
+What are they?
 
 [01:47:03] Jose Escamilla:  
 Yeah. Yeah. What the heck are we dealing with here? You know.
