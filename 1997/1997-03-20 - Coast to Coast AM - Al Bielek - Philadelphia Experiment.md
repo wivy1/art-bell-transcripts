@@ -1349,7 +1349,7 @@ Al, may I ask why it had to be you and why it had you and your partner?
 [01:32:15] Al Bielek:  
 That's a very good question, because while we were essentially responsible for that equipment, there were two other people that jumped off the ship and instantly disintegrated.
 
-[01:32:26] Unknown Speaker 1:  
+[01:32:26] Art Bell:  
 Disintegrated.
 
 [01:32:28] Art Bell:  
