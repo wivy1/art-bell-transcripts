@@ -2410,7 +2410,7 @@ Boy, that's astoundingly large, and I guess that's got you thinking about all ki
 [02:41:02] David Anderson:  
 Oh yeah, the question is, you know, is this energy coming from hyperspace, from a parallel dimension? Is it? We could ask. We still ask the question: Is maybe are the laws of physics wrong? We don't like to think they are, but and we don't think they are. But,
 
-[02:41:17] Art Bell:  
+[02:41:17] David Anderson:  
 But they might be.
 
 [02:41:19] David Anderson:  
