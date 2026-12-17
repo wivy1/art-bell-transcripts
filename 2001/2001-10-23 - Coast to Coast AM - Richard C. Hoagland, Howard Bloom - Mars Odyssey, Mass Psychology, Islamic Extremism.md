@@ -248,7 +248,7 @@ Exactly.
 Around bushes, around trees, around you know solar absorbing, photo pigmentation and stuff like that.
 
 [00:21:00] Art Bell:  
-All right, political question, Richard. If they find chlorophyll, if they find water, do you think that sets the stage for the president to announce some sort of massive crash program to get a manned mission to Mars? Is that enough to do it?
+All right. A political question, Richard. If they find chlorophyll, if they find water, do you think that sets the stage for the president to announce some sort of massive crash program to get a manned mission to Mars? Is that enough to do it?
 
 [00:21:17] Richard C. Hoagland:  
 I think the fact that we have a successful spacecraft in orbit tonight, called 2001 Mars Odyssey,
@@ -266,7 +266,7 @@ Really?
 Yes.
 
 [00:21:30] Art Bell:  
-So, the answer to my question is yes.
+So, the answer to my question is a yes?
 
 [00:21:34] Richard C. Hoagland:  
 Is it yes?
@@ -284,7 +284,7 @@ How good are the photographs going to be?
 Well, they're going to be better than Viking and a little bit worse than Global Surveyor.
 
 [00:22:35] Art Bell:  
-Oh really?
+Oh, really?
 
 [00:22:36] Richard C. Hoagland:  
 Oh yeah. In terms of resolution, they're somewhat better than Viking. They're about thirty twenty meters something like that, and Global Surveyor is one point five. But to make up for that, they are in multispectral color. And remember what I said a few days ago: if you take a picture of Cydonia and you get metal and you get anomalous composition of stuff down there from the multispectral,
@@ -296,7 +296,7 @@ Yeah.
 That you can't explain by means of weird rock types.
 
 [00:23:02] Art Bell:  
-All right. Well, you probably are going to be.
+All right. Well, you probably are going to be—
 
 [00:23:03] Richard C. Hoagland:  
 I'd love to see real color shots of Cydonia to see what's down there.
@@ -308,7 +308,7 @@ You don't really think they'd announce that, do you, Richard?
 Do not know. With Goldin gone, it could be a new day, as I said a while ago, and I'm optimistic.
 
 [00:23:15] Art Bell:  
-All right, stay right there. Remain optimistic through the break, and we will continue from the High Desert. I'm Art Bell. This is Coast to Coast AM.
+All right, stay right there. Remain optimistic through the break, and we will continue. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [00:23:44] KCMO Announcer:  
 Your forecast for this afternoon: a mix of sun and clouds, high of 59, and for Wednesday night, clear, low of 35. Right now, it's 65 degrees right here at the studios of Talk Radio 710 KCMO. I'm Brian Kaplan. Kansas City talks with Hickman and Doyle coming up this morning at five on Talk Radio 710 KCMO.
