@@ -281,10 +281,10 @@ Well, amplification of gravity is quite difficult. Every piece of matter in the 
 Right.
 
 [00:32:45] Michio Kaku:  
-The gravity is extremely weak, and it's so weak, in fact, that if you get a comb and you comb your hair, the charge is enough to lift pieces of paper. You all did that when you were a kid in elementary school, right? Lift paper. And-
+The gravity is extremely weak, and it's so weak, in fact, that if you get a comb and you comb your hair, the charge is enough to lift pieces of paper. You all did that when you were a kid in elementary school, right? Lift paper.
 
 [00:32:57] Art Bell:  
-Defy gravity, sure.
+And defy gravity, sure.
 
 [00:32:58] Michio Kaku:  
 Right, and the pieces of paper defy gravity. And the Earth weighs about six sextillion tons. That's the weight of the Earth. And the Earth's gravitational field is so weak that even a comb, even a comb, can lift pieces of paper and defy the gravitational pull of six sextillion tons of dirt. So gravity is quite weak. And it's according to Einstein, it's not possible to magnify gravity unless you concentrate matter. If you can concentrate matter, like in a black hole or a neutron star, then of course the magnetic, the gravitational field is going to be enormous.
