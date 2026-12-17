@@ -270,10 +270,10 @@ That's quite a stroke.
 Yeah, quite a stroke, and it never recovered.
 
 [00:19:22] Art Bell:  
-I was never so angry in my whole life. I've been on Okinawa as KR6BK, and I had all these privileges, and I came home,
+I was never so angry in my whole life. I've been on Okinawa as KR6BK, and I had all these privileges, and I came home, found out about incentive licensing, and almost went out of my mind.
 
 [00:20:22] Ross Mitchell:  
-On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:43] Art Bell:  
 Tally ho! My guest is Wayne Green. We are going to cover many, many subjects. So stay tuned. All right, back down to New Hampshire and Wayne Green. Wayne, somebody during the break sent me a fax that spelled out in Morse code: "Boring." Well,
@@ -603,7 +603,7 @@ Well, if you read some of the books on my list, you'll find that the bottom twen
 All right, Wayne, hold on. We will be right back, and we will continue from this point. Wayne Green is here. Cold fusion ahead, AIDS cures, that sort of thing. Interested? Stay right where you are. I'm Art Bell.
 
 [00:41:49] Ross Mitchell:  
-Art Bell Toll Free West of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:10] Art Bell:  
 It is, and my guest is 73 Magazine’s Wayne Green. He's been a rebel since he's been alive, and long ago he published articles way back in the beginning about ham radio. Then he began to shift to computers, really making a lot of hams angry, and now his magazine is full of all kinds of things that many would consider to be ahead of their time. He's always been ahead of his time, but that's the way you get somewhere in the world, not by trudging along behind somebody else in their footsteps. You create your own. That's how you make money. That's what we're talking about. He's got a list of books now, eighty plus, that you're absolutely crazy if you don't read. We'll talk about that in a moment. Back now to New Hampshire and Wayne Green. Wayne, how many books now on the list of books you're crazy if you don't read?
@@ -1162,10 +1162,10 @@ How much success, anecdotally, is so far claimed with respect to AIDS in that ma
 Well, the the the main information I have on that is from Beck, who of reports from laboratories of people who were tested before and after? And what kind of numbers? I don't think they're having very many failures. Do you know what kind of numbers we're talking about? Hundreds, hundreds, anecdotally, albeit, but hundreds. Right.
 
 [01:22:05] Art Bell:  
-All right, Wayne, hang in there. We'll be right back. My guest is Wayne Green. You're listening to the American CBC Radio Network. Stay right
+All right, Wayne, hang in there. We'll be right back. My guest is Wayne Green. You're listening to the American CBC Radio Network. Stay right there.
 
 [01:22:29] Ross Mitchell:  
-Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the C B C Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:08] Art Bell:  
 It sure is. Those are the numbers. Wayne Green is here. If you have a question, come now. We'll go to the phone shortly. All right, back now to Wayne Green in Peterborough, New Hampshire. Wayne, oh yeah, all right. If you get an opportunity, I've got a fax here asking from Eugene, Oregon, to please get the patent number for the blood purifier, if you can rummage in a break or something and find it. And then this, Dear Art, and please ask Wayne if the bioelectrifier has been used and, in fact, did help any of the Gulf War veterans. And that's a very interesting question.
@@ -1882,7 +1882,7 @@ You ask a ham where Spratly Island is, and he'll tell you.
 There you go. All right, Wayne, hold on. We'll be right back to you. My guest is 73 Magazine’s Wayne Green. He's a rebel, but so are we. We'll be back.
 
 [02:02:58] Ross Mitchell:  
-Call Art west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:19] Art Bell:  
 That's what it is. Good morning, everybody. Wayne Green is my guest. Always fascinating. Nearly any topic, technical or otherwise, he'll take it on. So, if you have questions, get on the phone. Back all the way to New Hampshire, where morning is closing in quickly, and Wayne Green, Wayne a fax here. This is Ron from Nashville, Tennessee. Tonight on the local news, they reported that we had 50 to 100 mile per hour winds during thunderstorms earlier this morning. They reported these winds were caused by two factors: one, the thunderstorm clouds collapsing on themselves downward, and two, the jet stream very near the ground. And I've had some people in the past predicting the jet stream literally coming down on deck. And there have been quite a number of reports, not just this one, but on the west coast as well, getting extraordinary winds, you hear the weather guy say the jet stream literally just about came down to the ground. Now the jet stream is - I don't know a whole lot about it, Wayne, but I know it's supposed to be up there, not on the ground.
@@ -2212,7 +2212,7 @@ Yes.
 Wow. I want to hear more about the scooter too. So hold on. We're at the bottom of the hour. My guest is 73 Magazine’s Wayne Green. Really saying that does not do justice to what he has done. Byte magazine. He's had so many magazines, so many publications on so many topics. He's a rebel, and he's here this morning. He's Wayne Green. I'm Art Bell, and this is the American CBC Radio Network.
 
 [02:21:44] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at seven zero two seven two seven one two two 702-727-1222. Now here again, Art.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
 Once again, here I am. Wayne Green will be with us for the entire period. So if you have questions, come ahead. All right, back now to Wayne Green, 73 Magazine. Wayne Green. Oh yeah, and Wayne, here we go again. There's a lot of people who want to talk to you. So let us begin. West of the Rockies, you're on the air with Wayne Green. Hi there. Where are you, please?
@@ -3161,7 +3161,7 @@ And matter of fact, I got a letter the other day from one of the top people in s
 Yeah, but they were talking about just a regular scanner. They had received it on a regular scanner. Oh wait, hold on, we'll be right back. Wayne Green is my guest. I'm Art Bell. Stay right there.
 
 [03:03:01] Ross Mitchell:  
-Art Bell, please take some calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:03] Art Bell:  
 Ah, good morning. Wayne Green is my guest, all the way from New Hampshire, where the sun is probably getting ready to come up. Must be getting kind of gray out there. Brightening a little bit. He'll be here for another half hour. You have a question from now. You really want to know about the decline of the American dollar, take a quick trip to Tokyo, or if that's not enough for you, try flying Paris, and you'll break your American dollar. I'm so glad to get back to the U.S., where a dollar still relatively spends like a dollar. I hope that holds up. Wayne, are you still there?
