@@ -395,7 +395,7 @@ I know.
 So instead of that, what you do is when you hear a sound, you write it down without having to translate. And you listen first to a series of code signals coming through.
 
 [00:51:23] Art Bell:  
-Do you start people at the speed
+Do you start people at the speed they wish?
 
 [00:51:26] Wayne Green:  
 The speed they're going to learn?
@@ -2075,10 +2075,10 @@ No, he's not.
 Okay, yeah, I missed him then. Anyway, just was interested in don't no questions really. Just want to make a couple comments here. One mainly that I've been a ham since the early '60s, and back in the early '70s, there was a radio called Ham Radio Horizons.
 
 [02:16:10] Art Bell:  
-I remember that. Yeah,
+I remember that.
 
 [02:16:11] Caller 18:  
-And it was a very fascinating magazine. I think for the beginning ham, you know, since they're trying to recruit young people today, it was a very fascinating magazine. But apparently something happened and they went broke, and they're no longer in print. So that was about all I'd say.
+Yeah, and it was a very fascinating magazine. I think for the beginning ham, you know, since they're trying to recruit young people today, it was a very fascinating magazine. But apparently something happened and they went broke, and they're no longer in print. So that was about all I'd say.
 
 [02:16:29] Art Bell:  
 Happened to a lot of publications, and that's because ham radio, of course, is on the decline at the moment. Now, the change the Federal Communications Commission just made may reinvigorate it, and an awful lot of people have been stopped by the code requirements. And let's be honest with ourselves for a moment, shall we? Code is. I'm glad I learned it. I'm glad I became proficient in it. But I don't think that in contemporary in the contemporary world, it is a requirement to be a good ham operator. That's all there is to it. As a matter of fact, I don't even like code. CW. It came to me very easily. I was lucky. It still remains with me. I can do about twenty words a minute, but I don't like it. I'm a vocal communicator. I enjoy talking. And the state of the art with regard to the equipment used by hams now has outmoded CW. Frankly, there's a place for it. I just wish it wasn't on the ham bands. Now that's really going to draw some fire. And I just think that it's time that we all sort of tighten up the belt a little bit, realize that we realize we live in a new world, and open the doors a little bit wider to become more inclusive. And the step the commission has taken, I think, is a good one toward doing that. I don't want this hobby to die with those who are presently licensed, and you should not either. West of the Rockies, you're on the air.
