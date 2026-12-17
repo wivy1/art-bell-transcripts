@@ -5,23 +5,23 @@
 **Topics:** Male Extinction, Y Chromosome  
 
 [00:00:26] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, in whatever time zone you may reside. All of them covered thoroughly, indeed, by this program, Coast to Coast AM. I'm Art Bell. It's great to be here. An honor to be with you on the weekend. This night, we will interview somebody that I've been dying to interview for I don't know four or five months at least. It was about four or five months ago that a total bombshell of a story broke on the news wires. It was on all the networks. You may remember it said a researcher has discovered that the Y chromosome, the male chromosome, is deteriorating. It's falling apart, and in another hundred thousand years or whatever, there'll be no more of us guys. That's it. We're gone. No more men in the world. That is one researcher's view. His name is Bryan Sykes, and we're going to have him on in the next hour, eleven o'clock Pacific time. And I've got his book here. It's called Adam's Curse. That's an appropriate name for a book like that. Adam's Curse, huh? It is like a curse. Eventually, you are no more. I think he's down in Australia somewhere like that. Let's see. I don't know. Maybe Great Britain. I don't know. Anyway, he's far away somewhere, and we'll be calling him in the next hour. This hour, we'll have open lines and a few things that I've got that I want to run by you.
+From the High Desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, in whatever time zone you may reside. All of them covered thoroughly, indeed, by this program, Coast to Coast AM. I'm Art Bell. It's great to be here. An honor to be with you on the weekend. This night, we will interview somebody that I've been dying to interview for I don't know four or five months at least. It was about four or five months ago that a total bombshell of a story broke on the news wires. It was on all the networks. You may remember it said a researcher has discovered that the Y chromosome, the male chromosome, is deteriorating. It's falling apart, and in another hundred thousand years or whatever, there'll be no more of us guys. That's it. We're gone. No more men in the world. That is one researcher's view. His name is Bryan Sykes, and we're going to have him on in the next hour, eleven o'clock Pacific time. And I've got his book here. It's called Adam's Curse. That's an appropriate name for a book like that. Adam's Curse, huh? It is like a curse. Eventually, you are no more. I think he's down in Australia somewhere like that. Let's see. I don't know. Maybe Great Britain. I don't know. Anyway, he's far away somewhere, and we'll be calling him in the next hour. This hour, we'll have open lines and a few things that I've got that I want to run by you.
 
 News-wise, in a daring escape, an American hostage in Iraq, Thomas Hamill, just pried open the doors of the house where he was being held and walked out, virtually into the arms of U.S. troops. And you know, I had seen some video of this guy, Thomas Hamill, and I thought when I saw him, they had a shot. You may have seen it on CNN or something of him in a car. And I thought, you know, he looks like CIA or Special Forces or something. But they say he was just an American. Well, so you know, I'm not saying he's CIA. I'm just saying he kind of had that look to him, like he was one tough mama of a guy. Anyway, he walked right out, and he's now free. Not a good day in Iraq. There aren't many of those lately at all. Matter of fact, make that 11 Americans died at the hands of insurgents again, and the numbers are going up at an extremely concerning rate for the administration. And of course, there was a big hoo-ha over the Nightline business the other night, and now the story about torture. Dhia al-Shweiri spent several stints in Baghdad's notorious prison, twice under Saddam Hussein's rule, once under American. He prefers Saddam's torturer to ours, I guess. Says he was stripped naked by American guards. Told the Associated Press, all kinds of things were done to him. General Richard Myers said Sunday. On the other hand, there is no evidence of systematic abuse, and the actions of just a handful have unfairly tainted all American forces.
 
 Torture. You know, the Egyptians worshipped cats as great intellectual deities, as towers of intellectualism, the Egyptians really did think cats were very smart, very intelligent. And you know, there's really, there's only two mammals that torture: humans and cats. You ever thought about that? Have you ever watched a cat with a mouse or anything else? I wonder if it is in our nature. There's a lot working on both sides. You know, they really hate us, the radical Islamics. They hate our, they want us dead. They certainly proved that, didn't they? And a lot of Americans have a lot of very serious memories about September 11. So, you know, nobody ever endorses torture. You might understand, though, some of the emotions that the American captors may have gone through, if there was some of that. Anyway, that's an interesting note and something for you to consider really hard. That only two mammals on Earth really torture, and that would be humans and cats. I'm not sure if that says a lot for us, or a lot for cats, or less for the two groups.
 
-For financially pressed consumers, it's coming down to a choice between spending on gasoline or groceries. What do you think they're choosing? Well, so far gasoline is winning. This is from a food industry analysis. Given the economic environment, it is not surprising that more shoppers are buying food today in discount stores and other low-price venues than ever before. So they're spending their money where? On gasoline. But I guess that'll reach a balance at some point, won't it? We'll be right back. I thought this of possible interest to you. It certainly was me. Two crashes in a row. Can you believe that? That happened last night. First time out of the chute. Each time. That's very interesting. What would? What do you think would happen if ET arrived? Well, there's something actually known about that. Let me read you a little bit of this. It's a wonderful article by Jim Wilson, who I think wrote it for Popular Mechanics. I can't be sure about that. I think, yes, yes, Popular Mechanics, probably the cover story. Within the scientific community, the question is no longer whether extraterrestrial life exists, but if ET is smart enough to do long division, scientists are of two minds regarding the existence of extraterrestrial intelligence. Skeptics acknowledge simple life forms might be found on other planets, but insist intelligent life is unique to Earth. Their belief is based on the assumption that Earth possesses unique physical attributes, including a magnetic field that deflects cosmic rays and a moon that absorbs asteroids. Together, these protective features make Earth a rare, safe harbor, one that nurtured the evolution of primitive life forms into intelligent beings. That well, I won't say it. The opposing camp sees the prospect for discovering alien life in more mathematical terms, its touchstone, the Drake Equation, which links the probability of discovering extraterrestrial intelligence to factors such as the size of the universe, the number of stars with Earth-like planets, with the discovery of each new planet beyond Earth's solar system. There are now more than 100. The odds of encountering intelligence increase. Governments and international organizations about the world have taken notice of the changing odds. No governmental official has gone on record yet claiming that UFOs are real, let alone a threat. Yet, with little public fanfare, check this out, folks. They have in fact begun preparing for the single most important event in human history: first contact. That is the moment Earthlings discover incontrovertible proof that they are not alone. Unless ET materializes from another dimension in the middle of the Super Bowl, humans most likely are going to have some advance warning of arrival. How much time we get to straighten up for extraterrestrial company depends on who spots ET first. The privately funded SETI Institute uses radio telescopes owned by observatories around the world to sweep the sky for signals broadcast by advanced civilizations. If ET has read Emily Post or her intergalactic equivalent, and calls ahead, we could have years or decades or longer to prepare for first contact. Unfortunately, the current SETI search for extraterrestrial intelligence project can afford to look only at small swatches of the sky. So, any extraterrestrial courtesy calls probably are going to be missed. In fact, a more likely scenario is that the U.S. Air Force would spot ET spacecraft as it traversed the void between Earth and the Moon using powerful radar and optical telescopes in Hawaii, Greenland, Florida, the Indian Ocean. The Air Force Space Command tracks satellites, monitors missile launches, and spots baseball and larger-sized bits of orbiting debris with hope of preventing any accidents, of course. But in fact, if ET turns up on Space Command's radar, that would mean alien visitors are hours or perhaps even just minutes away. So, what would happen? "The broad brush outline for Earth's response to the first alien encounter is set out in an international agreement called the Declaration of Principles concerning Activities Following the Detection of Extraterrestrial Intelligence, written by a committee of scientists organized by the SETI Institute. The declaration spells out what astronomers should do and what they should avoid doing immediately after first contact. Perhaps the most surprising" (now you listen to me very carefully here) "the most surprising aspect of the agreement is that astronomers who sign on to the declaration agree to keep the news of any imminent contact under their hat until the astronomy community and authorities have been notified." Now, how many times have you heard me interviewing Seth Shostak when he has said, "Oh no, it would get out," and sure enough, in this article, they actually do cover that aspect. That you know, it might the publicity might break, somebody might leak it or something. But really, the fact of the matter is, and Seth has never told me this, they sign something that says, "Oh no," goes first to the other astronomers, then the authorities. Now, authorities would cover a whole lot of ground, wouldn't it? I'm not going to obviously have time to read all of this, and you should pick up, you know, a copy of Popular Mechanics and read this very long article. But oh my, what would happen if they got here? The question of how humanity might react to its first contact with intelligent aliens was officially raised in the late 1950s by the then newly created National Aeronautics and Space Administration, our lovable NASA. Curious as to how discoveries about the origin of the universe might affect society as a whole. NASA contracted with, of course, the famous Brookings Institute, and I need not cover that because you know what Brookings has pretty much said. How it would upset the apple cart here on Earth and so forth. If ET turns up at NASA's doorstep bearing an invitation, you know the one we sent out in a spacecraft, it's in for a bit of a surprise. Instead of getting a handshake from the head of NASA, wouldn't that be nice? It will instead be handcuffed by an FBI agent dressed in a biosafety level four suit. Instead of sleeping in the Lincoln bedroom, as you might expect at the White House, why this alien will be whisked away to the Department of Agriculture's Animal Disease Center on Plum Island off the coast of New York, Long Island, where it will be poked and probed by doctors from the National Institutes of Health. A Department of Energy or DOE nuclear emergency search team, NEST, a NEST team they're called, will tow away its spacecraft like it had parked by a hydrant. Unfriendly as this welcome may seem, it is the chain of events that would most likely follow any visitor's arrival. And there's so much more to this article, so I suggest you pick up a copy of Popular Mechanics. The kind of squashes the you know the concept of the cheering, welcoming crowds, the handshake from well yeah you know the head of NASA, then the president of the United States and other world leaders and a cheery event. Oh no, it's off to Plum Island and needles. Yee yee.
+For financially pressed consumers, it's coming down to a choice between spending on gasoline or groceries. What do you think they're choosing? Well, so far gasoline is winning. This is from a food industry analysis. Given the economic environment, it is not surprising that more shoppers are buying food today in discount stores and other low-price venues than ever before. So they're spending their money where? On gasoline. But I guess that'll reach a balance at some point, won't it? We'll be right back. I thought this of possible interest to you. It certainly was me. Two crashes in a row. Can you believe that? That happened last night. First time out of the chute. Each time. That's very interesting. What would? What do you think would happen if ET arrived? Well, there's something actually known about that. Let me read you a little bit of this. It's a wonderful article by Jim Wilson, who I think wrote it for Popular Mechanics. I can't be sure about that. I think, yes, yes, Popular Mechanics, probably the cover story. Within the scientific community, the question is no longer whether extraterrestrial life exists, but if ET is smart enough to do long division, scientists are of two minds regarding the existence of extraterrestrial intelligence. Skeptics acknowledge simple life forms might be found on other planets, but insist intelligent life is unique to Earth. Their belief is based on the assumption that Earth possesses unique physical attributes, including a magnetic field that deflects cosmic rays and a moon that absorbs asteroids. Together, these protective features make Earth a rare, safe harbor, one that nurtured the evolution of primitive life forms into intelligent beings. That well, I won't say it. The opposing camp sees the prospect for discovering alien life in more mathematical terms, its touchstone, the Drake Equation, which links the probability of discovering extraterrestrial intelligence to factors such as the size of the universe, the number of stars with Earth-like planets, with the discovery of each new planet beyond Earth's solar system. There are now more than 100. The odds of encountering intelligence increase. Governments and international organizations about the world have taken notice of the changing odds. No governmental official has gone on record yet claiming that UFOs are real, let alone a threat. Yet, with little public fanfare, check this out, folks. They have in fact begun preparing for the single most important event in human history: first contact. That is the moment Earthlings discover incontrovertible proof that they are not alone. Unless ET materializes from another dimension in the middle of the Super Bowl, humans most likely are going to have some advance warning of arrival. How much time we get to straighten up for extraterrestrial company depends on who spots ET first. The privately funded SETI Institute uses radio telescopes owned by observatories around the world to sweep the sky for signals broadcast by advanced civilizations. If ET has read Emily Post or her intergalactic equivalent, and calls ahead, we could have years or decades or longer to prepare for first contact. Unfortunately, the current SETI search for extraterrestrial intelligence project can afford to look only at small swatches of the sky. So, any extraterrestrial courtesy calls probably are going to be missed. In fact, a more likely scenario is that the U.S. Air Force would spot ET spacecraft as it traversed the void between Earth and the Moon using powerful radar and optical telescopes in Hawaii, Greenland, Florida, the Indian Ocean. The Air Force Space Command tracks satellites, monitors missile launches, and spots baseball and larger-sized bits of orbiting debris with hope of preventing any accidents, of course. But in fact, if ET turns up on Space Command's radar, that would mean alien visitors are hours or perhaps even just minutes away. So, what would happen? "The broad brush outline for Earth's response to the first alien encounter is set out in an international agreement called the Declaration of Principles concerning Activities Following the Detection of Extraterrestrial Intelligence, written by a committee of scientists organized by the SETI Institute. The declaration spells out what astronomers should do and what they should avoid doing immediately after first contact. Perhaps the most surprising" (now you listen to me very carefully here) "the most surprising aspect of the agreement is that astronomers who sign on to the declaration agree to keep the news of any imminent contact under their hat until the astronomy community and authorities have been notified." Now, how many times have you heard me interviewing Seth Shostak when he has said, "Oh no, it would get out," and sure enough, in this article, they actually do cover that aspect. That you know, it might the publicity might break, somebody might leak it or something. But really, the fact of the matter is, and Seth has never told me this, they sign something that says, "Oh no," goes first to the other astronomers, then the authorities. Now, authorities would cover a whole lot of ground, wouldn't it? I'm not going to obviously have time to read all of this, and you should pick up, you know, a copy of Popular Mechanics and read this very long article. But oh my, what would happen if they got here? The question of how humanity might react to its first contact with intelligent aliens was officially raised in the late 1950s by the then newly created National Aeronautics and Space Administration, our lovable NASA. Curious as to how discoveries about the origin of the universe might affect society as a whole. NASA contracted with, of course, the famous Brookings Institute, and I need not cover that because you know what Brookings has pretty much said. How it would upset the apple cart here on Earth and so forth. If ET turns up at NASA's doorstep bearing an invitation, you know the one we sent out in a spacecraft, it's in for a bit of a surprise. Instead of getting a handshake from the head of NASA, wouldn't that be nice? It will instead be handcuffed by an FBI agent dressed in a biosafety level four suit. Instead of sleeping in the Lincoln bedroom, as you might expect at the White House, why this alien will be whisked away to the Department of Agriculture's Animal Disease Center on Plum Island off the coast of New York, Long Island, where it will be poked and probed by doctors from the National Institutes of Health. A Department of Energy or DOE nuclear emergency search team, NEST, a NEST team they're called, will tow away its spacecraft like it had parked by a hydrant. Unfriendly as this welcome may seem, it is the chain of events that would most likely follow any visitor's arrival. And there's so much more to this article, so I suggest you pick up a copy of Popular Mechanics. It kind of squashes the, you know, the concept of the cheering, welcoming crowds, the handshake from well yeah you know the head of NASA, then the president of the United States and other world leaders and a cheery event. Oh no, it's off to Plum Island and needles. Yee yee.
 
-Oh, let's see. Oh, here's something else NASA's up to. Maybe. In the First World War, frontline troops who were away from their loved ones for long periods famously had bromide put into their tea, which does roughly the opposite of a lot of what your email suggests those little pills do. In other words, it reduces the distraction of any females around. You just aren't interested. But yesterday, it was suggested such measures might be taken a lot further. In fact, all the way to Mars. Dr. Rachel Armstrong, speaking yesterday at a British Interplanetary Society symposium on the on human future in space, said that the U.S. space agency NASA was considering how to deal with the natural urges of astronauts traveling on long journeys, such as a three-year trip to Mars, where the six-strong crew would likely be including two women. NASA is talking about the chemical sterilization of astronauts on longer journeys. I don't know. NASA was nonplussed by the suggestion yesterday. "Never heard anything about it," said a spokesman at NASA's Johnson Space Center, where the long-range trips announced by our president in January are now being planned. But the denial may hide a reluctance in a nation like ours, where the showing of a nipple on national television-oh, what that did! There was religious outcry. There was FCC action. I mean, we are-we're-I don't know. We're not exactly Victorian, but we're not exactly that far away from it either. So NASA doesn't even like to talk about stuff like this. But I guess it could be an issue, right? I mean, you've got several men up there with the right stuff and women, and they've got a long journey to make. I mean, what, eighteen months possibly, or even if it's cut down to six months there and six months back, that's still a long, long journey. Well, maybe this is our future.
+Oh, let's see. Oh, here's something else NASA's up to. Maybe. In the First World War, frontline troops who were away from their loved ones for long periods famously had bromide put into their tea, which does roughly the opposite of a lot of what your email suggests those little pills do. In other words, it reduces the distraction of any females around. You just aren't interested. But yesterday, it was suggested such measures might be taken a lot further. In fact, all the way to Mars. Dr. Rachel Armstrong, speaking yesterday at a British Interplanetary Society symposium on the on human future in space, said that the U.S. space agency NASA was considering how to deal with the natural urges of astronauts traveling on long journeys, such as a three-year trip to Mars, where the six-strong crew would likely be including two women. NASA is talking about the chemical sterilization of astronauts on longer journeys. I don't know. NASA was nonplussed by the suggestion yesterday. "Never heard anything about it," said a spokesman at NASA's Johnson Space Center, where the long-range trips announced by our president in January are now being planned. But the denial may hide a reluctance in a nation like ours, where the showing of a nipple on national television-oh, what that did! There was religious outcry. There was FCC action. I mean, we are- we're- I don't know. We're not exactly Victorian, but we're not exactly that far away from it either. So NASA doesn't even like to talk about stuff like this. But I guess it could be an issue, right? I mean, you've got several men up there with the right stuff and women, and they've got a long journey to make. I mean, what, eighteen months possibly, or even if it's cut down to six months there and six months back, that's still a long, long journey. Well, maybe this is our future.
 
-Florida, it's Manalapan or something like that. Florida Associated Press: One of the nation's wealthiest towns is soon going to have cameras and computers running background checks on every single car and driver that passes through. The police chief there, a fellow named Clay Walker, said cameras are going to take infrared photos, recording a car's tag number. Then software will automatically run the numbers through law enforcement databases. A 911 dispatcher is alerted should car be stolen or is the subject of a be on the lookout for kind of warning. Next to the tag number, police will have a picture of the driver, taken with another set of cameras. Upgraded versions of the standard surveillance cameras already in place, but this baby will nail your face. And if there's a robbery, police will be able to comb records to determine who drove through town on any given afternoon or evening. In other words, "the courts have ruled that in a public area you have no expectation of privacy," said Walker, one of eleven sworn officers who protects that town's 321 residents. Still, Walker says their data will be destroyed every three months. The town council authorized $60,000 in security upgrades last week after three burglaries this winter robbed residents of $400,000 in jewelry. Oh, it is a rich town. The town averages two or three burglaries per year, and residents demanded something happen fast, and this is what they're doing. So there's going to be cameras, literally everywhere. You would not be able to go through this town without them having a picture of your car, your license plate, and your face. And I remember, you know, just a couple years ago, going to the Super Bowl, and I was the unwitting guinea pig, along with everybody else who went to that Super Bowl, of the nation's first large mass attempt at taking everybody's picture. And they had computers there, and they were looking for felons. Now, nobody, as far as I know, was arrested. You know, nobody got arrested actually because of that. Even if the alarm bells went off and all the rest of it was merely an experiment to see if they could reasonably do it. And I think that what we're seeing here in this story is the perfection or the near perfection of this system. So I guess Big Brother is just about here. It's just about Orwell time, folks. When they can point a camera at you in your car and they can know everything about you in a couple of seconds flat, there's nowhere to run. Even though this would be a very large country. I suppose there was a day in America where, by golly, if you had to be on the lam, you could take off. But I think that day is ending, and I think now we can look forward to the probability, the certainty, the vast certainty that that George is out there winking at us right now, and that privacy, such as we knew it, is no more. That's right. They're everywhere, and nobody's going to go on the lam, not if somebody wants to find you. Very, very different America, isn't it? From the high desert in the middle of the night, which is where we do our work and our play. This is Coast to Coast AM. I'm Art Bell.
+Florida, it's Manalapan or something like that. Florida Associated Press: One of the nation's wealthiest towns is soon going to have cameras and computers running background checks on every single car and driver that passes through. The police chief there, a fellow named Clay Walker, said cameras are going to take infrared photos, recording a car's tag number. Then software will automatically run the numbers through law enforcement databases. A 911 dispatcher is alerted should car be stolen or is the subject of a be on the lookout for kind of warning. Next to the tag number, police will have a picture of the driver, taken with another set of cameras. Upgraded versions of the standard surveillance cameras already in place, but this baby will nail your face. And if there's a robbery, police will be able to comb records to determine who drove through town on any given afternoon or evening. In other words, "the courts have ruled that in a public area you have no expectation of privacy," said Walker, one of eleven sworn officers who protects that town's 321 residents. Still, Walker says their data will be destroyed every three months. The town council authorized $60,000 in security upgrades last week after three burglaries this winter robbed residents of $400,000 in jewelry. Oh, it is a rich town. The town averages two or three burglaries per year, and residents demanded something happen fast, and this is what they're doing. So there's going to be cameras, literally everywhere. You would not be able to go through this town without them having a picture of your car, your license plate, and your face. And I remember, you know, just a couple years ago, going to the Super Bowl, and I was the unwitting guinea pig, along with everybody else who went to that Super Bowl, of the nation's first large mass attempt at taking everybody's picture. And they had computers there, and they were looking for felons. Now, nobody, as far as I know, was arrested. You know, nobody got arrested actually because of that. Even if the alarm bells went off and all the rest of it was merely an experiment to see if they could reasonably do it. And I think that what we're seeing here in this story is the perfection or the near perfection of this system. So I guess Big Brother is just about here. It's just about Orwell time, folks. When they can point a camera at you in your car and they can know everything about you in a couple of seconds flat, there's nowhere to run. Even though this would be a very large country. I suppose there was a day in America where, by golly, if you had to be on the lam, you could take off. But I think that day is ending, and I think now we can look forward to the probability, the certainty, the vast certainty that that George is out there winking at us right now, and that privacy, such as we knew it, is no more. That's right. They're everywhere, and nobody's going to go on the lam, not if somebody wants to find you. Very, very different America, isn't it? From the High Desert in the middle of the night, which is where we do our work and our play. This is Coast to Coast AM. I'm Art Bell.
 
 [00:22:41] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
-That would be me. Good evening. Good morning. Whatever. It's great to be with you, everybody. We're in open lines. Anything you want to talk about is fair game, unscreened, untouched, unanswered until we get to them. That's what it is. No net coming right up. Stay right there. Now that's fast service. Look at this. I got a fast blast from Lex, who's the webmaster. Lex Lonehood. Hey Art, I found that Popular Mechanics article you were reading from and have it posted first under the Hot Stories section, lower right side of the page. That's fast. All right, East of the Rockies, you're on the air. Hi. That didn't work too well. Let me try it again. East of the Rockies. Hello, you're on the air.
+That would be me. Good evening. Good morning. Whatever. It's great to be with you, everybody. We're in open lines. Anything you want to talk about is fair game, unscreened, untouched, unanswered until we get to them. That's what it is. No net coming right up. Stay right there. Now that's fast service. Look at this. I got a fast blast from Lex, who's the webmaster. Lex Lonehood. "Hey, Art, I found that Popular Mechanics article you were reading from and have it posted first under the Hot Stories section, lower right side of the page." That's fast. All right, East of the Rockies, you're on the air. Hi. That didn't work too well. Let me try it again. East of the Rockies. Hello, you're on the air.
 
 [00:24:19] Caller 1 (Bob):  
 This is Bob.
@@ -69,7 +69,7 @@ Ah, yes. Now, be careful what you tell me here because I have it on hard drive. 
 Oh well, what I have to say won't ruin anything for you. Okay. Who is it that he's been a regular guest? The geologist from California who has learned to predict quakes and it was actually even suspended.
 
 [00:27:48] Art Bell:  
-Oh, he was the county geologist, right? For up in the Bay Area. It only hit me. Anyway, I know who you're talking about. Yes. Yeah.
+Oh, he was the county geologist, right? For up in the Bay Area. It'll hit me. Anyway, I know who you're talking about. Yes. Yeah.
 
 [00:27:58] Caller 2 (Dennis):  
 Anyway, the movie kind of has to do with some kind of visionary or farsighted geologist there in California who they pretty much get treated the same way. They must have been whoever wrote that must have been paying attention to your program or him because those with the foresight pretty much get treated the same way, same reaction.
@@ -81,13 +81,13 @@ Yes. And yes. Well, messengers are always shot.
 Oh, and the politics and all that stuff. Yeah.
 
 [00:28:29] Art Bell:  
-They're always shot. Messengers are always shot. If it's bad news, people don't want to hear bad news. That's all. Well, it's a funny thing, actually. In a way, they do, and in a way, they don't. It's kind of like going to a horror movie. You know, why do you go to a horror movie? It's going to scare you. Know it's going to scare you, but you want that.
+They're always shot. Messengers are always shot. If it's bad news, people don't want to hear bad news. That's all. Well, it's a funny thing, actually. In a way, they do, and in a way, they don't. It's kind of like going to a horror movie. You know, why do you go to a horror movie? It's going to scare you. You know it's going to scare you, but you want that.
 
 [00:28:49] Caller 2 (Dennis):  
 The thing is to have to live through it, and I suspect I strongly believe I have my reasons. I won't get into them, but and I was talking to somebody from California today who's moved here, and actually I don't think Phoenix is a safe place. I've got my reasons for that. I won't belabor this conversation, but he said, you know, we're due for cleaning, and you know, the human race, or at least this country, and I says, "Well, you know, if the populace doesn't do it, I suspect actually Mother Nature will do it before the populace does."
 
 [00:29:24] Art Bell:  
-Well, here's the thing about Mother Nature. Mother Nature, kind of like with justice, is you could think of her, you know, holding a couple of weights, right? And he's right about that. Mother Nature doesn't get angry. Mother Nature doesn't get mad. Mother Nature gets even. Is a sort of a way to think about it. In other words, if something becomes too far out of balance, then inevitably there's something in nature that will act to correct that balance. Simple as that. A wild card line. You're on the air. Hello.
+Well, here's the thing about Mother Nature. Mother Nature, kind of like with justice, is you could think of her, you know, holding a couple of weights, right? And he's right about that. Mother Nature doesn't get angry. Mother Nature doesn't get mad. Mother Nature gets even. Is a sort of a way to think about it. In other words, if something becomes too far out of balance, then inevitably there's something in nature that will act to correct that balance. Simple as that. A Wildcard line. You're on the air. Hello.
 
 [00:30:02] Caller 3 (Pat):  
 Good evening, Art.
@@ -126,7 +126,7 @@ And in the middle of the interview, out of the blue, he makes a reference to the
 That is very interesting. I wasn't aware he had said that, but that's fascinating, fascinating. And what was his general consensus?
 
 [00:31:23] Caller 3 (Pat):  
-If I can remember the context correctly, Art,
+If I can remember the context correctly, Art-
 
 [00:31:26] Art Bell:  
 They're all God's creatures.
@@ -135,7 +135,7 @@ They're all God's creatures.
 Yes, and that they might be human, and some might not. But in any event, he believes that they exist. With and he spoke it as an absolute, not as a theory.
 
 [00:31:40] Art Bell:  
-Fascinating. I would love to read a you know a transcript of what the Reverend Graham said. I really would. I'd love to read that. Somebody out there inevitably will have it. And by the way, if you want to get something to me, it's not that hard. I am reachable, and I will give you a little hint. Because anybody who gets as many emails, and my emails number in the thousands, many days into the thousands, try and put something in the header that will suggest to me what it's about and how urgent it really is, because I do a kind of you know when you get thousands of emails, it's kind of a system of triage, and without a header that would attract, then I'm liable to skip over it and regard it as you know another little blue pill advertisement. So try and put something in there. You can reach me `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. Either one of those will get me. First time caller line, you're on the air. Hello.
+Fascinating. I would love to read a, you know, a transcript of what the Reverend Graham said. I really would. I'd love to read that. Somebody out there inevitably will have it. And by the way, if you want to get something to me, it's not that hard. I am reachable, and I will give you a little hint. Because anybody who gets as many emails, and my emails number in the thousands, many days into the thousands, try and put something in the header that will suggest to me what it's about and how urgent it really is, because I do a kind of, you know, when you get thousands of emails, it's kind of a system of triage, and without a header that would attract, then I'm liable to skip over it and regard it as, you know, another little blue pill advertisement. So try and put something in there. You can reach me `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. Either one of those will get me. First-time caller line, you're on the air. Hello.
 
 [00:32:47] Caller 4 (Fred):  
 Hi, this is Fred calling from Portland, listening to you on WGAN.
@@ -144,7 +144,7 @@ Hi, this is Fred calling from Portland, listening to you on WGAN.
 Yes, sir.
 
 [00:32:52] Caller 4 (Fred):  
-I was just actually calling about you had a few guests on there before talking about the speed of gravity.
+I was just actually calling about- you had a few guests on there before talking about the speed of gravity.
 
 [00:32:56] Art Bell:  
 Oh, yes.
@@ -153,7 +153,7 @@ Oh, yes.
 And some that thought it was instantaneous, and other ones had other speculation about it.
 
 [00:33:01] Art Bell:  
-Yes,
+Yes.
 
 [00:33:02] Caller 4 (Fred):  
 I was actually just calling to say they did a study on that not too long ago involving Jupiter and quasars and things along that line. And the scientists were actually able to determine that it works at the speed of light.
@@ -162,7 +162,7 @@ I was actually just calling to say they did a study on that not too long ago inv
 They were.
 
 [00:33:14] Caller 4 (Fred):  
-Yes, there are several studies. If you go to `Google.com`, it says the exact thing that they did.
+Yes, there are several studies. If you go to `google.com`, it says the exact thing that they did.
 
 [00:33:19] Art Bell:  
 That's fascinating. Absolutely fascinating. At the speed of light, confirming again, I suppose that nothing can exceed the speed of light, or at least supporting that, huh?
@@ -183,7 +183,7 @@ So to speak. All right. Well, I appreciate the information, and I'll do a little
 All right. Have a good night.
 
 [00:33:54] Art Bell:  
-You too. The speed of gravity. Some guests thought it to be instantaneous, and I thought, well, then how would you not? How would you ever prove that it was not so? Because all matter is presently in existence, and to measure the speed of gravity, which relates to the mass of an object, you would have to create a new mass and then measure its effect from point A to point B. Right. So I still have questions. A wild card line. You're on the air. Hello.
+You too. The speed of gravity. Some guests thought it to be instantaneous, and I thought, well, then how would you not? How would you ever prove that it was not so? Because all matter is presently in existence, and to measure the speed of gravity, which relates to the mass of an object, you would have to create a new mass and then measure its effect from point A to point B. Right. So I still have questions. A Wildcard line. You're on the air. Hello.
 
 [00:34:22] Caller 5:  
 Yeah. Hi. Hi. Hi, Art.
@@ -252,31 +252,31 @@ This is Experiment 626 again. How you doing?
 Why would you call yourself an experiment?
 
 [00:37:09] Caller 6 (Experiment 626):  
-Well, like when I talked to you the last time with John Lear on the phone about oh how we're all experiment and we're just vessels and-
+Well, like when I talked to you the last time with John Lear on the phone about, oh, how we're all experiment and we're just vessels and-
 
 [00:37:16] Art Bell:  
 Ah, yes.
 
 [00:37:16] Caller 6 (Experiment 626):  
-Yeah, so anyway, did you see the latest headlines about the robots that they're they want to build for to send to the moon and to fix the space shuttle or the space
+Yeah, so anyway, did you see the latest headlines about the robots that they're- they want to build for- to send to the moon and to fix the space shuttle or the space-
 
 [00:37:26] Art Bell:  
 The telescope. Yeah, Hubble. Yes, oh yes, I did see that.
 
 [00:37:30] Caller 6 (Experiment 626):  
-You know, they used that. They used the it, the Ginger, the you know, Segway.
+You know, they used that. They used the IT, the Ginger, the, you know, Segway.
 
 [00:37:35] Art Bell:  
 Yes.
 
 [00:37:36] Caller 6 (Experiment 626):  
-The bottom of the Segway for the part of the robot. Really? Yeah. They got it showing a picture of it here, and it looks like I don't know, looks like a. They call it Robonaut.
+The bottom of the Segway for the part of the robot. Really? Yeah. They got it showing a picture of it here, and it looks like, I don't know, looks like a- They call it Robonaut.
 
 [00:37:45] Art Bell:  
-Robo Robonaut. That's pretty good.
+Robo- Robonaut. That's pretty good.
 
 [00:37:48] Caller 6 (Experiment 626):  
-Yeah, it looks pretty. Looks pretty cool. Looks like a. Looks like a robot with a base like the Segway.
+Yeah, it looks pretty- Looks pretty cool. Looks like a- Looks like a robot with a base like the Segway.
 
 [00:37:55] Art Bell:  
 Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now we're supposed to be doing everything for us, the dishes, everything, and just hasn't happened. It's very disappointing.
@@ -294,7 +294,7 @@ Yeah, of course. You grew up in the same era I did. Come on! I want my jet pack.
 You got it. That's right. Where are the flying cars?
 
 [00:38:24] Caller 6 (Experiment 626):  
-Exactly. I'm just. I'm going like, come on! This is supposed to be Back to the Future time already.
+Exactly. I'm just- I'm going like, come on! This is supposed to be Back to the Future time already.
 
 [00:38:29] Art Bell:  
 Extremely disappointing.
@@ -318,7 +318,7 @@ Yes. The reason that Red China is underselling everybody since 1995 is because R
 You mean kind of like we did?
 
 [00:39:04] Caller 7 (Olin):  
-Well, but they're in continuing violation of the GATT treaty, which says.
+Well, but they're in continuing violation of the GATT treaty, which says-
 
 [00:39:09] Art Bell:  
 Well, you know what, though, I think a lot of nations in their infancy have used what amounts to slave labor, one way or the other. You can think of it that way.
@@ -345,7 +345,7 @@ Oh, yeah. I'm just saying it. Kind of, it's one of those evolutionary things tha
 Well, selling low to get started is a good practice, but unfortunately, we are under fascist economic attack to deindustrialize America and bankrupt the American government.
 
 [00:40:02] Art Bell:  
-Yeah, that was last night's guest, and he makes point that we're pretty much on well on the way toward that now, huh?
+Yeah, that was last night's guest, and he makes point that we're pretty much on- well on the way toward that now, huh?
 
 [00:40:08] Caller 7 (Olin):  
 Well, that's right. When Red China sells out the Treasury bonds and notes that they're holding, they'll bankrupt the American government. As a matter of fact, Red China is dumping cheap foreign goods made by slave labor in concentration camps all over the world, dropping their goods all over the world.
@@ -354,10 +354,10 @@ Well, that's right. When Red China sells out the Treasury bonds and notes that t
 Yeah, I know, I know.
 
 [00:40:31] Caller 7 (Olin):  
-So, and
+So, and-
 
 [00:40:31] Art Bell:  
-I and I don't know exactly what to do about it. I mean, jobs are being outsourced. You know, a lot of times when you call for tech support or something these days, it's incredible. It's like you'll get some guy and you'll notice an accent, and you know maybe halfway through the conversation that you're straining to have, you'll say, "Hey, where are you?" Oh, Bangladesh.
+I- and I don't know exactly what to do about it. I mean, jobs are being outsourced. You know, a lot of times when you call for tech support or something these days, it's incredible. It's like you'll get some guy and you'll notice an accent, and you know maybe halfway through the conversation that you're straining to have, you'll say, "Hey, where are you?" "Oh, Bangladesh."
 
 [00:40:55] Caller 7 (Olin):  
 Yeah. Well, I think Pakistan.
@@ -375,13 +375,13 @@ Yeah, I mean, it's amazing what's going on.
 Well, the problem here is that we're being deindustrialized by a fascist dictatorship with slave labor, and when they lower the boom by dropping that 8.27 yuan per dollar and let the yuan float, which they're supposed to do according to the GATT treaty. Why then the value of the dollar will drop and the prices of all our goods and services will go up because things won't be that cheap anymore.
 
 [00:41:32] Art Bell:  
-Yeah, it's you're right. It's going to be it's going to be a rough ride. We have a tough economic ride ahead of us, and if you listen carefully, again, you know, messengers are shot, at least metaphorically. I mean, last night's guest kind of painted a fairly dismal picture of our current economic situation with regard to our place in the world right now and what's going on around us, fairly dismal. And speaking of dismal pictures, I just wait till you hear what's coming up next. Dr. Bryan Sykes, who's one of the world, and I really mean this, the world's foremost geneticist, is going to be with us, and he contends that it's well, it's later than you think, guys. Well, actually, it's later than you think, for guys. In other words, eventually there will be no more men. That's it. We're done. The Y chromosome is crumbling, and that's what makes men. From the high desert, stay right where you are, because we'll be right back.
+Yeah, it's you're right. It's going to be it's going to be a rough ride. We have a tough economic ride ahead of us, and if you listen carefully, again, you know, messengers are shot, at least metaphorically. I mean, last night's guest kind of painted a fairly dismal picture of our current economic situation with regard to our place in the world right now and what's going on around us, fairly dismal. And speaking of dismal pictures, I just wait till you hear what's coming up next. Dr. Bryan Sykes, who's one of the world, and I really mean this, the world's foremost geneticist, is going to be with us, and he contends that it's well, it's later than you think, guys. Well, actually, it's later than you think, for guys. In other words, eventually there will be no more men. That's it. We're done. The Y chromosome is crumbling, and that's what makes men. From the High Desert, stay right where you are, because we'll be right back.
 
 [00:43:55] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:36] Art Bell:  
-What a title! The book is Adam's Curse: A Future Without Men. Tell you an interesting story about this involvement. Professor Bryan Sykes, professor of human genetics at the University of Oxford, is one of the world's leading geneticists. After undertaking medical research into the causes of inherited bone disease, He discovered DNA could survive in ancient bones, and he was the first to report on the recovery of ancient DNA from archaeological bones in the journal Nature in 1989. Since then, Professor Sykes has been called in as the leading international authority to examine several high-profile cases, such as the Ice Man, Cheddar Man, and the many individuals claiming to be members of the Russian royal family. Remember that controversy. Professor Sykes and his research team have, over the last decade, compiled the most complete DNA family tree of our species yet available. They are the founders of Oxford Ancestors Limited, the world's leading provider of DNA-based services for use in personal ancestry research. Now, Adam's Curse, of course, is well. You may remember it was several months ago. I absolutely went over the top when I read it. It was a newsflash that went around the world that Professor Sykes had discovered that the Y chromosome was deteriorating, and that the literal truth might be that in a hundred thousand years or whatever the figure was, I can't recall now, was in all the AP and UPI reports, man would cease to exist. Cease to exist. There would be no more men in the world, and it was it really caught my attention. I said, "We have got to find Professor Sykes." Well, it was a long journey indeed, but we have found him, and in such an unlikely place. The phone number I called here a little while ago was 011-44, and then the rest of the number. And 44 is designated for England, so I was sure I was calling Great Britain. And sure enough, it rang. There was a long wait, and then it rang, and then I got a very cellular type answer on the other end of the line, and there was Professor Sykes. And I said, "Oh gosh, bad connection, you know, transatlantic wait and all that." He said, "Well, why don't you call me here at the local number, and I said, "Okay, what's that?" And he reels off an area code 206. So Professor Sykes, he's currently in the country. He's actually in the Seattle area somewhere, 206. And here I had called a transatlantic. It will bounce there and bounce back, and he was actually in Seattle. A wonderful surprise. So coming up from Seattle in a moment, Professor Bryan Sykes. Professor Sykes, it is an honor to have you on the program.
+What a title! The book is Adam's Curse: A Future Without Men. Tell you an interesting story about this involvement. Professor Bryan Sykes, professor of human genetics at the University of Oxford, is one of the world's leading geneticists. After undertaking medical research into the causes of inherited bone disease, He discovered DNA could survive in ancient bones, and he was the first to report on the recovery of ancient DNA from archaeological bones in the journal Nature in 1989. Since then, Professor Sykes has been called in as the leading international authority to examine several high-profile cases, such as the Ice Man, Cheddar Man, and the many individuals claiming to be members of the Russian royal family. Remember that controversy. Professor Sykes and his research team have, over the last decade, compiled the most complete DNA family tree of our species yet available. They are the founders of Oxford Ancestors Limited, the world's leading provider of DNA-based services for use in personal ancestry research. Now, Adam's Curse, of course, is well. You may remember it was several months ago. I absolutely went over the top when I read it. It was a newsflash that went around the world that Professor Sykes had discovered that the Y chromosome was deteriorating, and that the literal truth might be that in a hundred thousand years or whatever the figure was, I can't recall now, was in all the AP and UPI reports, man would cease to exist. Cease to exist. There would be no more men in the world, and it was it really caught my attention. I said, "We have got to find Professor Sykes." Well, it was a long journey indeed, but we have found him, and in such an unlikely place. The phone number I called here a little while ago was 011-44, and then the rest of the number. And 44 is designated for England, so I was sure I was calling Great Britain. And sure enough, it rang. There was a long wait, and then it rang, and then I got a very cellular type answer on the other end of the line, and there was Professor Sykes. And I said, "Oh gosh, bad connection, you know, transatlantic wait and all that." He said, "Well, why don't you call me here at the local number?" And I said, "Okay, what's that?" And he reels off an area code 206. So Professor Sykes, he's currently in the country. He's actually in the Seattle area somewhere, 206. And here I had called a transatlantic. It will bounce there and bounce back, and he was actually in Seattle. A wonderful surprise. So coming up from Seattle in a moment, Professor Bryan Sykes. Professor Sykes, it is an honor to have you on the program.
 
 [00:47:53] Bryan Sykes:  
 Well, it's a great pleasure for me to be on it, Art.
@@ -420,13 +420,13 @@ This is a long time in the future.
 No. Well, how long?
 
 [00:49:30] Bryan Sykes:  
-Well, I mean, if we start talking about that, we're going to be talking about the end of the book before we go through all the arguments in.
+Well, I mean, if we start talking about that, we're going to be talking about the end of the book before we go through all the arguments in the process.
 
 [00:49:38] Art Bell:  
-Okay. All right. All right. So, just I mean,
+Okay. All right. All right. So, just- I mean-
 
 [00:49:40] Bryan Sykes:  
-We'll get to. I'm sure we'll get to it before the program finishes. But just to, I mean, I think it's a process which, for reasons we'll have loads time to go into, is inevitable. But the time scale, whenever you say something will happen, you're going to be asked where when. So I've made various assumptions and come up with a figure about 5,000 generations from now, which is around about 100,000, 125,000, maybe 150,000 years, something like that.
+We'll get to- I'm sure we'll get to it before the program finishes. But just to, I mean, I think it's a process which, for reasons we'll have loads of time to go into, is inevitable. But the time scale, whenever you say something will happen, you're going to be asked, well, when. So I've made various assumptions and come up with a figure about 5,000 generations from now, which is around about 100,000, 125,000, maybe 150,000 years, something like that.
 
 [00:50:12] Art Bell:  
 Ah. How is this going to happen, Professor? And through what means were you able to discern this?
@@ -438,7 +438,7 @@ Well, why don't we talk about the rest of the book, and we'll come to that becau
 Oh, all right.
 
 [00:50:30] Bryan Sykes:  
-Because if I answer that question straight away, it would take me about twenty minutes to get through the.
+Because if I answer that question straight away, it would take me about 20 minutes to get through the-
 
 [00:50:35] Art Bell:  
 No, that's just fine. So then, why don't we ask you instead? Then you're saying that basically we're only genetically modified women anyway. What do you mean by that?
@@ -447,7 +447,7 @@ No, that's just fine. So then, why don't we ask you instead? Then you're saying 
 Yeah. Yep. Well, I think that there's not actually all that much dispute about that. I mean, the sort of motive for writing Adam's Curse is because I wanted to try to bring out the genetic reasons behind and the consequences of the fact that something that's perfectly blindingly obvious to everybody and it actually affects us every single day, which is that our species, unlike every species actually, is divided into males and females. And well, you know, we could talk an entire program about the repercussions of that in our everyday social encounters.
 
 [00:51:26] Art Bell:  
-Professor, is the ratio roughly exactly fifty-fifty?
+Professor, is the ratio roughly exactly 50-50?
 
 [00:51:30] Bryan Sykes:  
 Not quite. Actually, at birth, there's slightly more males born, but they're always rather a bit weaker, and they don't live as long. Of course, men die before women, and I think there's a genetic reason underlying that. So let me just start off with this genetically modified women business. Well, it is the case that there's a little chromosome which men have and women don't have, and on that chromosome is one particular gene, and what it does is to it flips a genetic switch when we're us boys when we were only six weeks after fertilisation, so very soon after we were conceived, this switch flicks and it ignites a whole relay of genetic reactions which take us away from what we otherwise would have become, which is girls, and it takes us away from that bit by bit to turn us into boys.
@@ -477,10 +477,10 @@ Fully functionally normal female. Is that true?
 Pretty much, but for a complicated chromosomal reason, they're usually sterile, but often very beautiful. As a matter of fact, these are XY females, and there's a number of them actually made a career in modelling. Believe it or-
 
 [00:53:59] Art Bell:  
-How rare are they, Professor? How rare are they?
+How rare are they, Professor?
 
 [00:54:03] Bryan Sykes:  
-About one in between one in five and one in ten thousand are birthed, something like that. So you know, not exceptionally rare.
+How rare are they? About one in between one in five and one in ten thousand are birthed, something like that. So you know, not exceptionally rare.
 
 [00:54:18] Art Bell:  
 Really?
@@ -501,7 +501,7 @@ Okay, but you don't so you don't necessarily see a connection, is what you're sa
 I don't necessarily see a connection between the Y chromosome and male homosexuality, but as I'm sure we'll get onto, the Y chromosome is actually involved in a very bitter genetic war. With the Y chromosome being transmitted from father to son, is if you like a sort of proxy for the history and the history of the male sex. But and certainly because it can only go from one generation to the next by through the male sex and not through the female sex because it's transmitted from father to son.
 
 [00:57:01] Art Bell:  
-Yeah,
+Yeah.
 
 [00:57:02] Bryan Sykes:  
 It's completely opposed to another gene called mitochondrial DNA, which I wrote about in my first book, *The Seven Daughters of Eve*, which is passed from down the female line. So here you have two, if you like, warring genes that will never make peace.
@@ -591,10 +591,10 @@ Of course.
 Now Genghis Khan lived in the 12th century, and work in Central Asia has shown that 16 million men are his direct descendants, so they have his Y chromosome.
 
 [01:03:49] Art Bell:  
-And a great big bold capital Y, right? Absolutely. Yeah. Okay, professor. Hold on. We're already at the bottom of the hour, and so we'll take a bit of a break here. Genghis Khan, I suppose, huh? And then, and even the bad guys, the Hitlers of the world, the ruthless dictators of the world, great big capital Ys. You're going to learn a lot tonight, so am I, I'm sure. Professor Bryan Sykes, author of a brand new book that you're going to want to check out. It's called Adam's Curse. From the high desert, middle of the night, I'm Art Bell.
+And a great big bold capital Y, right? Absolutely. Yeah. Okay, professor. Hold on. We're already at the bottom of the hour, and so we'll take a bit of a break here. Genghis Khan, I suppose, huh? And then, and even the bad guys, the Hitlers of the world, the ruthless dictators of the world, great big capital Ys. You're going to learn a lot tonight, so am I, I'm sure. Professor Bryan Sykes, author of a brand new book that you're going to want to check out. It's called Adam's Curse. From the High Desert, middle of the night, I'm Art Bell.
 
 [01:05:38] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:19] Art Bell:  
 And what a guest we've got! Professor of Human Genetics at the University of Oxford, Professor Bryan Sykes, is our guest. He's saying that another hundred thousand years or so, there will be no more men because the Y chromosome is virtually, well, it's tattering itself. It's falling apart. It's a genetic mess. Right back. I believe we were last talking about Genghis Khan and so forth, and they've got the big capital Y's. I guess that would apply to the Hitlers and the big bad, rough, ruthless dictators in the world, and generally violent people. Am I on the right track there?
@@ -744,7 +744,7 @@ Yeah, we can carry on with that.
 Good, stay right there, and we'll be right back. We have one of the world's greatest geneticists with us tonight, Professor Bryan Sykes, who's written a brand new book. You're going to want to read this one. It's called "Adam's Curse."
 
 [01:26:59] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:57] Art Bell:  
 And we are honored with one of the world's greatest geneticists, Professor Bryan Sykes. He's written a book called Adam's Curse. Basically, Adam's Curse is that Adam, all of us men, in another hundred thousand years or so, we're going to be gone. No more men. No more men. No more men. It seems impossible. And I suppose we'll discuss some of the ramifications and what kind of world that'll be, or the professor thinks it might be. We will get that. We're back with the dinosaurs at the moment. We'll pick up there right after this. So the evolutionary future unfolding may not include men eventually. Anyway, we were discussing dinosaurs, I believe, and you said man really didn't take off until the dinosaurs did.
@@ -871,7 +871,7 @@ Yes, it's insidious, isn't it?
 It's very insidious, and it's one way that, as a geneticist, that I look at this battle. But it's a very, very interesting, a very, very deadly battle that's going on between.
 
 [01:46:18] Art Bell:  
-Well, I think, Professor, what I was trying to ask is, is it is it a static standoff, or is the victory increasingly going to the women.
+Well, I think, Professor, what I was trying to ask is, is it a static standoff, or is the victory increasingly going to the women?
 
 [01:46:32] Bryan Sykes:  
 Well, in the case of homosexuality, as I said, I don't know the I don't know the statistics about whether or not the male homosexuality is increasing, and I don't know the figures about that. And what I'm just suggesting, which is really sticking my neck out, but it's just basically food for thought.
@@ -880,7 +880,7 @@ Well, in the case of homosexuality, as I said, I don't know the I don't know the
 I certainly caught what you're suggesting, Professor. Hold on a moment. We'll get right back to you. Within the women's body, there's a war going on. It's a war against males, actually, and the war is being won by the females. And the result of that, in one particular case, might be homosexuality. I'm Art Bell.
 
 [01:48:36] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:17] Art Bell:  
 Evolution takes us obviously along a lot of paths, but none of them are back where we started from. We will, however, be right back. Once again, you're listening to one of the world's greatest geneticists, Professor Bryan Sykes, and here he is. We were, I guess, I was asking you, and I'll try again, whether you think, or even would like to take a guess about whether this process is a static process, and whether it would continue to produce in the population as this war goes on against males, you know, a similar number of those with an inclination to homosexuality, or whether it's also part of the overall battle that's going to ultimately be lost. I mean, that.
@@ -1045,13 +1045,13 @@ Well, if we're going to look a hundred thousand years into the future, if they
 Have artificial wombs, and they essentially you're treating them as sperm as if it were an egg, they really are, for all intents and purposes, females anyway.
 
 [02:03:27] Art Bell:  
-And so,
+And so-
 
 [02:03:28] Bryan Sykes:  
 Gets complicated, doesn't it?
 
 [02:03:29] Art Bell:  
-Yes, but
+Yes, but-
 
 [02:03:30] Bryan Sykes:  
 What you were saying is very apt as well.
@@ -1087,7 +1087,7 @@ That's sort of embarrassing and you know hard to admit, but it might not be as m
 Certainly wouldn't be without all those wives. Certainly not so much fun.
 
 [02:04:24] Art Bell:  
-Ah,
+Ah.
 
 [02:04:24] Bryan Sykes:  
 So much fun and clearly and not so much not so interesting, but probably more peaceful, I think. So, we were then touching on whether what the Japanese had done and the Japanese who created this mouse importantly would not be a clone. That's very important.
@@ -1126,7 +1126,7 @@ Yeah, yeah. But that's the danger of cloning. So any species that relies on repr
 Right. Since you're a geneticist, I have got a, I've really got a, what I think is a good question for you. Many times on this program, we talk about aliens, as in from another, you know, world, another planet, another whatever. Yeah. Okay. And they're lovingly called grays. And I, you know, I've always wondered with all the interracial breeding that's going on, and boy, there's a lot of it going on in the world right now. Eventually, and it would be you that I'd have to ask, and I will after the break. Won't we all be grays? Aren't we on the way to becoming the grays ourselves? Think about that. Aren't we well underway right now? Aren't we headed toward becoming what we talk about, the grays?
 
 [02:10:26] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East to the Rockies, call toll free at 800-825-5033. From West to the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [02:10:59] Art Bell:  
 Oh yeah, just one more thing, folks. Have you ever noticed in every depiction of an alien gray, every single one of them, just one little thing? They're all female. It is interesting, isn't it? I mean that what are depicted on the screen and in pop popular literature all over the world as the aliens in quotes, they're the grays, right? And if you think about it, they're all females. I mean, just a thought, folks. Professor, since I have you here, I really would like to ask you a little bit about this. I mean, aren't we in the process of becoming the grays?
@@ -1168,7 +1168,7 @@ It's a fallacy to think that mixing of this kind has not been going on throughou
 Is it not genetically actually advantageous to have a very dissimilar mixture occur? Isn't the offspring frequently of these dissimilar mixtures advantaged in some manner because of the dissimilar nature of the genetic makeup? Is that true?
 
 [02:15:34] Bryan Sykes:  
-Well, it's. We're sort of going back to getting into dangerous territory here. I mean, because
+Well, it's. We're sort of going back to getting into dangerous territory here. I mean, because-
 
 [02:15:46] Art Bell:  
 I live on dangerous territory.
@@ -1183,7 +1183,7 @@ So we're so basically similar that you're not going to get hybrid vigor, is what
 That's right.
 
 [02:18:37] Art Bell:  
-Very interesting. All right, listen, this is a talk show, and we like to take calls, so I'm going to take a few, and let's see how we do. First time caller line, you're on the air with Professor Sykes. Hi.
+Very interesting. All right, listen, this is a talk show, and we like to take calls, so I'm going to take a few, and let's see how we do. First-time caller line, you're on the air with Professor Sykes. Hi.
 
 [02:18:50] Bryan Sykes:  
 Hi there.
@@ -1195,7 +1195,7 @@ Hello.
 Hello.
 
 [02:18:52] Art Bell:  
-Yes. First time caller line, you're on the air. Now or never.
+Yes. First-time caller line, you're on the air. Now or never.
 
 [02:18:58] Caller 8:  
 Hello.
@@ -1231,13 +1231,13 @@ Oh, okay.
 This man's world, women's only. Other employment opportunities are as nurses and maids. Is it any wonder that Mother Nature, as a conscious Gaia force, perhaps has an alternative evolution beyond male labs and ET? Yes. Also, the irresponsible drugs and bad diet and everything are part of the degeneration of the genes.
 
 [02:20:58] Art Bell:  
-All right. Well. All right. Well, while you're ahead,
+All right. Well. All right. Well, while you're ahead-
 
 [02:21:01] Bryan Sykes:  
-That wasn't a question, but that was-I really think that was great.
+That wasn't a question, but that was- I really think that was great.
 
 [02:21:04] Art Bell:  
-These are the kinds of things that happen when you open the phone line, professor. It is.
+These are the kinds of things that happen when you open the phone line, Professor. It is.
 
 [02:21:09] Bryan Sykes:  
 I must say that it doesn't sound like that lady will miss men too much in the future.
@@ -1276,7 +1276,7 @@ Yes, there has. But it certainly hasn't occurred all over the world. There's in 
 That's true.
 
 [02:23:03] Bryan Sykes:  
-So yes, you're absolutely right. There's huge changes taking place now in America and in European countries. And
+So yes, you're absolutely right. There's huge changes taking place now in America and in European countries. And-
 
 [02:23:11] Art Bell:  
 Yes, and where freedom rings. These changes are occurring.
@@ -1291,7 +1291,7 @@ You know, Professor, I'm really curious. When you released, when you had the new
 Okay. Well, it has all sorts of reactions, really. But I mean, one, I've been accused quite often of sort of being a traitor to the male sex, if you like, to my own gender. And on that, actually, I think it would have been hard to write this book if I had been a woman, actually, because I would have been then accused of having a of my own agenda. Actually, I'm so there was so there were some quite vicious letters and emails that I was somehow letting men down, as it were. Well, I don't really see it like that at all. But
 
 [02:24:35] Art Bell:  
-Of course not. But they were you said the word vicious.
+Of course not. But they were- you said the word "vicious."
 
 [02:24:41] Bryan Sykes:  
 Yes.
@@ -1300,13 +1300,13 @@ Yes.
 Yes. People don't understand how very difficult it is to be a messenger, and how perilous it's truly perilous to be a messenger, particularly this kind of news.
 
 [02:24:55] Bryan Sykes:  
-Well, I mean, in a way, they didn't amount to anything. I'm glad they, but in a way, they kind of proved the point, really.
+Well, I mean, in a way, they didn't amount to anything, I'm glad to say, but in a way, they kind of proved the point, really, didn't they?
 
 [02:25:08] Art Bell:  
 In other words, you accepted most of those emails as evidence.
 
 [02:25:12] Bryan Sykes:  
-And then there were, and but then they were equally balanced, or balanced far more by people who, I mean, of course, the press release and what happened went out around the wires and stuff. It was only a very summary, really. But I mean, so they were balanced by many messages, which, while not exactly looking for, well, not looking forward to the end of men.
+And then there were- and- but then they were equally balanced, or balanced far more by people who, I mean, of course, the press release and what happened went out around the wires and stuff. It was only a very summary, really. But I mean, so they were balanced by many messages, which, while not exactly looking for, well, not looking forward to the end of men.
 
 [02:25:48] Art Bell:  
 Well, let's put it right after that. How many sounded like that young lady?
@@ -1321,7 +1321,7 @@ Oh, maybe so. But that I'll tell you, that lady could have been their leader.
 Yeah, she could. I mean, yeah, I hope she enjoys reading Adam's Curse, and she because she'll find a lot of things, even more ammunition for her true and prose.
 
 [02:27:02] Art Bell:  
-Well, all right. If she wants Adam's Curse, where would she go? I mean, would it probably be `Amazon.com`?
+Well, all right. If she wants Adam's Curse, where would she go? I mean, would it probably be `amazon.com`?
 
 [02:27:07] Bryan Sykes:  
 Get it from Amazon. But as say, it was published last Monday, so in the United States, it's in Barnes and Noble and all the all good bookshops, as they say.
@@ -1339,28 +1339,28 @@ Yes. In fact, in Adam's Curse, I've got a chapter on this, and it certainly seem
 Oh, she did.
 
 [02:29:38] Bryan Sykes:  
-She did, and so the getting back to another argument, putting trying to get all these arguments together.
+She did, and so the- getting back to another argument, putting- trying to get all these arguments together.
 
 [02:29:45] Art Bell:  
-All right, professor, do get them together.
+All right, Professor, do get them together.
 
 [02:29:47] Bryan Sykes:  
-I will, absolutely.
+I will, after the break.
 
 [02:29:48] Art Bell:  
 All right, there you go. Boy, he's getting good. See, you're on radio for a little while. You learn about these breaks very quickly. The lady from San Antonio. She said it all, huh? I wonder if Juliet and Juliet would rest as easily.
 
 [02:31:56] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:38] Art Bell:  
-Well, what a program this has been. Professor Bryan Sykes is my guest, and yes, he's a professor and very professor like. But if you've been listening very carefully this morning, I hope you have, because there have been some truly amazing, controversial revelations laid out across this program this morning. I'm Art Bell, and we'll be right back. Adam's Curse is the name of the book. It's a book you're really going to want. It's just out by Bryan Sykes, author of the best-selling The Seven Daughters of Eve. Once again, Adam's Curse is the name of the book, and you absolutely are going to want to grab this as quickly as you can. I can tell you, I'm going to be reading it quite quickly. Professor, you have-I just noticed-you have an entire chapter called Gaia's Revenge.
+Well, what a program this has been. Professor Bryan Sykes is my guest, and yes, he's a professor and very professor-like. But if you've been listening very carefully this morning, I hope you have, because there have been some truly amazing, controversial revelations laid out across this program this morning. I'm Art Bell, and we'll be right back. Adam's Curse is the name of the book. It's a book you're really going to want. It's just out by Bryan Sykes, author of the best-selling The Seven Daughters of Eve. Once again, Adam's Curse is the name of the book, and you absolutely are going to want to grab this as quickly as you can. I can tell you, I'm going to be reading it quite quickly. Professor, you have- I just noticed- you have an entire chapter called "Gaia's Revenge."
 
 [02:33:39] Bryan Sykes:  
 That's right. Yes, and getting back to what we were talking about before the break.
 
 [02:33:42] Art Bell:  
-Yes,
+Yes.
 
 [02:33:43] Bryan Sykes:  
 And putting a lot of arguments together, and the way in which sexual selection has led to the accumulation of wealth and power, and how that has shaped the modern world, really, while at the same time, in its battle against the feminine, has polluted the modern world. And Gaia's Revenge is all about how the feminine, in two respects, first of all, well, let's talk about the pollution. That isn't it ironic that the world, seen as a feminine entity, as Gaia, the Earth goddess, hitting back at males in just the place it hurts. That's to say, by pollutants making dropping the sperm count. Now, just when I say that, just in the question of in a couple of sentences, I sound like completely bananas. But in fact, I do develop that theme a little more carefully in that chapter, Gaia's Revenge.
@@ -1375,7 +1375,7 @@ Hello, Art.
 Yes.
 
 [02:35:04] Caller 11:  
-Okay. Well, I'd like to ask your guest, since he's already cited male homosexuality as a possible means by which the mitochondria strikes back at the Y chromosome. Whether any studies have ever been done about female autism. How many uncles do autists who are female have versus aunts? Because I was wondering if this could not be yet another kink in this war. Whether this could be the Y chromosome strike striking back again at the mitochondria and saying, "Well, okay, I'll see that women are born, but that if they're that when they're born, they aren't going to really a want to be want to reproduce all that much. Be able to take care of their kids. Be able to act in the ways that well, never mind. Detracting men will be able to keep them around. Will be able to keep a husband and father around. I ask this because I have it, and I am related to a woman who is absolutely crippled with the same condition. I have many more uncles, many more male relatives on my father's side than female, and I have somewhat more relatives on my mother's side than female. My mother's half brother, who
+Okay. Well, I'd like to ask your guest, since he's already cited male homosexuality as a possible means by which the mitochondria strikes back at the Y chromosome. Whether any studies have ever been done about female autism. How many uncles do autists who are female have versus aunts? Because I was wondering if this could not be yet another kink in this war. Whether this could be the Y chromosome strike striking back again at the mitochondria and saying, "Well, okay, I'll see that women are born, but that if they're that when they're born, they aren't going to really a want to be want to reproduce all that much. Be able to take care of their kids. Be able to act in the ways that well, never mind. Detracting men will be able to keep them around. Will be able to keep a husband and father around." I ask this because I have it, and I am related to a woman who is absolutely crippled with the same condition. I have many more uncles, many more male relatives on my father's side than female, and I have somewhat more relatives on my mother's side than female. My mother's half-brother, who-
 
 [02:36:19] Art Bell:  
 Okay, you don't have to go on. By extension, it's a wonderful question, Professor. It is a wonderful question.
@@ -1384,7 +1384,7 @@ Okay, you don't have to go on. By extension, it's a wonderful question, Professo
 Isn't it? And the only thing is, I don't have a wonderful answer. I'm afraid it's an absolutely brilliant question, and I'm ashamed to say I've never considered it. I know that there is a genetic input to autism, and certain genes have been implicated in it, but I've never considered it as the opposite way round, as if you like the Y chromosome battling against the mitochondrion. But since that is such a deeply embedded war, it's certainly something. As soon as I get back to Oxford, I will have a look at. But so, thank you very much. I'm really sorry that I haven't got an answer to the question.
 
 [02:37:02] Art Bell:  
-That's quite all right. First time caller line, you're on the air with Professor Sykes. Hello.
+That's quite all right. First-time caller line, you're on the air with Professor Sykes. Hello.
 
 [02:37:07] Caller 12:  
 Hi. Is that me?
@@ -1414,7 +1414,7 @@ Yes.
 Well, it's certainly true that amongst inmates of prisons that there's a higher proportion of men with two Y chromosomes than among the normal population, but there's plenty of men in the normal population with two Y chromosomes who are not in the least bit criminally inclined, and when those results were first produced, probably twenty years ago now, then clearly the explanation that well they've got double dose of this dangerous chromosome was accepted and it all seemed to fit in very well. What since happened is that there's now that it's probably not as stark as we thought. It's just the fact that they've got three chromosomes when they should have two.
 
 [02:38:33] Art Bell:  
-Yes,
+Yes.
 
 [02:38:34] Bryan Sykes:  
 And there are other type those types of diseases where you have too many chromosomes that are also found at higher frequencies in prisons and amongst offenders.
@@ -1525,13 +1525,13 @@ Yeah, you sure can.
 Okay, the first one was about male babies. Sorry, female babies being killed in China, and in India.
 
 [02:43:15] Art Bell:  
-Yes, indeed,
+Yes, indeed.
 
 [02:43:15] Bryan Sykes:  
 And also abortions done selectively to destroy female children.
 
 [02:43:20] Art Bell:  
-Yes,
+Yes.
 
 [02:43:20] Bryan Sykes:  
 That in Adam's Curse. It's interesting how many things from your listeners have actually are reproducing Adam's Curse. I do talk about that. I feel that is another way, a conscious way, in which the Y chromosome is being propagated by the purposeful and deliberate murder of young girls. So that's one thing. As to you know, aliens coming in from the future or getting into the gene pool, as it were. In all the work I and others have done to reconstruct human evolution, we've never seen any DNA from anything that was so completely non-human. So it's not exactly a complete answer, but we haven't seen any DNA from that anything that doesn't fit quite well with what we know to be human DNA. So, although I know that wasn't the question, if there had been any massive interbreeding with aliens, we would have seen it.
@@ -1579,7 +1579,7 @@ But so also, the male embryo you were saying originates as female and then turns
 Well, that's a that sort of vestigial characteristic. Interesting. Interestingly, some males can produce milk through their nipples.
 
 [02:46:25] Caller 15:  
-Oh yeah,
+Oh, yeah.
 
 [02:46:25] Art Bell:  
 I'd have heard that too.
@@ -1633,7 +1633,7 @@ Yeah, we're done. We're done. We're out of time. Your book. Did you write this s
 Absolutely. It's not for scientists. It's for everybody. It's written. You don't have to know any science to read it. Really.
 
 [02:50:28] Art Bell:  
-Well, that's wonderful, and I think a lot of people are going to chase after it. It's called Adam's Curse. The author, my guest, Bryan Sykes. That's S-Y-K-E-S. Get to your bookstore. Get to Amazon. Get to wherever you can get and grab it up, Professor. It has been an honor, truly and truly an honor to have you on.
+Well, that's wonderful, and I think a lot of people are going to chase after it. It's called Adam's Curse. The author, my guest, Bryan Sykes. That's S-Y-K-E-S. Get to your bookstore. Get to Amazon. Get to wherever you can get and grab it up. Professor, it has been an honor, truly and truly an honor to have you on.
 
 [02:50:48] Bryan Sykes:  
 Well, it's very kind of you to say so, and it's been a great honor and a pleasure for me to be part of it. And as you say, the three hours has gone past in a flash.
@@ -1645,4 +1645,4 @@ Good night, Professor.
 Good night.
 
 [02:51:00] Art Bell:  
-Well, wasn't that something, Professor Bryan Sykes? And once again, Adam's Curse is his book. I think you're going to enjoy it. It was written just for you. But for me, that's it for the weekend. Your regularly scheduled programming resumes tomorrow evening from the High Desert. I'm Art Bell. Good night.
+Well, wasn't that something? Professor Bryan Sykes, and once again, Adam's Curse is his book. I think you're going to enjoy it. It was written just for you. But for me, that's it for the weekend. Your regularly scheduled programming resumes tomorrow evening. From the High Desert, I'm Art Bell. Good night.
