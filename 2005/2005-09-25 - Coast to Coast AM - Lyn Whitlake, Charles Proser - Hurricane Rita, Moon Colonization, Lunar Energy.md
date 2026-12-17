@@ -16,7 +16,7 @@ Yeah, I've actually forgotten about it because it was just before I made the dec
 That's right. That's right. And you were getting stuff up off the floor. You had your car packed up. You had your dog ready to go with you, and you were telling me you were thinking about sticking around so you could put visqueen over your roof or what was left of it if it got torn off. That's where we left it. And I said, "Go."
 
 [00:08:12] Lyn Whitlake:  
-Okay. Well, eventually, what I did, my best friend came up right after I talked to you, as a matter of fact, and urged me not to play a hero, you know. And at about that time, the final prod, moving the projected trajectory even closer to Lake Charles than it had been before, which would have brought it up, and as it did, indeed, happened across the Sabine River area border between Texas and Louisiana. I figured, well, that's too close for comfort, and I decided to take off with my friend to Baton Rouge, and that's where we spent this storm.
+Okay. Well, eventually, what I did, my best friend came up right after I talked to you, as a matter of fact, and urged me not to play a hero, you know. And at about that time, the final prod, moving the projected trajectory even closer to Lake Charles than it had been before, which would have brought it up, and as it did, indeed, happened across the Sabine River area, the border between Texas and Louisiana. I figured, well, that's too close for comfort, and I decided to take off with my friend to Baton Rouge, and that's where we spent this storm.
 
 [00:08:46] Art Bell:  
 Baton Rouge. All right.
@@ -379,7 +379,7 @@ Well, there are many, many people, sir, who are seeing and have seen what we app
 Thank you, Art. Thanks, pleasure to be here.
 
 [00:39:41] Art Bell:  
-Great to have you. Remember to stay good and close to your phone for us. All right, Chip. I assume that to one degree or another, you've been following fairly closely what's been going on in the Gulf area, and I suppose in a way it's going to fit in quite nicely to everything we're going to talk about tonight, isn't it?
+Great to have you. Remember to stay good and close to your phone for us. All right, Chip. I assume that to one degree or another, you've been following fairly closely what's been going on in the Gulf, in the Gulf area, and I suppose in a way it's going to fit in quite nicely to everything we're going to talk about tonight, isn't it?
 
 [00:40:04] Charles Proser:  
 I believe so. In fact, in my film, I predicted the super hurricanes. Not that that was a great prediction, but you know, we see two Category Fives in a row, and we look at the temperature in the Gulf, which is 82 degrees, which is hotter than a lot of swimming pools out here. We can see that the climate is changing.
@@ -403,7 +403,7 @@ And there's a reason why that ocean water is, or that Gulf water in this case, i
 Right. You know, the climate has changed. I just was at a taping of a thing with Al Gore, where he was going into all this and all the new studies they've done. And if you look at the charts, in the last few years, especially after 1970, things start going off the charts. Things just, you know, the acceleration is very scary.
 
 [00:41:15] Art Bell:  
-Yes. Now I'm kind of sick of human beings engaging in the argument about whether it's man's presence, the burning of fossil fuels, or just some sort of cycle. Either way, doesn't matter. It's happening.
+Yes. Now I'm kind of sick of human beings engaging in the argument about whether it's man's presence, the burning of fossil fuels, or just some sort of cycle. Either way, it doesn't matter. It's happening.
 
 [00:41:30] Charles Proser:  
 Right.
@@ -454,7 +454,7 @@ Right.
 Methane would be much more damaging.
 
 [00:44:08] Charles Proser:  
-Right. So the main problem is we've got to find alternate forms of energy, and right now, fossil fuel is around eighty-five percent of our energy. The big problem that you know, when I started doing this documentary, I started doing to just go back a little while. I was a Hollywood screenwriter, and I started off writing a science fiction type of thing, high tech science fiction. So, of course, I got offered then to rewrite every just about every science fiction known to man, and they were all so dumb that I it just got to me, and I started researching into what really we should be thinking about the next hundred years in near Earth space rather than in a galaxy far away with pointy ears and bad makeup. Looking into this, you know, I started wanting to do a documentary, just saying, technically, why we aren't on the moon, which we all expected to be, and what it would take to get there. I started filming or videotaping a documentary. While I was doing it all changed because I read a paper by Marty Hoffert and a about thirty other of the top scientists who looked at global climate change from a totally technological point of view. In other words, forget politics, forget taking congressmen to lunch to try to get them to do something. Look at it from a purely technological point of view. What if we decided tomorrow to do this? What would we need to do?
+Right. So the main problem is we've got to find alternate forms of energy, and right now, fossil fuel is around eighty-five percent of our energy. The big problem that you know, when I started doing this documentary, I started doing to just go back a little while. I was a Hollywood screenwriter, and I started off writing a science fiction type of thing, high tech science fiction. So, of course, I got offered then to rewrite every just about every science fiction known to man, and they were all so dumb that I it just got to me, and I started researching into what really we should be thinking about the next hundred years in near Earth space rather than in a galaxy far away with pointy ears and bad makeup. Looking into this, you know, I started wanting to do a documentary, just saying, technically, why we aren't on the moon, which we all expected to be, and what it would take to get there. I started filming or videotaping a documentary. While I was doing it, it all changed because I read a paper by Marty Hoffert and a about thirty other of the top scientists who looked at global climate change from a totally technological point of view. In other words, forget politics, forget taking congressmen to lunch to try to get them to do something. Look at it from a purely technological point of view. What if we decided tomorrow to do this? What would we need to do?
 
 [00:45:44] Art Bell:  
 Okay.
@@ -544,10 +544,10 @@ I'll tell you a story, Chip. I was in Bangkok, and when I was in Bangkok, the ai
 Right, right.
 
 [00:49:26] Art Bell:  
-So you know, in other parts of the world, this is very, very, very serious and getting worse, at a rate that we're. What you're saying is we're not going to be able to keep up with it. We're going to have energy from elsewhere. Just before we move there, Chip, what about oil? I mean, there's great arguments that go on about how much is left, whether we're at peak oil, getting as much as we're ever going to get right now, whether it's downhill from here. What's your take on that?
+So you know, in other parts of the world, this is very, very, very serious and getting worse, at a rate that we're. What you're saying is we're not going to be able to keep up with it. We're going to have to have energy from elsewhere. Just before we move there, Chip, what about oil? I mean, there's great arguments that go on about how much is left, whether we're at peak oil, getting as much as we're ever going to get right now, whether it's downhill from here. What's your take on that?
 
 [00:49:55] Charles Proser:  
-My take on that is it's taken 4.5 billion years for us to get the oil that we have, and we've used more than, or nearly half, probably more than half, since the industrial revolution. So in less than 200 years, whether you argue it's going to end next Tuesday or 20 years from now, not really relevant. It's going to end. It takes an extremely long time to build up oil reserves, and as we use them, you know, every mile that you drive in your car on oil today is a mile nobody else will ever drive. There just is no more. It's a finite resource. Nobody knows how much is really there. The Saudis, you know, you cannot trust what they say because they project different things for different political reasons.
+My take on that is it's taken 4.5 billion years for us to get the oil that we have, and we've used more than, or nearly half, probably more than half, since the industrial revolution. So in less than 200 years, whether you argue it's going to end next Tuesday or 20 years from now, it's not really relevant. It's going to end. It takes an extremely long time to build up oil reserves, and as we use them, you know, every mile that you drive in your car on oil today is a mile nobody else will ever drive. There just is no more. It's a finite resource. Nobody knows how much is really there. The Saudis, you know, you cannot trust what they say because they project different things for different political reasons.
 
 [00:50:44] Art Bell:  
 Yes.
@@ -565,7 +565,7 @@ Right, and you're not alone. I mean, the only thing if you had a mirror, you wou
 You know, Chip, I - yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
 
 [00:52:44] Charles Proser:  
-Yeah, you know, nobody wants to adjust to the concept. You know, somebody said the other night that people won't do anything unless there's a crisis. You know, if we look at a long-term development, nobody gets that excited about it until it's you know sneaks up on us. When I started shooting this, which was a year or so ago, a little more than a year, oil was at $28 a barrel, and now it's at you know what it is. So you know, this is how fast things are changing. Now we're used, we're getting used to oil at $70 a barrel, or around there. Now, if you told somebody five years ago that would happen, they'd look at you like you're crazy. But this is the trend, and as if you look at the slope of how many, you know, another 4 billion people on the planet. Most people on the planet go to sleep hungry. There's 2 billion people or more on the planet that aren't on any kind of electricity grid. In other words, they don't have power, so they don't have an infrastructure. When you look at energy is wealth. With energy, you can do anything. Without energy, you can do very little, except go to sleep at night when the sun goes down.
+Yeah, you know, nobody wants to adjust to the concept. You know, somebody said the other night that people won't do anything unless there's a crisis. You know, if we look at a long-term development, nobody gets that excited about it until it's you know sneaks up on us. When I started shooting this, which was a year or so ago, a little more than a year, oil was at $28 a barrel, and now it's at you know what it is. So you know, this is how fast things are changing. Now we're used, we're getting used to oil at $70 a barrel, or around there. Now, if you told somebody five years ago that would happen, they'd look at you like you're crazy. But this is the trend, and as if you look at the slope of how many, you know, another 4 billion people on the planet. Most people on the planet go to sleep hungry. There's 2 billion people or more on the planet that aren't on any kind of electricity grid. In other words, they don't have power, so they don't have an infrastructure. When you look at energy, energy is wealth. With energy, you can do anything. Without energy, you can do very little, except go to sleep at night when the sun goes down.
 
 [00:53:55] Art Bell:  
 You're quite right. It means everything.
@@ -598,7 +598,7 @@ All right, now that's what I want to know about. Use the moon for what? I mean, 
 Right.
 
 [00:55:58] Art Bell:  
-So we've really in these years withdrawn severely from space. Obviously, you feel that we should be back on the moon, and we should be doing things on the moon, and that the moon somehow will save the Earth. Once again, Chip Proser and Chip. I think the people, at least a very great number of the people who listen to Coast to Coast AM, they've had enough death, destruction, and predictions of more of the same. I think that most of us kind of agree we're in rough shape. Whether you want to look at the oil, the energy, the amount of population coming to the planet, all the climate, all these things that we've detailed, I think the majority of this audience probably agrees. What they're looking for now is any light at the end of the tunnel? Any light at all? Anything positive? Anything in the form of a solution? And sure enough, science fiction has detailed many of the things we now use. What do you? What? What is it about the moon that might save and be a solution for Earth?
+So we've really in these years withdrawn severely from space. Obviously, you feel that we should be back on the moon, and we should be doing things on the moon, and that the moon somehow will save the Earth. Once again, Chip Proser and Chip. I think the people, at least a very great number of the people who listen to Coast to Coast AM, they've had enough death, destruction, and predictions of more of the same. I think that most of us kind of agree we're in rough shape. Whether you want to look at the oil, the energy, the amount of population coming to the planet, all the climate, all these things that we've detailed, I think the majority of this audience probably agrees. What they're looking for now is any light at the end of the tunnel? Any light at all? Anything positive? Anything in the form of a solution? And sure enough, science fiction has detailed many of the things that we now use. What do you? What? What is it about the moon that might save and be a solution for Earth?
 
 [00:57:24] Charles Proser:  
 Well, first of all, it's a new frontier, and if you look at it as a new frontier and look at it as analogous to the American frontier, Europe was in terrible trouble. Europe was overcrowded, polluted, had all kinds of old political forms. When we developed the new American frontier, First of all, everybody got rich, and a new land of opportunity opened up. The moon is the same place, right now. In fact, we're far ahead because technically we know how to go there and get there and do what we need to do. We know how to build out lunar bases, and it's. They say it's not rocket science anymore. It's just engineering. We've been there, and when you look at how we got there 40 years ago with the equivalent of a Dodge Dart, and look at the technology you have in your cars today, it's amazing that we haven't been there all along. What it gives us is hope in a great number of areas, and mainly in natural resources. When we get off the planet, suddenly all the natural resources of space are open to us.
@@ -1087,7 +1087,7 @@ Somebody will do the math. You should have Brad Edwards on, and he can give you 
 I understand. Somebody will do the math for us. It'd be interesting to know how long it would take you to get from Earth to geosync point. Right. But you'd be traveling at a pretty good clip, but not one that you couldn't stand.
 
 [01:31:10] Charles Proser:  
-No, no, you wouldn't. You know, it'd be like an once it started up, I doubt that you would feel any acceleration at all. So it would be totally benign. You wouldn't have to take any astronaut training or anything like that. And when you get there would be the hotel there waiting for you, and all the fun that you could have in low grav.
+No, no, you wouldn't. You know, it'd be like an once it started up, I doubt that you would feel any acceleration at all. So it would be totally benign. You wouldn't have to take any astronaut training or anything like that. And when you get there, there would be the hotel there waiting for you, and all the fun that you could have in low grav.
 
 [01:31:31] Art Bell:  
 The fun you could have. Yes. Well, there is, of course, that aspect working on cutting down the amount of money to orbit. There's a lot of private people. Some of them are my friends who are doing work in this area. How important is that work? Is it going to happen? Is it going to come from somebody like Rutan? Is it going to come from these areas rather than our government? We've learned lately not to necessarily depend on the government for what they ought to do when they ought to do it.
@@ -1447,7 +1447,7 @@ Hi there.
 Hi there.
 
 [01:54:50] Caller 8:  
-Firstly, I'd like to say that I've been listening to your show since I was about junior in high school, and that's about 11 years. And now that you're only on twice a month, I appreciate you more than ever.
+Firstly, I'd like to say that I've been listening to your show since I was about a junior in high school, and that's about 11 years. And now that you're only on twice a month, I appreciate you more than ever.
 
 [01:55:02] Art Bell:  
 I'll bless your.
@@ -1654,7 +1654,7 @@ So ultimately, people around the world want the same things that we have.
 Right. That's all there is to it, and they're rapidly getting there. And when they do, there are going to be certain consequences. All right, let's continue west of the Rockies. You're on the air with Chip Proser.
 
 [02:13:15] Caller 12:  
-Hi, Art. Hi, Chip. Want to say first off, Art, I love your show. I've listened for years, and I think you're doing a great service for the whole planet. I'm serious, Chip. I think you have a great idea. Like to take it one step further and combine what you're doing now with what Art has done in the past. I participated in your consciousness experiment a while back. I thought it was a great step. Let's bring that into the real world, to the here and now, and say, let's collectively, as the listeners of this great show, all around the world, let's put together the efforts of this and make it a reality. Chip, I challenge you: put together a small corporation, just a corporate entity, and make an initial public offering available. And I am sure that you will be amazed at the number of people that will step forward.
+Hi, Art. Hi, Chip. Want to say first off, Art, I love your show. I've listened for years, and I think you're doing a great service for the whole planet. I'm serious, Chip. I think you have a great idea. I'd like to take it one step further and combine what you're doing now with what Art has done in the past. I participated in your consciousness experiment a while back. I thought it was a great step. Let's bring that into the real world, to the here and now, and say, let's collectively, as the listeners of this great show, all around the world, let's put together the efforts of this and make it a reality. Chip, I challenge you: put together a small corporation, just a corporate entity, and make an initial public offering available. And I am sure that you will be amazed at the number of people that will step forward.
 
 [02:14:18] Art Bell:  
 Well, I wonder.
@@ -1960,7 +1960,7 @@ Yes, I'm calling to respond about these people who talk about more oil. And I th
 There is that, isn't there? Yes. Yes.
 
 [02:28:27] Caller 18:  
-That's really what needs to be focused on, is really stopping this poisoning from carbon based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great service that you render.
+That's really what needs to be focused on, is really stopping this poisoning from carbon based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great, great service that you render.
 
 [02:28:54] Art Bell:  
 Thank you.
