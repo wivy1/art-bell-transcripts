@@ -542,7 +542,7 @@ Oh, as you can hear, I'm on the edge of my seat to play these ones.
 I know you are. I know you are. Everybody hold tight. This is CBC.
 
 [01:01:44] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:09] Art Bell:  
 Here's somebody who sent me email saying, " If the end is coming, of what possible value or interest would an autographed copy of your book be? It is a point well taken, actually. Except that no man shall know the day, and that includes me. So, you never know. You never know. You can get an autographed copy of The Quickening for however long that value lasts by calling 1-800-864-7991, 1-800-864-7991. Lots of people with a sense of humor out there, David.
