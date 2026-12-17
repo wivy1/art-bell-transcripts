@@ -1373,7 +1373,7 @@ I love you, Bud.
 Good for you. Take care. Yeah, I meant to comment on that. I saw Armageddon with Bruce Willis, and I thought it was fantastic. Why? Because they were able to deal with the subject, which is more science reality than fiction, in a very serious way. But at the same time, do it with comedy. Now, I know that may not make sense, and it won't until you see the movie. But they did that. They actually combined successfully an extremely serious topic like Armageddon with humor. Sounds impossible, I know. But when you've seen it, you'll know what I mean. Until then, I guess I'll never be able to explain it. But see it-it's a good movie. Armageddon, Bruce Willis. I'm Art Bell. This is Coast to Coast AM.
 
 [02:20:01] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:20:37] Art Bell:  
 It's now
