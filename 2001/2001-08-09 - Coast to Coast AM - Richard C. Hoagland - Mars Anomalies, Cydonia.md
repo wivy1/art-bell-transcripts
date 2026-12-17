@@ -2012,7 +2012,7 @@ Actually I would like to understand that. Hold on, Richard, he's right. We have 
 West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:40:18] Art Bell:  
-Think about it. Is it really important to know what happened to Mars? Yes, it probably is, because it could happen to us. In addition to that, should it occur to us, we might need a place to go. So, what have we got up there? Do we have small life, large life? Do we have water? That's what we're talking about tonight. You might want to stick around and see how it turns out. I'm Art Bell. This is Coast to Coast AM. Yeah, they're love machines. All right, I am kind of curious. I can understand the physics. I think of why we have a high tide when the moon's looking at us, but why would we have one on the other side of the Earth, Richard?
+Think about it. Is it really important to know what happened to Mars? Yes, it probably is, because it could happen to us. In addition to that, should it occur to us, we might need a place to go. So, what have we got up there? Do we have small life, large life? Do we have water? That's what we're talking about tonight. You might want to stick around and see how it turns out. I'm Art Bell. This is Coast to Coast AM. Yeah, they're love machines. All right, I am kind of curious. I can understand the physics, I think, of why we have a high tide when the moon's looking at us, but why would we have one on the other side of the Earth, Richard?
 
 [01:41:10] Richard C. Hoagland:  
 Okay, let me try to do this simply. And for folks who don't have computers, you're going to really have to think about this mental picture.
@@ -2021,7 +2021,7 @@ Okay, let me try to do this simply. And for folks who don't have computers, you'
 All right.
 
 [01:41:17] Richard C. Hoagland:  
-When the moon is over the any part of the Earth that has an ocean, there's a bulge of water pulled up toward the moon by the moon's gravity.
+When the moon is over any part of the Earth that has an ocean, there's a bulge of water pulled up toward the moon by the moon's gravity.
 
 [01:41:24] Art Bell:  
 Right. All right.
@@ -2051,7 +2051,7 @@ Like swinging a bucket of water around your head.
 Sure.
 
 [01:41:46] Richard C. Hoagland:  
-On a old piece of rope.
+On an old piece of rope.
 
 [01:41:48] Art Bell:  
 Right.
@@ -2081,7 +2081,7 @@ Okay, it's because the force of gravity from the moon is not linear. In other wo
 Okay.
 
 [01:42:32] Richard C. Hoagland:  
-Decreases with distance.
+It decreases with distance.
 
 [01:42:33] Art Bell:  
 Okay.
@@ -2099,22 +2099,22 @@ They call it the inverse square law.
 Right.
 
 [01:42:40] Richard C. Hoagland:  
-So by the time you get to the other side of the world, which is 8,000 miles farther from the moon.
+So by the time you get to the other side of the world, which is 8,000 miles farther from the moon-
 
 [01:42:45] Art Bell:  
 Yes.
 
 [01:42:45] Richard C. Hoagland:  
-Then the side facing the moon, the force of the moon's gravity is significantly smaller.
+Than the side facing the moon, the force of the moon's gravity is significantly smaller.
 
 [01:42:51] Art Bell:  
 Right.
 
 [01:42:52] Richard C. Hoagland:  
-So the centrifugal force that's spinning up the inner tube of water, can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth. Yeah. You wind up with two bulges.
+So the centrifugal force that's spinning up the inner tube of water, can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth. Yeah. You wind up with two bulges, opposite.
 
 [01:43:16] Art Bell:  
-Opposite. Yeah, but it seems to me it ought to be the opposite of that. In other words, it ought to be a low tide there because the moon continues, albeit a lesser pull, and as you're looking at the side of the Earth, it seems to me that would pull it toward the bulge, which would make it a lesser tide on the opposite.
+Yeah, but it seems to me it ought to be the opposite of that. In other words, it ought to be a low tide there because the moon continues, albeit a lesser pull, and as you're looking at the side of the Earth, it seems to me that would pull it toward the bulge, which would make it a lesser tide on the opposite.
 
 [01:43:36] Richard C. Hoagland:  
 It would be if we were just sitting in space and suddenly moving toward the moon.
@@ -2135,7 +2135,7 @@ You have that bucket effect.
 Okay.
 
 [01:43:44] Richard C. Hoagland:  
-And that's it's all in the rotation.
+And that's- it's all in the rotation.
 
 [01:43:47] Art Bell:  
 Remember rotation,
@@ -2147,7 +2147,7 @@ Rotation, rotation.
 Yes. Okay.
 
 [01:43:49] Richard C. Hoagland:  
-Now tides like this, because planets are going to orbit other bodies anywhere in the galaxy, anywhere in the universe, you will have two lobe tides, bimodal tidal distribution on any planet with tides anywhere in the universe.
+Now tides like this, because planets are going to orbit other bodies anywhere in the galaxy, anywhere in the universe, you will have two-lobe tides, bimodal tidal distribution on any planet with tides anywhere in the universe.
 
 [01:44:06] Art Bell:  
 So then your theory is, with regard to Mars, that that tidal effect is what produces the water bulging from the ground on opposite sides.
