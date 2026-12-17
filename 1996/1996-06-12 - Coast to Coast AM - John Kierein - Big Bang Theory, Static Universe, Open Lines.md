@@ -1705,10 +1705,10 @@ Property values would go up.
 Uh huh. You could have a pool.
 
 [02:03:50] Art Bell:  
-Anyway, the way I figure it, I've got it made because if things are going to turn to desert, I'm already there. It's
+Anyway, the way I figure it, I've got it made because if things are going to turn to desert, I'm already there.
 
 [02:03:56] Caller 26:  
-Not going to make any difference.
+It's not going to make any difference.
 
 [02:03:57] Art Bell:  
 That's that's the way I look at it.
