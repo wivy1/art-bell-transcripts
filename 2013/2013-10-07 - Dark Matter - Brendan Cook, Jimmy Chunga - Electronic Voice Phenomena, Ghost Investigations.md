@@ -2637,7 +2637,7 @@ Can you hear me? Okay.
 Yeah, I hear you. Go ahead.
 
 [03:03:25] Caller 4:  
-Okay. This I have a question. I'm from California. I have a question for the guys. Back in the ' 70s, I used to see ghosts as a as an older kid. I'd say I was about 10 years old. I don't see them anymore, and I don't know the reasoning for it because I used to see them a lot. They always suffered. They always be interested in my younger brother in his crib, I'd always wake up and see him. They knew I was. They knew I could see him. They were always interested in him as a baby, but I don't see him or hear anything anymore. And you know, I'm just curious if it's something that you lose or what would be a reason of being able to see him at one time and never having that thing again.
+Okay. This I have a question. I'm from California. I have a question for the guys. Back in the '70s, I used to see ghosts as a as an older kid. I'd say I was about 10 years old. I don't see them anymore, and I don't know the reasoning for it because I used to see them a lot. They always suffered. They always be interested in my younger brother in his crib, I'd always wake up and see him. They knew I was. They knew I could see him. They were always interested in him as a baby, but I don't see him or hear anything anymore. And you know, I'm just curious if it's something that you lose or what would be a reason of being able to see him at one time and never having that thing again.
 
 [03:04:08] Art Bell:  
 Okay, gentlemen.

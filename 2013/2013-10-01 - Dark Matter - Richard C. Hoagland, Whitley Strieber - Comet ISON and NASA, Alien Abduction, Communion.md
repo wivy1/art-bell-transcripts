@@ -1455,7 +1455,7 @@ Hey, Whitley.
 Yes, ma'am, or is it sir?
 
 [02:40:09] Caller 2 (Emily):  
-It's ma'am. It's Emily. I talked to you back in ' 01 in Hawaii, and you had called me about some films I sent you, and I just wanted to thank you for being so personable and hospitable about it. You had, you and Anne had looked at them, and I've had several encounters, and a lot of films went here, there, and everywhere, and you were the only one that responded, and I appreciate that. And in ' 07, my son and I moved back to East Texas, and I had a face-to-face encounter with a giant Bigfoot. And you talked about people laughing and making fun of you. I know exactly what you're saying.
+It's ma'am. It's Emily. I talked to you back in '01 in Hawaii, and you had called me about some films I sent you, and I just wanted to thank you for being so personable and hospitable about it. You had, you and Anne had looked at them, and I've had several encounters, and a lot of films went here, there, and everywhere, and you were the only one that responded, and I appreciate that. And in '07, my son and I moved back to East Texas, and I had a face-to-face encounter with a giant Bigfoot. And you talked about people laughing and making fun of you. I know exactly what you're saying.
 
 [02:40:49] Whitley Strieber:  
 No, I bet you do.

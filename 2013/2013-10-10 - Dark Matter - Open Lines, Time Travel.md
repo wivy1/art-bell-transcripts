@@ -1629,7 +1629,7 @@ This happened to me when. First of all, Roswells and 51s.
 Thank you.
 
 [02:09:31] Caller 37:  
-This happened to me when I was in high school. I was walking down our main street, which at the time all the stores and stuff were closed, and I rounded the corner to go down an alley, and I realized that I had forgotten something. And when I came back through the alley, I felt this weird, like tingling sensation. And then when I came back on the main street, all of the businesses looked brand new, and all the cars were like ' 40s cars. They had those interesting fins and all that.
+This happened to me when I was in high school. I was walking down our main street, which at the time all the stores and stuff were closed, and I rounded the corner to go down an alley, and I realized that I had forgotten something. And when I came back through the alley, I felt this weird, like tingling sensation. And then when I came back on the main street, all of the businesses looked brand new, and all the cars were like '40s cars. They had those interesting fins and all that.
 
 [02:10:09] Art Bell:  
 Wow.
@@ -2251,7 +2251,7 @@ I have been waiting for years to thank you.
 For a minute there, I thought you were Edna.
 
 [02:45:40] Caller 49 (Shirley):  
-No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in ' 89, when you was still back on AM radio, and I had to hunt from station to station. Right. Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and he. I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got a little man in trouble."
+No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in '89, when you was still back on AM radio, and I had to hunt from station to station. Right. Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and he. I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got a little man in trouble."
 
 [02:46:39] Art Bell:  
 That's funny.
