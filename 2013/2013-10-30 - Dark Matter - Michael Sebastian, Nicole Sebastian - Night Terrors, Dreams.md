@@ -12,11 +12,11 @@ Hi, Dark Riders. See, I didn't interrupt him this time. How you doing? Welcome t
 
 All right. Looking briefly at the news. Never all that pleasant. Another mistress of a former Utah doctor accused of killing his wife, testified Wednesday that he had once described how he could induce a heart attack in someone, and said he it would appear to be natural. A New York bus driver saved a woman from jumping off a bridge. Good, hailed as a hero for preventing a woman from jumping off a Buffalo highway bridge, six people shot dead in South Carolina in a domestic dispute. Seems like we used to be able to settle them more easily, you know, or at the worst, police come. But now, a South Carolina man in custody, a one-time girlfriend apparently broke into her parents' home, fatally shot the woman. He did her parents, two children, according to the sheriff. Then the man dispatched himself, saving the state the problem. Well, here's one for the books. Dark matter comes up empty so far. Nearly a mile underground in an abandoned gold mine, one of the most important quests in physics has thus far come up empty in search for the elusive substance known as dark matter. I have a comment I could make here, but I will refrain.
 
-The Japanese Prime Minister, his government-this really is interesting. Somebody sent me a note about this yesterday, as we were discussing Fukushima. The Japanese government is planning a State Secrets Act. This is very interesting. Critics say it could curtail public access to information on a whole wide range of issues, including tensions with China, and of course Fukushima. So, as time goes on, if this passes, it'll all be covered by the Official Secrets Act in Japan. The new law would dramatically expand the definition of official secrets. In other words, anything they don't want known, and journalists convicted under it could be jailed for up to five years. Whew! So, in other words, if number four over there begins to go, and some journalist wants to report it, he's going to go to jail for five years for doing so. Now, you might keep that in mind. That's incredible, simply incredible. I thought we helped the Japanese with our constitution, well, their constitution modeled after ours. But then again, we haven't treated ours so well either, have we? Defending President Obama's much-maligned health care overhaul in Congress, his top health official was confronted Wednesday with, oh, this is so sad, with a government memo raising new security concerns about the trouble-prone, trouble-prone, boy, that's kind - website that consumers are trying to use to enroll. The document obtained by the AP shows that administration officials at the Centers for Medicare and Medicaid Services were concerned that a lack of testing posed a potentially high security risk for `healthcare.gov` websites serving 36 states. It was granted only a temporary security certificate, so it could even operate. You know, I shouldn't laugh. If you're feeling a little wired, exhausted, emotional, on edge, it may be our sun. Our sun has released three, now four, actually X-class solar flares since Friday. October, fittingly, has been one of the most active solar months in years. With get this, 22 M-class flares thus far. For those wondering, what's the difference between classes? Flares, sun flares, are graded, sort of backwards. The least powerful is an A. Then comes B. Then comes C. Then comes M, or the most powerful X class. Each class ten times more powerful than the previous class. So when you get an X-class flare, the sun is indeed raging in the night. Actually, there is something above an X. It's called a mega flare, but that may not be official. And then there's this. I'm hearing a lot about it, so I thought I would pass it on to you. Nationwide electric power failure, is realistically dramatized in a coming National Geographic television docudrama. But it is also being televised, which to the whole country, and it will be synchronized to immediately precede a U.S. government national power blackout drill. Now I have no idea what we're going to do. Are they going to turn off the power for everybody? Anyway, this planned coincidence shows that the National Geographic Television is emotionally amplifying an apocalyptic government prophecy by Janet Napolitano, director of Homeland Security, who said that? And this is an apparent quote: " A massive cyber attack and a natural disaster, the likes of which, never have been seen before, are coming." As from ABC News. Let me read that again: " A massive cyber attack, and a natural disaster, the likes of which have never been seen before, are coming." That's your quote from ABC News. Something, indeed, to think about, wouldn't you say? So I wonder if they're going to turn off the power, or if you're all supposed to volunteer and run out and throw the master switch and cut your own power off and suffer for a while. In other words, be a volunteer.
+The Japanese Prime Minister, his government-this really is interesting. Somebody sent me a note about this yesterday, as we were discussing Fukushima. The Japanese government is planning a State Secrets Act. This is very interesting. Critics say it could curtail public access to information on a whole wide range of issues, including tensions with China, and of course Fukushima. So, as time goes on, if this passes, it'll all be covered by the Official Secrets Act in Japan. The new law would dramatically expand the definition of official secrets. In other words, anything they don't want known, and journalists convicted under it could be jailed for up to five years. Whew! So, in other words, if number four over there begins to go, and some journalist wants to report it, he's going to go to jail for five years for doing so. Now, you might keep that in mind. That's incredible, simply incredible. I thought we helped the Japanese with our constitution, well, their constitution modeled after ours. But then again, we haven't treated ours so well either, have we? Defending President Obama's much-maligned health care overhaul in Congress, his top health official was confronted Wednesday with, oh, this is so sad, with a government memo raising new security concerns about the trouble-prone, trouble-prone, boy, that's kind - website that consumers are trying to use to enroll. The document obtained by the AP shows that administration officials at the Centers for Medicare and Medicaid Services were concerned that a lack of testing posed a potentially high security risk for `healthcare.gov` websites serving 36 states. It was granted only a temporary security certificate, so it could even operate. You know, I shouldn't laugh. If you're feeling a little wired, exhausted, emotional, on edge, it may be our sun. Our sun has released three, now four, actually X-class solar flares since Friday. October, fittingly, has been one of the most active solar months in years. With get this, 22 M-class flares thus far. For those wondering, what's the difference between classes? Flares, sun flares, are graded, sort of backwards. The least powerful is an A. Then comes B. Then comes C. Then comes M, or the most powerful X class. Each class ten times more powerful than the previous class. So when you get an X-class flare, the sun is indeed raging in the night. Actually, there is something above an X. It's called a mega flare, but that may not be official. And then there's this. I'm hearing a lot about it, so I thought I would pass it on to you. Nationwide electric power failure, is realistically dramatized in a coming National Geographic television docudrama. But it is also being televised, which to the whole country, and it will be synchronized to immediately precede a U.S. government national power blackout drill. Now I have no idea what we're going to do. Are they going to turn off the power for everybody? Anyway, this planned coincidence shows that the National Geographic Television is emotionally amplifying an apocalyptic government prophecy by Janet Napolitano, director of Homeland Security, who said that? And this is an apparent quote: "A massive cyber attack and a natural disaster, the likes of which, never have been seen before, are coming." As from ABC News. Let me read that again: "A massive cyber attack, and a natural disaster, the likes of which have never been seen before, are coming." That's your quote from ABC News. Something, indeed, to think about, wouldn't you say? So I wonder if they're going to turn off the power, or if you're all supposed to volunteer and run out and throw the master switch and cut your own power off and suffer for a while. In other words, be a volunteer.
 
 If you're listening to this show right now on a computer, sitting on a desk somewhere, and you are chained to it, I have an answer for you. You don't have to be. There is the CC Radio FM Transmitter II, and here's the way it works. You order one, and what you're out only $49.95. It arrives. It's small enough to hold in your hand. It is an actual FM broadcast transmitter. So you plug your computer into this little guy, and it then broadcasts to all the FM radios in your house. Now you of course have to be careful not to add any wire onto the antenna to make the range longer, or look on the internet for such things, because it comes all set to go. It has an adjustable input level, so you know you can adjust just the right volume. But I mean, it's so cool. Then you can go anywhere in the house; you can listen to the show. All this for $49.95, and it works with anything you plug into it with audio. I mean, well, for example, you could plug your iPhone into it or its equivalent, play all your music through the FM radio. Pretty cool, huh? Or you could run your own show. The number to call to order one now for just $49.95 is 800-522-8863. That's 800-522-8863.
 
-All right, coming up in a moment. Featured on A&E, E!, VH1, the Reverend Doctor Nicole and the Reverend Doctor Michael Sebastian M.A., A.B.D., a.k.a., the Dream Team, are co-founders of the Dream Team Celebrity Life Coaching, creators of the Trust Yourself System, and the Trust Yourself Therapy, as authors of count them four books, folks. Celebrity life coaches, dream experts, addictions therapist and behavioral sociologist, they deliver wise counsel, using traditional methods coupled with unique tools of dream, sound, synchronicity, intuition, and quantum physics for guidance and direction. So, coming up in just a few moments, we're going to talk with the dream team about, well, dreams, folks. Coming right up. I'm Art Bell.
+All right, coming up in a moment. Featured on A&E, E!, VH1, the Reverend Doctor Nicole and the Reverend Doctor Michael Sebastian M.A., A.B.D., a.k.a., the Dream Team, are co-founders of the Dream Team Celebrity Life Coaching, creators of the Trust Yourself System, and the Trust Yourself Therapy, as authors of count them four books, folks. Celebrity life coaches, dream experts, addictions therapist and behavioral sociologist, they deliver wise counsel, using traditional methods coupled with unique tools of dream, sound, synchronicity, intuition, and quantum physics for guidance and direction. So, coming up in just a few moments, we're going to talk with the Dream Team about, well, dreams, folks. Coming right up. I'm Art Bell.
 
 [00:14:56] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -175,7 +175,7 @@ You are so so so right. I you know I've watched it in my own daughter, and there
 That's so true, Art, and I think it's when they hit that, like you said, your daughter's six. When they hit that age of socialization, they start school. Their focus changes from the inner to being spontaneous and the things that's going on within them to the outer to being in school, being focused on habit, tradition, routine, learning everything that they have to process on a daily basis, and consequently, they I saw it in my daughter, and she would come up with amazing things when she was three, and as soon as she was six years old, it's as if she shifted gears and those things no longer existed.
 
 [00:28:12] Art Bell:  
-Oh, here you're right on the money, right on the money. That's really fascinating. So here's a question for you: If we were to discover a feral human being, that is to say, a human being, perhaps in their twenties that had never been socialized at all, lived in the woods. There actually have been such people. Would we find that the lack, the absolute lack of socialization, had allowed them to remain able to remember what was?
+Oh, here you're right on the money, right on the money. That's really fascinating. So here's a question for you: If we were to discover a feral human being, that is to say, a human being, perhaps in their 20s that had never been socialized at all, lived in the woods. There actually have been such people. Would we find that the lack, the absolute lack of socialization, had allowed them to remain able to remember what was?
 
 [00:28:48] Nicole Sebastian:  
 Well, I actually I would say no, and the reason being, it's an automatic response that happens to serve as a form of protection, so we can focus on this life and handle this life and not get bogged down with the events of the past. And I think it's an automatic response, just like we all have a dream sensor that jumbles the dream symbology, and that's within all of us. And so these things take over naturally. So I think you know, while they would still you know not be socialized, they would the memories would still fade.
@@ -199,7 +199,7 @@ Yes, but I believe it's very messy, and I do not recommend it because no matter 
 Well, there are doctors who have taken people back and then asked specific questions about that person's prior life, received specific answers, checked them out, found them to be right. That's pretty strange stuff, no doubt about it. So, but it kind of goes along with what you were saying about somebody prior to the age of five having these memories, it's really great.
 
 [00:31:32] Nicole Sebastian:  
-And you know what? Art, you can actually program a dream. If someone wants to know what a past life may have been for themselves, or if they want to even know if reincarnation is valid, they can actually program a dream and ask the question: Is our past lives real? Is reincarnation valid? Before they go to sleep, and they will be given an answer of pure truth when they wake up. Additionally, they can ask and program a dream. You know, show me one of my past lives, and they'll be given a dream, a past life dream. So, people, you know, we're all about trust yourself. We're all about taking the bull by the horns and handling things personally. Total self responsibility and reliability, which breeds empowerment and full knowingness, and through certain techniques, that is the result, and that's the angle that that Michael and I come from because we like to empower people. We like, you know, to them to experience their fullness in every area, if you will.
+And you know what? Art, you can actually program a dream. If someone wants to know what a past life may have been for themselves, or if they want to even know if reincarnation is valid, they can actually program a dream and ask the question: Is our past lives real? Is reincarnation valid? Before they go to sleep, and they will be given an answer of pure truth when they wake up. Additionally, they can ask and program a dream. You know, show me one of my past lives, and they'll be given a dream, a past life dream. So, people, you know, we're all about trust yourself. We're all about taking the bull by the horns and handling things personally. Total self responsibility and reliability, which breeds empowerment and full knowingness, and through certain techniques, that is the result, and that's the angle that Michael and I come from because we like to empower people. We like, you know, to them to experience their fullness in every area, if you will.
 
 [00:32:35] Art Bell:  
 Okay, I've got a friend, Doctor Albert Taylor. You probably know that name, don't you?
@@ -286,7 +286,7 @@ Okay, Michael. It's all yours.
 You go ahead, honey.
 
 [00:38:58] Art Bell:  
-Yeah, go ahead, honey. You know what? Here's a good place to take a break. Let's take a break, and we'll be back with the dream team, Nicole and Michael. Oh, it's like stumbling into the middle of a dream. Hey, everybody. I'm Art Bell, and this is Dark Matter, raging in the night.
+Yeah, go ahead, honey. You know what? Here's a good place to take a break. Let's take a break, and we'll be back with the Dream Team, Nicole and Michael. Oh, it's like stumbling into the middle of a dream. Hey, everybody. I'm Art Bell, and this is Dark Matter, raging in the night.
 
 [00:41:39] Ross Mitchell:  
 From the Kingdom of... do I really need to say it? This is Dark Matter, exclusively on Sirius XM Radio with Art Bell.
@@ -349,13 +349,13 @@ Boy! This HU really covers a lot of territory.
 I promise, Art. One magic word for real. Yeah, it does the trick.
 
 [00:47:59] Michael Sebastian:  
-As a vibration, our auric field is an electromagnetic field, as you know, and we get unfortunately we get a weakened auric field, or we get holes punched in our auric field, having to do with the influences of our daily life. What would punch a hole in an auric field? Being too close to EMFs, electromagnetic fields, sitting at a computer eight hours a day, you can bet, you can bet, you have a weakened auric field. Sitting
+As a vibration, our auric field is an electromagnetic field, as you know, and we get unfortunately we get a weakened auric field, or we get holes punched in our auric field, having to do with the influences of our daily life. What would punch a hole in an auric field? Being too close to EMFs, electromagnetic fields, sitting at a computer 8 hours a day, you can bet, you can bet, you have a weakened auric field. Sitting
 
 [00:48:30] Art Bell:  
 In front of my, if that's true, then my auric field looks like a screen door. I mean, I'm a ham radio operator. I run high power equipment. I'm in. I've got right now. I've got three computers in front of me, two computers in front, one to the side. I've got a little radio. I talk to my friends on right there. In other words, I've got electromagnetic fields galore.
 
 [00:48:52] Michael Sebastian:  
-See that-that's a sign or a synchronicity right there. We're talking to you right now, so you can plug the holes in that auric field of yours with the HU technique.
+See that's a sign or a synchronicity right there. We're talking to you right now, so you can plug the holes in that auric field of yours with the HU technique.
 
 [00:49:04] Nicole Sebastian:  
 Yeah, that's a prescription for you, Art. You know, pre-HU and call us in the morning.
@@ -583,10 +583,10 @@ I think you're on the money with that one.
 Yeah.
 
 [01:12:45] Nicole Sebastian:  
-Just the vibration. See, intuitively, we call it reading the fabric, and it's picking up on the vibration of a person, of an object, such as the doll. And intuitively, you knew immediately. You read the vibrations on that one and got it out of your sphere, out of your state of consciousness immediately. And
+Just the vibration. See, intuitively, we call it reading the fabric, and it's picking up on the vibration of a person, of an object, such as the doll. And intuitively, you knew immediately. You read the vibrations on that one and got it out of your sphere, out of your state of consciousness immediately. And-
 
 [01:13:07] Art Bell:  
-Tells me what I say. There was nothing I had to read. It was like a giant neon sign flashing on and off. Evil, evil, evil. That's how strong it was.
+Trust me when I say, there was nothing I had to read. It was like a giant neon sign flashing on and off. Evil, evil, evil. That's how strong it was.
 
 [01:13:16] Nicole Sebastian:  
 Yeah. Ooh. I don't know who sent you that. Was that anonymous?
@@ -670,7 +670,7 @@ Yeah, it's called twilight. We call it twilight, and it's in between the two sta
 All right, well, I've got one for you guys. Absolute, I'm holding my hand up. I swear to God, this is the truth. My friend and I were trying to figure out how to get a signal from here in our little valley here in Pahrump over to Las Vegas, and to do it in a very different way than it's normally done, and it was a very complex question. We had been bantering about two or three days, many of us, about the problem, and I was intensely concentrating on it. Had no idea what the answer was. Went to sleep, and I'm telling you guys, at two o'clock in the morning, my eyes popped totally wide open, and I knew the answer. I immediately got out of bed, went to a piece of paper, and diagrammed the whole thing out. And then, by God, the next morning, I woke up, I looked at the diagram, and it was the answer. It was so. These things can happen. You can solve them in your sleep, and I'm not talking about twilight sleep, but sleep, sleep. My eyes popped open at two o'clock in the morning, and I had it, baby. It was in my head. I put it to paper. Went back to bed. I think I did call somebody and make them angry and woke them up because I was so excited. But then went back to bed, and sure enough, it was the answer.
 
 [01:24:26] Nicole Sebastian:  
-That's where the maxim " just sleep on it" comes from, because we literally problem solve, get answers, get guidance, get solutions while we're sleeping. And there's proof your own experience with it, and it's so cool. I mean, and that's why we just you know we totally dig dreams because we there's such benefit, such benefit.
+That's where the maxim "just sleep on it" comes from, because we literally problem solve, get answers, get guidance, get solutions while we're sleeping. And there's proof your own experience with it, and it's so cool. I mean, and that's why we just you know we totally dig dreams because we there's such benefit, such benefit.
 
 [01:24:50] Michael Sebastian:  
 And I actually met Nicole many, many years ago. I met Nicole in a dream five full years before I ever laid eyes on her or met her in my daily reality in my physical life. I had a dream, and I was teaching at a college in Texas at the time. Had a dream that was one of those lucid dreams, real clear. Woke up completely remembering the dream, and the girl in the dream was named Nicole. She was a stranger, and I jotted down the way she looked, her name, and we were in chemistry class together, which you know indicates there's going to be chemistry. Fast forward five years, five years, and who walks into my class? I'm teaching sociology. Who walks into my class but the dream girl, Nicole? And it changed my life. I mean, that's when I knew the validity of dreams. Yeah.
@@ -682,7 +682,7 @@ All right. Here's another one for you, dream related. I want the answer to this.
 You got it, and it's because it occurred in a different state of consciousness. So when we wake up, now we're in the physical state of consciousness, and the whole key is to download the dream. And a really good technique is when you wake up, you lay still, lie still in bed, and you keep your eyes closed, so you're still connected to that other state. You let the dream filter down to this state, then you grab hold of it, jot it down, then you go about your day. Otherwise, it's like smoke, Art. You're absolutely right. It's gone, and it's really gone. Good luck getting it back.
 
 [01:27:09] Art Bell:  
-All right, you're telling me that occasionally we have past life dreams. Now that that means you're dreaming the dream of somebody who lived before you, but whose soul still resides within, right?
+All right, you're telling me that occasionally we have past life dreams. Now that means you're dreaming the dream of somebody who lived before you, but whose soul still resides within, right?
 
 [01:27:24] Nicole Sebastian:  
 Eloquent, yes, yes, exactly.
@@ -772,13 +772,13 @@ And I've wondered where does that come from? Once you know how to swim, you shou
 One would think, but then again, if we look at it from the viewpoint of what I just mentioned, perhaps that's the scenario, and that's the explanation.
 
 [01:34:37] Art Bell:  
-Isn't that something? All right, we're at another break point, so hang loose, guys. We're talking to the dream team, Nicole and Michael, and they have written a number of books, some of which I'm sure you're going to be interested in. If you want to solve, well, whatever it is that that comes to you in a dream that you don't like, you're listening to Dark Matter in the night.
+Isn't that something? All right, we're at another break point, so hang loose, guys. We're talking to the Dream Team, Nicole and Michael, and they have written a number of books, some of which I'm sure you're going to be interested in. If you want to solve, well, whatever it is that comes to you in a dream that you don't like, you're listening to Dark Matter in the night.
 
 [01:37:30] Ross Mitchell:  
-If you have a serious dark matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
+If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [01:37:42] Art Bell:  
-Don't worry, there'll be plenty of time to call. We'll get to that shortly. We've got the dream team here, Nicole and Michael, and we're talking about dreams, and it's really, really fascinating stuff. There is the so-called Great Law of As Above, So Below. That sounds pretty ominous. As above, on Earth, so below. Well, you know, way down there. But I would suspect that these two don't even think there is a way down there. Do you?
+Don't worry, there'll be plenty of time to call. We'll get to that shortly. We've got the Dream Team here, Nicole and Michael, and we're talking about dreams, and it's really, really fascinating stuff. There is the so-called Great Law of As Above, So Below. That sounds pretty ominous. As above, on Earth, so below. Well, you know, way down there. But I would suspect that these two don't even think there is a way down there. Do you?
 
 [01:38:14] Nicole Sebastian:  
 Bingo. Bingo, bingo!
@@ -793,7 +793,7 @@ You're right. You nailed us.
 Oh, okay. You don't think there is one?
 
 [01:38:27] Nicole Sebastian:  
-Good. No, I mean, you know, I think that there's the physical plane, the astral plane, the causal, mental, soul. Plane's a duality. The astral plane. There's a small segment of that that there's astral hell, and the most demented people go there for their karmic lessons after they translate.
+Good. No, I mean, you know, I think that there's the physical plane, the astral plane, the causal, mental, soul. Planes of duality. The astral plane. There's a small segment of that that there's astral hell, and the most demented people go there for their karmic lessons after they translate.
 
 [01:38:46] Art Bell:  
 Astral hell? Did you say? Did you - wait, wait, wait. Astral hell?
@@ -808,10 +808,10 @@ All right, Michael.
 It's remedial. Everybody gets out and goes back home. It's a temporary kind of like living in certain cities in the U.S. You know what I mean?
 
 [01:39:12] Art Bell:  
-Yeah, I'm not going there. Yeah,
+Yeah, I'm not going there.
 
 [01:39:13] Michael Sebastian:  
-No, I won't. No way.
+Yeah, no, I won't. No way.
 
 [01:39:17] Art Bell:  
 Okay, you did say you're in Detroit, right?
@@ -844,13 +844,13 @@ A little of both.
 Okay, so astral hell is nothing but a remedial thing, kind of like getting sentenced, I guess, to I don't know, community service.
 
 [01:40:01] Nicole Sebastian:  
-That's a nice way of putting it. Yeah,
+That's a nice way of putting it.
 
 [01:40:02] Michael Sebastian:  
-Actually, it is. So then we get released, and
+Yeah, actually, it is. So then we get released.
 
 [01:40:06] Nicole Sebastian:  
-Not everyone goes there either. Like I said, the most deranged or demented, you know, need to go to that place, but certainly not everybody.
+And not everyone goes there either. Like I said, the most deranged or demented, you know, need to go to that place, but certainly not everybody.
 
 [01:40:16] Michael Sebastian:  
 And I think we create our hells here on a daily basis. I mean, there, you know, how many people live in a personal hell? I've met a lot of them. So we create our own hells, or
@@ -871,7 +871,7 @@ On the other hand, now there are people that are mentally stable, able to make r
 Absolutely, it goes back to what I was saying: intention determines everything. Art-it really does. Intention of the heart and the act determines.
 
 [01:42:22] Art Bell:  
-All right, now we're going to talk about something really, really, really scary. As if this hasn't been enough, but I'm almost afraid to ask. I have dreamed, as I'm sure many people in the audience have, and we'll hear about it, of almost dying, but I never die. In other words, I fall off a cliff, and I'm screaming like a banshee, not going " hoo," but going " ah," you know. And I'm gonna hit the ground, but I wake up before I hit the ground. The question is: Is it possible that sometimes you don't wake up before you hit the ground, and you do hit the ground, and not only do you die in your dream, but you die?
+All right, now we're going to talk about something really, really, really scary. As if this hasn't been enough, but I'm almost afraid to ask. I have dreamed, as I'm sure many people in the audience have, and we'll hear about it, of almost dying, but I never die. In other words, I fall off a cliff, and I'm screaming like a banshee, not going "hoo," but going "ah," you know. And I'm gonna hit the ground, but I wake up before I hit the ground. The question is: Is it possible that sometimes you don't wake up before you hit the ground, and you do hit the ground, and not only do you die in your dream, but you die?
 
 [01:43:11] Nicole Sebastian:  
 Yes, and often the case when someone dies in their sleep, and maybe they do an autopsy and they had a heart attack. That's exactly what happened inwardly: is they had a dream experience, and death occurred in the dream on the inner; hence, death occurred on the outer via the heart attack.
@@ -1093,7 +1093,7 @@ Ought to ask that of a guy named Matthew Alper. Hold tight, we're at a break poi
 The SiriusXM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [02:03:53] Art Bell:  
-Okay, I'm going to open the lines now, and it's a process. We'll open the lines right now. We'll ask your name, and I guess what city you're in, and that's all we'll ask. And then we'll get you on with the dream team because I know many of you have questions. How could you not after hearing all this?
+Okay, I'm going to open the lines now, and it's a process. We'll open the lines right now. We'll ask your name, and I guess what city you're in, and that's all we'll ask. And then we'll get you on with the Dream Team because I know many of you have questions. How could you not after hearing all this?
 
 Do you enjoy listening to Dark Matter? But perhaps you have not found the right radio yet. I've got a new product tonight. C. Crane now carries the Grace Victoria Wi-Fi Internet Radio. Let me say it again. The Grace Victoria Wi-Fi Internet Radio that will allow connection to your current Internet Sirius XM account. How cool is that? With the Grace Victoria Wi-Fi Internet Radio, you can listen to Dark Matter without having to use a computer, a smartphone, or a tablet, or any of that. All you need is Wi-Fi internet connection. It includes a remote control, twelve memory presets that never get Alzheimer's, a clock with five alarms, and a great speaker, so it works just like a regular radio. The Grace Victoria Wi-Fi Internet Radio is powered by included AC adapter. Comes loaded with more than, are you ready? 17,000 free radio stations, as well as other popular services, just like Sirius XM. The controls on the Grace Victoria easy to operate, but if you need any help setting it up, the great staff at C. Crane can give you a hand, and boy, do they ever! They've got great service. Order the Grace Victoria Wi-Fi Internet Radio. It is $199.95. Not cheap, but you know, worth it. Quality stuff. $199.95. Call C. Crane right now at 800-522-8863. Talk about all in one. That number again: 800-522-8863, or you can visit them online at `ccrane.com`, and it is not S E A Crane, it's C. Crane. C as in Charlie, C-R-A-N-E dot com.
 
@@ -1118,7 +1118,7 @@ It's a feeling more than anything else, Art, and it's kind of like the answer to
 You might want to put that off. I you know went on a lighter than you know a hang glider and broke my arm, bone was sticking out. You might want to put that off for a while.
 
 [02:09:13] Michael Sebastian:  
-But it's one way to the dream will impart of feeling that we bring back as the real deal, and that that person at that point has that knowingness within them that that that was what they were looking for. That's the assurance. You know how can we know in this life? That's as good as it gets. Or another example, which is one other thing we're going to talk about, and that is prophecy, and it's rather interesting because people say, "Well, how do I know that dreams are any more than just a dream?" Like that's your mother said, "Oh, it's just a dream. Don't worry about it." Well, if we journal our dreams, if we track them, if we jot them down, and start writing them down when we wake up, we will find. Here's something for your listeners: we will find that the majority, the majority of our dreams, are absolutely prophetic, and it's pretty stunning. And the only way to know it is because we forget the dreams if we don't jot them down. When we jot them down, in a week, if we go back, or two weeks, we look at our dreams. We'll go, oh my God, that happened three days later. That happened a week later, and we experience a breakthrough at that point. It's like dreams are prophetic. I've just realized it, and that alone gives us insight to the significance and importance and guidance, really, of dreams.
+But it's one way to, the dream will impart a feeling that we bring back as the real deal, and that person at that point has that knowingness within them that that was what they were looking for. That's the assurance. You know how can we know in this life? That's as good as it gets. Or another example, which is one other thing we're going to talk about, and that is prophecy, and it's rather interesting because people say, "Well, how do I know that dreams are any more than just a dream?" Like that's your mother said, "Oh, it's just a dream. Don't worry about it." Well, if we journal our dreams, if we track them, if we jot them down, and start writing them down when we wake up, we will find. Here's something for your listeners: we will find that the majority, the majority of our dreams, are absolutely prophetic, and it's pretty stunning. And the only way to know it is because we forget the dreams if we don't jot them down. When we jot them down, in a week, if we go back, or two weeks, we look at our dreams. We'll go, oh my God, that happened three days later. That happened a week later, and we experience a breakthrough at that point. It's like dreams are prophetic. I've just realized it, and that alone gives us insight to the significance and importance and guidance, really, of dreams.
 
 [02:10:51] Art Bell:  
 So, if I fall asleep and I'm young, and I fall asleep and I dream of something with really big, glowing red eyes and teeth that are about three inches long each, with a long snout coming at me. And Mom says, "Oh, honey, it's just a dream." I should be wary because red eyes are on the way?
@@ -1193,7 +1193,7 @@ Wow.
 I'm dead within the dream, but usually a couple minutes later, that's when I wake up and here I am.
 
 [02:14:16] Art Bell:  
-I think that's weird and unusual. Usually, of course, I've got the dream team here. So, is that unusual for somebody to have dreams like that where they're actually shot?
+I think that's weird and unusual. Usually, of course, I've got the Dream Team here. So, is that unusual for somebody to have dreams like that where they're actually shot?
 
 [02:14:28] Nicole Sebastian:  
 Actually, it's not unusual. And a simple interpretation is death of something old making way for something new to come into one's life. It's actually a very good symbol.
@@ -1205,7 +1205,7 @@ Okay, Matt. Enjoy your woundings.
 Thank you.
 
 [02:14:48] Art Bell:  
-Take care, buddy. If you want to contact us on Skype, it's ArtBell51. That's all you have to do. Just call ArtBell51, and away we go, and now to the state of Maine. And Scott, hi Scott.
+Take care, buddy. If you want to contact us on Skype, it's `art.bell51`. That's all you have to do. Just call `art.bell51`, and away we go, and now to the state of Maine. And Scott, hi Scott.
 
 [02:15:05] Caller 3 (Scott):  
 Hi everybody. How you doing tonight?
@@ -1409,7 +1409,7 @@ Yes, indeed. All right, hold tight, y'all. So in other words, you begin drifting
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:31:50] Art Bell:  
-That's the number. That's the way to connect. And don't forget Skype. I'm art.bell51. That's it. art.bell51. You can call with Skype just by putting that in. I don't. You don't have to be on lists or anything like that. You can just directly call art.bell51 as Dave did. Who's on Skype right now? Dave, you're on the air with the Dream Team.
+That's the number. That's the way to connect. And don't forget Skype. I'm `art.bell51`. That's it. `art.bell51`. You can call with Skype just by putting that in. I don't. You don't have to be on lists or anything like that. You can just directly call `art.bell51` as Dave did. Who's on Skype right now? Dave, you're on the air with the Dream Team.
 
 [02:32:18] Caller 7 (Dave):  
 Hey Art, how's it going tonight?
@@ -1439,7 +1439,7 @@ Yes.
 So I had an experience like that, but I felt like it was a shadow person because I felt that hum, and I could see out of the corner of my eye, like I had sleep paralysis. I could see that there was almost like a presence there, but the more that I listen to you guys talk about this experience, it kind of feels like maybe it wasn't that. Do you guys have any experience with these people or experiences hearing from others about shadow people with the same type of, you know, the humming, the frequency? Because I'll never forget that humming. That's the one thing that confirmed to me that it was there was the hum.
 
 [02:33:25] Michael Sebastian:  
-Yeah, and the hum is is really, it's that universal sound that we were talking about so far, and it's the HU, but at a real low level, it just feels like or vibrates like a hum. And even quantum physics talks about it. It's a zero point field. It says there's a low-level hum or you can hear it.
+Yeah, and the hum is really, it's that universal sound that we were talking about so far, and it's the HU, but at a real low level, it just feels like or vibrates like a hum. And even quantum physics talks about it. It's a zero point field. It says there's a low-level hum or you can hear it.
 
 [02:33:50] Art Bell:  
 Very profound.
@@ -1589,7 +1589,7 @@ Okay, good.
 Yep. But what I wanted to ask your guest there is, I have a reoccurring dream that happens every year and happens every year at the same time. And it's my birthday. And just be real quick about it. I don't want to get drawn, you know, long drawn out on the dream there, but be real quick about it. Is it's basically I'm a child in the dream, and my mother asks me to do something, and I'm playing a video game. I tell her, you know, I'll get it as soon as I'm done doing this. You know, and my dad steps in, and walks out to the lighthouse. Does what I was supposed to do, and then when he comes back, he's like trapped inside there. He's trying to break the window, can't do it. He yells at me to go get my mother. I start running across the yard. There, it turns into a sheet of ice, and I start sliding. And as I'm sliding, all these spirits come up, and right before I slide into them, I always wake up.
 
 [02:42:36] Art Bell:  
-Wow! And you're telling me you have this every birthday of your life.
+Wow! And you're telling me you have this every birthday of your life?
 
 [02:42:41] Caller 9 (Mark):  
 Every birthday of yes, it did not happen. It did not happen last year, and actually, I don't know why it didn't happen. My only guess is is I just got a dog last year, and she, you know, she's been in my life for a little while now, and I have not had that dream since I've gotten her. But
@@ -1598,7 +1598,7 @@ Every birthday of yes, it did not happen. It did not happen last year, and actua
 Maybe she protected you. All right, you two. That's pretty wild stuff, you know. Except for one year to have the same dream every year on your birthday, that's pretty eerie.
 
 [02:43:21] Michael Sebastian:  
-That is eerie, and it's interesting because the dreams that we have right around our birthday are very significant. They're a snapshot of what's coming in our life and what's really important to us. The messages that are coming through right around our birthday. So the fact that you've had that same dream recurring, we call them recurring dreams, has an important message specifically for you, and only Mark, only you really know what that message is. And what I would do is, if I if it were my dream, I would, when you go to sleep tonight and every night for the next few nights, ask and HU for a minute, just HU for maybe thirty seconds to a minute before you fall asleep and ask for clarification on the dream. What message does that dream hold for you? That comes in every birthday, and you'll have another dream. And jot it down.
+That is eerie, and it's interesting because the dreams that we have right around our birthday are very significant. They're a snapshot of what's coming in our life and what's really important to us. The messages that are coming through right around our birthday. So the fact that you've had that same dream recurring, we call them recurring dreams, has an important message specifically for you, and only Mark, only you really know what that message is. And what I would do is, if I if it were my dream, I would, when you go to sleep tonight and every night for the next few nights, ask and HU for a minute, just HU for maybe 30 seconds to a minute before you fall asleep and ask for clarification on the dream. What message does that dream hold for you? That comes in every birthday, and you'll have another dream. And jot it down.
 
 [02:44:25] Art Bell:  
 So you can actually get an answer. In other words, I want clarification. Why do I keep having this dream? If you concentrate on that, you'll get an answer.
@@ -1658,7 +1658,7 @@ Hey, Art. Mega Roswells to you there.
 Thank you.
 
 [02:48:05] Caller 12 (John):  
-Thank you for bringing your guest on. I mean, it just it sort of explains some of the stuff that's been going on in my life since I've been about eight years old. And I've always believed in what I call traveling and basically going between the planes. And I don't even have to be asleep to be able to do this and all that.
+Thank you for bringing your guests on. I mean, it just it sort of explains some of the stuff that's been going on in my life since I've been about eight years old. And I've always believed in what I call traveling and basically going between the planes. And I don't even have to be asleep to be able to do this and all that.
 
 [02:48:27] Art Bell:  
 So you're saying you can essentially astral travel while you're awake?
@@ -1726,7 +1726,7 @@ Thank you.
 [02:52:21] Caller 14 (Josh):  
 I just wanted to get your guest's perception on dream I had. You talked earlier about you know we I think we all experienced a dream falling off a cliff or about to die, and your wake up always wake up right before anything bad happens. But about two years ago, I had a dream, and I will never forget it. It was the most realistic dream I've ever had, and I actually ended up dying in the dream. I will I'll try to make it quick, but it started off really happy. Dream I was I got a lot of family in Montana, and in my dream, my wife and my two kids we were just got on the road heading to Montana. I had a new job lined up, and a house was waiting for us. It was a sunny day. Everything's happy. When we get there, turns out my neighbor is was an old step cousin of mine, my uncle's step kid, who in real life turned out to be a real crappy person. He stole lots of money from my uncle, beat him up. My uncle was paraplegic and stole almost everything he had. But in my dream, anyways, he ends up being my neighbor, and you know we're friendly to one another at first.
 
-The next day in my dream, I head over to his house. I'm going down his driveway, going there to borrow a tool, and I see him and a friend of his, which was a very large man. They're standing at the trunk of his car, looking in. And as I go up, I notice it's my cousin's girlfriend. She's dead. They just killed her, and you know I'm just scared out of my wits in the dream. But I try to play it cool. I'm like, you know, telling him, oh, you know, she deserved what she got. And the whole time I'm telling myself, you know, just play it cool. Play it cool. Get out of here. And then you can call the cops. He asks me to go grab a knife out of the front seat of his car, and I do. And as soon as I turn around, I'm faced with him has a pistol pointed at me, and he says, " You shouldn't have came over here." He shoots me twice in the stomach, and I just like instantly go into shock. It felt so real. I could feel the adrenaline. Everything's in slow motion. And I tell myself, the only way you're getting out of this alive is attack him, get that gun from him. So I rush him. You know, he's about three paces away from me. I reach to grab for the pistol, and pop shoots it and hits me right in the head. And everything in slow mo, I see myself falling to the ground in slow motion, and everything just fades to black. And I'm telling myself, " Oh my gosh, oh my gosh, this is it. I'm dead. Oh my gosh, this is death. I can't believe this is happening." And everything goes dark and it's just complete darkness and silence for a couple of seconds. As soon as I ask myself, coming to terms with realization, I just died, and I ask myself, " Okay, what's next?" At that point, I wake up.
+The next day in my dream, I head over to his house. I'm going down his driveway, going there to borrow a tool, and I see him and a friend of his, which was a very large man. They're standing at the trunk of his car, looking in. And as I go up, I notice it's my cousin's girlfriend. She's dead. They just killed her, and you know I'm just scared out of my wits in the dream. But I try to play it cool. I'm like, you know, telling him, oh, you know, she deserved what she got. And the whole time I'm telling myself, you know, just play it cool. Play it cool. Get out of here. And then you can call the cops. He asks me to go grab a knife out of the front seat of his car, and I do. And as soon as I turn around, I'm faced with him has a pistol pointed at me, and he says, "You shouldn't have came over here." He shoots me twice in the stomach, and I just like instantly go into shock. It felt so real. I could feel the adrenaline. Everything's in slow motion. And I tell myself, the only way you're getting out of this alive is attack him, get that gun from him. So I rush him. You know, he's about three paces away from me. I reach to grab for the pistol, and pop shoots it and hits me right in the head. And everything in slow mo, I see myself falling to the ground in slow motion, and everything just fades to black. And I'm telling myself, "Oh my gosh, oh my gosh, this is it. I'm dead. Oh my gosh, this is death. I can't believe this is happening." And everything goes dark and it's just complete darkness and silence for a couple of seconds. As soon as I ask myself, coming to terms with realization, I just died, and I ask myself, "Okay, what's next?" At that point, I wake up.
 
 [02:55:54] Art Bell:  
 Well, it's reassuring that you ask yourself what's next. Yeah. Other than that, that's a terrible, terrible dream. Absolutely awful. Let's see what they have to say about it, folks.
@@ -1843,19 +1843,19 @@ Okay. Well, it's sort of a long and complicated story. But when I was young,
 Well, no, no, wait, wait, we can't take long, complicated.
 
 [03:04:49] Caller 16 (Anthony):  
-All right, I'll try to make this fast possible.
+All right, I'll try to make it as fast as possible.
 
 [03:04:51] Art Bell:  
 Encapsulate it.
 
 [03:04:53] Caller 16 (Anthony):  
-Okay. When I was younger, I used to see ghosts, and then I started playing with the Ouija board with me and my friends for fun. Then my friends had enough of playing with the Ouija board, but I continued to play on my own until one day it spelled out the word devil to me, and then I threw the Ouija board out, which I know I shouldn't have done, but I did. And I had a roommate at the time, and all of a sudden he started going through sleep paralysis. He started getting attacks. You know, I sort of laughed it off. I didn't know anything about it, what it was. But then, not much later, I started getting them too. So here we are, simultaneously getting the attacks together, and this was going on for like twenty years.
+Okay. When I was younger, I used to see ghosts, and then I started playing with the Ouija board with me and my friends for fun. Then my friends had enough of playing with the Ouija board, but I continued to play on my own until one day it spelled out the word devil to me, and then I threw the Ouija board out, which I know I shouldn't have done, but I did. And I had a roommate at the time, and all of a sudden he started going through sleep paralysis. He started getting attacks. You know, I sort of laughed it off. I didn't know anything about it, what it was. But then, not much later, I started getting them too. So here we are, simultaneously getting the attacks together, and this was going on for like 20 years.
 
 [03:05:37] Art Bell:  
 Wow.
 
 [03:05:38] Caller 16 (Anthony):  
-Yeah, twenty years that we have the attacks. But what's funny is that when the attacks do come on, we get them at the same time, and then they disappear for like a month or so, and then they come back, and again we're both getting them at the same time. So I.
+Yeah, 20 years that we have the attacks. But what's funny is that when the attacks do come on, we get them at the same time, and then they disappear for like a month or so, and then they come back, and again we're both getting them at the same time. So I.
 
 [03:05:52] Art Bell:  
 That's not. That's not so funny, actually.
@@ -1954,7 +1954,7 @@ Hey, how you doing?
 Just fine. Thank you.
 
 [03:11:24] Caller 18 (Buddy):  
-Listen, I got two, and I dream a lot. I look forward to doing dreaming and stuff. But I have wild dreams about snakes and stuff like that. And then my other one is, is my mother's. Oh, my mother's is in her seventies, and I always tell her that any time of the night, if she ever needs me, always sleep with my phone right beside me, my cell phone.
+Listen, I got two, and I dream a lot. I look forward to doing dreaming and stuff. But I have wild dreams about snakes and stuff like that. And then my other one is, is my mother's. Oh, my mother's is in her 70s, and I always tell her that any time of the night, if she ever needs me, I always sleep with my phone right beside me, my cell phone.
 
 [03:11:50] Art Bell:  
 Right.
@@ -1975,7 +1975,7 @@ Dream. Well, you were-I, you know-I'm not a dream expert, but I guess you were c
 Yeah. Well, what about the dreams about having dreams about snakes and wild stuff like that? And I mean, I've had some dreams that so scared I even wake myself up. I know I can wake myself up. You know.
 
 [03:12:32] Art Bell:  
-Well, to me, it means that in the next week or so, you're going to go to bed and you're going to wake up in the middle of the night and you're going to feel all these things crawling around you and over you, and you're going to look down, and you're gonna see about a hundred snakes.
+Well, to me, it means that in the next week or so, you're going to go to bed and you're going to wake up in the middle of the night and you're going to feel all these things crawling around you and over you, and you're going to look down, and you're gonna see about 100 snakes.
 
 [03:12:48] Caller 18 (Buddy):  
 Nah, I ain't never had nothing like that.
@@ -2098,19 +2098,19 @@ Well, speaking of shots in the dark, Art, I think I know what your announcement 
 Okay.
 
 [03:23:07] Caller 20 (Rob):  
-If not, I'll send you an email. But
+If not, I'll send you an email.
 
 [03:23:09] Art Bell:  
-Anyway, send me an email.
+But anyway, send me an email.
 
 [03:23:11] Caller 20 (Rob):  
 Okay, I'll do it, and I will title it that. I don't know, Rob to Art, something like that. But anyway,
 
 [03:23:19] Art Bell:  
-Okay, that's fine. Okay.
+Okay, that's fine.
 
 [03:23:21] Caller 20 (Rob):  
-For your guest, I've had a dream for several years now that I went to a girl that claimed to be like a little witch or psychic, or she claimed to know stuff that other people don't know. And she was very young. She didn't have a business or nothing, but she gave me a description of what she thought caused it, and I'll ask you what you think causes it. But I've got this dream that I'm a sycamore tree. I don't know if you've ever seen a specific sycamore tree, but they're extremely tall. They're big. They grow where they can get a lot of water.
+Okay, for your guests, I've had a dream for several years now that I went to a girl that claimed to be like a little witch or psychic, or she claimed to know stuff that other people don't know. And she was very young. She didn't have a business or nothing, but she gave me a description of what she thought caused it, and I'll ask you what you think causes it. But I've got this dream that I'm a sycamore tree. I don't know if you've ever seen a specific sycamore tree, but they're extremely tall. They're big. They grow where they can get a lot of water.
 
 [03:23:55] Art Bell:  
 Wait a minute! You dreamed you were a tree?
@@ -2143,7 +2143,7 @@ Were you a jumper in the military?
 No, ma'am.
 
 [03:25:21] Nicole Sebastian:  
-Okay. Yeah. Here we go. When we have a recurring dream like that, it's a strong message for us. And when it happens, when it occurs. The key question you ask yourself is, "What's going on in my life right now?" The dream is directly tied into that. Now, that being said, typically what that type of dream is about is is soul traveling and falling back into the body. And the dream sensor jumbles the symbology, and it's represented for you by the sycamore tree, and you're falling off of the tree, and you hit the ground with a loud thump. So pretty much, it's probably a soul travel dream and coming back into the body.
+Okay. Yeah. Here we go. When we have a recurring dream like that, it's a strong message for us. And when it happens, when it occurs. The key question you ask yourself is, "What's going on in my life right now?" The dream is directly tied into that. Now, that being said, typically what that type of dream is about is soul traveling and falling back into the body. And the dream sensor jumbles the symbology, and it's represented for you by the sycamore tree, and you're falling off of the tree, and you hit the ground with a loud thump. So pretty much, it's probably a soul travel dream and coming back into the body.
 
 [03:26:09] Caller 20 (Rob):  
 Okay, so now I have actually more questions than I have-
@@ -2155,16 +2155,16 @@ You can always shoot us an email, hun. We'll be glad to work with you pro bono. 
 So pro bono is good. All right, we've got to leave it there because we're running out of time. If they want to send you an email, how do they do it?
 
 [03:26:32] Nicole Sebastian:  
-Well, they can go to our website, TrustYourself.tv, like television, and they'll take it right to the website. They can get a hold of us through there. They can order the books, do it yourself system, give us a call, send us an email, you know, donate to our.
+Well, they can go to our website, `trustyourself.tv`, like television, and they'll take it right to the website. They can get a hold of us through there. They can order the books, do it yourself system, give us a call, send us an email, you know, donate to our.
 
 [03:26:49] Art Bell:  
-You know, I want to interrupt you because it says here `TrustYourselfSystem.com`.
+You know, I want to interrupt you because it says here `trustyourselfsystem.com`.
 
 [03:26:56] Nicole Sebastian:  
 Oh, we have several URLs, but they all go to the same website, Art.
 
 [03:27:01] Art Bell:  
-Or DreamTeamCoaching.tv.
+Or `dreamteamcoaching.tv`.
 
 [03:27:06] Nicole Sebastian:  
 That's correct. Correct. They'll all get you to the same place.
