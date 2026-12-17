@@ -1523,6 +1523,6 @@ My pleasure.
 [01:50:57] Art Bell:  
 Take care, Doctor Bruce Goldberg. And indeed it was a pleasure to have him on Dreamland this evening. All right, we're out of time. I'm sorry, that's it. We are controlled by the clock. I do want to say this: if you're trying to get the Scallion tape, which a trillion people are trying to do, and you can't get through tonight, call beginning tomorrow during normal business hours 1-800-917-4278.
 
-Behalf of everybody, and there are many who make Dreamland possible. I'm Art Bell. Thank you. Good night.
+On behalf of everybody, and there are many, who make Dreamland possible. I'm Art Bell. Thank you. Good night.
 
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
