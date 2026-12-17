@@ -1770,7 +1770,13 @@ Exactly, and you know, like we said, I believe that us as living humans probably
 All right. Here comes another one, and this, I guess, is a child's voice, huh?
 
 [02:12:49] Brendan Cook:  
-Yeah, this one is really interesting because this was, I think, I believe, second or third investigation at this theater, and Barbara recorded this. And we had realized the first couple of investigations prior to this that there were children in this building. We had recorded children's voices. So Barbara is saying a little nursery rhyme in this clip, and you will hear a child interact with her. She'll say five six, and after that you'll hear a child say five six. Oh boy! And then she'll say pick up sticks, and the little child will say sticks.
+Yeah, this one is really interesting because this was, I think, I believe, second or third investigation at this theater, and Barbara recorded this. And we had realized the first couple of investigations prior to this that there were children in this building. We had recorded children's voices. So Barbara is saying a little nursery rhyme in this clip, and you will hear a child interact with her. She'll say five six, and after that you'll hear a child say five six.
+
+[02:13:23] Art Bell:  
+Oh boy!
+
+[02:13:24] Brendan Cook:  
+And then she'll say pick up sticks, and the little child will say sticks.
 
 [02:13:28] Art Bell:  
 Oh, you're kidding! No, you're obviously not kidding.
