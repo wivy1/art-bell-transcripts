@@ -394,7 +394,7 @@ And I thought, you know, this is odd. I don't remember anyone being in room four
 I wouldn't like that.
 
 [01:10:49] Caller 5 (Bob):  
-But I thought, well, you know, maybe the maid left the door open or something, and one of the guests walked into that room or something. Logical. So I answered the phone, and this voice from a thousand miles away of an old woman says, "Oh, I guess I have the wrong party," and faded out to nothing. So I myself, well, you know, maybe I better go look because, as it happened, room four was directly across from where the motel office was.
+But I thought, well, you know, maybe the maid left the door open or something, and one of the guests walked into that room or something. Logical. So I answered the phone, and this voice from a thousand miles away of an old woman says, "Oh, I guess I have the wrong party," and faded out to nothing. So I thought to myself, well, you know, maybe I better go look because, as it happened, room four was directly across from where the motel office was.
 
 [01:11:23] Art Bell:  
 Yes.
@@ -565,7 +565,7 @@ That was enough, huh?
 I packed up my cat, and I said, "We're gone."
 
 [01:18:41] Art Bell:  
-You know, while we're on the subject, absolutely sense the presence of things that we do not.
+You know, while we're on the subject, cats absolutely sense the presence of things that we do not.
 
 [01:18:50] Caller 6:  
 That is true.
@@ -1096,7 +1096,7 @@ Yeah, mean old mothers, 'cause we had to get up so early, you know, 'cause I had
 Say what? You unplugged it from the wall.
 
 [02:12:54] Caller 12 (Martha):  
-Unplugged it from the wall, and the darn TV was still playing. Well, it scared me so cotton picking bad that I gave the TV away. And I guarantee you, I found another place to live the next week, and I moved. And I've yet to find anybody that explained to me how that TV could be a playing and it unplugged from the wall.
+Unplugged it from the wall, and the darn TV was still playing. Well, it scared me so cotton picking bad that I gave the TV away. And I guarantee you, I found another place to live the next week, and I moved. And I've yet to find anybody that can explain to me how that TV could be a playing and it unplugged from the wall.
 
 [02:13:14] Art Bell:  
 That can't be.
@@ -1354,7 +1354,7 @@ Then I went and got a flashlight because I was frustrated. I couldn't find it. N
 Right.
 
 [02:40:00] Caller 15 (Tony):  
-And so the only other place it could be is like in one of the four cabinets. I looked in there and it wasn't there. And then finally, about two hours later, I was in tears because I couldn't find this light bulb. And literally, I decided, you know, well, why not look under the radiator? Duh, duh, look under the radiator. Well, I looked under the radiator. If a light bulb was to go under there, wouldn't have fit anyway. These are these old East Coast radiators. You're familiar with them?
+And so the only other place it could be is like in one of the four cabinets. I looked in there and it wasn't there. And then finally, about two hours later, I was in tears because I couldn't find this light bulb. And literally, I decided, you know, well, why not look under the radiator? Duh, duh, look under the radiator. Well, I looked under the radiator. If a light bulb was to go under there, it wouldn't have fit anyway. These are these old East Coast radiators. You're familiar with them?
 
 [02:40:24] Art Bell:  
 Oh, of course. The yes, of course.
@@ -1537,7 +1537,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 You're hearing Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [03:03:21] Art Bell:  
-Ghost to Ghost AM underway, and that's true. It'd be fun to get some international ghost stories because these things, these strange things, are not limited to our country by long means, by long shot. So, no matter where you are in the world, get hold of the AT&T operator. Give it a try. It will not cost you a penny. It is free from anywhere in the world outside the USA. Get hold of the AT&T operator and have her call for you in the U.S. 800-893-0903. That's 800-893-0903. Wherever you are around the world, be fun to hear some stories from elsewhere.   Well, all right. To the international line, and where are you, please?
+Ghost to Ghost AM underway, and that's true. It'd be fun to get some international ghost stories because these things, these strange things, are not limited to our country by long means, by long shot. So, no matter where you are in the world, get hold of the AT&T operator. Give it a try. It will not cost you a penny. It is free from anywhere in the world outside the USA. Get hold of the AT&T operator and have her call for you in the U.S. 800-893-0903. That's 800-893-0903. Wherever you are around the world, it'd be fun to hear some stories from elsewhere.   Well, all right. To the international line, and where are you, please?
 
 [03:07:36] Caller 18 (Sean):  
 All right. How are you tonight? I'm. My name's Sean. I'm calling you from Kingston, Ontario, Canada.
@@ -1771,7 +1771,7 @@ Incredible! All right, well, thank you very much. Story after story after story 
 Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222, 702-727-1222. This is Ghost to Ghost AM with Art Bell. Now again, here's Art.
 
 [03:32:27] Art Bell:  
-I am here. This is special night, as tomorrow night will be Ghost to Ghost AM. And how can you listen to story after story after story without beginning to wonder? Even the most skeptical out there. The following from Marcia in Gig Harbor, Washington, says she's too shy to call. Art. One night I woke up with a start, wide awake. I sat up in bed and looked out into the hallway. I could see the door to my kid's room, and I thought my oldest daughter, then about ten years old. I saw her wearing a long white nightgown, sleepwalking. Looking back now, she seemed to glide rather than walk. She came toward our room and then turned into the kitchen. I got up to get her and put her back into bed. Went out into the kitchen, into the living room. No one there. Went into the kid's bedroom, and there she was, sound asleep, wearing dark-colored pajamas. Baffled, mystified, I went back to bed and began to forget about it. Didn't say anything to anyone, thinking they would think I was crazy or seeing things. Not sure, you know, myself if I had just perhaps dreamed it. Well, several days later, at about eight or nine o'clock at night, I told my youngest daughter, then only two years old, go get into bed and get your pajamas on. She ran happily off, only to return a few minutes later, white as a sheet. I sternly said, "I thought I told you to get your pajamas on." She looked at me with big eyes and quietly said, "I can't. The lady in the white dress won't let me." Well, my heart stopped. I took her by the hand and casually walked back to the bedroom. To show there was no one there when we walked into the room. Sure enough, there was no one there. East of the Rockies, you're on the air. Good morning.
+I am here. This is special night, as tomorrow night will be Ghost to Ghost AM. And how can you listen to story after story after story without beginning to wonder? Even the most skeptical out there. The following from Marcia in Gig Harbor, Washington, says she's too shy to call. Art. One night I woke up with a start, wide awake. I sat up in bed and looked out into the hallway. I could see the door to my kid's room, and I thought my oldest daughter, then about ten years old. I saw her wearing a long white nightgown, sleepwalking. Looking back now, she seemed to glide rather than walk. She came toward our room and then turned into the kitchen. I got up to get her and put her back into bed. Went out into the kitchen, into the living room. No one there. Went into the kid's bedroom, and there she was, sound asleep, wearing dark-colored pajamas. Baffled, mystified, I went back to bed and began to forget about it. Didn't say anything to anyone, thinking they would think I was crazy or seeing things. Not sure, you know, myself if I had just perhaps dreamed it. Well, several days later, at about eight or nine o'clock at night, I told my youngest daughter, then only two years old, go get into bed and get your pajamas on. She ran happily off, only to return a few minutes later, white as a sheet. I sternly said, "I thought I told you to get your pajamas on." She looked at me with big eyes and quietly said, "I can't. The lady in the white dress won't let me." Well, my heart stopped. I took her by the hand and casually walked back to the bedroom to show her there was no one there. When we walked into the room, sure enough, there was no one there. East of the Rockies, you're on the air. Good morning.
 
 [03:38:45] Caller 22:  
 Good morning, Art.
@@ -2206,7 +2206,7 @@ Okay, one o'clock. Okay. So what happened was this little thing happened again, 
 Yes.
 
 [04:20:14] Caller 27:  
-What happened was flashed, but the bulb didn't break. So it didn't split in half. They ran out. I stayed. I want to get to the bottom of it.
+What happened was it flashed, but the bulb didn't break. The filament split in half. They ran out. I stayed. I want to get to the bottom of it.
 
 [04:20:23] Art Bell:  
 Sure.
@@ -2398,7 +2398,7 @@ That any plane that received parts from that flight ended up with crew members o
 Well, I don't have any comment on that, but I thank you for the story, and I can verify without giving details that crew members of that flight have indeed been showing up on current flights. The following comes from somebody who calls himself Bum in Sitka, Alaska. "Dear Art, I thought I'd fax you an experience my family had when my father passed away in 1992. The Alaska Native way is to have a 40-day party for the deceased. You prepare their favorite food, drinks, and so forth. My family was cooking turkey and seafood. Approximately, there were about 15 people present. When the root beer came down the stairs leading into the kitchen, looked as if someone was carrying a single six-pack. Just as suddenly as it occurred, it stopped on the bottom of the stairs." This, folks, is the root beer coming down by itself. "We still have things occurring, like kitchen cabinet doors opening, as if someone is getting a cup down. Doors opening, closing, footsteps. Just the feeling of being close to someone. We're not scared by it, but we believe and understand. My dad is still taking care of us. Enjoy listening to you." A true story. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes.
 
 [04:45:35] Caller 30:  
-Ah, you're talking to me now. I've been listening you talk to the other people.
+Ah, you're talking to me now. I've been listening to you talk to the other people.
 
 [04:45:39] Art Bell:  
 That's true.
