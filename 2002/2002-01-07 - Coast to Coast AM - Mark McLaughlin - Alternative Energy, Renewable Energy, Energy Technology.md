@@ -2146,13 +2146,13 @@ Yeah, it's it doesn't seem to work on that level on that size that scale.
 [02:08:51] Art Bell:  
 That's interesting. All right, I've never heard that said before. So and there are problems. It seems like no matter what you use and what you do and what idea you come up with, unless it's absolutely free, ain't it the truth? And the truth is, it don't come cheap either.
 
-[02:09:21] WPRO Announcer:  
+[02:09:21] WPRO Announcer (recording):  
 News Talk Radio 630 WPRO.
 
 [02:09:44] AccuWeather Forecaster:  
 And colder overnight with a few flurries. Low 22 Tuesday. Brisk and cold, partly sunny. High 34. Partly to mostly cloudy Tuesday night. Low 26. With WPRO's exclusive AccuWeather, I'm Reggie Lux.
 
-[02:10:03] WPRO Announcer:  
+[02:10:03] WPRO Announcer (recording):  
 You can depend on AccuWeather at News Talk Radio 630 WPRO.
 
 [02:10:08] Cheri Preston:  
@@ -2164,7 +2164,7 @@ There are roughly 200,000 general aviation aircraft in the United States, operat
 [02:11:11] Cheri Preston:  
 I'm Cheri Preston.
 
-[02:13:41] WPRO Announcer:  
+[02:13:41] WPRO Announcer (recording):  
 This is Coast to Coast with Art Bell.
 
 [02:14:12] Ross Mitchell (recording):  
