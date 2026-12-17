@@ -5,7 +5,7 @@
 **Topics:** Marijuana Legalization, Colorado Cannabis Industry  
 
 [00:00:00] Art Bell:  
-Twenty years ago, I, on the old, old show, I actually said marijuana should be legalized in the United States, and I got about 10,000 emails telling me, " Oh no, crime will go- absolutely skyrocket, people are going to go crazy," and oh God, it went on and on, you know, and lots of other reasons and other people who had other interests. So we're going to do a show on pot tonight with you know a lady who is running probably, I- you know, one of the biggest pot stores. Not gonna be a good name for it, is it? In the country, in Colorado, where it is absolutely 100%, well, 99.9% legal. The rules of this program are simple: use bad language. I push a button; it disappears, and then so do you. And one call per show-that's all. One call per show.
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's 25 time zones. This is Midnight in the Desert. I am Art Bell. It's going to be a very, very interesting show, I think, this night. 20 years ago, I, on the old, old show, I actually said marijuana should be legalized in the United States, and I got about 10,000 emails telling me, "Oh no, crime will go- absolutely skyrocket, people are going to go crazy," and oh God, it went on and on, you know, and lots of other reasons and other people who had other interests. So we're going to do a show on pot tonight with you know a lady who is running probably, I- you know, one of the biggest pot stores. Not gonna be a good name for it, is it? In the country, in Colorado, where it is absolutely 100%, well, 99.9% legal. The rules of this program are simple: use bad language. I push a button; it disappears, and then so do you. And one call per show-that's all. One call per show.
 
 So, following up here, a U.S. official says the FBI was treating the mass shooting in California as a potential act of terror, but had reached no conclusions as yet. The official was briefed on the investigation; wasn't authorized to discuss it by name. Spoke on condition of anonymity, he did say that Syed Farook communicated with individuals who were under FBI scrutiny in connection with a terrorism investigation. Now the Brits began bombing in Syria, adding to the soup, and they hit some oil fields. It's going to cost ISIS some money, no question about that. So the British are now in there with bombers. I don't know how many countries that is, but it's a bunch. Oh, and ISIS now says they are going to hit Britain next, and that was because of the vote in Britain to hit ISIS with airstrikes, which succeeded by pretty good margin. So it shall begin.
 
@@ -104,13 +104,13 @@ I was excited. I was excited to be a part of it. It was still before recreationa
 Okay, if I can understand again, I'm stopping you, and I'm sorry, but when you were in the business of medical marijuana, how were the profits in that? What was it worthy of being in? In other words, did you make money?
 
 [00:08:41] Sally Vander Veer:  
-We did make money. It has always been a profitable business. We went in the black probably in the first three to six months, which is
+We did make money. It has always been a profitable business. We went in the black probably in the first three to six months, which is-
 
 [00:08:53] Art Bell:  
 Very good.
 
 [00:08:53] Sally Vander Veer:  
-Pretty amazing considering you know it's a big financial burden to start a cultivation and a store, and you know all the things, all the costs that go along with starting any business. We encountered, so we were one of the first to open, and very quickly got a great following because we grew amazing product. So that was nice for us to have early success.
+pretty amazing considering you know it's a big financial burden to start a cultivation and a store, and you know all the things, all the costs that go along with starting any business. We encountered, so we were one of the first to open, and very quickly got a great following because we grew amazing product. So that was nice for us to have early success.
 
 [00:09:17] Art Bell:  
 So you grow many different kinds of marijuana.
@@ -140,7 +140,7 @@ Art, you'd be surprised. There's a new term for that. Yeah, we call them cannass
 It's a really good word, cannasseurs. Oh, that's great.
 
 [00:10:24] Sally Vander Veer:  
-And they can look at a bud and pretty much very accurately tell you what the strain is, and there are hundreds and hundreds of strains of marijuana. And to be able to look at it and at least get really close to the genetics on that is very impressive to me. But in addition, people can smell, especially medical patients. They don't necessarily know the name of the strain they want, but they smell it, and something happens, and they say, " Yes, this is what I want. This will work for me."
+And they can look at a bud and pretty much very accurately tell you what the strain is, and there are hundreds and hundreds of strains of marijuana. And to be able to look at it and at least get really close to the genetics on that is very impressive to me. But in addition, people can smell, especially medical patients. They don't necessarily know the name of the strain they want, but they smell it, and something happens, and they say, "Yes, this is what I want. This will work for me."
 
 [00:10:54] Art Bell:  
 Oh, isn't that fascinating? Yeah. So, how many of them are? I mean, who's the best at it? Do you have somebody who can actually virtually identify almost every strain?
@@ -164,7 +164,7 @@ Yeah, it's kind of a game we play at the shop.
 No doubt. And if somebody comes up with an entirely new strain, I suppose you'd stump them at least temporarily.
 
 [00:12:01] Sally Vander Veer:  
-Temporarily, but they could probably say, " Well, it's a cross between a Blue Dream and a Purple Urkle, or something like that." They would get close.
+Temporarily, but they could probably say, "Well, it's a cross between a Blue Dream and a Purple Urkle, or something like that." They would get close.
 
 [00:12:08] Art Bell:  
 Okay, all right. Let's get into it. How safe is marijuana? By the way, when I put this on my Facebook page earlier, I got some really, really interesting comments.
@@ -248,7 +248,7 @@ Exactly, exactly. And rational people recognize and know that. But it takes a lo
 Right.
 
 [00:18:16] Sally Vander Veer:  
-Primarily would be, in my opinion, lack of medical research. Because, for instance, universities can't study marijuana because if they have any federal funding, that may go away because the feds may say, " Oh, you're studying marijuana. We're going to take away your federal funding."
+Primarily would be, in my opinion, lack of medical research. Because, for instance, universities can't study marijuana because if they have any federal funding, that may go away because the feds may say, "Oh, you're studying marijuana. We're going to take away your federal funding."
 
 [00:18:32] Art Bell:  
 I see.
@@ -299,7 +299,7 @@ But even the medical studies that would be needed to get this done can't be done
 Exactly. So there's a lot of Catch-22s in our industry.
 
 [00:22:26] Art Bell:  
-By the way, one of the comments on Facebook was " Crime is down," meaning in Colorado, but Doritos consumption has skyrocketed.
+By the way, one of the comments on Facebook was "Crime is down," meaning in Colorado, but Doritos consumption has skyrocketed.
 
 [00:22:37] Sally Vander Veer:  
 Well, there is, yeah, it does increase appetite. That's one of the beneficial side effects, I suppose. If you need to gain weight.
@@ -314,7 +314,7 @@ Pretty soon there'll be a skinny marijuana strain, I'm sure.
 Yeah, maybe, and I'm sure your guys will learn how to smell it immediately. So interesting, the whole thing. What I want to talk to you about, you know, we're coming up on a break, but it's an obvious thing to talk about. Now we've got some years under our belt in Colorado with pot completely legal. So you know the old story is that people will go berserk. There'll be mayhem. There'll be rapes. There'll be plundering. There'll be increased crime rates and all kinds of things people say and fight against this with. So obviously, I'm going to be asking you how it's going in Colorado. In other words, has crime gone up or down? Are people suddenly laying around during the time when they're supposed to be in the office, off in the corner, high and in a stupor, unable to function in any way because they've smoked so many joints in a state where it's free to do that? Think that question over, and we'll be back after the break. In other words, how is it? Several years now of legal pot in Colorado. If any of those terrible things were going to happen that those people talked about 20 years ago, it seems to me, well, it should be Mad Max times 10 there by now.
 
 [00:24:27] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. According to the Associated Press, a U.S. intelligence official said Thursday that the San Bernardino gunman, Syed Farook, had been in contact with known Islamic extremists on social media. Police said that he and his wife had enough bullets and bombs to slaughter hundreds when they launched their deadly attack on a holiday party. The details came to light as investigators tried to determine whether the rampage that left 14 people dead was terrorism, a workplace grudge, or some sort of combination. At the social service center, the couple left three rigged together pipe bombs with a remote control detonating device that apparently malfunctioned. According to a second official, the husband and wife killers were not on the FBI's radar before the massacre. At a family home in the nearby town of Redlands, authorities say they located 12 pipe bombs, tools for making more, and over 3,000 additional rounds of ammunition. The friend of one of Farook's former coworkers said that the gunman had entered into a heated discussion over Islam just weeks before the incident, but according to other coworkers, showed no other signs of unusual behavior. As British jets opened airstrikes against the Islamic State group in Syria, and Germany prepared to send troops and aircraft to the region, Russia's president called on the world Thursday to brandish quote one powerful fist in the fight against terrorism. Still, even as international efforts to defeat the extremist grew, animosity between Russia and Turkey only intensified. Just hours after Britain's Parliament authorized military action in Syria, its Tornado warplanes struck oil fields in eastern Syria that help finance IS. British Secretary of Defense Michael Fallon told the BBC, " This strikes a very real blow at the oil and revenue on which the Daesh terrorists depend." According to UFO Sightings Daily, home video from Conroe, Texas, purports to reveal a UFO floating in the night sky. The minute-long footage, uploaded to YouTube on November 22, shows about half a dozen pulsating white lights as they undulate through various formations. The two people in the video speculate that there could be something falling out of the sky. One person says that it looks like fireworks, but then concedes and says that he doesn't know what he's seeing. Could it be fireworks, lights from a jet stuck in a holding pattern, or even a UFO? Check it out for yourself over on `UFOSightingsDaily.com`. Have a strange story or a news tip? Email `Amy@ArtBell.com`. This has been Amy Martin with Dark Matter Network News.
+Dark Matter Network News. This is Amy Martin. According to the Associated Press, a U.S. intelligence official said Thursday that the San Bernardino gunman, Syed Farook, had been in contact with known Islamic extremists on social media. Police said that he and his wife had enough bullets and bombs to slaughter hundreds when they launched their deadly attack on a holiday party. The details came to light as investigators tried to determine whether the rampage that left 14 people dead was terrorism, a workplace grudge, or some sort of combination. At the social service center, the couple left three rigged together pipe bombs with a remote control detonating device that apparently malfunctioned. According to a second official, the husband and wife killers were not on the FBI's radar before the massacre. At a family home in the nearby town of Redlands, authorities say they located 12 pipe bombs, tools for making more, and over 3,000 additional rounds of ammunition. The friend of one of Farook's former coworkers said that the gunman had entered into a heated discussion over Islam just weeks before the incident, but according to other coworkers, showed no other signs of unusual behavior. As British jets opened airstrikes against the Islamic State group in Syria, and Germany prepared to send troops and aircraft to the region, Russia's president called on the world Thursday to brandish quote one powerful fist in the fight against terrorism. Still, even as international efforts to defeat the extremist grew, animosity between Russia and Turkey only intensified. Just hours after Britain's Parliament authorized military action in Syria, its Tornado warplanes struck oil fields in eastern Syria that help finance IS. British Secretary of Defense Michael Fallon told the BBC, "This strikes a very real blow at the oil and revenue on which the Daesh terrorists depend." According to UFO Sightings Daily, home video from Conroe, Texas, purports to reveal a UFO floating in the night sky. The minute-long footage, uploaded to YouTube on November 22, shows about half a dozen pulsating white lights as they undulate through various formations. The two people in the video speculate that there could be something falling out of the sky. One person says that it looks like fireworks, but then concedes and says that he doesn't know what he's seeing. Could it be fireworks, lights from a jet stuck in a holding pattern, or even a UFO? Check it out for yourself over on `ufosightingsdaily.com`. Have a strange story or a news tip? Email `Amy@artbell.com`. This has been Amy Martin with Dark Matter Network News.
 
 [00:27:24] Art Bell:  
 Sally Vander Veer is my guest, and she is the president of Medicine Man. It is one of the most successful marijuana cultivation dispensaries in Colorado, where it is 99.9% legal. You can smoke it, and we'll get to why I gave that ninety point whatever percent in a minute. Look, there are people from every single state in the country listening right now, and a lot of them are curious about how this experiment in Colorado has gone. And so, I think the most important thing you could tell people tonight is how's it gone?
@@ -410,7 +410,7 @@ Well, and if you think about overcrowded prisons, overcrowded court system, we'r
 Well, you've got your ear to the ground for sure. So, how are the police in Colorado accepting or not accepting all of this? How do they feel about it? Do you know?
 
 [00:32:00] Sally Vander Veer:  
-I do know, and again, it's anecdotal. We serve as a best practices training ground for the Denver Police Department. They come through my facility, tours of about twenty police officers, maybe every month or every other month, they're shown what it should look like. So if you go into a cultivation, it should look like this. These are the you know it looks like any other business. And you know there's still a lot of guys that or and women that just don't like marijuana. It just causes more problems for them as police officers. But I will say the vast majority of them will pull me aside and say I would much rather deal with someone who is high than someone who is drunk.
+I do know, and again, it's anecdotal. We serve as a best practices training ground for the Denver Police Department. They come through my facility, tours of about 20 police officers, maybe every month or every other month, they're shown what it should look like. So if you go into a cultivation, it should look like this. These are the you know it looks like any other business. And you know there's still a lot of guys that or and women that just don't like marijuana. It just causes more problems for them as police officers. But I will say the vast majority of them will pull me aside and say I would much rather deal with someone who is high than someone who is drunk.
 
 [00:32:38] Art Bell:  
 Oh yes.
@@ -467,7 +467,7 @@ Sorry.
 No, that's fine. I read. I read something when I was preparing for this that once marijuana is legal nationally, it could generate $8.7 billion in federal and state tax revenue. That's a lot of money.
 
 [00:34:51] Art Bell:  
-About twenty years ago, they did an article saying that well, in though maybe it was about the same. I think it was about $500 million in tax revenue. That was in the New York Times about twenty years ago. So they obviously way underestimated. Of course, those were dollars then, not dollars now. So
+About 20 years ago, they did an article saying that well, in though maybe it was about the same. I think it was about $500 million in tax revenue. That was in the New York Times about 20 years ago. So they obviously way underestimated. Of course, those were dollars then, not dollars now. So
 
 [00:35:08] Sally Vander Veer:  
 Yeah.
@@ -488,7 +488,7 @@ It's 420 friendly in their car, so a lot of great business, and several more to 
 Wow, it sounds pretty good so far. Any downside for Colorado that you'd name?
 
 [00:36:08] Sally Vander Veer:  
-Let's see. I guess I'm biased, but no. I know there are, and I'm sure you'll have callers that say, " Well, what about this and what about that?" And that's just because I don't think in those terms. But downside for Colorado? No. I mean, the eyes of the nation are on us, so we've got a lot to prove, and we've got to do it well. You know, people would say now teenagers have more access to it, when in fact, less teenagers in Colorado are smoking pot now than they did five years ago.
+Let's see. I guess I'm biased, but no. I know there are, and I'm sure you'll have callers that say, "Well, what about this and what about that?" And that's just because I don't think in those terms. But downside for Colorado? No. I mean, the eyes of the nation are on us, so we've got a lot to prove, and we've got to do it well. You know, people would say now teenagers have more access to it, when in fact, less teenagers in Colorado are smoking pot now than they did five years ago.
 
 [00:36:39] Art Bell:  
 Really?
@@ -536,7 +536,7 @@ Yeah.
 How did the doctors handle it? I mean, did they reasonably give out a prescription?
 
 [00:37:56] Sally Vander Veer:  
-Some doctors do. Again, there are some opportunist doctors, opportunistic doctors who, you know, can sign people up and get their ninety, hundred dollars, or whatever it is, in twenty minutes.
+Some doctors do. Again, there are some opportunist doctors, opportunistic doctors who, you know, can sign people up and get their $90, $100, or whatever it is, in 20 minutes.
 
 [00:38:09] Art Bell:  
 Oh, don't get me started on that.
@@ -572,7 +572,7 @@ Right, a lot of people who buy an ounce will turn that into butter, like a canna
 Okay. So now the big question: you have people that come from adjacent and other states, probably most of the states actually, and they come to Colorado when they come as a visitor. What can they get or not get?
 
 [00:40:10] Sally Vander Veer:  
-If you are out of state and over the age of twenty-one, you can purchase up to a quarter ounce every visit. So a quarter ounce is all you get if you're out of state. But again, that's plenty, as you pointed out.
+If you are out of state and over the age of 21, you can purchase up to a quarter ounce every visit. So a quarter ounce is all you get if you're out of state. But again, that's plenty, as you pointed out.
 
 [00:40:24] Art Bell:  
 So this was done how? By the time of the distance to the drive to the border? In other words, maybe you can do the quarter ounce before he hits such-and-such a state. Maybe
@@ -656,7 +656,7 @@ Right.
 Do you have any reminiscent-type things to say about the pharmaceutical industry versus you know the one you're in now?
 
 [00:44:39] Sally Vander Veer:  
-I used to think that being in the pharmaceutical industry that I was in the most highly regulated industry in America, but I was wrong. Marijuana is the most regulated industry in America, so I had a good training ground as far as following procedures and regulations. But we get a new rule thrown at us about every five minutes. So that. There's a huge concern in the marijuana industry to treat patients, to help people, to make them feel better. And what we do that pharmaceutical companies can't always do is do this without a lot of side effects, right? So let's talk about opiates. Have you seen that commercial about?
+I used to think that being in the pharmaceutical industry that I was in the most highly regulated industry in America, but I was wrong. Marijuana is the most regulated industry in America, so I had a good training ground as far as following procedures and regulations. But we get a new rule thrown at us about every five minutes. So there's that. There's a huge concern in the marijuana industry to treat patients, to help people, to make them feel better. And what we do that pharmaceutical companies can't always do is do this without a lot of side effects, right? So let's talk about opiates. Have you seen that commercial about opiates?
 
 [00:45:22] Art Bell:  
 Let's indeed talk about opiates. We're coming up on a break, so let's see. What do I want to say? I want to say that the cops that I've talked to lately, and I've talked to a few, say that the number of people hooked on opiates, hooked on painkillers, is beyond what you would believe. If I told you the number, you wouldn't believe. Virtually, the whole town is on some kind of painkiller or another. It's really, really, really widespread. Scary. And but the truth-that's the truth. Now, hold on, Sally Vander Veer is here, and we're about to dive back into this. So you need to hear this whole show. It's a very, very important program, and it will help you understand perhaps how you should feel about doing the same thing in your state. If you're sick of the potholes, and I know a lot of people are. So welcome back, Sally. It's great to have you back. So, what would you like to say about pot versus opioids versus painkillers? We've got so many people on painkillers here, and it is said that pot relieves pain, and some people who regularly take painkillers actually stop and go to pot. True?
@@ -908,7 +908,7 @@ Look at that. Yeah, maybe in the '30s. I can't remember, but it is true.
 A patent. In that patent, wouldn't they have to describe the properties and effects of it to get the patent?
 
 [01:02:18] Sally Vander Veer:  
-Oh yes, and they are, and I should have pulled that so I could share it with you. But the patent states the medicinal benefits for. I think it.
+Oh yes, and they are, and I should have pulled that so I could share it with you. But the patent states the medicinal benefits for, I think it-
 
 [01:02:27] Art Bell:  
 Wait, wait, wait! It says there are medicinal benefits.
@@ -980,7 +980,7 @@ Oh no! Remember the cameras? No, no bedroom.
 Yeah, I've got you. Oh my. Okay. I think that my listeners are going to have a lot of questions to ask, and I would like them to be able to do so. I would only ask folks that they would be not rude. If you have a dissenting opinion, feel free to give it. And I, you know, so we're about to get to that, and I'm going to give out the numbers for that in a moment. How many things do you think marijuana, medically, that is to say, Sally, actually helps? Truthfully.
 
 [01:08:16] Sally Vander Veer:  
-Truthfully, a lot. I mean, I have a list in front of me of common uses, and there's probably forty indications on this. And I really think we're we haven't even discovered how much more cannabis can help people.
+Truthfully, a lot. I mean, I have a list in front of me of common uses, and there's probably 40 indications on this. And I really think we're we haven't even discovered how much more cannabis can help people.
 
 [01:08:38] Art Bell:  
 How much of it? How much of it, Sally, is anecdotal, and how much of it is scientific?
@@ -992,7 +992,7 @@ Well, most of it is anecdotal because we are not allowed to study it. We don't h
 So stupid.
 
 [01:08:51] Sally Vander Veer:  
-So you know, just like with a lot of drugs, you have to work on anecdotal. When I was in the pharmaceutical industry, I worked on a drug that was used for epilepsy, and then suddenly all these doctors started telling us, " Well, gosh, it's my patients don't want to drink alcohol anymore, and their inflammation is going away." So then we were able to collect that anecdotal evidence, and then the company was able to study that. We just don't have that last step. We don't have that last step in place.
+So you know, just like with a lot of drugs, you have to work on anecdotal. When I was in the pharmaceutical industry, I worked on a drug that was used for epilepsy, and then suddenly all these doctors started telling us, "Well, gosh, it's my patients don't want to drink alcohol anymore, and their inflammation is going away." So then we were able to collect that anecdotal evidence, and then the company was able to study that. We just don't have that last step. We don't have that last step in place.
 
 [01:09:19] Art Bell:  
 I wonder what it is that acts on inflammation. That's very interesting because inflammation is-I can tell you-for somebody with a bad back, the chief cause of why you're hurting so much.
@@ -1019,13 +1019,13 @@ So I have yet to hear, and you know, obviously, I'm on your side. So it may be t
 I'm thrilled to be a part of this. We're all pioneers in this great new American industry, and you know where. What other time in your history, unless you were in the tech boom, can you say that you're getting to do this?
 
 [01:12:09] Art Bell:  
-I'm with you all the way. You've earned a break, and we've got a long break coming up. So what we're going to do is take calls after the break, and I'm going to give them my little talk right now about how to call. Okay, so stand by. You've got a nice long break. Sally Vander Veer is her name, president of Medicine Man in Colorado, big time medical dispensary and dispensary of for whatever even fun of marijuana. So if you want to call us, here comes the talk. Sorry about that. My public number is area code 952-225-5278. I know it's going to be a busy night. That equates to area code 952-CALL-ART couldn't be easier than that, right? Then we have our Roswell port of entry at area code 575-208-7787. That's 575-208-7787. The first-time caller line is area code 775-285-5800. Once again, area code 775-285-5800. If you're on Skype, come get us at MITD51 in North America, America and Canada, and MITD55 in the rest of the world. This is a very unique opportunity for you to speak to somebody who, for years now, has been in the marijuana business.
+I'm with you all the way. You've earned a break, and we've got a long break coming up. So what we're going to do is take calls after the break, and I'm going to give them my little talk right now about how to call. Okay, so stand by. You've got a nice long break. Sally Vander Veer is her name, president of Medicine Man in Colorado, big time medical dispensary and dispensary of for whatever even fun of marijuana. So if you want to call us, here comes the talk. Sorry about that. My public number is area code 952-225-5278. I know it's going to be a busy night. That equates to area code 952-CALL-ART. Couldn't be easier than that, right? Then we have our Roswell port of entry at area code 575-208-7787. That's 575-208-7787. The first-time caller line is area code 775-285-5800. Once again, area code 775-285-5800. If you're on Skype, come get us at MITD51 in North America, America and Canada, and MITD55 in the rest of the world. This is a very unique opportunity for you to speak to somebody who, for years now, has been in the marijuana business.
 
 [01:13:45] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. For the first time in history, astronomers have detected magnetic fields just outside the event horizon of the black hole at the center of our own Milky Way galaxy. Using the Event Horizon Telescope Project, a collection of space telescopes from around the world, scientists were able to finally witness what had only been speculated before by astrophysicists. Rather than a black hole being much like a giant vacuum, they're more like cosmic engines at the center of galaxies, which convert energy from infalling matter into intense radiation. If the black hole is spinning, it can generate strong jets, which can blast across thousands of light years and shape whole galaxies. With this research, scientists just confirmed that these engines are indeed powered by intense magnetic fields. Read more about this study at `phys.org`. A scientist in China behind the world's largest facility for cloning claims to have the technology to create human replicants, but is holding off for fear of public reactions. His company currently aims to produce over one million cloned cattle per year for purposes of human consumption. They seek to become the world's first purveyor of cloned beef, breeding genetically identical super cattle that he promises will taste like Kobe and allow butchers to slaughter less and produce more in order to meet market demands. His company also plans to clone thoroughbred racehorses and dogs for pets and law enforcement. Xu Xiaochun is already working with the Chinese Academy of Sciences to clone primates for disease research, but he says that the technology is already there to clone humans and boasts that no better company exists to do it if it's ever made legal. He envisions a future where offspring may have multiple parents or perhaps maybe even one genetic mother or father. Their partners in South Korea are already working on a project to bring the woolly mammoth back from extinction by cloning cells preserved for thousands of years in the Siberian permafrost. In a strange encounter filed in a MUFON report, a trucker recalls traveling over 100 miles in less than five minutes. The driver says that the event happened just outside of Erie, Pennsylvania, when their truck's odometer and GPS started to record strange things. They said that the environment seemed to just freeze outside, and all of a sudden they were over 100 miles away. The trucker alerted their cellular and GPS providers to track the event, which occurred two more times over the next couple of months. The truck's tracking systems were finally examined, which confirmed that the truck just seemed to blink off the radar and appear five minutes later, again over 100 miles away. This has been Amy Martin with Dark Matter Network News.
 
 [01:16:44] Art Bell:  
-Is president of Medicine Man one of the largest, most successful marijuana cultivation dispensaries in Colorado, where it's 99.9% legal. And of course, that little tiny percentage I left out was because of the Feds. She runs it with her family. It's an amazing time to be alive in America to see this happen for me. Anyway, I did want to say something and get a reaction to it. My parents. No, and I don't think I've ever said this before. My parents were in the Marines. My dad was a retired Marine colonel. My mom was a retired, by virtue of me, she got pregnant with me, retired drill instructor. That's right, a DI at Camp Lejeune in North Carolina, and so you can, as you can imagine, both my parents were strong-minded, strict disciplinarians, and drinkers. Both my parents were pretty regular drinkers and pretty regular fighters. That's what alcohol does. I don't drink. In fact, they called my parents the Battling Bells. So I learned early on to hate. Actually, I hate alcohol. Don't get me wrong. A few summers, hot summer day, I may grab a beer. If I have two beers a year, that's a lot of alcohol for me. I don't. I just don't drink. And it's because of my childhood and you know what I went through with mom and dad. That effect is minus for the most part or zero as far as I can see with marijuana. What do you think, Sally?
+Sally Vander Veer is here. She is president of Medicine Man, one of the largest, most successful marijuana cultivation dispensaries in Colorado, where it's 99.9% legal. And of course, that little tiny percentage I left out was because of the Feds. She runs it with her family. It's an amazing time to be alive in America to see this happen for me. Anyway, I did want to say something and get a reaction to it. My parents. No, and I don't think I've ever said this before. My parents were in the Marines. My dad was a retired Marine colonel. My mom was a retired, by virtue of me, she got pregnant with me, retired drill instructor. That's right, a DI at Camp Lejeune in North Carolina, and so you can, as you can imagine, both my parents were strong-minded, strict disciplinarians, and drinkers. Both my parents were pretty regular drinkers and pretty regular fighters. That's what alcohol does. I don't drink. In fact, they called my parents the Battling Bells. So I learned early on to hate. Actually, I hate alcohol. Don't get me wrong. A few summers, hot summer day, I may grab a beer. If I have two beers a year, that's a lot of alcohol for me. I don't. I just don't drink. And it's because of my childhood and you know what I went through with mom and dad. That effect is minus for the most part or zero as far as I can see with marijuana. What do you think, Sally?
 
 [01:18:39] Sally Vander Veer:  
 Well, I think you're right. As a parent, I would never want to be intoxicated in any way. Anything that would take away from being present with my children, being available for them, being able to react if I needed to. So I would certainly not advocate for you know getting high with your parents with your kids in the room. But certainly compared to alcohol, it's a much safer bet.
@@ -1049,7 +1049,7 @@ Right.
 And that's you know that's the biggest threat to us. So yeah, I you know if alcohol went away, and we were left with marijuana, I think it would be a little bit more peaceful world or society.
 
 [01:19:36] Art Bell:  
-I do too. All right, full disclosure. So there you are, folks. I hate alcohol. I have a bias. I think that this substance should be legal. I've thought it for, I guess, all my life, and said it as I mentioned earlier, twenty years ago, and I've taken heat for it ever since. So I thought this show tonight was really, really, really important. And now we're going to go to all of you. Let us begin on Skype with Fran. Hi, Fran. You're on with Sally.
+I do too. All right, full disclosure. So there you are, folks. I hate alcohol. I have a bias. I think that this substance should be legal. I've thought it for, I guess, all my life, and said it as I mentioned earlier, 20 years ago, and I've taken heat for it ever since. So I thought this show tonight was really, really, really important. And now we're going to go to all of you. Let us begin on Skype with Fran. Hi, Fran. You're on with Sally.
 
 [01:20:04] Caller 1 (Fran):  
 Hi, Sally. Hi, Art.
@@ -1280,7 +1280,7 @@ Gotcha, Mike. Anything else?
 Oh well, just I just want to add. Hey, we are the small business now. Then and we need to be looked at. At least this whole industry needs to be you know watched with a microscope. It well, that's happening. Of course, right now they're going to allow you know not allow you to do anything to it. They can't. This is during the testing period, but then you know they get their hands on it. I it's just so scary what they will do and what they will be able to do with their hands.
 
 [01:29:20] Art Bell:  
-I don't know. I honestly thank you, Mike, but I honestly think that if they made it more addictive, they'd be in gigantic trouble-just lots of trouble. And again, marijuana natively is not all that addictive. I guess there are people who can become addicted to anything under that category. I'm sure ham radio, my hobby, would be 75 to 80% addictive.
+I don't know. I honestly thank you, Mike, but I honestly think that if they made it more addictive, they'd be in gigantic trouble-just lots of trouble. And again, marijuana natively is not all that addictive. I guess there are people who can become addicted to anything under that category. I'm sure ham radio, my hobby, would be 75% to 80% addictive.
 
 [01:29:47] Sally Vander Veer:  
 But I agree with what Mike's saying, and even if it's not the addictive substances, having larger corporations come in to grow this plant-it's even in a 40,000-square-foot facility, plants are grown with a lot of love and care, and I think that goes by the wayside when you bring a large corporation into the scene.
@@ -1400,7 +1400,7 @@ Yes, yes. My sister works with me as well. She's a budtender, and a budtender is
 No kidding.
 
 [01:37:26] Sally Vander Veer:  
-One of those cannasseurs, so she can say, " Oh, you're going to a Phish concert? Yes, you have to have G6."
+One of those cannasseurs, so she can say, "Oh, you're going to a Phish concert? Yes, you have to have G6."
 
 [01:37:33] Art Bell:  
 All right, let's talk a little bit about this. These different strains, 81, I think you mentioned. Do they really apply that differently? In other words, is one just great for music in general, and another great for sex in general, or great for? And then there are there's sort of an upper. Let's see. How can I put this? Along with the high, you kind of get a little up, like you had a good cup of coffee or something, and then versus a little bit down or sleepy marijuana. All those.
@@ -1415,7 +1415,7 @@ Well, there really is a lot to know about marijuana, isn't there?
 Yeah, and the great thing is for what we know, there's probably a hundred times more that we don't know that is just going to you know unravel and blow everyone's mind eventually.
 
 [01:39:27] Art Bell:  
-My guess too. Jay, You're on with Sally Vander Veer. Hi.
+My guess too. Jay, you're on with Sally Vander Veer. Hi.
 
 [01:39:31] Caller 7 (Jay):  
 Good evening.
@@ -1439,13 +1439,13 @@ Thank you.
 And but anyway, Sally, on the capitalization issue, I'm curious how well you were capitalized going in when you started up.
 
 [01:39:56] Sally Vander Veer:  
-Oh, we were undercapitalized. So my brothers had this business plan, and they went to my mother and they said, " All we need is $150,000. That's all we need." So they got that, and then a couple months in, they said, " Oh crap!" And that's just like really when you start any business, right? Take what you think you're going to need and multiply it by two or three or four. So at the end to get off the ground, I think they we started with about $600,000, and then we self-funded for the most part all of our expansion until very late in 2013 when we needed to expand to fulfill the requirements that were coming with recreational marijuana, so we did one round of investing through the ArcView network, which is an investor network specifically for the marijuana industry.
+Oh, we were undercapitalized. So my brothers had this business plan, and they went to my mother and they said, "All we need is $150,000. That's all we need." So they got that, and then a couple months in, they said, "Oh crap!" And that's just like really when you start any business, right? Take what you think you're going to need and multiply it by two or three or four. So at the end to get off the ground, I think they we started with about $600,000, and then we self-funded for the most part all of our expansion until very late in 2013 when we needed to expand to fulfill the requirements that were coming with recreational marijuana, so we did one round of investing through the ArcView network, which is an investor network specifically for the marijuana industry.
 
 [01:40:45] Art Bell:  
-I was going to ask how Mom stood up there as the you know, $200,000, $300,000, $400,000. At some point, Mom says, " Listen, kids."
+I was going to ask how Mom stood up there as the you know, $200,000, $300,000, $400,000. At some point, Mom says, "Listen, kids."
 
 [01:40:55] Sally Vander Veer:  
-My mom's the sweetest lady, and she's like, " Okay, how much more do you need?" It was one of those kind of things. So, blind faith in her children, which has paid off for her. So that's a good thing.
+My mom's the sweetest lady, and she's like, "Okay, how much more do you need?" It was one of those kind of things. So, blind faith in her children, which has paid off for her. So that's a good thing.
 
 [01:41:07] Art Bell:  
 Yes, amazing! What a mom. That's what I would say. Okay, you're on the air. I think in Bloomington, somewhere or another.
@@ -1688,7 +1688,7 @@ I'm saying it tongue in cheek, Art. Now that there's a lot more marijuana smoker
 Oh.
 
 [01:51:15] Sally Vander Veer:  
-I can debate that. If you come into my store and look at the demographics of the people, or if you look at the demographics of people who purchase in my store, you would. It looks like middle America. I see 50% of people who use marijuana are over the age of fifty.
+I can debate that. If you come into my store and look at the demographics of the people, or if you look at the demographics of people who purchase in my store, you would. It looks like middle America. I see 50% of people who use marijuana are over the age of 50.
 
 [01:51:33] Art Bell:  
 Really?
@@ -1757,7 +1757,7 @@ Well, for me, it's part of a debate because people can relate to alcohol. People
 Maybe this will seem like a silly question, Sally, but a lot of people in the audience have never smoked marijuana. If you were to describe the way it works, the high that you get from marijuana, or the effect that you get from marijuana, from the moment you smoke, how would you describe what you feel?
 
 [01:57:16] Sally Vander Veer:  
-Again, Art, that's such a hard question because it depends on if you're smoking a sativa or an indica. So if you're smoking a sativa, you're suddenly going to be firing on all cylinders. Your brain's going to get active. You're going to be creative, possibly. You're going to start thinking thoughts that you may suddenly think that you're you know Albert Einstein, right? You're oh my gosh, I have so many things to think about. If I'm smoking an indica, then I'll say, " Wow, this I'm tired," or " I'm so relaxed right now. I feel so good." So it just depends on what type of marijuana you're smoking. But if you're smoking it, the results are fairly instant, right? So you're not as opposed to edibles where there's a two-hour delay in effect. You can feel it pretty quickly, and your high doesn't last forever. So it goes away fairly quickly too. So you have a very easy way to determine how high you are.
+Again, Art, that's such a hard question because it depends on if you're smoking a sativa or an indica. So if you're smoking a sativa, you're suddenly going to be firing on all cylinders. Your brain's going to get active. You're going to be creative, possibly. You're going to start thinking thoughts that you may suddenly think that you're you know Albert Einstein, right? You're oh my gosh, I have so many things to think about. If I'm smoking an indica, then I'll say, "Wow, this I'm tired," or "I'm so relaxed right now. I feel so good." So it just depends on what type of marijuana you're smoking. But if you're smoking it, the results are fairly instant, right? So you're not as opposed to edibles where there's a two-hour delay in effect. You can feel it pretty quickly, and your high doesn't last forever. So it goes away fairly quickly too. So you have a very easy way to determine how high you are.
 
 [01:58:13] Art Bell:  
 Okay, so typically for somebody who just takes a puff or two, how long does that high last? Would you say? I know everything varies.
@@ -1829,9 +1829,9 @@ The United States government gave every Native American tribe the right to grow 
 I've got you. All right, listen. Hold on, sir. Hold on, and Sally, hold on. These are really good questions, and I'm interested in a good answer if there can be one.
 
 [02:02:51] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. A California resident reports seeing a bizarre creature in a field following a sonic boom, according to MUFON report number 71925. The person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative: It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought it could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, " I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. Read the report about the alleged reptilian humanoid and see the photos for yourself over on `Mufon.com`.
+Dark Matter Network News. This is Amy Martin. A California resident reports seeing a bizarre creature in a field following a sonic boom, according to MUFON report number 71925. The person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative: It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought it could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, "I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. Read the report about the alleged reptilian humanoid and see the photos for yourself over on `mufon.com`.
 
-According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. It was just starting to get dark. He said, " I decided I had better leave because I had no lights and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, " The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish black hair, eight feet tall, and having the face like a worn leather couch. Read more about this fascinating report on `CryptozoologyNews.com`. Can't find Art Bell over the airwaves in your area? No problem. Just send your local radio stations over to `artbell.com/wewantart`. This has been Amy Martin with Dark Matter Network News.
+According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. It was just starting to get dark. He said, "I decided I had better leave because I had no lights and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, "The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish black hair, eight feet tall, and having the face like a worn leather couch. Read more about this fascinating report on `cryptozoologynews.com`. Can't find Art Bell over the airwaves in your area? No problem. Just send your local radio stations over to `artbell.com/wewantart`. This has been Amy Martin with Dark Matter Network News.
 
 [02:05:49] Art Bell:  
 She is president of Medicine Man, one of the largest and most successful marijuana cultivation dispensaries in Colorado, where it's legal. 99.9%, anyway. The Feds have their fingers here and there, of course, but 99.9% legal. What do you think, Sally? How long will it be before the rest of the country decides enough is enough and it's legal across America?
@@ -1942,7 +1942,7 @@ Art?
 Yes.
 
 [02:11:58] Caller 17:  
-Yeah. So here in California, Like the previous caller is saying, it's legal, but the doctors here, the pain management doctors, have a hard time, you know, prescribing you pain medicine and allowing you to do marijuana at the same time. I'm curious if in Colorado, if the doctors there are having an issue with that as well, or if they allow you to be on both pain management or pain medicine and marijuana. In my case, I would prefer to minimize my use of opiates with marijuana, but it's not possible here. If you test positive, they cut you off of both.
+Yeah. So here in California, like the previous caller is saying, it's legal, but the doctors here, the pain management doctors, have a hard time, you know, prescribing you pain medicine and allowing you to do marijuana at the same time. I'm curious if in Colorado, if the doctors there are having an issue with that as well, or if they allow you to be on both pain management or pain medicine and marijuana. In my case, I would prefer to minimize my use of opiates with marijuana, but it's not possible here. If you test positive, they cut you off of both.
 
 [02:12:31] Art Bell:  
 Wow. Okay. All right.
@@ -2005,7 +2005,7 @@ It's about the developing brain. So I would say after the age of 24, if you're a
 Yes.
 
 [02:15:37] Sally Vander Veer:  
-Of course, as a parent, I don't want them to use anything, right? Let's establish that. But if you said, " Hey, Sally, they're going to do this or this," it would be a no-brainer for me to say, " Oh yeah, here's marijuana. Please do that."
+Of course, as a parent, I don't want them to use anything, right? Let's establish that. But if you said, "Hey, Sally, they're going to do this or this," it would be a no-brainer for me to say, "Oh yeah, here's marijuana. Please do that."
 
 [02:15:48] Art Bell:  
 Okay, so you really have thought out, Sally, how you're going to address this with your children, who know the business you're in, after all.
@@ -2062,7 +2062,7 @@ Oh God.
 Well, that's awful. My father suffers from that. He has Meniere's disease, which is an inner ear issue, and there have been there's good news with cannabis in that. So, do you suffer from intense vertigo or nausea?
 
 [02:18:53] Caller 19 (Joe):  
-No, not at all. I've been tested for these. I don't have that. This was because of an accident with feedback from a loud PA speaker.
+No, not at all. I've been tested for Meniere's disease. I don't have that. This was because of an accident with feedback from a loud PA speaker.
 
 [02:19:02] Art Bell:  
 Oh wow!
