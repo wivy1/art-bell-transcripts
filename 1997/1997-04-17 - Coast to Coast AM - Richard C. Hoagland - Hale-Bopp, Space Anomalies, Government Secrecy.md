@@ -2005,7 +2005,7 @@ Yeah. How can that be possible?
 [03:05:07] Richard C. Hoagland:  
 Well, it may be that this so-called planet-wide ocean or satellite-wide ocean that we've been talking about, that I was talking about, may not be planet-wide. There may actually be pieces of solid stuff sticking up, i.e., continents. In which case, we have an even more eerie analog to Earth in terms of Europa, and that portends a whole other discussion, which we have no time to get into tonight.
 
-[03:05:30] Unknown Speaker 6:  
+[03:05:30] Caller 2 (Steve):  
 Sure.
 
 [03:05:32] Caller 2 (Steve):  
