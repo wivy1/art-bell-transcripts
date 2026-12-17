@@ -1489,7 +1489,7 @@ Given that Russia had continually achieved space firsts-they've been first to th
 Yeah.
 
 [01:41:02] Marcus Allen:  
-And President Kennedy in 1961 wasn't going to stand for this anymore, and that was why his famous announcement, his famous line: "We're going to send a man to the moon, land a man on the moon before the decade is out, returning safely to the Earth."
+And President Kennedy in 1961 wasn't going to stand for this anymore, and that was why his famous announcement, his famous line: "We're going to send a man to the moon, land a man on the moon before the decade is out, return him safely to the Earth."
 
 [01:41:16] Art Bell:  
 That's right.
