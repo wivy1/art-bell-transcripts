@@ -410,7 +410,7 @@ How would you prove that?
 Yeah, I'm going to ask hard question. How would you prove that? You made a definitive blanket statement. You said every dream has a message. How do you prove that's true?
 
 [00:51:29] Katia Romanoff:  
-Well, there's an interface going on in the dreaming mind between the unconscious and the conscious mind. So the unconscious is sending the waking mind. In other words, your deep, the dark part of you that can't be seen and can't be accessed when you're awake is communicating with the waking mind. So there's an interface going on there. So they are messages, so to speak. And many of them, many of these messages are easy to figure out. They're rather obvious. But others, you need a little help interpreting what the heck that means and what it's trying to say to you.
+Well, there's an interface going on in the dreaming mind between the unconscious and the conscious mind. So the unconscious is sending the waking mind. In other words, your deep, the dark part of you that can't be seen and can't be accessed when you're awake is communicating with the waking mind. So there's an interface going on there. So they are messages, so to speak. And many of them, many of these messages are easy to figure out. They're rather obvious. But others, you need a little help interpreting what the heck that means or what it's trying to say to you.
 
 [00:52:09] Lauri Quinn Loewenberg:  
 And after the interpretation is done, the dreamer will go, Ah, of course, and that's kind of proof enough for us.
@@ -614,7 +614,7 @@ All right.
 The Psychical Society, the Society of Psychical Research, looks into paranormal dreams. There are telepathic dreams, and there are precognitive dreams. And one of the rules for precognition is that the person must have shared this precognitive dream with someone else before they knew what was going to come true. It must be very unlikely for the event to happen, and then the event must happen within a certain amount of time. You know, it can't be years later this happened.
 
 [01:11:04] Art Bell:  
-Now you're citing me the proof that is required to have it declared a precognitive dream, right? That you have told somebody about it, that it occurs within a certain period, so forth
+Now you're citing me the proof that is required to have it declared a precognitive dream, right? That you have told somebody about it, that it occurs within a certain period of time, so forth and so on.
 
 [01:11:15] Katia Romanoff:  
 Right.
@@ -722,7 +722,7 @@ We had to do that to cope. So, you know, this is something I don't know that we'
 What I find fascinating about your precognitive experience is that it was while watching television. You know, the TV really does hypnotize us, and that may be what slowed your brain waves, allowed you to be receptive to this higher information. Suddenly you were able to interface with your psychic self.
 
 [01:18:53] Lauri Quinn Loewenberg:  
-There, I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnotic state.
+There, I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnagogic state.
 
 [01:19:03] Art Bell:  
 No, I don't wash dishes. Oh, dishwasher. No, I was simply watching the evening news. I think it might have been NBC's evening news.
@@ -1049,7 +1049,7 @@ I didn't have a silver cord either.
 Yeah.
 
 [01:38:14] Art Bell:  
-Nor did I have any control over any of it. It just happened to me. And I talked to somebody about this who is an expert in OBEs, and they said this occurs to a lot of people, completely unbidden. A lot of other people have warnings. Look, I want to go to the phones, so let's do that. On the first time calling a line, you're on the air with Katia and Lauri.
+Nor did I have any control over any of it. It just happened to me. And I talked to somebody about this who is an expert in OBEs, and they said this occurs to a lot of people, completely unbidden. A lot of other people have warnings. Look, I want to go to the phones, so let's do that. On the first time caller line, you're on the air with Katia and Lauri.
 
 [01:38:37] Caller 5 (Charles):  
 Hi, my name's Charles. I'm from Memphis.
@@ -1106,7 +1106,7 @@ Temper or some part of your personality that's wild, untamed.
 Well, I'm trying to develop my business right now. And
 
 [01:41:06] Art Bell:  
-If we were to go to your neighbors right now, sir, and we were to inquire about you of your neighbors, would they say he's a really nice guy? He's generally quiet, sticks to- Would they say that?
+If we were to go to your neighbors right now, sir, and we were to inquire about you of your neighbors, would they say he's a really nice guy? He's generally quiet, sticks to himself. Would they say that?
 
 [01:41:17] Caller 5 (Charles):  
 Not necessarily.
@@ -1241,7 +1241,7 @@ He's a raptor bird.
 Oh my! Yeah, raptor. Raptor. Uh huh. This is serious, sir.
 
 [01:45:14] Caller 6 (Eric):  
-This thing is. This thing is that every now and like it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy. And then I start, then I realize again. Wait a minute! I'm not in the jungle. I'm in bed, and at this point, I usually wake up.
+This thing is. This thing is that every now and then it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy. And then I start, then I realize again. Wait a minute! I'm not in the jungle. I'm in bed, and at this point, I usually wake up.
 
 [01:45:34] Lauri Quinn Loewenberg:  
 Oh, I think this dream is bringing you down to earth. You may be flying high in some area of your life or some attitude, and also in a powerful, possibly even aggressive way, being that you are a carnivore, and you have that realization. Wait, I'm merely human. I can't fly. The dream must be bringing you back down to earth. What do you think, Katia?
