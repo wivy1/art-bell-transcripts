@@ -122,7 +122,7 @@ All right. Well, you're a professor in counseling psychology. That's where your 
 I would think so. Yes, that seems to be true of any anybody who has a dark secret, whether it's of the UFOs or anything else. I I would agree with the view that sooner or later, the the attempt to cover up information results in difficulty for the individual, and also represents what sociologists would see as moral or problems of the kind of morality as well as the sense of morale within the society, and that's where I think that the last few years, the the Cold War difficulties, I think, is a indication that we all, as a society, know underneath that E.T.s are here, but we are reluctant to let ourselves consciously be aware of it. And I think that's one reason why we experience some of the social difficulties.
 
 [00:16:55] Art Bell:  
-Even Neil Armstrong, who seems quite well grounded, at a Christmas party at the White House, made some really intriguing statements. We're obviously designed to try and get you to look between the lines while still staying over on the safe side of not really blowing it. Just sort of intriguing. You got to read between the lines of what I'm saying here, folks. Kind of statement.
+Even Neil Armstrong, who seems quite well grounded, at a Christmas party at the White House, made some really intriguing statements that were obviously designed to try and get you to look between the lines while still staying over on the safe side of not really blowing it. Just sort of intriguing. You got to read between the lines of what I'm saying here, folks. Kind of statement.
 
 [00:17:22] R. Leo Sprinkle:  
 Well, President Carter and President Reagan and others have talked about the possibility of ETs in a kind of a lighthearted, off-the-cuff manner.
@@ -374,7 +374,7 @@ Has developed techniques to help people communicate with those who are deceased.
 The psychomanteum.
 
 [00:44:14] R. Leo Sprinkle:  
-Yes. are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meeks' book, "Enjoy Your Own Funeral," has.
+Yes. So there are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meek's book, *Enjoy Your Own Funeral*, has.
 
 [00:44:39] Art Bell:  
 Enjoy your own
@@ -395,7 +395,7 @@ I frequently do shows in which I simply invite the audience to call and tell rea
 You know their own ghost stories and, you know, I could do that as a show and do nothing else, doctor. That's how many stories you get, and you get police officers, you get all kinds of professional people, and by the end of a night of that, you are really freaked out. I don't care what you believe. You listen to this, and you're done in by the end of the night. Five hours of that.
 
 [00:46:53] R. Leo Sprinkle:  
-Yeah, there was one time at a Halloween celebration here in Laramie, a couple who have a family ghost. A couple I've known for many years are very trustworthy people, and they described experiences, and then people in the audience began to describe their experiences. As you say, it just it swells up.
+Yeah, there was one time at a Halloween celebration here in Laramie, a couple who have a family ghost. A couple I've known for many years, they're very trustworthy people, and they described experiences, and then people in the audience began to describe their experiences. As you say, it just it swells up.
 
 [00:47:11] Art Bell:  
 That's right. It it has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about
@@ -1288,7 +1288,7 @@ Shame on you.
 Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that's so long. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your your guess was real interesting there. Yes, he was. And about God. Oh,
 
 [02:04:07] Art Bell:  
-By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. all about the kind of stuff that Malachi talked about. Should be a really interesting program.
+By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. Should be a really interesting program.
 
 [02:04:36] Caller 7 (Rob):  
 Yeah, he's a wonderful man. He's done a lot. Yes. Yeah, it's too bad. Yeah, God, where was I? The UFO thing-it's-it's-it's-it's amazing. The thing is, if you're familiar, Japan-the Japanese seem to really like the UFO phenomenon. They do. And here in America, they're scared of it. It's funny. In Japan, they embrace it. Here, we're terrified by
@@ -1435,7 +1435,7 @@ I know, but if you would have heard the way Fox handled it, it was a joke. But t
 Going to have to put up with that for a while. Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
 
 [02:10:25] Caller 11:  
-Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let him have it.
+Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had a specialist on that said it was Venus. I called the station and let him have it.
 
 [02:10:43] Art Bell:  
 It sounds like, you know, we could make a good song, Venus at Treetop Level.
@@ -1726,10 +1726,10 @@ It's muted down. Muted all the way down. Down.
 It's like your area of North Carolina is a magnet for terrible weather. Whether it's a hurricane or in the winter time, it's a snowstorm or an ice storm. It comes right at you.
 
 [02:23:13] Caller 16 (James):  
-Oh, it's kicking our butt, and here in Lumberton they've basically run all the factories off, and the pig farms, a lot of them are having to close out. So basically, we're turning to a retirement
+Oh, it's kicking our butt, and here in Lumberton they've basically run all the factories off, and the pig farms, a lot of them are having to close out. So basically, we're turning to a retirement center.
 
 [02:23:29] Art Bell:  
-Center. Well, a lot of North Carolina is really beautiful, and it makes a good place to retire too. Cost of living is very reasonable. It's a nice place.
+Well, a lot of North Carolina is really beautiful, and it makes a good place to retire too. Cost of living is very reasonable. It's a nice place.
 
 [02:23:38] Caller 16 (James):  
 Well, I just wanted to say, enjoy listening to your show. I want to tell you one quick thing before I hang up,
@@ -1938,7 +1938,7 @@ Know, but at least
 Correct
 
 [02:33:27] Art Bell:  
-Data because of the case. Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, " Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First time calling in line, you're on the air.
+Data because of the case. Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, " Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First time caller line, you're on the air.
 
 [02:33:58] Caller 21 (Stan):  
 Hello.
