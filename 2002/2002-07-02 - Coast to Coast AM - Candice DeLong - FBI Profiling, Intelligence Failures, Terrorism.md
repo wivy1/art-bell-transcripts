@@ -1856,4 +1856,4 @@ Thank you, and good night.
 Good night.
 
 [02:52:46] Art Bell:  
-All right, that's it. That's how fast it goes. Candice DeLong, an incredibly bright lady. Her book, " Special Agent: My Life on the Front Lines as a Woman in the FBI." My suggestion to you is to indeed make it to `Amazon.com`, where you'll get it at a great discount. I think you'll enjoy that read a lot. This is a very special woman from the high desert. I'm Art Bell. Good night.
+All right, that's it. That's how fast it goes. Candice DeLong, an incredibly bright lady. Her book, " Special Agent: My Life on the Front Lines as a Woman in the FBI." My suggestion to you is to indeed make it to `Amazon.com`, where you'll get it at a great discount. I think you'll enjoy that read a lot. This is a very special woman. From the high desert, I'm Art Bell. Good night.
