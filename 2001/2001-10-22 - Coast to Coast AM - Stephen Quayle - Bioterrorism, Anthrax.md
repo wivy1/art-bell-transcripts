@@ -575,7 +575,7 @@ All right, Stephen, hold it right there. We're at the bottom of the hour. We'll 
 Talk Radio 710 KCMO.
 
 [01:02:59] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach us at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach us at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [01:03:19] Art Bell:  
 Good morning. Stephen Quayle is my guest. We're talking about actually some stuff that I don't think you're going to hear on other media with regard to the current anthrax attack going on. Clearly, is that and what else may happen, and what the real truth is. So, if you really want to know, I suggest you stick around. In other words, don't touch that dial. I'm always asking myself questions about media coverage, and I know I'm media too. Although I don't consider myself media in the sense of CNN and the networks and so forth, I know I'm media, big media. But believe me, I'm sort of not big media, really. Here's what I'm asking myself, and maybe Stephen can answer this for me. So far, I mean, right now we're dealing with a very, very serious anthrax attack, but the media has been talking incessantly about smallpox, and it's almost as though I mean there are so many threats out there, and they've been spending so damn much time on smallpox that it almost feels to me like they're anticipating a smallpox attack. Stephen,
