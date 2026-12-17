@@ -14,7 +14,7 @@ Now here's another story from the BBC on a mad deer disease in Colorado, the dis
 Good morning, everybody, and I've got something very interesting for you this morning. I try to always have that, but if you'll go to my website in the What's New section of my website, the first item is the disclosure conference notice about what Stephen Greer is going to be doing, Doctor Greer, and he'll be here tomorrow night to give you kind of a preview of an incredibly important event in Washington. So that's tomorrow night. But the second item down, I think you should take a look at. It says "Weird Whirlpool" story on links page. Click on that and go down to the second set of links and click on "Weird Whirlpool." And this really is pretty bizarre stuff. And I'd love to have your opinion of what we're seeing here. A strange phenomenon spinning off the coast of San Diego. Some say it comes from out of this world, and there's a picture of it there. It can be best described as a giant whirlpool caught on videotape off Black's Beach. A camera flying in a biplane shot the footage with his home video camera, and it is extraordinary, to say the least. And I guess you can get the actual video that he shot on the site. Oceanographers say they've never seen anything like it, but at least one expert says an unidentified underwater object might have caused the weird whirlpool. And then they go on to talk about flying saucers, UFOs, strange lights, and so forth, and so on, that people have seen in the area. But you've really got to see this. There's nothing on this Earth short of a waterspout that could do this. And obviously, there is no weather anywhere close that would indicate there's a waterspout going on. So we've got this swirling going on in the water, this unaccountable swirling, and I'm wondering about all kinds of things. I'm wondering about an energy that could cause this. I'm wondering about the power that makes crop circles, which we found on dirt and in dust and all kinds of things, and if there could be some relationship to what we're seeing here. Oh, about a big whirlpool in the ocean, for no apparent scientific discernible reason. Now that bears some study, and I'd suggest you go read the article, take a look at the video. It's again under What's New, and then it will take you to our links page, and you can go from there. But there's lots to wonder about with regard to this whirlpool. What would do that to the ocean? I mean, completely defeating the wave action, and it looks like a black hole in the water. Damndest thing you ever saw. What would cause that? So I've got a link up there. Keith got that up there a little earlier today, but that's really got me thinking.
 
 [00:26:46] Art Bell:  
-First time caller line, you're on the air. Good morning.
+First-time caller line, you're on the air. Good morning.
 
 [00:26:48] Caller 1 (Sean):  
 Good morning, Art. How are you?
@@ -134,7 +134,7 @@ A spider.
 Glad you're back, man.
 
 [00:34:35] Art Bell:  
-I appreciate your call, sir. Thank you. Good night. I, you know, we're headed down some strange places with all of this. That's a- you've got to admit that's a pretty strange combination. First time caller line, you're on the air. Hi.
+I appreciate your call, sir. Thank you. Good night. I, you know, we're headed down some strange places with all of this. That's a- you've got to admit that's a pretty strange combination. First-time caller line, you're on the air. Hi.
 
 [00:34:52] Caller 4:  
 Yes.
@@ -332,7 +332,7 @@ Saving seeds? All right.
 Yes. Thank you.
 
 [00:40:13] Art Bell:  
-You bet. First time caller line. You're on the air. Hello.
+You bet. First-time caller line. You're on the air. Hello.
 
 [00:40:17] Caller 8 (Al):  
 Yeah. Hi. My name's Al. I'm a truck driver, a new listener, and a new caller, first-time caller. Wanted to ask you questions about the chemtrails and never caught the tail end about it, and I've been noticing them also myself.
@@ -1430,7 +1430,7 @@ Hello.
 This is Jeff. I'm somewhere near Frankfort, Kentucky, right now.
 
 [02:18:59] Art Bell:  
-On a cell phone.
+On a cell phone?
 
 [02:19:01] Caller 11 (Jeff):  
 On a cell phone. Yes, I apologize. I'm a truck driver.
@@ -1445,13 +1445,13 @@ I know you don't like people asking how you're doing, so I'll just say I hope yo
 Thank you.
 
 [02:19:14] Caller 11 (Jeff):  
-I didn't. I haven't caught any of the previous calls, but I have kind of a dream story that does end in that. Well, you know how you have the falling dreams.
+I didn't- I haven't caught any of the previous calls, but I have kind of a dream story that does end in that. Well, you know how you have the falling dreams?
 
 [02:19:27] Art Bell:  
-Oh yes, falling dreams. Yes, of course. Yeah,
+Oh yes, falling dreams. Yes, of course. Yeah.
 
 [02:19:30] Caller 11 (Jeff):  
-You know, you always wake up right before you hit.
+You know how you always wake up right before you hit?
 
 [02:19:32] Art Bell:  
 Right.
@@ -1463,55 +1463,61 @@ Well.
 You hit. Yeah. You hit, right?
 
 [02:19:37] Caller 11 (Jeff):  
-Yeah,
+Yeah.
 
 [02:19:38] Art Bell:  
 Yeah.
 
 [02:19:38] Caller 11 (Jeff):  
-You had a caller say before that he what he was in like third person, watched himself just take a gun to his head.
+You had a caller say before that he- what- he was in like third person, watching himself just take a gun to his head.
 
 [02:19:46] Art Bell:  
 Yes.
 
 [02:19:46] Caller 11 (Jeff):  
-Well, this was first person, and not only did I hit, I bounced about ten feet in the air and landed again. And on the second landing, I finally woke up.
+Well, this was first person, and not only did I hit, I bounced about 10 feet in the air and landed again. And on the second landing, I finally woke up.
 
 [02:19:58] Art Bell:  
 No kidding. That's an interesting experience. Oh, that is interesting. Yes, you bounced like Wile E. Coyote.
 
 [02:20:08] Caller 11 (Jeff):  
-Well, he kind of hit some flattens, but yeah, I just kind of bounced. I mean, it was as realistic as a day as you know long, but whenever I woke up, I was sweating and out of breath, and knew for sure that I was dead.
+Well, he kind of hits and flattens, but yeah, I just kind of bounced. I mean, it was as realistic as the day is, you know, long, but whenever I woke up, I was sweating and out of breath, and knew for sure that I was dead.
 
 [02:20:25] Art Bell:  
-Yeah, I can imagine, sir. I really appreciate the call. Thank you. Bounced? Now that's the first I've ever heard of that. In every falling dream I've ever had, I've always gone like that and been awake, and of course never fell all the way. Just the sensation of the falling was enough to bring me back awake. But there's somebody who hit not only hit but bounced. That's definitely a new one. West of the Rockies, you're on the air. Hi.
+Yeah, I can imagine, sir. I really appreciate the call. Thank you. Bounced? Now that's the first I've ever heard of that. In every falling dream I've ever had, I've always gone like that and been awake, and of course never fell all the way. Just the sensation of the falling was enough to bring me back awake. But there's somebody who hit- not only hit, but bounced. That's definitely a new one. West of the Rockies, you're on the air. Hi.
 
 [02:20:52] Caller 12 (Dave):  
-Hi, this is Dave from Las Vegas.
+Hi, Art. This is Dave from Las Vegas.
 
 [02:20:54] Art Bell:  
 Yes, Dave.
 
 [02:20:55] Caller 12 (Dave):  
-Listen, I talking about chemtrails a little bit. I was watching the local news the other day, and you know how they show the state of Nevada and the Doppler radar.
+Listen, I- talking about chemtrails a little bit. I was watching the local news the other day, and you know how they show the state of Nevada and the Doppler radar.
 
 [02:21:04] Art Bell:  
 Yes.
 
 [02:21:04] Caller 12 (Dave):  
-And the bottom probably quarter of the state was green, was getting a green radar echo.
+And the bottom, probably, quarter of the state was green, was getting a green radar echo.
 
 [02:21:11] Art Bell:  
 Yes.
 
 [02:21:11] Caller 12 (Dave):  
-I looked out the window, and of course the sun shined bright. And the weather forecaster kind of chuckled, and she said, "Well, you know, it's not raining outside." She said, "That's Nellis Air Force Base doing something." Chaff.
+I looked out the window, and of course the sun's shining bright. And the weather forecaster kind of chuckled, and she said, "Well, you know, it's not raining outside." She said, "That's Nellis Air Force Base doing something." Chaff.
 
 [02:21:25] Art Bell:  
 Chaff, really?
 
 [02:21:26] Caller 12 (Dave):  
-Yeah. Chaff. She said so that they can test their airplanes without anybody else knowing it. I see. I thought that was something I've never heard of that before.
+Yeah. Chaff. She said so that they can test their airplanes without anybody else knowing it.
+
+[02:21:32] Art Bell:  
+I see.
+
+[02:21:32] Caller 12 (Dave):  
+I thought that was something. I've never heard of that before.
 
 [02:21:34] Art Bell:  
 Do you think that was a guess on her part?
@@ -1520,16 +1526,16 @@ Do you think that was a guess on her part?
 Well, I don't know. She sure made it sound official, but I don't know if that's what she was told officially or not. But it was just a bright green, just like it was a thunderstorm.
 
 [02:21:45] Art Bell:  
-Gotta say you gotta say something, right? If it's bright, means it should be pouring out there.
+You gotta say something, right? If it's bright green, that means it should be pouring out there.
 
 [02:21:49] Caller 12 (Dave):  
-Yeah. So I had never heard that before, and I asked a friend of mine. They said, "Well, they use chaff in what World War II or so."
+Yeah. So I had never heard that before, and I asked a friend of mine. They said, "Well, they used chaff in, what, World War II or so?"
 
 [02:21:56] Art Bell:  
 Well, we still use chaff.
 
 [02:21:57] Caller 12 (Dave):  
-We still do.
+We still do?
 
 [02:21:58] Art Bell:  
 We do. But that's an interesting explanation. What channel was that on?
@@ -1547,10 +1553,16 @@ Yeah. So I just thought I'd let you know.
 Okay, thank you very much, and take care. Interesting. We'll be right back.
 
 [02:22:43] Art Bell:  
-All right, back we go to all of you out there. First time caller line, you're on the air. Hello.
+All right, back we go to all of you out there. First-time caller line, you're on the air. Hello.
 
 [02:22:48] Caller 13:  
-Yeah, hi. Hi. I'd rather not be on the radio.
+Yeah, hi.
+
+[02:22:49] Art Bell:  
+Hi.
+
+[02:22:49] Caller 13:  
+I'd rather not be on the radio.
 
 [02:22:51] Art Bell:  
 Okay, well then I've got to go. See you later. The only reason you would call here is to be on the air, and if you don't want to be on the air, then I've got to take you off immediately, because that's the first line that I say, "Hi, you're on the air." So if after that you say, "I don't want to be on the air," then actually you're going to immediately be off. A wildcard line, you're on the air. Hello.
@@ -1562,7 +1574,7 @@ Let me turn my radio down.
 Thank you.
 
 [02:23:15] Caller 14 (Bo):  
-Yes, sir. Yes, talked to you about six times on air and off in the last month and a half, and I wanted to point it out. I want to thank you. EarthLink MindSpring gave me the discount that you had over a year ago.
+Yes, sir. Yes, I've talked to you about six times on the air and off in the last month and a half, and I wanted to point it out. I want to thank you. EarthLink MindSpring gave me the discount that you had over a year ago.
 
 [02:23:27] Art Bell:  
 Did they really?
@@ -1577,7 +1589,7 @@ Why?
 Because they recognize the value of your commercial. So I want to give them one now.
 
 [02:23:34] Art Bell:  
-Well, they're a good.
+Well, they're a good-
 
 [02:23:35] Caller 14 (Bo):  
 This is Bo. We're listening to KSCO, 1080 AM on the West Coast.
@@ -1586,10 +1598,10 @@ This is Bo. We're listening to KSCO, 1080 AM on the West Coast.
 Yes, sir.
 
 [02:23:42] Caller 14 (Bo):  
-And I want you to have this presentation if you like. EarthLink MindSpring. I've talked to besides you several other professional friends in the computer field who say that's the best medium for research as a server ISP, however you call it. And I now have a permanent account, automatically deducted from the fees every month, as of the seventeenth of last month, thanks to you.
+And I want you to have this presentation if you like. EarthLink MindSpring. I've talked to, besides you, several other professional friends in the computer field who say that's the best medium for research as a server, ISP, however you call it. And I now have a permanent account, automatically deducted from the fees every month, as of the 17th of last month, thanks to you.
 
 [02:24:06] Art Bell:  
-Well, thank you very much for the commercial. I've been using them since what about a year and a half, two years now. I've been on MindSpring and very satisfied with their service. And they are everything that I advertised them to be when I advertised them. Would love to be advertising them again. I mean, they were absolutely everything that that they were cracked up to be, and I'm still using them. West of the Rockies, you're on the air. Hi.
+Well, thank you very much for the commercial. I've been using them since, what, about a year and a half, two years now. I've been on MindSpring and very satisfied with their service. And they are everything that I advertised them to be when I advertised them. Would love to be advertising them again. I mean, they were absolutely everything that they were cracked up to be, and I'm still using them. West of the Rockies, you're on the air. Hi.
 
 [02:24:34] Caller 15 (Ed):  
 Hello, Art. How are you doing today?
@@ -1610,10 +1622,10 @@ Hey, I got a request. Diane Stein.
 Who?
 
 [02:24:46] Caller 15 (Ed):  
-My wife has been studying the Reiki arts, and I was wondering.
+My wife has been studying the Reiki arts, and I was wondering-
 
 [02:24:53] Art Bell:  
-I, you're all, you're confusing me. I'm sorry. You said Diane Stein.
+I- you're all- you're confusing me. I'm sorry. You said Diane Stein?
 
 [02:24:58] Caller 15 (Ed):  
 Yes. I thought that you might have had her as a host in the past.
@@ -1634,7 +1646,7 @@ I was just wondering, maybe you might have her as a guest.
 Who is she?
 
 [02:25:14] Caller 15 (Ed):  
-She, she's in the Reiki healing arts.
+She's in the Reiki healing arts.
 
 [02:25:18] Art Bell:  
 Okay.
@@ -1643,7 +1655,7 @@ Okay.
 And I was just curious, maybe you might have her in the past.
 
 [02:25:22] Art Bell:  
-You get information. No, I haven't had her in the past, as I just told you. You get me information if you would like me to have her on. In fact, I'll say this to all callers now and listeners, if there's somebody that you would like me to have on, if at all possible, don't just say, "Oh, would you please have on so and so?" Give me some information so I can contact them. Any contact you have, information you have at all, greatly enhances your chances of my getting that person on. Because there's a great deal involved. In fact, people who would like to be on the air should contact me, `artbell@mindspring.com`. If you're a guest, a potential guest, or you want to have somebody on, do the best you can to give me some contact info. It will really enhance the possibility of that person getting on. Wildcard line, you're on the air.
+You get information. No, I haven't had her in the past, as I just told you. You get me information if you would like me to have her on. In fact, I'll say this to all callers now and listeners, if there's somebody that you would like me to have on, if at all possible, don't just say, "Oh, would you please have on so-and-so?" Give me some information so I can contact them. Any contact you have, information you have at all, greatly enhances your chances of my getting that person on, because there's a great deal involved. In fact, people who would like to be on the air should contact me, `artbell@mindspring.com`. If you're a guest, a potential guest, or you want to have somebody on, do the best you can to give me some contact info. It will really enhance the possibility of that person getting on. Wildcard line, you're on the air.
 
 [02:26:10] Caller 16:  
 Art.
@@ -1664,19 +1676,19 @@ Just two catchphrases made me really want to call. When your guest earlier said,
 Right?
 
 [02:26:21] Caller 16:  
-And it's funny too. These other people. I also, about three months ago, died in a dream. I was living is either a Native American or indigenous person. Real simple living, prairie like, and we were being attacked, and I was killed by a spear through the stomach.
+And it's funny too. These other people. I also, about three months ago, died in a dream. I was living as either a Native American or indigenous person. Real simple living, prairie-like, and we were being attacked, and I was killed by a spear through the stomach.
 
 [02:26:38] Art Bell:  
 Ouch!
 
 [02:26:38] Caller 16:  
-And yeah, it was really strange because I went to a remembered place where you go when you die, and I know I'd been there before, and I wanted to go right back. And they were telling me you don't have to go right back, but I do because of the message. And they said, "Well, you can't bring the message. You know, I mean, you have to leave that here." But in my dream, somehow I brought it, and it was the exact same thing he said. I was telling these people who were being slaughtered by others that, don't worry about it. It's no big thing. It's all about loving each other. None of this matters.
+And yeah, it was really strange because I went to a remembered place where you go when you die, and I know I'd been there before, and I wanted to go right back. And they were telling me, "You don't have to go right back," but I do because of the message. And they said, "Well, you can't bring the message. You know, I mean, you have to leave that here." But in my dream, somehow I brought it, and it was the exact same thing he said. I was telling these people who were being slaughtered by others that, "Don't worry about it. It's no big thing. It's all about loving each other. None of this matters."
 
 [02:27:09] Art Bell:  
 Well, I suspect that's absolutely accurate. It probably, in the end, is all about love. I think that's right.
 
 [02:27:17] Caller 16:  
-Yeah,
+Yeah.
 
 [02:27:17] Art Bell:  
 I believe that's correct.
@@ -1694,13 +1706,13 @@ Well, you got him on the air.
 Interviewing him, sure.
 
 [02:27:31] Caller 16:  
-But you might want to rethink, in honor of him, the Antichrist line. Because I remember one of his answers was, "We all. Oh, how did he say it? We all modify each other. Through any interaction.
+But you might want to rethink, in honor of him, the Antichrist line. Because I remember one of his answers was, "We all-" Oh, how did he say it? "We all modify each other through any interaction."
 
 [02:27:44] Art Bell:  
-Well. I don't know about rethinking the Antichrist line. It's fun. Actually, I think it's healthy, very healthy. And you never know. Of all the calls you get out there, if just one of them, it only takes one that's real.
+Well. I don't know about rethinking the Antichrist line. It's fun. Actually, I think it's healthy, very healthy. And you never know. Of all the calls you get out there, if just one of them- it only takes one that's real.
 
 [02:28:02] Caller 16:  
-This is true. But it's also the same reason we find you know our most hilarious jokes are at other people's misfortune because we have to laugh at that because it may happen to us.
+This is true. But it's also the same reason we find, you know, our most hilarious jokes are at other people's misfortune because we have to laugh at that because it may happen to us.
 
 [02:28:13] Art Bell:  
 Or well, that's right. I guess that's why we laugh. It's like, why do you laugh when somebody, especially a loved one, stubs their toe?
@@ -1712,7 +1724,7 @@ Yeah.
 And they're screaming and yelping and jumping around the room.
 
 [02:28:26] Caller 16:  
-And you start to clap like the Three Stooges form, and then they really hate
+And you start to clap like the Three Stooges for them, and then they really hate you.
 
 [02:28:30] Art Bell:  
 Yeah, that's how it goes. Yeah, that's right. I'm not sure what that's all about psychologically, but it cannot be helped.
@@ -1721,13 +1733,13 @@ Yeah, that's how it goes. Yeah, that's right. I'm not sure what that's all about
 Yeah, well, you have to tell jokes when you're at a funeral; you go nuts. You know, like a wake type when you're sitting around for hours.
 
 [02:28:44] Art Bell:  
-Yes, well, I don't personally believe in funerals. I my view is that once the person is gone, that's just their body. Yeah, they're long gone, and you're gonna if you're gonna make peace with them or help them out, it's gonna be mentally in your own connection with God.
+Yes, well, I don't personally believe in funerals. I- my view is that once the person is gone, that's just their body. Yeah, they're long gone, and you're gonna- if you're gonna make peace with them or help them out, it's gonna be mentally in your own connection with God.
 
 [02:29:02] Caller 16:  
 I think so too.
 
 [02:29:03] Art Bell:  
-I appreciate the call, sir. Thank you. I and for that reason, I avoid funerals. I always have. I think it's a ritual. I understand it, and I understand that it gives some people comfort, but I'm not one of those people. West of the Rockies, you're on the air. Hello.
+I appreciate the call, sir. Thank you. I- and for that reason, I avoid funerals. I always have. I think it's a ritual. I understand it, and I understand that it gives some people comfort, but I'm not one of those people. West of the Rockies, you're on the air. Hello.
 
 [02:29:18] Caller 17 (Whitney):  
 Yeah, this is Whitney from Washington.
@@ -1742,7 +1754,13 @@ How you doing, Art?
 Okay.
 
 [02:29:22] Caller 17 (Whitney):  
-Good. Is my radio off? I hope so. Good deal. I turn it off. I got the ring, so I turned it right off. Hey, the guy, the caller that was calling in about the-he said he shot himself in the head in his dream.
+Good. Is my radio off?
+
+[02:29:24] Art Bell:  
+I hope so.
+
+[02:29:25] Caller 17 (Whitney):  
+Good deal. I turned it off. I got the ring, so I turned it right off. Hey, the guy, the caller that was calling in about the- he said he shot himself in the head in his dream.
 
 [02:29:34] Art Bell:  
 Yes.
@@ -1751,7 +1769,7 @@ Yes.
 I had one just like that.
 
 [02:29:37] Art Bell:  
-You too.
+You too?
 
 [02:29:38] Caller 17 (Whitney):  
 Yes.
@@ -1760,7 +1778,7 @@ Yes.
 And what happened?
 
 [02:29:39] Caller 17 (Whitney):  
-That's why I called in. Well, in my dream, it was a little bit simpler. It was-I was dreaming, put the gun up to my well. I don't even-I'm not even sure if I did that, but I got a gun up to my head, shot myself in the head. In my dream, it would just went black, and I woke up, but I could feel-I could feel,
+That's why I called in. Well, in my dream, it was a little bit simpler. It was- I was dreaming, put the gun up to my- well, I don't even- I'm not even sure if I did that, but I got a gun up to my head, shot myself in the head. In my dream, it just went black, and I woke up, but I could feel- I could feel-
 
 [02:30:00] Art Bell:  
 And everything just went black.
@@ -1772,22 +1790,22 @@ Yeah, but I could feel everything about it.
 Huh?
 
 [02:30:06] Caller 17 (Whitney):  
-So I wanted to call and let that guy know he's not the only one.
+So I wanted to call in and let that guy know he's not the only one.
 
 [02:30:10] Art Bell:  
-I appreciate the call, sir. And by the way, speaking of guns and bullets, has anybody heard about the new green bullet? I couldn't. It was on CNN Headline News all day long today. It's a new green bullet, kinder to the environment. I'll tell you more about it. This is Coast to Coast AM.
+I appreciate the call, sir. And by the way, speaking of guns and bullets, has anybody heard about the new green bullet? I couldn't- it was on CNN Headline News all day long today. It's a new green bullet, kinder to the environment. I'll tell you more about it. This is Coast to Coast AM.
 
 [02:32:57] Art Bell:  
-Good morning from the heart of the new old West, that would be Pahrump, Nevada. That's the place I live in, broadcast from. Glad to have you along. In a moment, we'll be right back.
+Good morning from the heart of the new old West. That would be Pahrump, Nevada. That's the place I live in, broadcast from. Glad to have you along. In a moment, we'll be right back.
 
 [02:33:33] Art Bell:  
-Tonight, Doctor Stephen Greer is going to be here, and Doctor Greer is finally actually doing it. He's talked about it for years and years, and he is going to the National Press Club, and in front of the nation's press, he is going to parade a lot of people that he has been unwilling to talk about for a long time. It's a very, very, very serious affair regarding UFOs, retrieval operations. There are going to be military people talking that have never talked before. Tomorrow night, you're going to get a preview of what's to come. And so, if you're part of the nation's press, you probably want to be listening tomorrow night, and sort of mentally deciding whether you want to be at the press club, whether you think it'll be a worthwhile endeavor to be at the press club. It's going to be, it's going to be quite something, and it's been a lot of years in the coming. And I'm sure you've heard Doctor Greer talk about it many times. Well, May 9th, it happens. West of the Rockies, you're on the air. Hi,
+Tonight, Doctor Stephen Greer is going to be here, and Doctor Greer is finally actually doing it. He's talked about it for years and years, and he is going to the National Press Club, and in front of the nation's press, he is going to parade a lot of people that he has been unwilling to talk about for a long time. It's a very, very, very serious affair regarding UFOs, retrieval operations. There are going to be military people talking that have never talked before. Tomorrow night, you're going to get a preview of what's to come. And so, if you're part of the nation's press, you probably want to be listening tomorrow night, and sort of mentally deciding whether you want to be at the Press Club, whether you think it'll be a worthwhile endeavor to be at the Press Club. It's going to be quite something, and it's been a lot of years in the coming. And I'm sure you've heard Doctor Greer talk about it many times. Well, May 9th, it happens. West of the Rockies, you're on the air. Hi.
 
 [02:34:39] Caller 18 (Steve):  
-Art.
+Art?
 
 [02:34:39] Art Bell:  
-Yes,
+Yes.
 
 [02:34:40] Caller 18 (Steve):  
 Steve in West Hills, California, listening to you on KFI.
@@ -1799,28 +1817,28 @@ Yes, sir.
 Yeah, I was just curious on your wind generator.
 
 [02:34:47] Art Bell:  
-Yes,
+Yes.
 
 [02:34:48] Caller 18 (Steve):  
 I was watching the world news tonight, and you know we were talking about last night about your book and validation about the weird weather.
 
 [02:34:57] Art Bell:  
-Yes,
+Yes.
 
 [02:34:58] Caller 18 (Steve):  
-He was using the expression tonight: wild weather.
+He was using the expression tonight, "wild weather."
 
 [02:35:02] Art Bell:  
-Who was
+Who was?
 
 [02:35:03] Caller 18 (Steve):  
-Dan Rather?
+Dan Rather.
 
 [02:35:04] Art Bell:  
-Dan Rather was wild weather, huh?
+Dan Rather was? "Wild weather," huh?
 
 [02:35:06] Caller 18 (Steve):  
-So it's they're starting to talk about it in the mainstream media.
+So it's- they're starting to talk about it in the mainstream media.
 
 [02:35:09] Art Bell:  
 Yeah, I know.
@@ -1832,13 +1850,13 @@ But on your wind generator,
 Yes.
 
 [02:35:13] Caller 18 (Steve):  
-What kind of winds will that sustain before you know? If we start getting these really bad winds, before it would damage it.
+What kind of winds will that sustain before, you know, if we start getting these really bad winds, before it would damage it?
 
 [02:35:24] Art Bell:  
-Well, it would probably sustain very severe winds. I have two wind generators on 48-foot masts, and they're guyed with aircraft cable, so they're not going anywhere. And the wind generators themselves are meant when the wind becomes too severe for them, which it does do out here. They automatically tilt backwards so that the wind can't damage them.
+Well, it would probably sustain very severe winds. I have two wind generators on 48-foot masts, and they're guyed with aircraft cable, so they're not going anywhere. And the wind generators themselves are meant- when the wind becomes too severe for them, which it does do out here, they automatically tilt backwards so that the wind can't damage them.
 
 [02:35:52] Caller 18 (Steve):  
-Oh, that's good. I was just thinking.
+Oh, that's good. I was just thinking-
 
 [02:35:53] Art Bell:  
 Do you understand that? In other words, there's a spring arrangement on the entire motor. It's really nothing more than a motor. It's a stator, a generator, and the whole thing tilts backwards. And of course, as it tilts backwards to protect itself, it stops catching as much of the wind. And in severe enough winds, it'll literally tilt 90 degrees.
@@ -1856,22 +1874,22 @@ Well, yeah, that's true.
 But yes, that's the answer to your question. They protect themselves.
 
 [02:36:37] Caller 18 (Steve):  
-And I was going to tell you about you know what you need to do about the mad cow thing. What you need to do what I'm doing. My consumption of beef has about tripled because I want to eat as much of it as I can now before I can't eat it. And I notice the people in the grocery store.
+And I was going to tell you about- you know what you need to do about the mad cow thing? What- you need to do what I'm doing. My consumption of beef has about tripled because I want to eat as much of it as I can now before I can't eat it. And I noticed the people in the grocery store-
 
 [02:36:55] Art Bell:  
 Yes.
 
 [02:36:56] Caller 18 (Steve):  
-If you, if I don't know if you do your shopping, but the people at the meat department in the grocery store are getting a little freaky, I think, because I they were bumping us out of the way the other day and we were in there. It was a sale on beef, and my girlfriend just hollered at me something about the prices. Like, look at these.
+If you- if- I don't know if you do your shopping, but the people at the meat department in the grocery store are getting a little freaky, I think, because I- they were bumping us out of the way the other day and we were in there. It was a sale on beef, and my girlfriend just hollered at me something about the prices. Like, "Look at these."
 
 [02:37:15] Art Bell:  
 Yes.
 
 [02:37:15] Caller 18 (Steve):  
-And there was people. This woman came over and almost grabbed the pie rolls that she had right out of her hand. And within ten seconds, there must have been ten people right in that area trying to clean up what was in that.
+And there was people. This woman came over and almost grabbed the pie rolls that she had right out of her hand. And within 10 seconds, there must have been 10 people right in that area trying to clean up what was in that.
 
 [02:37:28] Art Bell:  
-Gee, look here. The discount beef counter-it's just got little purple spots. Don't let that bother you.
+Gee, look here. The discount beef counter. It's just got little purple spots. Don't let that bother you.
 
 [02:37:34] Caller 18 (Steve):  
 No, no, this is real good. This is like $12.
@@ -1880,7 +1898,7 @@ No, no, this is real good. This is like $12.
 I understand.
 
 [02:37:37] Caller 18 (Steve):  
-Marked down to three something.
+Marked down to $3-something.
 
 [02:37:39] Art Bell:  
 Yep. No, I was just kidding with you.
@@ -1892,19 +1910,19 @@ Oh yeah.
 All right.
 
 [02:37:41] Caller 18 (Steve):  
-Grab that and throw that in the freezer.
+I'll grab that and throw that in the freezer.
 
 [02:37:43] Art Bell:  
-All right. Thank you very much. Discount more bigger discounts for the yellow spots. I don't know about you know just trying to over beef yourself now in order to prepare for a dearth of beef later. Probably not a real good idea. First time caller line, you're on the air. Hello.
+All right. Thank you very much. Discount- more- bigger discounts for the yellow spots. I don't know about, you know, just trying to over-beef yourself now in order to prepare for a dearth of beef later. Probably not a real good idea. First-time caller line, you're on the air. Hello.
 
 [02:38:10] Caller 19:  
-Hi, Art. I was wondering, have you made a connection like with the guest tonight about it's all about love, and then those two gentlemen a few nights ago who were talking about Ra or whatever, but they were saying that the fourth level of being a human was all about love.
+Hi, Art. I was wondering, have you made a connection like with the guest tonight about "it's all about love," and then those two gentlemen a few nights ago who were talking about Ra or whatever, but they were saying that the fourth level of being a human was all about love?
 
 [02:38:27] Art Bell:  
-Sure, of course I've made a connection, and there are many people saying exactly the same thing, and you can choose to think that one is valid because it meets your expectations of what spirituality ought to be, and the other is mumbo jumbo. It just I guess it depends, you know.
+Sure, of course I've made a connection, and there are many people saying exactly the same thing, and you can choose to think that one is valid because it meets your expectations of what spirituality ought to be, and the other is mumbo-jumbo. It just- I guess it depends, you know.
 
 [02:38:45] Caller 19:  
-I was thinking when you had I think it was Terence McKenna's brother on. Was that that the gentleman had passed away and his brother came on?
+I was thinking when you had, I think it was Terence McKenna's brother on. Was that that gentleman who passed away and his brother came on?
 
 [02:38:54] Art Bell:  
 Yes.
@@ -1916,7 +1934,7 @@ And he was saying that he thought during the hippie era at the very beginning, w
 That's right.
 
 [02:39:05] Caller 19:  
-And it was just
+And I was just thinking about that.
 
 [02:39:06] Art Bell:  
 Echoes, echoes, echoes, huh?
@@ -1931,10 +1949,16 @@ I couldn't agree more.
 All right, I just was wondering.
 
 [02:39:14] Art Bell:  
-I wish I could live the standard, but I couldn't agree more. And I think that is ultimately true. It's probably all about love. What else is there? It's all about love. Sure, and so many say it in so many different ways. Some of them, as I said, depending on your belief system, will strike you as mumbo jumbo. Some will make you angry. Some will make you happy. Some will make you understand. It will just hit you in all kinds of different ways. East of the Rockies, you're on the air. Hi.
+I wish I could live the standard, but I couldn't agree more. And I think that is ultimately true. It's probably all about love.
+
+[02:39:22] Caller 19:  
+What else is there?
+
+[02:39:25] Art Bell:  
+It's all about love. Sure, and so many say it in so many different ways. Some of them, as I said, depending on your belief system, will strike you as mumbo-jumbo. Some will make you angry. Some will make you happy. Some will make you understand. It will just hit you in all kinds of different ways. East of the Rockies, you're on the air. Hi.
 
 [02:39:46] Caller 20 (Pretty Good Ed):  
-Hi, Art. This is Maggie's grandfather, Pretty Good Ed, calling from Northern Minnesota.
+Hi, Art. This is Maggie's grandfather, Pretty Good Ed, calling from northern Minnesota.
 
 [02:39:51] Art Bell:  
 Welcome.
@@ -1952,7 +1976,7 @@ I know I haven't.
 No, I've had quite a bit to say.
 
 [02:40:04] Caller 20 (Pretty Good Ed):  
-Also, you never mentioned. You did mention about a week ago that you have never piloted a small airplane.
+Also, you never mentioned- you did mention about a week ago that you have never piloted a small airplane.
 
 [02:40:10] Art Bell:  
 Ah, well, not by myself.
@@ -1964,10 +1988,10 @@ And so I just thought a catalyst I had for metaphysical experience was taking le
 Yes.
 
 [02:40:24] Caller 20 (Pretty Good Ed):  
-After about three hours, when I was capable of doing horizontal figure eights at a 60-degree bank. That night, when I was going to sleep, I had memories of astral travel pre-birth, which is very interesting.
+After about three hours, when I was capable of doing horizontal figure eights at a 60-degree bank, that night, when I was going to sleep, I had memories of astral travel pre-birth, which is very interesting.
 
 [02:40:42] Art Bell:  
-Oh, that is interesting. Thank you very much. That is interesting. I've had a yearning to fly all my life, and I have made several attempts. Some of them didn't work out so well. Beginning when I was young, I actually jumped off a building with an umbrella a number of times. You would think one time for that would be enough, but I will tell you this: for a young man, it actually is possible that a well-constructed umbrella will-you can actually feel it begin to support your weight for kind of a split second before it turns inside out and then you fall down like Wile E. Coyote, boom. But I tried that several times with several grades of umbrellas. It was never a satisfactory experience, and I did get-I got hurt. Wildcard line would have been on the air. First-time caller line, you're on the air. Hello.
+Oh, that is interesting. Thank you very much. That is interesting. I've had a yearning to fly all my life, and I have made several attempts. Some of them didn't work out so well. Beginning when I was young, I actually jumped off a building with an umbrella a number of times. You would think one time for that would be enough, but I will tell you this: for a young man, it actually is possible that a well-constructed umbrella will- you can actually feel it begin to support your weight for kind of a split second before it turns inside out and then you fall down like Wile E. Coyote, boom. But I tried that several times with several grades of umbrellas. It was never a satisfactory experience, and I did get- I got hurt. Wildcard line would have been on the air. First-time caller line, you're on the air. Hello.
 
 [02:41:46] Caller 21:  
 Yeah, I'd like to know about John Edwards.
@@ -1976,7 +2000,7 @@ Yeah, I'd like to know about John Edwards.
 What would you like to know? Turn your radio off, please.
 
 [02:41:53] Caller 21:  
-Okay, my.
+Okay, my-
 
 [02:41:54] Art Bell:  
 What about John Edwards?
@@ -1988,13 +2012,13 @@ My wife, she passed away a year ago in May 25th.
 Yes.
 
 [02:41:59] Caller 21:  
-It's almost up, and I watched his show a few times
+It's almost up, and I watched his show a few times-
 
 [02:42:04] Art Bell:  
 On the Science Fiction Channel, right?
 
 [02:42:06] Caller 21:  
-Yeah,
+Yeah.
 
 [02:42:06] Art Bell:  
 Right.
@@ -2003,19 +2027,19 @@ Right.
 Okay, he talks to the people that have passed on.
 
 [02:42:12] Art Bell:  
-Yes,
+Yes.
 
 [02:42:13] Caller 21:  
 Or they give him messages.
 
 [02:42:14] Art Bell:  
-Yes,
+Yes.
 
 [02:42:15] Caller 21:  
 And it sounds okay, huh? Have you ever seen the show?
 
 [02:42:19] Art Bell:  
-Yes, I've seen it. Look, I'll give you what advice I have, and that is, you must use self-discernment. Nobody is going to advise you, least of all me. Am I going to tell you John Edwards is the real thing or not? No, I am not. Nor can I know about anybody else, including the people that come on this program. How can I possibly know? And possibly be in a position to advise you on whether it's a real thing. That's something you can only decide for yourself. So I would never, ever endeavor to tell anybody. Oh, yes, sir. He's a real one. He's really talking to the people on the other side. I have no idea. Wildcard line, you're on the air.
+Yes, I've seen it. Look, I'll give you what advice I have, and that is, you must use self-discernment. Nobody is going to advise you, least of all me. Am I going to tell you John Edwards is the real thing or not? No, I am not. Nor can I know about anybody else, including the people that come on this program. How can I possibly know and possibly be in a position to advise you on whether it's a real thing? That's something you can only decide for yourself. So I would never, ever endeavor to tell anybody, "Oh, yes, sir. He's a real one. He's really talking to the people on the other side." I have no idea. Wildcard line, you're on the air.
 
 [02:43:08] Caller 22:  
 Hello, Art.
@@ -2030,7 +2054,7 @@ I'd like to give your viewers, your listeners, some information about an e-zine 
 Okay.
 
 [02:43:20] Caller 22:  
-It's called the Greenstone Review, and it's basically an e-zine that's about what we're meant to do here on Earth, why we have astral travel experiences, lots of other issues that I think apply to your discussion tonight. And I actually sent you an email a while ago, and I didn't give you the address that I should have given you. So if you wouldn't mind, I'd like to give the email address for your listeners so that they can subscribe.
+It's called the *Greenstone Review*, and it's basically an e-zine that's about what we're meant to do here on Earth, why we have astral travel experiences, lots of other issues that I think apply to your discussion tonight. And I actually sent you an email a while ago, and I didn't give you the address that I should have given you. So if you wouldn't mind, I'd like to give the email address for your listeners so that they can subscribe.
 
 [02:43:50] Art Bell:  
 No, no, no! I can't let you do that, hon. I'm sorry. We have a rule against that.
@@ -2045,28 +2069,40 @@ So if you want to send it to me an email, though, you're welcome to send another
 Okay, that'd be terrific.
 
 [02:44:01] Art Bell:  
-All right,
+All right.
 
 [02:44:01] Caller 22:  
 Thank you.
 
 [02:44:02] Art Bell:  
-Thank you very much. We do that. I try to explain this to people whenever it comes up, for obvious reasons. And I know that most of you are absolutely well-intended when it comes to an email address or a web address, but we have been burned a number of times. People giving supposedly benign addresses to hither and yon, and they turn out to bounce into a porno site somewhere, and so we just don't do it. Hope you understand. Oh, west of the Rockies, you're on the air. Hello.
+Thank you very much. We do that. I try to explain this to people whenever it comes up, for obvious reasons. And I know that most of you are absolutely well-intended when it comes to an email address or a web address, but we have been burned a number of times, people giving supposedly benign addresses to hither and yon, and they turn out to bounce into a porno site somewhere, and so we just don't do it. Hope you understand. Oh, west of the Rockies, you're on the air. Hello.
 
 [02:44:33] Caller 23:  
-Yes. Good evening, Howard. Good evening, sir. Good morning. I'd like to make two comments, and then I'll hang up. And I'd like to get your reply from about them.
+Yes. Good evening, Howard.
+
+[02:44:35] Art Bell:  
+Good evening, sir.
+
+[02:44:35] Caller 23:  
+Good morning. I'd like to make two comments, and then I'll hang up. And I'd like to get your reply from- about them.
 
 [02:44:42] Art Bell:  
 Fire away.
 
 [02:44:43] Caller 23:  
-The first one is about the Never a Straight Answer organization, and that meant
+The first one is about the "Never a Straight Answer" organization, and that meant-
 
 [02:44:47] Art Bell:  
 I'm sorry. What is it?
 
 [02:44:48] Caller 23:  
-NASA. No, yes. Is that different? Never a straight answer. Yes. Yeah. And the man who went up and spent $20 million,
+NASA.
+
+[02:44:50] Art Bell:  
+No, yes.
+
+[02:44:50] Caller 23:  
+Is that different? Never a straight answer. Yes. Yeah. And the man who went up and spent $20 million,
 
 [02:44:58] Art Bell:  
 Mr. Tito.
@@ -2075,16 +2111,16 @@ Mr. Tito.
 Yes. When I look around me of where I'm living in the city I'm living, and I see that there are homeless shelters that are closing because they can't raise $150,000 in their elderly places and things that feed the poor, and they're closing because they can't even raise $50,000, $75,000.
 
 [02:45:21] Art Bell:  
-Yes,
+Yes.
 
 [02:45:22] Caller 23:  
-I think that it's a abomination that a person would be, and I think that it relates to the man story, which will be the second thing I talk about. It's so self-centered, and it's not going anywhere until people start to put the funding back in back into society.
+I think that it's an abomination that a person would be, and I think that it relates to the man's story, which will be the second thing I talk about. It's so self-centered, and it's not going anywhere until people start to put the funding back in- back into society.
 
 [02:45:41] Art Bell:  
 Well, then you must then think that the space station itself is an abomination.
 
 [02:45:46] Caller 23:  
-Totally, totally. Yeah, I think it's.
+Totally, totally. Yeah, I think it's-
 
 [02:45:48] Art Bell:  
 And you think any probe that we would send to the moon or Mars are abominations?
@@ -2093,16 +2129,16 @@ And you think any probe that we would send to the moon or Mars are abominations?
 At this particular point, at the state that the Earth is in, and what man has done to natural resources of the Earth, yes, I think we should be focusing right now on cleaning up the environment.
 
 [02:46:02] Art Bell:  
-Oh, I do too. But I think we can do both, and I don't think the space station is an abomination, and I don't think that man's quest to keep pushing the envelope is an abomination. I think it's something that together we can and should do. I just think that NASA should be more responsive to those people that support it, like you know us, the taxpayers.
+Oh, I do too. But I think we can do both, and I don't think the space station is an abomination, and I don't think that man's quest to keep pushing the envelope is an abomination. I think it's something that together we can and should do. I just think that NASA should be more responsive to those people that support it, like, you know, us, the taxpayers.
 
 [02:46:24] Caller 23:  
-I agree with that, and I do agree that both things could possibly be done, but I don't think man is on the spiritual level. But to tell you the truth, to be able to go out into space, just for the fact that when I look around me, that's a different argument. Things shutting down.
+I agree with that, and I do agree that both things could possibly be done, but I don't think man is on the spiritual level, but to tell you the truth, to be able to go out into space, just for the fact that when I look around me, that's a different argument. Things shutting down.
 
 [02:46:40] Art Bell:  
-Yeah,
+Yeah.
 
 [02:46:41] Caller 23:  
-They can't even raise $50,000, and it's people homeless and starving in the street right in front of me. And a man stops. This now, I'll make the second point because I, you know, I don't want to take up all the time. I believe that this man experienced exactly what he experienced. Your guest tonight,
+They can't even raise $50,000, and there's people homeless and starving in the street right in front of me. And a man stops. This now, I'll make the second point because I, you know, I don't want to take up all the time. I believe that this man experienced exactly what he experienced. Your guest tonight,
 
 [02:46:57] Art Bell:  
 Yes.
@@ -2111,13 +2147,13 @@ Yes.
 I believe that he totally experienced that from his background when he called out. And by the way, I've never once heard someone on the air actually say Christ's actual historical name, which in Hebrew was Yeshua.
 
 [02:47:13] Art Bell:  
-Right. And you know what? Though I don't think it matters.
+Right. And you know what, though? I don't think it matters.
 
 [02:47:17] Caller 23:  
 It does matter.
 
 [02:47:18] Art Bell:  
-No, I don't think it matters. I don't think it matters. I mean, if you, all right. Well, no, you're right. You won't. I don't think it matters one bit. That's my take on it. You see, I think that if you call out and you're calling out to God, and you don't have quite the right name, that you're going to just sink into the depths of hell because you didn't get the name right. That's just something that I personally don't believe about God. It's part of this strict religious dogma that drives me away from it in the first place. If you are in absolute distress, and you say, "Oh God, help me! Please help me, or Buddha, or whatever it is you believe in." Then I rather think that you will be helped. And I think that if you don't get the name quite right, or you don't use the perfect biblical version of the name, that that is going to prevent you from getting help. If that's the case, then it's not exactly structured as I imagine, anyway. Which of course it might not be, but if it's like that, I don't know. I just I'm sorry. I don't buy it. Wild or no international line, you're on the air.
+No, I don't think it matters. I don't think it matters. I mean, if you- all right. Well, no, you're right. You won't. I don't think it matters one bit. That's my take on it. You see, I think that if you call out and you're calling out to God, and you don't have quite the right name, that you're going to just sink into the depths of hell because you didn't get the name right. That's just something that I personally don't believe about God. It's part of this strict religious dogma that drives me away from it in the first place. If you are in absolute distress, and you say, "Oh God, help me! Please help me," or "Buddha," or whatever it is you believe in, then I rather think that you will be helped. And I think that if you don't get the name quite right, or you don't use the perfect biblical version of the name, that that is going to prevent you from getting help. If that's the case, then it's not exactly structured as I imagine, anyway. Which of course it might not be, but if it's like that, I don't know. I just- I'm sorry. I don't buy it. Wild- or no, international line, you're on the air.
 
 [02:48:31] Caller 24 (Andy):  
 Yeah, g'day, Art. It's Andy from Melbourne, Australia here.
@@ -2126,7 +2162,7 @@ Yeah, g'day, Art. It's Andy from Melbourne, Australia here.
 Hello, Andy.
 
 [02:48:36] Caller 24 (Andy):  
-I was just switching gears a little bit from the last call, but the something that I've come across on the net about the UFO X Files internet show that was supposed to be held is going to be cancelled. I was wondering if you'd heard any more about that.
+I was just switching gears a little bit from the last call, but the- something that I've come across on the net about the UFO X-Files internet show that was supposed to be held is going to be cancelled. I was wondering if you'd heard any more about that.
 
 [02:48:53] Art Bell:  
 You know, I did hear something about a cancellation.
@@ -2144,7 +2180,7 @@ Maybe the Chinese hacked.
 Oh, I was going to say, was it the Chinese? Do you know?
 
 [02:49:08] Caller 24 (Andy):  
-Well, if that's the case now, then the U.S. hackers weren't good enough to get back at them, huh? But the problem
+Well, if that's the case now, then the U.S. hackers weren't good enough to get back at them, huh? But the problem-
 
 [02:49:14] Art Bell:  
 We have best hackers in the world. I have confidence in our hackers, and I hope they take after the Chinese and beat their butts. I hope they turn their servers into liquid.
@@ -2159,7 +2195,7 @@ I'm afraid. No, I can't give you the official. That's what I heard too. That the
 No worries. Okay, then I just thought I'd run it past you anyway.
 
 [02:49:52] Art Bell:  
-All right. No, thank you very much. No, I heard the same thing. I just, I obviously can't make an official announcement without more knowledge. A wildcard line. You're on the air. Hello.
+All right. No, thank you very much. No, I heard the same thing. I just, I obviously can't make an official announcement without more knowledge. A wildcard line, you're on the air. Hello.
 
 [02:50:02] Caller 25:  
 Good morning.
@@ -2174,16 +2210,16 @@ I just did. Thank you.
 Proceed.
 
 [02:50:10] Caller 25:  
-My question for Art is, I know you've expressed libertarian views in the past.
+My question for you, Art, is, I know you've expressed libertarian views in the past.
 
 [02:50:16] Art Bell:  
-Yes,
+Yes.
 
 [02:50:16] Caller 25:  
-And I'm con. My question for you is: If you believe in libertarian views, as a you know Harry Browne and so forth, why do you think it's George Bush's? Why should he fund an attempt to alternative energy? I mean,
+And I'm con- my question for you is: If you believe in libertarian views, as a- you know, Harry Browne and so forth, why do you think it's George Bush's- Why should he fund an attempt to alternative energy? I mean,
 
 [02:50:40] Art Bell:  
-Well, hold on, sir. Oh, I never said that I believed everything that Harry Browne believes, nor have I ever said that I am a pure libertarian. In fact, I've had this discussion with Harry Browne on a number of occasions when he's been on the program. I think there are certain proper roles for government. A pure libertarian just about thinks there shouldn't be any government at all. That's not me. I'm more of a libertarian than I am anything that's would be defined by the other two political parties. But I think that a proper place for government is the health and welfare of the people that it purports to serve, and allowing us to go down a blind alley using fossil fuels until they're gone, or we have a crisis and/or a war, is just plain stupid. Well, is that clear?
+Well, hold on, sir. Oh, I never said that I believed everything that Harry Browne believes, nor have I ever said that I am a pure libertarian. In fact, I've had this discussion with Harry Browne on a number of occasions when he's been on the program. I think there are certain proper roles for government. A pure libertarian just about thinks there shouldn't be any government at all. That's not me. I'm more of a libertarian than I am anything that would be defined by the other two political parties. But I think that a proper place for government is the health and welfare of the people that it purports to serve, and allowing us to go down a blind alley using fossil fuels until they're gone, or we have a crisis and/or a war, is just plain stupid. Well, is that clear?
 
 [02:51:35] Caller 25:  
 Well, yes, it is. But my opinion is, if alternative energy sources are commercially viable, they should be able to stand on their own. The government shouldn't have to subsidize them.
@@ -2192,7 +2228,7 @@ Well, yes, it is. But my opinion is, if alternative energy sources are commercia
 Oh, I don't. I don't think I said anything about subsidizing. I think we were discussing funds for research, weren't we?
 
 [02:51:57] Caller 25:  
-Well, you know, the two are pretty much tied together. In as much as the if alternative energy sources are commercially viable, then they'll be able to carry themselves on their own. Now, I know you've set up an alternative energy source. You said you have wind source there.
+Well, you know, the two are pretty much tied together, inasmuch as the- if alternative energy sources are commercially viable, then they'll be able to carry themselves on their own. Now, I know you've set up an alternative energy source. You said you have wind source there.
 
 [02:52:19] Art Bell:  
 Wind and solar, yes.
@@ -2201,13 +2237,13 @@ Wind and solar, yes.
 There in Pahrump.
 
 [02:52:22] Art Bell:  
-Yes,
+Yes.
 
 [02:52:23] Caller 25:  
 But you know, I've invested. I live in Southern California, and I've considered that as an option myself. But the return is so small compared to the expenditure that I'd have to put out.
 
 [02:52:36] Art Bell:  
-Well, I wish I the show is ending. What I would suggest is you call and we'll have a more extensive conversation about this on another night, okay? And do me a favor next time, call on a real phone.
+Well, I wish I- the show is ending. What I would suggest is you call and we'll have a more extensive conversation about this on another night, okay? And do me a favor. Next time, call on a real phone.
 
 [02:52:49] Caller 25:  
 Well, I'm sorry, I'm a truck driver.
@@ -2216,7 +2252,7 @@ Well, I'm sorry, I'm a truck driver.
 No, I understand. Just pick a real phone and call me. All right?
 
 [02:52:55] Caller 25:  
-Okay, appreciate it.
+Okay, I appreciate it.
 
 [02:52:55] Art Bell:  
 Good night, my friend, and all. Ta-da.
