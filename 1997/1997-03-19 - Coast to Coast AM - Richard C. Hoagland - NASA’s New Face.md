@@ -1396,7 +1396,7 @@ CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coa
 Art Bell. Art Bell is
 
 [01:49:20] Ross Mitchell:  
-Taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can recharge Bell at 702-727-1222. 702-727-1222. Now
+Taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now
 
 [01:49:42] Art Bell:  
 Here
