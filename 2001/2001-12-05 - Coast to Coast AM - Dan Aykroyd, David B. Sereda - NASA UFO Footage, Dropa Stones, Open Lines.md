@@ -242,7 +242,7 @@ Right. I'm with you on it. I met you in New York at the book signing.
 Oh, in New York City, yes,
 
 [00:28:51] Caller 5:  
-On your wife and it was just great. I got a couple books signed, took a lot of pictures, sent you a few pictures, so that was kind of nice.
+You and your wife and Whitley, and it was just great. I got a couple books signed, took a lot of pictures, sent you a few pictures, so that was kind of nice.
 
 [00:28:59] Art Bell:  
 Thank you.
@@ -491,7 +491,7 @@ There you are. So maybe that's what. But still, you might have a vague remembran
 Cool. All right. Thanks, Art.
 
 [00:40:18] Art Bell:  
-All right. Bye-bye. Thank you, Dan Aykroyd and David Sereda. Coming up next on Coast to Coast AM. I'm Art Bell.
+All right. Bye-bye. Thank you. Dan Aykroyd and David Sereda coming up next on Coast to Coast AM. I'm Art Bell.
 
 [00:41:57] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -499,7 +499,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [00:42:34] Art Bell:  
 It is indeed. David Sereda and Dan Aykroyd are here, and they'll be here in a moment. David Sereda, last time he was on the show, we had a magnetic anomaly occur that took out all land based microwave and satellite signals, including my satellite signal, the one that goes to the network. It is the second time in the history of this program that ever happened. Something took us out, and I think intentionally. David Sereda, born in Edmonton, Alberta, Canada, was first introduced to meditation by his dad, Dr. Lynn Sereda, psychology, UC Berkeley. When he was 13 years old, began a deep and lasting quest to find God and the answers to many of life's most perplexing questions. He's met and studied with many Hindu, Buddhist, Native American, and Christian teachers while maintaining a daily meditation practice for 17 years. David worked mainly as an environmentalist, has planted over 900,000 trees. Wow! In British Columbia, Canada, helped to clean up oil spills. Direct the L.A. based Tesla Foundation, which prompted scientific discoveries for a better environment. President of the Green and Blue Corporation, trying to bring eco technology projects to private investors and corporations. President of High Energy Micro Devices, a small company developing leading edge technology for the detection of buried landmines.
 
-You know who Dan Aykroyd is, right? For over two decades, Dan has brought his brilliant comedic, dramatic style to films and TV. Born on July 1st, 1952, in Ottawa, Canada, Aykroyd had four years of undergraduate study at Carleton University in Ottawa in the fields of psychology, political science, and criminal sociology. In addition to those pursuits, he was also active in the university's Sock and Buskin drama guild. Seventy-two, he went into show business. You know what he's done. Seventy-five, Saturday Night Live. Dan helped to forever change the face of TV, forming the Blues Brothers band with John Belushi. The two recorded their big hit "Briefcase Full of Blues" album in '79, starring in the hit comedy feature The Blues Brothers, and embarked on a live ten-day tour, and the "Made in America" live album. Of course, duo also appeared in Steven Spielberg's "1941" and "Neighbors." Remember the movie Neighbors. Aykroyd's screen acting career has included starring roles in Trading Places, opposite Eddie Murphy. Ghostbusters II, in which he also originated, by the way, and co-wrote. Spies Like Us, again, an originator and co-writer. Dragnet, co-writer, and Coneheads. Coneheads is one of my wife's favorite movies of all time. She watches it over and over and over and over. Other films credits, you know them. Doctor Detroit, The Couch Trip, The Great Outdoors, My Stepmother Is an Alien, Loose Cannons, My Girl 2, North, Exit to Eden, Tommy Boy and Rainbow, with guest star appearances in Into the Night, Twilight Zone: The Movie and Caddyshack II, of course, great movie. In 1986, Aykroyd produced the feature film One More Saturday Night for home video and cable markets. And you might be asking, why is Dan here tonight? In a moment, you'll find out. Well, all right, David Sereda, are you there?
+You know who Dan Aykroyd is, right? For over two decades, Dan has brought his brilliant comedic, dramatic style to films and TV. Born on July 1st, 1952, in Ottawa, Canada, Aykroyd had four years of undergraduate study at Carleton University in Ottawa in the fields of psychology, political science, and criminal sociology. In addition to those pursuits, he was also active in the university's Sock and Buskin drama guild. Seventy-two, he went into show business. You know what he's done. Seventy-five, Saturday Night Live. Dan helped to forever change the face of TV, forming the Blues Brothers band with John Belushi. The two recorded their big hit "Briefcase Full of Blues" album in '79, starring in the hit comedy feature The Blues Brothers, and embarked on a live ten-day tour, and the "Made in America" live album. Of course, duo also appeared in Steven Spielberg's "1941" and "Neighbors." Remember the movie Neighbors? Aykroyd's screen acting career has included starring roles in Trading Places, opposite Eddie Murphy. Ghostbusters II, in which he also originated, by the way, and co-wrote. Spies Like Us, again, an originator and co-writer. Dragnet, co-writer, and Coneheads. Coneheads is one of my wife's favorite movies of all time. She watches it over and over and over and over. Other films credits, you know them. Doctor Detroit, The Couch Trip, The Great Outdoors, My Stepmother Is an Alien, Loose Cannons, My Girl 2, North, Exit to Eden, Tommy Boy and Rainbow, with guest star appearances in Into the Night, Twilight Zone: The Movie and Caddyshack II, of course, great movie. In 1986, Aykroyd produced the feature film One More Saturday Night for home video and cable markets. And you might be asking, why is Dan here tonight? In a moment, you'll find out. Well, all right, David Sereda, are you there?
 
 [00:46:13] David B. Sereda:  
 Yes, I am.
@@ -532,7 +532,7 @@ Wonderful to be on. Of course, I'm an avid listener. Driving across country thro
 Boy, that is the way to do it. At night, it's dark. You're on a road without many other cars, and this kind of program will get right inside you.
 
 [00:47:42] Dan Aykroyd:  
-It's really wonderful. I've had people with me, and we've been wrapped and just gripped for you know the hour or two that we've been able to receive you in that.
+It's really wonderful. I've had people with me, and we've been rapt and just gripped for, you know, the hour or two that we've been able to receive you in that situation.
 
 [00:47:51] Art Bell:  
 Okay, you're going to be doing a program kind of like this, aren't you?
@@ -1357,7 +1357,7 @@ Well, we're going. We've got a Dropa stone in an ancient culture that is like a 
 Yeah,
 
 [02:08:01] Dan Aykroyd:  
-That was actually into that at the end of your book and his and David's book is called "The Best Evidence: The Case for NASA UFOs." It's a must read and incredible incredible volume with a great theory about a life affirming, benevolent presence, hopefully that.
+And we get into that at the end of your book. And David's book is called "The Best Evidence: The Case for NASA UFOs." It's a must-read and incredible, incredible volume with a great theory about a life-affirming, benevolent presence, hopefully that...
 
 [02:08:16] Art Bell:  
 Well, Dan, how much trouble do you think we're in environmentally?
