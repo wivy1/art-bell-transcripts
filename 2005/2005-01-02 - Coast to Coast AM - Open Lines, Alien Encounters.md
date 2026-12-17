@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Alien Encounters  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the cosmos. Tonight, this talk program will do something that no other talk program dare do. We will take unscreened, unprepared, un-everything, open-line talk radio. That means anybody can get through on any subject they want to. Now, how long you remain on the air may depend on how interesting you manage to be, fairly quickly, but it's going to be open-line, rip them, tear them, anything-goes, no-net talk radio. Now, I will open one special line, and that would be the first-time caller line. All right, and what we're going to do there, instead of the usual, although you could certainly, I guess, at the same time, be a first-time caller, cutting through all the baloney, and I mean cutting through all the baloney. All I want on that line is anybody who has had physical alien contact, as in you touched them, or probably more likely they touched you. That's all I want on that line: physical alien contact. Now that removes a lot of possibilities. Like, "Well, Art, it happened in my dream." No. We, I think, many in this audience believe that we have been contacted, that we are in contact right now, that we've been visited for a long time, and there are many, many allegations of very close encounters. In other words, that's what I'm after tonight: is really close encounters. Either you touched them, or they touched you, right? Alien contact. So that's what we're going to do tonight. Now, the one line for that, and everybody else calling for any other reason on that line should immediately hang up and give it up, because the only thing I will accept on that line are people claiming actual physical alien contact. That number is area code 775-727-1222. It is a separate and distinct line, and now set aside for those who really have had a close encounter. 757-727-1222. Now, on all the other lines, you are welcome to do as you will. We'll see. Open lines are just what they are. Open lines. You get what you get.
+From the High Desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the cosmos. Tonight, this talk program will do something that no other talk program dare do. We will take unscreened, unprepared, un-everything, open-line talk radio. That means anybody can get through on any subject they want to. Now, how long you remain on the air may depend on how interesting you manage to be, fairly quickly, but it's going to be open-line, rip them, tear them, anything-goes, no-net talk radio. Now, I will open one special line, and that would be the first-time caller line. All right, and what we're going to do there, instead of the usual, although you could certainly, I guess, at the same time, be a first-time caller, cutting through all the baloney, and I mean cutting through all the baloney. All I want on that line is anybody who has had physical alien contact, as in you touched them, or probably more likely they touched you. That's all I want on that line: physical alien contact. Now that removes a lot of possibilities. Like, "Well, Art, it happened in my dream." No. We, I think, many in this audience believe that we have been contacted, that we are in contact right now, that we've been visited for a long time, and there are many, many allegations of very close encounters. In other words, that's what I'm after tonight: is really close encounters. Either you touched them, or they touched you, right? Alien contact. So that's what we're going to do tonight. Now, the one line for that, and everybody else calling for any other reason on that line should immediately hang up and give it up, because the only thing I will accept on that line are people claiming actual physical alien contact. That number is area code 775-727-1222. It is a separate and distinct line, and now set aside for those who really have had a close encounter. 757-727-1222. Now, on all the other lines, you are welcome to do as you will. We'll see. Open lines are just what they are. Open lines. You get what you get.
 
 All right. One more item before we look briefly at the news and then launch. I'm very proud of my sister Jesse, and you can follow this by. This is an amazing, really is an amazing thing. What you're about to see. My sister Jesse, ever since she was little - we were all little - she would take every single one of our family pets, and she would sequester them and train them, and train them and train them. I mean, she just really took the family pet, and you didn't see it for hours, you know, while it was getting trained. Well, she's really good at what she does; in fact, phenomenal, actually. And she won. I don't know how many of you know about Animal Planet, but she won a segment of Animal Planet with her dog. It's an amazing- Maggie is her dog, and this dog, you're going to have to- No tricks that I'm aware of. You know, I've talked to Jess, and what you're going to see is going to astound you for sure. We've got a link to the video from Animal Planet on the front page of the website `coasttocoastam.com`. You'll see my sister there with Maggie, and you click on it and go watch the video and what you're going to see there is going to astound you, and is going to make you ask questions. You should be asking real questions about what animals are when you watch this. I mean, what they really are. You're just going to see it isn't a trick. This dog can do math. It can do math. You ask a question, subtraction, addition, maybe even multiplication, right? Division. This animal can do math. And I know what you're going to see was going to seem it's going to seem not believable, but you will see the judges on Animal Planet say, "Hey, there's no signing going on here. There's no baloney. It's a real thing. This is amazing." And so she won, and so I was kind of proud. So I put it up on, had to put up in the middle of the website there. Thank you very much for getting it up there, guys. So that's my sister Jesse with her dog Maggie, Animal Planet winner. Anyway, if what you see doesn't make you question what we all think about animals, then you just weren't watching carefully.
 
@@ -44,7 +44,7 @@ I was watching, getting ready to watch Dateline, and I had all this energy flowi
 Okay.
 
 [00:12:49] Caller 1 (Mary):  
-And they just show themselves for a second, and about 15, 20 minutes later, I couldn't get up off the chair, and I finally was able to get up, and I felt really weird, and I all of a sudden it felt like there was two people inside. I mean, I could actually feel them and feel its feelings.
+And they just showed themselves for a second, and about 15, 20 minutes later, I couldn't get up off the chair, and I finally was able to get up, and I felt really weird, and I- all of a sudden it felt like there was two people inside of me. And I could actually feel them and feel its feelings.
 
 [00:13:15] Art Bell:  
 All right, this is going to seem like a rude question, Mary, but I'm going to ask it. How do you know it wasn't all in your head?
@@ -62,7 +62,7 @@ If I had not saw them, yeah, had I not seen them, I would have thought maybe it 
 Could it have been a bizarre episode accompanied by something in your imagination? Could that be, or what? You know, was there any way for you to discern that you were fully conscious? You know, reach down, pinch yourself, whatever.
 
 [00:14:11] Caller 1 (Mary):  
-I was. I was walking around. I was. I actually went outside and was walking around. I was. I could. I was talking to my husband, but I was also experiencing this. How else do you explain something else being in your body? It's hard.
+I was. I was walking around. I was- I actually went outside and was walking around. I was- I could- I was talking to my husband, but I was also experiencing this. How else do you explain something else being in your body? It's hard to tell you.
 
 [00:14:29] Art Bell:  
 I don't know. What do you? All right. What do you think the intent was of what was done to you? What? Why? Any idea? Guess.
@@ -143,10 +143,10 @@ Do you think this is really common, Mary? Do you think a lot of people are havin
 Not that kind of an experience. Not where they've come right inside your body. I've never heard of that.
 
 [00:19:26] Art Bell:  
-Well,
+Well.
 
 [00:19:27] Caller 1 (Mary):  
-But I know
+But I know-
 
 [00:19:27] Art Bell:  
 You know what? I haven't either.
@@ -188,13 +188,13 @@ Thanks, Art.
 Right. What a good, very excellent way to begin. Little did I expect that sort of thing. She was occupied, and during the daylight, and during a time that she was with her family. That's pretty incredible stuff, actually. So there you are. That line is reserved away for those who have had, and she qualified, actual physical contact with aliens-you touching them, or of course they're touching you. Otherwise, open lines all night long-something other talk shows dare not do.
 
 [00:23:19] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:00] Art Bell:  
 It is indeed, and we're only taking calls on what is usually the first-time caller line from people, anybody, who's had physical alien contact, and that means exactly what it says. No "it happened in my dreams," but physical, actual, alien contact. Mary had one inside her. That counts. Coming up in a moment, more of you.
 
 [00:24:48] Art Bell:  
-Normally, this would just be a kind of a cutesy little Christmas story, you know. But if you listen carefully to the words and doesn't scare the, just scare the hell out of you and stand the hair on the back of your neck straight up, then you're not listening. 19 December is when it was written. Santa and his reindeer will be able to see their way so much better than ever on Christmas Eve, for a mysterious light is beginning to brighten the dark polar winter. Eskimos and scientists report a strange, quote, "lightness at noon," end quote, that is turning the usual all-day darkness of the high Canadian Arctic into twilight, apparently in defiance of natural law. Canadian government officials say that it well it might be the result of an unusual atmospheric phenomenon caused by global warming. Inuit hunters, those are the Eskimo hunters up there, are telling the government's weather station at Resolute Bay, Canada's second most northerly village, thousands miles from the North Pole, of a new light in the sky. And Wayne Davidson, the Canadian government official who runs that station, says he believes it might be caused by climate change. So, how about that? A new light in the sky where there ought to be none. That seemed a story worth reporting. On my special little line, reserved away for those who had actual alien physical contact, you would seem to be on the air. Hello.
+Normally, this would just be a kind of a cutesy little Christmas story, you know. But if you listen carefully to the words and doesn't scare the- just scare the hell out of you and stand the hair on the back of your neck straight up, then you're not listening. 19 December is when it was written. Santa and his reindeer will be able to see their way so much better than ever on Christmas Eve, for a mysterious light is beginning to brighten the dark polar winter. Eskimos and scientists report a strange, quote, "lightness at noon," end quote, that is turning the usual all-day darkness of the high Canadian Arctic into twilight, apparently in defiance of natural law. Canadian government officials say that it- well, it might be the result of an unusual atmospheric phenomenon caused by global warming. Inuit hunters, those are the Eskimo hunters up there, are telling the government's weather station at Resolute Bay, Canada's second most northerly village, 1,000 miles from the North Pole, of a new light in the sky. And Wayne Davidson, the Canadian government official who runs that station, says he believes it might be caused by climate change. So, how about that? A new light in the sky where there ought to be none. That seemed a story worth reporting. On my special little line, reserved away for those who had actual alien physical contact, you would seem to be on the air. Hello.
 
 [00:26:34] Caller 2 (Rod):  
 Hi, my name's Rod.
@@ -248,16 +248,16 @@ Well, this is quite a story. I mean, the average. First of all, you'll have to e
 No.
 
 [00:28:28] Art Bell:  
-So what made you look at that?
+So what made you look at that at this point?
 
 [00:28:30] Caller 2 (Rod):  
-Well, I don't really know. I mean, it just you know was there. I mean, because I was just surprised at how much stuff was coming out of my sinuses-a little bit of blood and you know just a lot of apparently buildup. But
+Well, I don't really know. I mean, it just, you know, was there. I mean, because I was just surprised at how much stuff was coming out of my sinuses-a little bit of blood and you know just a lot of apparently buildup. But-
 
 [00:28:46] Art Bell:  
 Well, that's why a lot of people look at sneezes and coughs. You know, oh, could there be blood there? No, instead you've got this godforsaken whatever it is. So you throw this thing, and you don't even know why you threw it.
 
 [00:28:56] Caller 2 (Rod):  
-No, no, it was just instant. I mean, I had no control because I wanted to save it for
+No, no, it was just instant. I mean, I had no control because I wanted to save it for-
 
 [00:29:06] Art Bell:  
 Well, sure, research, whatever.
@@ -359,7 +359,7 @@ No, that's the surprising thing is they are really strict up here.
 They are.
 
 [00:32:28] Caller 3 (Sharon):  
-Uh huh. And like some of our farmers are sort of like, well, you know, what gives? Because our rules are as stricter than the States.
+Uh huh. And like some of our farmers are sort of like, well, you know, what gives? Because our rules are as- stricter than the States.
 
 [00:32:36] Art Bell:  
 Yeah.
@@ -380,7 +380,7 @@ I wish they would. Yeah. Well, if they're not looking at that, then they're not 
 And especially, this second cow is a pet cow that's been around for ten years.
 
 [00:33:00] Art Bell:  
-Oh brother,
+Oh, brother.
 
 [00:33:01] Caller 3 (Sharon):  
 Yeah, it's not even a food cow or like it's a dairy cow.
@@ -593,7 +593,7 @@ Well, we walked outside, and there was smoke all around, and there was, in fact,
 Right.
 
 [00:38:52] Caller 4 (Rebecca):  
-And when I was younger, I would always see UFOs, and in fact,
+And when I was younger, I would always see UFOs, and in fact-
 
 [00:38:59] Art Bell:  
 So you think you're a contactee? You think you're an abductee now, actually, right?
@@ -611,10 +611,10 @@ I feel like they almost took us for a ride, and then they just brought us back, 
 Do you have any idea why they did it?
 
 [00:39:37] Caller 4 (Rebecca):  
-Maybe just to give us insight that we are capable of it to some degree, and we can use that on a. We can use all our consciousness together.
+Maybe just to give us insight that we are capable of it to some degree, and we can use that on a- We can use all our consciousness together.
 
 [00:39:53] Art Bell:  
-Okay, good enough, maybe. So far, these really have been quite, you know, literate people explaining something that. Yeah, I you know otherwise you'd be called a nut, but they don't sound like nuts, not at all. So why do you suppose they're here? I mean, trust me when I tell you, there's no, short. This phone is just ringing off the hook. So there's all kinds of alien contact out there, or all kinds of some kind of contact going on out there. And so far, most of it good. Incidentally, in other words, everybody feeling they're benign so far, for the most part. First-time caller line, or actually, special line. You're on the air.
+Okay, good enough, maybe. So far, these really have been quite, you know, literate people explaining something that- Yeah, I- you know, otherwise you'd be called a nut, but they don't sound like nuts, not at all. So why do you suppose they're here? I mean, trust me when I tell you, there's no short- This phone is just ringing off the hook. So there's all kinds of alien contact out there, or all kinds of some kind of contact going on out there. And so far, most of it good. Incidentally, in other words, everybody feeling they're benign so far, for the most part. First-time caller line, or actually, special line. You're on the air.
 
 [00:40:40] Caller 5 (Victor):  
 Hello, this is Victor from Anaheim, California.
@@ -626,10 +626,10 @@ Hi, Victor.
 Okay, here's what happened to me. I'm an abductee. This was the second time I saw the aliens. It was, let me see, in 1994, April 2nd. I went to sleep at about 12 o'clock in the morning, and suddenly I became conscious. I couldn't move, and I had a very familiar vibration, sort of a feeling that's common to abductees, I believe. And I couldn't move, and all that, and the lights were off. I left them on before I went to sleep, and I saw these flashing lights. And my body started to float off to the side of my room, and I went. I physically floated through the door, down the hallway, and you know because I saw the aliens once before this, you know I and I've read a couple things.
 
 [00:41:37] Art Bell:  
-So Victor, you knew you weren't dreaming.
+So, Victor, you knew you weren't dreaming.
 
 [00:41:39] Caller 5 (Victor):  
-Absolutely, absolutely. Well, the first time I saw them, I was totally conscious. I woke up in the middle of night, but you know I don't want to sidetrack here. But you know as I floated down the room, I was very calm, like you hear in a lot of books that you're like un-, you know
+Absolutely, absolutely. Well, the first time I saw them, I was totally conscious. I woke up in the middle of night, but you know I don't want to sidetrack here. But you know as I floated down the room, I was very calm, like you hear in a lot of books that you're like un-, you know-
 
 [00:41:57] Art Bell:  
 A lot of-
@@ -653,7 +653,7 @@ Oh, sure.
 All right, we have a break coming, so I want you to stay right there.
 
 [00:44:31] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:12] Art Bell:  
 Indeed, so it's kind of interesting. In the first part of the show, I think you're seeing why people like the late Dr. Mack took abductees seriously. You know, you just these are pretty straight on, real sounding, calm. But you know, as you listen to these people, I mean, they sound like they really had this experience. They had contact with aliens. So many of them are claiming it, and so many of them don't sound nutty that it led people like Dr. Mack into wondering what it was all about, and they-and they're pretty smart people, not just the late Dr. Mack, but many others. They're not dummies, and they believe it's really going on-that we really are being visited. If you just tuned in, we have open lines with a special line-the so-called first-time caller line-reserved away for anybody who's had actual physical alien contact, and that's naturally led to, I guess, hearing from a lot of alleged abductees, and we are so far, and some pretty interesting ones at that. So that line, set aside especially for people, who have had actual physical contact. And the number is area code 775-727-1222. Other than that, it's open lines. And back now, to Victor. I believe Victor is correct, isn't it?
@@ -662,10 +662,10 @@ Indeed, so it's kind of interesting. In the first part of the show, I think you'
 Yes.
 
 [00:46:56] Art Bell:  
-Victor, you were going through, I recall, walls and
+Victor, you were going through, I recall, walls and-
 
 [00:47:01] Caller 5 (Victor):  
-Well doorways and that.
+Well, doorways and that.
 
 [00:47:02] Art Bell:  
 Doorways, and all kinds of things, just right invisibly, as though they were. Tell me, did you, when you went through something solid, was there any sense at all?
@@ -740,7 +740,7 @@ My God, you did.
 Galloway Township is kind of a rural area. We're on the outside of Atlantic City.
 
 [00:51:37] Art Bell:  
-Yes,
+Yes.
 
 [00:51:38] Caller 6 (Mike):  
 And we were dispatched. This going back in October, and I've been trying to call you. I'm glad I got through. I don't know if you've ever heard of the Jersey Devil? It's like an old wives' tale.
@@ -779,7 +779,7 @@ It looked like he hit a pole, like a fixed object.
 Oh, okay.
 
 [00:52:44] Caller 6 (Mike):  
-I mean, if a car hits a deer, you normally see like deer fur on the car, and maybe it rolls up and over the hood, or
+I mean, if a car hits a deer, you normally see like deer fur on the car, and maybe it rolls up and over the hood, or-
 
 [00:52:50] Art Bell:  
 Sure.
@@ -809,7 +809,7 @@ Or so large. You know, it was just there in the road. Yeah, he was right in the 
 How fast do you figure the car was going?
 
 [00:54:27] Caller 6 (Mike):  
-We didn't quiz him. We didn't have there was slight skid marks. I would probably say he was doing 50, 45, 50. You know, we didn't do a workup. There was no fatality.
+We didn't quiz him. We didn't have- there were slight skid marks. I would probably say he was doing 50, 45, 50. You know, we didn't do a workup. There was no fatality.
 
 [00:54:34] Art Bell:  
 Whatever was hit should have been real dead.
@@ -821,7 +821,7 @@ Oh yeah, if it was a deer, that's why we went back the next day. If he hit somet
 So you reported as possibly the Jersey Devil. Have you heard the end of this yet?
 
 [00:55:00] Caller 6 (Mike):  
-Well, this back in October, there was no follow-up. You know, I never heard from insurance companies or whatever. But
+Well, this back in October, there was no follow-up. You know, I never heard from insurance companies or whatever. But-
 
 [00:55:04] Art Bell:  
 I see. No, I meant your fellow officers. I mean, that would have gotten there. Certainly would have.
@@ -830,7 +830,7 @@ I see. No, I meant your fellow officers. I mean, that would have gotten there. C
 Well, I tell you, when we drive down that stretch road, everybody always says, you know, we're going a little slower, shining the spotlights because it's just, and you're out in the middle of nowhere. But I said that night as we're hooking up the car, taking it away, I'm getting a sense, you know, that something's watching me. You know, you just get that sixth sense as a cop that you're not alone out here. And I'm just like this was too strange because I couldn't figure out what he hit.
 
 [00:55:30] Art Bell:  
-Well,
+Well.
 
 [00:55:30] Caller 6 (Mike):  
 You know, if there was a deer, it would have been there.
@@ -896,7 +896,7 @@ Under what circumstances would he tell you something like that? I mean,
 Well, there was a situation that was going on at that time in South Korea that many of the Americans that were at Camp David was aware of. There was high racial tension at that particular time because of what was happening in the United States.
 
 [00:58:36] Art Bell:  
-Right,
+Right.
 
 [00:58:37] Caller 8:  
 And I was involved with a particular group of people that was involved in various investigations. Long story short, was that this gentleman who had contacted me very secretly had informed me that there were individuals on the base at the time that felt that my knowledge of certain things was injurious to them and that I was in danger. He informed me that the U.S. government was not going to allow anything to happen to me because I had a red file on me. That's the first time that I ever had access to that kind of information. What he did to confirm and verify that he was valid, there were things that he told me in a two-hour secret meeting that occurred within the livelihoods and the life of my family members that only could have been known by just family members. It's almost as if there was a taping device in the house or on the phone.
@@ -914,7 +914,7 @@ Okay, we don't have a lot of time, so you got to get a bottom line for it.
 Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena and Los Angeles in 2001, and people can look on the internet.
 
 [01:00:28] Art Bell:  
-Find out who you are by that means. Okay, so
+Find out who you are by that means. Okay, so-
 
 [01:00:31] Caller 8:  
 Exactly. Okay, so now what I want to tell you is this: is that I've had contact with several different species, energy forms, humanoid forms, bipedals that are not human-looking.
@@ -974,10 +974,10 @@ You've given us an awful lot to chew on.
 Oh, I was also to tell you this. You are this year, 2005. You and your wife. There is this evolvement that you have made in the last few years. You are now spiritually on the level for contact, and the woman who spoke about the cat that is coming to you, the tomcat that's coming to you. Let me. I want to let you know something. Is that through this particular entity that's coming, it's going to heighten your contact level, and when you are contacted-
 
 [01:04:27] Art Bell:  
-All right. Listen, you hold on. Okay, you hold on. We've got a break coming up. I don't know. I don't know if I bargained for all of this tonight. I'm getting far more than I bargained for already. That's this program though. Coast to Coast AM. From the high desert in the middle of the night. I'm Art Bell. Stay right where you are.
+All right. Listen, you hold on. Okay, you hold on. We've got a break coming up. I don't know. I don't know if I bargained for all of this tonight. I'm getting far more than I bargained for already. That's this program though. Coast to Coast AM. From the High Desert in the middle of the night. I'm Art Bell. Stay right where you are.
 
 [01:06:16] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:57] Art Bell:  
 It is. Good morning, everybody. How you doing? We're getting definitely a more than you bargain for show so far. We've got a special line open up for those who have had actual physical contact with aliens, one way or the other. And boy, we've been getting our money's worth. Anyway, if you'll stay right where you are, we have only just begun. So if I've got this straight, biological experiments to save just a little bit of mankind because of the dire things that are about to happen, and then I suppose the planet to be populated by-I don't know-some what, sir? Would you say some sort of half and halves?
@@ -1007,13 +1007,19 @@ I got two stories you can pick. One's the animal soul story, and the other one's
 Well, that's a hard choice, but I'll take the animal story.
 
 [01:09:51] Caller 9:  
-Okay, I used to live back in London, Ontario. I'm in British Columbia now, and my roommate had a bulldog, Brittany, really cool dog. Okay. So anyway, I ended up moving out west. I was out here for a few years, and one night I have this dream, and the dog's in a hallway or tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because like Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." Well, you should be dreaming about chicks, not dreaming about my dog, right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
+Okay, I used to live back in London, Ontario. I'm in British Columbia now, and my roommate had a bulldog, Brittany, really cool dog.
+
+[01:10:01] Art Bell:  
+Okay.
+
+[01:10:02] Caller 9:  
+So anyway, I ended up moving out west. I was out here for a few years, and one night I have this dream, and the dog's in a hallway or tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
 
 [01:10:51] Art Bell:  
 Oh, that's a good response.
 
 [01:10:53] Caller 9:  
-Yeah. Anyway, so I said, "Well, I was just concerned. It was awfully strange, right? It had been years." So he goes, "Well, my dog's in Windsor with my parents. Everything was cool." So I said, "Okay." So I go to work, come home. There's a message on the machine. Phone Dennis. So I call back, and he said, "Brittany had passed away that night."
+Yeah. Anyway, so I said, "Well, I was just concerned. It was awfully strange, right? It had been years." So he goes, "Well, my dog's in Windsor with my parents. Everything was cool." So I said, "Okay." So I go to work, come home. There's a message on the machine. "Phone Dennis." So I call back, and he said, "Brittany had passed away that night."
 
 [01:11:13] Art Bell:  
 Oh my goodness!
@@ -1118,7 +1124,7 @@ No. How old are you now?
 And I got my first implant in 1940. I have six implants, and three of them are vis- Four of them are visible. The last one was put in on the 16th of August by the ETs, the Greys.
 
 [01:14:19] Art Bell:  
-And this began. How early in your life, Roy?
+And this began- How early in your life, Roy?
 
 [01:14:23] Caller 10 (Roy):  
 Pardon?
@@ -1187,7 +1193,7 @@ Live in Santa Rosa.
 Okay. What's up, hon?
 
 [01:16:45] Caller 11 (Lynn):  
-Well, I wanted to call and let you know about an experience that happened about 25 years ago. I was coming home from work, and it was before the.
+Well, I wanted to call and let you know about an experience that happened about 25 years ago. I was coming home from work, and it was before the time change.
 
 [01:16:54] Art Bell:  
 You're going to have to yell at me a little bit. You're not too strong.
@@ -1199,7 +1205,7 @@ Okay. It was before the time change, so it was daylight.
 Right.
 
 [01:17:01] Caller 11 (Lynn):  
-I had just gotten off work and going home, and I came around the corner at up in the Mother Lode in Sonora, on Turnback Creek, and there was two cars behind me. And as I came around the corner up over the waterfall, there was a craft hovering over the waterfall, and I slammed on my brakes and looked in the rearview mirror so they wouldn't hit me, and I could see the guy's mouth open so far I could see down his throat, and the craft was hanging out in front of us over the waterfall.
+I had just gotten off work and going home, and I came around the corner at- up in the Mother Lode in Sonora, on Turnback Creek, and there was two cars behind me. And as I came around the corner up over the waterfall, there was a craft hovering over the waterfall, and I slammed on my brakes and looked in the rearview mirror so they wouldn't hit me, and I could see the guy's mouth open so far I could see down his throat, and the craft was hanging out in front of us over the waterfall.
 
 [01:17:32] Art Bell:  
 Oh my God!
@@ -1331,7 +1337,7 @@ Oh, I think so. I think if you have the choice, yes.
 So when you hear other people telling stories like the one you're telling right now, stories that are so fantastic, I guess some of it resonates with you because of what you did, right?
 
 [01:20:48] Caller 11 (Lynn):  
-Oh, absolutely. I believe that we have all kinds of entities that come into our Earth atmosphere around.
+Oh, absolutely. I believe that we have all kinds of entities that come into our Earth's atmosphere around.
 
 [01:20:57] Art Bell:  
 Did you hear the man who was talking about nuclear war a little while ago, and about some of humanity being saved, and some of the things that were coming?
@@ -1481,7 +1487,7 @@ Sure, you bet.
 All right. Actually, it's our nickel, so yes. Hold on. White Noise. It's coming.
 
 [01:28:34] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:16] Art Bell:  
 Ah, White Noise. I try to be very selective about those things that I really take the time to investigate and try to get to the bottom of. And I must tell you that EVP is one of those things that I just I really think there is something to it. I've looked so carefully at the technical aspects of those who collect EVP and what they do that it almost precludes chicanery. Now, not completely. There, I suppose there would always be something, but folks, there's really something to this. And then the Halloween show this last, where I had the opportunity to play something that most people never would have on commercial broadcast radio. About an hour and twenty minutes of the work of a man named George Meeks, who began, who actually built some fairly complex sound equipment that allowed the two-way communication with somebody who had passed on. It was remarkable. It stood the hair on the back of my neck straight up. And so here comes White Noise, the movie. Hollywood seems to follow fairly closely in many of the footsteps that we put in the dirt here. And I'm looking forward to that movie and what the rest of this caller has to say in a moment. Caller, I wonder if there is another universe, another place, another time, where everything is in essence backward. Had you considered that? Hello, still there?
@@ -1502,7 +1508,7 @@ Yes.
 And I was picking up typical statements. They weren't statements like dogs bark, the green grass, you know, trees have leaves. They were all statements that had direct references to some of the ancient names for Lucifer and Satan. None of them had anything to do with God, Jesus, or anything like that.
 
 [01:31:41] Art Bell:  
-All negative and
+All negative and-
 
 [01:31:43] Caller 13 (Bill):  
 Right. They were all negative, negative, and very, I guess you would say very damning statements.
@@ -1514,10 +1520,10 @@ Maybe that is the other side.
 Well, all of a sudden, during the taping of, like I said, I was playing the albums backwards and I was recording them through my cassette player. All of a sudden, I got statements that were being made directly to me by name. And the first statement I heard was: "Now that you found us, what are you going to do with it?"
 
 [01:32:11] Art Bell:  
-As though there's a whole I don't know army on the other side, a whole world on the other side, and you suddenly realize they were there and they knew that.
+As though there's a whole, I don't know, army on the other side, a whole world on the other side, and you suddenly realized they were there and they knew that.
 
 [01:32:22] Caller 13 (Bill):  
-It's like I had stumbled onto something that absolutely did whatever I had stumbled upon, whatever it was, it knew that I had entered into its realm.
+It's like I had stumbled onto something that absolutely did- whatever I had stumbled upon, whatever it was, it knew that I had entered into its realm.
 
 [01:32:32] Art Bell:  
 I hear you. So what?
@@ -1562,7 +1568,7 @@ From Europe? Well, that's right. You're on the international line. Can you tell 
 I am not at liberty to discuss that right now.
 
 [01:35:21] Art Bell:  
-All right,
+All right.
 
 [01:35:22] Caller 14 (Monty):  
 I can't do that.
@@ -1640,10 +1646,10 @@ Well, are you the spearhead of that movement?
 I'm attempting to uncover a conspiracy within the European Union to uproot and destroy all immortals.
 
 [01:38:26] Art Bell:  
-Well,
+Well.
 
 [01:38:26] Caller 14 (Monty):  
-This is the reason why Yushchenko was.
+This is the reason why Yushchenko was-
 
 [01:38:28] Art Bell:  
 Yeah, yeah, I can understand that mortals would want immortals taken off the face of the earth. I'm sure. I'm sure. So that was part of the reason for the poisoning. Well, it didn't work out, did it?
@@ -1655,7 +1661,7 @@ It was to confirm the fact that he is immortal.
 All right, I do appreciate your call. Thank you. So, obviously, I'm not going to record that. It can't be recorded. It didn't come during the official time. But he does say that immortals will become apparent to the world. 505 years, and from Europe. First-time caller. Oops, special line. You're on the air. Hello.
 
 [01:39:08] Caller 15:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:39:09] Art Bell:  
 Ah, well, it's quite a night. I'm doing all right.
@@ -1667,13 +1673,13 @@ I'm a first-time caller. I'm going to tell the story the best way I know how, an
 I'm bearing.
 
 [01:39:21] Caller 15:  
-I got out of truck driving school back in '95, and I was out of school for about eight months and trained with a driver. And then I got a. Used to take a lot of runs to Lubbock, Texas, and there's a highway down there called U.S. 1. It's a real lonely road to Lubbock.
+I got out of truck driving school back in '95, and I was out of school for about eight months and trained with a driver. And then I got a- Used to take a lot of runs to Lubbock, Texas, and there's a highway down there called U.S. 1. It's a real lonely road to Lubbock.
 
 [01:39:38] Art Bell:  
 Yes, sir.
 
 [01:39:39] Caller 15:  
-And yeah, I don't know. It was about 11, 12 o'clock at night, and I caught a bluish, greenish light off to the right of my trailer, and yeah, petrified, kind of a young guy at the time. And I pulled the trailer over to see, you know, exactly what it was. And
+And yeah, I don't know. It was about 11, 12 o'clock at night, and I caught a bluish, greenish light off to the right of my trailer, and yeah, petrified, kind of a young guy at the time. And I pulled the trailer over to see, you know, exactly what it was. And-
 
 [01:39:58] Art Bell:  
 Did you have a partner with you?
@@ -1751,7 +1757,7 @@ The best way I can explain it to you, Art, it's kind of like Christmas. You know
 Yes, yes. Well, sometimes, yes.
 
 [01:42:11] Caller 15:  
-That's the best way I can explain it. He was like he was. He said he wanted to show me something, or it. I shouldn't say he because I don't. I never saw it. But it wanted to show me something, and I kind of got the feeling that whatever this was was either a lonely or it's real hard, Art, to explain. But it's either it was really lonely or I was special, but I'm not special. So anyway, I you know I did exactly what it asked me to do. I came inside. When I walked in, it's kind of like a. You ever go to like one of those movies where I don't know exactly what they call them, but it's like a it's not a 3-D movie, but it's a dome movie, a dome shape like.
+That's the best way I can explain it. He was like he was. He said he wanted to show me something, or it. I shouldn't say he because I don't. I never saw it. But it wanted to show me something, and I kind of got the feeling that whatever this was was either a lonely or it's real hard, Art, to explain. But it's either it was really lonely or I was special, but I'm not special. So anyway, I you know I did exactly what it asked me to do. I came inside. When I walked in, it's kind of like a- You ever go to like one of those movies where I don't know exactly what they call them, but it's like a it's not a 3-D movie, but it's a dome movie, a dome shape like.
 
 [01:43:00] Art Bell:  
 Yes.
@@ -1766,7 +1772,7 @@ Right.
 Okay. Well, it said, "I want to show you something." And the best way I'm trying to try to make this as fast as I can because I know you got a short show. It showed me exactly what's going on with the Earth and what I'm fixing to tell you is probably going to blow your mind. But I'm you had a talk show on your show about three months ago, and the gentleman was high up in-I can't remember-was in the Air Force and the government or something. He was talking about how the Greys and the Blues were fighting between each other.
 
 [01:43:40] Art Bell:  
-Yes,
+Yes.
 
 [01:43:40] Caller 15:  
 The Blues had made the Greys, and the Greys became an experiment that went bad.
@@ -1778,7 +1784,7 @@ Okay.
 So anyway, so from what I gathered from this, I guess you want to call it video that I've seen these flashes, is that these two species are everything on Earth is a big chess game. Everything that we do, how the governments ran, what things are going on-it's the Blue and Greys fighting between each other.
 
 [01:44:08] Art Bell:  
-It's all, or so we're like puppets on a string-is what you're saying?
+It's all, or- so we're like puppets on a string, is what you're saying?
 
 [01:44:13] Caller 15:  
 Yeah, and it's like the Blues are like the good people, and the Greys are like the bad people. The Greys want to intentionally hurt, and the Blues are like trying to stop something that they know that they've done, and they're trying to stop it.
@@ -1787,7 +1793,7 @@ Yeah, and it's like the Blues are like the good people, and the Greys are like t
 Well, you said you knew what was going to happen to Earth. You were shown what would happen to Earth. What was that?
 
 [01:44:34] Caller 15:  
-All right, I know it's probably cheap for me to call up and say to you that I think that if I say it, that it's probably going to scare a lot of people, and I don't want to go that route with you. But I know it's your show, so I mean, if you
+All right, I know it's probably cheap for me to call up and say to you that I think that if I say it, that it's probably going to scare a lot of people, and I don't want to go that route with you. But I know it's your show, so I mean, if you-
 
 [01:44:45] Art Bell:  
 Just tell me the truth, sir, what were you shown?
@@ -1820,7 +1826,7 @@ That would be me.
 How are you, sir?
 
 [01:45:59] Art Bell:  
-Quite well. And what is your?
+Quite well. And what is your-
 
 [01:46:01] Caller 16 (Pat):  
 I'd like to extend a Happy New Year to you. And my name is Pat, and I'm calling from New York City.
@@ -1856,7 +1862,7 @@ Speak up good and loud because you're real soft.
 Oh, sorry.
 
 [01:46:27] Art Bell:  
-That's all right. Just do the.
+That's all right. Just do the-
 
 [01:46:28] Caller 16 (Pat):  
 I had an experience August 18, 1988. I was going to get some cough medicine for my child at about ten o'clock at night. I discovered that I didn't have any more, and he had a cold. I had gone downstairs, and I went outside, and I noticed that there was a mist. Well, for some reason or another, while observing the mist, I happened to look up, and I saw something that is to this day the most beautiful thing that I've ever seen in my life.
@@ -1871,7 +1877,7 @@ Yes.
 Okay.
 
 [01:47:02] Caller 16 (Pat):  
-And so I attempted to walk across the street, and I live in an area where there's a four-lane area, traffic going in four different directions. For whatever reason, I was so enamored by what I was looking at, I attempted to cross the street, and I felt a car go past me very quickly. At that point, I attempted to walk across, and I'm still looking at this thing. And what I see is a huge craft, but it was shaped sort of like black diamonds, because it's in the evening, and I'm looking at this thing, and I'm so enamored with it. And I attempt to turn around to say to someone, "Do you see this?" And what I noticed was there was no people on the street, no more traffic, and I was just stunned. But I was just so enamored by what I was looking at. At one point, I started to wish that someone else could see it. But as far as I
+And so I attempted to walk across the street, and I live in an area where there's a four-lane area, traffic going in four different directions. For whatever reason, I was so enamored by what I was looking at, I attempted to cross the street, and I felt a car go past me very quickly. At that point, I attempted to walk across, and I'm still looking at this thing. And what I see is a huge craft, but it was shaped sort of like black diamonds, because it's in the evening, and I'm looking at this thing, and I'm so enamored with it. And I attempt to turn around to say to someone, "Do you see this?" And what I noticed was there was no people on the street, no more traffic, and I was just stunned. But I was just so enamored by what I was looking at. At one point, I started to wish that someone else could see it. But as far as I could see-
 
 [01:47:57] Art Bell:  
 Pat, I want you to hold on. All right?
@@ -1880,13 +1886,13 @@ Pat, I want you to hold on. All right?
 Sure.
 
 [01:48:00] Art Bell:  
-All right, good. Stay right there. We're oh, this is quite a story, right in the middle of New York City. I tell you, ask for it, it definitely comes. This is a doozy. I'm Art Bell.
+All right, good. Stay right there. We're- oh, this is quite a story, right in the middle of New York City. I tell you, ask for it, it definitely comes. This is a doozy. I'm Art Bell.
 
 [01:50:10] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:50] Art Bell:  
-Oh, what a night so far! We started out with open lines and a special line for anybody who's had actual physical alien contact, and it's been absolutely overwhelming. It's been incredible. So we'll continue that line for those only, and I suppose anybody else if you can get through on other lines. Otherwise, open lines and anything you want to talk about. A surprise a minute-that's for sure.
+Oh, what a night so far! We started out with open lines and a special line for anybody who's had actual physical alien contact, and it's been absolutely overwhelming. It's been incredible. So we'll continue that line for those only, and I suppose anybody else if you can get through on other lines. Otherwise, open lines and anything you want to talk about. A surprise a minute, that's for sure.
 
 [01:51:36] Art Bell:  
 You know, we have a really cool feature on the website that allows you to send me messages on the computer, instant messages, and you know I watch them. And Dan in Saginaw, Michigan, this is a beauty. He says, "Hey, Art, if you or your listeners could help, this AM of 11/30/03, I was awakened by a strong, a deep, strong voice which said simply, 'You have 910 days left.' I knew this meant to live. Now this takes me to the date of 5/27/06. I'm 33, married with four young boys, and worried." Anybody ever have anything like that? That's pretty weird, as is the story Pat was telling us from New York City. Pat, welcome back.
@@ -1937,7 +1943,7 @@ The world was-
 Everything was back. I just was absolutely flushed with embarrassment, so much so that I forgot to get the cough medicine. I go back home, and my child says to me, "Where have you been?"
 
 [01:55:39] Art Bell:  
-Yes, well,
+Yes, well.
 
 [01:55:40] Caller 16 (Pat):  
 And I said, "Well, I was only gone for a few minutes." He said, "No, you've been gone for three hours."
@@ -2006,7 +2012,7 @@ No, I'm asthmatic.
 Oh, okay. All right, Al. In that case, just relax and tell us what you have to tell us.
 
 [01:58:49] Caller 17 (Al):  
-Okay, I've kind of been listening. This first time I've ever really turned to your station. My brother-in-law had told me about it. I turned in last week. Of course, we had the tsunami last week, so
+Okay, I've kind of been listening. This first time I've ever really turned to your station. My brother-in-law had told me about it. I turned in last week. Of course, we had the tsunami last week, so-
 
 [01:59:00] Art Bell:  
 Yes.
@@ -2057,19 +2063,19 @@ Okay, but you have a very earthly asthma, so that was in an entirely different l
 How you doing?
 
 [02:02:03] Art Bell:  
-Hello. Hey,
+Hello. Hey.
 
 [02:02:04] Caller 18 (Dale):  
 How's it going?
 
 [02:02:05] Art Bell:  
-You just barely got on the air. So what do you do? Put down the phone and walk away?
+You just barely got on the air. So what did you do? Put down the phone and walk away?
 
 [02:02:09] Caller 18 (Dale):  
 Yeah, almost lost it, man. Sorry about that. Oh man.
 
 [02:02:12] Art Bell:  
-Your first. What is your first name?
+Your first- What is your first name?
 
 [02:02:14] Caller 18 (Dale):  
 Dale.
@@ -2102,7 +2108,7 @@ No, it was square, like a bar of gold. You know, but it looked like a lighting b
 Right, right. Only no wires.
 
 [02:03:04] Caller 18 (Dale):  
-Yes, no wires. And I moved it in a. I went to put it back after I cleaned up the place. Looked like it'd been sitting there for years. And well, I was told later. I found out from my boss that he got this device from a friend who worked in the Chicago Police Department. I was in the Chicago area at the time.
+Yes, no wires. And I moved it in a- I went to put it back after I cleaned up the place. Looked like it'd been sitting there for years. And well, I was told later. I found out from my boss that he got this device from a friend who worked in the Chicago Police Department. I was in the Chicago area at the time.
 
 [02:03:20] Art Bell:  
 Right.
@@ -2129,7 +2135,7 @@ Boy, that's a new one on me.
 Yeah, I never heard of it. I'm like, this thing's old, you know, and it's like sheet metal stamped, and it had no openings anywhere.
 
 [02:04:28] Art Bell:  
-So you're telling me.
+So you're telling me-
 
 [02:04:28] Caller 18 (Dale):  
 I couldn't tell how it was held together, nothing, you know.
@@ -2174,16 +2180,16 @@ You know, and he's like, I asked, and I said, "Oh yeah, we used it in our stock 
 Well, they sure are going to the select few, then, aren't they?
 
 [02:05:13] Caller 18 (Dale):  
-Yes. So apparently, he got it from a friend of his. I don't know how he got it, but
+Yes. So apparently, he got it from a friend of his. I don't know how he got it, but-
 
 [02:05:17] Art Bell:  
 Well, that's a whale of a story.
 
 [02:05:19] Caller 18 (Dale):  
-So he had it since the '60s. I imagine, I estimated because they had some trophies when they used to race stock cars, and I was working there in '78. So
+So he had it since the '60s. I imagine, I estimated because they had some trophies when they used to race stock cars, and I was working there in '78. So-
 
 [02:05:26] Art Bell:  
-All right, all right, got it, sir. Thank you very much. Take care. That's pretty cool. If there really is something like that, and the properties he described, as he would turn it harder, it would become harder to turn. Would, if you think about it, apply to the use that he claimed it was being used for? But you would think, if the police and certain civilian agencies or whatever knew about this device, that we would all know about it, right? Wouldn't that be big headlines? International line, You're on the air. Hello.
+All right, all right, got it, sir. Thank you very much. Take care. That's pretty cool. If there really is something like that, and the properties he described, as he would turn it harder, it would become harder to turn. Would, if you think about it, apply to the use that he claimed it was being used for? But you would think, if the police and certain civilian agencies or whatever knew about this device, that we would all know about it, right? Wouldn't that be big headlines? International line, you're on the air. Hello.
 
 [02:05:58] Caller 19 (Mike):  
 Hey, Art. How's it going?
@@ -2198,7 +2204,7 @@ I'm in Rochester, Michigan. My name is Mike.
 Mike, you're on my international line.
 
 [02:06:06] Caller 19 (Mike):  
-Yeah, I'm sorry. I was trying to write down some other numbers, but
+Yeah, I'm sorry. I was trying to write down some other numbers, but-
 
 [02:06:09] Art Bell:  
 Okay. Well, I'm going to have to ask you to. Well, I'm sorry. I'm going to have to ask you to call one of the other numbers, Mike. And that's for people outside the country only, like our 505-year-old immortal friend in Europe. You see, it's very hard for them to get through. So if I don't strictly enforce that, I'm in trouble. Okay, on our special line, you are on the air. Hello.
@@ -2213,13 +2219,13 @@ I'm all right, sir. Sounds like you're shuffling the phone in your hand. You're 
 Let me go ahead. I'm sorry. I was using a wireless headset.
 
 [02:06:45] Art Bell:  
-Never ever do that.
+Never, ever do that.
 
 [02:06:47] Caller 20 (Philip):  
 All right, all right, I got you. But my name is Philip. I'm calling from Los Angeles.
 
 [02:06:52] Art Bell:  
-All right, Philip,
+All right, Philip.
 
 [02:06:52] Caller 20 (Philip):  
 Listening to you on XM 165.
@@ -2240,13 +2246,13 @@ You know, and the thing is, I've had contact with other children who were born o
 All right. How do you know, Philip - it's an obvious question - that you were born on an alien world?
 
 [02:07:23] Caller 20 (Philip):  
-Because my father is an alien. His name is Ra. I'm sorry. Maybe I shouldn't point out his name, but he actually lives here on Earth with me. My mother, yeah, my mother decided to stay behind on her homeworld, and I don't really know how to translate its name to your language. So the best I could translate it like initials, like A, the number two, and M. Okay.
+Because my father is an alien. His name is Ra. I'm sorry. Maybe I shouldn't have pointed out his name, but he actually lives here on Earth with me. My mother, yeah, my mother decided to stay behind on her homeworld, and I don't really know how to translate its name to your language. So the best I could translate it like initials, like A, the number two, and M. Okay.
 
 [02:07:53] Art Bell:  
 Huh.
 
 [02:07:53] Caller 20 (Philip):  
-So, anyways, I was born in the alien world, and when I came here to this planet,
+So, anyways, I was born in the alien world, and when I came here to this planet-
 
 [02:07:59] Art Bell:  
 Well, that makes you an alien.
@@ -2255,7 +2261,7 @@ Well, that makes you an alien.
 Yes. Well,
 
 [02:08:01] Art Bell:  
-You are an alien, and
+You are an alien, and-
 
 [02:08:03] Caller 20 (Philip):  
 I guess you know.
@@ -2264,10 +2270,10 @@ I guess you know.
 No guessing. No, no guessing.
 
 [02:08:07] Caller 20 (Philip):  
-No guess.
+No guessing.
 
 [02:08:08] Art Bell:  
-Ra would agree with me. You're, you either are or you aren't.
+Ra would agree with me. You're- you either are or you aren't.
 
 [02:08:13] Caller 20 (Philip):  
 Yes. Okay. I guess I'm an alien.
@@ -2279,7 +2285,7 @@ No little bit of pregnant on this kind of deal.
 Right.
 
 [02:08:16] Art Bell:  
-All right, so you are from what planet do you originate?
+All right, so you are from- what planet do you originate?
 
 [02:08:20] Caller 20 (Philip):  
 Well, like I said, it's hard to pronounce the name of it.
@@ -2315,10 +2321,10 @@ Listen, Philip, it's a great place to hang everybody up. I've got to because it'
 I could. Yes.
 
 [02:09:29] Art Bell:  
-All right then. I'm charging you with holding on. Stay right where you are. Trust me. We will be right back. Couldn't ever miss the end of this story. From the high desert in the middle of the night. This is Coast to Coast AM. I'm Art Bell.
+All right then. I'm charging you with holding on. Stay right where you are. Trust me. We will be right back. Couldn't ever miss the end of this story. From the High Desert in the middle of the night. This is Coast to Coast AM. I'm Art Bell.
 
 [02:11:43] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:25] Art Bell:  
 And it's a burner. I'll tell you, even if you've never taken a ride, you're on board with lots of people who have. Good morning, I'm Art Bell. We began the program, beginning of the show, by asking for anybody who's had physical alien contact to call our special number, which, by the way, is area code 775-727-1222, and boy, have we been getting some hits! EVP, boy, that is one I have got to catch. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM, and here once again is Philip, whose dad is Ra, who's from another planet.
@@ -2339,7 +2345,7 @@ What do you mean by weird eating habits? For example, what?
 Not really eating habits, just weird desires. The whole, I can tell you, as a matter of fact, the whole pickles and ice cream thing that originated from kids who were born on distant planets who came back to Earth.
 
 [02:14:02] Art Bell:  
-No kidding,
+No kidding.
 
 [02:14:03] Caller 20 (Philip):  
 It did. And my thing, when I turned 13, it'll hit you. It'll hit alien kids at any age between oh, I'd say about 11 to about 15, and I'm 21 now. When I was 13, I had the most unusual craving for maple bacon. It was really weird.
@@ -2363,7 +2369,7 @@ All right. Well, that lady impressed me mightily. I mean, there was just I don't
 Well, you're an expert at listening to stories, so you would know.
 
 [02:15:06] Art Bell:  
-Yeah, it just came through as absolutely real, and it obviously resonated with you. So, what do you mean you had this?
+Yeah, it just came through as absolutely real, and it obviously resonated with you. So, what do you mean you had this story?
 
 [02:15:11] Caller 21 (Diane):  
 Well, 20 years ago, on my 30th birthday, I went up the street to take my dog for a walk to this park.
@@ -2372,13 +2378,13 @@ Well, 20 years ago, on my 30th birthday, I went up the street to take my dog for
 Right.
 
 [02:15:20] Caller 21 (Diane):  
-And I was standing in the middle of the park on this baseball field, and I was just looking up at the sky. When the next thing I knew, I was across the street from this park, and I knew the streets very well. Cross the street, and up on the hill, and my back was turned, and I was looking up at the sky.
+And I was standing in the middle of the park on this baseball field, and I was just looking up at the sky. When the next thing I knew, I was across the street from this park, and I knew the streets very well. Across the street, and up on the hill, and my back was turned, and I was looking up at the sky.
 
 [02:15:41] Art Bell:  
 Yes.
 
 [02:15:42] Caller 21 (Diane):  
-And I see these three most beautiful colored things, and they were gigantic. The one on the left was a ship. It was a dark ship, and it was just glowing. But in front of it was, I guess you would call it a maritime wheel. And then on the bottom, you know, I can only describe on the bottom of the ship. It was on one of those, like in the 14th century or something, on a stem like deal, like
+And I see these three most beautiful colored things, and they were gigantic. The one on the left was a ship. It was a dark ship, and it was just glowing. But in front of it was, I guess you would call it a maritime wheel. And then on the bottom, you know, I can only describe on the bottom of the ship. It was on one of those, like in the 14th century or something, on a stem-like deal, like
 
 [02:16:10] Art Bell:  
 An old sailing ship.
@@ -2402,10 +2408,10 @@ Oh, many of these things do. And then the third thing was about, as I remember, 
 Well, what- You think so? That other lady said that, yeah, when she got back, the world, the streets, the cars, the buzz of New York City-it was all back. But during that time, it was all gone. Same thing, huh?
 
 [02:17:27] Caller 21 (Diane):  
-Never forget what I saw.
+I'll never forget what I saw.
 
 [02:17:29] Art Bell:  
-And you're not suffering, you know, from some delusion or it wasn't a dream.
+And you're not suffering, you know, from some delusion or it wasn't a dream?
 
 [02:17:38] Caller 21 (Diane):  
 No, no, no. And when I was back in the park, I just walked quietly home, not shaken, but just something that had happened to me. And then, in the 20 years of having out-of-body experiences, I realized
@@ -2468,7 +2474,7 @@ I had gone to bed.
 All right.
 
 [02:19:22] Caller 22 (Sandy):  
-And all of a sudden, I'm going to this tunnel with all these little brick-colored bricks alongside of it. They were lit up in different colors, and
+And all of a sudden, I'm going to this tunnel with all these little brick-colored bricks alongside of it. They were lit up in different colors, and-
 
 [02:19:35] Art Bell:  
 Why is this real, Sandy? Why is this not a dream?
@@ -2486,7 +2492,7 @@ Before this happened, I was afraid of death. You couldn't even say casket or cre
 Sorry.
 
 [02:19:59] Caller 22 (Sandy):  
-And I was really close to him, and so I was. It really affected me, you know, and so I was really, really afraid of death, and just really bad. And
+And I was really close to him, and so I was. It really affected me, you know, and so I was really, really afraid of death, and just really bad. And-
 
 [02:20:12] Art Bell:  
 So you had a near-death experience.
@@ -2516,10 +2522,10 @@ Yeah. Oh, yeah. Yes, I did. I did realize that they were dead. Yeah, but it was 
 Was there anything you had done that night to have brought this on?
 
 [02:24:45] Caller 22 (Sandy):  
-No, I was perfectly healthy. I was perfectly healthy. I have no idea why I died or if how I died, but
+No, I was perfectly healthy. I was perfectly healthy. I have no idea why I died or if how I died, but-
 
 [02:24:59] Art Bell:  
-Well, that's a. I'll tell you, it's a fascinating story, and I thank you for calling. And it's a classic near-death experience, that's for sure. But I don't know, you know, if Matthew Alper were here, you know what he'd say, right? He'd say that the human's greatest fear is the fear of mortality, the fear of death, that we don't know what's on the other side, and that any experience like the one the young lady described would be the brain's natural way of protecting itself, or even of, in her case, dealing with her father's death. So I think you have to take that story, fascinating as it was, and put it in a gray box and say, "I don't know." There's some people in ufology that do that. I like that analogy. You kind of take it in the gray box and go, you know, on the one hand, it sounded like a really classic NDE story, didn't it? But on the other side of the coin, you can see how her brain would have been stressed to produce exactly what she just told us about. I don't doubt for a second that she experienced it. I'm just trying to put together what she experienced. International line, you're on the air. Hi.
+Well, that's a- I'll tell you, it's a fascinating story, and I thank you for calling. And it's a classic near-death experience, that's for sure. But I don't know, you know, if Matthew Alper were here, you know what he'd say, right? He'd say that the human's greatest fear is the fear of mortality, the fear of death, that we don't know what's on the other side, and that any experience like the one the young lady described would be the brain's natural way of protecting itself, or even of, in her case, dealing with her father's death. So I think you have to take that story, fascinating as it was, and put it in a gray box and say, "I don't know." There's some people in ufology that do that. I like that analogy. You kind of take it in the gray box and go, you know, on the one hand, it sounded like a really classic NDE story, didn't it? But on the other side of the coin, you can see how her brain would have been stressed to produce exactly what she just told us about. I don't doubt for a second that she experienced it. I'm just trying to put together what she experienced. International line, you're on the air. Hi.
 
 [02:26:10] Caller 23 (Al):  
 Well, hello there. How are you?
@@ -2546,7 +2552,7 @@ Hi. How are you?
 All right.
 
 [02:26:20] Caller 23 (Al):  
-Good. I'm not really gonna tell you any stories. I'm just curious on the curiosity basis here. Would you, on that hole in Siberia, where they heard the hell hole or whatever you want to call it?
+Good. I'm not really gonna tell you any stories or anything. I'm just curious on the curiosity basis here. Would you, on that hole in Siberia, where they heard the hell hole or whatever you want to call it?
 
 [02:26:32] Art Bell:  
 Yes.
@@ -2561,7 +2567,7 @@ Oh, sir. I don't know. I don't think so. I really think that. I think that the s
 Probably.
 
 [02:27:02] Art Bell:  
-And frankly, after hearing it, and you know what it sounds like, I'm sure. Been a very long time since I played this. I don't know, sir. Would you volunteer to go down take a look at that?
+And frankly, after hearing it, and you know what it sounds like, I'm sure. It's been a very long time since I played this. I don't know, sir. Would you volunteer to go down and take a look at that?
 
 [02:27:44] Caller 23 (Al):  
 Well, I wouldn't. If it was through a camera, I probably would.
@@ -2615,7 +2621,7 @@ Well, yeah, we know that contrails exist, and we to some degree we know the make
 One week before you interviewed William Thomas in Canada, George Noory interviewed Mark Purdey in Great Britain, and that was on September 7, 2004. And Purdey said mad cow disease is caused by barium and aluminum poisoning.
 
 [02:29:08] Art Bell:  
-Ah, all right. Well, I see then how you reach that conclusion. I don't know. I don't know, but I would say this: if that was the causative agent, then you would think that mad cow would have been detected across wide swaths of America. Certainly, the beef part of America where they've been noted, and I think we have not yet detected so much as one case of mad cow in the U.S. Just a wild shot in the dark there. First-time caller line. Whoops! Special line. You're on the air. Hello.
+Ah, all right. Well, I see then how you reached that conclusion. I don't know. I don't know, but I would say this: if that was the causative agent, then you would think that mad cow would have been detected across wide swaths of America. Certainly, the beef part of America where they've been noted, and I think we have not yet detected so much as one case of mad cow in the U.S. Just a wild shot in the dark there. First-time caller line. Whoops! Special line. You're on the air. Hello.
 
 [02:29:41] Caller 25 (Ron):  
 Hello, Art.
@@ -2654,7 +2660,7 @@ And time, I was about seven years old, I think, and my parents used to send the 
 Hold that thought, Ron. Hold that thought. We'll bring you back after the break. It is coming as inevitably as the sun in the morning. Ah, I'll be in bed by then, of course.
 
 [02:33:52] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:34] Art Bell:  
 Oh, doesn't music sometimes just set the mood so well? Good morning, everybody. I'm Art Bell, and if you just tuned in, you're late. We began by, I don't know, sort of beckoning with open lines and a special line for anybody who's had actual physical alien contact. And oh my, what it's brought! Well, all right, back to our first-time caller line. Just wide open this night. Hello there.
@@ -2666,13 +2672,13 @@ Hey Art. Okay, well as we're saying, as my two brothers, as they were heading ba
 You were getting deeper.
 
 [02:35:25] Caller 25 (Ron):  
-Yeah, well, it wasn't that deep, really. And what it was is there was a drop-off. There was a real deep drop-off, and my brothers were doing it to scare me, and they just wanted, you know, just as brothers do. And but as my aunt and uncle were calling us back into shore for lunch, they, you know, they started heading in, and I started going out a little bit deeper, just seeing if they were telling the truth that it still wasn't that deep.
+Yeah, well, it wasn't that deep, really. And what it was is there was a drop-off. There was a real deep drop-off, and my brothers were doing it to scare me, and they just wanted, you know, just as brothers do. And but as my aunt and uncle were calling us back into shore for lunch, they, you know, they started heading in, and I started going out a little bit deeper, just seeing if they were telling me the truth that it still wasn't that deep.
 
 [02:35:47] Art Bell:  
 And?
 
 [02:35:48] Caller 25 (Ron):  
-Well, Art, as soon as I stepped on this rock, and I took one more step, I dropped like a rock, and it was over my head. But I was just, I think, like I said, six or seven, so I wasn't that tall, and the water wasn't really that deep, but it was deeper than I was tall. And all I can remember, and I mean, and I can actually remember it like it was yesterday. And this is the honest to God truth, and I haven't talked, told many people about this. Some family, but not very many people. But I remember just going straight down into that water and looking up with my eyes open, and just seeing the sun through the water, and then seeing a figure, a silhouette of somebody coming, you know, through the sun, through the sunlight, just reaching through the water and grabbing me by the wrist and pulling me out of the water and setting me back up on top of this rock. And it was a girl. It was a young girl. When I got out of the water, it was a young girl, and I was, I wasn't scared. I wasn't panicking, but as soon as she set me back on top of that rock, I looked at her and I started going to shore, and I got about 5, 10 feet and I turned around and looked, and there was nobody there. I mean, there was not one person around. There was no girl.
+Well, Art, as soon as I stepped on this rock, and I took one more step, I dropped like a rock, and it was over my head. But I was just, I think, like I said, six or seven, so I wasn't that tall, and the water wasn't really that deep, but it was deeper than I was tall. And all I can remember, and I mean, and I can actually remember it like it was yesterday. And this is the honest-to-God truth, and I haven't talked, told many people about this. Some family, but not very many people. But I remember just going straight down into that water and looking up with my eyes open, and just seeing the sun through the water, and then seeing a figure, a silhouette of somebody coming, you know, through the sun, through the sunlight, just reaching through the water and grabbing me by the wrist and pulling me out of the water and setting me back up on top of this rock. And it was a girl. It was a young girl. When I got out of the water, it was a young girl, and I was, I wasn't scared. I wasn't panicking, but as soon as she set me back on top of that rock, I looked at her and I started going to shore, and I got about 5, 10 feet and I turned around and looked, and there was nobody there. I mean, there was not one person around. There was no girl.
 
 [02:37:00] Art Bell:  
 Guardian angel?
@@ -2696,13 +2702,13 @@ I didn't. I went back to shore.
 I understand.
 
 [02:37:30] Caller 25 (Ron):  
-Yeah, but it wasn't like I was. I don't know. I wasn't trying to hide it. I wasn't. I just was calm about it, and it was just really strange to me. And for years and years, I didn't say anything. And I finally told a couple of my brothers, told them about it, and I told my mom and just you know. But it's not something that I go and tell you know talk about all the time. But it was just something that I am absolutely 100%, honest to God, know happened to me. These things do happen.
+Yeah, but it wasn't like I was. I don't know. I wasn't trying to hide it. I wasn't. I just was calm about it, and it was just really strange to me. And for years and years, I didn't say anything. And I finally told a couple of my brothers, told them about it, and I told my mom and just you know. But it's not something that I go and tell- you know, talk about all the time. But it was just something that I am absolutely 100%, honest to God, know happened to me. These things do happen.
 
 [02:37:59] Art Bell:  
 It's good enough for me.
 
 [02:38:01] Caller 25 (Ron):  
-And it's just it happens. So people should believe that these things do happen.
+And it's just- it happens. So people should believe that these things do happen out there.
 
 [02:38:06] Art Bell:  
 Because they do. Thank you very much for the call. You see, these are pretty well grounded people. Simply, I guess, willing to tell their stories because other people are telling their stories. It's quite remarkable how that promulgates, you know, the way it spreads when people hear others telling stories that they normally just wouldn't tell. It opens them up. It has a way of just really opening them up. The similarity of the experiences does that. Wildcard line, you're on the air. Hello.
@@ -2759,7 +2765,7 @@ Big controversy about lasers now. I'm sure you know.
 Yeah, but there was a lot of stuff going on over there at the time. There was big. There was it was in the front page of the news and the newspaper and of files being missing. This technology is going on over there.
 
 [02:41:42] Art Bell:  
-But you, for example, you're really telling me you heard scientists discussing
+But you, for example, you're really telling me you heard scientists discussing-
 
 [02:41:48] Caller 26 (Jesse):  
 Engineers.
@@ -2798,10 +2804,10 @@ Last year, you talked to Bob Lazar.
 That's right.
 
 [02:43:20] Caller 27:  
-And I don't remember what month or anything, but last Sunday you did an encore presentation
+And I don't remember what month or anything, but last Sunday you did an encore presentation-
 
 [02:43:26] Art Bell:  
-Of that. Yes.
+Of that, yes.
 
 [02:43:28] Caller 27:  
 Yes, and he mentioned that he helped a company called Testor.
@@ -2810,7 +2816,7 @@ Yes, and he mentioned that he helped a company called Testor.
 That's right.
 
 [02:43:34] Caller 27:  
-On a
+On a-
 
 [02:43:35] Art Bell:  
 Develop a model, which I happen to have one of right here. Yes.
@@ -2819,16 +2825,16 @@ Develop a model, which I happen to have one of right here. Yes.
 Yes. Now I was wondering, is there any way that I can get one?
 
 [02:43:43] Art Bell:  
-You know, there is a pretty interesting question. I don't know if they're still available or not. I would imagine. I don't know. I'm really not sure. I don't know the answer to that question. But go to Amazon or something and put in Testor saucer. I don't know if they're still available. I don't think so. But I don't want to say sure because I don't know. Oh, I'm sure you'll find one.
+You know, there is a pretty interesting question. I don't know if they're still available or not. I would imagine. I don't know. I'm really not sure. I don't know the answer to that question. But go to Amazon or something and put in Testors saucer. I don't know if they're still available. I don't think so. But I don't want to say for sure because I don't know. Oh, I'm sure you'll find one.
 
 [02:44:08] Caller 27:  
 Yeah, but where would I look?
 
 [02:44:09] Art Bell:  
-I just told you. Go to `Amazon.com` or not Amazon, but what is it? The auction site. You know what I'm talking about.
+I just told you. Go to `amazon.com` or not Amazon, but what is it? The auction site. You know what I'm talking about.
 
 [02:44:18] Caller 27:  
-Ah, yeah, but that-I don't understand that thing. Every time I go there-
+Ah, yeah, but that- I don't understand that thing. Every time I go there-
 
 [02:44:23] Art Bell:  
 eBay. Thank you.
@@ -3014,7 +3020,7 @@ Yes, and the judge said, "You know, I've never really seen this before."
 Well, we're going to end this tonight on an up note. I can tell. So, describe it again. Little gold.
 
 [02:51:51] Caller 30 (Donna):  
-It was just like you know there was little gold flecks, like little glitter falling,
+It was just like, you know, there was little gold flecks, like little glitter falling-
 
 [02:51:55] Art Bell:  
 Just from the sky?
@@ -3047,4 +3053,4 @@ Well, little gold flecks at such a moment, that's a good omen, my dear. Listen, 
 Thank you. Bye.
 
 [02:52:31] Art Bell:  
-It's been such pleasure spending the weekend with you. And here's the gal with just the right words to take us out of here from the high desert where we do biz in the middle of the night. Good night.
+It's been such a pleasure spending the weekend with you. And here's the gal with just the right words to take us out of here from the High Desert where we do biz in the middle of the night. Good night.
