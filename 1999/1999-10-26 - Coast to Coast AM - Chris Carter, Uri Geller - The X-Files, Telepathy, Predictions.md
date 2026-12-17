@@ -1157,7 +1157,7 @@ I have to be neutral. I helped England. Now I'm going to help Scotland. It's fun
 You really could get in trouble for that kind of thing, or hold it right there. The rest of the world's very sensitive about their soccer, really sensitive. I'm Art Bell. This is Coast to Coast AM.
 
 [01:36:52] Ross Mitchell:  
-From west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:27] Art Bell:  
 Do you believe in miracles, prayer, what we're doing right now-do you think they're the same thing? We'll ask a little bit about that. Oh, just a couple of quick questions for Uri Geller, then we're back to the phones. Uri, if you can make a watch start, can you make a watch stop?
