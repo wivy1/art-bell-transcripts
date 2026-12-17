@@ -87,18 +87,15 @@ All right. Why is it based on fifty-two? In other words, what science is behind 
 Okay. Well, this is what the whole key to the to the whole subject is. Okay. The Mayan calendar basically has a sacred calendar and a civil calendar. The sacred calendar is a two hundred and sixty-day calendar, and the civil calendar is a three hundred and sixty-day calendar, and the Maya depicted these two calendars like two cogs that were running together, simultaneously, parallel running, and then they synchronized with the same dates every 52 years. So, so if you take if you if you take your 52 as your base number, which it is, then a 52-day cycle is one 365th of a 52-year cycle. So a 52 days is the equivalent of one year in the 52-year cycle. So the calendar is based on the number 52, and there's been a lot of discussions. There's been a lot of debates. Why, why this number fifty-two? What's so important about this number fifty-two?
 
 [00:18:08] Art Bell:  
-Well, I would like to tell you that I now understand, but I don't. So, well,
+Well, I would like to tell you that I now understand, but I don't. So-
 
 [00:18:13] Krsanna Duran:  
-Let me tell you what I discovered.
-
-[00:18:15] Unknown Speaker 1:  
-Well,
+Well, let me tell you what I discovered.
 
 [00:18:15] Art Bell:  
-Right, hold on. I, I ate the this last half hour alive. I had so many announcements. So we're at a break point, and we will come back, and we will find out what fifty-two means. All right.
+Well, right, hold on. I ate this last half hour alive. I had so many announcements. So we're at a break point, and we will come back, and we will find out what fifty-two means. All right.
 
-[00:18:27] Unknown Speaker 2:  
+[00:18:27] Unknown Speaker 1:  
 It's
 
 [00:18:27] Krsanna Duran:  
@@ -108,15 +105,15 @@ Yes.
 All right, good. Krsanna Duran is my guest, and she's going to talk about the Mayan calendar. And you're going to there's a shocking and important reason why you understand this. So stay right where you are.
 
 [00:20:03] Art Bell:  
-Good morning. We are going to make Krsanna tell us in language we can all understand, because I don't quite get it yet. Why the Mayan calendar is based on 52? fifty-two, the number fifty-two, and we're going to get to that in just a second. All right, Krsanna.
+Good morning. We are going to make Krsanna tell us in language we can all understand, because I don't quite get it yet. Why the Mayan calendar is based on 52? fifty-two, the number fifty-two, and we're going to get to that in just a second. All right, Krsanna?
 
-[00:20:26] Unknown Speaker 2:  
-Huh.
+[00:20:26] Krsanna Duran:  
+Uh-huh.
 
 [00:20:27] Art Bell:  
-All right, let's try this again now because I didn't quite get it. The Mayan calendar. Remember, you're talking to people who don't know a thing about this. Is based on the number fifty-two.
+All right, let's try this again now because I didn't quite get it. The Mayan calendar - remember, you're talking to people who don't know a thing about this - is based on the number fifty-two.
 
-[00:20:37] Unknown Speaker 2:  
+[00:20:37] Krsanna Duran:  
 Right.
 
 [00:20:38] Art Bell:  
@@ -174,10 +171,10 @@ When I say perfect, I mean on the money. If you if you do your measurements on a
 Wow.
 
 [00:22:28] Krsanna Duran:  
-Which is the number of years in a celestial age. Okay. All
+Which is the number of years in a celestial age. Okay?
 
 [00:22:33] Art Bell:  
-Right.
+All right.
 
 [00:22:34] Krsanna Duran:  
 And then I noticed that the crop circles were made 52 days apart.
@@ -255,10 +252,16 @@ Okay.
 And and my bottom line theory, which is working and and the evidence that it that it it's a workable theory is that it's actually predicting an incredible events, is that the reason that Thoth, the Lord of Astronomy and Calendrics, who was a planetary scientist, used the number fifty-two is because it's the number of synergy of this solar system, and that there's an underlying cycle of fifty-two in this solar system, and that's the reason you get Shoemaker-Levy colliding with Jupiter. That's fifty-two days after an eclipse. Is it's not the eclipse didn't cause the the comets to collide, but what what but the.
 
 [00:25:58] Art Bell:  
-Couldn't I? But couldn't I play these games? In other words, at fifty-two, I could look back for something that occurred and say, well, all right, this occurred fifty-two days ago, so that means this. In other words, how do you prove? predict you predict and and your predictions. And I did
+Couldn't I? But couldn't I play these games? In other words, at fifty-two, I could look back for something that occurred and say, well, all right, this occurred fifty-two days ago, so that means this. In other words, how do you prove-
+
+[00:26:15] Krsanna Duran:  
+You predict.
+
+[00:26:16] Art Bell:  
+You predict, and your predictions-
 
 [00:26:19] Krsanna Duran:  
-Predict.
+And I did predict.
 
 [00:26:19] Art Bell:  
 All right, what have you predicted that has come true?
@@ -635,7 +638,7 @@ Right.
 [00:46:59] Art Bell:  
 I monitor events. I look at the news every day religiously. I'm in touch with everything electronically. And for some time now, I've been talking about what I call-I'm sure you've heard it-the Quickening, which is, to me, nothing more than an honest, objective, I believe, observation of things that are beginning to change at an increasingly rapid pace-a very rapid pace.
 
-[00:47:26] Unknown Speaker 2:  
+[00:47:26] Krsanna Duran:  
 Yes.
 
 [00:47:27] Art Bell:  
@@ -690,10 +693,16 @@ And it's the interplay between the two that create this whole system of planetar
 Well, we sure are getting that.
 
 [00:49:08] Krsanna Duran:  
-Yes, we are, and and and
+Yes, we are.
 
 [00:49:10] Art Bell:  
-And. And we're also getting changes in our environment. Absolutely. So you know, all of this does to me mesh together. Something is changing, and the question is: since you're an expert in in Mayan calendar, what do we have to look forward to between now and the ending of this cycle?
+And we're also getting changes in our environment.
+
+[00:49:13] Krsanna Duran:  
+Absolutely.
+
+[00:49:14] Art Bell:  
+So you know, all of this does to me mesh together. Something is changing, and the question is: since you're an expert in Mayan calendar, what do we have to look forward to between now and the ending of this cycle?
 
 [00:49:32] Krsanna Duran:  
 Well, that was we what we have to look forward to from the best that I can tell from the revelations where it spoke about the sun and the moon.
@@ -729,10 +738,10 @@ Which is causing people to go haywire.
 Absolutely.
 
 [00:50:43] Art Bell:  
-There is a story. As a matter of fact, I'm sorry to say, it's right up there near you in Eastern Washington, Moses Lake. I live. I've got an affiliate in Moses Lake, right there in Moses Lake. That's
+There is a story. As a matter of fact, I'm sorry to say, it's right up there near you in Eastern Washington, Moses Lake. I live. I've got an affiliate in Moses Lake, right there in Moses Lake.
 
 [00:50:58] Krsanna Duran:  
-Where I live. I'm visiting Seattle.
+That's where I live. I'm visiting Seattle.
 
 [00:50:59] Art Bell:  
 About 150 miles east of Seattle, a student walked into a classroom today, just killed three people, teacher, two other students, wounded yet another student. That student is in custody. No motive known yet. We don't know much about it, but it's just one more story, one more of what I call the head shakers. People going nuts, kids going nuts, and taking life without reason, without care. Life has cheapened. Everything has changed, and this is just one more indication of that, Krsanna.
@@ -770,7 +779,7 @@ And that is kind of a specific scientific experiment that sounds exactly like th
 [00:53:27] Krsanna Duran:  
 Right, there are things you can do. You see, once you understand what the process is, I live in Soap Lake, which is a natural lake. It's a salt lake in in Washington State.
 
-[00:53:40] Unknown Speaker 2:  
+[00:53:40] Unknown Speaker 1:  
 Right.
 
 [00:53:41] Krsanna Duran:  
@@ -914,7 +923,7 @@ I know it's almost over. And then b c r i s s e y.
 [01:02:55] Art Bell:  
 Oh, that's horrible, Krsanna. I would suggest that you get hold of the people who run my page and have a link put in, if you want a lot of people to be on there. My my internet address is a www a dot artbell dot com. That's it. Www. Www. Artbell. Okay. Dot com.
 
-[01:03:23] Unknown Speaker 3:  
+[01:03:23] Unknown Speaker 2:  
 Okay.
 
 [01:03:23] Krsanna Duran:  
@@ -1031,7 +1040,7 @@ And I just wanted to ask you, you know, other most people who don't meditate or 
 [01:07:50] Krsanna Duran:  
 Absolutely, exactly. And we and and we were just talking about the magnetic microparticles in the brain.
 
-[01:07:56] Unknown Speaker 4:  
+[01:07:56] Unknown Speaker 3:  
 Mhm.
 
 [01:07:58] Krsanna Duran:  
@@ -1313,10 +1322,10 @@ Hi everybody. I'm petrified, but I guess I'll get over that.
 Well, tell them where you are. Where are you from?
 
 [01:23:58] Jane Bell:  
-Oh, I'm from Eastern Long Island, out on the tip of Long Island near Montauk Point, and coming to Nevada is so so different here.
+Oh, I'm from Eastern Long Island, out on the tip of Long Island near Montauk Point, and coming to Nevada is so different here.
 
-[01:24:09] Unknown Speaker 2:  
-Oh yes.
+[01:24:09] Art Bell:  
+Oh, yes.
 
 [01:24:10] Jane Bell:  
 I do want to thank everybody for the avalanche of faxes which have been pouring in, and I wish I could thank you all personally, but it's wonderful to know how much you love Art, and it's hard for me to call Art, and if I once in a while call him Trey, you'll understand that.
@@ -1456,7 +1465,7 @@ He sure has.
 [01:28:35] Jane Bell:  
 I don't think I'm in that category. Category.
 
-[01:28:38] Unknown Speaker 5:  
+[01:28:38] Unknown Speaker 4:  
 Well,
 
 [01:28:39] Caller 9 (Tim):  
@@ -1601,19 +1610,19 @@ It wasn't plugged in at the time, fortunately.
 I once-there's something you don't know, maybe you do know it. I don't know if I put it in the book or not. I think I did, and I was afraid to. I when I was very young and I was experimenting with electricity, I got Tina to help me. Tina is my older sister, and we wired Barbara into an electric chair.
 
 [01:31:40] Jane Bell:  
-That's in the book. Is that
+That's in the book.
 
 [01:31:41] Art Bell:  
-In the book? I think
+Is that in the book?
 
 [01:31:42] Jane Bell:  
-So. Yes. It's
+I think so. Yes.
 
 [01:31:44] Art Bell:  
-Well that you didn't find out about that until I wrote the book. It
+It's well that you didn't find out about that until I wrote the book.
 
 [01:31:47] Jane Bell:  
-Certainly is.
+It certainly is.
 
 [01:31:48] Art Bell:  
 But we were going to plug her into the wall.
@@ -1717,11 +1726,8 @@ I do. Yes. And so, is this is this winter substantially worse than others you've
 [01:35:22] Jane Bell:  
 I think I think what you talk about the Quickening is here. I mean I think the weather is weird all over the country. It's the floods, the the fires, the the snows, the blizzards. We went through a blizzard just recently.
 
-[01:35:38] Unknown Speaker 6:  
-Earthquakes,
-
 [01:35:38] Art Bell:  
-All of it.
+Earthquakes, all of it.
 
 [01:35:39] Jane Bell:  
 Oh, it's scary.
@@ -1762,13 +1768,19 @@ And he can't get that either. That's, that's odd.
 Well, she has it, so.
 
 [01:36:35] Jane Bell:  
-I have that wonderful Sangean radio that Trey gave me, and that and the Select-A-Tenna together bring it in very well. Maybe that's what it is.
+I have that wonderful Sangean radio that Trey gave me, and that and the Select-A-Tenna together bring it in very well.
+
+[01:36:44] Caller 15 (Trish):  
+Maybe that's what it is.
 
 [01:36:46] Art Bell:  
-Plus, we're about to come on in Hamden. We're on WAVZ and we're coming on WELI shortly, which is very clear and very strong and very close. Right
+Plus, we're about to come on in Hamden. We're on WAVZ and we're coming on WELI shortly, which is very clear and very strong and very close.
 
 [01:36:55] Jane Bell:  
-Across the sound from Connecticut. W E L I.
+Right across the sound from Connecticut.
+
+[01:36:57] Caller 15 (Trish):  
+W-E-L-I?
 
 [01:36:59] Art Bell:  
 Yes. Uh huh.
@@ -1779,13 +1791,13 @@ And what else?
 [01:37:00] Art Bell:  
 And well, we were on WAVZ, but we're moving over to WELI.
 
-[01:37:05] Unknown Speaker 2:  
+[01:37:05] Caller 15 (Trish):  
 Oh.
 
 [01:37:05] Art Bell:  
-So that's that's the answer to your question.
+So that's the answer to your question.
 
-[01:37:08] Unknown Speaker 2:  
+[01:37:08] Caller 15 (Trish):  
 Okay. Well, thanks.
 
 [01:37:08] Art Bell:  
@@ -1916,13 +1928,13 @@ How are you? Hi.
 [01:41:35] Caller 19:  
 I'm calling from Springfield, Illinois, home of a balmy negative 22 degrees.
 
-[01:41:38] Unknown Speaker 7:  
+[01:41:38] Unknown Speaker 5:  
 Oh my goodness.
 
 [01:41:40] Caller 19:  
 I'm going to put on shorts and a tank top. Two questions for you if I could.
 
-[01:41:46] Unknown Speaker 8:  
+[01:41:46] Unknown Speaker 6:  
 Sure.
 
 [01:41:47] Caller 19:  
@@ -2045,7 +2057,7 @@ Hi, Charlie.
 [01:45:43] Caller 21 (Charlie the Terrible):  
 Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
-[01:46:02] Unknown Speaker 9:  
+[01:46:02] Unknown Speaker 7:  
 Sure.
 
 [01:46:03] Caller 21 (Charlie the Terrible):  
@@ -2064,21 +2076,12 @@ Oh, that's a good question, actually, from a moron.
 I really think he could answer that better. You know, I haven't, I haven't seen as much of him since he's been grown up as I would like.
 
 [01:46:40] Art Bell:  
-Right. This is actually a reunion of what? About ten
+Right. This is actually a reunion of what?
 
 [01:46:44] Jane Bell:  
-Or twelve years,
+About ten or twelve years, something like that.
 
-[01:46:45] Art Bell:  
-Something
-
-[01:46:45] Jane Bell:  
-Like
-
-[01:46:45] Art Bell:  
-That.
-
-[01:46:46] Unknown Speaker 10:  
+[01:46:46] Unknown Speaker 8:  
 Right.
 
 [01:46:46] Jane Bell:  
@@ -2172,13 +2175,13 @@ And I was just curious. With all the traveling that Art does, I'm surprised that
 Well, he lived a gypsy life for a long time. He he was going from one radio job to another, climbing the ladder to where he is right now, and I always lived on the East Coast in a climate that he detests. So our paths just didn't cross. I was busy and he was busy and.
 
 [01:50:29] Art Bell:  
-It is true. I she's right. I led a very gypsy-like existence. It is the nature of those who are in radio, and I she's right. I detest the the Northeast. As a matter of fact, since she's been out here, you know, went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
+It is true. I she's right. I led a very gypsy-like existence. It is the nature of those who are in radio, and I she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
 
 [01:50:55] Jane Bell:  
-And where the real estate market is so limp that I couldn't sell my house if I wanted to. So
+And where the real estate market is so limp that I couldn't sell my house if I wanted to.
 
 [01:51:00] Art Bell:  
-She says. All right. Well, west of the Rockies, you're on the air with Ma Bell. Hi.
+So she says. All right. Well, west of the Rockies, you're on the air with Ma Bell. Hi.
 
 [01:51:05] Caller 25 (Mark):  
 Hi, Art. This is Mark, the Seattle astronomer. I called you a couple nights ago. I sent you a fax. I hope you get it. I've been having a hard time getting information to you.
@@ -2348,24 +2351,24 @@ She's a wonderful cook. I mean, really.
 [01:55:12] Caller 28 (Ken):  
 I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though. Mother's always important, no matter what, right? Oh,
 
-[01:55:24] Unknown Speaker 11:  
+[01:55:24] Unknown Speaker 9:  
 Well,
 
 [01:55:25] Caller 28 (Ken):  
-You never forget about your mother, even if you don't talk to her for a long time. Oh, that's
+You never forget about your mother, even if you don't talk to her for a long time.
 
 [01:55:29] Art Bell:  
-Right. Of course not. Of course not.
+Oh, that's right. Of course not. Of course not.
 
 [01:55:31] Caller 28 (Ken):  
 That's the main thing I'd like to say.
 
 [01:55:33] Art Bell:  
-Oh well, you sure said it, and you can you can you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
+Oh well, you sure said it, and you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
 
 Okay, I'm Art Bell, and I'm with my mom. It's first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
-[01:55:54] Unknown Speaker 12:  
+[01:55:54] Unknown Speaker 10:  
 Listen.
 
 [01:56:05] Art Bell:  
@@ -2378,16 +2381,10 @@ No, I wouldn't want to meet it anywhere. But I was just wondering how many peopl
 Yeah, we know all the tricks here. East, east of the Rockies. You're on the air with Ma Bell. Hi.
 
 [01:56:21] Caller 29 (Jeff):  
-Good morning, Mrs. Bell.
-
-[01:56:22] Unknown Speaker 13:  
-Art.
-
-[01:56:22] Art Bell:  
-Good
+Good morning, Mrs. Bell and Art.
 
 [01:56:23] Jane Bell:  
-Morning.
+Good morning.
 
 [01:56:23] Caller 29 (Jeff):  
 Hi. This is Jeff from Columbia, Missouri.
@@ -2598,16 +2595,16 @@ You have a good name, Ma Bell.
 All right, take care. Thanks. Yeah, I think you are responsible, actually, for some of my sense of humor.
 
 [02:00:35] Jane Bell:  
-I hope
+I hope so.
 
 [02:00:35] Art Bell:  
 It is a little bizarre at times and strange and dry.
 
-[02:00:38] Unknown Speaker 2:  
+[02:00:38] Unknown Speaker 1:  
 Dry.
 
 [02:00:39] Art Bell:  
-Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take pretend take. I notice very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour. Oh, aren't we? You're going to stay for another hour,
+Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take, pretend to take, I notice, very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour. Oh, aren't we? You're going to stay for another hour,
 
 [02:00:58] Jane Bell:  
 Huh? Are you
@@ -2658,10 +2655,10 @@ You know, I wonder if there's some. There are people out there experimenting ele
 Hey, Art. Yeah, I get the radio.
 
 [02:04:31] Art Bell:  
-Okay, and get good and close to your phone and yell at us because you're. All
+Okay, and get good and close to your phone and yell at us because you're-
 
 [02:04:34] Caller 34:  
-Right, hear me better now.
+All right, hear me better now?
 
 [02:04:35] Art Bell:  
 That's much better. Where are you?
@@ -2691,22 +2688,22 @@ How are you? My mom'll be 92 next month. I'm going down to Georgia check her out
 Wonderful. And
 
 [02:04:50] Caller 34:  
-I just want to say hello. One other thing, Art, you get the, did you get the bill, three dollar
+I just want to say hello. One other thing, Art, you get the, did you get the bill, $3 bill?
 
 [02:04:58] Art Bell:  
-Bill? Did I get the what?
+Did I get the what?
 
 [02:04:59] Jane Bell:  
-The three dollar
+The $3 bill.
 
 [02:04:59] Art Bell:  
-Bill. The the Clinton bill?
+The Clinton bill?
 
 [02:05:01] Caller 34:  
 Yeah.
 
 [02:05:02] Art Bell:  
-I did indeed, sir. Thank Thank you very much. They're circulating about three. There's probably millions of dollars in Clinton three-dollar bills out there.
+I did indeed, sir. Thank you very much. They're circulating about three. There's probably millions of dollars in Clinton $3 bills out there.
 
 [02:05:10] Jane Bell:  
 Mona gave me one. Art's wife gave me one as a souvenir.
@@ -2736,10 +2733,7 @@ Thank you.
 And Ma Bell, I want to tell you hello.
 
 [02:05:42] Jane Bell:  
-Thank you.
-
-[02:05:43] Unknown Speaker 14:  
-Hello.
+Thank you. Hello.
 
 [02:05:43] Caller 18:  
 And I want to tell you not to be afraid because what's happening is I firmly believe Jesus Christ is coming back.
@@ -2906,7 +2900,7 @@ Yeah, I kind of notice that.
 [02:09:35] Art Bell:  
 Yeah, it it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:09:50] Unknown Speaker 15:  
+[02:09:50] Unknown Speaker 11:  
 Yeah.
 
 [02:09:51] Art Bell:  
@@ -3102,7 +3096,7 @@ When you when you were headed oh I'm getting nervous again. When you were headed
 Oh no. Oh yeah. Exactly right, sir. Thank you for the question. Yeah. Tell them what happened.
 
 [02:14:29] Jane Bell:  
-Well, very quickly, I started out for the airport in a a taxicab called Southold Taxi, which I'd never ridden in before. It was like a coffee grinder, and I knew we were in trouble as we started out. But we hit a a patch of black what they call black ice, and the cab went around in a complete circle, wound up facing the other way, and in the meantime we took out somebody's front porch. Oh, it was awful. I bounced all over the back of the cab. Then he said, "Trust me, I'll get you to the airport." After he changed the tire, we got to the airport. Missed the plane by three minutes. So it was a very harrowing experience.
+Well, very quickly, I started out for the airport in a taxicab called Southold Taxi, which I'd never ridden in before. It was like a coffee grinder, and I knew we were in trouble as we started out. But we hit a patch of black what they call black ice, and the cab went around in a complete circle, wound up facing the other way, and in the meantime we took out somebody's front porch. Oh, it was awful. I bounced all over the back of the cab. Then he said, "Trust me, I'll get you to the airport." After he changed the tire, we got to the airport. Missed the plane by three minutes. So it was a very harrowing experience.
 
 [02:15:14] Art Bell:  
 What? How did the guy with the missing front steps on his porch react?
@@ -3156,10 +3150,10 @@ Yes.
 Mrs. Bell, has Arthur always been weird?
 
 [02:16:05] Jane Bell:  
-Yes. To answer your question, but I think his weirdness is what makes him so endearing, you know. And
+Yes. To answer your question, but I think his weirdness is what makes him so endearing, you know.
 
 [02:16:12] Caller 40:  
-Interesting too.
+And interesting, too.
 
 [02:16:14] Jane Bell:  
 Interesting.
@@ -3411,13 +3405,13 @@ Oh, I think you'll do beautifully. I don't. One of your people wrote it, faxed m
 No.
 
 [02:25:18] Jane Bell:  
-She wanted me to use my info. Really?
+She wanted me to use my influence.
 
 [02:25:20] Art Bell:  
-I
+Really?
 
 [02:25:23] Jane Bell:  
-Know you hate TV, but
+I know you hate TV, but
 
 [02:25:24] Art Bell:  
 I do. I do. I'm even in fear of a public signing, but I'm going to go do it in Portland.
@@ -3572,11 +3566,8 @@ Thank you.
 [02:29:27] Caller 46 (Sky):  
 And Art, once again, Charlie Liberal reaches a new low.
 
-[02:29:31] Unknown Speaker 16:  
-Yeah,
-
-[02:29:32] Art Bell:  
-That was probably that was that was pretty miserable.
+[02:29:31] Art Bell:  
+Yeah, that was probably that was pretty miserable.
 
 [02:29:34] Caller 46 (Sky):  
 I mean, well, like I'm sure you would say, just consider the source.
@@ -3602,20 +3593,17 @@ If you're having trouble hearing me, I'm on a car phone, and I'm in my big rig b
 [02:30:18] Art Bell:  
 All right. No, I hear you just fine. Go ahead.
 
-[02:30:21] Unknown Speaker 17:  
-Okay.
-
 [02:30:21] Caller 47:  
-I wanted to let you know I stumbled onto your radio program probably by accident about a month ago, and because I bought an older car that only had an AM radio in it, and on my way into work, I caught a little bit of your show, and now I'm hooked. And I find find myself every night. I leave St. Louis at about one thirty in the morning, and I lose your station, oh, about three hours out, and then I get real aggravated. I can't find another station in Kansas City to pick it up
+Okay. I wanted to let you know I stumbled onto your radio program probably by accident about a month ago, and because I bought an older car that only had an AM radio in it, and on my way into work, I caught a little bit of your show, and now I'm hooked. And I find myself every night. I leave St. Louis at about one thirty in the morning, and I lose your station, oh, about three hours out, and then I get real aggravated. I can't find another station in Kansas City to pick it up on.
 
 [02:30:59] Art Bell:  
-On. Well, there's oh, you lose KCMO. I take it.
+Well, there's oh, you lose KCMO. I take it.
 
 [02:31:03] Caller 47:  
-Which one is it,
+Which one is it, sir?
 
 [02:31:03] Art Bell:  
-Sir? There's a station in Kansas City, KCMO.
+There's a station in Kansas City, KCMO.
 
 [02:31:06] Caller 47:  
 KCMO.
@@ -3624,19 +3612,16 @@ KCMO.
 Yes.
 
 [02:31:10] Caller 47:  
-Okay. One other thing I'd like to comment on while I have you on here was your guest this evening, and I thought she was absolutely wonderful, just articulate, knowledgeable. I couldn't believe that she knew so much about A, D, B, C, the atmosphere, the magnetic polar system, and her uncanny ability to predict things. And the only thing I think you did was you missed one major question that you
+Okay. One other thing I'd like to comment on while I have you on here was your guest this evening, and I thought she was absolutely wonderful, just articulate, knowledgeable. I couldn't believe that she knew so much about A.D., B.C., the atmosphere, the magnetic polar system, and her uncanny ability to predict things. And the only thing I think you did was you missed one major question that you should have asked her.
 
 [02:31:46] Art Bell:  
-Should have asked her. What was that?
-
-[02:31:47] Unknown Speaker 18:  
-How
+What was that?
 
 [02:31:47] Caller 47:  
-Long could she
+How long could she hold her breath?
 
 [02:31:50] Art Bell:  
-Hold her breath? I am. Next time I get an immortal, I'm definitely going to ask him that. East of the Rockies, you're on the air with Ma Bell. Hi.
+I am. Next time I get an immortal, I'm definitely going to ask him that. East of the Rockies, you're on the air with Ma Bell. Hi.
 
 [02:31:58] Caller 48 (Tim):  
 Hey, Art. How's it going? This is Tim calling from Fond du Lac, Wisconsin.
@@ -3852,22 +3837,19 @@ So you send faxes.
 I send faxes to him.
 
 [02:38:28] Art Bell:  
-By the way, if you want to send my mom a fax before she leaves, she'll be here through the weekend, through probably until Tuesday, or God knows, maybe she'll not be able to get home at all. But if you want to send a fax, my fax number is area code seven o two seven two seven eight four nine nine seven o two seven two seven eight four nine nine. She's collecting them all like a squirrel would collect nuts. So if you send her a fax, you'll take them home with you.
+By the way, if you want to send my mom a fax before she leaves, she'll be here through the weekend, through probably until Tuesday, or God knows, maybe she'll not be able to get home at all. But if you want to send a fax, my fax number is area code 702-727-8499, 702-727-8499. She's collecting them all like a squirrel would collect nuts. So if you send her a fax, you'll take them home with you.
 
 [02:38:55] Jane Bell:  
 I certainly am taking them home. And the first one I got said, "Welcome, Ma Bell." That one I'm going to frame and put up in the den in Long Island.
 
-[02:39:04] Unknown Speaker 19:  
-All
-
 [02:39:04] Art Bell:  
-Right, nationwide you are. East of the Rockies, you're on the air with Ma Bell. Hi.
+All right. Nationwide you are. East of the Rockies, you're on the air with Ma Bell. Hi.
 
 [02:39:08] Caller 52:  
-Good morning, Art, and good morning, Ma Bell. Good
+Good morning, Art, and good morning, Ma Bell.
 
 [02:39:12] Jane Bell:  
-Morning.
+Good morning.
 
 [02:39:12] Caller 52:  
 This is your Bigfoot fan from Los Lunas. I wanted to say one thing. I can relish your experience right now because my mom came to visit me out in New Mexico after I think it was five years, and she got to see her grandson for the first time, and it was just a really, really great time. And I hated to see her go back to New Jersey. Back to that weather. It was awful.
@@ -3974,7 +3956,7 @@ I think that's a woman.
 [02:41:22] Art Bell:  
 Listen, that radio's got to go off or we're. Oh, turn it off.
 
-[02:41:28] Unknown Speaker 20:  
+[02:41:28] Unknown Speaker 12:  
 Okay. Well.
 
 [02:41:31] Caller 54 (Gloria):  
