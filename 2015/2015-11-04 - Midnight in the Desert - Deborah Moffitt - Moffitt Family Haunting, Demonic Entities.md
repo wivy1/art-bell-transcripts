@@ -218,7 +218,7 @@ Thank you.
 All right. So I would assume then that long ago, your children were about what age when this began?
 
 [00:29:11] Deborah Moffitt:  
-When this began, my one son had just been born, nineteen-
+When this began, my one son had just been born in 1987.
 
 [00:29:15] Art Bell:  
 Right,
@@ -350,7 +350,7 @@ No, I can start with the first thing that happened that I can confirm because I 
 Fair enough.
 
 [00:32:44] Deborah Moffitt:  
-Things that happened earlier. I never saw, so it's only hearsay.
+Things that happened earlier. I never saw it, so it's only hearsay.
 
 [00:32:46] Art Bell:  
 Fair enough. Thank you.
@@ -578,7 +578,7 @@ Right.
 Simple as that.
 
 [00:39:04] Deborah Moffitt:  
-Made plans to come back the next day to start cleaning. He kept the place pretty good, but it needed to be cleaned. We came in. We walked in the door. In the middle of the living room was a lamp from the bedroom, sitting in the middle of the floor.
+He made plans to come back the next day to start cleaning. He kept the place pretty good, but it needed to be cleaned. We came in. We walked in the door. In the middle of the living room was a lamp from the bedroom, sitting in the middle of the floor.
 
 [00:39:18] Art Bell:  
 Ay, yi, yi.
@@ -866,7 +866,7 @@ We just sat there. We my mother-in-law was shaking; she was so frightened.
 That I get.
 
 [00:52:22] Deborah Moffitt:  
-We went back home. When we were up the new house, and thank God for a small time, everything was quiet. Nothing happened. It was like we, you know, we found our safe haven. We were okay, at least that's what we thought. But it didn't turn out that way. We were here for like three weeks, and then a thing that anybody else would experience, they would just ignore it, happened. A picture was turned backwards, and it was like a bell went off in my head. It was like, "Oh no."
+We went back home. When we were up at the new house, and thank God for a small time, everything was quiet. Nothing happened. It was like we, you know, we found our safe haven. We were okay, at least that's what we thought. But it didn't turn out that way. We were here for like three weeks, and then a thing that anybody else would experience, they would just ignore it, happened. A picture was turned backwards, and it was like a bell went off in my head. It was like, "Oh no."
 
 [00:52:59] Art Bell:  
 Here we go again.
@@ -1274,7 +1274,7 @@ He went. The two shamans went upstairs. They asked me to come with them. I went 
 And their reaction?
 
 [01:12:53] Deborah Moffitt:  
-Yeah, you could see the smoke in, then you could see something blow it out again.
+Yeah, you could see the smoke go in, then you could see something blow it out again.
 
 [01:12:56] Art Bell:  
 And their reaction to that?
@@ -1295,7 +1295,7 @@ All right, Deborah Moffitt. Hold on.
 Dark Matter Network News. This is Amy Martin. Flights to the San Diego International Airport resumed Wednesday afternoon after police took a gunman into custody that fired shots at a nearby apartment complex, posing a threat to air traffic, according to the Associated Press. Police Lieutenant Scott Wall says the domestic violence suspect walked out of the apartment complex Wednesday afternoon, ending a more than five-hour standoff with officers. Officers swarmed the building and exchanged gunfire with a man after responding to a domestic violence call. The Federal Aviation Administration lifted its orders barring all flights from landing after the gunman moved into a part of his apartment where he no longer posed a threat to air traffic. He surrendered shortly thereafter. Flights were diverted at San Diego International Airport for nearly four hours during the standoff. The apartment complex was near the airport's approach path. So far, no injuries have been reported. Extreme weather from El Niño could threaten to wash away corpses from Peruvian graveyards. A commission in Peru is calling for steps to be taken to prevent such an event, asking for bodies to be exhumed. About 1,000 corpses are scheduled to be relocated in preparation for this weather system in the coming months. The president of the commission said in a statement, during the El Niño phenomenon in 1998, rainwater gathered in the cemetery and finally overflowed, causing coffins and corpses to be washed away beyond the main square in the town. With warming sea surface temperatures, major flooding in Peru is expected. Nine thousand people were killed in an El Niño event over 1982 and 1983, and 500 were killed in an El Niño that struck Peru over 1997 and 98. According to the World Meteorological Association, this season's El Niño is one of the four strongest El Niños to occur in over 65 years. Peru has set aside over a billion dollars to prepare for El Niño's projected damages. According to Sweden's Civil Aviation Authority: A solar flare briefly disrupted flights after disabling air traffic control radars on Wednesday. In a statement made by the aviation authority, at 3:45 p.m., solar storms had disrupted the Earth's magnetic field, causing radar malfunctions here in Sweden. We had to close the airspace. Flights were delayed at Gothenburg, Malmö, and two Stockholm airports. Solar flares eject solar plasma consisting of protons, electrons, and alpha particles at high speeds, which can strike the Earth's atmosphere and disrupt magnetic fields. This phenomena is responsible for the Northern Lights, as well as magnetic storms that can disrupt the operation of satellite communications. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:22] Art Bell:  
-I want to take a second because I've never had anything like this happen before. Now I'm telling you, I you heard me when it happened. I just took a picture and I sent it to Keith. Now it's not of the mouse because the mouse is vanished, gone. Here's the way it came down, and it's just too weird. I mean, on my right, literally, on my right is a Denon CD player, right? And above that, I've got a special Denon machine that plays Keith or Keith's voice. I've got the evil Keith on my mind. We'll play Ross's voice. Feel free to you know like that when I hit a button. That's where the mouse was standing. Now that's directly in front of me, right next to me, and this mouse is sitting there, eyes open, looking at me, curious or something. I mean, why would a mouse get that close to a human and then just sit there and stare? I turned my left to get my camera, and you know I started to open the camera app, and I turned back around and was gone. That was freaky. Let me tell you, that was freaky. That mouse, I'm going to name Abby. I need to do something with the name Abby. Oh God, I wonder where it is. What was weird about it is A, it was so close to me. B, it was it could have set off Ross's voice. It was just standing there, and C, it was staring at me. I'm telling you, I looked it right in the eyes. It looked at me. I know, too much, right? But it happened, and I had to get that off my chest. So anyway, I sent a picture to Keith of the equipment I'm talking about, and he's going to post it up there. I think so. You can take a look. You'll see how close this is to me. It's right here. I could have. Well, if I if I'd been fast and had the guts, I could have grabbed him with my hand. That's how close he was. But the little sucker was staring at me. All right, gathering back together. It's just weird. It's weird that it happens when I'm getting a story like this from Debbie. Hey, Debbie.
+I want to take a second because I've never had anything like this happen before. Now I'm telling you, I you heard me when it happened. I just took a picture and I sent it to Keith. Now it's not of the mouse because the mouse is vanished, gone. Here's the way it came down, and it's just too weird. I mean, on my right, literally, on my right is a Denon CD player, right? And above that, I've got a special Denon machine that plays Keith or Keith's voice. I've got the evil Keith on my mind. We'll play Ross's voice. Feel free to you know like that when I hit a button. That's where the mouse was standing. Now that's directly in front of me, right next to me, and this mouse is sitting there, eyes open, looking at me, curious or something. I mean, why would a mouse get that close to a human and then just sit there and stare? I turned to my left to get my camera, and you know I started to open the camera app, and I turned back around and was gone. That was freaky. Let me tell you, that was freaky. That mouse, I'm going to name Abby. I need to do something with the name Abby. Oh God, I wonder where it is. What was weird about it is A, it was so close to me. B, it was it could have set off Ross's voice. It was just standing there, and C, it was staring at me. I'm telling you, I looked it right in the eyes. It looked at me. I know, too much, right? But it happened, and I had to get that off my chest. So anyway, I sent a picture to Keith of the equipment I'm talking about, and he's going to post it up there. I think so. You can take a look. You'll see how close this is to me. It's right here. I could have. Well, if I if I'd been fast and had the guts, I could have grabbed him with my hand. That's how close he was. But the little sucker was staring at me. All right, gathering back together. It's just weird. It's weird that it happens when I'm getting a story like this from Debbie. Hey, Debbie.
 
 [01:19:46] Deborah Moffitt:  
 Yes.
@@ -1766,7 +1766,7 @@ Right. Here's what happened, Doctor Paglini. Like I told you, she told us how po
 Yes.
 
 [01:46:42] Deborah Moffitt:  
-She said to me, she said, " Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives a permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, I said, "Well, who is it?" She said, "We'll find out tonight." She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
+She said to me, she said, " Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives it permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, I said, "Well, who is it?" She said, "We'll find out tonight." She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
 
 [01:47:11] Art Bell:  
 Yes.
@@ -1945,7 +1945,7 @@ We're fine.
 Good. Thank you.
 
 [01:58:50] Caller 5 (Chase):  
-Great. Deborah, I wanted to ask you if you ever did any research on Prince. Actually, I vaguely remember something about Solomon the Old Testament working with some former demon called Prince or any kind of research on the triangle with the tail.
+Great. Deborah, I wanted to ask you if you ever did any research on Prince. Actually, I vaguely remember something about Solomon in the Old Testament working with some former demon called Prince or any kind of research on the triangle with the tail.
 
 [01:59:05] Deborah Moffitt:  
 You know, we had Todd Hendrickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put the symbol everywhere, so it was his mark.
