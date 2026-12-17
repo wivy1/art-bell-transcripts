@@ -1343,10 +1343,10 @@ It's interesting because twelve degrees is about what people have noticed. If th
 Hi.
 
 [01:59:21] Art Bell:  
-Where are you? I'm
+Where are you?
 
 [01:59:21] Caller 15 (Brenda):  
-In Las Vegas.
+I'm in Las Vegas.
 
 [01:59:22] Art Bell:  
 Las Vegas. All right.
