@@ -26,7 +26,7 @@ A woman in a hot air balloon realized she was lost. She lowered altitude and spo
 
 All right, this night we will-that's about as far as I go. We'll take your calls. Anything you would like to talk about is kind of fair game and open lines. At the top of the hour, as I explained, Paul Stonehill will be here. He'll talk about the Tunguska explosion. I think that's an extremely mysterious explosion. In that, well, it knocked down trees for a 40-mile circle at least. I mean, just flattened them, right? Those trees are all gone, but without a crater. So, the size of the explosion would indicate that it would be something large enough to hit the Earth and create a crater, as we have in Arizona, right? But no. I wonder if scientists have looked very carefully for some kind of residual radiation. My guess being that it could have been something other than what we thought, and also the amount of energy released to Tunguska is incredibly more than you would expect from a mid-air explosion of that magnitude. I mean, the whole event is pretty weird. But again, so are a lot of other things that are going on in Russia. And tonight's guest is an expert on things that have gone on in Russia during the secretive years when they didn't tell us, well now they're telling us, and some of it is pretty wild stuff. That's what we're going to be covering tonight. But coming up next, all of you, we'll throw the lines open from the high desert in the middle of a kind of a neat night. I'm Art Bell.
 
-[00:21:24] Ross Mitchell:  
+[00:21:24] Ross Mitchell (recording):  
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [00:23:14] Art Bell:  
@@ -422,7 +422,7 @@ Thank you, Art.
 [00:43:06] Art Bell:  
 Appreciate it. You have a good night. Drive safely out there. From the high desert in the middle of the darkness, in the next hour, we're going to explore what the Russians have to say since the wall came down. I'm Art Bell.
 
-[00:45:07] Ross Mitchell:  
+[00:45:07] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
@@ -752,7 +752,7 @@ One of my best sources is a Russian professor mentioned throughout the book, ver
 [01:26:56] Art Bell:  
 All right, hold it right there. We're at the top of the hour. We'll pick this up and so much more, like what Soviet cosmonauts have reported. Our astronauts are pretty tight-lipped, but some of the cosmonauts have had quite a bit to say about whispers in outer space.
 
-[01:28:23] Ross Mitchell:  
+[01:28:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:02] Art Bell:  
@@ -938,7 +938,7 @@ Absolutely, people started finding out it's not so. The things that happen in th
 [01:48:33] Art Bell:  
 All right, hold it right there, Paul. We're at a break point. Fascinating stuff. It really is. Paul Stonehill is my guest. I wonder if any of those spacecraft, perhaps just one step from being activated. Well, gee, they might well still be in orbit if they really got there, huh? From the high desert, in the middle of the darkness, this is Coast to Coast AM.
 
-[01:50:22] Ross Mitchell:  
+[01:50:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:03] Art Bell:  
@@ -1114,13 +1114,13 @@ Another thing that what is not being said. Sometimes not to scare people, but I 
 [02:10:27] Art Bell:  
 I have to tell you, Paul. We're at the top of the hour, Paul. Hold on. When we get back, we'll try and get some of you on the air with Paul Stonehill. So much to learn and so little time. From the high desert in the middle of the night, which is where we talk of things just like this. This is Coast to Coast AM. I'm Art Bell.
 
-[02:10:46] Ross Mitchell:  
+[02:10:46] Ross Mitchell (recording):  
 The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
 [02:12:13] Art Bell:  
 Good morning, everybody. We have an expert on the Soviet side of, I don't know, this strange world we live in. His name is Paul Stonehill, and he knows a lot of their secrets. So if you have questions, and I can't imagine you don't, based on what you've heard already, here are the numbers
 
-[02:12:34] Ross Mitchell:  
+[02:12:34] Ross Mitchell (recording):  
 To talk with Art Bell. call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:15] Art Bell:  
@@ -1339,7 +1339,7 @@ Chemtrails and stuff. Yes. Yes. I think so. I believe so. What? There is not eno
 [02:32:10] Art Bell:  
 Yes, very dangerous indeed. Hold it right there, Paul. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. Good morning.
 
-[02:34:25] Ross Mitchell:  
+[02:34:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:06] Art Bell:  
