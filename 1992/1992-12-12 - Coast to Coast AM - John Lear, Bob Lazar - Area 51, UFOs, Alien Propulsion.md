@@ -610,10 +610,10 @@ All right, another quick break, John. We'll be right back. And, you know, that's
 Good morning again from Las Vegas. I'm Art Bell with John Lear, son of Bill Lear, creator of the eight track tape deck, the Lear Executive Jet aircraft. And John has some strong views in many areas, including aliens, UFOs, and I guess our political course in this country as well. And back now to John. John, exactly why are we developing the Aurora aircraft? Now you know
 
 [01:05:14] John Lear:  
-The exact same question that you just asked was asked by Senator Robert Byrd, who is the chairman of the Senate House Appropriations Committee, and he went to the Deputy Secretary of Defense and said, " Hey, what is that airplane that goes Mach 8? We don't we don't see anything in the in the budgets." Now Senator Byrd is one of sixteen people who is allowed to see everything in black budgets.
+The exact same question that you just asked was asked by Senator Robert Byrd, who is the chairman of the Senate House Appropriations Committee, and he went to the Deputy Secretary of Defense and said, "Hey, what is that airplane that goes Mach 8? We don't we don't see anything in the in the budgets." Now Senator Byrd is one of sixteen people who is allowed to see everything in black budgets.
 
 [01:05:36] Art Bell:  
-So he said, " I don't remember signing anything on there."
+So he said, "I don't remember signing anything on there."
 
 [01:05:38] John Lear:  
 There's nothing under there. So they had another some other questions too. NBC April 20th ran a story about saucer-like objects over Groom Lake.
@@ -628,7 +628,7 @@ Channel 13 had some strange lights that they photographed over Groom Lake. Aviat
 Ah.
 
 [01:06:28] John Lear:  
-He goes up there on Monday to Groom Lake to tour around and see if any of that stuff is there that we are saying is there, namely Aurora S-4 the dish down at S-4 the new unfunded secret airport called Sandia next to Paiute Mesa, and he went up to Groom Lake as fate would have it. It was snowed in that day, and they told him that they couldn't take him anywhere because of the snow. He said he wanted to go down to S-4, and they said, " Oh, you've been talking to that Bob Lazar guy, huh?" So apparently he's going to go back in two weeks, and they said that they would take him down there in two weeks, but they wouldn't find anything. That they told him that they that there was nothing there. So I imagine two weeks will give them enough time to move stuff out,
+He goes up there on Monday to Groom Lake to tour around and see if any of that stuff is there that we are saying is there, namely Aurora S-4 the dish down at S-4 the new unfunded secret airport called Sandia next to Paiute Mesa, and he went up to Groom Lake as fate would have it. It was snowed in that day, and they told him that they couldn't take him anywhere because of the snow. He said he wanted to go down to S-4, and they said, "Oh, you've been talking to that Bob Lazar guy, huh?" So apparently he's going to go back in two weeks, and they said that they would take him down there in two weeks, but they wouldn't find anything. That they told him that they that there was nothing there. So I imagine two weeks will give them enough time to move stuff out,
 
 [01:07:15] Art Bell:  
 and there won't be anything there in two weeks.
@@ -923,7 +923,7 @@ Well, I certainly need a lot more training than I have now. But that really take
 Yeah, John, I'm told that what that what you have just described is one of the most terrifying things any pilot can ever do.
 
 [01:32:04] John Lear:  
-Oh, you can imagine because you know they don't have all that much fuel. It's not like they can say, " Well, if I miss, you know, I'll just go back to shore." You know, sometimes they're quite a ways from shore. You know,
+Oh, you can imagine because you know they don't have all that much fuel. It's not like they can say, "Well, if I miss, you know, I'll just go back to shore." You know, sometimes they're quite a ways from shore. You know,
 
 [01:32:13] Art Bell:  
 Exactly.
@@ -1070,7 +1070,7 @@ Hi, I live here in Las Vegas.
 Right.
 
 [01:41:26] Caller 9:  
-And one morning at nine o'clock, my son and I were going out to take the trash out, and over a junior high school on the western side of town, we saw an object that was somewhat triangular and hovering, and it hovered for 39 minutes. It changed its attitude a number of times. It shined bright lights on us, and it changed its color a couple of times. It went up, it went down, it went diagonal back again. We watched it for a long time. I had two radio towers, two airplane towers on the. I had two phone lines in the house, and these fellows said, " I wish I could see it." They wanted to see it. They couldn't, but and I could see North Las Vegas Tower from my home. I told this story to a couple of people. Oh, two of which were in the Air Force, and they both cautioned me never to tell the story to anyone again.
+And one morning at nine o'clock, my son and I were going out to take the trash out, and over a junior high school on the western side of town, we saw an object that was somewhat triangular and hovering, and it hovered for 39 minutes. It changed its attitude a number of times. It shined bright lights on us, and it changed its color a couple of times. It went up, it went down, it went diagonal back again. We watched it for a long time. I had two radio towers, two airplane towers on the. I had two phone lines in the house, and these fellows said, "I wish I could see it." They wanted to see it. They couldn't, but and I could see North Las Vegas Tower from my home. I told this story to a couple of people. Oh, two of which were in the Air Force, and they both cautioned me never to tell the story to anyone again.
 
 [01:42:23] Art Bell:  
 Whoa.
@@ -1456,7 +1456,7 @@ Well, while we're on this subject, do you think mankind will ever manage to brin
 I don't know. It's about the best I could say about that.
 
 [02:12:14] Art Bell:  
-Okay. Well, anyway, back to these. What was it like when you went in the room? I mean, I can only imagine they would lead you in these guys with their little badges and so forth, and they would lead you into the area you were going to be working on these things, and you must have looked at them and said, " You've got to be kidding."
+Okay. Well, anyway, back to these. What was it like when you went in the room? I mean, I can only imagine they would lead you in these guys with their little badges and so forth, and they would lead you into the area you were going to be working on these things, and you must have looked at them and said, "You've got to be kidding."
 
 [02:12:31] Bob Lazar:  
 Well, I only got to physically view the craft twice. Once was when I went inside to see the placement of the parts that I was to be concentrating on. The other one was in a short flight test.
@@ -1647,7 +1647,7 @@ Good morning again from the Great American Southwest. I'm Art Bell, and Bob Laza
 Yeah.
 
 [02:23:50] Art Bell:  
-Is there anything you want to say to everybody about having gone through all this? I mean, would you do it again? Would you go public again, or would you say, " Boy, I'd no more open my mouth than the man in the moon"?
+Is there anything you want to say to everybody about having gone through all this? I mean, would you do it again? Would you go public again, or would you say, "Boy, I'd no more open my mouth than the man in the moon"?
 
 [02:24:00] Bob Lazar:  
 I don't know. It's a tough call. It's something that has to be decided on, you know, as things are happening. But at the given the same set of circumstances, I probably would have done the same thing, perhaps a little different.
@@ -1863,7 +1863,7 @@ All right. Well, there's a question for each one of these two. Really,
 the philosophy,
 
 [02:40:04] John Lear:  
-And I'd like to hear Bob's answer on the super collider. I've heard many people say, " Oh, they're building that to make 115," and I, you know, I never asked Bob about it.
+And I'd like to hear Bob's answer on the super collider. I've heard many people say, "Oh, they're building that to make 115," and I, you know, I never asked Bob about it.
 
 [02:40:14] Art Bell:  
 Element 115, Bob. What about? What can you tell us about the super collider?
@@ -1935,7 +1935,7 @@ George Knapp, you mean?
 That's right.
 
 [02:48:54] John Lear:  
-I'd like to answer that question. He was so such a firm believer that he nearly discredited himself on a news show by when one of the girls said, " Well, George, what do you think?" Instead of the stock newsmen's answer of saying, " Well, I think this deserves more investigation," he said, I believe it, and he was called to task by his boss for saying that. So,
+I'd like to answer that question. He was so such a firm believer that he nearly discredited himself on a news show by when one of the girls said, "Well, George, what do you think?" Instead of the stock newsmen's answer of saying, "Well, I think this deserves more investigation," he said, I believe it, and he was called to task by his boss for saying that. So,
 
 [02:49:19] Art Bell:  
 Did he see anything that we didn't see?
@@ -1986,7 +1986,7 @@ I don't know. Certainly, it can be. I mean, it's possible. Of, I'm sure there ar
 And John, I think there was more of a question for you.
 
 [02:54:48] John Lear:  
-Yeah, he said, " What what group was it that did the genetic alterations?" I like Bob to answer that because he's the one that read the document, and I just quote from what he said.
+Yeah, he said, "What what group was it that did the genetic alterations?" I like Bob to answer that because he's the one that read the document, and I just quote from what he said.
 
 [02:55:01] Art Bell:  
 All right.
@@ -2941,7 +2941,7 @@ No, I have not.
 What did he say? He's gone. So I don't know. But I do want to follow up on the first part of what he said, because he was ascribing to you an apparently a feeling that isn't really there. I mean, you don't take all this with a grain of salt at all, do you?
 
 [03:45:48] John Lear:  
-A couple of people said that. I remember on a show we did once before, a guy called and said, " You're doing this tongue in cheek, aren't you, Art?" And well, I'm certainly not. No, I believe it. I believe it 100.
+A couple of people said that. I remember on a show we did once before, a guy called and said, "You're doing this tongue in cheek, aren't you, Art?" And well, I'm certainly not. No, I believe it. I believe it 100.
 
 [03:46:02] Art Bell:  
 So. All right. So there, he was in Idaho. I know that. All right. Good morning. You're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?

@@ -101,7 +101,7 @@ Oh, I've heard higher figures, perhaps than even that, and I guess it's going up
 Yes, it is. We have two main problems in Florida. Or number one, we have a shortage of building materials in which to make repairs, and secondly, we have a shortage of manpower in which to come ahead and facilitate those repairs. So the damage from the previous storms, in a lot of instances, has not been fully repaired.
 
 [00:10:32] Art Bell:  
-All right. Well, I'm sure that's certain. A lot of roofs torn off with just tarps on them or something, and no doubt those are gone now too. What about evacuation? There's been a lot of talk with regard to this hurricane that a lot of people have not evacuated, and of course they sort of thought, " Well, this isn't going to be much of a storm." Wrong. It got worse as it approached the coast. It's obviously very bad. How many people do you think, percentage wise, just said, " Ah, the heck with it. I'll ride it out. I'll stay home."
+All right. Well, I'm sure that's certain. A lot of roofs torn off with just tarps on them or something, and no doubt those are gone now too. What about evacuation? There's been a lot of talk with regard to this hurricane that a lot of people have not evacuated, and of course they sort of thought, "Well, this isn't going to be much of a storm." Wrong. It got worse as it approached the coast. It's obviously very bad. How many people do you think, percentage wise, just said, "Ah, the heck with it. I'll ride it out. I'll stay home."
 
 [00:11:02] Joseph Meyer:  
 Well, I think when you take a look at the number of people that have gone into the shelters, we're probably looking at 50 percent less than what we had on the previous storms. We did have mandatory evacuations in a lot of counties, and we had people decide to stay in their homes. The reason for that is a lot of people felt if they had stayed behind the last time, they could have possibly reduced the damage to their dwelling by making repairs immediately during the process of the ongoing storm.
@@ -525,7 +525,7 @@ All right, my friend. Anyway, listen. Thanks, and take care. In the middle of th
 Okay. Thanks a lot, Art.
 
 [00:30:54] Art Bell:  
-Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody goes, " Hey, oh well, it's just a cycle," you know, and they were doing probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
+Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody goes, "Hey, oh well, it's just a cycle," you know, and they were doing probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
 
 [00:31:19] Caller 9:  
 Hello, Art. I'm calling from Pensacola, Florida.
@@ -546,7 +546,7 @@ I'm not watching it. Our power is still out from when Ivan hit us.
 Holy mackerel!
 
 [00:31:34] Caller 9:  
-Yeah, and we're going on day number I think 11 or 12 now, and I've been through many hurricanes living here in Pensacola, but Ivan was the worst I've ever seen in my life. And everybody you talk to here in Pensacola who also have you know gone through many hurricanes, they're like, " Jeez, this thing was the worst." Yeah. And it was just downright scary. And like I said, here we are 12 days later, and our power is still out.
+Yeah, and we're going on day number I think 11 or 12 now, and I've been through many hurricanes living here in Pensacola, but Ivan was the worst I've ever seen in my life. And everybody you talk to here in Pensacola who also have you know gone through many hurricanes, they're like, "Jeez, this thing was the worst." Yeah. And it was just downright scary. And like I said, here we are 12 days later, and our power is still out.
 
 [00:32:03] Art Bell:  
 The worst you say?
@@ -663,10 +663,10 @@ Okay, and you're headed south.
 Right. Winter Haven is where I'm supposed to deliver. That's right in the path of where it's going.
 
 [00:36:50] Art Bell:  
-Yeah, I hear you. I mean, what's your thinking right now? Are you just going to continue on, or are you going to say, " Look, we better park and ride this one out"?
+Yeah, I hear you. I mean, what's your thinking right now? Are you just going to continue on, or are you going to say, "Look, we better park and ride this one out"?
 
 [00:37:00] Caller 12:  
-Well, I've been calling the receivers yesterday. They said, " Oh, yeah, come on, we're going to be open." Then I called them today. Yeah, we're going to be open. I called them about an hour ago. They said, " Well, we don't know if we're going to be open or not. Call back in the morning."
+Well, I've been calling the receivers yesterday. They said, "Oh, yeah, come on, we're going to be open." Then I called them today. Yeah, we're going to be open. I called them about an hour ago. They said, "Well, we don't know if we're going to be open or not. Call back in the morning."
 
 [00:37:15] Art Bell:  
 Well, what about? But yeah, but as you observe the amount of gusts, the kind of gusts you're taking right now, personally, are you going to be safe, or are you going to need to pull over?
@@ -804,7 +804,7 @@ Well, over and over and over again. It's mostly people that number one don't pay
 Yeah.
 
 [00:51:17] Sean David Morton:  
-And you know a lot of the enemies that I'm talking about. I used to work for some of them, and you know I was involved in defending you on a number of occasions legally a while back, which certainly got the ill will of a couple of people. And one, I'll just give you one particular example of this. One individual, I finally broke down and actually sued for libel, and in the case in that particular case, not once did they ever use a single? Not once did they use the truth as their defense. Let me put it that way. And not once did they say, " Come up with any ounce or shred of evidence or proof of any of their accusations." Their defense was, " He's a public figure. We can say anything we want about him because he's in the public eye." He's
+And you know a lot of the enemies that I'm talking about. I used to work for some of them, and you know I was involved in defending you on a number of occasions legally a while back, which certainly got the ill will of a couple of people. And one, I'll just give you one particular example of this. One individual, I finally broke down and actually sued for libel, and in the case in that particular case, not once did they ever use a single? Not once did they use the truth as their defense. Let me put it that way. And not once did they say, "Come up with any ounce or shred of evidence or proof of any of their accusations." Their defense was, "He's a public figure. We can say anything we want about him because he's in the public eye." He's
 
 [00:52:06] Art Bell:  
 Well, not not anything, as you know, Sean. They really can't say anything. However, there's a lot more latitude when you're a public figure, and you are legitimately a public figure,
@@ -1054,7 +1054,7 @@ Well, that would be true because you know on that particular day, you're not sup
 Yes,
 
 [01:14:48] Sean David Morton:  
-Not turn on lights. And yes, they're absolutely right about that. I'm just I think it's interesting, and this is what I've and over and over and over again, I've said this in every single one of my lectures and everywhere I've been. You know, on this program, over and over and over again, that from September 16th, which was the beginning of the Hebrew New Year 5765, through 2005 September October of 2005, we'll give it about a month range in there. That this year we have one year now, about 365 days and change, was going to be a year of warning. That we have one year now to get prepared. That we have one year now to prepare ourselves, to prepare our families, to get to places where we believe that we will be safe, to get out of harm's way. Because after this year, and it's the most fascinating thing is when I did a documentary called " The Prophecy of the Pyramids" last November, where we shot inside the Great Pyramid of Giza for a few days or so. And if you go down underneath the pyramid, I know you've been in there, and you go all the way down that deep, deep tunnel that goes underneath the pyramid itself.
+Not turn on lights. And yes, they're absolutely right about that. I'm just I think it's interesting, and this is what I've and over and over and over again, I've said this in every single one of my lectures and everywhere I've been. You know, on this program, over and over and over again, that from September 16th, which was the beginning of the Hebrew New Year 5765, through 2005 September October of 2005, we'll give it about a month range in there. That this year we have one year now, about 365 days and change, was going to be a year of warning. That we have one year now to get prepared. That we have one year now to prepare ourselves, to prepare our families, to get to places where we believe that we will be safe, to get out of harm's way. Because after this year, and it's the most fascinating thing is when I did a documentary called "The Prophecy of the Pyramids" last November, where we shot inside the Great Pyramid of Giza for a few days or so. And if you go down underneath the pyramid, I know you've been in there, and you go all the way down that deep, deep tunnel that goes underneath the pyramid itself.
 
 [01:15:56] Art Bell:  
 Yes.
@@ -1165,13 +1165,13 @@ Bringing them back to the United States to either reassign them. You will see, a
 Yep, and
 
 [01:24:42] Sean David Morton:  
-It looks like that. I was saying this when Bush was behind in the polls by five or ten points, and you know, and George was saying, " Oh, you know, I don't know."
+It looks like that. I was saying this when Bush was behind in the polls by five or ten points, and you know, and George was saying, "Oh, you know, I don't know."
 
 [01:24:48] Art Bell:  
 No, now it looks like an electoral landslide if it, you know, were to occur as surveyed today.
 
 [01:24:54] Sean David Morton:  
-Well, that's the, you know, and the debates aren't really going to change anything. Bush still has a $250 million war chest that he's going to use. You know, I think Kerry's running the lamest campaign I've ever seen. I mean, so much so that even Jon Stewart on the Daily Show makes fun of him, saying, " When's this guy going to actually start his campaign?" And I think he's going to be the Wendell Willkie of the twenty first century.
+Well, that's the, you know, and the debates aren't really going to change anything. Bush still has a $250 million war chest that he's going to use. You know, I think Kerry's running the lamest campaign I've ever seen. I mean, so much so that even Jon Stewart on the Daily Show makes fun of him, saying, "When's this guy going to actually start his campaign?" And I think he's going to be the Wendell Willkie of the twenty first century.
 
 [01:25:13] Art Bell:  
 Well, actually, I think he just did. If you watched him the last several days, he's been all over Iraq suddenly and finally, but it's a day late and a dollar short. I think for him. Anyway,
@@ -1548,7 +1548,7 @@ Is. Yeah. You know what? We'll talk about when we get back. A lot of people goin
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:04] Art Bell:  
-It is Sean David Morton is here, and we are going to take phone calls. So I hope you paid attention to those numbers. They are a little different on the weekends, and be assured we're on a weekend right now. A very strange one for the U.S. If you look at what's hitting Florida, and what's happened so far is just downright weird. If you look at the way these hurricanes have moved, if you look at the circles that they've taken, seemingly, I mean, you could take this position. I know a lot of you do because I'm getting the messages that these almost seem intentionally aimed or reaimed at our country, specifically at Florida, you could certainly form that impression. It might be totally inaccurate, but you could form that impression based on what we've seen. Would you? You know, I'm not really a believer all that easily in oh, I don't know, conspiracy sort of things. I don't grasp them easily, as I'm sure you're all aware. But it does seem to me that even a casual observer of what has occurred with the hurricanes so far, including what's occurring right now, if you actually followed what these hurricanes have done, and you were to show the map to somebody, an unbiased person, I do believe they'd say, " Well, it looks just like somebody was aiming at Florida, aiming at Florida." I mean, these things did twists and turns and gyrations and traveled thousands of miles to get to Florida. In many cases, just weird paths. Sean, you share some of that feeling?
+It is Sean David Morton is here, and we are going to take phone calls. So I hope you paid attention to those numbers. They are a little different on the weekends, and be assured we're on a weekend right now. A very strange one for the U.S. If you look at what's hitting Florida, and what's happened so far is just downright weird. If you look at the way these hurricanes have moved, if you look at the circles that they've taken, seemingly, I mean, you could take this position. I know a lot of you do because I'm getting the messages that these almost seem intentionally aimed or reaimed at our country, specifically at Florida, you could certainly form that impression. It might be totally inaccurate, but you could form that impression based on what we've seen. Would you? You know, I'm not really a believer all that easily in oh, I don't know, conspiracy sort of things. I don't grasp them easily, as I'm sure you're all aware. But it does seem to me that even a casual observer of what has occurred with the hurricanes so far, including what's occurring right now, if you actually followed what these hurricanes have done, and you were to show the map to somebody, an unbiased person, I do believe they'd say, "Well, it looks just like somebody was aiming at Florida, aiming at Florida." I mean, these things did twists and turns and gyrations and traveled thousands of miles to get to Florida. In many cases, just weird paths. Sean, you share some of that feeling?
 
 [02:14:09] Sean David Morton:  
 Well, I know that it's it is possible. The Russians have talked about weather modification. certainly possible to do with HAARP antenna arrays. You know, I do think that there's there are so many natural cycles that are coming together between what's happening with the sun, what's happening with the south pole, what's happening with the electromagnetic shifts in the Earth. That you know, I think that there are a lot of natural explanations for it as well. I'm not saying that it is impossible. It is certainly not beyond the technology that is available with satellites, with the HAARP arrays, et cetera, et cetera. I'm not sure.

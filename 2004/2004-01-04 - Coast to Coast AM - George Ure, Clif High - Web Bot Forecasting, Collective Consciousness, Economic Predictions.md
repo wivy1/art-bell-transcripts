@@ -20,7 +20,7 @@ This is Joseph. I'm 12 years old, and
 Wow,
 
 [00:08:58] Caller 1 (Joseph):  
-My friend, he had told me that I actually got possessed one night, and well, it seemed that I got up and said, " Where's my lifesaver?" And he's like, " Do you mean your inhaler?" And then all of a sudden, I just scream, and then I fall down. And this happened ten times in a row.
+My friend, he had told me that I actually got possessed one night, and well, it seemed that I got up and said, "Where's my lifesaver?" And he's like, "Do you mean your inhaler?" And then all of a sudden, I just scream, and then I fall down. And this happened ten times in a row.
 
 [00:09:23] Art Bell:  
 And what do you think you were possessed by, Joseph?
@@ -1007,13 +1007,13 @@ Yeah, let me explain so I can and listeners can visualize it a little bit. What 
 Shifts of language.
 
 [00:54:58] Clif High:  
-Let me give you a real concrete example. Let's say that we're talking about a situation where George's ex-wife stole his car. If we say it that way, if George sits down and he types out, " My ex-wife stole my car," that sentence has certain attributes.
+Let me give you a real concrete example. Let's say that we're talking about a situation where George's ex-wife stole his car. If we say it that way, if George sits down and he types out, "My ex-wife stole my car," that sentence has certain attributes.
 
 [00:55:19] Art Bell:  
 Oh, you bet.
 
 [00:55:20] Clif High:  
-He comes along and says, " She conned me out of my car." That sentence, while expressing basically the same concept, again has certain attributes and aspects that are slightly different than the previous one.
+He comes along and says, "She conned me out of my car." That sentence, while expressing basically the same concept, again has certain attributes and aspects that are slightly different than the previous one.
 
 [00:55:32] Art Bell:  
 Given,
@@ -1235,13 +1235,13 @@ Well, I was I was particularly crushed because I lost my entire legal and patent
 I'm so sorry, but how? And
 
 [01:16:06] Clif High:  
-I wish I'd known, you know. But of course, would anybody have done anything if someone wild-eyed showed up and said, " Hey, look at this."
+I wish I'd known, you know. But of course, would anybody have done anything if someone wild-eyed showed up and said, "Hey, look at this."
 
 [01:16:12] Art Bell:  
 Okay, how much how much information did you have about the incident itself?
 
 [01:16:19] Clif High:  
-We had a we had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, " Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
+We had a we had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
 
 [01:16:47] Art Bell:  
 Okay, with with the with the Princeton information, they actually graph the noise. You know, if you've ever seen an oscilloscope, for example, graphing a noise floor, they graph the noise floor of the normal random nature of the computers that they've got planted out around the world.
@@ -1364,7 +1364,7 @@ And the problem with this broad area announcement was I had to boil everything, 
 Wow.
 
 [01:26:36] George Ure:  
-And so you know, if if somebody sent you a PowerPoint slide that said basically, " Hi, we think we can see the future. We need a couple of million bucks, a lot of bandwidth."
+And so you know, if if somebody sent you a PowerPoint slide that said basically, "Hi, we think we can see the future. We need a couple of million bucks, a lot of bandwidth."
 
 [01:26:45] Art Bell:  
 Yeah, yeah, yeah. Yeah, I clearly see the problems. A lot of bandwidth. You would need a lot of bandwidth.
@@ -1859,7 +1859,7 @@ And in fact, it's kind of curious. One of the readers of my website actually sen
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to to begin to see these other these other things.
 
 [01:56:05] Clif High:  
-It was really in June of two thousand and one. Now, bear in mind, I'd been plotting this since perhaps mid nineteen ninety in IntelliCAD, and I was used to seeing, for all intents and purposes, it looks like fireworks. I mean, there are various different little colored dots that appear to move in short little bursts as I advance the program, and all of a sudden there was this aha movement, a moment, because the movement of the dots no longer was sort of little jerky and random. They all coalesced into what I was specifically looked like a tipping point, and that's when I contacted George and said, " George, it's amazing."
+It was really in June of two thousand and one. Now, bear in mind, I'd been plotting this since perhaps mid nineteen ninety in IntelliCAD, and I was used to seeing, for all intents and purposes, it looks like fireworks. I mean, there are various different little colored dots that appear to move in short little bursts as I advance the program, and all of a sudden there was this aha movement, a moment, because the movement of the dots no longer was sort of little jerky and random. They all coalesced into what I was specifically looked like a tipping point, and that's when I contacted George and said, "George, it's amazing."
 
 [01:56:42] Art Bell:  
 All right, listen. Aside from the work you're doing right now, you wrote that you have some concerns about the future of the internet itself. What are those? What are you worried about?
@@ -1931,7 +1931,7 @@ And so one of the one of the real questions is, gosh, we here we've got this rea
 That's right.
 
 [02:01:45] George Ure:  
-You know, government looks at it and says, " Hey, this is a deep pocket for us, and we've got a $44 trillion black hole in the budget."
+You know, government looks at it and says, "Hey, this is a deep pocket for us, and we've got a $44 trillion black hole in the budget."
 
 [02:01:52] Art Bell:  
 Yeah, I frequently wonder how long, how much longer we've got the essential free ride on the internet. Do I sense it's about to come to a crashing halt?
@@ -2093,7 +2093,7 @@ So within this one that we've been talking about today, I would say it was withi
 Could be, certainly could be. It's been a puzzle for me until now, and really it still is. What they're doing with these airliners-I mean, somehow this is just basic thinking. But you would imagine that if they had enough specific information about a specific flight, they would have perhaps even names, and so the expectation would be there'd be some kind of arrest that would have come out, come, you know, potentially come out of all this. I don't know. It's interesting pondering their actions. You can imagine what kind of data they have. They're working with.
 
 [02:18:03] Clif High:  
-Actually, I feel for them because it's the same kind of thing that we have. This rather muddy, murky stew that you sort of fish around with, and you look at the haul something up and say, " Well, what does this mean?"
+Actually, I feel for them because it's the same kind of thing that we have. This rather muddy, murky stew that you sort of fish around with, and you look at the haul something up and say, "Well, what does this mean?"
 
 [02:18:14] Art Bell:  
 You don't think, do you, that they're utilizing any technology like we've been discussing tonight in as any part of their equation? Do you?
@@ -2204,7 +2204,7 @@ Well, you could actually use the technology in a little different way. You could
 You know, if I were to run that with my current email, people would they would think that I'm under deprived in my manhood because there'd be so many of those that would come through. You know, the patches and the lotions and the potions and all the rest of that. So how do you? I wonder how your bots do they get affected by this horrible onslaught of crap that's on the internet?
 
 [02:31:43] Clif High:  
-We run into that. We used to run into that when we were using a different kind of intelligent agent because we were would occasionally end up sweeping through batched email queues that were on specific servers. But since I've dropped that approach, with there was a sort of a sea change in the internet commercially around the year 2000, and some of the old conventions that had been in existence since the ARPANET days kind of fell by the wayside, along with the robots.txt, which is a file that a guy who runs a server could put up there that would say, in essence, " Robots stay away," or " Robots can go and look at this area," etc. And that kind of convention went away. And since then, I have stopped using spiders that skip from server to server to server in in them in the main. To be honest, because I was picking up so much pollution, and in fact, we had indeed polluted our own event stream at one point.
+We run into that. We used to run into that when we were using a different kind of intelligent agent because we were would occasionally end up sweeping through batched email queues that were on specific servers. But since I've dropped that approach, with there was a sort of a sea change in the internet commercially around the year 2000, and some of the old conventions that had been in existence since the ARPANET days kind of fell by the wayside, along with the robots.txt, which is a file that a guy who runs a server could put up there that would say, in essence, "Robots stay away," or " Robots can go and look at this area," etc. And that kind of convention went away. And since then, I have stopped using spiders that skip from server to server to server in in them in the main. To be honest, because I was picking up so much pollution, and in fact, we had indeed polluted our own event stream at one point.
 
 [02:32:38] Art Bell:  
 My,
@@ -2339,7 +2339,7 @@ You have no idea. Clif is a vegetarian, and until recently, I ate a lot of beef.
 Oh my God!
 
 [02:39:54] George Ure:  
-And yeah, but but you know, and that's what good collegial exchange is about. I mean, you know, if Clif comes out with something that I think is nuts, I don't have any problem telling him, and he'll tell me more than more often than not. Many of my ideas are kind of out there too. But all of that said, we're still both of us sitting back, looking at the spread spectrum signal, kind of like Contact, and going, " Huh? What can we do with this?"
+And yeah, but but you know, and that's what good collegial exchange is about. I mean, you know, if Clif comes out with something that I think is nuts, I don't have any problem telling him, and he'll tell me more than more often than not. Many of my ideas are kind of out there too. But all of that said, we're still both of us sitting back, looking at the spread spectrum signal, kind of like Contact, and going, "Huh? What can we do with this?"
 
 [02:40:21] Art Bell:  
 Yeah, that's kind of like Contact after Jody got the signal. There wasn't that close. Yeah,

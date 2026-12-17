@@ -227,7 +227,7 @@ Oh. Yes, yes, yes. Now I remember.
 So anyway, yeah, I'd just like to know if you know if you'd be up to doing another show like that, and it sounds very similar to the subject that you were discussing about a week or two ago, then too.
 
 [00:28:42] Art Bell:  
-Well, it wasn't a week or two ago. It's last week, and I'm still in the middle of it. And that is children who are saying things that they ought not be saying - two-, three- or four-year-olds or even younger, who are obviously spouting off things about another life. And I'm still seeking an appropriate guest on that subject. I get them every day now, every single day now. Statements like " I remember when I was the mommy and you were the baby," stuff like that, and a lot more chilling stuff that could only be said by a child who'd been around once or twice before. If you follow me, east of the Rockies, you're on the air. Hi.
+Well, it wasn't a week or two ago. It's last week, and I'm still in the middle of it. And that is children who are saying things that they ought not be saying - two-, three- or four-year-olds or even younger, who are obviously spouting off things about another life. And I'm still seeking an appropriate guest on that subject. I get them every day now, every single day now. Statements like "I remember when I was the mommy and you were the baby," stuff like that, and a lot more chilling stuff that could only be said by a child who'd been around once or twice before. If you follow me, east of the Rockies, you're on the air. Hi.
 
 [00:29:34] Caller 5:  
 Hi, Art. What's going on?
@@ -548,7 +548,7 @@ Well, I am. I'm healthy as everything.
 Huh. Go figure. All right. A lot of my audience will not know you, so if you would take us back to the days at San Francisco.
 
 [00:42:31] Lorraine Day:  
-All right, I'll just give you my credentials because when I tell you the things I'm going to tell you, a lot of people will say, " Well, where did this woman come from? She can't really be a doctor." So I'll give you my credentials.
+All right, I'll just give you my credentials because when I tell you the things I'm going to tell you, a lot of people will say, "Well, where did this woman come from? She can't really be a doctor." So I'll give you my credentials.
 
 [00:42:42] Art Bell:  
 Please.
@@ -596,13 +596,13 @@ Well, it must have been in the late '80s or early '90s.
 That's right, late '80s, I think. Yeah. And you had a confrontation, I guess, with the hospital over policies with regard to AIDS and blood that was all around and everything. And you finally decided, for your own benefit, you were going to toss it in.
 
 [00:47:59] Lorraine Day:  
-Well, actually, I had operated on more AIDS patients than any surgeon in the country, and I'd been doing that without any particular protection other than what we usually wear in the operating room. I'd been doing that for nine years of the epidemic. I had been talking to the Centers for Disease Control and the government and organized medicine, saying, " Look, if drug addicts can get AIDS from a needle stick, well, certainly a healthcare worker could get AIDS from a needle stick."
+Well, actually, I had operated on more AIDS patients than any surgeon in the country, and I'd been doing that without any particular protection other than what we usually wear in the operating room. I'd been doing that for nine years of the epidemic. I had been talking to the Centers for Disease Control and the government and organized medicine, saying, "Look, if drug addicts can get AIDS from a needle stick, well, certainly a healthcare worker could get AIDS from a needle stick."
 
 [00:48:29] Art Bell:  
 Sure.
 
 [00:48:29] Lorraine Day:  
-And they kept telling me, " No, no, no, no, it can't happen." And I said, " You know, you people must be out of your mind." And of course, they were not in the operating room, so they didn't really care what happened to the rest of us. But not only was I in the operating room every day, but I felt an obligation to. I had 12 residents and interns on my service at all times. I had eight other doctors who were working for me, and then all the nurses in the operating room. I had an obligation for their safety, and so all the time the government kept telling me, no, no, no, it can't happen. And then on October 2, 1987, the first nurse was found to be positive from a single needle stick, and it was at our hospital, and that's when I sort of decided that something needed to be done. And so I got the hospital to agree that I could test my patients with an informed, signed consent, and they all agreed. And then suddenly it hit the newspapers a few days later that the headlines were uproar over San Francisco doctors' testing policy, and the very doctors who were my colleagues and my friends, who had agreed, the other chiefs of the various services had agreed that I could do this and it was within the rules of the hospital, they came out to the newspaper, and said that they hadn't agreed and that I was doing this on my own and they were against it. And so that's the way the controversy started. And I couldn't figure out for a long time why they would do that. But after a number of years on the circuit and understanding politics, I did understand.
+And they kept telling me, "No, no, no, no, it can't happen." And I said, "You know, you people must be out of your mind." And of course, they were not in the operating room, so they didn't really care what happened to the rest of us. But not only was I in the operating room every day, but I felt an obligation to. I had 12 residents and interns on my service at all times. I had eight other doctors who were working for me, and then all the nurses in the operating room. I had an obligation for their safety, and so all the time the government kept telling me, no, no, no, it can't happen. And then on October 2, 1987, the first nurse was found to be positive from a single needle stick, and it was at our hospital, and that's when I sort of decided that something needed to be done. And so I got the hospital to agree that I could test my patients with an informed, signed consent, and they all agreed. And then suddenly it hit the newspapers a few days later that the headlines were uproar over San Francisco doctors' testing policy, and the very doctors who were my colleagues and my friends, who had agreed, the other chiefs of the various services had agreed that I could do this and it was within the rules of the hospital, they came out to the newspaper, and said that they hadn't agreed and that I was doing this on my own and they were against it. And so that's the way the controversy started. And I couldn't figure out for a long time why they would do that. But after a number of years on the circuit and understanding politics, I did understand.
 
 [00:50:06] Art Bell:  
 And you ran smack into the politics of AIDS, that great wall.
@@ -919,7 +919,7 @@ Well, you're waiting for something to happen.
 Yeah, I suppose so.
 
 [01:23:08] Lorraine Day:  
-And again, you see that I thought that I was just going along just fine. People used to say you're working too hard. You can never hold up working like this. And I said, " What is it? You know, you're just wimping out here. I can handle this just fine."
+And again, you see that I thought that I was just going along just fine. People used to say you're working too hard. You can never hold up working like this. And I said, "What is it? You know, you're just wimping out here. I can handle this just fine."
 
 [01:23:23] Art Bell:  
 But you didn't.
@@ -1054,7 +1054,7 @@ Yeah, that's what I suspect too.
 And I said, well, but I learned to like. I said, I do. So anyway, within a few months, she started to learn to like it because as she got the sugar out of her system and all the rich food out of her system, now she eats that way all the time. She is now 87 years old. She is still on no medication. Her blood pressure is normal. She walks a mile a day. She drinks her water, and she's just doing great.
 
 [01:31:25] Art Bell:  
-All right. On behalf of all of the people doing all the wrong things, like myself. I've got to ask the following question: There are, we all know, these people who have been health nuts. They eat fruits and nuts and vegetables, and that's all they ate. They would preach about it, and then they have heart attacks or strokes in their early fifties or even earlier. And the nation goes, " Oh my God, look at that person! They were leading the perfect life. They were eating just what they were supposed to eat, and they fell over dead." And then there is the lady who quits smoking at 118, 118 years of age, and says she figures it's time to quit at 118. So, what about that? In other words, is it? It's not flawless. In other words. Things can still happen to you that take you out early, right?
+All right. On behalf of all of the people doing all the wrong things, like myself. I've got to ask the following question: There are, we all know, these people who have been health nuts. They eat fruits and nuts and vegetables, and that's all they ate. They would preach about it, and then they have heart attacks or strokes in their early fifties or even earlier. And the nation goes, "Oh my God, look at that person! They were leading the perfect life. They were eating just what they were supposed to eat, and they fell over dead." And then there is the lady who quits smoking at 118, 118 years of age, and says she figures it's time to quit at 118. So, what about that? In other words, is it? It's not flawless. In other words. Things can still happen to you that take you out early, right?
 
 [01:32:19] Lorraine Day:  
 Well, first of all, let's just talk about what is the cause of disease, and it's not just diet. Remember, I said that diet is critical for recovery from a serious disease.
@@ -1378,7 +1378,7 @@ Because and it's just a change that takes place in your life, which is gradual. 
 Well, I have learned to control anger in the sense that I fully understand that when you really just lose it and you get very, very, very angry, you become incredibly inefficient. You don't see the tree for the forest, or the forest for the tree, or whatever. You don't see anything. It's like the red blanket goes up in front of you, and you begin lashing out foolishly and inefficiently. I've learned to channel my anger specifically, so it's effectively applied, not just sort of randomly lashing out, which a lot of people do when they get angry, they totally lose it. So I've channeled anger, but that's still not the same thing as what you have done.
 
 [01:56:27] Lorraine Day:  
-Well, that's right, and again, I it was not easy for me to do, and I was dying, and it was only when I learned how to do that that it everything turned around. But when I had trust in those promises, if you obey my laws and my decrees and my commands, I will keep you free from every disease, and that's why there are all these things in the Bible that says, " Love your enemies, do good to them that hate you." It turns out that makes a physiologic difference in your body and your cells then can learn to heal.
+Well, that's right, and again, I it was not easy for me to do, and I was dying, and it was only when I learned how to do that that it everything turned around. But when I had trust in those promises, if you obey my laws and my decrees and my commands, I will keep you free from every disease, and that's why there are all these things in the Bible that says, "Love your enemies, do good to them that hate you." It turns out that makes a physiologic difference in your body and your cells then can learn to heal.
 
 [01:57:04] Art Bell:  
 That's remarkable. That really is remarkable, and I have a feeling, of course, that you're absolutely right. All right, we're at the top of the hour, and I can allow you to go or stay for another hour. Your choice.
@@ -1603,7 +1603,7 @@ Yes.
 Well, I believe his story.
 
 [02:12:48] Lorraine Day:  
-Oh, listen, I know hundreds of people who've gotten well that way. You see, you never hear about them in the newspapers, and people say, " Well, why aren't these published in the medical journals?" On one of my videos, I hold up a medical journal and I show you how much is medical content and how much is high-priced pharmaceutical ads. More is composed of the ads than of the medical content, and so if they lost all those pharmaceutical ads, which they would, if they published this kind of information, they would not be in business. It's just that simple.
+Oh, listen, I know hundreds of people who've gotten well that way. You see, you never hear about them in the newspapers, and people say, "Well, why aren't these published in the medical journals?" On one of my videos, I hold up a medical journal and I show you how much is medical content and how much is high-priced pharmaceutical ads. More is composed of the ads than of the medical content, and so if they lost all those pharmaceutical ads, which they would, if they published this kind of information, they would not be in business. It's just that simple.
 
 [02:13:26] Art Bell:  
 Wildcard line, you're on the air with Dr. Day. Hi.
@@ -2623,7 +2623,7 @@ You put too much faith in your doctor, and maybe instead of a higher power or so
 No.
 
 [03:07:29] Caller 28:  
-And went by his regimen and everything, and got sicker and sicker by the day. You say, " Well, my doctor is right. I am dying." You know.
+And went by his regimen and everything, and got sicker and sicker by the day. You say, "Well, my doctor is right. I am dying." You know.
 
 [03:07:36] Art Bell:  
 No.
@@ -2632,7 +2632,7 @@ No.
 Anyway.
 
 [03:07:38] Art Bell:  
-No, I follow what you're saying. I follow what you're saying. Believe me, and I would. I think that if I were faced with a fatal disease, and doctor said, " Well, son, you got about six months to live. You better straighten your affairs out." I think that at that point I would consider my options. I would probably try what Doctor Day has said works. Much as I might find it distasteful, I would try it. How about you? What she said makes sense to me. That doesn't mean I wouldn't go to a doctor and I wouldn't get a diagnosis of what was wrong, and I'd want to know and I'd want to get the straight thing from the doc. I mean, I don't want to go into a doctor and go through a bunch of tests and have the doctor lie to me about the results. Don't want that. I want the straight info. I don't want to be lied to. So it's all-it's kind of interesting when you consider it all. I would consider, as I suppose many of you would, the alternative methods if regular medicine gave up on me and said, " Sorry, son, get your affairs in order." First time caller line, you're on the air. Hi.
+No, I follow what you're saying. I follow what you're saying. Believe me, and I would. I think that if I were faced with a fatal disease, and doctor said, "Well, son, you got about six months to live. You better straighten your affairs out." I think that at that point I would consider my options. I would probably try what Doctor Day has said works. Much as I might find it distasteful, I would try it. How about you? What she said makes sense to me. That doesn't mean I wouldn't go to a doctor and I wouldn't get a diagnosis of what was wrong, and I'd want to know and I'd want to get the straight thing from the doc. I mean, I don't want to go into a doctor and go through a bunch of tests and have the doctor lie to me about the results. Don't want that. I want the straight info. I don't want to be lied to. So it's all-it's kind of interesting when you consider it all. I would consider, as I suppose many of you would, the alternative methods if regular medicine gave up on me and said, "Sorry, son, get your affairs in order." First time caller line, you're on the air. Hi.
 
 [03:09:04] Caller 29 (John):  
 Hello.
@@ -2998,7 +2998,7 @@ Right.
 Why is it possible to do that inside our atmosphere? Like maybe with these quote unquote chemtrails.
 
 [03:19:43] Art Bell:  
-Oh, I think that's a glorious idea, and I will suggest it to William Thomas. Thank you. Yeah, sure. Spectral analysis could be done, and I think it could be done on these chemtrails. I must admit that I came to this topic kind of kicking and screaming. I, it's one of those things that I'm so hesitant to believe in, and yet so many people that I trust tell me that yes, indeed, this really could be going on. I mean, even Doctor Day. I just sort of ran the question by her, and she said, " Oh yes," and began to give some examples. Nobody would want to think their own government would experiment on them, on the American public. Ooh, they'd never do that. Well, yes, they would. East of the Rockies, you're on the air. Hi.
+Oh, I think that's a glorious idea, and I will suggest it to William Thomas. Thank you. Yeah, sure. Spectral analysis could be done, and I think it could be done on these chemtrails. I must admit that I came to this topic kind of kicking and screaming. I, it's one of those things that I'm so hesitant to believe in, and yet so many people that I trust tell me that yes, indeed, this really could be going on. I mean, even Doctor Day. I just sort of ran the question by her, and she said, "Oh yes," and began to give some examples. Nobody would want to think their own government would experiment on them, on the American public. Ooh, they'd never do that. Well, yes, they would. East of the Rockies, you're on the air. Hi.
 
 [03:20:38] Caller 34:  
 Good morning.

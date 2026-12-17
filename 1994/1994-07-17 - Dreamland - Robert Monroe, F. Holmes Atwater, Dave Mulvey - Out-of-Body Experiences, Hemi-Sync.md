@@ -72,7 +72,7 @@ And on one faithful night in September of '58, I was on a Friday night waiting f
 Oh my!
 
 [00:07:38] Robert Monroe:  
-So I turned with utter astonishment, rolled over, and as in that bumping against the ceiling, I looked down, and there, in the bed below, there I was in the bed below, and there was my wife lying in bed beside me. Except that, as I saw it at first, I didn't think that I didn't recognize myself because I here I was bouncing against the ceiling. What was that? So my first thought was, what a dream! I wonder who I'm dreaming is in my bed with my wife. And after a sudden little poster look, and I'm still against the ceiling, I realized this-the man in bed with my wife was I. So I fight, and I said, " I'm dying. This is the dying process, and I'm not ready to die yet." So I fought my way vigorously, swimming down through the air, as it were, and somehow popped back in my body. And I sat up and looked around, and there's my wife soundly asleep. And I looked up, and there's the ceiling with a chandelier. And I obviously didn't get to sleep that night.
+So I turned with utter astonishment, rolled over, and as in that bumping against the ceiling, I looked down, and there, in the bed below, there I was in the bed below, and there was my wife lying in bed beside me. Except that, as I saw it at first, I didn't think that I didn't recognize myself because I here I was bouncing against the ceiling. What was that? So my first thought was, what a dream! I wonder who I'm dreaming is in my bed with my wife. And after a sudden little poster look, and I'm still against the ceiling, I realized this-the man in bed with my wife was I. So I fight, and I said, "I'm dying. This is the dying process, and I'm not ready to die yet." So I fought my way vigorously, swimming down through the air, as it were, and somehow popped back in my body. And I sat up and looked around, and there's my wife soundly asleep. And I looked up, and there's the ceiling with a chandelier. And I obviously didn't get to sleep that night.
 
 [00:08:48] Art Bell:  
 What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you can you amplify on that? What were you doing, and
@@ -168,7 +168,7 @@ So I had another friend, a psychologist, named Foster Bradshaw, and I finally go
 Uh huh.
 
 [00:17:56] Robert Monroe:  
-And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, "Well, that's not important how long it takes." Well, I says, "How long do you think it would take?" He says, " Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, " Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, " What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, " It's not my problem. It's yours."
+And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, "Well, that's not important how long it takes." Well, I says, "How long do you think it would take?" He says, "Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, "Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, "What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, "It's not my problem. It's yours."
 
 [00:18:42] Art Bell:  
 Yeah, nice answer. How much experimentation had you begun to do with this? In other words, once you realized it wasn't going to kill you, as you continued to have these experiences, what did you try to do?
@@ -622,7 +622,7 @@ And I don't have to go into great detail, but for the public a little bit.
 Right.
 
 [00:55:33] Robert Monroe:  
-One of the things that we had neglected was that we had happily, because we were operating so heavily in areas beyond physical life, we did not get to the issue of death itself, particularly. And so what happened, very simply, is that as in so many cases, in my own case, the need outweighs anything else. And three years ago, my wife Nancy contracted breast cancer, and as a result, I, in my typical demand way, said, " Well, let's provide a system whereby I can be sure that she goes to a place if she passes on and dies, that I would be able to find her and be with her." Item came out then that I had, as you read in the book, I discovered that all the way back in the '60s I had been escorted to a place called the Park, which is a way station for people after they've died, so they can cool off from the trauma, as it were, of dying and figure out what they want to do next.
+One of the things that we had neglected was that we had happily, because we were operating so heavily in areas beyond physical life, we did not get to the issue of death itself, particularly. And so what happened, very simply, is that as in so many cases, in my own case, the need outweighs anything else. And three years ago, my wife Nancy contracted breast cancer, and as a result, I, in my typical demand way, said, "Well, let's provide a system whereby I can be sure that she goes to a place if she passes on and dies, that I would be able to find her and be with her." Item came out then that I had, as you read in the book, I discovered that all the way back in the '60s I had been escorted to a place called the Park, which is a way station for people after they've died, so they can cool off from the trauma, as it were, of dying and figure out what they want to do next.
 
 [00:56:57] Art Bell:  
 Yes.
@@ -768,7 +768,7 @@ They pass some of this information along to me, and yes, that's one of the thing
 Of course,
 
 [01:09:29] Robert Monroe:  
-And that is to shake the hands of the creator and say, " It's a great job." Not prostrating and in adoration, but just to say, " You're a real smart one."
+And that is to shake the hands of the creator and say, "It's a great job." Not prostrating and in adoration, but just to say, "You're a real smart one."
 
 [01:09:39] Art Bell:  
 Wow. All right, Mr. Monroe. Let's go to the phones. Every one of them's locked up and wants to talk to you.
@@ -803,7 +803,7 @@ That was very funny, and I thought, huh.
 She alluded to the possibility or claimed that she had traveled toward the moon, away from the Earth, Mr. Monroe. There are limitations that we believe we face physically with travel to other planetary systems, with regard to the speed of light and all the rest of it, I'm sure you're well aware of that. Might out-of-body experiences be a way ultimately to travel where otherwise we may never go?
 
 [01:12:11] Robert Monroe:  
-Absolutely, we did a great deal of that in the mid in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, " Well, where have you been? Out there?" Out there.
+Absolutely, we did a great deal of that in the mid in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, "Well, where have you been? Out there?" Out there.
 
 [01:12:54] Art Bell:  
 Well, maybe NASA should be talking to the Monroe Institute.
@@ -1001,7 +1001,7 @@ Very good.
 And it was an incredible experience.
 
 [01:20:25] Robert Monroe:  
-Well, I can tell you the most common illustration of this other energy field of which we have a part and we manipulate a part, but we don't know we're doing it. And that is that you will maybe of an evening say, well, I ought to call Bill tonight. And five minutes after you think of that, the phone rings and says, " Hello, John. This is Bill. I thought I'd just give you a ring." And how many thousand times a day that happens in the human this human civilization?
+Well, I can tell you the most common illustration of this other energy field of which we have a part and we manipulate a part, but we don't know we're doing it. And that is that you will maybe of an evening say, well, I ought to call Bill tonight. And five minutes after you think of that, the phone rings and says, "Hello, John. This is Bill. I thought I'd just give you a ring." And how many thousand times a day that happens in the human this human civilization?
 
 [01:20:58] Art Bell:  
 Well, is that is that precognition, or did you cause Bill to call you?
@@ -1091,7 +1091,7 @@ Being totally free, just floating. I went out to a to a point where I could reco
 Yes, I know. We got into that, and when that's why I say we finally figured out how to cure that fear of being not where you knowing where you are.
 
 [01:24:38] Caller 8:  
-Right. I finally got to came to a planet, and I was coming down to the surface of a planet, and there were hundreds of people in my mind, you know, looking at different knowledge that I had, anything that I knew, just you know, having conversations. And I came down to a particular place on the planet, and an old man came out, and he essentially came into my mind, told all the other people to leave. And I asked him where I was, and I said that he told me where I was, you know, on this planet where humans live. And I asked him why was I there and how did I get there? And he says, " Well, you're from a penal colony, and I'll send you back." I said, " But I don't know how to get back." And so he sent me back.
+Right. I finally got to came to a planet, and I was coming down to the surface of a planet, and there were hundreds of people in my mind, you know, looking at different knowledge that I had, anything that I knew, just you know, having conversations. And I came down to a particular place on the planet, and an old man came out, and he essentially came into my mind, told all the other people to leave. And I asked him where I was, and I said that he told me where I was, you know, on this planet where humans live. And I asked him why was I there and how did I get there? And he says, "Well, you're from a penal colony, and I'll send you back." I said, "But I don't know how to get back." And so he sent me back.
 
 [01:25:21] Robert Monroe:  
 Yeah.

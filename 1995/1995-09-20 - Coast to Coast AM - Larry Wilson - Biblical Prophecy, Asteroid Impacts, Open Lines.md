@@ -59,7 +59,7 @@ Yes, I've written several books.
 Oh,
 
 [00:10:33] Larry Wilson:  
-One of them is titled " Warning: Revelation is about to be fulfilled." And I also publish a monthly newsletter called *Day Star*.
+One of them is titled "Warning: Revelation is about to be fulfilled." And I also publish a monthly newsletter called *Day Star*.
 
 [00:10:46] Art Bell:  
 Say that again.
@@ -131,7 +131,7 @@ No man knows the day or the hour of Christ's return. That's a that's a a foregon
 Well, how does a man know about the trumpets that have begun to blow?
 
 [00:14:12] Larry Wilson:  
-Well, Bible prophecy operates as a continuum. You have a beginning point, and you have an ending point, and there's a there is a methodical way to lay out each of the elements to see where you are in the in the in this continuum. And this and this prophetic continuum has been already in process for 25 centuries. So it's not like you just jump into the middle of reality one day and say, " Hey, here we are." On the in reality, the way it works is that you begin to examine what has happened, how it was laid out, the architecture of prophecy, so that you can find your place in the great clock.
+Well, Bible prophecy operates as a continuum. You have a beginning point, and you have an ending point, and there's a there is a methodical way to lay out each of the elements to see where you are in the in the in this continuum. And this and this prophetic continuum has been already in process for 25 centuries. So it's not like you just jump into the middle of reality one day and say, "Hey, here we are." On the in reality, the way it works is that you begin to examine what has happened, how it was laid out, the architecture of prophecy, so that you can find your place in the great clock.
 
 [00:15:04] Art Bell:  
 Well, what does your great clock say with regard to these comets? I mean, this is a very non-trivial matter. When?
@@ -149,7 +149,7 @@ Somewhere in this time period, I expect these events to occur. Now that doesn't 
 What sort of comet do you expect to hit the ocean, which I believe you said would be the first? And what effects generally would you expect that to produce?
 
 [00:15:53] Larry Wilson:  
-When in 1989, the National Geographic presented a series or an article on titled " Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California, Berkeley, conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at forty thousand miles an hour.
+When in 1989, the National Geographic presented a series or an article on titled "Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California, Berkeley, conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at forty thousand miles an hour.
 
 [00:16:38] Art Bell:  
 Wait a minute, hold that thought, would you?
@@ -416,7 +416,7 @@ The eruption of Vesuvius would fulfill yet another Scallion prophecy. Are you aw
 No.
 
 [00:34:06] Art Bell:  
-I have. I did the most recent interview I did with Gordon Michael Scallion was a very hurried interview, and he was almost beside himself with worry. And he was saying, " Watch Vesuvius very closely. If Vesuvius and Etna begin to get active, then the final phase of his predictions will begin."
+I have. I did the most recent interview I did with Gordon Michael Scallion was a very hurried interview, and he was almost beside himself with worry. And he was saying, "Watch Vesuvius very closely. If Vesuvius and Etna begin to get active, then the final phase of his predictions will begin."
 
 [00:34:31] Larry Wilson:  
 Well, the we haven't mentioned it yet, but the fourth trumpet of Revelation.
@@ -493,7 +493,7 @@ Well, he called. He noticed the phone number about three days later, and he reme
 Sure.
 
 [00:44:02] Larry Wilson:  
-And he called up and he says to the office, he said, " I I wrote this phone number down, but I don't, for the life of me, remember why."
+And he called up and he says to the office, he said, "I I wrote this phone number down, but I don't, for the life of me, remember why."
 
 [00:44:10] Art Bell:  
 I have people calling me like that all every day. Sometimes I'll wander into the middle the you know into the studio in the middle of the day and the lights light up and I'll pick one up and somebody will say who is this, and I'll say well who are you trying to reach and they'll say well I don't know, I wrote this number down right you know they do it in the middle of the night and then they forget what it is.
@@ -616,7 +616,7 @@ The very the very near future.
 Yes,
 
 [00:48:26] Art Bell:  
-And what was okay? So this caller's point was almost, " Why worry? Be happy."
+And what was okay? So this caller's point was almost, "Why worry? Be happy."
 
 [00:48:34] Larry Wilson:  
 Well,
@@ -877,7 +877,7 @@ Wilson.
 I call it the quickening. Gordon Michael Scallion calls it intuitiveness. Larry Wilson calls it biblical prophecy. Others just call it science. But all of these seem to be pointing in the same direction. In in a moment, more of Larry Wilson.
 
 [01:01:16] Art Bell:  
-All right, Larry has written a book. He's done a lot of research into what he's talking about this morning. It's called " Warning: Revelation Is About to Be Fulfilled" by Larry Wilson, and it's a 140-page book. It's fairly substantial, and he's offering to give it to you. I don't think he knows what he's in for, but he's offering to give it to you, and he's got a number. And I guess all you do is call it Larry and ask for a copy of the book.
+All right, Larry has written a book. He's done a lot of research into what he's talking about this morning. It's called "Warning: Revelation Is About to Be Fulfilled" by Larry Wilson, and it's a 140-page book. It's fairly substantial, and he's offering to give it to you. I don't think he knows what he's in for, but he's offering to give it to you, and he's got a number. And I guess all you do is call it Larry and ask for a copy of the book.
 
 [01:01:45] Larry Wilson:  
 That's right.
@@ -895,7 +895,7 @@ All right. You don't know what you're in for.
 Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a as a way of of saying thanks for listening.
 
 [01:02:09] Art Bell:  
-Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a warning. We can't let these doom criers-that's you-make us believe there is no hope. There is always hope. We have been getting warnings for a long time. Let's start doing something about it. Tony in Vancouver, Washington. When one listens to you and people like you speak, Larry, it seems there is an inevitability to what you are saying, and but then you sort of qualify it and say, " But maybe it won't happen."
+Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a warning. We can't let these doom criers-that's you-make us believe there is no hope. There is always hope. We have been getting warnings for a long time. Let's start doing something about it. Tony in Vancouver, Washington. When one listens to you and people like you speak, Larry, it seems there is an inevitability to what you are saying, and but then you sort of qualify it and say, "But maybe it won't happen."
 
 [01:02:46] Larry Wilson:  
 Well, Art, you've only heard one fifth of the story. The whole story is a rather exciting and glorious and all-encompassing story, and it's about a rescue, a dramatic rescue, and the establishment of of a world that will be perfect. It's bad news and good news in that order, if you will.
@@ -1258,7 +1258,7 @@ Yeah, matter of fact, it held up Clinton and Gore's planes, Air Force One and Ai
 Uh huh. Wow. Well, all right. So I'll understand. Anyway, to the program.
 
 [01:44:16] Caller 10:  
-Thank you. What I wanted to comment on is, with everybody's feeling really uneasy, I was thinking perhaps it's our inner self. You know, all along we've been kind of listening to things and saying, " Yeah, I really need to prepare." Yeah, we really need to set this aside and take care of this and that. And then when other people talk about it and show us things there, then you kind of look back and go, " Whoa, I know I haven't done this yet." You know,
+Thank you. What I wanted to comment on is, with everybody's feeling really uneasy, I was thinking perhaps it's our inner self. You know, all along we've been kind of listening to things and saying, "Yeah, I really need to prepare." Yeah, we really need to set this aside and take care of this and that. And then when other people talk about it and show us things there, then you kind of look back and go, "Whoa, I know I haven't done this yet." You know,
 
 [01:44:47] Art Bell:  
 I know it really gives me the heebie-jeebies.
@@ -1303,7 +1303,7 @@ It really is a very, very good idea. You ask Bob Crane about that. All right, th
 Have a good night.
 
 [01:46:01] Art Bell:  
-Take care. And then I'll say this one more time, I guess. In fact, I better say it a few times. Here's a fax, "Dear Art. Just to warn you, there's more than a thousand last-minute book orders with requests for your autograph on the way. Since you gave in or out to the pleadings at about 12:15 a.m. Pacific on your Wednesday night Thursday morning show, many of us finally got off the dime and went for it. There is something about competing with eight million people that makes a person think. No matter how fast one moves, one is always going to be too late. How does that strike one? Anyway, thanks for the relenting in your adamant stance about signing more than a thousand. A thousand is a pretty small percentage of your audience, and there are so many more that want your second book." Anyway, that was from Bill in Bremerton. What I'm saying is, yeah, I am relenting in a way because I got a call from the publisher today, and they said, " Well, we're already over a thousand," and so that put me in a real pickle because that would mean that I would have had to have come on the air tonight and say it's all over already. And I wanted to at least give everybody like a one day warning. I thought that was only fair. I mean, it just it kind of and I so I sat and I pondered the whole thing earlier tonight. And here's what I'm doing. If your letter is postmarked no later than today, now this really is ironclad. This really is ironclad. If it's postmarked no later than today, the 21st. Let's be very clear about this. Whatever number come in, I'll sign And then that's it. That's absolutely it. So in other words, I guarantee you that if you get it postmarked today, no later than today, you'll get a signed, autographed copy of my book. Okay, that's the deal. That way you know you cannot lose out. And I just I couldn't face coming on here tonight telling you it was all over because people who mailed them yesterday would be saying, " Man, I got that wouldn't be a proper word to use. I got cheated." And so I don't want I don't want that to happen. So I'm giving you honest, fair warning here. This is it. It's got to be postmarked today. And if it is, then you're guaranteed you'll get an autograph version. I don't know how many that means. I'm going to have to sign, too many, I'm sure, but I'll do it. I mean, if Colin Powell can do it, I can do it. So, west of the Rockies, you're on the air. Hi.
+Take care. And then I'll say this one more time, I guess. In fact, I better say it a few times. Here's a fax, "Dear Art. Just to warn you, there's more than a thousand last-minute book orders with requests for your autograph on the way. Since you gave in or out to the pleadings at about 12:15 a.m. Pacific on your Wednesday night Thursday morning show, many of us finally got off the dime and went for it. There is something about competing with eight million people that makes a person think. No matter how fast one moves, one is always going to be too late. How does that strike one? Anyway, thanks for the relenting in your adamant stance about signing more than a thousand. A thousand is a pretty small percentage of your audience, and there are so many more that want your second book." Anyway, that was from Bill in Bremerton. What I'm saying is, yeah, I am relenting in a way because I got a call from the publisher today, and they said, "Well, we're already over a thousand," and so that put me in a real pickle because that would mean that I would have had to have come on the air tonight and say it's all over already. And I wanted to at least give everybody like a one day warning. I thought that was only fair. I mean, it just it kind of and I so I sat and I pondered the whole thing earlier tonight. And here's what I'm doing. If your letter is postmarked no later than today, now this really is ironclad. This really is ironclad. If it's postmarked no later than today, the 21st. Let's be very clear about this. Whatever number come in, I'll sign And then that's it. That's absolutely it. So in other words, I guarantee you that if you get it postmarked today, no later than today, you'll get a signed, autographed copy of my book. Okay, that's the deal. That way you know you cannot lose out. And I just I couldn't face coming on here tonight telling you it was all over because people who mailed them yesterday would be saying, "Man, I got that wouldn't be a proper word to use. I got cheated." And so I don't want I don't want that to happen. So I'm giving you honest, fair warning here. This is it. It's got to be postmarked today. And if it is, then you're guaranteed you'll get an autograph version. I don't know how many that means. I'm going to have to sign, too many, I'm sure, but I'll do it. I mean, if Colin Powell can do it, I can do it. So, west of the Rockies, you're on the air. Hi.
 
 [01:48:58] Caller 11 (Rittmeister Gerhard):  
 Oh, good. Rittmeister Gerhard here in Oakland, California.

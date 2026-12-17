@@ -530,7 +530,7 @@ I already knew.
 You can't cheat.
 
 [00:45:17] Brendan Cook:  
-Well, everybody else, but I do think it sounds like the same man as the previous clip, though. I will say that it sounds like the same voice, and all you're going to hear is my wife say, " Well, it turned on," and she's referring to a lamp that was in this area that just turned on by itself. And I say, " Well, it's dead now," meaning it doesn't turn back on. And then here comes this man's voice.
+Well, everybody else, but I do think it sounds like the same man as the previous clip, though. I will say that it sounds like the same voice, and all you're going to hear is my wife say, "Well, it turned on," and she's referring to a lamp that was in this area that just turned on by itself. And I say, "Well, it's dead now," meaning it doesn't turn back on. And then here comes this man's voice.
 
 [00:45:41] Art Bell:  
 All right, I tell you what, I'm going to do. I'm going to bring up my fast blast. People who are near fast blast, do me a favor, and if you would please, as soon as you hear this, fast blast me what it is you're hearing, and we'll get at least a few, I suppose. And we're not going to tell you what we're hearing, so or what you should be hearing. So here we go. This is number three. Listen carefully.
@@ -590,7 +590,7 @@ No, we do have a really good one. Oh no, a few voices later that we'll do anothe
 All right, fine then. Everybody, prepare. Get somewhere near Fast Blast, and when we get to the test, we'll let you know. How's that? I guess I'm expecting an answer from them, and of course they can't answer. All right, all right. Let's move on to something we can hear. This is number four.
 
 [00:49:38] Barbara McBeath:  
-All right, you're going to hear me say, "Is the man that wears the felt hat here?" And then you're going to hear a voice, a man's voice, that says, " I hit his back." And then you will hear me say, "Will you speak to us?"
+All right, you're going to hear me say, "Is the man that wears the felt hat here?" And then you're going to hear a voice, a man's voice, that says, "I hit his back." And then you will hear me say, "Will you speak to us?"
 
 [00:49:56] Art Bell:  
 Okay. When you talk to these spirits, or attempt to, as you are here, do you intentionally pause? Have you learned to intentionally pause?
@@ -830,7 +830,7 @@ Yes.
 Right. All right. Number six.
 
 [01:02:22] Barbara McBeath:  
-You're going to hear this person that was with us say, " And what the hell was that pound over there?" They had heard a noise, and he asked Brendan, "You heard it, didn't you?" And Brendan responds, "Yeah." And then it sounds like a young girl to me that responds and the EVP, and what Brendan hears is something different than what I hear. He hears I'm seeing a whole bunch down there, and I hear, I see a hole down there.
+You're going to hear this person that was with us say, "And what the hell was that pound over there?" They had heard a noise, and he asked Brendan, "You heard it, didn't you?" And Brendan responds, "Yeah." And then it sounds like a young girl to me that responds and the EVP, and what Brendan hears is something different than what I hear. He hears I'm seeing a whole bunch down there, and I hear, I see a hole down there.
 
 [01:02:56] Art Bell:  
 Mm-hmm. I'm by the way, before we do this, I'm hearing something very strange on your phone, Barbara. Kind of a sound. Are you hearing that?
@@ -1070,7 +1070,7 @@ No, not in real time.
 Yeah.
 
 [01:15:08] Art Bell:  
-The reason I want to talk about it a little bit is because everybody could clearly hear you rustling around, getting ready to go, the equipment moving or whatever was moving. You were obviously getting ready to go. You said, "Okay, let's go," and the voice clearly said, " Come back." Now this sort of turns a little corner for us. This is one of those immediate response things, as though they can see you or they can hear you clearly. They know what's going on. They know you're leaving, and the voice says, " Come back." So sometimes the EVPs seem unconnected to whatever is going on. In others, like this one, it's extremely contemporary. They're seeing or hearing you.
+The reason I want to talk about it a little bit is because everybody could clearly hear you rustling around, getting ready to go, the equipment moving or whatever was moving. You were obviously getting ready to go. You said, "Okay, let's go," and the voice clearly said, "Come back." Now this sort of turns a little corner for us. This is one of those immediate response things, as though they can see you or they can hear you clearly. They know what's going on. They know you're leaving, and the voice says, "Come back." So sometimes the EVPs seem unconnected to whatever is going on. In others, like this one, it's extremely contemporary. They're seeing or hearing you.
 
 [01:15:56] Brendan Cook:  
 That's right. I mean, and that to me is easily the most fascinating part about this is when we get these contextual, intelligent responses that obviously are completely aware of what we're doing, even though we aren't. You know, of them being there, they're commenting on what we're doing, and I mean that to me is just so amazing, and it makes me even more think. You know, these are spirits. These are you know entities that used to have a body, lived, died, and for whatever reason, they're still here.
@@ -1163,7 +1163,7 @@ Oh yeah, yeah, that's something we've always wondered about. And yeah, I just I 
 Nor am I. Number ten was creepy. Either way, I guess, laughing or crying, it was creepy, folks. Now we're going to move on to. If this doesn't give you the, if you can listen to this program and listen to all we're talking about and not get the creeps from this, then my congratulations go out to you. Egyptian. What does that mean?
 
 [01:25:51] Brendan Cook:  
-Yeah, the Egyptian is actually the Egyptian Theater, and it's an old Art Deco style theater in Ogden, Utah. They actually use it to screen Sundance Film Festival films, and we were asked to go investigate there. And this clip was actually recorded in the basement area, and it was, we had set the recorder in this basement area and just left it. And I think it was left there for two, maybe three hours. There was absolutely no sound whatsoever, except for you hear this woman say, " Don't open this door." It's just it's one of the weirdest things I think I've ever heard because I mean there's nothing really leading up to it. It just a woman just says, " Don't open the door."
+Yeah, the Egyptian is actually the Egyptian Theater, and it's an old Art Deco style theater in Ogden, Utah. They actually use it to screen Sundance Film Festival films, and we were asked to go investigate there. And this clip was actually recorded in the basement area, and it was, we had set the recorder in this basement area and just left it. And I think it was left there for two, maybe three hours. There was absolutely no sound whatsoever, except for you hear this woman say, "Don't open this door." It's just it's one of the weirdest things I think I've ever heard because I mean there's nothing really leading up to it. It just a woman just says, "Don't open the door."
 
 [01:26:42] Art Bell:  
 All right, here it comes. Number eleven.
@@ -1462,7 +1462,7 @@ I don't like you. I don't like you. I don't like you.
 Altogether too clear. Ah, my goodness. You know that's so clear. It's so emotional. It's so unambiguous. He doesn't like you. And in the previous clip, oh well. Ah, let's go to the Victorian mansion.
 
 [01:53:56] Brendan Cook:  
-All right. Yeah, this was an old Victorian mansion, late 1800s in Utah, and it's one that we've investigated quite a few times, and we've got some really good EVP out of this place over the years. In this clip, you're just going to hear Barbara say, " Will you come and be with us?" You know, the standard thing that she says, and then this man's voice comes in says, " Will you come and stay with us?"
+All right. Yeah, this was an old Victorian mansion, late 1800s in Utah, and it's one that we've investigated quite a few times, and we've got some really good EVP out of this place over the years. In this clip, you're just going to hear Barbara say, "Will you come and be with us?" You know, the standard thing that she says, and then this man's voice comes in says, "Will you come and stay with us?"
 
 [01:54:24] Art Bell:  
 Yeah, an invitation to the other side, maybe. All right, number seventeen, please.
@@ -1984,7 +1984,7 @@ Before we even before I even tell you my little story or whatever, I just wanted
 It's a consciousness.
 
 [02:27:12] Caller 10 (Blaine):  
-It's a consciousness, and he died after 12 years old, and he had cancer, and we'll love him forever. But the other thing that I wanted to say was, is they, the spirits, maybe they might talk and have these EVPs, but the biggest experience I ever had in my life was that back in 1971, my sister was killed in a car accident. I was 21, and she was 17, and like we shared this room together and everything, and we had like you know, stereo and everything. And her big thing was the stereo and the records back in 1971. And it was about a week after she had passed away in this car, a fatal car accident, and everything. And I was sitting in my room, just like crying and everything about it and everything. And nobody, she had the night that she had went out and had was playing some records on her on the stereo and everything. And nobody had ever touched the stereo or the record or anything since she passed away. It was just too painful. Nobody ever touched that and so all of a sudden, this voice came in my head like, " Play it, play it." And I, you know, I looked over to the stereo where me and my sister had twin beds and everything, and there was the record where she had played when she was getting ready to go out that night and everything. And the hand, the whole record was like full of dust where nobody had ever touched it and everything. And the hand was sitting on like the second song, and I thought, " Oh my god!" And there was this big voice that said, " Play it, play it," and everything. So I said, "Okay, I'll." Oh, okay, you know, I was like irresistible, and I played it, and the song was "Don't Let It Bring You Down" by Neil Young, which is the story of which recites a car accident that happens at like the wee hours of the morning and everything. Where and that's how my sister died was a fatal car accident at in the wee hours of the morning.
+It's a consciousness, and he died after 12 years old, and he had cancer, and we'll love him forever. But the other thing that I wanted to say was, is they, the spirits, maybe they might talk and have these EVPs, but the biggest experience I ever had in my life was that back in 1971, my sister was killed in a car accident. I was 21, and she was 17, and like we shared this room together and everything, and we had like you know, stereo and everything. And her big thing was the stereo and the records back in 1971. And it was about a week after she had passed away in this car, a fatal car accident, and everything. And I was sitting in my room, just like crying and everything about it and everything. And nobody, she had the night that she had went out and had was playing some records on her on the stereo and everything. And nobody had ever touched the stereo or the record or anything since she passed away. It was just too painful. Nobody ever touched that and so all of a sudden, this voice came in my head like, "Play it, play it." And I, you know, I looked over to the stereo where me and my sister had twin beds and everything, and there was the record where she had played when she was getting ready to go out that night and everything. And the hand, the whole record was like full of dust where nobody had ever touched it and everything. And the hand was sitting on like the second song, and I thought, "Oh my god!" And there was this big voice that said, "Play it, play it," and everything. So I said, "Okay, I'll." Oh, okay, you know, I was like irresistible, and I played it, and the song was "Don't Let It Bring You Down" by Neil Young, which is the story of which recites a car accident that happens at like the wee hours of the morning and everything. Where and that's how my sister died was a fatal car accident at in the wee hours of the morning.
 
 [02:29:36] Art Bell:  
 That's some story.
