@@ -1172,7 +1172,7 @@ They were.
 All right, hold on, Bryan. Bryan Jameison is here, and the research that he refers to is indeed irrefutable. I understand that a lot of Christians who believe in the traditional heaven and hell don't even want to hear about anything like this. But there is a lot of irrefutable evidence out there if you're willing to look.
 
 [01:19:20] Ross Mitchell:  
-From west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:19:45] Art Bell:  
 Interesting line in this song, Dream Lover. Until then, I'll go to sleep and dream again. I wonder if what we call our soul mates, for some of us, are so compelling, so important, that we go away until we can find them again. You see, that's what I'm talking about. That line. Maybe that's all about reincarnation in some way or another. I don't know. My guest has written a book called "The Search for Past Lives." In fact, I just took a picture, a webcam picture of me holding that book in my hand. He's Bryan Jameison, and he'll be right back. The rumble of the night. Once again, here's Bryan Jameison. Welcome back, Bryan.
