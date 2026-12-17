@@ -1871,7 +1871,7 @@ No doubt about it.
 No doubt. Yes.
 
 [01:20:36] Caller 17:  
-And and and they say to solve all mysteries, you follow the money trail.
+And they say to solve all mysteries, you follow the money trail.
 
 [01:20:41] Preston Nichols:  
 True.
