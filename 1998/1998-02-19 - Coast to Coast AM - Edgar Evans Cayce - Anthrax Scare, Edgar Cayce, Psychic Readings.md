@@ -238,7 +238,7 @@ And that's the. I think it's a hopeful statement rather than something that's in
 Mr. Cayce, we're going through all these things now. We're at a break point. So hold on, relax. You've got a good ten minutes. We'll be right back to you. Edgar E. Cayce, the son of Edgar Cayce, is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:23:14] Ross Mitchell:  
-Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:23:47] Art Bell:  
 It is good morning. My guest is Edgar E. Cayce, the son of Edgar Cayce, who was called the Sleeping Prophet. Edgar E. Cayce himself is now beginning to get up in years, it is a very rare and opportunity, and certainly a great honor to have the chance to talk with him about his father, and in fact about his own life. We'll get back to him in a moment. We're also monitoring, of course, the ongoing story that we spent the first hour and a half on with regard to anthrax, and we had one whale of a scare in Las Vegas earlier today. Is it over? Don't know. Hope so. Once again, here is Edgar E. Cayce, the son of Edgar Cayce, known as the Sleeping Prophet. Mr. Cayce, welcome back to the program.
