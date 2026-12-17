@@ -1155,7 +1155,7 @@ Sure, and you're like most of the guys, really, because when these little things
 That's what happened to me. They keep coming back, or it leaves a scar, a real hard scar.
 
 [02:02:52] Joyce Riley:  
-That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600 percent increase in the tumor rates in the active duty military from ' 91 to ' 94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
+That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600 percent increase in the tumor rates in the active duty military from '91 to '94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
 
 [02:03:25] Caller 15 (Mike):  
 What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my whole arm is just numb.
@@ -1368,7 +1368,7 @@ Yes, this is Thomas from Elmendorf, Alaska.
 Hello, Thomas.
 
 [02:21:23] Caller 21 (Thomas):  
-Hi. I joined the service in ' 92, which is right after all was said and done. But now my wife has one of the symptoms of Gulf War syndrome, and I wanted to know it's a mild facial chronic pain syndrome, which is basically the same thing as the other.
+Hi. I joined the service in '92, which is right after all was said and done. But now my wife has one of the symptoms of Gulf War syndrome, and I wanted to know it's a mild facial chronic pain syndrome, which is basically the same thing as the other.
 
 [02:21:43] Art Bell:  
 Mm-hmm.

@@ -2096,7 +2096,7 @@ By Leonard A. Cole.
 Mm-hmm.
 
 [02:40:53] Caller 32:  
-And he had a lot of stuff in there about the same thing about the hearings they had in ' 77.
+And he had a lot of stuff in there about the same thing about the hearings they had in '77.
 
 [02:40:57] Art Bell:  
 Yes, sir.

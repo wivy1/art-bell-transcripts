@@ -806,7 +806,7 @@ This is Mark. I'm calling from San Diego.
 All right, Mark.
 
 [01:53:12] Caller 6 (Mark):  
-I was struck by the by Mr. Morning Sky's remarks about the swastika symbol and the the four star the star with the four arms on its face and so forth. This sounded like this reminded me that Carl Sagan wrote a book about the time that Halley's comet was due in ' 86 and devoted a chapter to the whole history or evolution of the swastika symbol and how this was not the kind of geometric form that appears in nature and yet it was recognized in in all these different cultures primitive cultures all around the world. And he speculated. Now this is from Carl Sagan. Mr. Extraordinary ideas require extraordinary proof. He speculated that this may have come from the apparition of a comet coming more or less straight at the Earth, with outgassing from four sides as this thing rotated, and he also made the point that until the rise of Nazi Germany and the adaptation of the swastika as their emblem, that the swastika had been seen by primitive cultures around the world as an omen of good tidings and so forth. And so, I the two questions I have for the guest are whether a swastika symbol is has any particular or appears or has a particular relevance or reference in Hopi culture, and in a more general way, whether Hopi culture or Native American cultures share what a lot of the world's civilizations, early cultures, Believed about comments, which was that they were portents of evil change.
+I was struck by the by Mr. Morning Sky's remarks about the swastika symbol and the the four star the star with the four arms on its face and so forth. This sounded like this reminded me that Carl Sagan wrote a book about the time that Halley's comet was due in '86 and devoted a chapter to the whole history or evolution of the swastika symbol and how this was not the kind of geometric form that appears in nature and yet it was recognized in in all these different cultures primitive cultures all around the world. And he speculated. Now this is from Carl Sagan. Mr. Extraordinary ideas require extraordinary proof. He speculated that this may have come from the apparition of a comet coming more or less straight at the Earth, with outgassing from four sides as this thing rotated, and he also made the point that until the rise of Nazi Germany and the adaptation of the swastika as their emblem, that the swastika had been seen by primitive cultures around the world as an omen of good tidings and so forth. And so, I the two questions I have for the guest are whether a swastika symbol is has any particular or appears or has a particular relevance or reference in Hopi culture, and in a more general way, whether Hopi culture or Native American cultures share what a lot of the world's civilizations, early cultures, Believed about comments, which was that they were portents of evil change.
 
 [01:54:49] Art Bell:  
 All right, go right ahead, Robert.
@@ -971,12 +971,12 @@ Iowa.
 Iowa.
 
 [02:15:17] Caller 10:  
-All right. Yattahey. Robert. Thinking about twins. You mentioned the White Buffalo calf, and are you aware of the other one, May of ' 96, on the Pine Ridge?
+All right. Yattahey. Robert. Thinking about twins. You mentioned the White Buffalo calf, and are you aware of the other one, May of '96, on the Pine Ridge?
 
 [02:15:30] Robert Morning Sky:  
 Yes, I am, and I'll tell you something that that is again, it is a a secret that I think has now been revealed to the public. one of the the proofs, so to speak, or the confirmations that an event is significant and that it participates in prophecy is that it always appears in pairs. For example, the beginning of the procession it is necessarily a pair. It needs to be twins. Many of the elders did not speak of the fact that once that first white buffalo calf was born and it was a female, it was absolutely significant. But it was only the first one. In order that the the prophecies be confirmed, it was absolutely necessary that a second one be born.
 
-And when the second one was born in was it ' 96?
+And when the second one was born in was it '96?
 
 [02:16:25] Caller 10:  
 Yeah.
@@ -988,7 +988,7 @@ Yes. It absolutely confirmed that this was the harbinger. This was the sign that
 I also heard about the birth of the second one, by the way.
 
 [02:16:53] Caller 10:  
-Ah, one more thing. This is documented public knowledge, so no big deal. Grandfather Banyacya, the House of Mica, December of ' 92. That's correct. Thomas Banyacya approached the United Nations. One of the prophecies said that in the end times, that the Hopi elders would have to go to the House of Mica, M I C A, that they would have to address the distinguished people there, even though it would take as many as four times for the address to be heard.
+Ah, one more thing. This is documented public knowledge, so no big deal. Grandfather Banyacya, the House of Mica, December of '92. That's correct. Thomas Banyacya approached the United Nations. One of the prophecies said that in the end times, that the Hopi elders would have to go to the House of Mica, M I C A, that they would have to address the distinguished people there, even though it would take as many as four times for the address to be heard.
 
 [02:17:22] Robert Morning Sky:  
 Yes, that's another corollary in the prophecy.
@@ -1021,7 +1021,7 @@ And I was wondering what he thought, like as far as if you can collaborate, mayb
 Well, you you well know what Malachi said, and I'll just leave it there.
 
 [02:20:17] Caller 11 (Christopher):  
-Between winter of ' 96 and spring of ' 97.
+Between winter of '96 and spring of '97.
 
 [02:20:20] Art Bell:  
 You got it.
