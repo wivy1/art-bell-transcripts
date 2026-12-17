@@ -1114,7 +1114,7 @@ What we did last year.
 [00:56:05] Art Bell:  
 Hold that. Hold that. It's a great place to hang everybody up, including me. I want to hear this. Stay right where you are. Oh my.
 
-[00:57:44] Ross Mitchell:  
+[00:57:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:58:19] Art Bell:  
@@ -1354,8 +1354,8 @@ Absolutely,
 [01:16:33] Art Bell:  
 You must spend a lot of time thinking about that. I certainly would. That's incredible. Listen, Doctor, hold on. We're at the top of the hour, so you've got a good break here. Oh my! Did any of you have any idea that this was going on? That you can actually move forward, accelerate time, manipulate time in a forward direction, or to some degree in reverse as well, and it's being done now. We'll be right back.
 
-[01:18:21] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:18:21] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:55] Art Bell:  
 Incredible stuff, Doctor David Anderson on Long Island is my guest, and he's telling us he has achieved time control. Has achieved time control, and I'll tell you again because it's such a fantastic claim. More about Doctor Anderson in a moment. What a night! All right, some absolutely fantastic claims being made, and so once again, I think this important. David Anderson, the man you're listening to right now, is a former U.S. Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center, where he found and actually cured an anomaly in satellites being not where they ought to be, and that led to all the time study. For the last 20 years since, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the development of what is today called time warp field theory. His research holds the first promise for the development and application of practical time control technology, in 1995, Dr. Anderson founded the Time Travel Research Center. Today, the world's most advanced research lab, dedicated exclusively to the study and development of time control technology and its application in Long Island. His company also sponsors an organization called the Time Travel Research Association, that networks, which rather networks time travel information and interests from more than 80 countries around the world. Here he is again, Dr. Welcome back.
@@ -2593,7 +2593,7 @@ Yes, but there's still the answer is yes, you do. But when you make that circuit
 [02:56:34] Art Bell:  
 Okay, hold it right there, doctor. We are once again forced, as networks are, to conform to conductive time constraints. Now maybe we could change that in the future. And boy, that sure would rearrange my breaks, wouldn't it? I'm Art Bell. This is Coast to Coast AM.
 
-[02:58:14] Ross Mitchell:  
+[02:58:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:58:39] Art Bell:  
