@@ -65,7 +65,7 @@ Okay, I'm a little bit older than you. This happened when I was three or four ye
 Right.
 
 [00:29:33] Caller 1:  
-And I finally got it down right when my father came home. You know, I had to show it off to him. So started counting, kept on going, all the way up to 100.
+And I finally got it down right when my father came home. You know, I had to show it off to him. So I started counting, kept on going, all the way up to 100.
 
 [00:29:44] Art Bell:  
 Mm-hmm.
@@ -116,7 +116,7 @@ Before TV. Yeah. Actually-
 And no playmates.
 
 [00:30:21] Art Bell:  
-You're absolutely right because I can- my earliest memories are of my dad bringing home this giant box with a seven-inch TV screen. Seven inches in the middle of this giant piece of furniture was amazing. It was the first TV, and we had our antenna out on the fence. So if you're a little older than I am, indeed, there would have been no TV.
+You're absolutely right because I can- my earliest memories are of my dad bringing home this giant box with a seven-inch TV screen. Seven inches in the middle of this giant piece of furniture. It was amazing. It was the first TV, and we had our antenna out on the fence. So if you're a little older than I am, indeed, there would have been no TV.
 
 [00:30:41] Caller 1:  
 No TV and no playmates. Just my mother and I.
@@ -441,7 +441,7 @@ Any reason to play this? Good morning, everybody. It's the Highwayman. And it's 
 
 I do want to say a couple of things. One, once the program begins, I want all of you just to hang up your phones. Don't call me. Hang up, because the only calls we're going to take tonight are going to be from people who have had this experience, probably mostly mothers and fathers who have seen this, observed this in their children. And I know there are many, many, many of you out there. So when we do get calls, that's all we're going to take, and I am going to screen to be sure that's what I get. So please just let your dialing finger rest and listen to what is about to unfold before you. Now, on the other hand, if you are a parent who has had something like this in your face, you're going to definitely want to call. Otherwise, just relax. One other note: later today, there's going to be a rather unusual occurrence.
 
-It'll be at one o'clock in the afternoon, Friday, Pacific time. Somebody suggested should be Pahrump Standard, Pahrump Time. Ha ha ha! I'll never get away with that one. Preferred time, I guess I've got to stick with. About one o'clock in the afternoon, Ramona, my wife, is going to do a show with Dr. Evelyn Paglini on the craft. The craft. Yep, actually, witchcraft, or I guess more tenderly, just called the craft. And they're going to talk about it because they both know what they're talking about, and I'll leave it at that. If you want to hear the program, it'll be carried on `broadcast.com` at one o'clock. I will do the Linda Moulton Howe interview intro, and then I'll do the commercials. The rest of it will be Ramona and Dr. Paglini, and I'm going to sit here and try to keep my mouth shut. Not an easy thing for me to do, ever, as you well know.
+It'll be at one o'clock in the afternoon on Friday, Pacific time. Somebody suggested should be Pahrump Standard, Pahrump Time. Ha ha ha! I'll never get away with that one. Preferred time, I guess I've got to stick with. About one o'clock in the afternoon, Ramona, my wife, is going to do a show with Dr. Evelyn Paglini on the craft. The craft. Yep, actually, witchcraft, or I guess more tenderly, just called the craft. And they're going to talk about it because they both know what they're talking about, and I'll leave it at that. If you want to hear the program, it'll be carried on `broadcast.com` at one o'clock. I will do the Linda Moulton Howe interview intro, and then I'll do the commercials. The rest of it will be Ramona and Dr. Paglini, and I'm going to sit here and try to keep my mouth shut. Not an easy thing for me to do, ever, as you well know.
 
 Many, many children remember their past lives spontaneously, without hypnosis, without prompting. Some, as young as two and still in diapers, blurt out things like, "I remember when I died before," or "My other mommy had curly hair." They frequently describe details from another time in history they had no way of learning in this life. These memories happen naturally to young children in all countries of the world, regardless of the beliefs of their parents. They can happen any time to any child, but many parents do not notice because they don't know or believe it's possible, or even know what to look for. In 1988, Carol Bowman began her research into children's past lives to try and understand what happened to her two children, when each had spontaneous memories of having lived before. As a result of her first book, Children's Past Lives, which is published in ten countries, and extensive public appearances on TV, radio, and newspapers, Carol has become the world's leading spokesperson in the field of children's past lives. Hence her appearance tonight. She's also been on Oprah, Good Morning America, Unsolved Mysteries, Sightings, The Unexplained, on A&E. She will appear in a documentary on the Discovery Channel's Science Mystery on April 15 of '99, tax day. Carol graduated from Simmons College, has an M.S. from Villanova University, lives in Media, Pennsylvania, where I went to school, outside Philadelphia, with her husband Steve and now her teenage son Chase. Sarah, her daughter, attends college in Massachusetts. Here she is. Carol, thank you for getting up in the middle of the night.
 
@@ -749,7 +749,7 @@ Oh, sure.
 I think there's definitely something to that.
 
 [01:18:32] Art Bell:  
-One more great question that's irresistible with regard reincarnation - it'll stop a lot of calls about this - and that is, everybody always asks, well, if there is reincarnation, how is it possible that we have a continuing number of souls appearing? I mean, there are six billion people on Earth now. Once you could count the numbers in the millions or hundreds of thousands, or ultimately, you know, from one or two or four or ten or twenty, where do all these new souls come from?
+One more great question that's irresistible with regard to reincarnation - it'll stop a lot of calls about this - and that is, everybody always asks, well, if there is reincarnation, how is it possible that we have a continuing number of souls appearing? I mean, there are six billion people on Earth now. Once you could count the numbers in the millions or hundreds of thousands, or ultimately, you know, from one or two or four or ten or twenty, where do all these new souls come from?
 
 [01:19:07] Carol Bowman:  
 Mm-hmm. That's a provocative question.
@@ -1055,7 +1055,7 @@ Somewhat. I think the piece that fits best is the fact that consciousness is via
 Do you think it is an eternal process, Carol, or do you think that eventually souls somehow, for lack of a better term, graduate?
 
 [01:56:11] Carol Bowman:  
-I- well, the best image that I found that describes that comes from I think a Hasidic rabbi, and I can't remember who it is, but he said, and this is according to the Kabbalah, which is the esoteric Jewish text, which describes reincarnation. And he said, in our lifetimes, the purpose of life is to weave a garment of light. And in some lifetimes, we add more threads of light, and in some lifetimes, we unravel some threads. And to me, that image works best. I think once we weave this garment of light, we become one with the Creator, or however you want to put it. But we become light beings. I think we are part of that universal energy without any resistance, and that's my understanding of it.
+I- well, the best image that I've found that describes that comes from I think a Hasidic rabbi, and I can't remember who it is, but he said, and this is according to the Kabbalah, which is the esoteric Jewish text, which describes reincarnation. And he said, in our lifetimes, the purpose of life is to weave a garment of light. And in some lifetimes, we add more threads of light, and in some lifetimes, we unravel some threads. And to me, that image works best. I think once we weave this garment of light, we become one with the Creator, or however you want to put it. But we become light beings. I think we are part of that universal energy without any resistance, and that's my understanding of it.
 
 [01:57:19] Art Bell:  
 You said you've got a new book. You're writing a new book. Tell me about it again.
@@ -1094,7 +1094,7 @@ Well, maybe the whole thing is dependent on our belief systems. Could that be?
 Yes, definitely. In fact, one really fascinating aspect of Dr. Stevenson's research is that in different cultures where they have very specific beliefs about reincarnation, in the Pacific Northwest, where there's some native tribes, and in certain tribes in Africa, if they have very specific beliefs on how we reincarnate, like you come back to the same family or whatever it is, it seems that belief creates what happens in a future incarnation. So that's really fascinating.
 
 [02:00:26] Art Bell:  
-So, in other words, we create our own future. We- did you see What Dreams- you must have seen?
+So, in other words, we create our own future. We- did you see What Dreams May Come? You must have seen it.
 
 [02:00:34] Carol Bowman:  
 Oh yeah, I loved it.
@@ -1250,10 +1250,10 @@ Art, I'd like to ask you a question or two first. Can I do that?
 Well, I would prefer that you do that in open lines, but if it's quick, go ahead.
 
 [02:08:53] Caller 5 (Eddie):  
-All right. The Highwaymen. The song you played.
+All right. The Highwayman. The song you played.
 
 [02:08:55] Art Bell:  
-The song, The Highwaymen. Yes.
+The song, The Highwayman. Yes.
 
 [02:08:57] Caller 5 (Eddie):  
 Yes. What- where can I get that? What album is it, Art? Do you know?
