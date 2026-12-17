@@ -1855,7 +1855,7 @@ My side of the bed.
 Very bad. And especially if it's just your side. Very bad.
 
 [01:47:23] Caller 22:  
-And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times. Mm-hmm. So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts. Mm-hmm. So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm a somniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck. And I felt that there was someone there, a presence there, and I turned quickly to my or slowly, I should say, to my right and looked, and there were two people standing in the doorway between the kitchen and the living room.
+And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times. Mm-hmm. So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts. Mm-hmm. So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm an insomniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck. And I felt that there was someone there, a presence there, and I turned quickly to my or slowly, I should say, to my right and looked, and there were two people standing in the doorway between the kitchen and the living room.
 
 [01:48:15] Art Bell:  
 Fully materialized, regular, normal people.
@@ -2128,7 +2128,7 @@ I'm sure it did.
 It just sort of oozed down beside me.
 
 [02:00:13] Art Bell:  
-Yeah, in a cartoon it would have question marks. Oh God.
+Yeah, in a cartoon it would have question marks over its head. Oh God.
 
 [02:00:16] Caller 24:  
 And the feeling I got from it was something along the lines of okay, that wasn't in the script.
@@ -2392,7 +2392,7 @@ Yes.
 Probably in the last 15 years or so, I've had at least six visitations by shadow people, and going back 15 years ago, I was calling them shadow people before I ever even heard of your show.
 
 [02:07:46] Art Bell:  
-Really? Well, that's how they got their name. I mean, after all, if they are nothing more in essence to our eyes than shadows, it's prelogical name, right?
+Really? Well, that's how they got their name. I mean, after all, if they are nothing more in essence to our eyes than shadows, it's a pretty logical name, right?
 
 [02:07:56] Caller 26:  
 Makes sense that everybody comes to the same conclusion.
@@ -2460,7 +2460,7 @@ Yeah.
 [02:09:54] Art Bell:  
 I definitely want to hear the rest of this story. Okay. Definitely. So stay right there.
 
-White boxes installed. Back down to the white boxes. That's so weird, sir. So so here you are looking into it. Egghead type says, "Don't do that if you value your repness," or something.
+White boxes installed. Back down to the white boxes. That's so weird, sir. So so here you are looking into it. Egghead type says, "Don't do that if you value your retinas," or something.
 
 [02:10:31] Caller 26:  
 Yeah, he might have been just pulling my leg, but then again, maybe not. I don't know, so I'd stop looking at him. I'd just install them.
@@ -2661,7 +2661,7 @@ Yeah, well, at the time, it was in the newspapers. There, you know, and these pe
 And stay good and close to the phone for me.
 
 [02:21:42] Caller 28:  
-Yeah, okay. I had to- my two cents worth, and I said, well, I said, you know, it's people were saying like, well, they didn't believe in such things, and I said, well, I said those teenagers killed a family, and they said that's why they did it, and I said, so I kind of tend to, you know, put a little credence to what they're saying. I said maybe not in a Hollywood vampire sort of a bat kind of a flying way, but I said there are some odd people that do some real weird things. Yes, there are. So an older man's voice immediately came on, and he said, I've been waiting to hear from you. He said, I've been waiting. He said, I am what you're talking about, and I thought, right, yeah, this is somebody. He's just awake at night, just like me, surfing around on the channels and listening. Well, I started to ask him a few questions, and he said, "Well, before I answer any questions, you're going to have to do something for me." And I says, "Yeah, what would that be?" And he said, "You're going to have to close your eyes and listen to what I'm saying." And I thought, right. So I left my eyes open, and I says, "Yeah, okay." He says, "He says I said close your eyes," and I said, "In other words, like you knew, you know." And the gist of the matter was-
+Yeah, okay. I had to put in my two cents worth, and I said, well, I said, you know, it's people were saying like, well, they didn't believe in such things, and I said, well, I said those teenagers killed a family, and they said that's why they did it, and I said, so I kind of tend to, you know, put a little credence to what they're saying. I said maybe not in a Hollywood vampire sort of a bat kind of a flying way, but I said there are some odd people that do some real weird things. Yes, there are. So an older man's voice immediately came on, and he said, I've been waiting to hear from you. He said, I've been waiting. He said, I am what you're talking about, and I thought, right, yeah, this is somebody. He's just awake at night, just like me, surfing around on the channels and listening. Well, I started to ask him a few questions, and he said, "Well, before I answer any questions, you're going to have to do something for me." And I says, "Yeah, what would that be?" And he said, "You're going to have to close your eyes and listen to what I'm saying." And I thought, right. So I left my eyes open, and I says, "Yeah, okay." He says, "He says I said close your eyes," and I said, "In other words, like you knew, you know." And the gist of the matter was-
 
 [02:23:08] Art Bell:  
 You closed your eyes.
