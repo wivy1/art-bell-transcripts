@@ -4,7 +4,7 @@
 **Guest:** Gregg Braden  
 **Topics:** Ancient Technology, Science and Spirituality  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:01:00] Art Bell:  
@@ -1563,8 +1563,8 @@ We are, and there's something else that's happening on the flip side.
 [01:57:30] Art Bell:  
 Hold that on the flip side of the news. We'll talk about it. Stay right there. This is Coast to Coast AM.
 
-[01:58:09] Ross Mitchell:  
-Is Coast to Coast AM with Art Bell on the CBC Radio Network.
+[01:58:09] Ross Mitchell (recording):  
+From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:58:15] Art Bell:  
 All right, a listener has sent a very interesting fax. Gregg, are you there?
