@@ -526,7 +526,7 @@ Well, you have the messages that they're giving us. You have the hybrid program,
 [00:51:34] Art Bell:  
 I saw and the world's climate expert, I believe it was Sunday on CNN, regarded as the world's chief climate expert, and he said that if we don't do anything in 50 years, it is now known that we will have a 10-foot rise of our oceans. Now, they can show a picture of New York City, Grant, and show what it would like look like with 10 more feet of water. And Grant, there is not much New York City left, and that applies to all the coastal cities of the world. So maybe they better get busy pretty quickly doing a little messaging about what's going on with the planet's weather. I'll tell you what. Hold on, Grant. We're going to break here. Can you imagine that? 50 years, 10 feet, 10 feet of ocean rise. You know what that's going to look like? It's not going to look like cities. It's going to look like ocean. I'm Art Bell. This is Midnight.
 
-[00:53:53] Ross Mitchell:  
+[00:53:53] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:54:09] Art Bell:  
@@ -1284,7 +1284,7 @@ I believe we're in a hologram. Yes, I believe it's all just a hologram. It's jus
 [02:00:40] Art Bell:  
 All right, hold it right there. Grant Cameron is my guest. We're talking about abductees. Pretty actually, very serious stuff. Pretty serious, very serious. From the high desert, in the great American Southwest, I'm Art Bell.
 
-[02:02:50] Ross Mitchell:  
+[02:02:50] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:04] Art Bell:  
