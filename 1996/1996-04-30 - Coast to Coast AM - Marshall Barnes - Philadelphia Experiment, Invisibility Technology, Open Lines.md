@@ -1746,43 +1746,43 @@ Yes, sir.
 [02:00:16] Art Bell:  
 All right. Well, I appreciate that, and so does everybody. That happens to people. They get through. They get nervous. They go into utter mental block. I'm fairly used to it. It occurs to you. They're so surprised. They're so shocked to get through. They just sort of mentally gridlock. Wildcard line, you're on the air.
 
-[02:00:39] Caller 26 (Charlie):  
+[02:00:39] Caller 26 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [02:00:41] Art Bell:  
-Speaking
+Speaking of mental gridlock.
 
-[02:00:41] Caller 26 (Charlie):  
-Of mental gridlock. Let me just say quickly that you know this thing with tobacco and the thing with the gas. I think proves what we liberals have been saying for all these years.
+[02:00:41] Caller 26 (Charlie Liberal):  
+Let me just say quickly that you know this thing with tobacco and the thing with the gas. I think proves what we liberals have been saying for all these years.
 
 [02:00:53] Art Bell:  
 You guys know about gas, no question about that.
 
-[02:00:55] Caller 26 (Charlie):  
+[02:00:55] Caller 26 (Charlie Liberal):  
 Yeah. Well, that is is that there's too much greed in this society, and that if this society is going to survive, it's going to have to accept the philosophy of liberalism. That is, we're going to have to forget about greed, forget about corporate greed, and start realizing that that corporations need some control.
 
 [02:01:16] Art Bell:  
 Charles,
 
-[02:01:17] Caller 26 (Charlie):  
+[02:01:17] Caller 26 (Charlie Liberal):  
 I would say need a lot of control.
 
 [02:01:18] Art Bell:  
 Charles, unfortunately, it is the top of the hour now. I feel guilty if I put you on hold. It's going to cost the taxpayers a lot of money.
 
-[02:01:25] Caller 26 (Charlie):  
+[02:01:25] Caller 26 (Charlie Liberal):  
 That's actually that's not true.
 
 [02:01:27] Art Bell:  
 It's not.
 
-[02:01:28] Caller 26 (Charlie):  
+[02:01:28] Caller 26 (Charlie Liberal):  
 No, it's not true.
 
 [02:01:30] Art Bell:  
 We'll find out, but you want to stay on hold then?
 
-[02:01:31] Caller 26 (Charlie):  
+[02:01:31] Caller 26 (Charlie Liberal):  
 Okay.
 
 [02:01:32] Art Bell:  
