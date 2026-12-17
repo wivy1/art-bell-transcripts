@@ -20,7 +20,7 @@ Hey, Art, glad to be with you.
 If I remember correctly, you and your boss disagree on some minor points with regard to where the climate is going, but in general, you agree. Is that fair?
 
 [00:13:00] Roy Spencer:  
-Well, I think it's safe to say that virtually everyone in this business, including so-called skeptics, believe there is global warming. I know lately Al Gore has taken to calling us global warming deniers, but global warming skeptics don't deny global warming. We just deny the source of it. We aren't convinced that mankind is totally responsible for it, or maybe even half responsible for it.
+Well, I think it's safe to say that virtually everyone in this business, including us so-called skeptics, believe there is global warming. I know lately Al Gore has taken to calling us global warming deniers, but global warming skeptics don't deny global warming. We just deny the source of it. We aren't convinced that mankind is totally responsible for it, or maybe even half responsible for it.
 
 [00:13:29] Art Bell:  
 Well, I don't know if it matters. Well, you know, I think that was my point to you the last time we spoke. I mean, what's the diff? Whether we're doing it or whether it's a natural cycle, the implications of it on humanity, since everybody almost now agrees it's real, we ought to be concentrating on that.
@@ -83,7 +83,7 @@ No, no, of course we're not. However, that leads to another sort of discussion w
 Okay.
 
 [00:20:31] Art Bell:  
-But that worries me. Even the people that I know that Doctor Spencer, some degree or perhaps even a great degree, disagrees with, they've been muzzled, and you've got to wonder why. And the only answer I've been able to come up with is because, well, somebody's figured out we can't do a damn thing about it anyway. So why alarm all of you? I'm Art Bell. My guest is Doctor Roy Spencer. He's principal research scientist at the University of Alabama in Huntsville. Has been the senior scientist for climate studies at NASA's Marshall Space Flight Center, and so he's obviously quite a guy to have on. I just wanted to get this in before the break, and then we'll get his reaction to it. This is not Dr. Hansen who's complained bitterly about being censored, but instead scientists at a world-renowned climate research lab in New Jersey say their discoveries are being hidden from public view because their conclusions on global warming differ from those in the Bush administration. The scientists, part of the research staff of the National Oceanic and Atmospheric Administration, say a spate of press releases, as well as a position paper reviewing various studies on the risks of global warming, have been squashed, quashed actually, by officials of the Commerce Department. The researchers work at the Geophysical Fluid Dynamics Laboratory in Plainsboro, a small branch of NOAA, and the birthplace of the technique that uses computer models to forecast climate. They say the press releases and the position paper detailed reports linking intensified hurricanes to global warming. The reports also predict spells of intense weather like droughts, floods, and paint some warnings as irreversible. What can I tell you? The scientists say we're simply telling them something they don't want to hear. That came from Richard Wetherald. That's an interesting name. A career scientist at the federally funded center, but the public is not being informed when these things are zapped. In a moment, we'll get the doctor's reaction to that. Doctor, welcome back. Perhaps you would like to. Now, that's not Doctor Hansen making that comment. That's some other researchers back east, and just as a general principle, I wonder how you feel about these reports and so forth and so on being squashed.
+But that worries me. Even the people that I know that Doctor Spencer, to some degree or perhaps even a great degree, disagrees with, they've been muzzled, and you've got to wonder why. And the only answer I've been able to come up with is because, well, somebody's figured out we can't do a damn thing about it anyway. So why alarm all of you? I'm Art Bell. My guest is Doctor Roy Spencer. He's principal research scientist at the University of Alabama in Huntsville. Has been the senior scientist for climate studies at NASA's Marshall Space Flight Center, and so he's obviously quite a guy to have on. I just wanted to get this in before the break, and then we'll get his reaction to it. This is not Dr. Hansen who's complained bitterly about being censored, but instead scientists at a world-renowned climate research lab in New Jersey say their discoveries are being hidden from public view because their conclusions on global warming differ from those in the Bush administration. The scientists, part of the research staff of the National Oceanic and Atmospheric Administration, say a spate of press releases, as well as a position paper reviewing various studies on the risks of global warming, have been squashed, quashed actually, by officials of the Commerce Department. The researchers work at the Geophysical Fluid Dynamics Laboratory in Plainsboro, a small branch of NOAA, and the birthplace of the technique that uses computer models to forecast climate. They say the press releases and the position paper detailed reports linking intensified hurricanes to global warming. The reports also predict spells of intense weather like droughts, floods, and paint some warnings as irreversible. What can I tell you? The scientists say we're simply telling them something they don't want to hear. That came from Richard Wetherald. That's an interesting name. A career scientist at the federally funded center, but the public is not being informed when these things are zapped. In a moment, we'll get the doctor's reaction to that. Doctor, welcome back. Perhaps you would like to - Now, that's not Doctor Hansen making that comment. That's some other researchers back east, and just as a general principle, I wonder how you feel about these reports and so forth and so on being squashed.
 
 [00:23:25] Roy Spencer:  
 Well, I do have some opinions on this. Since I worked for NASA for 14 years, I would say that all things considered, scientists within the agencies, government agencies that do global warming research, actually have very little to worry about being muzzled. Mostly because these organizations, especially NOAA and NASA, in order to keep getting funding from Congress to study the global warming problem, there has to be a global warming problem. So typically, what I've found is that agency administrators in Washington will tend to spin things to make global warming look worse. Now, the people you refer to that were supposedly muzzled at GFDL, a modeling group up there, they published their results in Nature magazine. I don't know specifically what happened in this instance. I know with Jim Hansen, the media made a much bigger deal out of the thing than they should have, because when I worked for NASA, I was told before doing congressional testimony to stick to my area of expertise and don't get drawn into policy issues. Well, that's because they knew that my policy views did not help NASA sell its programs to Congress. Now, Jim Hansen, you've heard lately, you know, in the last year or so, claimed he was muzzled. Well, he had gotten used to saying whatever he wanted to say, and I think what happened there is the administration just reminded NASA to enforce its own rules, and its own rules are that we are not supposed to talk to the media unless we go through our management chain first. And in fact, that's one reason why I resigned NASA four years ago, was I just got tired of the constraints. So now I'm with the university, and I can pretty much say whatever I want to, and here I am on your show.
@@ -369,13 +369,13 @@ Well, they may be aliens.
 They may be. Hey, I'm going to say if you put that antenna on top of your roof, you're not going to get struck by lightning or anything. It's be like a big lightning rod.
 
 [00:59:18] Art Bell:  
-It's interesting you should mention that. We're at the tail end here of the rainy season, and when I tell you that we've been getting smacked with lightning, boy, I'm telling you we've really had some. So I've been very pleased that up until this point I have not had an antenna on the roof. But now that I have, I
+It's interesting you should mention that. We're at the tail end here of the rainy season, and when I tell you that we've been getting smacked with lightning, boy, I'm telling you we've really had some. So I've been very pleased that up until this point I have not had an antenna on the roof. But now that I have, I -
 
 [00:59:36] Caller 4 (John):  
-Didn't get that weather in Nevada, did you? The typhoon, earthquake.
+You didn't get that weather in Nevada, did you? The typhoon, earthquake.
 
 [00:59:39] Art Bell:  
-Oh yes, we. No, well, we've got plenty of lightning storms. No typhoons. The typhoon. Oh man, was that scary? Okay, sir. Thank you very much, and you have a good night. So that's west of the Rockies. Yes, the typhoon was quite an affair. If you can imagine, it was almost like a horror movie. The windows that we have, and they are particularly well-made, thick, typhoon-proof windows, and they were bending in, kind of like in a horror show. I almost felt like, and for a moment, I did. I actually went up to the window and put my hand on it and pushed the other way. And in about ten seconds, I decided, boy, is this stupid? Because if this window shatters, I'm going to be in little pieces. From Manila in the Philippines, I'm Art Bell. Here I am, indeed. Robert in Port Orchard, Washington, says, "Hey, Art, why no webcam picture?" There is a webcam. Would somebody confirm that for me, please? Up at the top of the website, and not the normal place. Because it'll pop up in the normal place tomorrow night, but tonight, because I'm filling in for George, it's up at the top of the website, very top. So please let me know it is there. He says not. He goes on. If I were invisible, I'd head for the White House first, then set my sights toward Jodie Foster's hot tub. More in a moment. Well, all right. I'm getting some confirmation that indeed the webcam photograph is being seen. On the fourth wild card line, John in Long Island, New York. You're on the air.
+Oh yes, we - No, well, we've got plenty of lightning storms. No typhoons. The typhoon. Oh man, was that scary? Okay, sir. Thank you very much, and you have a good night. So that's west of the Rockies. Yes, the typhoon was quite an affair. If you can imagine, it was almost like a horror movie. The windows that we have, and they are particularly well-made, thick, typhoon-proof windows, and they were bending in, kind of like in a horror show. I almost felt like, and for a moment, I did. I actually went up to the window and put my hand on it and pushed the other way. And in about ten seconds, I decided, boy, is this stupid? Because if this window shatters, I'm going to be in little pieces. From Manila in the Philippines, I'm Art Bell. Here I am, indeed. Robert in Port Orchard, Washington, says, "Hey, Art, why no webcam picture?" There is a webcam picture. Would somebody confirm that for me, please? Up at the top of the website, and not in the normal place. Because it'll pop up in the normal place tomorrow night, but tonight, because I'm filling in for George, it's up at the top of the website, very top. So please let me know it is there. He says not. He goes on. If I were invisible, I'd head for the White House first, then set my sights toward Jodie Foster's hot tub. More in a moment. Well, all right. I'm getting some confirmation that indeed the webcam photograph is being seen. On the fourth wild card line, John in Long Island, New York. You're on the air.
 
 [01:01:34] Caller 5 (John):  
 Hi, Art. How are you? Just a couple of comments. First of all, being invisible, I'd have to hit the Playboy Mansion. You have to do that.
@@ -395,59 +395,59 @@ Okay. Good luck with your child.
 [01:02:25] Art Bell:  
 Okay. Thank you, buddy. And take care. Yeah, the Playboy Mansion. It'd be worth roaming around in there a little bit. I mean, you know, invisibility. There would be a fun side to it, wouldn't there? Haven't you ever thought about it being invisible? The Memoirs of an Invisible Man were very interesting in that his invisibility, for example, did not hide when he would eat certain things. The food could be seen going down, you know, esophagus on down into the stomach where it mixed in some disagreeable kind of way and looked pretty bad until it was digested. That was one problem he had. Another was that when it would rain, it would indeed sort of show his invisibility or the outline of his person for a short time. And I can see that sort of thing happening. Now, this is not just idle chat. We're talking about invisibility because scientists are actually very close to it. You can read the story if you wish on `coasttocoastam.com`. But what a mixed up world it would be if invisibility actually came to pass. West of the Rockies, you're on the air. Hello there.
 
-[01:03:37] Caller 6:  
+[01:03:37] Caller 6 (Mister Bill):  
 Hello, Art.
 
 [01:03:38] Art Bell:  
 Yes. Hi.
 
-[01:03:39] Caller 6:  
-Hi, Mister Bill. Calling from
+[01:03:39] Caller 6 (Mister Bill):  
+Hi, Mister Bill. Calling from -
 
 [01:03:41] Art Bell:  
-Mr. - Mr. Bill
+Mr. - Mr. Bill?
 
-[01:03:44] Caller 6:  
+[01:03:44] Caller 6 (Mister Bill):  
 From Tucson, Arizona.
 
 [01:03:45] Art Bell:  
-Okay,
+Okay.
 
-[01:03:46] Caller 6:  
+[01:03:46] Caller 6 (Mister Bill):  
 You're in the Philippines tonight. You're a long ways away from Tucson.
 
 [01:03:51] Art Bell:  
 Yes.
 
-[01:03:51] Caller 6:  
+[01:03:51] Caller 6 (Mister Bill):  
 I wanted to ask you, Art. I know that from hearing from George that you're going to be doing the Halloween show on Tuesday night.
 
 [01:04:00] Art Bell:  
 Ghost to Ghost.
 
-[01:04:01] Caller 6:  
+[01:04:01] Caller 6 (Mister Bill):  
 Ghost to Ghost. And I had to ask you because you are halfway across the earth from where I'm at here in Arizona. Do you see a phenomenon happening in the Philippines concerning Halloween? And the reason I ask that is because I took my daughter out to dinner the other night. We had a little simple Mexican meal, and we drove to all the neighborhoods here in Southern Arizona. We took a three and a half hour drive, and we noticed something that was I thought was phenomenal and kind of extraordinary. It seemed like neighborhood after neighborhood, house upon house, was decorated with extravagant lights and presentations, and you could tell these people had spent a lot of money presenting the spirit of Halloween. And we've never seen this in Tucson except for the time of the year which is called Christmas, because we have a special neighborhood here in town.
 
 [01:05:05] Art Bell:  
 Well, are you sure they're not actually decorating for Christmas? They start that earlier and earlier now.
 
-[01:05:10] Caller 6:  
-Right, right. Is the phenomenon in the Philippines? Because I know that people around the world do celebrate Halloween, otherwise known as Samhain. Have you noticed anything extraordinary going on there? Because here in Tucson, things are just-we've never seen this before.
+[01:05:10] Caller 6 (Mister Bill):  
+Right, right. Is the phenomenon in the Philippines? Because I know that people around the world do celebrate Halloween, otherwise known as Samhain. Have you noticed anything extraordinary going on there? Because here in Tucson, things are just - we've never seen this before.
 
 [01:05:31] Art Bell:  
 Well, maybe Tucson has turned to the dark side.
 
-[01:05:38] Caller 6:  
+[01:05:38] Caller 6 (Mister Bill):  
 Well, that's why I was wondering because you know you're on the other side of the Earth, and I thought, well, this would be a great time to call Art. And I've talked to my brother in Apache Junction, and also my sisters in Houston, and they've also noticed the same thing.
 
 [01:05:54] Art Bell:  
 Maybe like in the Body Snatchers, you're one of the only ones not affected, but all of those around you have turned to the dark side. And if I were you, I wouldn't go to sleep.
 
-[01:06:07] Caller 6:  
+[01:06:07] Caller 6 (Mister Bill):  
 Well, thanks, Art. I was hoping to get a little more of an in-depth question, but you know what? I'll take that.
 
 [01:06:14] Art Bell:  
-Yeah, take care. I have no idea how to answer that. In our building, there's going to be a traditional Halloween celebration where the kids go from condo to condo in hopes of candy and or whatever else is available. However, I honestly don't know how Halloween is celebrated or not observed here in the Philippines. I will during the next break ask my wife and we'll see what she has to say. First time caller line. No, sorry, Wildcard line, you're on the air.
+Yeah, take care. I have no idea how to answer that. In our building, there's going to be a traditional Halloween celebration where the kids go from condo to condo in hopes of candy and or whatever else is available. However, I honestly don't know how Halloween is celebrated or not observed here in the Philippines. I will during the next break ask my wife and we'll see what she has to say. First-time caller line. No, sorry, Wildcard line, you're on the air.
 
 [01:06:47] Caller 7 (Storm):  
 Aloha, Art. This is Storm from the Kingdom of Hawaii, the place that now has a whole new meaning to the word rock and roll.
@@ -468,7 +468,7 @@ Well, see, the one we just had Sunday was the second one we've had in as many mo
 Do you worry at all that the one of the islands, if not more, could suddenly, well, I don't know, sink?
 
 [01:07:40] Caller 7 (Storm):  
-Highly unlikely, Art. These are more like seamounts than anything else, gradually built up by volcanic activities. There's a five mile stretch over on the Big Island by volcano, which is really the dangerous of slipping, which I understand has happened quite a few times through the eons. But the possibility of the entire island dropping, not all that good. The volcanoes over here have a rather unusual characteristic to them. One is that the reason they don't go boom is because they have a low silicone content to the lava, that means there's no massive buildup of gas behind a crystallization in between eruptions.
+Highly unlikely, Art. These are more like seamounts than anything else, gradually built up by volcanic activities. There's a five-mile stretch over on the Big Island by volcano, which is really the dangerous of slipping, which I understand has happened quite a few times through the eons. But the possibility of the entire island dropping, not all that good. The volcanoes over here have a rather unusual characteristic to them. One is that the reason they don't go boom is because they have a low silicone content to the lava, that means there's no massive buildup of gas behind a crystallization in between eruptions.
 
 [01:08:24] Art Bell:  
 Right, right.
@@ -477,10 +477,10 @@ Right, right.
 That's the reason they don't explode, as opposed.
 
 [01:08:28] Art Bell:  
-Right, but what? But what I, you know, I listened to the seismologists talking about this earthquake, and what they said was that it was the weight-that's the weight of the volcanoes on the earth beneath the ocean-that caused that earthquake. And you know, if you think darkly, well, you can imagine that the weight of the islands could suddenly sort of cause a breakdown below, and then.
+Right, but what? But what I, you know, I listened to the seismologists talking about this earthquake, and what they said was that it was the weight - that's the weight of the volcanoes on the earth beneath the ocean - that caused that earthquake. And you know, if you think darkly, well, you can imagine that the weight of the islands could suddenly sort of cause a breakdown below, and then.
 
 [01:08:54] Caller 7 (Storm):  
-Yeah, they was complaining. Actually, that was a very short story when it first happened. That they said that it was a slip of the tectonic plate that actually caused it. That it wasn't volcanic in nature. Not true. Not even close to being true. That's
+Yeah, they was complaining. Actually, that was a very short story when it first happened. That they said that it was a slip of the tectonic plate that actually caused it. That it wasn't volcanic in nature. Not true. Not even close to being true. That's -
 
 [01:09:12] Art Bell:  
 You're telling me it was volcanic?
@@ -510,7 +510,7 @@ Oh, actually, that they're not admitting to that.
 Oh, I see.
 
 [01:10:03] Caller 7 (Storm):  
-You see, if you
+You see, if you -
 
 [01:10:04] Art Bell:  
 So this is your theory?
@@ -572,7 +572,7 @@ Art? Okay, my family on my dad's side are Jewish. My mother's side were Christia
 All fine, but again, you've been through this. You've experienced it. How can you not believe in that which you have actually experienced?
 
 [01:17:33] Caller 9 (Tony):  
-I'm using the word - Art, I'm using the word " ghost" very loosely because I don't know what other word to use. The place obviously is quote haunted. If you because I have a lack of better words, I believe that there's energy. I believe that there's a family. And after listening to you for like 20 years, if you're a cop and sitting in a police car, you know, writing reports and stuff, you've listened to Art Bell, and I've heard all the people saying when they go to die, their family members show up, and then that scared that is the only thing that probably scared me. Thinking, why would my great grandmother be hanging around? Maybe I'm getting ready to go. If you follow what
+I'm using the word - Art, I'm using the word "ghost" very loosely because I don't know what other word to use. The place obviously is quote haunted. If you because I have a lack of better words, I believe that there's energy. I believe that there's a family. And after listening to you for like 20 years, if you're a cop and sitting in a police car, you know, writing reports and stuff, you've listened to Art Bell, and I've heard all the people saying when they go to die, their family members show up, and then that scared that is the only thing that probably scared me. Thinking, why would my great grandmother be hanging around? Maybe I'm getting ready to go. If you follow what -
 
 [01:18:06] Art Bell:  
 I do, all right. Well, thank you, Tony. Look, so there you have it, an ex-cop. I mean, look, I hit him with that because after you've actually experienced, it's kind of like UFOs. If you've seen something directly above your head so close you could throw a rock at it, how can you not believe in what you've seen with your own eyes? East of the Rockies, not a lot of time, but you're on the air. Hi.
@@ -590,7 +590,7 @@ Hey. Yeah. I'm very glad to be on right now, man. I'm a huge fan of yours. I lis
 Oh well, I know what that is. What? It's your own experience?
 
 [01:18:53] Caller 10:  
-Yeah, yeah. See, it's been happening a lot lately to me, and I don't know. I'm sometimes
+Yeah, yeah. See, it's been happening a lot lately to me, and I don't know. I'm sometimes -
 
 [01:18:59] Art Bell:  
 Okay. Very quickly, tell me, explain.
@@ -635,7 +635,7 @@ And that's why they put a candle inside.
 That's right. So it'll draw the Satan from the flames. They create like a mini, tiny inferno. It's a mini replication of hell to draw forth demons into your household and into your body.
 
 [01:22:09] Art Bell:  
-So in other words, when they put a little smile on the pumpkin, that's really
+So in other words, when they put a little smile on the pumpkin, that's really -
 
 [01:22:13] J.C.:  
 Of course, of course,
@@ -677,7 +677,7 @@ There you go.
 But that's implying that we were in that kind of relationship, and we.
 
 [01:23:20] Art Bell:  
-And you know, she was actually a big supporter of yours. She sent me countless emails, JC.
+And you know, she was actually a big supporter of yours. She sent me countless emails, J.C.
 
 [01:23:25] J.C.:  
 Yes, she did.
@@ -707,7 +707,7 @@ Savage islands? Now wait a minute. You're saying the hula is evil?
 Yes, it's a satanic sexual ritual to worship satanic gods. It's not American, is it?
 
 [01:24:26] Art Bell:  
-Well, yes, it is actually Hawaii. Believe it or not, JC actually was admitted as a state. Sometimes
+Well, yes, it is actually Hawaii. Believe it or not, J.C. actually was admitted as a state. Sometimes
 
 [01:24:31] J.C.:  
 I don't recognize them.
@@ -716,16 +716,16 @@ I don't recognize them.
 You don't?
 
 [01:24:34] J.C.:  
-No, because
+No, because -
 
 [01:24:35] Art Bell:  
 What about Alaska?
 
 [01:24:36] J.C.:  
-No, because Alaska is a sleeper state for Russia. That's another thing I want to talk about. The Russians-that's a trick. The Alaskans are all Russian sleeper agents, and they've got a foothold in our nation, and they're going to invade down through Canada. You watch, Mister Bell. It's already happening, and that's the problem with Canadians and Alaskans is they look, they can look, and act like regular Americans, and they're much more of a threat to Mexicans because they're actually smart.
+No, because Alaska is a sleeper state for Russia. That's another thing I want to talk about. The Russians - that's a trick. The Alaskans are all Russian sleeper agents, and they've got a foothold in our nation, and they're going to invade down through Canada. You watch, Mister Bell. It's already happening, and that's the problem with Canadians and Alaskans is they look, they can look, and act like regular Americans, and they're much more of a threat to Mexicans because they're actually smart.
 
 [01:25:01] Art Bell:  
-JC, let's get the view of an Alaskan on that. In Fairbanks, Alaska, Jeff, you're on with JC.
+J.C., let's get the view of an Alaskan on that. In Fairbanks, Alaska, Jeff, you're on with J.C.
 
 [01:25:06] J.C.:  
 Hello, you Alaskan traitor!
@@ -749,7 +749,7 @@ Well, I'm French, actually.
 Oh, that's the worst. He's French. Who dares? I am speaking out by saying I'm French freak?
 
 [01:25:34] Art Bell:  
-JC, be nice.
+J.C., be nice.
 
 [01:25:36] J.C.:  
 I am being nice. I'm trying to help him.
@@ -764,7 +764,7 @@ Defend yourself, you Frenchy! Come on now, what you got? Bring it! Who's an Amer
 Let him have it, Jeff.
 
 [01:25:50] Caller 11 (Jeff):  
-I don't know what to say to this guy. I think JC stands for just crazy.
+I don't know what to say to this guy. I think J.C. stands for just crazy.
 
 [01:25:55] J.C.:  
 How dare you? How dare you insultate me in such a manner?
@@ -779,7 +779,7 @@ He's insultated me, Mister Bell.
 And the fact that Edna,
 
 [01:26:05] J.C.:  
-Someone who agrees with me,
+Someone who agrees with me -
 
 [01:26:06] Art Bell:  
 The fact that Edna split is obvious evidence to I think all of us that even in your personal life, by the way, do you know where she went?
@@ -800,13 +800,13 @@ Servant, wait a minute. Wait a minute. Wait a minute. Wait a minute. You trample
 Women need to get back in the kitchen, back to the kids, and do what they're told? Listen, women are. This is another reason why God is angry at America because women they don't know their place anymore. Let me tell you, a woman is best when seen and not heard, but not seen wearing salacious things like the women these days. I go out to the mall and they've got belly button rings and skirts and shorts so small I can't believe what I see, and they need to cover up. They need the women need to cover up and shut up. And it's great when a woman is working at home and cleaning the kitchen and raising the children and doing her man's bidding. But like Ann, who is that, Ann Coulter? Is that her name? That had that book recently.
 
 [01:27:20] Art Bell:  
-Yes,
+Yes.
 
 [01:27:21] J.C.:  
 She's a wonderful conservative. But where's her husband?
 
 [01:27:25] Art Bell:  
-Well, I don't know. Where's Edna? I mean, Robin in Boulder, Colorado. You're on the air with JC. Any comments for JC?
+Well, I don't know. Where's Edna? I mean, Robin in Boulder, Colorado. You're on the air with J.C. Any comments for J.C.?
 
 [01:27:31] J.C.:  
 Permission.
@@ -818,7 +818,7 @@ Oh Lordy!
 Wait, woman, woman.
 
 [01:27:35] Art Bell:  
-Now, JC, let Robin say something.
+Now, J.C., let Robin say something.
 
 [01:27:37] J.C.:  
 I had to give her permission first.
@@ -869,7 +869,7 @@ And by the way, my, if you haven't been in a fist fight with a lesbian, let me t
 I'm sure. I'm sure that if she could have a shot at you right now, she. How about that, Robin?
 
 [01:28:44] Caller 12 (Robin):  
-I'm kind of a
+I'm kind of a -
 
 [01:28:44] Art Bell:  
 What drove you away from men?
@@ -896,7 +896,7 @@ Yes. Well, you tell me. I can't disclose those kinds of salacious details on the
 You know, I had this idea. I had never thought about having a lesbian Tupperware party. But now that you've given me that idea, I might have to give that a try.
 
 [01:29:36] Art Bell:  
-Yeah, it's a way to make money, JC. You just gave her.
+Yeah, it's a way to make money, J.C. You just gave her.
 
 [01:29:38] J.C.:  
 No, no, no, no, no. Listen.
@@ -938,7 +938,7 @@ What?
 See, that was a very nice young lady.
 
 [01:30:51] J.C.:  
-It would no, she's a disgusting, disgusted sinner in my opinion, and she is going to be thrown personally by me into the boiling pits of sewage out in the afterlife.
+It would - no, she's a disgusting, disgustated sinner in my opinion, and she is going to be thrown personally by me into the boiling pits of sewage out in the afterlife.
 
 [01:31:01] Art Bell:  
 Oh, now you've elevated yourself to the position of God.
@@ -965,7 +965,7 @@ You think a great deal of yourself, don't you?
 I do.
 
 [01:31:30] Art Bell:  
-How do you know, JC, that God approves of the kind of I don't know nasty rhetoric that you spew every time you get God?
+How do you know, J.C., that God approves of the kind of I don't know nasty rhetoric that you spew every time you get God?
 
 [01:31:38] J.C.:  
 Because God, I speak to God directly.
@@ -989,7 +989,7 @@ That's true. Do you want to review some of those for the audience?
 At this time, I'd like to speak to more of the audience, so I can.
 
 [01:31:58] Art Bell:  
-All right, well, all right then, all right. Let's see, Timothy in San Francisco. You're on the air with JC.
+All right, well, all right then, all right. Let's see, Timothy in San Francisco. You're on the air with J.C.
 
 [01:32:06] Caller 13 (Timothy):  
 Yes. Oh, good evening, Art. Art, and God bless you. Love your family.
@@ -998,13 +998,13 @@ Yes. Oh, good evening, Art. Art, and God bless you. Love your family.
 Well, thank you.
 
 [01:32:11] Caller 13 (Timothy):  
-You're a very most distinguished radio talk show host. I've been listening to you for.
+You're a very most distinguished radio talk show host. I've been listening to you for a while.
 
 [01:32:15] J.C.:  
 Hello, hello, Timothy.
 
 [01:32:19] Art Bell:  
-On with JC. Yeah, you're on with JC.
+On with J.C. Yeah, you're on with J.C.
 
 [01:32:20] J.C.:  
 You're calling from San Francisco, aren't you?
@@ -1034,13 +1034,13 @@ I have three PhDs and a member of council for relations.
 Your book smarts don't mean nothing to me, Mister PhD.
 
 [01:33:07] Caller 13 (Timothy):  
-I'm a philosopher, and my brains aren't going to mean a darn thing. When Dr. Hansen projects upon you for your
+I'm a philosopher, and my brains aren't going to mean a darn thing. When Dr. Hansen projects upon you for your -
 
 [01:33:16] Art Bell:  
-Wait a minute, wait a minute, one at a time here, JC. Give the guy a chance.
+Wait a minute, wait a minute, one at a time here, J.C. Give the guy a chance.
 
 [01:33:20] Caller 13 (Timothy):  
-I like to psychoanalyze you, JC. I like to psychoanalyze, you know, I'm doing research now.
+I like to psychoanalyze you, J.C. I like to psychoanalyze, you know, I'm doing research now.
 
 [01:33:24] J.C.:  
 You're a psycho.
@@ -1052,7 +1052,7 @@ Pardon me?
 Well, go ahead. What you?
 
 [01:33:28] Art Bell:  
-All right, now, JC. Has it occurred to you that you call everybody a psycho? You call everybody evil, and now -
+All right, now, J.C. Has it occurred to you that you call everybody a psycho? You call everybody evil, and now -
 
 [01:33:34] J.C.:  
 Yes, I do.
@@ -1082,25 +1082,25 @@ What do you think would happen if I took your blood pressure right now?
 I took my blood pressure. That's right. Right. My blood pressure would probably be through the roof as it should be because I'm angry. Not enough Americans are angry to defend us against satanic onslaught of evil.
 
 [01:34:40] Art Bell:  
-All right, Los Angeles and Patrick, you're on with JC.
+All right, Los Angeles and Patrick, you're on with J.C.
 
 [01:34:45] Caller 14 (Patrick):  
 Hey, Art, how you doing?
 
 [01:34:46] Art Bell:  
-I'm okay. JC's not so good though.
+I'm okay. J.C.'s not so good though.
 
 [01:34:49] Caller 14 (Patrick):  
 Yeah, he sounds a little wound up. I think it's those homoerotic tendencies. He.
 
 [01:34:53] Art Bell:  
-Yeah. You know, JC, this caller makes a good point.
+Yeah. You know, J.C., this caller makes a good point.
 
 [01:34:56] J.C.:  
 To say that to me, it would figure someone from Los Angeles, the pornography capital of the world, where your police, your own police, are selling pornography in Japan Town. It figures.
 
 [01:35:08] Art Bell:  
-Oh, you heard that last call? You know, JC. I think the caller makes a damn good point. You protest an awful lot.
+Oh, you heard that last call? You know, J.C. I think the caller makes a damn good point. You protest an awful lot.
 
 [01:35:16] J.C.:  
 Excuse me.
@@ -1112,13 +1112,13 @@ You protesteth an awful lot about people of other sexual proclivities.
 Right. If I don't protest, who will?
 
 [01:35:25] Caller 14 (Patrick):  
-I think it's like the Catholic priest that goes into the priesthood to hide his homoerotic tendencies. I think JC's got the same thing going on.
+I think it's like the Catholic priest that goes into the priesthood to hide his homoerotic tendencies. I think J.C.'s got the same thing going on.
 
 [01:35:32] J.C.:  
 How dare you accuse me of being a Catholic? That's disgusting. I never. I never. I am not a papist puppet.
 
 [01:35:42] Caller 14 (Patrick):  
-Well, I'll sacrifice a goat for you tonight, JC. But
+Well, I'll sacrifice a goat for you tonight, J.C. But -
 
 [01:35:45] J.C.:  
 I'm sure you will. You sinning, salacious, no good.
@@ -1133,10 +1133,10 @@ Are you gonna? Are you gonna have relations with that there goat first?
 Probably.
 
 [01:35:56] J.C.:  
-I knew it. That's how they do it in
+I knew it. That's how they do it in -
 
 [01:35:59] Art Bell:  
-Goat aside for a moment. The goat aside for a moment. This might interest you, JC. Invisibility just around the corner. Caller, what would you do if you could become invisible?
+Goat aside for a moment. The goat aside for a moment. This might interest you, J.C. Invisibility just around the corner. Caller, what would you do if you could become invisible?
 
 [01:36:09] Caller 14 (Patrick):  
 Well, the first thing I would do is I'd take my wife, and we'd go to Las Vegas and make a lot of money. And then the second thing I'd do while I was there, I would go to Area 51 and see exactly what's going on.
@@ -1175,7 +1175,7 @@ Never done anything sinful in your life?
 I'm pure righteous light.
 
 [01:37:04] Art Bell:  
-Dave, just down from Alaska. You're on with JC if you can handle it.
+Dave, just down from Alaska. You're on with J.C. if you can handle it.
 
 [01:37:09] Caller 15 (Downtown Dave):  
 Oh, no problem. Hey, Art, this is Downtown Dave. I used to call quite a bit in the '90s.
@@ -1193,31 +1193,31 @@ I see. Well, thank you.
 And I'd like to talk about your marriages more in the future. Will you?
 
 [01:37:27] Art Bell:  
-Okay. But right now, JC's here.
+Okay. But right now, J.C.'s here.
 
 [01:37:31] Caller 15 (Downtown Dave):  
-Hey, JC, are you washed in the blood? And what's your least favorite scripture?
+Hey, J.C., are you washed in the blood? And what's your least favorite scripture?
 
 [01:37:36] J.C.:  
 Excuse me, my least favorite scripture. I'd probably say the Book of Mormon.
 
 [01:37:39] Caller 15 (Downtown Dave):  
-The Book of No, no, we're talking about the Bible. We got to get some common ground here. You just can't be such an isolation.
+The Book of - No, no, we're talking about the Bible. We got to get some common ground here. You just can't be such an isolation.
 
 [01:37:45] J.C.:  
 Excuse me, well, if you're talking about the Bible, I love the entire Bible, but my favorite scripture is Revelations.
 
 [01:37:52] Art Bell:  
-No, no, no. He asked, “What's your least?” Wait a minute, JC. Your least favorite one?
+No, no, no. He asked, “What's your least?” Wait a minute, J.C. Your least favorite one?
 
 [01:37:56] Caller 15 (Downtown Dave):  
-Yeah,
+Yeah.
 
 [01:37:56] J.C.:  
 I don't have any least favorite parts of the Bible.
 
 [01:37:59] Caller 15 (Downtown Dave):  
-Well,
+Well -
 
 [01:38:00] J.C.:  
 You're trying to get me to insult the Bible. There's no bad parts. I'm telling you, it's a good read from cover to cover.
@@ -1235,7 +1235,7 @@ Oh, I'm a Christian. Hey, I'm a born-in-the-blood Christian.
 You know what?
 
 [01:38:23] Art Bell:  
-Wait a minute, JC. Listen to this man.
+Wait a minute, J.C. Listen to this man.
 
 [01:38:24] J.C.:  
 You raise your voice to me, sir.
@@ -1253,7 +1253,7 @@ The fact is, you know what? Are you part of the answer or part of the problem?
 I am the solution to the problem that plagues America. The sin that bubbles up in the streets and the boiling pits of sewage is going to consume all sinners one day forthright when God proclaims victory over the enemy and says, "I cast you down, sinner. I cast you, caller, down, down, down, beneath my feet, get beneath me, Satan! I stomp on you and step on you, and you have no power here."
 
 [01:39:08] Art Bell:  
-Otherwise, it's been a great half hour, JC and caller. Thank you both. Yeah, I've got to go.
+Otherwise, it's been a great half hour, J.C. and caller. Thank you both. Yeah, I've got to go.
 
 [01:39:14] J.C.:  
 One more thing.
@@ -1265,7 +1265,7 @@ Very quick.
 Your friend Dr. Tess Gerritsen and her devil book. I'm going to preach against her when she calls, so she better be ready.
 
 [01:39:22] Art Bell:  
-Bye, bye, JC. I'm Art Bell, and this is Coast to Coast AM. Lesbian Tupperware parties. Good morning, everybody. Well, that was enough of that, and we'll get back to whatever news you want to talk about very shortly. That man has a lot of pathology at work there. It's a great morning, a great night, a great day, whatever the case may be, wherever you are. It's all of you, all the way to the very end of the program this night. And by the way, of course, I'll be here for the weekend as well. I'm Art Bell. This is Coast to Coast AM. All right, collecting myself. There is actually an article that backs up what I'm saying about invisibility. Strange and unusual as it may seem, you can read it for yourself on `coasttocoastam.com`, they're very close to a technology that they claim actually might make things and people invisible. What would you do if you had the opportunity to be invisible for a day or a week, or, well, I guess nobody would really want a lifetime, as in Memoirs of an Invisible Man. But given even a little short experience at the game, what would you do? All right, let's go. Such a hard choice. Let's go to this wild card line and say, Sage, you are on the air.
+Bye, bye, J.C. I'm Art Bell, and this is Coast to Coast AM. Lesbian Tupperware parties. Good morning, everybody. Well, that was enough of that, and we'll get back to whatever news you want to talk about very shortly. That man has a lot of pathology at work there. It's a great morning, a great night, a great day, whatever the case may be, wherever you are. It's all of you, all the way to the very end of the program this night. And by the way, of course, I'll be here for the weekend as well. I'm Art Bell. This is Coast to Coast AM. All right, collecting myself. There is actually an article that backs up what I'm saying about invisibility. Strange and unusual as it may seem, you can read it for yourself on `coasttocoastam.com`, they're very close to a technology that they claim actually might make things and people invisible. What would you do if you had the opportunity to be invisible for a day or a week, or, well, I guess nobody would really want a lifetime, as in Memoirs of an Invisible Man. But given even a little short experience at the game, what would you do? All right, let's go. Such a hard choice. Let's go to this wild card line and say, Sage, you are on the air.
 
 [01:41:05] Caller 16 (Sage):  
 Hey, this is Sage calling from Oakland.
@@ -1274,13 +1274,13 @@ Hey, this is Sage calling from Oakland.
 Hi, Sage.
 
 [01:41:09] Caller 16 (Sage):  
-Hi. Actually, I was on hold to speak with J.C. and I swear my tongue was bleeding. I was and I was so disappointed when he.
+Hi. Actually, I was on hold to speak with J.C. and I swear my tongue was bleeding. I was - and I was so disappointed when he -
 
 [01:41:23] Art Bell:  
-Oh, what would you have said? I mean, what?
+Oh, what would you have said? I mean, what would you say?
 
 [01:41:26] Caller 16 (Sage):  
-Well, first I would ask him what would what does he know about Oakland? And I was probably not much.
+Well, first I would ask him what would - what does he know about Oakland? And I assume probably not much.
 
 [01:41:36] Art Bell:  
 And as far as J.C. is concerned, I think every location save the one he's in is evil.
@@ -1295,10 +1295,10 @@ Well, he seems to have himself at the very right hand of God, casting people int
 Yeah, well, see, my God is so righteous that nothing I could say or do could compare to His righteousness or His will. You know what I'm saying?
 
 [01:42:37] Art Bell:  
-My thinking is that JC should be praying that God has a sense of humor.
+My thinking is that J.C. should be praying that God has a sense of humor.
 
 [01:42:41] Caller 16 (Sage):  
-Oh yes, you're right on because, I mean, I think that that was actually probably the most disrespectful display. And
+Oh yes, you're right on because, I mean, I think that that was actually probably the most disrespectful display. And -
 
 [01:42:57] Art Bell:  
 Well, at least he's equally disrespectful to all. Listen, if you had an opportunity to be invisible, dear, what would you do with it? Now, say you were invisible for a day.
@@ -1346,19 +1346,19 @@ Hi, Art.
 How you doing, bud?
 
 [01:44:28] Caller 17 (Rob):  
-Hi, thank you, sir, for your time. This is great. This is really privileged to speak with you. And thanks a lot for putting JC on because you scattered my thoughts. I thought I had everything figured out that I wanted to ask you, but I actually thought of a few things that I wanted to ask JC.
+Hi, thank you, sir, for your time. This is great. This is really privileged to speak with you. And thanks a lot for putting J.C. on because you scattered my thoughts. I thought I had everything figured out that I wanted to ask you, but I actually thought of a few things that I wanted to ask J.C.
 
 [01:44:44] Art Bell:  
-Uh huh. Well, I can't. There's no way. There are some callers that I feel I could actually speak for. JC is not one of them.
+Uh huh. Well, I can't. There's no way. There are some callers that I feel I could actually speak for. J.C. is not one of them.
 
 [01:44:51] Caller 17 (Rob):  
 No, is he a person or is he just a character? I wonder.
 
 [01:44:55] Art Bell:  
-No, no, no. A lot of people ask that. A lot of people think that JC is, you know a put on, but he's not. I mean, he is a put on, but he's not. He's not an arranged put on. JC is just happened, and he's been calling the show now for years.
+No, no, no. A lot of people ask that. A lot of people think that J.C. is, you know a put on, but he's not. I mean, he is a put on, but he's not. He's not an arranged put on. J.C. is just happened, and he's been calling the show now for years.
 
 [01:45:09] Caller 17 (Rob):  
-I know he's tried to disguise his voice. I actually thought about imitating a relative of his, or maybe doing a counter rebuttal guy like Rob the Awoken, and ask JC with some hardcore questions.
+I know he's tried to disguise his voice. I actually thought about imitating a relative of his, or maybe doing a counter rebuttal guy like Rob the Awoken, and ask J.C. with some hardcore questions.
 
 [01:45:24] Art Bell:  
 A lot of people think he's Phil Hendrie. I don't think so.
@@ -1367,13 +1367,13 @@ A lot of people think he's Phil Hendrie. I don't think so.
 Yeah, he's very closed off. I don't believe in a god that would maliciously create existence that would have even a hell at that. I think everybody has a chance to better themselves in so many ways.
 
 [01:45:38] Art Bell:  
-But you have to wonder about a god that would create JC though and turn him loose.
+But you have to wonder about a god that would create J.C. though and turn him loose.
 
 [01:45:42] Caller 17 (Rob):  
-I've met similar people. He's got a character, personality trait that could fall under the seven. I think the seven is in psychology.
+I've met similar people. He's got a character, personality trait that could fall under the seven. I think there's seven, is it not? In psychology?
 
 [01:45:52] Art Bell:  
-Yes,
+Yes.
 
 [01:45:53] Caller 17 (Rob):  
 Yes, and he's very close. He stayed stuck. I can almost tell you about religion. I don't want to put anybody down, but he's not even willing to believe that there are other planets or the possibility of other existences out there. He would say, "Oh, it's from hell." And let alone invisibility. Ooh, that's too much. It's too much for those minds.
@@ -1382,10 +1382,10 @@ Yes, and he's very close. He stayed stuck. I can almost tell you about religion.
 You know, invisibility. I've been thinking it would really turn the world on its tail. I mean, you could never be sure that you were alone. You could never be sure that you had privacy. You could never be sure of anything if invisibility becomes. Maybe there should be a law against it.
 
 [01:46:27] Caller 17 (Rob):  
-I think it's on its way. Anyway, I've taken thought, and this is very humbling to be on the air with you because this is one of the few shows that I think isn't sold out to the veto powers that be, and it really has made me put in my place for someone like me who thinks they have an answer for everything in a generalized sense. But invisibility-if you think of it in the Predator sense, like the movie Predator-
+I think it's on its way. Anyway, I've taken thought, and this is very humbling to be on the air with you because this is one of the few shows that I think isn't sold out to the veto powers that be, and it really has made me put in my place for someone like me who thinks they have an answer for everything in a generalized sense. But invisibility-if you think of it in the Predator sense, like the movie Predator -
 
 [01:46:51] Art Bell:  
-Okay,
+Okay.
 
 [01:46:52] Caller 17 (Rob):  
 You can bend light if you cram enough energy and create an electromagnetic field. You can bend light, so it makes total sense to me. And on top of that, it's just another tidbit of information that's being released slowly to not really on a civilization because it's too much. But it has been there for quite some time, and for me, it would connect with the Philadelphia Experiment.
@@ -1427,19 +1427,19 @@ Yes, he is real. Well, well, let me qualify that. He's real in the sense that, a
 He is so hilarious.
 
 [01:49:59] Art Bell:  
-He is, isn't he? And I, you know, years ago, I used to think, yeah, it's a Phil Hendrie or it's somebody like that with some put-on deal. But I have come to believe, and I've had private emails from J.C. and his errant wife, Edna, and believe me, they're real. I mean, I'm sorry to have to say that, but he's got a wife. Had a wife. She apparently, according to JC, has run off with a trucker. But his attitude about sex, you know, I mean,
+He is, isn't he? And I, you know, years ago, I used to think, yeah, it's a Phil Hendrie or it's somebody like that with some put-on deal. But I have come to believe, and I've had private emails from J.C. and his errant wife, Edna, and believe me, they're real. I mean, I'm sorry to have to say that, but he's got a wife. Had a wife. She apparently, according to J.C., has run off with a trucker. But his attitude about sex, you know, I mean,
 
 [01:50:34] Caller 18 (Debbie):  
 He is just so laughable. Okay, the reason that I called that was really fun for you to put him on with the audience tonight. That was cool.
 
 [01:50:44] Art Bell:  
-Yeah, was fun.
+Yeah, that was fun.
 
 [01:50:45] Caller 18 (Debbie):  
 The reason I called is I think if I was invisible, I'd get behind some of those closed government doors and see what's really going on.
 
 [01:50:55] Art Bell:  
-Oh yes. A caller earlier said it, you know. Somebody said there's no - oh, it was JC - said there's no Area 51. He's absolutely wrong. There is, and to be able to just go across where it says lethal force will be used - they've got a sign like that up there if you go beyond this point - and to just tromp along invisibly and really go see for yourself what they've got there, boy, wouldn't that be a -
+Oh yes. A caller earlier said it, you know. Somebody said there's no - oh, it was J.C. - said there's no Area 51. He's absolutely wrong. There is, and to be able to just go across where it says lethal force will be used - they've got a sign like that up there if you go beyond this point - and to just tromp along invisibly and really go see for yourself what they've got there, boy, wouldn't that be a -
 
 [01:51:18] Caller 18 (Debbie):  
 Do we really want to know? Like you were talking about earlier, you know, if there's nothing we can do about any of this that's going on, do we?
@@ -1469,7 +1469,7 @@ I try to be more like anybody, everybody else. I try not to. Years ago, I decide
 Mm-hmm. And by the way, congratulations!
 
 [01:52:40] Art Bell:  
-Oh, thank you
+Oh, thank you.
 
 [01:52:41] Caller 18 (Debbie):  
 On becoming a new dad.
@@ -1490,7 +1490,7 @@ Okay, I'm using the black phone, so it might not pick up that good. But anyway, 
 Yeah, I was about to say, even if you got Bin Laden, I don't think it would put an end to it. We have an entire part of one religion that has decided that we will either convert and be with them and believers, or we will die. So, if we kill Bin Laden, which, by the way, I'm all in favor of, I don't think that it's going to change what's coming.
 
 [01:54:10] Caller 19 (Dave):  
-No, because you know, I learned being in the military when you knock one out, one steps up and takes his place, and that's why they call them sleeper cells. But I got one thing I'd like to say before I get off the phone. Have you thought of getting up with JC and putting out a best of JC CD for your callers?
+No, because you know, I learned being in the military when you knock one out, one steps up and takes his place, and that's why they call them sleeper cells. But I got one thing I'd like to say before I get off the phone. Have you thought of getting up with J.C. and putting out a best of J.C. CD for your callers?
 
 [01:54:29] Art Bell:  
 I suppose we've got enough material by now to do something like that, huh?
@@ -1499,7 +1499,7 @@ I suppose we've got enough material by now to do something like that, huh?
 We have actually recorded a lot of Art Bell shows here at Fort Bragg, and I actually got a nice little collection of them. But I know since we've just recorded them, nobody sells them or anything. But it would definitely be something you might want to think about because everybody on the base, when they first come in, we love to play it to them. They just can't. They just flip over it, and they can't believe this individual is actually real.
 
 [01:54:54] Art Bell:  
-Well, by now, I would think we have as much as two or two and a half hours collectively of JC, and I think that would be too much for anybody. In fact, 30 minutes was kind of pushing the limit. I thought. First time caller line, you are on the air, Andrew in Wisconsin, someplace.
+Well, by now, I would think we have as much as two or two and a half hours collectively of J.C., and I think that would be too much for anybody. In fact, 30 minutes was kind of pushing the limit. I thought. First time caller line, you are on the air, Andrew in Wisconsin, someplace.
 
 [01:55:11] Caller 20 (Andrew):  
 Art Bell, is this really you?
@@ -1553,16 +1553,16 @@ What is that?
 My phone is black.
 
 [01:56:55] Art Bell:  
-Oh, oh! You have a black cell phone. Well, if JC he were still here. He would tell you that that's evil.
+Oh, oh! You have a black cell phone. Well, if J.C. he were still here. He would tell you that that's evil.
 
 [01:57:03] Caller 20 (Andrew):  
 Jesus Christ.
 
 [01:57:05] Art Bell:  
-Ah, no, JC the caller JC. He may think of himself in that way.
+Ah, no, J.C., the caller J.C. He may think of himself in that way.
 
 [01:57:09] Caller 20 (Andrew):  
-I'm sorry, I thought you meant you know JC.
+I'm sorry, I thought you meant, you know, J.C.
 
 [01:57:11] Art Bell:  
 No, not the real one. No.
@@ -1592,7 +1592,7 @@ Hi. Congratulations to you and yours.
 Thank you.
 
 [01:57:59] Caller 21 (Marty):  
-And I really thank you for creating such a nice format for even people like JC to get on.
+And I really thank you for creating such a nice format for even people like J.C. to get on.
 
 [01:58:07] Art Bell:  
 Well, there is no other format quite like this, as far as I know, in the world.
@@ -1622,10 +1622,10 @@ How do you like your new working hours?
 They are a bit different, but the way I arrange it, Alan, is we've got nice mini blinds and curtains, and I darken it down in here, and you wouldn't know the difference.
 
 [02:00:40] Caller 22 (Alan):  
-Yeah, I was wondering what JC looked like. You know, I keep when I hear him, I picture. Remember the late Michael Jeter?
+Yeah, I was wondering what J.C. looked like. You know, I keep when I hear him, I picture. Remember the late Michael Jeter?
 
 [02:00:47] Art Bell:  
-There's some things, Alan, that you don't want to know. That might be one.
+There's some things, Alan, that you don't want to know. That might be one of them.
 
 [02:00:53] Caller 22 (Alan):  
 So I saw your name in Tess Gerritsen's book.
@@ -1646,7 +1646,7 @@ Decapitation and Rizzoli, Jane Rizzoli, is saying like, you know, the person was
 Oh, God!
 
 [02:01:26] Caller 22 (Alan):  
-The Where did you hear that? She was. Well, I was listening on the Art Bell show on blah blah blah blah like that.
+And the other person said, "Where did you hear that?" She goes, "Well, I was listening on the Art Bell show on blah blah blah blah," like that.
 
 [02:01:32] Art Bell:  
 I'm a real Tess Gerritsen fan. She wrote a book called Gravity.
@@ -1664,7 +1664,7 @@ Oh, I loved Gravity.
 What a completely! I was so blown away by that book. Any of you who have not yet read Gravity, you absolutely have got to read it. It's one of the best science fiction reality slash really cool, keep you on the edge of your seat kind of books you've ever read. Hey, listen, since you're in South Korea, how was the reaction there when they lit one off in the North?
 
 [02:02:07] Caller 22 (Alan):  
-Initially, everybody kind of spazed out. Initially, but then the Koreans surprisingly, it's like business as usual, and.
+Initially, everybody kind of spazzed out. Initially, but then the Koreans surprisingly, it's like business as usual, and.
 
 [02:02:15] Art Bell:  
 Actually around the world, it's pretty much that way. I expected a much bigger U.S. reaction, but everybody seems like they're going to let it slide.
@@ -1679,7 +1679,7 @@ Yeah, I'd have the same reaction. You got to be kidding. I note that today he ha
 I think he's sorry that it was a fizzle. That's what I think.
 
 [02:03:15] Art Bell:  
-Well,
+Well -
 
 [02:03:16] Caller 22 (Alan):  
 You got to keep in mind, like they said, it was half a kiloton. Well, that's 500 pounds. We have conventional 500 pound bombs. A 500 pound bomb would probably take out a good portion of a Walmart, but that's about it.
@@ -1709,7 +1709,7 @@ They talk about sleeves instead of bodies being called bodies. They're called sl
 Same here. If I could be invisible,
 
 [02:04:41] Art Bell:  
-Yeah,
+Yeah.
 
 [02:04:41] Caller 22 (Alan):  
 I think I'd probably go up north and do a Dexter. If you have seen that Showtime TV series yet?
@@ -1745,7 +1745,7 @@ I'm calling you from Cape Cod. I'm sitting on my deck, enjoying your show, and t
 Oh, no kidding!
 
 [02:05:35] Caller 23 (Greg):  
-Yeah, they're just coming every three or four, every few seconds. It's unbelievable. I did have a comment on the invisibility thing, but I did. I was hoping I'd get on with JC, like that other guy. Loved his, you know, his JC stood for just crazy. I was going to throw one in and say JC stood for, you know, jilted communist, but because he's so anti-American,
+Yeah, they're just coming every three or four, every few seconds. It's unbelievable. I did have a comment on the invisibility thing, but I did. I was hoping I'd get on with J.C., like that other guy. Loved his, you know, his J.C. stood for just crazy. I was going to throw one in and say J.C. stood for, you know, jilted communist, but because he's so anti-American,
 
 [02:06:01] Art Bell:  
 I don't think we're going to ever get past lesbian Tupperware parties. But that's just me.
@@ -1775,7 +1775,7 @@ Good evening.
 Good evening.
 
 [02:07:24] Caller 24 (Jim):  
-I you know I started off wanting to follow up on something I told you about a couple of months ago, but given other events of the evening, I think I should. If one had the chance to be invisible, I think it's very likely that most of the really cool stuff has already been painted with or covered by this same invisibility creating substance. So that would kind of gotta look set the sights a little bit lower, and I think I might just have to visit one of those lesbian Tupperware parties. I'm a red blooded American guy, and I'm never I'm not going to be invited to one. So
+I - you know, I started off wanting to follow up on something I told you about a couple of months ago, but given other events of the evening, I think I should. If one had the chance to be invisible, I think it's very likely that most of the really cool stuff has already been painted with or covered by this same invisibility creating substance. So that would kind of gotta look set the sights a little bit lower, and I think I might just have to visit one of those lesbian Tupperware parties. I mean, I'm a red-blooded American guy, and I'm never - I'm not going to be invited to one. So -
 
 [02:08:07] Art Bell:  
 No, no. So you'll have to forever wonder or become invisible and actually visit one. Yeah, Can you imagine though actually becoming invisible? For example, would you? I guess you would be able to see nothing of yourself. Somebody suggested you wouldn't have vision; you wouldn't be able to see. But I don't think that's true. I think you would be able to see. You would simply be invisible to everybody else.
@@ -1817,10 +1817,10 @@ Mr. Bell?
 Ah, Mr. Bell, indeed.
 
 [02:10:29] Caller 25 (Remo):  
-Thank you, sir, for taking my call. This is Remo from calling in West Virginia, the bottom of a coal mine.
+Thank you, sir, for taking my call. This is Remo from - calling in West Virginia at the bottom of a coal mine.
 
 [02:10:36] Art Bell:  
-At the bottom of a coal, really?
+At the bottom of a coal mine. Really?
 
 [02:10:38] Caller 25 (Remo):  
 Yes.
@@ -1856,7 +1856,7 @@ That's true. Do you have your entire family down there, or are you by yourself?
 There's just my wife and myself. My children are grown. After they left home, we bought the.
 
 [02:11:37] Art Bell:  
-How do you? Out of curiosity, how do you present that idea to you know? "Hey, hon, listen. How about moving down into a coal mine?" I mean, how do you put that to your wife?
+How do you - Out of curiosity, how do you present that idea to you know? "Hey, hon, listen. How about moving down into a coal mine?" I mean, how do you put that to your wife?
 
 [02:11:49] Caller 25 (Remo):  
 Well, actually, she was very open to the idea. She's a wonderful person. I'm sure you're familiar with women who understand how men feel, and it just seemed like the right thing to do.
@@ -1916,7 +1916,7 @@ Your coal mine for a missile silo. All right. Well, it's out in the air. You nev
 But the main reason I called you was about shadow people. We see them down here all the time.
 
 [02:14:24] Art Bell:  
-Oh,
+Oh.
 
 [02:14:25] Caller 25 (Remo):  
 And I wanted to ask if your listeners had anything, any information, or if you did. Why is it that all of the shadow people that we see wear hats?
@@ -1943,10 +1943,10 @@ That's great. I've listened to you since, shoot, '91. I think.
 Gosh, I wish people'd stop saying that.
 
 [02:15:50] Caller 26 (Dan):  
-I listened to you when I since I've been a baby,
+I listened to you when I - since I've been a baby.
 
 [02:15:52] Caller 26 (Dan):  
-And every show has been so interesting. I mean, it's kept me up half the night for years. But I had a question about. I think his name was Oates. He had reverse speech. The guy used to.
+And every show has been so interesting. I mean, it's kept me up half the night for years. But I had a question about - I think his name was Oates. He had reverse speech. The guy used to -
 
 [02:16:04] Art Bell:  
 Yes.
@@ -2072,10 +2072,10 @@ Hi. Hi, Art. Art, I've got to tell you this. Your open lines tonight. You know, 
 Well, it's great to be doing it. Thank you.
 
 [02:30:08] Caller 29 (Linda):  
-First of all, I want to know: Is JC part of the New World Order?
+First of all, I want to know: Is J.C. part of the New World Order?
 
 [02:30:13] Art Bell:  
-That's coming. You know that I have yet to ask JC whether what he thinks about the New World Order.
+That's coming. You know that I have yet to ask J.C. whether what he thinks about the New World Order.
 
 [02:30:19] Caller 29 (Linda):  
 That'd be.
@@ -2114,10 +2114,16 @@ Hello, Art.
 Hello.
 
 [02:33:09] Caller 30 (Beatrice):  
-Hello. If I were invisible, I would first spy on the Illuminati and Black Ops to see what they're up to, and then second thing I would do is I would follow and scare JC whenever he's about to do something wrong or tell somebody off. I'd say out of nowhere, "Do you really want to do that?" or " Shame on you."
+Hello. If I were invisible, I would first spy on the Illuminati and Black Ops to see what they're up to, and then second thing I would do is I would follow and scare J.C. whenever he's about to do something wrong or tell somebody off. I'd say out of nowhere, "Do you really want to do that?" or "Shame on you."
 
 [02:33:33] Art Bell:  
-You know, in just the voice that you have right now, dear. All you'd have to do here's what you do. You'd find JC, which wouldn't be that hard. In fact, I'd help you if I could, and you would take several pieces of Tupperware and simply float them around the room in J.C.'s area. I think that'd do it. He'd just go right off the edge. And that laugh too-that you'd have to bring that laugh.
+You know, in just the voice that you have right now, dear. All you'd have to do - here's what you'd do. You'd find J.C., which wouldn't be that hard. In fact, I'd help you if I could, and you would take several pieces of Tupperware and simply float them around the room in J.C.'s area. I think that'd do it.
+
+[02:33:51] Caller 30 (Beatrice):  
+He'd just go right off the edge.
+
+[02:33:55] Art Bell:  
+And that laugh too - that you'd have to bring that laugh.
 
 [02:33:58] Caller 30 (Beatrice):  
 Yeah, that'd be a good one. But I wanted to point out that, in a sense, we also we already have invisibility with people who practice astral projection and remote viewing and things like that.
@@ -2150,7 +2156,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [02:34:43] Caller 31 (Troy):  
-I just wanted to point a couple things out. I'm a physics student at the University of Central Florida, and I wanted to point out a couple things about your invisibility, which is
+I just wanted to point a couple things out. I'm a physics student at the University of Central Florida, and I wanted to point out a couple things about your invisibility, which is -
 
 [02:34:53] Art Bell:  
 It's not my invisibility.
