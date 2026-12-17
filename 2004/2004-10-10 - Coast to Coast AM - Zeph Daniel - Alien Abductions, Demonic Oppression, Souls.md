@@ -1912,7 +1912,7 @@ Well, and that was her suggestion.
 All right. What was happening? Hold on for a moment. Not 72 hours, but just a very few less, and we'll be right back. I'm Art Bell, and this is Coast to Coast AM, like a freight train through the night.
 
 [02:32:11] Ross Mitchell:  
-Wanna take a ride to talk with Art Bell? Call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies. Call 1-800-618-8255. International callers may reach out by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
+Wanna take a ride? To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
 
 [02:33:31] Art Bell:  
 Ain't it? Ever, ain't it? Zeph Daniel is my guest. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Definitely one of these where you make up your own mind, crazy or well, maybe not. Maybe not. And so far, these are just random calls. The answer is not. We'll be right back. Once again, Zeph Daniel. Zeph, I received a plea on the computer here that you plea. The person is lost and they don't know about Dulce, and they didn't know what you were referring to. Explain Dulce.
