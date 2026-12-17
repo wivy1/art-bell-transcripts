@@ -2960,10 +2960,10 @@ All right, Father.
 Well, that is on the question of subversion, and Zecharia helps us out a lot with that. The idea, and I've brought this up before, that when human beings went through those genetic experiments in East Africa 300,000 years ago, and were produced to be workers, they were also produced to be slaves, and that the control factor in the gods is keeping us in a slavery mode, and that the messiahs, when they come, always come to liberate us from that mode. Now, the other part of that story is that whenever a messiah comes, a system of freedom obtaining is set up by the messiah. This is how to be free: do thus, this, and the other thing. But what happens is that the other guys, the slave masters, always come in and take over the system, and therefore every messiah system that's ever been set up has been converted eventually into a mode of slavery. And if that is not still going on, I'd be surprised. And I think that's what we're talking about here.
 
 [03:08:33] Art Bell:  
-So do I. Wildcard line, you're on the air with Father Moore. Hi.
+So do I. Wildcard line, you're on the air with Father Moore.
 
 [03:08:37] Caller 25 (Mario):  
-Hello, Father Moore?
+Hi. Hello, Father Moore?
 
 [03:08:38] Charles L. Moore:  
 Yes.
