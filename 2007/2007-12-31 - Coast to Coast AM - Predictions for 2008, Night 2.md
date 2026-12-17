@@ -4,7 +4,7 @@
 **Topic:** Predictions for 2008, Night 2  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are around the world in all those time zones, each and every one covered by this program, Coast to Coast AM, the largest program of its type in the world. I'm Art Bell. This night, filling in for George Noory, who is off on a week of vacation. Have no idea where he went. If he's smart, he didn't tell anybody. Anyway, it's great to be here tonight. We will do predictions for 2008, part two, coming up shortly. The photograph on the website tonight, and everybody keeps asking me, "How do you get to it? How do you get to it? I can't find it." Go to `coasttocoastam.com`. Go right to the very top of the website, and you will see in the middle-not over on the left, but in the middle on the top-Art's webcam, Art Bell's webcam, something like that. Click on it tonight. You will see Little Asia. Sorry, folks, you knew I'd do this, right? Little Asia in her baptismal dress. We couldn't resist. That's the dress she was baptized in as a new little Catholic. And I sure would like to thank Julie Nichols-that's Ramona's mom-for sending that dress. She sent that dress, and that is indeed the dress that Asia was baptized in. What an event that was! Oh my. Anyway, we're going to.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are around the world in all those time zones, each and every one covered by this program, Coast to Coast AM, the largest program of its type in the world. I'm Art Bell. This night, filling in for George Noory, who is off on a week of vacation. Have no idea where he went. If he's smart, he didn't tell anybody. Anyway, it's great to be here tonight. We will do predictions for 2008, part two, coming up shortly. The photograph on the website tonight, and everybody keeps asking me, "How do you get to it? How do you get to it? I can't find it." Go to `coasttocoastam.com`. Go right to the very top of the website, and you will see in the middle - not over on the left, but in the middle on the top - Art's webcam, Art Bell's webcam, something like that. Click on it tonight. You will see Little Asia. Sorry, folks, you knew I'd do this, right? Little Asia in her baptismal dress. We couldn't resist. That's the dress she was baptized in as a new little Catholic. And I sure would like to thank Julie Nichols - that's Ramona's mom - for sending that dress. She sent that dress, and that is indeed the dress that Asia was baptized in. What an event that was! Oh my. Anyway, we're going to.
 
 I've got a couple of corrections to last night's. Actually, we did a little better than we thought. Why? Because you remember number 51, major serial killer found, and I bonked it. But in fact, there was a serial killer found, a major serial killer. I will not read his name, but he was already in jail and confessed to a lot of killings back in the seventies. I think it was the seventies. Let me see. Sixty-three-year-old Timothy something or another. I won't read that. This month, he confessed to many murders, which took place between '77 and 1982. So, we're going to correct that one, and there's one other that I wish to correct. Also, moving from a bonk to a ding, ding, ding would be the one on NASA. Remember that. In fact, the first one, NASA loses somebody, and I bonked that, thinking that it would have to be in space. But indeed, if you recall the love triangle, NASA did indeed lose somebody. So, we'll turn that into a ding, ding, ding, and we will continue reading these hours. In fact, we'll finish reading the predictions made for 2007. Now they could have been better, but the second half does come out a little better than the first half.
 
@@ -106,7 +106,7 @@ Okay. Well, that's not quite as serious as, say, the southern portion of Florida
 No.
 
 [00:08:58] Art Bell:  
-All right. All right. Thank you very, very much. Number 59. I guess I can accept that. I thought that was some kind of slam, but apparently not. First time caller line. You are on the air. Good morning.
+All right. All right. Thank you very, very much. Number 59. I guess I can accept that. I thought that was some kind of slam, but apparently not. First-time caller line. You are on the air. Good morning.
 
 [00:09:11] Caller 2 (Michael):  
 Yes, my name is Michael in Independence, Missouri.
@@ -755,13 +755,13 @@ How you doing?
 Just fine, sir. Your first name and location.
 
 [00:38:13] Caller 15 (John):  
-Okay, this is John from Long Island. I called you up yesterday. I spoke with you and
+Okay, this is John from Long Island. I called you up yesterday. I spoke with you and-
 
 [00:38:17] Art Bell:  
-John. I'm going to have to cut you off, buddy. One call allowed only. Period. Just one. No changes. You're not allowed to change your prediction, modify it, add another one, or say another word. A lot of people are trying to get through, so to allow you on would be very, very unfair. First time caller line, you're on the air.
+John. I'm going to have to cut you off, buddy. One call allowed only. Period. Just one. No changes. You're not allowed to change your prediction, modify it, add another one, or say another word. A lot of people are trying to get through, so to allow you on would be very, very unfair. First-time caller line, you're on the air.
 
 [00:38:39] Caller 16 (Dan):  
-Yeah, I
+Yeah, I-
 
 [00:38:40] Art Bell:  
 Turn your radio off, please.
@@ -947,7 +947,7 @@ That are obvious, people are going to see that.
 Dave, what is the truth?
 
 [00:47:10] Caller 19 (Dave):  
-Well, you know, these conspiracies. It's all rooted in one common thing, and it's
+Well, you know, these conspiracies. It's all rooted in one common thing, and it's-
 
 [00:47:18] Art Bell:  
 And what is that?
@@ -1031,7 +1031,7 @@ So, but anymore, can we believe and trust in it all? And I love you. I love you 
 Thank you so very much, and take care. And I kind of agree with this last prediction. I don't know that it's going to be tuberculosis, a resistant form of TB or whatever, but I do think some new germ, some new little thing, perhaps the bird flu? God, I hope not. Going to be doing a show on that, incidentally. Is inevitably going to sweep across the population with the very serious results. Very, very worried about that, and I think it's really population. Okay, let's go west of the Rockies. You're on the air. Good morning.
 
 [00:52:57] Caller 21 (Albert):  
-Hi. Good morning. I before I make my prediction. Oh, my name's Albert. I'm in Northern California. I wanted to ask: Are you going to be on the webcam tonight? I like the baby. She's
+Hi. Good morning. I before I make my prediction. Oh, my name's Albert. I'm in Northern California. I wanted to ask: Are you going to be on the webcam tonight? I like the baby. She's cute.
 
 [00:53:09] Art Bell:  
 Well. Yeah, I've got my baby up there. I don't know. We'll see.
@@ -1172,19 +1172,19 @@ Was Linda a guest?
 No, she wasn't. I don't know how she entered into the dream, but you know, for whatever reason, she did. And I remember I heard George saying something in my dream that he was.
 
 [00:57:24] Art Bell:  
-You didn't see
+You didn't see-
 
 [00:57:24] Caller 23 (Jeff):  
 They were engaged, and they were going to get married.
 
 [00:57:27] Art Bell:  
-So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that. All right, very very interesting prediction number 79.
+So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that. All right, very, very interesting prediction number 79.
 
 [00:57:38] Caller 23 (Jeff):  
 Okay, Art. God bless.
 
 [00:57:40] Art Bell:  
-Yeah, you too. Spiced my night right up. First time caller line. You're on the air. Hello.
+Yeah, you too. Spiced my night right up. First-time caller line. You're on the air. Hello.
 
 [00:57:47] Caller 24 (Michael):  
 Hi. This is Michael. I'm calling from California.
@@ -1219,13 +1219,13 @@ Hello, Art. How are you?
 I'm quite well, sir. Where are you? And first name, please.
 
 [01:01:14] Caller 15 (John):  
-Okay, I get disconnected before. You never let me do my prediction. This is John. I call from Long Island. That I'm.
+Okay, I got disconnected before. You never let me do my prediction. This is John. I call from Long Island. That I'm.
 
 [01:01:22] Art Bell:  
 No, no, John. John, you were on and made a prediction last night.
 
 [01:01:27] Caller 15 (John):  
-Yeah, but you never gave me a number, and I got cut off. He like just cut me right off.
+Yeah, but you never gave me a number, and I got cut off. You just cut me right off.
 
 [01:01:31] Art Bell:  
 All right. What was your prediction, John?
@@ -1240,7 +1240,7 @@ But what was your new prediction?
 That it will actually quadruple. Actually,
 
 [01:01:48] Art Bell:  
-All right. Listen on the air, John, and I'll get it. I'll get the number for you. Let's see. Number of UFO sightings quadruples. Okay, John, your prediction number is 12. Prediction number 12. There you go, buddy. First time caller line. You're on the air.
+All right. Listen on the air, John, and I'll get it. I'll get the number for you. Let's see. Number of UFO sightings quadruples. Okay, John, your prediction number is 12. Prediction number 12. There you go, buddy. First-time caller line. You're on the air.
 
 [01:02:07] Caller 25 (Kelly):  
 Hello. Hello. Hi. This is Kelly from Eugene, Oregon.
@@ -1261,10 +1261,10 @@ Hello. Hi. Yes. Yes, it's Art Bell?
 It is.
 
 [01:02:46] Caller 26:  
-Yes, Mr. Bell, I predict that there's going to be a new source of water found in the West, particularly in Arizona, Nevada, and going to be found near volcanic mountains, and it's going to be an almost unlimited source of water-primal water.
+Yes, Mr. Bell, I predict that there's going to be a new source of water found in the West, particularly in Arizona and Nevada, and it's going to be found near volcanic mountains, and it's going to be an almost unlimited source of water - primal water.
 
 [01:03:13] Art Bell:  
-Well, we can certainly use it. It's going to be prediction number 81. Had a lot of echo in that call. New source of water near some sort of volcanic activity, and out here in my area, well, we could certainly use it. We have very good underground water. If you were to look at the area where I live, you would not think there is water here, but indeed there is. We've got one of the largest aquifers in the U.S. directly below us. It's really quite amazing. Wildcard line, you're on the air. Hello. Well, you would have been, but we missed you. Redo that. Oh, wait a minute here. There we go. All right. Wildcard line. You are on the air.
+Well, we can certainly use it. It's going to be prediction number 81. And a lot of echo in that call. A new source of water near some sort of volcanic activity, and out here in my area, well, we could certainly use it. We have very good underground water. If you were to look at the area where I live, you would not think there is water here, but indeed there is. We've got one of the largest aquifers in the U.S. directly below us. It's really quite amazing. Wildcard line, you're on the air. Hello. Well, you would have been, but we missed you. Redo that. Oh, wait a minute here. There we go. All right. Wildcard line. You are on the air.
 
 [01:03:56] Caller 27 (Marty):  
 Hi, Mister Art Bell.
@@ -1279,7 +1279,7 @@ I have a prediction for you.
 All right.
 
 [01:04:01] Caller 27 (Marty):  
-Do you want me to identify myself, or what do you want?
+Do you want me to identify myself, or what do you want me to do?
 
 [01:04:03] Art Bell:  
 Well, first name, where you are, that kind of thing.
@@ -1318,7 +1318,7 @@ Okay. All right. Well, that's prediction number 82.
 Thank you.
 
 [01:05:24] Art Bell:  
-And I appreciate you having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you passed. East of the Rockies. You're on the air. Hi,
+And I appreciate your having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you pass. East of the Rockies. You're on the air. Hi,
 
 [01:06:08] Caller 28 (John):  
 Hi, John from the Bronx.
@@ -1327,7 +1327,7 @@ Hi, John from the Bronx.
 Yes, John.
 
 [01:06:11] Caller 28 (John):  
-Quick, FYI about an old prediction. Somebody said you had a guest last week that said the Mayan calendar going to two hundred two twelve 2012 was like an odometer clicking over from 999 to you know 1,000, and then you know continuing on from there.
+Quick, FYI about an old prediction. Somebody said you had a guest last week that said the Mayan calendar going to 2012 was like an odometer clicking over from 999 to you know 1,000, and then you know continuing on from there.
 
 [01:06:28] Art Bell:  
 That's not a bad way to put it. It wouldn't have been me. I wasn't here last week, but I understand.
@@ -1348,7 +1348,7 @@ Good enough. All right. It's prediction number 83, and I hope you're wrong.
 I hope so too. But again, it's not a magic. It was looking at Google.
 
 [01:09:17] Art Bell:  
-Got it. All right. Thank you very much, and take care. That would, of course, be awful if food prices went up. Well, then those who I suppose can afford it would eat the longest. But to imagine that kind of hunger-if you saw that kind of hunger here in America, imagine what it would be like in the rest of the world. Close your eyes and try and imagine. Wildcard line, you're on the air.
+Got it. All right. Thank you very much, and take care. That would, of course, be awful if food prices went up. Well, then those who I suppose can afford it would eat the longest. But to imagine that kind of hunger - if you saw that kind of hunger here in America, imagine what it would be like in the rest of the world. Close your eyes and try and imagine. Wildcard line, you're on the air.
 
 [01:09:45] Caller 29 (Norman):  
 Hey, hey there.
@@ -1387,15 +1387,15 @@ And I believe that something will happen this year, but it will affect the Shena
 That's right. New Madrid fault.
 
 [01:10:38] Caller 29 (Norman):  
-And I'm so proud. I got to tell you, I've called and called and called, and I was started listening when you and George started switching, and everything. I've kept up with you, and I remember when you had climbed on top of that building, and when he had moved off, and all that. And I thought, Lord, he's going to get hurt. You know.
+And I'm so proud I got to talk to you. I've called and called and called, and I started listening when you and George started switching, and everything. I've kept up with you, and I remember when you had climbed on top of that building, and when you had moved off, and all that. And I thought, Lord, he's going to get hurt. You know.
 
 [01:11:01] Art Bell:  
 Well, it was close, very, very, very close. That's prediction number 84, and he's referring to the time. It was my own damn fault. I had an absolute habit during breaks of walking out on my porch. You know, here in the desert, we've got a beautiful, beautiful view of the stars, and in summer here in the desert, it is beautiful. The outside temperature is just sort of blood warm, just beautiful. And so, during every break, whether it be four or five minutes or a longer break at the top of the hour, I'd walk out on my porch and look at the stars. And I had my construction crew had given them orders to tear down the little porch that we had and put up a big porch. You know, that went the length of the house, you know, kind of a Southern style, redwood porch that would just be wonderful to sit out and sort of watch the world go by, and great to look at the stars from. And so they had begun construction, and toward that end, they had torn down the little porch that I had there, and they had begun construction, the early stages of construction of the new porch. And again, toward that end, they had these stanchions, these metal stanchions that were to hold the vertical supports, you know, the big vertical supports for the porch. And these things were metal, and they, you know, stuck out about I don't know three or four or five inches out of the newly poured cement.
 
-Well, like an idiot, I had forgotten they tore down the porch. Break came. I went strolling outside, took one, put one foot into midair, and fell flat on my face. I guess it was about a four-foot fall, four four and a half feet. But my head ended up about one inch from one of these metal stanchions, and had it hit that, I would have impaled my brain on that, and that would have been the end of everything. So as it was, it was sort of a, I was all cut up and got bruised. It was awful. It's one of those. It's kind of like a cartoon. Wouldn't have been so funny had I really hit that metal. But otherwise, it was I suppose funny. There is something else about others' pain that's absolutely hilarious, unless you're the one. First time caller line, you're on the air. Hi,
+Well, like an idiot, I had forgotten they tore down the porch. Break came. I went strolling outside, took one, put one foot into midair, and fell flat on my face. I guess it was about a four-foot fall, four, four and a half feet. But my head ended up about one inch from one of these metal stanchions, and had it hit that, I would have impaled my brain on that, and that would have been the end of everything. So as it was, it was sort of a, I was all cut up and got bruised. It was awful. It's one of those. It's kind of like a cartoon. Wouldn't have been so funny had I really hit that metal. But otherwise, it was I suppose funny. There is something else about others' pain that's absolutely hilarious, unless you're the one. First-time caller line, you're on the air. Hi,
 
 [01:13:54] Caller 30:  
-Hey, how you doing, Mister Bell?
+Hey, how are you doing, Mister Bell?
 
 [01:13:56] Art Bell:  
 Quite well.
@@ -1413,7 +1413,7 @@ I was hesitant about calling because I've had the same vision, but it was with a
 Really?
 
 [01:14:22] Caller 30:  
-And it will have a near miss with a commercial aircraft because there will be a freak electrical storm between March and April.
+And it will have a near miss with the commercial aircraft because there will be a freak electrical storm between March and April.
 
 [01:14:36] Art Bell:  
 All right. But do you also see UFO being disabled up in the Lake Tahoe area? Anywhere in that area?
@@ -1452,7 +1452,7 @@ All right. Thank you.
 You're quite welcome.
 
 [01:16:20] Art Bell:  
-And take care. And your prediction is number 85. Now that's interesting. Two very similar descriptions of a UFO, this gentleman saying, "North tracks north from Arizona and ends up over water, apparently disabled or in some distress." Boy, wouldn't it be something to get a undeniable and absolutely undeniable thing of that magnitude, sighting of that magnitude? Even better if you know. I don't really want something to crash, but I do want some undeniable proof of what so many millions of us have been seeing in our skies. I've had two unambiguous sightings-two sightings where you went, "Wow, that's not from here," that kind of thing. And when you get something like that, it changes your life. And it drove me in the direction of this program and doing what we do. So, would I like to see something like that before leaving this planet? You bet I would.
+And take care. And your prediction is number 85. Now that's interesting. Two very similar descriptions of a UFO, this gentleman saying, "North, tracks north from Arizona and ends up over water, apparently disabled or in some distress." Boy, wouldn't it be something to get a undeniable, an absolutely undeniable thing of that magnitude, sighting of that magnitude? Even better if you know. I don't really want something to crash, but I do want some undeniable proof of what so many millions of us have been seeing in our skies. I've had two unambiguous sightings - two sightings where you went, "Wow, that's not from here," that kind of thing. And when you get something like that, it changes your life. And it drove me in the direction of this program and doing what we do. So, would I like to see something like that before leaving this planet? You bet I would.
 
 From the high desert and the great American Southwest, I'm Art Bell. Happy New Year here on the West Coast. Just had an opportunity to go in the other room and watch the New Year come in in Las Vegas. My goodness, what a celebration! So, I'm sure many of the rest of you did as well. I wonder if people on the East Coast waited out to see Las Vegas, or wait for the next day to see it on CNN, and they will, of course, repeat it. So if you missed it, you'll get to see it. It was really something. All right, we're doing predictions for the year that we're now in for a couple of more hours. Then we will seal them, put them in the Bell family vault, and bring them out next year and see how you did. No pros, no remote viewers or psychics, professional psychics or any of that. Just all of you making predictions for what you think is going to occur as this brand new year winds out. I'm Art Bell, and we'll be right back. Well, all right, back to the lines we go. Your predictions continue. Let's make it west of the Rockies. You're on the air. Happy New Year, and welcome.
 
@@ -1520,7 +1520,7 @@ You didn't. You didn't hear about the landing? Are you serious?
 I am serious. What landed?
 
 [01:21:04] Art Bell:  
-That's all right, John. You have a prediction for us, I guess, huh?
+That's all right, Sean. You have a prediction for us, I guess, huh?
 
 [01:21:07] Caller 32 (Sean):  
 Yes. We're looking at the oil. Let's have a look at oil, and I'm predicting that oil shall be traded under a new currency.
@@ -1559,13 +1559,13 @@ No, actually, I found that when I'm with my mate, I usually blurt things out, an
 Pillow talk.
 
 [01:23:17] Caller 32 (Sean):  
-No, not necessarily. Just you know, walking around the house, we're talking with one any one of the five cats, and I'll just blurt something out to her, and so she'll kind of look at me strangely. And
+No, not necessarily. Just you know, walking around the house, we're talking with one any one of the five cats, and I'll just blurt something out to her, and so she'll kind of look at me strangely. And-
 
 [01:23:28] Art Bell:  
-All right, good enough. But again, I hope that prediction does not come true. I fear it might. There are already indications that, with the dollar weakening as it is, there may be movement to other currencies and see the world begin to center on another currency other than the U.S. dollar. That would definitely be what you would have to call the beginning of the end for the heyday of America, wouldn't it? Not to say, I suppose, that we could not rise once again if we began doing the right things, but to see oil traded with a different currency would be a very worrisome sign indeed. Well, okay, east of the Rockies, happy new year. You're on the air.
+All right, good enough. But again, I hope that prediction does not come true. I fear it might. There are already indications that, with the dollar weakening as it is, there may be movement to other currencies. And to see the world begin to center on another currency other than the U.S. dollar. That would definitely be what you would have to call the beginning of the end for the heyday of America, wouldn't it? Not to say, I suppose, that we could not rise once again if we began doing the right things, but to see oil traded with a different currency would be a very worrisome sign indeed. Well, okay, east of the Rockies, happy new year. You're on the air.
 
 [01:24:12] Caller 33 (Dan):  
-Anyone in the live cast? And I was just
+Anyone in the live cast? And I was just-
 
 [01:24:14] Art Bell:  
 Hello, hello. Turn your radio off, please.
@@ -1583,7 +1583,7 @@ Dan from Ohio.
 Hey, Dan.
 
 [01:24:22] Caller 33 (Dan):  
-Yeah, calling about the prediction that China is going to call in its markers this year.
+Yeah, I'm calling about a prediction that China is going to call in its markers this year.
 
 [01:24:29] Art Bell:  
 Well, that would be another disaster, wouldn't it?
@@ -1604,7 +1604,7 @@ Yeah. Well, I would have to say if there's any one clear, very, very clear threa
 I do too, but when the dollar drops off like it has right now, China's got to call in its markers for the trade deficit and all that stuff.
 
 [01:25:29] Art Bell:  
-All right, prediction number 88, and I certainly hope it's wrong. Prediction number 88. Wouldn't it be awful to see the end of the heyday of our great country? But as I said yesterday, if you think about it, if you think about the nations and regions that have ruled the world virtually for periods of time, the Romans, even the English, and how long they managed to do it, and what a very short time we've been at it. In other words, the world has been ours pretty much since the end of World War II. Would be one way of looking at it, and certainly we've been the only superpower as such since the end of the Cold War, and one would think those would mark victory points, points of real serious victory that would allow us to carry on as the world's leader for a very long time. But in fact, it's been a very short time, and things aren't looking so good at the moment, are they? First-time caller line, you're on the air.
+All right, it's prediction number 88, and I certainly hope it's wrong. Prediction number 88. Wouldn't it be awful to see the end of the heyday of our great country? But as I said yesterday, if you think about it, if you think about the nations and regions that have ruled the world virtually for periods of time, the Romans, even the English, and how long they managed to do it, and what a very short time we've been at it. In other words, the world has been ours pretty much since the end of World War II. Would be one way of looking at it, and certainly we've been the only superpower as such since the end of the Cold War, and one would think those would mark victory points, points of real serious victory that would allow us to carry on as the world's leader for a very long time. But in fact, it's been a very short time, and things aren't looking so good at the moment, are they? First-time caller line, you're on the air.
 
 [01:26:35] Caller 16 (Dan):  
 Yeah. Hi. Hi. This is Dan in Oxford, Iowa.
@@ -1661,7 +1661,7 @@ And attacking mulattoes and.
 I'm not going to add that part of it. Lightning. That's plenty. You didn't have to go beyond that. Lightning becomes sentient. It's kind of an interesting idea, isn't it? Lightning begins to become aware. Would be another way to put it. I wonder where that came from, and I wonder why he began to attach the racist sort of tail end to that. That's number 89. West of the Rockies, you're on the air. Good morning.
 
 [01:28:47] Caller 35 (Mark):  
-Hey, Art, how you doing?
+Hey, Art, how are you doing?
 
 [01:28:48] Art Bell:  
 Okay, sir.
@@ -1793,7 +1793,7 @@ It cleared up, and there's Nancy Pelosi. So she's third in line, and that is my 
 How do you know this is a valid prediction versus just another dream?
 
 [01:34:54] Caller 37 (Gary):  
-No, it was real. It's not. I don't have recurring dreams, and this one occurred for about I don't know four months. I still have them once in a while. I'm not taking the Chantix anymore, but
+No, it was real. It's not. I don't have recurring dreams, and this one recurred for about I don't know four months. I still have them once in a while. I'm not taking the Chantix anymore, but
 
 [01:35:09] Art Bell:  
 Are you still not smoking?
@@ -1820,7 +1820,7 @@ Hi, Sierra.
 And I just I had to call after a caller a while ago said you made a prediction about George.
 
 [01:35:42] Art Bell:  
-No, yes.
+Oh, yes.
 
 [01:35:43] Caller 38 (Sierra):  
 I had virtually the same thought under the same circumstances.
@@ -1829,10 +1829,10 @@ I had virtually the same thought under the same circumstances.
 So you think George and Linda Moulton Howe?
 
 [01:35:53] Caller 38 (Sierra):  
-No, no, not her specifically, but same thing. I was falling asleep during a show, and as a matter of fact, it wasn't even he was interviewing a man, and I just kind of woke up with this very strong idea that George was going to be engaging in a relationship with a female author that he has on the show frequently, and it, you know, would take an interesting turn that he wasn't expecting.
+No, no, not her specifically, but same thing. I was falling asleep during a show, and as a matter of fact, he wasn't even- he was interviewing a man, and I just kind of woke up with this very strong idea that George was going to be engaging in a relationship with a female author that he has on the show frequently, and it, you know, would take an interesting turn that he wasn't expecting.
 
 [01:36:19] Art Bell:  
-Would be one I wasn't expecting either. Very interesting. Okay, well, that's a couple of predictions in the same line. I very much appreciate it, and it is number 93. Okay, well, thank you very much. We'll see. Here he is, indeed. Hi, everybody. We're doing predictions for 2008, and all I ask is that you adhere strictly to the rules. Now there are some, I suppose, ways round the rules, and I've seen people get pretty close and brushing up against that. But as long as you're adhering to the very specific rules, it's okay. And those of you who caught it know what I'm talking about. Anyway, pick up the phone if you've got something really from your psychic center, something you're pretty sure is going to occur in 2008. By all means, we want to hear from you, and we will continue with all this in a moment. By the way, I'm sure all of you who have quit smoking know that one of the things you've got to do is keep busy with your mouth, and so I'm chewing a lot of gum, and toward that end, I went out and purchased a whole bunch of different kinds of gum. When I quit smoking, and surprisingly, really surprisingly, one of the gums that I bought was watermelon flavored gum. And I got it home, and Airyn looked at me and said, kind of made the ick face, and really I did too. I had just picked it up, but I tried it, and boy, it was good. And the flavor just lasts and lasts. So I've been kind of hooked on watermelon flavored gum, and that's taken me through the hard times. You've got to do something. Got to keep your mouth busy doing something. All right, back to predictions. First time caller line. You're on the air. Good morning.
+Would be one I wasn't expecting either. Very interesting. Okay, well, that's a couple of predictions in the same line. I very much appreciate it, and it is number 93. Okay, well, thank you very much. We'll see. Here he is, indeed. Hi, everybody. We're doing predictions for 2008, and all I ask is that you adhere strictly to the rules. Now there are some, I suppose, ways round the rules, and I've seen people get pretty close and brushing up against that. But as long as you're adhering to the very specific rules, it's okay. And those of you who caught it know what I'm talking about. Anyway, pick up the phone if you've got something really from your psychic center, something you're pretty sure is going to occur in 2008. By all means, we want to hear from you, and we will continue with all this in a moment. By the way, I'm sure all of you who have quit smoking know that one of the things you've got to do is keep busy with your mouth, and so I'm chewing a lot of gum, and toward that end, I went out and purchased a whole bunch of different kinds of gum. When I quit smoking, and surprisingly, really surprisingly, one of the gums that I bought was watermelon flavored gum. And I got it home, and Airyn looked at me and said, kind of made the ick face, and really I did too. I had just picked it up, but I tried it, and boy, it was good. And the flavor just lasts and lasts. So I've been kind of hooked on watermelon flavored gum, and that's taken me through the hard times. You've got to do something. Got to keep your mouth busy doing something. All right, back to predictions. First-time caller line. You're on the air. Good morning.
 
 [01:38:18] Caller 39:  
 Good morning. Yeah, you guys still doing predictions?
@@ -1844,7 +1844,7 @@ Oh, absolutely.
 Okay, so my prediction is that the Bush administration is going to use disinformation and the poised American public, ready to use UFO disclosure, in order to keep themselves in the White House.
 
 [01:38:37] Art Bell:  
-Okay, how would that work? The president would come out and announce that indeed we've been visited from elsewhere, or how? How would he do it? Hello. Not going to tell me. Too bad. That would have been pretty interesting. Disclosure. To stay in office, I, you know, I can understand an announcement, but I can't understand staying in office. So that that was really somebody. I'll put it down, but it was just another person saying that the Bush administration will declare martial law, and you know, and they'll find a reason to stay in office. So it was just another way to say that. I, nevertheless, we'll leave it there as number 94. I wish I could have pressed him, and I could have found out how such an announcement would enable the president to stay in office. But of course, facing that question, he fled. Wildcard line, you're on the air.
+Okay, how would that work? The president would come out and announce that indeed we've been visited from elsewhere, or how? How would he do it? Hello. Not going to tell me. Too bad. That would have been pretty interesting. Disclosure. To stay in office, I, you know, I can understand an announcement, but I can't understand staying in office. So that was really somebody. I'll put it down, but it was just another person saying that the Bush administration will declare martial law, and you know, and they'll find a reason to stay in office. So it was just another way to say that. I, nevertheless, will leave it there as number 94. I wish I could have pressed him, and I could have found out how such an announcement would enable the president to stay in office. But of course, facing that question, he fled. Wildcard line, you're on the air.
 
 [01:39:39] Caller 40 (Peter):  
 Hello.
@@ -1871,7 +1871,7 @@ And my prediction is that Canada, Canada's minority government, will be defeated
 Really?
 
 [01:40:02] Caller 40 (Peter):  
-Don't know how long it's going to last, but that's my prediction.
+I don't know how long it's going to last, but that's my prediction.
 
 [01:40:05] Art Bell:  
 Well, Canada has always been a little bit socialist, anyway, right?
@@ -1919,7 +1919,7 @@ Art.
 Yes.
 
 [01:41:17] Caller 41 (Jerry):  
-How are you, Art? Jerry here in Toronto, Ontario. How you doing today?
+How are you, Art? Jerry here in Toronto, Ontario. How are you doing today?
 
 [01:41:21] Art Bell:  
 I'm fine, Jerry.
@@ -1940,7 +1940,7 @@ If you had to guess about how life will be found, detected, how would you imagin
 I think it's going to happen one of two ways. I think either SETI with their new equipment is going to pick something up.
 
 [01:42:37] Art Bell:  
-Yeah, it'd be a strong candidate.
+Yeah, that'd be a strong candidate.
 
 [01:42:39] Caller 41 (Jerry):  
 Or simply the scientists using all their different methods for finding exoplanets and being able to sniff their atmospheres.
@@ -1958,7 +1958,7 @@ Right. That still wouldn't tell you that there's life. It might tell you life is
 Yeah, you got a point. You're absolutely right. But I mean, it would be the first shred of evidence, and I think it's going to happen soon.
 
 [01:43:25] Art Bell:  
-Well, you're on to something with SETI. You know, really embarking on a big new project here, and they're going to be able to look at what they've not been able to look at previously many, many times greater. So we'll see. Cross fingers, knock on pressed wood. Thank you very much. It's prediction number 96. Thank you, sir. Okay, take care. I don't know that I would make it my prediction. I would make it my wish. If we were doing wishes tonight, I would certainly wish that we would absolutely confirm life elsewhere. Think how big a story it would be. Would it be, which would be a bigger story, folks, if we confirmed life elsewhere outside our solar system, or if we confirmed that there is no life anywhere outside this beautiful blue-green planet that we have, which of those would be the bigger story if confirmed? That you actually have to give it a little thought. West of the Rockies, you're on the air. Hi.
+Well, you're on to something with SETI. You know, they're really embarking on a big new project here, and they're going to be able to look at what they've not been able to look at previously many, many times greater. So we'll see. Cross fingers, knock on pressed wood. Thank you very much. It's prediction number 96. Thank you, sir. Okay, take care. I don't know that I would make it my prediction. I would make it my wish. If we were doing wishes tonight, I would certainly wish that we would absolutely confirm life elsewhere. Think how big a story it would be. Would it be, which would be a bigger story, folks, if we confirmed life elsewhere outside our solar system, or if we confirmed that there is no life anywhere outside this beautiful blue-green planet that we have, which of those would be the bigger story if confirmed? That you actually have to give it a little thought. West of the Rockies, you're on the air. Hi.
 
 [01:44:35] Caller 42:  
 Oh my goodness, Art! It's good to talk to you again.
@@ -1973,7 +1973,7 @@ So wonderful. First of all, Happy New Year to you, Airyn, and your beautiful bab
 Thank you.
 
 [01:44:48] Caller 42:  
-Oh, it's great. Okay, now this prediction it may sound a little weird, but I did have the dream a couple months ago.
+Oh, it's great. Okay, now this prediction it may sound a little weird, but I did have a dream a couple months ago.
 
 [01:44:58] Art Bell:  
 This is the home of weird. No problem.
@@ -1985,7 +1985,7 @@ It involves JC.
 Ah,
 
 [01:45:06] Caller 42:  
-Yeah, JC is going to be exposed for who he is, and he is actually, apparently, for my dream, a government agent.
+Yeah, JC is going to be exposed for who he is, and he is actually, apparently, from my dream, a government agent.
 
 [01:45:19] Art Bell:  
 Somehow that might not surprise me.
@@ -2042,7 +2042,7 @@ Yeah.
 Or I should say this afternoon. Later on this afternoon, it's going to be an outdoor stadium where the Buffalo Bills play.
 
 [01:47:09] Art Bell:  
-Very hearty people there.
+Very hardy people there.
 
 [01:47:12] Caller 43 (Daniel):  
 80,000 strong.
@@ -2057,10 +2057,10 @@ Yes, I do. It starts off bad, but the beautiful part is that after the face of t
 So you're saying the Antichrist will show himself?
 
 [01:47:54] Caller 43 (Daniel):  
-I can't believe that we went to war in Iraq and blew up all of the ancient artifacts and history of mankind, and only to find out that, from what I understand, is that the Ark is not in Iraq, but it's in Iran. So why not go to war with Iran? Because that's what the devil wants. Is why don't we just turn everything into glass? So
+I can't believe that we went to war in Iraq and blew up all of the ancient artifacts and history of mankind, and only to find out that, from what I understand, is that the Ark is not in Iraq, but it's in Iran. So why not go to war with Iran? Because that's what the devil wants. Is why don't we just turn everything into glass?
 
 [01:48:25] Art Bell:  
-Maybe Mount Ararat is what I've heard. Well, all right. So the Antichrist shows himself, and we all have to make decisions. That'd be something, wouldn't it? Actually, that would be something. I've always thought that if I and I've been pretty solidly saying this since the question has come up that if I could go back in time and you know go into any specific period, I would go back to the time that Christ was alive. There is nothing that I guess would mean more to me than to be able to see it all for myself. Can you imagine actually being able to see Christ walking on Earth as a man? To be able to follow Him, to be able to find out if what we have read, if what's in the Bible, if what's if it's all true, or if part of it is true, and that's all it would take, right? Or part of it to be true. I'm sure there have been embellishments over the years. But that's where I'd go. Wildcard line, you're on the air. Hi.
+So maybe Mount Ararat is what I've heard. Well, all right. So the Antichrist shows himself, and we all have to make decisions. That'd be something, wouldn't it? Actually, that would be something. I've always thought that if I and I've been pretty solidly saying this since the question has come up that if I could go back in time and you know go into any specific period, I would go back to the time that Christ was alive. There is nothing that I guess would mean more to me than to be able to see it all for myself. Can you imagine actually being able to see Christ walking on Earth as a man? To be able to follow Him, to be able to find out if what we have read, if what's in the Bible, if what's if it's all true, or if part of it is true, and that's all it would take, right? Or part of it to be true. I'm sure there have been embellishments over the years. But that's where I'd go. Wildcard line, you're on the air. Hi.
 
 [01:49:35] Caller 44 (Richard):  
 Hi. How are you doing?
@@ -2105,10 +2105,10 @@ And that's not going to drop below about $3.73 a gallon, even when the winter co
 Okay. Well, let's say that you're right. What I'm curious about is how what you plan to do, how you're going to handle it personally. If you believe this to be true, what are you going to do between now and say next summer, next July, to get ready for this yourself?
 
 [01:51:26] Caller 44 (Richard):  
-Well, I'm going to definitely tighten the belt. Already working on doing that already. Maybe even put some of my retirement in gold. That will go up, I believe, but not as high as originally anticipated. Maybe $1,200 to $1,500, almost double though what it is now. And so I start doing that, but I might get penalties. That's what I'm worried about. I got to talk to my investors first, of course, the people I'm with. But it's-I'm just preparing the best I can, even saving, you know, getting extra bottles of water and stuff in the house and everything. I just really think the economy is going to go belly up in 2008.
+Well, I'm going to definitely tighten the belt. Already working on doing that already. Maybe even put some of my retirement in gold. That will go up, I believe, but not as high as originally anticipated. Maybe $1,200 to $1,500, almost double though what it is now. And so I might start doing that, but I might get penalties. That's what I'm worried about. I've got to talk to my investors first, of course, the people I'm with. But it's- I'm just preparing the best I can, even saving, you know, getting extra bottles of water and stuff in the house and everything. I just really think the economy is going to go belly up in 2008.
 
 [01:52:04] Art Bell:  
-Coming through loud and clear. I really, really appreciate your call. Your prediction is number 99, and once again, coming through loud and clear is-and that's the single thread going through all of these predictions. The two nights now of predictions are clearly suggesting the American people think their own economy is about to tank and seriously tank. I hope you're all wrong. I fear you're correct, and so you too might want to think about how you're going to prepare for what people are saying may be coming. First time caller line, you're on the air.
+Coming through loud and clear. I really, really appreciate your call. Your prediction is number 99, and once again, coming through loud and clear is - and that's the single thread going through all of these predictions. The two nights now of predictions are clearly suggesting the American people think their own economy is about to tank and seriously tank. I hope you're all wrong. I fear you're correct, and so you too might want to think about how you're going to prepare for what people are saying may be coming. First-time caller line, you're on the air.
 
 [01:52:44] Caller 45 (Joey):  
 Hey, Art, this is Joey calling from what goes Pahrump in the night.
@@ -2120,10 +2120,10 @@ Ah, you're in Pahrump.
 I am in Pahrump,
 
 [01:52:52] Art Bell:  
-And you are listening to.
+And you are listening to?
 
 [01:52:53] Caller 45 (Joey):  
-I listen to you from the Kingdom of Nye.
+I am listening to you from the Kingdom of Nye.
 
 [01:52:59] Art Bell:  
 KNYE, sir.
@@ -2150,16 +2150,16 @@ Oh my! Tom Cruise denies Scientology. He denounces, and he does it because he ha
 Box office flops.
 
 [01:53:37] Art Bell:  
-Wouldn't that? Oh, I don't know. Seem kind of a cheesy reason to deny a religion.
+Wouldn't that, oh, I don't know, seem kind of a cheesy reason to deny your religion?
 
 [01:53:47] Caller 45 (Joey):  
 I would think so. But the Almighty Dollar in Hollywood.
 
 [01:53:53] Art Bell:  
-I bet he doesn't. I mean, I'll put your prediction down. It's number 100. But I just can't believe that he would do it, citing that reason, or even allowing it to be thought to be that reason. Well,
+I bet he doesn't. I mean, I'll put your prediction down. It's number 100. But I just can't believe that he would do it, citing that reason, or even allowing it to be thought to be that reason.
 
 [01:54:09] Caller 45 (Joey):  
-We shall see.
+Well, we shall see.
 
 [01:54:11] Art Bell:  
 We shall see indeed. And thank you for the call from right here in Pahrump.
@@ -2195,10 +2195,10 @@ California. Hello.
 Hello. All right. See, you messed around too long. We don't have the time. I'll try and put you on hold. Stay right there. Here I am, the new year now racing toward Alaska, the Hawaiian Islands. That's it, folks. 2008. It's here and it's coming to you quickly. If it's not there yet, so what we're doing is predictions. One more hour of predictions for this year, and we will begin. Interestingly enough, with prediction number 101 in a moment. All right, I tried to squeeze one last prediction in, but the gentleman thought it was not me. Let's see if he's convinced by now. You're back on the air again, sir. If you waited, hello.
 
 [01:56:06] Caller 46 (Rick):  
-It is you, Art. It's Rick in Concord, California. First off, congratulations on kicking the nicotine. I need to do that.
+It is you, Art. It's Rick in Concord, California. First of all, congratulations on kicking the nicotine. I need to do that.
 
 [01:56:13] Art Bell:  
-Well, I don't know if I can declare it kicked yet, but you know, at three weeks, I'm feeling really good. I never got past a few hours, much less three weeks. So I'm feeling pretty good. And here I've been on the air for a couple days and haven't touched one. And
+Well, I don't know if I can declare it kicked yet, but you know, at three weeks, I'm feeling really good. I never got past a few hours, much less three weeks. So I'm feeling pretty good. And here I've been on the air for a couple of days and haven't touched one. And
 
 [01:56:31] Caller 46 (Rick):  
 I did it five years ago, and after three weeks I was clear. Then I took it up again. Stupid me. Secondly, I'm in the same boat you are. At 53, I'm a father of a two month old and the father of a 20 month old.
@@ -2288,7 +2288,7 @@ Well, I can use a fun prediction.
 Okay. Mad Man Marcum will appear on Coast to Coast again sometime this year, and he will also have an encounter in his travels in time with John Titor a little bit. And we'll be looking forward to that. We hope he's listening tonight because we're looking for him to come in.
 
 [02:00:00] Art Bell:  
-Never heard a word from him, as you know.
+We've never heard a word from him, as you know.
 
 [02:00:04] Caller 48 (Chris):  
 Well, if he's going to listen, he's probably going to listen on a. You'd think he'd listen on a night like tonight, somewhere, somewhere.
@@ -2297,16 +2297,16 @@ Well, if he's going to listen, he's probably going to listen on a. You'd think h
 Well, you would think so if he's in our time.
 
 [02:00:14] Caller 48 (Chris):  
-Oh, it'd be wonderful.
+Mm-hmm. Oh, that'd be wonderful.
 
 [02:00:17] Art Bell:  
-Now I will say this: I've had a number of time travel guests-David Anderson, Mad Man Marcum, and others-and they truly have disappeared, sir. I mean, just
+Now I will say this: I've had a number of time travel guests - David Anderson, Mad Man Marcum, and others - and they truly have disappeared, sir. I mean, just-
 
 [02:00:29] Caller 48 (Chris):  
 If they were going to monitor time, they would definitely listen to the predictions for the year.
 
 [02:00:36] Art Bell:  
-You would think. It's a good point. It's very good point. All right, prediction number 102. Thank you. But no kidding, the serious guests that I have had on time travel, are gone. I mean, gone, unavailable, disappeared, phone numbers no longer in service, can't be contacted. All of that, so as gone as you can get, because I've looked. East of the Rockies, you're on the air. Good morning.
+You would think. It's a good point. It's a very good point. All right, prediction number 102. Thank you. But no kidding, the serious guests that I have had on time travel, are gone. I mean, gone, unavailable, disappeared, phone number is no longer in service, can't be contacted. All of that, so as gone as you can get, because I've looked. East of the Rockies, you're on the air. Good morning.
 
 [02:01:07] Caller 49:  
 All right, Art. Happy New Year.
@@ -2330,7 +2330,7 @@ Okay.
 The illegal invader issue will be the number one issue in the presidential campaign this year, and when they poll independent and undecided voters, which are about 20%, that's their number one issue. That's going to tilt it, folks. But don't be fooled by people now who are giving you lip service on the invasion, America. I told people years ago. I even said it on your show years ago. You're going to be fascinated by people who will join the battle, who will not join the battle, and people pretending they are. There's a 70-year-old grandma down in Missouri. She joined the Minutemen. She's fighting it. She's being harassed every day by racist groups because she wants to stop the invasion. But this woman's not going to be intimidated. You know why? Young girl. She saw the older guys go to World War II. She saw the guys go to Korean War, the Vietnam War. She sees what's going on today, folks. You cannot sit back and do nothing. You can listen to Art Bell, but you got to do something about this invasion. Tancredo dropped out. We still got the great Duncan Hunter. And if the Republicans want to win, you better tell Jorge Bush to start rounding up all the invaders and throwing them out of here.
 
 [02:03:00] Art Bell:  
-All right, I've got it. So, illegal aliens-the biggest issue in the campaign. It is a big issue this year. There's no doubt about it. Whether or not it has been the biggest issue, I think not yet. It's close, and it could well become the biggest issue during the year. That is, if you don't count the economy. Now, of course, it's intertwined with the economy. But judging from what I've heard tonight, and again, it's coming through loud and clear. You are all very, very worried about the economy. So, I've got a feeling that's going to be the one. Wildcard line. You're on the air. Hi.
+All right, I've got it. So, illegal aliens - the biggest issue in the campaign. It is a big issue this year. There's no doubt about it. Whether or not it has been the biggest issue, I think not yet. It's close, and it could well become the biggest issue during the year. That is, if you don't count the economy. Now, of course, it's intertwined with the economy. But judging from what I've heard tonight, and again, it's coming through loud and clear. You are all very, very worried about the economy. So, I've got a feeling that's going to be the one. Wildcard line. You're on the air. Hi.
 
 [02:03:41] Caller 50 (Bob):  
 How you doing, Art?
@@ -2357,7 +2357,7 @@ Yeah, the beginning of the show, you had mentioned just close your eyes and see 
 That's right.
 
 [02:04:00] Caller 50 (Bob):  
-Oh, what I saw was something emerging from the mountains in the northeast somewhere, maybe Massachusetts, Vermont. I just felt like the rocks crumbling, and then there's something coming out, and then that vision was gone. Was quick as that.
+Oh, what I saw was something emerging from the mountains in the northeast somewhere, maybe Massachusetts, Vermont. I just felt like the rocks crumbling, and then there's something coming out, and then that vision was gone. It was quick as that.
 
 [02:04:15] Art Bell:  
 When you say something coming out, you mean like something with big feet?
@@ -2369,7 +2369,7 @@ No, no, I couldn't tell what it was. Just as the rocks were crumbling away, it l
 Huh? And you believe this is occurring somewhere in the northeast?
 
 [02:04:37] Caller 50 (Bob):  
-Yeah, some mountain in the northeast could be Massachusetts, Vermont, somewhere up that way. Because the rocks look like kind of white gray, and it has it looks like it might have been like some of those trees you see around up here, some of the pine trees, stuff like that. Look like that.
+Yeah, some mountain in the northeast. It could be Massachusetts, Vermont, somewhere up that way. Because the rocks look like kind of white-gray, and it looked like it might have been like some of those trees you see around up here, some of the pine trees, stuff like that. Look like that.
 
 [02:04:51] Art Bell:  
 That's pretty weird, but you didn't get a glimpse of what it was.
@@ -2384,10 +2384,10 @@ All right. Well, if something like that happens, it's 104.
 All right. Thank you.
 
 [02:05:08] Art Bell:  
-All right. Thanks very much for the call. Yeah, I guess if you're asking for predictions and visions, and you happen to have one, and you can't explain it-inexplicable, something emerging from the mountains in the northeast part of the country-that's certainly valid. Predictions for this year, what is now this year in most time zones, and so far it's a little worrisome. Wildcard line, you're on the air. Hi.
+All right. Thanks very much for the call. Yeah, I guess if you're asking for predictions and visions, and you happen to have one, and you can't explain it - inexplicable, something emerging from the mountains in the northeast part of the country - that's certainly valid. Predictions for this year, what is now this year in most time zones, and so far it's a little worrisome. Wildcard line, you're on the air. Hi.
 
 [02:05:35] Caller 51:  
-Hi. How you doing?
+Hi. How are you doing?
 
 [02:05:36] Art Bell:  
 Fine.
@@ -2447,7 +2447,7 @@ Well, it's internet trends, more or less. He has the most YouTube subscribers an
 Well, listen, my friend. I appreciate your prediction, but I've asked for psychic predictions, and so yours doesn't qualify. You know, if it is, in other words, I understand that you've seen it on the internet, that you have seen the amount of money that his campaign is generating, and you know the excitement, all the rest of it. I appreciate that, but based on what you've seen on the internet, that doesn't qualify as a prediction we would take. Wildcard line, you're on the air.
 
 [02:08:01] Caller 53:  
-Hello, another from Canada, Toronto, and my prediction is that the government or Congress or whoever is subsidizing all the mental health quacks and psychiatry-they're going to stop doing that. Psychiatrists are going to go out of business, and people are going to get down to putting their own lives together, get back to work, and start producing products that we can market to the rest of the world.
+Hello, another from Canada, Toronto, and my prediction is that the government or Congress or whoever is subsidizing all the mental health quacks in psychiatry - they're going to stop doing that. Psychiatrists are going to go out of business, and people are going to get down to putting their own lives together, get back to work, and start producing products that we can market to the rest of the world.
 
 [02:08:29] Art Bell:  
 And why do you think this will happen?
@@ -2456,7 +2456,7 @@ And why do you think this will happen?
 Well, I'm in the medical field, and I'm getting a lot of people that are fed up with being drugged or given shock therapy or counseling for years. When there are other non-drug methods of handling mental illness.
 
 [02:08:48] Art Bell:  
-Okay. Well, I appreciate the thought. I appreciate the statement, but I'm not recording it as a prediction. Maybe I need to go over this again. What we're doing is predictions for 2008. Psychic predictions. I don't care how they come to you, but if you're simply fed up with the medical system as it is now, or you've seen something on the internet that doesn't qualify as a prediction that I'm going to record and number. What we do on this program, psychic predictions, folks. No pros, no remote viewers, just all of you out there, and we'll number them as they come in. But once again, they've got to be psychic based predictions, or perhaps a dream you had, or something like that. But nothing that you've concluded from you know spending time on the internet or what you've done at work-that would be grist for a show of another sort. West of the Rockies, you're on the air. Hello.
+Okay. Well, I appreciate the thought. I appreciate the statement, but I'm not recording it as a prediction. Maybe I need to go over this again. What we're doing is predictions for 2008. Psychic predictions. I don't care how they come to you, but if you're simply fed up with the medical system as it is now, or you've seen something on the internet that doesn't qualify as a prediction that I'm going to record and number. What we do on this program, psychic predictions, folks. No pros, no remote viewers, just all of you out there, and we'll number them as they come in. But once again, they've got to be psychic based predictions, or perhaps a dream you had, or something like that. But nothing that you've concluded from you know spending time on the internet or what you've done at work - that would be grist for a show of another sort. West of the Rockies, you're on the air. Hello.
 
 [02:09:55] Caller 54:  
 Hey, Art.
@@ -2504,7 +2504,7 @@ You're making this prediction because he became a Catholic.
 Well, that and just watching what he did in with the Irish Republic.
 
 [02:10:51] Art Bell:  
-Okay, appreciate your call and your thoughts, but hey, I'm scratching that one out too. Once again, try and catch on here, folks. We're making predictions based on your psychic feelings, dreams, something like that. That's a great deal of what this program does. So, if you've concluded something simply from watching somebody's career, that's good grist for another program. No doubt about that, but not this one. Wildcard line, you're on the air. Hi.
+Okay, I appreciate your call and your thoughts, but hey, I'm scratching that one out too. Once again, try and catch on here, folks. We're making predictions based on your psychic feelings, dreams, something like that. That's a great deal of what this program does. So, if you've concluded something simply from watching somebody's career, that's good grist for another program. No doubt about that, but not this one. Wildcard line, you're on the air. Hi.
 
 [02:11:20] Caller 55 (Paulette):  
 Hi there.
@@ -2525,7 +2525,7 @@ I'm on the air.
 Yes, on the air.
 
 [02:11:33] Caller 55 (Paulette):  
-Okay, I'm sorry, dear. Didn't realize I was actually going to get through.
+Okay, I'm sorry, dear. I didn't realize I was actually going to get through.
 
 [02:11:38] Art Bell:  
 Well, you have to realize it's a good, strong possibility when you're dialing and getting a ring.
@@ -2552,16 +2552,16 @@ Corporate America will realize they're not owned by corporate America.
 I know that sounds silly, but I believe that actually the corporations in America will have controlling interests that are owned by overseas markets such as China, Japan, and even some companies and are controlling interests in Russia.
 
 [02:12:29] Art Bell:  
-I'm going to write something down. So, what is it that I write down? As your prediction, specifically.
+I've got to write something down. So, what is it that I write down as your prediction, specifically?
 
 [02:12:36] Caller 55 (Paulette):  
-My predictions are that we in America will realize that we are no longer in control of the finances and the power in the elite in America.
+My prediction is that we in America will realize that we are no longer in control of the finances and the power and the elite in America.
 
 [02:12:50] Art Bell:  
 And how did this come to you?
 
 [02:12:53] Caller 55 (Paulette):  
-Actually, listen to you. And every time I listen to you guys on Coast to Coast, I'm a relatively new listener. Listener, I'm sorry. And I kind of discovered you by accident.
+Actually, listened to you. And every time I listen to you guys on Coast to Coast, I'm a relatively new listener. Listener, I'm sorry. And I kind of discovered you by accident.
 
 [02:13:05] Art Bell:  
 Yes.
@@ -2573,7 +2573,7 @@ Coming back, I was on my way back from Kentucky back to Florida, and I thought I
 Yes, I'm glad you heard it. But again, how did this come to you?
 
 [02:13:20] Caller 55 (Paulette):  
-Ah, by doing the research, by listening to you guys, the Bilderberg conspiracy, listening to Reverend Lindsey, list you know all the people, the guests that you guys have on are absolutely amazing.
+Ah, by doing the research, by listening to you guys, the Bilderberg conspiracy, listening to Reverend Lindsey, listening to, you know, all the people, the guests that you guys have on are absolutely amazing.
 
 [02:13:37] Art Bell:  
 Listen, I appreciate your call, but again, I have not made a prediction for 106. What part of psychic predictions seems to be not coming through? Or it may be a great deal of celebration that's gone on since midnight. I have no idea, but I'll keep trying. We'll get 106 done. Wildcard line, you're on the air. Hello,
@@ -2582,10 +2582,10 @@ Listen, I appreciate your call, but again, I have not made a prediction for 106.
 James from Cupertino.
 
 [02:14:03] Art Bell:  
-Hello, James. Yes,
+Hello, James.
 
 [02:14:05] Caller 56 (James):  
-I believe that the economy of the United States is going to be in a lot of turmoil, a lot of job upheaval in 2008.
+Yes, I believe that the economy in the United States is going to be in a lot of turmoil, a lot of job upheaval in 2008.
 
 [02:14:12] Art Bell:  
 Yes,
@@ -2641,7 +2641,7 @@ It's not a good one, no.
 Well, in that case, it'll fit right in. Go right ahead.
 
 [02:19:21] Caller 57:  
-Okay. I actually saw this in a vision. That this meteor that's about to strike Mars.
+Okay. I actually saw this in the vision. That this meteor that's about to strike Mars.
 
 [02:19:31] Art Bell:  
 Yes,
@@ -2662,7 +2662,7 @@ All right. So it hits California. Let's see. That would be a Tunguska size event
 Yeah.
 
 [02:20:12] Art Bell:  
-Unfortunately. All right. Well, I very much appreciate the call, and yet another negative prediction. This time for California. California does suffer a lot, with the fault line and all. First-time caller, line. You're on the air. Hi.
+Unfortunately. All right. Well, I very much appreciate the call, and yet another negative prediction. This time for California. California does suffer a lot, with the fault line and all. First-time caller line. You're on the air. Hi.
 
 [02:20:26] Caller 58 (Dan):  
 Hi, Art. This is Dan from California.
@@ -2671,7 +2671,7 @@ Hi, Art. This is Dan from California.
 Hey, Dan.
 
 [02:20:29] Caller 58 (Dan):  
-Yeah, I've got a prediction for you.
+Hey, I've got a prediction for you.
 
 [02:20:31] Art Bell:  
 Sure.
@@ -2725,7 +2725,7 @@ I have prediction that the United States will reveal a new energy from batteries
 We could sure use it.
 
 [02:21:43] Caller 59 (David):  
-Sure.
+Sure. Thank you.
 
 [02:21:45] Art Bell:  
 So, well, no, wait a minute. Batteries store energy, right?
@@ -2734,7 +2734,7 @@ So, well, no, wait a minute. Batteries store energy, right?
 Self-contained batteries.
 
 [02:21:52] Art Bell:  
-So
+So-
 
 [02:21:53] Caller 59 (David):  
 That make their own energy.
@@ -2752,7 +2752,7 @@ Okay. And this came to you how?
 Like premonition, more like a dream.
 
 [02:22:09] Art Bell:  
-Okay. And I'm not sure it would technically be called a battery if, in fact, it generated power. Now, a self-refilling battery would be great, but I think we'd end up calling it something else-some sort of free energy device. Wildcard line, you're on the air. Good morning.
+Okay. And I'm not sure it would technically be called a battery if, in fact, it generated power. Now, a self-refilling battery would be great, but I think we'd end up calling it something else - some sort of free energy device. Wildcard line, you're on the air. Good morning.
 
 [02:22:29] Caller 60 (Jim):  
 Morning, is this Art?
@@ -2773,10 +2773,10 @@ I have a prediction.
 Okay, it'll be 110.
 
 [02:22:37] Caller 60 (Jim):  
-The 1:10 in the evening or morning here.
+1:10 in the evening or morning here?
 
 [02:22:40] Art Bell:  
-One number 110.
+Number 110.
 
 [02:22:43] Caller 60 (Jim):  
 Gotcha, gotcha. Well, I had a dream, and I think that after the Beijing Olympics, this is Jim from Tahoe.
@@ -2833,7 +2833,7 @@ Hello, Art.
 Hi.
 
 [02:24:21] Caller 61:  
-It's an honor to talk. I've been a fan for a long time.
+It's an honor to talk to you. I've been a fan for a long time.
 
 [02:24:24] Art Bell:  
 Thank you.
@@ -2860,7 +2860,7 @@ Okay. Record number of people injured on stairs or falling downstairs. More spec
 Thank you, sir. Have a good evening.
 
 [02:25:12] Art Bell:  
-Thank you, and take care. Last half hours brought some pretty unusual stuff. Wildcard line, you're on the air.
+Thank you, and take care. Last half hour has brought some pretty unusual stuff. Wildcard line, you're on the air.
 
 [02:25:20] Caller 62 (Robert):  
 Hello.
@@ -2887,7 +2887,7 @@ It is really annoying. Anyway, this Robert from California.
 Huh.
 
 [02:25:42] Caller 62 (Robert):  
-And you know what? You didn't really sound too serious about that caller about California, but I had that dream.
+And you know what? You didn't really sound too serious about that call or about California, but I had that dream.
 
 [02:25:50] Art Bell:  
 Oh, which one? You're talking about the meteor?
@@ -2992,10 +2992,10 @@ Any idea which one?
 No, I just dreamed that it would seem like it was in the Pacific area. That's all that I can. That's all I know.
 
 [02:30:24] Art Bell:  
-Very interesting. So a U.S. possession decides that's it, declares independence, and wouldn't that be interesting? I wonder what we do this modern.
+Very interesting. So a U.S. possession decides that's it, declares independence, and wouldn't that be interesting? I wonder what we'd do this modern day.
 
 [02:30:35] Caller 64 (Mark):  
-I don't know what we would do about it, but it like I said, it seems to be in the Pacific.
+I don't know what we would do about it, but it like I said, it seemed to be in the Pacific.
 
 [02:30:42] Art Bell:  
 Okay, good enough. I appreciate it. Number 114 is hereby recorded. Thank you. Take care and have a good year ahead. Happy New Year, everybody! Wildcard line, you're on the air.
@@ -3025,7 +3025,7 @@ What I'm about to predict, I hope, is a bonk come next year. But this is very re
 Right. Despite the recent rain.
 
 [02:31:27] Caller 65 (Stephen):  
-Well, we had an inch and a half of rain over the weekend, but none of it. No, they only got about inch and a half up north. Raised it about six inches.
+Well, we had an inch and a half of rain over the weekend, but none of it. No, they only got about an inch and a half up north. Raised it about six inches.
 
 [02:31:34] Art Bell:  
 Right.
@@ -3061,7 +3061,7 @@ But I hope I'm not right. I hope we're not right.
 If that really happens, sir, what do you think the city fathers would do?
 
 [02:32:29] Caller 65 (Stephen):  
-Art, if this has been in the works for five or six years now, they kind of knew it was coming. Atlanta's growing by the rate of about a half a million people a year, and I'm down south, about a hundred miles south, so we're okay down here. We've got four reservoirs in between Atlanta and us, but the water that runs the Appalachian River, you know, runs right down through Columbus down to Chattahoochee.
+Art, if this has been in the works for five or six years now, they kind of knew it was coming. Atlanta's growing by the rate of about a half a million people a year, and I'm down south, about 100 miles south, so we're okay down here. We've got four reservoirs in between Atlanta and us, but the water that runs the Apalachicola River, you know, runs right down through Columbus down to Chattahoochee.
 
 [02:32:59] Art Bell:  
 Right.
@@ -3073,7 +3073,7 @@ But the people in Alabama are hurting real bad too because Lake Allatoona is jus
 So, that's something to contemplate. A major American city, Atlanta, is certainly that. It's an airline hub. It's a really a major city, and for a major city in America to be without water is unthinkable.
 
 [02:33:26] Caller 65 (Stephen):  
-Yes, sir. The old saying is that if you want to go to hell, you got to go to Atlanta, and that's just about the way it is. But I hope somebody comes up with a remedy to this problem because this is going to affect a lot of folks, and I just hope just I would kind we were wishing for tropical storms this past summer, but none came our way, even though some were predicted.
+Yes, sir. The old saying is that if you want to go to hell, you've got to go to Atlanta, and that's just about the way it is. But I hope somebody comes up with a remedy to this problem because this is going to affect a lot of folks, and I just hope, just, I would kind of, we were wishing for tropical storms this past summer, but none came our way, even though some of them were predicted.
 
 [02:33:52] Art Bell:  
 Well, perhaps in the fall. Listen, I've got to run. That's prediction 115, and a pretty dire one it is. I want to thank everybody. It has been a wonderful two days. It's been great to be back on the air. And by the way, this coming week, I'll spend a couple of more days with you on the air. One with Whitley Strieber. One about a new disease. Good night, all.
