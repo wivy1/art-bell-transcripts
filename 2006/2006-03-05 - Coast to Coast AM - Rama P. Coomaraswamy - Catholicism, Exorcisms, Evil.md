@@ -1858,9 +1858,7 @@ Well, I don't know that I can label a kind of evil. Certainly, there is evil in 
 The whole area is difficult because there's this silly free will thing, and I don't know how you delineate between free will and external evil influence.
 
 [02:01:00] Art Bell:  
-How
-
-Do you?
+How do you?
 
 [02:01:00] Rama P. Coomaraswamy:  
 Also true.
@@ -2109,9 +2107,7 @@ And I'm saying, oh no, I'm in for it. So the you know, and there's the thing abo
 What
 
 [02:09:50] Caller 22:  
-He
-
-Come up out of his seat and he pointed his fingers at me, and what I saw in his eyes was something I never want to see was pure evil.
+He come up out of his seat and he pointed his fingers at me, and what I saw in his eyes was something I never want to see was pure evil.
 
 [02:10:11] Art Bell:  
 Once again, Father Coomaraswamy, Father, welcome back. Thank you. Here we go again. First time caller line, you're on the air.
