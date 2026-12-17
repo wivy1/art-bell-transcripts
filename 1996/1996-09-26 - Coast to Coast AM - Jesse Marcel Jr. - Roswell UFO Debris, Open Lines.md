@@ -2753,13 +2753,10 @@ But
 You're missing the point, sir. With just two bite marks on the neck, there is no dog I know of that can drain all the blood from an animal.
 
 [02:25:09] Caller 28:  
-Well,
-
-[02:25:09] Art Bell:  
-I mean, I
+Well, I mean,
 
 [02:25:10] Caller 28:  
-Think I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra. Oh,
+I think, I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra. Oh,
 
 [02:25:19] Art Bell:  
 Sure, it's like UFOs. Not everything people see in the sky is an alien spaceship.
