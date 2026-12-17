@@ -3184,19 +3184,19 @@ All right, thanks. I've enough of that. That's ridiculous. It's absolutely ridic
 
 On the wild card line, you're on the air. Hello.
 
-[02:11:34] Caller 25 (Charlie):  
+[02:11:34] Caller 25 (Charlie Liberal):  
 That's Charlie, liberal in California.
 
 [02:11:37] Art Bell:  
 Totally ridiculous. Yes.
 
-[02:11:39] Caller 25 (Charlie):  
+[02:11:39] Caller 25 (Charlie Liberal):  
 It's been a disgusting, despicable night all around. I have to say, first of all, for the you know, I really feel sorry for those Bible thumpers who continuously think that there's going to be some apocalypse and God is coming back. It's kind of like a guy waiting for a bus that you know is never going to come. You know, and I don't know why they can't get it through their thick.
 
 [02:12:01] Art Bell:  
 Well, Charlie, I think that's one you're never likely to ride on.
 
-[02:12:03] Caller 25 (Charlie):  
+[02:12:03] Caller 25 (Charlie Liberal):  
 I don't know why they can't get it through their thick skulls. The earth, the there has always been earthquakes. I know this surprising. There was all the earth is in constant motion. It's always been a very violent place. Human beings have always been violent people. There will always be wars, and there will always be natural disasters. It doesn't mean anything. And as long as they sit on their duffs, like waiting for some fairy to come back and make everything better, only thing's going to happen is everything's going to get worse. They have the worst mentality of any people that I can think of. And if human beings go down the drain, it's they'll have something to do with it.
 
 Let me say on this life after death garbage. The only way.
@@ -3204,49 +3204,49 @@ Let me say on this life after death garbage. The only way.
 [02:12:49] Art Bell:  
 Did you see the program, by the way?
 
-[02:12:51] Caller 25 (Charlie):  
+[02:12:51] Caller 25 (Charlie Liberal):  
 I had a friend that saw it, and basically, what one of the doctors was saying is absolutely correct, and that is that there has been no human being has died and come back. That is a fallacy. The human brain can operate for at least five minutes.
 
 [02:13:11] Art Bell:  
 Wait a minute, Charlie. Wait a minute. Wait a minute. They are called near-death experiences. Now, how do you? No, wait a minute. How do you decipher that sentence, Charlie?
 
-[02:13:20] Caller 25 (Charlie):  
+[02:13:20] Caller 25 (Charlie Liberal):  
 Oh, you're not dead. It's a whole fallacy. People who said I died and came back, that's not true.
 
 [02:13:27] Art Bell:  
 Nobody's ever near-death experiences.
 
-[02:13:30] Caller 25 (Charlie):  
+[02:13:30] Caller 25 (Charlie Liberal):  
 Yeah, but that's not the point. What I'm saying is these people say they died and come back and had some experience. It's not the point. It's not the point. The only it can scientifically, I believe, be done. I believe it will come a time when we will be able to bring people back from the dead.
 
 [02:13:46] Art Bell:  
 Man, this really bothers you, doesn't it? This whole religion thing bothers you, and I think you protest a little too much.
 
-[02:13:52] Caller 25 (Charlie):  
+[02:13:52] Caller 25 (Charlie Liberal):  
 Because I honestly believe that there will come a time. You know, if people want to live forever, it probably could be done. You know, the human brain cells can are just like any other brain are just like any other cells. If you cut your arm off and you freeze it, those cells can be brought back. The same thing could probably be done with human brain cells.
 
 [02:14:13] Art Bell:  
 Would you
 
-[02:14:13] Caller 25 (Charlie):  
+[02:14:13] Caller 25 (Charlie Liberal):  
 Like help? That's how,
 
 [02:14:14] Art Bell:  
 Charlie, Charlie, would you like to live forever?
 
-[02:14:17] Caller 25 (Charlie):  
+[02:14:17] Caller 25 (Charlie Liberal):  
 No, the only ones that want to live forever again are the Christians. Amazes me, and it amazes me how these people are so afraid of death if they believe in religions of God so much.
 
 [02:14:28] Art Bell:  
 Well, since you don't, I would think since you don't, I would think you'd be particularly interested in prolonging what you've got here. So you mean you wouldn't go for it, huh?
 
-[02:14:37] Caller 25 (Charlie):  
+[02:14:37] Caller 25 (Charlie Liberal):  
 No, well, well, I'm interested in the scientific part of it. I do believe that eventually man will be able to bring people back from the dead, but it hasn't happened yet. But it's not going to happen through some religious phenomena. Let me say lastly on Korea. First of all, I think the administration is doing an excellent job in this particular area.
 
 [02:14:59] Art Bell:  
 They are. What do you really like about their policy, Charlie?
 
-[02:15:02] Caller 25 (Charlie):  
+[02:15:02] Caller 25 (Charlie Liberal):  
 Well, first of all, the Koreans are lying. Okay, they're bluffing. First of all, they're not going to start a war with Japan. But what Clinton realizes is that you cannot let these guys develop nuclear bombs unchecked.
 
 [02:15:16] Art Bell:  
@@ -3255,13 +3255,13 @@ So what do you do?
 [02:15:17] Art Bell:  
 What's he going to do, Charlie?
 
-[02:15:18] Caller 25 (Charlie):  
+[02:15:18] Caller 25 (Charlie Liberal):  
 Because well, I think you've got to just tighten the strings on them, and they're going to back down. But but what? But according to your policy, what you would do is let them develop as many nuclear weapons as they want. It's true the United States could destroy them, but in an all out attack by North Korea, if they were to develop say thirty, forty nuclear weapons, they could destroy Japan, which means and our economy is tightly knitted.
 
 [02:15:42] Art Bell:  
 Well, wait a minute. You just said that the threat against Japan was empty.
 
-[02:15:45] Caller 25 (Charlie):  
+[02:15:45] Caller 25 (Charlie Liberal):  
 Well, it is, but it is now because they only have a handful of nuclear weapons.
 
 [02:15:49] Art Bell:  
