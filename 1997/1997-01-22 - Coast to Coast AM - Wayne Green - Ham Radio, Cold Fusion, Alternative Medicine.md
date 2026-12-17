@@ -3136,11 +3136,8 @@ Okay, and it works great for me. Second of all, I want to ask Wayne what he thin
 [03:01:12] Art Bell:  
 Oh yeah.
 
-[03:01:13] Unknown Speaker 11:  
-Yeah,
-
 [03:01:13] Caller 26:  
-And should this couple, since they broke a half a dozen federal and state regulations, should they be arrested and prosecuted?
+Yeah, and should this couple, since they broke a half a dozen federal and state regulations, should they be arrested and prosecuted?
 
 [03:01:22] Art Bell:  
 All right. The cellular reception of Newt Gingrich and company.
