@@ -440,7 +440,7 @@ I'll tell you a little secret, Richard. I was in a theater with only about ten o
 All right, both of you hold on. We'll be back to you after the break. We've got a break. You're at the top of the hour, so stay right where you are. This is Coast to Coast AM. Right back where we started from. Home, Cydonia. Stay right there.
 
 [00:36:33] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:37:05] Art Bell:  
 It is indeed. Richard C. Hoagland is here along with David Giammarco, who's in California right now, trying to get to the bottom of what's going on with Mission to Mars. It was an intriguing movie in many, many ways. I thought not necessarily a great movie, but an intriguing movie that left as many questions as it answered. So we'll get back to Richard and company in a moment. Stay right where you are.
@@ -923,7 +923,7 @@ It's like you know. In other words, this is big stuff, and big stuff is going to
 All right, now hold on, you two. We're at the top of the hour. I can almost envision now not only the face ride. I mean, in a Disney theme park about Mars, there'd be a face ride, and probably there'd be a, you know the Abe Lincoln that has motion? They'd probably have a Richard C. Hoagland that would have motion, you know, he'd move around, maybe point toward Mars, or Osiris, or his arm would it, you know, it'd be at 19.5 or something. I'm Art Bell.
 
 [01:14:21] Ross Mitchell:  
-Nine zero three. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:14:38] Art Bell:  
 That's right, that's who I am. Richard C. Hoagland is here, and so is Stephen Bassett. It's all right. They've been calling me that for years. Problem. Listen to this. This sax wail. Oh boy, do I like sax! Anyway, we're back into it in about a minute. Once again, Richard C. Hoagland, along with Stephen Bassett in Washington D.C. Stephen, let's bring Stephen up if we can here. I think he's here. Stephen, yes. Okay, Stephen. The whole controversy that we've been discussing tonight this, in your view, some sort of part of disclosure?
@@ -1325,7 +1325,7 @@ Good night, Kynthia.
 All right. When we come back, Richard C. Hoagland and Thomas Van Flandern will continue. I'm Art Bell from the High Desert. This is Coast to Coast and Beyond AM.
 
 [01:52:27] Ross Mitchell:  
-5-5-0-3-3. First-time callers may reach Art at 1-7-7-5-7-2-7-12-22, or use the wildcard line at 1-7-7-5-7-2-7-12-95. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:54] Art Bell:  
 With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of twenty years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission Mars yet?
