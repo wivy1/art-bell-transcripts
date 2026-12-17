@@ -1015,7 +1015,7 @@ Are you in an old house, or what's the deal?
 The house was built back in the '50s by the government as a chicken coop.
 
 [01:48:45] Art Bell:  
-You're living in a old chicken coop.
+You're living in an old chicken coop?
 
 [01:48:48] Caller 13:  
 Well, that's what it was. That's not what it is anymore. But that was its original purpose. There's a lot of that in northern New Mexico.
@@ -1024,16 +1024,16 @@ Well, that's what it was. That's not what it is anymore. But that was its origin
 And what has begun to happen to you? And when did it begin to happen?
 
 [01:49:00] Caller 13:  
-Oh, I'm so glad that you ask it that way. I've had stuff happen since I first moved here. That I live alone.
+Oh, I'm so glad that you asked it that way. I've had stuff happen since I first moved here, but I live alone.
 
 [01:49:08] Art Bell:  
-Which was how long?
+Which was how long ago?
 
 [01:49:10] Caller 13:  
 It's been two years.
 
 [01:49:11] Art Bell:  
-You live alone.
+You live alone?
 
 [01:49:12] Caller 13:  
 Yeah, I live alone.
@@ -1054,7 +1054,7 @@ Well, I guess the first thing that I noticed was about a year ago we got a bunch
 Oh, the orb things, yeah.
 
 [01:49:44] Caller 13:  
-Hundreds and hundreds and hundreds of them. I mean, some of the pictures you can't even see, and I had tried to dismiss it in all kinds of ways, and then I started seeing the orb pictures on your site, and I thought, okay, I'm not nuts. This is really something that's happening out there.
+Hundreds and hundreds and hundreds of them. I mean, some of the pictures you can't even see, and I had tried to dismiss it in all kinds of ways, and then I started seeing the orb pictures on your site, and I thought, "Okay, I'm not nuts. This is really something that's happening out there."
 
 [01:50:03] Art Bell:  
 Oh, it really is.
@@ -1066,7 +1066,7 @@ Yes, it is. And so that was the first of it. Let me tell you what happened tonig
 Yeah, go ahead.
 
 [01:50:15] Caller 13:  
-About three hours ago, I was working at the computer, and it sounded like a freight train was coming through my house. The windows were shaking, and the winds been blowing today, so I thought, oh God, are we having a tornado or something?
+About three hours ago, I was working at the computer, and it sounded like a freight train was coming through my house. The windows were shaking, and the wind's been blowing today, so I thought, "Oh, God, are we having a tornado or something?"
 
 [01:50:31] Art Bell:  
 Right, right.
@@ -1078,7 +1078,7 @@ And I looked out the window, and the winds had calmed, and the dogs were going n
 Smoke.
 
 [01:50:54] Caller 13:  
-Yeah, yeah, it was creepy. So tonight it sounds like a freight train comes running through the house, and the house and the dogs are freaking out. And I thought, well, maybe the wind died down right after it did that, so I blew it off.
+Yeah, yeah, it was creepy. So tonight it sounds like a freight train comes running through the house, and the house- and the dogs are freaking out. And I thought, "Well, maybe the wind died down right after it did that." So I blew it off.
 
 [01:51:05] Art Bell:  
 Yeah.
