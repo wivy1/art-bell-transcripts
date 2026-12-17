@@ -407,7 +407,7 @@ All right.
 Thank you.
 
 [00:23:47] Art Bell:  
-Thank you. Oh, thank you, Amy.
+Thank you, thank you. Oh, thank you, Amy.
 
 [00:23:49] Amy Hebert:  
 Okay.
