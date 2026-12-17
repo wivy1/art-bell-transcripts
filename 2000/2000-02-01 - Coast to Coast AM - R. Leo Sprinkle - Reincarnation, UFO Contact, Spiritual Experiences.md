@@ -4,7 +4,7 @@
 **Guest:** R. Leo Sprinkle  
 **Topics:** Reincarnation, UFO Contact, Spiritual Experiences  
 
-[00:00:27] Ross Mitchell:  
+[00:00:27] Ross Mitchell (recording):  
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:00:42] Art Bell:  
@@ -148,7 +148,7 @@ You're welcome, call me Leo, if you wish. But yes, indeed, it seems as if the qu
 [00:18:35] Art Bell:  
 Or is it the security of their secret from us? All right, Leo, hold on. Somehow, somebody with a doctorate deserves a professor title, and he does. So I'll see what I can do. I don't know. That's pretty informal. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:19:30] Ross Mitchell:  
+[00:19:30] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:18] Art Bell:  
@@ -319,8 +319,8 @@ Doctor, hold on. We'll be right back. We're going to break here at the top of th
 [00:39:03] Unknown Speaker 1:  
 Our.
 
-[00:39:45] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[00:39:45] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:21] Art Bell:  
 You know the the movie we were talking about that I have so much respect for. That was for Carl Sagan's Contact. That's where that bumper came from. Remember that in the movie? Want to take a ride? I couldn't resist. Professor Leo Sprinkle, we'll be right back. Once again, Professor Leo Sprinkle, Doctor, did you get a chance to see the Sixth Sense?
@@ -515,7 +515,7 @@ That it seems as if some questions, you know, for example, a person could ask hi
 [00:57:14] Art Bell:  
 That's an interesting idea. Now, now, just during the course of our conversation here, my wife brought in two little plates. One plate has an orange on it, unpeeled, and the other has a chocolate chip cookie. I'm telling you right now that my arm keeps drifting toward the chocolate chip cookie and voluntarily rises over the over the orange. Hold on, out there, we'll be right back. This is true. See him? I'm holding him up to the camera. about you? How do you do with the test? We'll be right back.
 
-[01:00:34] Ross Mitchell:  
+[01:00:34] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:00:47] Art Bell:  
@@ -1254,7 +1254,7 @@ And also a book, King of Travelers, by Ed Martin, about Jesus' last years in Ind
 [01:58:54] Art Bell:  
 Good night.
 
-[01:59:58] Ross Mitchell:  
+[01:59:58] Ross Mitchell (recording):  
 Wanna take a ride? call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:34] Art Bell:  
