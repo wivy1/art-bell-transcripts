@@ -1173,4 +1173,4 @@ All right, Maurice, we're out of time. That's it. I have got to go. We have got 
 Thank you, Art.
 
 [02:35:28] Art Bell:  
-Good night, Maurice, and ladies and gentlemen. Everybody, have a wonderful week ahead. George will carry on from the High Desert. Good night.
+Good night, Maurice. And ladies and gentlemen, everybody have a wonderful week ahead. George will carry on from the High Desert. Good night.
