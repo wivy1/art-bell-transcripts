@@ -1088,10 +1088,10 @@ There's a real easy way. They can call a 1 800 number.
 Okay.
 
 [02:04:34] Joseph McMoneagle:  
-It's 1 800 766 8009, and that's Hampton Roads Publishing, and they will be glad to service the request for the book. Or they can go to any Barnes and Noble or any other major supplier of books.
+It's 1-800-766-8009, and that's Hampton Roads Publishing, and they will be glad to service the request for the book. Or they can go to any Barnes and Noble or any other major supplier of books.
 
 [02:04:50] Art Bell:  
-All right, that's 1 800 766 8009.
+All right, that's 1-800-766-8009.
 
 [02:04:55] Joseph McMoneagle:  
 That's
