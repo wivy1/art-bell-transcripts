@@ -125,7 +125,7 @@ No, I wouldn't have thought, and nobody taped it for you.
 I'm sure that someone has taped it, but I was up three hours later. We've been traveling quite a bit today.
 
 [00:14:12] Art Bell:  
-Well, let me tell you, as far as debates go, it was somewhat more entertaining than the first one, but no less scripted. And when I say scripted, I, for example, Michael, I listened to the audience, and all I can think of is that somebody there threatened these people with the death of their relatives if they would laugh or make any noise whatsoever. I've never heard peep out of the audience during the both debates. Not a peep. And so, you know, that's just sort of part of it. I mean, they were so scripted. I mean, this time, I was asking the audience, sort of rhetorically, you know, what the hell happened to the League of Women Voters that used to run these things, and now what? Both parties got control of it, and they decide how it's going to go.
+Well, let me tell you, as far as debates go, it was somewhat more entertaining than the first one, but no less scripted. And when I say scripted, I, for example, Michael, I listened to the audience, and all I can think of is that somebody there threatened these people with the death of their relatives if they would laugh or make any noise whatsoever. I've never heard peep out of the audience during the whole, both debates. Not a peep. And so, you know, that's just sort of part of it. I mean, they were so scripted. I mean, this time, I was asking the audience, sort of rhetorically, you know, what the hell happened to the League of Women Voters that used to run these things, and now what? Both parties got control of it, and they decide how it's going to go.
 
 [00:14:58] Michael Badnarik:  
 That's correct. That's correct. And that was what the point of our lawsuit in Arizona was-that they are using taxpayer money, they're using a publicly funded college, and you know this whole thing is basically a an infomercial. I'm not sure why they still go through the you know the pomp of actually having one. Apparently, there are still some people in the United States who believe that it actually means something.
@@ -200,7 +200,7 @@ Yes, we are. We are a significant political force.
 I should say, 48 states. Your name's going to be on the ballot. You should have Secret Service protection. You should be involved in the debates. God knows they might have been interesting.
 
 [00:18:00] Michael Badnarik:  
-Well, I would have won those debates because the Libertarian platform is based on the Constitution, individual rights, and private property, whereas Democrats and Republicans have platforms which are utterly indefensible.
+Well, I would have won those debates because the Libertarian platform is based on the Constitution, individual rights, and private property, whereas the Democrats and Republicans have platforms which are utterly indefensible.
 
 [00:18:17] Art Bell:  
 All right. Obviously, you've made several approaches that, or your people have, that to the powers that be with regard to getting included in the debates. And what do they say? What do they say?
@@ -212,7 +212,7 @@ The Democrats and Republicans have not responded at all.
 Not even an answer.
 
 [00:18:36] Michael Badnarik:  
-No. We when we have invited them to our debates, we have sent those invitations certified or maybe registered, but we've gotten some physical evidence back that they have received the invitations, but they haven't even deigned to call us to acknowledge they've gotten. You know, they haven't even taken the time to make up an excuse that they're busy washing their hair.
+No. We when we have invited them to our debates, we have sent those invitations certified or maybe registered, but we've gotten some physical evidence back that they have received the invitations, but they haven't even deigned to call us to acknowledge that they've gotten. You know, they haven't even taken the time to make up an excuse that they're busy washing their hair.
 
 [00:18:59] Art Bell:  
 Oh, all right. So I suppose when you get the no, then you go to the media, don't you? I mean, you go to the media and say, "Look, I'm on the ballot in 48 states and Washington D.C. For God's sakes, I ought to be part of the debates."
@@ -733,7 +733,7 @@ Wow. So the kill shot precludes it from happening because-
 Of our distance. The geophysical impacts.
 
 [01:04:15] Art Bell:  
-Geophysical. Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not 100%, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing you can't digest it, you're going to want to turn the radio off and not torture yourself from the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
+Geophysical. Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not 100%, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing, if you can't digest it, you're going to want to turn the radio off and not torture yourself from the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
 
 [01:06:43] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -940,7 +940,7 @@ Yeah, and that's something that really is so so qualitative that it's not it's o
 How would you figure that out?
 
 [01:22:38] Ed Dames:  
-Well, we can't. What I'm saying is that we cannot, you know, adjudge the size of an electron cloud and determine, you know, what one one or the other. So what we had to do it indirectly, and we succeeded in doing it indirectly by looking at where the ore was extracted and where it was refined, backtracking all the way back to the mining to the minehead itself, and that kind of thing. So we were able to deduce what it was. But when you get into qualitative numbers like that, up until now we haven't been able to do that. However, that may have changed suddenly, abruptly, there's been a major discovery in our work recently.
+Well, we can't. What I'm saying is that we cannot, you know, adjudge the size of an electron cloud and determine, you know, what one one or the other. So what we had to do it indirectly, and we succeeded in doing it indirectly by looking at where the ore was extracted and where it was refined, backtracking all the way back to the mining to the minehead itself, and that kind of thing. So we were able to deduce what it was. But when you get into qualitative numbers like that, up until now we haven't been able to do that. However, that may have changed suddenly, abruptly, there's been a major, major discovery in our work recently.
 
 [01:23:19] Art Bell:  
 All right, you've got my attention. Work that leads where? Toward nailing these times down.
@@ -1990,7 +1990,7 @@ Really?
 Yeah, yeah. I have a project there, and so so I guess I'll see it again with some friends in Germany.
 
 [02:39:05] Art Bell:  
-Do you ever do foreign interviews? Do you do interviews for example the German press?
+Do you ever do foreign interviews? Do you do interviews for, for example, the German press?
 
 [02:39:11] Ed Dames:  
 Yes, many times. Do documentaries in Japan? Many times I live on the Hawaiian Islands, so oftentimes I make them come to me. So and that's tough for them. A tough for people to come to paradise, right? So the Germans, the Brits, the Japanese have been here recently.
@@ -2080,7 +2080,7 @@ Hello, yes. My name is Nancy. I'm in West Covina, California.
 Hi, Nancy.
 
 [02:43:35] Caller 8 (Nancy):  
-Hi, and my question. First of all, I want to say it's a real thrill and a pleasure to talk to both of you. Thank you. And my question is, when Major Dames talks about the Starman or the Federation, I heard him use the word Federation. Is he is that the equivalent of what Courtney Brown talks about in his book? I read a book of his a couple years ago, and I can't remember the name of it.
+Hi, and my question. First of all, I want to say it's a real thrill and a pleasure to talk to both of you. Thank you. And my question is, when Major Dames talks about the Starman or the Federation, I heard him use the word Federation. Is he is that the equivalent of what Courtney Brown talks about in his book? I read a book of his a couple of years ago, and I can't remember the name of it.
 
 [02:44:05] Ed Dames:  
 It was called Cosmic Voyage. I made him take my name out of the book. I own part of that book because he pigeonholed his philosophy. He didn't remain objective. He did a good job as my student in terms of remote viewing, but he took his good job and he drove the square peg into the round hole of his own ideas. And so there, analytically, it he skewed. He skewed the data, and that that book was called Cosmic Voyage. Basically, yes. Basically, yes. Along those lines.
@@ -2197,7 +2197,7 @@ It sure does.
 What we're able to do this global mind.
 
 [02:50:57] Art Bell:  
-It absolutely does. It does, and in interview after interview, particularly in last year, that's become increasingly apparent. From actually the science side of the aisle, the metaphysical side of the aisle, everybody is actually starting to almost get together on this. It's very interesting.
+It absolutely does. It does, and in interview after interview, particularly in the last year, that's become increasingly apparent. From actually the science side of the aisle, the metaphysical side of the aisle, everybody is actually starting to almost get together on this. It's very interesting.
 
 [02:51:17] Ed Dames:  
 Many of my students are leading scientists, so they have no problem with it. It's just coming up with the theory that it's going to take a little while longer if we have that much time at all.
