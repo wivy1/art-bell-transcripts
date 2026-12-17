@@ -3307,10 +3307,10 @@ Using you as a conduit.
 I guess, and it's interesting because the themes.
 
 [02:38:52] Art Bell:  
-Well, it's not that unusual. Even the first lady of this country claims to have counseled with Eleanor Roosevelt, right? So I guess if she can do that, then you can entertain famous composers who give you lyrics and music. Yes. Well, sir, the Rockies, you're on the air.
+Well, it's not that unusual. Even the first lady of this country claims to have counseled with Eleanor Roosevelt, right? So I guess if she can do that, then you can entertain famous composers who give you lyrics and music. Yes. Well, sir, the Rockies, you're on the air. Hello.
 
 [02:39:11] Caller 29 (Dan):  
-Hello. Good morning, Art. This is Dan in Virginia.
+Good morning, Art. This is Dan in Virginia.
 
 [02:39:14] Art Bell:  
 Hi, Dan.
