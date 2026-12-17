@@ -55,7 +55,7 @@ Yes. It generally was a hobby at first. It was something I enjoyed doing. I stil
 [00:22:29] Art Bell:  
 Right, Dale, hold on, we'll be right back to you. Bottom of the hour, Coast to Coast AM, just getting started.
 
-[00:23:12] Ross Mitchell:  
+[00:23:12] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:23:31] Art Bell:  
