@@ -567,8 +567,11 @@ There is generally fear around a great deal of these UFO sightings. There's disu
 [00:57:49] Art Bell:  
 That answers the question very well, indeed, Ted. Hold on, we're at the bottom of the hour. Ted Flynn is my guest. His book, The Thunder of Justice. If you'll get a piece of paper, we'll tell you how to get it in a moment.
 
-[00:58:22] Art Bell:  
-Here's Art Bell. Now again, here I am, and boy, have I got a mind-curling question for Ted Flynn. So get ready, Ted. I've I've got something for those of you who like something a little different.
+[00:58:22] Unknown Speaker 2:  
+Here's Art Bell.
+
+[00:58:23] Art Bell:  
+Now again, here I am, and boy, have I got a mind-curling question for Ted Flynn. So get ready, Ted. I've I've got something for those of you who like something a little different.
 
 All right. Well, here's yet another one, Ted. With what has occurred in Oklahoma City, well, first of all, as you may know, militias have formed up in many states around the country. Gatherings of people who, for whatever reason, are training and preparing and generally fear the government. It's a hot topic on my weekly show, and it now looks as though the government is going to, at one level or another, move against these militias. It is a very dangerous time in America. What do you see coming of this? There are those who suggest it could be the beginning of a social revolution, of some sort, that there could be a lot of bloodshed. How does it figure in, Ted?
 
