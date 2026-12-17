@@ -908,10 +908,10 @@ Roughly four billion years ago, there was a big hunk of rock, a big asteroid. I 
 Well, that's not an asteroid. That's a collision of planets.
 
 [01:07:49] Seth Shostak:  
-Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right. And the consequence of this ungodly collision four billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very I
+Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right. And the consequence of this ungodly collision four billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very often.
 
 [01:08:16] Art Bell:  
-Ask a question? Stupid one, probably, but one that a lot of the audience would ask. If something that big smashed into Earth, okay, a big piece of Earth kind of breaks off, I guess, and it becomes a moon. But the moon is round, and it doesn't seem logical to me that something smashing into the Earth, blasting something out into space to orbit the Earth, would be round. It would be really irregular.
+May I ask a question? Stupid one, probably, but one that a lot of the audience would ask. If something that big smashed into Earth, okay, a big piece of Earth kind of breaks off, I guess, and it becomes a moon. But the moon is round, and it doesn't seem logical to me that something smashing into the Earth, blasting something out into space to orbit the Earth, would be round. It would be really irregular.
 
 [01:08:42] Seth Shostak:  
 Quite right. In fact, it's more than irregular. What you get is bits. You get bits and pieces.
