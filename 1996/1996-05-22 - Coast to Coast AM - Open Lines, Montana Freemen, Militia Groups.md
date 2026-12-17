@@ -217,7 +217,7 @@ Well, we will publish it in our newsletter. I'm, you know, I'm. I don't know wha
 Okay. How would somebody get that, sir?
 
 [00:31:40] Art Bell:  
-All right. You've got a pencil, I presume. you call one, eight hundred nine one seven four two seven eight.
+All right. You've got a pencil, I presume. you call 1-800-917-4278.
 
 [00:31:52] Caller 4 (Dan):  
 Okay. All right. I had another thing. Well, actually, it was a question for the racists that you had a couple nights back.
