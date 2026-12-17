@@ -1135,7 +1135,7 @@ And in my own experiences with the mirrors, in my own house is haunted, and it i
 You swear? You swear to me this is true?
 
 [01:20:38] Caller 11 (Tom):  
-Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly a hundred years. Her father was actually born in that house, and he passed away in that.
+Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly a hundred years. Her father was actually born in that house, and he passed away in that house.
 
 [01:20:56] Art Bell:  
 Can you describe the image that you see or have seen?
@@ -1473,7 +1473,7 @@ Awesome. Thank you very much.
 Thank you, Art.
 
 [01:43:22] Art Bell:  
-Good morning. I guess I have to look into the Rosicrucians a little bit, huh? So the cloud is more than just sketchy knowledge people know about this. More interesting by the moment. East of the Rockies, you're on the air. Good morning.
+Good morning. Well, I guess I ought to look into the Rosicrucians a little bit, huh? So the cloud is more than just sketchy knowledge people know about this. More interesting by the moment. East of the Rockies, you're on the air. Good morning.
 
 [01:43:43] Caller 21:  
 Hey, good morning, Art.
@@ -1928,7 +1928,7 @@ I wonder if you had been looking directly instead of through that reflection, yo
 That's what I've always wondered, and they they always said, "Well, you know, you must have got freaked out for whatever reason." But I was calm at the time when I seen it, so afterwards.
 
 [02:12:55] Art Bell:  
-No, I'm with you all the way. I hear you. All right, thank you very much. Again, though, I wonder if you had been, if you had had the ability to see directly as well, whether you would have seen it, or if it was only the reflection or the little dip into the beginning of infinity. That's only the beginning of infinity. I'm still somewhat mesmerized by the gentleman calling about the camera into the monitor. That is a trip into infinity, and the higher resolution you would have, as in HDTV or whatever the next step in The further into, in other words, from a pixel point of view, as the resolution increases, the depth into infinity in which you're traveling increases. Right? Wildcard line, you're on the air.
+No, I'm with you all the way. I hear you. All right, thank you very much. Again, though, I wonder if you had been, if you had had the ability to see directly as well, whether you would have seen it, or if it was only the reflection or the little dip into the beginning of infinity. That's only the beginning of infinity. I'm still somewhat mesmerized by the gentleman calling about the camera into the monitor. That is a trip into infinity, and the higher resolution you would have, as in HDTV or whatever the next step in technology, the further into, in other words, from a pixel point of view, as the resolution increases, the depth into infinity in which you're traveling increases. Right? Wildcard line, you're on the air.
 
 [02:13:47] Caller 25 (Cat):  
 Hello.
@@ -2151,7 +2151,7 @@ And say, "Who would like to help me with this?"
 Boy, isn't that ever so slightly dangerous, though? I mean, who do you know? I mean, how do you know who you're making a deal with, or you know, just thought I'd throw that in. that in.
 
 [02:21:01] Caller 26:  
-Well, that's the truth of just about anything today. Even a stranger on the street, who do you know what you're dealing with?
+Well, that's true of just about anything today. Even a stranger on the street, who do you know what you're dealing with?
 
 [02:21:07] Art Bell:  
 Well, a stranger on the street, you, you. Well, yeah, you're right.
@@ -2392,7 +2392,7 @@ There. Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just
 What faces that you recognized or not?
 
 [02:34:08] Caller 28 (Jeremy):  
-Definitely did not recognize them, and but they were there was something very, I would almost say, intimate about these faces. Not intimate in a way that they just seemed like I would know them. And so obviously, everyone think, well, maybe these were past lives that you're seeing, and I think it's very possible.
+Definitely did not recognize them, and but they were there was something very, I would almost say, intimate about these faces. Not intimate in a way that they just seemed like I would know them. And so obviously, everyone would think, well, maybe these were past lives that you're seeing, and I think it's very possible.
 
 [02:34:25] Art Bell:  
 It's a good guess.
