@@ -110,7 +110,7 @@ I don't have any actual statistics, but I would think not much more than several
 Okay, I've been watching the. I've got a map here which shows where the sun is relative to McMurdo, and you know it doesn't look like it's moving to me. I'm used to seeing the sun move. You know the gray area and then the darkness from the light move, and it's not moving. I'm pretty sure my computer's working just fine, so it must be that it moves a little bit, throwing you into light for part of the day and then into darkness. What? How does that work?
 
 [00:09:34] Mike:  
-Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight. Back in August, by October we were into 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours light, 12 hours of dark.
+Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight. Back in August, by October we were into 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours of light, 12 hours of dark.
 
 [00:10:11] Art Bell:  
 Well, here's another question for you. There was a lady who had a medical problem, I believe, there last year, and they were saying that for part of the year they really cannot get to you. In other words, no matter what happens, you guys are closed off from the rest of the world. Period. Is that true?
@@ -224,7 +224,7 @@ Well, it's about 200 miles from here. From what I read in that same press releas
 I wonder if there were any scientists dispatched from McMurdo or elsewhere. Of course, it's a whole international area you're in to observe the breakaway of the calving of this thing, and there that must have been some cracking sound when it went.
 
 [00:17:56] Mike:  
-I'm not aware of anyone over there. I tell you, no one left from McMurdo because again, we're closed off for the season. There's nobody coming or going.
+I'm not aware of anyone over there. I can tell you, no one left from McMurdo because again, we're closed off for the season. There's nobody coming or going.
 
 [00:18:07] Art Bell:  
 Season closed.
@@ -320,7 +320,7 @@ Right.
 So I love looking at maps, and when you see just how huge the ice shelf is, it's a big piece of ice. I have no idea what it compares to in terms of states or whatever. But if you look at a map, that half of the area of that little inlet of the Ross Sea is frozen solid all the time, and that's a lot of ice. So in that one corner, the edge moved down about 25 miles, I suppose. But yeah, it's something that, in terms of how much ice there is, I don't know. You know, as a percentage of the total ice in the shelf, I would think that would register as kind of small. Although it is a significant event because it's one of the largest ever seen, and things that big tend to get in the way sometimes.
 
 [00:26:11] Art Bell:  
-Since you guys have a lot of time on your hands generally down there. Do you ever wonder what might be down three hundred? In other words, you've got 300 feet of ice, and going back through the ages, say 200 or 250 feet down, I wonder what might be there.
+Since you guys have a lot of time on your hands generally down there. Do you ever wonder what might be down three hundred feet? In other words, you've got 300 feet of ice, and going back through the ages, say 200 or 250 feet down, I wonder what might be there.
 
 [00:26:32] Mike:  
 Well, that is part of some of the research going on, as I understand it. They do the drilling of the ice cores. There's some camps. I know there's a multinational group that drills ice cores in several locations, and they pack them carefully in cases and keep them frozen, and then they, at various levels, check and see what was going on in the atmosphere and at the surface, because the water in the snow that was falling at the time will reflect you know what particulates were around at the time, so that's part of what's going on down here is looking back like that to see what exactly has been going on.
@@ -356,7 +356,7 @@ Mike, from about now, you said until August, shortly, nobody will come, nobody w
 Yes. It hasn't happened so much that I've seen yet this season. We've been together a month and a half, locked in as it were. But I did arrive during the period known as WinFly, the winter fly-in, where it's not officially the main body where everybody is flying in and everything's happening fast. It's more like the end of the winter when the first folks come in to start getting ready for the big onslaught. And when I got here in August, they warned us at our orientation: just stay out of people's way and be really nice, because the stresses of 24 hours of darkness and a great deal of time with a limited population are strong enough. Yeah. And then when you drop, you know, a fresh batch of eager people right in the middle of those, the situation can flare. But it's they choose carefully and they choose people that are mature and responsible enough to conduct themselves in appropriate manners. And most of the people that I've met down here are pretty adventuresome, fun people, and they've learned in whatever it is they've done before that you just if you're feeling a little stressed and you need to stay away from people, then you just stay away from people.
 
 [00:30:26] Art Bell:  
-And when you have your own time, spare time, other than talking to a talk show host up here, what do you do? You spend time reading books. Are you able to get live television there? Obviously, you can get radio through the internet, but what about TV or do you have to watch tapes?
+And when you have your own time, spare time, other than talking to a talk show host up here, what do you do? Do you spend time reading books? Are you able to get live television there? Obviously, you can get radio through the internet, but what about TV or do you have to watch tapes?
 
 [00:30:47] Mike:  
 We have the Armed Forces networks, so we have three channels basically. One's basically a sports channel, one's largely a news channel, and the other combines various programming. But all three of those channels are a combination of all of the commercial networks. Although it's very dated stuff, we don't get much live. I think for some sporting events they try to get us live. I've seen some of the NCAA games on TV around base, but I'm not a big basketball fan, so I haven't really stopped to watch. But I think they for time-sensitive things like that they try to keep the AFRTS pretty well updated.
@@ -461,7 +461,7 @@ Sure, or just lost. If the visibility is that poor, and there are times when you
 When you look out your window, other than being able to see the water, is everything white?
 
 [00:38:49] Mike:  
-It's starting to get that way again. Of course, the buildings are various shades of gray and brown and olive drab. The water can be kind of a grayish blue to a silvery color. The best times are sunsets, and as I mentioned earlier, the things happen a little more elongated here. Those you know four month long days and those four month long nights, but this time of year when the sun is coming up and going down, we get to a point in the year where a sunset will last for four or five hours.
+It's starting to get that way again. Of course, the buildings are various shades of gray and brown and olive drab. The water can be kind of a grayish blue to a silvery color. The best times, though, are sunsets, and as I mentioned earlier, the things happen a little more elongated here. Those you know four month long days and those four month long nights, but this time of year when the sun is coming up and going down, we get to a point in the year where a sunset will last for four or five hours.
 
 [00:39:26] Art Bell:  
 That's why my screen is moving so slowly here.
@@ -782,7 +782,7 @@ Okay.
 That's what I think.
 
 [01:11:57] Art Bell:  
-Yep. All right. What do you think about? There's all kinds of categories. I'm on your website, by the way, and we've got a link to your website, so folks, you can go straight to my website and just go down to the guest area and look for the name John Milor and go over to his website. Number of categories are here, and I am and always have been extremely interested in ghosts.
+Yep. All right. What do you think about? There's all kinds of categories. I'm on your website, by the way, and we've got a link to your website, so folks, you can go straight to my website and just go down to the guest area and look for the name John Milor and go over to his website. A number of categories are here, and I am and always have been extremely interested in ghosts.
 
 [01:12:21] John Milor:  
 Ghosts.
@@ -887,7 +887,7 @@ Demonic, yes, the big ugly Christians.
 Can you give me an example of what you would consider demonic? Something that you would be said to you or.
 
 [01:17:06] John Milor:  
-Okay. If a spirit appears and wants to continue have an ongoing rapport with someone seems to indicate that that's okay. Well, the Bible clearly indicates that necromancy is a forbidden art. It's something that should not be practiced, and primarily because of demonic influences.
+Okay. If a spirit appears and wants to continue to have an ongoing rapport with someone, it seems to indicate that that's okay. Well, the Bible clearly indicates that necromancy is a forbidden art. It's something that should not be practiced, and primarily because of demonic influences.
 
 [01:17:31] Art Bell:  
 So, in other words, an ongoing dialogue or a request for one
@@ -1142,7 +1142,7 @@ Now, how many people actually believe? Well, the Bible itself says it's the stra
 There's an awful lot of Buddhists and yeah, you know, other religions.
 
 [01:35:04] John Milor:  
-I know it's growing by leaps and bounds. Christianity. Thousands of people are coming in Jesus every year.
+I know it's growing by leaps and bounds. Christianity. Thousands of people are coming to Jesus every year.
 
 [01:35:09] Art Bell:  
 Christianity is growing by leaps and bounds.
@@ -1196,7 +1196,7 @@ You can't get more clear than that.
 Well, and yet the stories are, John, that once reincarnation actually was part of the Bible and was voted out by mere mortals-literally voted out. You know about that?
 
 [01:38:26] John Milor:  
-I would say that if it was voted out, it would have been under the inspiration of the Holy Spirit. And the reason I say that-the reason I say that-is because reincarnation goes against everything that Jesus taught. Consider this: reincarnation is man's work, man's own work, it what he has to do in order to achieve oneness with God. The doctrine of the gospel says man, in his own effort, can do nothing. Man needs God to step down to his level. That's why God became a human being and came to us to take us to Him.
+I would say that if it was voted out, it would have been under the inspiration of the Holy Spirit. And the reason I say that-the reason I say that-is because reincarnation goes against everything that Jesus taught. Consider this: reincarnation is man's work, man's own work, is what he has to do in order to achieve oneness with God. The doctrine of the gospel says man, in his own effort, can do nothing. Man needs God to step down to his level. That's why God became a human being and came to us to take us to Him.
 
 [01:39:04] Art Bell:  
 Then, when a hypnotist regresses a patient back into a former life, where the patient may begin to speak another language, may describe surroundings of another country, or even may be a different sex, what has the hypnotist run into, John?
@@ -2336,7 +2336,7 @@ See, that's the thing. God has put signs all around you. There's signs everywher
 Sure,
 
 [02:39:48] Caller 10:  
-He was talking about. I came in the middle, so sorry if I misinterpreting. But they were talking about the Pope as being an intermediary.
+He was talking about. I came in the middle, so sorry if I'm misinterpreting. But they were talking about the Pope as being an intermediary.
 
 [02:39:58] Art Bell:  
 No, he was saying no, no, no. No, the Pope is no more of an intermediary to God than you or I.
