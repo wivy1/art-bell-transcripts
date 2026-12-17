@@ -684,7 +684,7 @@ Yes. A dollar bill that my father had given me when he was alive for luck to kee
 [00:41:59] Art Bell:  
 Take care, my friend, and thank you. And have a good life. From the high desert, this is Ghost to Ghost AM.
 
-[00:43:02] Ross Mitchell:  
+[00:43:02] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:36] Art Bell:  
@@ -1056,7 +1056,7 @@ Thank you.
 [01:03:20] Art Bell:  
 Yeah, a lot of angelic ones that seem angelic when you meet them. Well, they turn out to not be quite angels. We'll be right back. This is Ghost to Ghost 2003.
 
-[01:05:04] Ross Mitchell:  
+[01:05:04] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:40] Art Bell:  
@@ -1770,7 +1770,7 @@ I will hold.
 [01:45:35] Art Bell:  
 All right. Good. Stay right where you are. A seductive ghost, huh? Well, as they go, that might be all right. From the high desert, this is Ghost to Ghost AM, and of course I'm Art Bell. Stay right there.
 
-[01:47:27] Ross Mitchell:  
+[01:47:27] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [01:48:05] Art Bell:  
@@ -2094,8 +2094,8 @@ Thanks.
 [02:06:47] Art Bell:  
 Thank you very much. You're listening to Ghost to Ghost AM. We invite your ghost stories. If you had something really scary happen to you, and we've got the phone lines, let's you and I rock. This is Ghost to Ghost AM.
 
-[02:08:48] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[02:08:48] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:09:21] Art Bell:  
 It's Coast to Coast all night long tonight. Good evening, everybody. If you've got a really good story, we've got the telephones. Even though we appear to have a slight malfunction in the long distance lines right now, we'll work with it and we'll keep taking your stories. So lay heavily into the first time caller line and the wildcard line, and you'll do just fine for a little while here. But they are having a typical Halloween kind of problem on long distance lines. That's just the way it goes. Expect these kinds of troubles on nights like this. Top of the evening to you all. As we continue with Ghost to Ghost, we'll see how we do here with regard to whether we go five hours or not. I'm not sure about these telephones, but we'll make a good Halloween try. First time caller line, you're on the air. Hi.
@@ -2940,7 +2940,7 @@ No, wasn't very. It wasn't very friendly. I mean, we've had, you know, where my 
 [02:49:48] Art Bell:  
 Gotcha. Listen, we've got to go. All right, we're out of time. But thank you very very much for the story. All right, we are going to go into hour five. I'm just going to go right on ahead and extend the program. Why not? You're listening to Halloween 2003. This is Ghost to Ghost AM, and I'm Art Bell.
 
-[02:51:31] Ross Mitchell:  
+[02:51:31] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:52:07] Art Bell:  
@@ -3360,7 +3360,7 @@ All right, thanks.
 [03:11:31] Art Bell:  
 Oh, good night. This is Ghost to Ghost AM.
 
-[03:13:01] Ross Mitchell:  
+[03:13:01] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [03:13:36] Art Bell:  
