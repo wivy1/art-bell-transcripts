@@ -2318,10 +2318,10 @@ Yeah, that very may well be. It sounds like it. You know, there's what the thing
 Yes, yes, I have been able to see ghosts or spirits my whole life, and it became common to me after a while.
 
 [02:26:47] Preston Dennett:  
-So yeah, you have to deal with that. You can sense energy bad energies. You can sense good energies, and it's a completely different world that we're dealing with here.
+So yeah, you have to deal with that. You can sense bad energies. You can sense good energies, and it's a completely different world that we're dealing with here.
 
 [02:26:57] Caller 12 (Andy):  
-But my question was that it gave me a name. This is the first time that it's that anything I've seen in that weird state that I was in.
+But my question was that it gave me a name. This is the first time that anything I've seen in that weird state that I was in.
 
 [02:27:07] Art Bell:  
 Caller, I'm gonna have to go. We're so short on time. I want to say hello to Brenda very quickly. Hi, Brenda. Hello, Brenda. Going once.
