@@ -492,7 +492,7 @@ I don't know what else it could be.
 [00:43:46] Art Bell:  
 You know what my experience is? I'm gonna. I'll give you an honesty. I'll tell you how invisible I am. I here I am going down the highway, and this cop is doing. I think the speed limit was I forget sixty,
 
-[00:43:58] Unknown Speaker 2:  
+[00:43:58] Art Bell:  
 Right?
 
 [00:43:59] Art Bell:  
@@ -693,7 +693,7 @@ Hold on. We're at the top of an hour, and I've got a break for the news. So let'
 [00:51:30] Art Bell:  
 Okay. Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This is Coast to Coast AM, rocking through the nighttime. now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[00:52:47] Unknown Speaker 3 (recording):  
+[00:52:47] Unknown Speaker 2 (recording):  
 Coast to Coast AM with Art Bell.
 
 [00:52:49] Art Bell (recording):  
@@ -759,7 +759,7 @@ It was a picture-perfect landing for the space shuttle Atlantis on Friday after 
 [00:59:02] Art Bell:  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free.
 
-[01:00:44] Unknown Speaker 3:  
+[01:00:44] Unknown Speaker 2:  
 Were the
 
 [01:01:10] Ross Mitchell:  
@@ -783,7 +783,7 @@ Ah, thank you.
 [01:06:30] Caller 8 (Kelly):  
 Okay. Well, actually, it was more like my subconscious kind of, you know, it wasn't actually a voice, like an audible voice. Just something inside of me said, "Are you sure you want to see this?"
 
-[01:06:41] Unknown Speaker 4:  
+[01:06:41] Unknown Speaker 3:  
 Huh.
 
 [01:06:42] Caller 8 (Kelly):  
@@ -1215,7 +1215,7 @@ On the international line, you're on the air. Where are you, please?
 [01:24:14] Caller 15 (recording):  
 Oslo, Norway.
 
-[01:24:15] Unknown Speaker 5 (recording):  
+[01:24:15] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:26] Caller 16 (Caleb) (recording):  
@@ -1568,13 +1568,13 @@ So you got to be real careful.
 [01:46:18] Art Bell:  
 Well, weren't you a little concerned headed for the door of Circuit City with a DVD?
 
-[01:46:21] Unknown Speaker 6:  
+[01:46:21] Unknown Speaker 5:  
 Oh,
 
 [01:46:21] Caller 21:  
 Yeah, it gets real risky. That's why.
 
-[01:46:24] Unknown Speaker 7:  
+[01:46:24] Unknown Speaker 6:  
 Ha!
 
 [01:46:25] Caller 21:  
@@ -1753,7 +1753,7 @@ Hold, hold it right there. Can you hold on through the break? Sure. All right, g
 [01:51:50] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12, the number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert. Wildcard line, you're on the air,
 
-[01:52:57] Unknown Speaker 8:  
+[01:52:57] Unknown Speaker 7:  
 Huh?
 
 [01:52:58] Caller 23 (Anne):  
@@ -2282,7 +2282,7 @@ That's pretty heavy. Tell your parents, Art said All right.
 [02:24:47] Caller 2 (recording):  
 Thank you.
 
-[02:24:48] Unknown Speaker 9 (recording):  
+[02:24:48] Unknown Speaker 8 (recording):  
 Nice.
 
 [02:24:48] Art Bell (recording):  
@@ -2547,7 +2547,7 @@ Sure. You said it was at like the. I never heard about it. So it was at the Clin
 [02:40:33] Art Bell:  
 You know, yes, they did. They did a whole big deal on this. As a matter of fact, they had this man on Crossfire and programs like Crossfire.
 
-[02:40:45] Unknown Speaker 10:  
+[02:40:45] Unknown Speaker 9:  
 Wow.
 
 [02:40:46] Art Bell:  
@@ -3232,13 +3232,13 @@ Sure.
 [03:22:39] Art Bell:  
 Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to ten thousand feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to coast, am with Art Bell, where the minds of millions meet.
 
-[03:24:02] Unknown Speaker 11 (recording):  
+[03:24:02] Unknown Speaker 10 (recording):  
 Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
 
 [03:24:07] Art Bell (recording):  
 Yes.
 
-[03:24:07] Unknown Speaker 11 (recording):  
+[03:24:07] Unknown Speaker 10 (recording):  
 And then you, at a certain time, having everybody watching that moment, concentrate and try to bend it.
 
 [03:24:11] Art Bell (recording):  
@@ -3465,7 +3465,7 @@ It's a good story.
 [03:34:58] Caller 33:  
 So you know, another thing with the cops too is the fact that I seem that lady brings up a good point about that. That I've you know.
 
-[03:35:05] Unknown Speaker 12:  
+[03:35:05] Unknown Speaker 11:  
 Oh,
 
 [03:35:06] Art Bell:  
@@ -3871,19 +3871,19 @@ This one I'll remember for a while. Will I follow up with Mark? You bet. Listen,
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of The number to subscribe is 1-888-727-5505. Or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Unknown Speaker 13 (recording):  
+[03:52:57] Unknown Speaker 12 (recording):  
 I'm with a society. Sorry, it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
 
 [03:53:04] Art Bell (recording):  
 And you lying sucker, the Mystical Order of the Declawed Gerbil. My eye. I don't believe it for a second.
 
-[03:53:13] Unknown Speaker 13 (recording):  
+[03:53:13] Unknown Speaker 12 (recording):  
 Oh really?
 
 [03:53:14] Art Bell (recording):  
 Declawed Gerbil. no such thing.
 
-[03:53:15] Unknown Speaker 13 (recording):  
+[03:53:15] Unknown Speaker 12 (recording):  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
 [03:53:21] Art Bell (recording):  
@@ -3892,7 +3892,7 @@ Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital 
 [03:53:33] Art Bell (recording):  
 That. That I
 
-[03:54:00] Unknown Speaker 14:  
+[03:54:00] Unknown Speaker 13:  
 Network
 
 [03:54:05] Pete Combs:  
