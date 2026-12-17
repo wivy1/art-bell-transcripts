@@ -738,7 +738,7 @@ And a lot of religions believe in some sort of heaven and hell, and I think this
 So, refer to it as a coping mechanism, and it's yes, exactly that. They are to help us cope with the trials and tribulations of life.
 
 [01:25:40] Art Bell:  
-You mentioned you said that in excess, I guess in any excess, we become a danger to the group. Hence, the formulation of morality, ethics, and so forth. If magically, as if a miracle occurred, and the whole world suddenly believed as you do, Matthew, what describe the kind of world that we live in? What do you think that world would be like.
+You mentioned you said that in excess, I guess in any excess, we become a danger to the group. Hence, the formulation of morality, ethics, and so forth. If magically, as if a miracle occurred, and the whole world suddenly believed as you do, Matthew, what- describe the kind of world that we live in. What do you think that world would be like?
 
 [01:26:16] Matthew Alper:  
 Oh, that's a big question.
@@ -750,10 +750,10 @@ Oh, it sure is.
 Well, first of all, I think there's a difference between all of a sudden and a slow shift in paradigm, which I think could be a much healthier way to go about this.
 
 [01:26:31] Art Bell:  
-Well, I used the word miracle. That was for you.
+Well, I used the word "miracle." That was for you.
 
 [01:26:35] Matthew Alper:  
-Right. If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here." Mad Max, or Mad, we'd have total disarray. Well, Mad Max-that's that's a different scenario.
+Right. If it should so happen that you know tomorrow everybody felt this way, it'd be like having the rug pulled out from under them suddenly and mysteriously, and they'd go into a panic. And it would be like you were talking about, you know, with the War of the Worlds scenario when Orson Welles played H. G. Wells to everybody and said, "Look, the aliens are here." *Mad Max*, or Mad- we'd have total disarray. Well, *Mad Max*, that's- that's a different scenario.
 
 [01:27:01] Art Bell:  
 Not all that different. In other words, if there was no afterlife consequence, if there was no consequence to misbehavior, no no consequence to stealing the big ripoff, all the rest of it, and it was sudden, then you would have the Mad Max scenario. Really?
@@ -765,7 +765,7 @@ Well, the thing is, when we live among society, among civilization, there are re
 But has it occurred to you that if you were to have instant success with what you believe to be true, it would be a world that you probably wouldn't want to live in?
 
 [01:29:13] Matthew Alper:  
-Well, if I had instant success, I'd have money and fame, and I wouldn't have to live in it. I'd buy my island, and I'd live on my yacht, my mansion, and that'd be the end of it. I know. I know. But no, I believe that all it would mean is that the world comes to an understanding where primitive mythologies and primitive primal explanations for how we got here and why we are here would dissolve and give way to a more spiritual, even you know, the kind of stuff that someone like the Dalai Lama preaches, which is really just an ethic of tolerance and cooperation and harmony through understanding, mutual understanding and accord, as opposed to like "My group's better than your group," or even just "My group is accepting of your group." Because the minute you have groups again, you take the chance that the next time there is that threat of recession, that it will come down to "My group is better than your group." You know, in times of prosperity, we have a hundred people in two separate groups, a hundred loaves of bread, nobody's having a problem. If you pull that away, and all of a sudden there's ten loaves of bread on the table for a hundred people, they're going to band into their spiritual, their religious tribes, and they're going to justify why they should have the ten loaves of bread and not the others. Again, it's a mechanism. It's a discriminating mechanism. As much as we're a social animal, we need to be bonded. We live in a global community, so tribal bonding is actually dangerous to a global community unless we embrace a global religion.
+Well, if I had instant success, I'd have money and fame, and I wouldn't have to live in it. I'd buy my island, and I'd live on my yacht, my mansion, and that'd be the end of it. I know. I know. But no, I believe that all it would mean is that the world comes to an understanding where primitive mythologies and primitive primal explanations for how we got here and why we are here would dissolve and give way to a more spiritual, even you know, the kind of stuff that someone like the Dalai Lama preaches, which is really just an ethic of tolerance and cooperation and harmony through understanding, mutual understanding and accord, as opposed to like "My group's better than your group," or even just "My group is accepting of your group." Because the minute you have groups again, you take the chance that the next time there is that threat of recession, that it will come down to "My group is better than your group." You know, in times of prosperity, we have a hundred people in two separate groups, a hundred loaves of bread. Nobody's having a problem. If you pull that away, and all of a sudden there's ten loaves of bread on the table for a hundred people, they're going to band into their spiritual, their religious tribes, and they're going to justify why they should have the ten loaves of bread and not the others. Again, it's a mechanism. It's a discriminating mechanism. As much as we're a social animal, we need to be bonded. We live in a global community, so tribal bonding is actually dangerous to a global community unless we embrace a global religion.
 
 [01:30:49] Art Bell:  
 Yeah, but aren't a lot of these impulses- let's take the 10 loaves of bread.
