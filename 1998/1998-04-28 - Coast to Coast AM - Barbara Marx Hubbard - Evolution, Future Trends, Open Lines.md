@@ -4,7 +4,7 @@
 **Guest:** Barbara Marx Hubbard  
 **Topics:** Evolution, Future Trends, Open Lines  
 
-[00:00:18] Ross Mitchell:  
+[00:00:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:00:34] Art Bell:  
@@ -238,13 +238,13 @@ So we've got the ideas for the scenarios, but it's being blocked by the interest
 [00:20:05] Art Bell:  
 Barbara, hold tight. We're at the bottom of the hour. We'll be right back. Barbara Marx Hubbard is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:14] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye, the Wildcard Line, at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+[00:20:14] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:21:04] Art Bell:  
 It is. Good morning. My guest is Barbara Marx Hubbard, and she is a potential optimist. I think I've got that wrong. Regarding our societal direction, and she thinks that we can still get things going in the right direction. We'll talk to her more about that fascinating topic. I'm really on the other side of the argument, but that should make it an interesting interview.
 
-[00:21:45] Ross Mitchell:  
+[00:21:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:22:01] Art Bell:  
@@ -430,8 +430,8 @@ I know, I know. So what? What we have to understand and learn is how to have the
 [00:41:01] Art Bell:  
 Yes, I've been hearing about that, Barbara. We're at the top of the hour, so hold on, relax, take a break. We'll be right back. There is much more to come. Barbara Marx Hubbard is my guest, she is a potential optimist. She is a futurist, and she is of course right. It is the bright path that we could follow. I'm afraid I'm a bit of a pragmatist, and I look at the same trends and see a somewhat different future. Not the end of the world, but a somewhat different future. I'm Art Bell. This is Coast to
 
-[00:42:22] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[00:42:22] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:43:06] Art Bell:  
 It is. Good morning, everybody. I'm going to announce this once more since Los Angeles comes online at this hour. The about four times a year, surveys are out, and the larger markets, of course, surveys are coming in first. And speaking of coming in first, once again, Coast to Coast AM is number one in Los Angeles. Number one. I'm going to Disneyland. Ah, but guess what? We're also number one. New York City. WABC. Number one, folks. What a surprise! Really is a surprise, and a very pleasant one at that. I almost fainted. So thank you all in Los Angeles, in New York, and we will continue to report as these surveys come in elsewhere. My guest is Barbara Marx Hubbard. Marx Hubbard, pardon me. And I just got an interesting fact. Art, Barbara Marx Hubbard was one of the originators of this mode of thinking, and thus I'm sure Michio Kaku would credit her as one of his spiritual parents. Certainly Terence McKenna would. Hubbard was in fact one of Buckminster Fuller's heroes. She was not speaking to what humanity is now, but what it has the potential to become. And I'd like to ask her her opinion of singularity and the seeming polarity of approaches to it. We seem to be choosing one of two paths as the millennium approaches, greeting it with head or her work represents a compromise. Thus, I'd be very interested in knowing her take on what Art's Quickening. All that we've been getting that what various people term the information singularity. So we'll turn to that in a moment. Once again, here is Barbara Marx Hubbard. Barbara, welcome back.
@@ -679,7 +679,7 @@ Well, he was like a Santa Claus. You know, he gave away so many toys, and he was
 [01:04:51] Art Bell:  
 And you certainly are. Hold on one moment. When we come back, we're going to open the phone lines, and so I hope you'll have a question. Lots of people lined up, so you must.
 
-[01:05:15] Ross Mitchell:  
+[01:05:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:05:20] Art Bell:  
@@ -1327,8 +1327,8 @@ Thank you, Art.
 [01:40:50] Art Bell:  
 And good night. Again, that phone number for the book, folks, is area code 415-454-8191. That's 415-454-8191. When we come back, it's open lines. Anything goes. I'm Art Bell. This is Coast to Coast
 
-[01:41:51] Ross Mitchell:  
-With Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:41:51] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:42:36] Art Bell:  
 Once again, I would like to thank the people of Los Angeles and New York City for making us number one. The survey's just out. Coast to Coast AM is number one in Los Angeles and New York City, and we'll kind of follow as the rest of the surveys come in nationwide. But thank you. Pretty cool, huh? I've got something coming up in a moment that is going to totally freak you out because it did me. So prepare yourself. That's all I can say. Prepare yourself.
