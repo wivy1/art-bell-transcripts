@@ -81,7 +81,7 @@ And it was this spirit.
 Normally, I would again advise it definitely against punching a ghost. But and then it's dad. Well, that brings up a pretty interesting point, and that is who sticks around Earth. Surely not all who die remain to haunt the surroundings or the people who dispatched them or did not wish them well or whatever. Clearly, not all remain, but clearly some do, and it may be that those who take their own life would fit into that category. I don't know. It's one of the mysteries that we will explore tonight. Who goes? Who doesn't? All the rest of it. I'm telling you, this is really fascinating stuff. So, you know, we do frequently entire nights of ghost stories. I mean, there is no shortage of ghost stories, believe me. And I know that in a lot of cases, you can sort of put it off. I mean, as people will do, they say, well, you know, it's in his mind. And maybe, maybe it was. But what you're going to hear on tape tonight, this is not the product of somebody's mind. There's absolutely no question about what you're going to hear, nor the authenticity of the methods used in obtaining what you're going to hear. I think it's really truly chilling, interesting stuff. If you wonder about the other side, a wild card line. You're on the air. Hi.
 
 [00:29:29] Caller 2 (Chris):  
-Hey, all right. This is Chris. I just called in just because I picked up the phone, dialed the number, and I got in. It was amazing. I listen your show all the time. Probably been listening for like six, seven years now. I remember going on a fishing trip. My dad turned on the radio, and we heard this something about something falling from the sky into a farmer's field, and it was debris from something. Anyway, I was totally interested.
+Hey, all right. This is Chris. I just called in just because I picked up the phone, dialed the number, and I got in. It was amazing. I listen to your show all the time. Probably been listening for like six, seven years now. I remember going on a fishing trip. My dad turned on the radio, and we heard this something about something falling from the sky into a farmer's field, and it was debris from something. Anyway, I was totally interested.
 
 [00:29:49] Art Bell:  
 Absolutely, a perfect story to listen to while you're out on a fishing trip.
@@ -213,7 +213,7 @@ Tujunga, California.
 Tujunga, California.
 
 [00:36:05] Caller 5:  
-Yes, I'm calling about. I had a, I had an incident that happened after my mother passed away in 1977, and I was witnessing and feeling like a ghost sitting next to me, and like kind of like very sweet presence. I even called a talk show on television and told them about, and they were like laughing it off.
+Yes, I'm calling about. I had a, I had an incident that happened after my mother passed away in 1977, and I was witnessing and feeling like a ghost sitting next to me, and like kind of like very sweet presence. I even called a talk show on television and told them about it, and they were like laughing it off.
 
 [00:36:28] Art Bell:  
 Yeah.
@@ -345,7 +345,7 @@ When the bullet hits the bone, there may be a lot of things you'll begin to disc
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:43] Art Bell:  
-In all the years of doing talk radio, this really is one of the scariest nights you can spend. It'll be with Brendan Cook and Barbara McBeath, both of these members of the Ghost Investigators Society are devoted people. The GIS is a nonprofit organization. You really ought to make immediate note of that. Nonprofit organization. They don't make money. They don't sell T-shirts, tops, anything. They don't even sell tapes. They put them up on the web for you to hear for free. They're dedicated to something that's been going on since the invention of electronics, just about. And that is ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone out there, including you, who believes they may be experiencing ghostly phenomena, or those who are just simply curious. In an effort to educate the public about ghosts. The GIS hopes the EVPs, electronic voice phenomena, presented will help demonstrate that the consciousness does survive after the body dies, and that these voices you're going to hear may help to give a different perspective about life, death, and ghosts. Welcome, Brendan and Barbara.
+In all the years of doing talk radio, this really is one of the scariest kind of nights you can spend. It'll be with Brendan Cook and Barbara McBeath, both of these members of the Ghost Investigators Society are devoted people. The GIS is a nonprofit organization. You really ought to make immediate note of that. Nonprofit organization. They don't make money. They don't sell T-shirts, tops, anything. They don't even sell tapes. They put them up on the web for you to hear for free. They're dedicated to something that's been going on since the invention of electronics, just about. And that is ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone out there, including you, who believes they may be experiencing ghostly phenomena, or those who are just simply curious. In an effort to educate the public about ghosts. The GIS hopes the EVPs, electronic voice phenomena, presented will help demonstrate that the consciousness does survive after the body dies, and that these voices you're going to hear may help to give a different perspective about life, death, and ghosts. Welcome, Brendan and Barbara.
 
 [00:46:09] Barbara McBeath:  
 Thank you. It's nice to be back.
@@ -522,7 +522,7 @@ Well,
 Doesn't the digital though still have the electromagnetic?
 
 [00:53:12] Brendan Cook:  
-To a point, I guess, but you know, I really, I'm thinking now. I'm going along with the theory that somehow these voices are manipulating sound that is already in the atmosphere. And I think that because a lot of the voices we get them when we're actually talking with each other, or there's some kind of noise that we're creating is when these voices come in. Very rarely have we ever picked up a voice when there is no noise whatsoever.
+To a point, I guess, but you know, I really, I'm thinking now. I'm going along with the theory that somehow these voices are manipulating sound that is already in the atmosphere. And I think that because a lot of the voices we get, we get them when we're actually talking with each other, or there's some kind of noise that we're creating is when these voices come in. Very rarely have we ever picked up a voice when there is no noise whatsoever.
 
 [00:53:46] Art Bell:  
 Do you think that more times than not you're engaging in a conversation with a spirit, or that a spirit is responding to something you have said, or do you think you're just sort of listening in on what's happening somewhere else.
@@ -576,7 +576,7 @@ Yes.
 And in fact,
 
 [00:56:30] Barbara McBeath:  
-But we were aware when we moved in this house that shortly after we moved in that there was presence here, at least one. But I think that there is more than one here. Well, we've had quite a bit of incredible happenings here in the house, and
+But we were aware when we moved in this house that shortly after we moved in that there was a presence here, at least one. But I think that there is more than one here. Well, we've had quite a bit of incredible happenings here in the house, and
 
 [00:56:51] Art Bell:  
 Don't y'all find that a little disconcerting? I mean, graveyards, old execution chambers, God knows the places you've been, and now your house.
@@ -951,7 +951,7 @@ And I had gone back downstairs where I recorded the previous voice, and I had go
 Got you.
 
 [01:16:48] Brendan Cook:  
-So we were actually in the mindset that somebody had broken into this mausoleum. So I went downstairs, and I get down there and realize that nobody's there. And you'll hear me say, "Okay, never mind," and then I kind of do a little nervous laugh, like, "Okay." And after that, you're going to hear a kid say, "Run," and then he makes another noise after that. And to me, at first when I heard it, sounded like he said "run again," but just kind of forgot how to say it.
+So we were actually in the mindset that somebody had broken into this mausoleum. So I went downstairs, and I get down there and realize that nobody's there. And you'll hear me say, "Okay, never mind," and then I kind of do a little nervous laugh, like, "Okay." And after that, you're going to hear a kid say, "Run," and then he makes another noise after that. And to me, at first when I heard it, it sounded like he said "run again," but just kind of forgot how to say it.
 
 [01:17:20] Art Bell:  
 Hey, let's see if we can decide for ourselves. Here you go, folks.
@@ -1053,7 +1053,7 @@ That's right.
 Okay. Anyway, go ahead.
 
 [01:22:25] Brendan Cook:  
-Okay. Well, this one, I left the recorder upstairs. We had all decided to go downstairs and you know videotape the basement area, this mausoleum.
+Okay. Well, this one, I had left the recorder upstairs. We had all decided to go downstairs and you know videotape the basement area, this mausoleum.
 
 [01:22:35] Art Bell:  
 Yes.
@@ -1431,7 +1431,7 @@ You know, even sell the shirts that we wear. So I mean, yeah, we could actually 
 Sure,
 
 [01:51:02] Brendan Cook:  
-You know we choose not to because I mean there's so many people that do it now anyway, and I think that's really what hurts this kind of work because people if they don't want to believe this, the first thing they assume is that you are doing it only for the money, and when they find out there's no money involved, they actually sit there and look at it and go, why else would they would be doing it?
+You know we choose not to because I mean there's so many people that do it now anyway, and I think that's really what hurts this kind of work because people if they don't want to believe this, the first thing they assume is that you are doing it only for the money, and when they find out there's no money involved, they actually sit there and look at it and go, well, why else would they be doing that?
 
 [01:51:27] Art Bell:  
 What do you want people to conclude?
@@ -1662,7 +1662,7 @@ That's correct.
 He actually didn't he work nights?
 
 [02:02:50] Barbara McBeath:  
-Yes, he's been there at nighttime doing work late by himself or with one other person. And like I said, he's experienced- in that place that can't be explained.
+Yes, he's been there at nighttime doing work late by himself or with one other person. And like I said, he's experienced events in that place that can't be explained.
 
 [02:03:03] Art Bell:  
 Were you able to talk to this man? And I know we've got another cut coming up from this, I believe. But were you able to talk to this man and give him any answers?
@@ -2120,7 +2120,7 @@ There's no one important. There's no one important. There's no one important.
 [02:25:58] Art Bell:  
 Oh, now that's very interesting. That is hard to discern the sex of the voice that we're hearing. I agree with that. There's no one to help him. Meaning what? The dust? Is it in context or is this just a grab out of the ether? Listen carefully, it is very interesting. Dust? I think there's a lot of dust in here. I think there's definitely a lot of dust in here. There's no one in the building. There's no one in the building. Again, the same monotone in there again. That's all right.
 
-Here's somebody who writes about this. It's Mike in Toledo, Ohio, and he says a couple of observations. One, inflection, enunciation is definitely off. Do they think it's due to disembodied voice? In other words, no larynx to produce the voice. Could this be what thought sounds like electromagnetically? And three, this person would like to get Mike would like to get your thoughts on the validity of clairvoyance.
+Here's somebody who writes about this. It's Mike in Toledo, Ohio, and he says a couple of observations. One, inflection, enunciation is definitely off. Do they think it's due to disembodied voice? In other words, no larynx to produce the voice. Could this be what thought sounds like electromagnetically? And three, this person would like to get- Mike would like to get your thoughts on the validity of clairvoyance.
 
 [02:27:28] Brendan Cook:  
 Well, as far as the voices go and how they sound,
