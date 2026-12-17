@@ -481,13 +481,13 @@ No. Fine. Okay. Then who is God? All right. If you want to go that route, that's
 [00:45:59] Art Bell:  
 All right. Well, I'm a big boy. I can face up to facts the way they- they really are, and you- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
 
-[00:46:29] Unknown Speaker 2:  
+[00:46:29] David Scott:  
 Okay. Let's- let's step into- into what
 
 [00:46:32] Art Bell:  
 What
 
-[00:46:33] Unknown Speaker 2:  
+[00:46:33] David Scott:  
 We mean by there's no- by change. All right, all right. We know for a fact now the Hubble-
 
 [00:46:56] Ross Mitchell:  
