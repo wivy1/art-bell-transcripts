@@ -1281,10 +1281,10 @@ Hello, my name is Dan. I'm from Saint Paul, Minnesota.
 Okay.
 
 [02:46:57] Unknown Speaker 4:  
-Hi,
+Hi, Dan.
 
 [02:46:57] Caller 11 (Dan):  
-Dan. Yeah. I have a question. to ask. I'm going to take us back to the back in time, back when the first movie came out, The Man Who Saw Tomorrow.
+Yeah. I have a question to ask. I'm going to take us back to the back in time, back when the first movie came out, The Man Who Saw Tomorrow.
 
 [02:47:08] John Hogue:  
 Yes,
