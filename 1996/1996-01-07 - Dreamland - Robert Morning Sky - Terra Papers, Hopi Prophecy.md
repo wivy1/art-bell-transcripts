@@ -26,7 +26,7 @@ The storm has really been something, but.
 Well, what is it like where you are? I guess it's a little heavier further north, but Philadelphia-that might be right in the. What's going on?
 
 [00:02:38] Linda Moulton Howe:  
-Well, it's very odd. The wind patterns down at the airport, twenty-six inches at the airport. It's a record, and a friend of mine over near Atlantic City just called and said that he's looking at about twenty inches on his deck, and that's right near the ocean. I've got drifts that are up four to five feet on my but the snow has stopped where I am, so it's very patchy. And then as you go up north, I guess New York and further, they're just really getting it badly.
+Well, it's very odd. The wind patterns down at the airport, twenty-six inches at the airport. It's a record, and a friend of mine over near Atlantic City just called and said that he's looking at about twenty inches on his deck, and that's right near the ocean. I've got drifts that are up four to five feet on my deck, but the snow has stopped where I am, so it's very patchy. And then as you go up north, I guess New York and further, they're just really getting it badly.
 
 [00:03:09] Art Bell:  
 Well, so much for opening the government tomorrow.
@@ -238,7 +238,7 @@ I'm in Phoenix this evening, sir.
 Phoenix, sir. I guess you're on a lecture circuit, so you're you're flying around, huh?
 
 [00:20:19] Robert Morning Sky:  
-Yes, I am. Thank you. It's been quite a hectic year. I'm on the the last leg, as you mentioned earlier, and look forward to retiring.
+Yes, I am. Thank you. It's been quite a hectic year. I'm on the the last leg, as you mentioned earlier, and I look forward to retiring.
 
 [00:20:29] Art Bell:  
 And so that will be the end of generally the public life of Robert Morning Sky.
@@ -322,7 +322,7 @@ Well, I'm going to stick my neck out and suggest that should the the data that I
 I wonder how Zecharia Sitchin would pronounce it.
 
 [00:36:35] Art Bell:  
-All right, listen, Robert. We're at the top of the hour, so you can take a rest and think about that one, and we'll be right back to you. Robert Morning Sky Native American of the Hopi Indian Nation. He speaks, though, for himself and very well indeed. There is much more to come on Dreamland. I'm Art Bell. We'll be right back.
+All right, listen, Robert. We're at the top of the hour, so you can take a rest and think about that one, and we'll be right back to you. Robert Morning Sky is my guest, and he is a Native American of the Hopi Indian Nation. He speaks, though, for himself and very well indeed. There is much more to come on Dreamland. I'm Art Bell. We'll be right back.
 
 [00:38:50] Unknown Speaker 2:  
 Robert Morning
@@ -445,7 +445,7 @@ All right. How about a few phone calls?
 Yes, sir.
 
 [00:54:37] Art Bell:  
-All right. Just before I pick up the first line, I've got a a fax here from somebody who simply asks. of the most important elements of your work, Mr. Sky's work, Morning Sky, is your translation or translations of Orion and Sirius words. Please ask him about these words, the ones covered in your papers.
+All right. Just before I pick up the first line, I've got a a fax here from somebody who simply asks: One of the most important elements of your work, Mr. Sky's work, Morning Sky, is your translation or translations of Orion and Sirius words. Please ask him about these words, the ones covered in your papers.
 
 [00:55:02] Robert Morning Sky:  
 Are we talking about the decipherment of the the Santilli tape?
@@ -472,7 +472,7 @@ The I-beams. That's correct. As a Native American in my research, I've always be
 Sure.
 
 [00:55:54] Robert Morning Sky:  
-And when I actually saw the the first videotape, I was absolutely caught up in what they might represent. They had a vague familiarity with it, but the video copy that I had originally received from a friend from the Fox Network production was not very clear. Michael Hesselman's tape, however, and I have to thank him greatly for it, was much clearer, and when I saw the the film, I used a VCR to create some stills, and I immediately went to some alphabet charts that I have been constructing over the last thirty years since I began the linguistics breakdown of languages in college in the late sixties, and I I know that this sounds relatively outrageous, but by very carefully analyzing the possible path of the the characters, I was actually able to come up with a translation. I submitted copies to a few key people, and certainly you, my friend, were one of them, and offering what is a suggested translation of what is on the I-beam. I received a fax today from Mr. Hesemann, Mr. Santilli. Very pleased with results. They're sending me some additional footage and stills which I have not seen. And
+And when I actually saw the the first videotape, I was absolutely caught up in what they might represent. They had a vague familiarity with it, but the video copy that I had originally received from a friend from the Fox Network production was not very clear. Michael Hesemann's tape, however, and I have to thank him greatly for it, was much clearer, and when I saw the the film, I used a VCR to create some stills, and I immediately went to some alphabet charts that I have been constructing over the last thirty years since I began the linguistics breakdown of languages in college in the late sixties, and I I know that this sounds relatively outrageous, but by very carefully analyzing the possible path of the the characters, I was actually able to come up with a translation. I submitted copies to a few key people, and certainly you, my friend, were one of them, and offering what is a suggested translation of what is on the I-beam. I received a fax today from Mr. Hesemann, Mr. Santilli. Very pleased with results. They're sending me some additional footage and stills which I have not seen. And
 
 [00:57:17] Art Bell:  
 All right, well I can't stand it. Can you tell us?
@@ -826,7 +826,7 @@ Yes, sir.
 I'm a Christian, also, so I wanted to be respectful and say that I appreciate that you believe what you believe. And I wanted to ask: the Bible does teach that there will come a time that there will be, for better lack of term, a one-world religion where everybody will become more spiritual, but no apparent specific religion, and that seems to be where we're coming to. And that's why so many Christians believe this is the end time. And I wanted to ask if he believes that there is a possibility that he has been deceived because there are so many people that believe different someone does have the truth, and obviously Christians believe they have the truth. Robert, you believe you have the truth. Is there a possibility you have been deceived?
 
 [01:30:08] Art Bell:  
-All right, it is a wonderful, unpolitely put question, and also a good one. Robert, I'm sure you've thought about it deeply.
+All right, it is a wonderful and politely put question, and also a good one. Robert, I'm sure you've thought about it deeply.
 
 [01:30:16] Robert Morning Sky:  
 Absolutely, and I'm sure that the gentleman realizes that if I could, if I did not acknowledge the possibility, that certainly I would be very, very foolish. Yes, it is possible, sir, that that I have been deceived, as it is possible that you have, and Art has. It is possible we all have. I believe that what we need to do is to really, down in our guts, we have the answer deep within, and I would actually probably agree with your opening statement that where we are going does probably lend itself to the concept of a one-world union. I just hesitate to use the term religion.
@@ -900,7 +900,7 @@ All right. Oh my. Well, that is an interesting prediction. Robert Morning Sky is
 [01:33:24] Art Bell:  
 KVEG eight four zero radio in Las Vegas is now carrying Dreamland live, and just to show you, they didn't tell us they were going to do it, but I notice these things. So KVEG eight four zero, thank you. Now we're about to go back to Robert Morning Sky, but I think he will enjoy the following fax. I know I did. It is from a man named Michael, and I can't. I guess up in Oregon. He says:
 
-> Dear Art, your guest and discussion tonight are very interesting as usual. What you said about how we'd react if we no longer had electricity reminded me of a pretty good story. Goes like this: A young bride was showing off her new home to her dear old grandmother. Of course, this included her very modern kitchen that was filled with electronic appliances and gadgets galore. After the full tour was complete, Grandma asks the young lady if you had to give up all your modern appliances and conveniences, except one. Which one would it be? So the granddaughter thought for some time. Finally, replied, " Well, I guess the one thing I just couldn't do without would have to be my refrigerator." The grandmother smiled and said, " Honey, I'd pick running water any time."
+> Dear Art, your guest and discussion tonight are very interesting as usual. What you said about how we'd react if we no longer had electricity reminded me of a pretty good story. It goes like this: A young bride was showing off her new home to her dear old grandmother. Of course, this included her very modern kitchen that was filled with electronic appliances and gadgets galore. After the full tour was complete, Grandma asks the young lady if you had to give up all your modern appliances and conveniences, except one. Which one would it be? So the granddaughter thought for some time. Finally, replied, " Well, I guess the one thing I just couldn't do without would have to be my refrigerator." The grandmother smiled and said, " Honey, I'd pick running water any time."
 
 And I thought you might enjoy that, Robert.
 
@@ -1088,7 +1088,7 @@ Well, I would simply attribute his position to a place of ignorance. That is not
 Not the right word. East of the Rockies, you're on the air with Robert Morning Sky.
 
 [01:43:33] Caller 15 (Dave):  
-Hello. Hello, this is Dave from Cape Coral, Florida.
+Hello. Hello, Art. This is Dave from Cape Coral, Florida.
 
 [01:43:36] Art Bell:  
 Glad to have you. Get good and close to your phone, sir. You're a little hard to hear.
