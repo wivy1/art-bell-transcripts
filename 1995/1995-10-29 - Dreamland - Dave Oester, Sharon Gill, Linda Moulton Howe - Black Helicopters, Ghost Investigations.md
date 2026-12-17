@@ -494,7 +494,7 @@ You remember the you remember the story about the ghost with a bad attitude that
 [00:35:16] Art Bell:  
 That came from a bad attitude on Brad's part. He insulted the ghost. All right, very good. We're going to talk about the nature of what it is we're facing here when we come back. You two rest. We've got top of the hour news, and we'll be right back from an area near Dreamland. This is Dreamland.
 
-[00:35:39] Ross Mitchell:  
+[00:35:39] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:36:19] Art Bell:  
@@ -680,7 +680,7 @@ No doubt about it.
 [00:53:52] Art Bell:  
 All right. Well, then we will come back. Good. I mean, that's really good. That's healthy, and I can't imagine working in that field and not being scared, so we'll find out what it is that scared them the most. And take your calls when we come back from an area near the infamous Dreamland. This is Dreamland.
 
-[00:54:17] Ross Mitchell:  
+[00:54:17] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:55:05] Art Bell:  
