@@ -1961,10 +1961,10 @@ Where are you, sir?
 I'm in Seattle, Washington. Yeah. Hi. How you doing? Yeah. Hey. This the whole Ouija board stuff just scares me to death, anyways.
 
 [01:20:01] Vance Davis:  
-Well, should. But.
+Well, it should.
 
 [01:20:03] Caller 11:  
-I'm. How did it come to you? I mean, how did you find these things out? Did it spell it out as you?
+But, uh, how did it come to you? I mean, how did you find these things out? Did it spell it out as you?
 
 [01:20:09] Vance Davis:  
 Well, as we said earlier in the show, you might have missed that. Is basically we had perfect spelling and we were told they contact us because we wouldn't listen any other way. And after the event, after we left, basically we didn't touch another one. So, and people have asked me to do it again. I won't. I will not touch a board. I don't need it.
