@@ -1695,7 +1695,7 @@ Okay, hold on. We will come back, and we've got one more hour of sheer terror ah
 You,
 
 [02:09:39] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:10:13] Art Bell:  
 Those in fact are the numbers. In a moment we're going to go to the phones with Major Ed Dames. So if you have questions and I know you do, and you might want to line up just about right now. A few moments ago, Ed mentioned a national park, and I thought I'd mention one. There's a big rumble, bad choice words, going on out there right now. Ed, about Yellowstone National Park, and scientists have been detecting some bulges that are very discomforting. Do you know anything at all, or can you speak to that at all?
