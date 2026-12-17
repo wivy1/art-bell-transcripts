@@ -157,7 +157,7 @@ Oh yeah, not a problem. Well, I've heard a couple of your programs, and you seem
 [00:18:15] Art Bell:  
 All right. Well, then this is going to be an extremely, extremely interesting program. Mull over that during the break here. Mull over that question about if we suddenly got a signal and realized there were others, how you would react to that. And we'll tackle that one when we come back, and then we will launch into the full question of how old the Earth is, whether we were created or whether we came from sort of sludge that was struck by lightning and crawled out of the ocean, and you know the rest of the story. This is Coast to Coast AM.
 
-[00:19:04] Ross Mitchell:  
+[00:19:04] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [00:19:37] Art Bell:  
@@ -475,8 +475,8 @@ No question. There's no scientific evidence for it whatsoever.
 [00:40:04] Art Bell:  
 All right, stay right where you are. We'll do a bit more when we come back, and then we will open the lines. I'm sure there are many who would like to speak to you. Dr. Kent Hovind is my guest. He is a creationist, and this is Coast to Coast AM.
 
-[00:40:28] Ross Mitchell:  
-Code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
+[00:40:28] Ross Mitchell (recording):  
+Code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art Bell.
 
 [00:40:43] Art Bell:  
 Here again, I seem to be. Doctor Kent Hovind is my guest, and this is going to be a very, very interesting program. If you're just joining us, I'll try and catch you up if I can. Doctor Kent Hovind is considered by many to be one of the leading authorities on science and the Bible, dedicated to the proclamation of factual scientific evidence supporting the biblical theory of creation. His fact-filled, informative seminars cause even the most devout evolutionists to sit up and take notice. Here we have a 15-year high school teacher, science teacher, as a matter of fact. His love for science sparked his interest in creation and evolution. He saw the tremendous needs for exposing evolution as a dangerous religious world view, and for arming Christians with scientific evidence that there are no contradictions between true science and the Bible. In response to these needs, shortly after finishing his PhD in education, he began the full-time ministry of creation science evangelism. For the past eight years, he's offered ten thousand dollars to anyone out there with real scientific evidence for evolution, so this beunite pick up an easy ten grand. The good doctor suggests our world is about six thousand years old, or at least, if not, certainly not hundreds of thousands or millions or billions of years old, but very new. And we will get into phone calls shortly. I've got a few more questions, and then I'm going to allow you to ask him questions. And I know you have many. Referring to UFOs and the craft that flit about our planet, the good doctor believes they are either a government UFOs, government secret black project airplanes or craft or things of the devil. So then, what is Area 51, the alien interview? Well, it's a sixty-five minute documentary that appears to show a government agent interviewing a space alien, or you may read devil if you will, inside the infamous secret base at Area 51. It was taken out of Area 51, spirited out by a man known as Victor, who is now in deep hiding, and apparently is going to remain there. I'm trying to get another interview with him in that place universe. An extra showed a little, a few seconds of it. Here we've got the full 65 minute documentary. It's $19.95 plus shipping and handling. And to get it, it'll take two weeks after you order it. Therefore, you should be on the phone now, calling 1-800-510-3420. That's 1-800-510-3420. Again, quickly reviewing for those of you who just joined the show. The major news, of course, is of the death of Sonny Bono, tragic death, hitting a tree while skiing, like Kennedy. Two skiing accidents within a week seems very unlikely, doesn't it? Somebody early on in the show faxed that we should be putting helmet. Actually, no. The news, the national news, is talking about helmets being required for skiers. And then I thought, well, why not airbags on a skier? And then somebody else said, no, why don't you put airbags on trees? Somebody else said, no, Art. This is the latest. If the environmentalists simply allowed the loggers to do their jobs, Kennedy and Bono would be alive today because the trees they hit would have been logged. Also, it would have made skiing through the trees easier, less trees to hit. I never quite thought of it that way. I have a story here from UPI indicating human cloning will be accomplished within 90 days in the Chicago area. I have a second story indicating scientists, specifically Professor Robert White, a neurosurgeon at Case Western Reserve University in Ohio, has actually moved one monkey head to another monkey, and the monkeys lived, and demonstrated that they were alert and watching the staff and all the rest of that pretty chilly stuff, huh? So if you combine the cloning of a human being with the ability to move a head from one body to another, you've got a pretty ominous possible near-term future, I would say. We talked a little bit about that, but Dr. Hovind is here, and he is here to talk about creation versus very strong arguments, and we're going to explore some more of those. I just got a fax here. Doctor Hovind says, " Dear Art, I think Doctor Hovind has a very daunting task ahead of him. For what creationists say to be true, one would have to discard all geology, astronomy, physics, and biology. If all fossil layers were deposited during the flood, why then don't we dig up more familiar animals, goats, cats, horses, alongside the dinosaurs? Even if one were to accept a premise that dinosaurs were heavier and sank, the fact is that most dinosaurs were smaller than the average large dog. How did the animals survive on the ark? That is accepting the premise that Noah could have loaded 460 or so organisms per second onto the ark to meet the 24-hour deadline described in the Bible. The questions from a creationist that must be the most challenging is the speed of light, which physics indicates stars and the universe are billions of years old. Now that does lead us to a rather intriguing question, and that is, we are receiving light, doctor, from stars that are as many as 15 or more billion years out in light years. How could that be if Earth is 6,000 or even 100,000 years old?
@@ -739,7 +739,7 @@ It'd be great.
 [01:02:06] Art Bell:  
 All right, dinosaurs then coming up. Doctor Hovind contends they still exist now on Earth. I wonder if they're on a little island off Central or South America, someplace in a Jurassic Park kind of setting, or whether they're all around us, or because I haven't seen a dinosaur alive. Now I've seen the skeletons, and boy, those were big suckers. He doesn't think they were, though. We'll talk about all of that coming up. This is Coast to Coast AM.
 
-[01:02:58] Ross Mitchell:  
+[01:02:58] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:03:25] Art Bell:  
@@ -1132,7 +1132,7 @@ That does not prove that the dog and the rose have a common ancestor.
 [01:22:45] Art Bell:  
 All right. On that note, doctor, we've got a break. We're a network. We live with these time constraints, but we'll be back. Grab a cup of something, and we'll be right back. This is Coast to Coast AM.
 
-[01:23:20] Ross Mitchell:  
+[01:23:20] Ross Mitchell (recording):  
 To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:23:34] Art Bell:  
@@ -1285,8 +1285,8 @@ All right. All right.
 [01:43:04] Art Bell:  
 All right. Stay right there, Robert O. Dean. One thing seems sure: the times are about to change, one way or the other. I'm Art Bell and this is Coast to Coast AM.
 
-[01:44:20] Ross Mitchell:  
-Talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[01:44:20] Ross Mitchell (recording):  
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:44:36] Art Bell:  
 Once again, here I am. Good morning to you all. My guest is Robert O. Dean, and we're about to go right back to him and press a couple of questions. But the pain, okay? Here we go again, Robert O. Dean. Robert, I'm going to press you a little bit now on a couple of items. All right. From Portland, Oregon, dear Art, ask Robert please expand on what he read in the NATO documents on UFOs called the Assessment.
