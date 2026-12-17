@@ -392,9 +392,7 @@ Well, in in the beginning, it would it was around mid eighty eight, and my exper
 Jim, you you thought you were having dreams. You thought at this point you thought they were dreams, right?
 
 [00:44:55] Jim Sparks:  
-Just
-
-Dreams, and didn't think much more of it, except that I kept having the same one over and over again, which was not normal for me. Yeah, this is odd.
+Just dreams, and didn't think much more of it, except that I kept having the same one over and over again, which was not normal for me. Yeah, this is odd.
 
 [00:45:03] Art Bell:  
 And
@@ -757,9 +755,7 @@ All right, hold tight, Jim. All right, everybody. We're gonna try it. There's so
 Yeah, that's a good way to put it. And as as it, and I don't claim to be an expert on it yet because it's still progressing, so to speak, over the years. It's not the main focal point with interaction now, but it's still there.
 
 [01:40:52] Jim Sparks:  
-It's
-
-It's disciplined in this respect. What I believe I'm learning about the the the the ability to communicate via non-verbally, telepathically, is that in our minds, for example, one that's not practicing it would wanna I'd want to hear your thoughts in my head, so to speak, and what I what I've learned is that you take these your your words or your thoughts and you put them into symbols. And I think the brainwaves are are scattered all over in your brain, but it forces them into a symbol. So now you can pick up a strong reading, so to speak. And it's almost like to simplify it would be like Morse code. One who is is is new at learning Morse code would hear dots and dashes, and then we learn how to convert dot dot dash dash whatever into a word. One who is learned at the art would doesn't hear that anymore. They hear sentences, words, and paragraphs. Right.
+It's disciplined in this respect. What I believe I'm learning about the ability to communicate via non-verbally, telepathically, is that in our minds, for example, one that's not practicing it would wanna I'd want to hear your thoughts in my head, so to speak, and what I what I've learned is that you take these your your words or your thoughts and you put them into symbols. And I think the brainwaves are are scattered all over in your brain, but it forces them into a symbol. So now you can pick up a strong reading, so to speak. And it's almost like to simplify it would be like Morse code. One who is is is new at learning Morse code would hear dots and dashes, and then we learn how to convert dot dot dash dash whatever into a word. One who is learned at the art would doesn't hear that anymore. They hear sentences, words, and paragraphs. Right.
 
 [01:41:59] Art Bell:  
 That's correct. I'm one of those people.
@@ -1015,14 +1011,7 @@ I did.
 Is it what is this man now doing? Have you had interaction with this man aside?
 
 [02:25:02] Jim Sparks:  
-Oh yeah,
-
-He's become a very close friend. He lives in
-
-[02:25:05] Jim Sparks:  
-Florida
-
-Now.
+Oh yeah, he's become a very close friend. He lives in Florida now.
 
 [02:25:06] Art Bell:  
 He's in Florida.
@@ -1136,12 +1125,7 @@ I think it's an insurance policy.
 Yeah,
 
 [02:37:10] Jim Sparks:  
-Yeah. I
-
-[02:37:12] Jim Sparks:  
-I
-
-Hope it is.
+Yeah. I hope it is.
 
 [02:37:13] Art Bell:  
 All right, an obvious question, Jim, and a big one is, they're they're trying to help us. They've obviously, according to you, gone to our government and feel they've failed. They're going to ordinary people like you now.
@@ -1509,9 +1493,7 @@ And promised that I would never reveal who he was.
 Okay, we'll hold that for another show. Stop there. DNA. Have they tampered with our DNA? That's almost got to be a yes or no question.
 
 [03:15:51] Jim Sparks:  
-Yes, from
-
-Day one. Yes.
+Yes, from day one. Yes.
 
 [03:15:53] Art Bell:  
 Yes, from day one.
