@@ -75,26 +75,29 @@ So how did it result? Did it just go away? It
 [00:10:56] Caller 2 (Raul):  
 Finally, when we moved from that duplex, it just went away. And then finally, as years went on, my people would say, " Yeah, you were a victim of a like a stigmata," and I didn't even know what that was.
 
-[00:11:07] Art Bell:  
-You know,
-
 [00:11:07] Caller 2 (Raul):  
-I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think you know, one of these days, I'm going to call Art I'm going to do it Sure enough I get the first call
+You know, I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get the first call.
 
 [00:11:20] Art Bell:  
-This was well the second call This was your night then scratches wonder what that could be Not safe sure that it's a ghost but human scratches on the body just suddenly appearing barely felt when they occur but then turning up as big welts East of the Rockies Good morning You're on the air Hi Hi there You're on a cell phone aren't you
+This was, well, the second call. This was your night then. Scratches. Wonder what that could be. Not say for sure that it's a ghost, but human scratches on the body just suddenly appearing, barely felt when they occur, but then turning up as big welts. East of the Rockies, good morning. You're on the air.
+
+[00:11:47] Caller 3:  
+Hi.
+
+[00:11:47] Art Bell:  
+Hi there. You're on a cell phone, aren't you?
 
 [00:11:51] Caller 3:  
-Yes I am
+Yes, I am.
 
 [00:11:52] Art Bell:  
-So that means your story has to be extra good
+So that means your story has to be extra good.
 
 [00:11:55] Caller 3:  
-It is very good
+It is very good.
 
 [00:11:56] Art Bell:  
-All right Go ahead
+All right. Go ahead.
 
 [00:12:00] Caller 3:  
 Are we on?
