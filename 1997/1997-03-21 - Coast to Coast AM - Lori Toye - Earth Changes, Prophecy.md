@@ -1172,7 +1172,13 @@ That's what I would like. And not and not to put their personal spin on it, but 
 Oh, exactly right. East of the Rockies, you're on the air with Lori Toye. Hi. Hello. Oh, wait a minute. Push that button now. I think you're on the air. Hello there.
 
 [01:45:12] Caller 5 (Ian):  
-Hello. Hello. Where are you? Yes. Good morning. I'm coming from Winnipeg, Canada.
+Hello.
+
+[01:45:12] Art Bell:  
+Hello, where are you, please?
+
+[01:45:14] Caller 5 (Ian):  
+Yes. Good morning. I'm coming from Winnipeg, Canada.
 
 [01:45:17] Art Bell:  
 Ah, from where in Canada?
