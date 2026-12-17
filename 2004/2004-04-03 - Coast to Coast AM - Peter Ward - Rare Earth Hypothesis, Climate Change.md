@@ -25,7 +25,7 @@ Want to time travel? Go back to past shows on Streamlink. Sign up online at `coa
 [00:22:21] Art Bell:  
 All right, everybody. Please listen very carefully. We're about to do open lines, and the telephone numbers you're about to hear are not the same ones you get during the week. A little bit different. So listen carefully
 
-[00:22:32] Ross Mitchell:  
+[00:22:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:14] Art Bell:  
@@ -345,7 +345,7 @@ Well, I believe in you know strange happenings and stuff, but sounds, actual sou
 [00:42:17] Art Bell:  
 No, I haven't heard about that. But and in fact, there are some places in the United States, parts of LA and other cities across America, where gunshots are thought of as the norm, and they're just ignored. Call the police? No, most people would never call police. Just another gunshot. Consider the state of society when we think that.
 
-[00:43:29] Ross Mitchell:  
+[00:43:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:47] Art Bell:  
@@ -581,7 +581,7 @@ Sure. I think the thing we have to deal with is what keeps us going, and what I 
 [01:03:44] Art Bell:  
 All right. Listen. We're here at the bottom of the hour. So during this, consider that, please, if you would, Peter, a sort of an overview of what the United States could expect, what changes would happen to us, and then to the rest of the world as well. Peter Ward is my guest. I'm Art Bell.
 
-[01:04:08] Ross Mitchell:  
+[01:04:08] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:03] Art Bell:  
@@ -845,8 +845,8 @@ That'd be my sense.
 [01:25:26] Art Bell:  
 All right, hold on. We're at the top of the hour. Peter Ward is my guest. His book is Rare Earth: Why Complex Life Is Uncommon in the Universe, and he's in quite a row with the SETI people. Well, this should be interesting, shouldn't it? I'm Art Bell, and in the nighttime, this is Coast to Coast AM.
 
-[01:26:59] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[01:26:59] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:52] Art Bell:  
 That's who we are, and it occurred to me that maybe Seth Shostak is out there right now listening and would like to get a word in. Well, Seth, if you would like to get a word in here, I think that could be arranged. All you'd need to do is get a hold of the network. You know how to do that, I think. Or failing that, email me at `artbell@mindspring.com` with a phone number, and that sure would be interesting, wouldn't it, to get Seth on here since they've debated before. That would be fun. So Seth, if you're out there listening, Art Bell, A-R-T-B-E-L-L, lowercase, at `mindspring.com`. Since we're touching on SETI, Peter Ward is my guest. Rare Earth, his book, Why Complex Life Is Uncommon in the Universe. He's tangled with Seth Shostak a few times, and while we're talking for a second about SETI, I've always sort of tangled with Seth over whether SETI would immediately release the information, or whether there's actually a, oh, I don't know, a behind-the-scenes protocol that would if they actually found life that that would take precedence and it would remain secret for I don't know how long a period of time, but we wouldn't get the information right away. We've always gone round and round on that. What do you think?
@@ -1031,7 +1031,7 @@ That'll increase, but not for everybody.
 [01:47:06] Art Bell:  
 All right. Hold it right there, Peter Ward, my guest. Rare Earth: Why Complex Life Is Uncommon in the Universe. Perhaps not even any more complex than your standard earthworm. That qualifies as complex. So we are rare. We'll be right back.
 
-[01:48:55] Ross Mitchell:  
+[01:48:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:49:36] Art Bell:  
@@ -1265,7 +1265,7 @@ Well, America is different than I remember it when I was younger.
 [02:08:17] Art Bell:  
 Yeah, me too. All right, Peter, hold on. Peter Ward is here, author of Rare Earth: Why Complex Life Is Uncommon in the Universe, and we're going to go to the phones shortly after we get back. So if you have questions, now would be a good time.
 
-[02:10:24] Ross Mitchell:  
+[02:10:24] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [02:11:06] Art Bell:  
