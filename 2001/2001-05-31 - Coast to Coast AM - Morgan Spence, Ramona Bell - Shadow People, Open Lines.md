@@ -1103,19 +1103,19 @@ Sure.
 And so this is a naturally occurring phenomenon, and so I do believe that it is connected to hormones as far as how often and intensely it's experienced, but not necessarily having anything to do with the manifestation of the phenomenon itself.
 
 [01:33:27] Art Bell:  
-All right. When I began the hour, I said, " What if whatever is causing this, whether it's a shift in frequencies, modern electronics beginning to change the frequency rate that we see, is suggested by that incredibly good letter that's now up on my website, by the way. Read it, folks. You know, it's a it's interesting to sort of roll over in your mind, perhaps with the kind of thinking you described earlier. What would happen if this trend continues until eventually whatever veil has been up is gone?
+All right. When I began the hour, I said, "What if whatever is causing this, whether it's a shift in frequencies, modern electronics beginning to change the frequency rate that we see, as suggested by that incredibly good letter that's now up on my website, by the way?" Read it, folks. You know, it's a... it's interesting to sort of roll over in your mind, perhaps with the kind of thinking you described earlier. What would happen if this trend continues until eventually whatever veil has been up is gone?
 
 [01:34:10] Morgan Spence:  
-Well, you know what's interesting. I think that it's going to happen gradually, only simply because we're increasing our electromagnetic fields gradually. You know, the energy we're using more and more of is happening gradually, and you know, interestingly, now with our power problems, you may actually see the phenomenon slow down a bit because people are trying to use less electricity. That will be an interesting thing to track.
+Well, you know what's interesting? I think that it's going to happen gradually only simply because we're increasing our electromagnetic fields gradually. You know, the energy we're using more and more of is happening gradually, and you know, interestingly, now with our power problems, you may actually see the phenomenon slow down a bit because people are trying to use less electricity. That will be an interesting thing to track.
 
 [01:34:35] Art Bell:  
-It would,
+It would.
 
 [01:34:36] Morgan Spence:  
 And maybe a difficult thing to track, but interesting nonetheless. And then it's important to understand that I don't think it's going to happen all at once, you know, because I think it's quickening.
 
 [01:34:48] Art Bell:  
-So then, there's this quickening. The societal impact then will be sort of the slow, slowly boiling frog. We will hardly notice it.
+So then, there's this quickening. The societal impact then will be sort of the slow... slowly boiling frog. We will hardly notice it.
 
 [01:34:57] Morgan Spence:  
 Sure, exactly.
@@ -1130,7 +1130,7 @@ Absolutely, there could be many things, and anything from solar flares, which ha
 Yes,
 
 [01:35:43] Morgan Spence:  
-And to any sort of change, you know, a change in polarity, the polar shift, and whatnot. It could be anything, and I actually believe it's a variety of things, and I don't believe we would we will ever be able to identify every single one of them.
+And to any sort of change, you know, a change in polarity, the polar shift, and whatnot. It could be anything, and I actually believe it's a variety of things, and I don't believe we would... we will ever be able to identify every single one of them.
 
 [01:35:59] Art Bell:  
 So then we can't exactly know how quickly it's going to increase.
