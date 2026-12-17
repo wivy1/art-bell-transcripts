@@ -953,7 +953,7 @@ From southern New Mexico.
 Yes.
 
 [00:49:23] Gregg Braden:  
-And I'm speaking to you from the mountains of northern New Mexico this evening, and you know I sense you might ask a question like that. Is I was listening to the introduction, and I think before we even get into this, Art, we're just going to cover so much material over these next few hours. I just like to make a statement about context-the context within which all of these mysteries are unfolding in our lives and many of the programs of previous guests. Almost universally, ancient texts and traditions say that this is a very unique time in human as well as cosmic history.
+And I'm speaking to you from the mountains of northern New Mexico this evening, and you know I sense you might ask a question like that as I was listening to the introduction, and I think before we even get into this, Art, we're just going to cover so much material over these next few hours. I'd just like to make a statement about context-the context within which all of these mysteries are unfolding in our lives and many of the programs of previous guests. Almost universally, ancient texts and traditions say that this is a very unique time in human as well as cosmic history.
 
 [00:50:01] Art Bell:  
 Why? And why is it unique? It's 2001, and that's unique because it was made that way by a novel and a motion picture, and so I guess we all have great expectations.
@@ -965,19 +965,19 @@ Well, we you know the texts and many ancient indigenous traditions, Mayan, Egypt
 It is true.
 
 [00:50:53] Gregg Braden:  
-Solar burst, magnetic flips, magnetic declines.
+Solar bursts, magnetic flips, magnetic declines.
 
 [00:50:59] Art Bell:  
 So much so, Gregg, that our greatest minds-you know, our greatest theoretical physicists-are having to reevaluate very quickly what they think might be true.
 
 [00:51:09] Gregg Braden:  
-Well, certainly, and I've had the honor to share the stage with some of those physicists at conferences in the last few months, Michio Kaku, to mention.
+Well, certainly, and I've had the honor to share the stage with some of those physicists at conferences in the last few months, Michio Kaku, to mention-
 
 [00:51:17] Art Bell:  
 Yeah, they're scrambling.
 
 [00:51:18] Gregg Braden:  
-Well, well, they are. And so, the context-there is a framework in other traditions that allow for the kinds of phenomena we're seeing. Our Western tradition never really allowed for that. So, to us, and to science, you know, science is relatively new. It's only three or four hundred years old. The scientific method. So, to our science, these events don't really have a frame of reference. On the one hand, and when we look at other traditions, there is a frame of reference, and the bottom line is that this is a time of great change. It's an opportunity for us to know who we are, how we relate to creation, our origins, our capabilities, the capabilities, the latent capabilities that live within our bodies, and it's within that context that we're seeing the phenomenon, such as the crop circles. So I wanted to say that this is kind of a foundation that we'll tie back into.
+Well, well, they are. And so, the context-there is a framework in other traditions that allow for the kinds of phenomena we're seeing. Our Western tradition never really allowed for that. So, to us, and to science, you know, science is relatively new. It's only three or four hundred years old. The scientific method. So, to our science, these events don't really have a frame of reference on the one hand. And when we look at other traditions, there is a frame of reference, and the bottom line is that this is a time of great change. It's an opportunity for us to know who we are, how we relate to creation, our origins, our capabilities, the capabilities, the latent capabilities that live within our bodies, and it's within that context that we're seeing the phenomenon, such as the crop circles. So I wanted to say that this is kind of a foundation that we'll tie back into.
 
 [00:52:10] Art Bell:  
 All right. By the way, our website is really experiencing just unprecedented amounts of traffic right now, and so before we call for people to look at any images, let us wait until I get word that we can do that again. Right now,
@@ -1013,13 +1013,13 @@ In fields where they hadn't been only six hours earlier, over 500 per month in E
 Gregg, what was it like in those circles?
 
 [00:53:20] Gregg Braden:  
-We were among our one particular one. We were with Colin Andrews and many of the researchers were there at the conference. There was one field. We were standing in the field at sunset, about 8:30 in the evening. There were no glyphs there, and by 5:00 a.m. the next morning, there was a glyph two football fields long. The and we were some of the first there. Is why I'm mentioning this. So it hadn't been trampled down yet.
+We were among our one particular one. We were with Colin Andrews and many of the researchers were there at the conference. There was one field. We were standing in the field at sunset, about 8:30 in the evening. There were no glyphs there, and by 5:00 a.m. the next morning, there was a glyph two football fields long. And we were some of the first there, is why I'm mentioning this. So it hadn't been trampled down yet.
 
 [00:53:45] Art Bell:  
 Well, when you did get there, were there any signs that you saw of human activity that produced it?
 
 [00:53:52] Gregg Braden:  
-Absolutely not. We, you know, there were no. When you walk through those fields, I mean, even one person, a single time, you leave a path of broken stalks, there were no paths like that. And the stalks themselves within the glyphs are generally not broken. This is what's so interesting. They are gently bent at between a forty-five and a ninety-degree angle. They are not broken. They'll still grow. They'll still produce their fruit, and they are interwoven together. They are not simply lying down. They're actually woven together in a way that is just-it's amazing to be able to see it. The seeds are from these glyphs are different. They have different properties from the seeds outside the glyphs for about ninety days after the glyph is formed. We don't longer call them crop circles because they're so complex.
+Absolutely not. We, you know, there were no. When you walk through those fields, I mean, even one person, a single time, you leave a path of broken stalks, there were no paths like that. And the stalks themselves within the glyphs are generally not broken. This is what's so interesting. They are gently bent at between a forty-five and a ninety-degree angle. They are not broken. They'll still grow. They'll still produce their fruit, and they are interwoven together. They are not simply lying down. They're actually woven together in a way that is just-it's amazing to be able to see it. The seeds from these glyphs are different. They have different properties from the seeds outside the glyphs for about ninety days after the glyph is formed. We no longer call them crop circles because they're so complex.
 
 [00:54:45] Art Bell:  
 Yes,
