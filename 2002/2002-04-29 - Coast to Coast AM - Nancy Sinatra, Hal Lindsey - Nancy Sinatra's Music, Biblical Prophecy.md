@@ -212,7 +212,7 @@ Sure, you can't know how important that is.
 The 11th Cavalry? You mean?
 
 [00:16:25] Art Bell:  
-No, I mean what you did. I mean what it does for morale. I mean you just believe what it does for morale.
+No, I mean what you did. I mean what it does for morale. I mean you just can't believe what it does for morale.
 
 [00:16:33] Nancy Sinatra:  
 Yeah, I believe it, and it was important to me to help out. My whole generation was involved in one way or another, you know, either running off to Canada to hide, or being drafted, or joining up.
@@ -314,7 +314,7 @@ Right away. Absolutely. Hold on, we're here at the bottom of the hour. Just incr
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:29:15] Art Bell:  
-Of course, this was a number one record, solid Chris Nash number one record. And I wonder if you can remember where it was last used and what ad agency used this record. Do you remember? This is a test. We'll have the answer in a moment.
+Of course, this was a number one record, solid smash number one record. And I wonder if you can remember where it was last used and what ad agency used this record. Do you remember? This is a test. We'll have the answer in a moment.
 
 [00:31:34] Art Bell:  
 Nancy Sinatra's new CD is California Girl. One of the songs is California Dreamin'. That song, I was working for ITT in Nutley, New Jersey, one day waiting for a bus, and it was snowing. You know, it was cold as hell in New Jersey and snowing, and I heard California Dreamin'. And I, you know, real young at the time, I said the hell with this, and I quit and I went to California. That song actually took me to California. Nancy, welcome back.
@@ -1709,7 +1709,7 @@ Well, that's true. The only difference, though, is it's very explicit how this t
 Yeah, it's good point. Nuclear weapons,
 
 [03:35:59] Hal Lindsey:  
-And it that we're translated without seeing physical death.
+And it also says that we're translated without seeing physical death.
 
 [03:36:05] Art Bell:  
 All right, first time caller line. You're on the air with Hal Lindsey. Good morning. Hello. Hello.
@@ -1886,7 +1886,7 @@ And yet, let you know, we don't have to go too far out into space to be aware of
 There are also discoveries being made here on Earth right now at an incredibly rapid pace. Underwater cities that may be as far as 2,200 feet under the water off the coast of Cuba, off India, Okinawa, all over the world, Egypt too, in India. I mean, just all over the world. Yes, off Egypt as well. That may lead some to believe that, gosh, the history as we thought it was isn't. How was to put it?
 
 [03:47:00] Hal Lindsey:  
-It's true, and I believe that that that is true.
+It's true, and I believe that that is true.
 
 [03:47:04] Art Bell:  
 You do,
