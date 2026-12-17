@@ -1474,7 +1474,7 @@ Gustnado, located at the leading edge of a thunderstorm or just in front of it. 
 Okay, are we perhaps overdue for a major, very deadly weather event? It's been so quiet, but quiet and weird. I mean, what did they say, Minnesota? 90 degrees today or something like that, Minnesota? That's a that's insane.
 
 [01:16:49] Warren Faidley:  
-Well, and we took the break there, I was looking at some of the forecasts for today. Now, I guess it was tomorrow, just a little bit ago, but for Tuesday, and you know, there is a risk up there of severe weather. And you figure with these winds heading up in that direction, and the dew point's a little bit higher, and those higher temperatures, something's going to give. So, if you live up in that part of the country, you might want to keep an eye on the weather tomorrow.
+Well, and we took the break there, I was looking at some of the forecasts for today. Now, I guess it was tomorrow, just a little bit ago, but for Tuesday, and you know, there is a risk up there of severe weather. And you figure with these winds heading up in that direction, and the dew points are a little bit higher, and those higher temperatures, something's going to give. So, if you live up in that part of the country, you might want to keep an eye on the weather tomorrow.
 
 [01:17:11] Art Bell:  
 You wouldn't likely take a trip based on what you know tonight, unless of course you're doing the program, so you can't do it. But I mean, seeing that would that cause you to get on a plane and go?
@@ -1531,7 +1531,7 @@ Yeah, but you're a good example of somebody who's been able to chase his dream a
 That's true, but you know, I'm not a scientist. Although I do admire the science of it immensely, it just doesn't attract. Meteorology, it doesn't attract. I think the most brilliant the large pools of brilliant people. Although it certainly has a few people, but many people who are gifted, but it doesn't attract the kind of people I think who are looking for money.
 
 [01:21:57] Art Bell:  
-I just can't figure that. I mean, it has one of the most profound effects on our planet. It makes or breaks insurance companies. It affects economies of entire nations and parts of the world. It just doesn't make sense. I mean, it's what's all around us.
+I just can't figure that. I mean, it has one of the most profound effects on our planet. It makes or breaks insurance companies. It affects the economies of entire nations and parts of the world. It just doesn't make sense. I mean, it's what's all around us.
 
 [01:22:14] Warren Faidley:  
 Well, you know, weather forecasting has come along very slow. We have things now called atmospheric profilers, which are Doppler radars that point vertically, so you can actually tell the wind speeds if you have the right configuration. You can actually tell which way the winds are blowing without sending up the standard. You know, everyone's probably, most people have seen the weather balloons that they release to gather data as they go up to the atmosphere.
@@ -1564,7 +1564,7 @@ I think I remember which one it is, even though it's this late.
 It almost looks like there's three other tornadoes visible, or three other little arms that could be tornadoes or part of the. I can't quite make out the configuration of what I'm seeing. It's very interesting.
 
 [01:25:59] Warren Faidley:  
-Okay, yeah, this is someone earlier had emailed you about the 1999 outbreak in Oklahoma, and this one of the tornadoes from that day of a western storm.
+Okay, yeah, this is someone earlier had emailed you about the 1999 outbreak in Oklahoma, and this is one of the tornadoes from that day of a western storm.
 
 [01:26:09] Art Bell:  
 Holy smokes!
@@ -1687,7 +1687,7 @@ Absolutely.
 And then I've got contact data.
 
 [01:32:42] Warren Faidley:  
-And next thing should be the severe weather outlook.
+And the next thing should be the severe weather outlook.
 
 [01:32:45] Art Bell:  
 Ah, let's see.
@@ -1921,7 +1921,7 @@ Oh yeah, yeah. I mean, it's I'm able to download now full color radar. I'm not g
 So the people in Minnesota, as a general precaution, with this sort of thing, should be battening down the hatches, huh?
 
 [01:48:04] Warren Faidley:  
-I would definitely say you bring in the lounge chairs and anything loose out there that might fly around tomorrow. And again, it could change. You know, I've seen many days like this when you think, "All heck's going to break loose,"
+I would definitely say you bring in the lounge chairs and anything loose out there that might fly around tomorrow. And again, it could change. You know, I've seen many days like this when you think, "Oh, heck's going to break loose,"
 
 [01:48:15] Art Bell:  
 And it doesn't.
