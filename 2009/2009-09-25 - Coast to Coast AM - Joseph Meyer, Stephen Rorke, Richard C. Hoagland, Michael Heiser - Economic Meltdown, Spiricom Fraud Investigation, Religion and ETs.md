@@ -11,7 +11,7 @@ Now let me warn you: if we will probably remain on the air, but if we have a pow
 
 Aside from that, what do you have to look forward to tonight? A really, really, really good show. As you know, the in the first hour, the G meeting is going on or was going on, right, in Pittsburgh. I think the president said that he averted, or we have averted, you know, catastrophe economically. That remains to be seen, in my opinion. But it was a good pronouncement at the G20. Now I'm going to have a in the first hour a one G meeting. That means one guy. The one guy is very interesting, though. His name is Joe Meyer, and I had him on the air May 1st of 2004. I want you to, I kind of want you to listen very carefully for a moment. Back on May 1st of 2004, Joe Meyer came on the program with me and said some of the following. Joe Meyer is an arbitrator and mediator for the Nasdaq and New York Stock Exchange. He discussed the probability on that day of a worldwide financial meltdown looming in our future. It's back in 2004, right? What could be some of the contributing factors of the coming economic Armageddon? His words: "Consumer debt is a big problem," said Meyer on my program. Currently, we now have an outstanding consumer credit of $9.3 trillion, according to Meyer. The average debt load per household is about $18,700. That's for each house, each family, and 18% of a household's net income is used to pay down the debt. The total debt of America is 31 trillion, despite this huge debt load. Back then, it was huge, right? Foreign countries continue to invest in U.S. Treasury bonds. However, Meyer warned, if foreigners stop purchasing our bonds, it would be literally impossible to finance our budgetary deficits. Bond prices would be significantly hindered, which would in turn panic equity and housing markets. This could, in Meyer's opinion, cause banks to call in mortgage house loans. Duh, would have to be paid off immediately or face foreclosure. The tough job market is also a source of concern for Meyer. He went on to explain that the U.S. has lost 2.7 million manufacturing jobs in the last three years. Said that only 10% of the American workforce is in manufacturing at all. Sharp decrease from 25% during the '50s and '60s. Many of these jobs going to China and other parts of the world. Then he went on to talk about China. Cited some pretty interesting stats. China, he said, then consume consumes 40% of the world's cement. I didn't know that. Well, I guess I did. I did the show. 27% of its steel, 7% of oil production. Meyer-that'd be a lot more now. Meyer said oil consumption in China increased by 30% in one year alone. So look, that's what he said on May first of 2004. So when somebody hits it on the nail, hits the nail on the head like that, you better damn well listen to them when they come back to talk to you after what they predicted would occur occurs, and that's what you're going to hear in a moment. So, in a moment, ladies and gentlemen, a return of the great master predictor Joe Meyer. We'll be right back.
 
-This is funny, Ted in Michigan, Mattawan, Michigan. Never heard of it. Anyway, Ted says, " Oh my," referring to the picture of the two gals on the website. My wife and our au pair, if you will. Yaya, they're called here. She takes care of Asia and cleans here. Ted says, " Oh my, that daughter of yours is really growing up. Wow, seems like only yesterday she was just a baby. She's going to be a real heartbreaker, Art." That is our yaya. That's our live-in yaya, and her name is Anna Lynn. And by the way, guys, she's single, so just a word to the interested. Right now, turning to my 1G guy, we're going to find out. I mean, he did predict exactly what happened, virtually exactly what happened. It may have been even a little worse. So, I have a million questions for Joe Meyer. Joe, welcome back to Coast to Coast AM.
+This is funny, Ted in Michigan, Mattawan, Michigan. Never heard of it. Anyway, Ted says, "Oh my," referring to the picture of the two gals on the website. My wife and our au pair, if you will. Yaya, they're called here. She takes care of Asia and cleans here. Ted says, "Oh my, that daughter of yours is really growing up. Wow, seems like only yesterday she was just a baby. She's going to be a real heartbreaker, Art." That is our yaya. That's our live-in yaya, and her name is Anna Lynn. And by the way, guys, she's single, so just a word to the interested. Right now, turning to my 1G guy, we're going to find out. I mean, he did predict exactly what happened, virtually exactly what happened. It may have been even a little worse. So, I have a million questions for Joe Meyer. Joe, welcome back to Coast to Coast AM.
 
 [00:08:57] Joseph Meyer:  
 Good evening, Art. Thank you, and Coast to Coast for having me. It's always a pleasure to visit with you and your listening audience.
@@ -32,7 +32,7 @@ Yes.
 And kaboom, down it went. Now, the obvious big question right now is, to me, the first one is: Are we waiting for another wave of the tsunami?
 
 [00:10:37] Joseph Meyer:  
-I think we are waiting for another wave of the tsunami, and I think you're absolutely right when you draw the comparison between what we witnessed in the crash of 1929. The crash, as you know, took place in October, and then the market rallied from November 1929 through April of 1930, and it recovered over 50 percent of the prior decline. And ironically, the rally lasted, Art, about seven months. And if you look at the rally we have here, you know, we started the rally from around 6470, and we're right around 9,600 as of the close tonight in the Dow, so we have rallied about 64% from the previous lows, and very coincidentally, the rally now is six months old. So I think there are some very eerie similarities between what we witnessed in 1929 through April 1930, and more importantly, what we're witnessing here with this current rally. I believe once this rally is complete, this market at an absolute minimum will go all the way back down and retest 6,470. I tend to believe 6,470 will be violated, and I have two bear market targets that I'd like to share with your listening audience, that I think have a very high probability of occurring, if we violate 6470 in the Dow, the next meaningful support would be 4123, and then if that were to give way, I would then be looking at a final panic bottom around 2450 in the Dow.
+I think we are waiting for another wave of the tsunami, and I think you're absolutely right when you draw the comparison between what we witnessed in the crash of 1929. The crash, as you know, took place in October, and then the market rallied from November 1929 through April of 1930, and it recovered over 50% of the prior decline. And ironically, the rally lasted, Art, about seven months. And if you look at the rally we have here, you know, we started the rally from around 6470, and we're right around 9,600 as of the close tonight in the Dow, so we have rallied about 64% from the previous lows, and very coincidentally, the rally now is six months old. So I think there are some very eerie similarities between what we witnessed in 1929 through April 1930, and more importantly, what we're witnessing here with this current rally. I believe once this rally is complete, this market at an absolute minimum will go all the way back down and retest 6,470. I tend to believe 6,470 will be violated, and I have two bear market targets that I'd like to share with your listening audience, that I think have a very high probability of occurring, if we violate 6470 in the Dow, the next meaningful support would be 4123, and then if that were to give way, I would then be looking at a final panic bottom around 2450 in the Dow.
 
 [00:12:23] Art Bell:  
 Oh my God, you know, oh my God, nobody even wants to think about that. You really think? I, I'll tell you what, Joe, that's so disconcerting. If you would attach some probability numbers to a second tsunami wave hitting it all, and then your various scenarios. What are the probabilities of that? So we understand.
@@ -56,13 +56,13 @@ Very true.
 It's awful, absolutely awful in Las Vegas. I know. So, so if you look at the market, the stock market, it does look pretty good. I mean, it does look like green shoots, but for some reason, the jobs aren't yet really coming with it in a lot of places. And is that because of our a lack of a manufacturing base, Joe, or why?
 
 [00:16:01] Joseph Meyer:  
-Well, we've decimated our manufacturing base, and the last decent paying jobs that we had in America were in the automotive sector. And I don't have to tell you what has gone on in automotive. People fail to understand. General Motors was the fourth largest bankruptcy on record. You had number one Lehman Brothers, number two, I believe, was Washington Mutual, and then WorldCom. So we've witnessed our three of the largest bankruptcies in history, and they've occurred within the last year. And to me, that's very disconcerting, and it tells me there's a lot more pain ahead of us. I think when you take a look at the amount of debt that's built up in the system, I think when you talk about corporate debt and you talk about consumer debt, and more importantly, the very lowly savings rate that we've had for a number of years, and then you take a look at unemployment and the statistics that tell us how long people have been out of work, and more importantly, what's the true unemployment number if we count all the people that have given up looking for a job. I tend to believe it's around 16 or 17%.
+Well, we've decimated our manufacturing base, and the last decent paying jobs that we had in America were in the automotive sector. And I don't have to tell you what has gone on in automotive. People fail to understand. General Motors was the fourth largest bankruptcy on record. You had number one Lehman Brothers, number two, I believe, was Washington Mutual, and then WorldCom. So we've witnessed our three of the largest bankruptcies in history, and they've occurred within the last year. And to me, that's very disconcerting, and it tells me there's a lot more pain ahead of us. I think when you take a look at the amount of debt that's built up in the system, I think when you talk about corporate debt and you talk about consumer debt, and more importantly, the very lowly savings rate that we've had for a number of years, and then you take a look at unemployment and the statistics that tell us how long people have been out of work, and more importantly, what's the true unemployment number if we count all the people that have given up looking for a job? I tend to believe it's around 16 or 17%.
 
 [00:17:18] Art Bell:  
 It probably is because I know it was there was always sort of a hidden number anyway, and so it's got to be bigger right now. People have given up that kind of thing. All right. What about foreclosures? If this second wave comes, already the pain has been very, very deep. So many people have lost value in their homes, and then other people have just plain lost their homes altogether. If a second wave comes, what to expect?
 
 [00:17:44] Joseph Meyer:  
-Well, I think when you talk about mortgage foreclosures, we have five states that have the highest mortgage foreclosures, and I'll name them very quickly for your listening audience. They would be number one, California; number two, Florida; number three, Arizona; number four, Nevada, and number five, the state of Illinois. But when you take a look at 60 percent of all mortgage foreclosures are centered around in those five states. And then when you talk about the highest number of adjustable rate mortgages, those would be in the state of California. And the reason I believe we have a second tsunami wave ahead of us is there's $350 billion in adjustable rate mortgages in the state of California that are going to reset in 2010 and 2011.
+Well, I think when you talk about mortgage foreclosures, we have five states that have the highest mortgage foreclosures, and I'll name them very quickly for your listening audience. They would be number one, California; number two, Florida; number three, Arizona; number four, Nevada, and number five, the state of Illinois. But when you take a look at 60% of all mortgage foreclosures are centered, Art, in those five states. And then when you talk about the highest number of adjustable rate mortgages, those would be in the state of California. And the reason I believe we have a second tsunami wave ahead of us is there's $350 billion in adjustable rate mortgages in the state of California that are going to reset in 2010 and 2011.
 
 [00:18:33] Art Bell:  
 Wow!
@@ -83,7 +83,7 @@ Now, everybody's expecting a wave of inflation to be somewhere ahead of us. If t
 Well, I think the biggest surprise moving forward, Art, is not only how long interest rates have stayed at these very low levels, but more importantly, when interest rates start to move up. I think the surprise is going to be how quickly rates rise, and more importantly, how high they go on this cycle. I think we'll very easily go over 10% on the prime rate, and possibly even higher. So I believe, with all the money that's been pumped into the system, and you're absolutely right, it's trillions of dollars. Very little of that has trickled down to the consumer. The trillions of dollars went into the banking system. It went into Wall Street. And what is ironic, banks are refusing to lend even to credit-worthy borrowers. But more importantly, when we talk about quickly job losses, where are they continuing and worsening? There's three sectors of the economy that continue to be in trouble. That's construction, manufacturing, and banking. Now, couple that with we've had 125 banks fail in the United States since the crisis began, we had 3 in 2007. I think we had 26 more in 2008, and so far we've had 95 in 2009. So we're continuing to see banks fail on a regular basis. So it's not over.
 
 [00:20:30] Art Bell:  
-No, all right. Joe Meyer is my guest. Scary stuff, as scary as it gets. Anything we cover, frankly. I'm Art Bell from Manila, Philippines. Storm ravaged Manila, Philippines. It's incredible here. If you get an opportunity to go to `coasttocoastam.com`, take a look at the photographs I put up from taken from my nineteenth floor window of the streets below us. Waist high water, unbelievable. We've been through typhoons here, and we've never seen anything like it. All right, listen. Coming up Saturday night is Ian Punnett, and he's here to tell us what's coming. Ian,
+No, all right. Joe Meyer is my guest. Scary stuff, as scary as it gets. Anything we cover, frankly. I'm Art Bell from Manila, Philippines. Storm ravaged Manila, Philippines. It's incredible here. If you get an opportunity to go to `coasttocoastam.com`, take a look at the photographs I put up from taken from my 19th-floor window of the streets below us. Waist high water, unbelievable. We've been through typhoons here, and we've never seen anything like it. All right, listen. Coming up Saturday night is Ian Punnett, and he's here to tell us what's coming. Ian,
 
 [00:21:08] Ian Punnett:  
 I saw the pictures taken from the Philippines, but I was more curious about who that woman was with your wife in the photograph. Did you already explain that?
@@ -137,10 +137,10 @@ Way down, and now it's what hovering in the 70s somewhere.
 It's hovering right around $66 a barrel.
 
 [00:27:01] Art Bell:  
-Sixty-six, okay. Where are we headed with that? I suppose it'll track in this area until the second tsunami.
+$66, okay. Where are we headed with that? I suppose it'll track in this area until the second tsunami.
 
 [00:27:11] Joseph Meyer:  
-Well, I believe we will see higher prices. We will see a second tsunami. People have to realize oil follows a thirty-year cycle. We had highs 1860, 1890, 1920, 1950, 1980, and we have another new high projected for oil in 2010. And I do believe it will exceed the previous high of $150 a barrel.
+Well, I believe we will see higher prices. We will see a second tsunami. People have to realize oil follows a 30-year cycle. We had highs 1860, 1890, 1920, 1950, 1980, and we have another new high projected for oil in 2010. And I do believe it will exceed the previous high of $150 a barrel.
 
 [00:27:38] Art Bell:  
 Gasoline lines in America, all across America.
@@ -218,7 +218,7 @@ Well, as you know, silver in the Latin American countries is looked upon as bein
 Okay, and again, for those who watch the market, coming back to that, when are we going to see it with this tsunami wave coming? When are we going to see the market turn south? Can you come up with what you think is a fairly solid date or guess?
 
 [00:38:12] Joseph Meyer:  
-Well, I think, Art, to answer that question, the biggest declines historically in the market have occurred in two months. They've either been May or October. So I tend to believe the market could very well stay up through the month of October. I think we could very well possibly trade to 10,000 or somewhat higher. But I think once the rally is exhausted, I think we will see a reversal of prices. I tend to believe the first meaningful day down, the Dow will fall a thousand points. I think when we see that, it will be too late to get out. I think people have to sell into the rally, they have to raise some cash, and they have to reduce their exposure in this bear market. This is a generational bear market. Few will survive this without a meaningful plan.
+Well, I think, Art, to answer that question, the biggest declines historically in the market have occurred in two months. They've either been May or October. So I tend to believe the market could very well stay up through the month of October. I think we could very well possibly trade to 10,000 or somewhat higher. But I think once the rally is exhausted, I think we will see a reversal of prices. I tend to believe the first meaningful day down, the Dow will fall 1,000 points. I think when we see that, it will be too late to get out. I think people have to sell into the rally, they have to raise some cash, and they have to reduce their exposure in this bear market. This is a generational bear market. Few will survive this without a meaningful plan.
 
 [00:39:02] Art Bell:  
 Oh my God, Joe! We have done it in an hour. Do you have a website or a book you'd like to sell? Yeah, go ahead.
@@ -310,7 +310,7 @@ So what you'll what we'll do, I suppose, is reflect upon some of the sound clips
 Do you have any proof beyond that-that that in fact was what was going on?
 
 [00:52:36] Stephen Rorke:  
-No, this is circumstantial because the video tapes from the Metascience archives are all filmed from behind with O'Neil standing at the equipment. We don't see O'Neil's mouth moving. We see hand gestures. We hear sounds. It is kind of compelling to note, though, that on the one-inch broadcast reels that I have transferred, it's interesting to note that when the sound and visuals are precisely linked up, instead of some of this very generationally distant stuff available on the web. Sometimes O'Neil's hand gestures don't match his speech. He's actually making hand gestures when Dr. Mueller speaking, which is a little bit odd. It only happens once or twice. But again, the issue of technological opacity-in other words, it's like a black box technology. O'Neil didn't let folks know really what was in the Spiricom. He released block diagrams, which you know is very different from schematics.
+No, this is circumstantial because the video tapes from the Metascience archives are all filmed from behind with O'Neil standing at the equipment. We don't see O'Neil's mouth moving. We see hand gestures. We hear sounds. It is kind of compelling to note, though, that on the one-inch broadcast reels that I have transferred, it's interesting to note that when the sound and visuals are precisely linked up, instead of some of this very generationally distant stuff available on the web. Sometimes O'Neil's hand gestures don't match his speech. He's actually making hand gestures when Dr. Mueller's speaking, which is a little bit odd. It only happens once or twice. But again, the issue of technological opacity-in other words, it's like a black box technology. O'Neil didn't let folks know really what was in the Spiricom. He released block diagrams, which you know is very different from schematics.
 
 [00:53:44] Art Bell:  
 Oh sure.
@@ -382,7 +382,7 @@ Well, I think if we were to play a track where perhaps
 Hold on before you play a track, just consider this intellectually: an artificial larynx. If you were trying to communicate with the dead and you were getting a response, channeling that response through an artificial larynx would be-I don't know-it seems like an obvious thing you would attempt or experiment with. Is that a fair comment?
 
 [01:02:05] Stephen Rorke:  
-Well, yes. Then that's why Metascience was in possession of it, and ultimately O'Neil came to be in possession of it. However, it needs to be noted that O'Neil did not include this in any way in any of his schemat, any of his block drawings. He never conceded to having it. The only reason I know this is because having access, unfettered access to the primary source materials, I find old manuals where on page thirty-two it used to say the Spiricom manual, which I know you have, the original manual, first edition, stated plainly that the equipment involved a, I should say, Metascience was in possession of this electrolarynx device. The manifest, in other words, the list of all the technologies that were packed up from O'Neil's home when he was instituted. That list also includes this electrolarynx. So there appears to be O'Neil attempting to hide the fact he had it when documents show he did, and of course the Spiricom tapes sound exactly like an electrolarynx. So I know that doesn't exactly mean case closed, and I don't mean to make this out to be anticlimactic. I still study the Spiricom case. In fact, I've decided to do so, really based on the fact that there are so many potential psychological operation models I'm willing to consider because of the background of William O'Neil. I'm willing to consider, you know, was this a man who was insane and drawn to this, or was he a man who came to it sane and this drove him mad? Could it be a psychological operation, something on the level of, you know, the Paul Bennewitz incident, as you know, with Richard Doty conspiring to drive this man insane because he had some knowledge about a secret test occurring?
+Well, yes. Then that's why Metascience was in possession of it, and ultimately O'Neil came to be in possession of it. However, it needs to be noted that O'Neil did not include this in any way in any of his schemat, any of his block drawings. He never conceded to having it. The only reason I know this is because having access, unfettered access to the primary source materials, I find old manuals where on page 32 it used to say the Spiricom manual, which I know you have, the original manual, first edition, stated plainly that the equipment involved a, I should say, Metascience was in possession of this electrolarynx device. The manifest, in other words, the list of all the technologies that were packed up from O'Neil's home when he was instituted. That list also includes this electrolarynx. So there appears to be O'Neil attempting to hide the fact he had it when documents show he did, and of course the Spiricom tapes sound exactly like an electrolarynx. So I know that doesn't exactly mean case closed, and I don't mean to make this out to be anticlimactic. I still study the Spiricom case. In fact, I've decided to do so, really based on the fact that there are so many potential psychological operation models I'm willing to consider because of the background of William O'Neil. I'm willing to consider, you know, was this a man who was insane and drawn to this, or was he a man who came to it sane and this drove him mad? Could it be a psychological operation, something on the level of, you know, the Paul Bennewitz incident, as you know, with Richard Doty conspiring to drive this man insane because he had some knowledge about a secret test occurring?
 
 [01:04:07] Art Bell:  
 Did O'Neil, prior to his death, ever admit, even when institutionalized, that he had faked any of this?
@@ -418,16 +418,16 @@ Well, you'd be surprised.
 No, I wouldn't.
 
 [01:10:25] Stephen Rorke:  
-Well, you probably wouldn't be. But really, there was a power grab at the end of Meek's life for who was going to take over control of the Metascience Foundation because of this really this coveted position of president of the organization that was responsible for the Spiricom. Again, Spiricom, you cannot underestimate the role it played as the foundational ethos of the entire technological paranormal mediumship movement. This Frank's box, this the telephone to the dead. Chris Moon is running around charging people by the hour for all of these things are predicated upon the Spiricom. Well, I mean, you could go further back, I guess, if you look at the birth of ITC with that Scientific American article regarding Edison's attempt to communicate with the dead. But really, it's anchored more in the contemporary story of Spiricom.
+Well, you probably wouldn't be. But really, there was a power grab at the end of Meek's life for who was going to take over control of the Metascience Foundation because of this really this coveted position of president of the organization that was responsible for the Spiricom. Again, Spiricom, you cannot underestimate the role it played as the foundational ethos of the entire technological paranormal mediumship movement. This Frank's box, this the telephone to the dead. Chris Moon is running around charging people by the hour for it. All of these things are predicated upon the Spiricom. Well, I mean, you could go further back, I guess, if you look at the birth of ITC with that Scientific American article regarding Edison's attempt to communicate with the dead. But really, it's anchored more in the contemporary story of Spiricom.
 
 [01:11:29] Art Bell:  
 All right, let's go ahead, and I know you've got a couple of clips, and you know they'll, I think, play them at the network for us. So, if you would tell them what you would like, what are we going to be playing?
 
 [01:11:42] Stephen Rorke:  
-Well, I think for the sake of the audience, because if they heard anything online that wasn't at Spiricom's study, they've heard probably audio that was degraded, thrice removed, and generationally distant, and it's really grating and difficult to listen to as it is, but the newly discovered Spiricom audio is a level of clarity. I know you'll be excited about, and I'd be pleased to share the entirety of the new audio with you, and perhaps see what you find in it. But track three is about fifty seconds long, and it shows the quality of the newly discovered Spiricom audio from the Metascience Archives.
+Well, I think for the sake of the audience, because if they heard anything online that wasn't at Spiricom Study, they've heard probably audio that was degraded, thrice removed, and generationally distant, and it's really grating and difficult to listen to as it is, but the newly discovered Spiricom audio is a level of clarity. I know you'll be excited about, and I'd be pleased to share the entirety of the new audio with you, and perhaps see what you find in it. But track 3 is about 50 seconds long, and it shows the quality of the newly discovered Spiricom audio from the Metascience Archives.
 
 [01:12:20] Art Bell:  
-Well, I know some of the audience is going to recall the night that I played that forty minutes, which was pretty hard to listen to, but I couldn't avoid it. It was so fascinating. So, track three, you say, back at the network, go ahead and cue up, and let's play track three.
+Well, I know some of the audience is going to recall the night that I played that 40 minutes, which was pretty hard to listen to, but I couldn't avoid it. It was so fascinating. So, track three, you say, back at the network, go ahead and cue up, and let's play track 3.
 
 [01:12:38] William O'Neil (recording):  
 So I just turned the camera, TV camera on, sir.
@@ -528,7 +528,7 @@ Well, you have to realize we have we actually have quite a mix here. It's kind o
 Oh, yeah,
 
 [01:21:53] Michael Heiser (recording):  
-Yeah, two years ago actually, someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you almost two years ago now, and she told me when I heard that show, I said if I'm ever the head of this organization that I'm in now, I'm going to invite you know Mike Heiser to campus, and lo and behold, she became head of something called the Parkside Adult Student Alliance, and six or seven months ago, she sent me an email and invited me, and I thought that was great, you know, I accepted, but in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we're sitting there at dinner, the last night of Ancient Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of that. I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if we could get Richard Hoagland here and a few other people?" And here's the issue, you know, the whole thing about intersecting a religion with these questions, and she just went for it immediately.
+Yeah, two years ago actually, someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you almost two years ago now, and she told me that when I heard that show, I said if I'm ever the head of this organization that I'm in now, I'm going to invite you know Mike Heiser to campus, and lo and behold, she became head of something called the Parkside Adult Student Alliance, and six or seven months ago, she sent me an email and invited me, and I thought that was great, you know, I accepted, but in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner, the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of that. I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if we could get Richard Hoagland here and a few other people?" And here's the issue, you know, the whole thing about intersecting a religion with these questions, and she just went for it immediately.
 
 [01:23:17] Art Bell (recording):  
 Well, she's a very smart lady, Mike. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know, perhaps, perhaps so, and done in a clandestine way. Now, why, and why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to be have to be answered and resolved. But look, Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell. In other words, do you think extraterrestrial presence is a reality?
@@ -543,7 +543,7 @@ Then that's a no, isn't it? I mean, is that a no?
 It's an "I'm not sure."
 
 [01:24:42] Art Bell (recording):  
-It's okay. That's
+It's okay. That's it.
 
 [01:24:43] Michael Heiser (recording):  
 I need to be. I need to be persuaded, but I think it would be really neat.
@@ -564,7 +564,7 @@ Well, I think it depends on a couple things. I think it depends. I don't want th
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
 
 [01:26:09] Michael Heiser (recording):  
-All right. Well, here, like I've always come on the show and called myself the equal opportunity offenders. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings is real.
+All right. Well, here, like I've always come on the show and called myself the equal opportunity offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings is real.
 
 [01:26:24] Art Bell (recording):  
 Me too.
@@ -615,7 +615,7 @@ It says, big letters, Hollywood sign size, intervention by someone, some alien p
 There you are, Mike.
 
 [01:28:54] Michael Heiser (recording):  
-All right. Well, there's a large difference between human and humanoid. Richard, you use both terms
+All right. Well, there's a large difference between human and humanoid. Richard, you used both terms.
 
 [01:29:00] Richard C. Hoagland (recording):  
 Because if you actually look at the numbers and the biology people and their independent evolutionary statistics, even humanoid is impossible unless it's related.
@@ -699,7 +699,7 @@ But the question I ask myself, you know, in this issue or whatever issue, is wha
 Yeah.
 
 [01:32:39] Michael Heiser (recording):  
-Grammatically, you can have great stretches of time in which, okay, and again, this is all theoretical. I wasn't there, so I don't know. In which you have lots of things happening. So again, the only people.
+Grammatically, you can have great stretches of time in which, okay, and again, this is all theoretical. I wasn't there, so I don't know. In which you can have lots of things happening. So again, the only people.
 
 [01:32:53] Art Bell (recording):  
 I'm not sure what you just said. I mean,
@@ -711,7 +711,7 @@ Okay. What I'm saying is, see, I'm with literal people. Let me illustrate it. Le
 Day by day, it said what he did.
 
 [01:33:02] Michael Heiser (recording):  
-Okay, let me illustrate it with the first verse. Says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is bereshit. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
+Okay, let me illustrate it with the first verse. It says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is bereshit. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
 
 [01:33:34] Art Bell (recording):  
 But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this, that isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally
@@ -732,7 +732,7 @@ So we're talking about a political reality as opposed to a an academic or schola
 Yes, yes, and
 
 [01:34:02] Richard C. Hoagland (recording):  
-Who is the guy here on the panel who has done more politics on this than anybody else over the last twenty years? One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
+Who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years? One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
 
 [01:34:33] Michael Heiser (recording):  
 Yeah.
@@ -768,16 +768,16 @@ These people again asked really good questions, and wherever I wanted to go in t
 Yes,
 
 [01:36:10] Richard C. Hoagland (recording):  
-They would follow. And there didn't seem to be the castigation and the shame on you for thinking those outrageous.
+They would follow. And there didn't seem to be the castigation and the shame on you for thinking those outrageous thoughts.
 
 [01:36:18] Art Bell (recording):  
-Okay, but Richard, Did you-
+Okay, but Richard, did you-
 
 [01:36:20] Richard C. Hoagland (recording):  
 Data. We must factor that into this equation.
 
 [01:36:22] Art Bell (recording):  
-Okay, but fine. But did you really talk about the possibility that everything that they believe to be true? Sorry, Mike, because that's what they believe to be true is wrong. Did you hit him in the nose with that?
+Okay, but fine. But did you really talk about the possibility that everything that they believe to be true? Sorry, Mike, because that's what they believe to be true is wrong. Did you hit them in the nose with that?
 
 [01:36:36] Richard C. Hoagland (recording):  
 All right. How well do you know me? What do you think?
@@ -786,7 +786,7 @@ All right. How well do you know me? What do you think?
 I don't really know.
 
 [01:36:41] Richard C. Hoagland (recording):  
-Would I pull? Would I pull my punches if I could support it
+Would I pull? Would I pull my punches if I could support it?
 
 [01:36:44] Art Bell (recording):  
 In front of a bunch of fundamentalists, I'd sure pull one of mine.
@@ -801,16 +801,16 @@ You didn't.
 No, and I was invited back.
 
 [01:36:51] Art Bell (recording):  
-You hit him right in the nose with, "Look, everything you believe may be incorrect,
+You hit him right in the nose with, "Look, everything you believe may be incorrect."
 
 [01:36:56] Richard C. Hoagland (recording):  
-Incorrectly interpreted." That was my out. That we're not talking about there not being God and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
+Incorrectly interpreted. That was my out. That we're not talking about there not being God and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
 
 [01:37:14] Michael Heiser (recording):  
 See, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know, Richard's work is going to get criticized. It's been criticized. People don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to the church side of this is look, you know, you need to think more broadly than
 
 [01:38:15] Art Bell (recording):  
-By the way, Mike, I don't mean to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E T is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R G in Rockville, Maryland says, "Why is CBN receptive to Richard H? Because they put a human face on God and Satan. Why not Mars too?" In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's man, know, and they're pretty, pretty.
+By the way, Mike, I don't mean to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E T is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R G in Rockville, Maryland says, "Why is CBN receptive to Richard H? Because they put a human face on God and Satan. Why not Mars too?" In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's man, you know, and they're pretty, pretty.
 
 [01:39:02] Richard C. Hoagland (recording):  
 But isn't that what we've been saying for a while now? That the data indicates that Cydonia and Mars is somehow part of the family, the human family. And this is what, with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole ET UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
@@ -843,7 +843,7 @@ It's real simple.
 Either man and the
 
 [01:41:22] Michael Heiser (recording):  
-No. There's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal twenty four hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
+No. There's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal 24-hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
 
 [01:41:38] Art Bell (recording):  
 Boy, talk about having your cake and eating it too.
@@ -858,7 +858,7 @@ Ah yeah yeah. In other words, we were here with the dinosaurs, Mike. We were her
 No,
 
 [01:41:51] Art Bell (recording):  
-Six thousand years ago, Mike. Honest to God,
+6,000 years ago, Mike. Honest to God,
 
 [01:41:54] Michael Heiser (recording):  
 We don't care. We don't care about the people who will not go beyond the English Bible. Who will not think outside?
@@ -882,7 +882,7 @@ I get a lot of faxes, particularly after we do a show, of very dedicated, seriou
 Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was
 
 [01:42:51] Michael Heiser (recording):  
-Forty years ago.
+40 years ago.
 
 [01:42:52] Art Bell (recording):  
 So what?
@@ -891,13 +891,13 @@ So what?
 We're not saying, you know. Well, I'll speak for myself. I think Richard would agree, but we're not saying that the group that would be upset by this has gone away. What we are saying is that it's smaller.
 
 [01:43:07] Art Bell (recording):  
-What about the fundamentalist outlook has changed forty years ago to now?
+What about the fundamentalist outlook has changed 40 years ago to now?
 
 [01:43:13] Michael Heiser (recording):  
 I would say very little.
 
 [01:43:14] Art Bell (recording):  
-Damn right, very little. And so, what would be changed?
+Damn right, very little. And so, what would be changing?
 
 [01:43:19] Michael Heiser (recording):  
 I think you're overestimating the percentage of the Christian world that is fundamentalist. I mean, I live.
@@ -954,7 +954,7 @@ Given that we've got a scientifically defensible data set, the stuff from NASA, 
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [01:47:00] Michael Heiser (recording):  
-I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else agree in toto. We do agree, I think in principle that hey we want to know we want the truth to be known, the people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right, it's on the one hand you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
+I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree, I think in principle that hey we want to know we want the truth to be known, the people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right, it's on the one hand you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
 
 [01:47:49] Richard C. Hoagland (recording):  
 Not just the world of theology, Mike, it's the world.
@@ -1017,7 +1017,7 @@ Oh yeah, the bottom line was that civilization could be destroyed.
 Thank you. I mean, you don't want to leave these things out.
 
 [01:51:31] Richard C. Hoagland (recording):  
-If this information was improperly handled, and by improperly, they then question the role of scientists who are involved in discovery in making it public.
+If this information was improperly handled, and by improperly, they then question the role of scientists who are involved in the discovery in making it public.
 
 [01:51:41] Art Bell (recording):  
 And yes,
@@ -1050,7 +1050,7 @@ It set a kind of a policy baseline, right?
 Yeah. And it recommended further study, which we can't find.
 
 [01:52:11] Richard C. Hoagland (recording):  
-But if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
+But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
 [01:52:37] Art Bell (recording):  
 Well, speaking of fundamentals, I asked, "Do you think fundamentalism has changed much in, say, 40 years since Brookings?" No, it hasn't.
@@ -1065,7 +1065,7 @@ Well, you know,
 We're not shooting for the periphery. We're shooting for the middle.
 
 [01:53:00] Richard C. Hoagland (recording):  
-You want the main. You want the Episcopalians. You want the Methodists. You want the Baptists. You want the Catholics. You don't need the so called marginal groups at the edges of the bell curve.
+You want the mainstream. You want the Episcopalians. You want the Methodists. You want the Baptists. You want the Catholics. You don't need the so called marginal groups at the edges of the bell curve.
 
 [01:53:13] Art Bell (recording):  
 Well, even small
@@ -1104,7 +1104,7 @@ Yeah,
 And as missionary enterprises may have schools and a good deal of literature attached to them, one of the important things is that where they are active, they appeal to the illiterate and semi-illiterate, including as missions the preachers as well as the congregation, and can pile up a very influential following in terms of numbers. See where they're coming from.
 
 [01:54:57] Art Bell (recording):  
-I know that if someone actually said that on this program, they'd get a lot of really nasty email.
+I know that if someone actually said that on this program, they'd get a lot of really nasty emails.
 
 [01:55:02] Richard C. Hoagland (recording):  
 This is a government document circa 1959. Let me emphasize that. Here's the part that's really intriguing for them, meaning these fundamentalist anti-science sects used by NASA.
@@ -1119,7 +1119,7 @@ The discovery of other life, rather than any other space product, would be elect
 Now,
 
 [01:56:02] Richard C. Hoagland (recording):  
-Additionally, we're not get to the good part.
+Additionally, we're not getting to the good part.
 
 [01:56:05] Art Bell (recording):  
 Okay.
@@ -1236,7 +1236,7 @@ Well, one does more than wonder about it. It said some things about fundamentali
 Yeah, but think of the.
 
 [02:05:44] Art Bell (recording):  
-I mean, fundamentalist does not automatically, unless you're an intellectual stuck way up there somewhere, kind of person. It called them sort of backwoodsy and not too intelligent, and I forget what it was they said in there, but wasn't good.
+I mean, fundamentalist does not automatically, unless you're an intellectual stuck way up there somewhere, kind of person. It called them sort of backwoodsy and not too intelligent, and I forget what it was they said in there, but it wasn't good.
 
 [02:06:01] Richard C. Hoagland (recording):  
 Remember the culture of the 1950s? What was happening in the South?
@@ -1299,16 +1299,16 @@ Ah, because in the theological plan.
 Yes.
 
 [02:09:00] Richard C. Hoagland (recording):  
-In the flaw of the human condition, there is the awful, awful conundrum that men and women, for reasons that border on the insane, in fact they are insane, go to war with each other again and again and again. Who is to say, in terms of Mike's perspective of the gap between Genesis 1 and Genesis 1:1, that somewhere in that gap Mars falls, and it in fact is after a fall. It's after a decrease of enlightenment. It's after a proximity to the Godhead, and that our problems can be looked at from a totally new perspective totally new solutions based on greater insight, if we only encompass the insight,
+In the flaw of the human condition, there is the awful, awful conundrum that men and women, for reasons that border on the insane, in fact they are insane, go to war with each other again and again and again. Who is to say, in terms of Mike's perspective of the gap between Genesis 1 and Genesis 1:1, that somewhere in that gap Mars falls, and it in fact is after a fall. It's after a decrease of enlightenment. It's after a proximity to the Godhead, and that our problems can be looked at from a totally new perspective with totally new solutions based on greater insight, if we only encompass the insight,
 
 [02:09:51] Michael Heiser (recording):  
 We should bring in Dave Flynn's work here.
 
 [02:09:55] Richard C. Hoagland (recording):  
-Well, do we want to really give it away? Because that's a really cool.
+Well, do we want to really give it away? Because that's a really cool thing.
 
 [02:09:58] Art Bell (recording):  
-Oh yeah, we do want to give away. Let me. What is it? What is it?
+Oh yeah, we do want to give it away. Let me. What is it? What is it?
 
 [02:10:01] Michael Heiser (recording):  
 Well, what is desperate?
@@ -1452,7 +1452,7 @@ But it said something about Earth being created.
 Yeah, but Earth is an ill-defined term.
 
 [02:16:39] Michael Heiser (recording):  
-And Genesis says that God created everything in the heavenly host. I mean, you have to realize that again. This is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent. And the negative way of saying that is they're smug. They're theologically smug. And I just think that if this is reality, and again, I'm not omniscient. I don't know if Richard's right. I look at his what he's doing as a credible attempt to try to establish this. You know, I'm not going to compare him. You the people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
+And Genesis says that God created everything in the heavenly host. I mean, you have to realize that again. This is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent. And the negative way of saying that is they're smug. They're theologically smug. And I just think that if this is reality, and again, I'm not omniscient. I don't know if Richard's right. I look at his what he's doing as a credible attempt to try to establish this. You know, I'm not going to compare him to people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
 [02:17:30] Richard C. Hoagland (recording):  
 You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university, I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
@@ -1536,7 +1536,7 @@ They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash
 So you're going to try and demonstrate this, in essence, to the political powers that be that they need not be afraid of this. It's going to be your goal, right?
 
 [02:21:40] Richard C. Hoagland (recording):  
-That's our goal, and what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk, U, and Iowa, wherever we will know we've got something by the tail that the interest of the body politic is bigger than the fear.
+That's our goal, and what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk U in Iowa, wherever we will know we've got something by the tail that the interest of the body politic is bigger than the fear.
 
 [02:22:03] Art Bell (recording):  
 Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It, I could be, but I don't think I.
@@ -1569,13 +1569,13 @@ Yeah, I bet I have it somewhere.
 If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the wind.
 
 [02:23:03] Michael Heiser (recording):  
-Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't.
+Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't-
 
 [02:23:08] Art Bell (recording):  
-You might not
+You might not-
 
 [02:23:08] Michael Heiser (recording):  
-Do too many things, but you're.
+Do too many things, but you're really-
 
 [02:23:10] Art Bell (recording):  
 I don't, but you might not want to have me there because I really do have certain beliefs that
@@ -1584,13 +1584,13 @@ I don't, but you might not want to have me there because I really do have certai
 Art. We had Richard Hoagland there. Let that sink in. You know, and along those lines, what we wanted to show.
 
 [02:23:27] Richard C. Hoagland (recording):  
-The only ungodly thing, Art, is they made me get up at seven o'clock Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
+The only ungodly thing, Art, is they made me get up at 7 o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
 [02:23:37] Michael Heiser (recording):  
-Well, we wanted to show. Look, it's not the Christians who are who have this interest that are shutting the you know the non you know Christians out or the non you know evangelicals or whatever label you want. It's it usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that even have me on. Hey, it is the other side that tends to be close-minded, and I appreciated what Richard said earlier about there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing. That's the so I would I'm inviting you right now, Art. I mean, come to 2004, be a spectator, be a speaker. I think you'll be surprised.
+Well, we wanted to show. Look, it's not the Christians who are who have this interest that are shutting the you know the non you know Christians out or the non you know evangelicals or whatever label you want. It's it usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that will even have me on. Hey, it is the other side that tends to be closed-minded, and I appreciated what Richard said earlier about there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing. That's the thing. So I would- I'm inviting you right now, Art. I mean, come to 2004, be a spectator, be a speaker. I think you'll be surprised.
 
 [02:24:26] Art Bell (recording):  
-But I'm telling you that even though this and we covered this earlier, it's a very open-minded audience, probably ten twenty times more open-minded than the average audience for you know a talk radio program. But even this audience has a high percentage of people who would just utterly. I can't even. If you could sit in my seat and read the emails, you would know these people believe what you're discussing is absolutely the work of the devil.
+But I'm telling you that even though this and we covered this earlier, it's a very open-minded audience, probably 10, 20 times more open-minded than the average audience for you know a talk radio program. But even this audience has a high percentage of people who would just utterly. I can't even. If you could sit in my seat and read the emails, you would know these people believe what you're discussing is absolutely the work of the devil.
 
 [02:24:58] Richard C. Hoagland (recording):  
 That's why we're devoting three hours to an interchange, questions and answers, panelists responding. I think a lot of that that you see in your email, Art, if I may be so bold,
