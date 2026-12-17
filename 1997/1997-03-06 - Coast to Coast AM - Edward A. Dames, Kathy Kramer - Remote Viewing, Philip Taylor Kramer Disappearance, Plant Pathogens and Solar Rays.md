@@ -1733,15 +1733,10 @@ And it
 Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if
 
 [02:34:25] Edward A. Dames:  
-You don't
-
-Clean it.
-
-[02:34:26] Art Bell:  
-And
+You don't clean it.
 
 [02:34:26] Edward A. Dames:  
-In concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our our food. It'll become green algae cakes. Will become the the money of the future, the lingua franca, because you can't eat gold.
+And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our our food. It'll become green algae cakes. Will become the the money of the future, the lingua franca, because you can't eat gold.
 
 [02:35:04] Art Bell:  
 No, you can't eat gold.
