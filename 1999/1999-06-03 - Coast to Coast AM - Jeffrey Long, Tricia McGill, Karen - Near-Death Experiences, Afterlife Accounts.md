@@ -1143,10 +1143,10 @@ No, not on my hands.
 Okay. Well, and then maybe you didn't have anything like that to go through.
 
 [00:59:29] Karen:  
-That could be. That definitely could be. So, it all happened so quickly. I really don't even have a real recollection of what those lessons were that I saw. But-
+That could be. That definitely could be. So, it all happened so quickly. I really don't even have a real recollection of what those lessons were that I saw.
 
 [00:59:45] Tricia McGill:  
-Were they big lessons or small lessons?
+But were they big lessons or small lessons?
 
 [00:59:48] Karen:  
 Some of them were big lessons, and some of them were small. Just, you know, minor things that I had learned along the way that ended up culminating into a big understanding or a big lesson.
