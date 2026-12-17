@@ -25,7 +25,7 @@ Well, this is Dean calling from Tampa, Florida.
 Hi, Dean.
 
 [00:23:45] Caller 1 (Dean):  
-Yes, sir. You had spoken the Unbreakables.
+Yes, sir. You had spoken of the Unbreakables.
 
 [00:23:48] Art Bell:  
 That's right. And I did so because I began getting calls. One of them might have been from you, Dean. Did you call about that?
@@ -1507,7 +1507,7 @@ Well, of course they've messed with our civilization. I mean they've given us te
 Yes.
 
 [01:36:44] Caller 19 (John):  
-I mean, for me, I work, you know, forty hours a week. I don't have time to become spiritual or become a shaman or anything, you know. I have four little kids, and I have my hobby farm. I listen to you all night long, you know, and it may take some crisis in order for me to develop those abilities.
+I mean, for me, I work, you know, forty hours a week. I don't have time to become spiritual or become a shaman or anything, you know. I have four little kids, and I have my hobby farm. I like to listen to you all night long, you know, and it may take some crisis in order for me to develop those abilities.
 
 [01:37:00] Art Bell:  
 Sort of shock you into it.
@@ -1600,7 +1600,7 @@ Beanburgers, you know darn well. In the dark labs, they've done all kinds of thi
 Oh yeah.
 
 [01:39:02] Art Bell:  
-All right, sir. I appreciate the call. Thank you very much. Sure. I've sort of known it's a knowing. I know we've cloned a human. We've done it. It's already been done in the world. It's nothing anybody's going to talk about, and you have to wonder what has become of this clone or these clones, or what is becoming of them. But we are about to enter a really new era with science. We are on the verge now of some truly incredible things. Possibly immortality is within reach. The question is, what would we do with it? Well, as we were discussing the other night, one of the problems, of course, would be population control. You could not have immortality without immediate and very, very stringent population control, because we just don't have the resources to do otherwise. And of course, you'd have to ask what would happen if you stopped bringing in new souls. If the ones were here, that were here, essentially, continue to remain here almost indefinitely, for the most part. Some would decide to go, but if we stopped bringing in new souls, I don't know. I don't know. West of the Rockies, you're on the air. Hello.
+All right, sir. I appreciate the call. Thank you very much. Sure. I've sort of known it's a knowing. I know we've cloned a human. We've done it. It's already been done in the world. It's nothing anybody's going to talk about, and you have to wonder what has become of this clone or these clones, or what is becoming of them. But we are about to enter a really new era with science. We are on the verge now of some truly incredible things. Possibly immortality is within reach. The question is, what would we do with it? Well, as we were discussing the other night, one of the problems, of course, would be population control. You could not have immortality without immediate and very, very stringent population control, because we just don't have the resources to do otherwise. And of course, you'd have to ask what would happen if you stopped bringing in new souls. If the ones were here, that were here, essentially, continued to remain here almost indefinitely, for the most part. Some would decide to go, but if we stopped bringing in new souls, I don't know. I don't know. West of the Rockies, you're on the air. Hello.
 
 [01:40:21] Caller 21 (Doug):  
 Good morning, Art.
@@ -1846,7 +1846,7 @@ Turn your radio off, please.
 I'm sorry, my headphones are on.
 
 [01:52:36] Art Bell:  
-I'll turn your headphones off.
+Turn your headphones off, sir.
 
 [01:52:38] Caller 23:  
 Okay.
@@ -2089,7 +2089,7 @@ No.
 Oh, just as well. Anyway, go ahead.
 
 [02:04:20] Caller 26:  
-But the point is, before my company even offered its first early retirement, I was planning to leave, and then suddenly this came up: the retirement, the whole deal, and I could go, and I came here, and nothing happened. And I thought something exciting would happen. So, give you an example. Last spring, in meditation, I was saying, "I'm tired of this. You know, I really want something to happen to let me know that I'm still in this for whatever reason." I forgot about it. That was like on a Thursday. Saturday, I was doing some painting in my house, so I decided I'd run down early to the dollar store and buy some brushes. And when I got there, I realized they opened at ten o'clock, and there was only one car in the parking area at that end of the mall. And I knew they opened. One store was empty on one side; the other side was like a post office. It was an old car, cream and green colored DeSoto, like from the '50s, but nice shape. And I didn't think it belonged to the owner. But I went in the store, and I was a little hesitant because I didn't see him standing in the window at the register. I walked in, the bell rang, no one was there. I walked through the aisle towards the back room where he might be, and I called out, and he answered me. As soon as did he answer me, there was a flutter, and this little woman came from around the shelving, and I'd say the shelving was about-I'm six three-it was a little bit lower than my shoulders. She just breezed past me. When I looked away from her and looked back to where I expected him to come out of the door, there was a tall woman standing there, looking across at me. Very pretty woman, alabaster skin, seventy, white hair, very very pretty. He came out of the door, went all the way around the outside perimeter of the store, and headed towards his register. I took the brushes I wanted, and I walked back. When I got back to where the register was, the bell rang again. A couple walked in-a young couple with a gorgeous little girl, looked like Shirley Temple, and she had her hands up over her face and she was giggling. Absolutely beautiful child, mesmerizing to look at. A big blue eyes I could see over the top of her fingertips. Her mother and father, or who I thought was her mother and father, was speaking a language I never heard before. Another couple came in, distracted me. The elderly woman, the little woman, was in front of me at the register.
+But the point is, before my company even offered its first early retirement, I was planning to leave, and then suddenly this came up: the retirement, the whole deal, and I could go, and I came here, and nothing happened. And I thought something exciting would happen. So, give you an example. Last spring, in meditation, I was saying, "I'm tired of this. You know, I really want something to happen to let me know that I'm still in this for whatever reason." I forgot about it. That was like on a Thursday. Saturday, I was doing some painting in my house, so I decided I'd run down early to the dollar store and buy some brushes. And when I got there, I realized they opened at ten o'clock, and there was only one car in the parking area at that end of the mall. And I knew they opened. One store was empty on one side; the other side was like a post office. It was an old car, cream and green colored DeSoto, like from the '50s, but nice shape. And I didn't think it belonged to the owner. But I went in the store, and I was a little hesitant because I didn't see him standing in the window at the register. I walked in, the bell rang, no one was there. I walked through the aisle towards the back room where he might be, and I called out, and he answered me. No sooner did he answer me, there was a flutter, and this little woman came from around the shelving, and I'd say the shelving was about-I'm six three-it was a little bit lower than my shoulders. She just breezed past me. When I looked away from her and looked back to where I expected him to come out of the door, there was a tall woman standing there, looking across at me. Very pretty woman, alabaster skin, seventy, white hair, very very pretty. He came out of the door, went all the way around the outside perimeter of the store, and headed towards his register. I took the brushes I wanted, and I walked back. When I got back to where the register was, the bell rang again. A couple walked in-a young couple with a gorgeous little girl, looked like Shirley Temple, and she had her hands up over her face and she was giggling. Absolutely beautiful child, mesmerizing to look at. A big blue eyes I could see over the top of her fingertips. Her mother and father, or who I thought was her mother and father, was speaking a language I never heard before. Another couple came in, distracted me. The elderly woman, the little woman, was in front of me at the register.
 
 [02:06:35] Art Bell:  
 Where are we going here?
@@ -2473,7 +2473,7 @@ And he looked into the living room, and I was like, "Man, I'm gonna get, I'm gon
 Right.
 
 [02:28:38] Caller 32:  
-He went, and I, you know, he got it. Turned on the kitchen light, got a drink of water, and he looked into the living room. He saw me, and I saw him. We made, you know, we made eye contact, and then he went to the bathroom because I can, I could see that from the living room.
+He went, and I, you know, he got it. Turned on the kitchen light, got a drink of water, and he looked into the living room. He saw me, and I saw him. We made, you know, we made eye contact, and then he went into the bathroom because I can, I could see that from the living room.
 
 [02:28:53] Art Bell:  
 Yes.
@@ -2833,7 +2833,7 @@ It's dark, so I'm carrying the garbage out, and right as I walk out the garage, 
 Yeah, I know the feeling.
 
 [02:44:14] Caller 38:  
-And the house that's next to me is vacant, and for some reason, who the realtor is like, got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about fifty yards away, and he's like screaming, "Ooh!" And was not human.
+And the house that's next to me is vacant, and for some reason, the realtor has got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about fifty yards away, and he's like screaming, "Ooh!" And was not human.
 
 [02:44:57] Art Bell:  
 What do you? And so, what do you think it was?
