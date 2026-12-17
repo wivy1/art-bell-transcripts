@@ -11,7 +11,7 @@ His wife on the ground and authorities on the ground, and all the rest of this. 
 Well, welcome. Thank you. I'm in Houston, Texas, and glad to be on your show.
 
 [00:00:28] Art Bell:  
-Houston, huh? All right. How did? First of all, most people, as I've said, I, you know, I've read the story of Larry Walters to my audience a couple of times. The man who attached balloons to his wheelchair or wheelchair lawn chair. But a lot of people, I think, don't believe it's a real story for starters. How did you get onto this? And it is a real story, isn't it?
+Houston, huh? All right. How did- first of all, most people, as I've said, I, you know, I've read the story of Larry Walters to my audience a couple of times. The man who attached balloons to his wheelchair or wheelchair lawn chair. But a lot of people, I think, don't believe it's a real story for starters. How did you get onto this? And it is a real story, isn't it?
 
 [00:00:51] Mark Barry:  
 It is. And for those who are not familiar with the Lawnchair Pilot, you know when we explain this incredible, controversial story, most of your listeners probably will not believe what we're about to tell them. I mean, it's just a crazy story. But give you a little history. The reason why I put together and dedicated some research and a website for Larry Walters was a few years ago. I had an aviation website and I kind of stuck an article on there about Larry Walters. Next thing I knew, I was getting a bunch of emails from people from all over the world, basically saying, "Oh, come on! This is one of those urban legends, and you know, this is not true." And
@@ -32,7 +32,7 @@ That's fine.
 It'll crash your site.
 
 [00:02:58] Mark Barry:  
-That's okay. That's a good problem.
+Yeah, so that's okay. That's a good problem.
 
 [00:03:01] Art Bell:  
 You'll learn where your bandwidth limits are.
@@ -729,7 +729,13 @@ Oh, he did.
 Oh, yeah, he did some kind of delivery and with the films or something like that. But he was a very professional guy, and you can tell by just listening to him that the guy was just had everything planned out and very organized. And he never ever did this for the publicity. He never did it for anything like that. He just did it to fulfill a dream. And
 
 [00:37:19] Art Bell:  
-No, I think that was obvious. I mean, they would have had the media of course right there, and they didn't. All they wanted to do was make sure the authorities were notified and that he could find himself a safe place to land. Is what it sounded like to me.
+No, I think that was obvious. I mean, they would have had the media-
+
+[00:37:22] Mark Barry:  
+Of course.
+
+[00:37:22] Art Bell:  
+right there, and they didn't. All they wanted to do was make sure the authorities were notified and that he could find himself a safe place to land. Is what it sounded like to me.
 
 [00:37:30] Mark Barry:  
 Exactly, and you can tell he wasn't really in a hurry to get down. He was enjoying the view.
