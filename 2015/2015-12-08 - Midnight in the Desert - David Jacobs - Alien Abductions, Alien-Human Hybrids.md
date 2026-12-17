@@ -76,7 +76,7 @@ That does happen every once in a while. The most famous case of that was a book 
 I can.
 
 [00:13:43] David Jacobs:  
-And the one person who got in touch with Budd Hopkins, who witnessed this, thought she was watching a Hollywood movie or something. And the interesting one of the interesting things she said is that while she was stopped there, she could hear people behind her and the cars behind her screaming. And Linda was taken right out of right through her window, and with three small gray beings and into a waiting UFO, all of which was visible. Now he thought, Bud thought that that might have been a purposeful display, but I look at it more mundanely. I look at it as an error. The beings who are abductors are living, sentient beings. They are not perfect, and they make mistakes. And I think this was a mistake. Actually, we will never know, but that's my guess at it.
+And the one person who got in touch with Budd Hopkins, who witnessed this, thought she was watching a Hollywood movie or something. And the interesting one of the interesting things she said is that while she was stopped there, she could hear people behind her and the cars behind her screaming. And Linda was taken right out of right through her window, and with three small gray beings and into a waiting UFO, all of which was visible. Now he thought, Budd thought that that might have been a purposeful display, but I look at it more mundanely. I look at it as an error. The beings who are abductors are living, sentient beings. They are not perfect, and they make mistakes. And I think this was a mistake. Actually, we will never know, but that's my guess at it.
 
 [00:14:44] Art Bell:  
 Most certainly not the norm.
