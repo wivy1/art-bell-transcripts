@@ -149,10 +149,10 @@ May I ask you a question?
 Sure.
 
 [00:15:27] Art Bell:  
-If you had your druthers and you could pick any hour of any day of the week, where would you have put Dark Skies? I'd
+If you had your druthers and you could pick any hour of any day of the week, where would you have put Dark Skies?
 
 [00:15:37] Bryce Zabel:  
-Love to be on at ten o'clock on a Monday, Tuesday, Wednesday, or Thursday night because people tend to. I mean, Art, it this way: people tend to be home because they have to work the next day on those nights.
+I'd love to be on at ten o'clock on a Monday, Tuesday, Wednesday, or Thursday night because people tend to. I mean, Art, it this way: people tend to be home because they have to work the next day on those nights.
 
 [00:15:50] Art Bell:  
 No.
@@ -403,10 +403,10 @@ No kidding. I have to confess, I'm the thing I'm going to miss is what how you'r
 Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
-Well, you know why? It's because the when you play at the number one network level. They're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either. I
+Well, you know why? It's because the when you play at the number one network level. They're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
 
 [00:32:34] Art Bell:  
-Know, but you didn't have very many innings.
+I know, but you didn't have very many innings.
 
 [00:32:36] Bryce Zabel:  
 No, no, you didn't. And and I think by the way, it's a far far different world on network television than it was when Star Trek was on. At least then it was still primarily those three networks. And now there are so many people competing for the attention of the American viewers. It takes longer than a year for almost any good show to break out. Even a hit show now like X Files was not a hit its first season was moderate in its second and didn't actually come to you know to be fully respected until its third season.
