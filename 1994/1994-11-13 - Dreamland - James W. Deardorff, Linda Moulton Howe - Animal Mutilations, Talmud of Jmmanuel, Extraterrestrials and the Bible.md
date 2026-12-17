@@ -146,7 +146,7 @@ Right. And going along those lines, it was 11 years ago in '83 when I was at Kir
 [00:14:29] Art Bell:  
 Yes, that's right.
 
-[00:14:30] Unknown Speaker 1:  
+[00:14:30] Art Bell:  
 Wow,
 
 [00:14:31] Linda Moulton Howe:  
@@ -1296,7 +1296,7 @@ So whether they're, well, the idea that they're hybridizing us so as to have off
 [01:33:21] Art Bell:  
 And so the theory then would be that they are modifying us genetically in order that there be some survival or continuation of the species.
 
-[01:33:46] Unknown Speaker 2:  
+[01:33:46] Unknown Speaker 1:  
 Yes.
 
 [01:33:46] Caller 12:  
