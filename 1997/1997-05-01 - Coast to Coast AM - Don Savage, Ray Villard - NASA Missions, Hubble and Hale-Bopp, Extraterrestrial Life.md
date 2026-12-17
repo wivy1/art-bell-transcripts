@@ -1720,7 +1720,7 @@ It's just a weird, strange answering service. Please enter in your numeric digit
 I don't believe you.
 
 [02:46:53] Caller 16 (Chris):  
-Well, you're right. I lied. I'm sorry, but I didn't lie about the UFO and him sending off a package of the information to you.
+Well, you're right. I lied. I'm sorry, but I didn't lie about the UFO, and I am sending off a package of the information to you.
 
 [02:47:00] Art Bell:  
 Go away now. So you'll be able to build your own. All right, sir. Thank you. Have a good one.
