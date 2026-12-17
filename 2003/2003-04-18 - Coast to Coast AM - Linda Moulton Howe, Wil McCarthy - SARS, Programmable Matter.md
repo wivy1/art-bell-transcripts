@@ -17,7 +17,7 @@ Now, the following, as we dive into material that I consider worth discussion to
 
 Then there's a one other big piece of news that's rolling around right now, and that's SARS, which scares the crap out of me. I'll, you know what? Let's do something. Let's do this, and then we'll talk a little bit about SARS. I'll be right back. Once again, into the night. That is a pretty dark subject for me for a lot of reasons. We've been following the story of SARS very closely for a lot of very personal reasons. SARS scares the crap out of me. My wife is asthmatic. Ramona, as you know, is asthmatic, and it's my opinion and probably true that she wouldn't stand very much of a chance of surviving SARS. An asthmatic, no doubt, just simply wouldn't survive it. And so we've been following this very closely, as you know. I wrote a book called *The Quickening*, in which I predicted lots of new, creepy, crawly little things that we wouldn't like that would infect the population. And SARS would seem to really would seem to fit right into that place, wouldn't it? I pilfered the following from Whitley Strieber's *Unknown Country*. It has been discovered that SARS is in fact a new virus, not a mutated human or bird virus, as previously believed, startling new developments. Indeed, it opens up the possibility that it is a manufactured organism, although no evidence of this has yet been found in its genetic structure. We're going to be talking with Linda Moulton Howe about this. She's done some really critical interviews in a few moments. A short segment. While close contact or contact with a so-called super spreader, a person whose body, for some unknown reason, spreads the disease aggressively, has previously been thought to be necessary for transmission. New cases announced today in Toronto. This would have been a few days ago now, I'm sure, suggest the disease may be changing as it spreads and becoming more readily contagious. Now that's kind of interesting. Changing as it spread-that's frightening. Changing. Do they mean changing as a cold germ changes, or as the flu virus changes year to year? Or do they mean something else? Do they mean possibly becoming even more deadly from a contagious point of view? All right. And the following from ABC: SARS could be a biological weapon. Colon experts. This is kind of interesting. Russian infectious disease experts say severe acute respiratory syndrome, the name assigned to SARS, may be man-made, a man-made biological weapon. Nikolai Filatov, I think it is, head of Moscow's epidemiological services, told the Gazeta Daily that he thought the pneumonia was man-made because, quote, there is no vaccine for the virus, its makeup is unclear, it has not been very widespread, and the population is not immune to it. That's interesting. Yet he had some reservations since the virus has a low mortality rate so far, killing only about four percent of those infected, and because it is relatively difficult to pass on through direct contact or inhalation. Now I'm not sure that last part is accurate. I think there are others who are saying inhalation will very readily give you this virus. Virus, according to Academy of Medicine member - get this name, Sergei Kalashnikov, like the rifle, Sergei Kalashnikov - is a cocktail of mumps and measles, whose mix could never appear in nature. Now that's an important line. We're going to have to ask Linda about that. A cocktail of mumps and measles, whose mix could never appear in nature, we can, he said, only get that in laboratory. He said, " Quote: It may have spread because of an accidental leak from a lab. More than 100 people have died, about 3,000 others infected. I don't know if that's latest from SARS, which is believed to have originated in China's southern Guangdong province. The WHO scientists have infected monkeys with the same coronavirus suspected of causing SARS. The primates promptly developed the same disease symptoms experienced by human SARS patients. It is the same coronavirus that Canadian Centers for Disease Control geneticists were finally able to gene sequence this past weekend. Now, probably a couple weekends ago, this particular genetic structure has not been seen before in the coronavirus virus family, but was extracted from some SARS patients. So we now can say for certain the new coronavirus is in fact the cause of SARS. They're now predicting that SARS, quoting actually, SARS could become a pandemic on the order of the 1918 Spanish flu, the early Chinese reaction to SARS was interesting. They, of course, denied, you know, SARS little problem here, nothing big. The Chinese blew it off for a while, and then they they changed their minds and they decided it was really very serious matter indeed, and they were going to have to treat it as such. Now, of course, it's just about everywhere. I've got the numbers here somewhere. Most of our states, in fact, look at them. I'd say three quarters, half, half to three quarters of the U.S. states have SARS cases. So, what do you think? You think this is something that just popped up, folks? Or do you think there's something else to this? Do you think some lab tech somewhere went, oops, you know, and a vial went on the floor, and now we have SARS? Will we ever know? So, whatever it is, an accident or courtesy of Mother Nature. Fact of the matter is, we've got it now. We've got to deal with it. In a minute, coming up, a report with Linda Moulton Howe, all about SARS. I'm Art Bell.
 
-[00:22:51] Ross Mitchell:  
+[00:22:51] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:36] Art Bell:  
@@ -248,7 +248,7 @@ Thank you.
 [00:42:42] Art Bell:  
 Thank you. Pretty scary stuff. Take care, Linda Moulton Howe, and keep listening. Stay tuned. That is scary stuff. Acute respiratory syndrome disorder killer on the loose. All right, let's take a break. Then we'll talk about programmable atoms. How's that for a wild one? Programmable atoms from the High Desert. I'm Art Bell.
 
-[00:44:42] Ross Mitchell:  
+[00:44:42] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [00:44:51] Art Bell:  
@@ -758,7 +758,7 @@ Sure.
 [01:24:27] Art Bell:  
 Yeah. Okay. Stay there. Wil McCarthy is my guest. We're talking about hacking atoms from the high desert. I'm Art Bell.
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:59] Art Bell:  
@@ -1103,7 +1103,7 @@ They may come together. They may overlap. They may join into one larger thing.
 [01:46:11] Art Bell:  
 One larger thing. All right. We'll hold on. We're at the bottom of the hour, so it may be all right. It may be a new world of things that are almost what you imagine, or it may even get to be a world where what you imagine is not really that, but something only close to it. But that's all right. You're satisfied, 'cause you've got those cool windows that appear anywhere you want, and they're totally translucent. That may be the world ahead. I'm Art Bell.
 
-[01:48:00] Ross Mitchell:  
+[01:48:00] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:48:10] Art Bell:  
@@ -1402,7 +1402,7 @@ Well, hold on. We are at the top of the hour, so we'll break it when we come bac
 
 Hello there, everybody. I'm Art Bell, and this is Coast to Coast AM. Listen to me. This hour, we're going to take calls from Wil McCarthy. All about what he's talking about: manipulation of matter, and what a different world it would be if you have questions for him. Listen very carefully, because here are the relevant phone numbers for tonight.
 
-[02:09:24] Ross Mitchell:  
+[02:09:24] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:10:09] Art Bell:  
@@ -1714,7 +1714,7 @@ And like metal. At the same time, though, certainly you could do that. But at th
 [02:28:44] Art Bell:  
 Oh God, those poor airlines. They got it bad enough right now, and here we are imagining that. My, my. Wil McCarthy, hold on. Poor airlines. *Hacking Matter* is his book. I'm Art Bell.
 
-[02:30:41] Ross Mitchell:  
+[02:30:41] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:31:25] Art Bell:  
