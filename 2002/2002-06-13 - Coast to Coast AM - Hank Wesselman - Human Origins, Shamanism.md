@@ -669,7 +669,7 @@ And when these these volcanic ashes are projected out of a volcano, they contain
 Rate
 
 [00:46:03] Hank Wesselman:  
-Into argon. Now argon's a gas, and so it gets trapped inside the crystals of the lava or the feldspars or the glass, the volcanic glass. So the argon can't escape. So what you can do is you can bring back these rock samples to the United States or to Europe, and you can subject them to an unnatural act in a laboratory. If you're with me, and you can release the argon gas in a vacuum tube, which has been, you know, sterilized so to speak, without having any atmospheric argon in it, and you can convert the, you know, amount of argon gas that is released into a statistical measure of time that tells you exactly when that lava flow or those feldspars or that pumice was built out of a volcano in the past.
+Into argon. Now argon's a gas, and so it gets trapped inside the crystals of the lava or the feldspars or the glass, the volcanic glass. So the argon can't escape. So what you can do is you can bring back these rock samples to the United States or to Europe, and you can subject them to an unnatural act in a laboratory. If you're with me, and you can release the argon gas in a vacuum tube, which has been, you know, sterilized so to speak, without having any atmospheric argon in it, and you can convert the, you know, amount of argon gas that is released into a statistical measure of time that tells you exactly when that lava flow or those feldspars or that pumice was belched out of a volcano in the past.
 
 [00:46:47] Art Bell:  
 Well, what if I say to you, well, suppose the argon gas got there in some manner other than what you have described? Are you saying that's impossible?
@@ -1253,7 +1253,7 @@ Yeah.
 Uh huh. Some people look at society today and see a de-evolutionary process going on, and you know you could make that case. In
 
 [01:24:29] Hank Wesselman:  
-The way in which this began for me, as I began to have these out-of-the-body experiences, in which I would find myself bumping along the ridgepole of my tent at night, and I would suddenly find myself on the ceiling of my tent, and I turn around and look down, and there would be my body asleep on the floor of the tent. Now, to say I was disturbed would be an understatement of vast proportions. I was really freaked, and I would find myself zipping back into my physical body. This is not unlike what Robert Monroe-
+The way in which this began for me is I began to have these out-of-the-body experiences, in which I would find myself bumping along the ridgepole of my tent at night, and I would suddenly find myself on the ceiling of my tent, and I turn around and look down, and there would be my body asleep on the floor of the tent. Now, to say I was disturbed would be an understatement of vast proportions. I was really freaked, and I would find myself zipping back into my physical body. This is not unlike what Robert Monroe-
 
 [01:24:55] Art Bell:  
 That's right.
@@ -1328,7 +1328,7 @@ Well, sure.
 This got my attention, and I think, Art, what was happening was that my something had double clicked my program. My consciousness was beginning to expand, but I wasn't ready. And so I kind of put a bookmark in my life. I wrote cryptic notes to myself in my field journals, and I went back to doing science because in those days that's where I worshipped. I worshipped at the altar of science.
 
 [01:27:19] Art Bell:  
-Yeah, well, if you were to send reports like that back home, you know, they'd have you on a flight so home so fast that
+Yeah, well, if you were to send reports like that back home, you know, they'd have you on a flight so fast that
 
 [01:27:27] Hank Wesselman:  
 This isn't the sort of thing you reveal to your colleagues.
@@ -1337,7 +1337,7 @@ This isn't the sort of thing you reveal to your colleagues.
 No, it isn't. Not not if you want to remain in the field. That's right. So you didn't, but you kept a record.
 
 [01:27:36] Hank Wesselman:  
-Well, ten years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about give birth to our first child.
+Well, ten years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about to give birth to our first child.
 
 [01:27:46] Art Bell:  
 By the way, a lot of people in the audience, and I'm sorry to interrupt you, will say, "Oh yeah, Berkeley, huh?
@@ -1468,7 +1468,7 @@ Oh brother, oh brother. Yep. You are describing what thousands of people have no
 That's it.
 
 [01:33:15] Art Bell:  
-And and you know this has led to a lot of speculation on this program about vibration and frequency, and the fact that we may be beginning as human race to evolve in some way, in some way our vibrational level is changing, and we're beginning to see occasionally into a new spectrum, and more and more into that new spectrum, something is perhaps evolution is underway.
+And and you know this has led to a lot of speculation on this program about vibration and frequency, and the fact that we may be beginning as a human race to evolve in some way, in some way our vibrational level is changing, and we're beginning to see occasionally into a new spectrum, and more and more into that new spectrum, something is perhaps evolution is underway.
 
 [01:33:48] Hank Wesselman:  
 Now we're getting into the evolutionary sleepers. You see,
@@ -1519,7 +1519,7 @@ Well, you know, recent surveys have shown that as ma- as many as one out of ever
 Well, sure, but I mean, look at the conference on that. I mean, unless-
 
 [01:36:50] Hank Wesselman:  
-What we're talking about is if you'd ask that same question 40 years ago, how many people would have put up their hands? Perilously few.
+What we're talking about is if you'd asked that same question 40 years ago, how many people would have put up their hands? Perilously few.
 
 [01:36:57] Art Bell:  
 Well, okay, but if you went into the general population and selected that number of people and asked the same question, how many? What percent of hands do you think might go up today?
@@ -1537,7 +1537,7 @@ I think so. I think so. That this has to do with these evolutionary sleepers who
 Who who's done these studies? Do you know?
 
 [01:37:18] Hank Wesselman:  
-Well, you know, Paul Ray has done a lot of it. He's done a lot of the demographics on the values, the trends, the beliefs of this very interesting population. He calls them the cultural creatives. me as an evolutionary scientist, the fact that that many people have had these experiences, and the fact that in the workshops and seminars that I do, I can use the drum or the rattle, and I can double-click this program on people's hard drives so that they vision successfully, very much like traditional tribal shamans, on the very first go. You know, there were stories this last weekend. For example, I was working with Gregg Braden and Barbara Marx Hubbard. Oh, yeah. We did a day of co-creation together.
+Well, you know, Paul Ray has done a lot of it. He's done a lot of the demographics on the values, the trends, the beliefs of this very interesting population. He calls them the cultural creatives. For me as an evolutionary scientist, the fact that that many people have had these experiences, and the fact that in the workshops and seminars that I do, I can use the drum or the rattle, and I can double-click this program on people's hard drives so that they vision successfully, very much like traditional tribal shamans, on the very first go. You know, there were stories this last weekend. For example, I was working with Gregg Braden and Barbara Marx Hubbard. Oh, yeah. We did a day of co-creation together.
 
 [01:37:59] Art Bell:  
 Yes.
@@ -1645,7 +1645,7 @@ But you know, when art appears, you know, something very interesting occurs. Whe
 Interesting.
 
 [01:47:23] Hank Wesselman:  
-A symbolic way of expressing the self. You know, it implies some kind of neural rewiring in the brain. The brain didn't get bigger, but we were using the brain differently, so that you know I could draw a picture of an animal on a cave wall, and you'd recognize it because you would recognize that symbol. And this made was made possible by a kind of an associative thinking or an associative learning. This is something the Neanderthal people apparently couldn't do. It was a tremendous advance, and from that point onward, we really have behaviorally modern people who dominate the scene, and they replace the archaic types everywhere.
+It's a very symbolic way of expressing the self. You know, it implies some kind of neural rewiring in the brain. The brain didn't get bigger, but we were using the brain differently, so that you know I could draw a picture of an animal on a cave wall, and you'd recognize it because you would recognize that symbol. And this made was made possible by a kind of an associative thinking or an associative learning. This is something the Neanderthal people apparently couldn't do. It was a tremendous advance, and from that point onward, we really have behaviorally modern people who dominate the scene, and they replace the archaic types everywhere.
 
 [01:48:02] Art Bell:  
 Well, maybe you can comment then on the behavior being exhibited right now by the people who took those World Trade Center buildings down, destroyed the Pentagon, and by now, and in breaking news tonight, by the way, a U.S. a car bomb at the U.S. consulate in Pakistan. You know this this kind of modern behavior that is just a modern version of what you're what you're describing. I mean, so so how have we changed so much, or is it just by is sheer numbers? I mean, not as many doing it now as then, or what?
@@ -1924,7 +1924,7 @@ Okay. Hey Wolfgang, how you doing?
 Not too bad. I was I was at your workshop here in Toronto.
 
 [02:05:49] Hank Wesselman:  
-How you doing? Just two, three weeks ago.
+How are you doing? Just two, three weeks ago.
 
 [02:05:51] Caller 8 (Wolfgang):  
 That's right.
@@ -2154,7 +2154,7 @@ Yeah, it was really quite extraordinary. I began to have these classic visionary
 Once again, tell everybody about your books. I want to give you a good chance to plug them because obviously, if they're interested in what they've heard tonight, they're going to want to follow up and they're going to want to grab one of those books.
 
 [02:22:53] Hank Wesselman:  
-Right. Well, the first book, Spiritwalker, is really the story of my initiation. It's the story of how, crazy in Hawaii, I began to connect through this visionary channel, for lack of a better term, through this matrix, with the mind of another man. I began to be able to see through his eyes, hear through his ears. I could pick up his thoughts, his memories, his emotions, his feelings, and judgments, and they were not my memories. If I've got this right, and I believe I do, this man is one of my descendants. In fact, he could very well be a descendant self. Now that doesn't mean he's Hank Wesselman. There's only one Hank Wesselman right here, right now. But in some way, his energy, his energy body, is derived from mine. And energy seems to be the connecting link between this man and myself. And once there was a suitable sender and receiver on each end, I began to perceive across the space-time continuum into a future time, which is roughly five thousand years from now. Now, how is such a phenomenon possible? Well, in fact, my books are about this interesting phenomenon. You know, Spiritwalker is the story of twelve visionary experiences in which I saw the future world through the mind and heart of this man.
+Right. Well, the first book, Spiritwalker, is really the story of my initiation. It's the story of how I went crazy in Hawaii. I began to connect through this visionary channel, for lack of a better term, through this matrix, with the mind of another man. I began to be able to see through his eyes, hear through his ears. I could pick up his thoughts, his memories, his emotions, his feelings, and judgments, and they were not my memories. If I've got this right, and I believe I do, this man is one of my descendants. In fact, he could very well be a descendant self. Now that doesn't mean he's Hank Wesselman. There's only one Hank Wesselman right here, right now. But in some way, his energy, his energy body, is derived from mine. And energy seems to be the connecting link between this man and myself. And once there was a suitable sender and receiver on each end, I began to perceive across the space-time continuum into a future time, which is roughly five thousand years from now. Now, how is such a phenomenon possible? Well, in fact, my books are about this interesting phenomenon. You know, Spiritwalker is the story of twelve visionary experiences in which I saw the future world through the mind and heart of this man.
 
 [02:24:10] Art Bell:  
 Can you take a moment? I mean, that's a great tease, but can you take a moment? If you have seen five thousand years into the future, we sure would like to hear a little bit about it.
@@ -2166,7 +2166,7 @@ Would you?
 Yeah, absolutely.
 
 [02:24:23] Hank Wesselman:  
-Well, this man is a Hawaiian. That's not surprising, since I was living in Hawaii. But he wasn't in Hawaii. He was. I was in Hawaii. He was living somewhere on the western coast of North America, in what is possibly California. But the central valley is filled with salt water because there's been a marine inundation. Remember, we began to talk a little bit about this climatic change scenario, the greenhouse warming.
+Well, this man is a Hawaiian. That's not surprising, since I was living in Hawaii. But he wasn't in Hawaii. He was. I was in Hawaii. He was living somewhere on the western coast of North America, in what is possibly California. But the central valley is filled with salt water because there's been a marine inundation. Remember when we began to talk a little bit about this climatic change scenario, the greenhouse warming?
 
 [02:24:49] Art Bell:  
 Oh yes.
