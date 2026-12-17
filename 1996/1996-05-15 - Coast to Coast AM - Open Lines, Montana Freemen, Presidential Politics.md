@@ -10,10 +10,10 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 Whew!
 
 [00:01:08] Art Bell:  
-It's really moving right along. Well, wasn't that something last night? Continuing to get messages and email and texts and you name it on the show last night, and I'm sure we'll get feedback on it this morning. Now, there wasn't really an opportunity for that yesterday because, course we didn't take calls. Now, the big news today. Can you believe it? Bob Dole quits the U.S. Senate. That's it. He has quit the entire U.S. Senate, not just his majority leader position, but the whole Senate. He knew his campaign was in trouble and is knows it. Said that he wants to run as a citizen, just a citizen, another guy from Kansas. He's been in Congress since 1960. He said yesterday, quote, "I will seek the presidency with nothing to fall back on but the judgment of the people, and nowhere to go but the White House or home." End quote. It was a day when, for the first time, you got to see the human side of Bob Dole, and it was well done. Unlike his answer to the State of the Union message, this was well done, heartfelt, and the real man. Nevertheless, polling way behind, NBC, Wall Street Journal has Clinton at fifty-four, Dole at thirty-seven. The battleground in the Midwest, women are a real problem for Bob Dole. Listen to this: with women, it's Clinton fifty-nine, Dole thirty-three. He's got to get the women somehow. Independence, Clinton fifty-four, four, Dole twenty four. So he's way way behind in both categories, women and independents. These are important. We're going to the White House with these votes or not without them. Kind of groups. Another question mark is what's going to occur at the convention in San Diego. How will Pat Buchanan behave? Will he join the Dole campaign, or will he splinter himself off? I imagine the first rather than the latter. He's got to deal with the abortion, minimum wage issues. Can't do that from the Senate very well because of all the pressure. so he's going to do it as a private citizen. It is a good move without much to lose. Even the White House was stunned at the news. The president surrounded himself during the day with police on the steps of Capitol Hill for photo ops and simply tried to look very presidential. So there you've got it. It did stun everybody, and it is a good move in my opinion because Bob Dole was probably coming toward the end sunset of his Senate career anyway. He's going to be tired whether he wins, loses the race for the White House, he's going to be pooped, and he's going to be ready to go home. So all things considered, it was a good move. Question is, can he win the groups that he needs-the women, the independents? Can he hold the party together? Can he hold the convention together? Can he keep Pat Buchanan from fouling up the works at the convention? Because you split what you know little is left, and there is zero chance and minus that he would ever be able to beat Bill Clinton. Here is a fact: High Art, wow, was that really Bob Dole I saw on TV today? It was the first time he ever actually moved me. As I listened to him, I kept thinking there is hope. I saw a different Bob Dole standing up there. He was emotional, vulnerable, downright human, yet still projected the strength, stability, and character that Bill Clinton will never have. If this is the new Bob Dole, I like it. If he can combine a sense of warmth, humor, and humility with the other fine traits he already has, there is hope in November. I have to believe the Clinton camp is praying that old Bob Dole comes back soon. That's D-U-L-L. So it is an interesting move on Bob Dole's part. There's no question about it. I wonder if you think he can do it. I wonder why he has such a problem with women. I can understand why politically he's got a bit of difficulty with the independents, but why the women? Dare I say, could it be looks? Could it be personality? Could it be the women? If not looks, let's leave that because that'll get me in trouble. Could it be that Bill Clinton is just very energetic and young and appeals to women? Well, That's that's because of his youth. So I don't know. Interesting political development. Bob Dole is now going to have to capitalize on it somehow by following up now with a good, strong, energetic, youthful campaign. Value Jet Flight Five Nine Two. Oh my! May have been carrying cargo. It shouldn't have been carrying four or five crates of oxygen generators. Now these are cans full of chemicals that are designed to fall down and give you oxygen when you need it on an airplane. you know, if they lose pressurization, and I would have no way of knowing, but one would think ValueJet was carrying them to another ValueJet location, something like that. But they're regarded as hazardous materials, and they were not authorized this kind of cargo. Investigators now say there was indeed an explosion and fire. Some of the wreckage is coming up painfully with soot and fire damage. The search may have to go on for weeks. Military said none of its personnel may fly on ValueJet for at least 30 days. So no military on ValueJet. How about you? Would you, given I don't know, the savings of a hundred and fifty dollars or so, would you fly ValueJet, or would you go for one of the name brands? Really ask yourself that. If you went to the airport today and it was about a hundred and fifty dollars cheaper to fly ValueJet than the other airlines, would you would you fork over the money, or would you say, " I'll take my chances. Let's fly ValueJet." Philip Morris made a surprise announcement today. Said that it's going support a law to cut teen smoking. They'll do that, they say, by banning cigarettes in vending machines and severely limiting advertising. But in return, quid pro quo, they want the same legislation to prohibit the FDA from regulating tobacco as a drug. So far, it looks like the White House is not interested. Do you think it would be a good deal? Would you go for it, or do you want to see tobacco regulated just like a drug, so that people who need cigarettes have to go to their doctor? I, I still can't imagine that. You go to the doctor these days, and you're going to get a lecture about smoking anyway, right? They do it automatically, automatically. Even the dentists do it. So, can you imagine going to a doctor who's going to give you a lecture anyway, and trying to get your prescription for a carton of cigarettes? Yeah, good luck. All right, trade war question mark with China? Yeah, maybe. The U.S. today announced three billion dollars, a lot of money, in trade sanctions against China. U.S. sick of our intellectual product, movies, CDs, blah blah, being pirated, and so we slammed on 100% tariffs in 30 days, on clothing, electronics, and other consumer goods, China immediately fired back by banning any imports of, interestingly, movies, TV shows, CDs, cars, vegetable oils-the very things that they have been pirating anyway. So, we'll see where that one goes. A climber rescued from Mount Everest after a blizzard said that he dragged himself to safety because he, you know, he had a lot to come back to. Seaborn Weathers of Dallas told ABC's Primetime Live he lost his way in a blizzard and then, exhausted, fell asleep. When he woke up, realized that if he didn't act soon, he was going to die. So he pushed on and on until he saw what turned out to be a tent. He was evacuated Monday in the highest ever emergency rescue by helicopters from that mountain, 19,100 feet. He suffered frostbite. Says otherwise, he can deal with whatever physical wounds came out of the ordeal. Well, I knew it was on its way. Lawyers for our president have taken the Paula Jones sexual harassment lawsuit to the U.S. Supreme Court in an effort to delay the trial until after Clinton leaves office, they argue that litigation of a private civil damage lawsuit must be deferred until the president leaves office. In all but the most exceptional cases, a federal appeals court ruled in January the Jones lawsuit can go to trial even while the president remains in office. Jones alleges that Clinton made unwanted advances in a Little Rock hotel room back in 1991, when he was then governor of Arkansas, and she, a good-looking state employee. So we'll see. How do you think Clarence Thomas. Do you think he would recuse himself in this case, or if not, then how do you think he would vote? I've got an article here entitled " Let's see," it's from the Fernando del Valle Associated Press article. As a matter of fact, the goat sucker legend claws its way into Texas. Sylvia remembered what she had seen on TV when she found Nina, her pet goat, dead with three puncture wounds in its neck. Then she got scared. I think it's watching over us, she said. It might happen again. We never know when it's going to come back. It is chupacabra. So there it is, down in Texas. Dearard, after seeing a news report on CNN about chupacabra, a thought came to me, and perhaps one of your other listeners can come up with some sort of good answer. What mineral, chemical, or other substance is there in goat blood that differs it from any other blood? It appears that goats are the main targets. True, and it would only seem logical to me there must be something a tad different about their blood. And says he enjoyed the program last night, Desert Dan. The Freeman standoff Today, apparently, on my affiliate up in Portland, KEX, they had a bit of a go-around about asking the question, " What could be done to settle the free man's situation without violence?" It is a good topic. It looks very much as though it is, you know, it is headed to a violent conclusion right now. Some of the ideas: pump enormous quantities of deodorant skunk into the house. Annoying, but I doubt that would do it. Two: set up a giant speaker and play obnoxious music 24 hours a day at high decibels, using Roseanne Barr singing the Star-Spangled Banner. don't get a chance to reread all these. That's funny. Make the ranch house the center of a small donut perimeter with electronically monitored fence, and pick up each as they leave from the noise and skunk odor. Use a non-toxic sleep gas on the house. Now that one's not bad. Then move in with a SWAT team to arrest the ones under indictment while they sleep. You know what? That has possibilities. Cut the cost of the stakeout by using reserve and guard troops who have to go to two to three week summer camp anyhow, and rotate them while allowing no entry to anyone and cutting phones off. Anybody else have any ideas, or what do you like that you just heard? In other words, how could we, without violence, end that standoff? I like the idea of putting them to sleep. The only thing is, it may not be practical. In other words, you need just the right dosage to ensure somebody gets to sleep, and not permanently to sleep. I don't know. Everybody's having conventions these days. Get this: in Bangladesh, they just held the first annual muggers convention. Next year, maybe it'll be in the Anaheim Convention Center. No, oh no, it says it won't be. Can you imagine that a convention of muggers? All right, well, I've got a little bit here on the on the asteroid that NASA is now looking for. Oh, did I say asteroid? Well, it's not that they found one, but they're looking with very little fanfare. NASA has just begun a program to watch for dangerous asteroids. Now, isn't that something? I'll have more. So NASA is looking for asteroids. The Air Force is involved. They're going to use telescopes that had been used for other things, and they're going to start looking hard for asteroids that might threaten the Earth. All of that quietly, but it is now underway, and I thought you'd like to know. By the way, that article is in the New York Times. Adirard, the year is 1996, and all of the world's governments have just made the grim announcement that an asteroid is going to collide with Earth in one year. Nothing anyone can do. The Earth will be destroyed. We're informed we all have one year to live. Yeah, there'd be a lot of different responses to this news. Some folks would simply freak out. Others would begin killing people. Others might try to build their own homemade spaceship to get the hell off the planet. Others would become deeply spiritual and retire into themselves until the day came. After 11 months goes by, everything has changed in the world. All people have been forced to take a good long look at the way they see the world, and how wrong we've been to hate each other. The way we worship money and material things would be in the past, as those who are left sit and wait for the end. On the day the asteroid is supposed to hit, something happens, and it misses. Something to think about. Well, I've done that before as a what if, you know, if an asteroid was headed toward us and we had one year or something like that. And obviously, and for some reason, NASA has a sudden great interest in looking for things headed our way. Isn't that interesting? What would you do? I know what I'd do. For as long as I would be able, and I've said this before, I would sit right here, and we'd set up a little observation thing outside, and we'd sort of talk it in. I mean, what else could you do? But what you do. So that's what I guess I would do. All right, it's going to be an open line kind of night, and we'll be right back with it.
+It's really moving right along. Well, wasn't that something last night? Continuing to get messages and email and texts and you name it on the show last night, and I'm sure we'll get feedback on it this morning. Now, there wasn't really an opportunity for that yesterday because, course we didn't take calls. Now, the big news today. Can you believe it? Bob Dole quits the U.S. Senate. That's it. He has quit the entire U.S. Senate, not just his majority leader position, but the whole Senate. He knew his campaign was in trouble and is knows it. Said that he wants to run as a citizen, just a citizen, another guy from Kansas. He's been in Congress since 1960. He said yesterday, quote, "I will seek the presidency with nothing to fall back on but the judgment of the people, and nowhere to go but the White House or home." End quote. It was a day when, for the first time, you got to see the human side of Bob Dole, and it was well done. Unlike his answer to the State of the Union message, this was well done, heartfelt, and the real man. Nevertheless, polling way behind, NBC, Wall Street Journal has Clinton at fifty-four, Dole at thirty-seven. The battleground in the Midwest, women are a real problem for Bob Dole. Listen to this: with women, it's Clinton fifty-nine, Dole thirty-three. He's got to get the women somehow. Independence, Clinton fifty-four, four, Dole twenty four. So he's way way behind in both categories, women and independents. These are important. We're going to the White House with these votes or not without them. Kind of groups. Another question mark is what's going to occur at the convention in San Diego. How will Pat Buchanan behave? Will he join the Dole campaign, or will he splinter himself off? I imagine the first rather than the latter. He's got to deal with the abortion, minimum wage issues. Can't do that from the Senate very well because of all the pressure. so he's going to do it as a private citizen. It is a good move without much to lose. Even the White House was stunned at the news. The president surrounded himself during the day with police on the steps of Capitol Hill for photo ops and simply tried to look very presidential. So there you've got it. It did stun everybody, and it is a good move in my opinion because Bob Dole was probably coming toward the end sunset of his Senate career anyway. He's going to be tired whether he wins, loses the race for the White House, he's going to be pooped, and he's going to be ready to go home. So all things considered, it was a good move. Question is, can he win the groups that he needs-the women, the independents? Can he hold the party together? Can he hold the convention together? Can he keep Pat Buchanan from fouling up the works at the convention? Because you split what you know little is left, and there is zero chance and minus that he would ever be able to beat Bill Clinton. Here is a fact: High Art, wow, was that really Bob Dole I saw on TV today? It was the first time he ever actually moved me. As I listened to him, I kept thinking there is hope. I saw a different Bob Dole standing up there. He was emotional, vulnerable, downright human, yet still projected the strength, stability, and character that Bill Clinton will never have. If this is the new Bob Dole, I like it. If he can combine a sense of warmth, humor, and humility with the other fine traits he already has, there is hope in November. I have to believe the Clinton camp is praying that old Bob Dole comes back soon. That's D-U-L-L. So it is an interesting move on Bob Dole's part. There's no question about it. I wonder if you think he can do it. I wonder why he has such a problem with women. I can understand why politically he's got a bit of difficulty with the independents, but why the women? Dare I say, could it be looks? Could it be personality? Could it be the women? If not looks, let's leave that because that'll get me in trouble. Could it be that Bill Clinton is just very energetic and young and appeals to women? Well, That's that's because of his youth. So I don't know. Interesting political development. Bob Dole is now going to have to capitalize on it somehow by following up now with a good, strong, energetic, youthful campaign. Value Jet Flight Five Nine Two. Oh my! May have been carrying cargo. It shouldn't have been carrying four or five crates of oxygen generators. Now these are cans full of chemicals that are designed to fall down and give you oxygen when you need it on an airplane. you know, if they lose pressurization, and I would have no way of knowing, but one would think ValueJet was carrying them to another ValueJet location, something like that. But they're regarded as hazardous materials, and they were not authorized this kind of cargo. Investigators now say there was indeed an explosion and fire. Some of the wreckage is coming up painfully with soot and fire damage. The search may have to go on for weeks. Military said none of its personnel may fly on ValueJet for at least 30 days. So no military on ValueJet. How about you? Would you, given I don't know, the savings of a hundred and fifty dollars or so, would you fly ValueJet, or would you go for one of the name brands? Really ask yourself that. If you went to the airport today and it was about a hundred and fifty dollars cheaper to fly ValueJet than the other airlines, would you would you fork over the money, or would you say, " I'll take my chances. Let's fly ValueJet." Philip Morris made a surprise announcement today. Said that it's going support a law to cut teen smoking. They'll do that, they say, by banning cigarettes in vending machines and severely limiting advertising. But in return, quid pro quo, they want the same legislation to prohibit the FDA from regulating tobacco as a drug. So far, it looks like the White House is not interested. Do you think it would be a good deal? Would you go for it, or do you want to see tobacco regulated just like a drug, so that people who need cigarettes have to go to their doctor? I, I still can't imagine that. You go to the doctor these days, and you're going to get a lecture about smoking anyway, right? They do it automatically, automatically. Even the dentists do it. So, can you imagine going to a doctor who's going to give you a lecture anyway, and trying to get your prescription for a carton of cigarettes? Yeah, good luck. All right, trade war question mark with China? Yeah, maybe. The U.S. today announced three billion dollars, a lot of money, in trade sanctions against China. U.S. sick of our intellectual product, movies, CDs, blah blah, being pirated, and so we slammed on 100% tariffs in 30 days, on clothing, electronics, and other consumer goods, China immediately fired back by banning any imports of, interestingly, movies, TV shows, CDs, cars, vegetable oils-the very things that they have been pirating anyway. So, we'll see where that one goes. A climber rescued from Mount Everest after a blizzard said that he dragged himself to safety because he, you know, he had a lot to come back to. Seaborn Weathers of Dallas told ABC's Primetime Live he lost his way in a blizzard and then, exhausted, fell asleep. When he woke up, realized that if he didn't act soon, he was going to die. So he pushed on and on until he saw what turned out to be a tent. He was evacuated Monday in the highest ever emergency rescue by helicopters from that mountain, 19,100 feet. He suffered frostbite. Says otherwise, he can deal with whatever physical wounds came out of the ordeal. Well, I knew it was on its way. Lawyers for our president have taken the Paula Jones sexual harassment lawsuit to the U.S. Supreme Court in an effort to delay the trial until after Clinton leaves office, they argue that litigation of a private civil damage lawsuit must be deferred until the president leaves office. In all but the most exceptional cases, a federal appeals court ruled in January the Jones lawsuit can go to trial even while the president remains in office. Jones alleges that Clinton made unwanted advances in a Little Rock hotel room back in 1991, when he was then governor of Arkansas, and she, a good-looking state employee. So we'll see. How do you think Clarence Thomas. Do you think he would recuse himself in this case, or if not, then how do you think he would vote? I've got an article here entitled " Let's see," it's from the Fernando del Valle Associated Press article. As a matter of fact, the goat sucker legend claws its way into Texas. Sylvia remembered what she had seen on TV when she found Nina, her pet goat, dead with three puncture wounds in its neck. Then she got scared. I think it's watching over us, she said. It might happen again. We never know when it's going to come back. It is chupacabra. So there it is, down in Texas. Dearard, after seeing a news report on CNN about chupacabra, a thought came to me, and perhaps one of your other listeners can come up with some sort of good answer. What mineral, chemical, or other substance is there in goat blood that differs it from any other blood? It appears that goats are the main targets. True, and it would only seem logical to me there must be something a tad different about their blood. And says he enjoyed the program last night, Desert Dan. The Freemen standoff Today, apparently, on my affiliate up in Portland, KEX, they had a bit of a go-around about asking the question, " What could be done to settle the free man's situation without violence?" It is a good topic. It looks very much as though it is, you know, it is headed to a violent conclusion right now. Some of the ideas: pump enormous quantities of deodorant skunk into the house. Annoying, but I doubt that would do it. Two: set up a giant speaker and play obnoxious music 24 hours a day at high decibels, using Roseanne Barr singing the Star-Spangled Banner. don't get a chance to reread all these. That's funny. Make the ranch house the center of a small donut perimeter with electronically monitored fence, and pick up each as they leave from the noise and skunk odor. Use a non-toxic sleep gas on the house. Now that one's not bad. Then move in with a SWAT team to arrest the ones under indictment while they sleep. You know what? That has possibilities. Cut the cost of the stakeout by using reserve and guard troops who have to go to two to three week summer camp anyhow, and rotate them while allowing no entry to anyone and cutting phones off. Anybody else have any ideas, or what do you like that you just heard? In other words, how could we, without violence, end that standoff? I like the idea of putting them to sleep. The only thing is, it may not be practical. In other words, you need just the right dosage to ensure somebody gets to sleep, and not permanently to sleep. I don't know. Everybody's having conventions these days. Get this: in Bangladesh, they just held the first annual muggers convention. Next year, maybe it'll be in the Anaheim Convention Center. No, oh no, it says it won't be. Can you imagine that a convention of muggers? All right, well, I've got a little bit here on the on the asteroid that NASA is now looking for. Oh, did I say asteroid? Well, it's not that they found one, but they're looking with very little fanfare. NASA has just begun a program to watch for dangerous asteroids. Now, isn't that something? I'll have more. So NASA is looking for asteroids. The Air Force is involved. They're going to use telescopes that had been used for other things, and they're going to start looking hard for asteroids that might threaten the Earth. All of that quietly, but it is now underway, and I thought you'd like to know. By the way, that article is in the New York Times. Adirard, the year is 1996, and all of the world's governments have just made the grim announcement that an asteroid is going to collide with Earth in one year. Nothing anyone can do. The Earth will be destroyed. We're informed we all have one year to live. Yeah, there'd be a lot of different responses to this news. Some folks would simply freak out. Others would begin killing people. Others might try to build their own homemade spaceship to get the hell off the planet. Others would become deeply spiritual and retire into themselves until the day came. After 11 months goes by, everything has changed in the world. All people have been forced to take a good long look at the way they see the world, and how wrong we've been to hate each other. The way we worship money and material things would be in the past, as those who are left sit and wait for the end. On the day the asteroid is supposed to hit, something happens, and it misses. Something to think about. Well, I've done that before as a what if, you know, if an asteroid was headed toward us and we had one year or something like that. And obviously, and for some reason, NASA has a sudden great interest in looking for things headed our way. Isn't that interesting? What would you do? I know what I'd do. For as long as I would be able, and I've said this before, I would sit right here, and we'd set up a little observation thing outside, and we'd sort of talk it in. I mean, what else could you do? But what you do. So that's what I guess I would do. All right, it's going to be an open line kind of night, and we'll be right back with it.
 
 [00:20:38] Art Bell:  
-Good morning, everybody. Welcome back. On our way to becoming, or maybe already there, we're checking into it. The largest live overnight talk show in the history of America. Getting close, 29 to 300. All right, it kind of looks to me like a lot of people are going to want to talk about the Freeman. Hi, Art. Regarding the Freeman, has anyone thought about just leaving them alone? That would remove all the publicity. They know as long as they are tying up the government and media, they've got the upper hand and can exploit that, remove the attention, and then remove the threat. Mike in Spokane. It's an idea, but the problem is the law is the law, and the issue here, I think, is whether or not, because you possess weapons and you are dangerous, that you can hold the law off with guns. Dear Art, to get the Freeman out, Cut their cable TV. This is sure to make any true American, as they claim to be, surrender. Actually, my favorite was Roseanne's national anthem. Sounds kind of like what they did to get Noriega out of the Vatican's embassy. In this art, as our problems with the Patriot Movement continue, I pondered many possible reactions which our government might take. I'm reminded of a childhood incident whereby I wielded my first knife at rock-throwing thugs from the next street who threatened my younger brothers. My parents recommended my, commended that is, my courage and my protective instincts. They then promptly took my knife away until I matured enough to know how and when to use it properly. What they did not do is ask the neighborhood bullies to come back and teach me a lesson. Maybe we should hope the bullies' parents were as wise. Andrew in Seattle. All right. To the telephones we go. First time callers to the program. Area code seven o two seven two seven one two two two. The wildcard lines. Area code seven o two seven two seven one two nine five. Toll free if you're here in the West. It's 1-800-618-8255 East. It's 1-800-825-5033. There you've got it. And oh yes, internationally, should you be outside the country someplace, get hold of the AT and T operator, or call the AT and T U S A direct access number and then eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. First time caller line, you're on the air.
+Good morning, everybody. Welcome back. On our way to becoming, or maybe already there, we're checking into it. The largest live overnight talk show in the history of America. Getting close, 29 to 300. All right, it kind of looks to me like a lot of people are going to want to talk about the Freemen. Hi, Art. Regarding the Freemen, has anyone thought about just leaving them alone? That would remove all the publicity. They know as long as they are tying up the government and media, they've got the upper hand and can exploit that, remove the attention, and then remove the threat. Mike in Spokane. It's an idea, but the problem is the law is the law, and the issue here, I think, is whether or not, because you possess weapons and you are dangerous, that you can hold the law off with guns. Dear Art, to get the Freemen out, Cut their cable TV. This is sure to make any true American, as they claim to be, surrender. Actually, my favorite was Roseanne's national anthem. Sounds kind of like what they did to get Noriega out of the Vatican's embassy. In this art, as our problems with the Patriot Movement continue, I pondered many possible reactions which our government might take. I'm reminded of a childhood incident whereby I wielded my first knife at rock-throwing thugs from the next street who threatened my younger brothers. My parents recommended my, commended that is, my courage and my protective instincts. They then promptly took my knife away until I matured enough to know how and when to use it properly. What they did not do is ask the neighborhood bullies to come back and teach me a lesson. Maybe we should hope the bullies' parents were as wise. Andrew in Seattle. All right. To the telephones we go. First time callers to the program. Area code seven o two seven two seven one two two two. The wildcard lines. Area code seven o two seven two seven one two nine five. Toll free if you're here in the West. It's 1-800-618-8255 East. It's 1-800-825-5033. There you've got it. And oh yes, internationally, should you be outside the country someplace, get hold of the AT and T operator, or call the AT and T U S A direct access number and then eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. First time caller line, you're on the air.
 
 [00:23:57] Caller 1:  
 Hey, good evening, Art.
@@ -118,7 +118,7 @@ A nice,
 Not a
 
 [00:27:28] Caller 2 (Ed):  
-Nice creature at all. And also on this Freeman thing, do you suppose they're listening to Art Bell tonight?
+Nice creature at all. And also on this Freemen thing, do you suppose they're listening to Art Bell tonight?
 
 [00:27:36] Art Bell:  
 Yes,
@@ -145,7 +145,7 @@ So I doubt very seriously they could call. If they want to put out some kind of 
 Hey, about Wayne Green, the fellow you had on the Blanco. Yes. He mentioned that he and Buckminster Fuller and someone else started the American Mensa Society. Yes. Well, did you know that Buckminster Fuller knew Tesla and was in contact with him?
 
 [00:28:57] Art Bell:  
-Well, I'm not surprised. All right, thank you very much. I'm not surprised at all. So the caller raises a very good point. There's no doubt about it. I'm sure that they're listening, the Freeman, and I'm sure the FBI and the ATF and the other agencies that are there enforce are listening as well. So, sure, if you've got some ideas about how this could be resolved without bloodshed, if there is bloodshed, oh, then it could be the shot heard round the world. And I've had some indication that some heavy equipment is moving that way, indicating the possibility of a near-term dynamic entry of some sort. So, I guess now would be the time. West of the Rockies, you're on the air. Hello.
+Well, I'm not surprised. All right, thank you very much. I'm not surprised at all. So the caller raises a very good point. There's no doubt about it. I'm sure that they're listening, the Freemen, and I'm sure the FBI and the ATF and the other agencies that are there enforce are listening as well. So, sure, if you've got some ideas about how this could be resolved without bloodshed, if there is bloodshed, oh, then it could be the shot heard round the world. And I've had some indication that some heavy equipment is moving that way, indicating the possibility of a near-term dynamic entry of some sort. So, I guess now would be the time. West of the Rockies, you're on the air. Hello.
 
 [00:29:50] Caller 3:  
 Hi. Hi. I wanted to talk about the La Chuba Cabra.
@@ -189,7 +189,7 @@ Right, Dale from Tacoma.
 Hi, Dale.
 
 [00:31:01] Caller 4 (Dale):  
-I've been giving a lot of thought to this Freeman issue for several days. I don't think it's feasible, but one possible solution would be for the FBI to completely back off and let a militia group that does not share the radical views actually take care of the problem. And that way, the people could not really come back on the government because the government wouldn't have solved it.
+I've been giving a lot of thought to this Freemen issue for several days. I don't think it's feasible, but one possible solution would be for the FBI to completely back off and let a militia group that does not share the radical views actually take care of the problem. And that way, the people could not really come back on the government because the government wouldn't have solved it.
 
 [00:31:20] Art Bell:  
 Huh. Deputize them, maybe.
@@ -219,13 +219,13 @@ In San Diego.
 Yes, sir.
 
 [00:32:43] Caller 5 (John):  
-You were saying that actually asking the question if there was a peaceful way to resolve this Freeman situation.
+You were saying that actually asking the question if there was a peaceful way to resolve this Freemen situation.
 
 [00:32:51] Art Bell:  
 Yes.
 
 [00:32:52] Caller 5 (John):  
-I believe that if the freedom of speech were actually allowed to the extent that it should be in this country, that we should be able to hear what the freemen have to say, regardless of whether at this point we agree with them or not, because, in a way, the media, I believe, is somewhat responsible for making sure that their message does not get out. If we had true freedom of speech in this country, we would be able to listen to what they had to say, regardless of the bad checks and all of that, and determine for ourselves what the value of the their objective or opinion was. You know, I have I have read, and I'll try to keep it short. I don't
+I believe that if the freedom of speech were actually allowed to the extent that it should be in this country, that we should be able to hear what the Freemen have to say, regardless of whether at this point we agree with them or not, because, in a way, the media, I believe, is somewhat responsible for making sure that their message does not get out. If we had true freedom of speech in this country, we would be able to listen to what they had to say, regardless of the bad checks and all of that, and determine for ourselves what the value of the their objective or opinion was. You know, I have I have read, and I'll try to keep it short. I don't
 
 [00:33:45] Art Bell:  
 Look. I don't think there is any right to a public forum because you wrote bad checks, or because there's a standoff, or because you've got guns and you're holding the feds back. I don't think that gives you a right to a forum that you otherwise would not have. If they broke the law, then, or it is alleged they have broken the law, then they will have a forum. It's called a courtroom. If they come out.
@@ -246,10 +246,10 @@ That's right.
 I agree with you, but I do believe that many opposing opinions to the mainstream in this country are suppressed, and if if we really do have freedom of speech in this country, and I agree, you can you can you can hold your own lectures and do it in a peaceful manner. I may not agree with the way that they're doing it, but I, as a citizen, am still very curious.
 
 [00:34:50] Art Bell:  
-All right. Well, I I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He he did it, and even with regard to the freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
+All right. Well, I I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He he did it, and even with regard to the Freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
 
 [00:36:24] Caller 6 (Lonnie):  
-Yeah, this is Lonnie, Wichita. Hi. Hi, I've got some news about the Freeman.
+Yeah, this is Lonnie, Wichita. Hi. Hi, I've got some news about the Freemen.
 
 [00:36:29] Art Bell:  
 All right.
@@ -387,13 +387,13 @@ More grappling is you know
 Crunching. I mean, we gotta have some bone crunching. Yeah.
 
 [00:40:30] Caller 8 (Brian):  
-Also, I got a a suggestion about the Freeman. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
+Also, I got a a suggestion about the Freemen. Why don't you just herd a bunch of goats in there and wait for the chupacabra to take them care of?
 
 [00:40:41] Art Bell:  
 Boy, that is cruel. That really is cruel. And and put up little chupacabra invitations on the fence all the way around. Oh yeah. Oh yeah. I don't know, sir. You're pretty. Anyway, thank you. Right. The Eighth Amendment requires me to end this call now. Any any further discussion along those lines, and the Eighth Amendment, police would come and close me down.
 
 [00:41:52] Art Bell:  
-Good morning, everybody. Good to be here. Bob Dole's quit the Senate. Going to run full time for the presidency. Will that do it? Can he get the women? Can he get the independents? Can he can he keep Mister Buchanan in check so his own party isn't torn apart? All really good questions. How and what to do with the freedmen? That's the other thing we've been talking a lot about. How to end that situation without violence? Listen, a little heads up for you on Dreamland coming up this week, May nineteenth on Dreamland. Brad and Sherry Steiger, authors of the Teaching Power of Dreams and the Mysteries of Animal Intelligence. That should be good. We've been wanting to get Sherry Steiger on here for a long time, along with Brad. They're great guests. Coming up, June 2nd, Dr. Pepsi Togar, author of Why God Wants Us to Dream. June 19th, Dr. Angela Brown Miller, author of Embracing Death. June 23rd, Paul Stonehill, researcher of Russian and Chinese paranormal phenomena. June 30th, Robert G. Teets, author of West Virginia UFOs: Close Encounters in the Mountain State. And then July 7th, Mike and Mike Rogers and Travis Walton, authors of Fire in the Sky: The Walton Experience. So that gives you a little heads up of what's coming up on Dreamland in the near future. I just got a fax here that is astounding, and I guess I'm going to just have to give it to you and ask you if it happened. It's from Keith and Edie at KOGO San Diego. Art, I just saw on CNN a story, a report of a chupacabra attacking another chupacabra. There was no blood left at the scene of the attack. Witnesses claim there was only a blur of fangs and red eyes. Ooh, have any of the rest of you heard that? A chupacabra fight? Wow. Anybody want to do what ifs, Art? What if? What if God came down to Earth and gave the planet a few scenarios? Somehow, I don't think God gives scenarios. We do that anyway. We, the people of the planet, would be able to make the choice, but majority would rule, and only one plan could go into effect. All right. Well, let's see what it is. One, in six months, God would end the existence of the planet, and all those worthy would come to heaven to be with Him for eternity. All those who were not worthy would go to hell. Pretty similar to what many believes going to happen. Only this time, God gives us the exact time and date of the end. Two, God would give us the gift of reincarnation. However, no one would ever be able to go to heaven, and He would never return. He'd give up on us because we would choose this world over his heaven. Ooh, cool. God would simply-this is number three. God would simply leave. We would not be reincarnated, but we would also never have to deal with karma or with his rules and commandments. We'd be able to live life however we wanted, and never have to have any spiritual consequences for anything we did. In other words, they're like modern life today, right? From what I gather, these are pretty much the three major types of afterlife structures. Well, what do you guys think? One, in six months, God would end it all here on the planet and divide us up between those going on the up escalator and those going. down, God would give us the gift of reincarnation, but nobody would ever go to heaven. In other words, we'd just keep coming back again and again and again. And three, God would give up on us and leave. Of those three, what would you choose? Oof. Look, we we well understand the Freemons are listening to this program, and so is the FBI and the ATF and everybody out there. Art flood the Freemons out, just as you would fight a fire. Keep pouring water in, making their habitat uncomfortable. That plus the sound of constant water rushing in has to eventually drive them out. Bill in Vegas, or this? How about giving the freemen a dose of harp to confuse them and render them ineffective? Then the freemen and the government would think exactly alike. Our black project money would have a practical use. No one would get hurt, and we could forget the whole thing. Sam in Seattle. Well, Sam, I doubt they could focus it that carefully. So the people of Jordan and adjacent Montana communities would also begin to get very confused. West of the Rockies, you're on the air.
+Good morning, everybody. Good to be here. Bob Dole's quit the Senate. Going to run full time for the presidency. Will that do it? Can he get the women? Can he get the independents? Can he can he keep Mister Buchanan in check so his own party isn't torn apart? All really good questions. How and what to do with the Freemen? That's the other thing we've been talking a lot about. How to end that situation without violence? Listen, a little heads up for you on Dreamland coming up this week, May nineteenth on Dreamland. Brad and Sherry Steiger, authors of the Teaching Power of Dreams and the Mysteries of Animal Intelligence. That should be good. We've been wanting to get Sherry Steiger on here for a long time, along with Brad. They're great guests. Coming up, June 2nd, Dr. Pepsi Togar, author of Why God Wants Us to Dream. June 19th, Dr. Angela Brown Miller, author of Embracing Death. June 23rd, Paul Stonehill, researcher of Russian and Chinese paranormal phenomena. June 30th, Robert G. Teets, author of West Virginia UFOs: Close Encounters in the Mountain State. And then July 7th, Mike and Mike Rogers and Travis Walton, authors of Fire in the Sky: The Walton Experience. So that gives you a little heads up of what's coming up on Dreamland in the near future. I just got a fax here that is astounding, and I guess I'm going to just have to give it to you and ask you if it happened. It's from Keith and Edie at KOGO San Diego. Art, I just saw on CNN a story, a report of a chupacabra attacking another chupacabra. There was no blood left at the scene of the attack. Witnesses claim there was only a blur of fangs and red eyes. Ooh, have any of the rest of you heard that? A chupacabra fight? Wow. Anybody want to do what ifs, Art? What if? What if God came down to Earth and gave the planet a few scenarios? Somehow, I don't think God gives scenarios. We do that anyway. We, the people of the planet, would be able to make the choice, but majority would rule, and only one plan could go into effect. All right. Well, let's see what it is. One, in six months, God would end the existence of the planet, and all those worthy would come to heaven to be with Him for eternity. All those who were not worthy would go to hell. Pretty similar to what many believes going to happen. Only this time, God gives us the exact time and date of the end. Two, God would give us the gift of reincarnation. However, no one would ever be able to go to heaven, and He would never return. He'd give up on us because we would choose this world over his heaven. Ooh, cool. God would simply-this is number three. God would simply leave. We would not be reincarnated, but we would also never have to deal with karma or with his rules and commandments. We'd be able to live life however we wanted, and never have to have any spiritual consequences for anything we did. In other words, they're like modern life today, right? From what I gather, these are pretty much the three major types of afterlife structures. Well, what do you guys think? One, in six months, God would end it all here on the planet and divide us up between those going on the up escalator and those going. down, God would give us the gift of reincarnation, but nobody would ever go to heaven. In other words, we'd just keep coming back again and again and again. And three, God would give up on us and leave. Of those three, what would you choose? Oof. Look, we we well understand the Freemons are listening to this program, and so is the FBI and the ATF and everybody out there. Art flood the Freemons out, just as you would fight a fire. Keep pouring water in, making their habitat uncomfortable. That plus the sound of constant water rushing in has to eventually drive them out. Bill in Vegas, or this? How about giving the Freemen a dose of harp to confuse them and render them ineffective? Then the Freemen and the government would think exactly alike. Our black project money would have a practical use. No one would get hurt, and we could forget the whole thing. Sam in Seattle. Well, Sam, I doubt they could focus it that carefully. So the people of Jordan and adjacent Montana communities would also begin to get very confused. West of the Rockies, you're on the air.
 
 [00:47:00] Caller 9:  
 Hey, how you doing, Art?
@@ -516,16 +516,10 @@ They just can't.
 I know.
 
 [00:50:12] Art Bell:  
-No. No. No matter how it might come out in court later, I would say these guys ought to walk out of there now. Oh, I think so
+No. No. No matter how it might come out in court later, I would say these guys ought to walk out of there now.
 
 [00:50:19] Caller 10 (Kate):  
-Too.
-
-[00:50:19] Art Bell:  
-To
-
-[00:50:19] Caller 10 (Kate):  
-Save their lives, I think they should too.
+Oh, I think so too. To save their lives, I think they should too.
 
 [00:50:21] Art Bell:  
 I really do. Thank you very much for the call, and that would be my advice to them. Even though I don't agree with their cause, I would say at this point, you really ought to come out, and at the very least, you certainly ought to get the women and children the hell out of there. And that's what real men would do, knowing what is probable. You know, if you're going to find it out, if that is what you decide to do, then that's, I guess, your choice. I'm talking to them now. It really is your choice, you know, and I know that maybe that's what you want to do. But I wouldn't take the women and children with me. If you're going to have bullets end this, then get them out of there. East of the Rockies, you're on the air. Hello.
@@ -636,7 +630,7 @@ Probably not. But familiar, but wait a minute, familiar with their situation. An
 I'm with you.
 
 [00:55:14] Art Bell:  
-And there are fewer sympathetic people to the Freeman in Montana than there are in any other state I talk to.
+And there are fewer sympathetic people to the Freemen in Montana than there are in any other state I talk to.
 
 [00:55:22] Caller 12 (Ken):  
 Okay, well, that may be the case, sir, but it's a lot better to be dragged off to a federal court where you're not only the plaintiff but you're the judge also. In other words, the the plaintiff in this case is the federal court. Okay, they're the ones who filed the charges. Now they're also going to try the case and judge it. That's not fair. What's fair is to be judged in their own state by their own peers, by people who know them, are acquainted with their lifestyle, who know these people.
@@ -822,7 +816,7 @@ Exactly. All
 Right. All right, sir. Listen, I've got to run. We're at a break. I what you've said is clear, and maybe we ought to be surveying the audience on that generally this morning. Has it gone long enough, folks? Is it time for the FBI and ATF to move in? Are they not subject to the same laws that all of us are? And if you were hold to, if you decided you were going to hold off the police with with guns, what do you think the police would do in your town? We'll be right back.
 
 [01:03:14] Art Bell:  
-Top of the morning, everybody. Now 271 affiliates strong. This is Coast to Coast AM. It's good to be here. It's an amazing thing to me. You know, we're going to be celebrating 300 radio stations before very long, and that blows me away. It really, really blows me away. Radio, great solution. Art set up large video screens around the Freeman compound and broadcast Al Gore speeches continuously 24 hours a day. And when they finally fall asleep, walk in and take them. That's Madison, Wisconsin, Mike. There seems to be no doubt that the Freemen broke the law and should be arrested. But don't you think they ought to be arrested by local, county, or state authorities, as the crimes are not federal in nature? Well, yes, they are. Don't you think the public might be more supportive of the authorities if other criminals, who wear federal badges, were prosecuted instead of being rewarded? Yeah. Dear Art, thought you'd like to know that during a discussion about Harp last Monday night with Dr. John Brasmussen, the diagnostic supervisor from Phillips Labs in charge of HARP, he said in front of witnesses that ham radio operators were heating up the ionosphere when they're transmitting because there were thousands of them, all transmitting globally, as he put it. I stated ham operators were only allowed 1,200 watts max. The antennas weren't pointed vertical but rather horizontally to bounce the signals to their destination. As a former ham, I think the AWRL and all ham operators need to know that the HARPies are trying to put the blame for what they're going to do or about to do to the ionosphere on us. What do you think, Richard and Glenn Allen, Alaska? Yes, sir, sir. I agree with you. This guy's one card or two cards short of a full deck. I don't know where the hell he gets off saying this kind of thing. It's ridiculous. Of course, hams transmit globally, but they don't transmit with antennas designed to put a narrow bandwidth, intense signals into one particular portion of the ionosphere. So I don't know where this guy's getting off. This scares me because if they're really trying to pass the buck, as it were, for what they're about to do, that means they're about to do something serious. We better keep an eye on them. East of the Rockies, you're on the air. Hi.
+Top of the morning, everybody. Now 271 affiliates strong. This is Coast to Coast AM. It's good to be here. It's an amazing thing to me. You know, we're going to be celebrating 300 radio stations before very long, and that blows me away. It really, really blows me away. Radio, great solution. Art set up large video screens around the Freemen compound and broadcast Al Gore speeches continuously 24 hours a day. And when they finally fall asleep, walk in and take them. That's Madison, Wisconsin, Mike. There seems to be no doubt that the Freemen broke the law and should be arrested. But don't you think they ought to be arrested by local, county, or state authorities, as the crimes are not federal in nature? Well, yes, they are. Don't you think the public might be more supportive of the authorities if other criminals, who wear federal badges, were prosecuted instead of being rewarded? Yeah. Dear Art, thought you'd like to know that during a discussion about Harp last Monday night with Dr. John Brasmussen, the diagnostic supervisor from Phillips Labs in charge of HARP, he said in front of witnesses that ham radio operators were heating up the ionosphere when they're transmitting because there were thousands of them, all transmitting globally, as he put it. I stated ham operators were only allowed 1,200 watts max. The antennas weren't pointed vertical but rather horizontally to bounce the signals to their destination. As a former ham, I think the AWRL and all ham operators need to know that the HARPies are trying to put the blame for what they're going to do or about to do to the ionosphere on us. What do you think, Richard and Glenn Allen, Alaska? Yes, sir, sir. I agree with you. This guy's one card or two cards short of a full deck. I don't know where the hell he gets off saying this kind of thing. It's ridiculous. Of course, hams transmit globally, but they don't transmit with antennas designed to put a narrow bandwidth, intense signals into one particular portion of the ionosphere. So I don't know where this guy's getting off. This scares me because if they're really trying to pass the buck, as it were, for what they're about to do, that means they're about to do something serious. We better keep an eye on them. East of the Rockies, you're on the air. Hi.
 
 [01:05:57] Caller 15 (Shane):  
 Yes, Art.
@@ -969,13 +963,13 @@ You say the Freemons are listening to your broadcast. Do you think?
 No doubt about it.
 
 [01:12:23] Caller 17 (Ken):  
-Art, can I make a short appeal
+Art, can I make a short appeal to them?
 
 [01:12:26] Art Bell:  
-To them? Yep.
+Yep.
 
 [01:12:27] Caller 17 (Ken):  
-Freeman, listen. I'm a militia officer back here in Indiana. I'm begging you, please give it up. Come out, surrender. If this keeps going, the government will have to move. What's going to happen is other people will jump in the fracas. It will escalate, escalate, escalate. Innocent blood will be spilled. The blood will be on your hands. God Almighty will judge you, not me, on that basis. I'm begging you, as a fellow American, a patriot, and a veteran, come out. Let's not kill any innocent souls.
+Freemen, listen. I'm a militia officer back here in Indiana. I'm begging you, please give it up. Come out, surrender. If this keeps going, the government will have to move. What's going to happen is other people will jump in the fracas. It will escalate, escalate, escalate. Innocent blood will be spilled. The blood will be on your hands. God Almighty will judge you, not me, on that basis. I'm begging you, as a fellow American, a patriot, and a veteran, come out. Let's not kill any innocent souls.
 
 [01:13:19] Art Bell:  
 All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
@@ -1047,7 +1041,7 @@ Yes, sir.
 Yes, you're on the air.
 
 [01:17:12] Caller 19:  
-Yes, sir. On the Freeman deal,
+Yes, sir. On the Freemen deal,
 
 [01:17:15] Art Bell:  
 That's right.
@@ -1077,7 +1071,7 @@ My name is Mike. I'm calling from Carson City.
 Hi, Mike.
 
 [01:18:42] Caller 20 (Mike):  
-I've been a little bit upset about the fact that you've mentioned that you're getting no calls about the Freeman from Montana.
+I've been a little bit upset about the fact that you've mentioned that you're getting no calls about the Freemen from Montana.
 
 [01:18:52] Art Bell:  
 No, I didn't say that.
@@ -1086,7 +1080,7 @@ No, I didn't say that.
 Well, you misheard it. In
 
 [01:18:56] Art Bell:  
-Fact, quite to the contrary, I I took two full days of nothing but calls from Montana about the Freeman.
+Fact, quite to the contrary, I I took two full days of nothing but calls from Montana about the Freemen.
 
 [01:19:06] Caller 20 (Mike):  
 Well, the reason I was curious or a little bit upset about it is I used to work in the switcher for the 702 area code in Nevada.
@@ -1110,7 +1104,7 @@ Crock. Well, that's no, that's a crock.
 Well, I
 
 [01:20:09] Art Bell:  
-You're telling me look look there's still such a thing as freedom of speech, and you can damn well call up and support the Freeman vocally if you want to without fearing retribution from the government. Come on, that's a crock, sir. That's just not true.
+You're telling me look look there's still such a thing as freedom of speech, and you can damn well call up and support the Freemen vocally if you want to without fearing retribution from the government. Come on, that's a crock, sir. That's just not true.
 
 [01:20:25] Caller 20 (Mike):  
 Well, I know the technology and I know it's there.
@@ -1128,7 +1122,7 @@ Yeah, but you know, so what?
 Well,
 
 [01:20:45] Art Bell:  
-So what? Do you? Are you honestly so damn paranoid that you think because somebody would call and express their First Amendment right to support the Freeman if that's what they feel, that the FBI is going to have a car in front of their house? No way. No,
+So what? Do you? Are you honestly so damn paranoid that you think because somebody would call and express their First Amendment right to support the Freemen if that's what they feel, that the FBI is going to have a car in front of their house? No way. No,
 
 [01:20:59] Caller 20 (Mike):  
 No, no. What I'm saying is, people up there want to keep a low profile. That's why they're there.
@@ -1152,7 +1146,7 @@ Am saying that I took two days of calls, and that's all we got.
 I can't listen to your show every day. All I know is what I'm hearing. Well,
 
 [01:21:29] Art Bell:  
-What I'm telling you is, I took two days of calls. All right, must have been fifty, maybe sixty calls from Montana. Not one of them supported the Freeman.
+What I'm telling you is, I took two days of calls. All right, must have been fifty, maybe sixty calls from Montana. Not one of them supported the Freemen.
 
 [01:21:41] Caller 20 (Mike):  
 Well.
@@ -1173,7 +1167,7 @@ I would not call you.
 All right, thank you. Look, if you were so scared or paranoid that the feds would close in on you if you made a phone call to a talk station, then why'd you call? That's a crock. The FBI does not go hunt people down who have opinions. The FBI and the BATF may go take a look at somebody who makes a threat. You can't threaten somebody's life. You cannot call for insurrection. They might get interested in that. but you know, to imagine that the FBI closes in on anybody with a divergent opinion is ridiculous, absolutely ridiculous. It has not come to that. Big Brother is not in charge now. The thought police are not the ones calling the shots. No matter what you may think, it ain't so. America is still, by and large, a free country. The First Amendment is certainly alive and well. Listen to the debate going on in the media, not just here, everywhere. How often do you hear about the Feds closing in on somebody because they made a call to some talk show? That's on the face of it, ludicrous and untrue, and it's a product of the building paranoia that's out there, and it is building, and it is headed toward a climactic, dynamic ending. I'm afraid.
 
 [01:24:15] Art Bell:  
-It's open line talk radio. Good morning, everybody. Whatever's on your mind is fair game. Bob Dole is quit. He's going to run for the presidency full time. A lot of people almost excited. Chupacabra news. The Freeman. I guess the Freeman have been the main topic all night. Trying to figure out how to get them out of there without violence. If you have any ideas about that, you're welcome to chime in on that or anything else.
+It's open line talk radio. Good morning, everybody. Whatever's on your mind is fair game. Bob Dole is quit. He's going to run for the presidency full time. A lot of people almost excited. Chupacabra news. The Freemen. I guess the Freemen have been the main topic all night. Trying to figure out how to get them out of there without violence. If you have any ideas about that, you're welcome to chime in on that or anything else.
 
 [01:25:01] Art Bell:  
 Now, any subject, fair game. To the phones, we go. First time caller line, you're on the air. Good morning. Good morning.
@@ -1200,7 +1194,7 @@ Probably is.
 Yeah. Well, with most of us. But one thing that you said just a few minutes ago was that you felt that there was like a growing paranoia.
 
 [01:25:51] Art Bell:  
-Huh. Yeah. And I thought that call illustrated it very well. I mean, the caller was suggesting, in effect, that the only reason people from Montana didn't call on the side of the Freeman is because their call would be traced and there'd be FBI guys in front of their house. Now, I-that's a pretty accurate quote.
+Huh. Yeah. And I thought that call illustrated it very well. I mean, the caller was suggesting, in effect, that the only reason people from Montana didn't call on the side of the Freemen is because their call would be traced and there'd be FBI guys in front of their house. Now, I-that's a pretty accurate quote.
 
 [01:26:10] Caller 21:  
 Okay. Now, what? Now, what? What is? What do you believe is the reason that they're hold up in Montana?
@@ -1320,7 +1314,7 @@ Yes. Hello, Art.
 Hello.
 
 [01:29:36] Caller 22:  
-Now, listen. I just noticed something on what you were saying about the Freeman of Montana and stuff like that. I got to ask you a couple of questions.
+Now, listen. I just noticed something on what you were saying about the Freemen of Montana and stuff like that. I got to ask you a couple of questions.
 
 [01:29:43] Art Bell:  
 Yeah. Fire away.
@@ -1362,7 +1356,7 @@ Good evening, Art. Hello. This is Matt calling from Dos Palos, California.
 Hi, Matt.
 
 [01:32:16] Caller 23 (Matt):  
-It's my understanding that the Freeman part of their big deal is they don't want to be citizens of the United States. Is that true, or is that not true?
+It's my understanding that the Freemen part of their big deal is they don't want to be citizens of the United States. Is that true, or is that not true?
 
 [01:32:24] Art Bell:  
 I don't know that that is true. They seem to be trying to suggest they are sovereign unto themselves. Yes.
@@ -1434,10 +1428,10 @@ Yeah. Last night on CNN, headline news at one thirty, they had a story about the
 Right.
 
 [01:35:44] Caller 25:  
-And what was going on with the people down
+And what was going on with the people down there.
 
-[01:35:46] Unknown Speaker 3:  
-There? Mm-hmm.
+[01:35:46] Art Bell:  
+Mm-hmm.
 
 [01:35:47] Caller 25:  
 Also, I want to ask you a question. I remember when it came out about four, five, six months ago about the green cats in Sweden. Oh yes. Has anyone heard anything else about that since?
@@ -1557,7 +1551,7 @@ San Marcos, Texas.
 Oh, okay.
 
 [01:40:25] Caller 27 (Randall):  
-Fine. I was listening to the people saying that the Freedmen could do what they were doing because the Federal Reserve was doing it. Yeah. Well, I'm a sophomore in college, and I took a class called Introductory to Philosophy.
+Fine. I was listening to the people saying that the Freemen could do what they were doing because the Federal Reserve was doing it. Yeah. Well, I'm a sophomore in college, and I took a class called Introductory to Philosophy.
 
 [01:40:40] Art Bell:  
 Yes, sir.
@@ -1599,13 +1593,13 @@ Well, what if those those chupacabras? You know, what if they what if they weren
 It could be that chupacabra love looks like a fight.
 
 [01:41:58] Caller 28 (Dan):  
-Well, you know, cats are kind of that
+Well, you know, cats are kind of that way.
 
 [01:42:00] Art Bell:  
-Way. I know you. You have a very good, if not slightly frightening, point.
+I know you. You have a very good, if not slightly frightening, point.
 
 [01:42:05] Caller 28 (Dan):  
-One more small. Well, no, not a small. We'll dig. What if? You know, we're talking about these free men down there.
+One more small. Well, no, not a small. We'll dig. What if? You know, we're talking about these Freemen down there.
 
 [01:42:13] Art Bell:  
 Yes.
@@ -1620,7 +1614,7 @@ No.
 No, why?
 
 [01:42:46] Art Bell:  
-Because I think the Freeman would start to shoot these people closing in on there.
+Because I think the Freemen would start to shoot these people closing in on there.
 
 [01:42:51] Caller 28 (Dan):  
 What do you think the American response would be to that?
@@ -1668,7 +1662,7 @@ You know what I wonder, sir?
 Huh?
 
 [01:43:51] Art Bell:  
-If the free men are such men, then why don't they send the children and the women out if they're bound determined to have this end in gunfire?
+If the Freemen are such men, then why don't they send the children and the women out if they're bound determined to have this end in gunfire?
 
 [01:44:00] Caller 28 (Dan):  
 Well, they seem to say that they're such godly people. You know, that's you know, I'm just saying. If you took them peacefully and they shot somebody in the in the course of doing so, would that be following their beliefs?
@@ -1710,7 +1704,7 @@ Okay.
 Turn it down. Is that okay? No, all the way off, please. Okay, that's good.
 
 [01:46:28] Caller 29:  
-First of all, this Chupacabra thing. I was just curious to know. I was after after we after I get off the line here, I was wondering if you can go in depth more because I don't know anything about it. It's pawning my interest and it's pretty interesting. The second thing, the Freeman thing, maturity level. To know that there's people actually actually out there thinking this way is beyond me. And the gun control thing.
+First of all, this Chupacabra thing. I was just curious to know. I was after after we after I get off the line here, I was wondering if you can go in depth more because I don't know anything about it. It's pawning my interest and it's pretty interesting. The second thing, the Freemen thing, maturity level. To know that there's people actually actually out there thinking this way is beyond me. And the gun control thing.
 
 [01:46:53] Art Bell:  
 Yes.
@@ -1755,7 +1749,7 @@ Hi. Hi. Calling. This is Jay calling from Golden, Colorado.
 Yes, sir.
 
 [01:49:22] Caller 30 (Jay):  
-And calling regarding the Freeman situation.
+And calling regarding the Freemen situation.
 
 [01:49:26] Art Bell:  
 Sure.
@@ -1806,7 +1800,7 @@ Sure.
 So that they would not have any way, unless they could cover their windows, they couldn't go to sleep because the lights would be penetrating their quarters.
 
 [01:52:20] Art Bell:  
-All right, sir. Thank you. Harassment. I'm glad that I don't have to make the decision about what has to be done about the Freeman. There's a hell of a lot hanging on this, unfortunately, and it seems to me that law enforcement should be able to simply demand they come out, as they would in any other situation. But this is politically charged. Memories of Waco and Ruby Ridge linger. The government is afraid, and with some cause. There's a lot of militia groups out there and fringe groups that are ready to come rush to the assistance of these people. And nobody in their right mind wants a war. But on the other hand, you just can't allow it to go on forever. You cannot allow people to flaunt the law at the at the point of a gun and the threat of deadly violence, or else that's going to be the way it's going to be, and anybody with a gripe, bitch, or whatever against the government or against their bank because their mortgages come due because they haven't been making payments, anybody is going to do that. I mean, it's going to become the thing to do, and they can't let this. This, you remember when George Bush said this will not stand? Well, this cannot stand either. But I'm sure glad I'm not the person trying to make a decision about when it's going to end. Hard, very hard. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Harassment. I'm glad that I don't have to make the decision about what has to be done about the Freemen. There's a hell of a lot hanging on this, unfortunately, and it seems to me that law enforcement should be able to simply demand they come out, as they would in any other situation. But this is politically charged. Memories of Waco and Ruby Ridge linger. The government is afraid, and with some cause. There's a lot of militia groups out there and fringe groups that are ready to come rush to the assistance of these people. And nobody in their right mind wants a war. But on the other hand, you just can't allow it to go on forever. You cannot allow people to flaunt the law at the at the point of a gun and the threat of deadly violence, or else that's going to be the way it's going to be, and anybody with a gripe, bitch, or whatever against the government or against their bank because their mortgages come due because they haven't been making payments, anybody is going to do that. I mean, it's going to become the thing to do, and they can't let this. This, you remember when George Bush said this will not stand? Well, this cannot stand either. But I'm sure glad I'm not the person trying to make a decision about when it's going to end. Hard, very hard. West of the Rockies, you're on the air. Hello.
 
 [01:53:53] Caller 31 (Dave):  
 Hello, Dave. Liberal Newhall. How you doing?
@@ -1872,7 +1866,7 @@ Two quick points. One is, I wish people, if they want to change the constitution
 Yes.
 
 [01:56:20] Caller 32:  
-But since the FBI, my second point is that since FBI are listening, I think the best solution regarding the Freeman in Montana is to just declare all these people under house arrest, roll the barbed wire around it, start building cement, and just let them be. Drop the food in when they need it. That's done.
+But since the FBI, my second point is that since FBI are listening, I think the best solution regarding the Freemen in Montana is to just declare all these people under house arrest, roll the barbed wire around it, start building cement, and just let them be. Drop the food in when they need it. That's done.
 
 [01:56:40] Art Bell:  
 Go on. Yeah, I really had thought of the same thing, and I recommended the same thing in Waco that you literally make it a prison, roll the barbed wire around as you suggest, and wait them out. You wouldn't need a big crew; it wouldn't cost the taxpayers a lot of money. You just wait them out. They're going to run out of food. They're going to run out of willpower. They're going to run out of, as no cable TV, no telephone, no electricity, probably no water. You need electricity to pump water, so you know there's a lot of ways this could be done. I don't know what they're doing. Probably they are doing a lot of that, but you're right. I mean, put a big fence around the place and say that's it. House arrest.
@@ -2073,7 +2067,7 @@ Dan from Federal Way.
 Hi, Dan.
 
 [02:08:04] Caller 36 (Dan):  
-Yes, I have a comment about the Freeman situation.
+Yes, I have a comment about the Freemen situation.
 
 [02:08:09] Art Bell:  
 What is your comment, Dan?
@@ -2106,10 +2100,10 @@ Level it, huh?
 Because, in my opinion, they're just terrorists.
 
 [02:08:33] Art Bell:  
-All right. Well, thanks. I, I, that plays right into the hands. See, all we need is a bunch of tanks to show up and military and flatten the places. He said, and that is going to be the beginning of a civil war, and that's exactly what they're concerned with, and I don't blame them. What to do? Oh, what to do with the freedmen? It's got to be handled, and soon, or the wrong message is going to go out to those who would copy what the freemen are doing, but it can't be a military kind of assault, or it's just going to feed the people that are ready to start, you know what, anyway. So I'm glad I'm not the person making that decision. East of the Rockies, you're on the air. Good morning.
+All right. Well, thanks. I, I, that plays right into the hands. See, all we need is a bunch of tanks to show up and military and flatten the places. He said, and that is going to be the beginning of a civil war, and that's exactly what they're concerned with, and I don't blame them. What to do? Oh, what to do with the Freemen? It's got to be handled, and soon, or the wrong message is going to go out to those who would copy what the Freemen are doing, but it can't be a military kind of assault, or it's just going to feed the people that are ready to start, you know what, anyway. So I'm glad I'm not the person making that decision. East of the Rockies, you're on the air. Good morning.
 
 [02:09:20] Caller 37 (God):  
-Good morning, Ark. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the freeman problem. Just a second, we turn the radio down.
+Good morning, Ark. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the Freemen problem. Just a second, we turn the radio down.
 
 [02:09:36] Art Bell:  
 See, even God doesn't turn down his radio.
@@ -2249,11 +2243,8 @@ Yes. So secretly, I go in my bedroom and laugh. She named her guinea pig Hillary
 [02:12:19] Art Bell:  
 I understand.
 
-[02:12:20] Caller 38:  
-All
-
 [02:12:20] Art Bell:  
-Right, my dear. Thank you.
+All right, my dear. Thank you.
 
 [02:12:21] Caller 38:  
 Good night, Buddha belly.
@@ -2289,10 +2280,10 @@ My favorite line of the night was he called and said Clinton fell on a sword. I 
 Very good, Art. Very good. Also, you were talking about the parent. Everybody's paranoid about the federal government, and you know
 
 [02:13:38] Art Bell:  
-They
+They are.
 
 [02:13:39] Caller 39 (Carla):  
-Are. I mean, well, yeah, they are. But look at, they've just recently admitted about the radiation experiments they did.
+I mean, well, yeah, they are. But look at, they've just recently admitted about the radiation experiments they did.
 
 [02:13:45] Art Bell:  
 Yes.
@@ -2331,7 +2322,7 @@ Yeah, this is Mike from Glendale, California, on seven ninety. K
 A B C.
 
 [02:16:26] Caller 40 (Mike):  
-Yeah, I would if I were to talk to the Freeman, I'd say. say Freeman, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at five to ten years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
+Yeah, I would if I were to talk to the Freemen, I'd say. say Freemen, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at five to ten years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
 
 [02:16:56] Art Bell:  
 Yeah. Thanks, y'all. You know, I I generally agree with that. It's time to come out. You know what? Let's think about it for a second. Your case will be watched and followed by the patriot community. They will see to it you are not railroaded. You'll get a fair trial. Stay in there. You're risking your women, your children, your life, the possibility of a civil war. Is that what you want? I can't believe that. I don't believe that. It's gone long enough. Don't make the government do what it inevitably is going to have to do with the attendant risks to life, yours, theirs, and frankly, ours. East of the Rockies, you're on the air. Hi.
@@ -2355,7 +2346,7 @@ Listen on WWTN.
 Boy, it's a monster.
 
 [02:18:08] Caller 41 (Chris):  
-Yeah, it is. I got an idea for the Freeman.
+Yeah, it is. I got an idea for the Freemen.
 
 [02:18:11] Art Bell:  
 All right.
@@ -2433,7 +2424,7 @@ Hi, Art. This is Sally, Concord, California, KSFO.
 Yes.
 
 [02:20:28] Caller 42 (Sally):  
-Listen, some of your callers have been kind of harsh about the treatment of the Freeman. I would recommend.
+Listen, some of your callers have been kind of harsh about the treatment of the Freemen. I would recommend.
 
 [02:20:35] Art Bell:  
 What do you think of the concrete thing?
@@ -2445,10 +2436,10 @@ Please, I mean, you know, it's reached the point where these people are going to
 It's got to end.
 
 [02:20:45] Caller 42 (Sally):  
-So my suggestion is this: I don't agree with the Freeman, and I and I don't think it matters whether people agree or disagree. I think if they could try to reach the Freeman on a sort of human human basis and just say, " Look, you're a human being. Why don't you save your own life? Walk out, you know, just walk out.
+So my suggestion is this: I don't agree with the Freemen, and I and I don't think it matters whether people agree or disagree. I think if they could try to reach the Freemen on a sort of human human basis and just say, " Look, you're a human being. Why don't you save your own life? Walk out, you know, just walk out.
 
 [02:21:03] Art Bell:  
-Well, they have tried that, and they offered to drop state charges. They offered all kinds of things, and even Bo Grites went in, talked to him. Bo came out and said, " These people are not going to give up. These People are going. It's going to end badly. A lot of their psychology is similar to that at Waco. You know, the Armageddon thing.
+Well, they have tried that, and they offered to drop state charges. They offered all kinds of things, and even Bo Gritz went in, talked to him. Bo came out and said, "These people are not going to give up. These people are going. It's going to end badly. A lot of their psychology is similar to that at Waco. You know, the Armageddon thing.
 
 [02:21:22] Caller 42 (Sally):  
 I understand that, but you know, sometimes people do change under stressful conditions like they're existing under. And what I'm suggesting is that, like people call your program, suggesting that they come out to save their lives instead of these rather, you know, juvenile comments, which I agree are frequently funny, but really, this is a, this is really a tough issue.
@@ -2669,11 +2660,8 @@ Hey, I got a couple of theme songs for you for the La Cupra Chabra. One of them,
 [02:34:42] Art Bell:  
 Minute. Wait a minute, stop.
 
-[02:34:44] Caller 45 (James):  
-The
-
 [02:34:44] Art Bell:  
-Name of this animal is Chupa Cabra.
+The name of this animal is Chupa Cabra.
 
 [02:34:48] Caller 45 (James):  
 Chupa Cabra.
@@ -2681,20 +2669,17 @@ Chupa Cabra.
 [02:34:49] Art Bell:  
 Chupa Cabra. If I can do anything, I'm going to get people to pronounce it correctly.
 
-[02:34:53] Unknown Speaker 4:  
+[02:34:53] Caller 45 (James):  
 Okay.
 
-[02:34:53] Caller 45 (James):  
-All
-
 [02:34:53] Art Bell:  
-Right, go ahead.
+All right, go ahead.
 
 [02:34:54] Caller 45 (James):  
-Okay. Well, you know that song that goes Uga Chaga. We'll change the words to you know Cupra Chabra. Or the one that goes La Cucaracha. La Cucaracha. Change that one to La Cupra Chabra. And another thing is, I haven't heard that Gabriel Horn. Will you please, please play it tonight before you go off the air? You haven't
+Okay. Well, you know that song that goes Uga Chaga. We'll change the words to you know Cupra Chabra. Or the one that goes La Cucaracha. La Cucaracha. Change that one to La Cupra Chabra. And another thing is, I haven't heard that Gabriel Horn. Will you please, please play it tonight before you go off the air?
 
 [02:35:14] Art Bell:  
-Heard my Gabriel's horn?
+You haven't heard my Gabriel's horn?
 
 [02:35:16] Caller 45 (James):  
 Well, it's been so long, I've forgotten.
@@ -2771,7 +2756,7 @@ Really?
 [02:37:01] Caller 46:  
 Sure it is.
 
-[02:37:02] Unknown Speaker 5:  
+[02:37:02] Unknown Speaker 3:  
 Huh.
 
 [02:37:02] Caller 46:  
@@ -2829,7 +2814,7 @@ Yes, pleased to get through. I love your show.
 Thank you.
 
 [02:38:52] Caller 47:  
-I think I have the perfect answer for this Freeman situation.
+I think I have the perfect answer for this Freemen situation.
 
 [02:38:55] Art Bell:  
 Is.
@@ -2844,7 +2829,7 @@ Well, the problem with that is then they have received a different brand of just
 Well, consider this: we might get lucky. Maybe all these crazy groups will do that, and and we'll lock them in for five or six years. Themselves in for five or six years, and we won't have to worry about them.
 
 [02:39:50] Art Bell:  
-Gee, wouldn't that be lucky? So everybody then would know they can go out and break the law, write hot checks, and the worst that's going to happen is they're going to, in effect, suffer house arrest, have to stay in their house. I don't, I don't think that's a proper solution. Look, whatever it is that we end up doing with regard to the Freeman, they have got to be brought to justice. That's the name of that tune. To the same justice that you would face, and or I would face if I broke the law. The court system presently in existence. Now, if they want to bring their common law arguments, their arguments in general, into a regular courtroom, let them do it. But they've got to be brought to that, and any other solution is going to be a detriment to all of society. East of the Rockies, you're on the air.
+Gee, wouldn't that be lucky? So everybody then would know they can go out and break the law, write hot checks, and the worst that's going to happen is they're going to, in effect, suffer house arrest, have to stay in their house. I don't, I don't think that's a proper solution. Look, whatever it is that we end up doing with regard to the Freemen, they have got to be brought to justice. That's the name of that tune. To the same justice that you would face, and or I would face if I broke the law. The court system presently in existence. Now, if they want to bring their common law arguments, their arguments in general, into a regular courtroom, let them do it. But they've got to be brought to that, and any other solution is going to be a detriment to all of society. East of the Rockies, you're on the air.
 
 [02:40:38] Caller 48 (Charles):  
 Hi, Art. Charles from St. Louis.
@@ -2933,11 +2918,8 @@ Yes.
 [02:43:35] Caller 50:  
 And then I went and got a hold of the Declaration of Independence and the Constitution and a constitutional law,
 
-[02:43:43] Art Bell:  
-And
-
 [02:43:43] Caller 50:  
-I looked up their beliefs, and I still haven't found anything that they've actually done wrong.
+And I looked up their beliefs, and I still haven't found anything that they've actually done wrong.
 
 [02:43:50] Art Bell:  
 Well,
@@ -2954,7 +2936,7 @@ They they set up their own bank. Oh. And then they.
 [02:44:01] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, " There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
-[02:44:28] Unknown Speaker 6:  
+[02:44:28] Unknown Speaker 4:  
 Yeah,
 
 [02:44:28] Caller 50:  
