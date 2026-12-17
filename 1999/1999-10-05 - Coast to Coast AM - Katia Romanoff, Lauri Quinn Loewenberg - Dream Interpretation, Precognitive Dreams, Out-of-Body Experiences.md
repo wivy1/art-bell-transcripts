@@ -5,7 +5,7 @@
 **Topics:** Dream Interpretation, Precognitive Dreams, Out-of-Body Experiences  
 
 [00:00:32] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning, as the case may be across this great land of ours. Great it is indeed. No, that is not a contradiction when I bitch and complain. Stretching from the Hawaiian and Tahitian islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south all the way into South America, north, nigh on to the North Pole, and worldwide on the internet. Thanks to `Broadcast.com` for the distribution, and of course, the Intel Corporation for all the strange mathematics that makes possible this wondrous thing called the G2 program. Which means you can go up to my website on the left-hand side there, you'll see it, and you can download for free. Free is such a good word, isn't it? The G2 program, and put it into your computer, and then go back to my website and click on streaming video, and you will see the show in progress as well as hear it as it progresses towards whatever weird destination it's going to progress to on any given night. This one included. We're going to be talking next hour about dreams. I have been having an unrelenting, completely unrelenting state of dreams. Now I don't like dreams that much. To be honest with you, they're work. In other words, when you wake up, if you have a great remembrance of a dream, a lot of times it's not like you were asleep. It's like you were working when you were asleep. And it's been a while since I've had a dream interpreter on, so we're going to have actually a pair of them on. A doctor Katia, sounds Russian, huh? Katia, we'll find out. And her associate, whose name is Lauri, I think, is Lauri, right? Let me see. Yeah, Lauri. So, Dr. Katia and Lauri will be here interpreting some dreams for us, talking a little bit about dreams in the first place. They really are weird, but that's why I guess we need interpreters for them, huh?
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning, as the case may be across this great land of ours. Great it is indeed. No, that is not a contradiction when I bitch and complain. Stretching from the Hawaiian and Tahitian islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south all the way into South America, north, nigh on to the North Pole, and worldwide on the internet. Thanks to `Broadcast.com` for the distribution, and of course, the Intel Corporation for all the strange mathematics that makes possible this wondrous thing called the G2 program. Which means you can go up to my website on the left-hand side there, you'll see it, and you can download for free. Free is such a good word, isn't it? The G2 program, and put it into your computer, and then go back to my website and click on streaming video, and you will see the show in progress as well as hear it as it progresses towards whatever weird destination it's going to progress to on any given night. This one included. We're going to be talking next hour about dreams. I have been having an unrelenting, completely unrelenting spate of dreams. Now I don't like dreams that much. To be honest with you, they're work. In other words, when you wake up, if you have a great remembrance of a dream, a lot of times it's not like you were asleep. It's like you were working when you were asleep. And it's been a while since I've had a dream interpreter on, so we're going to have actually a pair of them on. A doctor Katia, sounds Russian, huh? Katia, we'll find out. And her associate, whose name is Lauri, I think, is Lauri, right? Let me see. Yeah, Lauri. So, Dr. Katia and Lauri will be here interpreting some dreams for us, talking a little bit about dreams in the first place. They really are weird, but that's why I guess we need interpreters for them, huh?
 
 Now, the Japanese company has promised to pay damages for the victims of the country's worst nuclear accident, which exposed dozens of people to radiation and forced hundreds of thousands of others to stay inside. Well, that's going to be quite a bit of damage, isn't it? The House narrowly passed a $12.6 billion fiscal year 2000 foreign aid bill today, but the White House is threatening to veto it because we're not giving enough away. The measure was approved 214 to 211, all but ensuring that a veto would indeed be sustained. So, I guess we're not giving enough away is the bottom line. I'm sure you've heard about the London commuter trains that collided Tuesday during rush hour. 26 dead thus far we know of, injuring 160. It was Britain's worst train accident in more than a decade now.
 
@@ -926,7 +926,7 @@ Okay, I'd like to mention real quick that they can get on our website, `thedream
 I have had other dream analysts on, and we have always discussed a dream, a sort of a national dream bank. Have you considered anything like that, ladies? In other words, the internet provides us this wonderful opportunity to gather incredible numbers and collate things. And for example, we could find out if people are having mass dreams of the future or something really significant. If 100,000 or 200,000 people dreamed the exact same thing one night, I'd want to think real hard about that, wouldn't you?
 
 [01:33:00] Lauri Quinn Loewenberg:  
-There are email lists that do that. Yeah, I was actually in a dream group where some of them were doing that. They would pick a place, let's say Paris. I'll meet you there tonight by the Eiffel Tower.
+There are email lists that do that. Yeah, I was actually in a dream group where some of them were doing that. They would pick a place, let's say Paris. "I'll meet you there tonight by the Eiffel Tower".
 
 [01:33:15] Art Bell:  
 Yeah.
@@ -1532,10 +1532,10 @@ No.
 Huh. That's a classic Jungian dream that we would call that a mandala dream, a mandala dream, because you're seeing a spherical object, something round, and it's not complete. A mandala symbolizes the wholeness of self. Now this is kind of psychoanalytical talk here, but it means completing your wholeness of nature, your personality, all the way integrated. Yeah, I'm trying not to use to. So we would analyze that in psychotherapy. I would have you draw that. We would talk about that endlessly because you had one of those classic symbols. The circle means eternity. It means your soul, your higher self, all that makes you. But yet you're not completely finished. You haven't reached that wholeness. That is our goal. Our dreams help us reach that completion. So you were three quarters of the way there. That's neat that you put a percentage to it, a fraction. You're still a work in progress.
 
 [02:02:29] Caller 8 (Jessie):  
-Yeah, that was quite a long time ago. I had that dream. That I sort of thought of that a little bit. That that might be it. It just struck me how the image kept coming back to me, and it was like something was trying to tell me this is very significant, something that you need to think about.
+Yeah, that was quite a long time ago I had that dream. I sort of thought of that a little bit, that that might be it. It just struck me how the image kept coming back to me, and it was like something was trying to tell me this is very significant, something that you need to think about.
 
 [02:02:44] Katia Romanoff:  
-But exactly, whenever something so vivid, yeah.
+But exactly, whenever something's so vivid, yeah.
 
 [02:02:48] Caller 8 (Jessie):  
 All right.
@@ -2237,7 +2237,7 @@ Always nasty.
 Yeah, nasty. Yeah, and I used to when I was young.
 
 [02:51:39] Katia Romanoff:  
-Yeah, that's a personality thing that has nothing to do with dreams. But if it's every once in a while that that happens, it could be a dream that disturbs them or messes them up through their lifestyle.
+Yeah, that's a personality thing that has nothing to do with dreams. But if it's every once in a while that that happens, it could be a dream that disturbed them or messed them up. It could be their lifestyle.
 
 [02:51:50] Lauri Quinn Loewenberg:  
 If they have a very stressful job or stressful life, their dreams are going to be stressful.
@@ -2261,7 +2261,7 @@ Yeah, it is rough. It's different. I'm now used to it, of course, but I realize 
 Yes, come see us.
 
 [02:52:33] Art Bell:  
-Like you run it all together, the Dream Zone. We've got
+Like you run it all together, the DreamZone. We've got-
 
 [02:52:36] Lauri Quinn Loewenberg:  
 All one word.
