@@ -545,7 +545,7 @@ Yes. Other dimensional beings.
 And well, exactly right. Other people began to see them straight on, and the only conclusion we could come to was that they were operating, for the most part, at a much higher vibrational frequency. And more and more these days, people seem to have bouts of time when their ability to see into a higher frequency is manifesting itself.
 
 [00:56:45] Donna Good Higbee:  
-That's true, and you're getting me all excited here because that's exactly what I'm going to address a little bit later on. Is is what I've kind of pieced together with bits and pieces here and there, and come up with something that I think is, oh, well, it blows me away, and I've been working with it, so I'm hoping that it'll blow your audience away too.
+That's true, and you're getting me all excited here because that's exactly what I'm going to address a little bit later on. Is what I've kind of pieced together with bits and pieces here and there, and come up with something that I think is, oh, well, it blows me away, and I've been working with it, so I'm hoping that it'll blow your audience away too.
 
 [00:57:04] Art Bell:  
 Well, I'm sure it will.
@@ -599,7 +599,7 @@ Seems to be. In fact, two of the letters that I held out to read to you-one is a
 All right, we're going to do all of that and more. Hold on. It is now the bottom of the hour. I'm Art Bell. Absolutely.
 
 [01:02:22] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:12] Art Bell:  
 Good morning. We're talking about spontaneous human, spontaneous involuntary invisibility with Donna Good Higbee. Nothing but open air in front of us, so coming right up. The temptation for me, of course, is to rush ahead because I've been talking about this topic so much. But really, I do understand that a lot of you are sitting out there going, "Give me a break, human invisibility! Give me a break." Well, it's true, and what we probably ought to do is let Donna tell a few stories that she's gathered from her research, Donna.
@@ -815,7 +815,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Certainly is, and I want to lay down another big one on top of what Donna Good Higbee just said. You know, it's going to be a wild night, so I'm going to lay down some wild stuff, and this is under that category. Over the past, I might even say year, I've had another series of emails that I don't think that I've ever talked to you about, but it makes sense in view of what Donna just said, which I thought, incidentally, was dead flat on the money. You know, it's the kind of thing you disregard. Even talk show hosts like myself, doing the kind of program that I do, I you tend to disregard some stuff. And but I feel obligated to mention this because I have had a large number of emails over the last two or three years from people who say the sun looks different. I know you say, "What do you mean the sun looks different?" I'm telling you, I'm getting a lot of observations from people who say the sun looks different, and inevitably they go on to explain that the sun looks whiter. That they think that a lot of the yellowish content of the color, and I'm trying to be as specific as I can, has become more white. Now this got punctuated the other day. Ramona, out of the blue, said to me, "Hey, hon, have you noticed the sun is whiter, is brighter, is more burning?" And I said, "Oh God, you know I really should say something about that on the show." And I did notice it myself when I looked. Now you're not supposed to look at the sun, everybody. Of course, everybody always gives out those warnings, right? When we have eclipses and so forth, so don't go look at the sun. But under certain conditions, I have, and yes, I have noticed it. So there's another wild one to just throw out there, and into Zulu land that's going to generate a million responses. I know it is. We'll get back to Donna Good Higbee in a moment. Back now to Donna Good Higbee. Did you hear what I just said about the sun?
 
 [01:27:25] Donna Good Higbee:  
-Did I did that fits in perfectly. A helium sun, I think, might appear that way. That's very interesting.
+I did, I did. That fits in perfectly. A helium sun, I think, might appear that way. That's very interesting.
 
 [01:27:33] Art Bell:  
 Yeah, I know.
@@ -1340,7 +1340,7 @@ Oh, of course.
 All right, good. Stay right there. Donna Good Higbee is my guest. Absolutely riveting stuff. Right on the edge. It's kind of like where I like it. Right on the edge.
 
 [02:04:21] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:04:55] Art Bell:  
 Good morning from the high desert. This is Coast to Coast AM with Donna Good Higbee. Where else would you hear a whole show on the subject of invisibility? Once again, Donna Good Higbee, and we're going to go this hour to the phones to some degree. Welcome back, Donna. Is there anything major that you wanted to get in tonight? You know, with free airtime just before we go to the telephones. That's really important.
@@ -1598,7 +1598,7 @@ Okay, you realize the involuntary only lasts usually from ten to twenty minutes,
 Caller and Donna, hold on. Very very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.
 
 [02:23:52] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:24:26] Art Bell:  
 Donna Good Higbee is my guest, and I understand that what you're hearing this morning is as far out on the edge as you can nearly be. However, what we're talking about is grounded in connected logic that's almost irrefutable. That's what I would say about all of this. We'll be right back. Once again, here's Donna Good Higbee, and our caller is still on the line. Caller, is there anything anywhere else you wanted to go here?
@@ -1847,7 +1847,7 @@ What's the working title?
 I think it'll just be S- I mean, HSII Experiences and Theory.
 
 [02:41:52] Art Bell:  
-Ah, well, you need to really catch
+Ah, well, you need to really catch it.
 
 [02:41:55] Donna Good Higbee:  
 That's all I am at the moment. I have a ways to go yet.
