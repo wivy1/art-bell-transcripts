@@ -646,7 +646,7 @@ I hope you understand.
 I do.
 
 [01:03:37] Art Bell:  
-Send them to me an email. My email address is `artbell@mindspring.com`, `artbell@mindspring.com`. Wildcard line, you're on the
+Send them to me an email. My email address is `artbell@mindspring.com`, `artbell@mindspring.com`. Wildcard line, you're on the air.
 
 [01:03:45] Caller 7 (Raquel):  
 Hi, Art. This is Raquel from Myrtle Beach, South Carolina.
@@ -670,7 +670,7 @@ You're not kidding.
 I'm not joking at all. Not joking at all. I mean, the effect that it had on them was really marvelous. It was like a moment of magic here. And well, I thank Crystal for that.
 
 [01:04:27] Art Bell:  
-You know what? This has been a day magic, absolute magic. Can you hold on?
+You know what? This has been a day of magic. Absolute magic. Can you hold on?
 
 [01:04:33] Caller 7 (Raquel):  
 Just yes.
@@ -691,7 +691,7 @@ Hey, Art.
 Yes.
 
 [01:08:33] Caller 7 (Raquel):  
-What I really called to discuss with you is that really we must document this success of an experiment. For well, for no other reason for posterity. You know, the scientists usually the established minds in academia do tend to be fairly rigid, and they may not accept this, no matter what you do, but sooner or later they will move over, and new folks will come in and replace them.
+What I really called to discuss with you is that really we must document this success of an experiment for, well, if for no other reason, for posterity. You know, the scientists usually the established minds in academia do tend to be fairly rigid, and they may not accept this, no matter what you do, but sooner or later they will move over, and new folks will come in and replace them.
 
 [01:09:08] Art Bell:  
 Do we
@@ -709,7 +709,7 @@ Ah, maybe. Some weeks ago, there was a guest on your show, Gregg Braden.
 Yes.
 
 [01:09:53] Caller 7 (Raquel):  
-Wrote The Isaiah Effect.
+Who wrote The Isaiah Effect.
 
 [01:09:55] Art Bell:  
 Yes, of course.
@@ -721,16 +721,16 @@ Now he refers to it as the field effect of mass consciousness, and he suggests t
 Now that is such a significant power. I mean,
 
 [01:10:23] Caller 7 (Raquel):  
-It's a very significant power, and with safeguards in effect, specifically well, being very specific as to the effect that you want.
+It's a very significant power, and with safeguards in effect, specifically by, well, being very specific as to the effect that you want.
 
 [01:10:34] Art Bell:  
-All right, now here's one for you. Here's something to think about. If we had had 800 people conducting an experiment like this last night, I'm sure it's hard for scientists to marshal those kinds of numbers, you know, reliably. But assuming we could get, you know, exactly 800, and then compare the size of the spike to the spike we produced last night on this graph, what do you think we would see? Would it be by number a you know we had millions last night.
+All right, now here's one for you. Here's something to think about. If we had had 800 people conducting an experiment like this last night, I'm sure it's hard for scientists to marshal those kinds of numbers, you know, reliably. But assuming we could get, you know, exactly 800, and then compare the size of the spike to the spike we produced last night on this graph, what do you think we would see? Would it be by number... You know, we had millions last night.
 
 [01:11:04] Caller 7 (Raquel):  
 Yes.
 
 [01:11:04] Art Bell:  
-So would it be by percentage a smaller number or every bit is big? What do you think?
+So would it be by percentage a smaller number or every bit as big? What do you think?
 
 [01:11:11] Caller 7 (Raquel):  
 I have no earthly clue.
