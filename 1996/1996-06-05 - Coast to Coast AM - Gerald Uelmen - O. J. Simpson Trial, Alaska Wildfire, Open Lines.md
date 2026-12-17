@@ -953,62 +953,56 @@ Yeah. Well, there's a video out on it somewhere, so maybe you'll see it someday.
 [01:38:45] Art Bell:  
 All right, sir. Thank you. I'll look forward to that. West of the Rockies, you're on the air. Whoops, would have been a wild card line. You're on the air. Good morning.
 
-[01:38:53] Caller 13 (Charlie):  
+[01:38:53] Caller 13 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [01:38:57] Art Bell:  
 Yes.
 
-[01:38:58] Caller 13 (Charlie):  
-Yeah. Too bad about that fire in Alaska, we got the same kind of type problems here. I say, you know something. You had a lot. You had a lot of people comparing Bill Clinton with Ronald Reagan, saying how great Ronald Reagan is. I have to say, the difference between Ronald Reagan and Bill Clinton is that Bill Clinton is the most fiscally responsible president we've ever had, and Ronald Reagan is the most irresponsible president on a fiscal level that we've ever had.
+[01:38:58] Caller 13 (Charlie Liberal):  
+Yeah. Too bad about that fire in Alaska, we got the same kind of type problems here. I say, you know something. You had a lot of people comparing Bill Clinton with Ronald Reagan, saying how great Ronald Reagan is. I have to say, the difference between Ronald Reagan and Bill Clinton is that Bill Clinton is the most fiscally responsible president we've ever had, and Ronald Reagan is the most irresponsible president on a fiscal level that we've ever had.
 
 [01:39:29] Art Bell:  
 Don't you ever get tired of this?
 
-[01:39:31] Caller 13 (Charlie):  
+[01:39:31] Caller 13 (Charlie Liberal):  
 I'm, you know something. This is what I don't like. You conservatives in the 1980s built up this big giant lie. Unfortunately, there are a lot of young people out there who don't understand that, and a lot of people are falling for that. Truth is, Ronald Reagan spent spent a great deal of money for six years of economic growth that they're gonna that the young people are gonna have to pay for for generations to come.
 
 [01:39:56] Art Bell:  
-Truth is, he built up our military force to the point that the other side gave up. That's
+Truth is, he built up our military force to the point that the other side gave up.
 
-[01:40:01] Caller 13 (Charlie):  
-A bunch of baloney. The
-
-[01:40:02] Art Bell:  
-Other side is the other
-
-[01:40:04] Caller 13 (Charlie):  
-Side was going to be was going to go out probably maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But
+[01:40:01] Caller 13 (Charlie Liberal):  
+That's a bunch of baloney. The other side is, the other side was going to be, was going to go out probably. Maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But
 
 [01:40:17] Art Bell:  
 Had we can had we continued to go in the other direction? Wait a minute now. Had we continued to go in the other direction? Had the Carter plan for disassembly of the CIA and military continued? Well, then I'm sure the other side, instead of deciding to crumble, would have decided to fight.
 
-[01:40:35] Caller 13 (Charlie):  
+[01:40:35] Caller 13 (Charlie Liberal):  
 They did not decide to crumble. They were.
 
 [01:40:37] Art Bell:  
-Yes. Yes, they
+Yes. Yes, they did.
 
-[01:40:38] Caller 13 (Charlie):  
-Did. I'm in the intelligence field, and I can tell you that probably at least 12 years before the Soviet Union went down, you had the CIA saying that they had a few years left, and that was it. Whether we spent money on the military or not. Well, now I had
+[01:40:38] Caller 13 (Charlie Liberal):  
+I'm in the intelligence field, and I can tell you that probably at least 12 years before the Soviet Union went down, you had the CIA saying that they had a few years left, and that was it. Whether we spent money on the military or not.
 
 [01:40:51] Art Bell:  
-No idea that's
+Well, now I had no idea.
 
-[01:40:52] Caller 13 (Charlie):  
-Just one of the big.
+[01:40:52] Caller 13 (Charlie Liberal):  
+That's just one of the big.
 
 [01:40:53] Art Bell:  
 I had no idea that customs people were privy to that kind of international intelligence.
 
-[01:40:59] Caller 13 (Charlie):  
-We're privy to a lot, but let me let me say the bottom the bottom line is this: Ronald Reagan is responsible for these deficits that we have now because he was absolutely irresponsible. His own people told him if you do this, you're going to cause major major deficits, and he told his own people to get lost. Bob Dole, who's running for the Republican nomination, fought him on it.
+[01:40:59] Caller 13 (Charlie Liberal):  
+We're privy to a lot, but let me say the bottom line is this: Ronald Reagan is responsible for these deficits that we have now because he was absolutely irresponsible. His own people told him if you do this, you're going to cause major major deficits, and he told his own people to get lost. Bob Dole, who's running for the Republican nomination, fought him on it.
 
 [01:41:21] Art Bell:  
 Charlie, right now, the big debate, which is a non-debate about Medicare, is a bunch of absolute crap on both sides. I said on both sides, the real truth is Medicare is not going to survive, period, and both sides are afraid to say it.
 
-[01:41:36] Caller 13 (Charlie):  
-Well, the the truth is, is that we need Medicare. The Republican, and I, and I think the elderly people who are listening to this program should keep one thing in in mind: when you press that lever for Bill Clinton or Bob Dole, think is a Republican, and you know the record of Republicans. Are they really interested in saving Medicare? Are the Democrats or liberals are they interested in saving Medicare? Your future depends on it. I think they're going to make the right decision and vote for the Democrats.
+[01:41:36] Caller 13 (Charlie Liberal):  
+Well, the truth is, is that we need Medicare. The Republican, and I, and I think the elderly people who are listening to this program should keep one thing in mind: when you press that lever for Bill Clinton or Bob Dole, think is a Republican, and you know the record of Republicans. Are they really interested in saving Medicare? Are the Democrats or liberals are they interested in saving Medicare? Your future depends on it. I think they're going to make the right decision and vote for the Democrats.
 
 [01:42:02] Art Bell:  
 All right, goodbye. That's a that's a total load. It's a total load. Both sides know damn well, privately, that Medicare cannot be saved. So you're talking about an extension of, or a difference of, a couple of, or even a few years, one way or the other. But both what both sides are not telling you is Medicare ultimately, absolutely, positively, cannot and will not be saved. But nobody's going to talk about that. So if you want to listen to this partisan, narrow-minded, rhetorical baloney, go right ahead. But I'm telling you the truth. I'm telling you that both sides aren't discussing the real problem with Medicare. It's a-it's hardly even worth talking about, frankly. East of the Rockies, you're on the air. Hello. Hello,
