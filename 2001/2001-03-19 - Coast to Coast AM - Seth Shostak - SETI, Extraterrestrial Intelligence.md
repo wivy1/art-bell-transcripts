@@ -8,7 +8,7 @@
 Call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:02:25] Art Bell:  
-Coming up in a few moments, one of my favorite topics of all time, SETI, the search for extraterrestrial intelligence. Just back from Puerto Rico and Arecibo. In fact, we could have interviewed him there last week, except we were booked all last week. I had wind up last week, so decided to do it when he got home, and he's home. Seth Shostak, the SETI guy, is here. All right, here we go. Seth Shostak is an astronomer at the SETI Institute in Mountain View, California. He has a degree in physics from Princeton University and a PhD in astronomy from Caltech. His research interests include the study of galaxies using large radio telescopes, an activity that naturally led to becoming involved with SETI, the search for extraterrestrial intelligence. These days, in addition to manning the telescopes as part of the search for signs of cosmic company, Seth busies himself with writing articles on astronomy for magazines, newspapers, and professional journals. He also has a book, Sharing the Universe, which describes why we think the aliens are out there, how we might find them, and what would happen if we do. Just back from Arecibo. Here is Seth Shostak. Seth,
+Coming up in a few moments, one of my favorite topics of all time, SETI, the search for extraterrestrial intelligence. Just back from Puerto Rico and Arecibo. In fact, we could have interviewed him there last week, except we were booked all last week. I had to wind up last week, so decided to do it when he got home, and he's home. Seth Shostak, the SETI guy, is here. All right, here we go. Seth Shostak is an astronomer at the SETI Institute in Mountain View, California. He has a degree in physics from Princeton University and a PhD in astronomy from Caltech. His research interests include the study of galaxies using large radio telescopes, an activity that naturally led to becoming involved with SETI, the search for extraterrestrial intelligence. These days, in addition to manning the telescopes as part of the search for signs of cosmic company, Seth busies himself with writing articles on astronomy for magazines, newspapers, and professional journals. He also has a book, Sharing the Universe, which describes why we think the aliens are out there, how we might find them, and what would happen if we do. Just back from Arecibo. Here is Seth Shostak. Seth?
 
 [00:03:50] Seth Shostak:  
 It's a pleasure to be here, as always, Art.
@@ -20,7 +20,7 @@ Oh, welcome back. You're just back from Arecibo, right?
 I am. I've returned from the tropics to California, where I think it's actually a little warmer than it was in Puerto Rico.
 
 [00:04:03] Art Bell:  
-Apparently, got too warm today because they had rolling blackouts. About a million people lost power for four hours.
+Apparently, it got too warm today because they had rolling blackouts. About a million people lost power for four hours.
 
 [00:04:08] Seth Shostak:  
 That's right. It made me- it made it difficult for me to get lunch. Actually, the restaurants were all shut down.
@@ -35,7 +35,7 @@ Well, Mountain View is actually in the Silicon Valley. It's you know it's like a
 Wow, that's a kind of a difficult area to be shutting stuff down. Silicon Valley. I bet a bunch of computers went belly up, huh?
 
 [00:04:32] Seth Shostak:  
-Well, I suspect they did. Although you know, save early, save often has become the real credo around here. All my companions at work today were hitting that save button approximately every minute and a half. It seemed to me.
+Well, I suspect they did. Although you know, save early, save often has become the real credo around here. All my companions at work today were hitting that save button approximately every minute and a half, it seemed to me.
 
 [00:04:46] Art Bell:  
 Not that it's your-
@@ -1317,7 +1317,7 @@ Oh, really? Oh, there's nothing stupid about that.
 Go ahead then.
 
 [01:29:03] Seth Shostak:  
-Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's you know co-founder Microsoft, and Gordon Moore, one of the co-founders of the Intel Corporation. Bill Hewlett and David Packard, when they were alive,
+Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's, you know, a co-founder of Microsoft, and Gordon Moore, one of the co-founders of the Intel Corporation. Bill Hewlett and David Packard, when they were alive,
 
 [01:29:18] Art Bell:  
 David Packard, yes,
@@ -2442,7 +2442,7 @@ Yeah, but-
 Well, actually, isn't it true that in a sense you might miss if there were visitors really close, even within the atmosphere, you might miss them.
 
 [02:31:40] Seth Shostak:  
-Oh yeah, no, no, you probably would miss them. Oh, we definitely would miss them. I mean, we wouldn't miss them with this. We would definitely miss them with this kind of experiment. The kind of experiment we do wouldn't find anybody that nearby. I mean, if you know, it's sort of like anybody with an optical one of these big optical telescopes, like they have on the mountains there in Hawaii. You know, there might be a comet could come in and land on the side of the mountain. They would never see it necessarily.
+Oh yeah, no, no, you probably would miss them. Oh, we definitely would miss them. I mean, we wouldn't miss them with this... We would definitely miss them with this kind of experiment. The kind of experiment we do wouldn't find anybody that nearby. I mean, if you know, it's sort of like anybody with an optical one of these big optical telescopes, like they have on the mountains there in Hawaii. You know, there might be a comet could come in and land on the side of the mountain. They would never see it necessarily.
 
 [02:32:04] Art Bell:  
 Well, even if you look at your own home telescope, I've got a telescope here. You don't go out and look for meteors with a telescope.
@@ -2451,7 +2451,7 @@ Well, even if you look at your own home telescope, I've got a telescope here. Yo
 That's right. That's right. So that's the wrong instrument for that. There are other instruments, however, that would see these things. In my opinion, I mean, you've got plenty of satellites that are looking back down toward the Earth, and they look at a third of the Earth at once. So they might very well see anything that was coming in from outside.
 
 [02:32:31] Art Bell:  
-They might. All right. Well, listen, we've done it again. Shush. Just like that, and the program is all over. I'm afraid. It's always a blast, Seth. It really is. You're a lot of fun to interview. You've got a great sense of humor, and I really do want to come down to Puerto Rico and sit with you for a while.
+They might. All right. Well, listen, we've done it again. Shush. Just like that, and the program is all over, I'm afraid. It's always a blast, Seth. It really is. You're a lot of fun to interview. You've got a great sense of humor, and I really do want to come down to Puerto Rico and sit with you for a while.
 
 [02:32:49] Seth Shostak:  
 All right. Well, we'll try and arrange that, Art. Next time we're down there, you're going to hear about it in advance.
