@@ -1005,7 +1005,7 @@ We were in a mausoleum and you're going to hear Brendan ask, "Where's Barry at?"
 Huh? Here we go. I'm going to play that again right away. It, I heard the "help me." It sounded like a very dispassionate "help me." It didn't sound. It didn't. Monotone. Yeah, it monotone. Right. It didn't sound like, oh my God, there's a shark, help! Not like that, but very flat, very flat, very monotone. Here it is one more time, folks. I don't know about the I'm okay part. It was close, but the help me was very clear and very monotone. Do you make anything out of that?
 
 [01:20:48] Brendan Cook:  
-To me, that's almost like they are responding to each other. I really, I don't believe that that one had anything to do with us, other than you know, it just happened to record after I asked, " Where's Barry at?"
+To me, that's almost like they are responding to each other. I really, I don't believe that that one had anything to do with us, other than you know, it just happened to record after I asked, "Where's Barry at?"
 
 [01:21:07] Art Bell:  
 I wonder, and I guess you'll have to wonder too, because you can't answer it. But I wonder if we sound the same to them. I wonder.

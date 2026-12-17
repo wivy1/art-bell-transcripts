@@ -158,7 +158,7 @@ Well, I'm not going to give the site address, but the UN has a website, and they
 Yes.
 
 [00:19:47] Caller 2 (Bob):  
-He said he destroyed some. The UN said, " Okay, we believe you." Then the others, he said, he doesn't know where they are. They lost them. So there really was weapons of mass destruction. I think the American people don't realize
+He said he destroyed some. The UN said, "Okay, we believe you." Then the others, he said, he doesn't know where they are. They lost them. So there really was weapons of mass destruction. I think the American people don't realize
 
 [00:20:03] Art Bell:  
 Where do you think they are now?

@@ -416,7 +416,7 @@ Heating up, actually heating the water.
 Yes.
 
 [00:41:13] Art Bell:  
-In the top layers, I believe he said, and I said something like, " Yeah, microwave Pied Piper."
+In the top layers, I believe he said, and I said something like, "Yeah, microwave Pied Piper."
 
 [00:41:18] David Kagan:  
 Exactly.

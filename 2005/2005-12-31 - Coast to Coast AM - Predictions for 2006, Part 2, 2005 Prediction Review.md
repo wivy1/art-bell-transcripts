@@ -1563,7 +1563,7 @@ And I predict that sometime this year, probably around summer, that Florida or s
 Could it have been a hurricane?
 
 [01:11:23] Caller 28 (Anthony):  
-No, we both we became very good friends. This Jewish guy, and we both said, " Tidal wave." This was not it.
+No, we both we became very good friends. This Jewish guy, and we both said, "Tidal wave." This was not it.
 
 [01:11:31] Art Bell:  
 Well, there are islands in the Atlantic, mid-Atlantic, that were they to have a major landslide collapse, could indeed cause the kind of tidal wave you're talking about that would hit the U.S. East Coast, and Florida could certainly be hit.
