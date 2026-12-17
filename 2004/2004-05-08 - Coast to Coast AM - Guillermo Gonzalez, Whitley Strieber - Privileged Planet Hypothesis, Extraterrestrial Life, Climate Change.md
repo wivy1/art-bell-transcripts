@@ -243,7 +243,7 @@ That's right.
 [00:20:52] Art Bell:  
 Uh huh. Such timing. All right, stay right there, Whitley. Whitley Strieber is my guest. We're in hour one from the high desert in the middle of the night, I'm Art Bell with those things we talk about in the middle of the night. Stay right where you are.
 
-[00:22:59] Ross Mitchell:  
+[00:22:59] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:40] Art Bell:  
@@ -459,8 +459,8 @@ You too.
 [00:42:16] Art Bell:  
 I'm Art Bell. This is Coast to Coast AM. Don't move.
 
-[00:44:01] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:44:01] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:42] Art Bell:  
 On the heels of the announcement coming that there's life on Mars, which frankly isn't a giant surprise to me, this should be a very interesting program. Scheduled, the author of The Privileged Planet, Guillermo Gonzalez, is about to present evidence which shows that the same rare conditions that allow for intelligent life on Earth also make it suited for viewing and analyzing the universe. Guillermo Gonzalez is an assistant professor of astronomy and physics at Iowa State University. He received his Ph.D. in astronomy from the University of Washington and did his postdoctoral research at the University of Texas, Austin and the University of Washington. He is the author of over 60 peer-reviewed scientific papers, very prolific indeed. He specializes in astrobiology and quantitative stellar spectroscopy. I'll never get it right. Spectroscopy, I guess it is. In a moment, the professor will be right here. Here from the state of Iowa, where, by the way, earlier in the evening they were reporting in some areas nickel-sized hail, is our guest, Professor Gonzalez, Guillermo Gonzalez. Welcome to the program.
@@ -1509,8 +1509,8 @@ Yes.
 [02:08:33] Art Bell:  
 Okay, hold on, Professor. We're going to be right back. Professor Guillermo Gonzalez is my guest. I'm Art Bell.
 
-[02:09:40] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:09:40] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:34] Art Bell:  
 Such a world of diverse opinions. Have you ever thought about it? We have the Jill Tarters of the world, Seth Shostaks, who would do anything merely to get funding to keep looking because they believe they're out there. Intelligent life is out there, wanting to contact us. And then we have the professor, Professor Guillermo Gonzalez, who doesn't believe they're out there at all, they're not there, folks. We're it, and then everything else in between that you can imagine, but just so completely divergent on the subject. We'll be right back. I think, Professor, that you may have confused the audience with a couple of things you said because I keep getting questions like this one from Sean in Daytona, Florida, Daytona Beach. Why does the chance for intelligent life in the universe increase greatly if the universe was designed? So, on the one hand, you're saying you don't think there are any others, but if there are, it's by design, I guess, or you know, that you believe. Seems like opposing things.
@@ -1860,7 +1860,7 @@ Well, it would happen very slowly, and we start star hopping with the nearest st
 [02:29:50] Art Bell:  
 I suppose so. All right, Professor, hold tight. We're at the bottom of the hour, and it's a pleasure having you all aboard, Professor Guillermo Gonzalez is my guest, and he thinks that's it, folks. We're it. There's nothing else out there. Nobody else out there. Not at 2 a.m. or any other time of day, actually.
 
-[02:31:29] Ross Mitchell:  
+[02:31:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:39] Art Bell:  
