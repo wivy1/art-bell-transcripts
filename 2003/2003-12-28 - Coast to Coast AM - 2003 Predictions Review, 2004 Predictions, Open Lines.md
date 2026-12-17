@@ -3460,4 +3460,7 @@ See, that's the part I'm not so sure about. If there's something of the magnitud
 Yep, it would affect the auto industry big time.
 
 [02:51:29] Art Bell:  
-Well, it certainly would. All right, sir. Well, that's a dire prediction indeed. All right, ladies and gentlemen, that's it for tonight. Now remember, this is a two-part show, so if you didn't get in, don't worry. We'll be back Wednesday night as the year closes, to do additional predictions. For now, though, I'll take a couple of days off. Crystal, as always, has just the right words. From the high desert, good night.
+Well, it certainly would. All right, sir. Well, that's a dire prediction indeed.
+
+[02:51:34] Art Bell:  
+All right, ladies and gentlemen, that's it for tonight. Now remember, this is a two-part show, so if you didn't get in, don't worry. We'll be back Wednesday night as the year closes, to do additional predictions. For now, though, I'll take a couple of days off. Crystal, as always, has just the right words. From the high desert, good night.
