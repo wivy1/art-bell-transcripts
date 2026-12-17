@@ -1082,7 +1082,7 @@ Mhm.
 God.
 
 [00:54:25] Barbara McBeath:  
-It's heartbreaking. Oh, I can remember my feeling when I first heard it, and Brendan had called and said, "I we recorded something in that building." He says, and we hadn't been to that building since we had recorded it. It had been a couple of days, and he says, "I want you to listen to it and see what you think."
+It's heartbreaking. Oh, I can remember my feeling when I first heard it, and Brendan had called and said, "I- we recorded something in that building." He says- and we hadn't been to that building since we had recorded it. It had been a couple of days, and he says, "I want you to listen to it and see what you think."
 
 [00:54:47] Brendan Cook:  
 Yeah, I didn't tell you at all what it said. What just it shouldn't be there, and that was it.
