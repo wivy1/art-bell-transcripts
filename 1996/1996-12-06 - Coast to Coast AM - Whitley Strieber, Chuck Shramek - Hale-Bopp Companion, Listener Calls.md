@@ -348,7 +348,7 @@ Hunches? That's what I can give you at this point. I cannot tell you what it is.
 [00:17:50] Art Bell:  
 All right, Whitley, hold it right there. We'll be right back. This is CBC.
 
-[00:18:07] Ross Mitchell:  
+[00:18:07] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:43] Art Bell:  
@@ -606,11 +606,11 @@ But I think that if we present the amateur data in a credible manner to the scie
 [00:37:58] Art Bell:  
 I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest, You can call 1-800-917-4278. That's 1-800-917-4278. For those who are trying to understand this whole Hale-Bopp business, these particular programs are are certainly very useful. And so there you've got it. 1-800-917-4278. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
 
-[00:39:27] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. Are
+[00:39:27] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:49] Art Bell:  
-We really so sure what's out there? I don't think so. Are we so sure that the paradigms are as we imagine them to be, as we demand they must be? I don't think so.
+Are we really so sure what's out there? I don't think so. Are we so sure that the paradigms are as we imagine them to be, as we demand they must be? I don't think so.
 
 [00:40:06] Art Bell:  
 You don't have to put up with it. I know many of you do, but you don't have to. What am I talking about? Do you know Americans have no guarantee? It's getting pretty late in San Antonio. Probably a little after four o'clock.
@@ -870,7 +870,7 @@ I'd like to hear some responses.
 [00:58:09] Art Bell:  
 All right, you certainly will. Thank you very much, Whitley. Sit tight. We'll be back for a final half hour. Okay. All right. Stay right there, everybody. You're listening to the American CBC Radio Network.
 
-[00:58:48] Ross Mitchell:  
+[00:58:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:13] Art Bell:  
