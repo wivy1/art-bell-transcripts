@@ -1543,7 +1543,7 @@ Very much so. And then in 1990, I was written up in the Wall Street Journal, and
 Maybe you're nothing but a heartache for them.
 
 [02:00:22] Jim Berkland:  
-I think so, and it's really unfortunate because for the first five years, knowing that I'm not a seismologist nor geophysicist, I went hat in hand to those professions in a box full of information and said, " Would you look at this?" No, we don't have time for that, Jim. We have our own studies.
+I think so, and it's really unfortunate because for the first five years, knowing that I'm not a seismologist nor geophysicist, I went hat in hand to those professions in a box full of information and said, "Would you look at this?" "No, we don't have time for that, Jim. We have our own studies."
 
 [02:00:39] Art Bell:  
 All right, then. If not jealousy, what? Put a word to it. What is it?
