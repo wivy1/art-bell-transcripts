@@ -937,12 +937,6 @@ We are indeed.
 [01:04:19] Art Bell:  
 All right, hold it right there. Benjamin Baruch is my guest. I'm Art Bell.
 
-[01:04:29] Unknown Speaker 2:  
-Here,
-
-[01:05:09] Unknown Speaker 3:  
-Blue under moon and stars. Where am I to go now that
-
 [01:05:14] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
@@ -1302,9 +1296,6 @@ And and certainly the demonic is inspiring this global terrorism that is occurri
 
 [01:25:06] Art Bell:  
 You know what? I want to circle back. We've got a break coming up, and so there's something I want you to think about for me. All right. And that has to do with the question I asked you about God, and perhaps Oh Allah, or Buddha, or some of the other great recognized religions of the world, and whether the devotees of those religions, when they pray, get answers from, well, the equivalent in a different language or something like that, or is it just our God that speaks?
-
-[01:26:59] Unknown Speaker 4:  
-Forty
 
 [01:27:45] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2091,7 +2082,7 @@ No, they're not.
 [02:08:50] Art Bell:  
 All right. When we come back, we're going to the phones, and we're going to see what people think about all this. You're a complex individual, to be sure, Benjamin. Stay right there. Very complex. On the one hand, he really knows his way around the economy, ours and the international economy, and has a pretty firm grasp on everything. On the other, he speaks to God, and God speaks back to Benjamin. When we come back, we're going to go to the phones and see what you think about all of this. In the dark, in the night, this is Coast to Coast AM, and I'm Art Bell.
 
-[02:09:35] Unknown Speaker 5:  
+[02:09:35] Unknown Speaker 2:  
 Tidal waves, volcanoes, reincarnation.
 
 [02:10:49] Ross Mitchell:  
@@ -2175,7 +2166,7 @@ My favorite movie is Contact. Frequency is down a little bit, but right up there
 [02:15:10] Caller 12:  
 Okay, okay.
 
-[02:15:12] Unknown Speaker 6:  
+[02:15:12] Unknown Speaker 3:  
 Okay.
 
 [02:15:12] Caller 12:  
@@ -2496,7 +2487,7 @@ That we're the one that the U.S. is being targeted.
 [02:30:35] Art Bell:  
 Yeah, I.
 
-[02:30:36] Unknown Speaker 7:  
+[02:30:36] Unknown Speaker 4:  
 I've
 
 [02:30:36] Caller 18:  
