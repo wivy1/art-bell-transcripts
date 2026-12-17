@@ -10,7 +10,7 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 [00:01:18] Art Bell:  
 It is that. Good morning, everybody. I'm Art Bell. Arvol Looking Horse is coming up shortly, and let me tell you a little bit about who you're about to hear. Arvol Looking Horse was born on the Cheyenne River Reservation in South Dakota in 1954. Raised by his grandparents, Lucy and Thomas Looking Horse, he learned the culture and spiritual ways of the Lakota. He speaks both Lakota and English. At age 12, he was given the enormous responsibility of becoming the 19th generation keeper of the sacred white buffalo calf pipe, the youngest in history. He has felt on many occasions overwhelmed by inheriting such a responsibility of the Lakota, Dakota, and Nakota nations at such a young age. He was raised in an era and lay witness to the suppression of his people's spiritual practices. He decided to work for change and let the world know how beautiful our way of life is, so the seventh generation can have a better future. His life has revolved around his commitment to work toward religious freedom, cultural survival and revival. In 1986, as one of the spiritual leaders of the Big Foot Riders, they initiated a prophecy known as mending the sacred hoop of the nation. Chief Looking Horse honored the healing journey by riding with the Big Foot Riders every December 15th through the 29th in rather severe temperatures, which all the committed Big Foot Riders endured to understand the immensity of the hardship of Chief Big Foot and his band.
 
-In 1993, Chief Looking Horse traveled to New York with the elders of different nations for the United Nations Cry of the Earth Conference, where he did the opening prayer. That was at the UN. The Unrepresented Nations and Peoples Organization invited him to Holland, Netherlands, there to pray for peace and unity. In 1994, the birth of the sacred white buffalo in Wisconsin in 1994 directed him to begin yet another spiritual journey of a four-year commitment to organize World Peace and Prayer Day on June 21st, in the four directions, bringing awareness to the prophecies with a call to secure the sacredness of the sacred sites that dwell every 100 miles around Mother Earth. There is much more to tell about him, coming up in just a few moments. Arvol Looking Horse, Chief Looking Horse, also assists in retrieving the remains of the ancestors from museums like the Smithsonian. Continues to work toward the repatriation of sacred bundles and human remains in an effort to bring respect and ritual rights back to the sacred. His work has been endless in lecturing on religious freedom, protection of sacred sites, and cultural survival. His living legacy is to bring pride and restoration back to the Lakota, Dakota, and Nakota lands, culture, and spirituality. Here is Chief Arvol Looking Horse. Chief, welcome to the show.
+In 1993, Chief Looking Horse traveled to New York with the elders of different nations for the United Nations Cry of the Earth Conference, where he did the opening prayer. That was at the UN. The Unrepresented Nations and Peoples Organization invited him to Holland, Netherlands, there to pray for peace and unity in 1994. The birth of the sacred white buffalo in Wisconsin in 1994 directed him to begin yet another spiritual journey of a four-year commitment to organize World Peace and Prayer Day on June 21st, in the four directions, bringing awareness to the prophecies with a call to secure the sacredness of the sacred sites that dwell every 100 miles around Mother Earth. There is much more to tell about him, coming up in just a few moments. Arvol Looking Horse, Chief Looking Horse, also assists in retrieving the remains of the ancestors from museums like the Smithsonian. Continues to work toward the repatriation of sacred bundles and human remains in an effort to bring respect and ritual rights back to the sacred. His work has been endless in lecturing on religious freedom, protection of sacred sites, and cultural survival. His living legacy is to bring pride and restoration back to the Lakota, Dakota, and Nakota lands, culture, and spirituality. Here is Chief Arvol Looking Horse. Chief, welcome to the show.
 
 [00:04:48] Arvol Looking Horse:  
 Aho.
@@ -742,7 +742,7 @@ Hello. Hi, Art.
 Yes, sir.
 
 [01:16:35] Caller 5 (Sean):  
-Hi, Art. This is Sean calling from Gurnee, Illinois, suburb about 23 miles north of Chicago. We just had a big snow. It was interesting. I think you guys were talking about the weather.
+Hi, Art. This is Sean calling from Gurnee, Illinois, a suburb about 23 miles north of Chicago. We just had a big snow. It was interesting. I think you guys were talking about the weather.
 
 [01:16:43] Art Bell:  
 Oh yes.
@@ -1246,7 +1246,7 @@ Oh, is he?
 Performing
 
 [01:56:05] Art Bell:  
-April 23rd.
+April 23rd?
 
 [01:56:06] Arvol Looking Horse:  
 Yep.
@@ -1267,13 +1267,25 @@ Yeah. Yeah, April 23rd, Tingley Stadium,
 Albuquerque. Okay. Do you want to mention any others?
 
 [01:56:36] Arvol Looking Horse:  
-Yeah, I like to say that the other ones will be on the website as they come up.
+Yeah, I'd like to say that the other ones will be on the website as they come up.
 
 [01:56:43] Art Bell:  
-Okay, so in other words, check the website, and they'll be listed there. But anyway, April 23rd in Albuquerque, and Willie Nelson among others will be there. That's great. Yeah. First-time caller line. You're on the air with Chief Arvol Looking Horse. Hi.
+Okay, so in other words, check the website, and they'll be listed there. But anyway, April 23rd in Albuquerque, and Willie Nelson among others will be there. That's great.
+
+[01:56:52] Arvol Looking Horse:  
+Yeah.
+
+[01:56:53] Art Bell:  
+First-time caller line. You're on the air with Chief Arvol Looking Horse.
 
 [01:56:57] Caller 13:  
-Hi. Hey, Chief Arvol Looking Horse, I've got an article here written by a fellow. He's a Indian fellow. His name is Monte Church, director of Native Ministries, North Pacific and Canada. And I wanted to ask you. You mentioned the vision of Crazy Horse, and he has presented this here in a kind of concise way. And I want to get your opinion about this. The visions of Crazy Horse of the Oglala were well known during his lifetime. But many non-natives know nothing of this prediction that the Creator would come to Earth and cleanse and recreate it. And then in 1995, Crazy Horse's great grandson began having dreams in which he was told that those prophecies were about to be fulfilled. Now, for centuries, the Sioux and the Cheyenne, or actually, we should say the Lakota and the Cheyenne, have passed down a prediction that the Creator will return to the earth to renew the earth and heal all who are sick and restore the peace and harmony. And the sign that this is about to take place will be the birth of a white buffalo. And for centuries there was no white buffalo, and now, in the past three years or so, we've had a lot more than one. And also, at the same on the same subject, there's a Eskimo by the name of Maniilaq, who lived long before the arrival of white men and the Bible, and predicted that the day would come when the Creator would return to the skies with glory much greater than the splendor of the northern lights. And Maniilaq taught that the Creator's return would be seen by all people around the globe, and that he, when he returned, would recreate a land of peace in which people would live forever without sickness or death. And before that day came, he taught that people would actually travel from place to place through the air with great speed, and boats loaded with supplies would skim across the water. And I just wondered now with those now his records, the records of all of his prophecies are recorded in the Northern History books and the old ledgers of the Hudson Bay Trading Company. And I just wondered, Chief Looking Horse, if you had an account of that, or how that fits in with what you believe.
+Hi.
+
+[01:56:57] Arvol Looking Horse:  
+Hi.
+
+[01:56:58] Caller 13:  
+Hey, Chief Arvol Looking Horse, I've got an article here written by a fellow. He's an Indian fellow. His name is Monte Church, director of Native Ministries, North Pacific and Canada. And I wanted to ask you. You mentioned the vision of Crazy Horse, and he has presented this here in a kind of concise way. And I want to get your opinion about this. The visions of Crazy Horse of the Oglala were well known during his lifetime. But many non-natives know nothing of this prediction that the Creator would come to Earth and cleanse and recreate it. And then in 1995, Crazy Horse's great grandson began having dreams in which he was told that those prophecies were about to be fulfilled. Now, for centuries, the Sioux and the Cheyenne, or actually, we should say the Lakota and the Cheyenne, have passed down a prediction that the Creator will return to the earth to renew the earth and heal all who are sick and restore the peace and harmony. And the sign that this is about to take place will be the birth of a white buffalo. And for centuries there was no white buffalo, and now, in the past three years or so, we've had a lot more than one. And also, at the same on the same subject, there's a Eskimo by the name of Maniilaq, who lived long before the arrival of white men and the Bible, and predicted that the day would come when the Creator would return to the skies with glory much greater than the splendor of the northern lights. And Maniilaq taught that the Creator's return would be seen by all people around the globe, and that he, when he returned, would recreate a land of peace in which people would live forever without sickness or death. And before that day came, he taught that people would actually travel from place to place through the air with great speed, and boats loaded with supplies would skim across the water. And I just wondered now with those now his records, the records of all of his prophecies are recorded in the Northern History books and the old ledgers of the Hudson Bay Trading Company. And I just wondered, Chief Looking Horse, if you had an account of that, or how that fits in with what you believe.
 
 [01:59:08] Arvol Looking Horse:  
 Did you say that Crazy Horse's grandson?
