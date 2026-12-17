@@ -221,7 +221,7 @@ Well, I don't have a comment on if we've spiritually enhanced ourselves or not, 
 Well, I know, and I was going to say that myself. If you have not, I mean, if you look at the past 10 years, and you look at human behavior, what we have done, what we have not done. I think that arguably things have deteriorated. They have not improved spiritually. We're not treating ourselves better or our neighbor. We have not stopped wars, though the Cold War is said to be over. We still have lots of nuclear weapons in place, pointed at each other. And socially, there has been quite a deterioration. So, to me, Lori, and I know that you don't like being on the negative side of things, but I think we're well on our way to your map.
 
 [00:18:24] Lori Toye:  
-Well, it does look that way, and that might have been what the spiritual teachers were aiming towards, as they knew that there's a possibility of it going this way, and that maybe this could help other people to understand. One thing I do understand is that change always happens inside first, and things deteriorate from the inside out, and boy, we really are seeing a deterioration of our society.
+Well, it does look that way, and that might have been what the spiritual teachers were aiming towards, is they knew that there's a possibility of it going this way, and that maybe this could help other people to understand. One thing I do understand is that change always happens inside first, and things deteriorate from the inside out, and boy, we really are seeing a deterioration of our society.
 
 [00:18:51] Art Bell:  
 So your map could be many things. It could be a general warning to humanity.
@@ -1028,7 +1028,7 @@ Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A
 You're listening to Loreena McKennitt. I'm telling you, this woman has infected the music part of my brain.                       Well, all right, Lori. Earlier, somebody sent a nasty fax. What I call a nasty fax, and said you're selling those maps and you're profiting and all the rest of it. And you responded by saying the map is in fact on your website. Where on your website is it, Lori?
 
 [01:38:46] Lori Toye:  
-It's probably in the catalog area. Our webmaster has just recently sort of reformatting things. So, but it is on there.
+It's probably in the catalog area. Our webmaster has just recently sort of reformatted things. But it is on there.
 
 [01:38:56] Art Bell:  
 Okay.
@@ -1043,7 +1043,7 @@ All right.
 Is the address again?
 
 [01:39:02] Art Bell:  
-Oh yes, we've got a link up, so all the people would normally go to my site. Great. Travel on your site, so you would suggest they look in the catalog here.
+Oh yes, we've got a link up, so all the people who would normally go to my site could travel on your site. So you would suggest they look in the catalog area?
 
 [01:39:08] Lori Toye:  
 Yes, and I think you can click on it, and it will enlarge. I think that our webmaster also put that feature in there, depending on the type of monitor a person might have.
@@ -1091,12 +1091,12 @@ I think that's the most important thing that you're tuned into your own inner gu
 Oh yeah, we're sitting on soft ground. From the geotechnics, it's there's no granite base here in the valley at all. It's all soft ground, and I've been watching the last four years. I've watched the weather pattern and water levels change dramatically, and I've always thought, okay, it's time to move. But I'm looking forward to seeing your maps and continue the work. And Art Bell, I appreciate your energy and your activity.
 
 [01:42:43] Art Bell:  
-Thank you, my friend, and let me confirm for my audience, and I have a very wide, wide computer literate audience, Lori. I am sitting here right now looking at the I Am America map on your website, and you were exactly right. It is in your catalog area. Now it does say that you should not reproduce without permission, but big deal.
+Thank you, my friend, and let me confirm for my audience, and I have a very wide, wide computer literate audience, Lori. I am sitting here right now looking at the I Am America, America map on your website, and you were exactly right. It is in your catalog area. Now it does say that you should not reproduce without permission, but big deal.
 
 [01:43:09] Lori Toye:  
 People print them out all the time.
 
-[01:43:10] Art Bell:  
+[01:43:10] Lori Toye:  
 I don't have a problem with that.
 
 [01:43:13] Lori Toye:  
@@ -1109,7 +1109,7 @@ Well, in fact, you have done it. I'm sitting here looking at a very detailed map
 The Bay of Harmony.
 
 [01:43:33] Art Bell:  
-The Bay of Gone. The Bay Gone is where I am. So, folks, if you want to see it, it's on my. Go to my website, `www.artbell.com`. Scroll down to Lori Toye's name. Go to her website. Go into the catalog area, and you can view not only the America map, but the newer maps that are out as well.
+The Bay of Gone. The Bay of Gone is where I am. So, folks, if you want to see it, it's on my. Go to my website, `www.artbell.com`. Scroll down to Lori Toye's name. Go to her website. Go into the catalog area, and you can view not only the America map, but the newer maps that are out as well.
 
 [01:43:55] Lori Toye:  
 Yes, the world map is on there, and the six map scenario is on there too. Now, I don't know if they can get a good closeup of that because our scan was smaller for that. But we're working on that. We hope to be able to have all of the maps on there so anyone can have access to them.
