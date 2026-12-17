@@ -772,7 +772,13 @@ You have a copy of that, do you?
 Of One with the Light?
 
 [01:19:42] Art Bell:  
-Of his private. Yeah. Uh huh. All right, I.
+Of his private.
+
+[01:19:43] Brad Steiger:  
+Yeah.
+
+[01:19:45] Art Bell:  
+Uh huh. All right, I.
 
 [01:19:46] Brad Steiger:  
 Are you hinting?
