@@ -1850,7 +1850,7 @@ Good morning, Mister Bell.
 It's Leonard.
 
 [02:10:16] Caller 30 (Leonard):  
-Well, I've decided to put my select antenna on the Bible and see what I could come up with about your quickening.
+Well, I've decided to put my Select-A-Tenna on the Bible and see what I could come up with about your quickening.
 
 [02:10:21] Art Bell:  
 You're not on six six six, eh?
@@ -2567,10 +2567,10 @@ KQMS, Redding, California.
 Good morning.
 
 [02:32:30] Caller 38:  
-So, you think if I held a select antenna next to my head, it would make my psychic ability better?
+So, you think if I held a Select-A-Tenna next to my head, it would make my psychic ability better?
 
 [02:32:37] Art Bell:  
-I think that you would need more capacitance in the select antenna because your brain waves operate at a lower frequency.
+I think that you would need more capacitance in the Select-A-Tenna because your brain waves operate at a lower frequency.
 
 [02:32:44] Caller 38:  
 Oh, they do.
@@ -2588,7 +2588,7 @@ Neither.
 Oh.
 
 [02:32:51] Art Bell:  
-I think it's just true, but it's an intriguing concept-a select antenna for for low frequency brainwave amplification.
+I think it's just true, but it's an intriguing concept, a Select-A-Tenna for low-frequency brainwave amplification.
 
 [02:32:59] Caller 38:  
 You think it would work?
@@ -2675,10 +2675,10 @@ Yeah.
 Well, somebody has just sent me another fax from San Jose. Call calling says my my callers are scientific ding dongs. He said, " Look, the jerk who asked why airplanes weren't made out of the same material as black boxes, which always seem to survive an airplane crash, what this guy doesn't realize is there's a little guy inside the box writing everything down, and he never lives through the crash."
 
 [02:35:15] Caller 38:  
-Well, he's a scientific ding dong. That's about as good as my select antenna idea.
+Well, he's a scientific ding dong. That's about as good as my Select-A-Tenna idea.
 
 [02:35:20] Art Bell:  
-Actually, thank you, dear. Your idea is intriguing. I believe it is known that there are some very low frequency human brain waves. Are there not? Or conversely, that human brains are affected by low frequency radiation. Hence, the worry about HAARP. So, if you built a select antenna that resonated, it'd be a big one. Probably give you a big head. But it's not as an outrageous an idea as you might imagine. I imagine Leonard's up there in North Dakota winding more a wire around a select antenna right now. West of the Rockies, you're on the air. Hi,
+Actually, thank you, dear. Your idea is intriguing. I believe it is known that there are some very low frequency human brain waves. Are there not? Or conversely, that human brains are affected by low frequency radiation. Hence, the worry about HAARP. So, if you built a Select-A-Tenna that resonated, it'd be a big one. Probably give you a big head. But it's not as an outrageous an idea as you might imagine. I imagine Leonard's up there in North Dakota winding more a wire around a Select-A-Tenna right now. West of the Rockies, you're on the air. Hi,
 
 [02:36:13] Caller 39 (Carl):  
 Agent Ninety Nine. You've got it. Hey, this is Carl in Nisoma.
