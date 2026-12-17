@@ -941,7 +941,7 @@ Well, I will say this. For instance, my teacher Michael Harner, who has had fort
 Never found evil.
 
 [01:38:30] J. Timothy Green:  
-He has found there are some wandering souls that can be troublesome, but my to your the person who asks that. What I would say is, if you are ever out of your body and you are and you become scared or you come into contact with anything you do not want to be in contact with, you can immediately go back into your body. Simply, you simply will yourself back into your body.
+He has found there are some wandering souls that can be troublesome, but my to your the person who faxed that. What I would say is, if you are ever out of your body and you are and you become scared or you come into contact with anything you do not want to be in contact with, you can immediately go back into your body. Simply, you simply will yourself back into your body.
 
 [01:38:58] Art Bell:  
 All right. Here's one other for you, and this has been a real stumper. There are a lot of people who die in their sleep.
@@ -1199,7 +1199,7 @@ With incredible accuracy. And over an extended period of time, he was able to. L
 I couldn't agree more. However, I have talked of these things many times before with other guests to my audience, and a certain portion of the audience, I promise you, would say, "Oh boy, are you being fooled?" And the realm you're moving and investigating is indeed the devil's realm. That's what they would say.
 
 [02:01:28] J. Timothy Green:  
-Well, but in my question would be, what makes you think that? Because this is also the realm with which Christ dealt with, you know. And he said, for instance, one of the things he said is, "All these things I do, you can do, and more." And there is nothing. I have visited these realms, and I have nothing to do with the devil. I was talking to my uncle, who's a Jesuit priest, and he said basically the same thing. I had, for instance, a lucid dream in which I had there was an angel kneeling by next to my bed. I told him about this. He said, "We just better be careful, you know, who you're dealing with."
+Well, but in my question would be, what makes you think that? Because this is also the realm with which Christ dealt with, you know. And he said, for instance, one of the things he said is, "All these things I do, you can do, and more." And there is nothing. I have visited these realms, and I have nothing to do with the devil. I was talking to my uncle, who's a Jesuit priest, and he said basically the same thing. I had, for instance, a lucid dream in which I had there was an angel kneeling by next to my bed. I told him about this. He said, "Well, you just better be careful, you know, who you're dealing with."
 
 [02:02:10] Art Bell:  
 That's right.
@@ -1247,10 +1247,10 @@ Okay. First of all, you write all of your dreams down, and you start to become v
 Oh ho!
 
 [02:06:33] J. Timothy Green:  
-You see what I mean? So it's it just becoming very familiar with your dreams can help you, and then using these dream signs, and there are a number of other techniques that have been found to be very useful, but it's basically getting to know your dreams, becoming familiar with them, analyzing them. I think it's extremely important for people who want to do this to be in a group that meets at least once or twice a week. I'm sorry, once or twice a month, and have compare
+You see what I mean? So it's it just becoming very familiar with your dreams can help you, and then using these dream signs, and there are a number of other techniques that have been found to be very useful, but it's basically getting to know your dreams, becoming familiar with them, analyzing them. I think it's extremely important for people who want to do this to be in a group that meets at least once or twice a week. I'm sorry, once or twice a month.
 
 [02:07:08] Art Bell:  
-Notes.
+And to compare notes.
 
 [02:07:08] J. Timothy Green:  
 I'm sorry, yeah,
@@ -1490,7 +1490,7 @@ Yeah, that's an amazing story. Getting to your question about hypnosis, there is
 What?
 
 [02:26:03] J. Timothy Green:  
-Bab, B A B B.
+Babb, B A B B.
 
 [02:26:05] Art Bell:  
 Okay.
@@ -1526,7 +1526,7 @@ So his your caller's experience is not unprecedented. I have heard other account
 All right. West of the Rockies, you're on the air with Doctor Green. Good morning. Where are you, please?
 
 [02:28:46] Caller 8 (Ron):  
-Good morning. I'm the Gulf Islands in South Vancouver.
+Good morning. I'm on the Gulf Islands in- just off Vancouver.
 
 [02:28:54] Art Bell:  
 Oh, Vancouver. All right.
@@ -1886,10 +1886,10 @@ I'm sorry. This is like a vision you saw, just
 I was waking up, and you know how you're in that. I see things a lot of times, even now, as I'm just in that stage where I'm waking up, and I assume that's what you're speaking of is lucid dreaming, kind of.
 
 [02:52:04] J. Timothy Green:  
-You can enter into the lucid state either as you're falling asleep or as you're waking up. What you're describing is hypnopompic imagery. Hypnopompic means coming out of sleep, and either when you're falling asleep or when you're coming out of sleep, you can have very vivid imagery, and I believe that's what you're describing. Was your father alive, or was he alive at the time?
+You can enter into the lucid state either as you're falling asleep or as you're waking up. What you're describing is hypnopompic imagery. Hypnopompic means coming out of sleep, and either when you're falling asleep or when you're coming out of sleep, you can have very vivid imagery, and I believe that's what you're describing. Is your father alive, or was he alive at the time?
 
 [02:52:28] Art Bell:  
-She's now gone. That's very interesting. I've never heard that term before.
+No, she's now gone. That's very interesting. I've never heard that term before.
 
 [02:52:32] J. Timothy Green:  
 Hypnopompic,
