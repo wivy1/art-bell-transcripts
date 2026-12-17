@@ -248,7 +248,7 @@ And consequently, if there is in fact some sort of a system in which all nations
 [00:23:15] Art Bell:  
 All right, Jordan, hold it right there. We're at the top of the hour. Relax. We'll be back to you. We will try to make some sort of galactic sense of all of this when we come back. Jordan Maxwell is my guest, and you're listening to Dreamland.
 
-[00:23:57] Ross Mitchell:  
+[00:23:57] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:24:20] Art Bell:  
@@ -906,7 +906,7 @@ How did the Catholic Church get to be as powerful as it is? It got to be that wa
 [01:15:54] Art Bell:  
 I didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio Network.
 
-[01:16:29] Ross Mitchell:  
+[01:16:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:17:01] Art Bell:  
