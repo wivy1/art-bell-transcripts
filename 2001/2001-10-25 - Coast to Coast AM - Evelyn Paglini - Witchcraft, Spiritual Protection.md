@@ -2339,10 +2339,22 @@ And you want to know again what you can do is do a black reverse image candle, a
 Great, thank you.
 
 [02:22:02] Art Bell:  
-All right, thank you, sir. Take care. Wildcard line, you're on the air.
+All right, thank you, sir.
+
+[02:22:03] Caller 26:  
+Take care.
+
+[02:22:04] Art Bell:  
+Wildcard line, you're on the air.
 
 [02:22:06] Caller 27:  
-Good morning. Hi. Hi. It's kind of interesting when you were when the doctor was reading off the names.
+Good morning.
+
+[02:22:06] Art Bell:  
+Hi.
+
+[02:22:07] Caller 27:  
+Hi. It's kind of interesting when you were when the doctor was reading off the names.
 
 [02:22:12] Art Bell:  
 Yes.
