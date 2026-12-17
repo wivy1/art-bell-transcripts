@@ -430,7 +430,7 @@ And this individual called, and he said he had a business question. He didn't sa
 Yes.
 
 [00:21:38] Beverly Jaegers:  
-And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, " Just go right on." He was a Texan, and so I I did that. And when I got finished, I said, " Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
+And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, "Just go right on." He was a Texan, and so I I did that. And when I got finished, I said, "Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
 
 [00:22:06] Beverly Jaegers:  
 Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought two hundred contracts,
@@ -466,7 +466,7 @@ He bought me a house, and it was on television and on the AP wire, and went out 
 I'm sure.
 
 [00:23:28] Beverly Jaegers:  
-But I had had practically hysterics waiting for for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in refuge, and he said, " Oh, that's silly. They're downsizing cars. They're not. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
+But I had had practically hysterics waiting for for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in refuge, and he said, "Oh, that's silly. They're downsizing cars. They're not. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
 
 [00:23:58] Art Bell:  
 See. So, then again, circling back to where I was, this stuff about there being some moral imperative not to use psychic power for these kinds of things is baloney, basically.
@@ -760,7 +760,7 @@ And the screen says " certified psychics."
 Yeah,
 
 [00:39:57] Art Bell:  
-I always wondered what that was-how you get certified as a psychic-and they would always proclaim things to people on the phone, like " You were with another, another woman last night, weren't you?" And you hear a click, you know, and that's supposed to be the proof. And so I suppose that's the image that you're fighting all the time when people use that word, huh?
+I always wondered what that was-how you get certified as a psychic-and they would always proclaim things to people on the phone, like "You were with another, another woman last night, weren't you?" And you hear a click, you know, and that's supposed to be the proof. And so I suppose that's the image that you're fighting all the time when people use that word, huh?
 
 [00:40:17] Beverly Jaegers:  
 Absolutely. There's one. Well, excuse me. Anytime you turn on the television, there's a gang of them sitting there. I will say that there are a lot of women who are more sensitive to personalities. or that we've seen a distinct difference between male and female in this particular profession, and they
@@ -847,7 +847,7 @@ Well, you know, Beverly, I guess once you're established, it's fine. But if I wa
 Yeah, we've been we've been suspected a time or two.
 
 [00:47:07] Art Bell:  
-Have we? I mean, it would be a natural thing. It's a terrible thing to say, but it would be an automatic thing for any detective who would be, who would have, you know, some doubts about the ability of a sensitive like yourself, and yet when you called it and he saw it, the detective in him would say, " There's no way in hell she knew. Either she really is a sensitive as she claims, or she had something to do with this crime." That would be a detective.
+Have we? I mean, it would be a natural thing. It's a terrible thing to say, but it would be an automatic thing for any detective who would be, who would have, you know, some doubts about the ability of a sensitive like yourself, and yet when you called it and he saw it, the detective in him would say, "There's no way in hell she knew. Either she really is a sensitive as she claims, or she had something to do with this crime." That would be a detective.
 
 [00:47:36] Beverly Jaegers:  
 That happened on one of the first squad cases. It was a missing woman. We were able to find the body. In fact, we were doing a foot search, and we were in the area, but it got dark. We had to go home.
@@ -1084,7 +1084,7 @@ An old, an old story. What is an appointment in Gamora? Appointment in Samara, o
 And
 
 [01:03:44] Beverly Jaegers:  
-The Bible is rife with such. And how did Jonah get in the whale? He was trying to escape something. He was told he had to do. Not a Bible freak at all. I'm anathema to this, but we have a strong belief that man does have free will, but that there is a guiding force, and it's God. And some people are going to be upset. Some people are not going to like to hear that. Other people are going to say, " Yay, yay!" But that's what most of us believe.
+The Bible is rife with such. And how did Jonah get in the whale? He was trying to escape something. He was told he had to do. Not a Bible freak at all. I'm anathema to this, but we have a strong belief that man does have free will, but that there is a guiding force, and it's God. And some people are going to be upset. Some people are not going to like to hear that. Other people are going to say, "Yay, yay!" But that's what most of us believe.
 
 [01:04:16] Art Bell:  
 All right. Tomorrow night, I'm going to do what I've done for years, every now and then. And I just devote a night. I don't have a guest. I just take calls, and all I do is take ghost stories from the audience. let me tell you, the lines boil, and the stories are really serious, and they're really scary as a result of that. And so it makes obviously for great programming. But Beverly, I have been-I've wanted to know about. It obviously goes to whether we have a life or a continued existence of some form of consciousness after we physically die, and these ghost stories would seem to say that. Oh, you bet. We don't just end when we physically expire. That there is something else out there, and that's why I view these stories as very important. And I wonder, from what you've seen as a sensitive, whether you have any comment on that?
@@ -1132,10 +1132,10 @@ Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked t
 The other ten percent. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
-This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cuts County, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, " What collie?" And I said, " That one there."
+This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cuts County, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
 
 [01:07:55] Beverly Jaegers:  
-And she said, " What do you see?" And I told her, " Sable and white, beautiful thing." And she said, " That dog died ten years ago."
+And she said, "What do you see?" And I told her, "Sable and white, beautiful thing." And she said, "That dog died ten years ago."
 
 [01:08:06] Art Bell:  
 Really?
@@ -1216,13 +1216,13 @@ He was extremely skeptical, but he was there to cover it for his magazine. Well,
 Sure.
 
 [01:12:11] Beverly Jaegers:  
-So I happened to have my briefcase with me, and I opened it up and I took out a Ziploc bag full of mud, and I handed it to the man, and he said, " Wait a minute, what's this?" And I said, " I want you to tell me about that." And he said, " But I'm here to study people like you. I have permission, by the way, to tell this story." So I insisted that he take the bag, hold it in his left hand, and tell me about it.
+So I happened to have my briefcase with me, and I opened it up and I took out a Ziploc bag full of mud, and I handed it to the man, and he said, "Wait a minute, what's this?" And I said, "I want you to tell me about that." And he said, "But I'm here to study people like you. I have permission, by the way, to tell this story." So I insisted that he take the bag, hold it in his left hand, and tell me about it.
 
 [01:12:36] Art Bell:  
 Right.
 
 [01:12:36] Beverly Jaegers:  
-Finally, he began by saying, " East of the Mississippi," and he continued to tell me very evidential details about an ancient civilization, Aboriginal type people, building and living in in a very, very prehistoric type of civilization. Now, every time he said something, I told him correct. Finally, I think his eyes were as big as teacups, and he asked me where the sample had come from, and I told him that it had come from Cahokia Mounds, Illinois, which is one of the largest prehistoric areas in this country.
+Finally, he began by saying, "East of the Mississippi," and he continued to tell me very evidential details about an ancient civilization, Aboriginal type people, building and living in in a very, very prehistoric type of civilization. Now, every time he said something, I told him correct. Finally, I think his eyes were as big as teacups, and he asked me where the sample had come from, and I told him that it had come from Cahokia Mounds, Illinois, which is one of the largest prehistoric areas in this country.
 
 [01:13:18] Art Bell:  
 I've heard that.
@@ -1258,7 +1258,7 @@ He's afraid his head will be lopped off. I think.
 Ha ha ha ha. Well, he might have good reason to fear.
 
 [01:13:59] Beverly Jaegers:  
-Well, it happened, nevertheless. And one of Lyn Buchanan's young remote viewers watching this said, " Do you have anything else in there that doesn't come from there?" So I handed him a rock, and he continued just the same way, writing down all of his impressions, which all turned out to be good, involving the Revolutionary War and a very Sylvan place with trees and water. And when he got all finished, we told him where the rock had come from, which was Walden Pond, where Thoreau had written his book. Now it turned out that I didn't know near as much about Walden Pond as the reporter did, and it is a Revolutionary War battlefield. So here we have the skeptic sitting next to a trained remote viewer, not trained by me, and they turn in a job like that. And this is the joy of the kind of teaching that I do,
+Well, it happened, nevertheless. And one of Lyn Buchanan's young remote viewers watching this said, "Do you have anything else in there that doesn't come from there?" So I handed him a rock, and he continued just the same way, writing down all of his impressions, which all turned out to be good, involving the Revolutionary War and a very Sylvan place with trees and water. And when he got all finished, we told him where the rock had come from, which was Walden Pond, where Thoreau had written his book. Now it turned out that I didn't know near as much about Walden Pond as the reporter did, and it is a Revolutionary War battlefield. So here we have the skeptic sitting next to a trained remote viewer, not trained by me, and they turn in a job like that. And this is the joy of the kind of teaching that I do,
 
 [01:14:55] Art Bell:  
 Beverly. What does CRV stand for?
@@ -1339,7 +1339,7 @@ But I'll be happy to answer those from the audience as
 Well.
 
 [01:19:59] Art Bell:  
-All right. Well, then I've got one more for you here. This comes from Vancouver, British Columbia. It says, " Hello, Beverly. I'm listening to you on Art Bell right now in Vancouver, BC, and I'm wondering if you've heard the 27 Eastside Vancouver women." all prostitutes, all addicted to drugs, have disappeared without a trace. Occurred between 1995 and January of 1999. There have been no clues since January of 99. None have disappeared, but a friend of his, and he names her. I won't give the name on the air, is among the missing. Do you have you heard of this?
+All right. Well, then I've got one more for you here. This comes from Vancouver, British Columbia. It says, "Hello, Beverly. I'm listening to you on Art Bell right now in Vancouver, BC, and I'm wondering if you've heard the 27 Eastside Vancouver women." all prostitutes, all addicted to drugs, have disappeared without a trace. Occurred between 1995 and January of 1999. There have been no clues since January of 99. None have disappeared, but a friend of his, and he names her. I won't give the name on the air, is among the missing. Do you have you heard of this?
 
 [01:20:41] Beverly Jaegers:  
 No, sir. There's quite a few cases like that. We have the I-70 killer in our area. Uh-huh.
@@ -1387,7 +1387,7 @@ Oh, golly, I've written 22.
 You have,
 
 [01:21:51] Beverly Jaegers:  
-Yes, over the years. The next one coming out is " You're Gonna Faint." It's called " The Right Stuff," and it's based on our lives as antique viewers. It's about antique fountain pens and quilts and things like that. That'll be out in
+Yes, over the years. The next one coming out is " You're Gonna Faint." It's called "The Right Stuff," and it's based on our lives as antique viewers. It's about antique fountain pens and quilts and things like that. That'll be out in
 
 [01:22:06] Beverly Jaegers:  
 June.
@@ -1777,7 +1777,7 @@ All right, good. Hold the line. Stay right where you are. That actually is a rea
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:44] Art Bell:  
-And my guest is Beverly Jaegers of the United States PSI Squad in St. Louis. We'll ask her if we can give out an address here. There's certainly a website, and we are linked to it. It's on my website now. If you want to go up there and take a look, see, and read more about all of this, you can do that. Otherwise, we'll try and get you an email address or a snail mail address or something or another. Coming up in just a moment. Stay right there. All right, here we go again. I don't think you get this question all that frequently, Beverly. Most people I've talked to consider this to be a blessing. But here's a young lady asking, " How do you get rid of it?" And if I may, young lady, how did you acquire it?
+And my guest is Beverly Jaegers of the United States PSI Squad in St. Louis. We'll ask her if we can give out an address here. There's certainly a website, and we are linked to it. It's on my website now. If you want to go up there and take a look, see, and read more about all of this, you can do that. Otherwise, we'll try and get you an email address or a snail mail address or something or another. Coming up in just a moment. Stay right there. All right, here we go again. I don't think you get this question all that frequently, Beverly. Most people I've talked to consider this to be a blessing. But here's a young lady asking, "How do you get rid of it?" And if I may, young lady, how did you acquire it?
 
 [01:39:41] Caller 4 (Kathy):  
 Basically, I've had it most of my life. I'm sixty. Thank you for that, Art.
@@ -1849,7 +1849,7 @@ That's different.
 No, I'm not actually. I'm not. I had one absolute precognitive event in my life. I knew someone was going to hit my car. You know, it kept washing over me like ocean waves washing over me. Somebody was going to smack my car. And long story short, I went to the window twice. Second time I went to the window, I watched a guy go down the walkway, get in his car, started up, put it in reverse, and smash into my car.
 
 [01:42:30] Art Bell:  
-And I guess it was good. I mean, I yelled out the window, " Hey, stop! I've got your license plate." So I'm stopping. I'm stopping. But you know, I knew, and it came washing over me in uncontrollable waves.
+And I guess it was good. I mean, I yelled out the window, "Hey, stop! I've got your license plate." So I'm stopping. I'm stopping. But you know, I knew, and it came washing over me in uncontrollable waves.
 
 [01:42:45] Beverly Jaegers:  
 Had you had you known what was occurring, you would have known that that was one of the little warnings that we discussed earlier with my child in the car, and you would have gone out and moved the car.
@@ -2002,7 +2002,7 @@ Daily life is pretty much an inhibitor.
 It sure is.
 
 [01:49:08] Beverly Jaegers:  
-Not everyone has the time to give to develop these abilities like I did. I made the statement in the first hour that I was as psychic as a box of rocks when I started. I'm a person who's a seeker. I look for answers, as any journalist will tell you. That we're born that way. We have to ask questions, and I had too many questions about what the Russians were doing. And then when I got hold of some of the material, it became an endless fascination. And I didn't think it was for me, but at some point I decided, " Golly, if Russians can learn it, why couldn't Americans? What's different? We're all human, and so therefore, if they could teach them, then I could teach me." And it slowly began to take form. But the thing is that it takes a certain dedication to really give the time to it. I think every squad member will tell you that he didn't just fall into this. Someone mentioned they say, " Oh, golly, that stuff!" and dial up a nine hundred number. But when they find out that there's really something there, something that could be learned, now that's what's in a whole different category.
+Not everyone has the time to give to develop these abilities like I did. I made the statement in the first hour that I was as psychic as a box of rocks when I started. I'm a person who's a seeker. I look for answers, as any journalist will tell you. That we're born that way. We have to ask questions, and I had too many questions about what the Russians were doing. And then when I got hold of some of the material, it became an endless fascination. And I didn't think it was for me, but at some point I decided, "Golly, if Russians can learn it, why couldn't Americans? What's different? We're all human, and so therefore, if they could teach them, then I could teach me." And it slowly began to take form. But the thing is that it takes a certain dedication to really give the time to it. I think every squad member will tell you that he didn't just fall into this. Someone mentioned they say, "Oh, golly, that stuff!" and dial up a nine hundred number. But when they find out that there's really something there, something that could be learned, now that's what's in a whole different category.
 
 [01:50:27] Caller 6 (William):  
 Well, beyond the directions for our lives, do you think maybe the electromagnetic influences or the sun could have some influence in this?
@@ -2229,7 +2229,7 @@ Hi, Art. This is Andy from Largo, Florida.
 Yes, hi, Andy.
 
 [02:02:58] Caller 9 (Andy):  
-Good, good to talk to you. I I ran across something that I think you might get a kick out of. I get the Mufon subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, " Oh my God, they're back!" And then it and then it says at the bottom, " The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
+Good, good to talk to you. I I ran across something that I think you might get a kick out of. I get the Mufon subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, "Oh my God, they're back!" And then it and then it says at the bottom, "The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
 
 [02:03:31] Art Bell:  
 Don't laugh. I I had a lady, funny as that is, it is funny. I had a lady call me who really did have carpet circles.
@@ -2571,7 +2571,7 @@ Had cut my hair for seven or eight years, and we used to talk all the time.
 Sure.
 
 [02:14:00] Caller 14 (Dan):  
-But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got boned. I mean, just and I really didn't drink that much. I just got really, really bombed, and I remember going into the bathroom and looking at myself in the mirror, and and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, " Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
+But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got boned. I mean, just and I really didn't drink that much. I just got really, really bombed, and I remember going into the bathroom and looking at myself in the mirror, and and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, "Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
 
 [02:14:43] Art Bell:  
 Yes.
@@ -2741,7 +2741,7 @@ Oh, How to Marry? No, no, no. Who wants to marry a multi-millionaire?
 Yes, sir.
 
 [02:23:01] Art Bell:  
-I thought. Why? I thought. When I saw that show, I thought, " Man, cheesy! Really, a cheesy show. How are they ever going to pull that off without it looking really cheesy?" and I thought it was going to be a disaster, and of course it has turned into one now. But the show itself was rather-I didn't think was degrading.
+I thought. Why? I thought. When I saw that show, I thought, "Man, cheesy! Really, a cheesy show. How are they ever going to pull that off without it looking really cheesy?" and I thought it was going to be a disaster, and of course it has turned into one now. But the show itself was rather-I didn't think was degrading.
 
 [02:23:29] Caller 16:  
 Well, when you see a bunch of women parading up and answering questions in bikinis and all this, it's no better than going into an auction of a bunch of cattle.

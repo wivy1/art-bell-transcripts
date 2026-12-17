@@ -88,7 +88,7 @@ Well, did anybody discuss how the bodies could be in that condition with none of
 Well, yeah, we all wondered about that. Everyone wondered how, you know, and everyone wondered the same thing about no blood, because you have quite a lot of blood in a twelve, thirteen hundred pound cow.
 
 [00:09:18] Linda Moulton Howe:  
-Now, not only have there been those mutilations in the Chico, California area, or actually between Alturas and Reno, but I have received information that more than a dozen cattle have been reported to the Washington County Sheriff's Office in Missouri mutilated the same kinds of strange bloodless excisions, and the sheriff's office has gone so far to report to the Independent Journal newspaper, their quote: " We're not trying to scare anyone, but we really don't know what it is, and we'd certainly like to find out." Unquote. These are some of the most refreshing comments from sheriff's offices that I've seen in the last decade or so.
+Now, not only have there been those mutilations in the Chico, California area, or actually between Alturas and Reno, but I have received information that more than a dozen cattle have been reported to the Washington County Sheriff's Office in Missouri mutilated the same kinds of strange bloodless excisions, and the sheriff's office has gone so far to report to the Independent Journal newspaper, their quote: "We're not trying to scare anyone, but we really don't know what it is, and we'd certainly like to find out." Unquote. These are some of the most refreshing comments from sheriff's offices that I've seen in the last decade or so.
 
 [00:10:07] Art Bell:  
 From your point of view, I'm sure. Let's take a second, Linda. Help me out here. There have been black helicopter sightings near animal mutilations. To me, that has never made sense. To me, the government could get you know all the cows at once, no problem. Just order up cows and take whatever parts they want. They don't need to sneak into a farmer's field in the middle of the night. So the next most logical explanation is that it is some sort of UFO-related phenomenon. Now, if that's the case, if I were to press you to the wall and say, why? What would you say?
@@ -258,7 +258,7 @@ The thing would be dismissed completely out of hand and immediately, except for 
 Right.
 
 [00:26:24] Martin Caidin:  
-And my wife is also a premier flight attendant for American Airlines, so I get into a lot of these airplanes. Now, the girl was down in the galley, alone, and looked up at the mirror and saw the reflection of the dead pilot. Which and she had never seen his face before, but she recognized it from photographs. And he looked at her and said, " This aircraft or this type of aircraft will never again crash," which is a pretty hard statement to make, and even harder to believe because many crashes are out of our hands completely. But she went upstairs and refused ever to come back down again, into the galley. Now that's what happened with this one particular airplane. You were told this by a friend for one reason. He knew you. If you had been a stranger or a newsman per se, without knowing him, I assure you he never would have spoken to you about this.
+And my wife is also a premier flight attendant for American Airlines, so I get into a lot of these airplanes. Now, the girl was down in the galley, alone, and looked up at the mirror and saw the reflection of the dead pilot. Which and she had never seen his face before, but she recognized it from photographs. And he looked at her and said, "This aircraft or this type of aircraft will never again crash," which is a pretty hard statement to make, and even harder to believe because many crashes are out of our hands completely. But she went upstairs and refused ever to come back down again, into the galley. Now that's what happened with this one particular airplane. You were told this by a friend for one reason. He knew you. If you had been a stranger or a newsman per se, without knowing him, I assure you he never would have spoken to you about this.
 
 [00:27:18] Art Bell:  
 Oh, and he he asked me. I'm not going to be able to reveal his name until he until he retires.
@@ -303,7 +303,7 @@ Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bil
 Yep.
 
 [00:29:40] Art Bell:  
-Is a commercial, was a commercial pilot, still is really, and told stories of UFOs. And one day they took him into the office and they said, " You're not serious about this, are you, John?" And John said, " Why? As a matter of fact, yes, I am." And they said, " Well, then goodbye."
+Is a commercial, was a commercial pilot, still is really, and told stories of UFOs. And one day they took him into the office and they said, "You're not serious about this, are you, John?" And John said, "Why? As a matter of fact, yes, I am." And they said, "Well, then goodbye."
 
 [00:29:57] Martin Caidin:  
 Many many of the detailed stories that John Lear had, he had pretty well on his own, and when he reported them and turned them over to the government, he was he was castigated for it. They did a hatchet job on John Lear.
@@ -352,7 +352,7 @@ You just jumped on my bandwagon.
 Well, good. Is that what you think is occurring in these kinds of cases, or what?
 
 [00:38:29] Martin Caidin:  
-Absolutely, because we've also confirmed they slips in time and being able to measure them with cesium atomic timers, which get down to about oh two billionths of a second. But I'll give you two cases, I think three cases, which involved people as well. In the Pacific Theater in World War II, there was a B-24 outfit that was on a raid, and they were attacked by Japanese fighters. The airplane, one of the B-24s, was shot down. Nobody saw it go down, and the other planes got home. And when the crews all gathered together, they said, " Well, let's go look for the the airplane that may have landed on a small island somewhere, because there are no Japanese reported in this area."
+Absolutely, because we've also confirmed they slips in time and being able to measure them with cesium atomic timers, which get down to about oh two billionths of a second. But I'll give you two cases, I think three cases, which involved people as well. In the Pacific Theater in World War II, there was a B-24 outfit that was on a raid, and they were attacked by Japanese fighters. The airplane, one of the B-24s, was shot down. Nobody saw it go down, and the other planes got home. And when the crews all gathered together, they said, "Well, let's go look for the the airplane that may have landed on a small island somewhere, because there are no Japanese reported in this area."
 
 [00:39:13] Art Bell:  
 Right.
@@ -364,7 +364,7 @@ And this was a B-24 Liberator, on the thirteenth Air Force. These people went ou
 Worse
 
 [00:40:16] Martin Caidin:  
-Was just wild. Long story short, they went out in the B-24s and they searched through the area. They found nothing. Then they went to the Navy and said, " If you get any new charts of this area showing this island called Green Island," Navy said they came in yesterday. They went back out with the B-24s, found the island, and found the shed that this missing sergeant had made for himself, and then died.
+Was just wild. Long story short, they went out in the B-24s and they searched through the area. They found nothing. Then they went to the Navy and said, "If you get any new charts of this area showing this island called Green Island," Navy said they came in yesterday. They went back out with the B-24s, found the island, and found the shed that this missing sergeant had made for himself, and then died.
 
 [00:40:42] Art Bell:  
 Oh my God!
@@ -406,10 +406,10 @@ No, I did not.
 You didn't. It involved an airplane and a slip in time. It was very interesting.
 
 [00:41:53] Martin Caidin:  
-But I will tell you one thing on this, Art. Jay Barbree from NBC News is a friend of mine for many years. We're fellow fellow broadcasters, and we just turned out a huge book, which Simon & Schuster called " The Journey Through Time," and a lot of it's explained in there.
+But I will tell you one thing on this, Art. Jay Barbree from NBC News is a friend of mine for many years. We're fellow fellow broadcasters, and we just turned out a huge book, which Simon & Schuster called "The Journey Through Time," and a lot of it's explained in there.
 
 [00:42:11] Art Bell:  
-All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, " Ghosts in the Air." More coming up.
+All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, "Ghosts in the Air." More coming up.
 
 [00:42:29] Unknown Speaker 3:  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
@@ -475,7 +475,7 @@ In many ways, it is. Now I've had this happen to me also, but I did want to tell
 Sure.
 
 [00:50:12] Martin Caidin:  
-One B-17 is coming back from a major raid on Germany, the airplane is shot to hell. It's barely able to fly on three engines. One of them is burning, and the large formation is flying in and trying to keep up with the other airplanes so they'll have their firepower in case they're hit by any more German fighters. In the meantime, they're being outstripped by the rest of the formation, and now they're alone in the air. And they keep going toward England. A second engine dies, and the airplane keeps flying. Third engine dies, fourth engine dies, and the B-17 is now maintaining the same speed as the main formation, and there are no engines running. It reaches its home field. All the airplanes peel off of their landing patterns, including this B-17, which is being watched now by more than two thousand men. The airplane goes through the complete circuit of the field, drops its flaps, landing gear, sets up everything for landing, and the people are all staying away from it, firing flares, and the airplane lands. When it lands, it taxis to its tight into its parking area, tight in the tie down area, and the engines stop. Although they've been running all this time, no one knew how because there's no fuel in the damn airplane. So the crews come out, and they tell all the men on the field, " Stay here. We want witnesses to this." The ground crews go out, open the hatch, climb aboard, and there are ten dead men aboard that B-17.
+One B-17 is coming back from a major raid on Germany, the airplane is shot to hell. It's barely able to fly on three engines. One of them is burning, and the large formation is flying in and trying to keep up with the other airplanes so they'll have their firepower in case they're hit by any more German fighters. In the meantime, they're being outstripped by the rest of the formation, and now they're alone in the air. And they keep going toward England. A second engine dies, and the airplane keeps flying. Third engine dies, fourth engine dies, and the B-17 is now maintaining the same speed as the main formation, and there are no engines running. It reaches its home field. All the airplanes peel off of their landing patterns, including this B-17, which is being watched now by more than two thousand men. The airplane goes through the complete circuit of the field, drops its flaps, landing gear, sets up everything for landing, and the people are all staying away from it, firing flares, and the airplane lands. When it lands, it taxis to its tight into its parking area, tight in the tie down area, and the engines stop. Although they've been running all this time, no one knew how because there's no fuel in the damn airplane. So the crews come out, and they tell all the men on the field, "Stay here. We want witnesses to this." The ground crews go out, open the hatch, climb aboard, and there are ten dead men aboard that B-17.
 
 [00:51:53] Art Bell:  
 Oh,
@@ -535,7 +535,7 @@ We gave it up when the altimeter, which is pressure fed, read 250 feet. We went 
 Well,
 
 [00:56:06] Martin Caidin:  
-Now you know, people were saying to us, " Well, that really can't have happened." We said, " Go to hell. We don't give a damn what you believe. You weren't there. You didn't see it, you didn't experience it, you don't know what you're talking about, and we really don't know or care what you think about it, because we were there, and that's the way it happened."
+Now you know, people were saying to us, "Well, that really can't have happened." We said, "Go to hell. We don't give a damn what you believe. You weren't there. You didn't see it, you didn't experience it, you don't know what you're talking about, and we really don't know or care what you think about it, because we were there, and that's the way it happened."
 
 [00:56:25] Art Bell:  
 What do you think you went through?
@@ -597,7 +597,7 @@ Yes.
 I would think any pilot would think several times before trying to ram anything in the middle of the air. What'd you try to ram?
 
 [01:04:30] Martin Caidin:  
-We saw a disc that was glowing during the day, and it seemed to be transparent to some extent. And then one of the discs, discs I investigated over Washington D.C. was one that had been driving the people crazy up there. They they tracked it on radar. They had visuals. They had photographs. And one pilot flying an F-94C Starfire said, " To hell with this." He went to afterburner and he rammed it and flew right through it. All the instruments in the airplane jumped, and he flew right through it as it was nothing more than a picture of a television screen being shown on the clouds. So I tried it. If this guy could get away with it, I figured I'd take a chance on that too.
+We saw a disc that was glowing during the day, and it seemed to be transparent to some extent. And then one of the discs, discs I investigated over Washington D.C. was one that had been driving the people crazy up there. They they tracked it on radar. They had visuals. They had photographs. And one pilot flying an F-94C Starfire said, "To hell with this." He went to afterburner and he rammed it and flew right through it. All the instruments in the airplane jumped, and he flew right through it as it was nothing more than a picture of a television screen being shown on the clouds. So I tried it. If this guy could get away with it, I figured I'd take a chance on that too.
 
 [01:05:13] Art Bell:  
 Makes sense.
@@ -633,7 +633,7 @@ He was.
 He supposedly said no L-1011 would ever crash again, but in fact, one did crash on approach to an airport in Texas, due to wind shear. Some years later, were you aware of that? And if so, comments.
 
 [01:07:36] Martin Caidin:  
-Yes, I am aware of it, and I got to make the point that when the pilot was heard to say, " No other, no 1011 will crash," that wasn't a man talking. That was somebody telling you what he said, if they heard him correctly. So you have to draw the line there again. No one recorded it. No one had witnesses to what was said or what voice was heard, and so that we have one man or one person or two or three who heard this voice say this one time and was gone.
+Yes, I am aware of it, and I got to make the point that when the pilot was heard to say, "No other, no 1011 will crash," that wasn't a man talking. That was somebody telling you what he said, if they heard him correctly. So you have to draw the line there again. No one recorded it. No one had witnesses to what was said or what voice was heard, and so that we have one man or one person or two or three who heard this voice say this one time and was gone.
 
 [01:08:09] Art Bell:  
 All right, all right. To the phones and east of the Rockies, you're on the air with Art Bell and Martin Caidin.
@@ -1155,7 +1155,7 @@ Oh, I'm in Alaska. Anchorage,
 Anchorage, Alaska. All right.
 
 [01:42:22] Caller 8:  
-Right. Yeah, I used to live in Ramey Air Force Base, Puerto Rico. It's my understanding that that base is closed now. But I was basically a service brat, and one day I was standing out in my front yard with my dad and a friend of mine. It was like a yellow star, you know, at about 30 degrees. Let's see, which direction would that be? That would be toward the east of the island, and my friend said, " Hey, it's moving." So I told him, " You know, run home and get his telescope, right?" And so he ran home to get his telescope, and my dad was watching this with me. You could hear the fighter planes scrambling on the flight line. Back then, I think they had Brews and Phantoms, and within about 15 to 20 seconds, that object had moved from the eastern horizon all the way to the western horizon and was headed out into orbit. And I talked to my dad about that about oh gosh, 18 or 20 years later, and he wouldn't say a word to me about it. He didn't even blink. So I figured you know he had been debriefed or something, and I've never run into anybody who has ever. It was in the newspapers, and the military had said that it was a meteorite, and I was wondering if anybody had heard anything about that. That was back in about 1967, I think it was, right around in there.
+Right. Yeah, I used to live in Ramey Air Force Base, Puerto Rico. It's my understanding that that base is closed now. But I was basically a service brat, and one day I was standing out in my front yard with my dad and a friend of mine. It was like a yellow star, you know, at about 30 degrees. Let's see, which direction would that be? That would be toward the east of the island, and my friend said, "Hey, it's moving." So I told him, "You know, run home and get his telescope, right?" And so he ran home to get his telescope, and my dad was watching this with me. You could hear the fighter planes scrambling on the flight line. Back then, I think they had Brews and Phantoms, and within about 15 to 20 seconds, that object had moved from the eastern horizon all the way to the western horizon and was headed out into orbit. And I talked to my dad about that about oh gosh, 18 or 20 years later, and he wouldn't say a word to me about it. He didn't even blink. So I figured you know he had been debriefed or something, and I've never run into anybody who has ever. It was in the newspapers, and the military had said that it was a meteorite, and I was wondering if anybody had heard anything about that. That was back in about 1967, I think it was, right around in there.
 
 [01:43:51] Art Bell:  
 All right. Well, I don't know what can be said about that.
@@ -1323,7 +1323,7 @@ $20. One and and give the number one more time. Everybody's asking.
 1-800-777-3454.
 
 [02:00:15] Art Bell:  
-All right, there you are. All right, could you please ask Martin about all the many UFO sightings near and over Mexico City? Oh, this is true. He goes on. I read a report that a UFO hit the landing gear of an airliner while it was making its descent for landing at Mexico City. Very good show. He says, " Yes, I also heard that report." And hundreds of thousands of people have been seeing UFOs in Mexico. Martin, anything on that?
+All right, there you are. All right, could you please ask Martin about all the many UFO sightings near and over Mexico City? Oh, this is true. He goes on. I read a report that a UFO hit the landing gear of an airliner while it was making its descent for landing at Mexico City. Very good show. He says, "Yes, I also heard that report." And hundreds of thousands of people have been seeing UFOs in Mexico. Martin, anything on that?
 
 [02:00:43] Martin Caidin:  
 Yeah, and I think it's more of a mass effect of people's minds gathering an ability to see things that may and may not be there. If somebody hit the gear of an airliner, where the hell is a photograph?
@@ -1371,7 +1371,7 @@ By law. Well, somewhere along the line, I was sitting next to the press relation
 Right,
 
 [02:02:32] Art Bell:  
-On the Concorde, you can sit there and watch it from your seat. And we're out over the Midwest, someplace or another, and apparently, some commercial airliner was above or below or roughly on the same course and toyed a bit with the Concorde, and the pilot couldn't resist. And all of a sudden, we all saw the Mach meter go to go to one point oh one, one point oh two, and we definitely broke the sound barrier over the Midwest, and we weren't supposed to. And I asked the press relations guy about it, and he told me the story about the commercial airliner because I hadn't seen it. And he said, " We're probably going to get fined for that. Don't tell anybody." So here I am, not telling anybody.
+On the Concorde, you can sit there and watch it from your seat. And we're out over the Midwest, someplace or another, and apparently, some commercial airliner was above or below or roughly on the same course and toyed a bit with the Concorde, and the pilot couldn't resist. And all of a sudden, we all saw the Mach meter go to go to one point oh one, one point oh two, and we definitely broke the sound barrier over the Midwest, and we weren't supposed to. And I asked the press relations guy about it, and he told me the story about the commercial airliner because I hadn't seen it. And he said, "We're probably going to get fined for that. Don't tell anybody." So here I am, not telling anybody.
 
 [02:03:16] Martin Caidin:  
 If nobody filed a complaint, there wouldn't be anything happening to it. Was the Concorde in a climb at that time?
@@ -1479,7 +1479,7 @@ I don't know of any like that, but I'd like Art. I'd like to tell one of my own,
 Sure, go ahead.
 
 [02:08:28] Martin Caidin:  
-Three of us were flying back from California to the Cape, and we were in a Piper Aztec. And next to me was Eddie Keys, who flew in Bremen World War Two, and the Nazi engineer was behind us in the back seat. He was asleep. We were flying along at eight thousand feet in a clear night, and suddenly Eddie says to me, " Marty, turn right." So I turned to Eddie and said, " What the hell for? We're going out to Wichita. That's straight ahead of us." He said, " I didn't say anything." I said, " Come on, you just told me to turn right." He said, " I thought you did." Both looked at each other. Both tramped our right foot down on the right rudder pedal, haul the yoke over, poured the coal to it, and got the hell out of there as fast as we could. And about twenty seconds later, we saw a bright light coming down from the sky rapidly. So we pulled the nose up and killed and killed as much of our power as we could. Still had control, and right where we would have been in the next twenty or thirty seconds, a giant meteor went screaming down through the sky and exploded on the ground.
+Three of us were flying back from California to the Cape, and we were in a Piper Aztec. And next to me was Eddie Keys, who flew in Bremen World War Two, and the Nazi engineer was behind us in the back seat. He was asleep. We were flying along at eight thousand feet in a clear night, and suddenly Eddie says to me, "Marty, turn right." So I turned to Eddie and said, "What the hell for? We're going out to Wichita. That's straight ahead of us." He said, "I didn't say anything." I said, "Come on, you just told me to turn right." He said, "I thought you did." Both looked at each other. Both tramped our right foot down on the right rudder pedal, haul the yoke over, poured the coal to it, and got the hell out of there as fast as we could. And about twenty seconds later, we saw a bright light coming down from the sky rapidly. So we pulled the nose up and killed and killed as much of our power as we could. Still had control, and right where we would have been in the next twenty or thirty seconds, a giant meteor went screaming down through the sky and exploded on the ground.
 
 [02:09:28] Art Bell:  
 Wow!
@@ -1563,7 +1563,7 @@ Well, what it actually did, it came down and hit the trunk line. It was that clo
 Wow!
 
 [02:17:12] Caller 13:  
-And we went out. We were so shook up. My dad said, " Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, " Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin the skin tingle on our on our bodies.
+And we went out. We were so shook up. My dad said, "Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, "Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin the skin tingle on our on our bodies.
 
 [02:17:51] Art Bell:  
 All right. Well, we're going to hold it there. That you know, it sounds like a ground version of a Foo Fighter, doesn't it?

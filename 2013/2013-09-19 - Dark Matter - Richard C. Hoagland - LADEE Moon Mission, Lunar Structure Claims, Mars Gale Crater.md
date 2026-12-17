@@ -69,7 +69,7 @@ Well, I listened to Rotten Tomatoes on this channel.
 Yes.
 
 [00:08:24] Caller 1:  
-And I just finished work at ten o'clock, and the station was on, so I started listening to it, and I said, " Hey, that's the same voices what I heard a few years ago." Or
+And I just finished work at ten o'clock, and the station was on, so I started listening to it, and I said, "Hey, that's the same voices what I heard a few years ago." Or
 
 [00:08:34] Art Bell:  
 So I have Rotten Tomatoes to thank for your being here.
@@ -567,7 +567,7 @@ Let me. I want you to go to photo number two.
 All right.
 
 [00:37:36] Richard C. Hoagland:  
-This is really important. Remember, the photo number one is a print I scanned, and my detractors say, " Oh, you just you know didn't clean your scanner, and all that crud is on your yeah." Yeah, really, guys.
+This is really important. Remember, the photo number one is a print I scanned, and my detractors say, "Oh, you just you know didn't clean your scanner, and all that crud is on your yeah." Yeah, really, guys.
 
 [00:37:50] Art Bell:  
 Okay. Here I am.
@@ -714,7 +714,7 @@ Oh really? Okay. Well, look closely; they're there.
 I see stars. Is it to the right of the stars, toward the light, or to the left of the stars?
 
 [00:45:54] Richard C. Hoagland:  
-Oh, it's to the left of the peak brightness, above the beads, above where it says " Surveyor Internal Light Collections" above the horizon. On the left, horizontal lines paralleling the horizon.
+Oh, it's to the left of the peak brightness, above the beads, above where it says "Surveyor Internal Light Collections" above the horizon. On the left, horizontal lines paralleling the horizon.
 
 [00:46:10] Art Bell:  
 Well, of course, I yeah, I've seen those in both photographs. Yeah,
@@ -906,7 +906,7 @@ Oh, you don't see the comparison? That's interesting.
 No, I don't. I in look in shot three. I clearly see a wood fence in some disrepair, but a wood fence.
 
 [00:52:23] Richard C. Hoagland:  
-Okay. Now the source material for number three, the black and white shot, is a frame from a movie that NASA put out called " Pinpoint for Science." Back in those days, remember this is the day when I was with Cronkite and we were all over NASA, like you know, rug on the floor.
+Okay. Now the source material for number three, the black and white shot, is a frame from a movie that NASA put out called "Pinpoint for Science." Back in those days, remember this is the day when I was with Cronkite and we were all over NASA, like you know, rug on the floor.
 
 [00:52:44] Art Bell:  
 Yes,
@@ -1047,7 +1047,7 @@ Wouldn't you think by now, Richard, if NASA had been doctoring photographs, that
 Which people are we talking about?
 
 [01:00:56] Art Bell:  
-The people I just talked about, who would be so upset about hiding a truth of this magnitude from the world that they would they'd get the real thing out and say, " Here you go."
+The people I just talked about, who would be so upset about hiding a truth of this magnitude from the world that they would they'd get the real thing out and say, "Here you go."
 
 [01:01:07] Richard C. Hoagland:  
 You mean people in NASA?
@@ -1068,7 +1068,7 @@ But they have to be able to get the evidence out. You understand? If the evidenc
 I do, yes.
 
 [01:01:43] Richard C. Hoagland:  
-If Snowden hadn't carefully, carefully stashed away on all those thumb drives, these documents, these papers, would anybody be paying attention to a guy named Snowden? If he just came out and said, " There's this stuff going on."
+If Snowden hadn't carefully, carefully stashed away on all those thumb drives, these documents, these papers, would anybody be paying attention to a guy named Snowden? If he just came out and said, "There's this stuff going on."
 
 [01:01:59] Art Bell:  
 No, no, and I'm saying if there was a Snowden within NASA, he'd pack away on microfilm or whatever he had to pack it away in the real photographs and get them to us.
@@ -1104,7 +1104,7 @@ Yeah, and also got electronic guys at the NSA who are snooping on everybody doin
 When certainly everything's being monitored, I know that's true now. So you're just you're saying, look, it makes it all that much easier for them to be in absolute total control of what we see.
 
 [01:04:31] Richard C. Hoagland:  
-Well, look, I've said this on the air before, both with you and many other people. We have a space situation where you have one agency which controls the spacecraft, controls the rockets, controls the launch pads, controls the downlink facilities, the big radio antennas, controls the instruments, controls the scientists, controls the public relations. They own the system end to end to end. There's no independent way you and I can go to the moon tonight, take a picture, and come back and say, " Gee, look at that."
+Well, look, I've said this on the air before, both with you and many other people. We have a space situation where you have one agency which controls the spacecraft, controls the rockets, controls the launch pads, controls the downlink facilities, the big radio antennas, controls the instruments, controls the scientists, controls the public relations. They own the system end to end to end. There's no independent way you and I can go to the moon tonight, take a picture, and come back and say, "Gee, look at that."
 
 [01:05:07] Art Bell:  
 Right. Yes, and they're now there are private folks. They're certainly connected to government, Richard. So
@@ -1266,7 +1266,7 @@ Yeah, at the moment, because we don't have the ground truth.
 All right.
 
 [01:18:15] Richard C. Hoagland:  
-It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send live transmission, and say, " Good God, look at that!" Is that going to happen? I don't know. I
+It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send live transmission, and say, "Good God, look at that!" Is that going to happen? I don't know. I
 
 [01:18:34] Art Bell:  
 I don't know. You are getting some support from some of the people that are, you know.
@@ -1278,7 +1278,7 @@ Can I interrupt?
 Sending messages.
 
 [01:18:43] Richard C. Hoagland:  
-Can I interrupt? Science is not a popularity contest. That's why I'm so upset when people say, " Oh, so and so was with you, or so and so's against."
+Can I interrupt? Science is not a popularity contest. That's why I'm so upset when people say, "Oh, so and so was with you, or so and so's against."
 
 [01:18:52] Art Bell:  
 Yeah, I know. I'm not. I'm not turning it into that. I'm just saying, Richard, there are people that have looked at these images, you know, back from the Face on Mars to the present, and they are seeing what you see. And Cydonia is a absolutely fascinating place. And I can imagine that you know NASA thought, yeah, well, maybe, and so they went back and took more photographs.
@@ -1308,7 +1308,7 @@ It has nothing to do with me. The in crowd and the out crowd are totally separat
 A lot of them, yes, have come true.
 
 [01:21:16] Richard C. Hoagland:  
-Not a lot, all of them. There is a very important report called " Report from Iron Mountain." You want to have someone on some night to discuss " Report from Iron Mountain."
+Not a lot, all of them. There is a very important report called "Report from Iron Mountain." You want to have someone on some night to discuss " Report from Iron Mountain."
 
 [01:21:27] Art Bell:  
 Here, I want to say something, Richard. If okay, let me say something, Richard. Okay, I'm going to support you. I think that if the current spying being done on the American people was done in 1950, let's say 1950, Richard, and the American people became aware that all of their phone calls were being listened to or monitored, and all of their emails, if they had email or mail or whatever,
@@ -1350,7 +1350,7 @@ Totally.
 Yeah. Okay. That I'll give you.
 
 [01:24:09] Richard C. Hoagland:  
-Unless there's a break inside, unless the politics of cover up, a la Brookings, is a nice excuse, have changed, we won't know from this current mission. And unfortunately, there's indications they're planning to really try to sneak another one past us. Let me tell you how. When I when one of my you know readers on Enterprise saw that I was going to be on your show, he sent me an email the other night and he said, " What are those two weird things on the top of the LADEE spacecraft?" And I went and looked, and I didn't see anything unusual, and so we got into this dialogue. And I actually started doing some homework and digging and digging, and finally, I found an obscure engineering thing out of NASA that said they were what's called what are called star trackers. Now, star trackers are important because you need to maintain the attitude of a spacecraft in space, so you can give the inertial measuring units, the gyroscopes inside, that are spinning, up basic updates, so that you know where the thing is pointing. If you don't know where it's pointing, you can't point the instruments, you can't get data, et cetera, et cetera. So, star trackers have been on every single unmanned spacecraft we ever launched. As the technology has gotten more sophisticated, they basically evolved from little slit scan thingies, where you basically are looking through two razor blades butted up against each other, and the star has to fall right between them, so there's a little sliver of light, and that's how you know you're pointed at the star.
+Unless there's a break inside, unless the politics of cover up, a la Brookings, is a nice excuse, have changed, we won't know from this current mission. And unfortunately, there's indications they're planning to really try to sneak another one past us. Let me tell you how. When I when one of my you know readers on Enterprise saw that I was going to be on your show, he sent me an email the other night and he said, "What are those two weird things on the top of the LADEE spacecraft?" And I went and looked, and I didn't see anything unusual, and so we got into this dialogue. And I actually started doing some homework and digging and digging, and finally, I found an obscure engineering thing out of NASA that said they were what's called what are called star trackers. Now, star trackers are important because you need to maintain the attitude of a spacecraft in space, so you can give the inertial measuring units, the gyroscopes inside, that are spinning, up basic updates, so that you know where the thing is pointing. If you don't know where it's pointing, you can't point the instruments, you can't get data, et cetera, et cetera. So, star trackers have been on every single unmanned spacecraft we ever launched. As the technology has gotten more sophisticated, they basically evolved from little slit scan thingies, where you basically are looking through two razor blades butted up against each other, and the star has to fall right between them, so there's a little sliver of light, and that's how you know you're pointed at the star.
 
 [01:25:41] Art Bell:  
 Yes,
@@ -1392,7 +1392,7 @@ Yep.
 What could be worse than that?
 
 [01:27:25] Richard C. Hoagland:  
-Their minds have been altered. They have been subjected to a sophisticated technology that has replaced their real memories of what they saw and what they did with fake memories. And the key, you know, entry points of that theory is the conversation you and I had with Ed Mitchell over a decade ago, where Ed on air live and in his book, *The Way of the Explorer*, confounds his own perception of his experience by saying, " I can't remember what it felt like to do what I did on the moon."
+Their minds have been altered. They have been subjected to a sophisticated technology that has replaced their real memories of what they saw and what they did with fake memories. And the key, you know, entry points of that theory is the conversation you and I had with Ed Mitchell over a decade ago, where Ed on air live and in his book, *The Way of the Explorer*, confounds his own perception of his experience by saying, "I can't remember what it felt like to do what I did on the moon."
 
 [01:28:03] Art Bell:  
 Thank you. You saved me from having to say it. Now here's a follow-up question to that. You're right about Ed Mitchell because I was there. I asked him. Now, what about the other astronauts, Richard? And I think again, this comes down on your side because they've all been sort of disturbed.
@@ -1410,7 +1410,7 @@ The zenith of your life. When I met him, because I palled around with him early 
 Very, very curious, Richard. It's yeah, it's very curious.
 
 [01:29:52] Richard C. Hoagland:  
-Let me leap to the end of the chase here. The guest of the therapist, who's a well-known household name. If I told you the name, you'd go, " Oh, that person," and they're in their first session, and this person is trying hypnotic regression to eliminate all the fuzzy stuff and get him to calm and to focus. And she gets to the point, and he says, " That's not important. I don't need to know that." And he absolutely resists the hypnotic regression. They can't break through the block. He had some psychological inhibition against remembering his real experience, and it has bedeviled the bejesus out of him for forty years, as it has with all the other astronauts. When I was researching for Dark Mission, I found to my amazement and sadness, because when you think of national heroes being tampered with to this degree, it goes back to what I said a few minutes ago: how the 1.01% doesn't give a damn about the rest of us, including national heroes who are their slaves to do their bidding and put out their political spin, but not to be valued as individual human beings under the Constitution. Each one of them has a way of working around this problem that none of them can remember what it felt like.
+Let me leap to the end of the chase here. The guest of the therapist, who's a well-known household name. If I told you the name, you'd go, "Oh, that person," and they're in their first session, and this person is trying hypnotic regression to eliminate all the fuzzy stuff and get him to calm and to focus. And she gets to the point, and he says, "That's not important. I don't need to know that." And he absolutely resists the hypnotic regression. They can't break through the block. He had some psychological inhibition against remembering his real experience, and it has bedeviled the bejesus out of him for forty years, as it has with all the other astronauts. When I was researching for Dark Mission, I found to my amazement and sadness, because when you think of national heroes being tampered with to this degree, it goes back to what I said a few minutes ago: how the 1.01% doesn't give a damn about the rest of us, including national heroes who are their slaves to do their bidding and put out their political spin, but not to be valued as individual human beings under the Constitution. Each one of them has a way of working around this problem that none of them can remember what it felt like.
 
 [01:31:20] Art Bell:  
 I can offer no argument to this, and if people don't find this strange and really strange, then they're not listening. That's all I can say. I have no argument. It's weird.
@@ -1437,7 +1437,7 @@ All right. Stop, stop for a moment. Why wouldn't they want us to know? Now we're
 Okay.
 
 [01:31:58] Art Bell:  
-Because it there really has to be a reason. Now Brookings, of course, suggested that if the world was given information that there were others, there are others, that it would deeply impact so many of our institutions, and chiefly among them would be religion. It would deeply impact religion. Now, there's arguments against that, and I know there's a million people come out and say, " Oh, wouldn't bother me? Wouldn't bother me?" And that's fine. Maybe it wouldn't bother you, but it would bother a lot of people, and that's what you have to understand. Now, there represents a reason for not telling us. Maybe it's not a good reason anymore, but it's a reason. Well, and when you start talking about hiding all of this, Richard, you damn well better have a reason why the American government and other governments would hide these things.
+Because it there really has to be a reason. Now Brookings, of course, suggested that if the world was given information that there were others, there are others, that it would deeply impact so many of our institutions, and chiefly among them would be religion. It would deeply impact religion. Now, there's arguments against that, and I know there's a million people come out and say, "Oh, wouldn't bother me? Wouldn't bother me?" And that's fine. Maybe it wouldn't bother you, but it would bother a lot of people, and that's what you have to understand. Now, there represents a reason for not telling us. Maybe it's not a good reason anymore, but it's a reason. Well, and when you start talking about hiding all of this, Richard, you damn well better have a reason why the American government and other governments would hide these things.
 
 [01:32:53] Richard C. Hoagland:  
 Well, look, when you come across a dead body on the floor, let's say you're a cop, you don't give a damn about why the person was killed.
@@ -1458,7 +1458,7 @@ But there have been many, and there's not as few as you think.
 Okay.
 
 [01:33:19] Richard C. Hoagland:  
-By the way, I just got a note from George. In fact, I've got two notes from George. His first one, he said, " I hear he's giving you a hard time." And I said, " We're having a spirited conversation."
+By the way, I just got a note from George. In fact, I've got two notes from George. His first one, he said, "I hear he's giving you a hard time." And I said, "We're having a spirited conversation."
 
 [01:33:33] Art Bell:  
 No, George, it's called a conversation.
@@ -1773,7 +1773,7 @@ I'd love it.
 But this was formulated before NASA's first missions into the solar system and to the moon. Now, of course, if the objective of the controllers is control, you can't possibly have a big unlimited space program because my God, you can't control it. They'll find out what's really out there. They'll find out their real history. They'll find out all the incredible technologies that make oil and all the other control mechanisms obsolete. Holy cow, we can't have that. So what are we seeing from NASA? We've seen a long, slow attrition down to death.
 
 [01:56:38] Art Bell:  
-Yes, indeed. All right. So, being in the middle of this attrition, it's my view, Richard, that a NASA guy or gal would say, " Oh my God, if you know our agency is going to hell in a handbasket, if we can get information out to the public and the world like this, we're going to get all the money that's going into those bombs and cruise missiles, and we're going to be able to go to Mars. We're going to be able to go to the moon and well beyond because we've proven there's a reason to do it." And so they'd want to release the information.
+Yes, indeed. All right. So, being in the middle of this attrition, it's my view, Richard, that a NASA guy or gal would say, "Oh my God, if you know our agency is going to hell in a handbasket, if we can get information out to the public and the world like this, we're going to get all the money that's going into those bombs and cruise missiles, and we're going to be able to go to Mars. We're going to be able to go to the moon and well beyond because we've proven there's a reason to do it." And so they'd want to release the information.
 
 [01:57:11] Richard C. Hoagland:  
 That's a very linear view. That if everything else was equal, I would say you're probably right. And that's been one of the biggest criticisms of our model for decades. This would be a gold card for NASA. Why the hell don't they do it?
@@ -2088,7 +2088,7 @@ And nothing else to do. You turn them on. You point them at very. They've got a 
 Right.
 
 [02:14:50] Richard C. Hoagland:  
-They had a block of period called checkout, and an academic, Stan McDaniel at Sonoma State University, wrote a scathing indictment of the fact that their reasoning made zero logical sense from a scientific perspective, from a mission perspective, from an economic perspective, from an operations perspective, and he basically said these guys are going to use this time to photograph Cydonia secretly and decide what's there and if they're going to tell anybody, because the press doesn't care about check out. They only get interested vaguely when the actual mission is supposed to begin. So if you want to do something in public but in secret, you simply say, " Oh, we're going to just be doing engineering checkouts," and no one in Washington is going to give a damn.
+They had a block of period called checkout, and an academic, Stan McDaniel at Sonoma State University, wrote a scathing indictment of the fact that their reasoning made zero logical sense from a scientific perspective, from a mission perspective, from an economic perspective, from an operations perspective, and he basically said these guys are going to use this time to photograph Cydonia secretly and decide what's there and if they're going to tell anybody, because the press doesn't care about check out. They only get interested vaguely when the actual mission is supposed to begin. So if you want to do something in public but in secret, you simply say, "Oh, we're going to just be doing engineering checkouts," and no one in Washington is going to give a damn.
 
 [02:15:38] Art Bell:  
 Maybe I hope you're right. Ms. Mag says on the frog, Richard, it's just a giant leap for frog kind. Sorry, couldn't resist. It is a hell of a picture, though. I'll give you that. And are we almost through the pictures? Because I want to get phones going here.
@@ -2502,7 +2502,7 @@ Okay.
 They want to look before they leap. They have.
 
 [02:34:32] Caller 4:  
-Okay. Can I follow up another question? Am I the only one that, when I read the Book of Genesis, saw it right there in black and white? They're pretty much admitting it when God says, " We will make man in our likeness." Yeah, he was the only one at the time. Who was he talking to? Because that was before Adam and Eve.
+Okay. Can I follow up another question? Am I the only one that, when I read the Book of Genesis, saw it right there in black and white? They're pretty much admitting it when God says, "We will make man in our likeness." Yeah, he was the only one at the time. Who was he talking to? Because that was before Adam and Eve.
 
 [02:34:54] Richard C. Hoagland:  
 Exactly.
@@ -2529,7 +2529,7 @@ Okay, caller. Anything else?
 No, I yeah, that's kind of what I was thinking. I think that the quote unquote alien civilization is what we call our civilization now, and relics or artifacts in the solar system may be just remnants of their journey here. May be.
 
 [02:37:54] Richard C. Hoagland:  
-When I finally get to do the book on all this, which is going to be called " The Heritage of Mars: Remembering Forever," I have some stunning genetic data to put in to corroborate with mainstream papers, which to me and probably to any objective observer, going to find out, proves that the human race, certainly one, faction of us, originally lived on Mars. I can prove that.
+When I finally get to do the book on all this, which is going to be called "The Heritage of Mars: Remembering Forever," I have some stunning genetic data to put in to corroborate with mainstream papers, which to me and probably to any objective observer, going to find out, proves that the human race, certainly one, faction of us, originally lived on Mars. I can prove that.
 
 [02:38:26] Art Bell:  
 Richard, Richard, Richard, have you ever heard of junk DNA?
@@ -2649,7 +2649,7 @@ But you're talking about, your my dear dear friend, you're grasping at straws. T
 I'm grasping at pipes, Richard.
 
 [02:44:29] Richard C. Hoagland:  
-Anyway, pipes. My friend Don used to work on all this stuff. He worked at Rocketdyne. He was involved in Mercury and Apollo and Gemini and Shuttle. He actually, with a straight face, said to me, " Oh, this has got to be Russian. The German engineering from when the Germans secretly went to Mars." And I said to him the same thing I'm telling you.
+Anyway, pipes. My friend Don used to work on all this stuff. He worked at Rocketdyne. He was involved in Mercury and Apollo and Gemini and Shuttle. He actually, with a straight face, said to me, "Oh, this has got to be Russian. The German engineering from when the Germans secretly went to Mars." And I said to him the same thing I'm telling you.
 
 [02:44:51] Art Bell:  
 The stretch, too,
@@ -2766,7 +2766,7 @@ Exactly. Why not? For a mission which is named Curiosity.
 Right.
 
 [02:50:14] Richard C. Hoagland:  
-Number Nine is only one of dozens and dozens and dozens of objects. I mean, poor Keith this afternoon. He said, " Stop" when I got to my thirteenth image because I could have kept loading him.
+Number Nine is only one of dozens and dozens and dozens of objects. I mean, poor Keith this afternoon. He said, "Stop" when I got to my thirteenth image because I could have kept loading him.
 
 [02:50:28] Art Bell:  
 Yeah, I get it.
@@ -2963,7 +2963,7 @@ Hello.
 Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. Was it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where can I find more information about that?
 
 [03:02:36] Art Bell:  
-Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, " Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, " You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you?
+Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, "Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, "You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you?
 
 [03:03:28] Caller 14:  
 That's like winning the World Series, Super Bowl. I mean, I don't know how you want to put it, but I mean that's above and beyond all that. I mean that's just amazing. So yeah, how could you forget that?
@@ -3275,7 +3275,7 @@ All right, all right, Richard, sit tight. We've got a short break ahead. You're 
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:14] Art Bell:  
-I'll tell you something. If Jodie Foster's wormhole had collapsed as many times as mine has tonight, she'd be dead as a doornail. Never would have made it. Thank you all for the messages, but we're sort of overdoing it. We're gonna have to figure out a way to prop up Google or something. I don't know. It's crazy. Anyway, Richard C. Hoagland is my guest, and there's not a lot of time left. So let's go here and say, " Dark Matter, you're on."
+I'll tell you something. If Jodie Foster's wormhole had collapsed as many times as mine has tonight, she'd be dead as a doornail. Never would have made it. Thank you all for the messages, but we're sort of overdoing it. We're gonna have to figure out a way to prop up Google or something. I don't know. It's crazy. Anyway, Richard C. Hoagland is my guest, and there's not a lot of time left. So let's go here and say, "Dark Matter, you're on."
 
 [03:21:43] Richard C. Hoagland:  
 Hey Art,
@@ -3296,7 +3296,7 @@ We have 17,923 views so far.
 Oh my! Now I've got. Hold on, we've got a caller, Richard, and then you. Caller, go.
 
 [03:22:00] Caller 19:  
-Thanks, Art. Thanks, Art. Very much, Richard. It's a pleasure. In addition to wondering, as I know Art must be, if we're ever going to find out actually where cats come from, my question for you, Richard, this is I was listening to the Steven Greer interview the other night, and this has been bugging me. And you're the perfect guy to run it by. Thinking back to the comments you had briefly earlier about the Book of Genesis, what if this is just my hypothesis? What if the information manipulators can't call them truth manipulators because the truth can't be manipulated? But the information manipulators. What if what they are afraid of is that the public finds out what they already know, which might be or is that the Bible, our understanding of religion, is true. Not that the truth flies in the face of religion, but our understanding of religion is actually true, and maybe that there's a judgment coming. I mean, Jesus. Everybody pretty much accepts that Jesus said, " You're going to do great things like I did, and you're going to do even bigger things than I did." I'm just wondering.
+Thanks, Art. Thanks, Art. Very much, Richard. It's a pleasure. In addition to wondering, as I know Art must be, if we're ever going to find out actually where cats come from, my question for you, Richard, this is I was listening to the Steven Greer interview the other night, and this has been bugging me. And you're the perfect guy to run it by. Thinking back to the comments you had briefly earlier about the Book of Genesis, what if this is just my hypothesis? What if the information manipulators can't call them truth manipulators because the truth can't be manipulated? But the information manipulators. What if what they are afraid of is that the public finds out what they already know, which might be or is that the Bible, our understanding of religion, is true. Not that the truth flies in the face of religion, but our understanding of religion is actually true, and maybe that there's a judgment coming. I mean, Jesus. Everybody pretty much accepts that Jesus said, "You're going to do great things like I did, and you're going to do even bigger things than I did." I'm just wondering.
 
 [03:23:14] Richard C. Hoagland:  
 That's a very interesting perspective.
@@ -3335,7 +3335,7 @@ Given the stakes, which is nothing less than the future destiny of the human rac
 Thank you.
 
 [03:25:22] Richard C. Hoagland:  
-You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part one and part two of " It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, " Well, we published it all along, just like we said we would, not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
+You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part one and part two of " It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, "Well, we published it all along, just like we said we would, not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
 
 [03:26:44] Art Bell:  
 I wonder if that's what ultimately they will say. Well, we had it up there; you could have seen it any, you know, any old time.

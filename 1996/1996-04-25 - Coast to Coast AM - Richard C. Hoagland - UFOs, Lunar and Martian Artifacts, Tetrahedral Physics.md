@@ -168,19 +168,19 @@ Well, Carl Sagan, who in in a former life was was a friend of mine. I mean, we d
 I can't see that.
 
 [00:14:32] Richard C. Hoagland:  
-They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called " The Demon-Haunted World: Science as a Candle in the Dark."
+They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called "The Demon-Haunted World: Science as a Candle in the Dark."
 
 [00:17:08] Art Bell:  
 Yes,
 
 [00:17:08] Richard C. Hoagland:  
-That's a perspective on how Carl views planet Earth, you know, right now. listener who called in at the end of the program, asking about me and the Cydonia work and all that, saying after the usual diatribe about eggplants and Richard Nixon and lookalikes and faces being seen anywhere, he suddenly says to Michael Jackson, stunned amazement, " But I could be wrong. There could be something there." And then he called for intensive rephotography via the new missions that NASA now has going back, leaving later this year for intensive rephotography, a la what we thought from Mars Observer when the missions arrive in the next year or two,
+That's a perspective on how Carl views planet Earth, you know, right now. listener who called in at the end of the program, asking about me and the Cydonia work and all that, saying after the usual diatribe about eggplants and Richard Nixon and lookalikes and faces being seen anywhere, he suddenly says to Michael Jackson, stunned amazement, "But I could be wrong. There could be something there." And then he called for intensive rephotography via the new missions that NASA now has going back, leaving later this year for intensive rephotography, a la what we thought from Mars Observer when the missions arrive in the next year or two,
 
 [00:17:54] Art Bell:  
 Specifically of Cydonia, of
 
 [00:17:57] Richard C. Hoagland:  
-Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our our station manager. He said, " Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, " I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and and and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
+Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and and and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
 
 [00:18:50] Art Bell:  
 All right, Dick Hoagland, hold it right there for just a moment. We'll be right back to you. So that's what happened on KABC some days ago. I would ask what has changed in the last half year or so. The dominoes are beginning to clearly fall. I wonder what direction they're headed in. We'll be back.
@@ -203,7 +203,7 @@ Well, I think the wall is crumbling, and the question, as you phrase it before t
 Yes.
 
 [00:21:38] Richard C. Hoagland:  
-We can paint two scenarios. One is that, like cattle, we are being guided into a chute, not of our making, and herded in a direction not to our liking, to truth not of our, you know, apprehension. The other possibility, which I prefer tonight to maintain, is is at least possible, if not likely, is that there is an inevitability here, and the folks on the inside who obviously know everything we don't know, they know how much there is left for us to find, and what they're seeing is a trend curve, which is rapidly building in this direction, in our favor, and so what you see is the phenomena of what we used to call the rats on the sinking ship. It's every man for himself, and the smartest are getting out in front and claiming, " Well, it was those other guys, it wasn't me." They've been hiding stuff, but not me.
+We can paint two scenarios. One is that, like cattle, we are being guided into a chute, not of our making, and herded in a direction not to our liking, to truth not of our, you know, apprehension. The other possibility, which I prefer tonight to maintain, is is at least possible, if not likely, is that there is an inevitability here, and the folks on the inside who obviously know everything we don't know, they know how much there is left for us to find, and what they're seeing is a trend curve, which is rapidly building in this direction, in our favor, and so what you see is the phenomena of what we used to call the rats on the sinking ship. It's every man for himself, and the smartest are getting out in front and claiming, "Well, it was those other guys, it wasn't me." They've been hiding stuff, but not me.
 
 [00:22:32] Art Bell:  
 Okay, and
@@ -221,7 +221,7 @@ Well, look, what's the worst that will happen? The question you need to ask him,
 Enough money to go back to the moon.
 
 [00:25:23] Richard C. Hoagland:  
-That's almost what I was going to say. All right. And when I think what her husband tried to do and how he was cut down in the prime before it could be accomplished, and how his vision now, very apparently to me, was hijacked by a tiny handful of very venial and selfish people who have used this information for their own ends. If Ed Mitchell wants to get on the side of the angels, that side is the American people and a higher calling to the Constitution under which this republic was founded, and he needs to be forthcoming and say, " Yeah, not only have they been hiding Roswell on you, but by the way, we saw some very interesting things when they sent us where no one had gone before, and I want to tell you tonight what we really found." If Ed Mitchell would do that, he would be such a hero in the eyes of the American people. But instead, he seems to be trying to have his cake and eat it too, claiming they've been hiding, you know, real aliens coming to us, but they haven't, you know, been hiding the apparent ruins in which he and Alan Shepard landed almost 30 years ago.
+That's almost what I was going to say. All right. And when I think what her husband tried to do and how he was cut down in the prime before it could be accomplished, and how his vision now, very apparently to me, was hijacked by a tiny handful of very venial and selfish people who have used this information for their own ends. If Ed Mitchell wants to get on the side of the angels, that side is the American people and a higher calling to the Constitution under which this republic was founded, and he needs to be forthcoming and say, "Yeah, not only have they been hiding Roswell on you, but by the way, we saw some very interesting things when they sent us where no one had gone before, and I want to tell you tonight what we really found." If Ed Mitchell would do that, he would be such a hero in the eyes of the American people. But instead, he seems to be trying to have his cake and eat it too, claiming they've been hiding, you know, real aliens coming to us, but they haven't, you know, been hiding the apparent ruins in which he and Alan Shepard landed almost 30 years ago.
 
 [00:26:30] Art Bell:  
 Well,
@@ -301,7 +301,7 @@ Yes.
 And at the end of that evening, surrounded by a lot of photographers, not one of these professionals could should demonstrate to me that they knew how this stuff got on these pictures. It's not blemishes. It's not reticulation. It's not bacteria, it's not sun glint, it's not dust, it's not scratches, it's nothing that they'd ever seen before.
 
 [00:33:51] Art Bell:  
-All right, the last time you were on, you did impress me. You said, " Look, we've now got two frames looking at the same object from different points as the craft orbited the moon, and that was impressive, showing the same object at the same height above the moon from a different angle, right?"
+All right, the last time you were on, you did impress me. You said, "Look, we've now got two frames looking at the same object from different points as the craft orbited the moon, and that was impressive, showing the same object at the same height above the moon from a different angle, right?"
 
 [00:34:11] Richard C. Hoagland:  
 Uh huh.
@@ -618,7 +618,7 @@ Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think abo
 Tonight
 
 [00:53:22] Richard C. Hoagland:  
-On my birthday, it is up. I got a call before we went on the air from Keith Rowland, who said to Susan, " Tell Dick it's up. It's running." I've not had chance to look at it, but what we're going to do to start with is to move everything over from the guest site that you had provided.
+On my birthday, it is up. I got a call before we went on the air from Keith Rowland, who said to Susan, "Tell Dick it's up. It's running." I've not had chance to look at it, but what we're going to do to start with is to move everything over from the guest site that you had provided.
 
 [00:53:39] Art Bell:  
 Yes,
@@ -729,7 +729,7 @@ And you attended the lecture Richard gave?
 Most fascinating lecture I've ever been to.
 
 [00:59:38] Art Bell:  
-And your impression, or what you would say to people who look at these photographs and say, " Pixely nonsense."
+And your impression, or what you would say to people who look at these photographs and say, "Pixely nonsense."
 
 [00:59:46] Caller 2 (Charles):  
 Absolutely not. It was the clearest pictures I've ever seen, and the reflections in the face mask of the astronaut was so clear that I don't see how anybody could mistake it for dust or anything else but something unknown.
@@ -756,7 +756,7 @@ Also, I was watching a video the other night of Infinity and Beyond, narrated by
 All right, let me ask you generally. Since Richard's right here, you don't have to be nice to him because it's his birthday. You know, did were the other people at the talk? Do you think they were equally impressed with the the clarity once they understood what they were looking at? Because I really do get a lot of email from people who say, " Gee whiz, I can't see anything. What about Bologna?
 
 [01:01:10] Caller 2 (Charles):  
-Absolutely, the Clementine. The Clementine pictures was I mean you you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking questions. And the only way that he could get out of there was just say, " Hey, I gotta go."
+Absolutely, the Clementine. The Clementine pictures was I mean you you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking questions. And the only way that he could get out of there was just say, "Hey, I gotta go."
 
 [01:01:31] Art Bell:  
 All right, my friend.
@@ -843,7 +843,7 @@ Yeah, and and and it's not. It's Gordon Cooper.
 Gordon Cooper. Yes.
 
 [01:05:59] Richard C. Hoagland:  
-Armstrong has said other things that can be interpreted as, you know, giving assent to both Mitchell and to to Cooper. And one of the things he said in the East Room of the White House during the Apollo, you know, 25th anniversary ceremonies two summers ago was: first, he compared himself to a parrot, which I have found is elegant, an elegant way of basically saying, " Don't believe anything I say. I'm telling you what somebody else wants you to say, wants me to say." Then at the end of his presentation, he said that there are places to go beyond belief. Well, there are, and we've been there, and they're called the Moon and Mars.
+Armstrong has said other things that can be interpreted as, you know, giving assent to both Mitchell and to to Cooper. And one of the things he said in the East Room of the White House during the Apollo, you know, 25th anniversary ceremonies two summers ago was: first, he compared himself to a parrot, which I have found is elegant, an elegant way of basically saying, "Don't believe anything I say. I'm telling you what somebody else wants you to say, wants me to say." Then at the end of his presentation, he said that there are places to go beyond belief. Well, there are, and we've been there, and they're called the Moon and Mars.
 
 [01:06:39] Art Bell:  
 Yeah, I said that in the White House.
@@ -1046,7 +1046,7 @@ Because of the mathematics of hyperdimensions mediated, transferred through the 
 Does it have any relationship to Tesla's work?
 
 [01:15:45] Richard C. Hoagland:  
-Yes, it's intimately connected to Tesla's work. Tesla's Tesla was not only technologically working with hyperdimensional physics, but he also was creating a terminology that is mathematically linked to hyperdimensional physics. We've talked on on your show a lot about a certain numbering system, and from time to time you'll hear me say, " Oh, that's a tetrahedral number,"
+Yes, it's intimately connected to Tesla's work. Tesla's Tesla was not only technologically working with hyperdimensional physics, but he also was creating a terminology that is mathematically linked to hyperdimensional physics. We've talked on on your show a lot about a certain numbering system, and from time to time you'll hear me say, "Oh, that's a tetrahedral number,"
 
 [01:16:09] Art Bell:  
 Yes,
@@ -1278,7 +1278,7 @@ It's somewhat archaic to have a journal called Martian Horizons. So we're thinki
 Yes.
 
 [01:30:26] Richard C. Hoagland:  
-Maggie Thatcher, in her opening remarks, looked right at Kerry and said, " The most significant development of the 21st century will be the discovery of extraterrestrial intelligence."
+Maggie Thatcher, in her opening remarks, looked right at Kerry and said, "The most significant development of the 21st century will be the discovery of extraterrestrial intelligence."
 
 [01:30:40] Art Bell:  
 No kidding,
@@ -1364,7 +1364,7 @@ What bothers me that there apparently has been a decision made, and designated y
 That's right.
 
 [01:32:47] Richard C. Hoagland:  
-And at some point in the next few weeks or months or year, maybe I would give this maybe a year at the rate of this trend curve. The the officialdom is basically going to say, okay, boys and girls, we're not alone, and they are here, and that's the problem you got to face. And we're not going through any safe decompression window of playing around with ruins and ancient structures. We're going directly, you know, for going for two hundred dollars, and we're being led there by a diverse group of of people. People like Sagan, who now say, " Well, maybe I'm not right here," or Mitchell, who is, you know, founded Noetics and has been a kind of a out there astronaut anyway. People like Cooper, who was always a rebel, who's been saying these things at the UN and behind the scenes for years, but has never gone public with what apparently he's going on UPN and is going to talk about, you know, next week.
+And at some point in the next few weeks or months or year, maybe I would give this maybe a year at the rate of this trend curve. The the officialdom is basically going to say, okay, boys and girls, we're not alone, and they are here, and that's the problem you got to face. And we're not going through any safe decompression window of playing around with ruins and ancient structures. We're going directly, you know, for going for two hundred dollars, and we're being led there by a diverse group of of people. People like Sagan, who now say, "Well, maybe I'm not right here," or Mitchell, who is, you know, founded Noetics and has been a kind of a out there astronaut anyway. People like Cooper, who was always a rebel, who's been saying these things at the UN and behind the scenes for years, but has never gone public with what apparently he's going on UPN and is going to talk about, you know, next week.
 
 [01:33:43] Art Bell:  
 Yes,
@@ -1475,7 +1475,7 @@ Not at all. He approached it very calmly, very scientifically, very very nonchal
 And it stopped Michael Jackson fairly cold, I guess.
 
 [01:40:40] Caller 3 (Aaron):  
-Yeah, the thing is though that earlier what you stated about the about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, " Well, all this, you know, trust him and push my trusty speed dial number."
+Yeah, the thing is though that earlier what you stated about the about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, "Well, all this, you know, trust him and push my trusty speed dial number."
 
 [01:41:10] Art Bell:  
 All right. Well, we're glad you got through, and we're glad you got to ask the question, and I wanted to give you credit for it, since you had faxed me. So, thank you, Aaron, and stay on the alert down there. Stay awake.
@@ -1499,7 +1499,7 @@ No, no, no, no, no, no, no.
 Well, then any scientist ought to be able to look at it and clearly understand it and prove it.
 
 [01:42:09] Richard C. Hoagland:  
-Well, look, you just had a gentleman on who asked Carl Sagan a question that Carl could have answered objectively 13 years ago. It's only taken Carl 13 years to get his ego out of the way and say, " Well, I could be wrong, and we should look."
+Well, look, you just had a gentleman on who asked Carl Sagan a question that Carl could have answered objectively 13 years ago. It's only taken Carl 13 years to get his ego out of the way and say, "Well, I could be wrong, and we should look."
 
 [01:42:23] Art Bell:  
 Fair.
@@ -1606,7 +1606,7 @@ And they're eyeballing it, and they're using the sun and all kinds of of makeshi
 I recall,
 
 [01:46:32] Richard C. Hoagland:  
-And they get it back on course, and then the guys down on the ground are watching the the plots, you know, the trajectory plots from the radio tracking, and they say, " Well, how are we going to tell them? It's shallowing again. It's going higher. It's leveling out. It shouldn't be doing that. This is the recurrent mystery all the way home."
+And they get it back on course, and then the guys down on the ground are watching the the plots, you know, the trajectory plots from the radio tracking, and they say, "Well, how are we going to tell them? It's shallowing again. It's going higher. It's leveling out. It shouldn't be doing that. This is the recurrent mystery all the way home."
 
 [01:46:50] Art Bell:  
 Where did that energy come from?
@@ -1926,7 +1926,7 @@ Well, good. They're very slippery, and half the lunar regolith, half the soil, t
 Yes,
 
 [02:06:41] Richard C. Hoagland:  
-Was glass beads. Now, where did the glass beads come from? the conventional crowd, the geology crowd will say, " Oh, when you have meteors bombarding the moon, it makes glass." The Hoagland crowd, you know, the crowd that says there's stuff there, is basically saying, " Look, this is the shattered fragments of the domes." Dummies.
+Was glass beads. Now, where did the glass beads come from? the conventional crowd, the geology crowd will say, "Oh, when you have meteors bombarding the moon, it makes glass." The Hoagland crowd, you know, the crowd that says there's stuff there, is basically saying, "Look, this is the shattered fragments of the domes." Dummies.
 
 [02:07:00] Art Bell:  
 Help me out with this, Richard. When we first went to the moon, wasn't there some school of thought that the lunar module would disappear into the deep dust on the moon's surface?
@@ -2016,7 +2016,7 @@ Yes. And there are a bunch of people running around the Soviet Union trying to s
 Right? Yes, indeed.
 
 [02:13:16] Richard C. Hoagland:  
-And the president just was over there having meetings with Yeltsin and colleagues, saying, " Guys, you got to keep this under better control because we don't want to face you know a kind of a truck nuke in the middle of Washington someday."
+And the president just was over there having meetings with Yeltsin and colleagues, saying, "Guys, you got to keep this under better control because we don't want to face you know a kind of a truck nuke in the middle of Washington someday."
 
 [02:13:28] Art Bell:  
 Well, not to mention the fact that I still don't think, or I'm not aware of, the technology we have to stop two or three incoming ballistic anything's.
@@ -2102,7 +2102,7 @@ The people that we should be wanting approbation from, that we should be wanting
 Well, I'd put it just a little different way, perhaps more simply and in a short way. I would simply say that if I follow in other people's footsteps, even people I admire, Rush Limbaugh, others who have done great things in radio. The only place I'm going to go is where others have been, and that's where you get when you follow in somebody else's footsteps. So I choose not to do that, and you apparently choose not to do that as well.
 
 [02:22:46] Richard C. Hoagland:  
-That's why the big trucks have a sign that says " Don't tailgate."
+That's why the big trucks have a sign that says "Don't tailgate."
 
 [02:22:49] Art Bell:  
 Yeah, that's exactly right. East of the Rockies, you're on the air with Richard C. Hoagland.
@@ -2272,7 +2272,7 @@ It can make images of objects in space in X rays.
 Well, it
 
 [02:30:20] Richard C. Hoagland:  
-Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and and took some data. In other words, they acted as real scientists. They didn't they didn't have a defensible position in their back pocket that could say to anybody, " This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
+Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and and took some data. In other words, they acted as real scientists. They didn't they didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
 
 [02:31:01] Art Bell:  
 Why? Why? Why is it emitting X rays?
@@ -2531,7 +2531,7 @@ And it is not a castle. That is a metaphor,
 Yeah. I got it.
 
 [02:42:46] Richard C. Hoagland:  
-I had somebody write to me and say, " Mr. Hoagland, I really appreciate your work, but frankly, I think the castle is much more technological."
+I had somebody write to me and say, "Mr. Hoagland, I really appreciate your work, but frankly, I think the castle is much more technological."
 
 [02:42:56] Caller 8 (Paul):  
 Richard, have you read the Martian Chronicles?
@@ -2567,7 +2567,7 @@ They well, they are my friends. They know this is what I think. You know.
 Yeah.
 
 [02:44:08] Richard C. Hoagland:  
-Remember, Carl wasn't saying terrible things, and then the other day he said, " Maybe I'm right."
+Remember, Carl wasn't saying terrible things, and then the other day he said, "Maybe I'm right."
 
 [02:44:12] Caller 8 (Paul):  
 Finally,
@@ -2633,7 +2633,7 @@ Well, I'm in St. Joseph, Missouri, Pony Express country.
 All right.
 
 [02:46:11] Caller 9:  
-And I just awakened out of a deep sleep, and it just as though something said to me, " Get up and go and try to call him again."
+And I just awakened out of a deep sleep, and it just as though something said to me, "Get up and go and try to call him again."
 
 [02:46:18] Richard C. Hoagland:  
 I think that's a metaphor for the human condition.
@@ -3125,7 +3125,7 @@ Can sure point it, so they’re lying to us, and we've caught them in the lie. I
 Because they don't want to point at the.
 
 [03:11:57] Richard C. Hoagland:  
-Of course not. They're not They know that if they started looking at the moon with Hubble, they'd see all kinds of things. And the people who were not bought, who were not part of the system, the honest people, would say, " Gee whiz, look at that!" And the cat would be out of the bag. Well, so they're not going to point Hubble at the moon unless we elegantly demand it. Why don't you get Dr. Mitchell use his influence to get Hubble to look at the moon, and we'll give you a set of interesting objects to look at.
+Of course not. They're not They know that if they started looking at the moon with Hubble, they'd see all kinds of things. And the people who were not bought, who were not part of the system, the honest people, would say, "Gee whiz, look at that!" And the cat would be out of the bag. Well, so they're not going to point Hubble at the moon unless we elegantly demand it. Why don't you get Dr. Mitchell use his influence to get Hubble to look at the moon, and we'll give you a set of interesting objects to look at.
 
 [03:12:29] Art Bell:  
 Well, that's another good question to ask them. I'll never get all these in. The cat is slowly climbing out of the bag, or maybe not so slowly. Anyway, Richard, look, we're out of time. I'd like

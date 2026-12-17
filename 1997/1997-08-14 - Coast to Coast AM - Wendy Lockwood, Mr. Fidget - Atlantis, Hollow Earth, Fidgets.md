@@ -1058,7 +1058,7 @@ Thanks, Art.
 Unbelievable. Be right back.
 
 [01:02:45] Art Bell:  
-Well, there are times when even I am just stopped cold, and I think we've reached one of those junctures. I have on the line the inventor of the fidget. I got my fidgets yesterday. I took a photograph of my fidgets this evening before showtime and put it up on the studio cam. That's where it still is. Five total fidgets. You're probably sitting there saying, " What the hell is a fidget?" And rightly so that you should be saying that. I will tell you what little I know in a moment, and the man who invented the fidget. Fidget. Incredibly, impossibly, is on the phone, and all I can do is, I swear to you, I swear to all of you, on my honor, with what I do here, this wasn't set up. You know, I plucked this call as I plucked them all without a guest out of thin air, and there he was. He said, and he has said for several days that he can do this at will, and he has proven it. He's proven it. He's just done it again, and so this time I am holding him on the line a little bit because I think I want to know more. If you do, then stay there. All I can tell you is, on my honor, I swear to you, this was no setup. This guy was just there. The truck driver came up and verified he was listening too. So, it's paid off with a fidget too. Anyway, we will get back to our fidget guy in a moment. All right, he's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. This is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in fifteen minutes. Right now, I'm trying a pay phone, and I can tell it's a pay phone. Let's see if it works. See,
+Well, there are times when even I am just stopped cold, and I think we've reached one of those junctures. I have on the line the inventor of the fidget. I got my fidgets yesterday. I took a photograph of my fidgets this evening before showtime and put it up on the studio cam. That's where it still is. Five total fidgets. You're probably sitting there saying, "What the hell is a fidget?" And rightly so that you should be saying that. I will tell you what little I know in a moment, and the man who invented the fidget. Fidget. Incredibly, impossibly, is on the phone, and all I can do is, I swear to you, I swear to all of you, on my honor, with what I do here, this wasn't set up. You know, I plucked this call as I plucked them all without a guest out of thin air, and there he was. He said, and he has said for several days that he can do this at will, and he has proven it. He's proven it. He's just done it again, and so this time I am holding him on the line a little bit because I think I want to know more. If you do, then stay there. All I can tell you is, on my honor, I swear to you, this was no setup. This guy was just there. The truck driver came up and verified he was listening too. So, it's paid off with a fidget too. Anyway, we will get back to our fidget guy in a moment. All right, he's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. This is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in fifteen minutes. Right now, I'm trying a pay phone, and I can tell it's a pay phone. Let's see if it works. See,
 
 [01:05:30] Mr. Fidget:  
 Art Bell.
@@ -1136,7 +1136,7 @@ Yeah, they're tearing apart a bridge right now.
 And you swear on all that's holy that you don't know this guy. You just came down there.
 
 [01:06:48] Caller 8:  
-I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy, says, " Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about eight miles. He was handed another one. So this is for real.
+I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy, says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about eight miles. He was handed another one. So this is for real.
 
 [01:07:12] Art Bell:  
 All right. It's strange.
@@ -1178,7 +1178,7 @@ Got into the meeting. I'm sitting in there. I'm just it's a boring meeting. I'm 
 It does, yes.
 
 [01:08:27] Mr. Fidget:  
-And I was thinking, boy, that's neat. I wonder what would happen if I put a keyring in there. So I put the keyring in, and within just seconds, Art, the guy next to me said, " What you got there?" And I said, " I'm not sure. Here, take a look." And he said, " Wow, this is great. I'm trying to quit smoking. Can I have it?"
+And I was thinking, boy, that's neat. I wonder what would happen if I put a keyring in there. So I put the keyring in, and within just seconds, Art, the guy next to me said, "What you got there?" And I said, "I'm not sure. Here, take a look." And he said, "Wow, this is great. I'm trying to quit smoking. Can I have it?"
 
 [01:08:42] Art Bell:  
 Yeah.
@@ -1193,7 +1193,7 @@ Yeah.
 And my life has been a blur ever since.
 
 [01:08:46] Art Bell:  
-Well, it's kind of strange because my wife earlier today said, " This would be a way to quit smoking."
+Well, it's kind of strange because my wife earlier today said, "This would be a way to quit smoking."
 
 [01:08:52] Mr. Fidget:  
 Absolutely, 100% guaranteed. My mother quit after 29 years smoking as a long haul truck driver. She's been quit for four years. She quit using the fidget and the nicotine patch. And here's the 100% guaranteed method. All you have to do is promise to fidget instead of smoke and keep your promise. Well, if you break your promise, you got to treat it like a laundry promise. You know, I'm going to do laundry today, and then you don't do it.
@@ -1505,7 +1505,7 @@ Yeah, he's going to email it to you.
 Yeah, with a digital camera, he'd be able to do that.
 
 [01:25:49] Mr. Fidget:  
-Yep. And oh, by the way, Art, too. Some of these photos, I don't know what you're going to get or not. I'm trying to kind of reserve my physical image. Okay, I want to be a cartoon character. Okay, because I want to be able to go into Denny's in five years and get a grand slam over medium with all bacon without having people go, " It's the Fidget guy," you know. And so I'll be cartoon, just like in the comic book. My voice and my persona will always be there.
+Yep. And oh, by the way, Art, too. Some of these photos, I don't know what you're going to get or not. I'm trying to kind of reserve my physical image. Okay, I want to be a cartoon character. Okay, because I want to be able to go into Denny's in five years and get a grand slam over medium with all bacon without having people go, "It's the Fidget guy," you know. And so I'll be cartoon, just like in the comic book. My voice and my persona will always be there.
 
 [01:26:10] Art Bell:  
 Well, what's going to happen though if he sends a picture of you at the phone there in Santa
@@ -1559,13 +1559,13 @@ Oh, Art, I was hell on wheels. The first day of first grade, I skipped school. I
 The first day of
 
 [01:28:06] Mr. Fidget:  
-First. Absolutely, they called my father in the next morning, and the principal said, " You know, we just can't have your son leaving school like this." And
+First. Absolutely, they called my father in the next morning, and the principal said, "You know, we just can't have your son leaving school like this." And
 
 [01:28:14] Art Bell:  
 Yeah.
 
 [01:28:14] Mr. Fidget:  
-And my dad said, " Well, if you can't make it interesting enough for him to want to be here, there's not much I can do to keep him here." And that was the beginning of a saga that spans school in Florida, South Carolina, Virginia, Michigan, Missouri, and Colorado before I was 10 years old.
+And my dad said, "Well, if you can't make it interesting enough for him to want to be here, there's not much I can do to keep him here." And that was the beginning of a saga that spans school in Florida, South Carolina, Virginia, Michigan, Missouri, and Colorado before I was 10 years old.
 
 [01:28:28] Art Bell:  
 So you don't quite fit into the usual mold.
@@ -1829,13 +1829,13 @@ Well, we were talking about Plato.
 Well, but he asked you a fair question. I mean, you dealt with Plato. Yeah, go ahead.
 
 [01:38:18] Mr. Fidget:  
-I said, " What did you do today to make a direct influence in your community, to make a difference, to make things better in your world right there on your block?"
+I said, "What did you do today to make a direct influence in your community, to make a difference, to make things better in your world right there on your block?"
 
 [01:38:26] Caller 12 (Bill):  
 I try to follow the teachings. I'm not always successful, but I try to follow at least to follow the teachings of Jesus Christ. Well, that's not right. Not Plato. Not Plato.
 
 [01:38:35] Mr. Fidget:  
-Okay, Christ. Christ said, " Do unto others as you would have them do unto you." That's right. Would you want people to come on here and start dissing Christ? Okay, if you wouldn't want that, then you shouldn't be dissing somebody else's belief. Okay, that is Christ's teaching right there in a nutshell.
+Okay, Christ. Christ said, "Do unto others as you would have them do unto you." That's right. Would you want people to come on here and start dissing Christ? Okay, if you wouldn't want that, then you shouldn't be dissing somebody else's belief. Okay, that is Christ's teaching right there in a nutshell.
 
 [01:38:50] Caller 12 (Bill):  
 That's not Christ's teaching.
@@ -1964,7 +1964,7 @@ Yeah, he apparently knows.
 All right, Keith R at PrimeNet dot com. So there's a little crowd of people there now.
 
 [01:44:04] Mr. Fidget:  
-Yeah. Well, I mean the crowd is diminished a little bit, but you know there's still a few folks here. You know, right now I'm in shock. Art, you know, I didn't really, you know, I told my friends. I said, " Listen to the show tonight because I will be on." And I went dialing frenzy, planning on getting in. But for you to pick me up first call of the hour, unprecedented.
+Yeah. Well, I mean the crowd is diminished a little bit, but you know there's still a few folks here. You know, right now I'm in shock. Art, you know, I didn't really, you know, I told my friends. I said, "Listen to the show tonight because I will be on." And I went dialing frenzy, planning on getting in. But for you to pick me up first call of the hour, unprecedented.
 
 [01:44:24] Art Bell:  
 Impossible. I agree. All right, I'm going to call you, Mr. Fidget.
@@ -2126,7 +2126,7 @@ Marcia.
 Hi, Art. I wanted to say I saw you on TBS the other night. It was super because I have been working on my distant viewing, and I had a pretty accurate description of you physically before the show. Yeah. And all this is new. I've just been doing this the last.
 
 [01:48:20] Art Bell:  
-Most people say to me, " You don't look anything like I pictured you."
+Most people say to me, "You don't look anything like I pictured you."
 
 [01:48:24] Caller 14 (Marcia):  
 No, I tell you what. I told my husband, my eighteen-year-old son, and my best girlfriend what you look like before the TV show was on.
@@ -2258,7 +2258,7 @@ Yep, yep. She drove, you know, 30 miles to come say hi to the Fidget guy. Flatte
 Are you out of fidgets, by the way?
 
 [01:53:17] Mr. Fidget:  
-Yeah, I left the house with twenty and passed them all out. They're gone. I gave like ten away while I was sitting here. And there's a fellow just showed up and he probably like a fidget, but I just don't have any darn fidgets. And I got to tell you, it's embarrassing for me. This happens, you know, just about once a week where somebody will walk up and say, " Hey, fidget guy, hey, fidget guy, show this guy a fidget." And I'll be like, " I'm so sorry."
+Yeah, I left the house with twenty and passed them all out. They're gone. I gave like ten away while I was sitting here. And there's a fellow just showed up and he probably like a fidget, but I just don't have any darn fidgets. And I got to tell you, it's embarrassing for me. This happens, you know, just about once a week where somebody will walk up and say, "Hey, fidget guy, hey, fidget guy, show this guy a fidget." And I'll be like, "I'm so sorry."
 
 [01:53:38] Caller 15 (Rich):  
 Ah, you're all out of them, then, huh?
@@ -2501,7 +2501,7 @@ Yeah. You know,
 I've got the one here.
 
 [02:08:45] Mr. Fidget:  
-Let me finish the mailing thing just so that it's done. Yeah. All right. Let me tell them what. So if you send me a self-addressed stamped envelope, I will send you some sort of information catalog with several different models of fidgets available and the costs and how long it'll take me to get them to you. Send me a check or money order for $5, I will guarantee that you get some sort of a great fidget that you'll never be sorry to have gotten, and I can't say exactly what it's going to be because it depends on what I have stock on hand. But what I can say is I've never had anybody get one of my fidgets and then turn around and say, " Oh, I'm sorry, I got this." Because let's keep in mind, we live in a society where you go to a movie for 7 bucks, you get two hours, well, pardon me, 1 hour and 42 minutes of entertainment, right? And you leave with nothing. And if you want stress relief, you go to a therapist for 75 bucks an hour. So I think 5 bucks is a good deal.
+Let me finish the mailing thing just so that it's done. Yeah. All right. Let me tell them what. So if you send me a self-addressed stamped envelope, I will send you some sort of information catalog with several different models of fidgets available and the costs and how long it'll take me to get them to you. Send me a check or money order for $5, I will guarantee that you get some sort of a great fidget that you'll never be sorry to have gotten, and I can't say exactly what it's going to be because it depends on what I have stock on hand. But what I can say is I've never had anybody get one of my fidgets and then turn around and say, "Oh, I'm sorry, I got this." Because let's keep in mind, we live in a society where you go to a movie for 7 bucks, you get two hours, well, pardon me, 1 hour and 42 minutes of entertainment, right? And you leave with nothing. And if you want stress relief, you go to a therapist for 75 bucks an hour. So I think 5 bucks is a good deal.
 
 [02:09:34] Art Bell:  
 No, it is. I've got to agree. I mean, I really do agree. It's just that you got to be sure you follow through with your fidget orders if you get a lot of them.
@@ -2519,10 +2519,10 @@ No, I've actually been engaged in having a logistical manager and dealing with m
 This happened in front of a whole crowd of people, huh?
 
 [02:10:19] Mr. Fidget:  
-Yeah, there was a whole line of witnesses that saw me effectively at some business which will remain nameless. They have a no bike, skateboard, or rollerblade policy, and I asked him about what that meant, and he told me what it meant, and I responded to try to understand what it meant. And then another guy wasn't even talking to. Turn around, said, " Well, if you don't like the policy, you can leave." I said, " Well, hey, I don't have a problem with policy." He said, " I told you to leave." I said, " Hey, it's written like that. You're right. I'm going to leave, but I need my bike." He said, " No, you get across the tracks right now, or you're going to jail for trespassing." And I said, " Hey, look, you moron, you can't take my bike." And then they threw me down on the ground, and so I got four witnesses that saw me
+Yeah, there was a whole line of witnesses that saw me effectively at some business which will remain nameless. They have a no bike, skateboard, or rollerblade policy, and I asked him about what that meant, and he told me what it meant, and I responded to try to understand what it meant. And then another guy wasn't even talking to. Turn around, said, "Well, if you don't like the policy, you can leave." I said, "Well, hey, I don't have a problem with policy." He said, "I told you to leave." I said, "Hey, it's written like that. You're right. I'm going to leave, but I need my bike." He said, "No, you get across the tracks right now, or you're going to jail for trespassing." And I said, "Hey, look, you moron, you can't take my bike." And then they threw me down on the ground, and so I got four witnesses that saw me
 
 [02:10:51] Art Bell:  
-Saying, " Was this an actual cop or like a renter?"
+Saying, "Was this an actual cop or like a renter?"
 
 [02:10:53] Mr. Fidget:  
 That was a renter. It was a company security guard. But you know, the thing is, though, he was doing the best thing that he could do. I don't fault that man because he wouldn't have made that decision if he didn't think it was the right thing to do. But in the future, I'd like to see that company have a mediation.
@@ -2585,7 +2585,7 @@ Well, after I'd been making fidgets for about a year, I had bought four thousand
 Yeah,
 
 [02:12:24] Mr. Fidget:  
-And I went in there with a big old handful of key rings, and we put them down on the table. I said, " Let's see what we can make." And he put together one of those little things, and he called it a skew. P S Q U E is how he spelled it, but I shortened it to S K E W just for people. Skew, yeah, skew. It's a skew. You know, it's always a skew. It's always at different angles. Oh, very good. Yes, right. And it's basically you know that's got to be some sort of a universal law you know because it's all circles you know it's got to be some sort of a process law.
+And I went in there with a big old handful of key rings, and we put them down on the table. I said, "Let's see what we can make." And he put together one of those little things, and he called it a skew. P S Q U E is how he spelled it, but I shortened it to S K E W just for people. Skew, yeah, skew. It's a skew. You know, it's always a skew. It's always at different angles. Oh, very good. Yes, right. And it's basically you know that's got to be some sort of a universal law you know because it's all circles you know it's got to be some sort of a process law.
 
 [02:12:55] Art Bell:  
 Are there people who think that you're one fidget short of a full fidget set?
@@ -2918,7 +2918,7 @@ I believe that, and well, and I hate what I do. I hate me. I hate waiting tables
 Well, then go find something that'll make you smile when you get up in the morning. All right, we've got a break here. It's the bottom of the hour, and I don't have the slightest idea what we're doing.
 
 [02:22:11] Art Bell:  
-All right, direct from a telephone in front of a store in Santa Cruz, California. Mr. Fidget will be back in a moment. Yeah, a couple of very important questions, like for example, how do you spell Fidget? And then somebody sent a very relevant fax here. He said, " Send a check or money order for five dollars." I wonder what happens if you make it out to Mr. Fidget. I bet he never thought of that. Back to Mr. Fidget. Mr. Fidget, two critical questions that I guess we should ask: How do you spell Fidget?
+All right, direct from a telephone in front of a store in Santa Cruz, California. Mr. Fidget will be back in a moment. Yeah, a couple of very important questions, like for example, how do you spell Fidget? And then somebody sent a very relevant fax here. He said, "Send a check or money order for five dollars." I wonder what happens if you make it out to Mr. Fidget. I bet he never thought of that. Back to Mr. Fidget. Mr. Fidget, two critical questions that I guess we should ask: How do you spell Fidget?
 
 [02:23:01] Mr. Fidget:  
 Well, I spell it F-I-D-G-E-T.
@@ -3191,7 +3191,7 @@ Real good, and thank you for.
 Why would you drive forty miles?
 
 [02:30:41] Caller 23 (Perry):  
-Well, it was really interesting, and this gentleman, Mr. Fidget, here is a very interesting person. We're standing in a parking lot, as you well know, in the middle of the night at four to three in the morning. And I have my twelve-year-old boy with me. It was his idea, by the way. We're parked up top of my. And he said, " Dad, come on, let's go see Mr. Fidget." Yeah, can you say hello to my real question? Second, come here. His name's
+Well, it was really interesting, and this gentleman, Mr. Fidget, here is a very interesting person. We're standing in a parking lot, as you well know, in the middle of the night at four to three in the morning. And I have my twelve-year-old boy with me. It was his idea, by the way. We're parked up top of my. And he said, "Dad, come on, let's go see Mr. Fidget." Yeah, can you say hello to my real question? Second, come here. His name's
 
 [02:31:07] Art Bell:  
 Markey. Markey, all right. All right. Hi, Markey. How are you doing?

@@ -227,7 +227,7 @@ Yes, March 13th, when we had the lights over Phoenix.
 Yes.
 
 [00:29:44] Caller 5 (Vince):  
-That was the night that Old Navy stores had their advertising blitz, where they ran a commercial that said, " And the winner is Magic comes back." And that was the date, or of that week on the 1-800 line that Old Navy stores has
+That was the night that Old Navy stores had their advertising blitz, where they ran a commercial that said, "And the winner is Magic comes back." And that was the date, or of that week on the 1-800 line that Old Navy stores has
 
 [00:30:00] Art Bell:  
 Yes.
@@ -275,7 +275,7 @@ I got a guest I want to suggest for you.
 You want to suggest a guest?
 
 [00:31:29] Caller 6:  
-Yes, Dr. Michael Coffman, former employee of Champion Lumber Company, and also wrote " Saviors of the Earth." He can prove to you that the Earth is not warm, but is actually decreasing temperature 0.3335 degrees.
+Yes, Dr. Michael Coffman, former employee of Champion Lumber Company, and also wrote "Saviors of the Earth." He can prove to you that the Earth is not warm, but is actually decreasing temperature 0.3335 degrees.
 
 [00:31:44] Art Bell:  
 Uh huh.
@@ -608,7 +608,7 @@ Pulmonary. Say it again. PPH.
 Primary pulmonary hypertension. Primary because there's no known cause. Now there are people who are getting PPH today because of the drug fen-phen, and some of them become quite ill very rapidly and need to get the transplants. But in my day, you know, this is new. The diet pill, cause of that.
 
 [00:48:37] Art Bell:  
-Well, you must have had several significant discussions with your doctor, which must have been very difficult. In other words, at some point, your doctor must have said, " This is terminal."
+Well, you must have had several significant discussions with your doctor, which must have been very difficult. In other words, at some point, your doctor must have said, "This is terminal."
 
 [00:48:51] Claire Sylvia:  
 No. As a matter of fact, that-that's the irony of it. When I was diagnosed and told that I had this PPH, I believed that it was just a minor condition because he told me I didn't need any heart surgery; I just needed some medication. And I thought, well, it couldn't be that serious.
@@ -617,7 +617,7 @@ No. As a matter of fact, that-that's the irony of it. When I was diagnosed and t
 Sure.
 
 [00:49:08] Claire Sylvia:  
-It wasn't until almost a year later, when I happened to see an article in the Parade magazine on the cover of the Parade magazine of the Globe one Sunday, picture of a woman forty-seven years old who had had the first heart and lungs transplant in the world. She was from Phoenix. Her name was Mary Gohlke, and I thought, my God, she was sitting in a wheelchair, and she had written a book called " I'll Take Tomorrow." And I thought, " That's interesting. I wonder what was wrong with her." I opened and started opened the page that she was written about and started reading, and just about fell off my chair because it said that she had a rare, fatal, progressive disease called primary pulmonary hypertension. And that's how I learned that I had a serious illness, and you know, something wrong with me.
+It wasn't until almost a year later, when I happened to see an article in the Parade magazine on the cover of the Parade magazine of the Globe one Sunday, picture of a woman forty-seven years old who had had the first heart and lungs transplant in the world. She was from Phoenix. Her name was Mary Gohlke, and I thought, my God, she was sitting in a wheelchair, and she had written a book called "I'll Take Tomorrow." And I thought, "That's interesting. I wonder what was wrong with her." I opened and started opened the page that she was written about and started reading, and just about fell off my chair because it said that she had a rare, fatal, progressive disease called primary pulmonary hypertension. And that's how I learned that I had a serious illness, and you know, something wrong with me.
 
 [00:49:58] Art Bell:  
 So the doctor didn't tell you that?
@@ -767,7 +767,7 @@ I faked breathing. I just, you know, when I felt I couldn't go any longer, I wou
 Well, so you had two hours to get there. How far away was this from you?
 
 [00:59:08] Claire Sylvia:  
-About three, almost three hours. And you know, we were there in two hours by car. They were going to fly me by helicopter, but it was a hot, humid day, and it was rainy, and they wouldn't have room for my daughter or my friend. And they said, " Well, alert the state police, and if you get someone to drive you down, we'll give you a little more time." Wow! My friend called her husband; he was just about to leave the house, and he was over in minutes. My daughter and I got in the back seat with my oxygen tank and my meditation tape, and we went down Route 90 at 90 miles an hour. And at one point, my daughter tapped me and said, " Ma, look out!" And I saw the most beautiful rainbow come out from behind the clouds. And she and I just looked at each other, and we knew that it was our rainbow connection, and that everything was going to be all right.
+About three, almost three hours. And you know, we were there in two hours by car. They were going to fly me by helicopter, but it was a hot, humid day, and it was rainy, and they wouldn't have room for my daughter or my friend. And they said, "Well, alert the state police, and if you get someone to drive you down, we'll give you a little more time." Wow! My friend called her husband; he was just about to leave the house, and he was over in minutes. My daughter and I got in the back seat with my oxygen tank and my meditation tape, and we went down Route 90 at 90 miles an hour. And at one point, my daughter tapped me and said, "Ma, look out!" And I saw the most beautiful rainbow come out from behind the clouds. And she and I just looked at each other, and we knew that it was our rainbow connection, and that everything was going to be all right.
 
 [01:00:04] Art Bell:  
 And so that really put you in a very good mood going into it.
@@ -821,7 +821,7 @@ Took out my heart and lungs, put me on a bypass machine. God knows where I was t
 I've got to ask. During this whole time, five and a half hours, did you dream? Did you have any thoughts at all when you woke up from all of this?
 
 [01:02:42] Claire Sylvia:  
-No. When I was while I was out, all that was going on, but I was really out. The only recognition I had of the subconscious things going on came out in dreams after, and even years after. It seems like around the anniversary of the transplant each year, I would have a very significant dream. In fact, a couple of years later, the dream was the sound, and it must have been the sound of the saw opening me up because it was a wrenching sound. And I saw in the dream I saw myself all in white, kind of lying horizontal with this white cover over me, and the whole bed and I were shaking. And I was telling someone who was looking at the scene that that was me being shocked back into life. And then I called the transplant coordinator and I said, " Did they use the paddles on me?" And she said, " Yes."
+No. When I was while I was out, all that was going on, but I was really out. The only recognition I had of the subconscious things going on came out in dreams after, and even years after. It seems like around the anniversary of the transplant each year, I would have a very significant dream. In fact, a couple of years later, the dream was the sound, and it must have been the sound of the saw opening me up because it was a wrenching sound. And I saw in the dream I saw myself all in white, kind of lying horizontal with this white cover over me, and the whole bed and I were shaking. And I was telling someone who was looking at the scene that that was me being shocked back into life. And then I called the transplant coordinator and I said, "Did they use the paddles on me?" And she said, "Yes."
 
 [01:03:41] Art Bell:  
 Oh, they did.
@@ -875,7 +875,7 @@ Yeah, yeah. In my case, and in most of the others that I've seen, it really is a
 Anyway, you woke up from, and I will ask you about that. You woke up from the operation. You heard only voices calling your name. No eyesight. Your eyes didn't open. You just began to hear voices.
 
 [01:09:41] Claire Sylvia:  
-Right, and they the last words that were spoken to me were the very first words that I remembered, and those words from the doctor saying, " You may not get the organs. Anything can happen." When he had said that to me before I went under, I said, " We'll go with it, doc. It's in God's hands now. Do what you have to."
+Right, and they the last words that were spoken to me were the very first words that I remembered, and those words from the doctor saying, "You may not get the organs. Anything can happen." When he had said that to me before I went under, I said, "We'll go with it, doc. It's in God's hands now. Do what you have to."
 
 [01:10:02] Art Bell:  
 Wow.
@@ -890,7 +890,7 @@ Wow, the trauma to your body from literally being sawed in half-I would think th
 Yeah, well, that's what happens, and in fact, for me, as I describe it in the book, it's-it's like kind of like it takes a while, like ice cubes melting. That you are in a kind of shock, and I think that is a godlike protective thing for you. I mean, because you don't feel many emotions at first, you don't cry or laugh because I think that would be too traumatic to the stitches and the all that's going on and the healing process that takes place, and that doesn't happen for several days after.
 
 [01:11:21] Art Bell:  
-You must have been amazed, though. Still, for that instant when they told you, " Yes, you got them. It's all done."
+You must have been amazed, though. Still, for that instant when they told you, "Yes, you got them. It's all done."
 
 [01:11:28] Claire Sylvia:  
 Oh yeah, that was a big sigh of release and relief, and then I slipped out of consciousness again.
@@ -911,7 +911,7 @@ On the third day, I walked over to it and got up and rode for 20 minutes, and no
 Holy smokes! So it must have been very joyful for you. I mean, you were doing things you have not done before. I would imagine your skin color was returning to its norm.
 
 [01:12:33] Claire Sylvia:  
-Oh, immediately, my nails and my skin was pink again, and not that blue look that I had with a lack of oxygen. And yeah, I was doing quite well, but psychologically, I could not assimilate what happened to me. It was so traumatic, this ripping apart and then putting back together with someone else's organs. I mean, it was a. It's been a very long process. A lot of integrating, needing to go on. A lot of help that I sought and found psychologically. A lot of dealing with my inner world, with the dreams that I've had, the nightmares. It's been years, and at first, even though physically I could do everything, my body was in the old mode. For instance, when I dropped the soap the first time in the shower, before, if I then I couldn't even bend down to pick it up because I would go into such a strong angina attack, it would nearly kill me. And now, the first time I dropped the soap after the transplant, the thought was, " Oh my God, I can't bend down to get that because I just so will happen."
+Oh, immediately, my nails and my skin was pink again, and not that blue look that I had with a lack of oxygen. And yeah, I was doing quite well, but psychologically, I could not assimilate what happened to me. It was so traumatic, this ripping apart and then putting back together with someone else's organs. I mean, it was a. It's been a very long process. A lot of integrating, needing to go on. A lot of help that I sought and found psychologically. A lot of dealing with my inner world, with the dreams that I've had, the nightmares. It's been years, and at first, even though physically I could do everything, my body was in the old mode. For instance, when I dropped the soap the first time in the shower, before, if I then I couldn't even bend down to pick it up because I would go into such a strong angina attack, it would nearly kill me. And now, the first time I dropped the soap after the transplant, the thought was, "Oh my God, I can't bend down to get that because I just so will happen."
 
 [01:13:42] Art Bell:  
 Sure.
@@ -929,13 +929,13 @@ Yeah, it's a big mass of tissue.
 So, you actually then began to have the story goes cravings of a young teenage boy. Is that true?
 
 [01:14:44] Claire Sylvia:  
-Well, there were various things. The first thing that happened was in the OR room, not the OR, the ICU, the intensive Intensive care. When the people from the press came in, I was the first one to have this done in New England, so it was the front page of the paper. It made the news all over, especially New England. And they asked me, " Now that I had this miracle, what did I want more than anything?" And my reply was, " I'd die for a beer right now." A beer, a beer, and I'm not a beer drinker. And that kind of took me by surprise that I had said it. I was a bit mortified that you know I answered a profound question with such a flip answer.
+Well, there were various things. The first thing that happened was in the OR room, not the OR, the ICU, the intensive Intensive care. When the people from the press came in, I was the first one to have this done in New England, so it was the front page of the paper. It made the news all over, especially New England. And they asked me, "Now that I had this miracle, what did I want more than anything?" And my reply was, "I'd die for a beer right now." A beer, a beer, and I'm not a beer drinker. And that kind of took me by surprise that I had said it. I was a bit mortified that you know I answered a profound question with such a flip answer.
 
 [01:15:26] Art Bell:  
 Yeah, in other words, where did that come from?
 
 [01:15:28] Claire Sylvia:  
-Yeah, exactly. And my thought was, well, maybe my donor was a beer drinker, but I thought, no, that's too radical, and I just let it go. But as time went by, more and more things began to happen like this. I started questioning things that were happening and asking the doctors, " Whose cells are these anyway?" When you gave me such a huge amount of tissue from someone else,
+Yeah, exactly. And my thought was, well, maybe my donor was a beer drinker, but I thought, no, that's too radical, and I just let it go. But as time went by, more and more things began to happen like this. I started questioning things that were happening and asking the doctors, "Whose cells are these anyway?" When you gave me such a huge amount of tissue from someone else,
 
 [01:15:52] Art Bell:  
 Yes,
@@ -989,7 +989,7 @@ But the strange part-it gets even stranger-was the way I found my donor family w
 You dreamed the name.
 
 [01:19:05] Claire Sylvia:  
-The name was Tim L. I called the transplant coordinator and told her the dream, asked if his name could have been Tim L. There was a moment of silence, and then she said, " No, no, no! Don't try to find out. You can't know this." So I let it go, and it was oh, about another six months. I was led again in another way to finally find the obituary of my donor, and his name was Tim
+The name was Tim L. I called the transplant coordinator and told her the dream, asked if his name could have been Tim L. There was a moment of silence, and then she said, "No, no, no! Don't try to find out. You can't know this." So I let it go, and it was oh, about another six months. I was led again in another way to finally find the obituary of my donor, and his name was Tim
 
 [01:19:28] Art Bell:  
 L. Wow!
@@ -1247,7 +1247,7 @@ I would see. Thing is, if you do body work, it releases the trauma and the memor
 Right?
 
 [01:41:00] Caller 14:  
-Uh huh. Okay. And what would happen? Like, Art, you've got the experience here. You can maybe help me out. If you have a tape, okay, it's got some old programs on, and you say, " I want to record the Art Bell show," and I take an old tape, but some of the old program, you know, has bled over. So I hear your program, but I hear a little bit of the interference off the old program because it didn't completely erase, and it kind of bleeds over a little. Sure. The question I have, and please, I thank you for holding on, not you know cutting me off before now, but what would happen, Claire? Do you think if the same way that we erased a magnetic tape with kind of like a bolt type eraser, you know, like a alternating frequency, which would you know basically erase the tape, if you would subject the organs to that kind of a electromagnetic field to somehow trying to erase the tape so that the tissue and the organs would become well.
+Uh huh. Okay. And what would happen? Like, Art, you've got the experience here. You can maybe help me out. If you have a tape, okay, it's got some old programs on, and you say, "I want to record the Art Bell show," and I take an old tape, but some of the old program, you know, has bled over. So I hear your program, but I hear a little bit of the interference off the old program because it didn't completely erase, and it kind of bleeds over a little. Sure. The question I have, and please, I thank you for holding on, not you know cutting me off before now, but what would happen, Claire? Do you think if the same way that we erased a magnetic tape with kind of like a bolt type eraser, you know, like a alternating frequency, which would you know basically erase the tape, if you would subject the organs to that kind of a electromagnetic field to somehow trying to erase the tape so that the tissue and the organs would become well.
 
 [01:42:02] Art Bell:  
 If you listen, yeah. If you listen carefully, caller, she said that in fact there was a process, not electromagnetic, not a machine process, but a kind of cleansing that is done of organs to release a spirit. Am I right, Claire?
@@ -1616,7 +1616,7 @@ I'm a first-time caller, and I have two quick questions. I was wondering if Clai
 All right. First of all, Claire, others that you have now chronicled since you're beginning to collect stories, what have others experienced?
 
 [02:01:59] Claire Sylvia:  
-Well, there's a man, a friend of mine, who became a friend in our intensive group, who had a heart transplant, and he's convinced that he's received the heart of someone sedentary, like a couch potato. He was very active before. He was a wonderful dancer, and he was an expert in throwing horseshoes. He used to wear a horseshoe ring, and after the transplant, he went back to throwing these horseshoes. And his arm and hand were going the opposite way that they had before. And he used to curse out his heart and say, " You young kid, you got to learn how to play." So he had to relearn and teach his heart how to dance again and how to play horseshoes.
+Well, there's a man, a friend of mine, who became a friend in our intensive group, who had a heart transplant, and he's convinced that he's received the heart of someone sedentary, like a couch potato. He was very active before. He was a wonderful dancer, and he was an expert in throwing horseshoes. He used to wear a horseshoe ring, and after the transplant, he went back to throwing these horseshoes. And his arm and hand were going the opposite way that they had before. And he used to curse out his heart and say, "You young kid, you got to learn how to play." So he had to relearn and teach his heart how to dance again and how to play horseshoes.
 
 [02:02:40] Art Bell:  
 So he did all that instead of becoming a couch potato.
@@ -1646,7 +1646,7 @@ Yes, I've always thought that that was a wonderful idea. It is a very healing pr
 Do the doctors explain their objections to that? I mean, why do they say it shouldn't happen?
 
 [02:04:57] Claire Sylvia:  
-Well, the way it was explained when I did the Phil Donahue show, and they brought on a transplant surgeon, he said there are so many emotional issues that both sides have to deal with without meeting each other that that just makes it more confusing and brings in more emotion. When he said that, the sisters of my heart who were on the program with us strongly disagreed and said, " Well, how would you know?" For us, it was very healing because she brought back something of Timmy to us, and it was it's wonderful to see that something so great can happen from such a tragedy.
+Well, the way it was explained when I did the Phil Donahue show, and they brought on a transplant surgeon, he said there are so many emotional issues that both sides have to deal with without meeting each other that that just makes it more confusing and brings in more emotion. When he said that, the sisters of my heart who were on the program with us strongly disagreed and said, "Well, how would you know?" For us, it was very healing because she brought back something of Timmy to us, and it was it's wonderful to see that something so great can happen from such a tragedy.
 
 [02:05:35] Art Bell:  
 Have you met with many doctors that understand the spiritual side of it, or even care?
@@ -2036,7 +2036,7 @@ Uh huh.
 You know, getting past all that.
 
 [02:31:57] Art Bell:  
-Yes, but if they said, " Sorry, no human donors available, but we do have this experimental animal transplant organ for you," would you go for it? Do you think?
+Yes, but if they said, "Sorry, no human donors available, but we do have this experimental animal transplant organ for you," would you go for it? Do you think?
 
 [02:32:09] Caller 27 (Deborah):  
 You know, I think it'd have to be really down to the wire. At this point, no, no.
@@ -2126,7 +2126,7 @@ Yeah. See, I was walking along the street, and I met this girl, and I was talkin
 Yeah.
 
 [02:39:21] Caller 29 (Charles):  
-And she said, right out of the blue, she said, " Art Bell is cool," and I said, " Yeah, Art Bell rules." And she said, " No, you don't understand. Art Bell is cool." And I said, " Yeah, like I said, yeah, I know." And she said, " I want you to say Art Bell is cool," and I said, Art Bell is cool, and she said, Okay, who is Art Bell? And I said, Well, Art Bell's more famous than Elvis, and she wouldn't say anything more about it. And I have no idea how she knew I listened to Art Bell or anything. I never met her.
+And she said, right out of the blue, she said, "Art Bell is cool," and I said, "Yeah, Art Bell rules." And she said, "No, you don't understand. Art Bell is cool." And I said, "Yeah, like I said, yeah, I know." And she said, "I want you to say Art Bell is cool," and I said, Art Bell is cool, and she said, Okay, who is Art Bell? And I said, Well, Art Bell's more famous than Elvis, and she wouldn't say anything more about it. And I have no idea how she knew I listened to Art Bell or anything. I never met her.
 
 [02:40:06] Art Bell:  
 Well, you know what I'd do if I were you.
@@ -2438,7 +2438,7 @@ Yeah, yeah,
 What do you think you would have done?
 
 [02:51:44] Caller 33 (Carrie):  
-I think I would have to have a little more of a track record. I think I'm a little uneasy. I don't think that I would be 100% against it if there was more of a track record. If there was more information. Now, on the other hand, depending upon how critical my situation was, I might actually say, " Okay, hey, go ahead, use me as a test."
+I think I would have to have a little more of a track record. I think I'm a little uneasy. I don't think that I would be 100% against it if there was more of a track record. If there was more information. Now, on the other hand, depending upon how critical my situation was, I might actually say, "Okay, hey, go ahead, use me as a test."
 
 [02:52:08] Art Bell:  
 It's worth a try, huh?

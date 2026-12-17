@@ -77,7 +77,7 @@ Yes.
 Yeah.
 
 [00:26:16] Art Bell:  
-My wife called me outside prior to the show, and she said, " God, look at that! It was changing colors." And when I first looked at it, I said, " Aircraft! That's got to be an aircraft!" You know, with typical flashing lights.
+My wife called me outside prior to the show, and she said, "God, look at that! It was changing colors." And when I first looked at it, I said, "Aircraft! That's got to be an aircraft!" You know, with typical flashing lights.
 
 [00:26:29] Caller 1:  
 Yeah, that's what I thought. Yeah.
@@ -125,7 +125,7 @@ But you're welcome to put in the link.
 All right.
 
 [00:27:17] Art Bell:  
-All right. Take care. I saw what that man saw, and I didn't comment on it because I thought it was an aircraft. Ramona came in and said, " Look, this - I don't think it's a plane," and it was just kind of hovering there. You could almost make out details of some kind of a structure to it, but not quite. And I didn't pursue it. I didn't go get binoculars. I thought airplane, but it is exactly what that man saw. Ooh, ooh, wild card line. You're on the air. Hi.
+All right. Take care. I saw what that man saw, and I didn't comment on it because I thought it was an aircraft. Ramona came in and said, "Look, this - I don't think it's a plane," and it was just kind of hovering there. You could almost make out details of some kind of a structure to it, but not quite. And I didn't pursue it. I didn't go get binoculars. I thought airplane, but it is exactly what that man saw. Ooh, ooh, wild card line. You're on the air. Hi.
 
 [00:27:50] Caller 2 (Tim):  
 Hello. Yes, this is Tim from Port Alberni, British Columbia.
@@ -194,7 +194,7 @@ Okay. Okay. Bear with me here for a moment. Carlos Castaneda, have you heard of 
 Of course.
 
 [00:29:00] Caller 2 (Tim):  
-Of course. Okay. In his latest book, one of his latest books, " The Active Side of Infinity," Don Juan talks about how there's these interdimensional beings that actually use us in the same way that the movie The Matrix premise was, and it blew me away when I watched it, and then I just read the book about a month ago or so.
+Of course. Okay. In his latest book, one of his latest books, "The Active Side of Infinity," Don Juan talks about how there's these interdimensional beings that actually use us in the same way that the movie The Matrix premise was, and it blew me away when I watched it, and then I just read the book about a month ago or so.
 
 [00:29:20] Art Bell:  
 Yeah, there's no way watching The Matrix cannot cause you to sit down and think really hard.
@@ -269,7 +269,7 @@ Yeah, I guess you could think that.
 So just to give us a little more puzzle. So when we sight the space junk, yes, there could be, but on the other hand, the ETs are right there too, making a left turn or a right turn, synchronizing flight just for the kick.
 
 [00:34:13] Art Bell:  
-You know, Fritz. Maybe at some point they will get sick of their demonstrations being ignored, and they'll say, " Well, damn it, let's throw something really big down there at them."
+You know, Fritz. Maybe at some point they will get sick of their demonstrations being ignored, and they'll say, "Well, damn it, let's throw something really big down there at them."
 
 [00:34:25] Caller 3 (Fritz):  
 They already have. They already have. Come on. I mean, worldwide, the sightings over the last few years. I mean, but they have to go to the. I mean, there's a cosmic step-by-step progress, the condition progress, and what they're doing is a progress goes four generation. We're at the third generation now. We got one more to go. So it's kind of boring for them out there.
@@ -302,7 +302,7 @@ I'm doing excellent tonight. One or two callers back. The guy said something abo
 Well, no, he was referring generally to nuclear reactors and the fact that they are not necessarily all compliant yet. And at some point, if they're not, they're going to have to begin to shut down.
 
 [00:36:14] Caller 4 (Bart):  
-Okay. He said - correct me if I'm wrong - he said, " Doesn't it take six months for a reactor to shut down?"
+Okay. He said - correct me if I'm wrong - he said, "Doesn't it take six months for a reactor to shut down?"
 
 [00:36:21] Art Bell:  
 Yeah, that's what he said. But they can scram a reactor pretty quickly.
@@ -391,7 +391,7 @@ And that person was who?
 I referred her to Dana Hughes of the Vietnam Veterans Wives out of Republic, Washington. This lady has a husband who is sick with Agent Orange and a son who is sick with Gulf War illness, and she knows the system inside and out, and has been fighting it for a long time. And I will tell you, if anyone can get a claim through and make an impression upon the VA system, it is Dana Hughes, and that's why Dana and I have joined together with Operation Braveheart because we feel like there are no veteran organizations out there that are really advocates for the veterans. And some of our research has turned up some interesting things, and I have not shared this with you, Art, but it's on our website. We have on our website. Listen to the title of this: classified, confidential, status one, warning not for publication and release to the general public. The title is Report to the Secretary of the Department of Veterans Affairs on the Association Between the Adverse Health Effects and Exposure to Agent Orange, and it is classified. It comes out of the Department of Veterans Affairs, and it was authored by Admiral Zumwalt in 1990. But it says warning on it, not for release to the public. It's on our website. I believe it's under Hot News, and this whole 57-page document can be downloaded by any Agent Orange sufferer, and you will see information in there that will actually make you so angry to see that the lies have been going on for so long. And in here, Zumwalt admits to the truth about Agent Orange. So to encourage people to go there. But it's only through this kind of research can we bring forward the information that the DOD and the VA has been having for a long time that could have made Donna's plight a whole lot easier.
 
 [00:51:57] Art Bell:  
-Well, again, Donna of course spoke with her, and Donna received documents from her, and Donna's comment about the documents was, " Oh my God, what your husband was involved in! No wonder." That's that was her comment. Now I'm saying this publicly because I want protection for Donna. She was warned that she may well get a visit in the middle of the night; her house might be broken into. And I, anybody considering that right now, might well give it up because those documents are now spread out safely. Number one, number two, I'd raise holy hell because John was such a good friend of mine, and number three, they are now of course proceeding. But your friend was quite shocked at some of the documents that were produced, Joyce. And again, this is just my friend's surviving widow, and it's just one case, but it's typical, obviously, of what's going on all over the place. Runaround, deception. We're doing this to the people who have fought for their country, and I, what has happened to our country, Joyce, that we're doing this to our own people? What's happened to us?
+Well, again, Donna of course spoke with her, and Donna received documents from her, and Donna's comment about the documents was, "Oh my God, what your husband was involved in! No wonder." That's that was her comment. Now I'm saying this publicly because I want protection for Donna. She was warned that she may well get a visit in the middle of the night; her house might be broken into. And I, anybody considering that right now, might well give it up because those documents are now spread out safely. Number one, number two, I'd raise holy hell because John was such a good friend of mine, and number three, they are now of course proceeding. But your friend was quite shocked at some of the documents that were produced, Joyce. And again, this is just my friend's surviving widow, and it's just one case, but it's typical, obviously, of what's going on all over the place. Runaround, deception. We're doing this to the people who have fought for their country, and I, what has happened to our country, Joyce, that we're doing this to our own people? What's happened to us?
 
 [00:53:20] Joyce Riley:  
 Well, what I have found over the past four years in my investigation, Art, what came as a total shock to me because I had no idea that your friend may have just very well have been involved in experiments by the U.S. government on its own military. Because we found Senate Report 103-97, which is in its entirety on `gulfwarvets.com`. That's GulfWarVets, no caps, no spaces. `gulfwarvets.com`. 103-97 says its first statement is: During the last fifty years, hundreds of thousands of our military have been used in experiments without their consent. So we have people dying of very, very bizarre diseases, they are dying before their time. If you go into a VA hospital, if you, I'm sure you have, and you know that people look ten times sicker in there that are the same age as anybody in a regular hospital.
@@ -403,10 +403,10 @@ Yes.
 They have been used. In fact, we have gotten the information on MK Ultra, the use of BZ, the use of LSD on Vietnam veterans while they were fighting. They gave them a dose of BZ or LSD to see what would happen. Then they had continuous flashbacks, and they were relegated to the emotionally ill category when they were in fact a result of an experiment.
 
 [00:54:34] Art Bell:  
-Well, I've had a number of people speak about MK Ultra, and inevitably, Joyce, you ask them, well, if they were doing that then, and admit that now, then, what do you suppose they're doing now? And most people say, " Oh, nothing." They really learned their lesson. Why, they're not experimenting anymore. I think that's bull.
+Well, I've had a number of people speak about MK Ultra, and inevitably, Joyce, you ask them, well, if they were doing that then, and admit that now, then, what do you suppose they're doing now? And most people say, "Oh, nothing." They really learned their lesson. Why, they're not experimenting anymore. I think that's bull.
 
 [00:54:55] Joyce Riley:  
-Well, unfortunately, the Department of Defense did not have a religious experience in 1977 and stop these projects. They are going on. In fact, I got information from the Army War College, dated 1994, that talks about this so-called behavior modification program that will have to be instituted to shape people's beliefs and change their minds. It talks about the takeover of a country prior to war, and it is entitled " The Revolution in Military Affairs and Conflict Short of War." Right out of the Army War College, Carlisle Barracks, Pennsylvania.
+Well, unfortunately, the Department of Defense did not have a religious experience in 1977 and stop these projects. They are going on. In fact, I got information from the Army War College, dated 1994, that talks about this so-called behavior modification program that will have to be instituted to shape people's beliefs and change their minds. It talks about the takeover of a country prior to war, and it is entitled "The Revolution in Military Affairs and Conflict Short of War." Right out of the Army War College, Carlisle Barracks, Pennsylvania.
 
 [00:55:28] Art Bell:  
 All right, Joyce, hold it right there. We're at the bottom of the hour, and again, my very good friend, deceased now, John Pyre, who was a retired FBI, and prior to that, was in Vietnam, fighting for his country, and doing a lot of very secret kinds of things. Very secret kinds of things. Died a really terrible death, and his body was racked with tumors, and he definitely had been exposed to Agent Orange and had those records, and they're disappearing, and we're not going to let that happen. I'm Art Bell, and this is Coast to Coast AM.
@@ -462,7 +462,7 @@ Cornell Law.
 Cornell Law, and it's 1520A.
 
 [01:04:17] Joyce Riley:  
-Yes, and so they have now almost made it even easier to experiment by the DoD or one of their contractors, and we're in the same situation, only worse. So it is now up to us because if they are allowed to experiment upon us without our consent, then we have given them carte blanche to use us. We have been sitting at the table braiding the rope, and it is now time that we take off the shackles and say, " How dare you?" Just like Gulliver's Travels and the Lilliputians, we have allowed one strand at a time to tie us down, and this is how we're breaking those strands. And the American public, every one of you out there, if you are not doing something actively to fight this, then you are participating in it. There is - silence is consent.
+Yes, and so they have now almost made it even easier to experiment by the DoD or one of their contractors, and we're in the same situation, only worse. So it is now up to us because if they are allowed to experiment upon us without our consent, then we have given them carte blanche to use us. We have been sitting at the table braiding the rope, and it is now time that we take off the shackles and say, "How dare you?" Just like Gulliver's Travels and the Lilliputians, we have allowed one strand at a time to tie us down, and this is how we're breaking those strands. And the American public, every one of you out there, if you are not doing something actively to fight this, then you are participating in it. There is - silence is consent.
 
 [01:05:01] Art Bell:  
 I mean, everything is being done. For example, with respect to Donna, so that all benefits will not be given, that they will not admit anything. Records are disappearing. All of this kind of thing happening is just not kind of thing that a nation that I came to, that I grew up in, is not the kind of thing we did. Past tense, huh? Not the kind of thing we did before. At least I don't think we did. But anyway, listen, Joyce. We've got a lot of things to cover now. You've got something new, some new variant of some horrid little parasite. What can you tell me about?
@@ -612,7 +612,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 That certainly is what it is. Good morning, everybody. Well, I have before me what is represented to be a statement by David Oates, just posted on one of the boards. But I have no way of confirming, in fact, it is from David Oates, and the internet provider check does not show that it is from him. So I'm not going to respond to it until I get confirmation that, in fact, that is from Mr. Oates. The latest lawsuit information includes a statement that you all should read. Actually, a couple: Michael Tuck's statement and a brand new statement. Actually, two of them. There's also a statement, by the way, actually not a statement, but a letter that was just written, literally hours ago, by Dave Allen, that I think you should read. But the one of particular note is John Kelly. The latest, by John Kelly, and that's on my website at `www.artbell.com`. In a moment, we are going to speak of Waco, and there's a lot to be said about Waco. As you know, it is front and center again in the news. Isn't it strange, or maybe it's normal now, that we get news of something, the government gives its view of what occurred and how it occurred, there are complaints and moans and bitches and people like me saying they think it was government-sanctioned murder, and it all goes away, and then years later, the truth begins to come out? Well, some horrible, horrible truths about Waco have begun to come out. All right, back now to Joyce Riley. Joyce, I have all kinds of information, breaking about Waco, just all kinds. I know you have new, as yet unheard by anybody, information about Waco. What can you tell us?
 
 [01:20:43] Joyce Riley:  
-Well, let me preface this by saying the purpose for this person coming forward with the information was that he is a sick Gulf War veteran, and we had a long discussion about the secrets of the Gulf War illness and the cover-up involved there. And I said, just like Waco, there needs to be the exposure of the truth about Waco, and he said, " I know about Waco," and I said, " How do you know about Waco?" And he said, " I know more than I wish I knew. I was stationed at Fort Hood, and we were the unit that provided the Apache attack helicopters." You can imagine how startled I was to hear that there were Apache attack helicopters, because an Apache is not even armed in the United States. It's never armed because it is nothing but a helicopter for war. It's -
+Well, let me preface this by saying the purpose for this person coming forward with the information was that he is a sick Gulf War veteran, and we had a long discussion about the secrets of the Gulf War illness and the cover-up involved there. And I said, just like Waco, there needs to be the exposure of the truth about Waco, and he said, "I know about Waco," and I said, "How do you know about Waco?" And he said, "I know more than I wish I knew. I was stationed at Fort Hood, and we were the unit that provided the Apache attack helicopters." You can imagine how startled I was to hear that there were Apache attack helicopters, because an Apache is not even armed in the United States. It's never armed because it is nothing but a helicopter for war. It's -
 
 [01:21:32] Art Bell:  
 An Apache. An Apache actually was probably the most efficient killing machine in the Gulf War. So efficient that the images were hidden from the American people. The Apache is an incredible war machine. People have no idea how devastating the firepower from that helicopter can be.
@@ -666,7 +666,7 @@ Unbelievable! My goodness. Well, two famous people, my husband and you, then. We
 Well, there's a little more, Joyce, and I don't know whether you can comment on this or not. You told me very descriptively what the Apaches were armed with. What did they come back with?
 
 [01:27:54] Joyce Riley:  
-And that is the critical issue. I ask him how. I ask him what happened at Mount Carmel the day of the fire, and he said the Apaches fired. They fired upon something, and I ask him if they had fired upon and missed Mount Carmel or fired out into a field. Would there have been a hole? And he said there would have been a huge, huge hole, and everyone would have known about it. I ask him how they knew that they fired upon Mount Carmel, and of course he talked with the pilots, and he has named all the individuals. Then he said, " We know they fired because half of the weaponry was missing."
+And that is the critical issue. I ask him how. I ask him what happened at Mount Carmel the day of the fire, and he said the Apaches fired. They fired upon something, and I ask him if they had fired upon and missed Mount Carmel or fired out into a field. Would there have been a hole? And he said there would have been a huge, huge hole, and everyone would have known about it. I ask him how they knew that they fired upon Mount Carmel, and of course he talked with the pilots, and he has named all the individuals. Then he said, "We know they fired because half of the weaponry was missing."
 
 [01:28:37] Art Bell:  
 Half of the ordnance was missing?
@@ -681,7 +681,7 @@ God.
 And those are the ones that explode into a fireball. So this information obviously is now going to go to the forefront of the investigation. And I can only say that I am grateful that he has come forward. I hope he has the strength to continue on this. And I know this is not going to be easy for him, as sick as he is, also. And I just commend him because this is the only way. If we band together as Americans to help each other, can the truth come out? And there's a lot of truth out there, and there's a lot of people that have information that they can provide us.
 
 [01:29:20] Art Bell:  
-Apparently so. Listen, let me read to you what Matt Drudge wrote tonight, and see if this resonates with you. Matt wrote: A federal judge wants all Waco evidence, threatens government with contempt. According to Friday's Atlanta Journal-Constitution, U.S. District Judge Walter Smith Jr. has ordered the federal government to turn over all evidence relating to the Branch Davidian siege at Waco by the end of the month, or face a contempt of court citation. The Journal-Constitution's Mark England and Tommy Witherspoon are reporting that Judge Smith has dismissed Justice's strongly worded 19-page motion in response to his original August 9th order, as an unwarranted and substantial burden. Justice argued that Judge Smith's original request for all the evidence was too demanding. Smith wrote, " The court finds this argument somewhat disingenuous, since the government has been in possession of this material for six and one-half years, and has been aware since 1996, when the civil suits were originally filed, that this material could very well be subject to discovery." It continues. " Additionally, the court would have thought that the vast majority of the material now sought in this civil litigation would have already been compiled, as a result of the various congressional hearings held over the Branch Davidian matter." Smith is set to preside over the Branch Davidians' wrongful death civil lawsuit, scheduled to begin in late October. So, here's a judge prepared to hold the U.S. government in contempt.
+Apparently so. Listen, let me read to you what Matt Drudge wrote tonight, and see if this resonates with you. Matt wrote: A federal judge wants all Waco evidence, threatens government with contempt. According to Friday's Atlanta Journal-Constitution, U.S. District Judge Walter Smith Jr. has ordered the federal government to turn over all evidence relating to the Branch Davidian siege at Waco by the end of the month, or face a contempt of court citation. The Journal-Constitution's Mark England and Tommy Witherspoon are reporting that Judge Smith has dismissed Justice's strongly worded 19-page motion in response to his original August 9th order, as an unwarranted and substantial burden. Justice argued that Judge Smith's original request for all the evidence was too demanding. Smith wrote, "The court finds this argument somewhat disingenuous, since the government has been in possession of this material for six and one-half years, and has been aware since 1996, when the civil suits were originally filed, that this material could very well be subject to discovery." It continues. "Additionally, the court would have thought that the vast majority of the material now sought in this civil litigation would have already been compiled, as a result of the various congressional hearings held over the Branch Davidian matter." Smith is set to preside over the Branch Davidians' wrongful death civil lawsuit, scheduled to begin in late October. So, here's a judge prepared to hold the U.S. government in contempt.
 
 [01:31:13] Joyce Riley:  
 Well, I'm not. I'm not threatened by that, and I'm not. And I'm sure that they are not threatened either. You know, the idea is that we have lost human lives.
@@ -729,7 +729,7 @@ Maybe it was. God help us.
 But you know, colonels and generals at Fort Hood don't just say, "Hey, let's send an Apache helicopter, fully armed with Hellfire, Spitfire missiles, 122 millimeter rockets."
 
 [01:33:50] Art Bell:  
-You know, here's something that I, to this day, Joyce, do not understand. I watched the FBI briefings daily, as did so many Americans, and inevitably, the FBI spokesman, you know, knowing there were women, children in there, said, " If necessary, we'll wait until hell freezes over. Whatever it was, we won't go in violently. We won't end this violently. We will respond, but we will not end it violently. We will wait them out." And then something changed.
+You know, here's something that I, to this day, Joyce, do not understand. I watched the FBI briefings daily, as did so many Americans, and inevitably, the FBI spokesman, you know, knowing there were women, children in there, said, "If necessary, we'll wait until hell freezes over. Whatever it was, we won't go in violently. We won't end this violently. We will respond, but we will not end it violently. We will wait them out." And then something changed.
 
 [01:34:24] Joyce Riley:  
 Well, the stage had to be set to try and put the burden on them for having started their own fire, they had to set the stage that we're not going to do anything. So if anything happens here, it will have been the Branch Davidians. Well, you know there were holes in the top of that church.
@@ -876,7 +876,7 @@ And he told me that he was - he attended one militia meeting and was thrown out 
 Huh.
 
 [01:46:39] Joyce Riley:  
-So you know what are we being told that is the truth? And this man Trochmann, I will tell you, he was the first man that ever called me in a group and said, " What can we do for the veterans?" I didn't know who he was, and then after the Oklahoma City bombing, and I heard about militias, I was scared to death of the man, and then never returned his phone call.
+So you know what are we being told that is the truth? And this man Trochmann, I will tell you, he was the first man that ever called me in a group and said, "What can we do for the veterans?" I didn't know who he was, and then after the Oklahoma City bombing, and I heard about militias, I was scared to death of the man, and then never returned his phone call.
 
 [01:46:55] Art Bell:  
 Well, I've learned also Joyce that when you tread into areas that people don't want you to tread into, they attack you in the most vicious, vile manner possible. I've been going through this now myself for a couple of years, and that's how they dispense with you, they hang a moniker of some sort on you. In my case, something awful like a child molester or pornographer, something like that. They hang that, or they try to hang that moniker on you, and therefore everything else you say is discredited in some way, unless you have the assets and the ability to get to the truth and root it all out, find out where it came from, and bring it all to the light of day. You're doomed, and the average person without great assets does not have that ability.
@@ -954,7 +954,7 @@ Not my personal knowledge, but my source's statement is yes, they were there, an
 I know the subpoenas are flying right now in Washington, and Waco all of a sudden, is a front and center. What do you think happened, Joyce, to change everything? What happened? Any idea?
 
 [01:57:13] Joyce Riley:  
-Oh, I think that what has happened is there is an agenda now to get to the truth on a lot of issues, and because people are feeling the pressure of us taking names, is that they want the truth out. I think they want to come forward and say, " Okay, here's what happened." Because I'll tell you what, we are taking names.
+Oh, I think that what has happened is there is an agenda now to get to the truth on a lot of issues, and because people are feeling the pressure of us taking names, is that they want the truth out. I think they want to come forward and say, "Okay, here's what happened." Because I'll tell you what, we are taking names.
 
 [01:57:31] Art Bell:  
 All right, Joyce, hold it right there. We're at the top of the hour right now, and we're going to pause. And when we come back, we're going to take phone calls for Joyce Riley. What about you? Are you now willing to believe this of your government? Would you believe that your government would arm Apache helicopters, send them in, expend half of the very, very lethal ordnance into that compound? You believe they would do that? I'm Art Bell, and this is Coast to Coast AM.
@@ -969,7 +969,7 @@ That's the kind of world that I fantasize about, but I guess it's not the kind o
 Thank you so much, Art.
 
 [02:00:08] Art Bell:  
-All right. I would like to go to the lines and see what people have to say about all this. I know some are going to find it too incredible, and they're going to probably say, " Oh, come on." Others, I guess, are even more cynical than I have come to be. We'll find out. First time caller line. You're on the air with Joyce Riley. Hello.
+All right. I would like to go to the lines and see what people have to say about all this. I know some are going to find it too incredible, and they're going to probably say, "Oh, come on." Others, I guess, are even more cynical than I have come to be. We'll find out. First time caller line. You're on the air with Joyce Riley. Hello.
 
 [02:00:29] Caller 5 (Mark):  
 Yeah. This is Mark. I'm calling from Oklahoma City.
@@ -1413,7 +1413,7 @@ Oh, absolutely, you're in a very strange area. But then you've got a situation w
 Well, and I understand that the use of CS gas.
 
 [02:27:50] Art Bell:  
-You're familiar with the phrase " FUBAR," right?
+You're familiar with the phrase "FUBAR," right?
 
 [02:27:54] Joyce Riley:  
 Yes.
@@ -1512,10 +1512,10 @@ Did you ever record his voice? So the - did the FBI ask for it?
 No, I mean, look, there were a gazillion theories thrown out, almost as many as with the Kennedy assassination.
 
 [02:31:32] Caller 12:  
-But he said there were going to be more, and you kept telling him, " Oh, please don't do this."
+But he said there were going to be more, and you kept telling him, "Oh, please don't do this."
 
 [02:31:38] Art Bell:  
-I kept telling him, " Please don't do this."
+I kept telling him, "Please don't do this."
 
 [02:31:39] Caller 12:  
 Yeah, he said that there was going to be more terrorist acts that he was part of.
@@ -1935,7 +1935,7 @@ Hi, Steve.
 I kind of been in and out listening to the show tonight, but earlier you were talking about that thing that you saw in the sky and the guy from Vancouver. I'm just curious, what colors it was changing to?
 
 [02:58:58] Art Bell:  
-To me, it was flashing like an aircraft light, but there it was only it was singular. There was only one. It was red, and I think I detected white. However, it remained stationary for a really protracted period of time in the east, and I could damn near make out form, and I had no idea what it was. It was pointed out to me by my wife, and I kind of blew it off as an aircraft or whatever. And then I had his call, and I went, " We saw that too."
+To me, it was flashing like an aircraft light, but there it was only it was singular. There was only one. It was red, and I think I detected white. However, it remained stationary for a really protracted period of time in the east, and I could damn near make out form, and I had no idea what it was. It was pointed out to me by my wife, and I kind of blew it off as an aircraft or whatever. And then I had his call, and I went, "We saw that too."
 
 [02:59:37] Caller 22 (Steve):  
 Well, I didn't see it myself, but I know I saw one something a little bit similar one time, and I called the reporting center in Seattle, and it turned out that they thought it was probably the Mir space station. But also, I know that the International Space Station sometimes visible, and it apparently flickers.
@@ -1983,7 +1983,7 @@ Thank you very much.
 Thank you.
 
 [03:01:50] Art Bell:  
-Right, take care. I didn't think a lot of it at the time. Again, my wife pointed it out, and I said, " Oh yeah." Then I said, " Well, I think it's moving," but your eye does that. You can test that theory, by the way, by going out to look at Venus when it's low in the sky, and when you're looking through quite a bit of atmosphere, if you stare at Venus long enough, it will appear to move up and down and left and right. Try it. Trust me. Just stare at it. It's a trick your eyes play on you. A wild card line. You're on the air. Hi.
+Right, take care. I didn't think a lot of it at the time. Again, my wife pointed it out, and I said, "Oh yeah." Then I said, "Well, I think it's moving," but your eye does that. You can test that theory, by the way, by going out to look at Venus when it's low in the sky, and when you're looking through quite a bit of atmosphere, if you stare at Venus long enough, it will appear to move up and down and left and right. Try it. Trust me. Just stare at it. It's a trick your eyes play on you. A wild card line. You're on the air. Hi.
 
 [03:02:23] Caller 24 (Allen):  
 Hi, Art.
