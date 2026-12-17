@@ -2501,55 +2501,55 @@ I think I'd have skinned it and mounted the head on my wall myself.
 [02:40:51] Art Bell:  
 All right. Well, thanks for that wisdom. I'd have skinned it and mounted the head on my wall. Boy, a lot of big game hunters out there we're talking to this morning. Such wisdom. Gonna put the head on my wall. West of the Rockies, you're on the air. Hello. Going once, going twice. A wild card line. You are on the air. Hi.
 
-[02:41:22] Caller 39 (Charlie):  
+[02:41:22] Caller 39 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [02:41:25] Art Bell:  
-Well, then again, there are some heads that would look all right on the wall. Yes,
+Well, then again, there are some heads that would look all right on the wall. Yes, Charles.
 
-[02:41:28] Caller 39 (Charlie):  
-Charles. First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this this virus, you know, that infected the the primates.
+[02:41:28] Caller 39 (Charlie Liberal):  
+First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this this virus, you know, that infected the the primates.
 
 [02:41:53] Art Bell:  
 There are now three more that have come down with it, and they are saying they may have to eliminate the entire population.
 
-[02:41:59] Caller 39 (Charlie):  
+[02:41:59] Caller 39 (Charlie Liberal):  
 Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on on on dealing with that?
 
 [02:42:30] Art Bell:  
 Now you're describing the scenario and outbreak.
 
-[02:42:32] Caller 39 (Charlie):  
-Exactly. What are what
+[02:42:32] Caller 39 (Charlie Liberal):  
+Exactly.
 
 [02:42:35] Art Bell:  
-Are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
+What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
-[02:42:57] Caller 39 (Charlie):  
+[02:42:57] Caller 39 (Charlie Liberal):  
 Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to sometimes you have to make that decision. It's not a good decision.
 
 [02:43:25] Art Bell:  
 Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.
 
-[02:43:34] Caller 39 (Charlie):  
-Exactly, and sometimes they make mistakes like that. But I don't think they're made out of maliciousness. I think that sometimes people with good intent, good intentions, make terrible mistakes. But this is a, you know, this is a situation. Do
+[02:43:34] Caller 39 (Charlie Liberal):  
+Exactly, and sometimes they make mistakes like that. But I don't think they're made out of maliciousness. I think that sometimes people with good intent, good intentions, make terrible mistakes. But this is a, you know, this is a situation.
 
 [02:43:48] Art Bell:  
-You think they asked Janet Reno this the other day on Meet the Press on Sunday? If you could go back and do it again, would you do it differently? Let me ask you that about Waco. I've heard you spout off on Waco a million times, but if you could go back and act in a different way from the government's point of view, would you?
+Do you think they asked Janet Reno this the other day on Meet the Press on Sunday? If you could go back and do it again, would you do it differently? Let me ask you that about Waco. I've heard you spout off on Waco a million times, but if you could go back and act in a different way from the government's point of view, would you?
 
-[02:44:07] Caller 39 (Charlie):  
+[02:44:07] Caller 39 (Charlie Liberal):  
 The only, you want to know something? The only mistake the government made, in my opinion, was using the military vehicles to take down the building, and I think they I think they should have done better investigative type work and maybe try to get him outside. But once those people took over that building, my belief is that they waited. They waited fifty something days, which is the which is showing extreme patience. So I don't know. I I think that you know you wait you wait long as long as you can, but then you have to take some type of action. I think fifty something days is very very long to wait. So my my analysis of it is that the the military vehicles were wrong, but I do not I I can't blame the government. I don't think they they were completely wrong in this.
 
 [02:44:57] Art Bell:  
-Do you think that there will? I think
+Do you think that there will?
 
-[02:44:58] Caller 39 (Charlie):  
-They were very patient.
+[02:44:58] Caller 39 (Charlie Liberal):  
+I think they were very patient.
 
 [02:44:59] Art Bell:  
 Do you think just your best guess? Do you think there'll be repercussions this April nineteenth, this Friday?
 
-[02:45:06] Caller 39 (Charlie):  
+[02:45:06] Caller 39 (Charlie Liberal):  
 Yes, and I think I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
 
 [02:45:31] Art Bell:  
