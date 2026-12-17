@@ -683,10 +683,10 @@ Hello, Art. This is Tawasi.
 Tawasi, huh?
 
 [00:38:05] Caller 11 (Tawasi):  
-Yeah, I'm. I'm listening on KHOW. In
+Yeah, I'm listening on KHOW.
 
 [00:38:09] Art Bell:  
-Denver.
+In Denver.
 
 [00:38:10] Caller 11 (Tawasi):  
 Yeah, actually, very near there, in Tiny Town.
@@ -707,13 +707,13 @@ Okay, I am calling, actually, about the Bush energy plan.
 Okay.
 
 [00:38:27] Caller 11 (Tawasi):  
-We still aren't hearing about. But I wanted to mention that magician that the caller called about earlier.
+Which we still aren't hearing about. But I wanted to mention that magician that the caller called about earlier.
 
 [00:38:34] Art Bell:  
 Yes.
 
 [00:38:35] Caller 11 (Tawasi):  
-Magician, I saw it on a VCR very well. But
+Magician. I saw it on a VCR very slow. But-
 
 [00:38:38] Art Bell:  
 Well, but that's the idea. Magician tries to be so good that he convinces you he's really doing magic because there can be no other explanation. On the other hand,
@@ -728,16 +728,16 @@ Well,
 I'm not any sort of a mage.
 
 [00:38:54] Art Bell:  
-Well, all right, but I'd like to see him levitate. That one I'd go for. Slide a foot. Come on now, slide a foot. Explain it to me. Since you apparently know how this levitation trick is done, tell me. It's like the Bush energy plan. Come on. Very much. Don't slide back into politics now.
+Well, all right, but I'd like to see him levitate. That one I'd go for. Sleight of foot. Come on now, sleight of foot. Explain it to me. Since you apparently know how this levitation trick is done, tell me. It's like the Bush energy plan. Come on. Very much. Don't slide back into politics now.
 
 [00:39:15] Caller 11 (Tawasi):  
 Very deceptive. He looks as if he's rising off of the ground and he's just stepping up on his foot. If you look at it on a VCR in slow motion, the guy stands on his toe, and moves his hands and.
 
 [00:39:27] Art Bell:  
-But wait a minute. Levitation would mean feet both come up off the floor and hover in mid air. Is that or is that not what happens?
+But wait a minute. Levitation would mean feet both come up off the floor and hover in midair. Is that or is that not what happens?
 
 [00:39:36] Caller 11 (Tawasi):  
-It's definitely television magic. That is not what happened. If you look at it in slow motion, it's the same with the card tricks. He's a magician. Anyhow, it's very deceptive, and I have to say that.
+It's definitely television magic. That is not what happened, if you look at it in slow motion. It's the same with the card tricks. He's a magician. Anyhow, it's very deceptive, and I have to say that.
 
 [00:39:50] Art Bell:  
 Well, but that's the whole idea of magic, right? No magic. No, there's real magic, and then there's being a magician. But and being a magician, you try to be so good that the person believes it's magic.
@@ -746,7 +746,7 @@ Well, but that's the whole idea of magic, right? No magic. No, there's real magi
 You trick people into believing that they're seeing one thing when they're getting something else.
 
 [00:40:09] Art Bell:  
-Well, so there you are. So they got that guy. They got him. The guy's good. I'd still like to see him levitate. I'm kind of into levitation. Wouldn't that be fun to be able to levitate, just sort of hang in mid air and relax?
+Well, so there you are. So they got that guy. They got him. The guy's good. I'd still like to see him levitate. I'm kind of into levitation. Wouldn't that be fun to be able to levitate, just sort of hang in midair and relax?
 
 [00:41:01] Ross Mitchell:  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
