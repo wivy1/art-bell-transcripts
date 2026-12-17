@@ -242,7 +242,7 @@ Oh, this goes back to like 1700s. I mean, this you know, this goes back to the e
 Well, why is this one any different? Because right now we're certainly at a peak. In fact, we could argue whether we've even reached the peak yet. In fact, we'll do that. But why is this one any different? Because the market's tanking right now, so should be right centered right on your model. Yeah. All right, all right. A lot of good reasons. We'll get to those. I'm Art Bell. This is Coast to Coast AM. The sun spit another big one yesterday, and those spots are going to do get bigger or smaller and come around again soon.
 
 [00:22:30] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:23:05] Art Bell:  
 To give you some idea of the extreme nature of the flares we've been getting, should one of the extreme flares and what we had may have been even bigger than that, but should one of the extreme ones hit us, the ones David was talking about a little while ago, according to NOAA on their official site, an airline passenger would receive on a typical flight across the country the equivalent of 100 chest X-rays instantaneously. 100 chest X-rays, boom, just like that. Something to think about, huh? 100 chest X-rays just that fast. Think about it. All right, you're back on, David.
@@ -1364,7 +1364,7 @@ No, it's the middle age.
 I'm glad there's growth. But you're right. We need to get young people in it, and pretty doggone soon too. Hold on, Harold. We'll be back after the top of the hour. A lot of other aspects of radio to cover here. I'm Art Bell. This is Coast to Coast AM.
 
 [01:25:04] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:39] Art Bell:  
 Anybody out there wonder what happened to low power FM? Do even know what was supposed to be? We'll tell you all about it, and in a moment we'll tell you what happened to it. Once again, editor of Popular Communications Magazine, Harold Ort. Harold, there was a plan put forth by the previous FCC commissioner for people, even in the beginning, I guess, for individuals to put up low power, very low power FM radio stations in their own home, I suppose, if they wanted to, or organizations, very low power FM stations, that would sort of just go on the air and be serving like either a part of a community or a small community or something like that. It was very exciting. What happened to the low power FM?
@@ -2426,7 +2426,7 @@ Thank you.
 Take care. Yeah, I mean, what the hell? You're going to throw it away anyway, so give it a shot. I'm Art Bell. This is Coast to Coast AM, raging through the night.
 
 [02:29:38] Ross Mitchell:  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:30:13] Art Bell:  
 As you know, I'm somebody who's thought a lot about cloning. I've really thought a whole lot about cloning, actually. The positive and negative of it, and I'm slightly kind of I'm sort of leaning against it a little bit because, folks, there's going to be monsters as we clone. Not all is going to work out right. We've got a treat for you coming up in a moment. All right, cloning in mind, I want you to listen to every word of this. Listen very carefully. This is just for y'all. Really, gotta listen to the words now.
