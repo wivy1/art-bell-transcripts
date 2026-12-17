@@ -2435,7 +2435,7 @@ It's very concerning to me that he could go down a trail that a bright person sh
 No, it's you know, it's kind of sad almost, and I don't want to like belittle the guy because we've both agreed on. You know, he sounds like really smart, but it's just kind of it's like I don't know, like how do you? I don't know how do you go that way, you know?
 
 [02:32:56] Art Bell:  
-I don't know. I'm sorry. I just flat excuse the word. Flat, don't know.
+I don't know. I'm sorry. I just flat, excuse the word, flat don't know.
 
 [02:33:03] Caller 15 (Calvin):  
 Yeah, yeah, yeah. No, anyway, you know, that's all I just really wanted to say. I think a lot of other people listening tonight probably think the same thing.
@@ -2480,7 +2480,7 @@ All right, let me turn this down so I don't hear you double.
 Should have said flat mystified. Anyway,
 
 [02:34:05] Caller 17 (Kurt):  
-You know what he said? I'm flattered to be on your show, and I that gave he I think he was fooling us. I do. I just had a sense in my just in my gut that he knew that how in the world can anybody believe that the Earth is still flat? You're going to get in a ship and then you're just going to fall off into where?
+You know what? He said, "I'm flattered to be on your show," and I that gave he I think he was fooling us. I do. I just had a sense in my just in my gut that he knew that how in the world can anybody believe that the Earth is still flat? You're going to get in a ship and then you're just going to fall off into where?
 
 [02:34:25] Art Bell:  
 Yeah, I think you're wrong because I think he did honestly believe it. I'm sorry to say.
