@@ -1978,67 +1978,67 @@ I just happen to think Gingrich is a very, very bright guy who would be up to ca
 
 Wildcard line, you're on the air. Hi.
 
-[02:19:44] Caller 21 (Charlie):  
+[02:19:44] Caller 21 (Charlie Liberal):  
 This is Charlie, liberal in California.
 
 [02:19:47] Art Bell:  
 Yes.
 
-[02:19:48] Caller 21 (Charlie):  
+[02:19:48] Caller 21 (Charlie Liberal):  
 You know, so you know, I look at the Republican field and I get excited. It's, it's a- it is a- considering you guys think Bill Clinton so weak, it is an absolutely pathetic field, an absolute pathetic field. And then you've got somebody like Newt Gingrich who has, who has higher negatives, by the way, than Pat Buchanan.
 
 [02:20:07] Art Bell:  
 Ah, you're absolutely correct.
 
-[02:20:10] Caller 21 (Charlie):  
+[02:20:10] Caller 21 (Charlie Liberal):  
 And to imagine that he could-
 
 [02:20:11] Art Bell:  
 However, Charles.
 
-[02:20:12] Caller 21 (Charlie):  
+[02:20:12] Caller 21 (Charlie Liberal):  
 And in his own-
 
 [02:20:14] Art Bell:  
 However, Charles, let me stop you. Newt Gingrich is a very intelligent, quick, good debater.
 
-[02:20:23] Caller 21 (Charlie):  
+[02:20:23] Caller 21 (Charlie Liberal):  
 I'll tell you what.
 
 [02:20:24] Art Bell:  
 Do you, do you, do you, do you agree with that?
 
-[02:20:27] Caller 21 (Charlie):  
+[02:20:27] Caller 21 (Charlie Liberal):  
 I've never seen him in an actual debate.
 
 [02:20:28] Art Bell:  
 I have.
 
-[02:20:29] Caller 21 (Charlie):  
+[02:20:29] Caller 21 (Charlie Liberal):  
 So I don't know about that. But I'll tell you, I'll tell you this much: he has a- he has no problems saying what he thinks, which I think puts him in a- puts him in a lot of trouble politically. For example, when he said a few weeks ago that he had- he would have no problem cutting Medicare by one-third.
 
 [02:20:44] Art Bell:  
 Yeah, you know, I think that's one of the things that I admire about him is that he does say what he thinks.
 
-[02:20:48] Caller 21 (Charlie):  
+[02:20:48] Caller 21 (Charlie Liberal):  
 Yeah, which will get you- which in a political election is something you don't want to do. I think, I think that he, he would not match up well with Bill Clinton.
 
 [02:20:55] Art Bell:  
 And never really say what you think of political campaign. You must lie to win, right?
 
-[02:21:00] Caller 21 (Charlie):  
+[02:21:00] Caller 21 (Charlie Liberal):  
 Well, I'm saying, I'm saying you have to do whatever you need to do to win.
 
 [02:21:03] Art Bell:  
 The end, the end justifies the election, right?
 
-[02:21:06] Caller 21 (Charlie):  
+[02:21:06] Caller 21 (Charlie Liberal):  
 But I mean, you look at you got, you got Dole, who's another- who's basically another George Bush, and it's just- it's an absolutely- I think you guys- Bill Clinton is going to need to make a mistake as it is in order to- in order for a Republican to win.
 
 [02:21:21] Art Bell:  
 Well, Charles, I wouldn't, I wouldn't rule that one out.
 
-[02:21:24] Caller 21 (Charlie):  
+[02:21:24] Caller 21 (Charlie Liberal):  
 I- well, and also on this, on this thing with the the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
 
 [02:21:51] Art Bell:  
