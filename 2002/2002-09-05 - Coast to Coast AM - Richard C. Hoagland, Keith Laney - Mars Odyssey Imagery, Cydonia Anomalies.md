@@ -56,7 +56,7 @@ Well, because what we had demanded, what we'd asked for, was the nighttime infra
 Okay.
 
 [00:05:54] Richard C. Hoagland:  
-My sources, and we'll get into this much later in the evening, much more heavily later in the evening, in Washington, have told me unequivocally that what we really want to see, if after tonight you think you've seen anything on the daytime images, wait till you see the nighttime because that's where the payoff is. That's where the big prize that I've been looking for now for twenty some years, namely the unequivocal proof of the ruins of an extraterrestrial civilization on Mars, apparently lie.
+My sources, and we'll get into this much later in the evening, much more heavily later in the evening, in Washington, have told me unequivocally that what we really want to see, if after tonight you think you've seen anything on the daytime images, wait till you see the nighttime because that's where the payoff is. That's where the big prize that I've been looking for now for 20-some years, namely the unequivocal proof of the ruins of an extraterrestrial civilization on Mars, apparently lie.
 
 [00:06:24] Art Bell:  
 You have the nighttime
@@ -92,7 +92,7 @@ And there are a whole bunch of reasons that we're going to go through. All the t
 Now. And I would like to also add, in the next hour, we're going to bring on the NASA-associated man who supplied you with these images. Is that correct?
 
 [00:07:27] Richard C. Hoagland:  
-Because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Marsoweb program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, famous infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
+Because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Marsoweb program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, THEMIS infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
 
 [00:08:47] Art Bell:  
 Well, so why don't I ask you right away? To what degree are you certain that you have not been hoaxed? That's a very important question.
@@ -122,7 +122,7 @@ He is. He works on the East Coast. He lives in Charlotte, North Carolina, not fa
 Right.
 
 [00:09:59] Richard C. Hoagland:  
-He is an independent contractor. He does image processing. He's been a member of the anomalous community, meaning he's looked at moon data and Mars data, whatever, for years and years and years. And as I said in the last year or so, he was accepted by the NASA program that NASA Ames to work on data for them in preparation for the unmanned rover landings on Mars in 2004.
+He is an independent contractor. He does image processing. He's been a member of the anomalous community, meaning he's looked at moon data and Mars data, whatever, for years and years and years. And as I said in the last year or so, he was accepted by the NASA program at NASA Ames to work on data for them in preparation for the unmanned rover landings on Mars in 2004.
 
 [00:10:22] Art Bell:  
 Okay, so he's doing serious work for NASA.
@@ -146,7 +146,7 @@ And they said yes.
 So NASA will publish.
 
 [00:10:41] Richard C. Hoagland:  
-NASA Ames, the Mars program
+NASA Ames, the Marsoweb program
 
 [00:10:43] Art Bell:  
 Is going to publish what everybody is going to see tonight.
@@ -218,7 +218,7 @@ According to, and this is going to really blow people's minds. According to an i
 Yes.
 
 [00:14:13] Richard C. Hoagland:  
-The device that is actually doing profile was up until the instrument broke a few months ago, doing profiling around Mars.
+The device that is actually doing profile, or was up until the instrument broke a few months ago, doing profiling around Mars.
 
 [00:14:19] Art Bell:  
 Yes.
@@ -287,10 +287,10 @@ But in the area of question, the Cydonia region.
 Yep. Which is a New York latitude on Mars.
 
 [00:16:27] Art Bell:  
-It's going to. It's going to range. It's going to range between minus one seventy or so and minus twenty.
+It's going to. It's going to range. It's going to range between minus 170 or so and minus twenty.
 
 [00:16:33] Richard C. Hoagland:  
-One hundred and fifty at night. All right. To maybe minus twenty, thirty in the daytime.
+150 at night. All right. To maybe minus 20, 30 in the daytime.
 
 [00:16:38] Art Bell:  
 Okay. Okay. So now I want to understand how it allows this difference to be seen through this incredible amount of poof dirt. What? Why is the temperature different below?
@@ -302,7 +302,7 @@ Well, the first model when we were looking at this, and we'll go into how we tri
 Oh, I have no problem whatsoever believing that. I mean, when I told you I have poof dirt out here, and there are areas in the valley here where the poof dirt is like quicksand, Richard. You drop a screwdriver or throw it a little bit, and it goes poof, and it disappears, just like something went into quicksand. And so,
 
 [00:17:35] Richard C. Hoagland:  
-This is probably a hundred to a thousand times worse.
+This is probably 100 to 1,000 times worse.
 
 [00:17:38] Art Bell:  
 That's here on Earth. Yep. Okay, I can understand how that could occur.
@@ -410,13 +410,13 @@ Yes.
 They found some, and they publish their data.
 
 [00:24:46] Art Bell:  
-Somebody and
+Somebody
 
 [00:24:47] Richard C. Hoagland:  
-No one believes them.
+And no one believes them.
 
 [00:24:48] Art Bell:  
-Fast blasting me from Arizona says, "Come on, BS. Thermal infrared energy can't see through more than about a hundred microns of dust."
+Fast blasting me from Arizona says, "Come on, BS. Thermal infrared energy can't see through more than about 100 microns of dust."
 
 [00:24:56] Richard C. Hoagland:  
 Well, then those people don't know what they're talking about.
@@ -536,10 +536,10 @@ But that's what a rock is: regularly irregular.
 Well. Right. The image you're looking at is about 20 miles wide.
 
 [00:27:46] Art Bell:  
-Okay. The whole
+Okay.
 
 [00:27:47] Richard C. Hoagland:  
-Strip is 125 miles long.
+The whole strip is 125 miles long.
 
 [00:27:50] Art Bell:  
 Gotcha.
@@ -575,7 +575,7 @@ And the reason is that this is a very long wavelength. I mean, to the particles 
 Yes, I do.
 
 [00:28:49] Richard C. Hoagland:  
-Okay, that's the surface materials shining by sunlight, and it's like looking through a frosted window. In other words, if you are looking at a scene through a window which is illuminated at a side angle, and the window is is scattering light.
+Okay, that's the surface materials shining by sunlight, and it's like looking through a frosted window. In other words, if you are looking at a scene through a window which is illuminated at a side angle, and the window is scattering light.
 
 [00:29:06] Art Bell:  
 Yep.
@@ -587,7 +587,7 @@ Then you look through. The best definition would be you're looking through a win
 Gotcha.
 
 [00:29:16] Richard C. Hoagland:  
-And you haven't cleaned your windshield in about ten years.
+And you haven't cleaned your windshield in about 10 years.
 
 [00:29:18] Art Bell:  
 Okay.
@@ -776,7 +776,7 @@ Right.
 Now look at the profile. The face, by the way, is the little yellow blip just to the left of the big red blip. You see it?
 
 [00:32:26] Art Bell:  
-Looks like a tiny little yellow pyramid on the grass. Yes, yes, yes, yes. I see it.
+Looks like a tiny little yellow pyramid on the graph. Yes, yes, yes, yes. I see it.
 
 [00:32:32] Richard C. Hoagland:  
 All right, that's the face. Everything to the left of that is north.
@@ -1034,7 +1034,7 @@ By the way, just before we get to Keith, indulge me for one second, Richard. On 
 That's right. Yeah.
 
 [00:45:19] Art Bell:  
-You had a comment. You wanted. What is your first name, sir?
+You had a comment. You wanted to. What is your first name, sir?
 
 [00:45:22] Caller 1 (Jeff):  
 My name is Jeff. I'm calling from Watford in England.
@@ -1061,7 +1061,7 @@ Because the actual images were released in a tilted format, nine band side by si
 Yeah.
 
 [00:46:07] Richard C. Hoagland:  
-Back, Art, image number one.
+Back, Art, to image number one.
 
 [00:46:08] Art Bell:  
 Yes.
@@ -1232,10 +1232,10 @@ So clearly said they would build big,
 Big. And Ron and I actually went through some calculations the other night, you know, comparing things we build that are big, like Mount Rushmore and all that.
 
 [00:50:50] Art Bell:  
-Yes, it's all proportional.
+Yes.
 
 [00:50:52] Richard C. Hoagland:  
-There's nothing here that is untoward in terms of the model that we're looking at some relatives of the human species. Remember, I always said we.
+It's all proportional. There's nothing here that is untoward in terms of the model that we're looking at some relatives of the human species. Remember, I always said we.
 
 [00:51:00] Art Bell:  
 You know, for the first time, Richard, I'm willing to look at this and I'm willing to say clearly: if this is real, then this is architecture. This could not possibly be artificial. This is not a bunch of rocks like I'm usually seeing. What I'm looking at here is architectural. It's not natural. It's a gosh darn city. That's what number two is. It's a city, and there's no question. Look, let's get Keith Laney.
@@ -1271,7 +1271,7 @@ And stuck an aerial photograph of L.A. over a THEMIS image,
 Yeah,
 
 [00:52:06] Richard C. Hoagland:  
-It wouldn't know to respect the objects that are above the dust that we've been looking at for the last twenty years.
+It wouldn't know to respect the objects that are above the dust that we've been looking at for the last 20 years.
 
 [00:52:12] Art Bell:  
 No, I will agree with you that it's contiguous.
@@ -1313,16 +1313,16 @@ Oh well, I'm Keith Laney from Charlotte, North Carolina, down here in Mayberry, 
 Huh.
 
 [00:53:24] Keith Laney:  
-They didn't really know what to do with it, so you know I did the whole archive for them at Marsoweb. If you go there and check it out, most the
+They didn't really know what to do with it, so you know I did the whole archive for them at Marsoweb. If you go there and check it out, most of the time.
 
 [00:53:30] Art Bell:  
 How long have you been doing that work for them?
 
 [00:53:32] Keith Laney:  
-Oh gosh, probably slightly over a year. Slightly over a year
+Oh gosh, probably slightly over a year.
 
 [00:53:38] Art Bell:  
-Then in the employ of NASA.
+Slightly over a year then in the employ of NASA.
 
 [00:53:40] Keith Laney:  
 Oh now now see now give me here I volunteered for this. I didn't nobody pays me anything. I don't get a paycheck with any kind of NASA symbol on it.
@@ -1430,7 +1430,7 @@ Yeah, you found the secret. Well, you know, okay. And they were looking for some
 No, no, no, what, what, what, what, what? They wanted to take them off.
 
 [00:59:34] Keith Laney:  
-Take them off. Yeah, they wanted to take them off. All right. They thought they told me they were some
+Take them off. Yeah, they wanted to take them off. All right. They thought they told me they were some type of thing.
 
 [00:59:38] Art Bell:  
 One at a time. Hold it, hold it, Keith. This is very important. What you're saying is a very serious charge, really.
@@ -1463,7 +1463,7 @@ Okay,
 And he made
 
 [01:00:27] Richard C. Hoagland:  
-You know what a MOC images don't you?
+You know what a MOC image is, don't you?
 
 [01:00:28] Art Bell:  
 Right.
@@ -1487,7 +1487,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Indeed, so I am Art Bell, and I'm gotta say this. I hope that you all have computers out there, because if you do, you've got to make your way. I'm you know I'm not that great with the raw strip photography. However, I can see how the strip photography, like in image one, relates to what we see in image two. I think when you get to image two, and to get to that, you go to my website at `artbell.com`, click on Program Tonight's Guest Info, and you'll see images one through seven. Now, image number two, I, I'm looking at a city. This is not ambiguous. There's no way in hell, if this is a real image, there's no way in hell this is any natural formation, and I'm certain that anybody out there would agree with me. There's just there's no way this is a city. In image number two, if the image is legitimate, if what we're seeing is real, then this is artificial, and this is proof of artificial structures on Mars. Perhaps better photographic proof than we have of what is said to lay beneath the city off the coast of Cuba. Quite some bit better, as a matter of fact. This is startling. It jumps out at you. You don't have to dig in to look for it. It does, as Richard and Keith have suggested. If you look at the geography from that which is above ground, it is coexistent with and contiguous with the rest of the image geographically. You can see if somebody were to try and fake something like this, I just don't know how they could do it. If they slipped an image to Keith and Richard that was fake, they did a damn good job of it because it looks truly authentic. And if it is authentic, then we are looking at a city on Mars. I'm willing to say that much. In image number two, I don't think anybody out there could sit and say that this would be any sort of noise. Now they might say that. We'll ask about that. Could this be some sort of pixelated noise that we're looking at? There's a good question. We'll ask in a moment. Let's do exactly that right now. Let's ask both Richard C. Hoagland and Keith Laney, who's been doing photographic analysis for NASA for about a year now. Why? The one thing I guess I would ask myself is what is at contention here, and that is how are we not to know that this is some not some sort of pixelated noise that we're looking at, even as artificial as it would appear to be. After all, a camera is an artificial mechanism, and it will at times produce artificial artifacts.
 
 [01:06:35] Richard C. Hoagland:  
-Well, for one thing, the structures you're seeing are light years practically above the level of pixels. I mean, we're talking ten to a hundred times the size of each individual pixel.
+Well, for one thing, the structures you're seeing are light years practically above the level of pixels. I mean, we're talking 10 to 100 times the size of each individual pixel.
 
 [01:06:45] Art Bell:  
 Thank you
@@ -1550,10 +1550,10 @@ That is correct. Yeah.
 So we have data that will stand up in court as to where this image was procured and when it was procured. So then the question is, if this is a hoax, if this is some incredible, exquisite hoax, it's not us. It's folks at ASU. It's people either under BAMF or BAMF himself who has perpetrated this exquisite hoax.
 
 [01:08:57] Art Bell:  
-And what is BAMF saying that? Lying about?
+And what is BAMF saying that Keith is lying about?
 
 [01:09:03] Richard C. Hoagland:  
-He is that this thing shows cities, structures, etc., etc. That he got it from the Themis website. In other words, he's claiming that Keith is lying about everything he's told you.
+He is that this thing shows cities, structures, etc., etc. That he got it from the THEMIS website. In other words, he's claiming that Keith is lying about everything he's told you.
 
 [01:09:12] Art Bell:  
 In other words, this is an altered photograph.
@@ -1730,7 +1730,7 @@ Look at the stunning detail.
 Yes.
 
 [01:14:38] Richard C. Hoagland:  
-Look at the colors. Look at the internal structure. Look at the absolutely non-geological character of this five-sided massive pyramid that I've said for the last twenty years seems to be a huge building on the planet Mars.
+Look at the colors. Look at the internal structure. Look at the absolutely non-geological character of this five-sided massive pyramid that I've said for the last 20 years seems to be a huge building on the planet Mars.
 
 [01:14:50] Art Bell:  
 Right.
@@ -1748,10 +1748,10 @@ If you look very carefully, you'll see hints of what's on the right.
 Correct. Yes, I can.
 
 [01:15:00] Richard C. Hoagland:  
-But it's obvious that what's happened to the image on the left is that somebody has dropped fifteen, you know, carloads of noise on top of it, and done a few other things.
+But it's obvious that what's happened to the image on the left is that somebody has dropped 15, you know, carloads of noise on top of it, and done a few other things.
 
 [01:15:10] Keith Laney:  
-Yeah, they tried to take the blocks off. That's exactly what they did. It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's I've got.
+Yeah, they tried to take the blocks off. That's exactly what they did. It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's what I've got.
 
 [01:15:25] Art Bell:  
 Noise. Noise is not hard to add. Noise is hard to take away. It's not hard to add. Right.
@@ -1814,10 +1814,10 @@ But a good hoaxer would.
 Yeah, but you're forgetting Dr. Christensen, who emailed this back on several technical points of this data over the last month, has confirmed Noel Gorelick is his man. He has been at Enterprise. He has been talking to us about this data.
 
 [01:17:29] Keith Laney:  
-I have no doubt it was him. I mean, whether it was him or not, I have no doubt it was him and his buddy Dan Smyth, whoever that is.
+I have no doubt it was him. I mean, whether it was him or not, I have no doubt it was him and his buddy Dan Smythe, whoever that is.
 
 [01:17:38] Richard C. Hoagland:  
-Now there is some question about who the Smyth character is. He also showed up very knowledgeable in infrared multispectral processing, but he claims not to be the Dan Smyth who is a leader in the field at MIT. It gets deeper and deeper, doesn't it, my friend?
+Now there is some question about who the Smythe character is. He also showed up very knowledgeable in infrared multispectral processing, but he claims not to be the Dan Smythe who is a leader in the field at MIT. It gets deeper and deeper, doesn't it, my friend?
 
 [01:17:54] Art Bell:  
 Well, I just know this, Richard. I know that there are a lot of people out there who would like to set your
@@ -1829,16 +1829,16 @@ Oh, of course.
 Yeah
 
 [01:18:03] Richard C. Hoagland:  
-But won't you think that you know I mean if this is a hoax it is the most extraordinary elaborate technically sophisticated- Tell them about the headers, Keith, on the images
+But won't you think that you know I mean if this is a hoax it is the most extraordinary elaborate technically sophisticated- Tell them about the headers, Keith, on the images.
 
 [01:18:16] Keith Laney:  
 The headers on the images are different. I myself have three different versions of this image. I've got the official one from the THEMIS website
 
 [01:18:25] Art Bell:  
-Right
+Right.
 
 [01:18:25] Keith Laney:  
-That's up now. I have the official one from the THEMIS website that I downloaded on the 25th. Hey, Richard, tell them about what the 25th is
+That's up now. I have the official one from the THEMIS website that I downloaded on the 25th. Hey, Richard, tell them about what the 25th is.
 
 [01:18:35] Richard C. Hoagland:  
 When this whole thing came down when we finally realized after the show I did with George that we were going to pressure them to release an IR image of Cydonia, finally.
@@ -2015,7 +2015,7 @@ And that you know there are such things as what are called Unix codes on images 
 Yes.
 
 [01:29:27] Richard C. Hoagland:  
-This was created. The image Keith got is a copy of an image created from the spacecraft data files, which are called P and M files, and it was made according to our Unix expert. We have one of those. His name is Holger Isenberg in Dortmund, Germany. He actually is getting a degree in computer science and engineering, and he works as a Unix administrator in Dortmund at the university. So here's an expert in Unix systems. He's the one who told us when we sent him the image.
+This was created. The image Keith got is a copy of an image created from the spacecraft data files, which are called PNM files, and it was made according to our Unix expert. We have one of those. His name is Holger Isenberg in Dortmund, Germany. He actually is getting a degree in computer science and engineering, and he works as a Unix administrator in Dortmund at the university. So here's an expert in Unix systems. He's the one who told us when we sent him the image.
 
 [01:29:59] Art Bell:  
 Okay. All right. So, all right. Okay.
@@ -2060,7 +2060,7 @@ Well, if I'm having to imagine as one possibility, the whole damn thing's a setu
 Look, I have been pursuing. We have all been pursuing two tracks, and Keith, jump in here anytime. All right. Two tracks from the beginning. It's either a setup or it's real.
 
 [01:31:14] Art Bell:  
-All right. Well, this guy who's in the will this guy in the chat room give his phone number?
+All right. Well, this guy who's in the... Will this guy in the chat room give his phone number?
 
 [01:31:18] Richard C. Hoagland:  
 He will not give his number. Now, it's a kind of a cornerstone of the Constitution that when you are accused of a crime, you get a chance to face your accuser. Keith's accuser tonight is using the Enterprise Conference to basically claim that Keith is a hoaxer, a liar, has created a fraud, has gone on your show and told 20 million people complete lies and nonsense and made up fairy tales. But he will not come on your show, Art, on your air, and say this to Keith's face. Now there was a campaign, the Dukakis campaign, where the candidates, you know, exchanged insults and accusations. When those accusations were not answered, people assumed that the accuser was right and the accused was wrong.
@@ -2099,7 +2099,7 @@ When we were going to come on and basically lay this case out.
 Yes,
 
 [01:33:19] Richard C. Hoagland:  
-Before the country. Then he says, I am confused by your statements regarding the THEMIS IR data and your decision not to release your findings. This was a week and a half ago. The data were calibrated by our standard processes in the same way that is done for the THEMIS science team. We were asking questions about what's on the website. I am not sure why you are suggesting that Noel or anyone else on the THEMIS team has done anything to alter the data? Parenthetical statement for me. BAMF had claimed it was his right, since he maintains the website, to alter the data, to screw up the data, to add noise to the data, to scribble on it with crayons if he wanted to, and that's why we were concerned. Christensen goes on. He, Noel, a.k.a. BAMF, was simply questioning how you have treated the data and how you are validating your methods and processes. So Christensen is validating that Noel Gorelick is in fact present at Enterprise Mission, is talking to our people, instructing them in what he's been instructing them in terms of multispectral.
+Before the country. Then he says, "I am confused by your statements regarding the THEMIS IR data and your decision not to release your findings." This was a week and a half ago. "The data were calibrated by our standard processes in the same way that is done for the THEMIS science team." We were asking questions about what's on the website. "I am not sure why you are suggesting that Noel or anyone else on the THEMIS team has done anything to alter the data?" Parenthetical statement for me. BAMF had claimed it was his right, since he maintains the website, to alter the data, to screw up the data, to add noise to the data, to scribble on it with crayons if he wanted to, and that's why we were concerned. Christensen goes on. "He, Noel, a.k.a. BAMF, was simply questioning how you have treated the data and how you are validating your methods and processes." So Christensen is validating that Noel Gorelick is in fact present at Enterprise Mission, is talking to our people, instructing them in what he's been instructing them in terms of multispectral.
 
 [01:34:22] Art Bell:  
 How do you know that email is legit?
@@ -2135,7 +2135,7 @@ Absolutely.
 Okay.
 
 [01:34:55] Richard C. Hoagland:  
-So no, it's Doctor Christensen. I mean, he has been talking to us through email since I think our first article where he sent us an unsolicited email was back in March after the first press conference. And so when we had technical questions, for instance, there are two six six two IR bands. We wondered if there was a misnumbering of the bands on the posted data.
+So no, it's Doctor Christensen. I mean, he has been talking to us through email since I think our first article where he sent us an unsolicited email was back in March after the first press conference. And so when we had technical questions, for instance, there are two 662 IR bands. We wondered if there was a misnumbering of the bands on the posted data.
 
 [01:35:17] Art Bell:  
 So basically, they're charging that Keith Laney, you Keith, made all this up.
@@ -2192,7 +2192,7 @@ Could easily have tracked Keith's movements. And when he got to the THEMIS site,
 This is an awful lot of intrigue, Richard. I mean, beyond even
 
 [01:37:08] Richard C. Hoagland:  
-No more intrigue than you've been proposing that they set this whole thing up. The point is, aren't
+No more intrigue than you've been proposing that they set this whole thing up. The point is, aren't you?
 
 [01:37:13] Art Bell:  
 No, I said they were setting you up.
@@ -2267,7 +2267,7 @@ Yeah, you do.
 On the right-hand matching close-up of the infrared, the block is there, glowing with heat from underneath the surface.
 
 [01:38:42] Art Bell:  
-Yes.
+Yes, it would be.
 
 [01:38:42] Richard C. Hoagland:  
 And if you look at the green arrow, there's a deep depression.
@@ -2303,7 +2303,7 @@ By even an expert.
 It was done by government machines. So if this is a hoax, this is a legal case we have against government employees working for NASA.
 
 [01:39:32] Art Bell:  
-Yeah, if you could ever figure out who they.
+Yeah, if you could ever figure out who they are.
 
 [01:39:34] Richard C. Hoagland:  
 Well, look at Enron. Look at WorldCom. You know, there are ways in the legal system. Peter and I have been discussing for months now how to bring a case on behalf of the American people, so this kind of trickery and nonsense stops. You can't do this with impunity. This is an arrogance if it's a hoax, of unimaginable proportions, trashing, in principle, the quest to find out the truth about our neighborhood, our heritage, and our future, and it must end.
@@ -2342,7 +2342,7 @@ Oh yeah, it's a DoS attack, right?
 DoS, denial of service.
 
 [01:40:39] Keith Laney:  
-And the board suffered it, and as I'm to understand, the ENVI website, Research Systems, they had to come offline because of it too. Now you know this is a you know why would they do this?
+And the board suffered it, and as I'm going to understand, the ENVI website, Research Systems, they had to come offline because of it too. Now you know this is a you know why would they do this?
 
 [01:40:50] Art Bell:  
 Also, wait a minute, let's ask a question here, Keith, Richard, who would be more likely to do a big DoS attack, huh? The government or the persons we imagine might have made this up within the government or some stupid bunch of probably pretty smart hackers who set your butt up. Now they'd do DoS attacks, but would the government employee do DoS attacks? Not likely because they're going to get nailed on the source of it. All right,
@@ -2417,7 +2417,7 @@ Yeah, blown sky high. Maybe it's hard to know. Is this the real McCoy or is it a
 Wildcard line at 1-775-727-1222. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:44:01] Art Bell:  
-Boy, I don't know. On the one hand, we've got pictures of a city on Mars. I mean, if you believe they're real, then you know you look at it. I mean, it's a city. It's L.A. It's New York. Well, maybe not New York. It'd be bigger. But you know, it's a U.S. city. That's image number two. It's one that startles me that actually is will send chills down your spine. But then on the other hand, we have as much we have more intrigue in our other hand than there is red dust red poof dirt on Mars. I mean, we've got chat rooms and redirect websites where secret pictures were passed and then later denied. And we have other people in chat rooms calling people liars and the rest of it. And a lot of this done through the internet, and I'm very, very, very leery of the internet. Very leery. I love the internet. I have a particularly high-speed connection. Got about a T3 here, actually. So I dearly love it. We use the hell out of it. It's a useful tool, but it's also totally subject. You know, I saw something earlier on CNN that about forty some percent of what's sent on the to anybody, the average person in email on the internet today is about 40% is spam. 40% is spam, and I can tell you personally because I recognize the viruses so easily that of the email I get every day, and that would be, you know, thousands of emails, two or three thousand typically, very typically. 10% of them are viruses. Ten fully, 10% of the emails I'm getting are viruses. Now I don't use a virus protection program. I occasionally scan with one. I don't need it. They're so recognizable. My beautiful white wife. Dot bat. Japanese girl versus Playboy. It goes on and on with EXEs, BATs, PIFs, every kind of imaginable access they can try to get to your machine to give you a virus. There's a million of them out there, and they're very easy to spot. The internet is just rife with people who are masquerading, people who are spoofing, people who are using computers to send out spam email. It's just a wreck, a disaster up there, and so you've got to measure that in your other hand as you listen to the history of this information. So far, you've got to put that into the equation. It's a pretty heavy weight, I would say. Well, all right, back to it we go. All right,
+Boy, I don't know. On the one hand, we've got pictures of a city on Mars. I mean, if you believe they're real, then you know you look at it. I mean, it's a city. It's L.A. It's New York. Well, maybe not New York. It'd be bigger. But you know, it's a U.S. city. That's image number two. It's one that startles me that actually is will send chills down your spine. But then on the other hand, we have as much we have more intrigue in our other hand than there is red dust red poof dirt on Mars. I mean, we've got chat rooms and redirect websites where secret pictures were passed and then later denied. And we have other people in chat rooms calling people liars and the rest of it. And a lot of this done through the internet, and I'm very, very, very leery of the internet. Very leery. I love the internet. I have a particularly high-speed connection. Got about a T3 here, actually. So I dearly love it. We use the hell out of it. It's a useful tool, but it's also totally subject. You know, I saw something earlier on CNN that about 40-some percent of what's sent on the to anybody, the average person in email on the internet today is about 40% is spam. 40% is spam, and I can tell you personally because I recognize the viruses so easily that of the email I get every day, and that would be, you know, thousands of emails, two or three thousand typically, very typically. 10% of them are viruses. Ten fully, 10% of the emails I'm getting are viruses. Now I don't use a virus protection program. I occasionally scan with one. I don't need it. They're so recognizable. My beautiful white wife. Dot bat. Japanese girl versus Playboy. It goes on and on with EXEs, BATs, PIFs, every kind of imaginable access they can try to get to your machine to give you a virus. There's a million of them out there, and they're very easy to spot. The internet is just rife with people who are masquerading, people who are spoofing, people who are using computers to send out spam email. It's just a wreck, a disaster up there, and so you've got to measure that in your other hand as you listen to the history of this information. So far, you've got to put that into the equation. It's a pretty heavy weight, I would say. Well, all right, back to it we go. All right,
 
 [01:46:59] Richard C. Hoagland:  
 I want to bring the conversation back to something that approaches some science here,
@@ -2432,13 +2432,13 @@ Because I think we're focusing too narrowly on the. I mean, we all know that the
 Yep, yep.
 
 [01:47:12] Richard C. Hoagland:  
-That notwithstanding, the internal consistency of this data, and its match with a completely separate mission, mounted from halfway around the planet from the Soviet Union, over ten years ago, twelve years ago, and what they found with a similar instrument has got to be understood. When you look at the BBC coverage of the Phobos 2 mission to Mars,
+That notwithstanding, the internal consistency of this data, and its match with a completely separate mission, mounted from halfway around the planet from the Soviet Union, over 10 years ago, 12 years ago, and what they found with a similar instrument has got to be understood. When you look at the BBC coverage of the Phobos 2 mission to Mars,
 
 [01:47:41] Art Bell:  
 Right,
 
 [01:47:41] Richard C. Hoagland:  
-That was laid out in London at the Science Museum with a whole bunch of very prestigious Russian scientists that were allowed to come out to the West and lay out the data, yes, where it all disappeared, and I've got the videotape from that program. You see in their imagery essentially identical buried subterranean structures to what we're seeing on this data tonight. Now their camera was not as sophisticated because it was ten years ago or more.
+That was laid out in London at the Science Museum with a whole bunch of very prestigious Russian scientists that were allowed to come out to the West and lay out the data, yes, where it all disappeared, and I've got the videotape from that program. You see in their imagery essentially identical buried subterranean structures to what we're seeing on this data tonight. Now their camera was not as sophisticated because it was 10 years ago or more.
 
 [01:48:09] Art Bell:  
 Right.
@@ -2471,7 +2471,7 @@ Okay.
 In the near infrared, it's opaque. But when you get far out into the farther infrared, it opens up again because it's like the atmosphere.
 
 [01:49:48] Art Bell:  
-All right, thank you. I just needed to understand. Okay.
+All right, thank you. I just needed to understand that. Okay.
 
 [01:49:52] Richard C. Hoagland:  
 So you know, ice visually is transparent, isn't it? You can look through it.
@@ -2702,7 +2702,7 @@ Well, you have proposed a very reasonable idea here.
 Well, that someone wants your butt and that they're setting you up. Sure, it is.
 
 [01:57:26] Richard C. Hoagland:  
-Of course, it is. If people want to help us get to the bottom, give us some money so we can, in fact, afford to hire the best high tech investigators on the internet to get to the bottom of this. And all you do is send us a check to Enterprise Mission at PO Box 3550, Edgewood, New Mexico zero one five, and we can use the help. We are at the end of what we can do with the resources we have. We had major security problems in Enterprise last week. We had huge amounts of attacks. We need something like $6,000 worth of equipment just to maintain Enterprise in a secure way, so we can present the data which we give to the country for free. We don't charge for anything, Art.
+Of course, it is. If people want to help us get to the bottom, give us some money so we can, in fact, afford to hire the best high tech investigators on the internet to get to the bottom of this. And all you do is send us a check to Enterprise Mission at PO Box 3550, Edgewood, New Mexico 87015, and we can use the help. We are at the end of what we can do with the resources we have. We had major security problems in Enterprise last week. We had huge amounts of attacks. We need something like $6,000 worth of equipment just to maintain Enterprise in a secure way, so we can present the data which we give to the country for free. We don't charge for anything, Art.
 
 [01:58:08] Art Bell:  
 After they would give this to you, Richard, the eternal they. Why would they then bother to attack you? Cyber attacks of various sorts. Why bother?
@@ -2762,7 +2762,7 @@ So what astronomers have done over the years is they would take a very fine-grai
 I got shivers when I looked at it, Richard. It looks like a damn city.
 
 [02:02:31] Richard C. Hoagland:  
-It is a damn city. I will be. I'd be willing to bet that almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after twenty years, is the truth. And what we need to do is we need to do two, two or three things,
+It is a damn city. I will be. I'd be willing to bet that almost anything that this is real data, and all of this noise, all of this spaghetti, all of this stuff on the wall, is a desperate last minute effort, Art, to keep you and the people who are listening to us right now from really understanding that this, finally, after 20 years, is the truth. And what we need to do is we need to do two, two or three things,
 
 [02:02:59] Art Bell:  
 Richard. If BAMF gave you this data, then what's BAMF doing in there calling Keith a liar?
@@ -2828,7 +2828,7 @@ It's all about prediction. What really turned me on was when Ron and I were havi
 Yes.
 
 [02:10:59] Richard C. Hoagland:  
-And you look at the profile of this region. It looks, to the eye, in those images we've got-you know, 35A72, 70A13-all the usual suspects over the years-looks flat as Kansas, I was a pancake,
+And you look at the profile of this region. It looks, to the eye, in those images we've got-you know, 35A72, 70A13-all the usual suspects over the years-looks flat as Kansas, flat as a pancake.
 
 [02:11:16] Art Bell:  
 Yeah.
@@ -2837,7 +2837,7 @@ Yeah.
 In fact, it's not. In fact, if you look at that profile, it swings up and down, exceeding 3,000 feet, and there isn't a trace of this on the surface.
 
 [02:11:28] Art Bell:  
-Of evidence, it looks flat. Yep.
+Of evidence of this. It looks flat. Yep.
 
 [02:11:30] Richard C. Hoagland:  
 That means it's got to be dust of some depth overlying something else of some depth.
@@ -2861,7 +2861,7 @@ So then you're saying this is NASA. This is NASA data. This very dark blue purpl
 Yes, yes. All I did was to take it from their website.
 
 [02:12:13] Art Bell:  
-Excuse me, reflects 4,700 meters.
+Excuse me. It reflects 4,700 meters.
 
 [02:12:16] Richard C. Hoagland:  
 That's their measurements. All of that data on that image is their measurements.
@@ -2924,13 +2924,13 @@ The center-to-center spot size for the laser pinging is 330 meters.
 Okay. Yeah.
 
 [02:14:00] Richard C. Hoagland:  
-Three three zero.
+330.
 
 [02:14:01] Art Bell:  
 Yeah.
 
 [02:14:01] Richard C. Hoagland:  
-Interesting numbers, folks. The resolution of the THEMIS data is nominally 100 meters, so it's roughly three to one. Now, if I was taking a laser over New York in a helicopter, and I had some kind of lens where I made it very large, like it was several hundred feet wide.
+Interesting numbers, folks. The resolution of the THEMIS data is nominally 100 meters, so it's roughly 3 to 1. Now, if I was taking a laser over New York in a helicopter, and I had some kind of lens where I made it very large, like it was several hundred feet wide.
 
 [02:14:19] Art Bell:  
 Right.
@@ -2951,7 +2951,7 @@ Roads.
 Well, whatever's between the structures, we don't even know that this is like in L.A. I mean, think of this as a huge, multi-layered warren, where you would have crossways and you know, like there are malls now where you could live eternally inside a mall and never go outside. You know, you've got gardens, you've got restaurants, you've got libraries, you've got everything. You never have to go outside.
 
 [02:15:11] Art Bell:  
-That's modern America. You can go to a mall and go to a mall and live there.
+That's modern America. You can go to a mall and live there.
 
 [02:15:15] Richard C. Hoagland:  
 Yeah. Well, the question is, is are we only recapitulating what we used to do a long, long time ago on a planet far, far away?
@@ -2984,7 +2984,7 @@ You know we're going to figure it out. If people will help us, if they'll you kn
 I would like to know if it is a setup. I really would like to know who's setting you up.
 
 [02:16:10] Richard C. Hoagland:  
-We are going to find out. And twenty million people out there tonight, I'm sure, would like to know too. So if anybody thinks they could get away with this game, it will collapse of its own weight because somebody look, everybody on this planet who runs an exquisite hoax loves to have their fifteen minutes of fame. The fact that Mister Gorelick does not want to come on your show and basically say "gotcha" tells me he can't.
+We are going to find out. And 20 million people out there tonight, I'm sure, would like to know too. So if anybody thinks they could get away with this game, it will collapse of its own weight because somebody look, everybody on this planet who runs an exquisite hoax loves to have their fifteen minutes of fame. The fact that Mister Gorelick does not want to come on your show and basically say "gotcha" tells me he can't.
 
 [02:16:39] Art Bell:  
 And either that or.
@@ -3065,7 +3065,7 @@ Yeah.
 Do you know what the real BAMF? Who's by the way, his bio is on the web. Is involved in, among other things, what the Society for Creative Anachronisms.
 
 [02:18:53] Art Bell:  
-What you know what that is? The Society for Creative Anachronisms, like BAMF, right?
+What? Do you know what that is? The Society for Creative Anachronisms, like BAMF, right?
 
 [02:18:58] Richard C. Hoagland:  
 Society for Creative Anachronisms,
@@ -3125,13 +3125,13 @@ Well, now there's the problem. The minute I start putting three people on, I get
 After I had processed a few of them and asked about the blocks, and not gotten a satisfactory explanation, and went and did a little bit of further, you know, review into it, I decided, well, let me send this to Richard and see what he thinks about it. And
 
 [02:21:27] Art Bell:  
-Had you been in communication with Richard prior?
+Had you been in communication with Richard prior to?
 
 [02:21:29] Keith Laney:  
 No, no, no.
 
 [02:21:30] Art Bell:  
-No, so you never talked to Richard.
+No, so you never had talked to Richard?
 
 [02:21:32] Keith Laney:  
 I mean, I had shot. You know, I've been a member of Enterprise Mission Community for a long time, and yes, I found little weird things and said, hey, look at this, but you know, never really any real contact.
@@ -3275,10 +3275,10 @@ And they did not.
 They did not. They now have claimed. BAMF has claimed, Christensen has claimed, Saunders has claimed that they're not going to be able to publish it until October. My people, my sources are telling me that the reason they have delayed, Art, and this is extremely serious, flat-out conversation, the reason they're delaying is they are removing the offending artifacts from these images, even as we speak. If we don't get them, get them now,
 
 [02:33:27] Art Bell:  
-Richard, what do you think the odds are? Just asking here of getting somebody to officially come on from NASA and either step around these questions in such an obvious way that we know they're lying through their teeth, or tell you you're full of crap, or whatever it is they're going to do directly. I mean, it's a very serious issue. It's very serious. So, so why couldn't we get somebody from NASA? Why wouldn't that be a way to settle? Put him here on the air with you, Keith, and just go. And I look for it.
+Richard, what do you think the odds are? Just asking here of getting somebody to officially come on from NASA and either step around these questions in such an obvious way that we know they're lying through their teeth, or tell you you're full of crap, or whatever it is they're going to do directly. I mean, it's a very serious issue. It's very serious. So, so why couldn't we get somebody from NASA? Why wouldn't that be a way to settle it? Put him here on the air with you, Keith, and just go. And I look for it.
 
 [02:34:02] Richard C. Hoagland:  
-A friend of mine, you know, Gary Legere, who has a radio show on the weekends down in Florida, tried very hard to get BAMF to agree to be on his show with me.
+A friend of mine, you know, Gary Leggiere, who has a radio show on the weekends down in Florida, tried very hard to get BAMF to agree to be on his show with me.
 
 [02:34:12] Art Bell:  
 Yeah, but I don't want. I don't know about BAMF. I want an additional.
@@ -3302,16 +3302,16 @@ No, I know he is the man. He is listed in the PDF, which is the pre-mission
 As one who's processing
 
 [02:34:28] Richard C. Hoagland:  
-As one of the guys on
+As one of the guys on the internet.
 
 [02:34:30] Art Bell:  
-The internet. Okay, but if that's BAMF, that's my big jumping off point.
+Okay, but if that's BAMF, that's my big jumping off point.
 
 [02:34:37] Richard C. Hoagland:  
 You want to make a side bet, Art?
 
 [02:34:39] Art Bell:  
-You want to make a side bet?
+Do you want to make a side bet?
 
 [02:34:41] Richard C. Hoagland:  
 He is the guy. I know you have this suspicion of the internet, so do I. I'm the one that told you that anybody can be a dog on the internet, right, man?
@@ -3320,7 +3320,7 @@ He is the guy. I know you have this suspicion of the internet, so do I. I'm the 
 Yeah, Richard. But I've got lots of hard life lessons about the internet.
 
 [02:34:53] Richard C. Hoagland:  
-Well, so have I. But BAMF is the guy. He may try to hide tonight and claim that you know we're all having our last fifteen minutes and making accusations from the dark against Keith, who's simply doing his job. But he does not have the guts to stand up in front of twenty million people and basically say that on the air, does he?
+Well, so have I. But BAMF is the guy. He may try to hide tonight and claim that you know we're all having our last fifteen minutes and making accusations from the dark against Keith, who's simply doing his job. But he does not have the guts to stand up in front of 20 million people and basically say that on the air, does he?
 
 [02:35:09] Art Bell:  
 I don't know. Does that tell us? Let's find out.
@@ -3503,7 +3503,7 @@ With probably the knowledge,
 Art. Go back to the underlying thing.
 
 [02:42:36] Art Bell:  
-They hate you because they hate you because of your criticism over the years of NASA. Straight out,
+They hate you because of your criticism over the years of NASA. Straight out,
 
 [02:42:42] Richard C. Hoagland:  
 They hate me because NASA has been hiding things, and we are on the trail of figuring it out.
@@ -3518,7 +3518,7 @@ And if that has happened, we will figure that out too, will we not? Now, the imp
 Yes.
 
 [02:43:28] Richard C. Hoagland:  
-I discussed that with Ron two days ago, and as we were working through the physics of this, I said, "You know, Ron, I'm reaching a tentative conclusion that I think is going to knock your socks off. So you better sit down." And he says, " Okay." I said, "The only way I can see realistically for this to be what we're seeing in the daytime is if it's not just being warmed by the sun, but if it's intrinsically warm in and of itself. In other words, these things are warm under there. They have power flowing to them. The lights are still on.
+I discussed that with Ron two days ago, and as we were working through the physics of this, I said, "You know, Ron, I'm reaching a tentative conclusion that I think is going to knock your socks off. So you better sit down." And he says, "Okay." I said, "The only way I can see realistically for this to be what we're seeing in the daytime is if it's not just being warmed by the sun, but if it's intrinsically warm in and of itself. In other words, these things are warm under there. They have power flowing to them. The lights are still on."
 
 [02:44:05] Art Bell:  
 Well, there's a wild one.
@@ -3530,7 +3530,7 @@ Now, now, think of the next step.
 That could account for it.
 
 [02:44:10] Richard C. Hoagland:  
-Think of the next step because my Bush guy says you've got to get the nighttime infrared. If you do, it's game over. So I said to him two days ago, I said, "Have you been trying to tell me that this stuff still has power to it? That it's warm? Because any power ultimately degrades to heat, right? If I have a light bulb, a computer, anything, it degrades to heat. So if I take an infrared thermal image, I will get heat, particularly on Mars where it's damn cold. So he said, yeah.
+Think of the next step because my Bush guy says you've got to get the nighttime infrared. If you do, it's game over. So I said to him two days ago, I said, "Have you been trying to tell me that this stuff still has power to it? That it's warm? Because any power ultimately degrades to heat, right? If I have a light bulb, a computer, anything, it degrades to heat. So if I take an infrared thermal image, I will get heat, particularly on Mars where it's damn cold." So he said, yeah.
 
 [02:44:38] Art Bell:  
 So you're saying you might be seeing a living?
