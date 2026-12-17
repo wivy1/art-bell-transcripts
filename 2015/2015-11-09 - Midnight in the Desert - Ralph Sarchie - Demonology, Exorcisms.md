@@ -5,7 +5,7 @@
 **Topics:** Demonology, Exorcisms  
 
 [00:00:00] Art Bell:  
-I'm going to deal with something. I hope finally and forever more. You may remember the mouse in my studio that I called Abby Normal. Okay, I have had messages, emails, endless computer messages coming through the wormhole, and all of them seeing what ain't there. This is just-we live in an impossible time. When, if I offer you a ghost photograph or a UFO photograph, half of you will scream with some justification. Oh, it's blurry. Well, you know, if you're in the presence of a ghost or a UFO or whatever, generally, you're not in your normal senses, so you're moving around a little bit, right? And the other now, let's go to the exact opposite side. I never did get a picture of Abby normal, but people keep thinking I did. It's driving me nuts. Here is Tina, who has art. I just listened to the True Haunting show, and took a look at the photograph that you took trying to catch Abby. I zoomed the photo four hundred percent on my laptop, and there she is, hiding in the wires, toward the back of the device. You said you saw her on. Tina and everybody. That is not a mouse. That is what's called a ferrite. Abby had long since split. Now to take the mystery out of it, I have just taken a picture of the ferrite as it exists behind the equipment, immediately behind. A ferrite is a device used to block RF radio frequency signals from audio wires. That's what it is. Now, when you get to four hundred percent above zooming, I suppose it looks like anything you want it to look like eventually. But I put that up on Facebook so you can take a look. It is a very clear picture of a ferrite. Please stop telling me that's a mouse. All right. A police body camera recorded the father of a six-year-old autistic boy, autistic, with his hands up, posing no threat as police fired into the car, severely wounding the motorist, killing the son. I don't know how many bullets he caught; probably about five. Horrible. And I don't know what else you can say about that. There is they're out on a million dollars bond, or no, they're not out. I guess the bond was set at a million for each one of these cops. Looks like Sea World's going to end the orca shows. If you want to see the orcas in San Diego doing their thing, you better get it done, because the killer whale act is going away. Now they will continue to display them, but in their natural. I don't know how you say natural environment because a big tank, no matter how big the tank is, is not natural environment, but closer. Do you have a pot belly? Everybody with a pot belly, hold up your hand. Can be a bad thing, even if you are not considered to be overweight. New research suggests normal weight people, who carry their fat at their waistlines may be at a higher risk of death over the years than overweight or obese people, whose fat is well all over the place. You know, on their hips and their thighs, right? So, if you have a pot belly, prepare for the possibility of keeling over sooner. Now, one more item: Experts have been squashing the idea of the Kepler space telescope that it has discovered an alien megastructure near the star about fourteen hundred and eighty light years from Earth. Almost as soon as the original story raising the possibility appeared a few weeks ago. "Just because you don't understand what you're looking at doesn't mean it's aliens," chimed in ever so reasonable Neil deGrasse Tyson. Yeah, that's right. I talked to Neil. However, pointing radio telescopes at it has brought nothing. Now, I didn't expect it to bring anything. The chances of hearing an RF signal almost fifteen hundred light years away are slim and zero. I mean, I you know I talked to Seth about that. So the fact that they have not heard anything pointing at that star does not mean does not in any way take away from the interesting possibility that that is an alien megastructure. Not at all, in my opinion. So there you have it. But they didn't hear anything. No, hello Earth, are you there? That would have been said almost fifteen hundred years ago for us to hear it now. Pretty unlikely, I would say. All right, coming up, a retired New York PD sergeant. His name is Ralph Sarchie. Worked out of the forty-sixth precinct in New York South Bronx. That's got to be a rough one. However, in his other job, that he calls the work, CIA, right? No, investigating cases of demonic possession and assisting in the exorcisms of humanity's most ancient and most dangerous foes, tonight he will discuss his investigations into an inhuman evil that has never been explained, solved, or even understood. He has been schooled in the rituals of exorcism, and is an eyewitness to the reality of the demonic. Sarchie hosts, in fact, the new Destination America series, The Demon Files, which premiered November first. So, coming up in a few moments is Sergeant Sarchie, and actually, I'm going to ask him a completely unrelated question First, and I'll let him think about it during this break. And that is, since he was a sergeant, he was a cop. Why are people shooting each other? Cops shooting people shooting cops. We go. Prepare yourself. This should be pretty interesting. And I would like to welcome you, Sergeant Sarchie Ralph Sarchie, to Midnight in the Desert, which is the name of my new show here.
+I'm going to deal with something. I hope finally and forever more. You may remember the mouse in my studio that I called Abby Normal. Okay, I have had messages, emails, endless computer messages coming through the wormhole, and all of them seeing what ain't there. This is just-we live in an impossible time. When, if I offer you a ghost photograph or a UFO photograph, half of you will scream with some justification. Oh, it's blurry. Well, you know, if you're in the presence of a ghost or a UFO or whatever, generally, you're not in your normal senses, so you're moving around a little bit, right? And the other now, let's go to the exact opposite side. I never did get a picture of Abby normal, but people keep thinking I did. It's driving me nuts. Here is Tina, who has art. I just listened to the True Haunting show, and took a look at the photograph that you took trying to catch Abby. I zoomed the photo 400% on my laptop, and there she is, hiding in the wires, toward the back of the device. You said you saw her on. Tina and everybody. That is not a mouse. That is what's called a ferrite. Abby had long since split. Now to take the mystery out of it, I have just taken a picture of the ferrite as it exists behind the equipment, immediately behind. A ferrite is a device used to block RF radio frequency signals from audio wires. That's what it is. Now, when you get to 400% above zooming, I suppose it looks like anything you want it to look like eventually. But I put that up on Facebook so you can take a look. It is a very clear picture of a ferrite. Please stop telling me that's a mouse. All right. A police body camera recorded the father of a six-year-old autistic boy, autistic, with his hands up, posing no threat as police fired into the car, severely wounding the motorist, killing the son. I don't know how many bullets he caught; probably about five. Horrible. And I don't know what else you can say about that. There is they're out on a million dollars bond, or no, they're not out. I guess the bond was set at a million for each one of these cops. Looks like Sea World's going to end the orca shows. If you want to see the orcas in San Diego doing their thing, you better get it done, because the killer whale act is going away. Now they will continue to display them, but in their natural. I don't know how you say natural environment because a big tank, no matter how big the tank is, is not natural environment, but closer. Do you have a pot belly? Everybody with a pot belly, hold up your hand. Can be a bad thing, even if you are not considered to be overweight. New research suggests normal weight people, who carry their fat at their waistlines may be at a higher risk of death over the years than overweight or obese people, whose fat is well all over the place. You know, on their hips and their thighs, right? So, if you have a pot belly, prepare for the possibility of keeling over sooner. Now, one more item: Experts have been squashing the idea of the Kepler space telescope that it has discovered an alien megastructure near the star about 1,480 light years from Earth. Almost as soon as the original story raising the possibility appeared a few weeks ago. "Just because you don't understand what you're looking at doesn't mean it's aliens," chimed in ever so reasonable Neil deGrasse Tyson. Yeah, that's right. I talked to Neil. However, pointing radio telescopes at it has brought nothing. Now, I didn't expect it to bring anything. The chances of hearing an RF signal almost 1,500 light years away are slim and zero. I mean, I you know I talked to Seth about that. So the fact that they have not heard anything pointing at that star does not mean does not in any way take away from the interesting possibility that that is an alien megastructure. Not at all, in my opinion. So there you have it. But they didn't hear anything. No, hello Earth, are you there? That would have been said almost 1,500 years ago for us to hear it now. Pretty unlikely, I would say. All right, coming up, a retired New York PD sergeant. His name is Ralph Sarchie. Worked out of the 46th Precinct in New York South Bronx. That's got to be a rough one. However, in his other job, that he calls the work, CIA, right? No, investigating cases of demonic possession and assisting in the exorcisms of humanity's most ancient and most dangerous foes, tonight he will discuss his investigations into an inhuman evil that has never been explained, solved, or even understood. He has been schooled in the rituals of exorcism, and is an eyewitness to the reality of the demonic. Sarchie hosts, in fact, the new Destination America series, The Demon Files, which premiered November 1st. So, coming up in a few moments is Sergeant Sarchie, and actually, I'm going to ask him a completely unrelated question First, and I'll let him think about it during this break. And that is, since he was a sergeant, he was a cop. Why are people shooting each other? Cops shooting people shooting cops. We go. Prepare yourself. This should be pretty interesting. And I would like to welcome you, Sergeant Sarchie Ralph Sarchie, to Midnight in the Desert, which is the name of my new show here.
 
 [00:07:15] Ralph Sarchie:  
 Well, thank you, Art. I really appreciate it. And please call me Ralph. I've been retired for eleven years now.
@@ -62,7 +62,7 @@ Those are the only two levels that I know of. Oh, I don't know of any other leve
 Is that the way you did your job as a cop?
 
 [00:12:11] Ralph Sarchie:  
-No, no, that was the total opposite of the spectrum. You know, I worked in the four six precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent ten years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
+No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent ten years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
 
 [00:12:54] Art Bell:  
 I completely understand. I you know, I did a lot of I did a lot of ride-alongs. I was a police dispatcher in Monterey, California. So all my friends were cops. All my other friends stopped being my friends. And so I know of what you speak. And I don't know, you know, if you had the right intentions, no matter what you had to do, probably you'll make the level you want.
@@ -80,7 +80,7 @@ Well, you know, most people go off of the movie. You know, when they try to figu
 How did you get shot?
 
 [00:15:32] Ralph Sarchie:  
-Well, I was off duty, and I saw some guy running from a location. I live right across street from stores, you know, and I knew all the merchants in the neighborhood, and there was a group a family of people from Pakistan who opened up a store, and the people in the neighborhood were always messing with them, you know. And I saw somebody running across the street, and he was dropping objects. And when I called out to him and told him, " Hey, you dropped something," he ignored me. He kept running, so I knew something was wrong. I chased him and I caught him, and he appeared to give up. And I took my eyes off of him, and I had my gun in a shoulder holster. And when I was putting the strap on the holster, I took my hand off the weapon, and he grabbed it.
+Well, I was off duty, and I saw some guy running from a location. I live right across street from stores, you know, and I knew all the merchants in the neighborhood, and there was a group a family of people from Pakistan who opened up a store, and the people in the neighborhood were always messing with them, you know. And I saw somebody running across the street, and he was dropping objects. And when I called out to him and told him, "Hey, you dropped something," he ignored me. He kept running, so I knew something was wrong. I chased him and I caught him, and he appeared to give up. And I took my eyes off of him, and I had my gun in a shoulder holster. And when I was putting the strap on the holster, I took my hand off the weapon, and he grabbed it.
 
 [00:16:27] Art Bell:  
 Oh God!
@@ -113,10 +113,10 @@ Yeah.
 And you might not be able to hold on to it at that point. You know, if you actually do feel it, like I said, you sort of lose a lot of different senses, and you know certain senses only come into play. You know, during a life and death struggle.
 
 [00:18:20] Art Bell:  
-Okay, well, here's two things we could look at, Ralph, and I'd love your opinion about which is true, and that is that when you and I were young, there wasn't much senseless killing either by the police of people or people of the police. There just wasn't much. You know, people didn't walk up to a cop and assassinate him. It just was so rare as to not happen. I guess we had the Black Panthers stuff like that, but nothing like we've got today. So you could either say, " Look, there's just more coverage of it. We've got these 24-hour networks, so we see this stuff," or something has changed in society.
+Okay, well, here's two things we could look at, Ralph, and I'd love your opinion about which is true, and that is that when you and I were young, there wasn't much senseless killing either by the police of people or people of the police. There just wasn't much. You know, people didn't walk up to a cop and assassinate him. It just was so rare as to not happen. I guess we had the Black Panthers stuff like that, but nothing like we've got today. So you could either say, "Look, there's just more coverage of it. We've got these 24-hour networks, so we see this stuff," or something has changed in society.
 
 [00:19:01] Ralph Sarchie:  
-Well, just for the record, I'm still young, so that's the way I look at it. But I'm just kidding; I'm joking. But no, things have definitely changed, without a doubt, from the time that I was a kid to the time that I was a cop to the times that we're living in now. And we're only talking about the way I look at is about a four-year span before everything just rapidly went right downhill.
+Well, just for the record, I'm still young, so that's the way I look at it. But I'm just kidding; I'm joking. But no, things have definitely changed, without a doubt, from the time that I was a kid to the time that I was a cop to the times that we're living in now. And we're only talking about the way I look at it is about a four-year span before everything just rapidly went right downhill.
 
 [00:19:28] Art Bell:  
 Well, I recall talking to Father Martin all those years ago now, Ralph, and he was saying that there was hundreds of percent of increase in demonic activity in New York, particularly because that was his area, and that it was on the increase, and perhaps it's been increasing ever since he made that statement. I'm sure he told you the same thing.
@@ -143,13 +143,13 @@ Yeah. So you think that one world religion could be the devil?
 Well, yeah, I would lean towards that because it's opposite of what Jesus Christ has instituted on this earth for us as His children.
 
 [00:23:20] Art Bell:  
-Right. Well, he's got a long way to go to catch up to the Catholic Church, unless you think the Church might be hostage to the devil, and we'll pick up on that in a moment. We're at a break, Sargent. Hold on. Sorry, Ralph. Hold on. This is going to be an interesting interview. I suggest you prepare yourself.
+Right. Well, he's got a long way to go to catch up to the Catholic Church, unless you think the Church might be hostage to the devil, and we'll pick up on that in a moment. We're at a break, Sergeant. Hold on. Sorry, Ralph. Hold on. This is going to be an interesting interview. I suggest you prepare yourself.
 
 [00:23:43] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. A gunman in Jordan has killed at least five people, including two Americans, at a police training site on Monday, according to the Associated Press. Two of those who were killed are alleged to be government employees. While details remain unclear, U.S. officials are still working to determine what happened and how many were killed. President Obama said that the attacker was wearing a military uniform and killed two or three Americans, although the State Department puts the figure at two. The U.S. Embassy in Oman said two Americans injured in the attack were also U.S. government workers. All were part of a State Department police training program, said a U.S. official who wasn't authorized to speak publicly on the matter and demanded anonymity. Condemning the incident, the U.S. Embassy said that it was premature to speculate on motive. Arizona lawmakers who had hoped to build miles of fencing along the border with Mexico using millions of dollars in private donations are instead directing the money to buy equipment for a border sheriff's office, after the state received just a fraction of the donations needed, the decision Monday by the legislature's border security advisory committee came without a mention of the original intent of the donations to build a fence along the border. Republican backers of the 2011 legislation hoped for as much as fifty million dollars in private money for the project, which called for building 15-foot fences at busy border crossing points, then erecting other fences along miles of the state's nearly 200-mile border that had no federal fences. Instead, the state only received about two hundred and sixty-five thousand dollars. Over the weekend, a number of listeners wrote in to let us know about an event that had happened on Saturday, witnessed by thousands in the southwestern skies, which coincided with a torrid meteor shower. Only this time, it wasn't a meteor, fooling at least one local astronomer in the Phoenix area. The massive blue light seen streaking across the night sky on Saturday has been claimed by the U.S. Navy. The reported culprit: an unarmed Trident II D5 test missile fired off the coast of Malibu, according to the L.A. Times. John Daniels, a public affairs officer for the Navy's Strategic Systems Programs, the tests Saturday and others scheduled are classified and thus not announced in advance. Although notice was given to aviation officials and sailors in the area, it did not detail the exact time or location of the launch. The U.S. Navy is said to have launched a second and final test missile Monday afternoon during daylight hours. Daniels also told the L.A. Times, " It's important that we test these missiles for our national security. We don't announce future launches, but this is it for any time soon." According to a military analyst, the Trident II missile is said to be a key piece in the U.S.'s ability to deter a nuclear attack. This has been Amy Martin for Dark Matter Network News.
+Dark Matter Network News. This is Amy Martin. A gunman in Jordan has killed at least five people, including two Americans, at a police training site on Monday, according to the Associated Press. Two of those who were killed are alleged to be government employees. While details remain unclear, U.S. officials are still working to determine what happened and how many were killed. President Obama said that the attacker was wearing a military uniform and killed two or three Americans, although the State Department puts the figure at two. The U.S. Embassy in Oman said two Americans injured in the attack were also U.S. government workers. All were part of a State Department police training program, said a U.S. official who wasn't authorized to speak publicly on the matter and demanded anonymity. Condemning the incident, the U.S. Embassy said that it was premature to speculate on motive. Arizona lawmakers who had hoped to build miles of fencing along the border with Mexico using millions of dollars in private donations are instead directing the money to buy equipment for a border sheriff's office, after the state received just a fraction of the donations needed, the decision Monday by the legislature's border security advisory committee came without a mention of the original intent of the donations to build a fence along the border. Republican backers of the 2011 legislation hoped for as much as fifty million dollars in private money for the project, which called for building 15-foot fences at busy border crossing points, then erecting other fences along miles of the state's nearly 200-mile border that had no federal fences. Instead, the state only received about two hundred and sixty-five thousand dollars. Over the weekend, a number of listeners wrote in to let us know about an event that had happened on Saturday, witnessed by thousands in the southwestern skies, which coincided with a torrid meteor shower. Only this time, it wasn't a meteor, fooling at least one local astronomer in the Phoenix area. The massive blue light seen streaking across the night sky on Saturday has been claimed by the U.S. Navy. The reported culprit: an unarmed Trident II D5 test missile fired off the coast of Malibu, according to the L.A. Times. John Daniels, a public affairs officer for the Navy's Strategic Systems Programs, the tests Saturday and others scheduled are classified and thus not announced in advance. Although notice was given to aviation officials and sailors in the area, it did not detail the exact time or location of the launch. The U.S. Navy is said to have launched a second and final test missile Monday afternoon during daylight hours. Daniels also told the L.A. Times, "It's important that we test these missiles for our national security. We don't announce future launches, but this is it for any time soon." According to a military analyst, the Trident II missile is said to be a key piece in the U.S.'s ability to deter a nuclear attack. This has been Amy Martin for Dark Matter Network News.
 
 [00:26:43] Art Bell:  
-It's always midnight when we're on the air somewhere. Hi, everybody. I'm Art Bell. My guest is Ralph Sarchie, retired New York PD sergeant, worked out of the 46th precinct in New York's South Bronx. And more, but he's not here talking about police work, except as I have sort of asked that he do. Joe wormholes me the following: Hello, Art. Would you like to comment on the alleged missile test, as claimed by the Navy, seen this past Saturday all over California and other states? Smells like a big cover-up from what you can see on the videos posted all over YouTube. Well, Joe, I think it was exactly what they said. There was a notice to airmen that went out before the test. They didn't make it public because it was classified. It was a Trident. In other words, it was a missile launched from a submarine, And Joe, just so you know, I think it was intended to be seen not so much by everybody here on the West Coast who thought, " Oh, cool, look at that," as much as it was meant to be seen by a Russia by Putin. I hope you got lots pictures of that. You know, they're really acting out an awful lot in Russia right now, and they're beginning to act like the old Soviet Union as much as they are our new buddies, Russia. So I think that Trident launch, and there was another one, by the way, earlier yesterday, as well. So I think we're launching these as sort of a okay, take a look. See, this is what we don't want. Anyway, Ralph, welcome back. And you know, I made a crack going into that break about the church being hostage to the devil. Of course, that's a title of one of Malachi's books. But you know, it's got a. I've got to ask you: Do you share the view with Malachi that the church had an increasing influence, a demonic influence? And I have no idea how far it's gone by now. Since that time, we went through a terrible period with the church, you know, with priests and molestations and all the rest of it. So, what's your view?
+It's always midnight when we're on the air somewhere. Hi, everybody. I'm Art Bell. My guest is Ralph Sarchie, retired New York PD sergeant, worked out of the 46th Precinct in New York's South Bronx. And more, but he's not here talking about police work, except as I have sort of asked that he do. Joe wormholes me the following: Hello, Art. Would you like to comment on the alleged missile test, as claimed by the Navy, seen this past Saturday all over California and other states? Smells like a big cover-up from what you can see on the videos posted all over YouTube. Well, Joe, I think it was exactly what they said. There was a notice to airmen that went out before the test. They didn't make it public because it was classified. It was a Trident. In other words, it was a missile launched from a submarine, And Joe, just so you know, I think it was intended to be seen not so much by everybody here on the West Coast who thought, "Oh, cool, look at that," as much as it was meant to be seen by a Russia by Putin. I hope you got lots of pictures of that. You know, they're really acting out an awful lot in Russia right now, and they're beginning to act like the old Soviet Union as much as they are our new buddies, Russia. So I think that Trident launch, and there was another one, by the way, earlier yesterday, as well. So I think we're launching these as sort of a okay, take a look. See, this is what we don't want. Anyway, Ralph, welcome back. And you know, I made a crack going into that break about the church being hostage to the devil. Of course, that's a title of one of Malachi's books. But you know, it's got a. I've got to ask you: Do you share the view with Malachi that the church had an increasing influence, a demonic influence? And I have no idea how far it's gone by now. Since that time, we went through a terrible period with the church, you know, with priests and molestations and all the rest of it. So, what's your view?
 
 [00:29:14] Ralph Sarchie:  
 Well, there isn't very much that I don't agree with Father Martin on, you know, and I agree with him because he's presented his case very well to me, you know, and the rest of the world, as far as I'm concerned. And you know, we do know that the smoke of Satan has entered the cracks of the church, but even still, Jesus tells us, even through Scripture, that the church, the gates of hell shall not prevail against her. So you know, I live life in all optimism. I try to at least, you know, and you know, I see what's happening, and it's not a surprise to me. I just the only surprise to me is that it's happening sooner than I can have ever imagined.
@@ -206,7 +206,7 @@ Well, we have signs that were given from the Roman ritual, which is the prayer b
 Right.
 
 [00:34:33] Ralph Sarchie:  
-Meaning, they would speak a language that they have no way of knowing. And a very strong aversion to anything holy, like Jesus or the Blessed Mother. But in these days, that's that that that alone, I you know couldn't be used because it's such an aversion to Jesus and his mother. By people that aren't in fact possessed, they might be influenced, but they're not possessed. They just don't like Jesus.
+Meaning, they would speak a language that they have no way of knowing. And a very strong aversion to anything holy, like Jesus or the Blessed Mother. But in these days, that's-that alone, I you know couldn't be used because it's such an aversion to Jesus and his mother. By people that aren't in fact possessed, they might be influenced, but they're not possessed. They just don't like Jesus.
 
 [00:35:03] Art Bell:  
 But speaking in, I don't know, Aramaic or something, might be a pretty big sign.
@@ -224,7 +224,7 @@ During the exorcism, this eight-year-old little child spoke fluent Latin, and al
 Okay.
 
 [00:37:17] Ralph Sarchie:  
-In the traditional Catholic Church, the children, the mass is is is in Latin. So the children that attend the school, they know the responses in Latin from a young age, because it's taught. So that would be one of the signs that we would be looking for. There's really no way that this eight-year-old can actually speak fluent Latin in that manner.
+In the traditional Catholic Church, the children, the mass is in Latin. So the children that attend the school, they know the responses in Latin from a young age, because it's taught. So that would be one of the signs that we would be looking for. There's really no way that this eight-year-old can actually speak fluent Latin in that manner.
 
 [00:37:45] Art Bell:  
 How did that case resolve?
@@ -236,13 +236,13 @@ Well, you know, once it was actually passed on to the archdiocese of where this 
 Okay.
 
 [00:37:59] Ralph Sarchie:  
-I just I was asked to assisted it. That's it. A lot of times I get a phone call and say, " Be at such a location. You're assisting at. We, you know, we need you to assist." And I would show. I would ask, " How many do we need?" And they'd tell me how many people they wanted, and I'd get them, and we'd go.
+I just-I was asked to assist at it. That's it. A lot of times I get a phone call and say, "Be at such a location. You're assisting at. We, you know, we need you to assist." And I would show. I would ask, "How many do we need?" And they'd tell me how many people they wanted, and I'd get them, and we'd go.
 
 [00:38:15] Art Bell:  
 The way you said what you said, sort of tipped me off that you know maybe Father Martin was preparing you for a time when he thought he might be gone. Do you think that could be?
 
 [00:38:32] Ralph Sarchie:  
-Well, Father Martin said a lot of things to me that didn't make sense to me at the time, and they're making sense now. So, you know, Father Martin dealt with a lot of people, and you know, he, I'm sure that each person that he spoke to, you know, there was something that was needed to be done, and he would have certain insights those things, but he never really gave too much information on it. And
+Well, Father Martin said a lot of things to me that didn't make sense to me at the time, and they're making sense now. So, you know, Father Martin dealt with a lot of people, and you know, he, I'm sure that each person that he spoke to, you know, there was something that was needed to be done, and he would have certain insights to those things, but he never really gave too much information on it. And
 
 [00:39:08] Art Bell:  
 Well, I say this because it sounds like he was preparing you to continue some aspect of his work, Ralph. Frankly, it does sound that way.
@@ -272,7 +272,7 @@ Yes.
 Yeah, I'm going to be in that as well.
 
 [00:40:23] Ralph Sarchie:  
-Irish. I yes yes yes I know that and I spoke to Marty Stalker and actually, the day before he was coming out to interview you, I had called him and I says, " Hey, you need to find Art Bell and speak to him." And he says, " We're interviewing him tomorrow." So you know, I know Marty did his homework.
+Irish. I yes yes yes I know that and I spoke to Marty Stalker and actually, the day before he was coming out to interview you, I had called him and I says, "Hey, you need to find Art Bell and speak to him." And he says, "We're interviewing him tomorrow." So you know, I know Marty did his homework.
 
 [00:40:46] Art Bell:  
 Oh, he did his homework. Trust me, he did it. His questions definitely proved that. Anyway, again, could it be we're we are closing in on the end times? I mean, as you look around the world, not just the U.S. but the world, there's just plain evil out there. I mean, you look at these ISIS people, the ones that might have just brought down this airliner, and the very center of their ideology, the very center of what they want, Ralph, is the end times.
@@ -293,13 +293,13 @@ Definitely,
 I would have to say that. Okay, so if you're martyred for God, and you receive the first level, well, on the flip side of the coin is if you take somebody's life. Well, guess what? You got the front row seat in hell, and I would correlate it that way, you know. And then you look at the second level is chastity. Well, the sins of the flesh would be the next sin on that list, and from what I know from Scripture and what the visionaries have said, the doctors of the church is that the sins of the flesh are probably what's going to be the most crowded level.
 
 [00:45:21] Art Bell:  
-Figures
+Figures.
 
 [00:45:21] Ralph Sarchie:  
 Is in that area because the sins that are connected with you know sins of the flesh, the passions of our Lord Jesus Christ was the scourging of his flesh, and I'm sure that Father Martin spoke to you about the Roman flagrum, you know how they went about their torturous deeds of scourging a human being. Yes. Well, you know, get yourself a little twig or a rope and try to hit yourself on the back. See how painful that is.
 
 [00:45:57] Art Bell:  
-All right, Ralph, hold on. It's going to be rough stuff, folks. So a little warning to you. If this sort of thing scares you might want to tune out. I get these messages from the wormhole as we go along with a guest, and here's a kind of a negative one. Patricia of Oakland says, " Your guest's understanding of good and evil is that of a child." No, not of a child. Of a, I would guess, conservative Catholic, much as Father Malachi Martin was not a child's version of good and evil, but I get it. I so totally get it. So we were talking about the two levels of a good and evil, and of evil, taking of life would be at the top of the list. Now, just to clarify for me, Ralph, if let's suppose that incident with the gun, the guy who shot you had turned out differently, and you to protect your own life-I mean, if he, you know, you'd somehow got the gun back and he'd yanked out a knife and he was charging you and you shot him-that would be, of course, the taking of a life. So So does that still get you to the same level, or is there some consideration for self-defense?
+All right, Ralph, hold on. It's going to be rough stuff, folks. So a little warning to you. If this sort of thing scares you might want to tune out. I get these messages from the wormhole as we go along with a guest, and here's a kind of a negative one. Patricia of Oakland says, "Your guest's understanding of good and evil is that of a child." No, not of a child. Of a, I would guess, conservative Catholic, much as Father Malachi Martin was not a child's version of good and evil, but I get it. I so totally get it. So we were talking about the two levels of a good and evil, and of evil, taking of life would be at the top of the list. Now, just to clarify for me, Ralph, if let's suppose that incident with the gun, the guy who shot you had turned out differently, and you to protect your own life-I mean, if he, you know, you'd somehow got the gun back and he'd yanked out a knife and he was charging you and you shot him-that would be, of course, the taking of a life. So So does that still get you to the same level, or is there some consideration for self-defense?
 
 [00:47:21] Ralph Sarchie:  
 Well, yeah, it's an unjustifiable. I said taking of an innocent life.
@@ -350,10 +350,10 @@ Well, according to my beliefs, there is no pain, there is no suffering, there is
 I hope that's right.
 
 [00:49:51] Ralph Sarchie:  
-I crave that. I really do crave that. I crave that for this world. I'm not going to be able to do it, and you know, the only one that could have done it failed, and he's much more greater than I can ever be. But I can still try to help individuals as much as I can, and
+I crave that. I really do crave that. I crave that for this world. I'm not going to be able to do it, and you know, the only one that could have done it failed, and he's much more greater than I can ever be. But I can still try to help individuals as much as I can, and I do.
 
 [00:50:09] Art Bell:  
-I do. And that is what you do. You certainly believe that possession is real. That a person can be possessed. Obviously, we've talked about that now, and we've also talked about the signs of a legitimate possession, as in talking in a language you couldn't possibly know. Another thing that Father Martin talked about that never will leave me for the rest of my life is the perfect possession discussion. Father Martin said he could walk by somebody on the streets of New York, and he could just look at them in the eyes, and he could tell that they were perfectly possessed, that they had made their deal for whatever with the devil, essentially, and whether it was for a woman, a man, a job, fame, fortune, whatever it is they wanted, they made that deal, and there they are walking along the street, perfectly possessed, right?
+And that is what you do. You certainly believe that possession is real. That a person can be possessed. Obviously, we've talked about that now, and we've also talked about the signs of a legitimate possession, as in talking in a language you couldn't possibly know. Another thing that Father Martin talked about that never will leave me for the rest of my life is the perfect possession discussion. Father Martin said he could walk by somebody on the streets of New York, and he could just look at them in the eyes, and he could tell that they were perfectly possessed, that they had made their deal for whatever with the devil, essentially, and whether it was for a woman, a man, a job, fame, fortune, whatever it is they wanted, they made that deal, and there they are walking along the street, perfectly possessed, right?
 
 [00:51:15] Ralph Sarchie:  
 Well, you know, I can't do that. That's why I laugh when you say that I'm replacing him because.
@@ -401,19 +401,19 @@ What would they be?
 The first stage would be the infestation. That's the external phenomenon happening at a location, right? And then the next stage is a two-part stage. It's an oppression and an obsession stage. One is an external attack. One is an internal attack. The oppression is basically we consider oppression being infestation on steroids. Things are completely out of control in the house externally, but at the same time, there's usually a lot of influence, a lot of internalized attacks from the demonic to push people further into sin, further away from God, which leads into the third stage of possession. But there are demonic possession, which is pretty self-explanatory. But there are two other stages that are also involved. The initial stage would be an invitation. There needs to be some form of an invitation in order to bring that demon or allow that demon to enter into our plane of existence and actually manipulate our physical environment.
 
 [00:54:04] Art Bell:  
-Okay, well that that would seem to run contrary to what you said earlier about the five year old. Remember the five year old?
+Okay, well that that would seem to run contrary to what you said earlier about the five-year-old. Remember the five-year-old?
 
 [00:54:12] Ralph Sarchie:  
-You well, no. You see, it was a four year old and four
+You well, no. You see, it was a four-year-old and-
 
 [00:54:15] Art Bell:  
-Year old. Whatever.
+Four-year-old. Whatever.
 
 [00:54:16] Ralph Sarchie:  
-Continue. What I'm
+Continue.
 
 [00:54:18] Art Bell:  
-Saying is that you suggested to me that it was something done by the parents of that child.
+What I'm saying is that you suggested to me that it was something done by the parents of that child.
 
 [00:54:27] Ralph Sarchie:  
 Well, no, we got information about a family member, and I know you're familiar with this because you spoke to Father Martin about it. It was a family member that had created this invitation, which in fact opened that child up to possession. These stages, even though we have these stages, some of them can be skipped, just like the stages of exorcism. You know, we might not get an infestation. We might go right into a possession, or we might go into right into an obsession or an oppression.
@@ -476,7 +476,7 @@ Yes.
 Have you ever seen an example of that?
 
 [01:02:19] Ralph Sarchie:  
-Pretty much, I would say that most of my cases, the vast majority of my cases, I would hear somewhere along the line, " I never believed in this stuff." I don't believe in the devil, Ralph. I don't believe in the devil, Mister Sarchie. But you know, I believe in him now. I've heard that countless times while I'm sitting in a stranger's home, listening to what they're telling me. I don't go around knocking on people's doors and saying, " Hey, you got a demon in there? Let me in. I'll help you out." These people come to me,
+Pretty much, I would say that most of my cases, the vast majority of my cases, I would hear somewhere along the line, "I never believed in this stuff." I don't believe in the devil, Ralph. I don't believe in the devil, Mister Sarchie. But you know, I believe in him now. I've heard that countless times while I'm sitting in a stranger's home, listening to what they're telling me. I don't go around knocking on people's doors and saying, "Hey, you got a demon in there? Let me in. I'll help you out." These people come to me,
 
 [01:02:54] Art Bell:  
 Right? How far can how far Ralph, can you go with people? I mean, if Mom calls you and she's got a son who's, I mean, clearly possessed. What can you do? You can begin to collect evidence, I guess. You can, you have the right contacts. How do you proceed?
@@ -488,7 +488,7 @@ Well, the first thing I would do is I would have to speak to Junior. Right. You 
 Oh yes.
 
 [01:04:03] Ralph Sarchie:  
-So I'm going to need to have that person say to me, you know, because listen, people who are possessed by a demonic spirit are not possessed 24 hours a day, seven days a week. They have lucid moments where they are functioning. It's difficult for them, and that is the time frame that they can reach out for help. And that's when I need them to say to me, " Listen, I need this help. I really do need help and I want it, and then I'm ready to go to the center of hell to help that person out, as long as they say to me, listen, I need and I want your help, and you know what, I know that I have to accept God and I know I have to have a relationship with Him. There isn't anything that I wouldn't do to help that person at that point.
+So I'm going to need to have that person say to me, you know, because listen, people who are possessed by a demonic spirit are not possessed 24 hours a day, seven days a week. They have lucid moments where they are functioning. It's difficult for them, and that is the time frame that they can reach out for help. And that's when I need them to say to me, "Listen, I need this help. I really do need help and I want it." And then I'm ready to go to the center of hell to help that person out, as long as they say to me, "Listen, I need and I want your help, and you know what, I know that I have to accept God and I know I have to have a relationship with Him." There isn't anything that I wouldn't do to help that person at that point.
 
 [01:04:51] Art Bell:  
 Okay,
@@ -506,7 +506,7 @@ Yeah, yeah, I've had that experience before. I was on the phone for about an hou
 Right.
 
 [01:05:18] Ralph Sarchie:  
-He got me so angry because of he was ripping my faith apart. And at that point, you know, I was no longer a demonologist. I was a cop, and I was ready to pound this guy into the ground. You know, and I totally got played completely. So I call my partner up at the time, Joe Forrester, and he goes, " Ralph, don't you realize you were talking to the demon?" And I'm like, " Oh my God, how stupid am I?" You know. But I learned from it, and you know, that's how it is. That's how it's done.
+He got me so angry because of he was ripping my faith apart. And at that point, you know, I was no longer a demonologist. I was a cop, and I was ready to pound this guy into the ground. You know, and I totally got played completely. So I call my partner up at the time, Joe Forrester, and he goes, "Ralph, don't you realize you were talking to the demon?" And I'm like, "Oh my God, how stupid am I?" You know. But I learned from it, and you know, that's how it is. That's how it's done.
 
 [01:05:52] Art Bell:  
 So your partner, believe as you do.
@@ -560,10 +560,10 @@ I don't understand that myself, and I understand you perfectly with what you're 
 Oh boy, I'm trying to figure that one out myself.
 
 [01:10:43] Ralph Sarchie:  
-Wouldn't that be the same type of person who would say to the devil, " Hey, listen, possess me. I want the power. I want the money." You know, I speak to a lot of people, and a lot of them are not exactly what you would consider somebody that I would go out and sit and have a beer with. You could say that they are my enemy because of who they worship. And basically, they say that they know that the devil. At a certain point, they find out that the devil is in fact a liar. He's not going to give you anything except for what he's giving you right now, and that's usually money, sex, drugs, and power. And that satisfies the narcissist. It's here, it's now. I want it, and I don't give a damn who I got a crush, and they don't even give a damn where their soul ends up at the end. But they're going to worry about it when they do take their last breath, because then they're going to realize what they did, and it's going to be too late.
+Wouldn't that be the same type of person who would say to the devil, "Hey, listen, possess me. I want the power. I want the money." You know, I speak to a lot of people, and a lot of them are not exactly what you would consider somebody that I would go out and sit and have a beer with. You could say that they are my enemy because of who they worship. And basically, they say that they know that the devil. At a certain point, they find out that the devil is in fact a liar. He's not going to give you anything except for what he's giving you right now, and that's usually money, sex, drugs, and power. And that satisfies the narcissist. It's here, it's now. I want it, and I don't give a damn who I got a crush, and they don't even give a damn where their soul ends up at the end. But they're going to worry about it when they do take their last breath, because then they're going to realize what they did, and it's going to be too late.
 
 [01:11:52] Art Bell:  
-I interviewed somebody you'd be quite surprised about. Her name is Blanche Barton, and she's like the high priestess of the Church of Satan. And you know, Ralph, I thought it would be a really scary interview. I mean, I was waiting for rattling chains and all the rest of it. Well, you know what I got instead? I got this wonderful, articulate, sweet-sounding woman who was telling me how wonderful her faith in her church was in just the nicest way you can imagine. It was not scary. It was like the sweetest invitation you've ever heard in your whole life, and the audience said, " Oh, that wasn't scary." But then a day later, when I reviewed the program and I listened to what she said and the way she said it scared the hell out of me. Frankly,
+I interviewed somebody you'd be quite surprised about. Her name is Blanche Barton, and she's like the high priestess of the Church of Satan. And you know, Ralph, I thought it would be a really scary interview. I mean, I was waiting for rattling chains and all the rest of it. Well, you know what I got instead? I got this wonderful, articulate, sweet-sounding woman who was telling me how wonderful her faith in her church was in just the nicest way you can imagine. It was not scary. It was like the sweetest invitation you've ever heard in your whole life, and the audience said, "Oh, that wasn't scary." But then a day later, when I reviewed the program and I listened to what she said and the way she said it scared the hell out of me. Frankly,
 
 [01:13:04] Ralph Sarchie:  
 Well, you know the way I look at it. When I go to my church, it's beautiful and it's not scary.
@@ -581,7 +581,7 @@ All right, Ralph, hold on. What we're going to do? Sit tight, Ralph. We're going
 Dark Matter Network News. This is Amy Martin. An alligator dubbed Godzilla, who tips the scales at more than eight hundred pounds, is being taken to a gator reserve to live out its days after being found wandering outside a Houston area shopping center. Godzilla was discovered Saturday by people arriving for work. It's believed that he wandered over to a plaza from a nearby creek. Christy Kroboth is licensed by the state as a quote nuisance alligator trapper. She was called to help subdue Godzilla and cart him away. She says that once he was muzzled and restrained, a forklift was borrowed from Home Depot to load him onto a truck. Godzilla is blind in one eye and has only partial sight in the other. The alligator is going to be living at the reserve for his own safety. A 54-year-old man from Somerset, UK, told Cryptozoology News on Friday that he had chased grey aliens out of his home with a baseball bat. The incident reportedly happened in 1995. After the man, suffering from sleep paralysis, became aware of two figures at the foot of his bed, he allegedly attempted to wake his partner before falling asleep again. During the following morning, he claims that his two sons said that clowns had broken in through their bedroom window and that their father had chased them away with a baseball bat. The man also reported that his sons should not have known about the bat that he kept under his bed. According to recent images from the New Horizons mission, NASA says that icy volcanoes may be present all along Pluto's surface. Robert Pappalardo, a planetary scientist at NASA's Jet Propulsion Laboratory in Pasadena, California, told Nature, "If Pluto does indeed have cryovolcanoes, it suggests the volatile ices that coat its surface can flow relatively easily, both at the surface and just below it." The geologic patterns are said to resemble cryovolcanoes like those on Neptune's moon Triton and other frozen worlds. Egypt's antiquities minister says that a scanning project in the Giza pyramids has identified thermal anomalies, including one in the Great Pyramid. The ministry said in a statement Monday that the first phase of the scanning has shown, quote, a particularly impressive one anomaly located on the eastern side of the Khufu pyramid. The thermal scanning was carried out during sunrise as the sun heats the structures from the outside, and then during sunset as the pyramids are cooling down. The speed of the heating and cooling phases was used to uncover hypotheses such as empty areas in the pyramids, internal air currents, or different building materials used. Still, the ministry hasn't identified any evidence of an alleged granary. Have a strange story or a news tip, email amy at artbell dot com. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:23] Art Bell:  
-We do have a first time caller line. That's the one that Ross doesn't know about yet. It's area code seven seven five two eight five fifty eight hundred. So if you have never called the show, that's a way to get in. Area code seven seven five two eight five fifty eight hundred. That said, back to Ralph Sarchie, who was a cop and is now kind of fighting the devil. Not kind of, actually is. I want to talk a little bit about something you certainly would understand. That'd be rules. Everybody has rules, and I know the Catholic Church has rules, and we have rules. We want to get heaven, whichever level, and or get somewhere else. We can either follow or break rules. And you know what? I wonder, Ralph. I wonder if demons have rules.
+We do have a first time caller line. That's the one that Ross doesn't know about yet. It's area code 775-285-5800. So if you have never called the show, that's a way to get in. Area code 775-285-5800. That said, back to Ralph Sarchie, who was a cop and is now kind of fighting the devil. Not kind of, actually is. I want to talk a little bit about something you certainly would understand. That'd be rules. Everybody has rules, and I know the Catholic Church has rules, and we have rules. We want to get to heaven, whichever level, and or get somewhere else. We can either follow or break rules. And you know what? I wonder, Ralph. I wonder if demons have rules.
 
 [01:18:22] Ralph Sarchie:  
 They certainly do. Ah, God sets them, and they follow them.
@@ -635,10 +635,10 @@ Well, you're still echoing, but go ahead.
 Well, I'm sorry about the connection. I thought it was better, but I wanted to ask your guest. Hello, Ralph. I wanted to ask your guest if he knew that about one of your guests earlier on your new show that told the story that Father Malachi Martin had been a contract agent for the Central Intelligence Agency.
 
 [01:23:05] Art Bell:  
-That's fact. Yes, let me investigate that right now. Indeed, I had a man on Ralph who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that that he had had any contacts at all with the CIA. Well,
+That's fact. Yes, let me investigate that right now. Indeed, I had a man on Ralph who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that that he had had any contacts at all with the CIA.
 
 [01:23:39] Ralph Sarchie:  
-Yeah, but to say the truth, Father Martin has never really wow gone into that detail with me. But like I said, after the documentary, I was put in the path of certain people who were very close to Father Martin that I was not aware of. Father Martin had a way of keeping his friends separate from one another, which is a pretty smart tactic if you really think about it.
+Well, yeah, but to tell you the truth, Father Martin has never really wow gone into that detail with me. But like I said, Art, after the documentary, I was put in the path of certain people who were very close to Father Martin that I was not aware of. Father Martin had a way of keeping his friends separate from one another, which is a pretty smart tactic if you really think about it.
 
 [01:24:06] Art Bell:  
 Oh yes,
@@ -647,13 +647,13 @@ Oh yes,
 It's a safe way to go through life, and it's usually when you're involved in something deep, you usually do that-you separate your friends.
 
 [01:24:16] Art Bell:  
-Okay, but that's
+Okay, but that's a yes.
 
 [01:24:17] Ralph Sarchie:  
-A yes. Well, you know, I can only assume at this point. There's been a lot of things that I've heard about Father Martin over the years that within the last year have either been disproven or proven to me. So I wouldn't doubt it, but I don't know for sure, so I really can't
+Well, you know, I can only assume at this point. There's been a lot of things that I've heard about Father Martin over the years that within the last year have either been disproven or proven to me. So I wouldn't doubt it, but I don't know for sure, so I really can't say.
 
 [01:24:41] Art Bell:  
-Say. But you've heard these things.
+But you've heard these things.
 
 [01:24:44] Ralph Sarchie:  
 I've heard rumors, of course, you know, and I would say that this could be very feasible. But you got to remember that the Vatican had themselves a probably one of the best intelligence agencies in the entire universe because God was at the head of that one.
@@ -755,7 +755,7 @@ Hi.
 I had a question for Ralph. I was listening to a couple of his, I guess, his theology on certain things. I wanted to know where does it say in the Bible that Mary is the protector of the earth?
 
 [01:30:27] Ralph Sarchie:  
-Well, it's I didn't say the protector of the earth. If you remember during the crucifixion when Jesus was just about to command his spirit into the hands of his father, the only two that were left was his mother and Saint John, who was the youngest apostle, but one of Jesus' favorites, and Jesus looked down and he said to his mother, " Mother, behold your son." And he said, " Son, behold your mother." I don't believe that Jesus was saying, " You know, hey, listen, you guys, I want you to look after my mother." I think they would have automatically done that. I think what Jesus basically was giving us is that he was giving his mother to us, and he was giving us to his mother because he loves us, and he knew that he was leaving. And at that point, when he rose from the dead, he was now going to judge us. So, in God's mercy, instead of leaving us out here hanging in the breeze, He appoints Jesus as our judge, but at the same time, he gives us his mother as the mother of mercy, so Jesus can work through her to give us the graces that we deserve when we do good, kind acts for one another. I hope that helps you.
+Well, it's I didn't say the protector of the earth. If you remember during the crucifixion when Jesus was just about to command his spirit into the hands of his father, the only two that were left was his mother and Saint John, who was the youngest apostle, but one of Jesus' favorites, and Jesus looked down and he said to his mother, "Mother, behold your son." And he said, "Son, behold your mother." I don't believe that Jesus was saying, "You know, hey, listen, you guys, I want you to look after my mother." I think they would have automatically done that. I think what Jesus basically was giving us is that he was giving his mother to us, and he was giving us to his mother because he loves us, and he knew that he was leaving. And at that point, when he rose from the dead, he was now going to judge us. So, in God's mercy, instead of leaving us out here hanging in the breeze, He appoints Jesus as our judge, but at the same time, he gives us his mother as the mother of mercy, so Jesus can work through her to give us the graces that we deserve when we do good, kind acts for one another. I hope that helps you.
 
 [01:31:48] Caller 4 (Tmac):  
 Okay, yeah, because I was just I asked this more of a from like an educational point of view, since I'm not too familiar with like Catholic you know what I look at this.
@@ -797,16 +797,16 @@ I'm your friend out here with the bad back, also. By the way,
 All right. Well,
 
 [01:33:32] Caller 5 (Michael):  
-I know what you're going to. Okay, I have a quick question. Well, Art used to speak about something that you called the quickening.
+I know what you're going to. Okay, I have a quick question. Well, Art, you used to speak about something that you called the quickening.
 
 [01:33:40] Art Bell:  
 Yes.
 
 [01:33:41] Caller 5 (Michael):  
-And do you feel, also, Ralph, do you feel that there's? I feel like that this maybe what art calls the quickening. To me, is these dark influences that have been moving into. I don't want to sound crazy, but like our dimensional plane or our existence because of these secret societies that have been trying to bring forth Lucifer and things like that. Do you feel? I feel like there's a lot of really strange and bad things happening. I
+And do you feel, also, Ralph, do you feel that there's? I feel like that this maybe what art calls the quickening. To me, is these dark influences that have been moving into. I don't want to sound crazy, but like our dimensional plane or our existence because of these secret societies that have been trying to bring forth Lucifer and things like that. Do you feel? I feel like there's a lot of really strange and bad things happening.
 
 [01:34:14] Art Bell:  
-Think that you, caller, you've said it very well in a way. Look, the quickening was just my general observation that things in the world are happening at a faster and faster rate. Now you can extend that to mean that the influence of evil is apparent more and more, and I don't think there can be any argument that that is true. It is so absolutely true. You would agree with that, Ralph, right?
+I think that you, caller, you've said it very well in a way. Look, the quickening was just my general observation that things in the world are happening at a faster and faster rate. Now you can extend that to mean that the influence of evil is apparent more and more, and I don't think there can be any argument that that is true. It is so absolutely true. You would agree with that, Ralph, right?
 
 [01:34:44] Ralph Sarchie:  
 Oh yes, definitely, without a doubt.
@@ -839,13 +839,13 @@ Okay, my name is Andre. I'm calling from Dallas, Texas.
 Okay,
 
 [01:37:53] Caller 6 (Andre):  
-I had a couple questions about Ralph about demonic possession. I was just wondering on the different levels of possession. Like, can you be possessed and not realize that you're demonically possessed? And my other question was: It seems like in all the stories that I've heard of, the most effective weapon against demonic possession is through the Catholic Church. His exorcism tends to be the one thing that works the best, and I was just wondering why he thought that was
+I had a couple questions about Ralph about demonic possession. I was just wondering, are there different levels of possession? Like, can you be possessed and not realize that you're demonically possessed? And my other question was: It seems like in all the stories that I've heard of, the most effective weapon against demonic possession is through the Catholic Church. His exorcism tends to be the one thing that works the best, and I was just wondering why he thought that was
 
 [01:38:29] Art Bell:  
 Okay. Yeah, so that's two questions, really. Question number one is: Can you be in the process of being possessed and not realize it, Ralph?
 
 [01:38:44] Ralph Sarchie:  
-Well, there is a certain type of demon that will attack through the intellect, and I think that that is probably one of the most difficult types of cases to deal with because it sort of refers to the question before: How do you know you're being influenced? How do you know what's going on when you feel that it's coming from your own intellect, your own thoughts? I actually wrote about that in one of my cases in " Deliver Us from Evil." Is is the actual way the person was attacked made him not realize for quite some time that it was something alien from him?
+Well, there is a certain type of demon that will attack through the intellect, and I think that that is probably one of the most difficult types of cases to deal with because it sort of refers to the question before: How do you know you're being influenced? How do you know what's going on when you feel that it's coming from your own intellect, your own thoughts? I actually wrote about that in one of my cases in "Deliver Us from Evil." Is is the actual way the person was attacked made him not realize for quite some time that it was something alien from him?
 
 [01:39:24] Art Bell:  
 Right,
@@ -857,10 +857,10 @@ And that was actually the key to the exorcism being successful. Until he realize
 Got the second question concerns exorcism itself. Are there other ways to do it, or is exorcism by far and away the most effective?
 
 [01:39:49] Ralph Sarchie:  
-Well, you know, and I know I'm going to have some heat for this. I'm called. I was called a heretic for it already, but I believe that not only Catholics can be saved. All right, Father Martin believed it. Bishop McKenna believed it. They're both my mentors, and there are other. There are some other really good priests that influenced me that believe it. Not only Catholics can obtain heaven. I know it says it in the Bible. I know it says Scripture. You can only be a Catholic, but you know what? One of my best friends is a Lutheran, and he's a better man than I could be on any time on my best day. He's a family man. He goes to church every Sunday. He treats people better than I ever treat people. And how would it be for me to say, " Hey, you know what, Bud? You ain't making it because you know you ain't
+Well, you know, and I know I'm going to have some heat for this. I'm called. I was called a heretic for it already, but I believe that not only Catholics can be saved. All right, Father Martin believed it. Bishop McKenna believed it. They're both my mentors, and there are other. There are some other really good priests that influenced me that believe it. Not only Catholics can obtain heaven. I know it says it in the Bible. I know it says Scripture. You can only be a Catholic, but you know what? One of my best friends is a Lutheran, and he's a better man than I could be on any time on my best day. He's a family man. He goes to church every Sunday. He treats people better than I ever treat people. And how would it be for me to say, "Hey, you know what, Bud? You ain't making it because you know you ain't a Catholic."
 
 [01:40:35] Art Bell:  
-Catholic." Yeah, I too have a great deal of problems with some of the things within the church, and I, you know, I don't want to get into a debate with you, so I'm not going to bring them up. But, well, maybe I'll bring up one. I mean, how for example can a child? How can a child who has not been baptized and who passes for some reason or another, any reason really, not attain heaven? I don't buy that one for a second.
+Yeah, I too have a great deal of problems with some of the things within the church, and I, you know, I don't want to get into a debate with you, so I'm not going to bring them up. But, well, maybe I'll bring up one. I mean, how for example can a child? How can a child who has not been baptized and who passes for some reason or another, any reason really, not attain heaven? I don't buy that one for a second.
 
 [01:41:02] Ralph Sarchie:  
 I don't either. You know, I really don't. I look more towards God as being merciful. He, you know, what if we give him just the chance to be merciful, I'm sure he'll take that route. But I don't want to. I don't want to say that. Hey, you can go out and you can do all kinds of sin if you want, because that would be misleading.
@@ -899,13 +899,13 @@ Well, they could tear me to pieces. I don't care. I rather have God love me than
 First time caller line in Tucson. Hi.
 
 [01:42:35] Caller 7:  
-Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff voice, I was so much at peace. He said, " Are you wrapped with this vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, twenty-five years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the nineteen nineties. That we are sadly, badly trained, and it's true in the priesthood. How would that be like an insertion? Do you think the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
+Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
 
 [01:44:17] Ralph Sarchie:  
 He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that. Right. Father, do you pray the Rosary every day?
 
 [01:44:59] Art Bell:  
-I'm sorry, He's gone. He got disconnected. Not by eye.
+I'm sorry, he's gone. He got disconnected. Not by eye.
 
 [01:45:03] Ralph Sarchie:  
 I hope he gets back. I hope he finds me on Facebook and gets back to me.
@@ -914,10 +914,7 @@ I hope he gets back. I hope he finds me on Facebook and gets back to me.
 I hope so. I tried to pick up this person on Skype before, and they weren't there. Let's see if they are now. Hello. Going once, going twice, and once again gone. And I won't pick that one up again. Okay. Let's go to Bloomington, I believe, Illinois. Is that right?
 
 [01:45:28] Caller 8:  
-You got it. Yep. Good evening, Art.
-
-[01:45:29] Caller 8:  
-Good evening, Ralph.
+You got it. Yep. Good evening, Art. Good evening, Ralph.
 
 [01:45:30] Art Bell:  
 Good evening.
@@ -941,10 +938,10 @@ That was it. Yeah, that was it.
 All right, so Sumaneth, I'm sorry having trouble pronouncing that on Skype. You're on the air.
 
 [01:47:06] Caller 9 (Sumaneth):  
-Thank you very much. I love your show, Art. Thank you. I just wanted to tell you the story from last year that I had. I was listening to Malachi Martin talk about his experience with exorcism, and it was about four a.m. I went outside to have a cigarette in my backyard, and in the lemon tree in my backyard, I saw a shadow. And I remember his advice; he had said to not show any fear. So I turned my back and was smoking my cigarette, and I ashed my cigarette, and it sent me this message in my mind. It said, " I could have whatever I wanted if I gave it my soul." And so I immediately said no. And his advice, just moments before I had this experience, was fresh in my mind. It was basically to give it a command and not answer the demon's command. And so, essentially, I just said, " Get out of here! What are you doing here?" And so on and so forth. And I just had never had any experience like this. So
+Thank you very much. I love your show, Art. Thank you. I just wanted to tell you the story from last year that I had. I was listening to Malachi Martin talk about his experience with exorcism, and it was about four a.m. I went outside to have a cigarette in my backyard, and in the lemon tree in my backyard, I saw a shadow. And I remember his advice; he had said to not show any fear. So I turned my back and was smoking my cigarette, and I ashed my cigarette, and it sent me this message in my mind. It said, "I could have whatever I wanted if I gave it my soul." And so I immediately said no. And his advice, just moments before I had this experience, was fresh in my mind. It was basically to give it a command and not answer the demon's command. And so, essentially, I just said, "Get out of here! What are you doing here?" And so on and so forth. And I just had never had any experience like this. So
 
 [01:48:20] Art Bell:  
-It's a very interesting experience. And I do want to ask Ralph about it, Ralph. First, no, no, I want to ask about this. Does a representative of the devil actually at times come to people and say something like, " You know, make your wish. You can have anything you want. All that we want in return is your soul."
+It's a very interesting experience. And I do want to ask Ralph about it, Ralph. First, no, no, I want to ask about this. Does a representative of the devil actually at times come to people and say something like, "You know, make your wish. You can have anything you want. All that we want in return is your soul."
 
 [01:48:45] Ralph Sarchie:  
 Well, you know, I haven't heard it to that degree, but that is the sum and the essence of what the contract would be. Is the devil is going to give you something in return for your soul,
@@ -959,7 +956,7 @@ And but what I want to get, and it's very important, is whenever you address wha
 Okay. All right. Let's go to who's next, and it looks like Denver. Hi.
 
 [01:49:43] Caller 10 (Mark DM Shark):  
-Howdy, Art. It's Mark DM Shark, out of Aurora, Colorado, KLZ five sixty, listening to. Oh, if I get this right, Kilowatt Yokohama. I'll help me with the rest, Nancy. Well, I screwed it all up.
+Howdy, Art. It's Mark DM Shark, out of Aurora, Colorado, KLZ 560, listening to. Oh, if I get this right, Kilowatt Yokohama. I'll help me with the rest, Nancy. Well, I screwed it all up.
 
 [01:49:57] Art Bell:  
 Yeah, you did. You got dyslexic. Exactly what I don't want people to do. It's Kilowatt
@@ -977,7 +974,7 @@ Easy. Easy. There you go. Sorry. Thanks for the second swing at that. Anyway, th
 Well, thank you. I appreciate that.
 
 [01:50:39] Caller 10 (Mark DM Shark):  
-Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both you guys, That's all. Shut up! I've hogged it enough. So, all right.
+Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, all right.
 
 [01:52:34] Art Bell:  
 Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of. I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
@@ -1016,7 +1013,7 @@ You do. Some of the religious people that I proffered that question to, Ralph, s
 No, no, it can't be. And like I said, we haven't crossed that bridge yet. And you know, if the time comes that we do cross that bridge, then I'm going to have to start to look at things. But you know, the way I feel about it and what I know and what I see, that day will never come.
 
 [01:56:35] Art Bell:  
-Okay, Max on Skype, you're on here.
+Okay, Max on Skype, you're on the air. Good evening.
 
 [01:56:39] Caller 11 (Max):  
 Good evening, gentlemen. Ralph, I want to start off by saying that I am a ex Christian. I'm an atheist at this time, and I find you very very credible. I was raised to fear this sort of thing, to not talk about it, to not think about it, lest you know we summon the dark lord himself. And I've got to say I put it out of my mind completely and tonight I'm thinking about it again. Your you mentioned there was a video of a girl, a young girl that was fluently speaking Latin, or there was a case where there was a video of a young girl fluently speaking Latin inexplicably. Yes, is there any video of that or any recording anything?
@@ -1034,13 +1031,13 @@ No, you know what? At this particular point, those in those days, people did not
 Oh, really?
 
 [01:58:08] Ralph Sarchie:  
-I don't know. I believe that you will see footage of it. I think that
+I don't know. I believe that you will see footage of it.
 
 [01:58:14] Caller 11 (Max):  
-Alone would sell the tape.
+I think that alone will sell the tape.
 
 [01:58:16] Art Bell:  
-Holy mackerel! Would sell it for me. I want to see it. Holy mackerel!
+Holy mackerel! It would sell it for me. I want to see it. Holy mackerel!
 
 [01:58:19] Caller 11 (Max):  
 That alone makes me want to see it.
@@ -1103,10 +1100,10 @@ Okay. Oh, oh, oh! The free listen number. Yes. Okay.
 Yes. I wanted to speak to your guest Ralph about he named the two levels that he knew of, but didn't know of anything else. Which is also the level of the saints. You know, the people who have invited Jesus, and you have to invite him to live in your heart and believe in him. He won't come in unless you invite him, and that's the saints. That's another level, the believers.
 
 [02:00:42] Ralph Sarchie:  
-Okay. Well, you know what I'm learning, and I would have to say that maybe the you know the first level, the closest level to the beatific face of God would be the martyrs. The next would be the people who lived a chaste and virtuous life, and I would have to say that the next level would be the person who led a humble life, a life of humility, because the sin of the devil is the sin of pride. So the virtue of humility would be right up there, and that's the virtue that the Blessed Mother had. That set her up to be the exact opposite of what Lucifer was, the author of pride. The Blessed Mother, her virtue was humility. So I
+Okay. Well, you know what I'm learning, and I would have to say that maybe the you know the first level, the closest level to the beatific face of God would be the martyrs. The next would be the people who lived a chaste and virtuous life, and I would have to say that the next level would be the person who led a humble life, a life of humility, because the sin of the devil is the sin of pride. So the virtue of humility would be right up there, and that's the virtue that the Blessed Mother had. That set her up to be the exact opposite of what Lucifer was, the author of pride. The Blessed Mother, her virtue was humility. So-
 
 [02:01:31] Caller 12:  
-Agree.
+I agree.
 
 [02:01:32] Ralph Sarchie:  
 I would have to say that maybe that next level, you know, would be for people that lived a humble life. I don't know.
@@ -1139,10 +1136,10 @@ Yes, hi. I just wanted to say that I'm so happy to hear somebody on the radio te
 If it's so, in other words, if it's ET or ET related, it's demonic.
 
 [02:02:54] Caller 13 (Larry):  
-That's it. That's what I believe, and I believe your guest the same thing,
+That's it. That's what I believe, and I believe your guest is saying the same thing.
 
 [02:03:01] Art Bell:  
-Ralph.
+Ralph?
 
 [02:03:01] Ralph Sarchie:  
 Yeah, I am. I am at this point. Yes, that's what the evidence proves to me.
@@ -1157,22 +1154,16 @@ Can I ask both of you why that is? Why would anything ET have to be demonic? I'm
 Well, that's biblical. You know, there's going to be a deception upon the whole world, and what wouldn't be the most perfect deception is something that would grab everybody.
 
 [02:03:34] Art Bell:  
-Well, now, but now this is the
+Well, now, but now this is-
 
 [02:03:37] Caller 13 (Larry):  
-Aliens
-
-[02:03:37] Art Bell:  
-Are
-
-[02:03:37] Caller 13 (Larry):  
-Coming to answer your prayers.
+The aliens are coming to answer your prayers.
 
 [02:03:39] Art Bell:  
-But wait a minute, they're going
+But wait a minute.
 
 [02:03:40] Caller 13 (Larry):  
-To save us. It's an artificial savior. We have a savior, sir, Jesus Christ.
+They're going to save us. It's an artificial savior. We have a savior, sir, Jesus Christ.
 
 [02:03:46] Art Bell:  
 Okay, but this is a hypothesis on your part, right? You're hypothesizing that they would be evil. It's it does say there'll be a deception. It doesn't say exactly what it's going to be, though.
@@ -1205,16 +1196,16 @@ Thank you.
 Have a good night.
 
 [02:04:19] Art Bell:  
-So
+So-
 
 [02:04:20] Ralph Sarchie:  
 You know it's a tough question, Art. It really is. And like I said, I don't have all the answers. I wish Father Martin was here.
 
 [02:04:27] Art Bell:  
-Oh,
+Oh, me too.
 
 [02:04:27] Ralph Sarchie:  
-Me too. He would probably answer that question a heck of a lot better and in greater detail than I can.
+He would probably answer that question a heck of a lot better and in greater detail than I can.
 
 [02:04:33] Art Bell:  
 Well, I've frequently said that if ET ever shows up, walks down the ramp, he'll be so full of lead by the time he hits the bottom that. Let's take a break, Ralph.
@@ -1256,7 +1247,7 @@ Okay, my question for your guest and what a wonderful show this has been, and th
 Uh huh. A really good question, actually. So see, it was worth getting through. Ralph, is it possible? What a good question! If you've made a deal with the devil, and oh, I don't know, you're beginning to reap the benefits. Whether that would be the woman of your dreams or the riches that you dreamed of, or I don't know, whatever the deal you made, can you revoke the deal?
 
 [02:10:04] Ralph Sarchie:  
-Most certainly, with the intention. You need to have the intention. And if you saw the first episode of the Demon Files, that's exactly what happened. The girl made a pact with the devil when she was thirteen. After I did the investigation and did the interview, I asked her, " Do you feel that you made a mistake?" And she says, " Oh yeah." And I says, "Do you feel if you could would you take those words back?" And she said, "Yeah." And I said, " Okay, we're going to help you with that. We have prayers for that."
+Most certainly, with the intention. You need to have the intention. And if you saw the first episode of the Demon Files, that's exactly what happened. The girl made a pact with the devil when she was thirteen. After I did the investigation and did the interview, I asked her, "Do you feel that you made a mistake?" And she says, "Oh yeah." And I says, "Do you feel if you could would you take those words back?" And she said, "Yeah." And I said, "Okay, we're going to help you with that. We have prayers for that."
 
 [02:10:35] Art Bell:  
 Wow. Wow. I, you know, I would have said, I didn't think that a person could revoke such a deal.
@@ -1280,7 +1271,7 @@ Well, I could try.
 Really? All right. Well, go ahead. Try. I'll call her. Hold on a second.
 
 [02:11:46] Ralph Sarchie:  
-Just because we commit a sin, Jesus tells us, " Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, " Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
+Just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
 
 [02:12:24] Art Bell:  
 All right, caller, first time caller line, you're on the air.
@@ -1292,7 +1283,7 @@ Yes, good evening, Mr. Bell.
 Yes, sir.
 
 [02:12:31] Caller 15 (Michael Nuccitelli):  
-Oh, yes, thank you for having. It's an honor to be on the phone with Mr. Sarchie and yourself. And I first want to say I am honored. I just finished listening to on YouTube the entire series for a second time with yourself and Father Martin from the nineties, and I just wanted I wanted to say thank you. Absolutely incredible, and I am a New York forensic psychologist. I have two constructs called dark psychology, and now the information age dark side of human consciousness construct called iPredator, which is actually by the grace of God is now being accepted by national universities. My question is essentially for the two of you related to what we would say is evil, or from my forensic world, can also be a psychopath. My question is: is I'm getting more and more calls because I help people who are being cyberstalked, online sexual predators, cybercrime, so forth and so on. The question for the two of you: Do you feel that cyberspace and everything that's going on is actually accelerating, whether you want to say evil or nefarious activities? Because from where I'm coming from, slowly but surely, the calls that I'm getting-I'm getting calls from folks of the cloth asking me, " Dr. Nuccitelli, you know, does evil exist in cyberspace?" And I can't answer that question. I am open to both evil as well as, from a criminal justice standpoint, the pristine psychopath. So my question is: Do you feel cyberspace is accelerating at all?
+Oh, yes, thank you for having me. It's an honor to be on the phone with Mr. Sarchie and yourself. And I first want to say I am honored. I just finished listening to on YouTube the entire series for a second time with yourself and Father Martin from the '90s, and I just wanted I wanted to say thank you. Absolutely incredible, and I am a New York forensic psychologist. I have two constructs called dark psychology, and now the information age dark side of human consciousness construct called iPredator, which is actually by the grace of God is now being accepted by national universities. My question is essentially for the two of you related to what we would say is evil, or from my forensic world, can also be a psychopath. My question is: is I'm getting more and more calls because I help people who are being cyberstalked, online sexual predators, cybercrime, so forth and so on. The question for the two of you: Do you feel that cyberspace and everything that's going on is actually accelerating, whether you want to say evil or nefarious activities? Because from where I'm coming from, slowly but surely, the calls that I'm getting-I'm getting calls from folks of the cloth asking me, "Dr. Nuccitelli, you know, does evil exist in cyberspace?" And I can't answer that question. I am open to both evil as well as, from a criminal justice standpoint, the pristine psychopath. So my question is: Do you feel cyberspace is accelerating at all?
 
 [02:14:06] Art Bell:  
 Yeah, I personally blame most stuff on Microsoft. But Ralph, what do you think?
@@ -1361,22 +1352,22 @@ Yes.
 What happened to Kathleen Keating? Does anybody know what happened to her?
 
 [02:16:02] Art Bell:  
-Not me. She disappeared
+Not me. She disappeared.
 
 [02:16:04] Ralph Sarchie:  
-Away.
+I heard she passed away.
 
 [02:16:05] Art Bell:  
 Did she pass away?
 
 [02:16:07] Ralph Sarchie:  
-That's what I heard. I'm not 100 sure.
+That's what I heard. I'm not 100% sure.
 
 [02:16:10] Art Bell:  
-That would seem likely, caller, because I haven't heard a word about her. People keep asking, and I can't find a thing. Okay. Yeah, I
+That would seem likely, caller, because I haven't heard a word about her. People keep asking, and I can't find a thing. Okay.
 
 [02:16:18] Caller 16:  
-Had one other question, Ralph. Have you ever investigated Benjamin Creme and that person that supposedly he represents Maitreya?
+Yeah, I had one other question, Ralph. Have you ever investigated Benjamin Creme and that person that supposedly he represents Maitreya?
 
 [02:16:30] Art Bell:  
 Okay.
@@ -1445,16 +1436,16 @@ Good.
 Yeah. Well, taking what do you mean, triangular pieces off your back, your skin?
 
 [02:18:42] Caller 17:  
-Yeah, like pieces of my skin, pieces of my hair. He at one point he made me like a little gift bag with some buttons. Oh
+Yeah, like pieces of my skin, pieces of my hair. He at one point he made me like a little gift bag with some buttons.
 
 [02:18:49] Art Bell:  
-Yeah, yeah. Very bad example of a paranormal date. Yikes!
+Oh, yeah, yeah. Very bad example of a paranormal date. Yikes!
 
 [02:18:53] Ralph Sarchie:  
-Oh geez, I would. That would be considered. I would. Well, you know what? They use these objects because they feel they use it in the spells because it contains your essence. It contains your energy, so. Okay,
+Oh geez, I would. That would be considered. I would. Well, you know what? They use these objects because they feel they use it in the spells because it contains your essence. It contains your energy, so-
 
 [02:19:09] Caller 17:  
-So it would be paranormal activity. That would be considered paranormal.
+Okay, so it would be paranormal activity. That would be considered paranormal.
 
 [02:19:13] Ralph Sarchie:  
 A triangle out of your back? That would be considered preternatural as far as I'm concerned, not paranormal. That's not the devil.
@@ -1508,10 +1499,10 @@ Yep. Yep. Indeed. Next caller, whoever you are, you're on the air. Hello there.
 Hello. Hello. Hello, hello.
 
 [02:21:46] Art Bell:  
-Yes, hello. Yeah,
+Yes, hello.
 
 [02:21:48] Caller 19:  
-I just wanted to say that very interesting show you're having tonight.
+Yeah, I just wanted to say that very interesting show you're having tonight.
 
 [02:21:54] Art Bell:  
 It is actually yes.
