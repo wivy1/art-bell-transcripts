@@ -590,10 +590,10 @@ Right.
 I didn't mean to smack your fingers.
 
 [01:04:54] Art Bell:  
-Oh, you didn't. No, you didn't. I I simply wanted you to understand that many people out there are able to assimilate this information as it comes in and note what it means without adding to it because of a state of panic. Do you follow me? Okay. Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello. Hello. Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello. Hello,
+Oh, you didn't. No, you didn't. I I simply wanted you to understand that many people out there are able to assimilate this information as it comes in and note what it means without adding to it because of a state of panic. Do you follow me? Okay. Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello. Hello. Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello.
 
 [01:05:38] Caller 1:  
-Art.
+Hello, Art.
 
 [01:05:38] Art Bell:  
 Oh, good. I've got it. Yes, sir.
