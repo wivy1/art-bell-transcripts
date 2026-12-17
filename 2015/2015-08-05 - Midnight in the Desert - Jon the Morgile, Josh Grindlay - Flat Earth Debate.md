@@ -133,7 +133,7 @@ Okay. Yeah, they had just been discovered and they were still being sort of scru
 Okay, we're off on Apollo missions. Yeah, we're off on a tangent here a little bit.
 
 [00:14:35] Josh Grindlay:  
-We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with his theory. It doesn't conform to fact.
+We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with this theory. It doesn't conform to fact.
 
 [00:14:43] Art Bell:  
 No.
@@ -1681,13 +1681,13 @@ Yeah.
 And then there's that 93 million miles to the sun. So, I mean, think about it. We would have passed the sun on the way to the moon long since.
 
 [01:49:53] Caller 4 (Will):  
-That's right. That's right. But just something to think about is when you're looking at a moon at not actually when the moon's still up in the day. So you've just say there's a full moon, but you can still see it in daylight, right? Just say 12 o'clock in the day, the sun's above the moon, the moon's below the sun, still a full moon, you can still see it in broad daylight, yet the sun should be off behind the moon, and we're still getting the same image of the moon, the same side lit up.
+That's right. That's right. But just something to think about is when you're looking at a moon, not actually, when the moon's still up in the day. So you've just say there's a full moon, but you can still see it in daylight, right? Just say 12 o'clock in the day, the sun's above the moon, the moon's below the sun, still a full moon, you can still see it in broad daylight, yet the sun should be off behind the moon, and we're still getting the same image of the moon, the same side lit up.
 
 [01:50:20] Art Bell:  
 But doesn't the moon block the sun, and we call that an eclipse?
 
 [01:50:25] Caller 4 (Will):  
-That's what I just can't work out. I can't justify in my head how it's our globe is the reason we have the moon changes. So you're it's like
+That's what I just can't work out. I can't justify in my head how our globe is the reason we have the moon changes. So you're it's like
 
 [01:50:36] Art Bell:  
 It's like there in Australia. Well, you're not down under. You're just over.
