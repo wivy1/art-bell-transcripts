@@ -202,7 +202,7 @@ All right, Ken, how much better are the photographs we expect to get from Survey
 [00:25:50] Ken Johnston:  
 Okay, well I'm certainly not an expert in photography, but from what I understand, that it'd be is it about fifty times, ten, ten, twenty times more. The one of the interesting things was that they had a program out here this week, the Sunday town meeting at the local TV program where they had DePetro was on it, and this was one of the things that he was pointing out that how important it is. He was stressing to Lou Friedman that when we do get the pictures back, that they will see in the eye socket, they will see that there's an eyeball in the eye socket. They'll see that there are actually teeth in the mouth, which they've been able to bring up with their special imaging process. We expect to see that kind of detail, unless unless that kind of
 
-[00:26:37] Unknown Speaker 1:  
+[00:26:37] Art Bell:  
 Detail is masked.
 
 [00:26:40] Richard C. Hoagland:  
@@ -237,7 +237,7 @@ Well, that that caused people that may not have been paying any attention to cer
 [00:30:13] Art Bell:  
 Inevitably,
 
-[00:30:14] Unknown Speaker 2:  
+[00:30:14] Art Bell:  
 Inevitably.
 
 [00:30:14] Art Bell:  
@@ -530,7 +530,7 @@ Perhaps not. Perhaps not, Richard. But if this material leads to an understandin
 [01:06:08] Richard C. Hoagland:  
 Well, let me let me let me beg to differ with you.
 
-[01:06:10] Unknown Speaker 3:  
+[01:06:10] Unknown Speaker 2:  
 You may not.
 
 [01:06:12] Richard C. Hoagland:  
@@ -548,7 +548,7 @@ Well, it is-it is a very liberal interpretation indeed to imagine that our creat
 [01:08:14] Richard C. Hoagland:  
 But art! You're buying the wisdom and the folklore and the stuff that's going on out there. No,
 
-[01:08:19] Unknown Speaker 4:  
+[01:08:19] Unknown Speaker 3:  
 No,
 
 [01:08:19] Richard C. Hoagland:  
@@ -838,7 +838,7 @@ Yes, sir.
 [01:37:45] Caller 1:  
 Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after after something that we we don't have yet. We don't have a return. I know. Hang on a second. Hang on. I never said the Christian Coalition. You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on. Let us be clear that a columnist in Los Angeles.
 
-[01:38:40] Unknown Speaker 5:  
+[01:38:40] Unknown Speaker 4:  
 That's right. That's right.
 
 [01:38:41] Caller 1:  
@@ -874,7 +874,7 @@ And you're rejecting it. Not because there's no, you have no proof. This is just
 [01:40:42] Art Bell:  
 No, it's not hearsay. It's not hearsay.
 
-[01:40:45] Unknown Speaker 6:  
+[01:40:45] Unknown Speaker 5:  
 It's
 
 [01:40:45] Art Bell:  
@@ -1059,13 +1059,13 @@ And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Evidence o
 [01:52:58] Art Bell:  
 Question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
 
-[01:53:23] Unknown Speaker 7:  
+[01:53:23] Unknown Speaker 6:  
 I didn't hear that, man. Oh, it's been in the car for about an hour.
 
 [01:53:27] Art Bell:  
 I see.
 
-[01:53:28] Unknown Speaker 7:  
+[01:53:28] Unknown Speaker 6:  
 Well, if Mr. Hoagland would like to become a mason, and he can pass the credential investigation to become one, that's very, very simple.
 
 [01:53:36] Art Bell:  
@@ -1223,7 +1223,7 @@ Hi, Art. Richard, Steve from South Dakota.
 [01:59:31] Art Bell:  
 Yes, hi, Steve. How are you doing?
 
-[01:59:32] Unknown Speaker 8:  
+[01:59:32] Unknown Speaker 7:  
 I love your cartoon.
 
 [01:59:34] Richard C. Hoagland:  
@@ -1241,7 +1241,7 @@ All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd lik
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
 
-[02:01:47] Unknown Speaker 9:  
+[02:01:47] Unknown Speaker 8:  
 Is a friend
 
 [02:01:48] Richard C. Hoagland:  
@@ -1256,7 +1256,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 10:  
+[02:03:25] Unknown Speaker 9:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1340,7 +1340,7 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 11:  
+[02:09:54] Unknown Speaker 10:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  
