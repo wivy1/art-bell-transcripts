@@ -94,7 +94,7 @@ Again, the reason I find all of this so utterly fascinating is that obviously an
 I'm Art Bell. Back to the phones and good morning, first time caller line. You're on the air. Where are you calling from?
 
 [00:22:35] Caller 2:  
-Morning from Alameda, California, right outside of San Francisco.
+Good morning, from Alameda, California, right outside of San Francisco.
 
 [00:22:38] Art Bell:  
 Oh, excellent. Welcome to the program.
