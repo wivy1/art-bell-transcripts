@@ -109,7 +109,7 @@ Yeah, hi, Art.
 Hello.
 
 [00:28:33] Caller 2:  
-Yeah, hi. I'm on your. You know, it's. I'm nervous talking to you because this is this it's.
+Yeah, hi. I'm on your... you know, it's... I'm nervous talking to you because this is... this... it's...
 
 [00:28:43] Art Bell:  
 Well, let's get it out of the way right away. First of all, you're on a damn cell phone.
@@ -121,16 +121,16 @@ No, I'm not on a cell phone.
 Well, in that case, then it's-
 
 [00:28:51] Caller 2:  
-It's. I'm on the internet, and I'm on the internet seven years ahead of where we are right now. I'm talking to you through the internet.
+It's... I'm on the internet, and I'm on the internet seven years ahead of where we are right now. I'm talking to you through the internet.
 
 [00:28:58] Art Bell:  
-It sounds like you're talking through the internet, and you're saying you're seven years in the future, talking through the internet to us here now.
+It sounds like you're talking through the internet, and you're saying you're seven years in the future, talking through the internet to us here now?
 
 [00:29:06] Caller 2:  
 Absolutely, and I don't know how I did this or what's going on, but unless you're having something today where you're doing some kind of retro show, but if you're not-
 
 [00:29:21] Art Bell:  
-No, I'm not doing a retro show. This is live, I guarantee. Well, I mean it's live. Well, it's live here now, and yet you're hearing it there, and you're saying you're in. You must be in 2008.
+No, I'm not doing a retro show. This is live, I guarantee you. Well, I mean it's live. Well, it's live here now, and yet you're hearing it there, and you're saying you're in... you must be in 2008.
 
 [00:29:32] Caller 2:  
 Yes. Well, yes.
