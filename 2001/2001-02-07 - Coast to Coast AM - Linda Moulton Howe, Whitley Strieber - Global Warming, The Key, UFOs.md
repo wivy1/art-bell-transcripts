@@ -369,7 +369,7 @@ Okay. When they put you under anesthesia, the world just goes black. That's what
 [00:41:21] Art Bell:  
 All right, Whitley, hold on and stay away from the white stuff for a while. There you are. Drink this. Good night, Charlie Brown. Yep, only Whitley Strieber. But I guess you know he was in a condition. This should be an interesting evening because what that man had to say will floor you. I'm Art Bell. This is Coast to Coast AM.
 
-[00:41:59] Ross Mitchell:  
+[00:41:59] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:54] Art Bell:  
