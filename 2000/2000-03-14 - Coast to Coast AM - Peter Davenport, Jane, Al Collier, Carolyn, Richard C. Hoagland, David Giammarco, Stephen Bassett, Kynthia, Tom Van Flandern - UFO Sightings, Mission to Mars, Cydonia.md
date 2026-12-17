@@ -439,7 +439,7 @@ I'll tell you a little secret, Richard. I was in a theater with only about ten o
 [00:35:26] Art Bell:  
 All right, both of you hold on. We'll be back to you after the break. We've got a break. You're at the top of the hour, so stay right where you are. This is Coast to Coast AM. Right back where we started from. Home, Cydonia. Stay right there.
 
-[00:36:33] Ross Mitchell:  
+[00:36:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:37:05] Art Bell:  
