@@ -29,10 +29,10 @@ In peace. Maybe those are the moments to watch out for when everything is seemin
 Yes, and besides that, it's the general public peace. It's very well kept from the point of view of police work and very clean enough for a city that's reputable as dirty. But there are rooms and halls and basement chapels and small little dark corners where human agonies are lived out.
 
 [00:07:13] Art Bell:  
-Father, why would you choose to live in such a big, bustling, dirty, difficult city when you could have, at any time in your adult life, gone to a soft midwestern town where things are moving a little slower. Was
+Father, why would you choose to live in such a big, bustling, dirty, difficult city when you could have, at any time in your adult life, gone to a soft midwestern town where things are moving a little slower?
 
 [00:07:32] Malachi Martin:  
-I tempted? Art. I was going to live in Cincinnati. I was going to live in North Carolina. I was going to go to Santa Fe, that beautiful city. I was going to go to Texas. I once upon a time, I was planning even to migrate to some place like Southern California. But every time that there were plans even remotely forming in that regard, it became imperative that I stay just for another short time. I'm still staying for another short time.
+Was I tempted, Art! I was going to live in Cincinnati. I was going to live in North Carolina. I was going to go to Santa Fe, that beautiful city. I was going to go to Texas. I once upon a time, I was planning even to migrate to some place like Southern California. But every time that there were plans even remotely forming in that regard, it became imperative that I stay just for another short time. I'm still staying for another short time.
 
 [00:08:11] Art Bell:  
 So
@@ -41,10 +41,10 @@ So
 My life, my life has been governed by events, and I regard events as created by God the Father.
 
 [00:08:20] Art Bell:  
-So it may turn out that you will be there for forever. It may
+So it may turn out that you will be there for forever.
 
 [00:08:25] Malachi Martin:  
-Turn out,
+It may turn out,
 
 [00:08:26] Art Bell:  
 Father,
@@ -62,7 +62,7 @@ Yes, I'm puffing my P's and B's, probably.
 Yes, you are, and and that's much better.
 
 [00:08:36] Malachi Martin:  
-Could that I could do? Not hesitate to correct me, Art.
+Could that I could... Do not hesitate to correct me, Art.
 
 [00:08:39] Art Bell:  
 Oh no, that's much better, Father. Please, Father, if you wouldn't mind,
@@ -80,15 +80,9 @@ Well, my history in the church generally was that I became at 18. I entered a re
 Father, that's very interesting. What you have just described, I'm sure, is was even tougher than certainly what I went through. I was in the air force and I went through basic training at Lackland, and their job was to almost try and break you. Maybe that's the wrong way to put it. In other words, they would instill in you discipline, and if you could not conform, you were out of there.
 
 [00:10:26] Malachi Martin:  
-You had
+You had to go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning three hundred glasses, tumblers, you know, for drinking water.
 
-[00:10:26] Art Bell:  
-To
-
-[00:10:26] Malachi Martin:  
-Go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning three hundred glasses, tumblers, you know, for drinking water.
-
-[00:10:45] Unknown Speaker 1:  
+[00:10:45] Art Bell:  
 Sure. Sure.
 
 [00:10:45] Malachi Martin:  
@@ -146,10 +140,10 @@ So by that time, you knew that you could. You absolutely knew that you could dev
 That's right. That's right. And they they bred into you something else, which only started then, and it took years to achieve. And we used to call it indifference. It meant this that all right, we all have inclinations, sensual and sexual, and intellectual and social. We're attracted by this and repelled by that. But you must cultivate. You must come to the point that you are not attracted in such a way that it commands your attention and your devotion. You must be indifferent. And sure, if you lose your parents in in in death, everybody is sorrow sorry, and so are you. But it does not destroy your devotion. It doesn't stop you working. You get up in the morning. You have a bad headache. You still go to work. You see a very beautiful woman. You acknowledge her beauty, but you're not attracted to it lasciviously, or merely with desire to be with her. And similarly with food and drink and everything pleasant and nice was to be used with that indifference that you're not finally under the control of anything that attracts the senses or the mind.
 
 [00:14:45] Art Bell:  
-Well, that's I. I'm sorry. I'm not big enough. I guess I can't even conceive of that. How one can get to the point where one can look at a beautiful woman and not, as a man, as as a as a man, a human be affected, or
+Well, that's I. I'm sorry. I'm not big enough. I guess I can't even conceive of that. How one can get to the point where one can look at a beautiful woman and not, as a man, as as a as a man, a human be affected?
 
 [00:15:02] Malachi Martin:  
-Be affected yes, but not desire to the extent of chasing after it, going after it, or wanting to form an alliance of marriage or whatever. No, no, be attractive. You can't kill the natural tendency, but you were taught to be indifferent to it, that it did not command your loyalty, and all that you did for the love of God, you had a motivation.
+Or be affected, yes, but not desire to the extent of chasing after it, going after it, or wanting to form an alliance of marriage or whatever. No, no, be attractive. You can't kill the natural tendency, but you were taught to be indifferent to it, that it did not command your loyalty, and all that you did for the love of God, you had a motivation.
 
 [00:15:28] Art Bell:  
 How does a young Jesuit get from that point to the Vatican? I mean, what kind of road is that?
@@ -158,13 +152,7 @@ How does a young Jesuit get from that point to the Vatican? I mean, what kind of
 The road in my case, I'm sure it varies with every individual, but the road in my case was simply that at a certain age of twenty one, twenty one and a half, my superior said, " We want you to train in Semitic languages, because those are the languages in which the Bible was written, mainly Hebrew and Aramaic.
 
 [00:15:59] Malachi Martin:  
-But there are other allied languages that are useful, like Pharaonic Egyptian and Syriac and South Semitic and Arabic, etc. And Abyssinian or Ethiopian, as we used to call it then. So they sent me to university, and I studied it for four years. And at the end of that, they said, ' All right, now you must study philosophy.' So then they sent me to a school of philosophy for three years, and it was nothing but rational philosophy. Period. And after that, they said, ' Well, now we want to find out, Can you teach? So they sent me teaching little boys French and Greek, little boys between the ages of twelve and fourteen,
-
-[00:16:36] Art Bell:  
-For
-
-[00:16:37] Malachi Martin:  
-Three years. And then they said, "Okay, now you must do theology." So they gave me four years theology in Belgium, where there was nothing but theology, morning, noon, and night, in an international house. And then they said, "After that, okay, now you must get a doctorate in Semitic languages, Oriental art, and history." And then they gave me four years at that. And at that point, then they said, "All right, you are now posted to the Vatican to teach there as a philosopher, as a professor."
+But there are other allied languages that are useful, like Pharaonic Egyptian and Syriac and South Semitic and Arabic, etc. And Abyssinian or Ethiopian, as we used to call it then. So they sent me to university, and I studied it for four years. And at the end of that, they said, ' All right, now you must study philosophy.' So then they sent me to a school of philosophy for three years, and it was nothing but rational philosophy. Period. And after that, they said, ' Well, now we want to find out, Can you teach? So they sent me teaching little boys French and Greek, little boys between the ages of twelve and fourteen, for three years. And then they said, "Okay, now you must do theology." So they gave me four years theology in Belgium, where there was nothing but theology, morning, noon, and night, in an international house. And then they said, "After that, okay, now you must get a doctorate in Semitic languages, Oriental art, and history." And then they gave me four years at that. And at that point, then they said, "All right, you are now posted to the Vatican to teach there as a philosopher, as a professor."
 
 [00:17:09] Art Bell:  
 Father, were you at some point? I mean, obviously there are so many Jesuits, and somebody at some point must have looked at you or put their hand on you and said, "You have a special path to follow, even within the church," and and started you down that particular path.
@@ -188,7 +176,7 @@ Oh yes, they did. A very early superior thought and wrote to Rome about it, to t
 I see.
 
 [00:19:06] Malachi Martin:  
-And they made that decision, which passed down the line. In those days, art is not the same today. In those days, there was one central hub in the Roman Catholic Church. It was the Vatican, and out of it, picturesquely, you can see it in your imagination. There ran pipes,
+And they made that decision, which passed down the line. In those days, Art, it's not the same today. In those days, there was one central hub in the Roman Catholic Church. It was the Vatican, and out of it, picturesquely, you can see it in your imagination. There ran pipes,
 
 [00:19:24] Art Bell:  
 Flowed to everywhere. Father, hold on. Sure. We'll be right back to you. We're at the bottom of the hour. My guest is Father Malachi Martin from the High Desert. You're listening to the CBC Radio Network.
@@ -209,22 +197,16 @@ Okay.
 I've been listening, fascinated, because I find what you advertise is absolutely interesting.
 
 [00:23:23] Art Bell:  
-Well, it is. I I I don't know that it would all apply, for example, to Father Malachi Martin's case, but not
-
-[00:23:31] Malachi Martin:  
-All. But
-
-[00:23:32] Art Bell:  
-Interesting, nevertheless.
+Well, it is. I I I don't know that it would all apply, for example, to Father Malachi Martin's case, but not all. But interesting, nevertheless.
 
 [00:23:33] Malachi Martin:  
 It tells me how the other half lives, doesn't it?
 
 [00:23:36] Art Bell:  
-Ah, that's also
+Ah.
 
 [00:23:40] Malachi Martin:  
-Valuable to know, ah.
+That's also valuable to know, ah.
 
 [00:23:41] Art Bell:  
 Yes, it is. Father.
@@ -233,10 +215,10 @@ Yes, it is. Father.
 Yes.
 
 [00:23:45] Art Bell:  
-I guess we're trying an experiment here, folks, and we've got a kind of a little thing over the telephone, trying to eliminate the pops and the peas and so forth. But it seems to be moving around, so. How
+I guess we're trying an experiment here, folks, and we've got a kind of a little thing over the telephone, trying to eliminate the pops and the P's and so forth. But it seems to be moving around, so.
 
 [00:24:01] Malachi Martin:  
-Is it doing now?
+How is it doing now?
 
 [00:24:02] Art Bell:  
 Now it's okay, as long as it's not moving around, it's fine.
@@ -251,10 +233,10 @@ All right.
 Keep after me.
 
 [00:24:07] Art Bell:  
-I think we're all right, Father. How old are you now? I
+I think we're all right, Father. How old are you now?
 
 [00:24:10] Malachi Martin:  
-Am seventy-six.
+I am seventy-six.
 
 [00:24:12] Art Bell:  
 Seventy-six.
@@ -266,7 +248,7 @@ Yes.
 How much longer are you going to continue to actively do what you do?
 
 [00:24:21] Malachi Martin:  
-As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800 percent. Art 800 percent.
+As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800 percent. Art, 800 percent.
 
 [00:25:13] Art Bell:  
 In what period of time, Father?
@@ -274,7 +256,7 @@ In what period of time, Father?
 [00:25:15] Malachi Martin:  
 Since 1970.
 
-[00:25:18] Unknown Speaker 2:  
+[00:25:18] Malachi Martin:  
 Since 1970.
 
 [00:25:19] Art Bell:  
@@ -287,13 +269,7 @@ And then we have new phenomena that we never met that time. For instance, we now
 Well, maybe we've so. In other words, put simply, we've got a lot more people making bad deals.
 
 [00:26:14] Malachi Martin:  
-That's right. Or put, you know, from the half full, half empty image, we've got a very, very active Lucifer and Satan, because they are distinct demons, by the way. But that's something else, another story completely. But we have a very, very active demonic presence in our present in the present configuration of American society.
-
-[00:26:39] Art Bell:  
-I'm
-
-[00:26:40] Malachi Martin:  
-Only speaking about America. Although I'm told, for instance, that there are eight active exorcists working in Rome and Milan, because Milan, Turin, and Rome are afflicted with an awful lot of possessed people and exorcizable people.
+That's right. Or put, you know, from the half full, half empty image, we've got a very, very active Lucifer and Satan, because they are distinct demons, by the way. But that's something else, another story completely. But we have a very, very active demonic presence in our present in the present configuration of American society. I'm only speaking about America. Although I'm told, for instance, that there are eight active exorcists working in Rome and Milan, because Milan, Turin, and Rome are afflicted with an awful lot of possessed people and exorcizable people.
 
 [00:26:59] Art Bell:  
 All right. Let's go back to basics, please, please, please. Somebody says, ask Father Martin if the Exorcist movie is not, in fact, based on incidents that occurred at Saint Louis University, a Jesuit school in the early 70s. I'm a graduate of that school, and the folklore has it that there is an abandoned room at the top at the top of Dubourg Hall, which was the site of an exorcism, which ultimately culminated at St. Francis Xavier Church. Georgetown U, the home of the protagonist from the Exorcist, also happens to be a Jesuit school. Please ask him if there is any tie-in and if he has seen the room at Dubourg Hall at SLU.
@@ -323,25 +299,25 @@ Yes.
 I assume there was some dramatic license with the pea green pea soup and all the rest of it. Yes,
 
 [00:29:42] Malachi Martin:  
-Tremendous, tremendous license. Because you know, art. Here's the point. Here's the difficulty. There is no way. There is no way you can convey to anybody who hasn't been through it this very upsetting sensation of being in the presence of a possessing demon, the only parallel might be, I suppose, if you once faced certain death, unless something were to happen.
+Tremendous, tremendous license. Because you know, Art. Here's the point. Here's the difficulty. There is no way. There is no way you can convey to anybody who hasn't been through it this very upsetting sensation of being in the presence of a possessing demon, the only parallel might be, I suppose, if you once faced certain death, unless something were to happen.
 
 [00:30:11] Art Bell:  
 Certainly,
 
 [00:30:11] Malachi Martin:  
-A wild animal ready to claw you to death, or a killer about to execute you. Because then, but see, those don't even convey it. Because the dominant reaction the human frame, the human soul has in an exorcism is this: you know, but you know for certain that something out there hates you, hates you personally. You are the object of hate. A lion about to tear you to bits merely wants a meal, and a killer. There's nothing personal. He wants to kill you for your money. In
+A wild animal ready to claw you to death, or a killer about to execute you. Because then, but see, those don't even convey it. Because the dominant reaction the human frame, the human soul has in an exorcism is this: you know, but you know for certain that something out there hates you, hates you personally. You are the object of hate. A lion about to tear you to bits merely wants a meal, and a killer. There's nothing personal. He wants to kill you for your money.
 
 [00:30:49] Art Bell:  
-Modern America, that's probably right. Unfortunately, that's
+In modern America, that's probably right, unfortunately.
 
 [00:30:52] Malachi Martin:  
-Right. So I mean, there's nothing personal about it, really, except there's the odd personal crime of assassination, clean passionnel. But there's hate there. But this, this is a peculiar thing. There's this, this demonic force, and you know it hates you and wants you dead, dead, dead, then and there.
+That's right. So I mean, there's nothing personal about it, really, except there's the odd personal crime of assassination, crime passionnel. But there's hate there. But this, this is a peculiar thing. There's this, this demonic force, and you know it hates you and wants you dead, dead, dead, then and there.
 
 [00:31:12] Art Bell:  
 Is it your? What is it that it hates of you? Is it your, your faith in God? Is it your relative purity? What does this demon? What does the devil hate?
 
 [00:31:28] Malachi Martin:  
-He hates the fact that you represent the power of Christ, because you're only operating on that with that strength. I have known people, unfortunately, psychiatrists, very learned men, intelligent men, rich men, mainly again men, not women. Women are far more cautious and far more primal in their instincts. But I've known men who have dared challenge the demon on their own strength, and they've always come off worst second best, because the demon knows when a priest is empowered to command it. And actually, art what happens in an exorcism is a series of commands. You never discuss anything with a demon.
+He hates the fact that you represent the power of Christ, because you're only operating on that with that strength. I have known people, unfortunately, psychiatrists, very learned men, intelligent men, rich men, mainly again men, not women. Women are far more cautious and far more primal in their instincts. But I've known men who have dared challenge the demon on their own strength, and they've always come off worst second best, because the demon knows when a priest is empowered to command it. And actually, Art, what happens in an exorcism is a series of commands. You never discuss anything with a demon.
 
 [00:32:16] Art Bell:  
 It's you command it.
@@ -353,10 +329,10 @@ You command it, and everything must be in the form of a command. The demon says,
 Is it possible that an exorcist can lose?
 
 [00:32:31] Malachi Martin:  
-Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again." So
+Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again."
 
 [00:33:06] Art Bell:  
-Then, a an exorcist who would lose might himself be
+So then, a an exorcist who would lose might himself be
 
 [00:33:12] Malachi Martin:  
 He never recovers that to break in on you. He never recovers.
@@ -395,7 +371,7 @@ And ask if I don't, you say Malachi, attention, and I will immediately attend to
 All right. At any rate, so they pick a young.
 
 [00:34:51] Malachi Martin:  
-Yeah, they used to. Nowadays, it's much more haphazard art, because there is no continuing school of study of this. Many bishops do not believe in the devil. Many priests do not believe in the devil or in hell or in the demon or the demonic. They explain it away by, in terms of psychology, or in terms of disease.
+Yeah, they used to. Nowadays, it's much more haphazard, Art, because there is no continuing school of study of this. Many bishops do not believe in the devil. Many priests do not believe in the devil or in hell or in the demon or the demonic. They explain it away by, in terms of psychology, or in terms of disease.
 
 [00:35:14] Art Bell:  
 How can that be, Father? If there is God,
@@ -431,13 +407,7 @@ That is about the lugubrious. The way you should state this very lugubrious fact
 Yes.
 
 [00:37:30] Malachi Martin:  
-Once upon a time, it was it was the premier monolithic organization, which withstood everything for two thousand years. It is no longer there. We are in deep doo doo.
-
-[00:37:43] Art Bell:  
-We
-
-[00:37:44] Malachi Martin:  
-Really are. I make a joke about it because it's a very painful fact for me.
+Once upon a time, it was it was the premier monolithic organization, which withstood everything for two thousand years. It is no longer there. We are in deep doo doo. We really are. I make a joke about it because it's a very painful fact for me.
 
 [00:37:49] Art Bell:  
 Such a fast fall, such a quick change.
@@ -481,7 +451,7 @@ That implies that their motivation was not pure; that they were just doing this 
 [00:40:48] Malachi Martin:  
 That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the the human potential. Their their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
 
-[00:41:27] Unknown Speaker 3:  
+[00:41:27] Art Bell:  
 Sure,
 
 [00:41:28] Malachi Martin:  
@@ -515,10 +485,10 @@ No, I can give you the bare bones, and the bare bones are quite interesting as b
 No, I'm not surprised.
 
 [00:45:53] Malachi Martin:  
-Because it's between you and me and the Holy Spirit. Exorcism, possession, and exorcism is a dirty, mucky, inhuman, insalubrious, undignified, filthy event. It dirties everybody and soils everybody, and it draws blood, and it can cause death. What it does to the exorcist in the long run, it deprives them of sleep. After a major exorcism, you never sleep deeply for a couple of weeks. You don't take. You don't participate in a good meal. You know and enjoy the food. No, you can't. You just can't. Something is being cut out of you. And I, I must say, I agree with that old exorcist who told me years ago when I was a young man, of twenty-seven in Cairo, and later on in Rome. Look, young man, a bit of you is going to die every time you do an exorcism. Some portion of you is going to die and go away to God. Wait until you die and go to the other side. And it's true, something does die in you. And there are parallels to that. I mean, any mother or father who really gives to their children and rears them well and invests love and affection and
+Because it's between you and me and the Holy Spirit. Exorcism, possession, and exorcism is a dirty, mucky, inhuman, insalubrious, undignified, filthy event. It dirties everybody and soils everybody, and it draws blood, and it can cause death. What it does to the exorcist in the long run, it deprives them of sleep. After a major exorcism, you never sleep deeply for a couple of weeks. You don't take. You don't participate in a good meal. You know and enjoy the food. No, you can't. You just can't. Something is being cut out of you. And I, I must say, I agree with that old exorcist who told me years ago when I was a young man, of twenty-seven in Cairo, and later on in Rome. Look, young man, a bit of you is going to die every time you do an exorcism. Some portion of you is going to die and go away to God. Wait until you die and go to the other side. And it's true, something does die in you. And there are parallels to that. I mean, any mother or father who really gives to their children and rears them well and invests love and affection and interest in them.
 
 [00:47:16] Art Bell:  
-Interest in them. Yes.
+Yes.
 
 [00:47:18] Malachi Martin:  
 You know, you give them something you can't get back, and you don't want it back.
@@ -548,10 +518,10 @@ A year and a half.
 A year and a half in relays, we did it.
 
 [00:49:07] Art Bell:  
-Where is the subject during this year and a half? I
+Where is the subject during this year and a half? I mean,
 
 [00:49:10] Malachi Martin:  
-Mean, well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
+Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
 
 [00:50:00] Art Bell:  
 Their function.
@@ -625,7 +595,7 @@ Father, how would a psychiatrist delineate between and I certainly understand wh
 [00:53:52] Malachi Martin:  
 Yes, and this is where the the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
 
-[00:54:31] Unknown Speaker 3:  
+[00:54:31] Art Bell:  
 Sure.
 
 [00:54:31] Malachi Martin:  
@@ -635,25 +605,19 @@ And but then there are a series of phenomena that don't respond to anything, and
 Uh huh.
 
 [00:54:43] Malachi Martin:  
-The person suddenly has the power of levitation. Have
+The person suddenly has the power of levitation.
 
 [00:54:48] Art Bell:  
-You seen that with your own eyes?
+Have you seen that with your own eyes?
 
 [00:54:50] Malachi Martin:  
-Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the the patient saints. The doctor, you've been sleeping with another woman, and she's not your wife.
-
-[00:55:06] Art Bell:  
-They
-
-[00:55:06] Malachi Martin:  
-Have a knowledge which has nothing to do with psychology at all.
+Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the the patient saints. The doctor, you've been sleeping with another woman, and she's not your wife. They have a knowledge which has nothing to do with psychology at all.
 
 [00:55:11] Art Bell:  
-Which generally is true or
+Which generally is true or not?
 
 [00:55:14] Malachi Martin:  
-Not? Always accurate.
+It's always accurate.
 
 [00:55:15] Art Bell:  
 Always accurate.
@@ -674,31 +638,31 @@ It was a test. So he went away and he only visited the convent once a month, and
 How did he accept that answer?
 
 [00:56:38] Malachi Martin:  
-He said, " That's it. That's genuine. Only Jesus could do
+He said, "That's it. That's genuine. Only Jesus could do that."
 
 [00:56:44] Art Bell:  
-That." Ah, had she come back and correctly named the last mortal sin, then
+Ah, had she come back and correctly named the last mortal sin, then he had confessed that sin, which he had, then she knew it was the devil.
 
 [00:56:51] Malachi Martin:  
-He confessed that sin which he had. Then she knew it was the devil. He would have known it was the devil.
+He would have known it was the devil.
 
 [00:56:59] Art Bell:  
-So you spent alone, Father, a year and a half, or was this two
+So you spent alone, Father, a year and a half? Or was it three?
 
 [00:57:06] Malachi Martin:  
-Others working
+No, we had two others working with us.
 
 [00:57:06] Art Bell:  
-With us? Two others. There were three of you.
+Two others. There were three of you.
 
 [00:57:08] Malachi Martin:  
 We had to. We couldn't do it because we knew it was a long-term thing. This was an ingrained possession, and the demon was of a very exalted kind. We suspected who it was or what it was. We could never establish it completely, but it was a very higher up. Really, it was a demon of great power and resistance. Resistance.
 
 [00:57:36] Art Bell:  
-And you determined that very quickly, I suppose. Oh yes,
+And you determined that very quickly, I suppose.
 
 [00:57:39] Malachi Martin:  
-Very quickly after the third or fourth session, you knew that you were up against one of the boys, one of the real backbone boys, and you know it. And besides that, then after this peculiar thing that happens, you look. You and I are talking at the present moment. I've never seen your face except on television. I thought once, but we've been talking, all right, and we've been communicating. And my voice strikes your ear, and your voice strikes my ear,
+Oh yes, very quickly after the third or fourth session, you knew that you were up against one of the boys, one of the real backbone boys, and you know it. And besides that, then after this peculiar thing that happens, you look. You and I are talking at the present moment. I've never seen your face except on television. I thought once, but we've been talking, all right, and we've been communicating. And my voice strikes your ear, and your voice strikes my ear,
 
 [00:58:03] Art Bell:  
 Yes.
@@ -734,22 +698,16 @@ Well, and so have I in the last seventy-six years. That and you finally got to g
 During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a a brainwashing of the the victim of this evil entity? Or how do you approach it?
 
 [01:00:26] Malachi Martin:  
-The essence
-
-[01:00:27] Art Bell:  
-Is
-
-[01:00:27] Malachi Martin:  
-This: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
+The essence is this: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
 
 [01:01:17] Art Bell:  
 And this confrontation went on for a year and a half.
 
 [01:01:20] Malachi Martin:  
-That's right. That's right, because the demon would disappear. We we we called him Mr. Flash
+That's right. That's right, because the demon would disappear. We we we called him Mr. Flash because...
 
 [01:01:26] Art Bell:  
-Because. So in other words, you could only confront him when you could when he was a parent when he was there.
+So in other words, you could only confront him when you could when he was apparent, when he was there.
 
 [01:01:31] Malachi Martin:  
 That's right, but then you see habits habits form, and it gradually became apparent to us that at certain times of the day and certain times of the week, the demon was much more communicative.
@@ -788,7 +746,7 @@ Yes, there's something departing, as it were, to die. Of course, it doesn't die;
 Yeah. Oh, yes. That's
 
 [01:05:37] Malachi Martin:  
-A. But get back to answer your question directly. It's the transformation in the possessed person that takes place. Sometimes, suddenly, not sometimes, suddenly at that moment. When and by the way, you never know. You've got to keep accidentally reached the point. Suddenly, it's as were a giant, invisible, Torturing claw, lets go of them. They suddenly relax.
+A. But get back to answer your question directly. It's the transformation in the possessed person that takes place. Sometimes, suddenly, not sometimes, suddenly at that moment. When and by the way, you never know. You've got to keep at it until you reach the point. Suddenly, it's as it were, a giant, invisible, torturing claw lets go of them. They suddenly relax.
 
 [01:06:05] Art Bell:  
 So it is like this giant battle. It's looking for your weaknesses. You're looking for its weaknesses.
@@ -796,26 +754,14 @@ So it is like this giant battle. It's looking for your weaknesses. You're lookin
 [01:06:13] Malachi Martin:  
 That's right.
 
-[01:06:13] Art Bell:  
-That's
-
-[01:06:14] Malachi Martin:  
-Right.
-
-[01:06:14] Art Bell:  
-Any
-
-[01:06:14] Malachi Martin:  
-Weaknesses you have, they'll exploit it.
+[01:06:13] Malachi Martin:  
+That's right. Any weaknesses you have, they'll exploit it.
 
 [01:06:17] Art Bell:  
 And you're probing each other.
 
-[01:06:19] Unknown Speaker 4:  
-Yes,
-
 [01:06:19] Malachi Martin:  
-Probing and tempting each other, and threatening each other. You by commands, it by suggestions. And it takes. I remember listening to a young exorcist tackle a demon once, and interrupting him and pushing him aside because he was beginning to answer questions put to him by the demon.
+Yes, probing and tempting each other, and threatening each other. You by commands, it by suggestions. And it takes. I remember listening to a young exorcist tackle a demon once, and interrupting him and pushing him aside because he was beginning to answer questions put to him by the demon.
 
 [01:06:38] Art Bell:  
 Ah.
@@ -847,7 +793,7 @@ Ah. I mean,
 [01:09:05] Malachi Martin:  
 Yeah, we said about recording age, education, economic condition, father and mother, siblings, location, where were they born, where they go to school, kindergarten, what is their history, and usually you get all their history from their parents or their friends or their wife or their husband. You assemble all that, and you try and create a profile. Their language, what languages do they know, and where have they travelled, and who are their companions, and what habits have they got, or have they dabbled in the occult, or what? You assemble all that, and you know what we found. What? Over with about why case seven hundred cases where we profile them. There is no rule. There is no rule. It's completely random. Princess, tell me. I must confess to you. Art. I know very naughty people. I know murderers, and they've stopped their murdering. Most of them. I know mafia people, and I know prostitutes, and I know men who are profligate in their sexuality, and I know men who are who who who have sliced up other men in their onward conquest of a particular type of business.
 
-[01:10:20] Unknown Speaker 1:  
+[01:10:20] Art Bell:  
 Yes.
 
 [01:10:21] Malachi Martin:  
@@ -860,10 +806,10 @@ So there is no profile.
 No profile at all.
 
 [01:10:42] Art Bell:  
-The richer the richer person. No
+The richer the richer person.
 
 [01:10:45] Malachi Martin:  
-No no no rich or poor it doesn't matter. Doesn't matter. Between you and me and and the Holy Spirit as we say, most of the big big exorcisms we've done are very well off, well healed people, well educated people.
+No no no no, rich or poor it doesn't matter. Doesn't matter. Between you and me and and the Holy Spirit as we say, most of the big big exorcisms we've done are very well off, well healed people, well educated people.
 
 [01:11:02] Art Bell:  
 But that begins to suggest there is a profile. Or or does it mean that the poor cannot afford?
@@ -947,13 +893,7 @@ That's right. I've got to make it fit. I know a Baptist minister. He's an old ma
 So there may be many channels to the same source.
 
 [01:17:15] Malachi Martin:  
-Of course, there are. But once you get, once you come in contact with the source, Jesus, the Lord Jesus, and His life and His Church, then you have the obligation in conscience
-
-[01:17:28] Art Bell:  
-To
-
-[01:17:29] Malachi Martin:  
-Search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, "Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, "Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. and it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
+Of course, there are. But once you get, once you come in contact with the source, Jesus, the Lord Jesus, and His life and His Church, then you have the obligation in conscience to search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, "Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, "Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. and it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
 
 [01:18:20] Art Bell:  
 Father, we talked about something last time that has left a chill down my spine.
@@ -1030,11 +970,8 @@ All right. Father, stay right there. Rest for a few minutes. We'll be back. My g
 [01:22:30] Art Bell:  
 And this is CBC.
 
-[01:22:34] Unknown Speaker 5:  
-Art Bell is taking calls
-
 [01:23:01] Ross Mitchell:  
-On the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222 now here again Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:23] Art Bell:  
 Good morning, everybody. My guest is the exorcist, Father Malachi Martin, and he'll be right back. Listen to me. If you own any stocks, mutual funds, or bonds, many of you have noticed lately that the stock market has well started to come down. As putting it mildly, it's about five hundred points down in the last what couple weeks. The reason, the reasons are many. One of them is Alan Greenspan and the Federal Reserve, which have literally talked it down. And the Federal Reserve is an absolutely fascinating organization. It is not federal; it is private. If you would like to understand more about the Fed, we will call it by its name. This company, North American Trading, would love to help you out. The Fed controls our money supply, our interest rates, and now is manipulating with Mr. Greenspan's bully pulpit the market. So, if you want to understand about this very complex, interesting organization that actually can change your life, you will call and get the free information. Call is free, so is the information. Glad to be offering this finally. Information on the Fed, come get it. The number is 1-800-359-4255. That's 1-800-359-4255. Give me a minute to tell you about Ruthie and Larry Brown. You know, I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we've sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information and GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it, it is ugly and damaging to your plumbing. It's easy: no salt, no electricity, no ongoing costs. And GMX magnetic units come with a 90-day money-back, ironclad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself, and Larry and Ruthie can help you. That's 1-800-406-0469. Tell them Art Bell told you to call. That's 1-800-406. four zero six zero four six nine. Back now to Manhattan, New York, and Father Malachi Martin. Father, I've got a fax here that I would like to read to you and get a response, if I could.
@@ -1133,7 +1070,7 @@ I know. I know. With accompanying human events that are that are tearing our sou
 Yes,
 
 [01:30:41] Malachi Martin:  
-And it has provoked. And the usual sign of that for us art in America is the feeding frenzy of the media. They've been on this and they're still on it.
+And it has provoked. And the usual sign of that for us, Art, in America is the feeding frenzy of the media. They've been on this and they're still on it.
 
 [01:30:50] Art Bell:  
 Yes, I know.
@@ -1165,11 +1102,8 @@ All right. Before we leave the topic, Art, if you can get on the subject of the 
 [01:34:37] Malachi Martin:  
 Ha! Whoever wrote that, it's not the first time they talked about this subject, and they know, I think, much more than they're putting into those simple lines. There is a programming system, ah, to put it very briefly, developed since the Second World War, based on the experiments Nazi doctors carried out at Hitler's command to achieve total mind control. There is now in vogue a system of programming. it it is I would go and say devilish in its efficiency. It is it is almost unbreakable. It is so unbreakable that when you slow program one of your programs, because you have a whole list of programs corresponding to the letters of the Greek alphabet, alpha, beta, gamma, delta, down to omega. One of the programs is a program to prevent you being to be deprogrammed. Do you understand what I'm saying?
 
-[01:35:46] Unknown Speaker 6:  
-Oh
-
 [01:35:46] Art Bell:  
-Yes, I do.
+Oh yes, I do.
 
 [01:35:47] Malachi Martin:  
 It's devilish. So, but there is there are psychiatrists, one of them in particular, who has studied how to deprogram the actual anti-programming program. I know it gets complicated at this stage, and this programming makes of the person really what we now know as the Manchurian Candidate, if you remember that book.
@@ -1189,11 +1123,8 @@ Well, I'll tell you, it's a question of usage. Art, the soul is this: that we're
 [01:37:26] Malachi Martin:  
 But there's something else. We are something else in addition to that. it's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?"
 
-[01:37:39] Unknown Speaker 3:  
-It's
-
 [01:37:39] Malachi Martin:  
-No thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
+It's no thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
 
 [01:38:30] Art Bell:  
 Quite right.
@@ -1202,10 +1133,10 @@ Quite right.
 But they're called that, and that's the distinction. What the what the demon wants is control of those faculties.
 
 [01:38:42] Art Bell:  
-Well, I have a feeling that the nature of the soul doesn't change as times modernize and computers get faster. That's
+Well, I have a feeling that the nature of the soul doesn't change as times modernize and computers get faster.
 
 [01:38:48] Malachi Martin:  
-Right. So they remain the very same. Art.
+That's right. So they remain the very same, Art.
 
 [01:38:50] Art Bell:  
 I'm going to ask you about something very difficult for me personally right now.
@@ -1238,10 +1169,10 @@ And I have thought, and actually said to myself, that if she went, so would I. N
 You would go willingly.
 
 [01:39:28] Art Bell:  
-Yes. And and she said no, and we had hours of very serious conversation about this. And my wife's view is that we are meant to live out, not to mask with with drugs, even in the final moments, but to live out our life as it has been dealt to us, or as God or our Creator intends for us to live it out, and if that means suffering, then that's what must be, and we must allow that to occur, and we must not stop it short, or we have sinned. My wife, she
+Yes. And and she said no, and we had hours of very serious conversation about this. And my wife's view is that we are meant to live out, not to mask with with drugs, even in the final moments, but to live out our life as it has been dealt to us, or as God or our Creator intends for us to live it out, and if that means suffering, then that's what must be, and we must allow that to occur, and we must not stop it short, or we have sinned. My wife...
 
 [01:40:00] Malachi Martin:  
-Is very godly.
+She is very godly.
 
 [01:40:01] Art Bell:  
 My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would would get between a person and their decision about their own life. Hard question. Do you have an answer?
@@ -1274,10 +1205,10 @@ And then is this where the church and the state should be separate?
 Of course, totally separate, and they should be. They should have their own Baileywick. They should have their own territory to deal with. And if the church, if the church cannot persuade people to accept its message, then the church cannot impose that by government means. That's no way.
 
 [01:42:27] Art Bell:  
-Then why, Father, is the church trying so desperately to do so? Because
+Then why, Father, is the church trying so desperately to do so?
 
 [01:42:32] Malachi Martin:  
-They have failed to act spiritually. That's why, because they failed in education, and they failed in in the quality of their clergy.
+Because they have failed to act spiritually. That's why, because they failed in education, and they failed in in the quality of their clergy.
 
 [01:42:41] Art Bell:  
 So the church then itself has become political.
@@ -1286,10 +1217,10 @@ So the church then itself has become political.
 The churchmen have the churchmen, because I I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I I am with you there. I dislike any intrusion of the government in my private life,
 
 [01:43:30] Art Bell:  
-All
+All right.
 
 [01:43:31] Malachi Martin:  
-Right. Private life of individuals.
+Or in the private life of individuals.
 
 [01:43:32] Art Bell:  
 All right. Is that a view that if you were to express it now at the Vatican would be frowned upon?
@@ -1306,10 +1237,10 @@ For believers, that I they are abhorrent to me too.
 [01:44:33] Art Bell:  
 All right, Father, hang tight right there. Rest for a little bit. We'll be right back to you. And when we return, we will ask about three days of darkness. Do you remember the question about three days of darkness coming up next from the High Desert? I'm Art Bell, and this is the Independent American CBC Radio Network.
 
-[01:44:59] Unknown Speaker 7:  
+[01:44:59] Unknown Speaker 1:  
 Me
 
-[01:45:42] Unknown Speaker 8:  
+[01:45:42] Unknown Speaker 2:  
 Down to die, going up to the spirit in the sky, going up to the spirit in the sky. Where I'm gonna go when I die?
 
 [01:45:58] Ross Mitchell:  
@@ -1364,10 +1295,10 @@ So then,
 Our our God, he values that utterly free choice.
 
 [02:02:43] Art Bell:  
-So then, our God may have ego, may wish to be worshipped in that manner, but we may not, and certainly you, as a Catholic priest, may not. For for that would be a sin. That
+So then, our God may have ego, may wish to be worshipped in that manner, but we may not, and certainly you, as a Catholic priest, may not. For for that would be a sin.
 
 [02:02:54] Malachi Martin:  
-Would be a sin on my part. But you see, the the the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a a thing about a play about Christopher Columbus. And there's one phrase he used: "Dieu a des choux choux." God has pets. By the way, art so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
+That would be a sin on my part. But you see, the the the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a a thing about a play about Christopher Columbus. And there's one phrase he used: "Dieu a des chouchous." God has pets. By the way, Art, so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
 
 [02:03:30] Art Bell:  
 Sure.
@@ -1381,11 +1312,11 @@ Sure.
 [02:03:33] Malachi Martin:  
 And we have this choice, and God has that choice too, and therefore He makes His choices. For instance, in the Gospels, Christ, His favorite was John. Peter wasn't His favorite; He was His choice to be head of the apostles, but not his favorite. John was, and but but so God is peculiar in this sense. And number two, he has this this insistence that I choose him freely. I can reject him forever for eternity, but he wants me to say no. I will willingly adopt what you say. I find it difficult. I don't like the hand you've dealt me.
 
-[02:04:11] Unknown Speaker 3:  
+[02:04:11] Art Bell:  
 Yes.
 
 [02:04:11] Malachi Martin:  
-I don't like this polio. I don't like this fallen womb. I don't like this cancer. I don't like my bankruptcy. I don't like the infidelity of my husband or the infidelity of my wife. I don't like what my children have become. I don't like what people have done to me personally, justly and unjustly, but I accept it as from your hand, and I will do my best to observe your will. He wants that submission, and that, by the way, art is the most difficult thing to do. And by the way, I think you know, and I know, I know in my own way, and you know in your way because you're fully, you've lived life fully. There's nothing so beautiful, there's nothing so attractive, there's nothing so sweet as somebody who says to you, " Look, sure, you know, I like you. You're beautiful. You're good in your own way and attractive. But I choose you merely because I choose you. I want to be with you and not with somebody else.
+I don't like this polio. I don't like this fallen womb. I don't like this cancer. I don't like my bankruptcy. I don't like the infidelity of my husband or the infidelity of my wife. I don't like what my children have become. I don't like what people have done to me personally, justly and unjustly, but I accept it as from your hand, and I will do my best to observe your will. He wants that submission, and that, by the way, Art, is the most difficult thing to do. And by the way, I think you know, and I know, I know in my own way, and you know in your way because you're fully, you've lived life fully. There's nothing so beautiful, there's nothing so attractive, there's nothing so sweet as somebody who says to you, " Look, sure, you know, I like you. You're beautiful. You're good in your own way and attractive. But I choose you merely because I choose you. I want to be with you and not with somebody else.
 
 [02:05:11] Art Bell:  
 That's right.
@@ -1418,34 +1349,22 @@ Everything. Father, every time, and there are there are many tragedies that occu
 Yes.
 
 [02:06:28] Art Bell:  
-People killing people, suicides, children tossing children out of windows, and all the
-
-[02:06:33] Malachi Martin:  
-Rest.
+People killing people, suicides, children tossing children out of windows, and all the rest.
 
 [02:06:35] Art Bell:  
 Every time that happens, I get a fax from a fellow named Mark, who declares himself to be an atheist, and he will inevitably say, " If God is so great and so powerful. Why in the world would He allow Hitler, for example, to murder over six million innocent people? And you just answered that question, didn't you?
 
 [02:06:54] Malachi Martin:  
-Yes, I did. And the the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, " Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you?
-
-[02:07:32] Art Bell:  
-I
-
-[02:07:33] Malachi Martin:  
-Mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
+Yes, I did. And the the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, " Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you? I mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
 
 [02:08:19] Art Bell:  
-All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call 1-800-917-4278. That's 1-800-917-4278. It will be a five hour program. I'm Art Bell. This is CBC. The
+All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call 1-800-917-4278. That's 1-800-917-4278. It will be a five hour program. I'm Art Bell. This is CBC.
 
-[02:08:44] Unknown Speaker 7:  
-Devil went down to Georgia. He was looking for a soul to steal. He was in a bind because he was way behind. He was willing to make a deal. When he came across this young man, sawing on a fiddle and playing it hot, and the devil jumped up on a hickory stump and said, " Boy, let me tell you what. I guess you didn't know it, but I'm a fiddle player too, and if you'd care to take a dare, I'll make a bet with you. Now you play pretty good fiddle, boy, but give the devil his due. I bet a fiddle of gold against your soul, ' cause I think I'm better than you. The boy says, " My name's Johnny, and it might be a sin, but I'll take your bet. You're gonna regret, ' cause I'm the best as ever been." Art
+[02:08:44] Unknown Speaker 1:  
+The devil went down to Georgia. He was looking for a soul to steal. He was in a bind because he was way behind. He was willing to make a deal. When he came across this young man, sawing on a fiddle and playing it hot, and the devil jumped up on a hickory stump and said, " Boy, let me tell you what. I guess you didn't know it, but I'm a fiddle player too, and if you'd care to take a dare, I'll make a bet with you. Now you play pretty good fiddle, boy, but give the devil his due. I bet a fiddle of gold against your soul, ' cause I think I'm better than you. The boy says, " My name's Johnny, and it might be a sin, but I'll take your bet. You're gonna regret, ' cause I'm the best as ever been."
 
-[02:09:18] Unknown Speaker 9:  
-Bell is taking calls on the
-
-[02:09:21] Ross Mitchell:  
-Wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[02:09:18] Ross Mitchell:  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:10:06] Art Bell:  
 Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, twenty to thirty percent of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C Crane Company. Are you making too many trips to the bathroom? you are, you're not alone. These days, millions of men are suffering from it. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday. Oh, lovely! Tell me the name of it. It's called *The Quickening*. The Quickening. Tell me about it. Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, "Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet. And by the way, who's the publisher? Paper Chase Press. Paper Chase Press. I'll get you a copy.
@@ -1477,17 +1396,14 @@ All right, Father, I would like to open the lines and let you talk to some folks
 [02:14:23] Caller 1 (Suzanne):  
 Hi, Father. This is Suzanne calling you. I was really interested. I talked to my or tried to talk to the priest in my parish about this, and I was interested in your thoughts and your teachings about the scriptures' warnings of false prophets.
 
-[02:14:39] Unknown Speaker 10:  
+[02:14:39] Unknown Speaker 3:  
 Yes.
 
 [02:14:40] Caller 1 (Suzanne):  
 And also, I'm noticing a number of people, particularly on television, and they seem to be like trying. Are they communicating with accuracy? Scary enough with dead spirits, particularly people who've lost relatives. And I wanted to know what you thought about that.
 
-[02:14:58] Unknown Speaker 11:  
-All
-
 [02:14:58] Art Bell:  
-Right, all right. What is that, Father?
+All right, all right. What is that, Father?
 
 [02:15:00] Malachi Martin:  
 Well, I'll tell you. Here's the difficulty, my friends. I want to explain three levels to you. Three levels of existence. Listen, I'm sitting at a table here. I have a telephone in my hand. An artist sitting where he's sitting, and this lady is sitting where she's sitting, or lying in bed wherever it is. And we have the physical all around us, the dimensional. You know, I mean, the world, the earth, material things.
@@ -1555,11 +1471,8 @@ Yes, I wish I could send a nice continental breakfast over there. I bet the sun'
 [02:19:07] Malachi Martin:  
 Please send continental breakfast just right now.
 
-[02:19:09] Unknown Speaker 12:  
-Well,
-
-[02:19:11] Caller 2:  
-Reverend Martin, your allegiance to Jesus Christ is inspiring, and I hope I'm not being objectionable to your years of learning and study, or unaware of your help to those in need, sir. This has to do with the cunning and sometimes extremely subtle influence of Lucifer, Satan.
+[02:19:09] Caller 2:  
+Well, Reverend Martin, your allegiance to Jesus Christ is inspiring, and I hope I'm not being objectionable to your years of learning and study, or unaware of your help to those in need, sir. This has to do with the cunning and sometimes extremely subtle influence of Lucifer, Satan.
 
 [02:19:33] Malachi Martin:  
 Yes, sir.
@@ -1586,22 +1499,13 @@ That's right.
 Right. By terms of this Lateran Treaty, did I pronounce that right?
 
 [02:19:55] Malachi Martin:  
-You did absolutely
-
-[02:19:56] Caller 2:  
-Correctly
-
-[02:19:57] Malachi Martin:  
-So far.
+You did absolutely correctly so far.
 
 [02:19:58] Caller 2:  
 Okay, follow me here. The Roman Catholic Church was made the state religion in Italy.
 
-[02:20:04] Unknown Speaker 13:  
-Then
-
-[02:20:06] Caller 2:  
-Comes World War II, where Mussolini cozied up with the Nazis, and eventually the Allied forces fought right on the Italian booter soil. Why didn't the Pope, or should I say, the Vatican, put a stop to this disastrous letting of blood of our own men and women?
+[02:20:04] Caller 2:  
+Then comes World War II, where Mussolini cozied up with the Nazis, and eventually the Allied forces fought right on the Italian booter soil. Why didn't the Pope, or should I say, the Vatican, put a stop to this disastrous letting of blood of our own men and women?
 
 [02:20:26] Malachi Martin:  
 All right,
@@ -1610,10 +1514,10 @@ All right,
 Good question. Okay, doesn't this point out to us the fact that Lucifer can imbue his demonic influence right to the top of even our ecclesiastic leaders at times?
 
 [02:20:41] Art Bell:  
-Sounds like you may have read " Wind Swept House," and
+Sounds like you may have read "Windswept House."
 
 [02:20:43] Malachi Martin:  
-The answer is absolutely yes. You're right. Lucifer can and does. And I said to Art at an earlier exchange this morning that politicking prelates. of any kind are abhorrent to God and have nothing really to do with the salvation of Jesus. I agree with you, sir.
+And the answer is absolutely yes. You're right. Lucifer can and does. And I said to Art at an earlier exchange this morning that politicking prelates. of any kind are abhorrent to God and have nothing really to do with the salvation of Jesus. I agree with you, sir.
 
 [02:21:11] Art Bell:  
 Father, I've got an article here entitled "Two Eminent Churchmen Agree."
@@ -1634,16 +1538,10 @@ That there is, there are satanic practices going on at the Vatican. Could that b
 Yes.
 
 [02:21:35] Art Bell:  
-You want you want to say that? If I was a lawyer and you were on the witness chair, I'd say, would you say it out
+You want you want to say that? If I was a lawyer and you were on the witness chair, I'd say, would you say it out loud?
 
 [02:21:41] Malachi Martin:  
-Loud? Yes.
-
-[02:21:41] Unknown Speaker 14:  
-Yes,
-
-[02:21:42] Malachi Martin:  
-It is. Now, when we say in the Vatican, it's at a certain level, and there's no doubt about it that there have been and still are practices that are formally venerating Lucifer, the Prince of this world. There's no doubt about that. The Vatican itself has about eight resident exorcists, and it uses those both there and in the two other cities that are devil-ridden in Italy: Milano and Torino, Milan and Turin. But there's no doubt about it that satanic or Luciferian practices, because it's really of the Prince, and his name is Lucifer. It's really of the Prince that these, in veneration of him, and service of him, that these actions have taken place and do take place.
+Yes. Yes, it is. Now, when we say in the Vatican, it's at a certain level, and there's no doubt about it that there have been and still are practices that are formally venerating Lucifer, the Prince of this world. There's no doubt about that. The Vatican itself has about eight resident exorcists, and it uses those both there and in the two other cities that are devil-ridden in Italy: Milano and Torino, Milan and Turin. But there's no doubt about it that satanic or Luciferian practices, because it's really of the Prince, and his name is Lucifer. It's really of the Prince that these, in veneration of him, and service of him, that these actions have taken place and do take place.
 
 [02:22:39] Art Bell:  
 So, Father, is it because this is such a holy place that it makes it a number one target for Lucifer, or is it that there is a disease or a cancer within the Vatican? Makes it sound like Watergate.
@@ -1685,7 +1583,7 @@ Well, no, it shouldn't, Matt. I, I, I sympathize. I know. I empathize with you. 
 Well, I think, yeah, it's the quickening, and I think that it's not the end of the world, Father. But I think there's going to be a change. There's going to be a big event. I don't know when. I don't know what. And I, I don't know from where. I wish I could say I did. I just know it's coming.
 
 [02:26:06] Malachi Martin:  
-Yeah, it is coming. I, I think that you shortly will get some great light on that art, especially if you notice events taking place in Rome about a week or ten days from now.
+Yeah, it is coming. I, I think that you shortly will get some great light on that, Art, especially if you notice events taking place in Rome about a week or ten days from now.
 
 [02:26:26] Art Bell:  
 I'll watch carefully.
@@ -1714,23 +1612,14 @@ Do you think it's authentic?
 [02:26:53] Malachi Martin:  
 I think it's authentic, but it doesn't belong to the canon of the Bible.
 
-[02:26:56] Caller 3:  
-Do
-
-[02:26:57] Malachi Martin:  
-You understand what I'm talking about?
+[02:26:56] Malachi Martin:  
+Do you understand what I'm talking about?
 
 [02:26:58] Caller 3:  
 Right.
 
 [02:26:58] Malachi Martin:  
-I think it's authentic, all right,
-
-[02:27:00] Caller 3:  
-But the
-
-[02:27:01] Malachi Martin:  
-Church never numbered it amongst its special Bible texts.
+I think it's authentic, all right, but the church never numbered it amongst its special Bible texts.
 
 [02:27:06] Caller 3:  
 I think there's reasons why, obvious magnitude. It's quite an outstanding book.
@@ -1745,10 +1634,10 @@ And it goes into the fallen angel, what had actually occurred.
 That's right.
 
 [02:27:19] Caller 3:  
-During the flood and before the flood. That's
+During the flood and before the flood.
 
 [02:27:22] Malachi Martin:  
-Right, and the church has adopted all that doctrine, you know.
+That's right, and the church has adopted all that doctrine, you know.
 
 [02:27:25] Caller 3:  
 And and the the angel Azazel, and how
@@ -1766,13 +1655,7 @@ That's right.
 Or something like that.
 
 [02:27:57] Malachi Martin:  
-Yeah,
-
-[02:27:58] Caller 3:  
-It
-
-[02:27:58] Malachi Martin:  
-Does. It answers many questions that people are still scratching their heads over in the evolution of man and the evolution of of animals and the evolution of the world from the beginning.
+Yeah, it does. It answers many questions that people are still scratching their heads over in the evolution of man and the evolution of of animals and the evolution of the world from the beginning.
 
 [02:28:09] Art Bell:  
 All right, that'll have to do it, caller. Thank you very much, Father. Hold on, we'll be right back from the high desert. You're listening to the CBC Radio Network. I'm Art Bell. And once again, to get a copy of this program, you call 1-800-917-4278.
@@ -1781,16 +1664,16 @@ All right, that'll have to do it, caller. Thank you very much, Father. Hold on, 
 Yes.
 
 [02:28:38] Art Bell:  
-Ah, you're still there, holding up, all right? Of course,
+Ah, you're still there, holding up, all right?
 
 [02:28:40] Malachi Martin:  
-My goodness, sir. This is a lovely morning.
+Of course, my goodness, sir. This is a lovely morning.
 
 [02:28:43] Art Bell:  
-It is a pretty morning. It's
+It is a pretty morning.
 
 [02:28:44] Malachi Martin:  
-A lovely morning, Art.
+It's a lovely morning, Art.
 
 [02:28:45] Art Bell:  
 All right, off we go to the races. Then, on the first time caller line, you're on the air with Father Martin. Hi.
@@ -1817,13 +1700,7 @@ Yes.
 What is the difference?
 
 [02:29:25] Malachi Martin:  
-There's no difference as regards as far
-
-[02:29:28] Caller 4:  
-As
-
-[02:29:28] Malachi Martin:  
-God is concerned. Once you're baptized, you're baptized, and if you're baptized, it's got rid of any original sin in you, and you are a child of God, and you belong to Christ, and you can benefit from your salvation. The second baptism is adding cream to the cake. But it doesn't mean that you get. It may mean it may mean that you get an increase of grace, but it does not mean that you are baptized all over again. Once baptism takes place, you're baptized, and once is enough,
+There's no difference as regards as far as God is concerned. Once you're baptized, you're baptized, and if you're baptized, it's got rid of any original sin in you, and you are a child of God, and you belong to Christ, and you can benefit from your salvation. The second baptism is adding cream to the cake. But it doesn't mean that you get. It may mean it may mean that you get an increase of grace, but it does not mean that you are baptized all over again. Once baptism takes place, you're baptized, and once is enough,
 
 [02:30:00] Art Bell:  
 Father. He asked about also how he could protect his family from evil.
@@ -1859,31 +1736,22 @@ All right, Wildcard Line, you're on the air with Father Malachi Martin. Hi, wher
 I'm in Spokane. Good morning.
 
 [02:33:06] Art Bell:  
-Good morning
-
-[02:33:07] Malachi Martin:  
-To
-
-[02:33:07] Art Bell:  
-You.
+Good morning to you.
 
 [02:33:07] Caller 5:  
 I oh, I'm just speechless now. All of a sudden, I've been waiting, but two of my favorite men in the world.
 
-[02:33:14] Unknown Speaker 15:  
-Neither
-
-[02:33:16] Caller 5:  
-Of you is available. But what… I was curious to know if you might comment any further on. I think it's was it Archbishop Milango.
+[02:33:14] Caller 5:  
+Neither of you is available. But what… I was curious to know if you might comment any further on. I think it's was it Archbishop Milango.
 
 [02:33:28] Malachi Martin:  
-O Milingo.
+Oh, Milingo.
 
 [02:33:29] Caller 5:  
 Milingo
 
 [02:33:30] Malachi Martin:  
-Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. and he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his his manner. He's almost Irish in that sense, although he's a native African. And he objects to something art referred to a short while ago, and one of our one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
+Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. and he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
 
 [02:34:21] Malachi Martin:  
 Because the behaviour of Vatican Church men in Africa and in Rwanda has not been exemplary, Milingo was attacking that. He's a very honest man, man.
@@ -1892,13 +1760,13 @@ Because the behaviour of Vatican Church men in Africa and in Rwanda has not been
 Okay. Also, I was wondering if now I'm kind of a well, a last Catholic, I guess. Yeah. I am also curious to know, and I'm kind of ignorant when it comes to this, but something to do with a secret that something to do with Fatima and the secret
 
 [02:34:52] Malachi Martin:  
-Debt.
+A secret debt?
 
 [02:34:53] Caller 5:  
-I'm sorry, what? Did
+I'm sorry, what?
 
 [02:34:54] Malachi Martin:  
-You say a secret debt?
+Did you say a secret debt?
 
 [02:34:56] Caller 5:  
 Oh no,
@@ -1909,7 +1777,7 @@ No.
 [02:34:58] Caller 5:  
 The secret that that was supposed to be revealed and
 
-[02:35:00] Unknown Speaker 16:  
+[02:35:00] Unknown Speaker 4:  
 Oh,
 
 [02:35:01] Caller 5:  
@@ -1933,11 +1801,8 @@ Yes, several.
 [02:36:43] Art Bell:  
 Several. All right, there. I'm not going to name the specific instance, Father. Yes. But you and I once talked of something that you said must not be spoken of. That's right. And you just now referred to another thing that must not be spoken of. Are there many things, secrets, or things that you know of the type you and I talked about and others that just simply may not be discussed?
 
-[02:37:11] Unknown Speaker 17:  
-That's
-
-[02:37:12] Malachi Martin:  
-Right. There are not a plethora, not a multitude, but certain things. You can make a list of them.
+[02:37:11] Malachi Martin:  
+That's right. There are not a plethora, not a multitude, but certain things. You can make a list of them.
 
 [02:37:19] Art Bell:  
 All right, we'll leave it right there, and the audience can read where they want to in that one. East of the Rockies, you're on the air with Father Malachi Martin. Hello.
@@ -1997,7 +1862,7 @@ So I I think there's a question of what use you make of them, and are you submis
 How will we know? How will you know? If the church is literally taken over and that thousand years begins, how will we know?
 
 [02:39:37] Malachi Martin:  
-We will know by this, a series of facts which amounts to the following: that the basic beliefs of Christianity are played down to ground zero, and do not matter any longer in the normal life of society and of nations, where those who are supposed to be the custodians, supposed to be the administrators of the Word, and distributors of His grace, where they have stopped all that and have taken to completely secular terms, will know it by that, and rather overnight art, as far as I can see, the quickening. It's such a well-chosen word. It suddenly will dawn on people: Hey, hey, this thing has gone completely awry.
+We will know by this, a series of facts which amounts to the following: that the basic beliefs of Christianity are played down to ground zero, and do not matter any longer in the normal life of society and of nations, where those who are supposed to be the custodians, supposed to be the administrators of the Word, and distributors of His grace, where they have stopped all that and have taken to completely secular terms, will know it by that, and rather overnight, Art, as far as I can see, the quickening. It's such a well-chosen word. It suddenly will dawn on people: Hey, hey, this thing has gone completely awry.
 
 [02:40:28] Art Bell:  
 Yeah. Oh yes, oh yes. So we will, we will know.
@@ -2006,10 +1871,10 @@ Yeah. Oh yes, oh yes. So we will, we will know.
 We will because you see, there's this abiding thing. If the grace of Jesus, our Lord, is with us, He will tell us. He won't use words. We will know in our souls. We will know.
 
 [02:40:47] Art Bell:  
-I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has has dropped dramatically. However, dramatically. However, attendance at some of the more radical belief churches has gone up. Yes, it
+I believe. I believe. Worldwide statistics show, Father, that attendance at traditional church service has has dropped dramatically. However, dramatically. However, attendance at some of the more radical belief churches has gone up.
 
 [02:41:11] Malachi Martin:  
-Has. It has. There's a nim gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listening. My own churchyard, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.
+Yes, it has. It has. There's an in-gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listening. My own churchyard, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.
 
 [02:41:35] Art Bell:  
 The underground church.
@@ -2044,7 +1909,7 @@ Hi, this is Jack in Seattle.
 [02:43:39] Caller 7 (Jack):  
 It's good to talk to you, Father Martin. Thank you. I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
 
-[02:43:57] Unknown Speaker 18:  
+[02:43:57] Unknown Speaker 5:  
 Yeah.
 
 [02:43:57] Caller 7 (Jack):  
@@ -2060,10 +1925,10 @@ That's one thing that that also makes me wonder. Then, could it possibly be Luci
 Yes, of course it is. It's a temptation. But I'll tell you, the fact that you even talk about it means that Christ is speaking in your heart and giving you the grace. Do you understand me? Yes. And of course, listen, you and I, and I'm sure ours would agree. It's impossible for us to know what's happening financially because we don't know how the finances of the world are going. If they seem to be marvelous, and then suddenly, you know, Mister Greenspan speaks and there are difficulties, and we don't know how what the money is going to be like. There is a quickening also economically because now we're globalized in everything.
 
 [02:45:54] Art Bell:  
-Oh
+Oh yes.
 
 [02:45:54] Malachi Martin:  
-Yes. So there is a great uncertainty, and we have a great unsureness about us. But this is still God's world.
+So there is a great uncertainty, and we have a great unsureness about us. But this is still God's world.
 
 [02:46:04] Art Bell:  
 We have now entered a time economically when literally trillions of dollars electronically flash across the world by satellite every night as we sleep, as we wake. It's incredible what's going on. You said, Father, the Antichrist is alive now.
@@ -2093,13 +1958,13 @@ Yes, and we say, My God, you are our Savior. You are God. You must be God.
 Yes, indeed. I am. Indeed. Well, I I don't know what to say about that, except that I'm. I guess I'm concerned that it will occur in our lifetimes.
 
 [02:47:34] Malachi Martin:  
-I wish I could say yea or nay to that art. I can't.
+I wish I could say yea or nay to that, Art. I can't.
 
 [02:47:38] Art Bell:  
-Right. I can't. And no man shall know. All right, Father, stand by. We'll get right back to you. All right, everybody. Again, I'll say it one more time, because I'm getting all kinds of faxes about this. Please don't fax me. I just can't return them. The number to get a copy of this program is 1-800-917-4278. If busy, keep trying throughout the weekend. Art
+Right. I can't. And no man shall know. All right, Father, stand by. We'll get right back to you. All right, everybody. Again, I'll say it one more time, because I'm getting all kinds of faxes about this. Please don't fax me. I just can't return them. The number to get a copy of this program is 1-800-917-4278. If busy, keep trying throughout the weekend.
 
 [02:48:06] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:49:06] Art Bell:  
 Once again, here I am. Good morning, everybody. My guest is Father Malachi Martin, and we'll get back to him in a moment. Are you making too many trips to the bathroom at night? All right, back now to Father Malachi Martin in Manhattan, where I suspect the sun is beginning to slowly yes announce itself.
@@ -2114,13 +1979,10 @@ Heart. All right.
 So beautiful.
 
 [02:49:36] Art Bell:  
-Well, I. Yes, it is beautiful. It's nice to see it come up every day. It's. Oh, it's
+Well, I. Yes, it is beautiful. It's nice to see it come up every day. It's...
 
 [02:49:40] Malachi Martin:  
-Lovely. It
-
-[02:49:42] Malachi Martin:  
-Really is lovely.
+Oh, it's lovely. It really is lovely.
 
 [02:49:43] Art Bell:  
 It's reassuring.
@@ -2173,26 +2035,20 @@ Yeah. the question is, is I find today a lot of people really don't think that t
 [02:50:24] Malachi Martin:  
 Oh yes. Besides, this is a very good PR job about Lucifer. I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
 
-[02:50:37] Unknown Speaker 19:  
+[02:50:37] Unknown Speaker 6:  
 Right.
 
 [02:50:38] Malachi Martin:  
 And work in private. And the PR job about the devil. You see, Jason, a lot of people they pictured the devil as a old guy with sloven hoops and with yellow eyes and a filthy body and his dirty books under his arm.
 
 [02:50:52] Malachi Martin:  
-And it's not that at all. He's a very, very urbane and polished gentleman, if you want to call him a gentleman,
-
-[02:51:01] Caller 8 (Jason):  
-And
-
-[02:51:02] Malachi Martin:  
-He inserts himself very subtly and with skill and never shocking into your soul and your heart. Father
+And it's not that at all. He's a very, very urbane and polished gentleman, if you want to call him a gentleman, and he inserts himself very subtly and with skill and never shocking into your soul and your heart.
 
 [02:51:11] Caller 8 (Jason):  
-Martin,
+Father Martin,
 
 [02:51:13] Malachi Martin:  
-People have lost that; they'll have to get it back.
+If people have lost that, they'll have to get it back.
 
 [02:51:15] Caller 8 (Jason):  
 Father Martin, where can I write to you?
@@ -2201,22 +2057,19 @@ Father Martin, where can I write to you?
 Following address: Take it two one seven East sixty sixth Street, New York, New York one zero zero two one.
 
 [02:51:28] Art Bell:  
-Give it again, Father. It's
+Give it again, Father.
 
 [02:51:30] Malachi Martin:  
-Two one seven two hundred seventeen East sixty sixth Street, New York, New York one zero zero two one. Did
+It's two one seven two hundred seventeen East sixty sixth Street, New York, New York one zero zero two one.
 
 [02:51:41] Art Bell:  
-You get that caller?
+Did you get that, caller?
 
 [02:51:42] Caller 8 (Jason):  
 Yes, I did. Thank you very much, sir.
 
-[02:51:43] Unknown Speaker 20:  
-All
-
 [02:51:43] Art Bell:  
-Right, thank you. Take care. Any advice for young men who would be headed to the seminary?
+All right, thank you. Take care. Any advice for young men who would be headed to the seminary?
 
 [02:51:49] Malachi Martin:  
 Yes, pick your seminary very carefully. Not all seminaries are good. Not all seminaries are even Christian, and not all Catholic seminaries are Catholic.
@@ -2225,13 +2078,7 @@ Yes, pick your seminary very carefully. Not all seminaries are good. Not all sem
 Wow. How? How?
 
 [02:52:03] Malachi Martin:  
-You go and talk to.
-
-[02:52:06] Art Bell:  
-You go and
-
-[02:52:07] Malachi Martin:  
-Talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they they find out about your health, you know, are you capable of sustaining the the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
+You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they they find out about your health, you know, are you capable of sustaining the the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
 
 [02:52:54] Art Bell:  
 Nun,
@@ -2248,7 +2095,7 @@ Absolutely, that's the ruination of many good seminaries. That's the difficulty.
 [02:53:40] Art Bell:  
 It must be if it's yielded that far.
 
-[02:53:42] Unknown Speaker 21:  
+[02:53:42] Malachi Martin:  
 Yeah.
 
 [02:53:43] Art Bell:  
@@ -2287,7 +2134,7 @@ Ask.
 [02:54:14] Caller 9 (Robert):  
 First of all, Father, I I've listened to Mr. Bell for a long time.
 
-[02:54:18] Unknown Speaker 22:  
+[02:54:18] Malachi Martin:  
 Yes.
 
 [02:54:19] Caller 9 (Robert):  
@@ -2302,17 +2149,8 @@ And I, if there can be a private consultation with you and Art, I I wish that fo
 [02:54:38] Malachi Martin:  
 I know he has. I know he has.
 
-[02:54:39] Caller 9 (Robert):  
-And he's on my short list of
-
-[02:54:41] Malachi Martin:  
-People
-
-[02:54:41] Caller 9 (Robert):  
-To be
-
-[02:54:42] Malachi Martin:  
-Paid for, and he's number one of us, not
+[02:54:39] Malachi Martin:  
+And he's on my short list of people to be prayed for, and he's number one at the present moment.
 
 [02:54:45] Caller 9 (Robert):  
 So many of us pray for his well-being, sir.
@@ -2348,13 +2186,7 @@ She does represent the good.
 She sure does. And the third one, sir, for all to know, I I'm aware. But just for them to hear, can you please expand and tell them why Lucifer could never win over God,
 
 [02:55:31] Malachi Martin:  
-Because first of all,
-
-[02:55:33] Caller 9 (Robert):  
-He
-
-[02:55:34] Malachi Martin:  
-Is now a prisoner of God. Secondly, he only knows what God allows him know, and thirdly, he only does what God allows him do.
+Because first of all, he is now a prisoner of God. Secondly, he only knows what God allows him know, and thirdly, he only does what God allows him do.
 
 [02:55:46] Art Bell:  
 So, so then Lucifer is a tool of God.
@@ -2363,22 +2195,16 @@ So, so then Lucifer is a tool of God.
 Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, " How goes it?" And he says, " Fine." And Satan says, " Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be. And God says, " Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the that's the way God uses him. Does God use him as a tool? Yes, he does. He he does because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
 
 [02:57:16] Art Bell:  
-All right, here's something I want to ask you. I've always wanted to ask a priestess, and since here you are, I'm going to ask. I think it relates to the life of people like yourself, and it relates certainly to the lives of young women who are in Catholic schools. There's a joke that goes around that there is no young lady wilder than a young Catholic lady, fresh out of Catholic school, or even still in Catholic school, and it's this very strict religious life, and of course, young people rebel. Of
+All right, here's something I want to ask you. I've always wanted to ask a priestess, and since here you are, I'm going to ask. I think it relates to the life of people like yourself, and it relates certainly to the lives of young women who are in Catholic schools. There's a joke that goes around that there is no young lady wilder than a young Catholic lady, fresh out of Catholic school, or even still in Catholic school, and it's this very strict religious life, and of course, young people rebel.
 
 [02:57:52] Malachi Martin:  
-Course,
+Of course, they do.
 
 [02:57:52] Art Bell:  
-They do. Even older people rebel. Of course, but young
+Even older people rebel.
 
 [02:57:54] Malachi Martin:  
-People
-
-[02:57:54] Art Bell:  
-Above
-
-[02:57:55] Malachi Martin:  
-All. There's a period of rebellion.
+Of course, but young people above all. There's a period of rebellion.
 
 [02:57:56] Art Bell:  
 Above all, yes, sir. So, you know, there's some probably some substance to that, and I wonder how the church looks at that. In other words, do they worry that they create a temptation by? Yes,
@@ -2408,16 +2234,10 @@ It's almost a caricature, but it's true.
 Ah, I thought so. East of the Rockies, you're on the air with Father Malachi Martin. Good morning.
 
 [02:59:07] Caller 10 (Bill):  
-Good morning, Art Bell. Good morning, Malachi. Good morning.
+Good morning, Art Bell. Good morning, Malachi.
 
 [02:59:10] Malachi Martin:  
-How
-
-[02:59:10] Caller 10 (Bill):  
-Are
-
-[02:59:10] Malachi Martin:  
-You?
+Good morning. How are you?
 
 [02:59:10] Caller 10 (Bill):  
 Hi. My name is Bill. I'm calling from West Hartford, Connecticut.
@@ -2438,19 +2258,13 @@ Question number one. Let me form a question. I have a second question. I'll ask 
 All right, all right. Number two. No, no, no. Hold up for number one. One at a time.
 
 [03:00:24] Malachi Martin:  
-Well, number the the answer to number one is this. My my comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your your right to to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus
+Well, number the the answer to number one is this. My my comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your your right to to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
 
 [03:00:52] Caller 10 (Bill):  
-Gave.
-
-[03:00:52] Malachi Martin:  
-Okay,
-
-[03:00:53] Caller 10 (Bill):  
-I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my no
+Okay, I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my...
 
 [03:01:00] Malachi Martin:  
-No no no no no no no no. We say we don't say come from human beings. Comes from the Holy Spirit.
+No no no no no no no no no. We say we don't say come from human beings. Comes from the Holy Spirit.
 
 [03:01:05] Caller 10 (Bill):  
 I would say I would say those the person or people that wrote it. I guess.
@@ -2480,7 +2294,7 @@ Tell me what he says. He's not an astronomer, Johnny. If you ask Alan Hale, he w
 Well, there there are many astronomers who would say based on the numbers and the fact that we've discovered microbial life on Mars and blah blah that there's a good chance that there is life elsewhere. Yes. Yeah, in other words, that life is more common than not. They might say that, Father.
 
 [03:02:20] Malachi Martin:  
-They must say that, yes. But that they say it actually, teeming with intelligent life, is a violent exaggeration.
+They might say that, yes. But that they say it actually is teeming with intelligent life, is a violent exaggeration.
 
 [03:02:26] Caller 10 (Bill):  
 Well, if you look at the numbers, obviously, billions, trillions of galaxies, each with billions, billions of of stars, many of them having planets. We've now discovered what eight other planetary systems besides our own solar system. Yeah.
@@ -2500,38 +2314,32 @@ I assume it exists. But there's intelligent life in the cosmos, and there is. Th
 [03:02:57] Malachi Martin:  
 I can't assume that.
 
-[03:02:57] Unknown Speaker 23:  
+[03:02:57] Unknown Speaker 7:  
 All right.
 
 [03:02:57] Malachi Martin:  
 It demonstrates to me scientifically.
 
 [03:03:00] Caller 10 (Bill):  
-Okay, say for the sake of argument that the universe is pretty much teeming with with life, intelligent life, different forms of intelligent
-
-[03:03:07] Malachi Martin:  
-Life.
+Okay, say for the sake of argument that the universe is pretty much teeming with with life, intelligent life, different forms of intelligent life.
 
 [03:03:07] Caller 10 (Bill):  
-Okay, my my point is, then that would show that the Earth is not special. Even assuming that is true, I know if
+Okay, my my point is, then that would show that the Earth is not special. Even assuming that is true.
 
 [03:03:14] Malachi Martin:  
-We knew that, but we don't know it scientifically. Well,
+I know if we knew that, but we don't know it scientifically.
 
 [03:03:17] Caller 10 (Bill):  
-I'm saying let's assume just for my for my question that that is true.
-
-[03:03:20] Art Bell:  
-Let's
+Well, I'm saying let's assume just for my for my question that that is true.
 
 [03:03:20] Caller 10 (Bill):  
-Assume ten years from now,
+Let's assume ten years from now,
 
 [03:03:21] Malachi Martin:  
-No, I cannot assume that because I will not assume a scientific. All
+No, I cannot assume that because I will not assume a scientific question.
 
 [03:03:24] Art Bell:  
-Right, let's let's try let's try this this question. It'll cut down the middle of both. Father, if other intelligent life is is eventually found,
+All right, let's let's try let's try this this question. It'll cut down the middle of both. Father, if other intelligent life is is eventually found,
 
 [03:03:34] Malachi Martin:  
 Yes,
@@ -2545,7 +2353,7 @@ Oh no, oh no, oh no! But the first thing I'll do is I'll find out the facts abou
 [03:03:47] Art Bell:  
 Yes, indeed, but I mean it would not. No,
 
-[03:03:49] Unknown Speaker 24:  
+[03:03:49] Unknown Speaker 8:  
 No,
 
 [03:03:50] Malachi Martin:  
@@ -2576,19 +2384,7 @@ Thank you.
 Hey, my I grew up. My dad's a pastor of a church, and all my uncles are are ministers, Baptist generally. Father Martin, but I'm not ashamed to say that in in Jesus' name, I I genuinely love you because you're just there's so much love. No,
 
 [03:04:28] Malachi Martin:  
-That's
-
-[03:04:29] Caller 11 (Gordon):  
-A
-
-[03:04:29] Malachi Martin:  
-Lovely thing
-
-[03:04:29] Caller 11 (Gordon):  
-To
-
-[03:04:29] Malachi Martin:  
-Be told in the morning, and thank you very much for telling me that.
+That's a lovely thing to be told in the morning, and thank you very much for telling me that.
 
 [03:04:32] Caller 11 (Gordon):  
 Well, I can't help it, you know. It's just you kind of project that. But my question is this: you said that the Antichrist, possibly or maybe even in your mind, certainly, which I don't know that I have an opinion on it, is already born at this point.
@@ -2596,41 +2392,32 @@ Well, I can't help it, you know. It's just you kind of project that. But my ques
 [03:04:46] Art Bell:  
 Yes.
 
-[03:04:47] Caller 11 (Gordon):  
-I I
-
 [03:04:47] Malachi Martin:  
-Didn't say born. I said already alive.
+I didn't say born. I said already alive.
 
 [03:04:49] Art Bell:  
 Already alive.
 
 [03:04:50] Caller 11 (Gordon):  
-Oh. Not saying
+Oh.
 
 [03:04:51] Malachi Martin:  
-He's born.
+Not saying he's born.
 
 [03:04:52] Caller 11 (Gordon):  
 Okay. Okay. Now, does this Antichrist, this this person, or well, you said I guess it would be a man. Would this person know that they're the Antichrist?
 
-[03:05:02] Unknown Speaker 25:  
-Oh
+[03:05:02] Malachi Martin:  
+Oh yeah.
 
 [03:05:02] Caller 11 (Gordon):  
-Yeah.
-
-[03:05:02] Unknown Speaker 26:  
-Like,
-
-[03:05:03] Caller 11 (Gordon):  
-How would they know it before? Like, would it be just all of a sudden they wake up and, well, I'm an evil person, or is this person really genuinely when they're solving the world's problems going to feel like, hey, I'm just trying to help out?
+Like, how would they know it before? Like, would it be just all of a sudden they wake up and, well, I'm an evil person, or is this person really genuinely when they're solving the world's problems going to feel like, hey, I'm just trying to help out?
 
 [03:05:13] Art Bell:  
-Oh no, these are good questions. I'm curious too. It could
+Oh no, these are good questions. I'm curious too.
 
 [03:05:16] Caller 11 (Gordon):  
-Be Wayne Green if he's just somebody helping out.
+It could be Wayne Green if he's just somebody helping out.
 
 [03:05:18] Art Bell:  
 I'm
@@ -2653,11 +2440,8 @@ Then what would what what would what would key this man, this antichrist, toward
 [03:06:07] Malachi Martin:  
 Ah, his parentage. His parentage.
 
-[03:06:13] Art Bell:  
-His
-
-[03:06:14] Malachi Martin:  
-Parentage. Yes, he's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
+[03:06:13] Malachi Martin:  
+His parentage. Yes, he's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
 
 [03:06:23] Art Bell:  
 Yeah, he's alive. Yeah, that he is simply alive now.
@@ -2666,33 +2450,33 @@ Yeah, he's alive. Yeah, that he is simply alive now.
 He's alive. Born is something else, but his parentage is such that he cannot but know who he is.
 
 [03:06:34] Art Bell:  
-All right. Well, I feel a little bit better. I have people calling me up all the time, Father, telling me I'm the antichrist. I know about my mom and dad, so I guess I'm
+All right. Well, I feel a little bit better. I have people calling me up all the time, Father, telling me I'm the antichrist. I know about my mom and dad, so I guess I'm okay then.
 
-[03:06:43] Unknown Speaker 25:  
-Okay then. I'll expose them to me. I'll chat with them.
+[03:06:43] Malachi Martin:  
+I'll expose them to me. I'll chat with them.
 
 [03:06:44] Art Bell:  
 All right, Father, stay right there. We'll be right back to you from the high desert. I'm Art Bell, and you're listening to Coast to Coast AM. Again, to get a copy of this program, 1-800-917-4278.
 
 [03:07:51] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [03:08:10] Art Bell:  
 Ah, tis indeed. Good morning, everybody. Listen, the VTEC 900 NDL telephone is. I will ask this, Father. Are you there?
 
-[03:08:20] Unknown Speaker 27:  
-Yes,
+[03:08:20] Malachi Martin:  
+Yes, of course, I am.
 
 [03:08:20] Art Bell:  
-Of course, I am. All right, Father. The the Vatican has a very, very great deal of power. That's
+All right, Father. The the Vatican has a very, very great deal of power.
 
-[03:08:28] Unknown Speaker 25:  
-Right.
+[03:08:28] Malachi Martin:  
+That's right.
 
 [03:08:29] Art Bell:  
 We've talked about it. They have, whether they admit it or not, a great deal of political power all around the world. Mm-hmm. One of the things that they did fairly recently was they muscled, and I do intend to use that word. Sure. They muscled their way onto a mountain in Arizona, Mount Graham, and they built an observatory on Mount Graham in connection with an Arizona university. However, the Vatican has the larger part of the control of this observatory, looking at deep space things.
 
-[03:09:06] Unknown Speaker 25:  
+[03:09:06] Malachi Martin:  
 That's right.
 
 [03:09:07] Art Bell:  
@@ -2710,47 +2494,50 @@ Hi. Hi, my name is Dan. I'm calling from Sacramento.
 [03:09:59] Art Bell:  
 Hi, Dan.
 
-[03:09:59] Unknown Speaker 25:  
-Yes,
+[03:09:59] Malachi Martin:  
+Yes, Dan.
 
 [03:09:59] Caller 12 (Dan):  
-Dan. I've been listening to your show tonight. I'm really nervous. This is like quite an opportunity. I'm quite young. I'm 21. Oh, Dan. I'm a little bit nervous. Well, well, first of all, could you repeat your address?
+I've been listening to your show tonight. I'm really nervous. This is like quite an opportunity. I'm quite young. I'm 21. Oh, Dan. I'm a little bit nervous. Well, well, first of all, could you repeat your address?
 
-[03:10:17] Art Bell:  
-Okay. Good question.
-
-[03:10:18] Caller 12 (Dan):  
-Two one seven,
-
-[03:10:20] Malachi Martin:  
-Two hundred seventeen. In other words,
-
-[03:10:22] Malachi Martin:  
-Huh. East sixty sixth Street, six six, New York, New York, one zero zero two one.
+[03:10:17] Malachi Martin:  
+Okay. Good question. Two one seven, two hundred seventeen. In other words, Huh. East sixty sixth Street, six six, New York, New York, one zero zero two one.
 
 [03:10:33] Caller 12 (Dan):  
-All right. Well, what you said earlier about like the trees getting old and like new saplings growing. Mhm. Like right before you said that, that that like telepathically crossed my mind. It was really, it was really weird. Mhm. I understand what you're saying. I understand you, Dan. I'm with you. All right. So, I just everyone out there listening, I don't want anybody to lose faith. Like what you're saying. I mean, I think there's a new wave underneath this quickening that I think it's like leading towards the creation of like a neo civilization or something.
+All right. Well, what you said earlier about like the trees getting old and like new saplings growing. Mhm. Like right before you said that, that that like telepathically crossed my mind. It was really, it was really weird. Mhm.
+
+[03:10:48] Malachi Martin:  
+I understand what you're saying. I understand you, Dan. I'm with you.
+
+[03:10:52] Caller 12 (Dan):  
+All right. So, I just everyone out there listening, I don't want anybody to lose faith. Like what you're saying. I mean, I think there's a new wave underneath this quickening that I think it's like leading towards the creation of like a neo civilization or something.
 
 [03:11:09] Art Bell:  
-Well, there, well, look, there's no question about it. A quickening is a speeding up, but another definition for it is a birth, and whatever is coming, there'll be something on the other side. Of course, of course. A quickening, of course, is also referred to as, you know, the first signs of life that a woman would feel. That's right. In her womb.
+Well, there, well, look, there's no question about it. A quickening is a speeding up, but another definition for it is a birth, and whatever is coming, there'll be something on the other side. Of course, of course. A quickening, of course, is also referred to as, you know, the first signs of life that a woman would feel.
 
-[03:11:29] Unknown Speaker 28:  
-The it's not a it's not a negative thing, Dan. It's an observational thing, a phenomenal observation that things are gathering speed. To a certain point, we of course we're not at the point, so therefore we don't know what's going to happen. But it's not doomsday. It's not death and destruction. No, no, no, no, no. But it is different. It certainly
+[03:11:29] Malachi Martin:  
+That's right. In her womb. The it's not a it's not a negative thing, Dan. It's an observational thing, a phenomenal observation that things are gathering speed. To a certain point, we of course we're not at the point, so therefore we don't know what's going to happen. But it's not doomsday. It's not death and destruction. No, no, no, no, no. But it is different.
 
 [03:11:55] Art Bell:  
-Is. And unknown. And unknown. East of the Rockies. You're on the air with Father Malachi Martin. Where are you, please? Hello. Hello. We can barely hear you, sir. Where Where are you?
+It certainly is.
+
+[03:11:56] Malachi Martin:  
+And unknown.
+
+[03:11:57] Art Bell:  
+And unknown. East of the Rockies. You're on the air with Father Malachi Martin. Where are you, please? Hello. Hello. We can barely hear you, sir. Where Where are you?
 
 [03:12:04] Caller 13 (Shane):  
 Hello. Yes, my name is Shane, and I'm calling from Minneapolis.
 
 [03:12:08] Art Bell:  
-All
+All right, Shane.
 
 [03:12:08] Caller 13 (Shane):  
-Right, Shane. And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the the later ones in the 80s with the Cork and Dublin? Well, that's something else.
+And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the the later ones in the 80s with the Cork and Dublin? Well, that's something else.
 
 [03:13:07] Malachi Martin:  
-I the Church has not spoken on that then.
+I the Church has not spoken on that, Shane.
 
 [03:13:10] Caller 13 (Shane):  
 Yeah.
@@ -2768,28 +2555,25 @@ But has spoken about Knock.
 Yeah.
 
 [03:13:24] Malachi Martin:  
-And at the present moment, they're trying to make up their minds about Christine
+And at the present moment, they're trying to make up their minds about Christine Gallagher.
 
 [03:13:28] Caller 13 (Shane):  
-Gallagher. Okay. Yeah. Well, I remember when I was living back in Ireland in the eighties. I mean, people were were flocking like sheep. I don't. I would think they were, but have patience,
+Okay. Yeah. Well, I remember when I was living back in Ireland in the eighties. I mean, people were were flocking like sheep. I don't.
 
 [03:13:41] Malachi Martin:  
-Shane. People are funny.
-
-[03:13:42] Caller 13 (Shane):  
-They're
+I would think they were, but have patience, Shane. People are funny.
 
 [03:13:42] Malachi Martin:  
-Grasping. As art
+They're grasping. As Art says, there's a quickening going on, and people are getting panicky.
 
 [03:13:44] Caller 13 (Shane):  
-Says, there's a quickening going on, and people are getting panicky. Yeah. Well, just one more question. Sure. I was told that there's there's a great resurgence of Christianity in Ireland at the moment. No, on the
+Yeah. Well, just one more question. Sure. I was told that there's there's a great resurgence of Christianity in Ireland at the moment.
 
 [03:13:55] Malachi Martin:  
-Contrary, it's
+No, on the contrary, it's going downhill.
 
 [03:13:55] Caller 13 (Shane):  
-Going downhill. It's going downhill. It's going downhill. Well, I was I was told that it's gone the other way.
+It's going downhill. It's going downhill. Well, I was I was told that it's gone the other way.
 
 [03:14:02] Malachi Martin:  
 As an organisation, it is collapsing completely.
@@ -2800,47 +2584,29 @@ Yeah.
 [03:14:06] Malachi Martin:  
 But now that faith is still alive, I'm no doubt it is. Faith doesn't die out as easily as that. No.
 
-[03:14:11] Caller 13 (Shane):  
-But
-
 [03:14:11] Malachi Martin:  
-Against the
-
-[03:14:12] Caller 13 (Shane):  
-Organisation,
-
-[03:14:13] Unknown Speaker 29:  
-Shane.
+But against the organisation, Shane.
 
 [03:14:13] Caller 13 (Shane):  
 Yeah. It's in shambles. Yeah. And and what what's the chances? I remember hearing down through history Christianity, you know, the keeper of the faith and all that kind of stuff. Is it going to be restored again?
 
 [03:14:26] Malachi Martin:  
-Yes, at a later time, in another form. At all, at a later time, in another form, and more strong than ever. The Shane, here's the point: we have outwaited everybody who came to destroy us.
+Yes, at a later time, in another form. At all, at a later time, in another form, and more strong than ever. Shane, here's the point: we have outwaited everybody who came to destroy us.
 
 [03:14:43] Caller 13 (Shane):  
-Yeah, we will outwait this too.
+Yeah,
+
+[03:14:43] Malachi Martin:  
+We will outwait this too.
 
 [03:14:45] Art Bell:  
 All right, Shane.
 
 [03:14:46] Caller 13 (Shane):  
-Yeah, sounds good. Well, keep up your up your work. You're doing a terrific job, and God
-
-[03:14:51] Art Bell:  
-Bless
-
-[03:14:52] Caller 13 (Shane):  
-You and Art also.
+Yeah, sounds good. Well, keep up your up your work. You're doing a terrific job, and God bless you and Art also.
 
 [03:14:53] Art Bell:  
-Thanks, brother. Well, welcome
-
-[03:14:55] Caller 13 (Shane):  
-To the
-
-[03:14:56] Art Bell:  
-Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
+Thanks, brother. Well, west of the Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
 
 [03:15:01] Caller 14 (Mitch, the Magic Christian):  
 King Arthur. Mitch, the Magic Christian.
@@ -2855,10 +2621,10 @@ From Ventura, California.
 Yes, sir.
 
 [03:15:06] Caller 14 (Mitch, the Magic Christian):  
-Good morning, Malachi. Good
+Good morning, Malachi.
 
 [03:15:07] Malachi Martin:  
-Morning, Mitch.
+Good morning, Mitch.
 
 [03:15:08] Caller 14 (Mitch, the Magic Christian):  
 My question is, I wanted to know if you were familiar with the story that came by at least to me by Hal Lindsey, the evangelical author and yes, prophetical scholar.
@@ -2867,10 +2633,10 @@ My question is, I wanted to know if you were familiar with the story that came b
 I like Hal very much.
 
 [03:15:22] Caller 14 (Mitch, the Magic Christian):  
-Yeah, he's. I think
+Yeah, he's.
 
 [03:15:23] Malachi Martin:  
-He's godlike.
+I think he's godlike.
 
 [03:15:24] Caller 14 (Mitch, the Magic Christian):  
 He's on the ball.
@@ -2894,13 +2660,7 @@ Well, you know, I don't know the the details of all that. I know it was invented
 Yeah, he claims that a disembodied voice gave the inventor-I can't remember his name right now-word for word plans, and not only that, he said that the Xerox Corporation founded and is funding in perpetuity the parapsychology department of Duke University.
 
 [03:16:06] Malachi Martin:  
-Ah. Yes, I-I-I'm
-
-[03:16:08] Caller 14 (Mitch, the Magic Christian):  
-Not
-
-[03:16:09] Malachi Martin:  
-Acquainted with all that. I really am not. I can't say I know that.
+Ah. Yes, I-I-I'm not acquainted with all that. I really am not. I can't say I know that.
 
 [03:16:12] Art Bell:  
 All right. Thank you very much. Gee, I'd never heard that.
@@ -2918,19 +2678,19 @@ I do esteem Hal Hal Lindsey very much. He's a good man.
 Yeah, that's a new one. That's a
 
 [03:16:25] Malachi Martin:  
-That's a big new
+That's a big new one.
 
 [03:16:26] Art Bell:  
-One. East of the Rockies, you're on the air with Father Malachi Martin. Hi.
+East of the Rockies, you're on the air with Father Malachi Martin. Hi.
 
 [03:16:29] Caller 15 (Mike):  
 Hello. Hello. This is Mike in Minnesota.
 
-[03:16:32] Unknown Speaker 30:  
-Hi,
+[03:16:32] Art Bell:  
+Hi, Mike.
 
 [03:16:32] Caller 15 (Mike):  
-Mike. You guys were talking about Luciferians before, and I got something I clipped out a couple years ago that has something to do with these this cult.
+You guys were talking about Luciferians before, and I got something I clipped out a couple years ago that has something to do with these this cult.
 
 [03:16:51] Malachi Martin:  
 Heaven's Gate?
@@ -2954,13 +2714,7 @@ On.
 Seven two seven eight four nine nine.
 
 [03:17:05] Caller 15 (Mike):  
-Seven zero
-
-[03:17:06] Art Bell:  
-Two. Seven
-
-[03:17:07] Caller 15 (Mike):  
-Four seven.
+Seven zero two, seven four seven?
 
 [03:17:08] Art Bell:  
 No, seven two seven.
@@ -2974,20 +2728,14 @@ Eight four nine nine.
 [03:17:11] Caller 15 (Mike):  
 Eight four nine nine.
 
-[03:17:12] Art Bell:  
-Seven
-
 [03:17:12] Malachi Martin:  
-Two seven eight four nine nine.
+Seven two seven eight four nine nine.
 
 [03:17:14] Caller 15 (Mike):  
 Okay. but what it says is goes along the line of what Ed Dames said about us being the garden, and the gardeners are going to come back and spade us under.
 
-[03:17:25] Malachi Martin:  
-And
-
-[03:17:26] Caller 15 (Mike):  
-So it starts off. It was from a weekly, or you know, like a weekly paper, entertainment paper, and it was there one week and didn't show up the next. And it's from 1993. Anyways, starts off: "Our present civilization is about to be recycled, spaded under."
+[03:17:25] Caller 15 (Mike):  
+And so it starts off. It was from a weekly, or you know, like a weekly paper, entertainment paper, and it was there one week and didn't show up the next. And it's from 1993. Anyways, starts off: "Our present civilization is about to be recycled, spaded under."
 
 [03:17:42] Art Bell:  
 Well, that sounds just like the Heaven's Gate stuff.
@@ -2995,17 +2743,20 @@ Well, that sounds just like the Heaven's Gate stuff.
 [03:17:44] Malachi Martin:  
 That's just like what they used to say. I tell you, Mike, my my reaction always is: I'm saying prayers daily for their souls.
 
-[03:17:52] Caller 15 (Mike):  
-Does that help you? Well, I was going to tell you what they said about the Luciferians.
+[03:17:52] Art Bell:  
+Does that help you?
+
+[03:17:54] Caller 15 (Mike):  
+Well, I was going to tell you what they said about the Luciferians.
 
 [03:17:57] Malachi Martin:  
-What did
+What did they say?
 
 [03:17:58] Caller 15 (Mike):  
-They say? They said the reason for the term " True Kingdom of God" is used repeatedly is because there are many space alien races that, through the centuries of the civilization and in civilizations prior, have represented themselves to humans as gods. We refer to them collectively as Luciferians, for their ancestors fell away from the keeping of the True Kingdom of God many thousands of years ago. They are not genderless; they still need to reproduce. They are nothing more than technically advanced humans who have retained some of what they learned while in the early training of the members of the True Kingdom of God. All
+They said the reason for the term "True Kingdom of God" is used repeatedly is because there are many space alien races that, through the centuries of the civilization and in civilizations prior, have represented themselves to humans as gods. We refer to them collectively as Luciferians, for their ancestors fell away from the keeping of the True Kingdom of God many thousands of years ago. They are not genderless; they still need to reproduce. They are nothing more than technically advanced humans who have retained some of what they learned while in the early training of the members of the True Kingdom of God.
 
 [03:18:32] Art Bell:  
-Right. Well, we're going to hold it there. That sounds just like the Heaven's Gate stuff to me.
+All right. Well, we're going to hold it there. That sounds just like the Heaven's Gate stuff to me.
 
 [03:18:36] Malachi Martin:  
 It's just what they used to say.
@@ -3013,7 +2764,7 @@ It's just what they used to say.
 [03:18:37] Art Bell:  
 That's right. Do you have any comment on that whole Heaven's Gate business?
 
-[03:18:44] Unknown Speaker 31:  
+[03:18:44] Unknown Speaker 9:  
 That.
 
 [03:18:44] Malachi Martin:  
@@ -3080,13 +2831,7 @@ Well, that's another interpretation on it. But commentators say that what the wr
 See,
 
 [03:22:15] Malachi Martin:  
-They were the biggest animals they knew:
-
-[03:22:17] Caller 16:  
-Rhinoceros
-
-[03:22:18] Malachi Martin:  
-And elephants.
+They were the biggest animals they knew: rhinoceros and elephants.
 
 [03:22:20] Caller 16:  
 The other thing I would I'd like to point out is I get a kick how scientists tend to downplay biblical biblical things in the the Bible, and then and then later come to be found to be true, like the Noah's Ark, and like they found the parting of the Red Sea to be actually a a probable event.
@@ -3143,22 +2888,16 @@ Yes.
 On your website, is there a way to send email to you?
 
 [03:25:26] Malachi Martin:  
-Yes,
+Yes, there is.
 
 [03:25:27] Art Bell:  
 There is.
 
 [03:25:28] Malachi Martin:  
-There
+There is.
 
 [03:25:28] Art Bell:  
-Is.
-
-[03:25:28] Malachi Martin:  
-There
-
-[03:25:28] Art Bell:  
-Is. All right. So through that link, they can send email.
+All right. So through that link, they can send email.
 
 [03:25:31] Malachi Martin:  
 They can.
@@ -3167,13 +2906,7 @@ They can.
 Or they can write to you.
 
 [03:25:33] Malachi Martin:  
-Either one
-
-[03:25:34] Art Bell:  
-Or
-
-[03:25:34] Malachi Martin:  
-The other.
+Either one or the other.
 
 [03:25:34] Art Bell:  
 How do you handle all your mail, Father?
@@ -3188,16 +2921,16 @@ Then please, very very slowly, give your address again. A lot of people are slow
 Yes. The address is two one seven. Two hundred and seventeen. In other words, East sixty sixth Street, six sixth. New York. New York, one zero zero two one.
 
 [03:26:20] Art Bell:  
-Okay. Ah, I
+Okay. Ah,
 
 [03:26:23] Malachi Martin:  
-Want to wish you a very good day and a lot of blessings on you and your wife.
+I want to wish you a very good day and a lot of blessings on you and your wife.
 
 [03:26:27] Art Bell:  
 Thank you, Father.
 
 [03:26:28] Malachi Martin:  
-And I want to thank you for having me as your guest. It is a privilege, and I regard it as something that leaves me. It's like when I was preparing for us and thinking about it all day yesterday. It's like I was like a schoolboy on the eve of a holiday. I really was. I was looking forward to it so much, and you're very patient. And I, I do explode my peas and my beans because I, I, I get excited and lift the receiver close to my lips to emphasize, as if I need to do that. But that's my, that's my fuddy-duddy behavior, and I know you forgive me for it.
+And I want to thank you for having me as your guest. It is a privilege, and I regard it as something that leaves me. It's like when I was preparing for us and thinking about it all day yesterday. It's like I was like a schoolboy on the eve of a holiday. I really was. I was looking forward to it so much, and you're very patient. And I, I do explode my P's and my B's because I, I, I get excited and lift the receiver close to my lips to emphasize, as if I need to do that. But that's my, that's my fuddy-duddy behavior, and I know you forgive me for it.
 
 [03:26:58] Art Bell:  
 I absolutely do, Father.
