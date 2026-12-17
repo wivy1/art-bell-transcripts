@@ -916,13 +916,13 @@ Go ahead.
 Okay, if it is fair to characterize a government, now I know you're going to say, "Oh, here he goes; he is sympathetic." But, but no, I'm not. I'm going to put this in a larger historical perspective that may be a little frightening. I don't know, but let's assume for a second. Let's just ask: Is it fair to characterize a government that hands its citizens a five trillion dollar debt, and that government's on the gold standard, and the amount of gold available in the world this time is one trillion dollars? And if that government handing its citizens a five trillion dollar debt, basically throwing open its borders, you know, and fundamentally with the debt and the push for multiculturalism.
 
 [00:59:26] Art Bell:  
-Okay, okay, okay. Whoa, whoa, whoa, whoa. We're out of break.
+Okay, okay, okay. Whoa, whoa, whoa, whoa. We're at a break.
 
 [00:59:29] Caller 13 (JV):  
-Okay. I'll
+Okay.
 
 [00:59:29] Art Bell:  
-Put you on hold if you want to be put on hold.
+I'll put you on hold if you want to be put on hold.
 
 [00:59:32] Caller 13 (JV):  
 I will accept that.
