@@ -170,7 +170,13 @@ Yes, there is certainly breaking news about two thousand miles to the east of me
 Oh.
 
 [00:21:18] Richard C. Hoagland:  
-There is a meeting going on. It's been going on all day. A meeting. A meeting, and the meeting seems to revolve around us, around FACETS, around these new images.
+There is a meeting going on. It's been going on all day.
+
+[00:21:22] Art Bell:  
+A meeting.
+
+[00:21:23] Richard C. Hoagland:  
+A meeting, and the meeting seems to revolve around us, around FACETS, around these new images.
 
 [00:21:29] Art Bell:  
 FACETS is the organization you formed to make this request.
@@ -407,16 +413,22 @@ Well, how about FUBAR?
 It could be a FUBAR too. Anyway, many a slip twixt the cup and the directive to put them on the web. And Mr. Weiler, of course, not wanting egg on his face, and the agency not wanting their reputation to rest on a lie. Obviously, when he came back, went in a meeting, and what they've decided to do apparently is something significant to be announced tomorrow, to be held next week.
 
 [00:31:16] Art Bell:  
-Well, here's a line of thinking for you, Richard. Why would they have a news conference to do what they've already done? Meaning, in other words, yeah, we had the cat box pictures exactly. So for all the world, they don't need to revisit this question with even cattier pictures, right?
+Well, here's a line of thinking for you, Richard. Why would they have a news conference to do what they've already done? Meaning, in other words, yeah, we had the cat box pictures.
 
-[00:31:37] Richard C. Hoagland:  
+[00:31:29] Richard C. Hoagland:  
+Exactly.
+
+[00:31:30] Art Bell:  
+So for all the world, they don't need to revisit this question with even cattier pictures, right?
+
+[00:31:37] Art Bell:  
 They don't need to do that unless there's a sea state change.
 
 [00:31:42] Art Bell:  
 Yeah.
 
 [00:31:43] Richard C. Hoagland:  
-And my sourcing has told me from December on that there has been serious consideration by this administration by this president to move forward on the inevitable. Remember, George's father, George Bush Senior, tried to announce a man Mars mission back in 1989. And what you may not be aware of is that the night that that was announced, when he stood on the steps of the Smithsonian Air and Space,
+And my sourcing has told me from December on that there has been serious consideration by this administration by this president to move forward on the inevitable. Remember, George's father, George Bush Senior, tried to announce a manned Mars mission back in 1989. And what you may not be aware of is that the night that that was announced, when he stood on the steps of the Smithsonian Air and Space,
 
 [00:32:09] Art Bell:  
 Yes.
@@ -464,7 +476,7 @@ Coming from the Brookings perspective,
 That could be A or B.
 
 [00:35:17] Richard C. Hoagland:  
-Coming from knowing what it means, are knowing the full implications,
+Coming from knowing what it means, Art, knowing the full implications,
 
 [00:35:21] Art Bell:  
 Yes.
