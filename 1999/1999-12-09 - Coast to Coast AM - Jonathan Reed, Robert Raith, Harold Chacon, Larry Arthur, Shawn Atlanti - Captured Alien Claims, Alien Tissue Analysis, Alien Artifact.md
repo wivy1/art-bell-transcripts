@@ -1234,7 +1234,7 @@ And a lot of it's there now on the website. But there's one thing you can't real
 What was that?
 
 [01:46:51] Shawn Atlanti:  
-And that is through the skin you can see the sections of the skull or the plates of the skull. And and our our skull was made up of sections too.
+And that is through the skin you can see the sections of the skull or the plates of the skull. And our skull was made up of sections too.
 
 [01:47:02] Art Bell:  
 All right, all right. Hold it right there for a second. We've got a break. We'll be right back. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM.
@@ -1242,11 +1242,8 @@ All right, all right. Hold it right there for a second. We've got a break. We'll
 [01:47:15] Ross Mitchell:  
 We'll be right back. When
 
-[01:47:59] Ross Mitchell:  
-Art
-
 [01:48:14] Ross Mitchell:  
-Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:48:30] Art Bell:  
 Once again, here I am. My guests at the moment: Doctor Jonathan Reed, Robert Raith, and Shawn Atlanti, who is a MUFON member in San Diego, who was the liaison for the Alien in the freezer story, and we're going to get to that story. So those of you who have not heard it, hang in there. We're trying to get the evidence presented first. All right. Once again, back to our guest, Dr. Jonathan Reed, Robert Raith, and with us now Shawn Atlanti. Shawn, pronounce your last name for me again, please.
