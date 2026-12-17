@@ -44,7 +44,7 @@ Okay.
 Now, originally Paulina had hoped to have a robot on the ocean floor by this summer, but its cost is about $2 million, and it's been an obstacle so far. The National Geographic Society continues to express interest in adding its resources and media production efforts to the exploration, but to date, no official contract has been signed, so Paulina and her husband Paul Weinzweig have taken on other work to pay bills. And periodically, they have sent remote-operated vehicles, known as ROVs, down to pick up small rocks that lay on the thick sand around these large megalithic stone structures. Some of those samples have gone to geologist Dr. Manuel Iturralde, who works for Cuba's Natural Museum of Science and History in Havana. Since early spring 2002, Dr. Iturralde has studied side-scan sonar images and videotape from the half-mile deep site and has concluded that he cannot assign a completely natural geological explanation for the huge rectangular-shaped rocks that stand on a kind of vast white field of deep sand spread over 20 square kilometers. He presented some of his research in May at the International Geophysical Meeting in London, and now he is waiting and expects around July 19th for the first analyses of some of the rock samples. Until then, he is reserving opinion about the composition of the megalithic structures. However, Paulina Zelitsky says they are polished granite, not indigenous to either Cuba or the Yucatán.
 
 [00:06:39] Art Bell:  
-Polished granite.
+Polished granite?
 
 [00:06:40] Linda Moulton Howe:  
 Polished granite.
@@ -512,7 +512,7 @@ Will we be superseded or not? That's that's the question.
 Well, I wonder, and don't you, how that process actually would occur, where human beings become superfluous.
 
 [01:16:51] Douglas Mulhall:  
-Yes, and the the point is this: what I have been researching and investigating in this book is what are the possible futures? Because that is only one possible future. Another possible future is what you've written about, for example, in The Coming Global Superstorm, and that is that for one reason or another. our climate becomes destabilized to the point where our technological and industrial base starts to move backwards.
+Yes, and the the point is this: what I have been researching and investigating in this book is what are the possible futures? Because that is only one possible future. Another possible future is what you've written about, for example, in The Coming Global Superstorm, and that is that for one reason or another, our climate becomes destabilized to the point where our technological and industrial base starts to move backwards.
 
 [01:17:22] Art Bell:  
 Well, I'm sure you've looked very carefully at this since you're impartially that business. Now, do you think that our climate presently is in the process of being destabilized, sir?
@@ -1010,10 +1010,10 @@ Well, yes, perhaps so, but for the very first time, we are approaching an area a
 Absolutely correct, and that's precisely why organizations such as the Foresight Institute and groups that ascribed to Isaac Asimov's Law of Robotics and the group that developed the Genome Project have all made first efforts at a code of ethics and a code of development for these technologies. Now, these are just in their very primary states; they are full of mistakes and faults. There's no question about it.
 
 [02:24:21] Art Bell:  
-Is it not possible that Isaac's law simply might not be operable? In other words, once you get an intelligent machine, the machine might decide that it is in the best interest of the machine or the planet that we do not proceed as we wished to, but rather must proceed as the machine wishes us to, and that that that that would be to our best benefit. Now we might not agree with that at the time, and it might seem like a break in the law.
+Is it not possible that Isaac's law simply might not be operable? In other words, once you get an intelligent machine, the machine might decide that it is in the best interest of the machine or the planet that we do not proceed as we wish to, but rather must proceed as the machine wishes us to, and that that would be to our best benefit. Now we might not agree with that at the time, and it might seem like a break in the law.
 
 [02:24:54] Douglas Mulhall:  
-Yeah, and also if you imbue the machine, quite right. If you imbue the machine with those values, the first thing it might do is look at us and ask, " Well, if I was given these values by these this human species, why do they keep contravening those rules?"
+Yeah, and also if you imbue the machine, quite right. If you imbue the machine with those values, the first thing it might do is look at us and ask, "Well, if I was given these values by this human species, why do they keep contravening those rules?"
 
 [02:25:11] Art Bell:  
 Yes,
