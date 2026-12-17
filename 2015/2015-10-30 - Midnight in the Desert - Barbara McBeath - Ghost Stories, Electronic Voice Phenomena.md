@@ -284,7 +284,7 @@ So at the time, this is a few years back. I was working for a team as a saturati
 Yes.
 
 [00:28:35] Caller 1:  
-So I tell my partner, " I'm like, hey, heads up, there's somebody coming." So he looks up, and we see as he's getting closer, we see a female, probably about 15, 12 to 15 years old, short brown hair, and she's dressed in like 1950s. It almost looked like a poodle skirt or something. It was kind of light brown. And so she now she's walking in front of us, and she's right front of our car, and she's not looking at us. And then as she gets to about past my window, I look down, and she doesn't have any feet, and she's just walking by, but I can see her skirt moving.
+So I tell my partner, " I'm like, hey, heads up, there's somebody coming." So he looks up, and we see as he's getting closer, we see a female, probably about 15, 12 to 15 years old, short brown hair, and she's dressed in like 1950s. It almost looked like a poodle skirt or something. It was kind of light brown. And so she now she's walking in front of us, and she's right in front of our car, and she's not looking at us. And then as she gets to about past my window, I look down, and she doesn't have any feet, and she's just walking by, but I can see her skirt moving.
 
 [00:29:08] Art Bell:  
 With no feet.
@@ -869,7 +869,7 @@ Okay. Well, this starts off with a Ouija board, and my brother was living in a h
 Oh yes, I know it. Yes.
 
 [00:58:02] Caller 5 (Wendy):  
-Yes. And anyway, he was there. Was like six or seven different apartments in the place that he stayed, that he lived in, that had all been carved out of this house. And he was using a Ouija board and started to communicate with this something he wasn't aware of what it was, but he was being alarmed that the house there was something in the house that was in danger that there was going to be a bad thing that was going to happen in the house, and was driving him in his dreams, even when he wasn't on the Ouija board, to trying to find out what this was. He finally started to get a sense that there was a family living in the house, and the father had been really abusive, and there were like six or seven kids, and apparently the two smaller of the kids were abused. I don't know exactly to what extent or all the details on that, but anyway, the house was a place that was very sad because also at some point later the house had to be sold. My brother looked all the records up on the house later. The house had to be sold, and so actually because it was a depression, people often took their riches and they buried them someplace in these homes.
+Yes. And anyway, he was there. Was like six or seven different apartments in the place that he stayed, that he lived in, that had all been carved out of this house. And he was using a Ouija board and started to communicate with this something he wasn't aware of what it was, but he was being alarmed that the house there was something in the house that was in danger that there was going to be a bad thing that was going to happen in the house, and it was driving him in his dreams, even when he wasn't on the Ouija board, to trying to find out what this was. He finally started to get a sense that there was a family living in the house, and the father had been really abusive, and there were like six or seven kids, and apparently the two smaller of the kids were abused. I don't know exactly to what extent or all the details on that, but anyway, the house was a place that was very sad because also at some point later the house had to be sold. My brother looked all the records up on the house later. The house had to be sold, and so actually because it was a depression, people often took their riches and they buried them someplace in these homes.
 
 [00:59:18] Art Bell:  
 You bet.
@@ -881,7 +881,7 @@ They would be able to come back to them.
 Sure.
 
 [00:59:20] Caller 5 (Wendy):  
-And so there was this big treasure in the house. Is what this Ouija board was telling him. And there was different players that were different roles coming on the Ouija board. One time it was a little girl. One time it was the father who was very abusive and angry. And so it was a huge drama playing out. You know, with my brother and this Ouija board. In the meantime.
+And so there was this big treasure in the house. This is what this Ouija board was telling him. And there was different players that were different roles coming on the Ouija board. One time it was a little girl. One time it was the father who was very abusive and angry. And so it was a huge drama playing out. You know, with my brother and this Ouija board. In the meantime.
 
 [00:59:40] Art Bell:  
 So what was? Excuse me. What was he trying to do? Different times, reach back and get the same person so he could find out where -
@@ -1300,7 +1300,7 @@ Yes.
 Oh my! That's called up close with an apparition.
 
 [01:22:09] Barbara McBeath:  
-Yes, and she's very fortunate to have experienced that because there are so many people, especially people that research it and all the ghost investigators that are out there now. They would love to experience something like that. Would give anything to experience that.
+Yes, and she's very fortunate to have experienced that because there are so many people, especially people that research it and all the ghost investigators that are out there now. They would love to experience something like that. They would give anything to experience that.
 
 [01:22:33] Art Bell:  
 I guess that would be true of ghost investigators, but it would not be true of me. That tells you why I'm not a ghost investigator. Just hearing these voices puts a chill down my spine, and I guess we might as well do the next one, though I'm almost hesitant. Tell me about it.
@@ -1626,7 +1626,7 @@ Yeah.
 This is a old building where a new age business is now residing. Originally, this building, which a lot of the buildings in our town had brothels upstairs, the main building -
 
 [01:40:00] Art Bell:  
-Must been a long time ago.
+Must have been a long time ago.
 
 [01:40:02] Barbara McBeath:  
 Yes, back in this is a railroad town.
@@ -1911,7 +1911,7 @@ Okay, so are you going to first of all turn off your device, please.
 Is that better?
 
 [01:56:19] Art Bell:  
-Yeah, needs to be off. And if you have a ghost story for us, proceed.
+Yeah, it needs to be off. And if you have a ghost story for us, proceed.
 
 [01:56:23] Caller 10 (Brian):  
 All right. This actually has to do with a listener that calls into you a few times, Jack W. He's a good friend of mine. He took me into a cemetery near us, and we decided to take a mirror in there one time. And it was not a good thing. We found out because it actually got extremely hot in my hands.
@@ -2234,7 +2234,7 @@ Other one.
 We're woefully short on time here, and I'm just committed to trying to get these in. Those never heard ever on the radio. So number twenty two.
 
 [02:17:38] Barbara McBeath:  
-All right, you're going to hear me. I'm talking about another EVP in this. You're going to hear me talking about how the quality was, and I and I'm saying you can tell he's real quiet and draggy, and it sounds like it hurts him to talk. And this EVP was recorded, and it says we can talk.
+All right, you're going to hear me. I'm talking about another EVP in this. You're going to hear me talking about how the quality was, and I'm saying you can tell he's real quiet and draggy, and it sounds like it hurts him to talk. And this EVP was recorded, and it says we can talk.
 
 [02:18:02] Art Bell:  
 We can talk. Okay, here we go.
