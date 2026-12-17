@@ -65,7 +65,13 @@ Yes.
 So is Arizona.
 
 [00:10:56] Art Bell:  
-So is Arizona. Yes, that's right. But it is rather amazing that where they have landed so far, basically, I read a piece in a newspaper the other day. All we have found are red Earth-like rocks. It really does boil down to that. I hear you, Richard, but not as though that mic were live.
+So is Arizona. Yes, that's right. But it is rather amazing that where they have landed so far, basically, I read a piece in a newspaper the other day. All we have found are red Earth-like rocks. It really does boil down to that.
+
+[00:11:14] Richard C. Hoagland:  
+Art, can you hear me on this mic?
+
+[00:11:17] Art Bell:  
+No. Well, I hear you, Richard, but not as though that mic were live.
 
 [00:11:21] Richard C. Hoagland:  
 Now can you hear me?
@@ -236,7 +242,7 @@ All right, Richard, may I interject and give you a little bit of news?
 Absolutely.
 
 [00:39:26] Art Bell:  
-I just received the facts, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over ten thousand people. It is hovering over the town at an altitude of about ten thousand feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
+I just received the fax, and I've been getting several of these over the last several days. Are you or is Mr. Hoagland aware of a huge UFO hovering over LaGrange, Georgia, right now? The craft has already been seen by well over ten thousand people. It is hovering over the town at an altitude of about ten thousand feet, so it's clearly visible to everyone. This may be the beginning of something big. From Thomas Trent in LaGrange, Georgia.
 
 [00:39:58] Richard C. Hoagland:  
 Well, what we need is video, and we need to get it to Keith, and we need to get it up on the web so we can all look at it.
@@ -263,7 +269,7 @@ Calling the fearmongers.
 I simply am trying to understand the chain of logic here and
 
 [00:42:46] Richard C. Hoagland:  
-Well, the problem is that we're dealing at the level of metaphor and symbology, and sound a little bit like Zecharia Sitchin, who I love dearly, but Zach wouldn't know a metaphor if he tripped over it. Look, thirty years between the. The whole thesis is that there is a long time span for these events. If we are correct, our entire civilization, from the Egyptians on, has been part of a rebirth from the ashes of what came before. Now we've gone through various interregnums and various dark ages. One would certainly not think, if one looked at certain parts of our political system, that it couldn't use some rebirthing and reborning, you know. Now whether one views ashes in the literal sense or the metaphorical and allegorical sense is strictly up to you. The fact is that we live at the level of symbol, and in fact, if we were to discover tomorrow art that we are emphatically not alone, if some other species were to make that known, and the fact that we are somehow connected with them and with events on a much larger stage, then metaphorically our entire myopic six thousand years civilization is thrown into the ash can. It's history, literally.
+Well, the problem is that we're dealing at the level of metaphor and symbology, and sound a little bit like Zecharia Sitchin, who I love dearly, but Zach wouldn't know a metaphor if he tripped over it. Look, thirty years between the. The whole thesis is that there is a long time span for these events. If we are correct, our entire civilization, from the Egyptians on, has been part of a rebirth from the ashes of what came before. Now we've gone through various interregnums and various dark ages. One would certainly not think, if one looked at certain parts of our political system, that it couldn't use some rebirthing and reborning, you know. Now whether one views ashes in the literal sense or in the metaphorical and allegorical sense is strictly up to you. The fact is that we live at the level of symbol, and in fact, if we were to discover tomorrow art that we are emphatically not alone, if some other species were to make that known, and the fact that we are somehow connected with them and with events on a much larger stage, then metaphorically our entire myopic six thousand years civilization is thrown into the ash can. It's history, literally.
 
 [00:44:08] Art Bell:  
 So all right, the people of Phoenix then need not fear some necessary physical event. It may be a metaphorical occurrence, or it may be something that is revealed to us all. Is that is in essence what you're saying?
@@ -350,7 +356,7 @@ Yes.
 Yes. That is called real time science, coast to coast.
 
 [00:50:53] Art Bell:  
-And that is occurring right now. So, Richard, I'm going to endeavor by facts to have somebody in LaGrange. Before we get off the air, please send me a fax at area code 702-727-8499, and I will try and get them on the air for both audiences-your live audience and my national audience. At any rate, Richard, please proceed.
+And that is occurring right now. So, Richard, I'm going to endeavor by fax to have somebody in LaGrange. Before we get off the air, please send me a fax at area code 702-727-8499, and I will try and get them on the air for both audiences-your live audience and my national audience. At any rate, Richard, please proceed.
 
 [00:51:16] Richard C. Hoagland:  
 Well, what I'd like to do is to continue, visitors notwithstanding, who may have something interesting to tell us at some point. One of our panelists wanted to know if you think they're coming our way.
