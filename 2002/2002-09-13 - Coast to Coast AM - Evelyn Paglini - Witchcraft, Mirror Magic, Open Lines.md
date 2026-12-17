@@ -305,10 +305,10 @@ Well, because of its massive gravity, yes.
 Now, I would like to suggest a dramatic badminton game that would be far more difficult. But could NASA pick out some of the small asteroids headed towards us and deliberately impact them on the Moon, where the people could see them impact and leave a tiny mark on there, and maybe even make a small difference in the velocity of the Moon, which would make our binary gravity system take on a different velocity if we wish to do certainly.
 
 [00:36:36] Art Bell:  
-Well, that sounds like NASA's project to move the Earth away from the Sun for global warming, then move it back after it gets cool. I'm sorry, but I think that's madness. If you, I mean, he's suggesting that we deliberately direct asteroids to hit our moon, changing its orbit. Now, this is probably a really bad idea, because you just don't know what's going to happen. Now, the moon is up there in its orbit for a specific celestial reason of some sort or another, and if we should change that, or by mistake, hedge it our way, or hedge it out into deep space, and then all of a sudden our tides go away. I mean, there's just no end of things that could happen. Most of them absolutely negative. I would, I wouldn't think that's a real good idea. West of the Rockies, you're on the air. Hello.
+Well, that sounds like NASA's project to move the Earth away from the Sun for global warming, then move it back after it gets cool. I'm sorry, but I think that's madness. If you, I mean, he's suggesting that we deliberately direct asteroids to hit our moon, changing its orbit. Now, this is probably a really bad idea, because you just don't know what's going to happen. Now, the moon is up there in its orbit for a specific celestial reason of some sort or another, and if we should change that, or by mistake, hedge it our way, or hedge it out into deep space, and then all of a sudden our tides go away. I mean, there's just no end of things that could happen. Most of them absolutely negative. I would, I wouldn't think that's a real good idea. West of the Rockies, you're on the air.
 
 [00:37:26] Caller 7 (Darlene):  
-Hi, it's Darlene.
+Hello. Hi, it's Darlene.
 
 [00:37:27] Art Bell:  
 Hello, Darlene.
