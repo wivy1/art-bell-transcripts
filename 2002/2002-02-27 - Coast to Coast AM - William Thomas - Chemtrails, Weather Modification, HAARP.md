@@ -374,7 +374,13 @@ I know that, and it's and for that religion is a great thing.
 Yeah, listen, I just want to let you know I've listened to your show for quite a few years, and it's the best thing on radio.
 
 [00:35:13] Art Bell:  
-Oh, thank you. Thanks, out. Take care. I would never argue with anybody's faith, you know, never, never, never. It's foolish because people believe what they believe, and you're just going to annoy somebody. You're not going to get through to them. They're not going to change what they believe because it is an article of faith, after all. So you could argue until you're blue in the face, and it wouldn't make any difference. Therefore, it's better not to. Wildcard line, you're on the air. Hello.
+Oh, thank you.
+
+[00:35:13] Caller 4:  
+Thanks.
+
+[00:35:14] Art Bell:  
+Take care. I would never argue with anybody's faith, you know, never, never, never. It's foolish because people believe what they believe, and you're just going to annoy somebody. You're not going to get through to them. They're not going to change what they believe because it is an article of faith, after all. So you could argue until you're blue in the face, and it wouldn't make any difference. Therefore, it's better not to. Wildcard line, you're on the air. Hello.
 
 [00:35:41] Caller 5 (Jack):  
 Hey, Art. Good talk to you. This is Jack. I'm in Nashville tonight.
@@ -2146,7 +2152,7 @@ Once again, way up north we go to William Thomas. Can't tell you how I appreciat
 Thank you, Art.
 
 [02:30:12] Art Bell:  
-All right, lots of people obviously want to speak to you. Is there a way to contact you, William? Do you have a website information, email information, what have you?
+All right, lots of people obviously want to speak to you. Is there a way to contact you, William? Do you have website information, email information, what have you?
 
 [02:30:23] William Thomas:  
 Yes, thank you. The quickest way, of course, people can link to me through your website. They can also go to Lifeboat News, one word, `LifeboatNews.com`, and link to me that way. They will find my email address throughout my website. It is, I'll take a deep breath.
