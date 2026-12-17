@@ -5,13 +5,13 @@
 **Topics:** Biblical Prophecy, Economic Collapse  
 
 [00:00:28] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world, Pacific time zones covered, covering all of them. This is Coast to Coast AM, best radio program of its kind on the air anywhere. How you doing? It's weekend again, everybody, and I'm Art Bell with the weekend version of Coast. Now, there's some pretty cool stuff going on. I don't know how many of you are free Streamlink subscribers, but if you're not, stay tuned. I'll tell you all about it. Normally, Streamlink costs money, but this weekend, you know, like HBO and Showtime, they give you a free weekend every now and then. We're doing that, so it's free. If you want to go up to Streamlink and start listening right now, you can do it free of charge. It's all on the website. That's one. Two is, and I think this is particularly cool. The Streamlink people have decided to allow allow you all to burn MP3s of the last thirty days of shows. That's in addition to accessing the regular ninety days streaming archive, and I think that is really excellent. So this weekend, Friday March twelfth through Sunday March fourteenth, you can listen on Streamlink free of charge, whole free weekend, just like HBO and Showtime and all the rest of them do every now and then. We're doing it, and I think that's a grand idea. And I think being able to burn to MP3 is really cool, really really cool. That means you can you know make a CD or whatever you want to do. So all of that available up on the website at `coasttocoastam.com` right now. Now let's see a couple of off the bat things. I've got a really good, a really really good photograph of our crazy cat Yeti. He's the fourth one we acquired. We have four cats in this household and have had for a long time. Yeti is a special cat. He came bounding in from out of nowhere in the desert. We we have a garden and in our garden we grow catnip with everything else. So if there wasn't enough of a neon sign flashing above this house now saying all cats yoho here it is free ride whatever is is it brings them the catnip growing out there probably anyway he came bounding into the catnip one afternoon, just doing flip-flops. So happy to see us, looking like a show cat. I mean, this is-I've got to admit, this is a beautiful, beautiful cat. And by the way, he knows it. He sits in the mirror and looks at himself and thinks, "Whoa, tiger!" I'm sure you've seen that photograph, right? But he does think a lot of himself, and and he is beautiful. And I-I caught him sitting on the scales, you know, where you weigh yourself in the kitchen, and he just sat there waiting for me to take his photograph. He wanted me to take his photograph. And if you look at this, you'll-you'll see he's one beautiful cat. He has a mane like a tiger. He is just beautiful, and he loves me. He follows me like a little dog everywhere. So that's Yeti on the on the webcam tonight. Very proud of that cat.
+From the high desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world, Pacific time zones covered, covering all of them. This is Coast to Coast AM, best radio program of its kind on the air anywhere. How you doing? It's weekend again, everybody, and I'm Art Bell with the weekend version of Coast. Now, there's some pretty cool stuff going on. I don't know how many of you are free Streamlink subscribers, but if you're not, stay tuned. I'll tell you all about it. Normally, Streamlink costs money, but this weekend, you know, like HBO and Showtime, they give you a free weekend every now and then. We're doing that, so it's free. If you want to go up to Streamlink and start listening right now, you can do it free of charge. It's all on the website. That's one. Two is, and I think this is particularly cool. The Streamlink people have decided to allow allow you all to burn MP3s of the last 30 days of shows. That's in addition to accessing the regular 90-day streaming archive, and I think that is really excellent. So this weekend, Friday, March 12th through Sunday, March 14th, you can listen on Streamlink free of charge, whole free weekend, just like HBO and Showtime and all the rest of them do every now and then. We're doing it, and I think that's a grand idea. And I think being able to burn to MP3 is really cool, really really cool. That means you can you know make a CD or whatever you want to do. So all of that available up on the website at `coasttocoastam.com` right now. Now let's see a couple of off the bat things. I've got a really good, a really really good photograph of our crazy cat Yeti. He's the fourth one we acquired. We have four cats in this household and have had for a long time. Yeti is a special cat. He came bounding in from out of nowhere in the desert. We we have a garden and in our garden we grow catnip with everything else. So if there wasn't enough of a neon sign flashing above this house now saying all cats yoho here it is free ride whatever is is it brings them the catnip growing out there probably anyway he came bounding into the catnip one afternoon, just doing flip-flops. So happy to see us, looking like a show cat. I mean, this is-I've got to admit, this is a beautiful, beautiful cat. And by the way, he knows it. He sits in the mirror and looks at himself and thinks, "Whoa, tiger!" I'm sure you've seen that photograph, right? But he does think a lot of himself, and and he is beautiful. And I-I caught him sitting on the scales, you know, where you weigh yourself in the kitchen, and he just sat there waiting for me to take his photograph. He wanted me to take his photograph. And if you look at this, you'll-you'll see he's one beautiful cat. He has a mane like a tiger. He is just beautiful, and he loves me. He follows me like a little dog everywhere. So that's Yeti on the on the webcam tonight. Very proud of that cat.
 
 Antenna update: it's all done, working incredibly, beyond almost in a supernatural way. Actually, we're going to get a helicopter and bring a helicopter out here probably later this week and go and take readings around the antenna. This is going to be really cool, really instructive. I'm going to end up putting up a website about this antenna, probably the old `artbell.com`, which I have retained. Anyway, it's going to go up about the antenna, not for a while yet. So don't bother trying to hit anything; is not there yet. Goes nowhere right now. Now, weird news of the world. In a videotaped message, a man purporting to represent Al Qaeda claims the terrorist network was behind the bombings that killed 200, wounded 1,500 in Madrid. They're calling the you know the Spanish 9/11. Now they sent a tape. There have been there's been an arrest of three Moroccan and two Indian suspects, and this of course is the strongest indication yet of an Al Qaeda link to the whole. You know we're going to have to kill these people, pretty quickly too. I mean there's just nothing else. We're going to have to kill them. The world's nations are going to have to kill them. They cannot blow up buildings. They cannot kill people en masse in Spain or anywhere else in the world. They have to be killed, and so I'm sure we're on that as hard as we can be right now. But there's nothing else to it. They want to kill us. We must kill them first. A man, boy. Well, here's a story. A man suspected of murdering nine of his family members apparently was involved in polygamy and incest, fathering two of the victims with his own daughters. Police said Saturday the bodies of six females and three males, ages one to 24, were found tangled in the back room of Marcus Wesson's home Friday. It is Fresno's largest mass slaying. It's a it's a head shaker. It's just it's too awful, just too awful.
 
 The hunt for Osama bin Laden is ratcheting up. We've got thousands of troops on the move looking for him, this eastern Afghanistan lawless kind of area, and that's got to be one hell of a hunt. John Kerry locked up the nomination, so he's going to be the man facing George Bush. And the campaign seems to be in full swing. I'm sure you've noticed. Everybody was waiting for the news on the DARPA challenge. Well, the DARPA challenge was to make a vehicle that could navigate itself across the desert. You know, recognize obstacles, figure out ways to do for itself, and it didn't go very well. We may not be seeing any robot drivers' licenses issued anytime soon. All 15 self-navigating vehicles in a 150-mile race across the Mojave Desert were knocked out within just a few miles of the starting gate. Kaboom! So nobody gets the prize, and it's back to the drawing board for those who want the million. In a moment, we'll leave this weird news and get to the really weird news. Stay right there. Those of you that have something you would like to get on the air would be well to be dialing now, since we will do some open lines this hour. And then, oh, by the way, next hour, Benjamin Baruch. Benjamin Baruch. Now, this is an interesting guy. He maybe I shouldn't go into it. It, but it has to do with it's going to have to do with religion, because God spoke to this man. But he's really a market player, you know, stock market player. This is going to be an interesting interview. I really do think it is. That's coming up next hour.
 
-Now, Monday, I'm hearing some rumors on the web that Monday there is going to be a NASA briefing given. I guess some Dr. Brown, an associate professor of planetary astronomy at the California Institute of Technology, is going to give some sort of briefing regarding some kind of object that he's found out there. All very mysterious, but that news will be breaking on Monday, and I'm sort of curious. What do you think he's going to? Planet X, maybe. Now, that'd be bigger than this, right? So, some sort of asteroid that might be on a collision course with us, maybe. Some new planetary body that he's found, probably. We'll see. All right. The whole thing about the climate continues to swirl. Sorry for that. Scientists gagged by number ten, meaning Downing Street, after warning of global warming threat. Downing Street tried to muzzle the government's top scientific adviser, muzzle him, after he warned that global warming was a more serious threat than international terrorism. Ivan Rogers, Mr. Blair's principal private secretary, told Sir David King, who would be none other than the Prime Minister's chief scientist, to limit his contact with the media after he made some outspoken comments about President George Bush's policy on climate change. They told him, "Shut up." In England, you can do that. In January, Sir David wrote a scathing article in the American journal Science attacking Washington for failing to take climate change seriously. In my view, he says climate change is the most severe problem we are facing today, more serious than even the threat of terrorism. And here's another one. Let's see. This one, the News and City section of what? The Evening Standard political reporter. The government's chief scientist today set out an apocalyptic vision of global warming, bringing back the conditions which drove the dinosaurs to extinction, Professor Sir David King told a House of Lords committee that urgent action was needed within the next few years and to avert the threat of sudden and severe climate change. So they're thinking we can avert sudden and severe climate change. That's interesting. He claimed that last summer's heat wave was man-made, man-made event. Warned, things are going to get worse. He defied Downing Street by repeating his charge that global warming is bigger threat than terrorism, and that Washington is failing to tackle the problem. This is this this is really turning into a serious story, beginning to come at us from just about every direction out there. Pretty interesting, huh?
+Now, Monday, I'm hearing some rumors on the web that Monday there is going to be a NASA briefing given. I guess some Dr. Brown, an associate professor of planetary astronomy at the California Institute of Technology, is going to give some sort of briefing regarding some kind of object that he's found out there. All very mysterious, but that news will be breaking on Monday, and I'm sort of curious. What do you think he's going to? Planet X, maybe. Now, that'd be bigger than this, right? So, some sort of asteroid that might be on a collision course with us, maybe. Some new planetary body that he's found, probably. We'll see. All right. The whole thing about the climate continues to swirl. Sorry for that. Scientists gagged by number ten, meaning Downing Street, after warning of global warming threat. Downing Street tried to muzzle the government's top scientific adviser, muzzle him, after he warned that global warming was a more serious threat than international terrorism. Ivan Rogers, Mr. Blair's principal private secretary, told Sir David King, who would be none other than the Prime Minister's chief scientist, to limit his contact with the media after he made some outspoken comments about President George Bush's policy on climate change. They told him, "Shut up." In England, you can do that. In January, Sir David wrote a scathing article in the American journal Science attacking Washington for failing to take climate change seriously. In my view, he says climate change is the most severe problem we are facing today, more serious than even the threat of terrorism. And here's another one. Let's see. This one, the News and City section of what? The Evening Standard political reporter. The government's chief scientist today set out an apocalyptic vision of global warming, bringing back the conditions which drove the dinosaurs to extinction. Professor Sir David King told a House of Lords committee that urgent action was needed, quote, "within the next few years," end quote, to avert the threat of sudden and severe climate change. So they're thinking we can avert sudden and severe climate change. That's interesting. He claimed that last summer's heat wave was man-made, man-made event. Warned, things are going to get worse. He defied Downing Street by repeating his charge that global warming is bigger threat than terrorism, and that Washington is failing to tackle the problem. This is this this is really turning into a serious story, beginning to come at us from just about every direction out there. Pretty interesting, huh?
 
 There there's a story. You know I don't know about these, and I don't know about Pravda. Pravda, of course, is the the you know the most famous Russian newspaper publication in the world. So the following story is is coming to you from Pravda. A little of the English is perhaps not quite right, but it's straight from Pravda. The headline is Time has been one of the most complicated and less studied scientific issues since ancient times. Now I can't guarantee that what I'm about to read you really happened, but it's in Pravda. Here it is. Eight years ago, American and British scientists who conducted investigations in Antarctica made a sensational discovery. U.S. physicist Mariann McLein told the researchers (we're told) they noticed some spinning gray fog. Listen to me now, spinning gray fog over the pole on January 27th, which they believed to be just ordinary sandstorm of some sort. However, the gray fog did not change its form, did not move in the course of time. The researchers decided to investigate the phenomena, and they launched a weather balloon with equipment capable of registering, you know, wind speed, temperature, air moisture content. But the weather balloon soared upwards and immediately disappeared. In a little while, the this gets better. In a little while, the researchers brought the weather balloon back to the ground with the help of a rope attached to it previously. They were extremely surprised to see that the chronometer set in the weather balloon displayed the date January 27th, 1965. The same day, only 30 years ago, the experiment was repeated several times. After the researchers found out the equipment was in good repair, so they went back and repeated this experiment. It says the phenomena. They called it a time gate. They claim they reported the whole thing to Washington. Today, investigation of the unusual phenomena is underway. It is supposed that the what they're calling the whirl crater above the South Pole is a tunnel allowing penetration into other times.
 
@@ -56,10 +56,10 @@ Yeah, the big KFI. A couple of things. First, have you ever had anybody talking 
 Flown a what?
 
 [00:17:09] Caller 2 (Ed):  
-Ornithopter. That's a flying machine that flies by flapping its
+Ornithopter. That's a flying machine that flies by flapping its wings.
 
 [00:17:16] Art Bell:  
-Of that on video, but they always crashed real fast. I've had dreams where I did real well, and I was able to flap my wings and fly. That's about it, though. With respect to your first question, sir, my I know a fair amount about dowsing. My wife is a dowser. I've watched her find water again and again. She can do it. And I here's a very brief little story for you. We were going to buy a house in an area where I'm now thankful we didn't. Here in the Pahrump Valley, was up on way up on a hill. You know, a place a ham radio operator would choose, right? Up on a hill, and it was pretty rocky, and and so before when we were in, you know, sort of thinking about buying property, Ramona took a couple of coat hangers, turned them into a dowsing setup, and went down into the very far, far corner of the property, an unlikely place I thought, and said, "Here, here's water." Well, that property went undeveloped for several years, and it's funny. Once it was finally developed, this is pretty interesting. They put a house on it. They drilled one well, and it went. It was dry. They went. Then they pulled the rig up and moved the rig to a second point where Ramona had indicated they should, and there was water. So you know, does dowsing work? I think it does. How does it work? I don't have the slightest idea. First time caller line, you're on the air.
+Well, I've seen attempts of that on video, but they always crashed real fast. I've had dreams where I did real well, and I was able to flap my wings and fly. That's about it, though. With respect to your first question, sir, my I know a fair amount about dowsing. My wife is a dowser. I've watched her find water again and again. She can do it. And I here's a very brief little story for you. We were going to buy a house in an area where I'm now thankful we didn't. Here in the Pahrump Valley, was up on way up on a hill. You know, a place a ham radio operator would choose, right? Up on a hill, and it was pretty rocky, and so before when we were in, you know, sort of thinking about buying property, Ramona took a couple of coat hangers, turned them into a dowsing setup, and went down into the very far, far corner of the property, an unlikely place I thought, and said, "Here, here's water." Well, that property went undeveloped for several years, and it's funny. Once it was finally developed, this is pretty interesting. They put a house on it. They drilled one well, and it went. It was dry. They went. Then they pulled the rig up and moved the rig to a second point where Ramona had indicated they should, and there was water. So you know, does dowsing work? I think it does. How does it work? I don't have the slightest idea. First time caller line, you're on the air.
 
 [00:18:56] Caller 3 (Mark):  
 Yeah, this is Mark from Garden City, Michigan.
@@ -89,19 +89,19 @@ Yes.
 That's pretty interesting.
 
 [00:19:20] Art Bell:  
-You think there there might be something in those patents with regard to the voltage on the antenna?
+You think there might be something in those patents with regard to the voltage on the antenna?
 
 [00:19:25] Caller 3 (Mark):  
-It could be a lot of a lot of Tesla stuff.
+It could be a lot of Tesla stuff.
 
 [00:19:28] Art Bell:  
-Well, I I think you know. and you're hesitant to say this kind of thing, but I think that that's exactly where this leads. All roads, when you're talking about the phenomena, I seem to be repeatedly able to demonstrate here, sometimes shockingly so to myself and others. Yeah, all roads lead to Tesla, and the kind of work Tesla was doing, and the claims. Maybe the claims Tesla made weren't so crazy. Maybe there is a transformer effect that allows the the gathering of energy from the difference in potential between the atmosphere and the Earth. Whatever it is, or it may be something else entirely. I mean, we're we're kind of jumping to conclusions here a little bit, aren't we? But again, all roads, when you're talking about this, really do seem to lead toward the incredible Mr. Tesla. So there's going to be a whole lot more experimentation that is about to go on, and we're going to know more about all of this soon. But it is really cool stuff. I mean, there's no question about it. Coming out of apparently nowhere, there's about 300 volts of electricity on that antenna. Not a great deal of current, but enough to be doing a lot of little chores if I wanted to convert it and put it to work. And of course, she understood the principle that put the power there in the first place, you might be able to actually put something up to actually go after the power, as I'm sure Mister Tesla was contemplating, or even transmitting the power. I mean, you just never know. But oh, lordy, it sure is fun to experiment from the high desert in the middle of the night, which is just where we belong. This is Coast to Coast AM. Heya,
+Well, I think you know, and you're hesitant to say this kind of thing, but I think that that's exactly where this leads. All roads, when you're talking about the phenomena, I seem to be repeatedly able to demonstrate here, sometimes shockingly so to myself and others. Yeah, all roads lead to Tesla, and the kind of work Tesla was doing, and the claims. Maybe the claims Tesla made weren't so crazy. Maybe there is a transformer effect that allows the gathering of energy from the difference in potential between the atmosphere and the Earth. Whatever it is, or it may be something else entirely. I mean, we're kind of jumping to conclusions here a little bit, aren't we? But again, all roads, when you're talking about this, really do seem to lead toward the incredible Mr. Tesla. So there's going to be a whole lot more experimentation that is about to go on, and we're going to know more about all of this soon. But it is really cool stuff. I mean, there's no question about it. Coming out of apparently nowhere, there's about 300 volts of electricity on that antenna. Not a great deal of current, but enough to be doing a lot of little chores if I wanted to convert it and put it to work. And of course, she understood the principle that put the power there in the first place, you might be able to actually put something up to actually go after the power, as I'm sure Mister Tesla was contemplating, or even transmitting the power. I mean, you just never know. But oh, lordy, it sure is fun to experiment from the high desert in the middle of the night, which is just where we belong. This is Coast to Coast AM. Heya,
 
 [00:21:40] Unknown Speaker 1:  
 Hey, hey, hey, yo! Oh.
 
 [00:22:35] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
 Those are really serious drums, aren't they? How you doing, everybody? It's the weekend. It's a Saturday night. We're in open lines. We've got a fascinating guest coming up in the second hour. So, remain where you are. Let us see what awaits on this Saturday night, shall we? First time caller line. You are on the air. Good evening, morning, whatever. Hi.
@@ -125,7 +125,7 @@ It's an Italian version of Patricia.
 All right. Well, anyway, welcome to the program. And where are you, pray tell?
 
 [00:24:02] Caller 4 (Patricia):  
-We I'm living in in Arizona.
+We I'm living in Arizona.
 
 [00:24:05] Art Bell:  
 Okay.
@@ -158,7 +158,7 @@ May 28.
 May 28 is when it comes out.
 
 [00:24:37] Art Bell:  
-That's right. We're all we're all very anxious. You know, we're dying to see what they have done with it. So.
+That's right. We're all very anxious. You know, we're dying to see what they have done with it. So.
 
 [00:24:44] Caller 4 (Patricia):  
 You haven't gotten a sneak preview?
@@ -173,16 +173,16 @@ Actually, I have. I cannot tell a lie.
 Yeah, pretty cool, huh?
 
 [00:24:58] Caller 4 (Patricia):  
-Oh, it looks it looks really neat.
+Oh, it looks really neat.
 
 [00:24:59] Art Bell:  
-The hair on the back of your neck goes straight up when you see see that, doesn't it?
+The hair on the back of your neck goes straight up when you see that, doesn't it?
 
 [00:25:03] Caller 4 (Patricia):  
 I think I was just sitting there in the theater with my mouth open, going, "What?"
 
 [00:25:08] Art Bell:  
-Yeah, May twenty eighth.
+Yeah, May 28th.
 
 [00:25:10] Caller 4 (Patricia):  
 All right. Well, thanks for taking my call, and we love your show. It's so good to hear your voice.
@@ -194,10 +194,10 @@ Take care, my dear.
 See you later.
 
 [00:25:16] Art Bell:  
-All right. Oh, by the way, on my cat, somebody writes to me. Sandy from Las Vegas writes, "Hey, Art, I'm quite sure Yeti is a Maine Coon cat." And yes, that's what Ramona says too. She's got a cat book, and that she looked it up, and Maine Coon cat is what he appears to be. He he looks, he's got oh, he's like a tiger. You know, he's got a mane, and he looks a lot like a tiger. And they are, you know, they're related really. He is one cool cat. And I'm sorry, and I'm telling you that he came bounding into our yard out of nowhere, like he was released from the sky. Not a speck of dirt or hair out of place, looking like a show cat when we got him. Skinny, yes, but a show cat, perfect. You know, hair just perfect and all that. And he came bounding in and started doing twirls in the air. He was so happy to see us. He started doing twirls in the air, out by the catnip. Now that may have been an effect. I don't know. Anyway, he was happy, and he's been here ever since. Very happy to be here. Quite quite an amazing cat. So, webcam photo. Hi there, wildcard line. You're on the air.
+All right. Oh, by the way, on my cat, somebody writes to me. Sandy from Las Vegas writes, "Hey, Art, I'm quite sure Yeti is a Maine Coon cat." And yes, that's what Ramona says too. She's got a cat book, and that she looked it up, and Maine Coon cat is what he appears to be. He looks, he's got oh, he's like a tiger. You know, he's got a mane, and he looks a lot like a tiger. And they are, you know, they're related really. He is one cool cat. And I'm sorry, and I'm telling you that he came bounding into our yard out of nowhere, like he was released from the sky. Not a speck of dirt or hair out of place, looking like a show cat when we got him. Skinny, yes, but a show cat, perfect. You know, hair just perfect and all that. And he came bounding in and started doing twirls in the air. He was so happy to see us. He started doing twirls in the air, out by the catnip. Now that may have been an effect. I don't know. Anyway, he was happy, and he's been here ever since. Very happy to be here. Quite quite an amazing cat. So, webcam photo. Hi there, wildcard line. You're on the air.
 
 [00:26:20] Caller 5:  
-Hey, Art. Daniel Sheehan, the attorney that I guess with Karen Silkwood, Iran-Contra, and founder of the Christic Institute, spoke at the UFO Congress in Laughlin on February 14th. And you referred to a PBS Nova show on I think it was February 11th, talking about the changing position of the poles of the of the planet, the Earth's magnetic field.
+Hey, Art. Daniel Sheehan, the attorney that I guess with Karen Silkwood, Iran-Contra, and founder of the Christic Institute, spoke at the UFO Congress in Laughlin on February 14th. And you referred to a PBS Nova show on I think it was February 11th, talking about the changing position of the poles of the planet, the Earth's magnetic field.
 
 [00:26:43] Art Bell:  
 Oh, they did one hell of a special on the field. Yes.
@@ -206,19 +206,19 @@ Oh, they did one hell of a special on the field. Yes.
 Well, I didn't see it, so I'm going to ask you the questions about this. Daniel said something about from two poles, north and south. He said there'll be eight moving vortices. Is that correct?
 
 [00:26:58] Art Bell:  
-Well, I'm not sure if that's right. I know the pole is always in motion. In fact, now, right now, I think the North Pole may be somewhere in maybe in in the Yukon or BC or you know it's really drifted. I mean, it's amazing what's going on.
+Well, I'm not sure if that's right. I know the pole is always in motion. In fact, now, right now, I think the North Pole may be somewhere in maybe in the Yukon or BC or you know it's really drifted. I mean, it's amazing what's going on.
 
 [00:27:18] Caller 5:  
 Well, you mentioned also about that could be part of the thing about the apocalypse scenarios where possibly two thirds of humanity could be lost because of this new energy that will be coming down that people won't be ready for.
 
 [00:27:30] Art Bell:  
-Well, it it could produce very rapid climate changes or geologic changes. The Earth could rumble. Who the heck knows what would happen if the poles reverse? But it's you know it's quite a scenario.
+Well, it could produce very rapid climate changes or geologic changes. The Earth could rumble. Who the heck knows what would happen if the poles reverse? But it's you know it's quite a scenario.
 
 [00:27:42] Caller 5:  
-Yeah, yeah. Well, I guess it's just again comes to a critical mass of some people getting their energy level up, and maybe we can keep. You said maybe fifteen million at least, but at some point it's going to be good because it's galactic cosmic energy coming into eight different points of the Earth, bathing the Earth instead of just the North and South Pole.
+Yeah, yeah. Well, I guess it's just again comes to a critical mass of some people getting their energy level up, and maybe we can keep. You said maybe 15 million at least, but at some point it's going to be good because it's galactic cosmic energy coming into eight different points of the Earth, bathing the Earth instead of just the North and South Pole.
 
 [00:27:59] Art Bell:  
-You want to get an interesting point of view? Let me share mine with you. I think it's interesting anyway. As you know, you know we've done a lot of experiments with this collective consciousness thing, and there is a big power there-a really big power-and it may be that if we, the world, if we, the world, get notice of a coming apocalypse, and we have time to consider it in any way before it happens to us, I think that the power, perhaps, of collective consciousness, if applied uniformly or nearly uniformly, could have some perhaps effect on on the outcome, and that may be the only power in the entire world capable of affecting that outcome. And that's a weird little belief that I've come to. So that shows you how I do believe in that power. And and others, if you wish, you know, be feel free to call it the power of prayer. Whatever, but I actually think that it could have an effect if it were orchestrated properly and worldwide on the outcome of some potential cataclysm. East of the Rockies. You're on the air. Hi.
+You want to get an interesting point of view? Let me share mine with you. I think it's interesting anyway. As you know, you know we've done a lot of experiments with this collective consciousness thing, and there is a big power there-a really big power-and it may be that if we, the world, if we, the world, get notice of a coming apocalypse, and we have time to consider it in any way before it happens to us, I think that the power, perhaps, of collective consciousness, if applied uniformly or nearly uniformly, could have some perhaps effect on the outcome, and that may be the only power in the entire world capable of affecting that outcome. And that's a weird little belief that I've come to. So that shows you how I do believe in that power. And others, if you wish, you know, be feel free to call it the power of prayer. Whatever, but I actually think that it could have an effect if it were orchestrated properly and worldwide on the outcome of some potential cataclysm. East of the Rockies. You're on the air. Hi.
 
 [00:29:20] Caller 6:  
 Hi, Art. I'm doing a report for science class on the whether or not to store nuclear waste near Yucca Mountain.
@@ -230,7 +230,7 @@ Oh, you are.
 Yeah, and since you live near there, I was wondering what your thoughts are on the topic.
 
 [00:29:33] Art Bell:  
-What are my thoughts on the topic? Yes, they're going to be storing that nuclear waste just over the hill, as it were, from from where I'm located. They're not due to really get started for a long time yet. You know, years, maybe a decade, really. But Well, I'd rather it wasn't there. Why? Would be that's my why.
+What are my thoughts on the topic? Yes, they're going to be storing that nuclear waste just over the hill, as it were, from where I'm located. They're not due to really get started for a long time yet. You know, years, maybe a decade, really. But Well, I'd rather it wasn't there. Why? Would be that's my why.
 
 [00:29:54] Caller 6:  
 Yeah.
@@ -254,7 +254,7 @@ Absolutely true. And where are you calling from?
 I'm calling from upstate New York.
 
 [00:30:27] Art Bell:  
-Upstate New York. Are you volunteering the upstate New York area as as an area where it could be stored?
+Upstate New York. Are you volunteering the upstate New York area as an area where it could be stored?
 
 [00:30:33] Caller 6:  
 I would.
@@ -272,13 +272,13 @@ And so then maybe you really are the. It's okay to have like a hundred crates of
 Sure. I mean, if it leaked, it would kill a lot of people, and it has to be stored somewhere. So and I wouldn't mind dying because of it. I'm going to die sometime.
 
 [00:30:49] Art Bell:  
-You you die for nuclear waste, huh?
+You die for nuclear waste, huh?
 
 [00:30:52] Caller 6:  
 Sure. I mean, for all I know, I could be killed in a car accident tomorrow.
 
 [00:30:57] Art Bell:  
-Well, there is that, I suppose. All right, all right, good enough. Thank you and and take care. Let's see who wrote this. This is pretty interesting. Sid in Ridgecrest, California. I have a report from the U.S. government, claims Sid. They already sent people through the time travel fog tunnel at the South Pole. It spits you out on the New Jersey Turnpike. Further studies have shown. Well, I can't read the rest of this, Sid. West of the Rockies, you're on the air.
+Well, there is that, I suppose. All right, all right, good enough. Thank you and take care. Let's see who wrote this. This is pretty interesting. Sid in Ridgecrest, California. I have a report from the U.S. government, claims Sid. They already sent people through the time travel fog tunnel at the South Pole. It spits you out on the New Jersey Turnpike. Further studies have shown. Well, I can't read the rest of this, Sid. West of the Rockies, you're on the air.
 
 [00:31:31] Caller 7:  
 Hey Art, hi.
@@ -311,10 +311,10 @@ And I've seen it work, and sort of intuitively, I had a hunch that it had someth
 Makes sense.
 
 [00:32:04] Caller 7:  
-And I was in communication with a crop circle researcher named Paul Vigay, and I I sort of started drawing these parallels, and I put it out to Paul, and asked him if there was any evidence of water, water tables underneath some of the crop circles. And he said yes, and I said, okay. Well, in that case, is there any evidence anywhere that that that could be reduced to a frequency equation, and that possibly you could come up with some sort of musical equivalent? And he said, I don't know. Let me look into it. And the last I heard, in fact, that's what they were doing.
+And I was in communication with a crop circle researcher named Paul Vigay, and I sort of started drawing these parallels, and I put it out to Paul, and asked him if there was any evidence of water, water tables underneath some of the crop circles. And he said yes, and I said, okay. Well, in that case, is there any evidence anywhere that that could be reduced to a frequency equation, and that possibly you could come up with some sort of musical equivalent? And he said, I don't know. Let me look into it. And the last I heard, in fact, that's what they were doing.
 
 [00:32:53] Caller 7:  
-Well, they were pulling musical frequencies out of these these crop circle formations that were located over water,
+Well, they were pulling musical frequencies out of these crop circle formations that were located over water,
 
 [00:33:00] Art Bell:  
 Everything has a vibratory rate. That's certainly true. Yeah. And but the thing about dowsing that I'm curious about is there's also then got to be some connection to the mind of the dowser from all of this, does there not?
@@ -326,7 +326,7 @@ I can't answer that question. I'm not a dowser, and I don't know. I would, I wou
 I mean, there are some who can dowse and some who cannot, right?
 
 [00:33:27] Caller 7:  
-Yeah. I mean, I don't think I can. I mean, I've never tried it, but I just you know I don't believe I can. So and that goes to the to the power of thought and and what you were talking about earlier with the the power of controlled exercise. You know, common thought being able to shift things.
+Yeah. I mean, I don't think I can. I mean, I've never tried it, but I just you know I don't believe I can. So and that goes to the power of thought and what you were talking about earlier with the power of controlled exercise. You know, common thought being able to shift things.
 
 [00:33:45] Art Bell:  
 It may be the largest power in the universe.
@@ -338,13 +338,13 @@ Hey, you know who's doing a really remarkable study on this right now? I don't k
 At Princeton. I mean, there's all kinds of people now.
 
 [00:33:59] Caller 7:  
-Yeah. Well, Twyman's doing a worldwide experiment, and he's he's a well-known author, lecturer, peace advocate. But
+Yeah. Well, Twyman's doing a worldwide experiment, and he's a well-known author, lecturer, peace advocate. But
 
 [00:34:09] Art Bell:  
 What kind of experiment is he doing?
 
 [00:34:12] Caller 7:  
-He's he's doing consciousness. He's doing group prayer. He's using a number of models. One of which is just combined prayer efforts. There are others that he's he's doing something called the Mary Magdalene experiment that uses an ancient herb, the oil of an ancient herb called spikenard, that was a part of the the anointing that's become so popular between Jesus and Mary prior to Christ's death, and he's using that that that oil to facilitate of an experiment.
+He's doing consciousness. He's doing group prayer. He's using a number of models. One of which is just combined prayer efforts. There are others that he's doing something called the Mary Magdalene experiment that uses an ancient herb, the oil of an ancient herb called spikenard, that was a part of the anointing that's become so popular between Jesus and Mary prior to Christ's death, and he's using that oil to facilitate an experiment.
 
 [00:34:56] Art Bell:  
 All right,
@@ -353,7 +353,7 @@ All right,
 It uses group prayer, and he's having remarkable.
 
 [00:35:00] Art Bell:  
-I know remarkable success. Yes, all right. Thank you very much. I look. I know she's absolutely right. Of course, they are having remarkable success, just remarkable, and it doesn't. Now here's something that I know is troubling for a lot of people, but I there does not seem to be a lot of difference whether it's people concentrating for reason A other than religious or people concentrating for for reason B, which is religious. The intent and the power they all seem the same whether it's from a religious point of view or a non-religious point of view. And I wouldn't begin to know what that means or says. And it doesn't necessarily say anything negative at all. It doesn't necessarily say that at all. It it just may be a power, a comment on the power of the human brain, the ultimate power that we all don't even know we really have just yet, or maybe it is religious. I I don't have those answers. East of the Rockies, you're on the air.
+I know remarkable success. Yes, all right. Thank you very much. I look. I know she's absolutely right. Of course, they are having remarkable success, just remarkable, and it doesn't. Now here's something that I know is troubling for a lot of people, but I there does not seem to be a lot of difference whether it's people concentrating for reason A other than religious or people concentrating for reason B, which is religious. The intent and the power they all seem the same whether it's from a religious point of view or a non-religious point of view. And I wouldn't begin to know what that means or says. And it doesn't necessarily say anything negative at all. It doesn't necessarily say that at all. It just may be a power, a comment on the power of the human brain, the ultimate power that we all don't even know we really have just yet, or maybe it is religious. I don't have those answers. East of the Rockies, you're on the air.
 
 [00:36:08] Caller 8 (Ken):  
 Hi, Art.
@@ -383,13 +383,13 @@ You can use anything. I mean, even coat hangers. Whatever.
 Yeah, I mean, I can do it. So I guess anybody can do it. But I was just wanting to ask you a question. Did you see the miniseries Taken?
 
 [00:36:32] Art Bell:  
-It's funny. I didn't see it when it when it was on television. But the other day we were in a local store, and the entire miniseries is on DVD, and we just bought it, so we're about to watch it.
+It's funny. I didn't see it when it was on television. But the other day we were in a local store, and the entire miniseries is on DVD, and we just bought it, so we're about to watch it.
 
 [00:36:48] Caller 8 (Ken):  
 Oh, I was going to ask you if the character that played the radio host was based on you.
 
 [00:36:53] Art Bell:  
-Well, you know, yes, that's what people tell me, and so I, I somehow something interfered. I forget we were on a trip or something when it was you know starting, and and so we never got to see it. Now we have it on DVD. Everybody in the world wrote to me and said, yeah, yeah, yeah, that's you.
+Well, you know, yes, that's what people tell me, and so I, I somehow something interfered. I forget we were on a trip or something when it was you know starting, and so we never got to see it. Now we have it on DVD. Everybody in the world wrote to me and said, yeah, yeah, yeah, that's you.
 
 [00:37:09] Caller 8 (Ken):  
 That's who I thought of when I saw it.
@@ -401,7 +401,7 @@ We shall see. I'll let you know after I watch, but I'm about to watch it because
 You'll like it.
 
 [00:37:17] Art Bell:  
-Thanks. All right. Thank you very much. Yes, I've been told that by about a million people. That character was supposed to be supposed to be me. It seems like taking the host of a paranormal kind of program of this sort, and including them in a paranormal television show appears to have some weight in the minds of the producers and the writers and the directors of those shows. They use they use somebody like this a lot. West of the Rockies, you're on the air.
+Thanks. All right. Thank you very much. Yes, I've been told that by about a million people. That character was supposed to be me. It seems like taking the host of a paranormal kind of program of this sort, and including them in a paranormal television show appears to have some weight in the minds of the producers and the writers and the directors of those shows. They use somebody like this a lot. West of the Rockies, you're on the air.
 
 [00:37:53] Caller 9 (Olin):  
 Hi. Yes. This is Olin in Culver City.
@@ -431,7 +431,7 @@ Yes,
 He said you could discharge the hurricane with tethered grounded barrage balloons near the coast in the path of the hurricane.
 
 [00:38:42] Art Bell:  
-Yes, it's quite a quite a theory, isn't it?
+Yes, it's quite a theory, isn't it?
 
 [00:38:44] Caller 9 (Olin):  
 Yes, so that might be. If you could review that, it might be related to that static electricity you're getting off of your antenna. It might be coming from the ionosphere.
@@ -470,7 +470,7 @@ What's that?
 Kidding you! I'm kidding you. Go on.
 
 [00:39:49] Caller 10 (Blaine):  
-Gotcha. Back in 95, 96, I remember you were you were talking about and this. You were talking about homosexuality, and you were kind of you were kind of talking about it not in a judgmental way. Certainly, you always you know seem to be open to everything, but but sort of distanced. Like like I just don't understand that. I don't I don't see that. And I heard you a couple of weeks ago.
+Gotcha. Back in 95, 96, I remember you were talking about and this. You were talking about homosexuality, and you were kind of talking about it not in a judgmental way. Certainly, you always you know seem to be open to everything, but sort of distanced. Like I just don't understand that. I don't see that. And I heard you a couple of weeks ago.
 
 [00:40:13] Art Bell:  
 Still, it's still true.
@@ -479,13 +479,13 @@ Still, it's still true.
 It's still true.
 
 [00:40:16] Art Bell:  
-Yeah, you know, of course. Look, like like a lot of people, as a heterosexual, I can't even contemplate. I can't even consider it in my mind. But you know what? That doesn't stop me from you referring now to a couple weeks ago when I said, you know what, I don't see who what you know who gay marriage is going to hurt. Meaning me, I'm not threatened in my heterosexual marriage if homosexuals are allowed to get married. I mean, I just did sort of a logic talk with myself about it, and I thought, well, why not? I suppose if they want to get married, then hey.
+Yeah, you know, of course. Look, like a lot of people, as a heterosexual, I can't even contemplate. I can't even consider it in my mind. But you know what? That doesn't stop me from you referring now to a couple weeks ago when I said, you know what, I don't see who what you know who gay marriage is going to hurt. Meaning me, I'm not threatened in my heterosexual marriage if homosexuals are allowed to get married. I mean, I just did sort of a logic talk with myself about it, and I thought, well, why not? I suppose if they want to get married, then hey.
 
 [00:40:55] Caller 10 (Blaine):  
 Well, that was what I was calling to ask you about. Actually, is where you came to because that I heard you a couple of weeks ago, and I was wondering, you know, what went into that decision.
 
 [00:41:03] Art Bell:  
-Well, it was all in the it was in the news, right? They've started getting married up in San Francisco in droves, and so it was in the news. I was forced to think about it, and and I just sat back and said, okay, what do I really think about this? And I don't think we ought to be passing constitutional amendments. And I don't think we ought to be. I think we ought to be there. Yeah, I mean, doing what's right would seem to me to be okay. Yeah, maybe maybe it'll be the end, you know, and and the walls will come tumbling down, biblically speaking, or something. But I don't think so.
+Well, it was all in the it was in the news, right? They've started getting married up in San Francisco in droves, and so it was in the news. I was forced to think about it, and I just sat back and said, okay, what do I really think about this? And I don't think we ought to be passing constitutional amendments. And I don't think we ought to be. I think we ought to be there. Yeah, I mean, doing what's right would seem to me to be okay. Yeah, maybe it'll be the end, you know, and the walls will come tumbling down, biblically speaking, or something. But I don't think so.
 
 [00:41:36] Caller 10 (Blaine):  
 Yeah,
@@ -494,13 +494,13 @@ Yeah,
 I think we'll make it through it.
 
 [00:41:39] Caller 10 (Blaine):  
-Well, you've always been you've always been like really fair and open minded, and it's been a pleasure listening to you the whole time I have been. And
+Well, you've always been like really fair and open minded, and it's been a pleasure listening to you the whole time I have been. And
 
 [00:41:48] Art Bell:  
-Thank you. I I kind of pride myself on presenting different things to you all. Some things, you know, are pretty out there, and you-it's up to you as adults to make your own minds up about whether it's truth or trash.
+Thank you. I kind of pride myself on presenting different things to you all. Some things, you know, are pretty out there, and you-it's up to you as adults to make your own minds up about whether it's truth or trash.
 
 [00:42:05] Caller 10 (Blaine):  
-That's that's it. That's it. That's what you know dragged me in at the start, and that's what kept me listening for for years, and what will keep me listening.
+That's it. That's it. That's what you know dragged me in at the start, and that's what kept me listening for years, and what will keep me listening.
 
 [00:42:12] Art Bell:  
 And it'll keep me honest. I listen. I appreciate your call.
@@ -512,7 +512,7 @@ I appreciate talking to you.
 Thank you, and have a good night. All right, coming up, Benjamin Baruch. This is an interesting guy, and he's up next on Coast to Coast AM. And yes, tonight we shall rock.
 
 [00:44:14] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:56] Art Bell:  
 It is indeed, and the weekend. So the weekend version of Coast. How you all doing? My guest is a fellow named Benjamin Baruch. This is going to be one interesting story. Benjamin Baruch is a chartered financial analyst and a certified public accountant. His professional background includes money management for pension plans, high-net-worth individuals, you know, high end. Also, the author of the underground bestseller "The Day of the Lord Is at Hand." He wrote that in 1996 as a warning to America that a time of crisis was coming upon our nation, including a stock market collapse, currency collapse, terrorism, and ultimately war. Now, this is a man who talked to God. This is a man who began doing what he was doing so he could play the stock market. That's my understanding, and we may get corrected on that. Benjamin is 47 years old. He sounds younger. In a moment, you'll hear his voice. This is really bound to be a strange interview, I think. Benjamin, welcome to the program.
@@ -524,10 +524,10 @@ Well, thank you, Art. It's good to be here.
 Yeah, good to have you. You've got, you do have a very young-sounding voice. That's why I asked you how old you were when I talked to you just before the hour. It sounded to me like you were maybe in your twenties.
 
 [00:46:31] Benjamin Baruch:  
-Well, I I wish I was in my twenties. I wish I had the wisdom of the late forties and the energy of the early twenties. It'd be a great combination.
+Well, I wish I was in my twenties. I wish I had the wisdom of the late forties and the energy of the early twenties. It'd be a great combination.
 
 [00:46:41] Art Bell:  
-Why do they they never do go together? Why is that? We we have youth and energy and stupidity, and then we have wisdom and a deteriorating body. It doesn't seem fair, does it?
+Why do they never do go together? Why is that? We have youth and energy and stupidity, and then we have wisdom and a deteriorating body. It doesn't seem fair, does it?
 
 [00:46:56] Benjamin Baruch:  
 It's not fair. It's one of the ironies of life.
@@ -542,7 +542,7 @@ Ah, yes, indeed, I do.
 Huh. Ah. So tell us. I mean, you began all of this, didn't you, as some sort of, you know, way to gain insight into how to play the market.
 
 [00:47:20] Benjamin Baruch:  
-I wouldn't describe it as playing the market. I was managing money in the mid nineteen nineties.
+I wouldn't describe it as playing the market. I was managing money in the mid-1990s.
 
 [00:47:26] Art Bell:  
 Okay.
@@ -557,10 +557,10 @@ Yeah, big time.
 This was big time, and I was relatively new in this role. I, I had planned my entire career towards becoming a professional money manager, and
 
 [00:47:49] Art Bell:  
-But but that is though what you do though you take their money and you decide where to invest it right.
+But that is though what you do though you take their money and you decide where to invest it right.
 
 [00:47:56] Benjamin Baruch:  
-Yeah, I was picking stocks and advising clients on their their allocation among asset classes and so on.
+Yeah, I was picking stocks and advising clients on their allocation among asset classes and so on.
 
 [00:48:04] Art Bell:  
 Yes, I know your type. I talk to people like you, and so you were playing the market.
@@ -587,7 +587,7 @@ Holy mackerel!
 So yeah, I had picked the right stocks at the start of my career, and I was on my way to becoming.
 
 [00:48:50] Art Bell:  
-How do you, by the way, how do you get the rep? I mean, how do you get the rep of being so good? Where does that come from? Do when you when you pick winners, do you somehow advertise it? Do people start to realize who you are and that you're picking them right, or how does it, you know?
+How do you, by the way, how do you get the rep? I mean, how do you get the rep of being so good? Where does that come from? Do when you pick winners, do you somehow advertise it? Do people start to realize who you are and that you're picking them right, or how does it, you know?
 
 [00:49:07] Benjamin Baruch:  
 Well, the way the game works with Wall Street is you have to have a three-year track record, and then if you've got auditable performance for at least three years, you can open your own mutual fund, and your track record is advertised. You know, this is the performance of the manager.
@@ -643,16 +643,16 @@ I don't know. It's an interesting line to even think about. If you examine peopl
 There probably is something extra going on.
 
 [00:50:37] Art Bell:  
-Yeah, sure. And and so you you had how many years under your belt up there in the stratosphere of picking them right?
+Yeah, sure. And so you had how many years under your belt up there in the stratosphere of picking them right?
 
 [00:50:44] Benjamin Baruch:  
-I had two years. I was I was a rookie in terms of running money.
+I had two years. I was a rookie in terms of running money.
 
 [00:50:48] Art Bell:  
 Yep.
 
 [00:50:49] Benjamin Baruch:  
-I was a seasoned professional as a financial advisor, but actually the the responsibilities of directing assets, institutional assets, I was relatively new at.
+I was a seasoned professional as a financial advisor, but actually the responsibilities of directing assets, institutional assets, I was relatively new at.
 
 [00:51:01] Art Bell:  
 Well, of course, if you can continue to pick at that kind of rate, you're headed for stardom, right?
@@ -687,13 +687,13 @@ Yeah.
 You can't get out.
 
 [00:52:30] Art Bell:  
-Yeah, I think I've I've got that. How much money were you handling?
+Yeah, I think I've got that. How much money were you handling?
 
 [00:52:34] Benjamin Baruch:  
-It was a small sum, a little over ten million.
+It was a small sum, a little over $10 million.
 
 [00:52:37] Art Bell:  
-Ten million. Well, so yeah, you can't miss.
+$10 million. Well, so yeah, you can't miss.
 
 [00:52:42] Benjamin Baruch:  
 You can't get out early, but conversely, if you got out late, you could do some serious damage to your clients, to your customers.
@@ -711,7 +711,7 @@ It's written just exactly like that.
 Well, to be more precise, in late ’96, I knew we were ultimately going to face a major bear market because that's how Wall Street works, and I did begin to pray, seeking to hear from God on when to sell the stocks. But what I began to pray, and I actually did this every morning about 5:00 a.m. when I would get to work, I began to pray, "Lord, show me the end of this matter."
 
 [00:53:43] Art Bell:  
-Why, if I can be so bold, why would you imagine that God would respond to a prayer drifting up His way about whether or not to sell a stock? Now, I'm not saying that such prayer might not be okay, but you know. On the other hand, there there might be others that you'd think might surge ahead of it. You know, like somebody's dying wife or something, and
+Why, if I can be so bold, why would you imagine that God would respond to a prayer drifting up His way about whether or not to sell a stock? Now, I'm not saying that such prayer might not be okay, but you know. On the other hand, there might be others that you'd think might surge ahead of it. You know, like somebody's dying wife or something, and
 
 [00:54:13] Benjamin Baruch:  
 Well, I think God's capable of addressing all of the different issues.
@@ -744,10 +744,10 @@ No, I can answer your question.
 Oh, good.
 
 [00:54:52] Benjamin Baruch:  
-And and by by way of my answer, I think your listeners might take me a little bit seriously because it is rather unusual. I understand that people hear actually directly from God, but I had and have from time to time. Now it's very rare; it doesn't happen very often. But on occasion, I have heard specific answers. I'll give you one example.
+And by way of my answer, I think your listeners might take me a little bit seriously because it is rather unusual. I understand that people hear actually directly from God, but I had and have from time to time. Now it's very rare; it doesn't happen very often. But on occasion, I have heard specific answers. I'll give you one example.
 
 [00:55:16] Art Bell:  
-In in what manner?
+In what manner?
 
 [00:55:18] Benjamin Baruch:  
 An audible voice.
@@ -762,7 +762,7 @@ Yes.
 Wow.
 
 [00:55:23] Benjamin Baruch:  
-Audible voice speaking to me clearly, like I'm talking to you, and I had the experience of asking technical questions. I was I was working on a problem involving the tax law for one of my clients. This was in the 1980s.
+Audible voice speaking to me clearly, like I'm talking to you, and I had the experience of asking technical questions. I was working on a problem involving the tax law for one of my clients. This was in the 1980s.
 
 [00:55:44] Art Bell:  
 Yes.
@@ -792,7 +792,7 @@ I say, no, Lord. What does that mean? Then I hear, "You're a smart kid. You can 
 And the answer is?
 
 [00:57:18] Benjamin Baruch:  
-Well, it's probably too complex for this call. I mean, do you want you want me to go into it? It has to do with the attribution of ownership and how you define related parties under the Internal Revenue Code.
+Well, it's probably too complex for this call. I mean, do you want me to go into it? It has to do with the attribution of ownership and how you define related parties under the Internal Revenue Code.
 
 [00:57:31] Art Bell:  
 And how did this apply to the situation?
@@ -804,7 +804,7 @@ Well, if you live in a community property state, and you've got a corporation, a
 Right.
 
 [00:57:47] Benjamin Baruch:  
-If those same shareholders are all partners in a partnership, the wives own 50% of the community interest in the partnership, but they are not partners. They just have a community interest in the partnership. As a result, the stock owned by the wives, which they own directly, is not counted in doing attribution to the partners. The result is you can shrink the number of shareholders that that are subject to the related party rules under Code Section 267.
+If those same shareholders are all partners in a partnership, the wives own 50% of the community interest in the partnership, but they are not partners. They just have a community interest in the partnership. As a result, the stock owned by the wives, which they own directly, is not counted in doing attribution to the partners. The result is you can shrink the number of shareholders that are subject to the related party rules under Code Section 267.
 
 [00:58:20] Art Bell:  
 Well,
@@ -813,7 +813,7 @@ Well,
 It allows you to take a large tax deduction that would otherwise be unavailable.
 
 [00:58:24] Art Bell:  
-All right, I'm a little sorry I asked, but I'm not I'm not really because it brings forth the fact that you really know what the heck you're talking about.
+All right, I'm a little sorry I asked, but I'm not really because it brings forth the fact that you really know what the heck you're talking about.
 
 [00:58:33] Benjamin Baruch:  
 Well, the amazing thing is,
@@ -822,13 +822,13 @@ Well, the amazing thing is,
 Technically, you know what you're talking about. It.
 
 [00:58:37] Benjamin Baruch:  
-All right, I got to tell you, on this answer, which is technically correct, I talked to some of the top CPAs, and they told me you're crazy. And then I talked to the top tax attorneys, and they said you're a genius. Nobody's ever thought of that before, but it's actually the truth. And the answer is, I didn't think of it. I was told that insight, and and actually, hearing from God is something that.
+All right, I got to tell you, on this answer, which is technically correct, I talked to some of the top CPAs, and they told me you're crazy. And then I talked to the top tax attorneys, and they said you're a genius. Nobody's ever thought of that before, but it's actually the truth. And the answer is, I didn't think of it. I was told that insight, and actually, hearing from God is something that.
 
 [00:59:00] Art Bell:  
-How did how did they react to your revealing your source of information as God?
+How did they react to your revealing your source of information as God?
 
 [00:59:05] Benjamin Baruch:  
-The company I was working for, the the top people were Christians, and and they were giving me these accolades about this great solution I had come up with, and I told them I said, you know, actually, I can't take credit for this.
+The company I was working for, the top people were Christians, and they were giving me these accolades about this great solution I had come up with, and I told them I said, you know, actually, I can't take credit for this.
 
 [00:59:18] Art Bell:  
 Came from God.
@@ -843,7 +843,7 @@ All right, all right. A couple of sort of I don't know technical questions about
 Yes.
 
 [00:59:30] Art Bell:  
-Give me a sense of I mean here you are I presume in a room somewhere, in your house maybe because you were frantically praying. Did the voice come from all directions or was there directionality to the to the voice?
+Give me a sense of I mean here you are I presume in a room somewhere, in your house maybe because you were frantically praying. Did the voice come from all directions or was there directionality to the voice?
 
 [00:59:44] Benjamin Baruch:  
 There's definitely directionality.
@@ -903,7 +903,7 @@ Oh, they're very brief. They don't seem to last very long. They're not long dial
 No, I've got that not on mine. But you typically, for example, get to ask one question, or you know, I'm trying to get a sense of now the length. You say very short. So, how do you wiggle in a question?
 
 [01:02:19] Benjamin Baruch:  
-Well, you know, if you start out asking, it says, you know, if if you knock and if you seek and if you ask, you're going to find. If you begin praying and calling on the name of the Lord and asking for the answer to a question, you'll get.
+Well, you know, if you start out asking, it says, you know, if you knock and if you seek and if you ask, you're going to find. If you begin praying and calling on the name of the Lord and asking for the answer to a question, you'll get.
 
 He will find a way to get an answer to you. Most people experience his answer in the form of they get insight or they get circumstances will give them a sign. You know, Gideon put a fleece out. It's relatively rare for someone to actually hear the answer.
 
@@ -944,16 +944,16 @@ Here,
 Blue under moon and stars. Where am I to go now that
 
 [01:05:14] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:33] Art Bell:  
-Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a this is a stock market man, top 1%, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears. Once again, Benjamin Baruch. Benjamin, welcome back.
+Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a stock market man, top 1%, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears. Once again, Benjamin Baruch. Benjamin, welcome back.
 
 [01:07:37] Benjamin Baruch:  
 Well, thank you, Art.
 
 [01:07:37] Art Bell:  
-All right. I I don't know. You sound like a pretty square guy to me, pretty straight up, and yet you talk to God. God talks to you, more likely. But but when when you say, in fact, there was a fellow wrote a book called Conversations with God. So you're sure not alone. There are a lot of people who say they talk to God, and and so.
+All right. I don't know. You sound like a pretty square guy to me, pretty straight up, and yet you talk to God. God talks to you, more likely. But when you say, in fact, there was a fellow wrote a book called Conversations with God. So you're sure not alone. There are a lot of people who say they talk to God, and so.
 
 [01:08:05] Benjamin Baruch:  
 And God surely talks to.
@@ -974,7 +974,7 @@ Well, that's a that's a complex subject, but let me just share one one other exa
 Yeah, we're about to get all that,
 
 [01:08:53] Benjamin Baruch:  
-And and so on. And you know, they were looking at me with kind of a smirk on their face, and you know, I could tell thought I was kind of a goofball.
+And so on. And you know, they were looking at me with kind of a smirk on their face, and you know, I could tell thought I was kind of a goofball.
 
 [01:09:03] Art Bell:  
 Well, you got to admit, Benjamin. There's a lot of people that are going to react. You can. There are going to be people that are going to react that way.
@@ -1010,7 +1010,7 @@ He had a tattoo of the four horsemen of the Book of Revelations under his jacket
 Huh.
 
 [01:10:53] Benjamin Baruch:  
-There was are the four judgments ready to come forth. Suddenly, fear came on that crowd, Art. All those snarky faces.
+Those are the four judgments ready to come forth. Suddenly, fear came on that crowd, Art. All those snarky faces.
 
 [01:11:00] Art Bell:  
 Yeah, I got serious.
@@ -1025,7 +1025,7 @@ Yeah.
 Of course
 
 [01:11:16] Art Bell:  
-Southern southern southern Southern Baptists.
+Southern Baptists?
 
 [01:11:20] Benjamin Baruch:  
 Well, no, it's just a non-denominational church.
@@ -1058,10 +1058,10 @@ Sure.
 To how do you get from a conversation answered prayers with regard to questions to being shown an image of the future of our country?
 
 [01:12:22] Benjamin Baruch:  
-Well, I began praying in late ’96, and I didn't hear anything for almost a year. And I actually, my main client was a large corporation, and there was a investment committee that I reported to on on the status of the pension plan, and every two weeks I would have to report on activities and performance.
+Well, I began praying in late ’96, and I didn't hear anything for almost a year. And I actually, my main client was a large corporation, and there was a investment committee that I reported to on the status of the pension plan, and every two weeks I would have to report on activities and performance.
 
 [01:12:49] Benjamin Baruch:  
-And I told these men I was praying, and and going to ask God on when we should begin to sell our stocks. They thought, well, that's interesting, but you know, why not?
+And I told these men I was praying, and going to ask God on when we should begin to sell our stocks. They thought, well, that's interesting, but you know, why not?
 
 [01:13:00] Art Bell:  
 Were they Christians too?
@@ -1088,7 +1088,7 @@ Yeah.
 So I prayed literally every day for almost a year, and then I had my 40th birthday. And shortly after my 40th birthday, I heard from the Lord, and I went back into my committee and I said, "Well, I heard from the Lord." And they said, "Oh, you did. What did He say? Did He say to sell the stocks?" And I said, "No, not exactly. Actually, He didn't even mention the stock market. But from what He showed me and what He said to me, I think it's safe to assume you could sell everything now because we're in trouble." And of course, that wasn't a real popular message, Art, as I'm sure you can imagine.
 
 [01:14:16] Art Bell:  
-No, now you're you're sounding a little like Major Ed Dames, but that's all right. Let's see what you got. You were shown the future of America, and so what were you shown, and in what manner did it come to you? People will want to know that.
+No, now you're sounding a little like Major Ed Dames, but that's all right. Let's see what you got. You were shown the future of America, and so what were you shown, and in what manner did it come to you? People will want to know that.
 
 [01:14:34] Benjamin Baruch:  
 Well, I was shown through insight and through some words that were shared with me that America, the church, the nation, and the world were going to come under judgment, and that the judgment, the end time judgment of the nations of the earth, was going to begin in the United States. That we were number one. We were the top nation, and God's judgment actually begins with us.
@@ -1112,7 +1112,7 @@ Well, if yes, but I guess what I'm saying is, if Armageddon is inevitable as the
 Yep.
 
 [01:16:12] Art Bell:  
-Then what use any sort of warning since it's predestined? What's what's point of a warning?
+Then what use any sort of warning since it's predestined? What's the point of a warning?
 
 [01:16:21] Benjamin Baruch:  
 Well, I think the point of the warning is for our individual lives. We can
@@ -1136,7 +1136,7 @@ Yes.
 But God also deals on an individual level with each person on this planet, and whether we come under judgment or pass from judgment to life is a function of the decisions that we make uniquely. So, for God to issue His warning, and if we then take notice and begin to move in the right directions based on our wisdom and the light that we have. I think that will change the ultimate outcome in our individual lives.
 
 [01:17:26] Art Bell:  
-You do see that's the part that I don't get. So you're saying it could change for us individually, but that the larger apocalypse or Armageddon will will still occur.
+You do see that's the part that I don't get. So you're saying it could change for us individually, but that the larger apocalypse or Armageddon will still occur.
 
 [01:17:37] Benjamin Baruch:  
 I believe, yeah, that's correct. The larger apocalypse is
@@ -1256,10 +1256,10 @@ Well, I didn't see that part, no. But obviously, if if it were that we were hit 
 All right. Any sense of when all of this unfolds? I mean, you know, I talk to remote viewers who claim to be able to, you know, look into the future and tell about this sort of thing. Is there any way that you have an understanding of how quickly this sort of thing is going to actually happen? The bombs falling, for example.
 
 [01:22:17] Benjamin Baruch:  
-I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next ten years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for thirty years. And at one point, he he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
+I would be venturing a guess as to timing, Art. My sense would be that it's in the next in the years that are ahead of us. It's not a hundred years off. I would venture the guess that it's within the next ten years. But that would be my guess. And actually, if you look at the biblical record, God gave Jeremiah insight into a judgment that would come in his lifetime, but it didn't come for thirty years. And at one point, he laments, "Have you deceived me? Nothing's happened. I'm I gave this warning, and life went on." And so this, you know, that may be the case here as well. We might have ten, twenty more years. I frankly don't know.
 
 [01:23:07] Art Bell:  
-What do you know about demons? If if you hear from God, then certainly there probably are demons, like described in the Bible, aren't there?
+What do you know about demons? If you hear from God, then certainly there probably are demons, like described in the Bible, aren't there?
 
 [01:23:19] Benjamin Baruch:  
 Oh, there clearly are demons, as described in the Bible.
@@ -1274,16 +1274,16 @@ What would you like to know about them?
 What do I want to know about demons? That's an interesting question. What do I want to know about demons? I want to know, do they serve their master Lucifer, as most of us commonly think?
 
 [01:23:39] Benjamin Baruch:  
-My understanding is yes, they do, and and under fear, as well.
+My understanding is yes, they do, and under fear, as well.
 
 [01:23:46] Art Bell:  
-You mean they they themselves fear Lucifer?
+You mean they themselves fear Lucifer?
 
 [01:23:50] Benjamin Baruch:  
 Yes, they fear.
 
 [01:23:52] Art Bell:  
-And so they they do his nasty little bidding here on earth.
+And so they do his nasty little bidding here on earth.
 
 [01:23:55] Benjamin Baruch:  
 Yeah, I think they probably do it because their own nature is corrupted to the point that they are the embodiment of evil, but yes, there is a demonic host that's trying to interfere with humanity, as much as there's an angelic host that's trying to shepherd us.
@@ -1301,16 +1301,16 @@ No question. You're saying then that well, okay,
 And and certainly the demonic is inspiring this global terrorism that is occurring, which is an unspeakable evil. Clearly, that's demonic. And but did the demons do it directly? No. Some human being had to make the decision to commit an atrocity. But I believe there was probably a demonic element that was operating in the life of the people that that made those insane decisions.
 
 [01:25:06] Art Bell:  
-You know what? I want to circle back. We've got a break coming up, and so there's something I want you to think about for me. All right. And that has to do with the question I asked you about God, and perhaps Oh Allah, or Buddha, or some of the other great recognized religions of the world, and and whether the devotees of those religions, when they pray, get answers from, well, the equivalent in a different language or something like that, or is it just our God that speaks?
+You know what? I want to circle back. We've got a break coming up, and so there's something I want you to think about for me. All right. And that has to do with the question I asked you about God, and perhaps Oh Allah, or Buddha, or some of the other great recognized religions of the world, and whether the devotees of those religions, when they pray, get answers from, well, the equivalent in a different language or something like that, or is it just our God that speaks?
 
 [01:26:59] Unknown Speaker 4:  
 Forty
 
 [01:27:45] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:27] Art Bell:  
-My guest is Benjamin Baruch. that's his name, Benjamin Baruch. He wrote a book called "The Day of the Lord Is at Hand." God, not God. The day of the Lord is at hand. And actually, he's got a website, but don't bother going there because my understanding is it it actually reached its limit and crashed before the show even began tonight. Benjamin Benjamin Baruch talks to God, and God talks to Benjamin Baruch. God has shown him what's ahead for the United States. It's got a very biblical future. In a moment, he will return. He is, in a way, the man I always wanted-a man who seems, in every other way, like a straight arrow. Manages money, as a matter of fact, and talks to God first about money, then about us. All right. For the sake of time, in a moment, I'm going to ask Benjamin a series of fairly quick questions, but I do want to jump right back to where I said I was going to go, Benjamin, and it is an important question, I think, and that is if a Buddhist prays to hear from Buddha on something, or to Allah, or to whoever. There are so many that are worshipped by millions, by millions, and as well as you know, not just Christians. So, Benjamin, do you think that these people get answers, or do only Christians get answers?
+My guest is Benjamin Baruch. That's his name, Benjamin Baruch. He wrote a book called "The Day of the Lord Is at Hand." God, not God. The day of the Lord is at hand. And actually, he's got a website, but don't bother going there because my understanding is it actually reached its limit and crashed before the show even began tonight. Benjamin Baruch talks to God, and God talks to Benjamin Baruch. God has shown him what's ahead for the United States. It's got a very biblical future. In a moment, he will return. He is, in a way, the man I always wanted-a man who seems, in every other way, like a straight arrow. Manages money, as a matter of fact, and talks to God first about money, then about us. All right. For the sake of time, in a moment, I'm going to ask Benjamin a series of fairly quick questions, but I do want to jump right back to where I said I was going to go, Benjamin, and it is an important question, I think, and that is if a Buddhist prays to hear from Buddha on something, or to Allah, or to whoever. There are so many that are worshipped by millions, by millions, and as well as you know, not just Christians. So, Benjamin, do you think that these people get answers, or do only Christians get answers?
 
 [01:30:17] Benjamin Baruch:  
 Well, that's a profound question, and I want to answer it clearly and directly. But I want to also correct your comment regarding the website. Our website's back up. Yeah, we.
@@ -1331,7 +1331,7 @@ The website, `thedayofthelordisathand.com`, is back up.
 It is back up. Hallelujah! Well, anyway,
 
 [01:30:45] Benjamin Baruch:  
-Well, we can we can thank my internet team.
+Well, we can thank my internet team.
 
 [01:30:48] Art Bell:  
 Yes, yes, and whoever else might have anything to do with it.
@@ -1346,10 +1346,10 @@ You didn't have a fast word with someone, did you?
 I know.
 
 [01:30:58] Art Bell:  
-All right, handled by
+All right.
 
 [01:30:58] Benjamin Baruch:  
-Some. Okay, some capable assistance.
+Handled by some. Okay, some capable assistants.
 
 [01:31:00] Art Bell:  
 All right, back to the profound question.
@@ -1364,7 +1364,7 @@ How can that be, though?
 Well, it's simple.
 
 [01:31:39] Art Bell:  
-But wait, Benjamin. According to every Christian I've ever talked to, Christianity is the only true religion. Period, and the others are not true. They they have to be false, according to strict doctrine, right?
+But wait, Benjamin. According to every Christian I've ever talked to, Christianity is the only true religion. Period, and the others are not true. They have to be false, according to strict doctrine, right?
 
 [01:31:55] Benjamin Baruch:  
 I would agree with that. Yes,
@@ -1439,7 +1439,7 @@ Well, that's I probably understand it without you doing so. What are UFOs? What 
 I think very clearly, UFOs are alien. They are definitely there, but as been what's been demonstrated by a number of the scientists that have studied the UFO phenomenon is they are actually not physical objects. They've defied the laws of physics in terms of the things that have been observed by radar and by other official agencies. I think they are a projection from another dimension, and I think they're part of the deception of this final hour.
 
 [01:33:39] Art Bell:  
-And and Benjamin, what do you, Benjamin Baruch, think of the people that say, "Yes, they're aliens." You're certainly right about that.
+And Benjamin, what do you, Benjamin Baruch, think of the people that say, "Yes, they're aliens." You're certainly right about that.
 
 [01:33:49] Benjamin Baruch:  
 They're certainly not from my neighborhood.
@@ -1457,7 +1457,7 @@ Absurd. Absolutely. Okie doke. The Middle East. Now, the Middle East, of course,
 Sort of center court.
 
 [01:34:17] Art Bell:  
-Oh, you betcha! Biblically and every other way, it's supposed to begin there. The whole thing is supposed to begin there. Is is that where we're headed right now? There are sort of peace talks on and off and blown up frequently, and then on again, and so where do you think that's going?
+Oh, you betcha! Biblically and every other way, it's supposed to begin there. The whole thing is supposed to begin there. Is that where we're headed right now? There are sort of peace talks on and off and blown up frequently, and then on again, and so where do you think that's going?
 
 [01:34:34] Benjamin Baruch:  
 Well, I think they're going to continue to wrestle with the the issue of negotiating a settlement or a peace peaceful resolution to the Middle East conflict. But as I was going to make the point, there are really two seeds, if you will, on this planet. There's the seed of the serpent and the seed of the woman, and six thousand years of warfare has proved that no, we can't just all get along. There's a reason we've been at war for six thousand years. The reason is ultimately spiritual. Sons of light and sons of darkness are never going to sit down and have a successful peace negotiation?
@@ -1472,7 +1472,7 @@ It's never going to happen.
 So it's a war.
 
 [01:35:21] Benjamin Baruch:  
-And six thousand years of history backs me up.
+And 6,000 years of history backs me up.
 
 [01:35:22] Art Bell:  
 It's a war to the absolute end.
@@ -1526,7 +1526,7 @@ Yes.
 You remember the several agencies of the federal government released reports indicated there may be actually some real problems with Y2K. Yeah, that's remember the naval report.
 
 [01:37:12] Art Bell:  
-They spent billions of dollars on preventing it, and once the panic began, and and so they really did prevent it. And not a lot of people know that.
+They spent billions of dollars on preventing it, and once the panic began, and so they really did prevent it. And not a lot of people know that.
 
 [01:37:23] Benjamin Baruch:  
 Yeah, that's probably true. There was a lot of money spent, but you know, at the same time, they knew that it was under control. Yet, all over the United States, the cities and the state governments and the federal government were building underground command and control bunkers for a problem that didn't exist in terms of Y2K. But they need those bunkers for something else. I would suggest to you and to our listeners that the underground bunkers that were built for Y2K-that was a bit of a cover story-and the reason why we have underground command and control bunkers in all of our cities is they know something they're not telling us about.
@@ -1580,7 +1580,7 @@ One of them is Saudi Arabia.
 Absolutely.
 
 [01:39:24] Art Bell:  
-In fact, you know, there is a number of lawsuits that are looking straight to Saudi Arabia for recovering money and damages for what happened on nine eleven, and and you can bet that the Saudis had a financial hand, if not more, in the middle of that whole damn thing. So,
+In fact, you know, there is a number of lawsuits that are looking straight to Saudi Arabia for recovering money and damages for what happened on nine eleven, and you can bet that the Saudis had a financial hand, if not more, in the middle of that whole damn thing. So,
 
 [01:39:44] Benjamin Baruch:  
 Well, and if you go back over the history of the last forty years, the the communist alliance, the Russians, the Red Chinese, they have been the allies of these Arab states that have been sponsoring terrorism. And to think that that's all changed.
@@ -1595,7 +1595,7 @@ Ultimately,
 Yes,
 
 [01:40:08] Benjamin Baruch:  
-It's going to be an alliance of many nations. I think we're looking at the Russians, the Chinese, the Nicaraguans, the Cubans, the the Libyans, the Iranians. You know, the list goes on. I could just
+It's going to be an alliance of many nations. I think we're looking at the Russians, the Chinese, the Nicaraguans, the Cubans, the Libyans, the Iranians. You know, the list goes on. I could just
 
 [01:40:23] Art Bell:  
 That is a pretty good list, actually. You know,
@@ -1610,7 +1610,7 @@ Yeah, and actually, one can understand a case for how we are painted to be the b
 Yeah, we have to stop them because they're not going to stop, and there is not a negotiated outcome with the terrorist. It's just not going to happen.
 
 [01:41:25] Art Bell:  
-I absolutely agree with you. I mean, that's all there is to it. They've got to die, and so moving on from there, I want to understand a little bit of how you you were in the market, you were managing the money for these funds, and then apparently at some point, your ability to successfully do this waned or stopped. Was when you began talking with God, or somewhere after the first conversations?
+I absolutely agree with you. I mean, that's all there is to it. They've got to die, and so moving on from there, I want to understand a little bit of how you were in the market, you were managing the money for these funds, and then apparently at some point, your ability to successfully do this waned or stopped. Was when you began talking with God, or somewhere after the first conversations?
 
 [01:41:57] Benjamin Baruch:  
 You want to know what happened next? Is that the question?
@@ -1625,10 +1625,10 @@ Yeah. Yeah. Okay. Well, as I mentioned, I went back to my committee and I said, 
 Really.
 
 [01:42:22] Benjamin Baruch:  
-And I thought, "Well, that's a good idea. Okay, fine. Let's pray about it." And the
+And I thought, "Well, that's a good idea. Okay, fine. Let's pray about it."
 
 [01:42:28] Art Bell:  
-The message again, being folks, if you just tuned in, God was
+And the message again, being folks, if you just tuned in, God was
 
 [01:42:31] Benjamin Baruch:  
 About to judge the church in America.
@@ -1637,10 +1637,10 @@ About to judge the church in America.
 And you told them they should just go ahead and sell because it's basically
 
 [01:42:38] Benjamin Baruch:  
-That was that was being a little bit
+That was being a little bit
 
 [01:42:40] Art Bell:  
-Right, right, right. But the the bottom line was, look, it really doesn't make a heck of a lot of difference, one way or the other, because judgment day is about upon us. So who cares?
+Right, right, right. But the bottom line was, look, it really doesn't make a heck of a lot of difference, one way or the other, because judgment day is about upon us. So who cares?
 
 [01:42:49] Benjamin Baruch:  
 That, yeah. What's coming is so much bigger than this footnote of what's the rate of return on your investment portfolio.
@@ -1667,7 +1667,7 @@ And about a little over a week went by, and it was time for me to make my annual
 Right.
 
 [01:43:18] Benjamin Baruch:  
-On the results of the retirement programs, and so I was speaking to one of the regional offices, and I do a one-hour program on the benefit plans, and, Art, as I was wrapping up this meeting, I hear from the back of the room, "I wish to speak to this people." And I think to myself, " oh, why did God say this people?"
+On the results of the retirement programs, and so I was speaking to one of the regional offices, and I do a one-hour program on the benefit plans, and, Art, as I was wrapping up this meeting, I hear from the back of the room, "I wish to speak to this people." And I think to myself, "oh, why did God say this people?"
 
 [01:43:45] Art Bell:  
 By the way, do you think God has a sense of humor at all?
@@ -1694,7 +1694,7 @@ Well, well, yeah. If He's orchestrating all this, He definitely has a sense of h
 Mm
 
 [01:44:09] Art Bell:  
-In fact, actually, to be honest with you, if if if you imagine that what goes on down here it really is orchestrated by God? Then it just makes you wonder about God altogether.
+In fact, actually, to be honest with you, if you imagine that what goes on down here it really is orchestrated by God? Then it just makes you wonder about God altogether.
 
 [01:44:18] Benjamin Baruch:  
 Well, I wouldn't say orchestrated as if this was His perfect plan.
@@ -1706,13 +1706,13 @@ Well, obviously not.
 Yeah, clearly not.
 
 [01:44:26] Art Bell:  
-But but if orchestrated in detail, if we are macro managed and our futures are set in stone, well then there's this free will thing, right? So,
+But if orchestrated in detail, if we are macro managed and our futures are set in stone, well then there's this free will thing, right? So,
 
 [01:44:38] Benjamin Baruch:  
 Well, that's a whole other show, probably.
 
 [01:44:40] Art Bell:  
-Well, probably, but it it does begin to mix in there, and and so, definitely. But but then there also might be this master plan in which we're all kind of puppets, and that's that's the one where that's the that's one where you start asking all these really hard questions about you know the nature of God. If if what's going on down here is reflective of God's will. Well then.
+Well, probably, but it does begin to mix in there, and so, definitely. But then there also might be this master plan in which we're all kind of puppets, and that's the one where that's the that's one where you start asking all these really hard questions about you know the nature of God. If what's going on down here is reflective of God's will. Well then.
 
 [01:45:03] Benjamin Baruch:  
 No, it's actually reflective of man's rebellion. See, we got five, six billion people that all want to be God, in various degrees, and this is the consequence of everybody just doing their own thing. Osama bin Laden wants to do his thing. You want to do your thing, but we keep kind of running into each other, in what's called conflict. We've had six thousand years of it. It hasn't really worked out very well. I wouldn't place the blame for this mess at God's doorstep.
@@ -1724,7 +1724,7 @@ You wouldn't.
 No, I don't think that's right, Art. I think humanity chose this outcome. God merely wrote in His prophetic writings what He knew we would ultimately choose. If anything, I would say He put a lid or a limit on the insanity, or we would have probably done ourselves in far sooner.
 
 [01:45:58] Art Bell:  
-Yeah, but gosh darn it, Benjamin, it just it just then then God has created us knowing that He created a failure, right?
+Yeah, but gosh darn it, Benjamin, it just then God has created us knowing that He created a failure, right?
 
 [01:46:12] Benjamin Baruch:  
 Well, you know that's a very interesting philosophical question. Yeah, I could see the point. At the same time, God created us knowing that He Himself was the answer. Maybe we are failures, but there is someone who's above and greater, and it's him that's going to be glorified.
@@ -1763,7 +1763,7 @@ Because I'm prepared to educate your listening audience.
 All right, all right. Well, hey, we're here to be educated. It's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. You've seen the numbers; they're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
 
 [01:49:14] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:55] Art Bell:  
 Benjamin Baruch is my guest, and he talks to God. God talks to Benjamin, and they have talked of stock market things. They have talked of many things, including the future of America, which is clearly apocalyptic. He'll be right back. And so will I, but it's just impossible to cut off sax that good. An obvious question to Benjamin would be why you, Benjamin? Why would God pick you? But the obvious answer, already entwined within the interview, is that God speaks not just with Benjamin, but apparently anybody who asks sufficiently well, Benjamin, you're back. Well, okay, fine. Let give me an overview then, if you would, fairly quickly, of the state of the economy. If you're advising on stock market buys now, where you might advise to buy or sell, and what you think's going on with our economy. Jobs are not part of this apparent resuscitation of the economy so far. A very troubling aspect to it. What do you think?
@@ -1781,7 +1781,7 @@ There's indications that national demand is slowing. Inside California itself, t
 That's right. So when is how close are we to all this bursting?
 
 [01:54:08] Benjamin Baruch:  
-I would think once we get past the election, we're going to see the slide back down into into the recession, and you can call it whatever you want. We've witnessed over $1 trillion of stimulus being thrown at the U.S. economy, and as Warren Buffett said recently, "Give me a trillion dollars, and I'll show you a good time." And what he meant by that was, we spent the trillion. I hope you enjoyed it. Just to give you a sense of where the money went in the last 12 months, consumer spending contributed to around 260 billion of gross domestic product growth or GDP growth. We have a $500 billion trade deficit that I'll discuss in further detail. And with the consumers borrowing approximately 1.2 trillion on all of their assets in the last 12 months, all we witnessed in terms of economic growth was 260 billion in additions to GDP. 500 billion leaked out of the country through the trade deficit, and the difference, about $400 billion, apparently was used for debt service to make the payments on all the money we borrowed last year. You cannot create perpetual wealth by geometric debt additions, and that is exactly what's happening to the United States.
+I would think once we get past the election, we're going to see the slide back down into the recession, and you can call it whatever you want. We've witnessed over $1 trillion of stimulus being thrown at the U.S. economy, and as Warren Buffett said recently, "Give me $1 trillion, and I'll show you a good time." And what he meant by that was, we spent the trillion. I hope you enjoyed it. Just to give you a sense of where the money went in the last 12 months, consumer spending contributed to around $260 billion of gross domestic product growth or GDP growth. We have a $500 billion trade deficit that I'll discuss in further detail. And with the consumers borrowing approximately $1.2 trillion on all of their assets in the last 12 months, all we witnessed in terms of economic growth was $260 billion in additions to GDP. $500 billion leaked out of the country through the trade deficit, and the difference, about $400 billion, apparently was used for debt service to make the payments on all the money we borrowed last year. You cannot create perpetual wealth by geometric debt additions, and that is exactly what's happening to the United States.
 
 [01:55:35] Art Bell:  
 Do you tell? Do you tell the people you're trying to manage money for all this stuff?
@@ -1820,7 +1820,7 @@ Now see, all right.
 Currently.
 
 [01:56:27] Art Bell:  
-This is going to be hard, Benjamin. It's going to be hard, but but here we go. Okay, fine. So God told you to sell these stocks, which certainly is a great benefit for your clients, and they make money. But the flip side of the coin is somewhere out there, there's somebody else holding stock which is now worth less because you just sold those stocks.
+This is going to be hard, Benjamin. It's going to be hard, but here we go. Okay, fine. So God told you to sell these stocks, which certainly is a great benefit for your clients, and they make money. But the flip side of the coin is somewhere out there, there's somebody else holding stock which is now worth less because you just sold those stocks.
 
 [01:56:58] Benjamin Baruch:  
 No, that's not correct, Art.
@@ -1835,10 +1835,10 @@ No, not at all. You cannot take money out of the market any more than you can pu
 What do you mean by that?
 
 [01:57:08] Benjamin Baruch:  
-Well, when when one individual is buying stock, the money is merely passing to someone who is selling. General Electric, for example, just had a large secondary offering. People bought the new GE stock. The cash went into General Electric's bank account from the bank account of the investors. The money didn't go into the market per se. There is no cash.
+Well, when one individual is buying stock, the money is merely passing to someone who is selling. General Electric, for example, just had a large secondary offering. People bought the new GE stock. The cash went into General Electric's bank account from the bank account of the investors. The money didn't go into the market per se. There is no cash.
 
 [01:57:32] Art Bell:  
-Well, what I'm saying is, though, when when when your clients would sell their stocks,
+Well, what I'm saying is, though, when your clients would sell their stocks,
 
 [01:57:37] Benjamin Baruch:  
 But that isn't what drove the price down.
@@ -1856,10 +1856,10 @@ In a larger way, it does.
 Yes, well, my clients are a small percent of the total volume that's occurring on the exchanges.
 
 [01:57:52] Art Bell:  
-But I'm thinking of this like God would think about it. In other words, why would God involve Himself in the doggone stock market anyway? I mean, honestly, why
+But I'm thinking of this like God would think about it. In other words, why would God involve Himself in the doggone stock market anyway? I mean, honestly.
 
 [01:58:03] Benjamin Baruch:  
-Would He involve Himself in any of the day-to-day affairs of mankind?
+Why would He involve Himself in any of the day-to-day affairs of mankind?
 
 [01:58:07] Art Bell:  
 Fair enough. Yeah, that's fair enough. All right. Look, here's what I want to do. Anyway, obviously, you have a lot of views on the economy, but I want to.
@@ -1885,10 +1885,10 @@ Fire away.
 [01:58:48] Benjamin Baruch:  
 In the mid-1990s, we began to change the way we calculated our economic data for what was called quality adjustments. They use a fancy term; it's called hedonic deflation. It means essentially quality adjustments. And here's an example of this sleight of hand impact on the economic data that's released in this country. Take computer production as an example.
 
-From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of 128 billion, or roughly 49.50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that 128 billion, the true increase in real dollars was only 16 billion. The imaginary increase was 112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold 12 billion more in computers, because the computers are faster, we're going to count it as 128 billion. Well, that so-called gimmickry is going into all of our economic data.
+From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of $128 billion, or roughly 49.50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that $128 billion, the true increase in real dollars was only $16 billion. The imaginary increase was $112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold $12 billion more in computers, because the computers are faster, we're going to count it as $128 billion. Well, that so-called gimmickry is going into all of our economic data.
 
 [02:00:10] Art Bell:  
-I think most people believe that that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long that they gave up. They gave up and there are no jobs.
+I think most people believe that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long that they gave up. They gave up and there are no jobs.
 
 [02:00:23] Art Bell:  
 Hell with this, I'm never going to get a job. I'll stay home.
@@ -1918,7 +1918,7 @@ Prices are going up.
 We have noticed inflation. Yes, we have noticed.
 
 [02:00:46] Benjamin Baruch:  
-Yeah, so this statistical chicanery is occurring in all facets. Take the the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious.
+Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious.
 
 [02:01:10] Art Bell:  
 Did they? Did they?
@@ -1930,19 +1930,19 @@ They've got to go back and work on the memo.
 Did they put that in a memo somewhere?
 
 [02:01:14] Benjamin Baruch:  
-This was officially announced when they they're supposed to release this data every month, and they came out and said, "Well, we're working on revising the calculation. We just don't understand the answer we're getting right now."
+This was officially announced when they're supposed to release this data every month, and they came out and said, "Well, we're working on revising the calculation. We just don't understand the answer we're getting right now."
 
 [02:01:26] Art Bell:  
-Ah ha. Okay, that's interesting. So
+Ah ha. Okay, that's interesting.
 
 [02:01:29] Benjamin Baruch:  
-What we've got is bubble economy where we, this country, is going into debt at rates that are unprecedented.
+So what we've got is a bubble economy where we, this country, is going into debt at rates that are unprecedented.
 
 [02:01:37] Art Bell:  
 Huh.
 
 [02:01:38] Benjamin Baruch:  
-Take the trade deficit. That's just one of our debts that's growing. Right now, it's five hundred billion a year.
+Take the trade deficit. That's just one of our debts that's growing. Right now, it's $500 billion a year.
 
 [02:01:45] Art Bell:  
 All right.
@@ -1951,10 +1951,10 @@ All right.
 I want to put that number into perspective for our listeners.
 
 [02:01:49] Art Bell:  
-Growing at five hundred billion a year, is that right?
+Growing at $500 billion a year, is that right?
 
 [02:01:51] Benjamin Baruch:  
-Trade deficit is running at a rate of five hundred billion a year, which means we're issuing debt internationally in an amount of one point three billion a day.
+Trade deficit is running at a rate of $500 billion a year, which means we're issuing debt internationally in an amount of $1.3 billion a day.
 
 [02:02:01] Art Bell:  
 I think I get the picture. Let Let may I ask you this? Do you know either from your own knowledge or imparted directly from God, what when this is going to implode?
@@ -1984,7 +1984,7 @@ It is absorbing 85% of the world's savings. Now, Art, think about it. The United
 I don't know. I clearly there's a day of reckoning coming. Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day, probably
 
 [02:03:27] Benjamin Baruch:  
-Right around. It's either right after the election or or coming up shortly before.
+Right around. It's either right after the election or coming up shortly before.
 
 [02:03:33] Art Bell:  
 Now, now try this. Would this be true that one day the Japanese or other very large investors with the U.S. are going to stop investing, and that should be the trigger, or could be the trigger. Would you think that to be true?
@@ -2029,7 +2029,7 @@ Yes, but could the market, Benjamin, take another nine eleven or worse?
 Probably not.
 
 [02:06:05] Art Bell:  
-Probably not. You know, you're you're not the only one saying that. There's a lot of people saying that. That if there was something of that magnitude again, we did go into a gigantic tailspin because of it, and they're still out there, and obviously they're still active, and so one more big hit, and that could be it. There, there are a number of things, I guess, then that could bring about this crashing end, appropriate term, crashing end, or the beginning of the end, right?
+Probably not. You know, you're not the only one saying that. There's a lot of people saying that. That if there was something of that magnitude again, we did go into a gigantic tailspin because of it, and they're still out there, and obviously they're still active, and so one more big hit, and that could be it. There, there are a number of things, I guess, then that could bring about this crashing end, appropriate term, crashing end, or the beginning of the end, right?
 
 [02:06:34] Benjamin Baruch:  
 I wouldn't, I wouldn't say it's going to be the end, but the collapse of the U.S. stock market is definitely in our future. You know, it's a house of cards. You cannot build an empire on credit. It requires true wealth and true savings. And one of the paradoxes of this period of economic prosperity, with its so-called productivity miracles, is that there's no savings anymore. If America is so wealthy, and if we're now so productive, as the spinmasters on Wall Street would tell us, why are there no savings?
@@ -2056,16 +2056,16 @@ And what's up with that?
 Well, what's up with the fact that, as far as I know, even through the best of times, we've never been savers. We just there's something about Americans that, you know, culturally, I guess, we're not savers.
 
 [02:07:48] Benjamin Baruch:  
-Well, the United States saved on average 8% of its national income thirty years ago.
+Well, the United States saved on average 8% of its national income 30 years ago.
 
 [02:07:56] Art Bell:  
-No, I'm talking about yeah. I'm not talking about thirty years ago. I'm talking about today.
+No, I'm talking about yeah. I'm not talking about 30 years ago. I'm talking about today.
 
 [02:08:01] Benjamin Baruch:  
 Well, and the reason
 
 [02:08:01] Art Bell:  
-And and for maybe the last twenty years or more.
+And for maybe the last 20 years or more.
 
 [02:08:04] Benjamin Baruch:  
 And the reason for that, Art, is that people began to use debt to try to replace the lost income, the lost incomes that were occurring to maintain their living standards.
@@ -2095,16 +2095,16 @@ All right. When we come back, we're going to the phones, and we're going to see 
 Tidal waves, volcanoes, reincarnation.
 
 [02:10:49] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:30] Art Bell:  
-Well, we have a real enigma on our hands here with Benjamin Baruch, very, very interesting individual. He obviously knows what he's talking about in the financial world. There's no question about that. He actually sounds just like my broker when he gets going, up to a certain point anyway. And then on the other hand, we have the Benjamin Baruch who talks to God, and God talks back to Benjamin about things from the stock market to the end of America, certainly as we know it, as he has seen it. In a moment, we're going to go to the phones, and this could be very interesting indeed. All right. Well, this is going to be interesting. A Z S R twenty-two from Tucson, Arizona. That must be gibberish, huh? Says this would be humorous if he didn't believe this stuff so much, and that's what's scary about him and all religious fanatics like him. The Bible is just a book of tales of history from the writer's view, and we all know that history is in the eye of the holder, so you know probably going to be some of that. You know, you obviously completely believe everything you've told us tonight, right?
+Well, we have a real enigma on our hands here with Benjamin Baruch, very, very interesting individual. He obviously knows what he's talking about in the financial world. There's no question about that. He actually sounds just like my broker when he gets going, up to a certain point anyway. And then on the other hand, we have the Benjamin Baruch who talks to God, and God talks back to Benjamin about things from the stock market to the end of America, certainly as we know it, as he has seen it. In a moment, we're going to go to the phones, and this could be very interesting indeed. All right. Well, this is going to be interesting. A Z S R 22 from Tucson, Arizona. That must be gibberish, huh? Says this would be humorous if he didn't believe this stuff so much, and that's what's scary about him and all religious fanatics like him. The Bible is just a book of tales of history from the writer's view, and we all know that history is in the eye of the holder, so you know probably going to be some of that. You know, you obviously completely believe everything you've told us tonight, right?
 
 [02:13:00] Benjamin Baruch:  
 Absolutely.
 
 [02:13:02] Art Bell:  
-There's not even a scintilla of doubt in your mind that it was God who spoke to you, and and gave that information to you, and gave well all of the information in whatever way it came to you. To you.
+There's not even a scintilla of doubt in your mind that it was God who spoke to you, and gave that information to you, and gave well all of the information in whatever way it came to you. To you.
 
 [02:13:16] Benjamin Baruch:  
 No, there's no doubt whatsoever.
@@ -2146,13 +2146,13 @@ Well, I'm not going to comment on my financial income or my net worth, but.
 But you're doing you're okay.
 
 [02:14:18] Benjamin Baruch:  
-I'm not I'm not worried about what's coming. That's for sure.
+I'm not worried about what's coming. That's for sure.
 
 [02:14:23] Caller 11:  
 Well, that somewhat escapes the question in that Bill Gates apparently doesn't have a line directly to God, but he's done quite well.
 
 [02:14:31] Art Bell:  
-Yeah, he has. Caller, Let's let's try this again. Would Would you say you are fairly well-to-do as a result of your activities? I mean, you know, we're asking, were you successful?
+Yeah, he has. Caller, Let's try this again. Would you say you are fairly well-to-do as a result of your activities? I mean, you know, we're asking, were you successful?
 
 [02:14:44] Benjamin Baruch:  
 Oh, absolutely.
@@ -2182,13 +2182,13 @@ Okay.
 Well, it's probably not my number one favorite, but I just love it. And I just came across The Bridge of San Luis Rey, and the last line is: "There is a land of the living, and a land of the dead, and the bridge." Oops, suit, drop the page. And the bridge I know by heart is love. And hold on, sorry about this.
 
 [02:15:33] Art Bell:  
-What What are you essentially put that down for a minute? What What are you trying to tell us?
+What are you essentially put that down for a minute? What are you trying to tell us?
 
 [02:15:37] Caller 12:  
-Okay, well, what I'm trying to say is that that I'm very concerned when, I mean, how much money do people need to starters? Also, when I hear people say things like,
+Okay, well, what I'm trying to say is that I'm very concerned when, I mean, how much money do people need for starters? Also, when I hear people say things like,
 
 [02:15:54] Art Bell:  
-Is that is that your question? How much money do people need?
+Is that your question? How much money do people need?
 
 [02:15:56] Caller 12:  
 Well, no, no, it's a it's slightly more involved, but not much longer because I don't want to you know take over the whole thing.
@@ -2212,7 +2212,7 @@ Ma'am, you're preaching to the man who just preached that a minute ago. The exac
 Well, my yeah, but my point is, is we're spending all of this money on on weapons of God knows what, how to destroy so many people. Paul Bremer, we asked, you know, how many Iraqis have been killed? Oh, we don't count Iraqis.
 
 [02:16:51] Art Bell:  
-All right. Well, you're you're okay, ma'am.
+All right. Well, you're okay, ma'am.
 
 [02:16:52] Caller 12:  
 The point is, is that my I'll finish here. Please. The most important point is that nobody's talking about nine eleven. Nobody's talking about Buzzy Krongard and the put options, and that is, I mean, there are so many facts out there that I mean, why do we believe this this theory? I mean, they were going into Afghanistan in the summer time.
@@ -2224,7 +2224,7 @@ What theory?
 I'm sorry.
 
 [02:17:15] Art Bell:  
-You said why do why do we believe this theory?
+You said why do we believe this theory?
 
 [02:17:18] Caller 12:  
 This theory that the reason we all thought you know charged together in unity to Afghanistan to bomb poor old Afghanistan yet again was to get the evil Osama bin Laden, who's a very close family friend of the Bushes, and.
@@ -2287,10 +2287,10 @@ You're going to have to speak up, good and loud, hon. You're not too loud, so ye
 Okay. Hi, Art and Ben. Ben, I would like to thank you for speaking the truth in love and wisdom. And did I get it right that you said America. You felt was Babylon of the days.
 
 [02:19:33] Benjamin Baruch:  
-Yes, America is America is actually the daughter of Babylon, and if you want to read about its future, read Jeremiah 50 and 51.
+Yes, America is actually the daughter of Babylon, and if you want to read about its future, read Jeremiah 50 and 51.
 
 [02:19:42] Caller 14:  
-Okay, so then when the when the market money wise falls here, do you perceive how soon it might be that we'd have the one world government, one world monetary system, and so on and so forth?
+Okay, so then when the market money wise falls here, do you perceive how soon it might be that we'd have the one world government, one world monetary system, and so on and so forth?
 
 [02:19:52] Art Bell:  
 And the concentration camps would just be on the road to all of that, right, Benjamin?
@@ -2302,7 +2302,7 @@ That would be correct, and I would say that the collapse of the United States, w
 In one hour, you're speaking metaphorically, then.
 
 [02:20:24] Benjamin Baruch:  
-I'm quoting the Book of Revelations, but the final the final blow against the United States will be a nuclear strike, and that will take place in under an hour.
+I'm quoting the Book of Revelations, but the final blow against the United States will be a nuclear strike, and that will take place in under an hour.
 
 [02:20:33] Art Bell:  
 Yeah.
@@ -2350,25 +2350,25 @@ Yeah, that's part of the consensus view. It's wrong. It's so far wrong that it's
 Huh. First-time caller line. You're on the air with Benjamin Baruch. Hello.
 
 [02:22:59] Caller 16:  
-Hello. I guess I'm looking at things from my perspective. But if you could make an advisement to somebody, say the average American, who's in this in this situation, we have a small mortgage, not a large one, but all of our all of our retirement is tied up in the market, so if something happens to the market and it takes a dive, there goes there all of our savings and everything we have because basically, we we don't have much of a savings. Like you said, most Americans don't. We don't. Most of our retirement, our savings is tied up in this market, which is something that our 401(k)s there and and everybody has told us put everything there.
+Hello. I guess I'm looking at things from my perspective. But if you could make an advisement to somebody, say the average American, who's in this situation, we have a small mortgage, not a large one, but all of our retirement is tied up in the market, so if something happens to the market and it takes a dive, there goes there all of our savings and everything we have because basically, we don't have much of a savings. Like you said, most Americans don't. We don't. Most of our retirement, our savings is tied up in this market, which is something that our 401(k)s there and everybody has told us put everything there.
 
 [02:23:36] Art Bell:  
-So, are you kind of sort of asking for personal advice here? That's fine. I
+So, are you kind of sort of asking for personal advice here? That's fine.
 
 [02:23:39] Caller 16:  
-Guess you
+I guess you could say that.
 
 [02:23:40] Art Bell:  
-Can. Oh yeah. Well, all right then, fine. Let's ask Benjamin. There's her situation. She represents many out there. How do you advise her?
+Oh yeah. Well, all right then, fine. Let's ask Benjamin. There's her situation. She represents many out there. How do you advise her?
 
 [02:23:48] Benjamin Baruch:  
-Well, everybody's situation is is personal, so there's no blanket answer. But this market, in the opinion of Sir John Templeton, who founded the Templeton funds is the most overvalued in history. Warren Buffett recently said he can't find any stocks worth buying.
+Well, everybody's situation is personal, so there's no blanket answer. But this market, in the opinion of Sir John Templeton, who founded the Templeton funds is the most overvalued in history. Warren Buffett recently said he can't find any stocks worth buying.
 
 [02:24:08] Art Bell:  
 Yeah, I got all that. You gave us all that earlier.
 
 [02:24:10] Benjamin Baruch:  
-So, you know, that being the the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100 of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
+So, you know, that being the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100 of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
 
 [02:24:40] Caller 16:  
 Would you say just get out of it?
@@ -2383,7 +2383,7 @@ That's fair.
 I would err on the side of conservatism,
 
 [02:24:59] Art Bell:  
-Benjamin. For for people in her general financial condition, which is a lot of people, you know, with 401(k)s, maybe and not heck of a lot more, toward retirement. With what you know,
+Benjamin. For people in her general financial condition, which is a lot of people, you know, with 401(k)s, maybe and not heck of a lot more, toward retirement. With what you know,
 
 [02:25:12] Benjamin Baruch:  
 Well, I would say the answer is yes. Get out.
@@ -2392,10 +2392,10 @@ Well, I would say the answer is yes. Get out.
 Okay.
 
 [02:25:15] Benjamin Baruch:  
-And here's the reason why. After we've had a twenty year bull market, and there's been three of them in the last hundred years, the next ten years have produced negative real returns. So here you are today. The market has recovered substantially from the lows a year ago, but the prospects going forward are for very mediocre single-digit returns, and that's the bullish case. So you're taking tremendous risk of the bear market resuming, and in my opinion, the bear is not done, and we're going to create new lows before it's over. And for assuming that risk, all you're getting is an expected single-digit return. It's just not a it's not a prudent risk and return trade that I would make today. I would sell the majority of my equities now. There's always exceptions. I like the energy stocks. I like the gold stocks, but I would not be 100% allocated to stocks.
+And here's the reason why. After we've had a 20-year bull market, and there's been three of them in the last 100 years, the next 10 years have produced negative real returns. So here you are today. The market has recovered substantially from the lows a year ago, but the prospects going forward are for very mediocre single-digit returns, and that's the bullish case. So you're taking tremendous risk of the bear market resuming, and in my opinion, the bear is not done, and we're going to create new lows before it's over. And for assuming that risk, all you're getting is an expected single-digit return. It's just not a it's not a prudent risk and return trade that I would make today. I would sell the majority of my equities now. There's always exceptions. I like the energy stocks. I like the gold stocks, but I would not be 100% allocated to stocks.
 
 [02:26:13] Art Bell:  
-Yeah, let let us for a second talk about gold. I'm very interested in that. Maybe you can explain it to me.
+Yeah, let us for a second talk about gold. I'm very interested in that. Maybe you can explain it to me.
 
 [02:26:20] Benjamin Baruch:  
 Sure.
@@ -2407,16 +2407,16 @@ In hard times or when the market does badly, gold does well traditionally.
 Yes.
 
 [02:26:27] Art Bell:  
-But gold, for some reason, has, though it it hovers right at about the $400 mark, and has taken a few upward spikes. It doesn't seem to be rising in alarm as you would expect it to, if the market really were in the the sort of condition that you are describing.
+But gold, for some reason, has, though it hovers right at about the $400 mark, and has taken a few upward spikes. It doesn't seem to be rising in alarm as you would expect it to, if the market really were in the sort of condition that you are describing.
 
 [02:26:49] Benjamin Baruch:  
-Well, I think that my viewpoint is the minority. The majority of the the professionals that are invested in the market and the Wall Street people that are speaking on the bubble vision that everybody watches are very bullish. The minority opinion is that the bear market's for real and it's not over. Gold is a store of value. People flock to gold in times of uncertainty, and gold, of course, is the ultimate hedge against the debasement of a currency.
+Well, I think that my viewpoint is the minority. The majority of the professionals that are invested in the market and the Wall Street people that are speaking on the bubble vision that everybody watches are very bullish. The minority opinion is that the bear market's for real and it's not over. Gold is a store of value. People flock to gold in times of uncertainty, and gold, of course, is the ultimate hedge against the debasement of a currency.
 
 [02:27:24] Art Bell:  
 Well, why have they not yet flocked?
 
 [02:27:27] Benjamin Baruch:  
-Well, I think they have in a sense. Gold's up 30, 40% from its lows. The movement in gold, though, has been primarily in U.S. dollars. If you look at gold priced in euros, gold has been pretty well flat.
+Well, I think they have in a sense. Gold's up 30%, 40% from its lows. The movement in gold, though, has been primarily in U.S. dollars. If you look at gold priced in euros, gold has been pretty well flat.
 
 [02:27:40] Art Bell:  
 So, so should we use gold as the indicator when it begins to really spike hard, then the end economic game is almost at hand.
@@ -2470,13 +2470,13 @@ Hi.
 An honor to speak with you, sir.
 
 [02:29:44] Art Bell:  
-And and you.
+And you.
 
 [02:29:45] Caller 18:  
-I had a couple of questions for your guest, and maybe you can answer the first one also. Why does it seem like everyone who has these visions or notes? from God say that the U.S. is going is the first country, the first area that's going to be destroyed.
+I had a couple of questions for your guest, and maybe you can answer the first one also. Why does it seem like everyone who has these visions or notes from God say that the U.S. is going is the first country, the first area that's going to be destroyed?
 
 [02:30:10] Art Bell:  
-You're making it awful easy on him, caller. He's going to say, well, if if all of us who say we're talking to God are saying that, then maybe you ought to be listening.
+You're making it awful easy on him, caller. He's going to say, well, if all of us who say we're talking to God are saying that, then maybe you ought to be listening.
 
 [02:30:21] Caller 18:  
 Oh, I. I don't doubt that some people may or may not.
@@ -2485,7 +2485,7 @@ Oh, I. I don't doubt that some people may or may not.
 In other words, a common message must have some meaning.
 
 [02:30:28] Caller 18:  
-Well, it just it just seems like everybody says.
+Well, it just seems like everybody says.
 
 [02:30:30] Art Bell:  
 I don't mean to answer for you, Benjamin.
@@ -2512,13 +2512,13 @@ To why.
 No, I've got you. That's interesting. Yeah, it certainly is. Both of you hold on through the break, and we'll come right back to it. Yes, as Las Vegas, Nevada, for example, is frequently destroyed in movies about nuclear war and that sort of thing. The United States, in general, I guess, because we're the top dog, right? In more ways than one, economically, and politically, and socially, and standard of living wise, we're number one.
 
 [02:32:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:33:09] Art Bell:  
 Tis, good morning, everybody. Benjamin Baruch is here. He talks to God. God talks back to him. He has seen our future, as in America's future, and he's a very complex individual to be sure. I wonder what the consequences of doing what he has done have been. Think maybe we'll ask him that. I mean, he's very, very, very outspoken, obviously, and there really are a lot of people who just hate messengers. Okay, remember we're all adults here, and we are listening to one man and his opinion. And a lot of people don't like messengers. And just a quick side note: I got this from last week. "Dear Art, you were speaking to a woman caller last week with respect to the movie The Passion. You asked her what she thought would happen if Jesus, the Master, so to speak, came again. She was so sure it would all be great because, as she said, we're a Christian nation now, or something like that. Your reply was that you disagreed, and that you think the same kind of thing would happen that did back then. I was chilled by that. So few understand that perspective. Do we not know that the very people waiting for him/her and expecting the master then are the ones who rejected him? The very people waiting here now will reject him again." It's very interesting stuff, Benjamin. Welcome back. And the caller, would you please continue, caller?
 
 [02:34:54] Caller 18:  
-Yes, sir. Well, my my first question was, why are we the one? Why is the U.S. the the area that gets destroyed?
+Yes, sir. Well, my first question was, why are we the one? Why is the U.S. the area that gets destroyed first?
 
 [02:35:02] Art Bell:  
 Yes, yes.
@@ -2553,7 +2553,7 @@ Well, okay, but isn't that that's the way it came out? Though I mean, America wi
 Yes, but I didn't mean to imply that everybody would be dead.
 
 [02:36:35] Caller 18:  
-Well, is it is it okay to interpret that as being that he gets us and Israel first because we're kind of the favored sons? Or
+Well, is it okay to interpret that as being that he gets us and Israel first because we're kind of the favored sons? Or
 
 [02:36:45] Benjamin Baruch:  
 I would say we're the two nations that were created for divine purpose. Israel brought the Messiah into the world. The United States brought the gospel of the Messiah to the world.
@@ -2583,7 +2583,7 @@ We are the beginning of it. We are specifically the daughter of the final king o
 So we're part of the catalyst to create that.
 
 [02:38:11] Benjamin Baruch:  
-Well, let's just say the the whole one-world government is sort of modeled after the United States, United States of the world, if you will, under the UN, which coincidentally was born in New York,
+Well, let's just say the whole one-world government is sort of modeled after the United States, United States of the world, if you will, under the UN, which coincidentally was born in New York,
 
 [02:38:24] Caller 18:  
 San Francisco. But
@@ -2619,7 +2619,7 @@ Hi, my name is Jeremy. I am in Colorado. Thanks for taking my call.
 You bet.
 
 [02:39:45] Caller 19 (Jeremy):  
-And I have a few things. Okay, number one. Now, the excuse me, I apologize. A little bit nervous. But did Christ not say that a house divided against itself could not stand? And I'm putting that in reference to him healing, because that's basically what what his reply to was to the Jews when they said, excuse me, when they said that you know he was healing people by demons. So therefore, wouldn't it be that if one was healed by Judaism, mentally, spiritually, physically, or one was healed healed by Muslim or any of these, that that'd actually be part of him, and
+And I have a few things. Okay, number one. Now, the excuse me, I apologize. A little bit nervous. But did Christ not say that a house divided against itself could not stand? And I'm putting that in reference to him healing, because that's basically what his reply to was to the Jews when they said, excuse me, when they said that you know he was healing people by demons. So therefore, wouldn't it be that if one was healed by Judaism, mentally, spiritually, physically, or one was healed by Muslim or any of these, that that'd actually be part of him, and
 
 [02:40:33] Art Bell:  
 Okay, that's one, Benjamin.
@@ -2676,13 +2676,13 @@ No, I hear a voice behind me. I'm turning around to see who's standing there.
 Yeah. So this is clearly. You know, it's so hard, Benjamin. You have to understand. It's.
 
 [02:42:14] Benjamin Baruch:  
-Oh, I I do understand, Art. I mean, there are examples of people that have heard from God on this level.
+Oh, I do understand, Art. I mean, there are examples of people that have heard from God on this level.
 
 [02:42:20] Art Bell:  
 Yes.
 
 [02:42:20] Benjamin Baruch:  
-But they're very rare. I didn't know that until I began to try to tell people about this message, and and I I learned the vast majority of people who claim to believe in God have never heard from him. I was actually kind of surprised because it was sort of normal for me.
+But they're very rare. I didn't know that until I began to try to tell people about this message, and I learned the vast majority of people who claim to believe in God have never heard from him. I was actually kind of surprised because it was sort of normal for me.
 
 [02:42:42] Art Bell:  
 Okay. You wrote a book called The Day of the Lord Is at Hand.
@@ -2691,7 +2691,7 @@ Okay. You wrote a book called The Day of the Lord Is at Hand.
 That's right.
 
 [02:42:48] Art Bell:  
-Is this is this book in the mainstream? I don't know usual places.
+Is this book in the mainstream? I don't know usual places.
 
 [02:42:56] Benjamin Baruch:  
 No, no, no.
@@ -2703,13 +2703,13 @@ So this is a self-published deal.
 Actually, it was published by a very wealthy businessman. I wrote it as a manuscript, thinking I would merely give it to my friends and family. A very wealthy friend took the manuscript on vacation to Hawaii. His wife began reading it at nine o'clock.
 
 [02:43:18] Benjamin Baruch:  
-They stayed up all night and finished it at eight in the morning. And they're in their sixties. And if you can imagine a book that would keep a sixty-year-old couple up pulling an all-nighter, that's this book.
+They stayed up all night and finished it at eight in the morning. And they're in their sixties. And if you can imagine a book that would keep a 60-year-old couple up pulling an all-nighter, that's this book.
 
 [02:43:32] Art Bell:  
 Well, that's pretty unusual, all right. I assume that it's available then through your website, right?
 
 [02:43:37] Benjamin Baruch:  
-Well, it it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon at the moment. It's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
+Well, it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon at the moment. It's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
 
 [02:43:57] Art Bell:  
 All right, excellent. First time caller line. You're on the air with Benjamin Baruch.
@@ -2727,7 +2727,7 @@ Hi there. I want to say Baruch Habayachem Adonai Eloheinu.
 Hello, Gwen.
 
 [02:44:12] Caller 21 (Gwen):  
-Hi there. I want the audience to know that Benjamin has the voice of a prophet. He will not call himself a prophet because a true prophet will not acknowledge that he's a prophet because then he's elevating himself. He is actually hearing from YHWH. YHWH is the sacred name who the Gentiles call God. Okay, and the reason America is going to be the first one is because we have America has bowed her knees at at Balaam. Okay, because she back in the ’60s when they took the Bible and prayer out of school, that's when God took His hands. YHWH took His hands off this country and let us have what what the people in this nation wanted. And after that,
+Hi there. I want the audience to know that Benjamin has the voice of a prophet. He will not call himself a prophet because a true prophet will not acknowledge that he's a prophet because then he's elevating himself. He is actually hearing from YHWH. YHWH is the sacred name who the Gentiles call God. Okay, and the reason America is going to be the first one is because we have America has bowed her knees at Balaam. Okay, because she back in the ’60s when they took the Bible and prayer out of school, that's when God took His hands. YHWH took His hands off this country and let us have what the people in this nation wanted. And after that,
 
 [02:44:59] Art Bell:  
 Benjamin, hold it, ma'am. This is an incredibly common view now.
@@ -2745,7 +2745,7 @@ It's the truth.
 No, no, there are many in America who feel that when God was taken from the schools, when we began to, you know, draw this line,
 
 [02:45:17] Caller 21 (Gwen):  
-That's when abortion went up. That's when a drug. There was a an age a group of people that that are not believers that did a survey and found out that teen pregnancy went up about eight hundred percent. It began when all that happened.
+That's when abortion went up. That's when a drug. There was a an age a group of people that are not believers that did a survey and found out that teen pregnancy went up about 800%. It began when all that happened.
 
 [02:45:32] Art Bell:  
 So that was the turning point.
@@ -2760,7 +2760,7 @@ All right, gotcha. All right, thank you. Well, Benjamin.
 Well, you know, Art, I just want to make one comment. I'm a very successful businessman. I've got a very successful career. I make a lot of money for what I do. I make more money in a month than most people make in a year. I didn't need to write some wacky book and bring some crazy message. I'm one of the people winning this game, and I laughingly tell my friends, I know why there's no jobs in America. It's because I'm hogging all of them. I've got all the jobs, Art. Four or five of them every day. But no, in all seriousness, I didn't bring this book forward. It came out pretty much with its own head of steam. I'm not some guy who's got nothing better to do. I wrote this manuscript, which was ultimately published by somebody else after they read it, really to to try to reach my friends and family. I never dreamt it would be published. It it got published. It ended up ending in the hands of a TV network back east. I ended up on national television, on international radio, and and I'm here tonight on your fine show. My purpose is not to divide, not to bring an argument, but to basically tell everybody the warning is here. God has told us what He's going to do. The good news is His intentions with each of us are actually very kind and loving. He just has had enough of murder. He's had enough of the horror of sin, and He is bringing this to conclusion. And it's a good thing because if if this went on indefinitely, I don't think any of us could stand what would be happening.
 
 [02:47:58] Art Bell:  
-There are so many of us, Benjamin. So many of us that have such a terrible struggle with the mental mental concept of a God that would have knowledge of what the creatures that He created would do and and let it all unfold like some cruel orchestrated joke.
+There are so many of us, Benjamin. So many of us that have such a terrible struggle with the mental concept of a God that would have knowledge of what the creatures that He created would do and let it all unfold like some cruel orchestrated joke.
 
 [02:48:19] Benjamin Baruch:  
 Well, it's not a joke. It wasn't meant to be cruel and orchestrated as a joke.
@@ -2769,7 +2769,7 @@ Well, it's not a joke. It wasn't meant to be cruel and orchestrated as a joke.
 I'm using those as dramatic terms here.
 
 [02:48:27] Benjamin Baruch:  
-You know, Art, I can't stand in judgment of the Supreme Being. I can only understand what He allows me to comprehend about Himself, His His character, His purposes.
+You know, Art, I can't stand in judgment of the Supreme Being. I can only understand what He allows me to comprehend about Himself, His character, His purposes.
 
 [02:48:40] Art Bell:  
 Will you do me a personal favor?
@@ -2799,13 +2799,13 @@ It is. I empathize with you completely.
 But we are still left with the dilemma of reality.
 
 [02:49:23] Art Bell:  
-On, is is there a way to ask this? How frequently do you have an opportunity to converse with God?
+On, is there a way to ask this? How frequently do you have an opportunity to converse with God?
 
 [02:49:32] Benjamin Baruch:  
 I have been able to hear from Him on some occasions, on a daily basis, and at other times I've spent years without hearing a word. So it kind of comes and goes.
 
 [02:49:44] Art Bell:  
-How do you and and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
+How do you and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
 
 [02:49:59] Benjamin Baruch:  
 Well, no, no. I don't question my sanity, and I don't doubt God or His word. But I do feel a whole lot better when He's talking to me than when it's all quiet for years at a time.
