@@ -646,7 +646,7 @@ Because my fiance Melissa actually went to the University of Utah, and of course
 So you're going to get married, huh?
 
 [00:43:20] Sean David Morton:  
-Yeah, looks that way. And actually, we actually met through your show, strangely enough.
+Yeah, it looks that way. And actually, we actually met through your show, strangely enough.
 
 [00:43:24] Art Bell:  
 So it's met through my program,
@@ -664,7 +664,7 @@ I owe you big, Art. I'm sorry. I owe you big. I don't know if that's good or bad
 I don't know.
 
 [00:43:59] Sean David Morton:  
-She gets the ring on her finger, and I get one of my nose.
+She gets the ring on her finger, and I get one in my nose.
 
 [00:44:01] Art Bell:  
 We'll think of something later. I'm sure. I'm sure we'll think of something.
@@ -676,13 +676,13 @@ But you do have some. I actually shipped them up to Premiere up in Oregon. I hav
 Well, that's a big honor.
 
 [00:44:34] Sean David Morton:  
-I slipped in a Britney Spears DVD for you too, so so that's all in the package.
+I slipped in a Britney Spears DVD for you too, so, so that's all in the package, too.
 
 [00:44:39] Art Bell:  
 We'll see if it we'll see if it ever makes it past Oregon.
 
 [00:44:43] Sean David Morton:  
-Yeah, she's got it up in here. I got a couple of other movies too. I've got the Royal Tenenbaums and Evolution, and I'm not sure if you've seen any of them, but
+Yeah, she's got it up at Premiere, and I've got a couple of other movies too. I've got The Royal Tenenbaums and Evolution, and I'm not sure if you've seen any of them, but
 
 [00:44:52] Art Bell:  
 No,
