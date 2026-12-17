@@ -428,9 +428,7 @@ Led. What has made you decide to go public about this.
 A number of things, not the least of which is that the taxpayers spent a lot of money on on the development of this program, and and I'll talk about what I mean by that. Did
 
 [00:50:27] Art Bell:  
-Did
-
-We waste our money?
+Did we waste our money?
 
 [00:50:29] Edward A. Dames:  
 No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we we're downloading from collective unconscious raw perceptual information in a very structured way, and when
@@ -1133,9 +1131,7 @@ He explains the Tunguska event. And I, I, I have to tend to agree with his asses
 All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from?
 
 [01:50:56] Caller 7 (Tim):  
-I'm
-
-Calling from Phoenix, Arizona.
+I'm calling from Phoenix, Arizona.
 
 [01:50:58] Art Bell:  
 Phoenix. All right.
@@ -1861,9 +1857,7 @@ Well, that's part of it, though. In my estimation, thank you. In other words, th
 Certainly, kids today have a very nihilistic view of the world. It's almost it's very frightening because they they perceive that they don't have a future,
 
 [02:37:09] Dr. Rod Lewis:  
-And I think
-
-What you're seeing manifested in in things like body piercing, self mutilation, drug abuse, a lot of the societal problems that we're seeing in in kids today, there seems to be a rather dearth of hope. No,
+And I think what you're seeing manifested in in things like body piercing, self mutilation, drug abuse, a lot of the societal problems that we're seeing in in kids today, there seems to be a rather dearth of hope. No,
 
 [02:37:28] Art Bell:  
 I agree, Doctor. Here's a good example. I've used this on the air, and it's so true. There was a time in America, earlier, even in my life, when there was a sort of honor among thieves. In other words, a guy would go into a convenience store or a liquor store, and he'd hold up a gun, say, " Give me your cash." The guy would give him the cash, and the guy would leave. These days, in 1995, he goes in with a gun, says, " Give me your cash." The guy gives him the cash. The guy with gun shoots the guy behind the counter, just for the hell of it.
