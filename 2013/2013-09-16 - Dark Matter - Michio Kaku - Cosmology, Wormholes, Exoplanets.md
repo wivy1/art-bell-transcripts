@@ -734,10 +734,10 @@ So it would not be slow
 Roast. Slow roast.
 
 [01:40:14] Michio Kaku:  
-It would not be pleasant, right? However, as some people have pointed out, it means that we humans, because we're intelligent, would have to live underground. We would have to put cities underground in order to survive the scorching radiation coming from the
+It would not be pleasant, right? However, as some people have pointed out, it means that we humans, because we're intelligent, would have to live underground. We would have to put cities underground in order to survive the scorching radiation coming from the sun.
 
 [01:40:28] Art Bell:  
-Sun. Okay, quick question. Quick question. Would this radiation come, sterilize, and then go, or would the radiation be bathing us for the next, you know, whatever?
+Okay, quick question. Quick question. Would this radiation come, sterilize, and then go, or would the radiation be bathing us for the next, you know, whatever?
 
 [01:40:43] Michio Kaku:  
 Well, when a supernova goes off, the radiation does damp down pretty rapidly. However, it'll go for months, you know, as the radiation rains down on the Earth, and with the ozone layer gone, it means that the effect will be permanent, and so all life on Earth is going to be affected. Plants, for example, will die off, and that means vegetation will no longer provide food for the people on the Earth, and so and the animals that eat plants, of course, would also die in the process. The food chain would be disrupted. The oceans, forests-they would die. So you know, animal life, fishes, mammals-all of them would be affected if the ozone layer were to go. Not a pleasant sight.
@@ -1136,10 +1136,10 @@ That's a ham radio thing. Great to hear you back on this evening. We're member o
 If I were to guess, you're in a truck, right?
 
 [02:21:25] Caller 2:  
-No, sir, I'm in an
+No, sir, I'm in an RV.
 
 [02:21:27] Art Bell:  
-RV. Okay, in an RV. Yeah, that was close. All right. Do you have a question for the professor?
+Okay, in an RV. Yeah, that was close. All right. Do you have a question for the professor?
 
 [02:21:31] Caller 2:  
 Yes, I do. By the way, one of my RV and ham buddies and I both have volunteered at Yellowstone, and Dr. Kaku mentioned that we can expect the big volcano eruption there at some time in the future, and since we go there quite often to do volunteer work in the open season, I wondered if he could give us any kind of tips of things to look for that might tip us off as to actions that might be an indicator that this is about to happen.
@@ -1316,10 +1316,10 @@ I am sitting on Highway 285 between Vaughn, New Mexico, heading to Roswell, New 
 My God, I thought you were someone else. Okay, welcome to the program, and if you have a question, fire away.
 
 [02:35:59] Caller 4:  
-Well, you kind of answered it, but I've got another question with Dr. Kaku's comments about inserting images and false memories into
+Well, you kind of answered it, but I've got another question with Dr. Kaku's comments about inserting images and false memories into people.
 
 [02:36:12] Art Bell:  
-People. Yes, yes, yes.
+Yes, yes, yes.
 
 [02:36:13] Caller 4:  
 Some of the things that have been going on, like some of the troops overseas and back over here that are involved in horrific incidences incidents of killing people and walking into military bases, shooting people up, and everything like that. Yeah, can it be possible that the government, in some way, are doing something to these troops?
