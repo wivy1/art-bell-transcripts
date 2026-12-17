@@ -1343,7 +1343,7 @@ Right. Thank you, caller. Take care. Yes, I'm a big big believer, Doctor, in the
 Let's do it again. That would be fun, wouldn't it?
 
 [02:15:10] Art Bell:  
-Oh yes, it's something, Doctor David Darling. Thank you for being here, my friend. And is there anything you want to plug?
+Oh yes, it's something. Doctor David Darling, thank you for being here, my friend. And is there anything you want to plug?
 
 [02:15:18] David Darling:  
 You can visit my website for all the stuff I've done, DavidDarling.info. And it's been a pleasure being on your show.
