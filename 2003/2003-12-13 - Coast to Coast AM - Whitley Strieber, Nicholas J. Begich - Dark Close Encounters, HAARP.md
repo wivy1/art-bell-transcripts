@@ -1715,7 +1715,7 @@ You know, and again, it's tough to you know to put it all together because when 
 All right, doctor, we're woefully out of time here. If they want to learn more about HAARP and about the energy weapons and things we've been talking about tonight, you've written a lot. What do you recommend they read first?
 
 [02:49:50] Nick Begich:  
-Angels Don't Play This HAARP is now in its eighth printing. It is the most detailed material on this project. It's also translated number of languages. Following that would be Earth Rising: The Revolution, which has some updates of some significance on the HAARP system and on weather control. And those are available through us at 888, 690-1277.
+Angels Don't Play This HAARP is now in its eighth printing. It is the most detailed material on this project. It's also translated number of languages. Following that would be Earth Rising: The Revolution, which has some updates of some significance on the HAARP system and on weather control. And those are available through us at 888-690-1277.
 
 [02:50:14] Art Bell:  
 Do that again. Always give numbers at least twice. Are you ready, folks? Okay, go ahead, doctor.
