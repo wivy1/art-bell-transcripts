@@ -224,13 +224,13 @@ All right. Well, listen. Hold on a moment. We'll get right back to you. This is 
 That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:41] Art Bell:  
-Once again, here I am. Back to my caller on Ron in Birmingham, Alabama. Dear Art, looking at a list of scheduled shuttle launches for 1997. According to it, the current mission ought to be STS 84, not 94. Hello. Yes.
+Once again, here I am. Back to my caller on hold. From Ron in Birmingham, Alabama: "Dear Art, looking at a list of scheduled shuttle launches for 1997. According to it, the current mission ought to be STS-84, not 94." Hello? Yes.
 
 [00:19:03] Caller 3 (John):  
-Yes. Well, that's what I assumed. I expected to see 84 myself. So
+Yes. Well, that's what I assumed. I expected to see 84 myself.
 
 [00:19:06] Art Bell:  
-They may just have a digit incorrect, and of course, they just blather on and repeat whatever they see that is incorrect.
+So they may just have a digit incorrect, and of course, they just blather on and repeat whatever they see that is incorrect.
 
 [00:19:14] Caller 3 (John):  
 Well, you know, I talked with a friend of mine about this before calling you earlier this evening, and you know, we went over the thing like the worksheets that they are distributing as you watch them.
