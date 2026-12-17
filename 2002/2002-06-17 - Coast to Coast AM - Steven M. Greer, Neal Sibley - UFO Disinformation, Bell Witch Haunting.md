@@ -94,7 +94,7 @@ Well, and I called this back in the early papers I wrote on our website, `Disclo
 Doctor, we're at the bottom of the hour, so hold on. In other words, not the U.S. government as we know it and love it or hate it. Probably more of the latter. I'm Art Bell.
 
 [00:21:28] Ross Mitchell:  
-Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach out on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach out on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:05] Art Bell:  
 Why our government do something deceptive? Our government? That's just-it's too incredible to even think about. Our government doing something deceptive? My God, think about it. Could it really be? Once again, here is Doctor Steven M. Greer from CSETI, and I've got a couple of really important questions for Doctor Greer. Doctor Greer, first of all, my question would be, and this is for everybody who's listening. I agree they exist, but you know, I don't know that I'm comfortable personally that they are completely benign. How can you be so sure?
