@@ -1166,7 +1166,7 @@ Whoever has the gold makes the rules. And in a system where there's financial ch
 You've got a number people can call.
 
 [01:56:22] Andrew Gause:  
-Oh sure, if you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation Two Thousand, The Truth About Money, and Denominating Your Wealth. You can get these four booklets by calling me at one eight hundred four six eight two six four six. There are operators standing by. That's eight hundred four six eight two six four six, and just mention that you heard it on Art Bell's show.
+Oh sure, if you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation Two Thousand, The Truth About Money, and Denominating Your Wealth. You can get these four booklets by calling me at 1-800-468-2646. There are operators standing by. That's 800-468-2646, and just mention that you heard it on Art Bell's show.
 
 [01:56:50] Art Bell:  
 All right, that's excellent. We'll see now. There, there goes your phone.
@@ -1961,7 +1961,7 @@ Yes, it is. Time to get up.
 Time to get up. Well, thank you very, very much for being here this morning. Your phones are going to ring off the hook. The information you're sending out is free. Give them the number one last time.
 
 [02:38:42] Andrew Gause:  
-I would just urge patience. We'll get back to you. I promise. It takes us a little while, but you'll get those booklets. The number to call is one eight hundred four six eight two six four six, and just tell them Art Bell sent you.
+I would just urge patience. We'll get back to you. I promise. It takes us a little while, but you'll get those booklets. The number to call is 1-800-468-2646, and just tell them Art Bell sent you.
 
 [02:38:54] Art Bell:  
 Thank you very much, Andrew.
