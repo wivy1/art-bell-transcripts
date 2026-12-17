@@ -2056,7 +2056,7 @@ Okay, Dr. Hank. Yep. I submit to you that isotope, radioactive isotope dating, i
 We've got much deeper range of time. See, the half-life of potassium-argon goes back to about a billion and a half years ago, whereas the half life of carbon-14 is only good for about fifty thousand years.
 
 [02:13:42] Caller 9:  
-But doctor, they're they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, mountain Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.
+But doctor, they're they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.
 
 It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night pointed out that there's a fossilized tree, and this is not the only case. But this tree goes over 20 million years of layers of sediment. Okay, and that he it just totally disproves, in my opinion, that we even had a Jurassic period, Neolithic, and all of that. How can how can you explain that, Doctor?
 
