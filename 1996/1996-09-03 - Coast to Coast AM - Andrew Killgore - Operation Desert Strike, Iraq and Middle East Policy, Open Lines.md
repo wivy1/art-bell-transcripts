@@ -782,7 +782,7 @@ What did you get? The 818CS?
 Yeah, and I got the little it. It's got quarter speed on the tape.
 
 [01:12:10] Art Bell:  
-Oh, that's the real talk.
+Oh, that's the Reel-Talk.
 
 [01:12:12] Caller 5 (Mark):  
 And it's got side. But and I could not believe I've used the transoceanic zenith for years.
