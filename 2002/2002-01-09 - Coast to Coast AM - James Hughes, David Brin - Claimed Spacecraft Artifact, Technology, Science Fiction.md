@@ -2401,7 +2401,7 @@ Well, yes. If I may ask one more question, it's regarding the I believe the mumm
 Herbie.
 
 [02:31:59] David Brin:  
-Herbie, yes. Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website, you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
+Herbie, yes. Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website that you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
 
 [02:32:57] Caller 5 (Steve):  
 Great, and thank you again. And Postman was also a good book, and the libertarian streak in me always comes out when reading something like that.
@@ -2452,7 +2452,7 @@ I know Richard.
 There you are. Time travel, indeed. Yes, they are not carrying it live yet, sir. So I I don't know what to tell you. It's just not happened yet.
 
 [02:33:50] Caller 6:  
-Okay. Ah, apologize. The reason I called mainly is just a just a thank you for such a quality program. For I drive a truck for living, and I I work the night shift mostly.
+Okay. Ah, apologize. The reason I called mainly is just a just a thank you for such a quality program. For I drive a truck for a living, and I I work the night shift mostly.
 
 [02:34:01] Art Bell:  
 Okay.
