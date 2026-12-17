@@ -173,7 +173,7 @@ That's even worse.
 [00:31:53] Caller 5:  
 Yes. I wish I could have a camera when she does this ever again.
 
-Couldn't believe it. And other thing is, I agree with you. The biodiesel, I mean, I necessity, it's there. It's going to happen. So I'm all for smelling French fries as you drive.
+Couldn't believe it. And the other thing is, I agree with you. The biodiesel, I mean, I necessity, it's there. It's going to happen. So I'm all for smelling French fries as you drive.
 
 [00:32:15] Art Bell:  
 Well, it beats the traditional diesel belch, right?
@@ -576,7 +576,7 @@ To them, from their perspective, it was a good thing. It
 Didn't produce good.
 
 [01:17:52] Art Bell:  
-That's from our point of view. I hate to put it that way, but that's that is from our.
+That's from our point of view. I hate to put it that way, but that's that is from our point of view.
 
 [01:17:58] Bill Sweet:  
 Well, it is our from point of view, but we would define good as a producing order, not disorder.
@@ -663,10 +663,10 @@ And they got together, and they're not going to be too strong in how they feel a
 I'll say.
 
 [01:24:01] Bill Sweet:  
-It's very exciting because what is going to happen is is that, like you read from my book, that someday democracies are going to have to take seriously the idea of judging world love and hate going on. It may be that this is a prototype way of doing it through the egg experiments, which is the global Gaia experiment, basically kind of through random numbers monitoring unrest in the world and things going on the world, and these numbers jump all over the place when big news events happen.
+It's very exciting because what is going to happen is is that, like you read from my book, that someday democracies are going to have to take seriously the idea of judging world love and hate going on. It may be that this is a prototype way of doing it through the egg experiments, which is the global Gaia experiment, basically kind of through random numbers monitoring unrest in the world and things going on in the world, and these numbers jump all over the place when big news events happen.
 
 [01:24:29] Art Bell:  
-They absolutely do, and their hit rate is beginning to be better than any of the psychics I've ever had on this program. And so I'm beginning to watch those. And by the way, the audience should know you can actually go to a site at Princeton, and you can look at these. You'll hear a heartbeat, which is really eerie, and then you'll see these all these different scales of these different eggs scattered all over the globe, reporting in, and you'll see the graph going up and down, and bells ringing, buzzers going off, and it's all kept on a graph like a you know like an earthquake chart, kind of like you'd see you know whenever we have an earthquake they show on TV and you see the chart, then you see the sudden swing. Well, that's what they're looking for in this experiment, and these sudden swings occur hours before events like nine eleven. Four hours, the thing went berserk before the event, and as we go back through history, I don't know how many years now, a lot of years is just nailed them one after another, so they're beginning to be curiously miraculous.
+They absolutely do, and their hit rate is beginning to be better than any of the psychics I've ever had on this program. And so I'm beginning to watch those. And by the way, the audience should know you can actually go to a site at Princeton, and you can look at these. You'll hear a heartbeat, which is really eerie, and then you'll see these all these different scales of these different eggs scattered all over the globe, reporting in, and you'll see the graph going up and down, and bells ringing, and buzzers going off, and it's all kept on a graph like a you know like an earthquake chart, kind of like you'd see you know whenever we have an earthquake they show on TV and you see the chart, then you see the sudden swing. Well, that's what they're looking for in this experiment, and these sudden swings occur hours before events like nine eleven. Four hours, the thing went berserk before the event, and as we go back through history, I don't know how many years now, a lot of years is just nailed them one after another, so they're beginning to be curiously miraculous.
 
 [01:25:38] Bill Sweet:  
 It's unbelievable. That's Roger Nelson's experiment. He started that.
@@ -984,7 +984,7 @@ Yes, having a they were introverts and they had odd beliefs. Now, that doesn't d
 I don't know. It depends on how odd their beliefs are. I guess.
 
 [01:45:43] Bill Sweet:  
-Yes. Yeah. Well, they had plenty of. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed. You'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to. It's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
+Yes. Yeah. Well, they had plenty of. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed, and you'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to, and it's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
 
 [01:46:08] Art Bell:  
 All right.
@@ -1421,7 +1421,7 @@ They they would ask people, "Would you kill your child?" And of course, immediat
 And
 
 [02:20:33] Bill Sweet:  
-The whole town was huddled in a underneath the house in a basement, and you had a child that was crying, and you knew that the only way you couldn't be found by those soldiers was if you covered the child's mouth and smothered and had to kill it, because if you didn't kill that child, everybody would be killed. Then would you kill your child? And then the brain activity went crazy. You had all these conflicts and everything, just incredible. But the point was, is that there was that there are situations where things have be done for the greater good.
+The whole town was huddled in a underneath the house in a basement, and you had a child that was crying, and you knew that the only way you couldn't be found by those soldiers was if you covered the child's mouth and smothered and had to kill it, because if you didn't kill that child, everybody would be killed. Then would you kill your child? And then the brain activity went crazy. You had all these conflicts and everything, just incredible. But the point was, is that there was that there are situations where things have to be done for the greater good.
 
 [02:21:02] Art Bell:  
 Okay, that really does suggest the possibility that they ran into something.
@@ -1450,7 +1450,7 @@ I'm a Reiki master, so I'm very familiar with energy healing and even long dista
 [02:22:44] Bill Sweet:  
 One of the two major contributions the Spindrift we feel has been this distinction scientifically that it's made between goal-directed prayer and non-goal-directed prayer. Goal-directed prayers is asking prayer, like Jesus says, "Ask and you shall receive." The trouble is, most of the time, human beings ask for the wrong thing. We were able to show this: people ask for what they want. What they want isn't necessarily what they need.
 
-Non-goal-directed prayer is this "Thy will be done" prayer, where you kick your ego out of the way. And we feel that that was something new that we were offering to research. I mean, people have always known about goals, you know. I want a car, or I want a new job, and things like that. People prayed like that for years. But the idea of not having a goal and just letting the power of flow, the divine, go through you and produce a result, and you're just the observer, and you watch what your prayers are doing, and you don't know what's going to happen till you observe it. That's something fundamentally new, at least scientifically. Are you great?
+Non-goal-directed prayer is this "Thy will be done" prayer, where you kick your ego out of the way. And we feel that that was something new that we were offering to research. I mean, people have always known about goals, you know. I want a car, or I want a new job, and things like that. People have prayed like that for years. But the idea of not having a goal and just letting the power of flow, the divine, go through you and produce a result, and you're just the observer, and you watch what your prayers are doing, and you don't know what's going to happen till you observe it. That's something fundamentally new, at least scientifically. Are you great?
 
 [02:23:36] Art Bell:  
 Are you familiar, Bill, with Nichiren Shoshu Soka Gakkai?
@@ -1468,7 +1468,7 @@ Listen, you're getting into something very important here.
 Yes, and people will sit and chant "Nam-myoho-renge-kyo," "Nam-myoho-renge-kyo," "Nam-myoho-renge-kyo," and in the effort to make this happen, and they claim, they claim, Bill, that it does happen.
 
 [02:24:36] Bill Sweet:  
-It does happen. There's no way around it. So we hope that there's going to be some counterbalance to this kind of prayer because if the whole world's going to be goal-oriented, remember that movie Bruce, where he played God and he had everybody win the lottery once, and it ended up bringing chaos.
+It does happen. There's no way around it. So we hope that there's going to be some counterbalance to this kind of prayer because if the whole world's going to be goal-oriented, remember that movie Bruce, where he played God and he had everybody win the lottery at once, and it ended up bringing chaos.
 
 [02:24:49] Art Bell:  
 Yes.
@@ -1596,7 +1596,7 @@ That's right. That's you know when the Europeans came over to America, there was
 Bill,
 
 [02:31:27] Bill Sweet:  
-Sounds fine to me. I mean, I'm paranoid anyway, so that would fit in with me. I believe that when you get involved in things that are very creative and very new and innovative, you find this wall of resistance that comes up against you. And something like this that could affect all humanity to discover something that may be too much for a person to take, and it could actually have detrimental effects. I think you know it's a possibility. I don't rule it out.
+Sounds fine to me. I mean, I'm paranoid anyway, so that would fit in with me. I believe that when you get involved in things that are very creative and very new and very innovative, you find this wall of resistance that comes up against you. And something like this that could affect all humanity to discover something that may be too much for a person to take, and it could actually have detrimental effects. I think you know it's a possibility. I don't rule it out.
 
 [02:31:54] Art Bell:  
 This is really odd and chilling stuff, and I guess it's been probably haunting you this way since it occurred, hasn't it?
@@ -1710,7 +1710,7 @@ Consistently.
 Oh yeah.
 
 [02:40:27] Bill Sweet:  
-And that is what is remarkable about what you're saying. I think that there has to be something that big, enough people working on it to actually push it over, because we find in all parapsychologists will tell you this that it's hard to replicate something after a certain point. You get too many people thinking about or interfering with it or whatever. But maybe it all does tie together in the sense that mass consciousness may be the one thing we'll be able to show has a paranormal effect, and we hope that also has some spiritual effects for good too. It may be the one thing. If we get everybody thinking in a certain way, we hope in a good way, then we can see things happen that are undeniable and if and consistently. You've given me the idea that maybe more parapsychologists should be on the radio broadcasting around the world, get everybody to cooperate with them.
+And that is what is remarkable about what you're saying. I think that there has to be something that big, enough people working on it to actually push it over, because we find in all parapsychologists will tell you this that it's hard to replicate something after a certain point. You get too many people thinking about it or interfering with it or whatever. But maybe it all does tie together in the sense that mass consciousness may be the one thing we'll be able to show has a paranormal effect, and we hope that also has some spiritual effects for good too. It may be the one thing. If we get everybody thinking in a certain way, we hope in a good way, then we can see things happen that are undeniable and if and consistently. You've given me the idea that maybe more parapsychologists should be on the radio broadcasting around the world, get everybody to cooperate with them.
 
 [02:41:17] Art Bell:  
 Well, look, even the people involved in the experimentation at Princeton admitted to me and the world when they were on that. Look, we don't want any publicity. We don't want a lot of publicity about this. No, thank you. It will affect the efficacy of our experiment.
@@ -1831,7 +1831,7 @@ Did he tell you about this thing he was involved in with people doing crossword 
 No.
 
 [02:46:23] Bill Sweet:  
-Okay, this is interesting. It kind of reminded me at that point I heard about the game as he mentioned. He they found out that when people would start doing a crossword puzzle in the newspaper in the afternoon, that it was real hard, and they were watching people and monitored watching people, and then as it got toward evening, more and more people were doing them, it became easier, and as it went on to the night, the people who did it later night were getting and moving faster and figuring out the things. The theory being that as more people figured this out, it was setting out a field again, and it was enhancing, kind of like the hundredth monkey.
+Okay, this is interesting. It kind of reminded me at that point I heard about the game as he mentioned. He they found out that when people would start doing a crossword puzzle in the newspaper in the afternoon, that it was real hard, and they were watching people and monitored watching people, and then as it got toward evening, more and more people were doing them, it became easier, and as it went on to the night, the people who did it later at night were getting and moving faster and figuring out the things. The theory being that as more people figured this out, it was setting out a field again, and it was enhancing, kind of like the hundredth monkey.
 
 [02:46:53] Art Bell:  
 Got it.
