@@ -490,7 +490,7 @@ What
 [00:46:33] David Scott:  
 We mean by there's no- by change. All right, all right. We know for a fact now the Hubble-
 
-[00:46:56] Ross Mitchell:  
+[00:46:56] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Four. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:47:26] Art Bell:  
@@ -769,7 +769,7 @@ All right, thank you. Well, I am too, David. But I continue to explore, and, as 
 
 And they get angry. They get frustrated. They say you're going in areas you shouldn't be going into. You should stay away from this for your own good. But nevertheless, David, here we are, and we'll do more of it in a moment. Stay right there.
 
-[01:06:13] Ross Mitchell:  
+[01:06:13] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll 618855, 1-800-618-8255. First-time caller, how are you called 702-727-1295? This is the CBC Radio Network.
 
 [01:06:36] Art Bell:  
@@ -1199,7 +1199,7 @@ Back now to R. W. Whitfield. R. W. says civilizations have come and gone. There 
 [01:33:34] R. W. Whitfield:  
 There is. Let me clarify one thing, a couple of things.
 
-[01:33:49] Ross Mitchell:  
+[01:33:49] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:34:21] Art Bell:  
