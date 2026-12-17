@@ -1120,7 +1120,7 @@ At one eight hundred two three seven. Excuse me. Let me read that.
 You'll be very careful.
 
 [01:38:04] Philip Hoag:  
-Right. 1-800-327-7656. That's one eight hundred three two seven seven six five six, or you can send us a check or money order to Yellowstone River Publishing, and that's post office box P.O. Box 206 Emigrant. That's spelled E-M-I-G-R-A-N-T, Montana, M T five nine o two seven, and that book is twenty nine ninety five plus four dollars for shipping and handling, comes to a total of thirty three ninety five, and we send that book out to you priority mail. You won't have to wait two weeks. We send it right out to you.
+Right. 1-800-327-7656. That's 1-800-327-7656, or you can send us a check or money order to Yellowstone River Publishing, and that's post office box P.O. Box 206 Emigrant. That's spelled E-M-I-G-R-A-N-T, Montana, M T five nine o two seven, and that book is twenty nine ninety five plus four dollars for shipping and handling, comes to a total of thirty three ninety five, and we send that book out to you priority mail. You won't have to wait two weeks. We send it right out to you.
 
 [01:38:55] Art Bell:  
 It's like three hundred and fifteen pages or more. It's a big book.
