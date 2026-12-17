@@ -766,7 +766,7 @@ Doctor, hold tight. We're at the top of the hour. Take a break, and we'll be rig
 [01:21:36] Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:22:29] Ross Mitchell:  
+[01:22:29] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again,
 
 [01:23:12] Art Bell:  
@@ -1087,7 +1087,7 @@ All right. Well, I have after the break here. I have a critical question for you
 [02:03:43] Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:04:29] Ross Mitchell:  
+[02:04:29] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:05:40] Art Bell:  
@@ -1255,7 +1255,7 @@ Right from the moon, right. But here again, this is a question that has no simpl
 [02:22:39] Art Bell:  
 All right, all right, doctor, hold on. We will be right back with Professor Michio Kaku, a theoretical physicist. I'm Art Bell. This, of course, is Coast to Coast
 
-[02:23:59] Ross Mitchell:  
+[02:23:59] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [02:24:52] Art Bell:  
