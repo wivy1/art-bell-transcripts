@@ -141,7 +141,7 @@ All right, we're going to have to break off there and we'll pick it up right on 
 
 Also a notable birthday. It's Michelangelo's birthday tomorrow, which means if you've got a computer infected with a Michelangelo virus, you're in trouble. Check it out tonight.
 
-[00:18:01] Ross Mitchell:  
+[00:18:01] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:18:25] Art Bell:  
@@ -639,7 +639,7 @@ But I was in Tucson, Arizona. I was at a at a welder auditorium there, and I was
 [00:55:10] Art Bell:  
 Hold it. This is a good hook. We're going to hold you right there. We're at the bottom of the hour. This this object was the size of a cigar box, he said. Ah, but what was in the box? This is how we hold you through the breaks. And here comes one right now. You're listening to Dreamland. This is CBC.
 
-[00:55:57] Ross Mitchell:  
+[00:55:57] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:56:04] Art Bell:  
@@ -1248,7 +1248,7 @@ To do.
 [01:31:29] Art Bell:  
 Yeah, there's a good hook. Stay right there. Every- all the rest of you, stay right there, and we'll be right back. Find out about the weather. This is CBC.
 
-[01:32:04] Ross Mitchell:  
+[01:32:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:32:36] Art Bell:  
