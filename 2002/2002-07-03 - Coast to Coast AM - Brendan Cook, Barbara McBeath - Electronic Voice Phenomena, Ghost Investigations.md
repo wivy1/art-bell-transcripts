@@ -44,7 +44,7 @@ Oh, now that's brilliant, sir. In fact, I I'll tell you what I'll do. I'll ask t
 All right, thanks.
 
 [00:22:31] Art Bell:  
-All right, take care. A pretty good thought. Not bad, huh? It could as easily be a voice out of time, a communication from time, a communication from the mass consciousness, and maybe somebody who's dreaming. God, there are all kinds of possibilities about where these these audio files come from. But we we do know this: they're doing honest work. They're not making money. It's costing them a lot of money, and so there are no motivations to what they're doing except trying to educate the world about the fact that there is something else out there. Maybe ghosts, maybe time travelers. Who knows? Wildcard line, you're on the air. Hello.
+All right, take care. A pretty good thought. Not bad, huh? It could as easily be a voice out of time, a communication from time, a communication from the mass consciousness, and maybe somebody who's dreaming. God, there are all kinds of possibilities about where these these audio files come from. But we we do know this: they're doing honest work. They're not making money. This is costing them a lot of money, and so there are no motivations to what they're doing except trying to educate the world about the fact that there is something else out there. Maybe ghosts, maybe time travelers. Who knows? Wildcard line, you're on the air. Hello.
 
 [00:23:20] Caller 2 (Bill):  
 Hi, Art. This is Bill in West Hartford, Connecticut. Hey. Hi. Hi. I do want to talk about time travel specifically about what you said regarding the religious things of the Vatican. Supposedly.
@@ -173,13 +173,13 @@ Well, how do you record all your shows? You must have an awfully
 No, no, no, no, no. What do you mean? How do I? I play them. In other words, my show comes up live as it is right now. But it's being recorded. No, no, no, no, no. It is.
 
 [00:29:14] Caller 3 (Joe):  
-I mean, you're recording it at KNYE for later.
+Does that mean you're recording it at KNYE for later?
 
 [00:29:16] Art Bell:  
 No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir.
 
 [00:29:24] Caller 3 (Joe):  
-Oh, I thought you're archiving it for your own.
+Oh, I thought you were archiving it for your own.
 
 [00:29:26] Art Bell:  
 No, the network archives programs, and they do that on hard drives, sir.
@@ -572,7 +572,7 @@ People can go to cemeteries in the day; they don't have to go at night.
 Right.
 
 [00:52:02] Barbara McBeath:  
-You have reported voices at all hours of the day and night. It does not seem to matter.
+We have recorded voices at all hours of the day and night. It does not seem to matter.
 
 [00:52:09] Art Bell:  
 With equal frequency.
@@ -1277,7 +1277,7 @@ Actually, it's a little shorter than a second, and it's a little confusing to he
 Ahem.
 
 [01:26:03] Brendan Cook:  
-And I pretty much got past that, but now we run into the problem where the second playhead actually produces a white noise static, and the voices almost end up in that white noise static, so it's hard to actually hear the voices, let alone understand what they're saying.
+And I've pretty much got past that, but now we run into the problem where the second playhead actually produces a white noise static, and the voices almost end up in that white noise static, so it's hard to actually hear the voices, let alone understand what they're saying.
 
 [01:26:19] Art Bell:  
 All right, number nine coming up.
@@ -1775,7 +1775,7 @@ How are you?
 Okay, sir.
 
 [01:51:25] Caller 9:  
-Well, this had a few questions actually. Oh, and just for you, I'm listening to your show, WWNC in Asheville, North Carolina.
+Well, just have a few questions, actually. Oh, and just for you, I'm listening to your show, WWNC in Asheville, North Carolina.
 
 [01:51:33] Art Bell:  
 Yes, sir.
@@ -1841,7 +1841,7 @@ Well, I think, I mean, just in my opinion, of course, I think that it's when you
 Well, when you hear it, sir, like tonight, what do you think you're hearing?
 
 [01:54:10] Caller 9:  
-Oh, it sounds a lot of it sounds very much like voices. They've had several programs to think on the the learning channel where they've dealt with some EVP before.
+Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the the Learning Channel where they've dealt with some EVP before.
 
 [01:54:20] Art Bell:  
 That's right. A lot of people assume this is, thank you, something unusual to my show and just some sort of catchy thing. It's not EVP as a science of its own. It's been around now for a long, long time. But the point he made about higher tech equipment that, for example, forensic police labs use to pick voices out, you might approach somebody in one of those labs, like the FBI crime lab, like they're not too busy, huh? Or something like that, and and worm your way in, and see if you can get some of that technology because applied to what you're doing now could be incredible.
