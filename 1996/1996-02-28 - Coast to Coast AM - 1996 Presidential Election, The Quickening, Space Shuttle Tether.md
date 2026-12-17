@@ -2038,10 +2038,10 @@ Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts. 
 Well, let me think about that. I don't think it's me. You're right. It certainly sounds like me. Now let's see. Could I have? I'm going to have to think about the dates a little bit. Heard in the Bay Area then, possibly. 76. It could have been. It could have been. I'm going to have to do some reminiscing about dates. I'm really lousy on dates. But it is. It is just barely possible, actually. East of the Rockies, you're on the air. Hi.
 
 [02:14:53] Caller 31 (Wally):  
-Yeah. Good morning, Art. This is Wally from WODT. Who dat? New Orleans. Ah, New Orleans.
+Yeah. Good morning, Art. This is Wally from WODT. Who Dat? New Orleans.
 
 [02:14:59] Art Bell:  
-Yes, sir.
+Ah, New Orleans. Yes, sir.
 
 [02:14:59] Caller 31 (Wally):  
 Yes, sir. I just want to ask you a question. Twice you referred to, well, matter of fact, several times you referred to yourself as a mason, ninety-ninth degree, sir. Ninety-ninth degree, right? So you are a traveling man. Let me ask you this. Also, you said something about you were into this Illuminati.
@@ -2695,7 +2695,7 @@ I know.
 I'm like I was there.
 
 [02:37:46] Art Bell:  
-I know. I know. I've got to answer. Thank you. That is correct. It happens a lot, and it happens because we're doing on-screen calls. So a lot of times, just as that unfortunate moment comes when you get cut off, I go to the line, and nobody's there. It's risk you run, but it's no big deal. Wildcard line, you're on the air. Hi.
+I know. I know. I've got to answer. Thank you. That is correct. It happens a lot, and it happens because we're doing unscreened calls. So a lot of times, just as that unfortunate moment comes when you get cut off, I go to the line, and nobody's there. It's risk you run, but it's no big deal. Wildcard line, you're on the air. Hi.
 
 [02:38:10] Caller 40 (Central Scrutinizer):  
 Hello, Art, Central Scrutinizer, Anchorage, Alaska.
