@@ -1620,7 +1620,7 @@ Because good things happen.
 That's not what you're saying. In your prophecies, are not good.
 
 [01:41:22] Lori Toye:  
-When when when when good things happen, good things happen in your life. I've had only good things happen as a result of doing this work.
+When good things happen, good things happen in your life. I've had only good things happen as a result of doing this work.
 
 Only good things. what you're talking about is fear.
 
@@ -2004,7 +2004,7 @@ We are
 To control our fate ahead.
 
 [02:00:16] Lori Toye:  
-That we are, we are, and and and what what I'm presenting there is is that is that perhaps maybe through understanding how creative our thoughts and feelings are is how we allow that divine plan to work through us.
+That we are, we are, and what what I'm presenting there is is that is that perhaps maybe through understanding how creative our thoughts and feelings are is how we allow that divine plan to work through us.
 
 I'm going to need to take a break, and then my husband Len will be coming on to give his portion of this interview. But I still wanted to get our phone number out for folks.
 
