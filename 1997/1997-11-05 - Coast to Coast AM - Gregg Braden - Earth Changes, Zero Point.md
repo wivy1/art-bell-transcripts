@@ -127,7 +127,7 @@ And I believe for the first time now, our own science is actually validating tha
 [00:08:12] Art Bell:  
 All right, hold that point. We're at the bottom of the hour. You're speaking my language, believe me. This is Coast to Coast AM.
 
-[00:08:24] Ross Mitchell:  
+[00:08:24] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye. It is. Now again, here's Art.
 
 [00:08:30] Art Bell:  
@@ -721,7 +721,7 @@ It will be preceded by obvious emotional changes. Now, I just threw that in beca
 
 Gregg Braden is my guest. You're listening to Coast to Coast AM.
 
-[01:03:08] Ross Mitchell:  
+[01:03:08] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:03:13] Art Bell:  
@@ -1171,7 +1171,7 @@ I think that's a fair statement.
 [01:48:21] Art Bell:  
 Okay, that was one I just plucked out of nowhere. Stand by, and we'll get back to you. The reason I said that is because, again, this is my wife's current favorite song, and she claims it is true of her, and I think it's true of all women, not just sit you know today, but true of all women, nearly all the time. There'll be some argument about that, but you see what you think.
 
-[01:48:49] Ross Mitchell:  
+[01:48:49] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:48:54] Art Bell:  
