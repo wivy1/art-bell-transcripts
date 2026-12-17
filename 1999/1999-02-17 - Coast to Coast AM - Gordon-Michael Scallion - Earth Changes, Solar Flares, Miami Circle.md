@@ -169,7 +169,7 @@ Yeah. This last, I went to California and I agreed to go onto the Roseanne show.
 So you just didn't know why.
 
 [00:17:30] Gordon-Michael Scallion:  
-I didn't know why. I assumed it was that last time I went, it was to give some warnings before California started getting its first series of quakes, and I assumed that I would be going back for the same reason that that this would be like another level now, a higher level, higher intensity quakes that would occur in '99. When I found out that Roseanne had asked, I went into a meditative state and asked a series of questions, and the information I got was that she was a student of metaphysics and was moving on to a new pathway, and so you know I remember the old Roseanne show, and I said this can't be wrong. Somehow I'm I tuned into the wrong channel here.
+I didn't know why. I assumed it was that last time I went, it was to give some warnings before California started getting its first series of quakes, and I assumed that I would be going back for the same reason that that this would be like another level now, a higher level, higher intensity quakes that would occur in '99. When I found out that Roseanne had asked, I went into a meditative state and asked a series of questions, and the information that I got was that she was a student of metaphysics and was moving on to a new pathway, and so you know I remember the old Roseanne show, and I said this can't be wrong. Somehow I'm I tuned into the wrong channel here.
 
 [00:18:23] Art Bell:  
 Absolutely. My first reaction when I heard she wanted me on was, are you kidding?
@@ -181,7 +181,7 @@ Yeah, that's exactly what I had said, but-
 That's the old Roseanne.
 
 [00:18:31] Gordon-Michael Scallion:  
-Yeah, but I've also learned to trust the information I have and not to filter it. Once you start filtering, then you're into a different thing. You're no longer a you know somehow you sold your integrity, and you're not. You know, you have to trust that eventually, in time, whatever you're getting has some meaning, and whatever you're being asked to do will have some meaning. So I did go out there. It was a one-day thing, exactly as it was told. It went out for one day. She was supposed to have six guests on the show that day. She cleared all the guests off, and I was the only guest. And so that was interesting.
+Yeah, but I've also learned to trust the information I have and not to filter it. Once you start filtering, then you're into a different thing. You're no longer a you know somehow you sold your integrity, and you're not. You know, you have to trust that eventually, in time, whatever you're getting has some meaning, and whatever you're being asked to do will have some meaning. So I did go out there. It was a one-day thing, exactly as it was told. I went out for one day. She was supposed to have six guests on the show that day. She cleared all the guests off, and I was the only guest. And so that was interesting.
 
 [00:19:11] Art Bell:  
 No, it came off very well. I got nothing but real raves and compliments about it. So that show really came off well.
@@ -481,7 +481,7 @@ All right, Gordon, hold it right there. We'll pick up on the stranger at your do
 Again, and a stranger showed up at your door.
 
 [00:53:40] Gordon-Michael Scallion:  
-And through a series of proddings by him, I was able to the very first time see images of a person, and able to look at these three different screens I was seeing, and was able to say to him that if you do these you know, maybe this image will change, because by that time I had seen hundreds of these triple screens, but I had never had one in such a case where I was able to do it on the spot, and the person came back in about three months, and when I saw the person, the screens immediately appeared as they do, and I could see that it had changed. So I learned from this that predictions that deal with individuals are much easier to do than dealing with something that requires a lot of changes. For example, the Earth itself, there are five billion inhabitants, and that's a lot of sporadic energy that's flowing throughout the planet.
+And through a series of proddings by him, I was able to, for the very first time, see images of a person, and able to look at these three different screens I was seeing, and was able to say to him that if you do these things, you know, maybe this image will change, because by that time I had seen hundreds of these triple screens, but I had never had one in such a case where I was able to do it on the spot, and the person came back in about three months, and when I saw the person, the screens immediately appeared as they do, and I could see that it had changed. So I learned from this that predictions that deal with individuals are much easier to do than dealing with something that requires a lot of changes. For example, the Earth itself, there are five billion inhabitants, and that's a lot of sporadic energy that's flowing throughout the planet.
 
 [00:54:52] Art Bell:  
 Yes, it is.
@@ -585,7 +585,7 @@ I see some wonderful things after the turn of the century. But I'm also a realis
 All right, Gordon. Here's a really good question. How much human activity bears on what's going to happen? In other words, is human activity a tiny little factor that doesn't even bear on what lies ahead in terms of Earth changes, or is human activity a gigantic factor in that? Do you think?
 
 [01:08:04] Gordon-Michael Scallion:  
-Depending on where it is in the cycle, it can be a gigantic thing. It was a gigantic potential back in the '80s when you have these choices that if you do something a certain way, things will happen if you do it another way. It takes another path, and so we had those kind of pathways in the 80s. The human inter-I mean, it would have taken perhaps three, four, five percent of the world's population in the 80s attuned to a particular-we'll call it just-I'll just call it a tone or a vibration-could have brought about great changes because those people in the right places could have brought about change. And every so often we'll see a great politician, a great poet, someone will come and it will bring about great change. So that one individual can make a great change. As we get into the cycle, however, where things are starting to go awry, such as the Earth now is wobbling erratically. Now it's going to take a lot more people to bring about a change, and can we do it? You know, I'm an optimist in the sense that I think that even at the eleventh hour, all things are possible. I now believe, however, that all things are possible in more localized areas. I think we have a better chance in communities now to bring about change, but on a global basis, I think we've passed the failsafe time.
+Depending on where it is in the cycle, it can be a gigantic thing. It was a gigantic potential back in the '80s when you have these choices that if you do something a certain way, certain things will happen. If you do it another way, it takes another path, and so we had those kind of pathways in the 80s. The human inter-I mean, it would have taken perhaps three, four, five percent of the world's population in the 80s attuned to a particular-we'll call it just-I'll just call it a tone or a vibration-could have brought about great changes because those people in the right places could have brought about change. And every so often we'll see a great politician, a great poet, someone will come and it will bring about great change. So that one individual can make a great change. As we get into the cycle, however, where things are starting to go awry, such as the Earth now is wobbling erratically. Now it's going to take a lot more people to bring about a change, and can we do it? You know, I'm an optimist in the sense that I think that even at the eleventh hour, all things are possible. I now believe, however, that all things are possible in more localized areas. I think we have a better chance in communities now to bring about change, but on a global basis, I think we've passed the failsafe time.
 
 [01:09:29] Art Bell:  
 Point of no return.
@@ -855,7 +855,7 @@ I saw that, and then the third one I saw was an area that was entirely fenced. I
 Right.
 
 [01:29:06] Gordon-Michael Scallion:  
-There's going to be some discussion or talk about that. There's enough indications that that this may very well be a burial site. I think in the end they will find that it isn't, that it's a ceremonial site. I had just a stream of visions on it, and what I saw was actually it was like watching a movie of that. I got a date of around 1200 AD, and I saw it as a major trading area, and that was some kind of a spiritual center, a ceremonial center, where people came to for marriages. They came for festivals different times of the year.
+There's going to be some discussion or talk about that. There's enough indications that that this may very well be a burial site. I think in the end they will find that it isn't, but that it's a ceremonial site. I had just a stream of visions on it, and what I saw was actually it was like watching a movie of that. I got a date of around 1200 AD, and I saw it as a major trading area, and that was some kind of a spiritual center, a ceremonial center, where people came to for marriages. They came for festivals different times of the year.
 
 [01:29:48] Art Bell:  
 Any sense of how long ago?
@@ -1077,7 +1077,7 @@ It is no different. Literally, it is no different than some of the technologies,
 Part two of his question, I also would like to ask about, and that is, and it can apply, I think, to you and to me as well. It's a question I've asked myself a million times, Gordon. I guess you followed me over the years as I have followed you, and we both have led remarkable lives. And a lot of times in my life, I sit down and I say to myself, "How has all this happened to me? How has this grown out of control the way it-" I didn't seek it; it just happened. And at times you feel like you're chosen, or you've made a deal with a devil, or you know. I mean, you imagine your minds, your mind imagines all kinds of things. Gordon Scallion, why have you been put in the position you've been put in? Art Bell, why is he in the position he's in? What's going on?
 
 [01:52:57] Gordon-Michael Scallion:  
-I think each of us comes into this world with divine gifts. There is no one I've ever met that does not have a divine gift. It's how that gift is used, and whether we're willing to accept it. And when I had more time, and used to do workshops intuitive development, people would say, "I really want to be able to do some of the things that you can do."
+I think each of us comes into this world with divine gifts. There is no one I've ever met that does not have a divine gift. It's how that gift is used, and whether we're willing to accept it. And when I had more time, I used to do workshops on intuitive development. People would say, "I really want to be able to do some of the things that you can do."
 
 [01:53:21] Art Bell:  
 Mm-hmm.
@@ -1107,7 +1107,7 @@ People who come into the world with certain skills, communications, such as you 
 It was.
 
 [01:54:35] Gordon-Michael Scallion:  
-Back then, you would probably had no idea, not even the fondest idea, that you would be where you are now. And it's because when you're on that and even though you don't know all the answers, you don't know the whys. You just know that it's right, and you know that it'll be tough sometimes. Sometimes it'll be disastrous, but there's always that inner feeling that you're doing the right thing.
+Back then, you would probably had no idea, not even the foggiest idea, that you would be where you are now. And it's because when you're on that path, and even though you don't know all the answers, you don't know the whys. You just know that it's right, and you know that it'll be tough sometimes. Sometimes it'll be disastrous, but there's always that inner feeling that you're doing the right thing.
 
 [01:54:58] Art Bell:  
 It's been all of that.
