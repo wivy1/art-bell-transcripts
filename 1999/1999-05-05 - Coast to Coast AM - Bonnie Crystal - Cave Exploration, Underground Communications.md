@@ -117,7 +117,7 @@ A banquet in your honor.
 But I've got a little bit different agreement now with the present company I'm with, which is Telegen.
 
 [00:13:29] Art Bell:  
-Okay. Now you also wrote a book. Now, of all things, you're a ham. I told everybody that's how we met, on 75 meters. Was it about three or four weeks ago, something like that?
+Okay. Now you also wrote a book. Now, of all things, you're a ham. I told everybody that's how we met, on 75 meters. What was it, about three or four weeks ago, something like that?
 
 [00:13:43] Bonnie Crystal:  
 Yes, about three or four weeks ago, down on 75 meters and on single sideband, and I heard you on there, tuned across, and we started up a conversation.
@@ -204,7 +204,7 @@ It's hard to resist that, isn't it?
 Yes, it is. We'll talk more about that, and then we'll get to the main topic for the evening here shortly. Bonnie Crystal is my guest. I'm Art Bell, and you're listening to Coast to Coast AM. Good morning.
 
 [00:19:53] Art Bell:  
-Bonnie Crystal is here. What a woman, huh? If you look at what she has accomplished, what she has done in her life, and you have not yet heard the half of it. With just the half of it, you've got to say, "Holy mackerel!" What a lady! We'll get back to her in a moment. Right, back now to Bonnie Crystal. Bonnie, welcome back.
+Bonnie Crystal is here. What a woman, huh? If you look at what she has accomplished, what she has done in her life, and you have not yet heard the half of it. With just the half of it, you've got to say, "Holy mackerel!" What a lady! We'll get back to her in a moment. All right, back now to Bonnie Crystal. Bonnie, welcome back.
 
 [00:20:21] Bonnie Crystal:  
 Thanks, Art.
@@ -225,7 +225,7 @@ Well, it is difficult to fit it all in, and I do other stuff like I'm a recordin
 You are?
 
 [00:20:52] Bonnie Crystal:  
-And I work with Stevens Productions, and that's kind of a local thing here, but it's national too, and I enjoy and that's part of my life that really has stemmed from originally being in broadcast.
+And I work with Stevens Productions, and that's kind of a local thing here, but it's national too, and I enjoy that, and that's part of my life that really has stemmed from originally being in broadcast.
 
 [00:21:06] Art Bell:  
 Where, by the way, are you, Bonnie?
@@ -654,7 +654,7 @@ You're telling me they went down how far now?
 You do?
 
 [00:49:02] Bonnie Crystal:  
-It's so hot down there, and the workers can't work for very long. It's very uncomfortable environment. But caves, generally speaking, we're still searching for those kind of caves that are that deep. We know that it's possible, but we haven't quite found caves that are that deep.
+It's so hot down there, and the workers can't work for very long. It's a very uncomfortable environment. But caves, generally speaking, we're still searching for those kind of caves that are that deep. We know that it's possible, but we haven't quite found caves that are that deep.
 
 [00:49:23] Art Bell:  
 My God, that would be how deep in feet? Roughly 70,000 feet, something like that.
@@ -735,7 +735,7 @@ This was recent?
 I took pictures of these prints that were in the mud bank. We swam through in order to get to the spot where this strange animal tracks were found. It took hours and hours, a full day, to get underground. We would slide down ropes, swim for a while underground in these underground lakes, go over to the side of the lake and go through another passage.
 
 [00:51:41] Art Bell:  
-The side of the lake. Now wait, wait, wait, wait, wait, wait. Here we go again. That sounds like Journey to the Center of the Earth. I remember that I'm standing at the end of a lake, an underground lake, almost like an ocean or something. Now I bet you've not run into anything that big, but underground lakes, large open areas underground, is there such a thing?
+The side of the lake. Now wait, wait, wait, wait, wait, wait. Here we go again. That sounds like Journey to the Center of the Earth. I remember them standing at the end of a lake, an underground lake, almost like an ocean or something. Now I bet you've not run into anything that big, but underground lakes, large open areas underground, is there such a thing?
 
 [00:52:03] Bonnie Crystal:  
 There are lots of them.
@@ -1170,7 +1170,7 @@ I wanted to ask Bonnie, had she ever been in any of the caves in Franklin, West 
 In Franklin, I don't think I've been in one right there in Franklin. The Breathing Cave you're talking about, I know of the system of caves there, but not that particular one. I haven't been in that one.
 
 [01:24:45] Caller 2 (Steve):  
-It's very, very awesome place to go. We spent our longest time in there; it was about 18 hours. And there are very few people who have had an opportunity to get back there and sign the register, and that was a very great experience for me. And I wanted to-
+It's a very, very awesome place to go. We spent our longest time in there; it was about 18 hours. And there are very few people who have had an opportunity to get back there and sign the register, and that was a very great experience for me. And I wanted to-
 
 [01:25:06] Bonnie Crystal:  
 Amongst cavers, West Virginia is known as Swiss cheese.
@@ -1602,7 +1602,7 @@ Oh, it's legal.
 Yeah, I think it is too. Wildcard line, you're on the air with Bonnie Crystal. Hi.
 
 [01:46:54] Caller 6:  
-Yeah. Hi, Art and Bonnie. I've been checking out your website, and a couple of things. First of all, Art, maybe it might be helpful to have or use internet phone out of South America up here. Maybe.
+Yeah. Hi, Art and Bonnie. I've been checking out your website, and a couple of things. First of all, Art, maybe it might be helpful to have or use an internet phone out of South America up here. Maybe.
 
 [01:47:08] Art Bell:  
 No, no way, Jose. You see, she's going to be not exactly close to a phone line.
@@ -1626,7 +1626,7 @@ Right. He told me about that today. Anyhow, my question is regarding the underwa
 You mean volcanic venting?
 
 [01:48:13] Caller 6:  
-Yes. What Richard has referred to in the past and talked to you about is called underwater smokers, and that's where we have the life beneath either the oceans or of our planet or perhaps the oceans of Europa that- where there's no light existing that sort of thing.
+Yes. What Richard has referred to in the past and talked to you about is called underwater smokers, and that's where we have the life beneath either the oceans of our planet or perhaps the oceans of Europa that- where there's no light existing that sort of thing.
 
 [01:48:30] Bonnie Crystal:  
 Don't forget life forms.
