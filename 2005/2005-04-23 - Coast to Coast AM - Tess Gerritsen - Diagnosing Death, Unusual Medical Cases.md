@@ -11,7 +11,7 @@ Now, coming up in the next hour here tonight, it's going to be equally good. I b
 
 Wouldn't it be nice if some evening I came on and said, " Well, you know, now we'll read a little, look at the world news, you know, see what's going on." Dateline Miami: Dog comes home, man happy. Or I don't know. Dateline: Girl Scouts sell more cookies in New York City, break record. Right? Or I don't know anything good. All good stuff, but of course, you know it doesn't work that way. And in the news tonight, it has not worked that way. Iraqi insurgents struck across the country with bombs, more bombs, killing at least 16 this time. And you wish you could say it was getting better in Iraq, but clearly it is not. And we talk about withdrawing from Iraq, withdrawing Americans from Iraq, but I tell you, it's getting worse every day. It seems to be getting worse. Maybe eventually they will run out of people willing to give their lives to blow us up. But until then, it doesn't look too good. Security forces went on alert around the Vatican Saturday and cleared streets for an expected 500,000 pilgrims arriving for the ceremony to formally install Pope Benedict. And by the way, I told you so. I said he'd be a German. That most of the cardinals that had been handpicked were pretty conservative, and at the head of the list was a German possibility. Sure enough, a German Pope. Withdraw or be pushed out by the White House. Survive the test of his professional life. Suffer rejection by the Senate. That's about what it comes down to for John Bolton, the president's besieged nominee to be UN ambassador, so he could either hang in there and make it or not make it, or you know, it's rough. I, why anybody runs for anything or agrees to be put through the meat grinder that is, you know, any president's nominee absolutely escapes me. I have no idea why. Why would anybody volunteer to have their life torn to pieces? Every little thing that they had ever done that could be questioned, brought up. Why? And that may go a long way toward answering why we have the kind of representation that we do have in Washington. Well, more of the other news, you know the other news, in a moment. The.
 
-All right, here is some of the other news. The headline is " Biggest Extinction Caused by Low Oxygen." This came from Whitley's `UnknownCountry.com`. It's amazing. The biggest mass extinction in Earth's history happened 251 million years ago, and it took millions of years for the Earth to finally repopulate. What do you think happened? A big rock from space? No. New research shows that this extinction event was caused by a sudden and sharp decline. Sudden and sharp decline in atmospheric oxygen-the air we breathe, folks. Why did it happen? Could it happen again? 250 million years ago, there was a single supercontinent on Earth, right? Most of the land was above sea level, or that which was became uninhabitable because of low oxygen levels. It simply made breathing too difficult for most land animal organisms to survive. Biologist Raymond Huey says an additional reason might be that the groups of the same species were virtually cut off from each other because there wasn't enough oxygen in the air for them to travel and find mates. Now there's about 21 percent oxygen in the air today. Now there was about 30 percent in the period before this extinction. The oxygen level, it seems, fell suddenly from 30 percent down to around 16 percent, and then bottoming out at less than 12 percent. That situation remained on Earth, you know, for about ten million years. Oxygen dropped from its highest level to its lowest level ever in only twenty million years, so in other words, nobody, nothing, could breathe. For some reason, the oxygen totally went away. Now, of course, they look at a carbon dioxide levels which were very high, which means it could have been global warming. No, not by our hand, obviously. When speaking of, it's unclear whether the increased temperature in the Antarctic, which is causing glaciers to begin to shrink like crazy, is a natural effect itself or a result of our hands. They don't know. Researchers from the British Antarctic Survey and the U.S. Geological Survey analyzed about 2,000 aerial photographs from 1940, over 100 satellite images from the 1960s onward. They calculated that what about 87 percent of the 244 glaciers going out to sea from the peninsula have retreated over the last 50 years. 87 percent of them are going away.
+All right, here is some of the other news. The headline is " Biggest Extinction Caused by Low Oxygen." This came from Whitley's `unknowncountry.com`. It's amazing. The biggest mass extinction in Earth's history happened 251 million years ago, and it took millions of years for the Earth to finally repopulate. What do you think happened? A big rock from space? No. New research shows that this extinction event was caused by a sudden and sharp decline. Sudden and sharp decline in atmospheric oxygen-the air we breathe, folks. Why did it happen? Could it happen again? 250 million years ago, there was a single supercontinent on Earth, right? Most of the land was above sea level, or that which was became uninhabitable because of low oxygen levels. It simply made breathing too difficult for most land animal organisms to survive. Biologist Raymond Huey says an additional reason might be that the groups of the same species were virtually cut off from each other because there wasn't enough oxygen in the air for them to travel and find mates. Now there's about 21 percent oxygen in the air today. Now there was about 30 percent in the period before this extinction. The oxygen level, it seems, fell suddenly from 30 percent down to around 16 percent, and then bottoming out at less than 12 percent. That situation remained on Earth, you know, for about ten million years. Oxygen dropped from its highest level to its lowest level ever in only twenty million years, so in other words, nobody, nothing, could breathe. For some reason, the oxygen totally went away. Now, of course, they look at a carbon dioxide levels which were very high, which means it could have been global warming. No, not by our hand, obviously. When speaking of, it's unclear whether the increased temperature in the Antarctic, which is causing glaciers to begin to shrink like crazy, is a natural effect itself or a result of our hands. They don't know. Researchers from the British Antarctic Survey and the U.S. Geological Survey analyzed about 2,000 aerial photographs from 1940, over 100 satellite images from the 1960s onward. They calculated that what about 87 percent of the 244 glaciers going out to sea from the peninsula have retreated over the last 50 years. 87 percent of them are going away.
 
 And now the commander of the Air Force Specials, or rather Space Command, denied yesterday that his 500 nuclear-armed Minuteman III intercontinental ballistic missiles are merely, in quotes here, Cold War icons, and he said he's preparing alternative uses for the ICBMs, including arming them perhaps with conventional warheads to attack surface or deeply buried targets. It's a problem. What are we going to do with all of our ICBMs? It really is a problem. We were prepared for, of course, a massive, full, earth-changing, in the sense we wouldn't be on it anymore, kind of exchange with the Soviets, right? Well, we don't have that anymore. So the commander of the space, you know, the whole Air Force Space Command is worried. I guess that all his missiles, well, they're getting old. They need service, and he says, " Well, it still forces adversaries to think before they act." But says he's exploring future uses for these systems and called for help in changing the professional mindset that considers them Cold War relics. Well, they're not relics, he says. What we need is something good to do with them. So, what do you suggest? Anybody out there have any ideas? What about launching satellites? Couldn't we launch satellites with them? I believe they have that capability. I think now they're aimed at the ocean. If memory serves me, we made an agreement with the Soviets that we would target all of our missiles to hit the ocean, and they would do the same thing. So, in case there was a, you know, mistaken nuclear conflict, we would only kill fish. Probably, I might add, most of them.
 
@@ -21,7 +21,7 @@ Now, I don't know how many of you use it, but if this happens, I'm going to be r
 
 And speaking of fascinating, a ham friend of mine, Karen W6SO sends the following. Now, remember, you know how I feel about the Princeton project, the Human Consciousness Project. I am fascinated by it, and Karen has an awfully good idea. She says, " I wonder if the folks at Princeton have considered trying to couple the random number generators, what they call eggs, to some kind of very large antenna array, and I wonder what the effect would be on the result. You think it could be made more sensitive?" That's a very, very, very, very good question, Karen. I don't know, but what a hell of an idea! I'm not sure how you really would couple an antenna in a meaningful way to a random number generating computer, but I suppose it could be done. Something I'm certainly going to think about, and perhaps some scientists out there might want to consider. Any antenna would have the ability to receive frequencies that we could perhaps not even conceive. Just the fact of it being there might enhance whatever communication is going on from the collective or whatever. Think about it, guys.
 
-And finally, here is what has probably got to be the Darwin Award winner for 2005 already. I mean, we're not even halfway through the year, and yet we have the following: the following mind-boggling attempt at a crime spree in Washington D.C., USA. Appeared to be the robbers' first and last. You see, his target was H and J Leather and Firearms, store right. They sell leather and firearms. A gun shop specializing in handguns. The shop was full of customers, armed customers. Now, to enter the shop, the robber get this had to step around a marked police patrol car, which was actually parked right at the front door. A uniformed officer was standing at the counter having coffee before work. Upon seeing the officer, the would-be robber announced, " It's a holdup," and he fired a few wild shots from a .22 target pistol. Very bad idea. The officer and a clerk promptly returned fire. The police officer fired with a 9 millimeter Glock 17. The clerk, that's my preference, by the way. The clerk with a .50 caliber Desert Eagle, assisted by several customers who also drew their guns, several of whom also fired. The robber was pronounced dead at the scene by paramedics. Crime scene investigators located 47 expended cartridges in the shop. The guy, you know, they did a Bonnie and Clyde on him, Clyde, I guess. The subsequent autopsy revealed 23 gunshot wounds. Ballistics identified seven rounds, or rounds rather, from seven different weapons. No one else was apparently hurt in the exchange, which in itself is amazing when you think about it. Here we are at the beginning of March, and we already may have the 2005 winner of the Darwin Award. This guy's going to be hard to beat. I mean, think about it. You're going into a gun store where it's full of customers, every one of them with something strapped to their hip. You have to step around a police car, cop car parked right there. The cop is standing up at the counter. You go in like an idiot, or a Darwin Award winner in this case, and announce that the store is being robbed. I mean, they're going to be picking lead out of this guy's corpse. So there, you've got a little taste of it. Let us grab quickly a call. First time caller line. You are on the air. Hello.
+And finally, here is what has probably got to be the Darwin Award winner for 2005 already. I mean, we're not even halfway through the year, and yet we have the following: the following mind-boggling attempt at a crime spree in Washington D.C., USA. Appeared to be the robbers' first and last. You see, his target was H and J Leather and Firearms, store right. They sell leather and firearms. A gun shop specializing in handguns. The shop was full of customers, armed customers. Now, to enter the shop, the robber get this had to step around a marked police patrol car, which was actually parked right at the front door. A uniformed officer was standing at the counter having coffee before work. Upon seeing the officer, the would-be robber announced, " It's a holdup," and he fired a few wild shots from a .22 target pistol. Very bad idea. The officer and a clerk promptly returned fire. The police officer fired with a 9 millimeter Glock 17. The clerk, that's my preference, by the way. The clerk with a .50 caliber Desert Eagle, assisted by several customers who also drew their guns, several of whom also fired. The robber was pronounced dead at the scene by paramedics. Crime scene investigators located 47 expended cartridges in the shop. The guy, you know, they did a Bonnie and Clyde on him, Clyde, I guess. The subsequent autopsy revealed 23 gunshot wounds. Ballistics identified seven rounds, or rounds rather, from seven different weapons. No one else was apparently hurt in the exchange, which in itself is amazing when you think about it. Here we are at the beginning of March, and we already may have the 2005 winner of the Darwin Award. This guy's going to be hard to beat. I mean, think about it. You're going into a gun store where it's full of customers, every one of them with something strapped to their hip. You have to step around a police car, cop car parked right there. The cop is standing up at the counter. You go in like an idiot, or a Darwin Award winner in this case, and announce that the store is being robbed. I mean, they're going to be picking lead out of this guy's corpse. So there, you've got a little taste of it. Let us grab quickly a call. First-time caller line. You are on the air. Hello.
 
 [00:19:29] Caller 1 (Jeffrey):  
 Hi. This is Jeffrey from Sacramento, California.
@@ -33,7 +33,7 @@ Hey, Jeff, just fine.
 My question for you is: Were you at all disposed to watch the Discovery Channel today because they had a whole series of shows about things that have been discussed on Coast to Coast? Number one being they had a show called Supervolcano.
 
 [00:19:52] Art Bell:  
-Oh, I've already
+Oh, I've already -
 
 [00:19:53] Caller 1 (Jeffrey):  
 Yellowstone.
@@ -51,10 +51,10 @@ Yes, I've seen all of that. I am a Discovery Channel devotee, and I hope you are
 To actively be part of this ride, you're going to have to call us, and to call us, you're going to have to make note of the numbers. And I would like you to note that they're a little bit different on the weekend. So listen carefully and write down the one that's relevant for you.
 
 [00:23:15] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:57] Art Bell:  
-It is good morning, everybody. Coming up at the top of the hour, Doctor Tess Gerritsen, Queen of the Weird. I guarantee. At any rate, it's going to be quite a night, and don't forget tomorrow night, George Lutz and the Real Story, the Real Amityville Horror. Top of the darkness to you. This half hour belongs to all of you. First time caller line, you are on the air. Hello.
+It is good morning, everybody. Coming up at the top of the hour, Doctor Tess Gerritsen, Queen of the Weird. I guarantee. At any rate, it's going to be quite a night, and don't forget tomorrow night, George Lutz and the Real Story, the Real Amityville Horror. Top of the darkness to you. This half hour belongs to all of you. First-time caller line, you are on the air. Hello.
 
 [00:24:39] Caller 2 (Jim):  
 Hi, this is Jim calling from Las Vegas.
@@ -117,7 +117,7 @@ You have a great evening, sir.
 And if they take the National Weather Service away, I'll be lost. What about you?
 
 [00:27:19] Caller 3:  
-The same here. If you're traveling, but I'm just say he said if you live locally, you learn your area. He says
+The same here. If you're traveling, but I'm just say he said if you live locally, you learn your area. He says -
 
 [00:27:24] Art Bell:  
 Yeah.
@@ -141,7 +141,7 @@ I spoke with you a few weeks ago when the GIS was on and was referred to someone
 Yes.
 
 [00:28:16] Caller 4:  
-Oh. Is slow getting back to me, but in the meantime, I've located what's called the Spiricom manual, and I was wondering. It's not like really A to Z schematics, and was wondering if you could repost the schematics that you had found. Not just don't know if it's the same thing that you have.
+Who is slow getting back to me, but in the meantime, I've located what's called the Spiricom manual, and I was wondering. It's not like really A to Z schematics, and was wondering if you could repost the schematics that you had found. Not just don't know if it's the same thing that you have.
 
 [00:28:36] Art Bell:  
 Well, I did have schematic diagrams, block diagrams, and schematics for the equipment that was used, and I'll see about reposting it for you. So you actually know somebody that is going to take it on?
@@ -156,7 +156,7 @@ Yes.
 Didn't want to bother them. I want to let them die, but you know, I'm realizing these guys are really ready to go, and there's one guy left, and hoping he'll get back to us.
 
 [00:29:32] Art Bell:  
-Well, I'm hoping that the work we did on this broadcast, thank you very much, the playing of the Spiricom tapes, and then the posting of that information, that I will try and get back up for you, will reinvigorate this study. And what it was, you may not have heard it. On Halloween, I played a pretty long track. It might have been 40 minutes or more of some of the work done by George Meek in a live, real-time communication with the dead. This was not a hoax. This was not baloney. This was a scientist, actually a group that produced electronics that produced a series of signals, different audio pitches that were then able to be modulated by somebody on the other side. So instead of EVP, sort of haphazardly interesting as it is, picking up whatever's said, this allowed actual live two-way communications with the departed. We had examples on the air, and if you were listening carefully, that absolutely set the hair on the back of your neck standing straight up. Believe me. First time caller line, you're on the air. Hello.
+Well, I'm hoping that the work we did on this broadcast, thank you very much, the playing of the Spiricom tapes, and then the posting of that information, that I will try and get back up for you, will reinvigorate this study. And what it was, you may not have heard it. On Halloween, I played a pretty long track. It might have been 40 minutes or more of some of the work done by George Meek in a live, real-time communication with the dead. This was not a hoax. This was not baloney. This was a scientist, actually a group that produced electronics that produced a series of signals, different audio pitches that were then able to be modulated by somebody on the other side. So instead of EVP, sort of haphazardly interesting as it is, picking up whatever's said, this allowed actual live two-way communications with the departed. We had examples on the air, and if you were listening carefully, that absolutely set the hair on the back of your neck standing straight up. Believe me. First-time caller line, you're on the air. Hello.
 
 [00:30:51] Caller 5 (Chuck):  
 Hey, Art. This is Chuck from Lexington, Kentucky.
@@ -186,7 +186,7 @@ Hello.
 You know, Jerry Ford did one really good thing when he was president.
 
 [00:32:29] Art Bell:  
-With only one.
+With only one?
 
 [00:32:31] Caller 6:  
 Yeah, yeah, that I can recall besides falling down, making me laugh.
@@ -312,7 +312,7 @@ I do, sir.
 That got contracted out, and as a matter of fact, one guy who was five days to retirement lost his job.
 
 [00:37:07] Art Bell:  
-Oh, brother! All right, thank you very much, and good luck from the National Weather Service. I, it would be a crying shame. It's one of the better uses in my mind for our tax dollar to have a reliable government forecast, one that's there every day, along with the little extras they give you, like the local radar and the comments from you know the forecast discussion, all the rest of it, to lose that would be serious. First time caller line, you're on the air. Hello.
+Oh, brother! All right, thank you very much, and good luck from the National Weather Service. I, it would be a crying shame. It's one of the better uses in my mind for our tax dollar to have a reliable government forecast, one that's there every day, along with the little extras they give you, like the local radar and the comments from you know the forecast discussion, all the rest of it, to lose that would be serious. First-time caller line, you're on the air. Hello.
 
 [00:37:40] Caller 8:  
 Hi, Art.
@@ -498,7 +498,7 @@ Well, I it's not been.
 My God, sir! What if somebody had turned it into a love nest or something?
 
 [00:41:18] Caller 9 (David):  
-Yeah, that's definitely. If you believe the writing on the wall literally,
+Yeah, that's definitely. If you believe the writing on the wall literally.
 
 [00:41:22] Art Bell:  
 Well, there you are.
@@ -516,7 +516,7 @@ Question is simply with what's going on, you know, in present days with terroris
 Well, all right. Let me say this: I think that yesterday's bomb shelter, designed to withstand not, of course, not a direct nuclear strike, but something fairly regional, that that bomb shelter could reasonably be converted into some sort of biological shelter now, and would be more effective as such. Which is another way of telling you that I think the attack upon us will come, and when it comes, it will be biological in nature, not nuclear. As a matter of fact, that's something we're going to talk about with our guest coming up shortly. She's Doctor Tess Gerritsen, and I'm telling you right now, if you've never heard Tess, you're in for a real treat. There's nobody like Tess Gerritsen on the planet, really. She's a doctor, but it's a big but. But she's into the weird, the strange, the unusual. She's written any number of books. It comes to her. In fact, as you listen to the interview, you will understand clearly and quickly how she's able to write these kinds of books.
 
 [00:44:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
 It is, and you're in for a real treat. Tess Gerritsen, Doctor Tess Gerritsen, took a very unusual route to a writing career. Her lifelong interest has always been science, especially the creepy and weird aspects. As a child, she would dissect snakes, collect buckets full of lizards to study and stuff. It's no wonder then her college studies focused on biology and physical anthropology, which in turn led her to study medicine. A Phi Beta Kappa graduate of Stanford University, she earned her B.A. in anthropology and went on to receive her M.D. from the University of California, San Francisco. She completed her internal medicine residency in Honolulu, Hawaii, where she worked as a physician. Tess is the author of eight bestsellers, and in her free time, she continues to compile a weird biological facts file viewable on her webpage, which, by the way, is `www.tessgerritsen.com`. T-E-S-S-G-E-R-R-I-T-S-E-N dot com. We've got a link up for your for the ease of your clicking through. Now, when I got on the phone with her just before the program, I said we're going to have fun because I knew we were, and she said we'll just talk about creepy medical stuff. I wonder what when she was a doctor, practicing physician, I wonder what kind of bedside manner she had. I don't know. I picture her as a kind of physician that you know, you'd come up with a, you'd come in with a little slash or a cut, you know, required three or four stitches, and she'd give you a lecture on the horrors of flesh-eating bacteria, or something. Well, Tess Gerritsen in a moment.
@@ -785,7 +785,7 @@ Oh, you think so?
 Yeah, part of it was to make sure the person was really dead. You wanted to be sure. I mean, you was supposed to sit there from the time they died to the time they were buried, and that was probably the origin of the wake.
 
 [01:00:04] Art Bell:  
-Oh, I wonder if ever at a wake
+Oh, I wonder if ever at a wake -
 
 [01:00:11] Tess Gerritsen:  
 They wake up.
@@ -803,7 +803,7 @@ Oh, you're kidding!
 They have a nursing home, and they whenever somebody is declared dead, they're brought to the local morgue. And in three times that she could remember, the person woke up, and so their local morgue has been known as the home of rejuvenation.
 
 [01:00:48] Art Bell:  
-Rejuvenation,
+Rejuvenation.
 
 [01:00:50] Tess Gerritsen:  
 Yes.
@@ -854,7 +854,7 @@ So there have been a couple. There I can think there was one anesthesiologist wh
 Yeah, good. At least to jail. All right, Tess. Doctor Tess Gerritsen is my guest. She specializes in the strange, kind of like this song, which I don't mind repeating because I so love it from Dead Like Me, which is dead. What I'd really like to do here is to take a moment, which I've been meaning to do, to talk about this television program. This was a show that aired on. They used this music, and this was a show that aired on. Well, my beautiful wife is right there. Showtime, and it was just one of the best things you've ever seen. It was called Dead Like Me. It fits kind of right in with what we're talking about right now, and. What can I say about that show? It took the comical side of death, and I know it's hard to imagine the comical side of death, but there really was one, and it mixed it, at least in the first season, I would like to say, with the serious side of death. So it was kind of a drama slash comedy about dying and what it would be like if you died. And in the first season, they regularly followed those who had sort of passed on, and they had sort of little angels of death, known in this program as reapers, and it was just such an unusually good program. And I understand there's a little thing you can sign running around on the internet. And I hope you know a petition, and I hope you will find it and sign it, and then maybe somebody will pick up " Dead Like Me." There are rumors out there that WBE or one of those other networks may pick it up, but it's worth picking up, it's worth developing, it's worth returning to what they did in the first season because, like this program, it was so unusual and entertaining, simply one of the best shows ever put on the big or the small tube. In this case, I guess " Dead Like Me" it was called. If you see it on DVD, pick it up, check it out, and if you're in the television business, for God's sakes, pick it up. I'm Art Bell.
 
 [01:06:41] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295, the first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:23] Art Bell:  
 It is, and this is fascinating. Doug from Ames, Iowa, writes. Long ago, people would simply tie a string to the wrist of a buried person and the string to a bell above ground. A person would stay in the cemetery overnight and listen for the ringing of the bell. Thus, the terms " graveyard shift" and " saved by the bell" were born. Imagine that. Try and imagine that. What kind of bell is that? That's not enough of a bell. You need a serious bell for work like this. Something that'll clang across the entire countryside. I don't know. Even this, not really enough. I want something that's going to absolutely wake up the whole area. Tess Gerritsen, welcome back.
@@ -884,7 +884,7 @@ If you need it, yeah. Can you imagine getting a call like that?
 Nothing else would do. Yeah, yeah. Well, no, actually, no. I can't imagine getting a call like that, nor having to make one.
 
 [01:09:13] Tess Gerritsen:  
-No, no, I know, but yeah, just it's there. Just so many cases through history that you can understand why people are afraid of it. But
+No, no, I know, but yeah, just it's there. Just so many cases through history that you can understand why people are afraid of it. But -
 
 [01:09:21] Art Bell:  
 I mean, why take a chance? You could pay for six months' service at least.
@@ -905,13 +905,13 @@ Yeah, can you hear me now? All right, we're going to talk a little bit about app
 Well, you know, it all goes back. Remember Frankenstein?
 
 [01:09:52] Art Bell:  
-Oh yes, yes,
+Oh yes, yes.
 
 [01:09:53] Tess Gerritsen:  
 Wonderful book and the wonderful movie.
 
 [01:09:55] Art Bell:  
-Of course,
+Of course.
 
 [01:09:55] Tess Gerritsen:  
 She was inspired by things that were happening in her time, which was the 1800s. And at that time, the rage was something called galvanism, and galvanism was a discovery by a scientist named Luigi Galvani that you could make a frog's leg twitch if you gave it a little electric shock.
@@ -974,13 +974,13 @@ It should work, except for in the long term, you're going to get rejection.
 Well, but in the short term,
 
 [01:13:06] Tess Gerritsen:  
-In the short term,
+In the short term, yes.
 
 [01:13:07] Art Bell:  
-Yes. In the short term, even though the spinal cord was broken and the monkey couldn't move,
+In the short term, even though the spinal cord was broken and the monkey couldn't move,
 
 [01:13:12] Tess Gerritsen:  
-It's paralyzed. Yeah,
+It's paralyzed. Yeah.
 
 [01:13:13] Art Bell:  
 It's paralyzed, but in every other way, that the head on the new monkey worked.
@@ -1016,13 +1016,13 @@ Some of us might want to. I suppose if you are postulating that sometime in the 
 Exactly. Now, brain tissue. Supposing that this could be done, is there anything in brain tissue by itself that would continue to age and finally, no matter how well fed it was, it would get Alzheimer's and be gone, essentially gone? I guess. Or could it conceivably live for hundreds and hundreds of years?
 
 [01:14:34] Tess Gerritsen:  
-I don't think we know that. You know, you're not going to get. Usually, what happens with aging is that you get atherosclerotic plaques. But if you were able to bypass that by you know continually flowing
+I don't think we know that. You know, you're not going to get. Usually, what happens with aging is that you get atherosclerotic plaques. But if you were able to bypass that by you know continually flowing -
 
 [01:14:47] Art Bell:  
-Exactly
+Exactly.
 
 [01:14:48] Tess Gerritsen:  
-Blood flow, yeah, you could have that
+Blood flow, yeah, you could have that -
 
 [01:14:50] Art Bell:  
 Nothing but good blood.
@@ -1043,16 +1043,16 @@ Well, sure. I wonder if they have, and if they haven't, why haven't they? Becaus
 You could. It'd be awfully expensive, and who would get it? That's always a question.
 
 [01:15:37] Art Bell:  
-The rich people,
+The rich people.
 
 [01:15:39] Tess Gerritsen:  
 The rich, yeah, the rich people. They always get it, don't they?
 
 [01:15:41] Art Bell:  
-First,
+First.
 
 [01:15:42] Tess Gerritsen:  
-First,
+First.
 
 [01:15:43] Art Bell:  
 And then eventually Medicare would cover it. I don't know. Is there really any scientific block? Quit laughing in the other room. Is there any scientific block against doing that?
@@ -1154,10 +1154,10 @@ Not so smart, but maybe they wouldn't notice the deficits when they came back if
 Well, let's say they were dumb enough to do it. What are their odds if you take a young, healthy person and stop their heart? What are their odds of being revived, or maybe I should ask it the other way around: of not being?
 
 [01:21:38] Tess Gerritsen:  
-I don't know the statistics on that. I would think that there would probably be at least one percent who could not come back.
+I don't know the statistics on that. I would think that there would probably be at least 1% who could not come back.
 
 [01:21:45] Art Bell:  
-Only one percent?
+Only 1%?
 
 [01:21:47] Tess Gerritsen:  
 If they're a young heart, and you give well, you know, when you go into cardiac bypass, they do stop the heart there,
@@ -1169,7 +1169,7 @@ Right?
 And those are older patients, though. Those are hearts that have some trauma involved, and I don't remember what this what the percentage is that they can't restart it, but there's a significant number of older patients.
 
 [01:22:06] Art Bell:  
-But for the younger ones, it might only be one percent. Maybe they're not so crazy.
+But for the younger ones, it might only be 1%. Maybe they're not so crazy.
 
 [01:22:10] Tess Gerritsen:  
 Maybe yeah, but do you want to take that chance?
@@ -1205,19 +1205,16 @@ Well, then shouldn't workers in that area say nicer things like, not, you know, 
 Yeah we should be careful. That is one thing you've always learned in medical school is never assume that the unconscious patient cannot hear you.
 
 [01:24:22] Art Bell:  
-Oh,
+Oh.
 
 [01:24:24] Tess Gerritsen:  
-Sometimes they can
+Sometimes they can.
 
 [01:24:25] Art Bell:  
-Because sometimes they can and but at times when they're in deep anesthetic anesthesia you know really deep how can that happen? How what explains that?
+Because sometimes they can, and - but at times when they're in deep anesthetic anesthesia, you know, really deep, how can that happen? How - what explains that?
 
-[01:24:39] Tess Gerritsen:  
-With
-
-[01:24:40] Art Bell:  
-Perhaps even so deep as to have their heart stopped and to be able to explain what was said or done.
+[01:24:39] Art Bell:  
+With it perhaps even so deep as to have their heart stopped and to be able to explain what was said or done.
 
 [01:24:45] Tess Gerritsen:  
 Well, that is hard to explain. But obviously, if they can hear and remember, there's some part of their brain that is still functioning, that's still awake.
@@ -1229,7 +1226,7 @@ Huh.
 You know, you're asking questions for which there are no firm scientific answers.
 
 [01:24:58] Art Bell:  
-Of course,
+Of course.
 
 [01:24:59] Tess Gerritsen:  
 We just don't know.
@@ -1262,7 +1259,7 @@ Well, a good hallucination will do the same thing. You know, if you really, real
 All right, hold tight. We're at the top of the hour. Dr. Tess Gerritsen is my guest. I'm Art Bell.
 
 [01:28:18] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
 I wonder if there really was a way to revive the dead, to reanimate the dead. Would it be ill advised or something that people would crave? One more little taste of life. We'll be right back. Medical science can do a lot of. It can do a lot of really interesting things. For example, the recent story that aired, I don't know, a couple years ago on 60 Minutes about the lady who had the aneurysm, right? And an aneurysm is like a little filled up balloon in your brain, which was absolutely inoperable. Except they came up with a new idea. They cooled this lady down, reduced her body temperature, took all of the blood out of her body. Stopped her heart. Brain waves went flat for 40 minutes. 40 minutes. Put the blood back in her body, pre-warmed, I might add, as you would a baby bottle, and thump. Started her heart with a little thump in, and this lady came back. Well, back fully intact, and so where was where in the heck was she for 40 minutes, doctor?
@@ -1277,7 +1274,7 @@ Oh, but not being fed by any blood.
 Ah, you know that's what they do when kids are pulled out of cold water and they want to revive them.
 
 [01:30:55] Art Bell:  
-Yes,
+Yes.
 
 [01:30:56] Tess Gerritsen:  
 They give them phenobarb and they put them into a coma. It essentially puts the brain into this state of suspended animation so that it everything else can recover and then the brain is slowly brought back up again.
@@ -1331,7 +1328,7 @@ Frost.
 Frost. Yeah, making them more frost resistant, but I can't recall why they that why they did that. But it led to this sort of odd question for vegetarians: Is it safe to eat a tomato now?
 
 [01:33:12] Art Bell:  
-With a cow gene,
+With a cow gene.
 
 [01:33:13] Tess Gerritsen:  
 A cow gene, and right. I mean, are you being perfectly pure about that? But the other thing that scares me as well is the fact we have all these crops of you know genetically engineered crops that are all one. They all have the same genes.
@@ -1349,13 +1346,13 @@ Answering honestly, what do you think the oops factor is in this kind of work?
 The oops factor. Oops, it got out.
 
 [01:33:44] Art Bell:  
-Yeah,
+Yeah.
 
 [01:33:44] Tess Gerritsen:  
 It got out. It's now spreading. It's outcompeting native grasses, for instance.
 
 [01:33:50] Art Bell:  
-Right,
+Right.
 
 [01:33:51] Tess Gerritsen:  
 Right.
@@ -1451,7 +1448,7 @@ Right.
 It was part of a trial by fire, and the feeling was that if you couldn't stand the heat, that you weren't you really shouldn't be a doctor, and that has that tradition has really not left medicine. And there is a reason for it because one of the reasons that you stay overnight and watch a patient for 24 hours or whatever, however long you're on call, is that you get to see the progress of an illness. You get to see what happens, you know, to a patient who has this particular disease, and you can see it with your own eyes, and that led to people, you know, being forced to stay in hospitals for their education. What ended up happening, though, was they were finding that people were making too many mistakes. They're tired, and you know, it led to a lawsuit in New York State. Actually, of there was a resident who made a mistake on a dose of medication and killed a patient.
 
 [01:38:38] Art Bell:  
-Yeah,
+Yeah.
 
 [01:38:38] Tess Gerritsen:  
 And New York State decided to pass a law that limited residents from working more than 80 hours a week. Now you think that's outrageous, but when I was a medical resident, there were weeks when I was working 100 hours a week.
@@ -1475,7 +1472,7 @@ Yes.
 And if you're in surgery, there's a good chance they have some pretty prickly personalities. So I think that there's a reason that women, by and large, decide not to go into surgery. It tends to be more, much more of a male field.
 
 [01:39:55] Art Bell:  
-Well, it's you. You mentioned the personality surgeons, really good surgeons, especially seem to develop a very God. What's the right word for it? Godlike. I don't. Maybe you, as a doctor, could more easily explain what that personality is.
+Well, it's you. You mentioned the personality. Surgeons, really good surgeons especially, seem to develop a very God - What's the right word for it? Godlike. I don't. Maybe you, as a doctor, could more easily explain what that personality is.
 
 [01:40:18] Tess Gerritsen:  
 Yeah, they're gods. They it's because when they are in the operating room, they really are in charge, and everything they say goes. And you know what? And to in a certain to a certain extent, they do deserve that respect because of the hours they put in and the years they put in. To be a general surgeon requires five years of residency, and to require to be a neurosurgeon is eight years. So by the time they get out, they're you know they're well into their thirties. They've been working a long time and they know a lot.
@@ -1493,7 +1490,7 @@ Well, I'm sure it's exaggerated a little bit, but you might check it out sometim
 There is, and you know when you work in a situation that's sometimes tragic, you have to get learn to deal with it. And I can tell you some wild stories. For instance, when I was a medical resident in San Francisco, we had a lot of what we call, I guess you would say, they were undesirable patients. We used to call them GOMERs,
 
 [01:41:37] Art Bell:  
-GOMERs,
+GOMERs.
 
 [01:41:38] Tess Gerritsen:  
 GOMERs, which is short for " Get Out of My Emergency Room." Or trolls, you know, people you'd find sleeping under bridges, and they'd come in, and you take care of them, and you just want them to leave again. Well, we had one man who just kept coming back for an infected foot, and we didn't know what to do with him. So finally, the residents all got together and chipped in some money and said, told the man, "Look, we're going to give you an airline ticket to Los Angeles. You get to L.A., you go to the emergency room, and you check in and say, ' This my foot is infected. Please admit me.'" So the man said, "Sure." And so they got him an airline ticket, put him on the plane, sent him to L.A., and didn't hear anything from him for a long time. And then a couple of weeks later, something came from UCLA house staff, and it was a big envelope, and all it had in there was an X-ray of a hand, and the hand had its middle finger extended. So that was the response I got from the UCLA house staff.
@@ -1505,28 +1502,28 @@ He finally told them, huh?
 But there are weird stories too from medicine. I mean, I can you talk about weird things happening. I can tell you about things that make made my you know the hairs in the back of my neck stand up.
 
 [01:42:54] Art Bell:  
-By all means,
+By all means.
 
 [01:42:55] Tess Gerritsen:  
 I worked in Honolulu. I was a medical resident in Hawaii and worked in a at a hospital called Saint Francis, which was a fairly was an older hospital, and there was one wing where they just didn't you know the nurses just didn't like to walk down there, and they would tell me that it was haunted that there a patient had died. They didn't know who it was, but patients who were in that room would often wake up and say, "There's somebody in here."
 
 [01:43:20] Art Bell:  
-Oh,
+Oh.
 
 [01:43:20] Tess Gerritsen:  
 So the patients would see this ghost.
 
 [01:43:22] Art Bell:  
-Yes,
+Yes.
 
 [01:43:23] Tess Gerritsen:  
 And you know I would hear these stories a lot. Maybe it's because people in Hawaii are much more open to ideas that ghosts exist, or another case where I had a well.
 
 [01:43:34] Art Bell:  
-No, wait a minute. Before we get away from the ghost, why not? I mean, after all, ghosts are said to frequently inhabit the very area that they're last in, and there's lots of last ends in a hospital.
+No, wait a minute. Before we get away from the ghost, why not? I mean, after all, ghosts are said to frequently inhabit the very area that they're last in, and there's lots of last ins in a hospital.
 
 [01:43:49] Tess Gerritsen:  
-You would expect hospitals have a lot of ghosts, wouldn't you?
+You would expect hospitals to have a lot of ghosts, wouldn't you?
 
 [01:43:52] Art Bell:  
 You would, and so quite a few stories are told. Is this a general truth or just that one?
@@ -1541,7 +1538,7 @@ Well, why don't you doctors pay attention a little to these stories? In you know
 I do pay attention to them because I've always been interested in ghost stories. Because my mother still believes in ghosts, and I have spent my whole life looking for ghosts. I've never seen one. I've wanted to, but I've never seen one.
 
 [01:44:26] Art Bell:  
-And if you did,
+And if you did.
 
 [01:44:29] Tess Gerritsen:  
 I would be. I would. It would. You know what? It would make me rethink entirely my whole view of the world and of life in general. You're talking to the original skeptic, and even though I am so fascinated by the paranormal, I'm just always looking for proof. And I guess it's one of those things you can't find.
@@ -1604,7 +1601,7 @@ A lot. We don't know. Well, we don't know a lot about everything. I heard a quot
 Exactly. Hold it right there. My guest is Dr. Tess Gerritsen. In the middle of the darkness, I'm Art Bell.
 
 [01:50:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:25] Art Bell:  
 And this night, Doctor Tess Gerritsen. She is a physician and author of a lot of very strange books about the darker side of what could happen in the medical world. I guess that'd be way to put it, and definitely the dark side in some cases. Every single one of her books. You know the way you get when you like an author. Well, you just go plowing through all her books, and all her books are well worth getting. Just lining up and reading one after the other. We'll be right back. I wonder what causes a physician normally dedicated to the saving of lives and the doing no harm thing turn to the dark side.
@@ -1616,7 +1613,7 @@ My mother.
 Your mom? That's it. Blame it on mom.
 
 [01:52:35] Tess Gerritsen:  
-It's absolutely true. I grew up watching horror films. I think I told you this last time. I, my mother, is a Chinese immigrant. Didn't speak much English when I was a kid, but she did understand horror films. So she dragged me to every scary movie there was, and I was there. I was a five-year-old cowering in my theater seat, and I think I grew up, you know, sort of wondering what was under the rocks and what was behind the locked door, and that's sort of what drew me towards all these this creepy stuff. That's why I have this file of weird facts.
+It's absolutely true. I grew up watching horror films. I think I told you this last time. I, my mother, is a Chinese immigrant. She didn't speak much English when I was a kid, but she did understand horror films. So she dragged me to every scary movie there was, and I was there. I was a five-year-old cowering in my theater seat, and I think I grew up, you know, sort of wondering what was under the rocks and what was behind the locked door, and that's sort of what drew me towards all these this creepy stuff. That's why I have this file of weird facts.
 
 [01:53:07] Art Bell:  
 Well, there are many people like you, of course, because the horror film industry is thriving, but not a lot of them have the medical knowledge to turn it into. I mean, every good horror really has to have some sort of almost basic, you know, premise in fact.
@@ -1790,7 +1787,7 @@ There is a theory that the resurrection of Jesus was actually a case of misdiagn
 Awfully, awfully big coincidence, though. I mean, you don't frequently, you know, predict those things.
 
 [02:01:40] Tess Gerritsen:  
-No, fairly rare. You can't predict them, but we do know that misdiagnosed death has happened again and again through history. So that that may in itself may not be a miracle. You know, I think the Bible has. If you take it as a point of philosophy, it has some very fine things to say. And certainly, if you are going to take Jesus's word, he has he was a powerful a philosopher. But taking the next, you know, the next step further, all did these miracles actually occur? Is there a designer, a supernatural designer who created mankind, who created.
+No, fairly rare. You can't predict them, but we do know that misdiagnosed death has happened again and again through history. So that may in itself may not be a miracle. You know, I think the Bible has. If you take it as a point of philosophy, it has some very fine things to say. And certainly, if you are going to take Jesus's word, he has he was a powerful a philosopher. But taking the next, you know, the next step further, all did these miracles actually occur? Is there a designer, a supernatural designer who created mankind, who created the world?
 
 [02:02:18] Art Bell:  
 Yeah, but the problem is that if some of it is a lie, then it all could be.
@@ -1907,7 +1904,7 @@ All right, hold it right there. Two flu viruses that meet each other take on eac
 Good morning, Doctor Tess Gerritsen is my guest. If you listen very carefully, we're about to begin taking questions for Doctor Gerritsen. So, if you've got a sort of weird medical question, you know, in the very weird category like death and the kinds of things we've been talking about, here come the numbers.
 
 [02:12:33] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:15] Art Bell:  
 To think that it might be in the end the little things that get us. I know. Don't let the little things bother you, right? You never let them bother you. Well, these little things bother you. Doctor Tess Gerritsen is my guest. She'll be right back.
@@ -1943,7 +1940,7 @@ Why is it that fast? And especially with young people.
 With young people, part of it was that part of the reason for the deaths was because the body was responding. It was actually our immune system that was killing us. You know that what happens when you get an influx of this virus is that you your immune system pours out white blood cells and various toxins to try and kill the virus. And what it ends up doing is flooding your lung your air spaces in your lungs so that you get pneumonia.
 
 [02:15:43] Art Bell:  
-Oh,
+Oh.
 
 [02:15:43] Tess Gerritsen:  
 You just can't breathe. There's no way to exchange oxygen with your bloodstream.
@@ -1976,7 +1973,7 @@ It worked.
 And if something like this got loose, doctor, what would you personally do?
 
 [02:17:33] Tess Gerritsen:  
-I personally,
+I personally?
 
 [02:17:34] Art Bell:  
 Yes.
@@ -1997,7 +1994,7 @@ How effective is Tamiflu against?
 Oh well, all I can tell you is that people who work with viruses, if they're accidentally exposed, that's what they take.
 
 [02:18:07] Art Bell:  
-That's what they
+That's what they take.
 
 [02:18:07] Tess Gerritsen:  
 That's what they take.
@@ -2069,7 +2066,7 @@ Oh yeah, oops.
 Oops.
 
 [02:22:21] Art Bell:  
-Oh my goodness! All right, a million people want to talk to you. So first time caller line, you're on the air with Dr. Tess Gerritsen. Hi.
+Oh my goodness! All right, a million people want to talk to you. So first-time caller line, you're on the air with Dr. Tess Gerritsen. Hi.
 
 [02:22:29] Caller 10:  
 Hi, Art.
@@ -2093,7 +2090,7 @@ Yes, sir.
 Very good book. I was just wondering what you, what the doctor's opinion about nanite technology and
 
 [02:22:50] Art Bell:  
-All right,
+All right.
 
 [02:22:50] Caller 10:  
 Possible.
@@ -2192,7 +2189,7 @@ I've learned the origin of perhaps six new words today. East of the Rockies, you
 Hi. I had a couple of things. One related to what we you were just talking about with the last caller on the vestigial organ situation and the junk gene stuff.
 
 [02:28:31] Art Bell:  
-Yes,
+Yes.
 
 [02:28:32] Caller 12:  
 You know, recently they've been talking about plants repairing their DNA when there's been a problem in the environment, and perhaps we're holding on to DNA that we had use for in case that cycle comes around again, and we need those to be able to adapt to that situation when it comes up.
@@ -2237,7 +2234,7 @@ Yeah. Yes, please.
 I worked for twenty odd years or so with a guy who was a LRRP team radio man in Nam. And as you may or may not know, LRRP teams get dropped would get dropped fifty, a hundred clicks up to the trail to watch what was coming down to give some warning.
 
 [02:29:49] Art Bell:  
-Yes,
+Yes.
 
 [02:29:49] Caller 12:  
 And they asked him to go out one more time. He was getting very short; was due to come home in less than a week. But they said, you know, we really got just a two day mission. Come, go ahead for it, and. They got the information they needed, and they headed for the LZ, and were letting let them you know the chopper know that they were on the way, and the guy in front of him stepped on a bouncing Betty, and dodged it, which of course is almost unheard of, but with you know with the radio on him, he couldn't dodge it. He was right behind the guy, and it just shredded him, and the guys just picked him up and started running, and they said you know they got the handset on the radio, and they're saying you know to the chopper, get in quick because everybody in the neighborhood's going to have heard that, and they're going to be looking for us. They said we're at the LZ, it's already too hot, get to the backup. They said we can't get there, we're carrying this guy, and they said you got to get to the backup because we can't get in here, and so they got to the backup LZ and was some clicks away, so it took them a lot of time to get there. The corpsman jumped out before the chopper even hit the ground, put his fingers on his throat, put his fingers on his wrist, said he's dead, grabbed his tags, and realized he was looking down the barrels of seven M16s, and they were saying he's going, he's not staying. He said we're overloaded already, you're going to kill us. They said then you can stay, and they put him on the chopper, and of course corpsman came with him. But during the entire 45 minutes or an hour of flight, they never found one sign of life. They got him to the MASH unit, triage doc looked at him and said dead, and again looking at seven barrels of M16s, they said doc, we're not expecting
@@ -2261,7 +2258,7 @@ But the point is, he was alive.
 He came back.
 
 [02:32:03] Art Bell:  
-He came. Oh my God!
+He came out. Oh my God!
 
 [02:32:04] Caller 12:  
 Amazing guy.
@@ -2273,10 +2270,10 @@ Amazing story. Thank you very much, and Doctor, hold tough. Doctor Tess Gerritse
 Who loves you, pretty baby? Well, we do, and we're here to help you through the night. No question about it. If you'd like to provide a little bit of input, here's how you do it:
 
 [02:34:15] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:58] Art Bell:  
-Doctor Tess Gerritsen is my honored guest at the moment. She's a little strange. In fact, we'll ask more about that. And indeed, she is strange and likes to write about strange things. But my God, they're entertaining books. If you have a question for her, here we Doctor. I wonder what the title of your next book is. Has it been titled yet?
+Doctor Tess Gerritsen is my honored guest at the moment. She's a little strange. In fact, we'll ask more about that. And indeed, she is strange and likes to write about strange things. But my God, they're entertaining books. If you have a question for her, here we are. Doctor, I wonder what the title of your next book is. Has it been titled yet?
 
 [02:35:34] Tess Gerritsen:  
 Yes, it's called "Vanish."
@@ -2306,7 +2303,7 @@ I couldn't believe it either because clean as it might be, if it got the tumor, 
 Well, it depends what kind of tumor it is. If it's something simple as a meningioma, maybe he did manage to get it all out. You know, and then it wouldn't necessarily regrow. So it's one of those. I would have a hard time believing that, but maybe he saved himself a trip to the neurosurgeon.
 
 [02:37:20] Art Bell:  
-All right, first time caller line, you're on the air with Dr. Tess Gerritsen. Good morning.
+All right, first-time caller line, you're on the air with Dr. Tess Gerritsen. Good morning.
 
 [02:37:27] Caller 13 (Terry):  
 Yes, hello. Hi, my name's Terry, and I'm calling from Atlanta, and I was born with multiple heart conditions, and I've gone to that light and come back. In 1983, they did reconstructive heart surgery, where they used to freeze your body and put you on a heart lung machine.
@@ -2333,7 +2330,7 @@ No, they're not. They're not unusual. And you say that you did not know she had 
 That's right. That's right.
 
 [02:38:40] Tess Gerritsen:  
-You know, is it possible that you did hear about it sometime after that, and that that you incorporated that?
+You know, is it possible that you did hear about it sometime after that, and that you incorporated that?
 
 [02:38:49] Art Bell:  
 You know, she's not here now, but I guess it's possible. But and people do apply their own belief systems and prejudices to these sort of stories. I guess one person might see Jesus, another person might see Buddha. Right.
@@ -2387,10 +2384,10 @@ Which brings us to that great unknown power. If doctors really admitted it, how 
 Oh, a great deal.
 
 [02:40:52] Art Bell:  
-A great, very great deal.
+A great deal.
 
 [02:40:53] Tess Gerritsen:  
-You know, what I'm looking back at the history of medicine, I'm sort of appalled by how much harm doctors have done through the ages. We didn't really know what we were doing for most of medicine. For instance, bleeding. Where did that come from? I mean, very few patients were ever cured by bleeding, and yet that that heritage is still with us. There's a British medical journal called Lancet, and that the title of Lancet derives from the old tool that they used to open up veins.
+A very great deal. You know what, I'm looking back at the history of medicine, I'm sort of appalled by how much harm doctors have done through the ages. We didn't really know what we were doing for most of medicine. For instance, bleeding. Where did that come from? I mean, very few patients were ever cured by bleeding, and yet that that heritage is still with us. There's a British medical journal called Lancet, and that the title of Lancet derives from the old tool that they used to open up veins.
 
 [02:41:22] Art Bell:  
 To bleed people.
@@ -2417,7 +2414,7 @@ So that little sugar pill really really does work. Actually, it works so well th
 Placebos actually work pretty well. I think I've seen a statistic that 30 percent of the time placebos seem to work.
 
 [02:42:56] Art Bell:  
-Well, then why not? Here's an idea for somebody to make a million dollars. Why not actually produce or do they and a real placebo that you could go to the pharmacy and a doctor could fill out prescription form for send you to the pharmacy. You get your placebo. You go home and get cured.
+Well, then why not? Here's an idea for somebody to make $1 million. Why not actually produce or do they and a real placebo that you could go to the pharmacy and a doctor could fill out prescription form for send you to the pharmacy. You get your placebo. You go home and get cured.
 
 [02:43:12] Tess Gerritsen:  
 Because the FDA decrees that a drug must be not only safe but effective.
@@ -2480,7 +2477,7 @@ I'm sorry. My grandfather was ill. I got a call, and my dad told me my grandfath
 And so they took him to the hospital.
 
 [02:44:52] Caller 15:  
-That's right,
+That's right.
 
 [02:44:53] Art Bell:  
 And you got called.
@@ -2552,7 +2549,7 @@ Yes, theoretically it would change. We don't. Yeah, it would.
 Okay, I was just wondering. Thank you.
 
 [02:47:11] Art Bell:  
-All right, you're very welcome. Take care. First time caller line, your turn with Dr. Gerritsen. Good morning.
+All right, you're very welcome. Take care. First-time caller line, your turn with Dr. Gerritsen. Good morning.
 
 [02:47:16] Caller 17:  
 Good morning.
@@ -2579,7 +2576,7 @@ Yes.
 As an agnostic, and you ask yourself that, don't you have any fear of what if you're wrong?
 
 [02:48:01] Tess Gerritsen:  
-I ask that question all myself all the time, and that's why I consider myself an agnostic and not an atheist. I think I'm an open-minded person, and I'm waiting. I'm waiting to find out the consequences if I'm wrong. I guess you have to believe in hell to worry about the consequences at that.
+I ask that question all myself all the time, and that's why I consider myself an agnostic and not an atheist. I think I'm an open-minded person, and I'm waiting. I'm waiting to find out the consequences if I'm wrong. I guess you have to believe in hell to worry about the consequences at that stage.
 
 [02:48:18] Art Bell:  
 That's a good point. You'd have to worry about hell, or, but you do have an open mind. So if there is something on the other side, suddenly, and awareness and consciousness continues.
@@ -2606,13 +2603,13 @@ Wildcard line, you're on the air with Dr. Tess Gerritsen. Good morning.
 Hi, yes, hello, Art.
 
 [02:50:36] Art Bell:  
-Hi,
+Hi.
 
 [02:50:36] Caller 18 (Keith):  
 This is Keith in Hamilton, Ontario.
 
 [02:50:38] Art Bell:  
-Yes,
+Yes.
 
 [02:50:39] Caller 18 (Keith):  
 I have a really weird question about useless body parts.
@@ -2624,10 +2621,10 @@ Okay.
 If you place your hand down on a table, fingernails up, you could lift each finger upwards except for the ring finger. Why is that a useless finger?
 
 [02:50:53] Tess Gerritsen:  
-I could lift up my ring.
+I could lift up my ring finger.
 
 [02:50:54] Art Bell:  
-So can I. I was about to just say, where are you coming from? What kind of weirdo are you, guy, that you can't lift your ring finger; mine goes up and down just fine.
+So can I. I was about to just say, where are you coming from? What kind of weirdo are you, guy, that you can't lift your ring finger? Mine goes up and down just fine.
 
 [02:51:02] Caller 18 (Keith):  
 Not as high as all the other four.
@@ -2660,7 +2657,7 @@ Oh, the ring's too heavy.
 Thanks for the call, East of the Rockies. You're on the air with Dr. Gerritsen. Hello.
 
 [02:51:43] Caller 19:  
-About the appendix. In primitive people, they used to eat a lot of fruit, a lot more like seeds-the seeds from the. Because they ate so much, you know, like fruit, that the appendix was, for some reason, I don't know, it filtered out the seeds or something. I read this, and in
+About the appendix. In primitive people, they used to eat a lot of fruit, a lot more like seeds-the seeds from the. Because they ate so much, you know, like fruit, that the appendix was, for some reason, I don't know, it filtered out the seeds or something. I read this, and in -
 
 [02:52:06] Art Bell:  
 Somebody's guess, no doubt.
@@ -2684,7 +2681,7 @@ Well, I actually left medicine because I had two young kids and I just could not
 Well, listen, as always, I want to thank you for being here. It's always the hours just rush right by, and I hope everybody out there will rush right in and buy Gravity and then all your other books. I've read them all now.
 
 [02:53:39] Tess Gerritsen:  
-Thank you very much, Art. It's always been fun,
+Thank you very much, Art. It's always been fun.
 
 [02:53:41] Art Bell:  
 And I'm looking forward to your next, which again is due out when?
