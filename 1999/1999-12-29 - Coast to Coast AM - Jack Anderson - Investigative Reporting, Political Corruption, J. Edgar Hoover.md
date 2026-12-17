@@ -1251,10 +1251,10 @@ I had one come right over my head, Jack. So that
 How did you know that it was what you believe it was to be? How was this? Just did you get a good look?
 
 [01:54:25] Art Bell:  
-I got a real good look. It was about 150 feet above my head. It was a triangle. It was moving. Prob. It wasn't flying. It was floating, and I could have thrown a rock at the damn thing. It was gigantic, maybe 150 feet from one point of the triangle to the other. My wife was with me. It came over us without sound. I could hear cricket a quarter mile away, as it came over my head, and we stood and watched it for five minutes go across the valley. So, well,
+I got a real good look. It was about 150 feet above my head. It was a triangle. It was moving. Prob. It wasn't flying. It was floating, and I could have thrown a rock at the damn thing. It was gigantic, maybe 150 feet from one point of the triangle to the other. My wife was with me. It came over us without sound. I could hear cricket a quarter mile away, as it came over my head, and we stood and watched it for five minutes go across the valley. So,
 
 [01:54:53] Jack Anderson:  
-You know what I think.
+Well, do you know what I think?
 
 [01:54:54] Art Bell:  
 When you've seen something like that, what do you think? Well, you know.
