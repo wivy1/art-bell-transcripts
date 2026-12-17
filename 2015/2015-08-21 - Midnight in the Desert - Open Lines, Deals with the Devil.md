@@ -742,7 +742,7 @@ Currently category three, but nothing to be concerned about. It's going to run i
 Yes, well, that would be a great outcome for everybody. I just I had a question, Art. I wanted to know if you were going to have possibly Michio Kaku on in the future. One of my favorite guests you've ever had.
 
 [00:39:57] Art Bell:  
-Oh yes, yes, we have a great lineup of guests coming. But you know, I really can't talk about the guest coming because of reasons that I'm sure you understand.
+Oh yes, yes, we have a great lineup of guests coming. But you know, I really can't talk about the guests coming because of reasons that I'm sure you understand.
 
 [00:40:12] Caller 9 (Matt):  
 Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or you have plans to maybe
@@ -2108,7 +2108,13 @@ I've done things before that were immoral. Could I please have your regular phon
 Yes, you may, but you're always going to have to worry about the fact that you did call this line. So subconsciously, I mean, you haven't made a deal, have you?
 
 [01:29:45] Caller 25:  
-Well, by the time I got where there was a pen, I didn't hear the first number because the second number drowned it out, and I couldn't. I don't have a two track mind. I tried to get to the pen.
+Well, by the time I got where there was a pen, I didn't hear the first number because the second number drowned it out.
+
+[01:29:52] Art Bell:  
+All right, all right.
+
+[01:29:53] Caller 25:  
+I don't have a two-track mind. I tried to get to the pen.
 
 [01:29:56] Art Bell:  
 Okay, I'm going to give you. I'm going to give you the number. You ready?
@@ -2330,7 +2336,7 @@ You're a visionary.
 No, no, I'm not a visionary. I'm not a.
 
 [01:37:06] Caller 27 (Phil):  
-Yeah, you are, my friend. It's so interesting that people mention Union Plaza and also Parasite Radio because I listen to the nineties and I remember seeing.
+Yeah, you are, my friend. It's so interesting that people mention Union Plaza and also Parasite Radio because I listened to you from the '90s and I remember seeing.
 
 [01:37:18] Art Bell:  
 Wait, hold on, hold on, hold on, hold on. That's awful. It's not called Parasite Radio. It's called and it's not radio. It's video. It's Periscope.
@@ -2366,7 +2372,7 @@ The right side. And what happened there?
 Well, what happened there is we joined as what is called. We found something called a small webcaster model, which allows us at least-I mean, the music is very expensive. But in my case, I just wouldn't do the show without the music. I just wouldn't do it. So we found a way to do it, and it's called the small Webcaster model. And there you have it.
 
 [01:38:31] Caller 27 (Phil):  
-Cool. Well, I'm a time traveler now to help you support that because all my days between Phoenix and California when I moved out there, and also listen to you from Union Plaza, AM DXing. It's been a pleasure. I'll leave with one last comment: the day, the show that you had with the Flat World Jon.
+Cool. Well, I'm a time traveler now to help you support that because all my days between Phoenix and California when I moved out there, and also listened to you from Union Plaza, AM DXing. It's been a pleasure. I'll leave with one last comment: the day, the show that you had with the Flat World Jon.
 
 [01:38:49] Art Bell:  
 Oh yes,
@@ -2600,7 +2606,7 @@ This is the coolest thing in the world. This is so cool, Art.
 You're right. It is cool. It is. It's an amazing world we live in now,
 
 [01:46:41] Caller 30 (Michelle):  
-Isn't it just? And I love your studio there. I remember pictures of your old studio, and it looked so huge, and you know everything everywhere, and so many machines and everything. And this is just so seems so simple and easy to use.
+Isn't it just? And I love your studio there. I remember pictures of your old studio, and it looks so huge, and you know everything everywhere, and so many machines and everything. And this is just so seems so simple and easy to use.
 
 [01:46:53] Art Bell:  
 It is. There are like parts of it that you can't see. I would have to point the camera around, but there are racks of equipment and stuff like that. So I wondered.
@@ -2660,7 +2666,7 @@ So, when I was a kid, my dad used to go and he'd have to make deliveries real la
 Right,
 
 [01:48:01] Caller 30 (Michelle):  
-He'd have to go to Livermore real late at night. So he'd put me in his truck, and off we'd go at you know, one, two in the morning. And I would sit there in the truck and wait while he was talking over the plans and everything. And he'd be listening to you, and I mean, I'm maybe you know eleven, twelve, that kind of range, listening to you talking about aliens, and you used to scare the crap out of me. But I loved it, and now you know, listening to you again, and then going back and listening to those old shows.
+He'd have to go deliver them real late at night. So he'd put me in his truck, and off we'd go at you know, one, two in the morning. And I would sit there in the truck and wait while he was talking over the plans and everything. And he'd be listening to you, and I mean, I'm maybe you know eleven, twelve, that kind of range, listening to you talking about aliens, and you used to scare the crap out of me. But I loved it, and now you know, listening to you again, and then going back and listening to those old shows.
 
 [01:48:36] Art Bell:  
 Not much has changed.
