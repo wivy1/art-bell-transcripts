@@ -916,7 +916,7 @@ Can you name which wire service that is?
 [00:58:54] David John Oates:  
 Gee whiz, I don't know offhand. I know my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have agreed to carry the story.
 
-[00:59:24] Unknown Speaker 1:  
+[00:59:24] David John Oates:  
 Maybe
 
 [00:59:25] David John Oates:  
