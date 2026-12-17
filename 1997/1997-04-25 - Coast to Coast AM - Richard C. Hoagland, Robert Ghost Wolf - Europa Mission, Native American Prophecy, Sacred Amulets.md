@@ -2182,7 +2182,7 @@ Right.
 [04:20:47] Caller 19 (Tom):  
 Art whacked out. Leave them caps alone. Got that?
 
-[04:20:53] Unknown Speaker 3:  
+[04:20:53] Art Bell:  
 Yeah.
 
 [04:20:54] Caller 19 (Tom):  
