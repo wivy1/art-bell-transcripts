@@ -44,25 +44,25 @@ Oh, thank you.
 To be doing this is, I mean, for most people, it's outrageous, Susan. How come? Why?
 
 [00:03:20] Susan Meckley:  
-Ah, it's just been a lifelong dream to do this, and the waves out there. The only thing, and I remember, I kept thinking, there's a poem or something that says, "The ocean so big and my boat is so small." Good God, that's true, because some of those swells. I mean, I knew I was going to die.
+Ah, it's just been a lifelong dream to do this, and the waves out there. The only thing, and I remember, I kept thinking, there's a poem or something that says, "The ocean so big and my boat is so small." Good God, that's true, because some of those swells - I mean, I knew I was going to die.
 
 [00:03:41] Art Bell:  
-Oh, you know, that's something I was wondering about too. Before you'd embark on a mission like this to take a small sailboat from Mexico to Hawaii and then further on, we'll talk about that here in a bit. You'd almost have to, I think, make peace with your maker and say, you know, something I'm going to do, and you know, if the odds stack up against me and I don't make it, then hey- Did you do something like that?
+Oh, you know, that's something I was wondering about too. Before you'd embark on a mission like this to take a small sailboat from Mexico to Hawaii and then further on, we'll talk about that here in a bit. You'd almost have to, I think, make peace with your maker and say, you know, something I'm going to do, and you know, if the odds stack up against me and I don't make it, then hey - did you do something like that?
 
 [00:04:08] Susan Meckley:  
-That's exactly right. Because I've done more in my life than most people ever think of doing. I'm living my dream, and I figure if I go now, well, I go. I'm not going to do anything to hasten it, but I'm going to go. And then each day I would thank the Lord for, "Hey, you got me through safely
+That's exactly right. Because I've done more in my life than most people ever think of doing. I'm living my dream, and I figure if I go now, well, I go. I'm not going to do anything to hasten it, but I'm going to go. And then each day I would thank the Lord for, "Hey, you got me through safely -
 
 [00:04:30] Art Bell:  
-Another-
+Another -
 
 [00:04:30] Susan Meckley:  
-Last twenty four. Can I please have another 24 hours?"
+last 24 hours. Can I please have another 24 hours?"
 
 [00:04:34] Art Bell:  
-Well, it varied in conditions. I'm sure from absolutely beautiful with nice lazy afternoons in the sun, to probably the worst was what?
+Well, it varied in conditions, I'm sure, from absolutely beautiful with nice lazy afternoons in the sun, to probably the worst was what?
 
 [00:04:46] Susan Meckley:  
-The worst was about 25- or 30-foot seas, 30-knot winds, surfing down, breaking, pitch black out there. You can't see where you're going or what's coming, and I just you just hold on, and you hope for the best. But out there in the middle, I a number of times I thought it is such a shame that so few people get to see what the mid-ocean is like in the trade winds. It is so gorgeous during the daytime when the winds and the swells are nice
+The worst was about 25- or 30-foot seas, 30-knot winds, surfing down, breaking, pitch black out there. You can't see where you're going or what's coming, and I just you just hold on, and you hope for the best. But out there in the middle, I a number of times I thought it is such a shame that so few people get to see what the mid-ocean is like in the trade winds. It is so gorgeous during the daytime when the winds and the swells are nice.
 
 [00:05:19] Art Bell:  
 And scary at night, huh?
@@ -89,10 +89,10 @@ Sure.
 You know, because I try to figure about three o'clock in the morning is when you were on and when I was in Mexico.
 
 [00:06:12] Art Bell:  
-And of course, we did publicize a little bit. The you know, just before you got to Hilo, and then so what happened when you got to Hilo?
+And of course, we did publicize a little bit. The - you know, just before you got to Hilo, and then so what happened when you got to Hilo?
 
 [00:06:19] Susan Meckley:  
-Oh, I have never been anywhere in the world where there are so friendly people. I got here and there were people down on the dock. I didn't think I did anything fantastic, but oh,
+Oh, I have never been anywhere in the world where there are so friendly people. I got here and there were people down on the dock. I didn't think I did anything fantastic, but oh -
 
 [00:06:31] Art Bell:  
 I do.
@@ -182,13 +182,13 @@ Yeah, I tell them I'm doing it. I leave it on until they come abeam of me, and t
 All right. I remember when you were like, oh, maybe a little better than halfway there, Susan. I connected with you on 20 meters briefly, and I asked you how it was going and whether you'd change your mind and you were going to like continue on into the Pacific beyond Hawaii. And you said, "No, I'm miserable. This is not what I thought it was going to be." It was kind of a depressing, depressed time for you. You remember that?
 
 [00:10:30] Susan Meckley:  
-Yes, and Bob K5SAV, a man I used, I talked to daily on the radio, on 20 meters. He recognized that I was really getting depressed, and he took me off frequency, and we talked quite a bit. And he always buoyed me up and made me feel better. And then I had email also, and I would email my children, and they would email back. So
+Yes, and Bob, K5SAV, a man I used - I talked to daily on the radio, on 20 meters. He recognized that I was really getting depressed, and he took me off frequency, and we talked quite a bit. And he always buoyed me up and made me feel better. And then I had email also, and I would email my children, and they would email back. So -
 
 [00:10:53] Art Bell:  
 So it was sort of a mid depression, a midway depression kind of dealing.
 
 [00:10:59] Susan Meckley:  
-Mid-Pacific depression. Well, it's something. It's there's no way that you can prepare for this.
+Mid-Pacific depression. Well, it's something. It's - there's no way that you can prepare for this.
 
 [00:11:05] Art Bell:  
 Yeah.
@@ -224,7 +224,7 @@ That's another 2,100 miles.
 Oh my God!
 
 [00:11:47] Susan Meckley:  
-And the Marshall Islands are about five to seven degrees above the equator, so they don't have cyclones, and it's supposed to be a fantastic place. Oh, and Art, you would love mid-Pacific.
+And the Marshall Islands are about 5 to 7 degrees above the equator, so they don't have cyclones, and it's supposed to be a fantastic place. Oh, and Art, you would love mid-Pacific.
 
 [00:12:00] Art Bell:  
 Well, I love the Pacific. I lived on Okinawa for ten years.
@@ -263,16 +263,16 @@ Yikes! All right, so you're ultimately anyway, you're looking for a place to liv
 That's right. I'm looking for a place to live, and I want to look at the Marshall Islands, Apia in Western Samoa, and Palau, and if I'll hit lots of places in between, and after about three years, I'll go back to wherever it was that I really liked, or I will continue on to Phuket, Thailand, because I really love Thailand.
 
 [00:14:22] Art Bell:  
-It is a beautiful country. I've been there too,
+It is a beautiful country. I've been there too.
 
 [00:14:25] Susan Meckley:  
 And the people are fantastic.
 
 [00:14:27] Art Bell:  
-So you're-it's sort of a just sort of-I don't know-I'm leaving here and I'm not coming back, and I'm going to go find a place I like, and when I-I'll know when I find it, and that's where I'll end up.
+So you're - it's sort of a - just sort of - I don't know - I'm leaving here and I'm not coming back, and I'm going to go find a place I like, and when I - I'll know when I find it, and that's where I'll end up.
 
 [00:14:37] Susan Meckley:  
-That's it exactly. It's been a lifelong deal. I remember when I first got my license, I used to hear read about Danny Weil on the yacht Yasme.
+That's it exactly. It's been a lifelong deal. I remember when I first got my license, I used to hear - read about Danny Weil on the yacht Yasme.
 
 [00:14:48] Art Bell:  
 Yes.
@@ -341,7 +341,7 @@ Really?
 It's that small. Radio Bay. I'm in Radio Bay. There's room for maybe 15 boats here, and that's it.
 
 [00:17:13] Art Bell:  
-Wow. Had ever considered taking a shipmate, or is your?
+Wow. Had you ever considered taking a shipmate? Or is your -
 
 [00:17:21] Susan Meckley:  
 Yes, but I haven't found anyone brave enough or stupid enough to go with me.
@@ -496,7 +496,7 @@ Hello, Art. Thank you for taking my call.
 Very welcome.
 
 [00:27:37] Caller 3 (Brooke):  
-This is- I'm calling from Newport, Rhode Island.
+This is Brooke. I'm calling from Newport, Rhode Island.
 
 [00:27:40] Art Bell:  
 And what was your name? I'm sorry, your name again. You're on a distorted cell phone.
@@ -529,7 +529,7 @@ Oh, he was a caller.
 Yeah, and Ed Dames was on the show, and Ed Dames was very impressed with him, and I certainly was also.
 
 [00:28:54] Art Bell:  
-I don't know if I suppose if he wants to contact me, I'd be willing to look at it. That's different. I thought you. I'm sorry. I thought you were referring to a scheduled guest, and I didn't recall anybody by that name. Incidentally, Thursday, I sent. I received the you know the video up on the website. My God, this is an incredible video of lights in Phoenix. These are not just, this is not just a light in Phoenix. I don't know whether you've been to the `coasttocoastam.com` website yet, but oh my God, July 5th, or rather June 5th, July 5th isn't here yet. In Phoenix, Arizona, this incredible sight, fully captured on video of an object, then surrounded by smaller objects in a complete circle. It's just an astounding video. I mean, absolutely astounding. And I sent it. I think it was on Thursday. I knew I couldn't wait for the weekend, and so thankfully it's up there. But my God, this is an incredible video. And you know, I'm getting emails like, "Art, can it be verified? Can the footage be verified?" Peter Davenport, somebody, something. This would appear to be. I mean, it's far beyond the normal kind of fuzzy UFO photograph. These lights appear to take obviously coordinated, intelligent action. I don't think anybody can dispute that. How you verify the authenticity of something like this? I have no idea. But it seems to me, it bears absolute further investigation. West of the Rockies, you're on the air. Hi.
+I don't know if - I suppose if he wants to contact me, I'd be willing to look at it. That's different. I thought you. I'm sorry. I thought you were referring to a scheduled guest, and I didn't recall anybody by that name. Incidentally, Thursday, I sent. I received the you know the video up on the website. My God, this is an incredible video of lights in Phoenix. These are not just, this is not just a light in Phoenix. I don't know whether you've been to the `coasttocoastam.com` website yet, but oh my God, July 5th, or rather June 5th, July 5th isn't here yet. In Phoenix, Arizona, this incredible sight, fully captured on video of an object, then surrounded by smaller objects in a complete circle. It's just an astounding video. I mean, absolutely astounding. And I sent it. I think it was on Thursday. I knew I couldn't wait for the weekend, and so thankfully it's up there. But my God, this is an incredible video. And you know, I'm getting emails like, "Art, can it be verified? Can the footage be verified?" Peter Davenport, somebody, something. This would appear to be. I mean, it's far beyond the normal kind of fuzzy UFO photograph. These lights appear to take obviously coordinated, intelligent action. I don't think anybody can dispute that. How you verify the authenticity of something like this? I have no idea. But it seems to me, it bears absolute further investigation. West of the Rockies, you're on the air. Hi.
 
 [00:30:44] Caller 4 (Connie):  
 Hi.
@@ -556,13 +556,13 @@ Can you hear me now?
 You bet.
 
 [00:30:56] Caller 4 (Connie):  
-And in the late '90s, in I think it was time of year when we get fog around, and I was on my way to work. I was working early in the morning, like about two in the morning. I'd go to work, and my husband was up at the time, and he saw the same thing I did. Only he didn't follow me to work. But
+And in the late '90s, in I think it was time of year when we get fog around, and I was on my way to work. I was working early in the morning, like about two in the morning. I'd go to work, and my husband was up at the time, and he saw the same thing I did. Only he didn't follow me to work. But -
 
 [00:31:18] Art Bell:  
 Which was?
 
 [00:31:19] Caller 4 (Connie):  
-Well, on my way to work, I saw this thing that had. I couldn't see the actual object. All I could see was the blinking lights that was flying low, hovering low, above the trees, and it was probably maybe 10, 15 feet above the trees. And I followed it all the way to work, and on the way, it kind of hovered over the high school. Part of it was over the parking lot, and part over the high school, for about three to five minutes. I pulled over the side of the road and watched it. I also rolled my window down, hearing on your shows that normally there's no sound, which was the situation with me. There was no sound.
+Well, on my way to work, I saw this thing that had - I couldn't see the actual object. All I could see was the blinking lights that was flying low, hovering low, above the trees, and it was probably maybe 10, 15 feet above the trees. And I followed it all the way to work, and on the way, it kind of hovered over the high school. Part of it was over the parking lot, and part over the high school, for about three to five minutes. I pulled over the side of the road and watched it. I also rolled my window down, hearing on your shows that normally there's no sound, which was the situation with me. There was no sound.
 
 [00:31:59] Art Bell:  
 Right.
@@ -586,7 +586,7 @@ Huh?
 Us or them?
 
 [00:32:44] Caller 4 (Connie):  
-Them. Because the lights would it would blink. It would like it appeared that it would blink, blink off and on, and one direction, and then it appeared that it was going back the other way. So I could. I mean, it was low enough that I could see these lights, but I couldn't see the object because of the fog. It was really a weird sensation.
+Them. Because the lights would - it would blink. It would - like, it appeared that it would blink, blink off and on, and one direction, and then it appeared that it was going back the other way. So I could - I mean, it was low enough that I could see these lights, but I couldn't see the object because of the fog. It was really a weird sensation.
 
 [00:33:08] Art Bell:  
 I understand. Here's something I don't understand, and that is why UFOs have lights at all. Either a very secret experimental U.S. program, or aliens, who presumably would have technology so far beyond the need for lights that we would see, that it just it's unimaginable to me. And yet, well, of course there could be many of them up there without lights, and those would never be reported. But of those that are, they count now in the millions, millions of people have seen the kind of thing this young lady just described. It cannot be nothing; it is something, and the totality of the numbers of them represent more than just secret U.S. aircraft. You can bet your bottom dollar on that. You're on the air, Coast to Coast AM with Art Bell. Where are you, please? Hello.
@@ -667,7 +667,7 @@ Uh huh.
 So I went by and I had this hitch put on the back of the bus, which was done in C-channel, just heavy-duty C-channel steel.
 
 [00:37:43] Art Bell:  
-About thirty seconds, sir.
+About 30 seconds, sir.
 
 [00:37:45] Caller 5 (Tom):  
 Okay. So anyway, we put that organ in the trailer. Started in that trailer, started taking down Oklahoma. That trailer hitch bends on the bus before it even leaves town. No way in the world it could have bent, but it bent. Went back and got a truck that had dual tanks on it.
@@ -682,13 +682,13 @@ Put it in the trailer. Took that truck, got as far as the border of Oklahoma, an
 The organ that didn't want to leave.
 
 [00:38:15] Caller 5 (Tom):  
-No, and then we got it to Oklahoma, and they had it lined up in there, and they had hundreds of items that sold for whatever they'd bring. And after the end of that auction, we kept watching people. They'd walk up and kind of look at it, wouldn't touch it, and walk away from it. Well, when the auction was over, everything sold in that sale. Except organ did not sell. And nobody even bid a dollar on it.
+No, and then we got it to Oklahoma, and they had it lined up in there, and they had hundreds of items that sold for whatever they'd bring. And after the end of that auction, we kept watching people. They'd walk up and kind of look at it, wouldn't touch it, and walk away from it. Well, when the auction was over, everything sold in that sale, but that organ did not sell. And nobody even bid $1 on it.
 
 [00:38:34] Art Bell:  
-Our time is up. And so the what happened? Did you have to take the organ home?
+Our time is up. And so the - what happened? Did you have to take the organ home?
 
 [00:38:38] Caller 5 (Tom):  
-No, we drove off and left it. We couldn't believe that nobody even bid a dollar on that gorgeous old organ. But we had so many problems, weird things in our house.
+No, we drove off and left it. We couldn't believe that nobody even bid $1 on that gorgeous old organ. But we had so many problems, weird things in our house.
 
 [00:38:46] Art Bell:  
 Well, that's unbelievable. So have these things now stopped?
@@ -1083,7 +1083,7 @@ It was you feel very hard to describe. It's I mean you realize that your life is
 [01:15:45] Art Bell:  
 All right.
 
-[01:15:59] Slim Pickens:  
+[01:15:59] Slim Pickens (recording):  
 Well, boys, we got three engines out, we got more holes in us than a horse trader's mule. The radio's gone, and we're leaking fuel. And if we's flying any lower, why we need sleigh bells on this thing. But we got one little budge on them Ruskies. This height, why they might harpoon us, but they dang sure ain't gonna spot us on no radar screen.
 
 [01:16:18] Art Bell:  
