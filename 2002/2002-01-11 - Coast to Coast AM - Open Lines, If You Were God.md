@@ -781,10 +781,10 @@ It's burgers that made America great, sir.
 That's right.
 
 [00:49:09] Art Bell:  
-All right. I appreciate the call. Thank you.
+All right. I appreciate the call.
 
 [00:49:11] Caller 14:  
-Okay.
+Thank you. Okay, fair enough.
 
 [00:49:11] Art Bell:  
 Right, we are a warlike people. We are a testosterone-filled group of walking angry people, and all of that can be attributed to meat, that and more. But that's what made us great, by God. Oh yeah, he was the guy, right? East of the Rockies, you are on the air. Hello.
