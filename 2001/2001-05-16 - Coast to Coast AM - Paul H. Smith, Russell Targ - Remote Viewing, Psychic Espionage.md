@@ -29,7 +29,7 @@ And Russell, are you there?
 I'm happy to be with you this evening.
 
 [00:03:44] Art Bell:  
-All right. Great. You're both here. All right, gentlemen. It's hard to know where to begin, but I think we should begin probably by announcing the 2001 Remote Viewing Conference. It's coming up, and that's one of the reasons you two are here tonight. What's it going to be all? Where is it? When and what's it all about? Who would like to take that?
+All right. Great. You're both here. All right, gentlemen. It's hard to know where to begin, but I think we should begin probably by announcing the 2001 Remote Viewing Conference. It's coming up, and that's one of the reasons you two are here tonight. What's it going to be all about? Where is it, when, and what's it all about? Who would like to take that?
 
 [00:04:07] Paul H. Smith:  
 I'll take it, I guess. That saves Russell from having to remember these things so late at night. I like to tease him. The conference is going to be in Las Vegas, Nevada, on the 15th through the 17th of June. And we've got quite a lineup. We've got over 20 speakers, ranging from the legendary Edgar Mitchell and the very prestigious Dean Radin and of course Russell Targ, down to a number of other people who all have interests and some specialty in remote viewing that they'd like to address.
@@ -41,7 +41,7 @@ So it's a gathering of eagles of remote viewing.
 I guess you could say that.
 
 [00:04:47] Russell Targ:  
-We're going to be talking about what's been done in remote viewing and showing people how they can get in touch with their own psychic abilities. So this is lectures, demonstrations, an opportunity to talk about how this might possibly work.
+We're going to be talking about what's been done in remote viewing and showing people how they can get in touch with their own psychic abilities. So this is lectures, demonstrations, and an opportunity to talk about how this might possibly work.
 
 [00:05:01] Art Bell:  
 All right. A lot of Americans, first of all, have no idea what remote viewing is. A lot of Americans remember the night that Ted Koppel had this 30-minute program on remote viewing, announcing to the world the CIA had been sponsoring it for 20 years, or the U.S. government, or various arms of it, including the CIA, and that the program was ending. Ostensibly, they said, because it didn't work. Now, am I wrong about that, or was that officially what they said?
@@ -62,7 +62,7 @@ Well, pretty important distinction, though. You're saying, in fact, it did work.
 Oh, it worked very well. In fact, we had a meeting, an investigation in Congress. I got to stand in the well of the Congress personally, and have an investigation by the House Committee on Intelligence Oversight looking into some of our particularly outstanding remote viewings of Soviet weapon sites. And in front of the Congress, we were supported by our sponsors at DIA and CIA, and the Congressional Oversight Committee, concluded that we were doing something useful for the government, and in the words of the military, we should press on, which we did for another decade.
 
 [00:06:59] Art Bell:  
-All right. Would you like to either one of you describe for the neophytes out there or the new listeners what in the world is remote viewing? What actually is it?
+All right. Would you like to, either one of you, describe for the neophytes out there or the new listeners, what in the world is remote viewing? What actually is it?
 
 [00:07:14] Russell Targ:  
 Well, go ahead.
@@ -260,13 +260,13 @@ Yeah, my version isn't too much different than Russell's. But you know, it's int
 Well, you might mention that listeners can meet these remote viewers and the military people at the forthcoming remote viewing conference. Can you tell them how they could find that conference?
 
 [00:33:49] Paul H. Smith:  
-Sure. Of course, I mentioned way early on this in Las Vegas, but you can check out the website. It's listed on Art Bell's website. But I'll very briefly say what it is. It's `rvconference.org`. `rvconference.org`.
+Sure. Of course, I mentioned way early on it's in Las Vegas, but you can check out the website. It's listed on Art Bell's website. But I'll very briefly say what it is. It's `rvconference.org`. `rvconference.org`.
 
 [00:34:05] Art Bell:  
 Yes, and as you mentioned, we've got a link.
 
 [00:34:07] Paul H. Smith:  
-Yep. And if I can real quickly give the toll free number too. That's a lot of people don't have access to the web.
+Yep. And if I can real quickly give the toll free number too. That's... a lot of people don't have access to the web.
 
 [00:34:13] Art Bell:  
 Sure.
