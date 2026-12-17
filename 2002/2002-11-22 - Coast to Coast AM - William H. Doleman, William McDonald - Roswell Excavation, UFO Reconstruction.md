@@ -53,7 +53,7 @@ You're on KBIM in Roswell, right now. They're one of our affiliates.
 Oh well, great folks in Roswell. You're a very nice town. I enjoyed being there.
 
 [00:11:45] Art Bell:  
-So, but you still you haven't answered my question. I mean, just sitting and observing the program and taking in all that evidence that they presented. How did it hit you? Did, in other words, at any part through that program, or even at the end, were you going? Oh God, maybe they lied.
+So, but you still you haven't answered my question. I mean, just sitting and observing the program and taking in all that evidence that they presented. How did it hit you? Did, in other words, at any point through that program, or even at the end, were you going? Oh God, maybe they lied.
 
 [00:12:07] William H. Doleman:  
 I didn't, I wasn't bowled over, but I was already aware of the allegations of government secrecy and cover-ups, and I, A, don't know the details of the allegations, and, B, I am firmly convinced the government always doesn't always tell us the truth. That's true today as much as it probably was back then.
@@ -116,7 +116,7 @@ And been either because it was dragged into an animal burrow or into a pack rat 
 Would there have naturally, Dr. Doleman, have been a number of things like that, that even a team of GIs, you know, who usually pick up cigarette butts, are driven across the field to sort of pick up as they go. Well, there have been a number of things like you just described within, you know, probably down in the soil, one way or the other, or missed.
 
 [00:16:48] William H. Doleman:  
-You know, there's a whole slew of different things you could bring to bear on that, but the statements that you came up with would be largely speculative. Nonetheless, anybody who's dropped their mom's favorite pot or glass on a concrete floor or whatever knows that when something breaks, there are usually way more little pieces than there are big pieces, and there's actually mathematical models for how that comes out.
+You know, there's a whole slew of different things you could bring to bear on that, but the statements that you came up with would be largely speculative. Nonetheless, anybody who's dropped their mom's favorite pot or a glass on the concrete floor or whatever knows that when something breaks, there are usually way more little pieces than there are big pieces, and there's actually mathematical models for how that comes out.
 
 [00:17:14] Art Bell:  
 All the time. I'm in electronics, Doctor, and I'm working on something. And inevitably, you know, one little damn screw falls out, and it falls into the rug, or it falls immediately right at my feet. There's no way. I already know. I can't find it. I call my wife. Hon, come here. I'm looking for one of these. She'll find it, but I'll miss it every single time. So yeah. So I can imagine, like GIs crawling across a field, if that happened, as they have described, they'd miss a lot of little things, wouldn't they? Probably.
@@ -143,7 +143,7 @@ They certainly do, Doctor. Hold on, we're at the bottom of the hour already. We'
 Well, I've got the archaeologist Sci Fi hat on tonight. Fascinating man, Dr. Bill Doleman, William Doleman. He was out there doing that dig. 24 bags of things. Now a lot of people out there are going to say, "Give me a break, things." Well, I'll tell you something about analysis, because as you know, or maybe you don't know, I've got a part. I've got a little. It's called Art's Parts. Bismuth, magnesium, bismag material, really weird stuff, and analysis takes a long time, folks. The scientific method takes a long damn time. This part still exhibits unearthly qualities about it. Nobody really knows about it, and it's been tested. It's been to Carnegie in Washington. The little part that was sent to me anonymously, that many of you will remember from shows past, that's been through the mill, and it took years. In the end, it took years, and we still don't have the answers. But certainly, many strange things were discovered about this part that is affectionately known as Art's Parts. Really weird. It was tested, and it did some jumping with the high voltage and all kinds of weird things. It levitated. It did all kinds of things. I've still got these parts, and they were analyzed over a period of months, and then ultimately years. So, when you hear they've got 24 bags of things, then don't expect instant analysis. I know that's what everybody wanted, but you're not going to get that. But 24 bags of things. That's a lot of things. One thing, obviously, not at all conspicuously absent from any discussion on that program was what the things were. We didn't know there were 24 bags of things versus dirt. You know the dirt samples, but we're going to get to that, Doctor. Welcome back. You were talking about small animals, how they burrow.
 
 [00:24:02] William H. Doleman:  
-The process is known to archaeologists and biologists as bioturbation, and there's actually an awful lot of research into the degree to which bioturbation affects artifacts on the surface and in the ground, and it's a subject of great interest to archaeologists, obviously, because they want to know how much the things that they're digging up have been messed with by animals and moved around. Yeah, you know, if you basically if you could sort of do a high speed video, you know, one of those time lapse videos of the desert surface over the say for the period of 55 years we're talking about, you know, it would look like a giant dust cloud because these guys are kicking up dirt and digging it up on a regular basis, and archaeologists have actually even gone out, buried things, and then waited ten years and gone back see how much they've moved around, and they've often moved around an awful lot.
+The process is known to archaeologists and biologists as bioturbation, and there's actually an awful lot of research into the degree to which bioturbation affects artifacts on the surface and in the ground, and it's a subject of great interest to archaeologists, obviously, because they want to know how much the things that they're digging up have been messed with by animals and moved around. Yeah, you know, if you basically if you could sort of do a high speed video, you know, one of those time lapse videos of the desert surface over the say for the period of 55 years we're talking about, you know, it would look like a giant dust cloud because these guys are kicking up dirt and digging it up on a regular basis, and archaeologists have actually even gone out, buried things, and then waited ten years and gone back to see how much they've moved around, and they've often moved around an awful lot.
 
 [00:24:55] Art Bell:  
 Wow!
@@ -263,7 +263,7 @@ I was pointing to what I what just totally surprised me.
 And what was that?
 
 [00:32:04] William H. Doleman:  
-Well, we actually hadn't had a backhoe as part of the testing plan before we went out there because nobody thought the Bureau of Land Management would let us put backhoe trenches in their- but when I got out there and I was standing there with Schmitt and Carey and the Sci Fi people, and we were talking about, you know, the strategies we're going to use and everything, and I said, you know, if you really want to find that furrow, a backhoe is the answer to the question. We can put little test pits in, but we've only got eight volunteers instead of the twelve we thought we were going to have.
+Well, we actually hadn't had a backhoe as part of the testing plan before we went out there because nobody thought the Bureau of Land Management would let us put backhoe trenches in their- but when I got out there and I was standing there with Schmitt and Carey and the Sci Fi people, and we were talking about, you know, the strategies we were going to use and everything, and I said, you know, if you really want to find that furrow, a backhoe is the answer to the question. We can put little test pits in, but we've only got eight volunteers instead of the twelve we thought we were going to have.
 
 [00:32:37] Art Bell:  
 Right.
@@ -815,7 +815,7 @@ I could, I did find and photograph a few little gullies, and they were always re
 So probably not natural erosion.
 
 [01:11:33] William H. Doleman:  
-Well, they were quite possibly natural erosion. No, no, no. The point is that they were bottoms of the valleys and not on the sides of the hills.
+Well, they were quite possibly natural erosion. No, no, no. The point is that they were at the bottoms of the valleys and not on the sides of the hills.
 
 [01:11:40] Art Bell:  
 No, I'm talking about this particular one.
@@ -923,7 +923,7 @@ Yeah, the earth was dented and erosion had you know it created an instability at
 I'll be darned.
 
 [01:15:36] William H. Doleman:  
-And I've got pictures of that. And it was them that pointed out, and I said, "Oh, come on, that's not it." And then I started looking, and you could kind of see subtle differences in the grass growing there, and you could see the subtle depression and all that kind of stuff. And our mapping of it was a pretty low level mapping of it. But I saw what they pointed out to me and photographed it. And so now we had a feature that was close to at least 200 feet long.
+And I've got pictures of that. And it was them that pointed out to me, and I said, "Oh, come on, that's not it." And then I started looking at it, and you could kind of see subtle differences in the grass growing there, and you could see the subtle depression and all that kind of stuff. And our mapping of it was a pretty low level mapping of it. But I saw what they pointed out to me and photographed it. And so now we had a feature that was close to at least 200 feet long.
 
 [01:15:59] Art Bell:  
 And why not?
