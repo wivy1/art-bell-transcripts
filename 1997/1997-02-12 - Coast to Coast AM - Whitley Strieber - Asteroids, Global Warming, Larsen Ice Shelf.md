@@ -1234,7 +1234,7 @@ No, I agree with you completely. I think that it's the same thing that happens i
 All right, Whitley, hold tight. The time just flies by, and Whitley's books, *Communion*, and so many others, the latest, *The Secret School*, available in bookstores nationwide. We will continue with Whitley in a moment.
 
 [02:06:27] Art Bell:  
-Curious what it would be like if an asteroid hit the Earth? NBC will be showing you Sunday and Monday. There's a plug for them. There is a big discussion ongoing right now on the subject of asteroids, the Larsen ice shelf, and much more. In a chat room, one chat room that I visit occasionally, on AOL. If you would like to join in, here's how you do it: log on to AOL, if you can get on, and at this time of night, I assume you can. And just go to keyword, keyword, and enter Art Bell or ParaScope. Assume Art Bell will probably be easier for you, and it will immediately take you to the ParaScope area. Once there, you click on the chat room option, which is I think on the upper right hand side, and boom, you'll be in there with a whole bunch of people discussing what you're hearing on the air and a lot more. So once again, AOL, keyword Art Bell and in you go. All right, again to the world of open line talk radio. My guest is Whitley Strieber. It's an honor to have him here. He is back home between engagements. He's been on the road for I don't know how long. You probably feel like part of pavement by now, Whitley.
+Curious what it would be like if an asteroid hit the Earth? NBC will be showing you Sunday and Monday. There's a plug for them. There is a big discussion ongoing right now on the subject of asteroids, the Larsen Ice Shelf, and much more in a chat room, one chat room that I visit occasionally, on AOL. If you would like to join in, here's how you do it: log on to AOL, if you can get on, and at this time of night, I assume you can. And just go to keyword and enter Art Bell or ParaScope. I assume Art Bell will probably be easier for you, and it will immediately take you to the ParaScope area. Once there, you click on the chat room option, which is, I think, on the upper right-hand side, and boom, you'll be in there with a whole bunch of people discussing what you're hearing on the air and a lot more. So once again, AOL, keyword Art Bell and in you go. All right, again to the world of open line talk radio. My guest is Whitley Strieber. It's an honor to have him here. He is back home between engagements. He's been on the road for I don't know how long. You probably feel like part of pavement by now, Whitley.
 
 [02:07:55] Whitley Strieber:  
 I did 24 lectures in 27 days. I think it was. It was interesting.
@@ -1243,19 +1243,19 @@ I did 24 lectures in 27 days. I think it was. It was interesting.
 Yeah, I don't actually. How do you do that?
 
 [02:08:06] Whitley Strieber:  
-I don't know. I just did it, but I couldn't tell you how you do it. There were so many people out there. It was it was wonderful. I I would. Sometimes I would be traveling, you know, overnight, and it would mean that I slept very little in a in like a forty eight hour period. But sure, when I would get to the bookstore and see it filled with hundreds of people, it was. I had enough energy to go on easily. It was. It was really wonderful.
+I don't know. I just did it, but I couldn't tell you how you do it. There were so many people out there. It was wonderful. I would- sometimes I would be traveling, you know, overnight, and it would mean that I slept very little in a- in like a 48-hour period. But sure, when I would get to the bookstore and see it filled with hundreds of people, it was. I had enough energy to go on easily. It was really wonderful.
 
 [02:08:37] Art Bell:  
-That's an interesting point. There is a, a transference, of energy.
+That's an interesting point. There is a transference of energy.
 
 [02:08:42] Whitley Strieber:  
 Oh yes, definitely.
 
 [02:08:44] Art Bell:  
-And and it applies to more than just book signings. I mean, there's a sort of a thing that goes on that may be the one thing that will save us. I don't know, but there's a sort of a transference in mass understanding. Right now we have a mass understanding that something is coming, we don't know what it is. When it gets here, maybe there will be some sort of mass coming together. I hope that's true.
+And it applies to more than just book signings. I mean, there's a sort of a thing that goes on that may be the one thing that will save us. I don't know, but there's a sort of a transference in mass understanding. Right now we have a mass understanding that something is coming, we don't know what it is. When it gets here, maybe there will be some sort of mass coming together. I hope that's true.
 
 [02:09:10] Whitley Strieber:  
-Well, I hope so too. If it's not true, then you have to perhaps conclude that that mankind is a sort of mistake, and I find that very hard to believe.
+Well, I hope so too. If it's not true, then you have to perhaps conclude that mankind is a sort of mistake, and I find that very hard to believe.
 
 [02:09:24] Art Bell:  
 So do I. I don't want to believe I'm a mistake.
@@ -1273,13 +1273,13 @@ Yeah, this is [unclear: Hobner] from [unclear: Kuglak], Alaska.
 Oh, what?
 
 [02:09:36] Caller 8:  
-Wasn't Elijah abducted by a fiery chariot with fifty prophets watching him in Second Kings two eleven?
+Wasn't Elijah abducted by a fiery chariot with 50 prophets watching him in 2 Kings 2:11? What do you say?
 
 [02:09:45] Whitley Strieber:  
 Yes, I think something like that did happen.
 
 [02:09:48] Caller 8:  
-What did Christian say about that?
+What did Christians say about that?
 
 [02:09:50] Art Bell:  
 Well, what do you say about it?
@@ -1294,12 +1294,12 @@ Well, yes, we have there are any number of instances in the Bible that suggest t
 Well, Ezekiel is another perfect instance.
 
 [02:10:06] Whitley Strieber:  
-Oh yeah, yeah, yeah. Something that that happened that seemed to be a a a kind of a close encounter of some sort.
+Oh yeah, yeah, yeah. Something that happened that seemed to be a kind of a close encounter of some sort.
 
 [02:10:15] Caller 8:  
 Yeah, he was abducted.
 
-So if they're saying that it's Satanism, how come a God's prophet was abducted by a Satanist? You know, if they believe heroes are Satanists,
+So if they're saying that it's Satanism, how come God's prophet was abducted by a Satanist? You know, if they believe you're Satanists?
 
 [02:10:27] Whitley Strieber:  
 I think that the assumption is that if it happens to the other guy, it must be Satan. But if it happens to you, it has to be an angel.
@@ -1308,10 +1308,7 @@ I think that the assumption is that if it happens to the other guy, it must be S
 Yeah. Okay.
 
 [02:10:34] Caller 8:  
-And
-
-[02:10:36] Caller 8:  
-In Revelation eight, it talks about a fiery mountain coming out of the sky and hitting the earth. Now,
+And in Revelation 8, it talks about a fiery mountain coming out of the sky and hitting the earth. Now-
 
 [02:10:42] Whitley Strieber:  
 Well, it says the waters and the ocean.
@@ -1320,25 +1317,25 @@ Well, it says the waters and the ocean.
 And is that going to cause a big tidal wave? And are they not going to lift the caps off both poles?
 
 [02:10:51] Whitley Strieber:  
-Well, it would have to be pretty big. If let me put it this way: if a if a an asteroid a couple of miles across hit in the middle of, say, the Atlantic, it would create tidal waves that would inundate Kansas City, and and would certainly.
+Well, it would have to be pretty big. If- let me put it this way: if an asteroid a couple of miles across hit in the middle of, say, the Atlantic, it would create tidal waves that would inundate Kansas City, and would certainly-
 
 [02:11:13] Art Bell:  
 Did you say Kansas City?
 
 [02:11:14] Whitley Strieber:  
-I said Kansas City. It would, yeah. You would. Well, we have had on this planet situations where there were tidal waves, ten and fifteen thousand feet high. Not recently, but it has happened. The amazing thing about the Earth is the Earth is really old, and practically everything that can happen to it has happened. There has been only one thing that has been consistent about this planet since life began, and that is that life has continued despite everything.
+I said Kansas City. It would, yeah. You would. Well, we have had on this planet situations where there were tidal waves 10,000 and 15,000 feet high. Not recently, but it has happened. The amazing thing about the Earth is, the Earth is really old, and practically everything that can happen to it has happened. There has been only one thing that has been consistent about this planet since life began, and that is that life has continued despite everything.
 
 [02:11:53] Art Bell:  
 Just maybe not as we know it. Well, in other words, I firmly think life is going to continue. Whatever is coming, it'll crawl back or somehow continue.
 
 [02:12:03] Whitley Strieber:  
-But but remember, Art. Here's the way it actually happens. It doesn't crawl back. Every time a disaster occurs, the next phase of life is richer, more alive, more conscious, better than what came before. It's the opposite of what you would think.
+But remember, Art. Here's the way it actually happens. It doesn't crawl back. Every time a disaster occurs, the next phase of life is richer, more alive, more conscious, better than what came before. It's the opposite of what you would think.
 
 [02:12:24] Art Bell:  
 Right. But there are a lot of people not around to observe that difference.
 
 [02:12:28] Whitley Strieber:  
-The yes, evolution to the guys, it happens to is always a big disappointment. I mean, I'm sure that the dinosaurs still don't think very highly of it.
+Yes, evolution to the guys it happens to is always a big disappointment. I mean, I'm sure that the dinosaurs still don't think very highly of it.
 
 [02:12:38] Art Bell:  
 I'm sure they don't. East of the Rockies. You're on the air with Art Bell and Whitley Strieber. Good morning.
@@ -1350,7 +1347,7 @@ Hi. This is Bud from Owensboro, Kentucky.
 Hi, Bud.
 
 [02:12:46] Caller 9 (Bud):  
-I just have one quick question, and then I want to get off here and listen. Do you think the you guys think the repairing of the Hubble right now in any way coincides with the the coming of the comet? That's all I want to know.
+I just have one quick question, and then I want to get off here and listen. Do you think the- you guys think the repairing of the Hubble right now in any way coincides with the coming of the comet? That's all I want to know.
 
 [02:12:57] Art Bell:  
 All right. A lot of people have had that on their mind. They are doing some upgrades or repair to the Hubble, and the timing is rather interesting, Whitley. Yeah.
@@ -1358,19 +1355,19 @@ All right. A lot of people have had that on their mind. They are doing some upgr
 There haven't been a lot of pictures, recent ones, from Hubble of the comet. No comment. Of the comet, and why in the heck not?
 
 [02:13:15] Whitley Strieber:  
-Well, there's one. There's one recent picture of the comet. The reason that there were no pictures in in in January is that if if the Hubble mirrors were to touch the rim of the sun; it would vaporize the telescope.
+Well, there's one. There's one recent picture of the comet. The reason that there were no pictures in January is that if the Hubble mirrors were to touch the rim of the sun, it would vaporize the telescope.
 
 [02:13:34] Art Bell:  
-Bad,
+Bad.
 
 [02:13:35] Whitley Strieber:  
-Yeah. And there's a lot of nervousness about about aiming the Hubble too close to the to the disk of the sun for you know for good reasons. That I think the astronomical community would be very disappointed if it went up in a puff of smoke, which it would do if it took in the sunlight. The sunlight would just burn it to a crisp immediately. So I think there was a picture taken last week of the comet, a very good one, which interestingly enough has a star beside it. I suppose it is the star, as indeed they said on the on the NASA website.
+Yeah. And there's a lot of nervousness about aiming the Hubble too close to the disk of the sun for, you know, for good reasons. That I think the astronomical community would be very disappointed if it went up in a puff of smoke, which it would do if it took in the sunlight. The sunlight would just burn it to a crisp immediately. So I think there was a picture taken last week of the comet, a very good one, which interestingly enough has a star beside it. I suppose it is the star, as indeed they said on the NASA website.
 
 [02:14:12] Art Bell:  
 But it'll be interesting to see how they improve Hubble's vision or what they're doing-that really has not been explained. Do you have any idea what they're doing?
 
 [02:14:20] Whitley Strieber:  
-No, it's not clear. It's not explained. Not, not to my knowledge. It may be explained in, in, in like in the astronomy mag in astronomy magazine and places like that. I have not seen a recent issue, but it hasn't been explained in the in the general press right clearly at all.
+No, it's not clear. It's not explained. Not, not to my knowledge. It may be explained in, like in the astronomy mag- in *Astronomy* magazine and places like that. I have not seen a recent issue, but it hasn't been explained in the general press right clearly at all.
 
 [02:14:39] Art Bell:  
 All right, first time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
@@ -1388,16 +1385,16 @@ All right, this is Zeb of Minnesota. Hello, Art. Hello, Whitley.
 Hi.
 
 [02:14:56] Caller 10 (Zeb):  
-I've got a couple of points to make about a caller earlier, the the guy who had dealings with the occult.
+I've got a couple of points to make about a caller earlier, the guy who had dealings with the occult.
 
 [02:15:05] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [02:15:06] Caller 10 (Zeb):  
 I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I I had before I went to my philosophy class today in college, I had this the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
 
 [02:16:05] Art Bell:  
-Well, you know, in other words, you can view the end not as an end but as a beginning, and I think that's fair. There probably have been, in my estimation, many ends and many beginnings, not of everything, but many cycles. So I'm sure that caller is exactly right. A wild card line. You're on the air with Whitley Strieber and Art Bell. Good morning.
+Well, you know, in other words, you can view the end not as an end but as a beginning, and I think that's fair. There probably have been, in my estimation, many ends and many beginnings, not of everything, but many cycles. So I'm sure that caller is exactly right. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Good morning.
 
 [02:16:27] Caller 11 (Paul):  
 Good morning, Art. It's Paul in Philadelphia.
@@ -1412,25 +1409,25 @@ Good morning, Whitley.
 Good morning.
 
 [02:16:31] Caller 11 (Paul):  
-Yes, I I just thought it was such a such an honor to speak with you. I I just wanted to commend you. You seem to pursue the truth about what you think, and you seem to be very honest and supportive, and I I just appreciate it because I just I know that you know you must live your life under some pressure because of what you've experienced, and I haven't read your books, but I I respect you very greatly, and I just I thought it would be very I you know you you don't know if you're going to get through, and I'm just just glad that you're there, and I appreciate your your work.
+Yes, I just thought it was such an honor to speak with you. I just wanted to commend you. You seem to pursue the truth about what you think, and you seem to be very honest and supportive, and I just appreciate it because I just- I know that, you know, you must live your life under some pressure because of what you've experienced, and I haven't read your books, but I respect you very greatly, and I just- I thought it would be very- I, you know, you don't know if you're going to get through, and I'm just glad that you're there, and I appreciate your work.
 
 [02:17:07] Whitley Strieber:  
-Thanks very much. I appreciate you you're getting through, and yeah, it's true. There's a lot of pressure, and Because a, you know, I mean, I'm a, I, I am a, a, person who is, identified with what, the sociologists call rejected knowledge, and you, you know, you get kicked around. That happens to me a lot, and it's not pleasant. For example, my new book, *The Secret School*, was underpublished by the publisher HarperCollins. They they published so few copies that it sold out in the first, week week and a half, and was, practically unobtainable. And it's now in a little bit better shape around the country, but most bookstores don't have it, and they don't reorder it because they don't like my books, and they you know they'd rather these books weren't there, and they you know once the two or three copies they got were sold, they just just didn't bother to reorder it.
+Thanks very much. I appreciate your getting through, and yeah, it's true. There's a lot of pressure, and because, you know, I mean, I'm a- I am a person who is identified with what the sociologists call rejected knowledge, and you, you know, you get kicked around. That happens to me a lot, and it's not pleasant. For example, my new book, *The Secret School*, was underpublished by the publisher HarperCollins. They published so few copies that it sold out in the first week and a half and was practically unobtainable. And it's now in a little bit better shape around the country, but most bookstores don't have it, and they don't reorder it because they don't like my books, and they, you know, they'd rather these books weren't there, and they, you know, once the two or three copies they got were sold, they just didn't bother to reorder it.
 
 [02:18:14] Caller 11 (Paul):  
-Right, that's something that really bothers me that that people people want information, they want the truth presented in a way that they can make up their own minds about whatever they may hear, and and you know I mean I know it's the way it is that you know certain things people aren't supposed to know or aren't supposed to think about certain ways, and so you know I'm glad that people have enjoyed your books. As I say, I haven't read them, but but I but I may soon if I can find them.
+Right, that's something that really bothers me that people want information, they want the truth presented in a way that they can make up their own minds about whatever they may hear, and, you know, I mean, I know it's the way it is that you know certain things people aren't supposed to know or aren't supposed to think about certain ways, and so you know I'm glad that people have enjoyed your books. As I say, I haven't read them, but I may soon if I can find them.
 
 [02:18:43] Art Bell:  
 All right.
 
 [02:18:43] Caller 11 (Paul):  
-Anyway, good and again, thank you.
+Anyway, good. And again, thank you.
 
 [02:18:46] Art Bell:  
-All right. *Communion* still generally available.
+All right. *Communion* still generally available?
 
 [02:18:49] Whitley Strieber:  
-The books-it's quite variable. *Communion* is still in print, so is *Transformation*. I think that the paperbacks, *Communion*, *Transformation*, and *Breakthrough* are much easier to find than the secret school. There's something about the secret school. I-it is a-it's weird because it's. There are a lot of things in it. Like in it, I speculated that the Earth's core may be crystal-a crystal. I mean, that was one of the things that came up in the secret school. Now there's stuff floating around in the news to the effect that there's a, a number of scientists who feel it is the, core of the planet is crystal. I speculate in the book. One of the prophecies is that there, that the mountain in Mexico, Popocatépetl, is in danger of exploding.
+The books- it's quite variable. *Communion* is still in print, so is *Transformation*. I think that the paperbacks, *Communion*, *Transformation*, and *Breakthrough* are much easier to find than *The Secret School*. There's something about *The Secret School*. I- it is a- it's weird because it's- there are a lot of things in it. Like in it, I speculated that the Earth's core may be crystal- a crystal. I mean, that was one of the things that came up in *The Secret School*. Now there's stuff floating around in the news to the effect that there's a number of scientists who feel it is- the core of the planet is crystal. I speculate in the book. One of the prophecies is that there- that the mountain in Mexico, Popocatépetl, is in danger of exploding.
 
 [02:19:37] Art Bell:  
 Very close now.
@@ -1442,88 +1439,76 @@ And now it turns out a year or a year and a half after that was written, it seem
 Not when it sells out wherever it goes.
 
 [02:19:59] Whitley Strieber:  
-Yeah, and and why don't bookstores reorder it? I mean, I've even asked in in one case, I asked them why they didn't reorder it, and the lady said, "Well, I just don't know." It's not that there's a conspiracy there, but there's a there's a kind of level of denial. People don't want to don't want to grapple with these things.
+Yeah, and why don't bookstores reorder it? I mean, I've even asked in one case, I asked them why they didn't reorder it, and the lady said, "Well, I just don't know." It's not that there's a conspiracy there, but there's a kind of level of denial. People don't want to grapple with these things.
 
 [02:20:22] Art Bell:  
 I understand. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:20:27] Caller 12 (Frank):  
-Hi, Art.
-
-[02:20:27] Whitley Strieber:  
-Hi,
-
-[02:20:27] Caller 12 (Frank):  
-Whitley.
+Hi, Art. Hi, Whitley.
 
 [02:20:28] Whitley Strieber:  
-Hi,
+Hi.
 
 [02:20:28] Caller 12 (Frank):  
-Frank from Reno.
+This is Frank from Reno.
 
 [02:20:29] Art Bell:  
 Yes, Frank.
 
 [02:20:30] Caller 12 (Frank):  
-And I wanted to comment, Art. You're going to Egypt, and you're going to see the Pyramid of Cheops here sometime in the fall,
+And I wanted to comment, Art. You're going to Egypt, and you're going to see the Pyramid of Cheops here sometime in the fall.
 
 [02:20:37] Art Bell:  
-October first.
+October 1st.
 
 [02:20:38] Caller 12 (Frank):  
-Yes, around October. One of the things you may want to check out there's a timeline, prophetic timeline, as it is in that pyramid, and it starts, I believe, about 1600 years before the birth of Christ, and each inch equals one year. It goes up to the birth of Christ, 1600 somewhat inches after that, and then 33 inches after that, the death of Christ. But what's interesting is 2,000 exactly, 2,000 or just a little past 2,000 inches, you have this whole prophetic timeline leading to an abyss, and there's no more prophecies. Now, among other things, that I guess it it predicted the the explosion of the space shuttle, which is 1,986 inches past the birth of Christ. There's a book out as well that's written. It's called 2,000 or 55, 2,000, the impending ice age. And apparently, one of the projections it uses the the pyramid of Cheops. But one of the things that it says is that there's a planetary alignment taking place on May fifth.
+Yes, around October. One of the things you may want to check out there's a timeline, prophetic timeline, as it is in that pyramid, and it starts, I believe, about 1,600 years before the birth of Christ, and each inch equals one year. It goes up to the birth of Christ, 1,600 somewhat inches after that, and then 33 inches after that, the death of Christ. But what's interesting is 2,000 exactly, 2,000 or just a little past 2,000 inches, you have this whole prophetic timeline leading to an abyss, and there's no more prophecies. Now, among other things, that I guess it predicted the explosion of the space shuttle, which is 1,986 inches past the birth of Christ. There's a book out as well that's written. It's called 2000 or *5/5/2000*, the impending ice age. And apparently, one of the projections it uses the pyramid of Cheops. But one of the things that it says is that there's a planetary alignment taking place on May 5th.
 
 [02:21:46] Art Bell:  
 That's correct.
 
 [02:21:47] Caller 12 (Frank):  
-The year two thousand, and the suggestion of the book is that we'll be facing an immediate ice age, much like what you were talking about when they they found the animals there in Siberia that were immediately frozen. And I just wondered what you thought of all that.
+The year 2000, and the suggestion of the book is that we'll be facing an immediate ice age, much like what you were talking about when they found the animals there in Siberia that were immediately frozen. And I just wondered what you thought of all that.
 
 [02:22:03] Art Bell:  
 All right. Well, I'll turn it into another question, Whitley. What do you feel about prophecy generally?
 
 [02:22:12] Whitley Strieber:  
-Well, I feel very strange about prophecy generally. Most prophecy is wrong. However, when you if you look at prophecies that are correct, they can get very eerie. Well, like for example, I was not aware of the of the timeline that he describes, but most of the of the great long count calendars end between the year 2005 and 2012.
+Well, I feel very strange about prophecy generally. Most prophecy is wrong. However, when you- if you look at prophecies that are correct, they can get very eerie. Well, like for example, I was not aware of the timeline that he describes, but most of the great Long Count calendars end between the year 2005 and 2012.
 
 [02:22:43] Art Bell:  
 That's correct.
 
 [02:22:44] Whitley Strieber:  
-The the zodiac is making this radical transformation from Pisces to Aquarius. The human species is reaching some kind of population climax. The planet's environment is stressed. There seem to be all kinds of of of objects floating around in space, which may or may not always have been there. We're not sure. There there is a feeling of there are aliens kind of ghosting around in our lives. implants are being pulled out of people. There's UFOs flying around to the point where so many camcorder images are taken of them.
+The zodiac is making this radical transformation from Pisces to Aquarius. The human species is reaching some kind of population climax. The planet's environment is stressed. There seem to be all kinds of objects floating around in space, which may or may not always have been there. We're not sure. There is a feeling of there are aliens kind of ghosting around in our lives. Implants are being pulled out of people. There's UFOs flying around to the point where so many camcorder images are taken of them.
 
 [02:23:23] Art Bell:  
 Oh yes, you have an implant, don't you?
 
 [02:23:26] Whitley Strieber:  
-Well, I think I have one in my in my in my left ear.
+Well, I think I have one in my left ear.
 
 [02:23:32] Art Bell:  
-All right, hold that thought, Whitley. We're at the bottom of the hour, and since you mentioned the age of Aquarius, I'll let that take us through the bottom of the hour. Then we'll talk about that implant from the High Desert. This is the American CBC Radio Network. I'm Art Bell. Stay right where you are. There's more to happen before this night is over.
+All right, hold that thought, Whitley. We're at the bottom of the hour, and since you mentioned the age of Aquarius, I'll let that take us through the bottom of the hour. Then we'll talk about that implant. From the High Desert, this is the American CBC Radio Network. I'm Art Bell. Stay right where you are. There's more to happen before this night is over.
 
 [02:25:11] Art Bell:  
-Once again, here I am. Good morning, everybody. It's great to be here. My guest is Whitley Strieber, and I'm going to have a couple of really interesting questions for him in a moment. I think we need to reflect on a couple of past shows, or at least get comment on them, so we will be doing that. Stand by for that, and I think you know the show that I am referring to. So that coming up in a moment. More as we continue with discussion of all sorts of interesting things of a of global interest. How about that? Now, again, reminding you, we're in a chat room. If you would like to join us, it's America Online. All you do is go on AOL, reach up there, click on keyword, enter keyword Art Bell, A R T B E L L. That's my name. It will take you to the appropriate area. Then clicking, click on the Grassy Knoll chat room, and in you will come, and you will find all kinds of people in there saying all kinds of things about what we're talking about and more. And I'm in there watching the comments roll by. All right, now Whitley can't let this night go without asking you about that incredible program you did with me. Yes. Shortly, you recall during that program, you suggested as a possible compromise that he take the photographs that he claims to have on film and submit them not to the general public, but to perhaps a group of astronomers in Hawaii or elsewhere privately, to verify what he has. Shortly after that show, Professor Brown posted a statement saying he would not allow examination of any of the physical evidence. And you recall during the show he said he would consider it. So I wanted to get your thoughts on that whole thing now that we're down line from it a bit.
+Once again, here I am. Good morning, everybody. It's great to be here. My guest is Whitley Strieber, and I'm going to have a couple of really interesting questions for him in a moment. I think we need to reflect on a couple of past shows, or at least get comment on them, so we will be doing that. Stand by for that, and I think you know the show that I am referring to. So that coming up in a moment. More as we continue with discussion of all sorts of interesting things of global interest. How about that? Now, again, reminding you, we're in a chat room. If you would like to join us, it's America Online. All you do is go on AOL, reach up there, click on keyword, enter keyword Art Bell, A-R-T-B-E-L-L. That's my name. It will take you to the appropriate area. Then clicking- click on the Grassy Knoll chat room, and in you will come, and you will find all kinds of people in there saying all kinds of things about what we're talking about and more. And I'm in there watching the comments roll by. All right, now, Whitley, can't let this night go without asking you about that incredible program you did with me. Yes. Shortly- you'll recall during that program, you suggested as a possible compromise that he take the photographs that he claims to have on film and submit them not to the general public, but to perhaps a group of astronomers in Hawaii or elsewhere privately, to verify what he has. Shortly after that show, Professor Brown posted a statement saying he would not allow examination of any of the physical evidence. And you recall during the show he said he would consider it. So I wanted to get your thoughts on that whole thing now that we're down line from it a bit.
 
 [02:27:25] Whitley Strieber:  
-Well, I'm still very saddened by the whole event, and I don't really understand what went on. Except I can't see any reason why he wouldn't have have given the why not simply give it to an astronomer of his his own choice. The other thing about it that's always kind of bothered me ever since this whole business began was the fact that the pictures were alleged to be on rolls of film.
+Well, I'm still very saddened by the whole event, and I don't really understand what went on. Except I can't see any reason why he wouldn't have given the- why not simply give it to an astronomer of his own choice? The other thing about it that's always kind of bothered me ever since this whole business began was the fact that the pictures were alleged to be on rolls of film.
 
 [02:27:59] Art Bell:  
-Yes,
+Yes.
 
 [02:28:00] Whitley Strieber:  
-And I can't. They seem to understand where there would be a professional telescope that makes its makes its film on rolls.
-
-[02:28:13] Art Bell:  
-As opposed to
-
-[02:28:14] Whitley Strieber:  
-CCD images are plates.
+And I can't seem to understand where there would be a professional telescope that makes its film on rolls as opposed to CCD images or plates.
 
 [02:28:16] Art Bell:  
-Yeah,
+Yeah.
 
 [02:28:17] Whitley Strieber:  
-And I I have asked around and I can't seem to find anyone who thinks that such material would have been transmitted in any form except as prints or or digitally.
+And I have asked around and I can't seem to find anyone who thinks that such material would have been transmitted in any form except as prints or digitally.
 
 [02:28:35] Art Bell:  
 Digital.
@@ -1547,18 +1532,16 @@ Thanks for taking my phone call. This is the D-Man from KPRL, San Luis Obispo, C
 Yes, sir.
 
 [02:28:58] Caller 13 (D-Man):  
-A question for Whitley. after the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the the stars and the heavens. Question: How many stars in the in our oh, what do they call it? Out there in what do they call our galaxy?
+I have a question for Whitley. After the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the stars and the heavens. Question: How many stars in the- in our- oh, what do they call it? Out there in what do they call our galaxy?
 
 [02:29:37] Caller 13 (D-Man):  
-Yes, thank you. Are possible or could be have planets that may
+Yes, thank you. Are possible or could be have planets that may harbor life?
 
 [02:29:44] Art Bell:  
-Harbor life?
-
-All right, we don't
+All right.
 
 [02:29:46] Whitley Strieber:  
-Know the answer to that question anymore.
+We don't know the answer to that question anymore.
 
 [02:29:48] Art Bell:  
 The the it's constantly changing. It's a moving target. As the more science seems to find out, and astronomers find out, and as Hubble gets better photographs, the more convinced scientists seem to become that life is common, not uncommon.
@@ -1567,7 +1550,7 @@ The the it's constantly changing. It's a moving target. As the more science seem
 Yes.
 
 [02:30:04] Art Bell:  
-That that I think is the answer. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+That, I think, is the answer. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:30:10] Caller 14:  
 Good morning.
@@ -1600,16 +1583,13 @@ I just want to preface this by saying that I'm a big fan of yours.
 Okay.
 
 [02:30:28] Caller 14:  
-I've read *Communion* and a couple of your other books and I saw the movie. But I don't I don't think you're going to like what I have to tell you.
+I've read *Communion* and a couple of your other books and I saw the movie. But I don't think you're going to like what I have to tell you.
 
 [02:30:43] Art Bell:  
-I
-
-[02:30:44] Art Bell:  
-Could tell that by the way the call came. I'm a big fan of yours, but so go ahead.
+I could tell that by the way the call came. "I'm a big fan of yours, but..." So go ahead.
 
 [02:30:48] Caller 14:  
-Okay. About five years ago, I read a book, and I thought it was a very interesting book. And so I wrote to the publisher and got in touch with the author of this book, and you know I wanted to correspond with him, and he called me, and he he told me some things about you, that.
+Okay. About five years ago, I read a book, and I thought it was a very interesting book. And so I wrote to the publisher and got in touch with the author of this book, and you know I wanted to correspond with him, and he called me, and he told me some things about you that-
 
 [02:31:16] Whitley Strieber:  
 What book?
@@ -1621,7 +1601,7 @@ It's a book called *UFO-Abductions: A Dangerous Game*.
 Oh, Philip Klass.
 
 [02:31:24] Caller 14:  
-Yeah,
+Yeah.
 
 [02:31:25] Art Bell:  
 Phil Klass.
@@ -1630,25 +1610,28 @@ Phil Klass.
 Well, what Phil Klass may or may not have told you about me is probably very far from true.
 
 [02:31:32] Art Bell:  
-But look,
-
-[02:31:33] Art Bell:  
-Anyway, to be to be yeah to be criticized by Phil Klass is frankly a badge of honor.
+But look, anyway, to be- yeah, to be criticized by Phil Klass is, frankly, a badge of honor.
 
 [02:31:38] Whitley Strieber:  
-Yes,
+Yes.
 
 [02:31:38] Art Bell:  
 In most circles. But go ahead, caller.
 
 [02:31:41] Caller 14:  
-Okay. Well, like I said, I'm a fan of Whitley's. I mean, I
+Okay. Well, like I said, I'm a fan of Whitley's. I mean, I-
 
 [02:31:45] Art Bell:  
-Well, don't repeat that. Just go and say what? Yeah. What did he say? What did Klass say?
+Well, don't repeat that. Just go ahead and say what- yeah.
+
+[02:31:47] Whitley Strieber:  
+Well, what did he say?
+
+[02:31:48] Art Bell:  
+What did Klass say?
 
 [02:31:49] Caller 14:  
-Well, he said that that you that he talked to your doctor.
+Well, he said that you- that he talked to your doctor.
 
 [02:31:56] Whitley Strieber:  
 It's a lie. He did not. My doctor never told him that I had temporal lobe epilepsy. I have been tested for that three times, very aggressively. I don't have the disease. The details of this and the tests and the dates, et cetera, and so forth, are in an appendix to a book I wrote in 1988 called *Transformation*, which Mr. Klass knows very well. And if he's still saying that, it's as nonsensical as it was the first time he said it. Well, story. Let's go on to the next caller.
@@ -1657,7 +1640,7 @@ It's a lie. He did not. My doctor never told him that I had temporal lobe epilep
 All right, onward we go. Yeah, Phil Klass. I've had him on the air a couple of times in debates, Whitley, with people, and I was kind of disappointed in the way that he debates.
 
 [02:32:45] Whitley Strieber:  
-Well, he's a very inadequate advocate for his position, which happens to be a very valid position because we do not understand what the visitors are. There is, however, a difference between emotional denial and rational skepticism, and he is an emotional denial, not rational skepticism.
+Well, he's a very inadequate advocate for his position, which happens to be a very valid position because we do not understand what the visitors are. There is, however, a difference between emotional denial and rational skepticism, and he is in emotional denial, not rational skepticism.
 
 [02:33:04] Art Bell:  
 I quite agree with you. By the way, Whitley, with regard, I said I was going to mention your implant.
@@ -1669,31 +1652,31 @@ Yeah.
 And since we're on the physical end of things right now, the medical side, what are you going to have done with that?
 
 [02:33:16] Whitley Strieber:  
-Well, let me tell you the truth about this. I have had this examined by a couple of doctors and X-rayed. It it doesn't show anything. There's no smoking gun. In other words, there's nothing nothing showing a piece of technology in the X-ray. And I vacillate. I have said on a number of occasions I'm going to get it taken out. But what stops me is that Betty Ruth Dagonays, who died in 1989, had one very similar one in her ear, and it seemed to function quite similarly to the one I have, with the difference that she had some reason to believe that it would be very dangerous for her to take it out during her lifetime, and waited until after her death. And every time I decide to get it taken out, I get cold feet because it's just so little known about the darn things. But I think this spring I am going to get it taken out, and so that's where it stands right now. And I will report the results as to whether it was an implant or not, which is not known. I mean, it seems to me that it is, but
+Well, let me tell you the truth about this. I have had this examined by a couple of doctors and X-rayed. It it doesn't show anything. There's no smoking gun. In other words, there's nothing nothing showing a piece of technology in the X-ray. And I vacillate. I have said on a number of occasions I'm going to get it taken out. But what stops me is that Betty Ruth Dagenais, who died in 1989, had one very similar one in her ear, and it seemed to function quite similarly to the one I have, with the difference that she had some reason to believe that it would be very dangerous for her to take it out during her lifetime, and waited until after her death. And every time I decide to get it taken out, I get cold feet because it's just so little known about the darn things. But I think this spring I am going to get it taken out, and so that's where it stands right now. And I will report the results as to whether it was an implant or not, which is not known. I mean, it seems to me that it is, but
 
 [02:34:23] Art Bell:  
 Well, on *Dark Skies* they call it an art when they remove it, and I hope it goes easier for you than that. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:34:33] Caller 15:  
-Yes, Mr. Strieber. Curious to ask you if have you are you familiar with the book of Enoch?
+Yes, Mr. Strieber. Curious to ask you if- have you- are you familiar with the Book of Enoch?
 
 [02:34:41] Whitley Strieber:  
 *The Keys of Enoch*.
 
 [02:34:42] Caller 15:  
-It's the book of Enoch. It is not officially recognized by the church because oh
+It's the Book of Enoch. It is not officially recognized by the church because-
 
 [02:34:48] Whitley Strieber:  
-Yes, it's one of yeah, it's in the apocrypha. I know.
+Oh yes, it's one of- yeah, it's in the Apocrypha. I know.
 
 [02:34:51] Caller 15:  
-Right. Interesting enough, you mentioned crystals in in a the in the middle of the earth. It states in in Enoch that that is indeed the case in the description of hell. Interesting also is it it correlates almost all the angels and the new Dead Sea Scrolls that have recently been put into print by Michael Wise, Martin Abegg, Edward Cook confirm what is being said throughout the Book of Enoch, and I was just perhaps interested if you were familiar with the book and had read it.
+Right. Interesting enough, you mentioned crystals in the middle of the earth. It states in Enoch that that is indeed the case in the description of hell. Interesting also is it correlates almost all the angels and the new Dead Sea Scrolls that have recently been put into print by Michael Wise, Martin Abegg, Edward Cook confirm what is being said throughout the Book of Enoch, and I was just perhaps interested if you were familiar with the book and had read it.
 
 [02:35:31] Whitley Strieber:  
-I don't remember. I don't. I'm not. I'm not familiar with it. I am familiar, however, with the the idea that the that the core of the Earth may be may be an iron crystal. That was reported on April the fourth, nineteen ninety five, in the New York Times, and it's a fascinating hypothesis, especially because of of its implications in terms of of the way the Earth may, for example, if if if the Earth is shocked by a sufficient impact, how will it actually react to that? In other words, is this crystal going to resonate in some manner? I mean, there's all kinds of things.
+I don't remember. I don't- I'm not familiar with it. I am familiar, however, with the idea that the core of the Earth may be an iron crystal. That was reported on April the 4th, 1995, in *The New York Times*, and it's a fascinating hypothesis, especially because of its implications in terms of the way the Earth may, for example, if the Earth is shocked by a sufficient impact, how will it actually react to that? In other words, is this crystal going to resonate in some manner? I mean, there's all kinds of things.
 
 [02:36:20] Art Bell:  
-Is it not interesting, Whitley, when you consider how little we know about our own Earth? In other words,
+Is it not interesting, Whitley, when you consider how little we know about our own Earth? In other words-
 
 [02:36:25] Whitley Strieber:  
 Our own Earth.
@@ -1720,7 +1703,7 @@ I'm in the northwest suburbs of Chicago.
 All right.
 
 [02:36:38] Caller 16:  
-And I wanted to just to say, Art, I've enjoyed your show and your web page there too, and and Whitley, even as I've been listening to you, I'm also one of the fundamental Christians, and I'm not here to make just negative comments or anything. But what I want to say is, I'm also part of a group of a network of prophets all over the world, and we're seeing things that are going to be taking place. We're followers of Jesus Christ, and we are look seeing things that are taking place right now. That very soon, that could be very cataclysmic events that are going to be taking place, and we're perceiving now that it looks like things are going to start happening. And I'm one of those people that believe that you know, hey, if aliens are here, and it's you know, I can see how God can allow that to happen. I'm one of those people that, when I look out and I look in the Word of God and the Bible, I see that there is definitely a war with Lucifer and a war with the powers of darkness.
+And I wanted to just to say, Art, I've enjoyed your show and your web page there too, and Whitley, even as I've been listening to you, I'm also one of the fundamental Christians, and I'm not here to make just negative comments or anything. But what I want to say is, I'm also part of a group of a network of prophets all over the world, and we're seeing things that are going to be taking place. We're followers of Jesus Christ, and we are look seeing things that are taking place right now. That very soon, that could be very cataclysmic events that are going to be taking place, and we're perceiving now that it looks like things are going to start happening. And I'm one of those people that believe that you know, hey, if aliens are here, and it's you know, I can see how God can allow that to happen. I'm one of those people that, when I look out and I look in the Word of God and the Bible, I see that there is definitely a war with Lucifer and a war with the powers of darkness.
 
 [02:37:40] Art Bell:  
 Caller, do you regard these as the end times?
@@ -1732,16 +1715,16 @@ Yes.
 All right. Whitley, it seems like the religious would regard them as the end times, or biblical cataclysmic events. The scientists are talking about their own sort of end times with the environment and all the rest of it. And the rest of us who are not scientists simply feel that something is coming. But no matter who you talk to, the story, while a little different, is really the same, isn't it?
 
 [02:38:12] Whitley Strieber:  
-I think that it's going to be though not a single huge event. It could be, but I suspect it's more likely that it's going to build over a period of years, and there are going to be large numbers of events, each individual which are individually quite big, like the collapse of the Larsen ice shelf, or perhaps a an impact somewhere on the planet sufficiently large to cause significant damage and building changes in the environment, dramatic shifts in the weather, and so on and so forth. That when we look back after another 50 years, we will realize that the world has changed more in the or in in another twenty years, even that the world has changed more in that time than it has that it changed in in our entire history.
+I think that it's going to be though not a single huge event. It could be, but I suspect it's more likely that it's going to build over a period of years, and there are going to be large numbers of events, each individual which are individually quite big, like the collapse of the Larsen Ice Shelf, or perhaps an impact somewhere on the planet sufficiently large to cause significant damage and building changes in the environment, dramatic shifts in the weather, and so on and so forth. That when we look back after another 50 years, we will realize that the world has changed more in the- or in another 20 years, even, that the world has changed more in that time than it has- that it changed in our entire history.
 
 [02:39:08] Art Bell:  
-You're exactly right. That's why this latest book came springing out of me so easily. I felt it. It was something. It's a funny thing. Now I know you've read a lot more books than I have, but this one was boiling inside of me, Whitley. Just boiling. I
+You're exactly right. That's why this latest book came springing out of me so easily. I felt it. It was something. It's a funny thing. Now I know you've written a lot more books than I have, but this one was boiling inside of me, Whitley. Just boiling.
 
 [02:39:24] Whitley Strieber:  
-Know the feeling. It's an amazing feeling when that happens.
+I know the feeling. It's an amazing feeling when that happens.
 
 [02:39:27] Art Bell:  
-It just it poured out. East of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hi.
+It just- it poured out. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:39:32] Caller 17 (Lataya):  
 Hi, Art. This is Lataya. I'm in San Antonio. Hi, Whitley.
@@ -1756,13 +1739,13 @@ How you doing?
 Fine, thanks.
 
 [02:39:38] Caller 17 (Lataya):  
-Listen, I only get you till four o'clock here on WOAI, as you well know. So I'm getting you in and out on KLIS.
+Listen, I only get you till 4 o'clock here on WOAI, as you well know. So I'm getting you in and out on KLIF.
 
 [02:39:44] Art Bell:  
 All right.
 
 [02:39:44] Caller 17 (Lataya):  
-I didn't hear too much a little while ago, but listen, I was wondering, what you said about not the bookstore is not carrying *The Secret School*. That's true because I've been on a waiting list for what seems like forever, and I haven't gotten a call back that it's in or anything.
+I didn't hear too much a little while ago, but listen, I was wondering, what you said about the bookstores not carrying *The Secret School*. That's true because I've been on a waiting list for what seems like forever, and I haven't gotten a call back that it's in or anything.
 
 [02:39:58] Whitley Strieber:  
 Where have you been on the waiting list?
@@ -1774,10 +1757,10 @@ Bookstop.
 Bookstop is just not reordering it.
 
 [02:40:04] Caller 17 (Lataya):  
-They're not.
+They're not?
 
 [02:40:04] Whitley Strieber:  
-No,
+No.
 
 [02:40:05] Caller 17 (Lataya):  
 That's crazy.
@@ -1786,13 +1769,19 @@ That's crazy.
 Well, I asked them about that. You know, it's like that all over the country.
 
 [02:40:11] Caller 17 (Lataya):  
-I know. I bet it is, and it's just-it's crazy. There is a certain mindset that doesn't want this book. Hey, listen about you not removing your implant. That sounds like that *X-Files* episode that was on last Friday about Dana Scully wanting to get her implant removed.
+I know. I bet it is, and it's just- it's crazy.
+
+[02:40:14] Whitley Strieber:  
+It's weird.
+
+[02:40:15] Caller 17 (Lataya):  
+There is a certain mindset that doesn't want this book. Hey, listen about you not removing your implant. That sounds like that *X-Files* episode that was on last Friday about Dana Scully wanting to get her implant removed.
 
 [02:40:27] Whitley Strieber:  
 You know, we have a implant. I I don't say much about the implant study I'm working on because we're right in the middle of it, but we've got one. For example, we've already got probably the smoking gun, actually, that the skeptics have always said you would never get, which is this one is an implant that is made out of glass. Essentially, it's a form of glass. It's a ceramic they're calling it because of various reasons, but it's essentially silica. And incredibly, despite its formula, it conducts electricity, and we have no idea why.
 
 [02:41:01] Art Bell:  
-Really,
+Really?
 
 [02:41:02] Whitley Strieber:  
 None.
@@ -1807,13 +1796,13 @@ Here in Texas, at a lab, at a very sophisticated lab, in fact.
 Oh, that's incredible.
 
 [02:41:11] Whitley Strieber:  
-Yeah,
+Yeah.
 
 [02:41:13] Art Bell:  
 And glass is an insulator, not a conductor.
 
 [02:41:15] Whitley Strieber:  
-I know, and but this this glass is a conductor, not an insulator. And the thing that's so bizarre about it is it doesn't appear to be anything in the formula that would explain that. It's just absolutely remarkable.
+I know, and- but this glass is a conductor, not an insulator. And the thing that's so bizarre about it is it doesn't appear to be anything in the formula that would explain that. It's just absolutely remarkable.
 
 [02:41:28] Art Bell:  
 All right, Whitley, we are out of time. It just flies by.
@@ -1822,13 +1811,10 @@ All right, Whitley, we are out of time. It just flies by.
 It does fly by. All right, we'll have to do it again soon.
 
 [02:41:37] Art Bell:  
-You're going to be going where?
-
-[02:41:39] Whitley Strieber:  
-Hawaii.
+You're going to be going where? Hawaii?
 
 [02:41:40] Whitley Strieber:  
-I'm going to Hawaii at the end of the month to to speak for a group called Axiom. I'm going to be on Maui and in Honolulu. And if you live in Hawaii, it will not be hard for you to find the details. I don't know them myself.
+I'm going to Hawaii at the end of the month to speak for a group called Axiom. I'm going to be on Maui and in Honolulu. And if you live in Hawaii, it will not be hard for you to find the details. I don't know them myself.
 
 [02:41:55] Art Bell:  
 Okay.
@@ -1840,13 +1826,10 @@ I wish I did. I wish I had them at hand, but I don't.
 Well, I'll tell you what. When you get them, get them to me, and I'll get them on the air.
 
 [02:42:02] Whitley Strieber:  
-Okay, great.
-
-[02:42:03] Whitley Strieber:  
-So I'll get them to you tomorrow.
+Okay, great. So I'll get them to you tomorrow.
 
 [02:42:04] Art Bell:  
-As usual, Whitley. It's not goodbye, but just until the next time.
+As usual, Whitley, it's not goodbye, but just until the next time.
 
 [02:42:09] Whitley Strieber:  
 Till the next time, Art.
