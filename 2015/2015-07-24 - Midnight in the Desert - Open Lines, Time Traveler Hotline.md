@@ -1217,7 +1217,7 @@ Want to take a ride?
 [01:13:50] Art Bell:  
 Yes, indeed. All right. Well, listen. Thank you very much for the call. On my time traveler line, they're all ringing. Everything in here is lit up like a Christmas tree. Remember, ArtBell51. That's my Twitter, ArtBell51. Maybe toward the bottom of the hour, I'm going to go on Periscope. So this is midnight.
 
-[01:15:38] Ross Mitchell:  
+[01:15:38] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:55] Art Bell:  
@@ -1316,13 +1316,13 @@ This is Dark Matter News. Crews have put out a fire that burned underground in s
 
 There have been numerous reports around the country of creepy clowns running around cemeteries and city streets, scaring people. A recent incident occurred in Chicago with one of these nocturnal clowns earlier this month. She caught it on cell phone video. The video shows a person dressed in a clown suit trespassing in historic Rosehill Cemetery in the dead of night. The victim says she was freaked out at the figure as it ran towards the main gate. She and her husband were driving by at 10 p.m. The first picture her husband snapped was the clown scaling the seven-foot-tall gate at the Ravenswood Avenue entrance. The feat is no easy task, especially for someone wearing a clown suit. Officials don't know what to make of this because, other than the trespass, there are no complaints of vandalism. It got weirder when the victim and her husband hung around to get a better look. The clown was not deterred or afraid. He waved slowly at the couple. Incidents like this aren't isolated. A video of creepy clowns surprising people in the streets of California went viral last year. In New York, a clown was seen making a daytime excursion last year while holding some balloons. Chicago police say there have been no other bizarre clown sightings. I'm Leo Ashcraft for Dark Matter News.
 
-[01:25:57] Ross Mitchell:  
+[01:25:57] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:26:09] Art Bell:  
 Was that clear? It wasn't really, was it? Try it again.
 
-[01:26:12] Ross Mitchell:  
+[01:26:12] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show. If you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:26:25] Art Bell:  
@@ -1910,7 +1910,7 @@ Yes. It still spooks me. Still spooks me. Just telling you the story.
 [01:45:22] Art Bell:  
 Yeah, I'm sure. All right, thank you very much. Can you imagine that just blasted into the past, where you can clearly see it's a past? Oh my! We'll be right back.
 
-[01:46:46] Ross Mitchell:  
+[01:46:46] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:47:00] Art Bell:  
