@@ -1794,7 +1794,7 @@ Well, in that case, stay tuned. There is more fun ahead. My guest, my guest is E
 [02:12:07] Art Bell:  
 And this is not the home of your normal talk radio.
 
-[02:12:57] Unknown Speaker 1:  
+[02:12:57] Art Bell:  
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
 [02:13:00] Unknown Speaker 3:  
