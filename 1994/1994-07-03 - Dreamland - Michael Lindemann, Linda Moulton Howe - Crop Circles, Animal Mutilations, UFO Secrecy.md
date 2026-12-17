@@ -269,7 +269,7 @@ What's up in Central Illinois? Just listen for Central Illinois Spotlight from T
 [00:26:02] Unknown Speaker 5:  
 The unexplained, the unusual, the unknown. This is Dreamland on Talk Radio 102 FM.
 
-[00:26:15] Ross Mitchell:  
+[00:26:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:26:40] Art Bell:  
@@ -471,7 +471,7 @@ All right, Michael, we've got to hold it there. We're at the top of the hour. Re
 [00:50:14] Unknown Speaker 7:  
 We're sorry, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
-[00:50:55] Ross Mitchell:  
+[00:50:55] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free, at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:51:26] Art Bell:  
@@ -800,7 +800,7 @@ By the way, my address is Art Bell, Post Office Box 4755. Post Office Box 4755, 
 
 You're listening to Dreamland on the CBC Radio Network. For Central Illinois, this is Talk Radio 102 FM.
 
-[01:12:27] Ross Mitchell:  
+[01:12:27] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-12222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:13:00] Art Bell:  
@@ -1083,7 +1083,7 @@ And all right, stand by. We'll come back to you right after the break at the top
 [01:33:57] Unknown Speaker 8:  
 What you think during our local talk radio programming? Call Star 102. All right, but due to satellite transmission problems, Talk Radio 102 FM presents a previously recorded Art Bell Dreamland program.
 
-[01:34:11] Ross Mitchell:  
+[01:34:11] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:34:56] Art Bell:  
@@ -1492,7 +1492,7 @@ We will also give you the address again. Get a pencil for the Roswell Declaratio
 [01:55:49] Unknown Speaker 10:  
 You're listening to Dreamland on Talk Radio 102 FM.
 
-[01:55:58] Ross Mitchell:  
+[01:55:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:56:21] Art Bell:  
