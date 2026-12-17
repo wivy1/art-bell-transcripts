@@ -92,7 +92,7 @@ A greeting and a warning.
 Yes. And that's exactly what I wrote about in 1993. My book, Voice in the Mirror: The Final Apocalypse, details exactly what's happening right now.
 
 [00:06:39] Art Bell:  
-A voice and a warning. Can you give us a substance of these? Do you know?
+A voice and a warning. Can you give us the substance of these? Do you know?
 
 [00:06:43] Lee Shargel:  
 Yes, I do. The greeting is from a civilization that's not too far from here in astronomical terms. They're approximately 27 light years from this planet. The warning is in reference to a neutron pulse that is cascading through the galaxy, and it's going to come in the vicinity of this planet. And we have to do something, and they're going to help us do it to prevent the excessive amount of radiation from penetrating our atmosphere.
@@ -811,7 +811,7 @@ From Vancouver Island.
 Yes, John.
 
 [00:40:08] Caller 10 (John):  
-Is your guess saying that the dinosaur's extinction is like a result from this radiation wave?
+Is your guest saying that the dinosaur's extinction is like a result from this radiation wave?
 
 [00:40:14] Art Bell:  
 I
@@ -862,7 +862,7 @@ Well, you're off onto a different track there, caller. Listen, Doctor Shargel, y
 Sure.
 
 [00:41:47] Art Bell:  
-I'm sure there are a lot of people. The lines are absolutely jammed. So, stay right. I'm not this one. I'm not for the long haul. Down in WFTL country, that's where we're heard in Fort Lauderdale, Florida.
+I'm sure there are a lot of people. The lines are absolutely jammed. So, stay around. I'm not this one. I'm not for the long haul. Down in WFTL country, that's where we're heard in Fort Lauderdale, Florida.
 
 [00:41:57] Lee Shargel:  
 WFTL. WFTL
