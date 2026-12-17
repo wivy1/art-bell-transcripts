@@ -330,7 +330,7 @@ Not so much wrong. It's a question of how you interpret the data that they were 
 I wonder if there is water on Mars. If we are ever to do anything really in deep space,
 
 [00:53:18] Caller 8 (Charles):  
-Water vapor in the atmosphere has been observed telescopically for decades and decades.
+Oh, there positively is. Water vapor in the atmosphere has been observed telescopically for decades and decades.
 
 [00:53:24] Art Bell:  
 Well, there. I hope you're right because we've got to have it, or we're not going to really be going into space.
@@ -501,10 +501,10 @@ Man, how you doing out in the Philippines now?
 I'm doing fine.
 
 [01:09:25] Caller 12 (Jeff):  
-Oh, that's great. I was in Okinawa back in 1975, and boy, that's one country that I wanted to go to. While I was there, I was there for over a year, and boy, I sure miss Okinawa. It was.
+Oh, that's great. I was in Okinawa back in 1975, and boy, that's one country that I wanted to go to. While I was there, I was there for over a year, and boy, I sure miss Okinawa.
 
 [01:09:39] Art Bell:  
-I spent ten years on Okinawa.
+It was nice. I spent ten years on Okinawa.
 
 [01:09:41] Caller 12 (Jeff):  
 Did you? Was you?
@@ -1865,16 +1865,28 @@ I don't think that was a result of the deal.
 But you got to wonder about it from time to time.
 
 [02:24:07] Caller 23 (Karen):  
-No, I had that gift. I had that gift bestowed. I've figured out how to.
+No, I had that gift. I had that gift bestowed. I've figured out how to do it.
 
 [02:24:14] Art Bell:  
 Sounds to me like you're rationalizing. You know, it could have been the deal went through, and you know, it's...
 
 [02:24:20] Caller 23 (Karen):  
-Well, I totally went over. No, I had Christ in my heart. I know I still have Christ in my heart because I cannot lie and things like that. I kept true to God in all ways, and in the name of Jesus Christ, of course.
+Well, I totally went over. No, I had Christ in my heart. I know I still have Christ in my heart because I cannot lie and things like that. I just kept true to God in all ways, and in the name of Jesus Christ, of course.
 
 [02:24:38] Art Bell:  
-Okay, Karen. Okay. All right. Well, so you got it back. All right. Thank you very much. Appreciate the call. Going now west of the Rockies to yet another soul peddler, I believe. Hello,
+Okay, Karen.
+
+[02:24:39] Caller 23 (Karen):  
+Okay.
+
+[02:24:39] Art Bell:  
+All right. Well, so you got it back.
+
+[02:24:41] Caller 23 (Karen):  
+All right.
+
+[02:24:41] Art Bell:  
+Thank you very much. Appreciate the call. Going now west of the Rockies to yet another soul peddler, I believe. Hello,
 
 [02:24:49] Caller 24 (Vincent):  
 Hello, Art. How are you?
