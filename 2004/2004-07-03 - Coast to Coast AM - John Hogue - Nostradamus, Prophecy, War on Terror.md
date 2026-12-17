@@ -5,7 +5,7 @@
 **Topics:** Nostradamus, Prophecy, War on Terror  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the known universe, all 25 of our earthly time zones, every single one of which is covered like a blanket one way or the other by this program called Coast to Coast AM. I'm Art Bell. It is my honor to be with you throughout this holiday weekend. Well, I guess not all the way through, huh? Since Monday, I think, is an official holiday, right? Anyway, it's my pleasure to be here. We're going to do a lot, and this program tonight is going to be with one of the world's experts on Nostradamus, or perhaps the world's expert on Nostradamus, John Hogue. That's what we're going to be doing next hour, and one of the reasons he's coming back on is because way back on November, actually November 12, 2000, right here on this program, right here. He predicted that if President Bush was president, he would get America stuck on the ground in a major war in the Middle East, most likely with Iraq. His words at the end of 2002, and predicted it would be America's second Vietnam. Well, whether you agree or disagree with the Vietnam assessment, that's a whale of a talented, accurate prediction, isn't it? And so, you know, I thought I started thinking about predictions, and you know, Nostradamus, of course, but I, absolutely understand that there are many of you out there that are talented, just as Nostradamus, perhaps not the Nostradamus, but many common people not recognized for this are so talented. I get email predictions all the time. So I think tonight, if you wish, what the heck, and certainly tomorrow night when we have open lines, that I would do a call to the talented. Now I know we do predictions, you know, at the new year between Christmas and the new year. But I thought I would go ahead and take some predictions, but very special predictions. From only first of all, only from those of you, you know. I mean, how do you judge this? But I'm being fair. If you feel genuinely talented or able in this way, would I want you to even try to make it? I don't want you calling and guessing. You know that's baloney. Anybody can guess, but I do want things you think. And here's the catch: things you think are about to come true, not things that fifty or a hundred or a thousand years from now might happen. I don't. Well, I shouldn't care. I shouldn't say I don't care about those things because I do. But I'm not going to be here, and neither are you. So I want to know about stuff that's about to happen. When somebody can make a prediction like John Hogue through Nostradamus, then that's impressive. You know, we'll talk about that tonight. But in the meantime, if you really are a talented person and you have a prediction for something that's about to come true, and therefore, of course, we can track it and go, "Oh my God, look back on such and such a show." It was said; the following was said, and it just happened. So between now and tomorrow, what I would suggest you do, if you think you are such a talented person, or tonight, if you want to, and you have a strong feeling, a strong, very strong feeling about something that is about to happen. Then I want to hear from you. Now I, I'm telling you right now, I exclude predictions of any political assassination whatsoever. At least with respect to United States politicians. How about that? The rest of the world, I'll take them. But U.S. politicians, in no way, because you see, I get visited when I get that kind of stuff. Some little old lady somewhere in the middle of the country calls the Secret Service and says, "Oh, they said the president was going to get killed." No, and then they knock on my door, so I don't want to go through that. So no U.S. political assassination predictions. Other than that, though, the only requirement is that whatever you predict must be about to come true. I mean, very close, a very close timeline. That's all I'm interested in. Anyway, all of that said, we'll do a little bit of news in the world and then take open lines for the balance of this hour. From Baghdad, here we go. An Iraqi militant group claimed on a website Saturday that it has beheaded a captive U.S. Marine, in what would be, if true, the fourth decapitation of a foreign hostage in the region since May. The group called the Ansar al-Sunna Army posted a written statement on an Islamic website claiming that it had killed Lebanese-born Corporal Wassef Ali Hassoun, saying that he had been lured into a trap involving a love affair with an Arab woman. Huh. And here's some more for you from Baghdad. It's unavoidable. I mean, what's going on is totally, completely, absolutely. Unavoidable. I mean, in terms of reading and discussing this news with you, serious stuff. Really is Iraq's prime minister, less than a week after taking power, may offer. Listen to this now carefully. The new prime minister of Iraq may offer amnesty to insurgents, and may extend it to those who, even those who killed American troops, in an apparent bid to lure Saddam Hussein loyalists from their campaign of violence. A spokesman for here he is, Ayad Allawi, went as so far as to suggest that attacks on U.S. troops over the last year were legitimate acts of resistance. A sign of the new government's desire to distance itself from the 14-month U.S.-led occupation of Iraq, and I'll tell you that's absolutely incredible, incredible. And I'm wondering, you know, at first listen, it causes my blood to boil, and my guess it causes yours to boil too. But then the second question for you and for me would be, do you think that the new prime minister in Iraq said this incredible thing with the concurrence of the United States government behind the scenes somewhere. In other words, do you suppose he said, "Okay, well, I'm taking office as Prime Minister, America, but listen here. I have got to show myself to be independent, not a puppet of the U.S. government, and I'm going to have to make a statement you might not like." And I wonder if they arranged all of that, so to speak, behind the scenes. Otherwise, you know, if that's the case, then I suppose I understand. But otherwise, it'll really make your blood boil to listen to that kind of crap. Poof. Elijah Brown's Nostradamus. John Hogue; Nostradamus. Killed himself. I don't know. It's a head shaker. I guess it depends in you know on what you believe. But if you're at all religious, I would think the last act you do would be poorly thought of if it were killing five people, and then of course you dispatched yourself to whatever fate awaits for murdering five people, if you believe that. Scientists on Saturday released what they called the best photographs yet of the frozen surface of Saturn's enormous moon Titan, but said, "Guess what? We're puzzled. The Cassini spacecraft had not glimpsed any evidence of any liquid. They expected to find it. No liquid. However, the latest images of Titan reveal-get this-a single set of clouds about the size of Arizona. That's it. Oh, and some dark and light shapes across the moon that the imaging team continued to analyze. So, it's got one big cloud about the size of Arizona on that moon, and that's it-just one giant cloud about the size of Arizona. Before it did that, the Cassini spacecraft cruised through the coolest place yet. I mean, everybody was waiting for these photographs, and of course, it went through Saturn's rings, right through the rings, and took some close-up photographs. And what we found is incredible. The main rings are extremely thin. Listen to this, they stretch 70,000 kilometers from their inner to outer edge, but they're only about 100 meters thick. That's a very just extremely thin, a hundred meters thick. Now they're made of loose ice particles in all sorts of sizes. That's what they are, ice. Now, this is fascinating. In other words, how did that happen? Did was there some sort of moon that got blown up, that was made mainly of ice, and then got captured? But they can't account for these pieces of ice. They're sharp. That's what they're telling us. They're sharp, and they should be rounded from bouncing off each other, you know, blurring the edges of the rings. But the rings, and in fact, the ice, even at close up, is sharp. That's really strange. Perhaps a pulverized asteroid, perhaps something that came and was about to impact with Saturn, but was exploded before it got all the way down. I don't know. They don't know, but it is absolutely fascinating, isn't it? All right, one more item, and that is the weather. I was on the air. I think this, yeah, it was last night. It was last night talking to a friend in a place called Wasilla, Alaska. Now, Wasilla is kind of a suburb of Anchorage. People up there are going to laugh and say, "Ah, no, it isn't." When I lived in Anchorage, we always called Wasilla kind of a suburb, but it was with humor. At any rate, the weather in Alaska is, I mean, it's radically changing right before our eyes. And I was talking to a ham friend up there, and he said, Oh my God, I've got to shut down. And I said, What do you mean? He said, Well, the lightning's all around me. I said, What do you mean lightning? That's not something. Believe me, you normally get Wasilla at all. But he had to shut down because of lightning. And I thought of that when I read this story from a TV station up there, from wildfires to floods to lightning strikes. It seems the weather this summer has been a hodgepodge of unusual events. Is it just circumstance? Or is it a trend of things to come? Clouds were hanging over Anchorage on Tuesday, this last Tuesday, after a long stretch of sunny skies, and get this, temperatures in the 80s and the 90s, the 80s and the 90s in Alaska, mind you. Scientists disagree over exactly why Alaska is warming up, but and they're working to find the answers. It has indeed been a hot summer so far. Right now, the only air conditioner, for example, you can find at a Home Depot store in Anchorage, the only one they've got, is on the display shelf. The manager said, "We're actually out at this moment. This kind of heat is not at all typical for Anchorage, nor, by the way, is lightning. But Monday night, East Anchorage resident Bob Merrill saw it strike about 100 feet away from him as he was rototilling his garden. He said, "I felt it all over my body. It just kind of tingled all over." Weather experts are intrigued as they watch dry forests go up in flames and fast melting glaciers flood rivers. "The trends are saying yes, we're going to continue to warm," said Dr. Gary Hufford, a regional scientist with the Alaska Weather Service. And yes, as we continue to warm, we're going to start seeing strange events. And speaking of strange events, it is now, of course, July as we prepare to celebrate Independence Day. It's July now, right? And to this point, here in the desert, and you've got to bear in mind that I'm what twenty, twenty-five miles from Death Valley. That's where I'm broadcasting from. Not that far from Death Valley, and we normally get temperatures here that range way up there in the 110s by this time of year, normally, and we haven't been anywhere near that. Actually, we've been in the mid nineties for quite a while now. So things are kind of upside down, to say the least. Let us begin. First time caller line, you are on the air. Hello. Hello.
+From the High Desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the known universe, all 25 of our earthly time zones, every single one of which is covered like a blanket one way or the other by this program called Coast to Coast AM. I'm Art Bell. It is my honor to be with you throughout this holiday weekend. Well, I guess not all the way through, huh? Since Monday, I think, is an official holiday, right? Anyway, it's my pleasure to be here. We're going to do a lot, and this program tonight is going to be with one of the world's experts on Nostradamus, or perhaps the world's expert on Nostradamus, John Hogue. That's what we're going to be doing next hour, and one of the reasons he's coming back on is because way back on November, actually November 12, 2000, right here on this program, right here. He predicted that if President Bush was president, he would get America stuck on the ground in a major war in the Middle East, most likely with Iraq. His words at the end of 2002, and predicted it would be America's second Vietnam. Well, whether you agree or disagree with the Vietnam assessment, that's a whale of a talented, accurate prediction, isn't it? And so, you know, I thought I started thinking about predictions, and you know, Nostradamus, of course, but I, absolutely understand that there are many of you out there that are talented, just as Nostradamus, perhaps not the Nostradamus, but many common people not recognized for this are so talented. I get email predictions all the time. So I think tonight, if you wish, what the heck, and certainly tomorrow night when we have open lines, that I would do a call to the talented. Now I know we do predictions, you know, at the new year between Christmas and the new year. But I thought I would go ahead and take some predictions, but very special predictions. From only first of all, only from those of you, you know. I mean, how do you judge this? But I'm being fair. If you feel genuinely talented or able in this way, would I want you to even try to make it? I don't want you calling and guessing. You know that's baloney. Anybody can guess, but I do want things you think. And here's the catch: things you think are about to come true, not things that fifty or a hundred or a thousand years from now might happen. I don't. Well, I shouldn't care. I shouldn't say I don't care about those things because I do. But I'm not going to be here, and neither are you. So I want to know about stuff that's about to happen. When somebody can make a prediction like John Hogue through Nostradamus, then that's impressive. You know, we'll talk about that tonight. But in the meantime, if you really are a talented person and you have a prediction for something that's about to come true, and therefore, of course, we can track it and go, "Oh my God, look back on such and such a show." It was said; the following was said, and it just happened. So between now and tomorrow, what I would suggest you do, if you think you are such a talented person, or tonight, if you want to, and you have a strong feeling, a strong, very strong feeling about something that is about to happen. Then I want to hear from you. Now I, I'm telling you right now, I exclude predictions of any political assassination whatsoever. At least with respect to United States politicians. How about that? The rest of the world, I'll take them. But U.S. politicians, in no way, because you see, I get visited when I get that kind of stuff. Some little old lady somewhere in the middle of the country calls the Secret Service and says, "Oh, they said the president was going to get killed." No, and then they knock on my door, so I don't want to go through that. So no U.S. political assassination predictions. Other than that, though, the only requirement is that whatever you predict must be about to come true. I mean, very close, a very close timeline. That's all I'm interested in. Anyway, all of that said, we'll do a little bit of news in the world and then take open lines for the balance of this hour. From Baghdad, here we go. An Iraqi militant group claimed on a website Saturday that it has beheaded a captive U.S. Marine, in what would be, if true, the fourth decapitation of a foreign hostage in the region since May. The group called the Ansar al-Sunna Army posted a written statement on an Islamic website claiming that it had killed Lebanese-born Corporal Wassef Ali Hassoun, saying that he had been lured into a trap involving a love affair with an Arab woman. Huh. And here's some more for you from Baghdad. It's unavoidable. I mean, what's going on is totally, completely, absolutely. Unavoidable. I mean, in terms of reading and discussing this news with you, serious stuff. Really is Iraq's prime minister, less than a week after taking power, may offer. Listen to this now carefully. The new prime minister of Iraq may offer amnesty to insurgents, and may extend it to those who, even those who killed American troops, in an apparent bid to lure Saddam Hussein loyalists from their campaign of violence. A spokesman for here he is, Ayad Allawi, went as so far as to suggest that attacks on U.S. troops over the last year were legitimate acts of resistance. A sign of the new government's desire to distance itself from the 14-month U.S.-led occupation of Iraq, and I'll tell you that's absolutely incredible, incredible. And I'm wondering, you know, at first listen, it causes my blood to boil, and my guess it causes yours to boil too. But then the second question for you and for me would be, do you think that the new prime minister in Iraq said this incredible thing with the concurrence of the United States government behind the scenes somewhere. In other words, do you suppose he said, "Okay, well, I'm taking office as Prime Minister, America, but listen here. I have got to show myself to be independent, not a puppet of the U.S. government, and I'm going to have to make a statement you might not like." And I wonder if they arranged all of that, so to speak, behind the scenes. Otherwise, you know, if that's the case, then I suppose I understand. But otherwise, it'll really make your blood boil to listen to that kind of crap. Poof. Elijah Brown's Nostradamus. John Hogue; Nostradamus. Killed himself. I don't know. It's a head shaker. I guess it depends in you know on what you believe. But if you're at all religious, I would think the last act you do would be poorly thought of if it were killing five people, and then of course you dispatched yourself to whatever fate awaits for murdering five people, if you believe that. Scientists on Saturday released what they called the best photographs yet of the frozen surface of Saturn's enormous moon Titan, but said, "Guess what? We're puzzled. The Cassini spacecraft had not glimpsed any evidence of any liquid. They expected to find it. No liquid. However, the latest images of Titan reveal-get this-a single set of clouds about the size of Arizona. That's it. Oh, and some dark and light shapes across the moon that the imaging team continued to analyze. So, it's got one big cloud about the size of Arizona on that moon, and that's it-just one giant cloud about the size of Arizona. Before it did that, the Cassini spacecraft cruised through the coolest place yet. I mean, everybody was waiting for these photographs, and of course, it went through Saturn's rings, right through the rings, and took some close-up photographs. And what we found is incredible. The main rings are extremely thin. Listen to this, they stretch 70,000 kilometers from their inner to outer edge, but they're only about 100 meters thick. That's a very just extremely thin, a hundred meters thick. Now they're made of loose ice particles in all sorts of sizes. That's what they are, ice. Now, this is fascinating. In other words, how did that happen? Did was there some sort of moon that got blown up, that was made mainly of ice, and then got captured? But they can't account for these pieces of ice. They're sharp. That's what they're telling us. They're sharp, and they should be rounded from bouncing off each other, you know, blurring the edges of the rings. But the rings, and in fact, the ice, even at close up, is sharp. That's really strange. Perhaps a pulverized asteroid, perhaps something that came and was about to impact with Saturn, but was exploded before it got all the way down. I don't know. They don't know, but it is absolutely fascinating, isn't it? All right, one more item, and that is the weather. I was on the air. I think this, yeah, it was last night. It was last night talking to a friend in a place called Wasilla, Alaska. Now, Wasilla is kind of a suburb of Anchorage. People up there are going to laugh and say, "Ah, no, it isn't." When I lived in Anchorage, we always called Wasilla kind of a suburb, but it was with humor. At any rate, the weather in Alaska is, I mean, it's radically changing right before our eyes. And I was talking to a ham friend up there, and he said, Oh my God, I've got to shut down. And I said, What do you mean? He said, Well, the lightning's all around me. I said, What do you mean lightning? That's not something. Believe me, you normally get Wasilla at all. But he had to shut down because of lightning. And I thought of that when I read this story from a TV station up there, from wildfires to floods to lightning strikes. It seems the weather this summer has been a hodgepodge of unusual events. Is it just circumstance? Or is it a trend of things to come? Clouds were hanging over Anchorage on Tuesday, this last Tuesday, after a long stretch of sunny skies, and get this, temperatures in the 80s and the 90s, the 80s and the 90s in Alaska, mind you. Scientists disagree over exactly why Alaska is warming up, but and they're working to find the answers. It has indeed been a hot summer so far. Right now, the only air conditioner, for example, you can find at a Home Depot store in Anchorage, the only one they've got, is on the display shelf. The manager said, "We're actually out at this moment. This kind of heat is not at all typical for Anchorage, nor, by the way, is lightning. But Monday night, East Anchorage resident Bob Merrill saw it strike about 100 feet away from him as he was rototilling his garden. He said, "I felt it all over my body. It just kind of tingled all over." Weather experts are intrigued as they watch dry forests go up in flames and fast melting glaciers flood rivers. "The trends are saying yes, we're going to continue to warm," said Dr. Gary Hufford, a regional scientist with the Alaska Weather Service. And yes, as we continue to warm, we're going to start seeing strange events. And speaking of strange events, it is now, of course, July as we prepare to celebrate Independence Day. It's July now, right? And to this point, here in the desert, and you've got to bear in mind that I'm what twenty, twenty-five miles from Death Valley. That's where I'm broadcasting from. Not that far from Death Valley, and we normally get temperatures here that range way up there in the 110s by this time of year, normally, and we haven't been anywhere near that. Actually, we've been in the mid nineties for quite a while now. So things are kind of upside down, to say the least. Let us begin. First-time caller line, you are on the air. Hello. Hello.
 
 [00:16:47] Caller 1:  
 Hello. Can you hear me?
@@ -44,7 +44,7 @@ Pull up, so you got to pick it up.
 Well, I don't think there's any question about the fact that our sun, you know, affects our weather.
 
 [00:17:30] Caller 1:  
-Yeah, yeah. I actually think that when we have these ice ages, I believe the sun actually, so for some reason, it flares out, and what happens is the Earth freezes, and it affects the poles and stuff like that, and it tilts. I believe the sun, since it flares out, it could flare. You know, it could flare out where there isn't any infrared or any light emitting from it for you know a short time.
+Yeah, yeah. I actually think that when we have these ice ages, I believe the sun actually, so for some reason, it flares out, and what happens is the Earth freezes, and it affects the poles and stuff like that, and it tilts. I believe the sun, since it flares out, it could flare. You know, it could flare out where there isn't any infrared or any light emitting from it for, you know, a short time.
 
 [00:17:56] Art Bell:  
 Well, I don't know about that, but about the sun affecting our climate, surely it does. Of course, it does. It's one of the main heat sources.
@@ -56,7 +56,7 @@ Exactly. Yeah. You're talking about predictions and stuff. And when I was younge
 Nervous? Oh, yeah. That would be a pleasant habit to have in school if you were able to do that. You made them nervous by what? Making accurate predictions?
 
 [00:18:23] Caller 1:  
-No, I'd actually when we're in class, sitting in class, I'd always bring up everything he's going to do before they do it. And they really got really nervous with me. For while, I stopped doing that. I cut that out. But
+No, I'd actually- when we're in class, sitting in class, I'd always bring up everything he's going to do before they do it. And they really got really nervous with me. For a while, I stopped doing that. I cut that out. But-
 
 [00:18:36] Art Bell:  
 But nevertheless, you are talented in the area.
@@ -92,7 +92,7 @@ Majority of the Iraqi people, correct? It'll be in this country. It'll be hushed
 Oh my goodness! All right, thank you very much, and have a good day. Take care, and don't scare any of the people you work with or anything. Well, huh? You know, I'd have said never, but you just well, you're better off never saying never. So, maybe it could be. Maybe, maybe the Iraqi people are so fed up now with what's going on in their country. The economy has taken such a plunge and a hit with all the terrorism that they'd want Saddam back. What do you think? Predictions of things about to happen from the High Desert. I'm Art Bell.
 
 [00:22:53] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:35] Art Bell:  
 We are going to take predictions, mainly tomorrow night, I think, along with a lot of other things from the really talented. Now, that's my appeal-not just somebody out there taking a wag, you know, that's wild form of guess, but somebody really talented to do this sort of thing. With regard to something that's about to happen, now again, you know, anybody can do them for things that are going to happen way down the line. I want something, I want something that's about to happen to us. You got to like this bridge. We'll be right back. Let's go east of the Rockies. You are on the air. Cheerio.
@@ -101,7 +101,7 @@ We are going to take predictions, mainly tomorrow night, I think, along with a l
 Hi, Art.
 
 [00:24:33] Art Bell:  
-Hi there,
+Hi there.
 
 [00:24:34] Caller 2 (Barry):  
 Barry from Pennsylvania.
@@ -260,7 +260,7 @@ Okay. My prediction is. Oh. September the fifteenth. There's going to be two nuc
 Oh, that's a big one. All right.
 
 [00:31:51] Caller 4:  
-One in Washington D.C.
+One in Washington, D.C.
 
 [00:31:52] Art Bell:  
 Wait a minute. Washington D.C. Okay.
@@ -299,7 +299,7 @@ Huh. I've never. I have never had such a thing happen. I've had a little brush w
 Thank you.
 
 [00:32:58] Art Bell:  
-Right. I had my own. This is one of the reasons that I guess, I'm so fascinated with all this and that is because I really did have my own precognitive moment. Without question, there was no question about it. It only ever happened one time, and it was something that immediately occurred. And so I, you know, not in a million years would I rule out the possibility for people predicting things through what talent and what means. Whether it's looking through time or, you know, what do you suppose it is? Looking through time, are these men and women, and mostly men, I might add, who make predict? Well, of course, Jeane Dixon, men and women are. Are they looking through time? Or what mechanism is allowing some very select few people to look into the future and see what's going to happen? Any thoughts on that? First time caller line, you're on the air.
+Right. I had my own. This is one of the reasons that I guess, I'm so fascinated with all this and that is because I really did have my own precognitive moment. Without question, there was no question about it. It only ever happened one time, and it was something that immediately occurred. And so I, you know, not in a million years would I rule out the possibility for people predicting things through what talent and what means. Whether it's looking through time or, you know, what do you suppose it is? Looking through time, are these men and women, and mostly men, I might add, who make predict? Well, of course, Jeane Dixon, men and women are. Are they looking through time? Or what mechanism is allowing some very select few people to look into the future and see what's going to happen? Any thoughts on that? First-time caller line, you're on the air.
 
 [00:33:57] Caller 5 (Zach):  
 Art, this is Zach from Minneapolis, Minnesota.
@@ -326,7 +326,7 @@ Indeed, Mel's Hole.
 Yes.
 
 [00:34:13] Caller 5 (Zach):  
-Okay, so the first time I heard it, I was quite taken with the genuine nature of Mel's reports, despite the far fetched or out there nature of the story. And upon hearing it, I relayed the story to a friend of mine at school in Minneapolis, and hearing it, he was taken with it as well. And
+Okay, so the first time I heard it, I was quite taken with the genuine nature of Mel's reports, despite the far-fetched or out-there nature of the story. And upon hearing it, I relayed the story to a friend of mine at school in Minneapolis, and hearing it, he was taken with it as well. And-
 
 [00:34:36] Art Bell:  
 Did he get to hear? Did he get to hear the program?
@@ -347,7 +347,7 @@ Okay.
 And I just wanted to let you know that's going on, and wanted to know if you'd be interested in hearing his report.
 
 [00:35:11] Art Bell:  
-Well, yes, of course I would. I would be interested in knowing what he intends to do, should he find Mel's Hole, what's he going to do? Is he going to what?
+Well, yes, of course I would. I would be interested in knowing what he intends to do, should he find Mel's Hole. What's he going to do? Is he going to what?
 
 [00:35:23] Caller 5 (Zach):  
 I'm not entirely sure. I think the main purpose is to see if it can be located and or accessed.
@@ -356,19 +356,19 @@ I'm not entirely sure. I think the main purpose is to see if it can be located a
 Suppose it is, though. Then what?
 
 [00:35:37] Caller 5 (Zach):  
-Well, what would you do when you reach a place like Mel's Hole? I
+Well, what would you do when you reach a place like Mel's Hole? I-
 
 [00:35:41] Art Bell:  
-I don't know. Probably what Mel did, and he was he you know put a weight on something and lowered it as far as he could, trying to figure out if there really was a bottom. That's the test you would do, I would think. What else? Maybe throw a rock. I don't know.
+I don't know. Probably what Mel did, and he was- he, you know, put a weight on something and lowered it as far as he could, trying to figure out if there really was a bottom. That's the test you would do, I would think. What else? Maybe throw a rock. I don't know.
 
 [00:35:56] Caller 5 (Zach):  
-Yeah, I'm not sure about that. I think more in his mind, it was with all the government involvement with you know roping it off as it were, the location.
+Yeah, I'm not sure about that. I think more in his mind, it was with all the government involvement with, you know, roping it off, as it were, the location.
 
 [00:36:08] Art Bell:  
 Yes.
 
 [00:36:09] Caller 5 (Zach):  
-He intends to see if it is accessible, and if it is accessible to you know identify the hole or at least the location.
+He intends to see if it is accessible, and if it is accessible, to, you know, identify the hole or at least the location.
 
 [00:36:21] Art Bell:  
 All right. Yes. All right. Yes. Have your friend email me with a phone number or some way to get hold of him. All right.
@@ -383,7 +383,7 @@ You're very welcome. Take care. Good luck. Why are people so fascinated with hol
 Hello, hello, Art.
 
 [00:37:33] Art Bell:  
-Yes,
+Yes.
 
 [00:37:34] Caller 6 (Daniel):  
 This is Daniel from the Mountains of Ramapo. How are you?
@@ -434,7 +434,7 @@ Right. What happens is the government of Israel, as we know it today, the state 
 Yeah, I've heard that already. I mean, I'm asking you the mechanism. How does it end? I mean, they just say we don't want any more government, and what?
 
 [00:39:44] Caller 6 (Daniel):  
-Well, it's a long, long conversation. But to start,
+Well, it's a long, long conversation. But to start-
 
 [00:39:47] Art Bell:  
 Well, you're right. We don't have time for a long conversation. Give me the short version.
@@ -473,7 +473,7 @@ How did you find out about the prediction?
 Actually publicized it last summer on her summer tour to the United States. She's always traveling around the whole world, and when she came to the United States last summer, she wrote an open letter declaring that this was going to happen in 2005. And she actually encouraged people to kind of pray for peace. And recently, she last September of 2004, there was a big birthday in India honoring her, where hundreds of thousands of people from all over the world came.
 
 [00:41:43] Art Bell:  
-She wanted people to pray for peace. She wanted people to pray for peace in order to
+She wanted people to pray for peace. She wanted people to pray for peace in order to-
 
 [00:41:47] Caller 7:  
 Minimize the damage from this impending disaster.
@@ -488,13 +488,13 @@ Yes, if not prevent the event, at least minimize the damage from the upcoming ev
 I've got it. All right, thank you very much. So something major that'll make what happened at the Twin Towers and Pentagon look like nothing in 2005. Okie dokie, coming up, John Hogue, and we're going to talk about the predictions of Nostradamus.
 
 [00:42:40] Ross Mitchell:  
-Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server. Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server. Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:57] Art Bell:  
 To use those things, our memories for possibly to prophesize. What do you think? We're about to take a ride with John Hogue. John Hogue writes on the subjects of the occult, parapsychology, mysticism, prophecy. He actually is considered a world authority on Nostradamus, a world authority, and is the best-selling author of numerous books, including Nostradamus: The Complete Prophecies and Nostradamus: The New Millennium, The Millennium Book of Prophecy, The Last Pope and Messiahs: The Visions and Prophecies for the Second Coming. His work has brought him international acclaim. He's been published in eighteen languages, sold over a million copies worldwide. In addition, has appeared on over 700 radio and TV shows across three vast continents. In a moment, John Hogue. By the way, just a quick program note. Tomorrow night, I'm going to be really flying to be back here. I've got to go to our local radio station, you know, KNYE here in Pahrump, and choreograph the fireworks that our community is going to blast into the sky tomorrow night. I'll tell you something. This little town of Pahrump, by the way, supposedly the second fastest growing town in America, according to the New York Times, can you believe that? Oh man, it's going wild around here. Pahrump is going absolutely berserk. New York Times had it. Anyway, we have this monstrous, monstrous in the desert celebration. I mean, they really rock and roll out here with the Fourth of July, and so I'll be dashing back here after choreographing that stuff, and it's going to be a lot of fun tomorrow night. But I'll just barely, barely make it back here. That's tomorrow night when we're also going to be doing predictions now, not the usual predictions, but I'm looking for the truly talented out there, and I'm going to have a talk with John Hogue about this in a second. But I am convinced there are people, not just the man Nostradamus and some select few others, but actually quite a few who are able to do this and probably on a regular basis. I'm sure they don't go around telling people a lot. Maybe close family members like that man did, but generally they don't, you know, hold themselves out as a prophet and say what they know. But there are people who know these things, and so we're going to do a night of very short-term stuff that's about to happen, John. That's what I'm going to ask my audience to predict something that's just about to happen, something really pending, not far out, but pretty soon. And so, first of all, I kind of wonder, John, how you feel about that. Nostradamus obviously was exceptionally talented, but not alone. I mean, there are other people who can do this, aren't there?
 
 [00:48:12] John Hogue:  
-Well, after thirty years, Art, of studying this subject of the ability to predict the future, I've come across at least two hundred people that pass a very harsh regimen of documented prophecies from the last five thousand years.
+Well, after 30 years, Art, of studying this subject of the ability to predict the future, I've come across at least two hundred people that pass a very harsh regimen of documented prophecies from the last five thousand years.
 
 [00:48:29] Art Bell:  
 There you go.
@@ -503,10 +503,16 @@ There you go.
 Now, the problem with documentation is that the termite of time obviously eats up most records. So I'm sure there are many, many more.
 
 [00:48:40] Art Bell:  
-The termite of time never gets to my lists. Ah. Do. I write them all down. You know, I keep track of them, and I've had some many termites out there in the desert. Remarkable hits, really. I have. I mean, so there are talented people, and I'm going to ask a bunch of questions. It might apply to Nostradamus. It might apply to all the people that we're talking about right now. But the one thing I really want to know-probably you're not going to be able to answer, John-or maybe you can go ahead and take a shot at it. But I want to know through what medium, through what mechanism, what power? How is this done by people like Nostradamus and other seers? I had one little giant experience. One, you can believe that little because it's only one, but precognitive thing of something that virtually happened right away, so I could believe that people's brains could see things that would be far off or even near term. I could, I can buy that.
+The termite of time never gets to my lists. I do. I write them all down. You know, I keep track of them, and I've had some-
+
+[00:48:50] John Hogue:  
+Many termites out there in the desert?
+
+[00:48:53] Art Bell:  
+Remarkable hits. Really, I have. I mean, so there are talented people, and I'm going to ask a bunch of questions. It might apply to Nostradamus. It might apply to all the people that we're talking about right now. But the one thing I really want to know-probably you're not going to be able to answer, John-or maybe you can go ahead and take a shot at it. But I want to know through what medium, through what mechanism, what power? How is this done by people like Nostradamus and other seers? I had one little giant experience. One, you can believe that little because it's only one, but precognitive thing of something that virtually happened right away, so I could believe that people's brains could see things that would be far off or even near term. I could, I can buy that.
 
 [00:49:40] John Hogue:  
-Yes, Art. Well, I tell you, to answer that question, I have to ask you a question about the moment. What were what space were you in the moment when you had this epiphany?
+Yes, Art. Well, I tell you, to answer that question, I have to ask you a question about the moment. What were- what space were you in the moment when you had this epiphany?
 
 [00:49:53] Art Bell:  
 Huh? I was watching CBS Evening News. I was sitting on my couch. You know, the audience has heard this. I don't want to bore them, but it was so strong that when it happened, it brought me to my knees, and then of course the event occurred immediately. Someone hit my car. You know, so I don't want to tell the whole story.
@@ -527,7 +533,7 @@ Ah, it came on like crashing ocean waves, so strong that I couldn't ignore it. T
 I would, from my many case studies, I would say that I imagine before that crash of almost like an endorphin rush of that eureka kind of happened to you.
 
 [00:51:09] Art Bell:  
-Yeah,
+Yeah.
 
 [00:51:09] John Hogue:  
 I would imagine there was an infinitesimal moment where your mind ceased to think, your hopes and fears about whatever was going on in the moment had relaxed, maybe, and in that unguarded moment, you could your mind actually touched upon the potential that all human minds have to see and be aware and expand their awareness beyond this present moment into the past, into the future, and into the eternity of the present.
@@ -557,7 +563,7 @@ Can you tell me a little of the early Nostradamus? Do you know how he have any i
 Well, he admits that it is a hereditary gift. So, what that can mean is a couple things: that it is a genetic predisposition, or it's a genetic predisposition that is encouraged by family members who have had the same experience? So he was a child that did not learn the tension that most of us learn. That when we have experiences, our parents or our pedagogues or our priests say, "No, no, you're imagining things.
 
 [00:54:13] Art Bell:  
-Yeah,
+Yeah.
 
 [00:54:14] John Hogue:  
 Stifle that if you want our love and our food and our care." And to give you an example, I've come across fortunate moments where I've met little children who come up to me and say, "Oh, yeah, that happened to me as well when I was old." And I said, "Oh, and you were old, but you're a little boy. What do you mean?" And he said, "No, in my last life, I was old like that guy over there, and I got gray and I got old and all of that." And what I've noticed with certain children is that children often will talk in this way, and parents who have already been programmed to shut down their own intuition,
@@ -587,7 +593,7 @@ So you believe it? It was concurrent with a lot of this, and he kept it what qui
 Perhaps we don't know. Except we do know this: that when a great tragedy happened to him that shook the whole foundations of his perceptions and values.
 
 [00:56:17] Art Bell:  
-Yes,
+Yes.
 
 [00:56:18] John Hogue:  
 That shock seemed to set him on the course to becoming a mystic.
@@ -599,7 +605,7 @@ Your wife and your children dying in the plague would sure.
 And then the Inquisition coming.
 
 [00:56:28] Art Bell:  
-Yeah,
+Yeah.
 
 [00:56:28] John Hogue:  
 And then the family of the wife suing you for the dowry and winning in a very public trial. You know, one blow to the ego after the other, and finally the Inquisition inquiring about something he said in his heyday.
@@ -626,25 +632,25 @@ You know, this is a this is unfortunately the kind of superstition that was quit
 Boy, I mean, think about it. They bitch about you know baseless litigation these days.
 
 [00:57:31] John Hogue:  
-Well, in those days, you could get burned at the stake for it, or put in the dock, guilty before proven innocent, even much more than today. We have made some improvements, I'll.
+Well, in those days, you could get burned at the stake for it, or put in the dock, guilty before proven innocent, even much more than today. We have made some improvements, though.
 
 [00:57:42] Art Bell:  
-All right. So this atmosphere, of course, is what accounts for his laying all these out in these seemingly difficult to interpret quatrains, right?
+All right. So this atmosphere, of course, is what accounts for his laying all these out in these seemingly difficult-to-interpret quatrains, right?
 
 [00:57:54] John Hogue:  
 Well, the reason why his sight he was convinced he had, and I believe he did have the sight to see the future, because of many things I've seen over the last thirty years in studying him and seeing actually the evolution of some interpretations come true. One of them being what happened with 9/11, which I've been commenting on, showing signs of some attack on New York. I started in 1983 to write articles and later books, evolving an interpretation about a couple things that we might talk about tonight. One is his prophecies concerning what looked like an attack on New York. That we know it was about New York as being the code-named "Great New City" at 45 degrees latitude. If the French tried to warn the Americans before it happened that the attack was imminent, and as far back as '83, I was saying, "Well, if this is a nuclear or nuclear terrorist attack on New York," of course, I was seeing it in the veil of Cold War perceptions, as many prophets and prophets interpreters of the time were doing. But I so initially I was saying, "Well, it sounds like an attack on New York, where the hollow mountains fall into a tub, a boiling cauldron, which is the other term for tub in the old French word that Nostradamus uses, and they will want verification from the French when this is happening. As back far back as 1983, I started forming, putting together a prophecy interpretation that said this is about an attack on New York. Now, when 1993 happened and the two twin towers of the World Trade Center were attacked, fortunately, unsuccessfully by a car bomb in the truck in a truck that was underneath the in the subterranean parking lot, with the intention of toppling one tower into the other.
 
 [00:59:52] Art Bell:  
-Absolutely,
+Absolutely.
 
 [00:59:53] John Hogue:  
 I wrote in Nostradamus: The New Millennium, and Nostradamus: The Complete Prophecies. I updated and evolved the interpretation of this, saying, "Well, as we get closer to events, I mean, a theory that I run that folks who want to cram me up a preconceived conclusion that the interpretation should just stand rigid and not change don't understand that the future is as dynamic as the present, and that there are a lot of signs in Nostradamus's prophecies that there are alternative futures that looked like they were going somewhere but hit a dead end. Now, there with that in mind, there seems to be timelines, quantum futures that are indicating that one should always be open to a new interpretation. With the theory being is if you get closer to the times, the clues make more sense. Obviously, if some strange clue doesn't make a lot of sense, 100 years ago, 200 years ago, it can make more sense closer to the mark. For instance, clues like in the path of the Hollow Mountains was one of the phrases of the two prophecies concerning 9/11. And when you realize there's the PATH subway and Hollow Mountains are could be a 16th century man's attempt to describe 110-story buildings. And the second plane that crashed into the South Tower actually cast its shadow over the Hudson River right above the underground submarine railway known as the PATH subway,
 
 [01:01:31] Art Bell:  
-John. John, quick question: Isn't it an awfully thin line between? I mean, have you ever wondered about yourself, John? Isn't it a thin line between being a successful interpreter of the quatrains and being something of a prophet yourself? It's an awfully thin line. Have you even
+John. John, quick question: Isn't it an awfully thin line between- I mean, have you ever wondered about yourself, John? Isn't it a thin line between being a successful interpreter of the quatrains and being something of a prophet yourself? It's an awfully thin line. Have you-
 
 [01:01:55] John Hogue:  
-Thinner than that? It's a balancing on a razor's edge.
+Even thinner than that. It's a balancing on a razor's edge.
 
 [01:01:58] Art Bell:  
 Yeah. So, have you ever wondered about yourself?
@@ -668,7 +674,7 @@ Yes, that is correct.
 All right, well, I want to talk to you about that. Hold on.
 
 [01:03:49] Ross Mitchell:  
-Believe what you're hearing? Listen to it again when you sign up for StreamLink at `www.coasttocoastam.com`. It's only fifteen cents a day. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Can't believe what you're hearing? Listen to it again when you sign up for StreamLink at `www.coasttocoastam.com`. It's only 15 cents a day. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:17] Art Bell:  
 Do you think we're all puppets on a string? You ever wonder about that? I mean, you know that it's my destiny right now to be sitting here and doing a talk show with John Hogue on Nostradamus, and it's your destiny to be doing whatever you're doing and listening to it, or whatever else in life. That all everything is predetermined, preordained, and those who are reading the future are simply looking at sort of a book that's already they're reading a book that's already been written, and it's going to unfold page after page and paragraph after paragraph. Yeah, we'll ask a little bit about destiny, but first this prediction. You know, November 12, 2000. You said that if Bush was got to be president, he'd get America stuck on the ground in a major war in the Middle East, most likely Iraq, that would be just second Vietnam for America. That's one hell of an accurate prediction from today's perspective, isn't it?
@@ -719,7 +725,7 @@ Oh boy!
 You have to. It's a it's something similar to what the Buddhists call the Middle Way. You're neither for or against it. Then it's like it's almost like what you've done with your mind and your body and your emotions is make them become something like an open window. And then it depends on what the sky wishes to bring in. If nothing comes, nothing comes.
 
 [01:11:04] Art Bell:  
-Right,
+Right.
 
 [01:11:04] John Hogue:  
 As such is the case.
@@ -758,7 +764,7 @@ Yes, there's people all in a roundabout way. I'm saying yes.
 Yeah, you know, I've got that. All right. As I came out of the last commercial break, I was sort of musing about whether prophets are reading from a book that's already been written. You know, paragraph, sentence for sentence, paragraph by paragraph, chapter by chapter. Is everything predestined? Otherwise, and if not, then how are able people able to read what will happen in the future? It does make you think about that possibility. It has to.
 
 [01:15:38] John Hogue:  
-Yes, it's one of the fundamental questions to meditate on if you're a study of prophecy.
+Yes, it's one of the fundamental questions to meditate on if you're a studier of prophecy.
 
 [01:15:44] Art Bell:  
 Well, I'm asking
@@ -875,15 +881,15 @@ I was going to say one of them would be very worrisome,
 Or you know the thing that gets beyond the speculation of what is and the wherefores and the why-nots of what we can do is prophecy. As I understand it, whether it's predictable or not, whether it's preordained or not, the thing that I, as an individual, would want to do with my life is to let that burden of whether it's preordained be on someone else's divine shoulders. I am going to do something that I can do and I'm free to do in my little life, and that is stop being a program machine and be spontaneous with my future.
 
 [01:25:22] Art Bell:  
-All right. Hold it right there, John. On the other hand, it would be very bad if a machine could predict the future, wouldn't it? That's something somebody, one of you computer whizzes out there might want to look at. If there's always karma based on what we do now for the future, then that karma could be predicted by a computer. Ah yeah yeah, probably XP could do it, huh? From the high desert, I'm Art Bell.
+All right. Hold it right there, John. On the other hand, it would be very bad if a machine could predict the future, wouldn't it? That's something somebody, one of you computer whizzes out there might want to look at. If there's always karma based on what we do now for the future, then that karma could be predicted by a computer. Ah yeah yeah, probably XP could do it, huh? From the High Desert, I'm Art Bell.
 
 [01:27:04] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:45] Art Bell:  
-You know our guests don't get paid a penny to come on the program. John Hogue isn't getting one red penny, so it's very polite to plug their books for them. And John Hogue, since he's a world acknowledged world expert on Nostradamus, if you want to read more about this, then here's the natural way. He's written a book called Nostradamus: A Life and Myth. We'll ask about that. Nostradamus: The New Millennium and Messiahs: The Visions and Prophecies for the Second Coming. All of these books are available, of course, at `Amazon.com`. So do some reading if you're interested in this whole thing. Then obviously this is the man to read, and those are the books that he would like you to read. We'll be right back.
+You know our guests don't get paid a penny to come on the program. John Hogue isn't getting one red penny, so it's very polite to plug their books for them. And John Hogue, since he's a world-acknowledged world expert on Nostradamus, if you want to read more about this, then here's the natural way. He's written a book called Nostradamus: A Life and Myth. We'll ask about that. Nostradamus: The New Millennium and Messiahs: The Visions and Prophecies for the Second Coming. All of these books are available, of course, at `amazon.com`. So do some reading if you're interested in this whole thing. Then obviously this is the man to read, and those are the books that he would like you to read. We'll be right back.
 
-I remember that, and I'm sure you do too. One more time, and I'm turning this car around. We're going straight home. Every parent has said that, haven't they? Every single parent. All right, John Hogue is my guest, and here we go once again. John, welcome back.
+I remember that, and I'm sure you do too. "One more time, and I'm turning this car around. We're going straight home." Every parent has said that, haven't they? Every single parent. All right, John Hogue is my guest, and here we go once again. John, welcome back.
 
 [01:29:05] John Hogue:  
 Are we there yet?
@@ -967,7 +973,7 @@ Well, that's certainly the half-full glass of water, you know, way of looking at
 No, and it is that, and basically one of the things that will happen in that 36-year period, and there's prophets that have talked about it, and I've talked about them in my books, is they're basically people at that time are going to understand that the past has betrayed us. We have to recreate ourselves. I suppose that this it's as significant as when the monkeys fell out of the tree many four million years ago, and couldn't get back in, so their simian past betrayed them, so they had to go forward as human beings.
 
 [01:39:52] Art Bell:  
-Walk around,
+Walk around.
 
 [01:39:53] John Hogue:  
 Yep. And all the monkeys laughed at him, but who got the last laugh?
@@ -976,16 +982,16 @@ Yep. And all the monkeys laughed at him, but who got the last laugh?
 Oh, I don't know. Human backs, you know, standing vertically really aren't meant to hold all that weight. Listen, so I really want to be as specific as we can about the current war going on. For example, you know, if a caller in the first hour asked me, you know, how I thought we could win or resolve, you know, the current crisis in Iraq, and I told him the truth, I'll be damned if I know. Is there anything that you can tell us about how this will resolve?
 
 [01:40:30] John Hogue:  
-Well, of course, in my books, I go into a lot more detail, and I one will have to bear with me that I'm kind of coming to the one liner endings. But a lot of what I'm saying is explaining detail how I came to these ideas that we wouldn't have enough time in four hours to
+Well, of course, in my books, I go into a lot more detail, and I- one will have to bear with me that I'm kind of coming to the one-liner endings. But a lot of what I'm saying is explain in detail how I came to these ideas that we wouldn't have enough time in four hours to-
 
 [01:40:46] Art Bell:  
 Right. I'd be happy.
 
 [01:40:47] John Hogue:  
-I just want to preface that before I just go into what sounds like pat, bing, bang, boom
+I just want to preface that before I just go into what sounds like pat, bing, bang, boom-
 
 [01:40:51] Art Bell:  
-Okay
+Okay.
 
 [01:40:51] John Hogue:  
 Statements.
@@ -1048,7 +1054,7 @@ I think that yes, yes, I do, and it is because why? Why else would we be there? 
 You're getting no argument from me. Hold on, John. Yeah, why? Why else would we be there? Well, maybe the weapons of mass destruction, the freedom for the people of Iraq from a brutal dictator. But there are so many brutal dictators all over the world that it does cause one to imagine that the possibility of our being there for and because of the oil is really strong. What do you think? It's a full moon hanging over a beautiful desert tonight. I'm Art Bell and this is Coast to Coast AM.
 
 [01:48:13] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:01] Art Bell:  
 It is. Here's an interesting fast blast from BTK in Kansas City, Kansas. Who says I hear these liberals on Coast to Coast with their messages of understanding? Frankly, I think it's all bunk. Healing, ah, kill the enemy. It's the only way to fix these primitives who attack us. We didn't provoke 9/11. Typical projection of liberal self-hatred. Sure, we'll get a reaction to that from John Hogue in a moment. That's funny. I really understand both emotions: that of considering the course and consequences of our actions, on the one hand, and on the other hand, I can assure you, when I read about an American getting his head cut off, I'm right down there with the best of them, right there with BTK from Kansas City. Kill the bastards, know, definitely there. So you know, see how they hear you, John. You're talking about sort of a irrefutable history, actually. I mean, if you look at Vietnam, we came to such considerations after due course.
@@ -1063,7 +1069,7 @@ Yeah.
 So I understand the feeling. It's like what we're saying. I'm so glad you mentioned that point of view because I could feel it seething out there across North America.
 
 [01:50:45] Art Bell:  
-You're right,
+You're right.
 
 [01:50:46] John Hogue:  
 And it needs to be addressed. And I'm glad I can get a chance to address it.
@@ -1111,7 +1117,7 @@ I know. I know. I know. Is there any chance that we'll get out of Iraq, having c
 If we want it to be our kind of democracy, no, it'll be as bad by next year as the ARVN and South Vietnam government.
 
 [01:54:37] Art Bell:  
-Oh,
+Oh.
 
 [01:54:38] John Hogue:  
 We are actually repeating that echo. With remember, there are a couple coups of the South Vietnamese government when we were beginning to get involved in Vietnam and we had a lot to do behind the scenes to reestablish new governments of people sympathetic to our way of life.
@@ -1189,7 +1195,7 @@ You know, to some people, what you're saying sounds downright anti-American.
 Well, it is anti what you know about America.
 
 [02:03:44] Art Bell:  
-Yeah,
+Yeah.
 
 [02:03:44] John Hogue:  
 And there again, what I've just what I'm just giving an example here is what we spoke in our in the second hour about how new ideas, innovation, immediately it's like someone puts up a label or someone shuts down because. And I would pose to those people who are shutting down right now is you look deep into your past, you will find a point in your life if you look into yourself where you were taught like a machine to shut down, because that's a survival mechanism you needed to get by in your life. Because if you thought out of the box, you got beaten up out of the box by people who are still in their own boxes. So you know it goes back to what I'm saying about how that this primal instinctive person that we've come out. I mean, when you look at the human brain, the human brain is sitting on older versions of the brain that were mammalian and reptilian.
@@ -1201,19 +1207,19 @@ Yes, I know.
 And so this is a this new swelling, new big brain of ours is a new phenomenon. It's an anomaly to our instinctive cells, and there's a struggle going on between the more territorial mammal and the more instinctive, reactive reptilian brain that just doesn't know quite what to do with this new wiring that's expanding in us. It's giving us sentience and consciousness.
 
 [02:05:05] Art Bell:  
-Well, so far, I hate to be the guy with a half you know empty glass of water, but the reptilian brain right now is beating the crap out of this new growing part of the brain. Just beating the, I'm out of it. You know, the reptilian side is clearly in control at the moment. Clearly in control.
+Well, so far, I hate to be the guy with a half, you know, empty glass of water, but the reptilian brain right now is beating the crap out of this new growing part of the brain. Just beating the crap out of it. You know, the reptilian side is clearly in control at the moment. Clearly in control.
 
 [02:05:24] John Hogue:  
 Yes, and it would appear that way, but at a certain point, I would also say that friction creates evolution. You know, when things are easy, when things are, you know, is when things are easy. Did we do anything to change things? Look what we did in the six years the human race did in the six years of World War II when there was a common enemy. When people finally recognized that Hitler had to be stopped.
 
 [02:05:54] Art Bell:  
-Yes,
+Yes.
 
 [02:05:55] John Hogue:  
 We did miraculous things, especially this country as an arsenal of democracy.
 
 [02:06:00] Art Bell:  
-We did,
+We did.
 
 [02:06:01] John Hogue:  
 We and look how people came together, got creative, single pointed, worked together, and I'm saying basically that by the 2020s we're faced with a much bigger challenge than World War II or ten World Wars.
@@ -1237,10 +1243,10 @@ Now you got a bad one. You got a lot worse than groans out of that one.
 I know.
 
 [02:08:37] Art Bell:  
-All right, people. Hold on, hold on. We're at the top of the hour. We'll come back when we do. We'll start taking phone calls, and you'll get a lot more than groans. I guarantee. Everything's going to have to be dealt with at a world scale. By what? A world government? I think that be the conclusion.
+All right, people. Hold on, hold on. We're at the top of the hour. We'll come back. When we do, we'll start taking phone calls, and you'll get a lot more than groans. I guarantee. Everything's going to have to be dealt with at a world scale. By what? A world government? I think that would be the conclusion.
 
 [02:10:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:11] Art Bell:  
 Remember the Romans, right? Well, in what would appear to be to me a wonderful piece of karmic history repeating itself. In a moment, we're going to toss our guest to the lions. I would be all of you. My guest is John Hogue. Welcome back, John.
@@ -1249,7 +1255,7 @@ Remember the Romans, right? Well, in what would appear to be to me a wonderful p
 Ah, it's good to be back. You know, where are those lions?
 
 [02:11:44] Art Bell:  
-You know, some of the things I'm getting here by computer are you know pretty rough. I mean, they hear you and they hear you as all
+You know, some of the things I'm getting here by computer are, you know, pretty rough. I mean, they hear you and they hear you as all-
 
 [02:11:55] John Hogue:  
 Remember the expletive word replaced with the other word.
@@ -1279,7 +1285,7 @@ And President Bush, of course, he
 Will win. President Bush will go for a second term. So I can hear now. Oh, there they are! All those liberals are now yelling and screaming. Thank goodness! Now at least I've balanced it out.
 
 [02:13:36] Art Bell:  
-Well, maybe, maybe not. We'll see. It's going to be interesting. You heard it here. First time caller line. You're on the air with John Hogue. Hello.
+Well, maybe, maybe not. We'll see. It's going to be interesting. You heard it here. First-time caller line. You're on the air with John Hogue. Hello.
 
 [02:13:45] Caller 8 (Dan):  
 Hi, this is Dan in Florida.
@@ -1339,7 +1345,7 @@ Okay, I listened to a rant by, I listened to the rant on the radio the other nig
 Well, there is no proven connection yet. You can't deny that. Well, now there may be weapons of mass destruction there. I'm not saying there aren't, but where? But where, Dan? What's the connection between bin Laden and Saddam Hussein?
 
 [02:17:59] Art Bell:  
-Okay,
+Okay.
 
 [02:17:59] John Hogue:  
 It isn't there.
@@ -1354,7 +1360,7 @@ Well, they were wrong. As Mr. Bush is so ready to say how all the reasons why th
 I do not blame everything on President Clinton. I know you don't, but I thought President Clinton was a great president. I really did.
 
 [02:18:30] John Hogue:  
-So did I. I thought he was too, but he also made huge stupid errors, and
+So did I. I thought he was too, but he also made huge stupid errors, and-
 
 [02:18:35] Caller 8 (Dan):  
 That was one.
@@ -1447,7 +1453,7 @@ Are you having any prophecies with regard to anything really big, really soon?
 You know, I haven't, and that's what's kind of strange, is because I've been. Oh, and that's the other thing about the computer is how could a computer have these strange, you know, predictions? They wouldn't be able to because they're not patterned.
 
 [02:25:28] John Hogue:  
-Well, that's a good point. And the
+Well, that's a good point. And the-
 
 [02:25:35] Art Bell:  
 Go ahead, John.
@@ -1462,19 +1468,19 @@ I could not agree more. I think that's so.
 So if we are the way it's wired right now, it's wired like a robot, and the part of us that discovers that robotness in us is not the robot. I'm just putting it as simplistic terms as I can. That in that gap, when you're seeing those things come up, the question to ask is who is seeing it? I have also been involved in Robert Monroe's Gateway Program and done out-of-body experiences and had many things happen that happens to happen if you have one foot in the empirical side of prophecy and the other foot in the subjective experience of it.
 
 [02:27:11] Art Bell:  
-Yes,
+Yes.
 
 [02:27:11] John Hogue:  
 But one question is never answered by all those amazing things.
 
 [02:27:15] Art Bell:  
-And that is
+And that is?
 
 [02:27:15] John Hogue:  
 Who is having that experience? What is the mirror of consciousness that reflects those experiences?
 
 [02:27:21] Art Bell:  
-Yes,
+Yes.
 
 [02:27:22] John Hogue:  
 And that is the key to breaking out of the robotic programs that are dooming us to appear like we're heading in a certain glass half empty future. It will become half full when you see that it is that you're witnessing the glass. You aren't the glass.
@@ -1486,7 +1492,7 @@ Well, I still there's a part of me, John, that wonders if you were to program a 
 I don't know if I have enough time for the ad, but I think I can finally answer that question because it's or at least give you a way to look at that. All of you are wondering about that because this is kind of a theme that's come up in the last three hours.
 
 [02:28:35] Art Bell:  
-Yes,
+Yes.
 
 [02:28:35] John Hogue:  
 And there is actually a symbol. I'll just cue it for the ad, and then come back because the symbol of the Christian cross in esoteric Christianity has a greater significance, well, a deeper significance of symbolism than simply being the purported cross that Jesus suffered crucifixion on. It is a map to describe what is called the horizontal reality of our linear time and our feelings and the vertical, which is the spirit reality. There they meet when the horizontal plane of the cross is exactly balanced. You know, when the cross to sustain itself meets at the exact middle point between the either or, the right wrong, good evil, life death, the dialectic world of the horizontal plane of thinking. And most of us in our lives are living in that horizontal plane. When Lisa is in that point between waking and sleeping, that's the point. Or when someone's in meditation, or someone's in a great ecstasy, or feeling a great sense of love and expansiveness, that's when the opposites are balanced, and in that balance, you jump, you rise. Why is it that resurrection and rising and deepening and all these things that are vertical language used when describing a spiritual experience?
@@ -1495,7 +1501,7 @@ And there is actually a symbol. I'll just cue it for the ad, and then come back 
 Gotcha. All right, all right. Hold it right there, John. John Hogue is my guest, and I guess that state you want to try to attain to do what I've asked you to do for tomorrow night when we go into open lines. Only the really talented, those who have really made the effort, need apply. Short-term predictions, big stuff that's about to happen. Only.
 
 [02:31:38] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:19] Art Bell:  
 It is an awfully interesting way to be able to do talk radio. I'll sure tell you that. A world expert on Nostradamus, my guest is John Hogue, and tomorrow night we're really going to continue the theme as I put out a call for the truly talented. And I mean this now. I don't want guessers. I want people who think they're able to accurately predict the future. That's what I want tomorrow night. And I want to know something that you think is about to happen. And when I about to happen is the key phrase. It's got to be close in something that's just about to happen. If you're a prophetic type of individual, I guess that's one way to put it. Talented, and you see something coming soon, then tomorrow night I want to know about it. So the call goes out for that. We'll be back with John Hogue in a moment. It sure did turn into a controversial program. Hey, John, welcome back.
@@ -1504,7 +1510,7 @@ It is an awfully interesting way to be able to do talk radio. I'll sure tell you
 Yes.
 
 [02:33:32] Art Bell:  
-What are you doing bookwise? Let me just ask. I want to promote your books. I told him earlier nobody gets paid to come on here and do this, so you certainly aren't being paid. You've got books.
+What are you doing book-wise? Let me just ask. I want to promote your books. I told them earlier nobody gets paid to come on here and do this, so you certainly aren't being paid. You've got books.
 
 [02:33:43] John Hogue:  
 Yes, I have just recently released the first full-bodied biography in English on the life of and the myth of Nostradamus. The two are intertwined, and not only does it look at what we know about him, what we think might have happened about his life, but it also looks at how he made a conscious effort to create a mythology about his ability to predict the future. And I mean that in all the colors that word means, not just the lower meaning that most people understand, is that it's just a flimflam situation, but also from its highest sense, myth is actually about essential history rather than factual history. It's about the universal truths that are true in this moment, true a hundred thousand years from now, and true a hundred thousand years ago. And since he was into prophecy and predicting, he would be more in tune with those essential ideas. So not only does the book look at and it's called Nostradamus: A Life and Myth, and it's published by Thorsons Element. It is looking not only at his life, but it does a 500-year chronology from his birth to his 500-year anniversary of his birth, which took place on the 23rd of December.
@@ -1522,7 +1528,7 @@ Again, with the war for a second, John. This is pretty critical stuff. Even righ
 Sorry to say it, but it is a war between two cultures. It is a war between two points of view. It is not only a war over resources, but it will evolve into a war between two religious ideas.
 
 [02:37:03] Art Bell:  
-Yes,
+Yes.
 
 [02:37:04] John Hogue:  
 It's nothing new. We had a Thirty Years' War between Protestants and Catholics in the six in the 1600s. We've had these wars before, in a way. And I find this unfortunate and ironic to say, but since this is a controversial show, I'll say it.
@@ -1609,10 +1615,10 @@ That may it might be so,
 But no, it's a documented fact actually.
 
 [02:43:24] Art Bell:  
-But
+But-
 
 [02:43:24] John Hogue:  
-Yes,
+Yes.
 
 [02:43:25] Art Bell:  
 But, and I don't deny the way you say about big business. I mean, right now in Iraq, big business is Halliburton,
@@ -1627,13 +1633,13 @@ And oil. Look, the whole thing, yeah, that's kind of where the core of where we'
 Yeah, religion and commerce have been the main motive forces for many of our wars. It's either fought over our God's better than your God,
 
 [02:43:50] Art Bell:  
-Yeah,
+Yeah.
 
 [02:43:51] John Hogue:  
 Or it's fought over you've got something. In Hitler's case, it's the vast steppes of Russia. I need more room, Lebensraum, and in some the Western world may, after another few more years of higher demands and less oil, say we have a right because we're going to use that oil better than you people, and we will take it. Now, I'm not supporting that. I'm just simply telling you that beyond your own, we all are trained to have a conceit about that we're of course always good, even if we don't say so. Deep down, every country looks at their side is always right, and the other side maybe we're wrong. Some sometimes we're wrong, sometimes, but we're basically always more right than the opposite side we're fighting.
 
 [02:44:36] Art Bell:  
-Of course,
+Of course.
 
 [02:44:36] John Hogue:  
 And that is the problem. And the other problem with economy is, economy by itself is not a bad thing or a good thing. Just like the atomic atom is not a bad thing or a good thing. One person who's creative and life affirmative makes it light the world. Another person blows up Hiroshima and Nagasaki with it, or you know, one man flies to other wonderful places to discover new worlds and lands, and another man drives a plane into a poor innocent building. You know, with people.
@@ -1702,16 +1708,16 @@ You criticize the Crusades. If it wasn't for the Crusades, we'd all be bowing to
 Well, that's very simplistic and not substantiated. Especially because in the 16th century, when Nostradamus was around, the Christian nations were so divided against themselves over the Reformation and the Counter-Reformation, and the Ottoman Empire was so huge, and still they couldn't take Europe. They tried, and they couldn't take Europe. So that's just historically unfounded.
 
 [02:50:39] Art Bell:  
-Caller,
+Caller?
 
 [02:50:41] Caller 11:  
-I have no nothing further.
+I have no- nothing further.
 
 [02:50:43] Art Bell:  
 Nothing further. Nothing further. All right. All right. Thank you very much. Well, I don't know, John. I don't think that you're going to see these toys, so-called, drop away very quickly at all.
 
 [02:50:57] John Hogue:  
-Well, that's a good point because something that helps me with this work, which gets back to something you said in the first hour, which I wanted to comment on
+Well, that's a good point because something that helps me with this work, which gets back to something you said in the first hour, which I wanted to comment on-
 
 [02:51:07] Art Bell:  
 Very quickly.
@@ -1738,4 +1744,4 @@ Good night.
 Good night.
 
 [02:51:49] Art Bell:  
-There's John Hogue, and that really was a good discussion. Love it or hate it, was really good. All right, we'll be back tomorrow night. Only the truly talented need apply. We're going to be looking for near-term, very near-term predictions from the High Desert. I'm Art Bell. Good night.
+There's John Hogue, and that really was a good discussion. Love it or hate it, it was really good. All right, we'll be back tomorrow night. Only the truly talented need apply. We're going to be looking for near-term, very near-term predictions from the High Desert. I'm Art Bell. Good night.
