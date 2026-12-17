@@ -286,7 +286,7 @@ Well, I'm just trying to sort out. I started off by saying the technology is inc
 Not really. That's not what I'm talking about. I'm talking about the lighting. I'm talking about the photography. I'm talking about the sets. I'm talking about the general production values that you're talking about.
 
 [00:39:22] Stanton Friedman:  
-But you're also saying, I think you're saying, aren't you, that all of the astronauts who were supposedly on the moon cavorting for the cameras are lying?
+But you're also saying, I think you're saying, aren't you, that all of the astronauts who are supposedly on the moon cavorting for the cameras are lying?
 
 [00:39:34] Jay Weidner:  
 Well, you know that's a really good point. I will bring up two points which are very important in response to that. First off, Buzz Aldrin wrote a book when he got back called Return from the Moon, and in that book, he reports, and you can read the book, you can get it on Amazon. He says that on the one year anniversary, on July 20, 1970, he was in Vegas at a big celebration for the one year anniversary, and he stood up in front of the a crowd for really the first time. And a reporter said to him, "Hey Buzz, tell us what it was like, what it was really like to be on the moon." And this, I'll paraphrase what Buzz says. He says, "My stomach began to become nauseated. I got a gigantic headache. I could not speak. I started shaking uncontrollably. My wife had to take me into the alley where I shook for a half hour. I simply could not answer the question." Now I will redirect you all to a Stanley Kubrick film called A Clockwork Orange, in which people were put in front of movies, given drugs, and every time that they would have a thought about something, they would get sick. Okay, that's the plot of Stanley Kubrick's movie after 2001. Second point: one of my friends, my good friends, was Dr. Robert Masters. He's a hypnotherapist. He's now deceased. He's a very famous hypnotherapist in his time. Edgar Mitchell came to Bob Masters. Bob Masters told me this. Edgar Mitchell came to him after he landed and came back from the moon and said, "Bob, you have to hypnotize me. I cannot remember anything about the moon." And Bob Masters put him into regression hypnotherapy, and he never ever remembered anything.
@@ -586,7 +586,7 @@ Then remember there was the destruction of all the Roswell records too, right?
 Yeah, somehow they got destroyed.
 
 [01:04:16] Art Bell:  
-Well, hold on, hold on, you two. So we're having a general discussion about what happened. It didn't happen. Not Ektachrome, but we've got a little Kodachrome for you. This is Midnight in the Desert.
+Well, hold on, hold on, you two. So we're having a general discussion about what happened and didn't happen. Not Ektachrome, but we've got a little Kodachrome for you. This is Midnight in the Desert.
 
 [01:06:30] Art Bell:  
 ...on film, and we've got Stanton Friedman here. Keep wanting to call him doctor. Sorry about that. So let's see where we agree and where we disagree. We seem to be.
@@ -1281,7 +1281,7 @@ All right. Well, Jacob. Oh, hold on, guys. We're in calls. Jacob on Skype. You'r
 Good evening. I had a question for Jay. If you believe that we had been to the moon, but what we were shown on video was not in fact what happened, then what would have happened with all the astronauts who actually went up there? Were they the same people, but under different circumstances, or did they just kind of disappear out of history and never get heard from again?
 
 [02:08:24] Jay Weidner:  
-You know, I don't know. I'm not really much of a speculator. But all I have to do is look at that press conference on YouTube with Buzz Aldrin and Neil Armstrong and Michael Collins to know. I can read body language. I'm a former investigative journalist. Also, I can tell when somebody's lying. And these guys look like their dog just died. I mean, they don't look happy or elated or success. Feel like they look successful. They look like they're kind of ashamed. And watch it. Make up your own mind. Don't let me influence you.
+You know, I don't know. I'm not really much of a speculator. But all I have to do is look at that press conference on YouTube with Buzz Aldrin and Neil Armstrong and Michael Collins to know. I can read body language. I'm a former investigative journalist. Also, I can tell when somebody's lying. And these guys look like their dog just died. I mean, they don't look happy or elated or feel like they look successful. They look like they're kind of ashamed. And watch it. Make up your own mind. Don't let me influence you.
 
 [02:08:59] Art Bell:  
 All right, Columbus, Ohio. You're on the air.
