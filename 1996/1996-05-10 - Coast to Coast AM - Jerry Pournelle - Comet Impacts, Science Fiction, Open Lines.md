@@ -44,7 +44,7 @@ Oh, that's very much better.
 All righty.
 
 [00:21:43] Art Bell:  
-Yes, much better. And Doctor, many years ago, your science fiction book, *Lucifer's Hammer*, was the first. It's what introduced me to science fiction. It's what got me going, and I've been a fan all these years.
+Yes, much better. And Doctor, many years ago, your science fiction book, *Lucifer's Hammer*, was the first science fiction. It's what introduced me to science fiction. It's what got me going, and I've been a fan all these years.
 
 [00:21:57] Jerry Pournelle:  
 Well, that's terrific.
@@ -353,7 +353,7 @@ Like a vampire, two marks on the outside of the neck.
 This is a natural phenomenon, not a supernatural thing. A lizard-like creature. I know nothing about it. Where would? No, I'm afraid you've got me by surprise on that.
 
 [00:35:48] Art Bell:  
-Okay, well that's fine. You may want to look into it. It's a pretty strange story.
+Okay, well that's fine. You may want to look into it at some point. It's a pretty strange story.
 
 [00:35:52] Jerry Pournelle:  
 Sounds interesting. Wow.
@@ -524,7 +524,7 @@ Well, I think that you have no choice.
 Well, that's true.
 
 [00:47:24] Jerry Pournelle:  
-If you, one of my friends is Wendell Berry, who is a farmer in Kentucky and wrote a wonderful book called Another Turn of the Crank. Wendell has much the sentiments that many people have that these huge agro businesses there is not very good farming, but I'm not sure what you do about it. If you try to go back to the old family farm concept, your farm productions will fall fairly rapidly, and food prices will either go up or people will start starving or both. In a sense, we have built ourselves into a box, haven't we?
+If you, one of my friends is Wendell Berry, who is a farmer in Kentucky and wrote a wonderful book called Another Turn of the Crank. Wendell has much of the sentiments that many people have that these huge agro businesses there is not very good farming, but I'm not sure what you do about it. If you try to go back to the old family farm concept, your farm productions will fall fairly rapidly, and food prices will either go up or people will start starving or both. In a sense, we have built ourselves into a box, haven't we?
 
 [00:48:03] Art Bell:  
 In a sense, we have.
@@ -851,7 +851,7 @@ There you would think that you were reading about Los Angeles until you suddenly
 Well, there really may be ghosts.
 
 [01:06:33] Jerry Pournelle:  
-Oh, I didn't mean. I don't mean that there might not be. What all I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
+Oh, I didn't mean. I don't mean that there might not be. All I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
 
 [01:06:46] Art Bell:  
 Yeah,
@@ -1076,7 +1076,7 @@ I know that their time scheme is the same as ours.
 All right. Well, that sounds like it.
 
 [01:14:20] Jerry Pournelle:  
-And Gene Shoemaker is the right guy to ask about comets and that sort of events. He knows more about them than the next three people I know have put together.
+And Gene Shoemaker is the right guy to ask about comets and that sort of events. He knows more about them than the next three people I know of put together.
 
 [01:14:27] Art Bell:  
 All right, Doctor. West of the Rockies, you're on the air with Doctor Jerry Pournelle. Good evening.
@@ -1241,7 +1241,7 @@ Yeah, much better.
 All right. Listen, is there a phone number or something that people can call to get hold of your books?
 
 [01:20:21] Jerry Pournelle:  
-I think that at the Fawcett Books was bought by Ballantine Books, and at the moment I don't believe it's in print. They are about to get it out again. It was. It's been through 35 or 40 printings, and this is the first time it has been out of print since it was sent since it first came out. And given how much money they paid for it, I think they will get it back in print. But I believe Lucifer's Hammer is not in print. With regards to Higher Education, that should be in bookstores within the week.
+I think that Fawcett Books was bought by Ballantine Books, and at the moment I don't believe it's in print. They are about to get it out again. It was. It's been through 35 or 40 printings, and this is the first time it has been out of print since it first came out. And given how much money they paid for it, I think they will get it back in print. But I believe Lucifer's Hammer is not in print. With regards to Higher Education, that should be in bookstores within the week.
 
 [01:20:59] Art Bell:  
 Oh, that's wonderful. Well, all right.
