@@ -221,16 +221,16 @@ And she said, "Other than that, I can't talk about it." and so I said, "Well, ar
 Yes.
 
 [00:12:55] David Giammarco:  
-And there was a bit of a stunned silence, and she said, " What?" And I repeated it, and she said, "
+And there was a bit of a stunned silence, and she said, " What?" And I repeated it, and she said...
 
 [00:13:00] Art Bell:  
-Did you play it for her?"
+Did you play it for her?
 
 [00:13:01] David Giammarco:  
-I didn't play it for her. No.
+I didn't play it for her.
 
 [00:13:02] Art Bell:  
-You should have.
+No. You should have.
 
 [00:13:03] David Giammarco:  
 And then right away she said, "Is this about the face on Mars?" And I said, "Well, yes, it is."
