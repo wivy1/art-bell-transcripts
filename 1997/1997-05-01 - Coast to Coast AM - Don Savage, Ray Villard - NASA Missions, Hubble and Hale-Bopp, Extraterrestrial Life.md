@@ -1282,10 +1282,10 @@ Reality?
 Yeah.
 
 [02:36:07] Art Bell:  
-All right. It is Art Bell, Post Office Box four seven five five
+All right. It is Art Bell, Post Office Box 4755.
 
 [02:36:12] Caller 11 (Jerry):  
-Four seven five five
+4755.
 
 [02:36:16] Caller 11 (Jerry):  
 In P
@@ -1297,7 +1297,7 @@ P
 A H
 
 [02:36:20] Art Bell:  
-P A H R U M P R U M P Nevada zip code eight nine zero four one
+P-A-H-R-U-M-P, R-U-M-P, Nevada, ZIP code 89041.
 
 [02:36:28] Caller 11 (Jerry):  
 Eight nine
@@ -1318,15 +1318,13 @@ Seven five five. That's it.
 Okay. Thank you, Art.
 
 [02:36:39] Art Bell:  
-Thank you, my friend. Take care. West of the Rockies, you're on the air. Good morning,
+Thank you, my friend. Take care. West of the Rockies, you're on the air. Good morning.
 
 [02:36:44] Caller 12 (Dennis):  
-Art Bell.
+Art Bell, how are you this morning, my good man?
 
 [02:36:45] Art Bell:  
-Yes, morning,
-
-Good man? I'm just just fine.
+I'm just just fine.
 
 [02:36:47] Caller 12 (Dennis):  
 This is Dennis down in the lower desert in Yuma, Arizona.
