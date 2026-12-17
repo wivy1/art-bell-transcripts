@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing, Gold Prospecting  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the entire world. This, of course, is Coast to Coast AM, and I'm Art Bell here to escort you through the remainder of the weekend. Long one it is, Ross, from a broadcast point of view, and what a pleasure to have escorted you into the new year. Here it is, 2005. It's here. We're already in it. The tsunami now was in the last year, albeit not very far. That's the head of the news. Of course, it continues to be. A day after President Bush upped the U.S. pledge to $350 million, after certain people accused us of being cheap, the Japanese Prime Minister announced Saturday his country would contribute up to $500 million to relief efforts. The increased aid came as a deluge from the skies deepened the misery for tsunami-stricken areas. What are they getting? Flash floods in Sri Lanka. Deadly disease ahead. A magnitude 5.9 aftershock. A total of about $2 billion now pledged. So they're going to get help, and they sure do need it. What an incredible, as I said last night, biblical event, and it is. I mean, if this had happened, then it would be in the Bible. I'm sure of it. Al Qaeda's- In other news. There is other news. Al Qaeda's arm in Iraq has released a video Saturday showing its militants lining up five captured Iraqi security officers and executing them in cold blood right in the street. Part of a thing, you know, a whole campaign to turn people against the possibility of any elections. And I don't know. I'd say it's even money on the elections. What do you think?
+From the High Desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the entire world. This, of course, is Coast to Coast AM, and I'm Art Bell here to escort you through the remainder of the weekend. Long one it is, Ross, from a broadcast point of view, and what a pleasure to have escorted you into the new year. Here it is, 2005. It's here. We're already in it. The tsunami now was in the last year, albeit not very far. That's the head of the news. Of course, it continues to be. A day after President Bush upped the U.S. pledge to $350 million, after certain people accused us of being cheap, the Japanese Prime Minister announced Saturday his country would contribute up to $500 million to relief efforts. The increased aid came as a deluge from the skies deepened the misery for tsunami-stricken areas. What are they getting? Flash floods in Sri Lanka. Deadly disease ahead. A magnitude 5.9 aftershock. A total of about $2 billion now pledged. So they're going to get help, and they sure do need it. What an incredible, as I said last night, biblical event, and it is. I mean, if this had happened, then it would be in the Bible. I'm sure of it. Al Qaeda's- In other news. There is other news. Al Qaeda's arm in Iraq has released a video Saturday showing its militants lining up five captured Iraqi security officers and executing them in cold blood right in the street. Part of a thing, you know, a whole campaign to turn people against the possibility of any elections. And I don't know. I'd say it's even money on the elections. What do you think?
 
 Weird story. Authorities investigating two incidents. I'm sure you've heard about it if you keep up on the news. If you're news junkie like I am. Laser beams. People aiming laser beams at pilots and airplanes in the New Jersey near Teterboro Airport. People - they don't know who - aiming green lasers at jets. And then they had some of their own aircraft up looking for it all, and they got hit with them too. So somebody's screwing around with lasers on the East Coast. Stupid, stupid, stupid people. Let's shine a laser at that jet and see what happens.
 
@@ -19,7 +19,7 @@ You know, it's sort of one of those myth things. Is it a myth? I don't know. No,
 
 Sri Lankan wildlife officials have said the giant waves that killed now we know 150,000 people along the Indian Ocean, and counting. Well, you know what? They found zero, no dead animals, no dead animals, no elephants, not even a dead hare, not even a dead rabbit. So, it's pretty obvious that the animals knew what was coming. The animals knew, and even in this story, they kind of refer to this power as a mystical power, you know, or something like that. Well, they now think that the myth of this is going to spread. Well, it certainly will, won't it? The fact that not one animal died does say that they know something we don't. Period. Or we would have run too, and we wouldn't have had all these deaths. So, what the animals have is whatever it is, it's real, and it's without exception. I mean, you would think, wouldn't you? A few dead. Oh, they found fish, but they were brought in, right? So, other than that, nothing on land that was on four feet was found dead. Just the ones on two feet. Anyway, listen again at the top of the hour, Ed Dames. And by the way, I do want to note, and I do note for Ed in his favor that the person who got the big one from 19-, rather, 2003 for 2004, and by the big one I mean the tsunami. That person claimed to have been trained by Ed Dames.
 
-Now I don't know what to make out of this story, except I'm going to go ahead and read it to you. The Washington Post mentions the same article that is translated here. This comes from a Bangkok newspaper called The Nation. However, the report could not independently be confirmed, but nevertheless, Washington Post also mentioned it. But that- this article. Just minutes after the earthquake in the Indian Ocean on Sunday morning, Thailand's foremost meteorological experts were sitting together in a crisis meeting. It says, but they decided not to warn about the tsunami out of, quote, "courtesy to the tourist industry." That was in the Nation in Thailand. Now, it goes on. The experts got the news at around 8 a.m. on Sunday morning local time. An hour later, the first wave struck. The experts started to discuss the economic impacts when they were discussing if a tsunami warning should be made. The main argument against any such warning was that there have not been any floods in the last 300 years. None. Also, the experts thought the Indonesian island Sumatra would cushion the southern coast of Thailand. The experts also had some bad information. Apparently, they thought the tremor was 8.1, not 9. A similar earthquake did occur in the same area in 2002 with no flooding at all. It says, "We finally decided not to do anything because the tourist season was in full swing. The hotels were 100% fully booked. What if we issued a warning, which then would have led to an evacuation and nothing had happened? What would be the outcome? The tourist industry would be immediately hurt. Our department would not be able to endure a lawsuit." Unbelievable. So, I'm not sure what to make out of this, but this is an apparent translation, alleged translation, and one that indeed the Washington Post made reference to. And I thought all of you should hear it because you might not hear it elsewhere. First time caller line, you're on the air. Good morning.
+Now I don't know what to make out of this story, except I'm going to go ahead and read it to you. The Washington Post mentions the same article that is translated here. This comes from a Bangkok newspaper called The Nation. However, the report could not independently be confirmed, but nevertheless, Washington Post also mentioned it. But that- this article. Just minutes after the earthquake in the Indian Ocean on Sunday morning, Thailand's foremost meteorological experts were sitting together in a crisis meeting. It says, but they decided not to warn about the tsunami out of, quote, "courtesy to the tourist industry." That was in the Nation in Thailand. Now, it goes on. The experts got the news at around 8 a.m. on Sunday morning local time. An hour later, the first wave struck. The experts started to discuss the economic impacts when they were discussing if a tsunami warning should be made. The main argument against any such warning was that there have not been any floods in the last 300 years. None. Also, the experts thought the Indonesian island Sumatra would cushion the southern coast of Thailand. The experts also had some bad information. Apparently, they thought the tremor was 8.1, not 9. A similar earthquake did occur in the same area in 2002 with no flooding at all. It says, "We finally decided not to do anything because the tourist season was in full swing. The hotels were 100% fully booked. What if we issued a warning, which then would have led to an evacuation and nothing had happened? What would be the outcome? The tourist industry would be immediately hurt. Our department would not be able to endure a lawsuit." Unbelievable. So, I'm not sure what to make out of this, but this is an apparent translation, alleged translation, and one that indeed the Washington Post made reference to. And I thought all of you should hear it because you might not hear it elsewhere. First-time caller line, you're on the air. Good morning.
 
 [00:12:19] Caller 1:  
 Hello, Art. How are you this evening?
@@ -40,7 +40,7 @@ Absolutely not. They won't tell us. You know, they cover their own hides, but th
 But you know, on the other side of the ledger, sir, we do issue tsunami warnings in this country. I've seen many, many of them in my years on radio when earthquakes occur. I've seen them for California, the North Coast. I've seen them. We issue them.
 
 [00:13:21] Caller 1:  
-Yeah, but that system is put up more through the academic means and through the governmental means.
+Yeah, but that system is put up more through the academic means than through the governmental means.
 
 [00:13:28] Art Bell:  
 Right? Right, but at least it does get done. We have the infrastructure to do it. Now, a lot of places, to be fair here, even if they had issued one, there was not the infrastructure to get the word out.
@@ -55,7 +55,7 @@ Look, we've developed all kinds of alert systems for the public. The EAS system 
 Well, the thing is, is despite the great loss of people, 150,000 souls have perished, and many more yet to come. When you really look at the scope of things, it is not very many people in relation to the concentrations of populations in those areas. The world is reacting in a way it's never seen before, and this is just a scratch to what's really going to be coming down the pipe quite soon.
 
 [00:14:37] Art Bell:  
-Well, I hope you're wrong on that score. You sound like a caller from last night's program. Pretty negative. People are thinking negative things are coming. And by the way, thank you all of you who wrote to me with various scenarios about why you think the whole negative news scene is at all. Why positive news isn't reported, about why most of the calls on predictions were in the negative category. I got a lot. I asked for it, and I got a lot of responses. I'll share some with you on the air. Wildcard line, you're on the air. Hello.
+Well, I hope you're wrong on that score. You sound like a caller from last night's program. Pretty negative, huh? People are thinking negative things are coming. And by the way, thank you all of you who wrote to me with various scenarios about why you think the whole negative news scene is at all. Why positive news isn't reported, about why most of the calls on predictions were in the negative category. I got a lot. I asked for it, and I got a lot of responses. I'll share some with you on the air. Wildcard line, you're on the air. Hello.
 
 [00:15:14] Caller 2:  
 Art, I tell you what. Last night's show, or early this morning's show, rather, was pretty depressing. All right. Really was.
@@ -79,7 +79,7 @@ Yes.
 And I'm gonna tell you before they did the blasting, a minute or two before they actually did the blasting, 30 seconds or so before the actual blast, my dogs got up and you know they started barking. So animals have that instinct. I wish we had it.
 
 [00:16:06] Art Bell:  
-But now I want you to think what that really means. That means that those animals had to have somehow tapped into the intent of the human beings who were about to set off those explosives. That's one.
+But now I want you to think what that really means. That means that those animals had to have somehow tapped into the intent of the human beings who were about to set off those explosives. That's one possibility.
 
 [00:16:21] Caller 2:  
 I don't understand that.
@@ -109,7 +109,7 @@ Yeah.
 My understanding in science is that if the Earth's axis were changed any differently, that we would not be able to inhabit life as we know it. And if the rotation of the Earth is set just so that we can inhabit life as we know it.
 
 [00:17:45] Art Bell:  
-Okay. Now there is now that being said, sir, there is a natural oscillation anyway, and this is within the confines of the natural oscillation. Even the satellites might not be able to detect the difference. But in fact, it did do what you said.
+Okay. Now there is- now, that being said, sir, there is a natural oscillation anyway, and this is within the confines of the natural oscillation. Even the satellites might not be able to detect the difference. But in fact, it did do what you said.
 
 [00:18:02] Caller 3:  
 Yeah, and so if that is in fact happening, if the days are going to shorten and the axis tilt, are we going to start seeing major weather pattern changes, or is it going to take a few more this caliber earthquakes for this to start actually affecting our Earth in a drastic way? I.e., something as you're in The Day After Tomorrow.
@@ -121,13 +121,13 @@ Well, you want my opinion? The weather changes were already underway. It didn't 
 I agree.
 
 [00:18:25] Art Bell:  
-Didn't need a kick in the earth to hurry that along. It's already happening, in my opinion.
+Didn't need a kick in the Earth to hurry that along. It's already happening, in my opinion.
 
 [00:18:32] Caller 3:  
-So do you think over the I guess over the next year, coming years, we'll see even more drastic? I mean, do you think if the axis tilts a certain way, then you'll get more melting of the polar ice caps? If I'm correct,
+So do you think over the- I guess over the next year, coming years, we'll see even more drastic? I mean, do you think if the axis tilts a certain way, then you'll get more melting of the polar ice caps? If I'm correct-
 
 [00:18:43] Art Bell:  
-Okay. I think the scientists here would tell you, don't worry. The half inch or inch, whatever it is, they detected, is well within the normal oscillation moves. I mean, every now and then, the National Bureau of Standards, WWV, is required to insert a leap second because things changed that much. So this just puts us a little more on the way to adding that leap second. I'm trying to give you an idea of how little an effect it was. It was nevertheless obviously very profound for an event of that type to change the tilt of the Earth ever so slightly and the speed of the rotation of the Earth ever so slightly. An amazing statement to have been made. I heard it surrounding the event, and it's like I didn't believe it, or you know, it was just one of those wild reports early on. But it's true, absolutely true. First time caller line, you're on the air. Hi.
+Okay. I think the scientists here would tell you, don't worry. The half inch or inch, whatever it is, they detected, is well within the normal oscillation moves. I mean, every now and then, the National Bureau of Standards, WWV, is required to insert a leap second because things changed that much. So this just puts us a little more on the way to adding that leap second. I'm trying to give you an idea of how little an effect it was. It was nevertheless obviously very profound for an event of that type to change the tilt of the Earth ever so slightly and the speed of the rotation of the Earth ever so slightly. An amazing statement to have been made. I heard it surrounding the event, and it's like I didn't believe it, or you know, it was just one of those wild reports early on. But it's true, absolutely true. First-time caller line, you're on the air. Hi.
 
 [00:19:44] Caller 4:  
 Hi, Art. About the tilt of the axis of the Earth.
@@ -142,7 +142,7 @@ Wouldn't you be actually starting some sort of chaotic effect at that point? Any
 Yeah. Listen, we're off in unknown territory. We don't know.
 
 [00:20:11] Caller 4:  
-Absolutely, and if we think about the things in more of the Hindu aspect of the four billion year life cycle. You know, everything has to regenerate, including the earth. That's why I'm at ease with what's going on. But as far as surviving, well, we got to take up to the woods.
+Absolutely, and if we think about the things in more of the Hindu aspect of the 4-billion-year life cycle. You know, everything has to regenerate, including the earth. That's why I'm at ease with what's going on. But as far as surviving, well, we got to take up to the woods.
 
 [00:20:33] Art Bell:  
 All right, sir. I appreciate your call. I'm bottom of the hour, and I got to go.
@@ -157,10 +157,10 @@ Have a very good morning and a great New Year, and all of you that from Ramona, 
 All right, now I want you all to listen very carefully and dial very carefully. By the way, don't wake up people here in Pahrump, Nevada, unnecessarily. Get a pencil, a paper, and write down the correct phone number that you're about to hear for your area, and then dial using that. They're a little different on the weekend, and here they are.
 
 [00:23:14] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
-Indeed so. Tomorrow night open lines. Although as you know, over the years I've not been averse to opening a special line for a special purpose. So if you have a suggestion about what we might do, I well the front door is always open. Front door of the email that is. I'm `artbell@aol.com` or `artbell@mindspring.com`. A-R-T-B-E-L-L at `aol.com` or `mindspring.com`. It will get to me. All right, open lines for anything your little heart desires. And here we go, first time caller line. You're on the air. Hi.
+Indeed so. Tomorrow night, open lines. Although as you know, over the years I've not been averse to opening a special line for a special purpose. So if you have a suggestion about what we might do, I- well, the front door is always open. Front door of the email, that is. I'm `artbell@aol.com` or `artbell@mindspring.com`. A-R-T-B-E-L-L at `aol.com` or `mindspring.com`. It will get to me. All right, open lines for anything your little heart desires. And here we go, first-time caller line. You're on the air. Hi.
 
 [00:24:43] Caller 5:  
 Hey, how you doing?
@@ -289,7 +289,7 @@ If someone was in a small plane doing it, they could easily detect them. And if 
 Yeah.
 
 [00:29:28] Caller 8 (William):  
-Wonder what you think's going on.
+I wonder what you think's going on here.
 
 [00:29:30] Art Bell:  
 I- Listen. I don't know, and I don't know what grade of laser we're talking about either. I mean, there's everything from small little lasers that I cause my cats to run around the room and chase, up to industrial, even weapon grade lasers. So I don't know what we're talking about, but you would think with most lasers, you would think yes, you're absolutely right. The angle would be all wrong to really affect a pilot.
@@ -298,7 +298,13 @@ I- Listen. I don't know, and I don't know what grade of laser we're talking abou
 Yeah, that's really sort of creepy. Think about it, because they're being so accurate with it.
 
 [00:29:59] Art Bell:  
-You know what? We live in a creepy world. Oh, I'm not kidding. Things have become pretty creepy.
+You know what? We live in a creepy world. Oh, I'm not kidding.
+
+[00:30:03] Caller 8 (William):  
+I know.
+
+[00:30:04] Art Bell:  
+Things have become pretty creepy.
 
 [00:30:06] Caller 8 (William):  
 Hey, you know, I had a positive prediction. I couldn't get in last night. Can I give it to you?
@@ -322,7 +328,7 @@ Yeah. Well, that'd be nice, wouldn't it?
 Yeah.
 
 [00:30:21] Art Bell:  
-I'm really sorry that they let the Hubble. I don't know. Sort of waste away, and you know, sort of indecision about whether they're going to fix it or not.
+I'm really sorry that they let the Hubble, I don't know, sort of waste away, and, you know, sort of in indecision about whether they're going to fix it or not.
 
 [00:30:32] Caller 8 (William):  
 Yeah.
@@ -349,19 +355,19 @@ Hi.
 Hi.
 
 [00:30:55] Caller 9:  
-I had the idea that maybe you know, like you know how animals can. Sorry, I'm a bit nervous. Animals can detect earthquakes?
+I had the idea that maybe, you know, like, you know how animals can- Sorry, I'm a bit nervous. Animals can detect earthquakes?
 
 [00:31:06] Art Bell:  
 Yeah.
 
 [00:31:07] Caller 9:  
-Maybe humans could do that in a like early civilization, but since we were living in a new age now, that.
+Maybe humans could do that in a, like, early civilization, but since we were living in a new age now, that-
 
 [00:31:15] Art Bell:  
 That's right. That's right. We've got the buzz and the hum of all this activity around us, and computers and televisions and radios all blaring away, and-
 
 [00:31:24] Caller 9:  
-We're being fed all that stuff. So we've lost that type that sense.
+We're being fed all that stuff. So we've lost that type- that sense.
 
 [00:31:28] Art Bell:  
 Right. Maybe what we should have is something that watches the animals and rings the alarm when they all turn tail and run. What do you think?
@@ -511,7 +517,7 @@ Hi. This is Gary. I'm in Tucson, Arizona.
 Okay. Speak up, good and loud. You're sort of barely there.
 
 [00:38:13] Caller 12 (Gary):  
-Okay. Sorry, I'm on a cell phone. The microphone slipped. I work for a aerospace maintenance company down here. We do repairs on airlines.
+Okay. Sorry, I'm on a cell phone. The microphone slipped. I work for an aerospace maintenance company down here. We do repairs on airlines.
 
 [00:38:24] Art Bell:  
 Yes.
@@ -541,7 +547,7 @@ Well, actually, it's the same kind of film that they put on windows to make them
 So you think there might be
 
 [00:39:44] Caller 12 (Gary):  
-About 80 percent of it.
+About 80% of it.
 
 [00:39:44] Art Bell:  
 Protective, I don't know, shield they could put on a plane?
@@ -595,7 +601,7 @@ I praise you being on the air and stay alive and stay above ground.
 All right, I guess they go together, right? Stay alive, stay above ground. Now, as you can imagine, immediately there are those who, you know, are ready to believe just about anything. And frankly, I'm not down on you for your belief that that might be true, that man might have meddled and done something. God knows. We've done things before, haven't we? But I rather doubt it. I think it took a much larger hand than ours to do that. Anyway, just around the corner, you can cheer up with Ed Dames.
 
 [00:44:32] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:13] Art Bell:  
 Oh, it's a ride, all right, but not a ride that all should take. If you have a weak heart, or if you are simply sensitive and don't want to hear dire material, and of course I'm now warning you to get the children out of the room. Anybody in any of these categories, or even weakened immune systems, I don't know. You people should tune out. Ed Dames is not called Doctor Doom for nothing. Now I'm still enjoying Helen's email, who wrote, "Dear Art, last night's prediction show was so depressing that I actually found myself looking forward to hearing Ed Dames tonight to lighten things up a little." Ah, Ed Dames, the world's foremost remote viewing teacher, Major Edward A. Dames, U.S. Army, retired, is a decorated military intelligence officer and is indeed an original member of the U.S. Army Prototype Remote Viewing Program training program. He served as the training and operations officer, and I can assure you he did. I've seen all his military stuff, the official stuff, and he did exactly what he said he did. He did for the Defense Intelligence Agency's psychic intelligence collection unit, and that yes, indeed, they did have one. It was admitted, and the millions spent on it, anyway. He currently serves as executive director for the Matrix Intelligence Agency, which is a private consulting group, and is a technical consultant for the feature film Suspect Zero. I bet a bunch of you have now seen the trailer for that, and plays the role of an FBI remote viewing instructor in the movie as well. In a moment, all of you have been warned. Here comes Major Dames. Stay right there. And now, Major Ed Dames, hope you're prepared. Major Dames, are you there?
@@ -625,7 +631,7 @@ I meant what I said. What an odyssey! That it's an ongoing odyssey.
 An ongoing odyssey.
 
 [00:48:02] Edward A. Dames:  
-We started out. My team started out in Flagstaff, Arizona. For those of your listeners who are not familiar with what's going on here, on the October show, after 21 years of researching in remote viewing, my team came up with a breakthrough technique to pinpoint anything, anywhere, in terms of
+We started out. My team started out in Flagstaff, Arizona. For those of your listeners who are not familiar with what's going on here, on the October show, after 21 years of researching in remote viewing, my team came up with a breakthrough technique to pinpoint anything, anywhere, in terms of-
 
 [00:48:22] Art Bell:  
 Like a psychic GPS?
@@ -679,13 +685,13 @@ And so we go up. We plug in the coordinates in our GPS. We go up near the ghost 
 Yes.
 
 [00:51:09] Edward A. Dames:  
-We hike the five miles to this site, and meanwhile, my partner Brent Miller has this top-of-the-line gold detector on. It's not doing anything. We get two hits on old bullets. That's all. So we make it to exactly where my handheld GPS says is the supposed gold.
+We hike the 5 miles to this site, and meanwhile, my partner Brent Miller has this top-of-the-line gold detector on. It's not doing anything. We get two hits on old bullets. That's all. So we make it to exactly where my handheld GPS says is the supposed gold.
 
 [00:51:31] Art Bell:  
 Yes.
 
 [00:51:31] Edward A. Dames:  
-The metal detector goes crazy, absolutely crazy, and I say, "Great!" I start digging, and as I dig, every time I throw the soil away, the metal detector still keeps singing very loud, and then the soil itself that I throw away, that soil is also-
+The metal detector goes crazy, absolutely crazy, and I say, "Great!" I start digging, and as I dig, every time I throw the soil away, the metal detector still keeps singing very loud, and then the soil itself that I throw away, that soil is also singing.
 
 [00:51:54] Art Bell:  
 What is going on here? Are you hearing that on your end?
@@ -700,7 +706,7 @@ Do you have call waiting?
 It's not call waiting.
 
 [00:52:11] Art Bell:  
-Oh, I'm just- I was asking whether you have call waiting as a service. It's-
+Oh, I'm just- I was asking whether you have call waiting as a service. It sounds-
 
 [00:52:15] Edward A. Dames:  
 Oh no, I don't.
@@ -709,13 +715,13 @@ Oh no, I don't.
 Okay. All right. We're being toyed with, Ed. All right. So on with the story.
 
 [00:52:21] Edward A. Dames:  
-Okay. Make a long story short. This place is just loaded with gold-bearing soil.
+Okay. I'll make a long story short. This place is just loaded with gold-bearing soil.
 
 [00:52:29] Art Bell:  
 Yeah.
 
 [00:52:29] Edward A. Dames:  
-And it's just saturated with gold-bearing- with mineralized gold. So I look at my buddy, my partner there. I say, I don't think Art wants us to bring a handful of dirt here. We're going to have to go back to the drawing board.
+And it's just saturated with gold-bearing- with mineralized gold. So I look at my buddy, my partner there. I say, "I don't think Art wants us to bring a handful of dirt here." We're going to have to go back to the drawing board.
 
 [00:52:42] Art Bell:  
 That wouldn't impress me at all, Ed.
@@ -724,7 +730,7 @@ That wouldn't impress me at all, Ed.
 No, no.
 
 [00:52:44] Art Bell:  
-Just dirt. No, it wouldn't.
+Just dirt. No, it wouldn't impress me.
 
 [00:52:46] Edward A. Dames:  
 I don't want to go into the mining business and leach out gold. You know, I just don't want to do that. Places to go and things to do. But I think many people would because it is-
@@ -736,13 +742,13 @@ Whoever is doing that, you can be handled.
 Yeah.
 
 [00:53:03] Art Bell:  
-All right, we'll redial here at the bottom of the hour. So yeah, okay. So the bottom line here is
+All right, we'll redial here at the bottom of the hour. So yeah, okay. So the bottom line here is-
 
 [00:53:09] Edward A. Dames:  
 The bottom line-
 
 [00:53:11] Art Bell:  
-You were first of all, you were in my area and you didn't come to visit me.
+You were- first of all, you were in my area and you didn't come to visit me.
 
 [00:53:14] Edward A. Dames:  
 No, no, I'm not coming. I'm not coming empty-handed. We have one more. We have what I'm going to do is give your listeners the exact location of that particular area.
@@ -844,7 +850,7 @@ There be gold.
 That's right. Now, what we've decided to do is pick another target, and this time it's another stagecoach robbery that's worth a whole lot of money, and it's in the Carson City area too. What we'll do is take some pictures of us out in the field and digging. It's a 300-pound strongbox filled with gold.
 
 [00:55:04] Art Bell:  
-Why didn't you go up to this house that had been built on the last stagecoach robbery dump place and knock on the door and say you want to make a deal?
+Why didn't you go up to this house that had been built on the last stagecoach robbery dump place and knock on the door and say, "Hey, you want to make a deal?"
 
 [00:55:12] Edward A. Dames:  
 Yeah, we thought about that, of course. My partner really did, and we may do that in the future, but it's not as impressive as actually you know getting pictures of digging it up and taking it down to Pahrump.
@@ -871,7 +877,7 @@ No, somebody must have been referring to the mineralized gold.
 They might have been yes.
 
 [00:56:04] Edward A. Dames:  
-Yeah, but we're not going to bring dirt, you know, and show. Hey, look at the metal detector. I can you know leach it out. I'm not a miner. I don't want to do that. I'd just rather go for the-
+Yeah, but we're not going to bring dirt, you know, and show. Hey, look at the metal detector. I can, you know, leach it out. I'm not a miner. I don't want to do that. I'd just rather go for the-
 
 [00:56:13] Art Bell:  
 So you are though. You are going to go for a sta- another stagecoach robbery?
@@ -1051,13 +1057,13 @@ Yeah, absolutely. In fact, we're going to do this as an ongoing project now, and
 All right, all right. Well, hold that. We'll follow up here at the bottom of the hour. Yeah, just off the coast of New Guinea. Map's right on the front page of the `coasttocoastam.com` website. I'm Art Bell. Guest, Major Ed "Doctor Doom" Dames. We'll be right back.
 
 [01:05:48] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:30] Art Bell:  
 It is Major Ed Dames. Good morning, everybody. How you doing? There are dire predictions made on programs like this, so I've already warned you, but I'll do it again. If you're sensitive to that, can't handle this kind of info, then best not listen. For in a moment, Major Dames returns. Gold for the taking. The precise location being north 35 minutes. I'm sorry, 35 degrees, 48 minutes, 33.5 seconds, west 115, 27 minutes and 21.5 seconds. Oh, it's going to be so interesting to see what somebody does with that. Just out of curiosity, Ed, those exact numbers you gave near Pahrump here, if somebody exploits this, is there a lot of gold there?
 
 [01:07:40] Edward A. Dames:  
-We use the sear- in our search term, our remote viewing search term. We use the term significant, and that usually means exactly what it means. So it's a
+We use the sear- in our search term, our remote viewing search term. We use the term "significant," and that usually means exactly what it means. So it's a-
 
 [01:07:51] Art Bell:  
 Bunch of gold.
@@ -1090,7 +1096,7 @@ You've been doing this for a while now, Ed. I mean, years and years and years an
 No, I think other than Coast to Coast shows, which is not a systematic approach, and other than that X45 flare last year that I predicted, we it's not systematic enough. This time it has to be. I have to go on record in terms of predicting these catastrophes, which are not difficult for remote viewers to do because unconscious is geared toward survival. So the strongest signals, and I use that term just allegorically, the strongest signals per se are those that say get out of the way or this is what's coming. Whether they occur at night when you're sleeping, of course, in dreams. But dreams get all garbled up.
 
 [01:10:34] Art Bell:  
-Well, maybe you'd like to comment on you know. I also read and we discussed in the first hour this remarkable story, and it is remarkable, Ed. 150,000 two-legged human beings and counting, but not one animal, not one animal.
+Well, maybe you'd like to comment on- you know, I also read and we discussed in the first hour this remarkable story, and it is remarkable, Ed. 150,000 two-legged human beings and counting, but not one animal, not one animal.
 
 [01:10:52] Edward A. Dames:  
 Let's talk about this a little bit.
@@ -1105,10 +1111,10 @@ Okay, let me start by saying this. About eight years ago, looking out over the h
 All right, entertain me a little bit with what you believe the how the animals are. I mean, to me, it's obvious and now a fact that the animals have this ability. Ed, how are they receiving this signal, do you think? Is it?
 
 [01:12:26] Edward A. Dames:  
-Ethology is the study of the innate behavior of animals, including man as an animal. And ethologists are pretty aware of the receptor mechanisms, not totally aware, but through research are aware of a lot of the receptor mechanisms that animals have electric, magnetic, and in the case of birds, infrasound is a big one. Birds navigate using one of their navigational tools. Their instrument is infrasound. The waves that crash on shorelines produce a very, very low and very powerful sonic that birds can use to navigate. Knowing they've overshot.
+Ethology is the study of the innate behavior of animals, including man as an animal. And ethologists are pretty aware of the receptor mechanisms, not totally aware, but through research are aware of a lot of the receptor mechanisms that animals have electric, magnetic, and in the case of birds, infrasound is a big one. Birds navigate using one of their navigational tools. Their instrument is infrasound. The waves that crash on shorelines produce a very, very low and very powerful sonic that birds can use to navigate and know when they've overshot.
 
 [01:13:05] Art Bell:  
-Then do the other mammals watch the birds? In other words, all the animals that they said not even, no squirrels, no rabbits, no elephants, no animals. Ed, I mean, there's something big here, really big.
+Then do the other mammals watch the birds? In other words, all the animals, Ed, they said not even- no squirrels, no rabbits, no elephants, no animals. Ed, I mean, there's something big here, really big.
 
 [01:13:18] Edward A. Dames:  
 Yeah. I don't have all the answers to that. I think that it's a combination of a number of things. Rupert Sheldrake would probably be in a better position to answer some of your questions in terms of psychic performance.
@@ -1153,7 +1159,7 @@ It comes as a dream, but by the time you wake up, you've turned that into a war 
 Sure.
 
 [01:16:36] Edward A. Dames:  
-Starts out pristine and it gets all covered with detritus and junk by the time it reaches the bottom. Well, animals have a different mind architecture. They do not anticipate. They just know, and they're not pre-cognitive because mind has nothing to do. There's no precognition. Remote viewers know that mind is outside of time. So it's just cognition, and just like animals, they don't anticipate.
+Starts out pristine and it gets all covered with detritus and junk by the time it reaches the bottom. Well, animals have a different mind architecture. They do not anticipate. They just know, and they're not precognitive because mind has nothing to do. There's no precognition. Remote viewers know that mind is outside of time. So it's just cognition, and just like animals, they don't anticipate.
 
 [01:17:01] Art Bell:  
 Mind is outside of time.
@@ -1189,7 +1195,7 @@ You would see all kinds of bells and whistles.
 I believe it. Yes, I do believe it.
 
 [01:18:32] Edward A. Dames:  
-Just the body knows, you know, especially with a husband and wife or twins. They're just they're tied to the hip telepathically. So, but the signal is overwhelmed. The signal-to-noise ratio in modern day life is so overwhelmed by all these things that we view as important that we can't hear this little voice anymore. Animals don't have that problem.
+Just the body knows, you know, especially with a husband and wife or twins. They're just- they're tied to the hip telepathically. So, but the signal is overwhelmed. The signal-to-noise ratio in modern day life is so overwhelmed by all these things that we view as important that we can't hear this little voice anymore. Animals don't have that problem.
 
 [01:18:55] Art Bell:  
 Well, some few people hear it, but it's pretty rare, isn't it? And for most in the modern world, it's lost in the noise.
@@ -1201,13 +1207,13 @@ It's lost, and the ones that hear it all the ones that are off the scale, in oth
 I'm sure.
 
 [01:19:19] Edward A. Dames:  
-We've talked about before because they're getting all kinds of signals from everybody, and they can't sort out their own signals from other people sometimes. So if I train them, or one a professional trains them in remote viewing, then they can structure and get the dials tuned the right way and keep that signal on the station they want, rather than have chaos in their mind.
+We've talked about before because they're getting all kinds of signals from everybody, and they can't sort out their own signals from other people sometimes. So if I train them, or one of our professionals trains them in remote viewing, then they can structure and get the dials tuned the right way and keep that signal on the station they want, rather than have chaos in their mind.
 
 [01:19:43] Art Bell:  
 Well, I've often wondered if some innate ability accounted for- might account for success versus failure. There are some people in life who move from failure to failure to failure, while others seem to go from success to success to success, and we end up with multimillionaires and billionaires and people with great power or whatever it is they're seeking. And I've always wondered if the difference might be some degree of ability with the mind.
 
 [01:20:18] Edward A. Dames:  
-I've seen Harvard Business Review articles on intuition that argue pro and against that. The only argument that I would have, I don't have a lot to say about it because it's too complex cognitively and psychically. But I will say that the error I saw in the Harvard Business Review article that I read, and this is about two and a half years old now, was and even in parapsychology labs, scientists continue to make this mistake. Those of us in the field know it is a mistake. Mind is different than brain, and thinking is different than mind. And scientists still get this confused. Mind is a field. Thinking occurs in an organ. Without that organ, there is no thinking, but there is still mind. That's where we go as remote viewers to this global mind to collect information. Otherwise, we wouldn't be able to get.
+I've seen Harvard Business Review articles on intuition that argue pro and against that. The only argument that I would have, I don't have a lot to say about it because it's too complex cognitively and psychically. But I will say that the error I saw in the Harvard Business Review article that I read, and this is about two and a half years old now, was and even in parapsychology labs, scientists continue to make this mistake. Those of us in the field know it is a mistake. Mind is different than brain, and thinking is different than mind. And scientists still get this confused. Mind is a field. Thinking occurs in an organ. Without that organ, there is no thinking, but there is still mind. That's where we go as remote viewers to this global mind to collect information. Otherwise, we wouldn't be able to get-
 
 [01:21:11] Art Bell:  
 All right, I've got to press you a little. For we've got the map of this earthquake. God knows, I hope it doesn't happen. And you said there would be one that would follow this.
@@ -1225,13 +1231,13 @@ I remember that.
 Okay. During that program, they talked exactly the same way, as though, if and when event and it's going to happen, event A happens, that will be, the kickoff for event B. I mean, they got very specific about what it was, and event C and so forth. So they foretold events. Only see how can I put this in a linear way, one after the other after the other, and they could put no further timelines or anything else on it. They just simply said, "When this happens, when you see this in the sky, the following will happen." That's how they foretold.
 
 [01:23:25] Edward A. Dames:  
-I know that that's on Inscription Rock as well. It turns out that for us, I mean, what we're doing as professional remote viewers
+I know that that's on Inscription Rock as well. It turns out that for us, I mean, what we're doing as professional remote viewers-
 
 [01:23:33] Art Bell:  
 Sounds just like what you're doing, Ed.
 
 [01:23:35] Edward A. Dames:  
-It's no different than individuals have done throughout history, except we do in a very precise way to accommodate the needs of science and intelligence, and that's why this structure is here and why we're good at what we do in describing things. But in terms of time, I'm afraid that we have to do we have to approach these problem sets very similar to the Hopi. The only way we know we can get it right in terms of upcoming catastrophes is when one happens, we look at the next one. Then, when that happens, we look at the next one, rather than reaching out too far. And we have failed in some of those cases.
+It's no different than individuals have done throughout history, except we do in a very precise way to accommodate the needs of science and intelligence, and that's why this structure is here and why we're good at what we do in describing things. But in terms of time, I'm afraid that we have to do we have to approach these problem sets very similar to the Hopi. The only way we know we can get it right in terms of upcoming catastrophes is when one happens, we look at the next one. Then, when that happens, we look at the next one, rather than reaching out too far. And we have failed in some of those cases, et cetera.
 
 [01:24:16] Art Bell:  
 When you saw this quake and tsunami occur, were you beating yourself up at all over the fact that you did not look for something so near term?
@@ -1255,7 +1261,7 @@ Well, in this case here, for instance, we specifically those people who are lear
 Oh, I've got it all right, and we've got the map right on the front page. Hold on, Ed. We're breaking here at the top of the hour. Listen, I will again give you this. The man who did say tsunami - and he did, we have the proof of that - also said that he was one of Ed Dames' students. I'm Art Bell.
 
 [01:28:11] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:51] Art Bell:  
 It certainly is. Good morning, everybody. Kim in Edmonton, Alberta, way up north, brings up a pretty good point. Kim says, "Unless I miss something, Art, well, gee, I'm a little concerned over the Coast to Coast process. You asked Ed important questions regarding accuracy, yet at the same time failed to ask the critical question," I guess, in Kim's opinion, "His first task was to find a child. Did he?" In a moment, we will ask. We seem to have lost Major Ed Dames on the line here. Let's redial him. This was a very critical juncture, to be sure. So I'll redial, and we'll see what we get. Let's see. I'll bring it up so you can hear it ring. There you are, Ed.
@@ -1279,7 +1285,7 @@ I can't talk about that case, nor the BTK serial killer. Those two cases, I can'
 Huh. Can you tell us why you can't talk about them on the air, or is that something you can't talk about?
 
 [01:30:59] Edward A. Dames:  
-In the case of the child, it's because of the family, and it's just not something that I. I should. In fact, I probably won't be talking about children on the air anymore. That's a. That was a learning curve.
+In the case of the child, it's because of the family, and it's just not something that I. I should. In fact, I probably won't be talking about children on the air anymore. That's a- That was a learning curve for me.
 
 [01:31:15] Art Bell:  
 What brings that on? Why? What? What happened?
@@ -1381,7 +1387,7 @@ Oh yeah, yeah, they do. That's why they- They've won a lottery.
 Really?
 
 [01:37:04] Edward A. Dames:  
-Yeah, yeah, mother daughter team, and they have a great track record. I taught them how to do it. They did it. Now they're teaching other people. I have no interest.
+Yeah, yeah, mother-daughter team, and they have a great track record. I taught them how to do it. They did it. Now they're teaching other people. I have no interest.
 
 [01:37:11] Art Bell:  
 And they hit what?
@@ -1405,7 +1411,7 @@ Well, it's not that difficult to do, actually.
 I know, but see, this is the kind of thing that it just somehow it registers. Maybe it's a stupid thing, but it registers with people. If you can, if there really this talent really exists, this ability really exists, it would be used for these reasons. And you know, you almost got to wonder how many people who are winners out there secretly plucked their number from the ether using remote viewing or something like it.
 
 [01:37:54] Edward A. Dames:  
-Over the years, most of the it started out by I taught people how to describe the winners of football games and baseball games and go for long shots, and they just made a fortune. And they did become very quiet. I would rather just go for that 300-pound strongbox. You know that's more fun. I'm out in the field.
+Over the years, most of the- it started out by I taught people how to describe the winners of football games and baseball games and go for long shots, and they just made a fortune. And they did become very quiet. I would rather just go for that 300-pound strongbox. You know that's more fun. I'm out in the field.
 
 [01:38:18] Art Bell:  
 Well, but those are the kind of things, along I might add, with the lottery and other things that people can get their teeth into and say, "Aha, maybe there is really something to all of this." I mean, there are many doubters, you know, Ed.
@@ -1450,7 +1456,7 @@ Fine. See if I don't.
 Hello, and thank you for calling. Unfortunately, our offices are closed at the moment.
 
 [01:40:23] Art Bell:  
-Yeah, right. I was gonna bitch to whoever answered. "Unfortunately, our offices are closed right now." Would you like to leave a message? Probably. We'll redial this. Boy, I'll tell you what. Well, we have not been treated well by the telephone company. This time, let's see. There we go. All right. One more time, Ed.
+Yeah, right. I was gonna bitch to whoever answered. "Unfortunately, our offices are closed right now." Would you like to leave a message? Probably. We'll redial this. Boy, I'll tell you what. Well, we have not been treated well by the telephone company. This time, let's see. There we go. All right. Let's try it one more time, Ed.
 
 [01:41:02] Edward A. Dames:  
 Phone call from France.
@@ -1501,16 +1507,16 @@ Yes, Satan.
 Satan, yeah, right, Satan.
 
 [01:43:46] Edward A. Dames:  
-Yeah. The only concern I have about myself is that I don't know exactly what it is in my personality that makes me loathe this person so much more than other killers, and that that concerns me in terms of introspection. I don't know if this, I don't know if I'm kidding myself and saying I don't hate this person. I just want to bring them to justice or not. But I'm afraid that maybe hatred is involved. So you know those things like that. But I have to deal with it. So
+Yeah. The only concern I have about myself is that I don't know exactly what it is in my personality that makes me loathe this person so much more than other killers, and that that concerns me in terms of introspection. I don't know if this, I don't know if I'm kidding myself and saying I don't hate this person. I just want to bring them to justice or not. But I'm afraid that maybe hatred is involved. So you know those things like that. But I have to deal with it. So-
 
 [01:44:19] Art Bell:  
-So then, when you're in somebody else's mind, you are like a spectator. I'm trying to get a sense of. You said it wasn't tactile, but still, is it like being a spectator, Ed, or
+So then, when you're in somebody else's mind, you are like a spectator. I'm trying to get a sense of. You said it wasn't tactile, but still, is it like being a spectator, Ed, or-
 
 [01:44:33] Edward A. Dames:  
-It's like watching a movie. It's like watching a motion picture, a film. It's just like that, where you're suspending your own belief system because that's why you what you paid your money to do. That just walk in the theater, you know, and pretend and engage in this illusion. But it's so full that you may cry or you may laugh or whatever, even though there's only a bunch of phantasmagorical images on a flat surface. It's just a bunch of lights flashing, but you bought into that illusion so much that it's affecting your thinking and it's affecting your emotions. It's just like that, no more, no less.
+It's like watching a movie. It's like watching a motion picture, a film. It's just like that, where you're suspending your own belief system because that's why you paid what you paid your money to do. That just walk in the theater, you know, and pretend and engage in this illusion. But it's so full that you may cry or you may laugh or whatever, even though there's only a bunch of phantasmagorical images on a flat surface. It's just a bunch of lights flashing, but you bought into that illusion so much that it's affecting your thinking and it's affecting your emotions. It's just like that, no more, no less.
 
 [01:45:09] Art Bell:  
-Okay, when you did
+Okay, when you did-
 
 [01:45:11] Edward A. Dames:  
 It's just information.
@@ -1525,7 +1531,7 @@ As far as I was concerned.
 Yeah, yeah. And serial killers bad enough, but Satan. And I still get emails saying Ed was never the same, ever the same afterwards.
 
 [01:45:50] Edward A. Dames:  
-Yeah, I've heard this before too, and I get all.
+Yeah, I've heard this before too, and I get all-
 
 [01:45:51] Art Bell:  
 Well, I'm sure you have.
@@ -1543,7 +1549,7 @@ You bet it.
 An extremely dark, extremely scary.
 
 [01:46:28] Edward A. Dames:  
-It wasn't dark. It was- the most crystalline, beautiful thing I have ever seen, ever perceived. It was
+It wasn't dark. It was- the most crystalline, beautiful thing I have ever seen, ever perceived. It was-
 
 [01:46:36] Art Bell:  
 A metaphorical-
@@ -1585,7 +1591,7 @@ And I went looking spiritually and in other dimensions to see if as above, so be
 Incidentally, Ed, I'm not saying it's over, but it's you know it seemed like it happened for a while, and I'm not saying children have stopped killing children, because I suppose it still goes on, but it's like we went through a spate, a period of it, and then it seemed like it's let up. Listen, hold on, we're at the bottom of the hour. Wonder if anybody else has noted that? Remember that, all the headshakers, kids killing kids, and all the rest of it. And again, I'm not saying it's ended, but not at the scale that we had it for a while. Pretty weird stuff, huh? But that's what we talk about in the middle of the night. Weird stuff.
 
 [01:48:48] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:29] Art Bell:  
 Well, Ed said he can get into the mind of another person, or even entity, perhaps. But another person into the mind of another person, and you know what I wonder? I wonder, once in there, once in another person's mind, what can you do to that mind, if anything, while you're in there? In a moment, we'll ask. Remember, Ed says the gold is at North 35 degrees 48 minutes 33.5 seconds West 115 degrees 27 minutes 21.5 seconds. Ed, welcome back.
@@ -1693,7 +1699,7 @@ No, no, I was not first hand. In my spy days, it was my job to know about these 
 Wow!
 
 [01:57:55] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [01:57:56] Art Bell:  
 And to reach in a glass, to reach through a physical barrier,
@@ -1717,13 +1723,13 @@ Yeah, I've done a lot of research in this area too. I can help you out a little 
 Yeah, I want to hear about it.
 
 [01:58:42] Edward A. Dames:  
-Okay, so what? One of the things that's happening is it turns out that for I'll give you one hint here, Robert Jahn. Remember, I think you've had him on the show before. Of Princeton University, he ran a-
+Okay, so what? One of the things that's happening is it turns out that for- I'll give you one hint here, Robert Jahn. Remember, I think you've had him on your show before, up at Princeton University, he ran a-
 
 [01:58:57] Art Bell:  
-Certainly, we've had a number of researchers. Well, not actually not anybody. People have worked with Princeton, but Princeton itself officially won't talk about it. So you've got to get the people who.
+Certainly, we've had a number of researchers. Well, not actually not anybody. People have worked with Princeton, but Princeton itself officially won't talk about it. So you've got to get the people who-
 
 [01:59:09] Edward A. Dames:  
-Okay. Anyway, we're talking psychokinesis here or telekinesis, mind over matter. What? There's a particular metal that my team has discovered that for some reason it's more reactive than. Remember the experiment, the when I cut you off guard and slowed down your clock on the wall?
+Okay. Anyway, we're talking psychokinesis here or telekinesis, mind over matter. What? There's a particular metal that my team has discovered that for some reason it's more reactive than- Remember the experiment, the- when I caught you off guard and slowed down your clock on the wall?
 
 [01:59:26] Art Bell:  
 I remember. Yes.
@@ -1873,7 +1879,7 @@ Close, because this is the closest, the nearest recognizable event. It's not the
 Well, I can assure you, when we got that X28, 48, whatever the hell it was, outrageous, it just outrageous, outrageous flare. I got a million emails, and everybody said that's. Well, they said, is that the shot across the bow? And then most people said that obviously is a shot across the bow, and people have been listening very intently to the kill shot stuff ever since. All right, Ed, hold on. That number that he gave out, by the way, was 1-866-607-8439. Coming up in a moment, I'm going to give you an opportunity to ask Major Ed Dames a question. He surely is a fascinating individual. In the middle of the night, I'm Art Bell.
 
 [02:11:17] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:58] Art Bell:  
 Always very interesting to open lines with Major Ed Dames around. That's what we're preparing to do. Good morning, everybody. He really did do this in the military, and then I guess with the CIA, he really did this stuff, and he's here tonight. So if you have a question, here we are. Gold, you know, gold is a really interesting substance. I mean, it really is. It's a fascinating substance. Maybe, well, perhaps some of you have had the experience, and many of you not, I'm sure. But I can assure you that when a human being holds, you know, a fairly substantial amount of gold in their hand, you know, like gold coins or gold nuggets or gold, whatever, but pure gold, there is an experience. It's I don't really know how to describe it, but there is an experience that you have, and it's kind of special and it's kind of different. And I guess it accounts for the you know the gold rush and the gold fever and there's just something about gold. Zecharia Sitchin, of course, thinks people were once gold miners here on Earth, and I don't know why I'm asking you about this Ed, except that you were dealing with gold. We were early on. There's something. What is it about gold, Ed?
@@ -1888,13 +1894,13 @@ You think? Do you think Zecharia Sitchin could be right that we were once gold m
 I don't think he's completely right, but there's some evidence to support some of what he's saying in terms of what I used to slip the military team as a training officer some real mickeys, and they- as blind targets where only your unconscious knows what the target is. We- you know, trained remote viewers know exactly what I mean. But there's evidence to suggest that humans have been employed as slaves in mining by another race, and there's remote viewing information to suggest that that has happened. Where in time and how far back and when, I don't know. But there is evidence to support some of what he's saying.
 
 [02:14:49] Art Bell:  
-Well, it's easiest to comment on something you've experienced yourself. I felt it. I've held gold coins, pure gold coins, in my hand, and there's something more than the mere weight of it the mere color of it-I don't know, Ed.
+Well, it's easiest to comment on something you've experienced yourself. I felt it. I've held gold coins, pure gold coins, in my hand, and there's something more than the mere weight of it, the mere color of it. I don't know, Ed.
 
 [02:15:02] Edward A. Dames:  
 Well, you can dive into that 300-pound, you know, strongbox when I bring it down there.
 
 [02:15:07] Art Bell:  
-Oh, I will do. All right.
+Oh, I will, too. All right.
 
 [02:15:09] Edward A. Dames:  
 We'll fill your hot tub up.
@@ -1903,7 +1909,7 @@ We'll fill your hot tub up.
 Yeah, that's just fine. All right. Calls. First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:15:18] Caller 14:  
-Hello, Art. I got to say that the only reason I got my XM radio is so I could talk to you know, listen to you.
+Hello, Art. I got to say that the only reason I got my XM radio is so I could talk to you or listen to you.
 
 [02:15:25] Art Bell:  
 XM radio.
@@ -1942,7 +1948,7 @@ We're going to find out. And I don't know. What if they're not morons? What if t
 Well, that's the thing. There's probably some honest people that will go out there and find gold. But you know that there's a lot of people that think, well, you know, I don't have to find gold. I just have to find a guy that finds the gold.
 
 [02:16:25] Art Bell:  
-Well, I suppose that's you know that's been human nature since oh well forever, sir. I mean, gold has been around and it's been treated that way greedily since the days of Jesus. I don't know. There's nothing wrong with telling them where the gold is. What the hell?
+Well, I suppose that's, you know, that's been human nature since oh well forever, sir. I mean, gold has been around and it's been treated that way greedily since the days of Jesus. I don't know. There's nothing wrong with telling them where the gold is. What the hell?
 
 [02:16:39] Caller 14:  
 Well, no. There's people that find gold all the time. I mean, just go out and prospect.
@@ -1972,7 +1978,7 @@ No, I can see you want to prove something.
 Ground truth.
 
 [02:17:14] Art Bell:  
-Yeah. Well, there'll be some truth on the ground, all right. I mean, that's what the caller was talking about. You know, a bunch of people rushing out there. Well, I guess you can't be responsible for that. Wild card line, you're on the air with Major Ed Dames. Hello.
+Yeah. Well, there'll be some truth on the ground, all right. I mean, that's what the caller was talking about. You know, a bunch of people rushing out there. Well, I guess you can't be responsible for that. Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [02:17:28] Caller 15:  
 Yeah, Art. Hi, Ed. How are you?
@@ -2071,7 +2077,7 @@ And when your people have sketched people in that situation, they actually also 
 Oh, yep, many times.
 
 [02:23:06] Art Bell:  
-West of the Rockies, you're on the air with Major Ed Dames. Hello. Hello. Apparently not. First time caller line, you're on the air with Major Ed Dames. Good morning. Turn your radio off, please, dear.
+West of the Rockies, you're on the air with Major Ed Dames. Hello. Hello. Apparently not. First-time caller line, you're on the air with Major Ed Dames. Good morning. Turn your radio off, please, dear.
 
 [02:23:20] Caller 17 (Robin):  
 Yes.
@@ -2086,7 +2092,7 @@ Yes, sir. My God, you're Art!
 Yes, I am.
 
 [02:23:25] Caller 17 (Robin):  
-I'm amazed. I'm a first time caller. My name's Robin, and I'm from Boulder, Colorado.
+I'm amazed. I'm a first-time caller. My name's Robin, and I'm from Boulder, Colorado.
 
 [02:23:30] Art Bell:  
 Welcome to the program.
@@ -2107,7 +2113,7 @@ Okay, I mean that's, I guess it's a fair answer. If but if you can go after Sata
 I can't answer that question. Everything will become clear when I die, I guess. But right now, no, I can't answer it.
 
 [02:25:35] Art Bell:  
-All right, first time caller line. You're on the air with Major Ed Dames. Hi.
+All right, first-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:25:38] Caller 18:  
 Hi. I'd like to ask him a question. Has he ever remote viewed Bin Laden?
@@ -2200,10 +2206,10 @@ Gordon-Michael Scallion has said very similar things about the Earth's core. We 
 Right. 9,600 years ago, history all of a sudden, history magically starts. 9,600 years ago, recorded history. Why is that? And why is that city 2,200 feet underwater off the coast of Cuba? That wasn't because of a tidal wave. There's only one way that could have gone down there.
 
 [02:30:56] Art Bell:  
-And it did too. It was a city dropped 2,200 feet. That's like a half mile or a half mile of water rose over it one way or the other. Okay, and hold on. We're here at the bottom of the hour, and we will continue with questions for Major Ed Dames on a program that's called Coast to Coast AM, which does business in the middle of the night. I'm Art Bell.
+And it did too. It was a city dropped 2,200 feet. That's like a half mile or a half mile of water rose over it one way or the other. Okay, Ed, hold on. We're here at the bottom of the hour, and we will continue with questions for Major Ed Dames on a program that's called Coast to Coast AM, which does business in the middle of the night. I'm Art Bell.
 
 [02:33:08] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:49] Art Bell:  
 It is indeed. My guest is Major Ed Dames, and boy, I'll tell you, there's a lady waiting for him. Got a major question for the major in a moment. My guest is Major Ed Dames. Ed, I've got a real zinger here for you. You ready?
@@ -2212,13 +2218,13 @@ It is indeed. My guest is Major Ed Dames, and boy, I'll tell you, there's a lady
 Fire away.
 
 [02:34:23] Art Bell:  
-All right, fire away. First time caller line, you're on the air with Major Ed Dames. Good morning.
+All right, fire away. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:34:28] Caller 20:  
 Hello. I have a question for Mister Dames.
 
 [02:34:31] Art Bell:  
-All right, turn your radio off. That's always prime. You've got to do that.
+All right, turn your radio off. That's always prime. You've got to do that by now.
 
 [02:34:35] Caller 20:  
 Oh, I know. I'm an idiot now.
@@ -2302,13 +2308,13 @@ Okay.
 I've got a few others in my career too.
 
 [02:37:59] Art Bell:  
-Okay, that's you know that's just it. Just lay it out there. If it's a miss, it's a miss, and if it's you know, if you've got to change your mind midstream, it's okay too. I mean, in a way, you it would have been easier to stick with your original because
+Okay, that's, you know, that's just it. Just lay it out there. If it's a miss, it's a miss, and if it's, you know, if you've got to change your mind midstream, it's okay too. I mean, in a way, you- it would have been easier to stick with your original because-
 
 [02:38:12] Edward A. Dames:  
 No, no, no, no. I get- truth is the truth here. I deal- In fact, the fact is, bad call, totally bad call. I sketched the person prone, assumed that that person was dead, and that was a bad assumption.
 
 [02:38:25] Art Bell:  
-Okay. East of the Rockies, you're on the air with Ed Dames.
+Okay. East of the Rockies, you're on the air with Major Ed Dames.
 
 [02:38:29] Caller 22:  
 Hi. I was calling actually to find out what he found when he remote viewed Saddam Hussein.
@@ -2380,7 +2386,7 @@ Okay, there you are.
 No, never.
 
 [02:42:27] Art Bell:  
-Everybody's going to be interested in you know all the religious figures.
+Everybody's going to be interested in, you know, all the religious figures.
 
 [02:42:31] Edward A. Dames:  
 The false prophet, Jesus of Nazareth, but never the Apostle Paul. Was there something?
@@ -2521,7 +2527,7 @@ Yes. Hello.
 Hello.
 
 [02:46:15] Caller 26:  
-Ed, Last show in October, you know, you were saying enjoy this Christmas coming up because it sounded like you were being pretty definitive for two thousand-
+Ed, last show in October, you know, you were saying enjoy this Christmas coming up because it sounded like you were being pretty definitive for two thousand-
 
 [02:46:27] Edward A. Dames:  
 I told people to stay home. I said stay home with your families. You know, the last Merry Christmas was years ago. Stay home.
@@ -2533,10 +2539,10 @@ Okay. And in regards to two things: the Korean nuclear, the use of a nuclear dev
 Ah, yes. Yeah, I think not definitively, but we're going to know when we start rolling with these catastrophe predictions and systematize the attack. We're going to know. But yeah, I still feel that way.
 
 [02:47:17] Art Bell:  
-Okay, well I've seen you hit amazing stuff, Ed, and I've seen you miss some too over the years. I've seen both. I mean, but on the other hand, what you have hit, like the shot across the bow, and a whole bunch of other stuff that I could name, but I won't burden everybody with it. There were a lot of hits, and there have been some misses. But even if your score turned out to be roughly fifty-fifty, that would be still so far above any possible average for hitting specific events as to be astronomical. In other words, you obviously have some talent, but it's flawed.
+Okay, well, I've seen you hit amazing stuff, Ed, and I've seen you miss some too over the years. I've seen both. I mean, but on the other hand, what you have hit, like the shot across the bow, and a whole bunch of other stuff that I could name, but I won't burden everybody with it. There were a lot of hits, and there have been some misses. But even if your score turned out to be roughly 50-50, that would be still so far above any possible average for hitting specific events as to be astronomical. In other words, you obviously have some talent, but it's flawed.
 
 [02:47:58] Edward A. Dames:  
-Yeah, it is now, and it's always going to be, because it's a human behavioral process. It's that's, and so it's always there's always going to be human error. But there are so many people who have reached the level of almost advanced students now that I have trained. When they put their heads together, without me,
+Yeah, it is now, and it's always going to be flawed because it's a human behavioral process. It's- that's- and so it's always- there's always going to be human error. But there are so many people who have reached the level of almost advanced students now that I have trained. When they put their heads together, without me,
 
 [02:48:17] Art Bell:  
 Right.
@@ -2557,7 +2563,7 @@ I did mention one of your students knocked it down in 2003 and-
 Watch 50 of them get together and work the same thing.
 
 [02:48:28] Art Bell:  
-Yeah, I bet. First time caller line, you're on the air with Major Ed Dames. Good morning.
+Yeah, I bet. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:48:32] Caller 27:  
 Good morning.
@@ -2638,7 +2644,7 @@ Yes.
 Coordinates.
 
 [02:50:46] Edward A. Dames:  
-Yes, as I'm. We can use the position if we use an orrery program. An orrery is an old English word. An orrery was a device that showed the relative positions of the sun as it moved around the Earth, because you know that that's the way things work. It was a clockwork that really did display, albeit the wrong, the wrong mech- the wrong model, the relative positions of the heavenly bodies. Nowadays, there's software orreries. So if we get and if we average out, let's say we get a team of six viewers, and we're looking at an event in the future, let's say an earthquake, for instance, in a specific area of the world, and we want to know when that happens, we can turn our attention to the relative positions of the inner or the outer planets, something like that. Average them out, and then stick that into a software program orrery and look at that and get a general description of where we are in time. That's one way. There may be others, but we haven't discovered them yet.
+Yes, as I'm- We can use the position if we use an orrery program. An orrery is an old English word. An orrery was a device that showed the relative positions of the sun as it moved around the Earth, because you know that that's the way things work. It was a clockwork that really did display, albeit the wrong, the wrong mech- the wrong model, the relative positions of the heavenly bodies. Nowadays, there's software orreries. So if we get and if we average out, let's say we get a team of six viewers, and we're looking at an event in the future, let's say an earthquake, for instance, in a specific area of the world, and we want to know when that happens, we can turn our attention to the relative positions of the inner or the outer planets, something like that. Average them out, and then stick that into a software program orrery and look at that and get a general description of where we are in time. That's one way. There may be others, but we haven't discovered them yet.
 
 [02:51:43] Caller 29 (Jeff):  
 That's really interesting. Maybe you could invent your own coordinate system. You could use-
