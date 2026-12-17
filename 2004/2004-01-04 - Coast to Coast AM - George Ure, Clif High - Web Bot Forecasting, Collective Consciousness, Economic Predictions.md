@@ -268,7 +268,7 @@ Not yet, no.
 [00:19:39] Art Bell:  
 Well, any moment you do, you be sure and call us. Otherwise, hindsight is twenty twenty, as they say, right? But anything you can call, we're interested in. From the high desert in the middle of the night, this is Coast to Coast AM.
 
-[00:21:34] Ross Mitchell:  
+[00:21:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:16] Art Bell:  
@@ -838,7 +838,7 @@ Bye,
 [00:41:05] Art Bell:  
 Archie. Yeah, good good luck. Well, there it was, the the hour of the possessed. We're gonna take a break, and when we come back, George Ure will be here. We're going to talk about collective consciousness as it as it relates to our web, the ever-growing internet. This will be fascinating. Stay right where you are.
 
-[00:42:37] Ross Mitchell:  
+[00:42:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:43:18] Art Bell:  
@@ -1126,7 +1126,7 @@ All right, that's that's a that's a good place to hold it right there. You two. 
 [01:02:36] Graeme Edge (Moody Blues recording):  
 Scent of the sand or the strength of an oak roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing. To lie in a meadow and hear the grass sing. Have all these things in our memories, or and they use them to help us
 
-[01:03:34] Ross Mitchell:  
+[01:03:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:15] Art Bell:  
@@ -1339,7 +1339,7 @@ Based on what you saw as an output, right? Right. Then at two sixty, it's over f
 [01:22:29] Unknown Speaker 7:  
 Once upon a time, did one thousand times before?
 
-[01:23:55] Ross Mitchell:  
+[01:23:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:24:36] Art Bell:  
@@ -1672,10 +1672,10 @@ Correct. They wanted to see what was on my hard disk, and they were attempting t
 [01:42:10] Art Bell:  
 Oh brother! All right, this is fascinating stuff. George Ure and Clif are my guests, and what they've walked into. My goodness. From the high desert, I'm Art Bell. And roaring through the night, I'm this is Coast.
 
-[01:42:28] Ross Mitchell:  
+[01:42:28] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[01:43:57] Ross Mitchell:  
+[01:43:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:44:38] Art Bell:  
@@ -1957,8 +1957,8 @@ I mean, predicting predicting the future that's no small matter. Definitely no s
 [02:02:59] Art Bell:  
 Reading the emotion of the masses. That's what they're doing, and they're getting awfully specific about some predictions. We're going to talk about that more when we get back.
 
-[02:04:21] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:04:21] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:05:03] Art Bell:  
 Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. that's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and and get going, isn't it? It's right. Already cost you money, I bet.
@@ -2155,7 +2155,7 @@ On the other hand, if we look at things from our bot perspective, if we had had 
 [02:23:13] Art Bell:  
 Incredible. All right, hold on, you Headed toward the bottom of the hour. George Ure and Clif are here. And for those who understand, kind of where we're centered in all of this, you understand the magnitude of what these gentlemen are doing, and perhaps what the intelligence communities are doing. Certainly, the Chinese-they seem to be giving it the good old college try, as it were. And one might imagine even our own governments giving it a shot. Maybe that's why we're getting these reactions.
 
-[02:25:35] Ross Mitchell:  
+[02:25:35] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:26:16] Art Bell:  
