@@ -745,7 +745,7 @@ We do this, you know,
 Yeah.
 
 [01:04:59] Dan Aykroyd:  
-And Psi Factor was the outgrowth of case files that my brother and I found, which were the property of a technology company, which was formed to specifically develop, perhaps develop hardware and software out of the field of supernatural exploration, and out of it came some incredible studies and some incredible cases that were. When I read them, they read so genuinely that I actually went and went to syndicated TV with them. The first year of Psi Factor, we stayed right with the cases. There was the case of you know this growing black void in the guy in the corner of a guy's house, and you know it just kept eating. It was in Argentina. It kept eating and eating and eating everything in sight, and finally they found a connection between that and a black void and a container ship in China,
+And Psi Factor was the outgrowth of case files that my brother and I found, which were the property of a technology company, which was formed to specifically develop, perhaps develop hardware and software out of the field of supernatural exploration, and out of it came some incredible studies and some incredible cases that were... When I read them, they read so genuinely that I actually went and went to syndicated TV with them. The first year of Psi Factor, we stayed right with the cases. There was the case of, you know, this growing black void in the corner of a guy's house, and you know it just kept eating. It was in Argentina. It kept eating and eating and eating everything in sight, and finally they found a connection between that and a black void in a container ship in China.
 
 [01:06:02] Art Bell:  
 Really?
@@ -757,7 +757,7 @@ You know, they sent a paperclip through. So here we had an Einstein-Rosen bridge
 You're telling me they sent a paperclip from China?
 
 [01:06:14] Dan Aykroyd:  
-From this place in Argentina, yes. Argentina. Into this container. That's the way the original case read. Now we had to change it in our story. You know, dramatization and all that. The first year of Psi Factor was really really great. The second year, we had to develop the characters. The third year, people were falling in love with the characters. Therefore, we had to make some of the cases more revolve around the characters at the risk and at the peril of not being as accurate as we were in the first year.
+From this place in Argentina, yes. Argentina. Into this container. That's the way the original case read. Now we had to change it in our story. You know, dramatization and all that. The first year of Psi Factor was really, really great. The second year, we had to develop the characters. The third year, people were falling in love with the characters. Therefore, we had to make some of the cases more revolve around the characters at the risk and at the peril of not being as accurate as we were in the first year.
 
 [01:06:41] Art Bell:  
 Did you begin to grieve at that?
@@ -769,7 +769,7 @@ I did. I was disappointed, but I understood that to have a success in television
 Right,
 
 [01:06:50] Dan Aykroyd:  
-And still we did get into some interesting topics, and at least we were there trying to address some of these things. I'd love to take those case files and maybe you know do a couple of future films. There's a there were some incredible stories that were broken down along the criteria of you know is it a hoax? Is it a climatological event? Is there something real going on here that's an anomaly, a mystery, or can it be explained through real physical, empirical terms? And that's why I went into it. Now, subsequently, I am the recipient of the Snuffed Candle Award. You've heard of that?
+And still we did get into some interesting topics, and at least we were there trying to address some of these things. I'd love to take those case files and maybe, you know, do a couple of future films. There's a... there were some incredible stories that were broken down along the criteria of, you know, is it a hoax? Is it a climatological event? Is there something real going on here that's an anomaly, a mystery, or can it be explained through real physical, empirical terms? And that's why I went into it. Now, subsequently, I am the recipient of the Snuffed Candle Award. You've heard of that?
 
 [01:07:21] Art Bell:  
 I have it too.
