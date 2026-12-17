@@ -539,7 +539,7 @@ At any rate, the Dulce incident.
 [00:50:22] John Lear:  
 Okay, now the Dulce incident. I first heard about in 1986 or 1987 when I was invited to be part of a group of researchers who met at Crestone, Colorado, and we just traded information. And I was handed a letter by one of the guys who knew who had gotten this letter from a person who lived in Las Vegas, and said, "Why don't you research this?" And it talked about this underground base, and it was founded so far out. But I met with this person, and she had known one of the officers who had worked inside this base and originally told about the massacre at Dulce.
 
-I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that that that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
+I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
 
 So I just put this in the files. An interesting story, and it didn't come up again until Bob Lazar, who worked at the- at S-4, and we'll get into that later, read a report that documented this massacre. Now the only thing different about the report that he read was that it- In the report he read, the massacre occurred somewhere around Area 51 or Groom Lake.
 
@@ -1021,7 +1021,7 @@ Yeah, would eat you alive, I suppose. John, just before we go to the phones you 
 [01:29:26] John Lear:  
 Well, it it has to do with religion, and and no, people should not know this. This is this is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
 
-And and if they knew the the the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
+And and if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
 
 [01:30:09] Art Bell:  
 The breakdown of society. How much do you know, John? Without telling me what you know, how much do you still know that you haven't told?
@@ -1346,7 +1346,7 @@ Absolutely possible. You can go forward in time much easier than you can go back
 I once wondered, and as have many people, and I'm going to make you tell me it's not true again, whether you and Mr. Lazar have thought of trying to construct something to traverse time.
 
 [01:46:57] John Lear:  
-Well, yes, we thought about it, but it it it's a big deal. I mean, it's just you just can't go out and make this thing. You need a lot of equipment, so that you know sheer speculation, and it it'd be fun to try, but you know we don't have any of the stuff. But we certainly have talked about
+Well, yes, we thought about it, but it's a big deal. I mean, it's just you just can't go out and make this thing. You need a lot of equipment, so that you know sheer speculation, and it it'd be fun to try, but you know we don't have any of the stuff. But we certainly have talked about
 
 [01:47:15] Art Bell:  
 Just an idle question of curiosity, John. If you had such a device,
@@ -1503,7 +1503,7 @@ Well, all right.
 That are people that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
 
 [01:53:49] Art Bell:  
-All right, thank, thank you. John, You don't seem inclined to really be pursuing this much more. In other words, my assessment of you psychologically is that you have reached some kind of inner conclusion, and stop me if I'm wrong, and and and you're kind of settled about it now. Is that right?
+All right, thank, thank you. John, You don't seem inclined to really be pursuing this much more. In other words, my assessment of you psychologically is that you have reached some kind of inner conclusion, and stop me if I'm wrong, and you're kind of settled about it now. Is that right?
 
 [01:54:10] John Lear:  
 Settled or fatalistic?
@@ -1672,7 +1672,7 @@ Well, the question was really he walked around it six ways from Sunday, but he's
 Well, let me tell you.
 
 [02:01:03] Art Bell:  
-I'm not properly asking. In other words, why why do God and and and UFOs and the aliens have to be mutually exclusive?
+I'm not properly asking. In other words, why why do God and UFOs and the aliens have to be mutually exclusive?
 
 [02:01:11] John Lear:  
 They don't. But let me tell you a story that that Bob Lazar told me once. We're talking about the universe and and the ramifications of it all, and and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting. and time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction. Whereas things only exist that travel faster than speed of light, and so we came to the conclusion. Now, whoever made that, that's God.
@@ -1896,7 +1896,7 @@ Right? Yeah, I read I read the newest one, the Y. It's called Watchers by Ray Fo
 We're going to be interviewing Ray Fowler again pretty soon on Dreamland. Incidentally, caller.
 
 [02:13:33] Caller 18:  
-Oh, that that that'd be really great.
+Oh, that'd be really great.
 
 [02:13:34] Art Bell:  
 All right, thank you. We've had him before, and I was neglectful. Let me do this now. We have a new affiliate beginning this morning. It is KKAR AM, in Omaha, Nebraska. So I would like to officially welcome Omaha, Nebraska to the network, and let's keep moving here on the wild card line. You're on the air with John Lear. Good morning.
@@ -1998,7 +1998,7 @@ Yeah. Well, you know, my opinion is, is it's not that they're- they came here lo
 So they have an intense interest in following their handiwork.
 
 [02:19:02] John Lear:  
-Yeah, their handiwork being the the the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which which they refer to as containers. You know, I doubt if the the experiment is over. I think that you know it's continuing on.
+Yeah, their handiwork being the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which which they refer to as containers. You know, I doubt if the the experiment is over. I think that you know it's continuing on.
 
 Each of these separate corrections, they have to you know when they bring in the new model, they have to recall the old model, and they do that with you know mass plagues, floods, gyroscopic precessions of the Earth, which I might mention.
 
@@ -2131,7 +2131,7 @@ Zero.
 Why do you think that?
 
 [02:23:52] John Lear:  
-Well, because it's a cover-up. They're they're not going to let some congressman go in there and and and find out what's going on.
+Well, because it's a cover-up. They're they're not going to let some congressman go in there and find out what's going on.
 
 [02:24:00] Art Bell:  
 Yeah, I suppose at the levels all this moves, a Congress person is not much. All right, John, I'd like you to hold on. We've got a break here at the bottom of the hour, so relax for a few minutes. We'll be back to you. Okay.
@@ -3197,7 +3197,7 @@ That's right.
 It's very interesting, and I ordered the photographs myself from NASA, and I'm looking forward to him arriving within the next few days.
 
 [03:11:18] Art Bell:  
-All right, very good. Yeah, I have a lot of the pictures. I also have the videotapes. The presentation was was was very captivating, and you would think that it would be breaking in the news, but not so far, John.
+All right, very good. Yeah, I have a lot of the pictures. I also have the videotapes. The presentation was very captivating, and you would think that it would be breaking in the news, but not so far, John.
 
 [03:11:31] John Lear:  
 No, really, they're just just not interested. And as far as his work on on Mars, I told him that that Bob Lazar had seen in his briefing the Cydonia region photos that weren't accessible to the public, and there was definite doors and windows and construction on those pyramids in the Cydonia region.
@@ -3257,7 +3257,7 @@ Yeah.
 You wouldn't try to stop him.
 
 [03:14:09] John Lear:  
-No. No, because I know that the the the lure information of finding out things of of stuff is just too powerful. There's just no way that you could stop it.
+No. No, because I know that the lure information of finding out things of of stuff is just too powerful. There's just no way that you could stop it.
 
 [03:14:23] Art Bell:  
 Well, that's good and realistic anyway, John. Thanks. On the toll free line, you're on the air with John Lear. Hi.
