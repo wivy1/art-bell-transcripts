@@ -1583,7 +1583,7 @@ Yes, I grew up like through my grandparents. My grandparents listened to you, an
 [01:21:51] Art Bell:  
 Ah, yeah, I so love hearing that stuff.
 
-[01:21:52] Caller 21 (Stan and Krista):  
+[01:21:52] Caller 21 (Krista):  
 Like my like nightmares, like. I would wake up. I would wake up, and you were playing on the radio. So. They'd leave the radio on, and you would come on, and the kids would all hear the scary stories and stuff. Yes.
 
 [01:22:09] Art Bell:  
@@ -1595,37 +1595,37 @@ Anyway, go ahead. No. So when I was in junior high, we went to- Whisper it. Char
 [01:22:29] Art Bell:  
 You know what? You're really nervous, aren't you?
 
-[01:22:32] Caller 21 (Stan and Krista):  
+[01:22:32] Caller 21 (Krista):  
 Yeah.
 
 [01:22:33] Art Bell:  
 All right, just relax. Take a nice deep breath. When you were in junior high, you went. You sounded like Charleston. Is that right?
 
-[01:22:44] Caller 21 (Stan and Krista):  
+[01:22:44] Caller 21 (Krista):  
 It was in the South. We'll just, we'll.
 
 [01:22:48] Art Bell:  
 Charleston is a beautiful city. All the old buildings.
 
-[01:22:51] Caller 21 (Stan and Krista):  
+[01:22:51] Caller 21 (Krista):  
 Well, yes. So we went to Charleston.
 
 [01:22:54] Art Bell:  
 Okay.
 
-[01:22:57] Caller 21 (Stan and Krista):  
+[01:22:57] Caller 21 (Krista):  
 We went on this ghost tour, and it was my very first experience with a ghost. With anything ghost related.
 
 [01:23:05] Art Bell:  
 Okay.
 
-[01:23:06] Caller 21 (Stan and Krista):  
+[01:23:06] Caller 21 (Stan):  
 And then what? Anyway, as she was walking along, during the ghost tour, she felt something tap her on the back.
 
 [01:23:18] Art Bell:  
 Okay.
 
-[01:23:19] Caller 21 (Stan and Krista):  
+[01:23:19] Caller 21 (Stan):  
 And as she turned around, I'm trying to help her along. She's very nervous. There was nothing there, but there was a candle that appeared to be lit that nobody else saw. Absolutely nobody else saw.
 
 [01:23:37] Art Bell:  
@@ -1637,32 +1637,35 @@ So it was basically a ghost candle. And supposedly, in the specific this the spe
 [01:23:55] Art Bell:  
 Okay. You were on a- You said you- Okay, you said you were on a tour right?
 
-[01:24:00] Caller 21 (Stan and Krista):  
+[01:24:00] Caller 21 (Krista):  
 Yes.
 
 [01:24:00] Art Bell:  
 So there were others there.
 
-[01:24:02] Caller 21 (Stan and Krista):  
+[01:24:02] Caller 21 (Krista):  
 There were other people. It was a group of other middle school students, and
 
 [01:24:07] Art Bell:  
 Everybody with you did not see the candle that you saw. Is that correct?
 
-[01:24:13] Caller 21 (Stan and Krista):  
+[01:24:13] Caller 21 (Krista):  
 There was one other person that I talked to after the fact that saw this candle being lit.
 
 [01:24:19] Art Bell:  
 Huh.
 
-[01:24:19] Caller 21 (Stan and Krista):  
-But nobody else actually saw the candle lit. So she had somebody and a witness to this. It wasn't just her.
+[01:24:19] Caller 21 (Krista):  
+But nobody else actually saw the candle lit.
+
+[01:24:24] Caller 21 (Stan):  
+So she had somebody and a witness to this. It wasn't just her.
 
 [01:24:31] Art Bell:  
 I wonder why just two, when there's so many, why only two would see it, especially when it was, you know, like the legend of the place, right?
 
-[01:24:40] Caller 21 (Stan and Krista):  
-Yeah. We were also so the girl that that actually experienced this, she actually also felt a tug.
+[01:24:40] Caller 21 (Krista):  
+Yeah. We were also so the girl that actually experienced this, she actually also felt a tug.
 
 [01:24:49] Art Bell:  
 A tug.
@@ -1697,7 +1700,7 @@ He definitely has a more an open. He's definitely much more open to the prospect
 [01:26:05] Art Bell:  
 Well, when she tries it on you, does it work?
 
-[01:26:08] Caller 21 (Stan and Krista):  
+[01:26:08] Caller 21 (Stan):  
 Yes. Yes.
 
 [01:26:09] Art Bell:  
