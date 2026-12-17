@@ -677,10 +677,10 @@ Yes,
 A lot of people are keeping track of this. Fifty, is it fifty now?
 
 [01:12:11] Ronald Klatz:  
-I believe it's fifty. Yes, I'm hoping not to be fifty-one, but it's okay because I'm really not much of an expert, more of a reporter.
+I believe it's fifty. Yes, I'm hoping not to be fifty-one, but it's okay because I'm really not much of an expert, more of a reporter, Art.
 
 [01:12:19] Art Bell:  
-Art, uh-huh. I've sure heard a lot of disclaimers in this first hour or so. Not even been an hour yet. A lot of disclaimers. Are you concerned, Doctor, about what you say tonight and how your colleagues might react to it?
+Uh-huh. I've sure heard a lot of disclaimers in this first hour or so. Not even been an hour yet. A lot of disclaimers. Are you concerned, Doctor, about what you say tonight and how your colleagues might react to it?
 
 [01:12:37] Ronald Klatz:  
 Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary world. the world should be getting to be a better place-a you know a more peaceful and a more open and honest place. A place, you know, we we live in a world of abundance. There are miracles happening every day, but in the last ten years or eight years or whatever, things have been taking a very strange turn.
