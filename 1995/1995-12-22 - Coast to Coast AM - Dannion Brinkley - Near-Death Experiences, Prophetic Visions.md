@@ -694,8 +694,11 @@ Is that your predisposition? In other words, if you're a very religious person, 
 [01:26:32] Dannion Brinkley:  
 But yes, I would have to say that yes, because the makeup by which a lot of people are met by relatives-I have not, I've never been to let you know what kind of person that I am. I've been over there twice, and no relatives ever come to meet me yet.
 
-[01:26:48] Unknown Speaker 1:  
-Not yet, okay.
+[01:26:48] Art Bell:  
+Not yet,
+
+[01:26:49] Dannion Brinkley:  
+okay.
 
 [01:26:50] Dannion Brinkley:  
 But a lot of people are met by relatives.
