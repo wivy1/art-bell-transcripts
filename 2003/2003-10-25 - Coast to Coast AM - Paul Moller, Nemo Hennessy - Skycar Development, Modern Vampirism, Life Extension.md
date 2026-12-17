@@ -109,7 +109,7 @@ Or organized in a coherent way along a highway in the sky.
 [00:20:36] Art Bell:  
 Gotcha. All right, doctor. Hold on, we're here at the bottom of the hour. Doctor Paul Moller is here, and he is manufacturing, testing now the Skycar. We'll tell you all about that. A personal vehicle to travel from here to there, three hundred plus miles an hour.
 
-[00:22:11] Ross Mitchell:  
+[00:22:11] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:46] Art Bell:  
@@ -373,7 +373,7 @@ And with some very modern ideas as well. So they were looking at, you know, what
 [00:41:44] Art Bell:  
 You know, they'd want to be a part of it. All right, hold tight, Doctor. We'll be right back. We're discussing the Moller Skycar. You want to see what it looks like? `coasttocoastam.com` is a place. The M400 is the one you want to look at. Can you imagine, 20,000 feet? The computers are doing the work. All you've got to do is lay back, look out the window, enjoy the scenery. Or, heck, I don't know. Join the mile high club. Whatever you've got in mind. This is Coast to Coast AM. We'll be right back.
 
-[00:42:27] Ross Mitchell:  
+[00:42:27] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:18] Art Bell:  
@@ -1153,7 +1153,7 @@ So it's gone, and it's that's that noise has disappeared entirely.
 [01:46:17] Art Bell:  
 All right, all right. Well, Dr. Paul Moller is my guest, and he's the kind of guy they're singing about here. You know, up from nothing. Why? Because he had a better idea. This is Coast to Coast AM in the nighttime.
 
-[01:46:31] Ross Mitchell:  
+[01:46:31] Ross Mitchell (recording):  
 This part of the show listen online with Streamlink. Log on to `coasttocoastam.com`. Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:58] Art Bell:  
@@ -1540,8 +1540,8 @@ Thank you very much.
 [02:08:22] Art Bell:  
 Take care. Okie dokie. In the next hour, we're going to shift gears big time, and we're going to talk to a vampire. How frequently on radio or television or anything else do you get to interview a vampire? Not too frequently, I would say, but we're going to do it.
 
-[02:10:05] Ross Mitchell:  
-The Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[02:10:05] Ross Mitchell (recording):  
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:10:36] Art Bell:  
 Thought you might be interested in how this interview that is about to occur came to pass. It was simple. One of you out there sent me an email and said, Hey Art, why don't you interview a vampire? And they put a link there, and I clicked on the link. Right? I mean, why not? And it comes up with this incredible website, and it's got a skull with wings at the top. It says Temple of the Vampire. By the way, you can go see this for yourself. Be my guest. It's at `coasttocoastam.com`. And then in blood red, just below, that's right, blood red. It says, "Do you want to live forever?" Well, I was hooked and decided to pursue a guest on this subject. And in fact, that is my guest website. Now you can get to it by going to `coasttocoastam.com` and then clicking on my guests link right there. And that's what you're going to get hit with. In blood red, do you want to live forever? So just go up to the point on the website there on the upper right hand side where it says Vampire Temple and click on that, and that's where you're headed. Anyway, that's the way Nemo, who is a living vampire, got here. He's a member of the secret society known as the Temple of the Vampire. He is a member of the Temple Priesthood and a Temple Master Adept. The Temple is an international church devoted to the vampire religion, legally registered with the U.S. government since 1989. The primary text describing the Temple teachings is the Vampire Bible, which can be found at `www.vampiretemple.com` forward slash vault. That's right, vault. V a u l t vault. Temple members are true vampires. Members of the vampire religion, vampirism, is not easily understood in America or anywhere really, and is reserved only to those who are born to the blood. Those who feel the draw of the night, those who find that they are different from the herd of humanity, and the they just virtually glory in that difference. To find those who are of the blood but have been unaware of their heritage is the mission and purpose of the temple to find those born of the blood. Oh my! Coming up in a moment, Nemo. All right, here we go, Nemo.
@@ -1900,10 +1900,10 @@ Oh, read it.
 [02:29:40] Art Bell:  
 Carotid artery. Okay, stay right there. Nemo is my guest. Nemo is a vampire. He actually is very important vampire, I guess, in the hierarchy of things. From the high desert in the middle of the night with the winds blowing, I'm Art Bell.
 
-[02:30:00] Ross Mitchell:  
+[02:30:00] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
-[02:31:12] Ross Mitchell:  
+[02:31:12] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:49] Art Bell:  
@@ -2548,10 +2548,10 @@ Well, another thing I wanted-I remember the site when it was first started. One 
 [03:12:29] Art Bell:  
 Listen, listen, listen. We're at the bottom of the hour. I'm going to hold you over. All right. Okay. All right, you stay right there. Two vampires on the line now, Nemo and my caller. This should be intensely interesting, as there appears to be some sort of schism in vampirism, I'm Art Bell. Well, there's schisms in most religions, so I suppose why not here too? Oh, I've got to ask the light question, don't I? Into the light, vampires are not supposed to go into the light.
 
-[03:13:02] Ross Mitchell:  
+[03:13:02] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[03:14:14] Ross Mitchell:  
+[03:14:14] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:14:51] Art Bell:  
