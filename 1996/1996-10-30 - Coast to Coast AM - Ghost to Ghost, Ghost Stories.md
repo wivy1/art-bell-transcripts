@@ -1794,7 +1794,7 @@ Well, now it's funny. I asked her tonight and.
 [01:37:54] Art Bell:  
 Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair. No thank you.
 
-[01:38:14] Unknown Speaker 1:  
+[01:38:14] Art Bell:  
 Back.
 
 [01:38:35] Art Bell:  
