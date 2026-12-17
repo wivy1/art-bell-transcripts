@@ -904,7 +904,7 @@ Ohio. Well, listen. At this point, I think we'll say thank you to Bob. Bob, than
 Well, thank you, Art.
 
 [01:09:39] Art Bell:  
-And so, thank you for coming on, and take care. All right. All right. That's Bob, and he's a investigator for MUFON and has been so for about seven years. Boy, that was some story. All right, now Chicago.
+And so, thank you for coming on, and take care. All right. All right. That's Bob, and he's an investigator for MUFON and has been so for about seven years. Boy, that was some story. All right, now Chicago.
 
 [01:09:54] Peter Davenport:  
 Yeah.
@@ -1006,7 +1006,7 @@ I saw it was triangular shaped, but it was not flying very high. But I think hig
 Okay.
 
 [01:13:31] Unknown Speaker 3 (recording):  
-Where the point was, okay, probably around 10:35. There were lights all around it. There was one light in the center, underneath. And I can't remember if it was red or it was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
+Where the point was, okay, probably around 10:35. There were lights all around it. There was one light in the center, underneath. And I can't remember if it was red or blue. It was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
 
 [01:13:59] Peter Davenport (recording):  
 Have you
@@ -1426,7 +1426,7 @@ It would have almost to the minute. Art, I think, almost to the minute is when w
 In Phoenix,
 
 [01:44:18] Peter Davenport:  
-Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in two thousand years.
+Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and faxed them out. And I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in two thousand years.
 
 [01:45:09] Art Bell:  
 Yes, sir.
@@ -1471,7 +1471,7 @@ Right, not Podunk, Nevada or Wyoming or whatever, but a major U.S. population ce
 Yep. Let me play a little cut here, Art. It's just a short piece, about 30, 40 seconds maybe, but it comes from Prescott Valley, I believe is the one I'm going to play here. It has a family looking at this object that is going to the west of them and heading south. I think the gentleman actually cites the fact that they think it turned, but this is what was seen over Prescott Valley as it was coursing south to Phoenix. Within probably a minute of this broadcast or of this telephone conversation, the object was approaching Phoenix, 30 or 40 miles to the south. But let me just play this, and this will give our listeners who are not familiar with the Phoenix lights an idea of what happened two years ago tonight. Here we go.
 
 [01:47:55] Unknown Speaker 6 (recording):  
-Well, I was outside with my wife and my two boys, and we were looking to the almost west at about eight twenty, and there was a it's like a diamond formation, and five red lights, pretty good spread. The very front craft had a white light, like a landing light. So I went and got my binoculars to look at them, and they had solid lights, and they were moving very slow. And so I thought at first it was helicopters, but then because I've seen them do the dusting at night in L.A. and things like that, yeah, they're moving as slow as that. Then they came overhead. They still had their solid red lights on. Each one, each there were five of them. Each one had a solid red light, so for the nose one, and didn't make a sound. And they came by very slow, and they stayed in perfect formation.
+Well, I was outside with my wife and my two boys, and we were looking to the almost west at about eight twenty, and there was a it's like a diamond formation, and five red lights, pretty good spread. The very front craft had a white light, like a landing light. So I went and got my binoculars to look at them, and they had solid lights, and they were moving very slow. And so I thought maybe at first it was helicopters, but then because I've seen them do the dusting at night in L.A. and things like that, yeah, they're moving as slow as that. Then they came overhead. They still had their solid red lights on. Each one, each there were five of them. Each one had a solid red light, except for the nose one, and didn't make a sound. And they came by very slow, and they stayed in perfect formation.
 
 [01:48:44] Peter Davenport (recording):  
 Yeah,
@@ -1824,7 +1824,7 @@ Hello. This Art?
 Yes, sir.
 
 [02:15:12] Caller 9 (Marty):  
-This Marty out here in Tennessee.
+This is Marty out here in Tennessee.
 
 [02:15:14] Art Bell:  
 Another Tennessee, two Tennessee calls in a row. Hey, Marty, turn your radio off, please.
@@ -2055,7 +2055,7 @@ You're referring to the dreams, right?
 Yes.
 
 [02:25:11] Art Bell:  
-Okay. All right. Well, all right. I'll give it a shot. I'm willing to try anything once. Some things twice. Yeah. I think we need to start an entire new movement here. Now, I know this is not going to be considered particularly spiritual by some out there. But I'm tired of people telling me I can't take it with me. Now think how that would change things if you could take things with you. Change everything, wouldn't it? Our outlook on everything. If you could just take a few things with you, or even substantial numbers of things. To hell with inheritance. Take it with you. International line, you're on the air. Hello.
+Okay. All right. Well, all right. I'll give it a shot. I'm willing to try anything once. Some things twice. Yeah. I think we need to start an entire new movement here. Now, I know this is not going to be considered particularly spiritual by some out there. But I'm tired of people telling me I can't take it with me. Now think how that would change things if you could take things with you. It would change everything, wouldn't it? Our outlook on everything. If you could just take a few things with you, or even substantial numbers of things. To hell with inheritance. Take it with you. International line, you're on the air. Hello.
 
 [02:26:00] Caller 12 (Jeff):  
 Hey, good evening, Art.
@@ -2070,7 +2070,7 @@ You got it. It's Jeff here again.
 Yes, sir.
 
 [02:26:08] Caller 12 (Jeff):  
-Just two things tonight. Thinking of the anniversary of the Phoenix Lights. Wanted to say hi, Fritz. And you're talking about you know being able to take it with you when you go.
+Just two things tonight. Just thinking of the anniversary of the Phoenix Lights. Wanted to say hi, Fritz. And you're talking about you know being able to take it with you when you go.
 
 [02:26:18] Art Bell:  
 Yes.
@@ -2088,7 +2088,7 @@ Uh huh.
 You know.
 
 [02:26:42] Caller 12 (Jeff):  
-She can have her new little sporty car because when I get up to heaven, going to be three women, sports cars, hockey, football, and I mean the fridge is going to be full of what I want.
+She can have her new little sporty car because when I get up to heaven, it's going to be three women, sports cars, hockey, football, and I mean the fridge is going to be full of what I want.
 
 [02:26:54] Art Bell:  
 Yeah, I hear you.
@@ -2148,7 +2148,7 @@ I seen something in the sky tonight. Now I'm not saying alien or nothing, but wh
 Yes.
 
 [02:28:44] Caller 13:  
-Before it disappeared, it let a bright flash.
+Before it disappeared, it let out a bright flash.
 
 [02:28:47] Art Bell:  
 Well, that happens. That does happen. Yeah, it does happen, sir. In other words, when it finally encounters the thicker part of the atmosphere, there's virtually a detonation that does occur. So a meteor, I've seen meteors do that myself. Personally, I like the fireballs. First time caller line, you're on the air. Hello.
