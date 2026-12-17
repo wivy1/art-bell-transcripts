@@ -50,7 +50,7 @@ Well, that's what I thought for a very long time, and I still, when I look at my
 Right.
 
 [00:14:07] Linda S. Godfrey:  
-They have the shaggy fur. They have the long snout. They have big fangs. They have pointy ears on top of their heads. They they they snarl and growl, and most the interesting thing is that most of the time, I mean, they can chase cars, chase people. People feel that they're going to be eaten instantly, and then at the last second, what they do is they run off into the woods or the cornfield or whatever cover is near them, and it ends that way, you know. So that that's unusual, and there are a few other things about them. But just to look them, I've said for a long time: if you found a dead one, you would just say, " There's a kind of weird-looking, really big wolfish-looking dog lying there, dead."
+They have the shaggy fur. They have the long snout. They have big fangs. They have pointy ears on top of their heads. They they they snarl and growl, and most the interesting thing is that most of the time, I mean, they can chase cars, chase people. People feel that they're going to be eaten instantly, and then at the last second, what they do is they run off into the woods or the cornfield or whatever cover is near them, and it ends that way, you know. So that that's unusual, and there are a few other things about them. But just to look them, I've said for a long time: if you found a dead one, you would just say, "There's a kind of weird-looking, really big wolfish-looking dog lying there, dead."
 
 [00:14:53] Art Bell:  
 All right,
@@ -86,13 +86,13 @@ And that's something that you would not see in any canines. So they were smaller
 All right. There are many things we can talk of. Let's talk a little bit about what's called the Beast of Bray Road. That sounds so interesting. I've never heard any of this, Linda. Never.
 
 [00:17:28] Linda S. Godfrey:  
-Okay, sure. Well, we'll start. That's right at the beginning, so that's a very good place to go. That's what got me into this whole thing in the first place. I was working in 1990, 1991, first as an editorial cartoonist and then as a reporter for a countywide newspaper here in southern Wisconsin. And one of the first stories that came my way, partly because nobody else wanted to touch it, was a tip off that I got that people around my own little hometown of Elkhorn, Wisconsin, were saying that there was what they were calling a werewolf out on this edge of country road outside a town called Bray Road, and I know I laughed. I and it wasn't that I was skeptical of all things unusual. I had been kind of a UFO fan and had read about Bigfoot. My dad was a science fiction fan, so we always had these things around the house. But I had never thought about such a thing as a werewolf being real or appearing out where people, especially people I knew, could see it. And so I I still was curious though as to where the rumor was coming from, and I started asking around and discovered that there were people who were talking about this. A few of them were people that I knew, and I happened to be working with the county animal control officer on another project at that time. He was looking into some local puppy mills and things like that, and so I asked him. His name was John Fredrickson, if he had heard anything about it, and he said, " Oh, sure." And I'm sitting in his office, and he pulls out from his official desk, official manila file folder, which he has labeled " werewolf."
+Okay, sure. Well, we'll start. That's right at the beginning, so that's a very good place to go. That's what got me into this whole thing in the first place. I was working in 1990, 1991, first as an editorial cartoonist and then as a reporter for a countywide newspaper here in southern Wisconsin. And one of the first stories that came my way, partly because nobody else wanted to touch it, was a tip off that I got that people around my own little hometown of Elkhorn, Wisconsin, were saying that there was what they were calling a werewolf out on this edge of country road outside a town called Bray Road, and I know I laughed. I and it wasn't that I was skeptical of all things unusual. I had been kind of a UFO fan and had read about Bigfoot. My dad was a science fiction fan, so we always had these things around the house. But I had never thought about such a thing as a werewolf being real or appearing out where people, especially people I knew, could see it. And so I I still was curious though as to where the rumor was coming from, and I started asking around and discovered that there were people who were talking about this. A few of them were people that I knew, and I happened to be working with the county animal control officer on another project at that time. He was looking into some local puppy mills and things like that, and so I asked him. His name was John Fredrickson, if he had heard anything about it, and he said, "Oh, sure." And I'm sitting in his office, and he pulls out from his official desk, official manila file folder, which he has labeled "werewolf."
 
 [00:19:11] Art Bell:  
 Oh, really?
 
 [00:19:13] Linda S. Godfrey:  
-Now, when you've got a county official with a file folder marked " werewolf," that's news.
+Now, when you've got a county official with a file folder marked "werewolf," that's news.
 
 [00:19:20] Art Bell:  
 Ah, it is actually, yes.
@@ -110,7 +110,7 @@ Yes.
 And you saw, you saw file marked werewolf.
 
 [00:19:33] Linda S. Godfrey:  
-He pulled it out. Yes, he had it marked werewolf, and inside were the contact information and notes that he'd been taking from people that were calling him and saying, " I saw this thing out on Bray Road, or nearby it. I don't know what it was, but you know, and it was doing various things. One woman saw it kind of squatting, kneeling by the side of the road, holding some kind of maggoty roadkill, like maybe a dead raccoon. She thought, in its upturned palms, which is not the way that you see canines sitting and eating things, and it was huge.
+He pulled it out. Yes, he had it marked werewolf, and inside were the contact information and notes that he'd been taking from people that were calling him and saying, "I saw this thing out on Bray Road, or nearby it. I don't know what it was, but you know, and it was doing various things. One woman saw it kind of squatting, kneeling by the side of the road, holding some kind of maggoty roadkill, like maybe a dead raccoon. She thought, in its upturned palms, which is not the way that you see canines sitting and eating things, and it was huge.
 
 [00:20:06] Art Bell:  
 Right.
@@ -119,7 +119,7 @@ Right.
 Right.
 
 [00:20:07] Linda S. Godfrey:  
-Yeah. Another woman saw thought she saw something coming out of a cornfield, and she slowed down and felt kind of a bump. She didn't know if she'd hit something, so she stopped, got out of her car, and looked and turned around. And she said, " I saw this thing. I mean, that's the word people consistently use, pounding toward me." And she said it was running on its hind legs. She said she had a relative who was a very large wrestler, and this thing had at least as many muscles and was bigger.
+Yeah. Another woman saw thought she saw something coming out of a cornfield, and she slowed down and felt kind of a bump. She didn't know if she'd hit something, so she stopped, got out of her car, and looked and turned around. And she said, "I saw this thing. I mean, that's the word people consistently use, pounding toward me." And she said it was running on its hind legs. She said she had a relative who was a very large wrestler, and this thing had at least as many muscles and was bigger.
 
 [00:20:39] Art Bell:  
 Back up just a little. Running on its hind legs.
@@ -143,7 +143,7 @@ Well, not a lot. I mean, there are certain lizards that do. There are lots of ma
 Trained, yes.
 
 [00:21:27] Linda S. Godfrey:  
-Yeah. Or the thing is that in the wild, they usually don't last very long because if it's a prey animal like a deer, which can also-I've seen a deer walking on its hind legs to get out of bird feeder, for instance-but if they're restricted to that, they usually can't get away from predators very easily, and if it's a predator, they usually can't hunt very easily. So they're usually not around too long, and they're not going to be bothering humans a lot. But these animals that people were reporting seemed large. Usually, the the height was estimated between six and seven feet, and very healthy with abundant fur all over the body. And the only really odd thing besides them running on their hind legs was that people would say, " I had a strange feeling that it was leering." They would use three words: leering, jeering, or sneering. These were the ones they always picked. Like it was sussing me out the same way I was looking at it. It was curious of me. It I felt like it was superior to me, or you know, it just had this weird attitude that you don't see in normal wild animals, and it was that freaked them out more than anything else. I think.
+Yeah. Or the thing is that in the wild, they usually don't last very long because if it's a prey animal like a deer, which can also-I've seen a deer walking on its hind legs to get out of bird feeder, for instance-but if they're restricted to that, they usually can't get away from predators very easily, and if it's a predator, they usually can't hunt very easily. So they're usually not around too long, and they're not going to be bothering humans a lot. But these animals that people were reporting seemed large. Usually, the the height was estimated between six and seven feet, and very healthy with abundant fur all over the body. And the only really odd thing besides them running on their hind legs was that people would say, "I had a strange feeling that it was leering." They would use three words: leering, jeering, or sneering. These were the ones they always picked. Like it was sussing me out the same way I was looking at it. It was curious of me. It I felt like it was superior to me, or you know, it just had this weird attitude that you don't see in normal wild animals, and it was that freaked them out more than anything else. I think.
 
 [00:22:44] Art Bell:  
 It certainly would me, no question about that. Inside this folder, did he happen to have any photographs, or video, or drawings, or whatever?
@@ -191,7 +191,7 @@ Right. Well, I chose the word beast because even right from the beginning, I was
 Well, I can see what you described being upright and very furry could be described as Bigfoot, really. And what you described also was tall, and so there's a lot of similarity there.
 
 [00:28:56] Linda S. Godfrey:  
-There is some right, but anybody who gets a good look at it is usually quite quite sure that it's one or the other because there are also some really big differences. The Bigfoot, for instance, is usually not only taller but weighs probably two or three times as much. It's much more muscular. It's got the long arms that come down much farther than a human's or a dog would. You don't see the ears. It's usually, you know, you might see the the crest on the head or the round head covered with fur all over. It does not have that long muzzle. Some of them have a slightly prognathic jaw or or slight protrusion, but you can see that in some humans too. You know, it's but people describe with the dogman is this long jaw full of canine teeth fangs. Whereas people that I know that have seen a Bigfoot mouth up close, an open Bigfoot mouth up close, have described teeth that look more like really big human teeth. You know, they're they're the flat right flat type. So that's different. The biggest difference is probably in their legs. The Bigfoot is some sort of primate. We don't know what kind for sure, but it walks flat-footed. That much we know. Its footprints are very much like a human's, very large. Whereas the canine walks. I guess the official term is digitigrade on its toe pads, and people will say this is. I still hear it continually with almost every case report. People will say, you know, it ran or it walked really well on its hind legs, except its legs were facing backwards. Legs were turned backwards, and by that they're meaning that they observed that this was walking on its toe pads, and then there's the little thin leg area leading up to what would be analogous to the human heel and ankle area, which we would call the hock in an animal.
+There is some right, but anybody who gets a good look at it is usually quite quite sure that it's one or the other because there are also some really big differences. The Bigfoot, for instance, is usually not only taller but weighs probably two or three times as much. It's much more muscular. It's got the long arms that come down much farther than a human's or a dog would. You don't see the ears. It's usually, you know, you might see the the crest on the head or the round head covered with fur all over. It does not have that long muzzle. Some of them have a slightly prognathic jaw or or slight protrusion, but you can see that in some humans too. You know, it's- but what people describe with the dogman is this long jaw full of canine teeth fangs. Whereas people that I know that have seen a Bigfoot mouth up close, an open Bigfoot mouth up close, have described teeth that look more like really big human teeth. You know, they're they're the flat right flat type. So that's different. The biggest difference is probably in their legs. The Bigfoot is some sort of primate. We don't know what kind for sure, but it walks flat-footed. That much we know. Its footprints are very much like a human's, very large. Whereas the canine walks. I guess the official term is digitigrade on its toe pads, and people will say this is. I still hear it continually with almost every case report. People will say, you know, it ran or it walked really well on its hind legs, except its legs were facing backwards. Legs were turned backwards, and by that they're meaning that they observed that this was walking on its toe pads, and then there's the little thin leg area leading up to what would be analogous to the human heel and ankle area, which we would call the hock in an animal.
 
 [00:30:56] Art Bell:  
 Right.
@@ -200,7 +200,7 @@ Right.
 And they're expecting because it's above the ground, they're expecting it to be a knee projecting forward. And what's analogous to our knee joint is really up a little farther by what we would call the thigh. So they're looking at it and they're thinking of it in terms of well, if it was a human, you know, the leg would be bent backwards. But that just tells me that they're accurately describing a canine rather than a primate.
 
 [00:31:22] Art Bell:  
-All right. Here's something from Curtis. I get these messages by computer. It's called the wormhole. And Curtis says, " I have seen a werewolf-like creature face to face in southern Indiana near a farm slash woods. It had red eyes, emanated pure evil and hate. Has Linda had any reports like this from the Midwest?"
+All right. Here's something from Curtis. I get these messages by computer. It's called the wormhole. And Curtis says, "I have seen a werewolf-like creature face to face in southern Indiana near a farm slash woods. It had red eyes, emanated pure evil and hate. Has Linda had any reports like this from the Midwest?"
 
 [00:31:48] Linda S. Godfrey:  
 Yeah, most of the time reports like that are near, not always, but but quite often they're near some sort of of Native American reservation or land like that. When I hear red eyes and exuding pure evil, and another trait for that usual type is that it will seem to have actual shoulders. Canines do not have shoulders, but they will describe big shoulders, bigger muscles, and hands rather than paws, and that I relate to a type of of it's considered not an apparition, but a projection or some sort of an apparent transformation that certain people who take the bad medicine path are able to make. And there are different names; it's called the skin changer, skin walker, different terms that people might recognize.
@@ -338,7 +338,7 @@ Pretty good proof, actually. All right, Linda, hold tight. We'll be right back.
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:22] Art Bell:  
-We will get the telephones. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, " I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore." I guess.
+We will get the telephones. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, "I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore." I guess.
 
 [00:48:09] Linda S. Godfrey:  
 Is he? I'm sorry. Did he say about a show? I'm. I didn't quite understand.
@@ -455,7 +455,7 @@ And
 Yeah, I finally ran out of battery and film, and I placed it inside the the van, the History Channel van, where nobody would have been able to get it. If either of the two witnesses had had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
 
 [00:59:08] Art Bell:  
-Here's Greg from Aldonia. He says, " Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing. Bray Road thing. A lot of them.
+Here's Greg from Aldonia. He says, "Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing. Bray Road thing. A lot of them.
 
 [00:59:35] Linda S. Godfrey:  
 Right. Yeah, it's quite well known. there's a movie I had nothing to do with. That's sort of a old-fashioned style horror, gory flick that has bears no relationship to anything real that happened. But it that helped to make it a lot more famous.
@@ -494,16 +494,16 @@ Yeah, yeah. You you you would not want to be grabbed. No.
 But seriously, there have been photographs of incredibly large-winged flying things, and that you know. it opens up the possibility again that Bigfoot, werewolves, all these creatures that we can't account for, chupacabras, things that fly, may come from elsewhere and blink in and out of existence from our perspective.
 
 [01:02:34] Linda S. Godfrey:  
-I you know I cannot refute that anymore because I've just had too many eyewitness reports over the years, and then I see everybody you know other people's work too. It's just not my own work, but it's something that occurs over and over again. And people like John Keel, a lot of my present day colleagues are all sort of coming to this. Not all, but many are sort of coming to this realization that there just isn't any way to explain them via only the natural realm anymore. You know, it's just how can you have birds flying around with twenty foot wingspans? And actually, I've got one of the best examples of one of these giant bird sightings I've ever seen anywhere, if I do say so myself. Starting out my *American Monsters* book, this happened in Hayward, Wisconsin, where a man, a middle-aged prosperous businessman, is riding around this kind of upscale resort community near Hayward, not too far from the Mississippi River and and Minnesota, I might add. And it's a beautiful day. He's on a bicycle. He didn't even bring his camera because he was just going out for a bike ride before breakfast. And he looks to the right, and there's this meadow with this high grass, and he sees this bird. Now, this man, John Bolduan, didn't mind giving his name. Is over. He's about six foot two, and he realized that this bird standing there, which was of a type he couldn't recognize, was at least a foot taller than him, maybe more. That it was standing seven to eight feet tall or more in this meadow, and he was so thrilled and fascinated with it. He put down his bike and he started just walking into the meadow, and then he stopped cold, thinking, " Oh, what if this is a female sitting on a nest?" And he was. It was kind of a stork-like bird with this long beak.
+I you know I cannot refute that anymore because I've just had too many eyewitness reports over the years, and then I see everybody you know other people's work too. It's just not my own work, but it's something that occurs over and over again. And people like John Keel, a lot of my present day colleagues are all sort of coming to this. Not all, but many are sort of coming to this realization that there just isn't any way to explain them via only the natural realm anymore. You know, it's just how can you have birds flying around with twenty foot wingspans? And actually, I've got one of the best examples of one of these giant bird sightings I've ever seen anywhere, if I do say so myself. Starting out my *American Monsters* book, this happened in Hayward, Wisconsin, where a man, a middle-aged prosperous businessman, is riding around this kind of upscale resort community near Hayward, not too far from the Mississippi River and and Minnesota, I might add. And it's a beautiful day. He's on a bicycle. He didn't even bring his camera because he was just going out for a bike ride before breakfast. And he looks to the right, and there's this meadow with this high grass, and he sees this bird. Now, this man, John Bolduan, didn't mind giving his name. Is over. He's about six foot two, and he realized that this bird standing there, which was of a type he couldn't recognize, was at least a foot taller than him, maybe more. That it was standing seven to eight feet tall or more in this meadow, and he was so thrilled and fascinated with it. He put down his bike and he started just walking into the meadow, and then he stopped cold, thinking, "Oh, what if this is a female sitting on a nest?" And he was. It was kind of a stork-like bird with this long beak.
 
 [01:04:27] Art Bell:  
 That's right.
 
 [01:04:28] Linda S. Godfrey:  
-And he's starting to think about what it could do to him with that beak, and suddenly it turns and sees him. So that was kind of the the do or die moment. But luckily for him, the bird decided to fly away, and so he sees its wings come out, and they were so big it had to flap them in a billowing manner to get enough air underneath them to take off at all. And then it moved over toward the road that he was riding on. And when I went up there and interviewed him and measured the road, that asphalt road measured between twenty and twenty-two feet wide, and he said that its wingtips spread from side to side minimum. And he watched it flying up the road toward where he knew there was a small airport that serviced mostly the private planes that came in, and he thought, " Oh, good, somebody's there is going to have caught it on radar, or they'll have seen it, or something." Get some corroboration. And when he inquired, it was completely denied. Nope, saw nothing weird on radar. Nope, we didn't see it. We didn't see it. And yet, I mean, this was over you know several minutes. It was broad daylight, close range, and you know a man in perfect health with good eyesight in the daytime. So the trouble with most large bird sightings is they're up in the air, and you have nothing to compare them to to really get a good idea of their size. And and that argument is completely taken away in this case.
+And he's starting to think about what it could do to him with that beak, and suddenly it turns and sees him. So that was kind of the the do or die moment. But luckily for him, the bird decided to fly away, and so he sees its wings come out, and they were so big it had to flap them in a billowing manner to get enough air underneath them to take off at all. And then it moved over toward the road that he was riding on. And when I went up there and interviewed him and measured the road, that asphalt road measured between twenty and twenty-two feet wide, and he said that its wingtips spread from side to side minimum. And he watched it flying up the road toward where he knew there was a small airport that serviced mostly the private planes that came in, and he thought, "Oh, good, somebody's there is going to have caught it on radar, or they'll have seen it, or something. I'll get some corroboration." And when he inquired, it was completely denied. Nope, saw nothing weird on radar. Nope, we didn't see it. We didn't see it. And yet, I mean, this was over you know several minutes. It was broad daylight, close range, and you know a man in perfect health with good eyesight in the daytime. So the trouble with most large bird sightings is they're up in the air, and you have nothing to compare them to to really get a good idea of their size. And and that argument is completely taken away in this case.
 
 [01:05:58] Art Bell:  
-All right. Well, here's a hard one for you, and it's the one that goes to all the Bigfoot guys, and that is, if something this out of our normal frame of reference is seen by somebody, whether it's in the woods or wherever it is, there are some people who say, " Look, take a gun, shoot the thing. We'll get it. We'll dissect it. We'll do all the things that a lot of people hate to think about, and we'll find out what it is and and everything we can about it. And and for that reason, it should be shot. Other people say no, never, never, never would. You know, a lot of people don't want anything to be shot, and
+All right. Well, here's a hard one for you, and it's the one that goes to all the Bigfoot guys, and that is, if something this out of our normal frame of reference is seen by somebody, whether it's in the woods or wherever it is, there are some people who say, "Look, take a gun, shoot the thing. We'll get it. We'll dissect it. We'll do all the things that a lot of people hate to think about, and we'll find out what it is and and everything we can about it. And and for that reason, it should be shot. Other people say no, never, never, never would. You know, a lot of people don't want anything to be shot, and
 
 [01:06:46] Linda S. Godfrey:  
 mm-hmm.
@@ -578,7 +578,7 @@ Thank you.
 I'm Art Bell. Calls when we come back.
 
 [01:12:49] Ross Mitchell:  
-In the desert. doesn’t screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
+Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:13:03] Art Bell:  
 That may be my favorite. Hi everybody, welcome back. Linda Godfrey's here. She's talking about things that walk on two legs, and you probably don't want to meet. Call them werewolves. Call them what you will. And I let me give my quick speech. I'm sorry, I have to do it every night. It's a mission of mine. You can call us on our public number at area code nine five two two two five five two seven eight. It's nine five two two two five five two seven eight. Or you can call us by Skype worldwide. And here's the the way it works. If you've got a smartphone, listen very very carefully. You simply install Skype. It's free. Go to your toy store, Android or Apple doesn't matter. Go to your toy store, get Skype. You'll love it anyway. When you get Skype, you go in there not to where you dial a number. I get a lot of people making that mistake. You go to where you add a contact. That's an actual thing. Add a contact. It'll say that. And there's a little plus sign, and when you press the plus sign, you add a contact. That would be us. And the only thing you've got to type in there is M I. If you're in North America, M I T D five one. That's M I T D five one. In the rest of the wide world, you dial. You you don't dial. You put in or add contact M I T D five five. That's M I T D five five. And I know that this is getting old for a lot of you, but it results in way better connections with those who call in, and it gives you command. If you sound better on the air, you command much more attention. So there's my little lecture out of the way. And by the way, after you do all that, it we will then appear on your contact list. So when you want to call us, you just go bloop, hit it, and it will dial us. And no matter where in the world you are, you call for free. That's the new digital world. Linda, welcome back.
@@ -728,10 +728,10 @@ And when I saw this, it was maybe about two feet away from me. Yeah, yeah. And I
 How did they treat you?
 
 [01:24:33] Caller 3:  
-Basically, they kind of laughed and said, " Well, we have no idea where that is. We wouldn't know how to get to you. We suggest you stay in the car," and that was basically it's not very helpful.
+Basically, they kind of laughed and said, "Well, we have no idea where that is. We wouldn't know how to get to you. We suggest you stay in the car," and that was basically it. Not very helpful.
 
 [01:24:46] Linda S. Godfrey:  
-That's the usual reaction. I actually have had two sheriff's deputies from a nearby county here approach me not too long ago to tell me that between the two of them, they had seen four different upright dogman-like creatures over the past couple of years. And their official thing they were supposed to say when they went out to check on a place was, " I went there and I didn't see anything." But yet they will come privately. And now you're going to think this is going to seem like a setup because I happen to have in my lap one that I got just this last month from a deputy sheriff in Frederick County, Virginia, who actually saw what I was just telling you about, and when he described it, he said he originally thought it was a bear with mange, and then he noticed it had a curled-up, long hand paw with curled-up-looking claws that brushed. He saw it brush a tree, and he felt every hair go up, telling me to leave it and would be okay. So he left, but he said the thing was that its head looked like it was twitching constantly, which is exactly like like what you said. And he said the claws I will never forget. They were upturned monster claws on long hand paws. Remember, I had said elongated paws is one of the the things that they have, and this is from a deputy sheriff.
+That's the usual reaction. I actually have had two sheriff's deputies from a nearby county here approach me not too long ago to tell me that between the two of them, they had seen four different upright dogman-like creatures over the past couple of years. And their official thing they were supposed to say when they went out to check on a place was, "I went there and I didn't see anything." But yet they will come privately. And now you're going to think this is going to seem like a setup because I happen to have in my lap one that I got just this last month from a deputy sheriff in Frederick County, Virginia, who actually saw what I was just telling you about, and when he described it, he said he originally thought it was a bear with mange, and then he noticed it had a curled-up, long hand paw with curled-up-looking claws that brushed. He saw it brush a tree, and he felt every hair go up, telling me to leave it and would be okay. So he left, but he said the thing was that its head looked like it was twitching constantly, which is exactly like like what you said. And he said the claws I will never forget. They were upturned monster claws on long hand paws. Remember, I had said elongated paws is one of the the things that they have, and this is from a deputy sheriff.
 
 [01:26:17] Caller 3:  
 Wow. Okay. And another thing, I heard it. I I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a like a scream, and and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
@@ -754,7 +754,7 @@ Great.
 [01:27:19] Art Bell:  
 All right. Thanks a million, caller. Right. Take care.
 
-[01:27:21] Unknown Speaker 3:  
+[01:27:21] Caller 3:  
 Thank you.
 
 [01:27:22] Art Bell:  
@@ -832,7 +832,7 @@ That's something else that I hear. Yep, they for some reason I've got a whole ch
 [01:31:45] Art Bell:  
 All right, hold on, hold on. Both of you, ma'am. Hold it, hold it. Both of you, hold on. Okay.
 
-[01:31:50] Unknown Speaker 4:  
+[01:31:50] Unknown Speaker 3:  
 Okay.
 
 [01:31:51] Art Bell:  
@@ -902,7 +902,7 @@ Oh yes, it's a it's something that's like like she said the tribes don't talk ab
 So yeah, it's very very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
 
 [01:37:30] Art Bell:  
-In New Zealand says, "Art, no, that's a wrong one." Gary in Czechoslovakia, my goodness, he says, "I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand. I've been close to the spirits my whole life. It's just real."
+Duncan in New Zealand says, "Art," no, that's a wrong one. Gary in Czechoslovakia, my goodness, he says, "I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand. I've been close to the spirits my whole life. It's just real."
 
 [01:37:59] Linda S. Godfrey:  
 I don't disagree with that. You know, I'm. I mean, whether you take it from a certain religious view or from the many physicists that are coming up with actual plausible scientific explanations for the idea of other worlds. It's just not the everyday reality we perceive with our five senses.
@@ -1010,7 +1010,7 @@ Yes, hello.
 Hello.
 
 [01:45:24] Caller 7:  
-Hi. Oh, okay. Hi, Linda. Hi, Art. Hi. I I just want to tell you guys this story. It happened about 25 years ago with my children. My children would cross the road up and go up in this guy's driveway and play all the time. Well, one evening they came running in the house. They said, " Mom, we heard a werewolf." I thought, " Well, now they've heard this weird dog, you know." And I went back outside, and I could hear it too. And it wasn't like a regular dog; it was very, very odd. Well, I didn't know what to think about it, and you know, I was typical housewife, cook, and then taking care of stuff. So I just went in the house, and it was just when the sun was going down when this happened. And I lived kind of in the woods area, but this guy had, like I say, a big long concrete driveway that my kids would play on. Well, that evening though, I want you to know, God will strike me dead. But it is the truth. We had a big picture window in the house, and that guy was a doctor that lived up on this hill, and he would come home late of the night. Well, I heard a strange sound, and I went to that picture window, and I looked out in my yard, and I could see the car lights of him coming up the road, and right there, I have never, I never, I always thought it was a joke. Werewolves were a joke, but I saw this thing that had a huge back, and when it turned its head around, it had a snout at least a foot and a half long on it. Wow! Its body, body was huge. I never, I have never seen anything like that. And you mentioned about UFOs. There were some weird lights that we'd seen just prior to me seeing this. It scared me so bad. I ran in the back room and locked the door.
+Hi. Oh, okay. Hi, Linda. Hi, Art. Hi. I I just want to tell you guys this story. It happened about 25 years ago with my children. My children would cross the road up and go up in this guy's driveway and play all the time. Well, one evening they came running in the house. They said, "Mom, we heard a werewolf." I thought, "Well, now they've heard this weird dog, you know." And I went back outside, and I could hear it too. And it wasn't like a regular dog; it was very, very odd. Well, I didn't know what to think about it, and you know, I was typical housewife, cook, and then taking care of stuff. So I just went in the house, and it was just when the sun was going down when this happened. And I lived kind of in the woods area, but this guy had, like I say, a big long concrete driveway that my kids would play on. Well, that evening though, I want you to know, God will strike me dead. But it is the truth. We had a big picture window in the house, and that guy was a doctor that lived up on this hill, and he would come home late of the night. Well, I heard a strange sound, and I went to that picture window, and I looked out in my yard, and I could see the car lights of him coming up the road, and right there, I have never, I never, I always thought it was a joke. Werewolves were a joke, but I saw this thing that had a huge back, and when it turned its head around, it had a snout at least a foot and a half long on it. Wow! Its body, body was huge. I never, I have never seen anything like that. And you mentioned about UFOs. There were some weird lights that we'd seen just prior to me seeing this. It scared me so bad. I ran in the back room and locked the door.
 
 [01:47:32] Art Bell:  
 You said it made a sound. You said it made a sound. Can you describe that sound?
@@ -1135,7 +1135,7 @@ I don't know what your question is.
 [01:56:05] Linda S. Godfrey:  
 Yeah, I think it was more of a statement.
 
-[01:56:07] Unknown Speaker 5:  
+[01:56:07] Unknown Speaker 4:  
 I didn't ask a question.
 
 [01:56:10] Art Bell:  
@@ -1145,7 +1145,7 @@ You
 Exactly. Question there myself.
 
 [01:56:13] Art Bell:  
-I know that voice. I swear, God! Even if J.C. is passed to the great beyond, that caller, that caller's got the blood in him. Do a script, very quick Skype call. Hello, tongue Nathan. You're on the air. Hi.
+I know that voice. I swear to God! Even if J.C. is passed to the great beyond, that caller, that caller's got the blood in him. Do a script, very quick Skype call. Hello, tongue Nathan. You're on the air. Hi.
 
 [01:56:31] Caller 9 (Nathan):  
 Hey, Art.
@@ -1166,10 +1166,10 @@ Yeah, you have. You have. I was on hold on the. The infamous turn down your devi
 Sure.
 
 [01:56:49] Caller 9 (Nathan):  
-I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll I'll make this short, Linda. I was just curious what your what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And all
+I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll I'll make this short, Linda. I was just curious what your what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
 
 [01:57:54] Art Bell:  
-Right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to
+All right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to it.
 
 [01:58:29] Asia Bell:  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
@@ -1177,11 +1177,11 @@ Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, 
 [01:58:53] Art Bell:  
 And that's Asia. All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls. I'm very
 
-[01:59:12] Unknown Speaker 6:  
+[01:59:12] Unknown Speaker 5:  
 Great.
 
 [01:59:12] Art Bell:  
-Very impressed with everybody. let's let's go to Nathan. Nathan, you're on with with Linda. Hi.
+Very impressed with everybody. Let's go to Nathan. Nathan, you're on with Linda. Hi.
 
 [01:59:20] Caller 9 (Nathan):  
 Hey, thanks for having me back on. Art.
@@ -1399,28 +1399,28 @@ That's right.
 [02:11:53] Caller 12 (AR):  
 I've considered the thought that possibly they're intelligent enough that they don't leave bodies behind to be found. They either bury them
 
-[02:12:00] Unknown Speaker 7:  
+[02:12:00] Unknown Speaker 6:  
 Before,
 
-[02:12:01] Unknown Speaker 8:  
+[02:12:01] Unknown Speaker 7:  
 Yeah,
 
-[02:12:02] Unknown Speaker 4:  
+[02:12:02] Unknown Speaker 3:  
 Yeah,
 
 [02:12:02] Caller 12 (AR):  
 Them, possibly eat them. I just wonder what the guests thought about that possibility or theory.
 
 [02:12:09] Linda S. Godfrey:  
-Well, I've I've heard that suggested before, and there's another thing too concerning the dogman. Now, let's say you've got a dead Bigfoot. You find that lying there, this eight nine foot tall like thing, and you know you've got something really weird. You find a giant dogman of the type that's usually called into me, and you would probably just say, " Wow, that's a really weird, kind of weird looking big dead wolf." You know, you wouldn't think as much of it. I do believe that these things are seen and and may be seen, and people don't know what they have. With the Bigfoot, people do believe. I've often heard it said that they think they probably take them and bury them, or just you know remove them. My Native American friends say they go to their world before or as they you know if they are going to expire, that's where they go and do it, and that's why we don't find the bodies from the Bigfoot. I don't know how to prove either one, but I think I think you know if you're going along with the partly physical, partly but fully physical, partly but fully otherworldly creature, well then it makes great sense that they would go to some lengths to remove themselves, and then other people also say, pardon.
+Well, I've heard that suggested before, and there's another thing too concerning the dogman. Now, let's say you've got a dead Bigfoot. You find that lying there, this eight nine foot tall like thing, and you know you've got something really weird. You find a giant dogman of the type that's usually called into me, and you would probably just say, "Wow, that's a really weird, kind of weird looking big dead wolf." You know, you wouldn't think as much of it. I do believe that these things are seen and and may be seen, and people don't know what they have. With the Bigfoot, people do believe. I've often heard it said that they think they probably take them and bury them, or just you know remove them. My Native American friends say they go to their world before or as they you know if they are going to expire, that's where they go and do it, and that's why we don't find the bodies from the Bigfoot. I don't know how to prove either one, but I think I think you know if you're going along with the partly physical, partly but fully physical, partly but fully otherworldly creature, well then it makes great sense that they would go to some lengths to remove themselves, and then other people also say, pardon.
 
 [02:13:22] Caller 12 (AR):  
-As we say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the bear
+I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the bear
 
-[02:13:30] Unknown Speaker 7:  
+[02:13:30] Unknown Speaker 6:  
 On set. Right, right. They and that. I was to say
 
-[02:13:34] Unknown Speaker 7:  
+[02:13:34] Unknown Speaker 6:  
 In it. Right.
 
 [02:13:37] Caller 12 (AR):  
@@ -1478,7 +1478,7 @@ Yeah. My question is, has what does this smell like?
 You described a dirty dog, right? I said that earlier on the program too. A dirty, dirty dog in need of a bath. Bad dog urine. That
 
 [02:15:35] Art Bell:  
-That almost almost everybody knows what that smell is like. Yeah,
+That almost everybody knows what that smell is like. Yeah,
 
 [02:15:39] Linda S. Godfrey:  
 Exactly.
