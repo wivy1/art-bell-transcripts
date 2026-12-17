@@ -923,10 +923,10 @@ I just moved here from Spain.
 Yes.
 
 [01:07:51] Caller 4 (Mallory Cross):  
-Three months ago, and I wrote him a letter when I read his book in June. And I have two books, but he hasn't answered. Maybe didn't get it. I have two books about pyramids found in South America. Would
+Three months ago, and I wrote him a letter when I read his book in June. And I have two books, but he hasn't answered. Maybe didn't get it. I have two books about pyramids found in South America.
 
 [01:08:01] Art Bell:  
-You turn your radio off for us, please?
+Would you turn your radio off for us, please?
 
 [01:08:03] Caller 4 (Mallory Cross):  
 Oh yeah. Is that excuse it?
@@ -2036,16 +2036,16 @@ So, why are you wanting to go to one?
 I'm going to the one in Minnesota on October 5th.
 
 [01:51:56] Art Bell:  
-Oh, I see. Wondering
+Oh, I see.
 
 [01:51:57] Caller 17:  
-If you do any of those.
+I was wondering if you do any of those.
 
 [01:51:58] Caller 17:  
 Huh. I have not yet. No.
 
 [01:52:00] Art Bell:  
-I have not yet. I'm sitting on a lot of things that I could be doing, and I am not doing. Thank you. I'll tell you. I've heard in the last two days, I've heard from CBS that wants to do a story. I got a call from CBS, matter of fact, today. Strange Universe, hard copy. Two other major networks that I can't mention. I have heard from more networks lately. I've heard from everybody but Peter Jennings. I haven't heard from ABC. Let me put it this way: I've heard from every major network save ABC. Of them, want to do something or another, and I am just-I have just not been. You know me in television. I-I don't like TV, and these TV folks can't understand that. They just don't understand it, and and I-I know how they feel. I mean, it is their medium and their baby, but I have always felt-I really have always felt-and I really still do-and you know-they really try to tempt you. I mean, we're talking money here. They try to tempt you into doing television, and I don't think it's a good idea. And of course, I've been invited to a million of the UFO conferences, and I could be jetting all across the country all the time, and I haven't done that either. So I try to stay focused on what I'm doing here. And I have this feeling that if I go and try to do, you know, it's the Peter Principle that people will eventually rise to a level of incompetency or to a job for which they are not competent. And I like doing what I do here, and so I'm hesitant to go out and do other things. Maybe I'll someday get over that. I don't know, or maybe not. Wildcard line, you're on the air. Hello.
+I have not yet. I'm sitting on a lot of things that I could be doing, and I am not doing. Thank you. I'll tell you. I've heard in the last two days, I've heard from CBS that wants to do a story. I got a call from CBS, matter of fact, today. Strange Universe, Hard Copy. Two other major networks that I can't mention. I have heard from more networks lately. I've heard from everybody but Peter Jennings. I haven't heard from ABC. Let me put it this way: I've heard from every major network save ABC. All of them want to do something or another, and I am just-I have just not been. You know me in television. I-I don't like TV, and these TV folks can't understand that. They just don't understand it, and and I-I know how they feel. I mean, it is their medium and their baby, but I have always felt-I really have always felt-and I really still do-and you know-they really try to tempt you. I mean, we're talking money here. They try to tempt you into doing television, and I don't think it's a good idea. And of course, I've been invited to a million of the UFO conferences, and I could be jetting all across the country all the time, and I haven't done that either. So I try to stay focused on what I'm doing here. And I have this feeling that if I go and try to do, you know, it's the Peter Principle that people will eventually rise to a level of incompetency or to a job for which they are not competent. And I like doing what I do here, and so I'm hesitant to go out and do other things. Maybe I'll someday get over that. I don't know, or maybe not. Wildcard line, you're on the air. Hello.
 
 [01:54:05] Caller 18:  
 KQMS, Southern California.
@@ -2054,13 +2054,13 @@ KQMS, Southern California.
 Well, hello there.
 
 [01:54:08] Caller 18:  
-So if I go on vacation with you, do I get to follow you and moan Around?
+So if I go on vacation with you, do I get to follow you and Mona around?
 
 [01:54:13] Art Bell:  
 Well, sure.
 
 [01:54:13] Caller 18:  
-I really Want to know because if I don't, I'm not going.
+I really want to know because if I don't, I'm not going.
 
 [01:54:15] Art Bell:  
 Well, are you going?
@@ -2069,10 +2069,10 @@ Well, are you going?
 If I don't get to follow you guys around and party with you guys, then I'm not going.
 
 [01:54:21] Art Bell:  
-I see. Well, we are there to meet with people, so yes. Because
+I see. Well, we are there to meet with people, so yes.
 
 [01:54:25] Caller 18:  
-I want to Watch you eat.
+Because I want to watch you eat.
 
 [01:54:27] Art Bell:  
 You want to watch me eat?
@@ -2099,19 +2099,13 @@ The,
 I mean, the best food in the world, all you want, any time of day or night, and there is no way to go on that cruise without coming back with more pounds.
 
 [01:54:52] Caller 18:  
-No, seriously. I mean, you know, the
-
-[01:54:54] Art Bell:  
-Curmudgeon
-
-[01:54:54] Caller 18:  
-There for many lifetimes. We only have you for one lifetime.
+No, seriously. I mean, you know, the pyramids are there for many lifetimes. We only have you for one lifetime.
 
 [01:54:58] Art Bell:  
 Well, fortunately, it's this one.
 
 [01:55:01] Caller 18:  
-Uh huh. So you know, the reason I have to know is because I'm saving up to go to that Far Side Institute.
+Uh huh. So you know, the reason I have to know is because I'm saving up to go to that Farsight Institute.
 
 [01:55:07] Art Bell:  
 Oh, are you?
@@ -2120,7 +2114,7 @@ Oh, are you?
 Yeah, and that's
 
 [01:55:09] Art Bell:  
-Going to become a remote viewer.
+Going to become a remote viewer?
 
 [01:55:11] Caller 18:  
 Huh. I thought it was really cool. You know what I really like about it?
@@ -2156,7 +2150,7 @@ No, no, he had he was had excellent credentials.
 Yeah, I really buy into that. I've not done it, but I felt the beginnings of it, and I have a feeling he's dead right.
 
 [01:55:58] Caller 18:  
-Listen, I want to tell you something else. You know what? I used to smoke cigarettes, and I got this subliminal tape, and I haven't smoked cigarette cigarettes since May. And the catalog that I got it out of has this tape in there called Freedom from Allergies.
+Listen, I want to tell you something else. You know what? I used to smoke cigarettes, and I got this subliminal tape, and I haven't smoked cigarettes since May. And the catalog that I got it out of has this tape in there called Freedom from Allergies.
 
 [01:56:11] Art Bell:  
 Right.
@@ -2180,7 +2174,7 @@ And they really cover like all aspects of whatever habit that you're trying to t
 Mm-hmm.
 
 [01:56:42] Caller 18:  
-It's very very interesting, and I think I'm gonna send you catalog.
+It's very very interesting, and I think I'm gonna send you a catalog.
 
 [01:56:45] Art Bell:  
 All right, dear. I'll look forward to it. Thank you.
@@ -2219,10 +2213,10 @@ Well, why would a man with an incredible secret like that take it to his grave?
 I don't know. It was one of the strange things about him too. They said he was never he would never ask anything direct, any answering direct questions about how he did things, but just would tell that he had the secret to how to build the pyramids, and maybe just didn't want the secret to get out. It was too something that was too powerful for anybody else to understand.
 
 [01:59:00] Art Bell:  
-Oh, that's really intriguing, isn't
+Oh, that's really intriguing, isn't it?
 
 [01:59:03] Caller 19 (Scott):  
-It? Yeah, yeah, it's something. And about Dan Aykroyd, I want to say he was about him. He's real serious about the UFOs and different things like that. When he made that interview with him, when he was making my, guess my stepmother is an alien, and he was talking about he'd like to get interest in his interest in UFOs and different things like that. So I think he would take it pretty seriously.
+Yeah, yeah, it's something. And about Dan Aykroyd, I want to say he was about him. He's real serious about the UFOs and different things like that. When he made that interview with him, when he was making my, I guess My Stepmother Is an Alien, and he was talking about he'd like to get interest in his interest in UFOs and different things like that. So I think he would take it pretty seriously.
 
 [01:59:24] Art Bell:  
 Well, I would hope so. You know, if he's going to do something on it, I would hope he would take it a serious approach to it. Otherwise, he ought not do it.
