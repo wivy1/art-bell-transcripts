@@ -1694,10 +1694,10 @@ Yeah, I was just thinking. Somebody said they bought some from me. I'm gonna hav
 Ah, that you know that's the thing about Levitrons-they sell themselves. All you've got to do is show somebody one, and that's it. They're saying, "Give me the number. What's the number?"
 
 [02:21:22] Caller 17 (John):  
-Yeah, two Benjy radios.
+Yeah, two BayGen radios.
 
 [02:21:25] Art Bell:  
-Beijing. Yeah, Beijins. Yeah, excellent radio. One gold flower that I don't think you have anymore. Partridge and a partridge. Well, they come back around Valentine's Day. The gold rose company.
+BayGen. Yeah, BayGens. Yeah, excellent radio. One gold flower that I don't think you have anymore. Partridge and a partridge. Well, they come back around Valentine's Day. The gold rose company.
 
 [02:21:37] Caller 17 (John):  
 Oh, okay. Let's see. The quickening that my kid was looking for that at Barnes and Noble, and they said they ordered twenty at a time, which is more than they normally do.
