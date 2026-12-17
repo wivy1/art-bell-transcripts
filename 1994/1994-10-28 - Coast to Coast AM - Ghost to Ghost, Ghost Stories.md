@@ -1215,7 +1215,7 @@ Well, we moved. We, we got the heck out of there, but that trailer definitely ha
 I know they know. Sir, I've got to go. Thank you. Thank you very much for the call. Have a good morning. This is Ghost to Ghost AM.
 
 [01:20:36] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:20:45] Art Bell:  
 Good morning. Those stations just joining us, you have missed two hours of pure ghost stories. We will continue in a moment.
@@ -2470,7 +2470,7 @@ And what happens is my sister Nancy told my other sister that it was my mother t
 Wow. We're going to have to leave it there because I'm way out of time. But I'll tell you what I'll do. I'll split this in half, and that's easy because it is in two halves, and we'll do the other half right after the news at the top of the hour. This is Ghost to Ghost AM.
 
 [02:44:47] Ross Mitchell:  
-Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:44:54] Art Bell:  
 Good morning, welcome back to the program. Finishing up.
