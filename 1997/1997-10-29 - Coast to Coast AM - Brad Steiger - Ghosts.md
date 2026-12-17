@@ -80,7 +80,7 @@ Really? You know, to this day, I think I might have mentioned this to you before
 That's interesting.
 
 [00:10:14] Art Bell:  
-Yes. No way. I will get up out of bed and I will close a closet. My wife thinks it's a riot. I don't like closets. There's things in closets. I've known that since I was your aide, you know, young a youngster.
+Yes. No way. I will get up out of bed and I will close a closet. My wife thinks it's a riot. I don't like closets. There's things in closets. I've known that since I was your age, you know, young a youngster.
 
 [00:10:26] Brad Steiger:  
 Right.
@@ -176,7 +176,7 @@ Oh, there's so many. One one trip. This is a situation where Sherry and I did go
 You usually do you usually protect? Generally, sources, you know, incidents, people, and they'll change names,
 
 [00:23:53] Brad Steiger:  
-Oh yes, yes, yes, yes, because real estate values and all these things. That's very true. That's right. Any incidents of haunting? That's right. When even the national registry reports which houses are haunted, you know. So no, no, we do protect the anonymity, which is why I'm saying it this way. Okay. I would I wouldn't even tell anyone unless I had a release. And then I would really I'd probably change the name anyway, even if the person did get a release. Sure. Sure. Because people change their minds. Early in my career, I had that experience where people, oh no, write about it, write about it, and then someone gets remarried and the new spouse says, I don't want that me now, you know. And well, what can you do? It's been out for ten know. Sure. So, but then you just go and collect two hundred thousand copies of this book. You know, you're going to have to live. But then that can get messy. So, yes, yes, we change the names. We protect the anonymity.
+Oh yes, yes, yes, yes, because real estate values and all these things. That's very true. That's right. Any incidents of haunting? That's right. When even the national registry reports which houses are haunted, you know. So no, no, we do protect the anonymity, which is why I'm saying it this way. Okay. I would I wouldn't even tell anyone unless I had a release. And then I would really I'd probably change the name anyway, even if the person did get a release. Sure. Sure. Because people change their minds. Early in my career, I had that experience where people, oh no, write about it, write about it, and then someone gets remarried and the new spouse says, I don't want that me now, you know. And well, what can you do? It's been out for ten years, you know. Sure. So, but then you can't go up and collect 200,000 copies of this book. You know, you're going to have to live. But then that can get messy. So, yes, yes, we change the names. We protect the anonymity.
 
 [00:24:57] Art Bell:  
 So, I take it you got a letter from somebody at this.
@@ -632,7 +632,7 @@ I think it's primarily during the day.
 Right, so let me roll over all this and see if I've got it right. If they want to get your questionnaire and be part of this, I'm really glad you're doing this. Brad Steiger, Box 434, Forest City, Iowa, 50436, and the book ordering number 1-800-862-2923. Right. Remember the fax we got earlier from what I discerned to be a fundamentalist that talked about your nervous laugh. You remember that? I've got another fax here. I've got to say, Art, this is from Daryl. I've got to say, Art, that Brad Steiger, from what I've seen of him on tape, heard from him on radio, and gleaned through his writings is a bright, distinguished, centered gentleman, in the real sense of the word. That, that his laugh is the laugh of a man who is relaxed and knows himself. He definitely is someone to pay attention to. I think it was the faxer who was nervous. Interesting. Yeah. I think so. I think that may be exactly the case. As you talk of this sort of thing, and you talk to a fundamentalist or a fundamentalist listens, it produces a kind of nervous reaction that, if allowed to continue, can turn into outright anger. You notice that?
 
 [01:38:54] Brad Steiger:  
-Well, I certainly thank the recent faxer for the kind words. I never do is is argue religion or politics, and I had practical experience with that. You see, in our family, we are split right down the middle: half are Protestant, half are Roman Catholic, half are Democrats, and half are Republicans. Now we've never had an argument at a family gathering because it's understood those are two topics that are never discussed.
+Well, I certainly thank the recent faxer for the kind words. One thing I never do, Art, is argue religion or politics, and I had practical experience with that. You see, in our family, we are split right down the middle: half are Protestant, half are Roman Catholic, half are Democrats, and half are Republicans. Now we've never had an argument at a family gathering because it's understood those are two topics that are never discussed.
 
 [01:39:27] Art Bell:  
 Objects, different reasons. It just seems to me that an awful lot of what's going on politically now is just flat American people, and there's a lot of people that agree with that. Let's take a few phone calls, and I've got a lot of other faxes. Just a lot of people want to talk to you.
