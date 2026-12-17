@@ -179,7 +179,7 @@ Yeah.
 Don't recall. Okay.
 
 [00:08:49] Grant Cameron:  
-But it really wasn't true because he said, "I haven't come across the subject since I've been back in government," and the original question that I asked them was, "The statement made by George Bush," which referred to an incident last July with Charles Huffer, who had come across Bush and Cheney together at a campaign stop in Arkansas, and he questioned Bush, and Bush made this-
+But it really wasn't true because he said, "I haven't come across the subject since I've been back in government," and the original question that I asked him was, "The statement made by George Bush," which referred to an incident last July with Charles Huffer, who had come across Bush and Cheney together at a campaign stop in Arkansas, and he questioned Bush, and Bush made this-
 
 [00:09:17] Art Bell:  
 Yeah, but he was technically right because he said in government, right?
@@ -197,10 +197,10 @@ And it was- it wasn't initiated by me. I didn't even know that this had occurred
 So then, from your point of view, then the vice president of the United States shaped the truth.
 
 [00:10:17] Grant Cameron:  
-Ah, yeah, on the second part, on the part about whether he was aware of the UFO thing, or-
+Ah, yeah, on the second part, on the part about whether he was aware of the UFO thing.
 
 [00:10:23] Art Bell:  
-Once again, it could have been faulty recollection.
+Or, once again, it could have been faulty recollection.
 
 [00:10:26] Grant Cameron:  
 The first part, I think, he actually told the truth on this part about it being classified, which is the first time.
@@ -209,10 +209,10 @@ The first part, I think, he actually told the truth on this part about it being 
 Oh, I agree with you completely. I agree with you completely. I mean, it is an astounding, astounding response.
 
 [00:10:41] Grant Cameron:  
-Because I don't think he, for one second, thought there was a UFO question coming. In fact, when he was on, it was the day when they released the people out of China, and that's I think why he was on the show was to sort of promote this whole incident that it was occurring later on in the day. And none of the questions applied to that. My question was the UFO question up front, and all the rest dealt with his oil income and you know his Middle East connections. So he basically didn't take any questions on China at all.
+Because I don't think he, for one second, thought there was a UFO question coming. In fact, when he was on, it was the day when they released the people out of China, and that's I think why he was on the show was to sort of promote this whole incident that was occurring later on in the day. And none of the questions applied to that. My question was the UFO question up front, and all the rest dealt with his oil income and you know his Middle East connections. So he basically didn't take any questions on China at all.
 
 [00:11:14] Art Bell:  
-And you would think, though, with the past record of the Rehm show, questions like these to officials, somebody would have briefed Mr. Cheney ahead of time, saying, "If you're going on the Rehm show, you're going to get a UFO question, or you may well get a UFO question."
+And you would think, though, with the past record of Diane Rehm's show, questions like these to officials, somebody would have briefed Mr. Cheney ahead of time, saying, "If you're going on the Rehm show, you're going to get a UFO question, or you may well get a UFO question."
 
 [00:11:30] Grant Cameron:  
 Yeah, that's possible.
@@ -224,10 +224,10 @@ You think so?
 Yeah, although you know, if only three times in somebody inside the White House, and he was actually in the White House when he answered the question, so it's a long shot. I mean, Carter was asked, I think, five years ago a UFO question, and Lake was maybe two, three years ago that this occurred. So it wasn't. I'm pretty sure he wasn't prepared for it, and he didn't sound too happy. If you hear the tape, he wasn't. He wasn't too happy.
 
 [00:11:58] Art Bell:  
-Oh, you know, I would love to hear the tape. I- and I guess since you were on, you were taping yourself, I'll bet, huh?
+Oh, you know, I would love to hear the tape. I... and I guess since you were on, you were taping yourself, I'll bet, huh?
 
 [00:12:04] Grant Cameron:  
-No, I was cut off. I didn't hear the answer. I had no idea until it came on to the archive the next day.
+No, I was cut off. I didn't hear the answer. I had no idea until it came onto the archive the next day.
 
 [00:12:09] Art Bell:  
 Oh well, then you have it from some other way. Well, that's too bad because-
@@ -242,7 +242,7 @@ But no, yeah, what I'm saying is that's too bad because now we would need Diane 
 Yeah.
 
 [00:12:24] Art Bell:  
-Well, anyway, listen. Thank you so very much for coming up here and explaining this to us. You, as a dispassionate Canadian, a very calm Canadian. All Canadians are calm. Seems like you take this to mean. I mean, his answer. You take this to mean, don't you, that there is indeed a classified program on UFOs in the U.S. and that he has indeed been briefed and couldn't talk about it because it's classified, right?
+Well, anyway, listen. Thank you so very much for coming up here and explaining this to us. You, as a dispassionate Canadian, a very calm Canadian. All Canadians are calm. It seems like you take this to mean... I mean, his answer. You take this to mean, don't you, that there is indeed a classified program on UFOs in the U.S. and that he has indeed been briefed and couldn't talk about it because it's classified, right?
 
 [00:12:55] Grant Cameron:  
 Exactly.
