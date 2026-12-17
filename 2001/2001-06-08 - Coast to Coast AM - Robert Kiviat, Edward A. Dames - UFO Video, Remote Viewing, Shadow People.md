@@ -266,7 +266,7 @@ It's strange, and again, I think you can say with a degree of certainty. Any jur
 Have you, have you secured this new video?
 
 [00:30:55] Robert Kiviat:  
-We're now negotiating, and you know, obviously, I'm not going to start talking about money because every time.
+We're now negotiating, and you know, obviously, I'm not going to start talking about money because every time...
 
 [00:31:01] Art Bell:  
 No, no, that's right. That's right. I will say that, but you're working on it.
@@ -284,10 +284,10 @@ David Sereda was on your show. David was on my last UFO show. Santiago was on my
 Sure,
 
 [00:31:24] Robert Kiviat:  
-With the cases that you have. So they have. So basically, Santiago and I are talking. There's no guarantee that it will pan out. Neither will we. Never know if any case, Art, isn't going to become something other than what we thought, even during or before the airing, and even after the airing. So we're trying to get the public the best evidence and see if it stands.
+With the cases that you have. So they have. So basically, Santiago and I are talking. There's no guarantee that it will pan out. Neither will... we never know if any case, Art, isn't going to become something other than what we thought, even during or before the airing, and even after the airing. So we're trying to get the public the best evidence and see if it stands.
 
 [00:31:45] Art Bell:  
-I understand, Bob. I got a question for you. Sure. This is purely speculative, so you don't have to answer this. But I mean, if Dan Goldin is sitting at home, NASA's Dan Goldin, watching, I don't know, he probably watches NASA Select all the time. I don't know, and he notices something out the window. Honey, look at that! Grabs his camcorder. Dan Goldin runs out into his front yard and films something like this lady did. Comes back in. What do you think Dan Goldin does with the footage? That's a more important question than you know.
+I understand. Bob, I've got a question for you. Sure. This is purely speculative, so you don't have to answer this. But I mean, if Dan Goldin is sitting at home, NASA's Dan Goldin, watching, I don't know, he probably watches NASA Select all the time. I don't know, and he notices something out the window. "Honey, look at that!" Grabs his camcorder. Dan Goldin runs out into his front yard and films something like this lady did. Comes back in. What do you think Dan Goldin does with the footage? That's a more important question than you know.
 
 [00:32:17] Robert Kiviat:  
 That's an interesting question because if there was undisputed evidence,
@@ -329,10 +329,10 @@ Oh sure. Hey, listen, it's a match for this baby. There's no question about it. 
 How would you react if someone told you that both were created by some camera struggling to make sense of a bright light?
 
 [00:33:30] Art Bell:  
-Well, then I would say I don't know. I would say a few things that I better not repeat on the radio about NASA. So I, you know, I think you're really you paid a good license fee here, is what I think. I think this is a good thing you've got, and I think it's going to be inexplicable for NASA. But I don't know. Maybe they'll say, let's see. If I were going to try to pretend to be NASA, I might say, well, under similar lighting conditions, we could produce similar results, both for the lady in England and for our own footage.
+Well, then I would say I don't know. I would say a few things that I better not repeat on the radio about NASA. So I, you know, I think you're really... you paid a good license fee here, is what I think. I think this is a good thing you've got, and I think it's going to be inexplicable for NASA. But I don't know. Maybe they'll say, let's see. If I were going to try to pretend to be NASA, I might say, "Well, under similar lighting conditions, we could produce similar results, both for the lady in England and for our own footage."
 
 [00:34:10] Robert Kiviat:  
-And we're going to see other footage, and that's what Could It Be True is about, Art. We're about to try to find out.
+And we're going to see other footage, and that's what *Could It Be True?* is about, Art. We're about to try to find out.
 
 [00:34:15] Art Bell:  
 That's what. That's what I think I'd say.
