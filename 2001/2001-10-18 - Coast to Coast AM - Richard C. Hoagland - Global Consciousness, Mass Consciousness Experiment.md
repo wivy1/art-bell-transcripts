@@ -1998,7 +1998,7 @@ See, the interesting thing is, if you carefully read our piece, and when I come 
 Well, if you have information for me as early as next week, yes, Richard, I want it right away. We won't sit on it. Don't worry. Good. All right. West of the Rockies, you are on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:59:11] Caller 7 (Gary):  
-Good evening, gentlemen. Gary Mancomo, out of Seattle.
+Good evening, gentlemen. Gary, I'm in KOMO out of Seattle.
 
 [02:59:15] Art Bell:  
 Okay, where?
