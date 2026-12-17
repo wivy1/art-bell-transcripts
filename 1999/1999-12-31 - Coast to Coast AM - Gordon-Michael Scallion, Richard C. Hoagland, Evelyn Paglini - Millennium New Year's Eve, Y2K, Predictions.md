@@ -4812,10 +4812,10 @@ I don't know if I'm going to do this anymore. I mean, I'm already halfway throug
 Let's see. Get something old,
 
 [05:02:45] Art Bell:  
-I'm not risking This hundred for nothing. Let's see.
+I'm not risking this hundred for nothing. Let's see.
 
 [05:02:56] Art Bell:  
-These worry me. You guys are I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this hundred dollar challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. Welcome to the Rockies. You're on the air.
+These worry me. You guys are pretty good. I have one here that will be good. Ah, there's no way you're going to get this one. I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this $100 challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. West of the Rockies, you're on the air.
 
 [05:03:27] Caller 41:  
 Hello. Oh, hi, Art Bell. I'm from Fairbanks, Alaska.
@@ -4824,22 +4824,22 @@ Hello. Oh, hi, Art Bell. I'm from Fairbanks, Alaska.
 Ah, Fairbanks. Yeah. How cold is it up there?
 
 [05:03:34] Caller 41:  
-Fifty
+50 below.
 
 [05:03:36] Art Bell:  
-Below. It's fifty below zero.
+It's 50 below zero?
 
 [05:03:37] Caller 41:  
-Yes, a nice fog.
+Yes, an ice fog.
 
 [05:03:38] Art Bell:  
-A fifty below zero with an ice fog. We heard earlier somebody said they had to cancel the fireworks celebration because it was so cold.
+50 below zero with an ice fog. We heard earlier somebody said they had to cancel the fireworks celebration because it was so cold.
 
 [05:03:47] Caller 41:  
-Uh huh. We we had to call the fire station and ask.
+Uh huh. We had to call the fire station and ask.
 
 [05:03:51] Art Bell:  
-Fifty below zero is unreasonably cold. Why would a person, most Americans would ask, choose to live in a place where it gets to be fifty below zero?
+50 below zero is unreasonably cold. Why would a person, most Americans would ask, choose to live in a place where it gets to be fifty below zero?
 
 [05:04:01] Caller 41:  
 I don't know. I was just born here. I don't know.
@@ -4857,7 +4857,7 @@ Have they ever taken you on a vacation down to Hawaii?
 Not yet.
 
 [05:04:15] Art Bell:  
-So in other words, you're Alaskan through and through. Yep. Well, you got to be hardy, because at fifty below zero, that's cold enough. You can go outside and throw liquid up into the air, and it comes down in ice crystals. Went to
+So in other words, you're Alaskan through and through. Yep. Well, you got to be hardy, because at 50 below zero, that's cold enough. You can go outside and throw liquid up into the air, and it comes down in ice crystals. Went to
 
 [05:04:30] Caller 41:  
 Hawaii or there?
@@ -4866,72 +4866,70 @@ Hawaii or there?
 Would you like to go to a warm place?
 
 [05:04:35] Caller 41:  
-Not really because I don't like the air. Yeah, dry
+Not really because I don't like the air. We have dry air here.
 
 [05:04:40] Art Bell:  
-Air here. It's like there's there's ice in your blood. Yeah. Okay. Well, do you want to make a prediction or
+It's like there's ice in your blood. Yeah. Okay. Well, do you want to make a prediction or what's on your mind?
 
 [05:04:48] Caller 41:  
-What's on your mind? I don't know. Just say Happy New Year to
+I don't know. Just say Happy New Year to you because we couldn't get through.
 
 [05:04:52] Art Bell:  
-You because we couldn't get through. Well, you've made it through.
+Well, you've made it through.
 
 [05:04:53] Caller 41:  
-Yeah, we made it through once, and then we said disconnect and the party
+Yeah, we made it through once, and then we said disconnect and the party line and everything.
 
 [05:04:58] Art Bell:  
-Line and everything. I know they do that. All right. Thank you very much for the call and stay warm. People. Okay. Fifty below zero.
+I know they do that. All right. Thank you very much for the call and stay warm. People. Okay. 50 below zero.
 
 [05:05:05] Art Bell:  
-Now
-
-I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw fifty-four degrees below zero in Anchorage, and I saw seventy below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
+Now, I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw 54 degrees below zero in Anchorage, and I saw 70 below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
 
 [05:05:48] Caller 42:  
 Hi, Art. Hello. Hi, Art. I am your winner. I can win.
 
-[05:05:55] Caller 42:  
-Oh no,
-
 [05:05:55] Art Bell:  
-You can't. Yes,
+Oh no, you can't.
 
 [05:05:57] Caller 42:  
-I can. I beaten Dick Bart Bartley's quiz man. can beat I can beat you.
+Yes, I can. I've beaten Dick Bartley's Quiz Man. I can beat you.
 
 [05:06:02] Art Bell:  
-Who is Dick Bartley's Quizman? Oh, you never
+Who is Dick Bartley's Quiz Man?
 
 [05:06:06] Caller 42:  
-Heard it. Dick Bartley runs a syndicated old oldies show called American Gold, and he has a contest called the Quizman, where he plays just a couple of beats of three oldies.
+Oh, you've never heard it? Dick Bartley runs a syndicated old oldies show called American Gold, and he has a contest called The Quiz Man, where he plays just a couple of beats of three oldies.
 
 [05:06:15] Art Bell:  
-Yeah. And if you name all three, you. But you got you got to do my whole CD here. Uh huh. You you really think you're up to that? Huh. I
+Yeah. And if you name all three, you… But you got to do my whole CD here. Uh huh. You really think you're up to that, huh?
+
+[05:06:26] Caller 42:  
+I really do.
 
 [05:06:26] Art Bell:  
-Really do.
+All right.
 
 [05:06:27] Caller 42:  
-All right. Listening
+Listening to it over the phone might make it a little harder, but you know.
 
 [05:06:30] Art Bell:  
-To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
+It might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right. Okay, here we go.
 
-[05:06:36] Unknown Speaker 51:  
-Okay, here we go. Ricky Nelson traveling in.
+[05:06:36] Caller 42:  
+Ricky Nelson, "Travelin' Man."
 
 [05:06:42] Art Bell:  
-That's right. That's uh, that's one. Oh, you're playing older stuff now. Okay, yeah, here we go. Well, rock-a-bye baby in the streetcar. And that is? Rock-a-bye baby, but I have no idea who it's by. No, that's sufficient. You're right. It's rockabye baby. I thought you'd blow that one for sure. Yeah, because either gave you the title right away. Yes. Little Peggy Martin, I will follow. You're scaring me, sir. All right, all right. Happy birthday, sweet sixteen, Neil Sedaka. Oh man, I'm going to have to hang up on you. You're going to gonna be sick. Talk too much, talk too much, Joe. Good shot, anyway, sir. Ah. If
+That's right. That's uh, that's one. Oh, you're playing older stuff now. Okay, yeah, here we go. Well, rock-a-bye baby in the streetcar. And that is? Rock-a-bye baby, but I have no idea who it's by. No, that's sufficient. You're right. It's rockabye baby. I thought you'd blow that one for sure. Yeah, because either gave you the title right away. Yes. Little Peggy March, "I Will Follow Him." You're scaring me, sir. All right, all right. "Happy Birthday, Sweet Sixteen," Neil Sedaka. Oh man, I'm going to have to hang up on you. You're going to be sick. Talk too much, talk too much, Joe. Good shot, anyway, sir. Ah.
 
 [05:07:50] Caller 42:  
-You had kept on with the sixty stuff, it would have been
+If you had kept on with the '60s stuff, it would have been no, no problem.
 
 [05:07:54] Art Bell:  
-No, no problem. Well, I know, but I was beginning to see my hundred fluttering away. No. Yeah. I'll see you later. All right, bye. All right, bye. First time caller line, you're on the air. Hello.
+Well, I know, but I was beginning to see my hundred fluttering away. No. Yeah. I'll see you later. All right, bye. All right, bye. First time caller line, you're on the air. Hello.
 
 [05:08:04] Caller 43:  
-Hi, Arts.
+Hi, Art.
 
 [05:08:05] Art Bell:  
 Hi. Happy New Year. Happy New Year to you as well.
@@ -4961,40 +4959,52 @@ Yeah, it's right by Brownsville, Texas.
 Yeah, which is way down there.
 
 [05:08:24] Caller 43:  
-Yeah, I spent my my New Year's at my cousin's house, and we had several things happen.
+Yeah, I spent my New Year's at my cousin's house, and we had several things happen.
 
 [05:08:29] Art Bell:  
 Like what?
 
 [05:08:30] Caller 43:  
-First of all, when the clocks for 12, all the cell phones were using one cell phone, and it went out, and none of the cell phones found their work. Really? They they all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other. Well, sounds like the cell phone company has little work to do. What is
+First of all, when the clock struck 12, all the cell phones, we were using one cell phone, and it went out, and none of the cell phones down here work. Really? They all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other.
 
 [05:08:54] Art Bell:  
-Your prediction? Because I
+Well, sounds like the cell phone company has a little work to do. What is your prediction? Because I don't have a lot of time here.
 
 [05:08:57] Caller 43:  
-Don't have a lot of time here. we will find that Al Gore will have a mental illness. Really? Yeah, but I also have some more more things happen at midnight.
+We will find that Al Gore will have a mental illness.
+
+[05:09:01] Art Bell:  
+Really?
+
+[05:09:02] Caller 43:  
+Yeah, but I also have some more things happen at midnight.
 
 [05:09:07] Art Bell:  
-We're not going to have time to
-
-[05:09:08] Caller 43:  
-Cover
-
-[05:09:09] Art Bell:  
-Well quickly. What else?
+We're not going to have time to cover it. Well, quickly. What else?
 
 [05:09:10] Caller 43:  
-Okay, streetlights don't work. light went out for twenty minutes, and all the computers set their dates to January fourth, nineteen
+Okay, streetlights don't work. Light went out for 20 minutes, and all the computers set their dates to January 4, 1980. All the home computers.
 
 [05:09:19] Art Bell:  
-Eighty. All the home computers. but otherwise none of that is Y two K related. They're saying, right? Yeah. You have a good morning, sir. You too. All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through two thousands and two thousand and one, don't break that chain.
+But otherwise none of that is Y2K related, they're saying, right?
+
+[05:09:23] Caller 43:  
+Yeah.
+
+[05:09:25] Art Bell:  
+You have a good morning, sir.
+
+[05:09:26] Caller 43:  
+You too.
+
+[05:09:27] Art Bell:  
+All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through 2000 and 2001, don't break that chain.
 
 [05:10:11] Unknown Speaker 25:  
 AM 840 KXNT.
 
 [05:10:30] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach out at 1-777 three three. For sign callers, may recharge at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To recharge on the toll free international line, call your AT 800-893-0903. This is coast to coast AM with Art Bell on the Premier Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [05:11:25] Art Bell:  
 You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fischoff. And a couple of years ago, George Fischoff contacted me, and I was desperate. I had an old tape, you know, and it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fischoff in New York got hold of me and thanked me for playing the record and said, "I said send me, gotta send me a copy." And so he said, "Well, there aren't any. Well, maybe a couple of forty-five." So he found a new forty-five of it and sent it to me, and I got it and I realized I don't have a record player. I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that's what this is, George Fischoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66. sixty-six, a device to stop interrupting yourself will be devised.
@@ -5125,7 +5135,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 52:  
+[05:22:36] Unknown Speaker 51:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -5167,7 +5177,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 53:  
+[05:24:14] Unknown Speaker 52:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -5326,7 +5336,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 54:  
+[05:28:40] Unknown Speaker 53:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5335,7 +5345,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 55:  
+[05:29:04] Unknown Speaker 54:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5640,7 +5650,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 56:  
+[05:49:37] Unknown Speaker 55:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5721,16 +5731,16 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 57:  
+[05:57:06] Unknown Speaker 56:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. to call it on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 58:  
+[05:59:03] Unknown Speaker 57:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5868,7 +5878,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 59:  
+[06:04:19] Unknown Speaker 58:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5940,7 +5950,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 60:  
+[06:07:37] Unknown Speaker 59:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -6219,13 +6229,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 61:  
+[06:18:23] Unknown Speaker 60:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 61:  
+[06:18:27] Unknown Speaker 60:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
