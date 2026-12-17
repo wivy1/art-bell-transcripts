@@ -1745,7 +1745,7 @@ I'm Art. George is on during the week.
 Sorry, Art.
 
 [02:31:37] Art Bell:  
-That's quite right.
+That's quite all right.
 
 [02:31:38] Caller 33 (Josh):  
 Anyway, I read an article in Popular Science about a year and a half ago that said that if everybody on the planet lived in the manner we did in the United States, it would take four planet Earths to sustain us. Okay. Number two, what about tidal power? And number three, there's a lot more that comes from oil than just gas. We're talking about plastics, asphalt, lubricants for farm equipment, and everything else that we use. And I'll hang up and get your answer on the air. We think.
