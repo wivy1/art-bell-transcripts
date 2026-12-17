@@ -221,7 +221,7 @@ No, I'm trying to. I'm trying to be honest. What I see so far are rocks.
 I was just wondering, what did you expect to see, or like, what? I mean, because.
 
 [00:18:51] Art Bell:  
-Well, I guess I expected to see rocks mostly, and I'm not disappointed.
+Well, I guess I expected to see some rocks mostly, and I'm not disappointed.
 
 [00:18:58] Caller 5:  
 Oh,
@@ -437,7 +437,7 @@ Well, if I'd like to go forward, and I may, with your kind permission, sure, tha
 10 to 1.
 
 [00:29:47] Caller 8 (Deb):  
-From 10 p.m. to, of all things, 1 a.m. Where, yeah, most of our heads, well, we're on the pillow, you know, and when we have to hit the desk at seven, eight, or nine, well, golly, we're deprived. We're deprived, and I mean that the most serious fashion.
+From 10 p.m. to, of all things, 1 a.m. Where, yeah, most of our heads, well, we're on the pillow, you know, and when we have to hit the desk at seven, eight, or nine, well, golly, we're deprived. We're deprived, and I mean that in the most serious fashion.
 
 [00:30:06] Art Bell:  
 Well, and they made the most serious mistake, as I said.
@@ -632,7 +632,7 @@ Oh, I see. You lied about the state you're in.
 Yes.
 
 [00:37:06] Art Bell:  
-I didn't think you sounded like proper Texan to me.
+I didn't think you sounded like a proper Texan to me.
 
 [00:37:09] Caller 10 (Jack):  
 I'm from West Virginia. I've been through there, but I wouldn't live there.
@@ -695,7 +695,7 @@ She brought home this cat, and when it was when she was five years old.
 Yes.
 
 [00:38:51] Caller 11:  
-It was 14 when she was in college, or whatever. Anyway, she the cat was named Caesar. Looks just like your cat, excuse me. Yeah. And. Yeah. And anyway, Caesar, he kind of came home with his old jaw pulled out, and he, you know, he was such a bad shape that my dad went out and popped him one. That's how you did it in the old days.
+It was 14 when she was in college, or whatever. Anyway, she the cat was named Caesar. It looks just like your cat, excuse me. Yeah. And. Yeah. And anyway, Caesar, he kind of came home with his old jaw pulled out, and he, you know, he was such a bad shape that my dad went out and popped him one. That's how you did it in the old days.
 
 [00:39:14] Art Bell:  
 Popped him one.
@@ -1343,7 +1343,7 @@ And what we don't realize is that he was also on Apollo 8. Had the same thing ha
 Were they told a 50% chance of failure?
 
 [01:22:55] Robert Zimmerman:  
-That's right. Were they told? That's right. That shocked me too. Everyone at NASA believed it was about a 50-50 chance of success. They went anyway. Wow. Their wives told them they had to go. They all asked their wives, and they said, "Yeah, you got to do this. It's for the nation, for the world." Now, in retrospect, we now know the odds were probably better because Apollo-the Apollo systems-is a really good system. But nonetheless, it was very risky. Jim Lovell told me to him, God is you know, there's the spiritual stuff, but to him, you know, it doesn't matter if you go to the moon or go to Earth. He's everywhere, and it's going to be the same. So he really didn't change spiritually. He just felt, you know, this is I wanted to go space. I was always wanted to be a spaceman to explore.
+That's right. Were they told? That's right. That shocked me too. Everyone at NASA believed it was about a 50-50 chance of success. They went anyway. Wow. Their wives told them they had to go. They all asked their wives, and they said, "Yeah, you got to do this. It's for the nation, for the world." Now, in retrospect, we now know the odds were probably better because Apollo-the Apollo systems-is a really good system. But nonetheless, it was very risky. Jim Lovell told me to him, God is you know, there's the spiritual stuff, but to him, you know, it doesn't matter if you go to the moon or go to Earth. He's everywhere, and it's going to be the same. So he really didn't change spiritually. He just felt, you know, this is I wanted to go to space. I was always wanted to be a spaceman to explore.
 
 [01:23:32] Art Bell:  
 Did you find that to be- Did you find that to be generally true also of the others?
@@ -1487,7 +1487,7 @@ Our system can never be separated from theirs.
 Wait a minute. They're building in what that will facilitate a separation of the station.
 
 [01:40:44] Robert Zimmerman:  
-Well, you see, once again, this it's based upon what they learned with Mir. So it has a closed their system. Their stage part of the station has closed water system. They take the urine from the crew. They separate out the.
+Well, you see, once again, this it's based upon what they learned with Mir. So it has a closed their system. Their stage part of the station has a closed water system. They take the urine from the crew. They separate out the.
 
 [01:40:55] Art Bell:  
 How could that be efficient for them? For each side to have its own environmental support system. Why is that?
@@ -1850,7 +1850,7 @@ I think it is.
 Don't hold back.
 
 [02:11:59] Robert Zimmerman:  
-There are astronauts who died. I've spoken to people who, their relatives, to make it possible to go to the moon, and it's a horror to my mind that Americans- It's almost like Americans can't deal with reality anymore. And what it comes down to is this: our generation, the post-Apollo generation, has really not accomplished that much in the United States when it comes to space exploration or exploration. We haven't done great things. I'm very disappointed, and I see this as because we haven't accomplished great things, we're willing to denigrate the achievements of others, make it seem less.
+There are astronauts who died. I've spoken to people who, their relatives, to make it possible to go to the moon, and it's a horror to my mind that Americans- It's almost like Americans can't deal with reality anymore. And what it comes down to is this: our generation, the post-Apollo generation, has really not accomplished that much in the United States when it comes to space exploration or exploration. We haven't done great things. I'm very disappointed, and I see this as because we haven't accomplished great things, we're willing to denigrate the achievements of others to make it seem less.
 
 [02:12:33] Art Bell:  
 Robert, Robert.
@@ -2123,7 +2123,7 @@ The fuel that spills out of the craft, or even ice, it becomes sparkly stars all
 Well, I'm not sure. I don't know about angels.
 
 [02:26:59] Robert Zimmerman:  
-Well, angels-yeah, that's a little more difficult.
+Well, angels-yeah, that's a little bit more difficult.
 
 [02:27:02] Art Bell:  
 Yeah, that might be a little over the top. But on the other hand, so would little creatures of any other description be very over the top.
@@ -2441,7 +2441,7 @@ It's reborn, but the question is whether we are in it, and that is the big quest
 Meaning what, including commercial interests?
 
 [02:49:29] Robert Zimmerman:  
-Well, I've said this. I'll say very fast, since I know we're out of time. If you took the $12 billion he wants to offer to the space program, which is too insufficient for NASA to build it. And you fired everyone at NASA, all those great engineers, and they are great engineers.
+Well, I've said this. I'll say it very fast, since I know we're out of time. If you took the $12 billion he wants to offer to the space program, which is too insufficient for NASA to build it. And you fired everyone at NASA, all those great engineers, and they are great engineers.
 
 [02:49:42] Art Bell:  
 Yes.
