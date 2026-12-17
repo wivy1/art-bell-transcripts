@@ -21,8 +21,8 @@ Scientists who studied the composition of the waters of the Atlantic, of the wat
 
 Now, I wonder how you think the world would handle such an event. Europe would be in dire distress, immediate dire distress. I mean, London would be suddenly frozen. It would be frozen over. I mean, they could no longer sustain the population of that portion of Europe. Period. It would shift, perhaps ultimately billions of people, and it could do that inside of ten years, just like you heard the article. I hope you did. Just like somebody throwing a switch that quickly. Now, what is it we're seeing with the climate right now? The little flickering, twitching changes that are occurring before that moment, or something less dramatic. Well, according to this story, I would say, just offhand, you combine this with things like species jumping, viruses, and all the rest of it, and you begin to get a pretty dire picture, actually. And I just wonder how you think the world would deal with. Well, what would happen? Europe, to some degree, would begin to empty, right? People would they'd get the hell out. But where would they go? Would we help, for example, Britain? Certainly, I guess we would, wouldn't we? We'd have to do our very best. America would have to do its best to help. Part of Europe. Would we help the French? I don't know. Could we handle the influx of people to America? America would have its own problems. According to this article, the American West would be in an extremely serious drought. Asia would be in trouble. The world would be in really big trouble. Because where we presently grow things and have people living, it just would not be fit any longer to grow these things, and you couldn't grow them. So you'd have starvation. You'd have movement of people on a scale that we can't even contemplate. Would we slam our borders closed if the world began to have a crisis of this magnitude? Could we afford to do that? Would we continue to get oil? How drastic would the change be here? Even if Europe froze, which is becoming more likely, frankly, by the moment in my mind. How would the world? How? What would the politicians do? Do you suppose our president? How would he handle it? Could we afford to hold the rest of the world's or two thirds of the rest of the world's hand in every way, financially, economically, with foreign aid, allowing our borders to be open at a time when we're thinking, frankly, probably privately, of closing them, with the terrorism threat and all the rest of it. It's a very serious story, a very, very serious story. Of course, I suppose there will continue to be those with their heads in the sand out there. We will always have that crowd until it actually occurs, and perhaps even after the event itself begins, which appears to be the case right now. They will continue to have their heads in the sand. And all in all, there may not be anything we can do about this at all. We may not be able to prevent it. We like to think we are our own masters, and to some degree we are. But Mother Nature, well, she just may have another plan in mind for us. So I thought, aside from having totally open lines, which we will have tonight, that I would ask you how you thought we would handle-I guess-ask about the U.S. Our government would handle such a world catastrophic event of this magnitude: people moving, nations becoming uninhabitable, people starving to death. How would we handle that? Seems like that'd be a good topic for a talk show, doesn't it? What do you think our Congress would do? What would you recommend? I mean, would you help the rest of the world, the Europeans, our friends, the British? Maybe not our friends, the French, former friends. What about the rest of Europe? A lot of lands would become uninhabitable. We have our hand out and our wallets open. It may be happening. From the high desert, this is Coast to Coast AM.
 
-[00:22:31] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:22:31] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:12] Art Bell:  
 And then the following will be the least creepy of all to you, but it's the most creepy to me. Yeah, we wrote the book, "The Coming Global Superstorm," and that was the premise, you know, the North Atlantic Current. And then tonight, I find the story. By the way, thank you very much, Lex Lonehood. If you want to see a link to it, it's just out by a couple hours, an hour, two hours, something another. We've got it up on the website right now. Thank you, Lex. Right up there at the top, "Coming Ice Age." Just click where the orange word that says "Article," and you can read what I just read and see if I embellished anywhere at all in any way. I didn't. What really creeps me out, though, is regarding this whole thing. I can feel it. I can feel it coming. I know it's going to happen, and I can-I actually think that I can feel it happening. I-I can feel the fact that it's hanging over us like a giant dark cloud over the entire world right now because it's actually happening. That's just my feeling, but that's one that really sets the hairs straight up on the back of my neck. Probably the least important for you in terms of the book forecast or the article out tonight. Shocking article out tonight. At least important to you, but maybe the most important to me because I just know it. It's one of those knowing things. I'm not psychic, but I've known this for a long time. I've known that we were under about to undergo a rapid climate change, and I've known that for quite some time now. Mentally, I've just known it, and I don't expect you to enter that into your equation at all as we discuss this. But I know it's coming, and that does kind of freak me out. We'll be right back. I promised open lines, and here they come on the international line. You are up first. You're on the air. Hi.
@@ -383,7 +383,7 @@ The reason why this is very significant is this: Jesus Himself talked about this
 [00:42:16] Art Bell:  
 All right, we've got to hold it right there. I, you know, if I could travel in time, I guarantee the time I would pick would be the time when Jesus walked on the earth. I would want to see that for myself. Oh, if only one could see that, how it would change life.
 
-[00:44:22] Ross Mitchell:  
+[00:44:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:04] Art Bell:  
@@ -785,8 +785,8 @@ So the Chinese planted 8 million trees to change the wind patterns. Isn't that c
 [01:03:53] Art Bell:  
 That is cool. As a matter of fact, that is cool. And I guess things like that could be done, maybe, with what appears to be coming at the world right now. You know, something to change it all. As I said, maybe that's what the chemtrails are all about. I don't know, but I do know you should read this article, "The Coming Ice Age," at `coasttocoastam.com` right now. Just click on the purple article part because it's coming pretty quickly.
 
-[01:05:28] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[01:05:28] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:10] Art Bell:  
 It is indeed. What do you think, folks? The great last days of the great planet Earth, or just a great big nothing? Well, some of the best scientists in the whole world are talking about the first. By the way, if you're here in the Pahrump Valley where I reside, you can listen on KNYE. That would be our radio station. Here in Pahrump, 95.1 FM, or over the hill in Las Vegas at 100.1 FM. Well, if you're in Las Vegas, might tune around 100.1 FM. See if you can catch us in the middle of the night. International line, you're on the air. Hi. How you doing?
@@ -1325,7 +1325,7 @@ She looked at me and stared right at me and said, "I've seen them." Yeah. And sh
 [01:25:08] Art Bell:  
 All right, listen, we're not going to have time for midway creatures. I appreciate very much your call. However, shadow people are real. Whatever they are, you know, maybe we're over dramatizing it, but they're real. Whatever they are, they're real.
 
-[01:26:59] Ross Mitchell:  
+[01:26:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:46] Art Bell:  
@@ -1795,10 +1795,10 @@ Close enough.
 [01:46:54] Art Bell:  
 All right, good enough. I thank you very much. Another encounter with something non-human from the high desert in the middle of the night. I'm Art Bell.
 
-[01:47:04] Ross Mitchell:  
+[01:47:04] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
-[01:47:15] Ross Mitchell:  
+[01:47:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:12] Art Bell:  
@@ -2266,8 +2266,8 @@ Thank you very much. You have a good morning.
 [02:08:31] Art Bell:  
 Yeah, and very same to you. Lima beans, the foulest vegetable on earth. The texture, the smell, the very sight, the color. Everything about a lima bean is foul. Could the world be reduced to lima beans and peas and stuff like that? Not my world.
 
-[02:10:20] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:10:20] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:01] Art Bell:  
 Sometimes you're just in a Layla kind of mood. That it is a kind of mood. If this music, you just kind of close your eyes, roll with it a little bit. Sort of just creates a mood all of its own. The Layla mood. We'll be right back. Well, this is sweet. Stephen in Wellfleet, Massachusetts, says, "Hey, Art, Art Bell. I can only hope it gets as cold, no matter where you are, as it is here in New England." Sincerely, Stephen. Well, it's cold here now. Laugh as you will, but it's currently 26.2 degrees, and that's pretty chilly for the desert, even for the desert, pretty chilly. Thanks, Stephen. First time caller line, you're on the air. Hello.
@@ -2644,11 +2644,11 @@ Okay.
 [02:29:50] Art Bell:  
 All right. Take care. Yeah. We'll have to ask him that question. All right. We're in open lines, and that's where we're going to remain. Anything you want to talk about is fair game. Although this article is worthy of some discussion, I'm Art Bell.
 
-[02:30:08] Ross Mitchell:  
+[02:30:08] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[02:31:58] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:31:58] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:39] Art Bell:  
 It is, and all of you because it's open lines. Anything you want to talk about? Fair game all night long. More of it directly ahead. Back into the world of the unknown. First-time caller line, you're on the air. Hi.
