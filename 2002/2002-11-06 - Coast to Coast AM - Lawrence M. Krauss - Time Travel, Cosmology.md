@@ -26,7 +26,7 @@ Yes, I wanted to comment on the thing you said earlier about the chips being imp
 Yes.
 
 [00:24:09] Caller 1:  
-I'm a devout Christian. Ever since I was young, I went to Bible college, and I grew up around these things and heard very much about the mark of the beast, etc. And
+I'm a devout Christian. Ever since I was young, I went to Bible college, and I grew up around these things and heard very much about the mark of the beast, etc. And -
 
 [00:24:21] Art Bell:  
 You're speaking now on the mark of the beast itself, aren't you? A cell phone.
@@ -62,7 +62,7 @@ And the Bible says that it would be implanted in your hand or your forehead, or 
 Yep.
 
 [00:25:47] Caller 1:  
-And well, you know, they're doing in your hand or wherever. Then, it most people, it probably sounds strange that you would want to put it in your forehead. But to be really honest with you, what I think, and this is just my personal opinion, why I think they would put it in your forehead is because I think they'll probably come to a place in time where people be so desperate that they would cut up somebody's hand. Hey, you know I don't have to hack into a computer to transfer funds to somebody's name. You know I could just, you know, cut the chip out of some.
+And well, you know, they're doing in your hand or wherever. Then, it most people, it probably sounds strange that you would want to put it in your forehead. But to be really honest with you, what I think, and this is just my personal opinion, why I think they would put it in your forehead is because I think they'll probably come to a place in time where people be so desperate that they would cut up somebody's hand. Hey, you know I don't have to hack into a computer to transfer funds to somebody's name. You know I could just, you know, cut the chip out of somebody's hand.
 
 [00:26:23] Art Bell:  
 Well, they can still abduct you and take you to the ATM just the way they do now, right? They make you go to the ATM and draw funds. They abduct people and do that kind of thing. So they would just take you and your hand, or perhaps as he suggested more ominously, just your hand. This is a. This is you can tell this is going to be a problem. It's going to be a problem for a lot of people out there. Wildcard line, you're on the air. Hello.
@@ -146,7 +146,7 @@ And I was sitting at my computer and filtering out email, deleting stuff, set fi
 Yes.
 
 [00:29:34] Caller 3 (Steve):  
-And I opened up this email and it said, "Hello, if you are a time traveler, I am going to need the following: one, a modified mind-warping warp-dimensional generator number fifty-two space four three five nine A series wristwatch with memory adapter to a reliable carbon-based or silicate-based time transducing capacitor.
+And I opened up this email and it said, "Hello, if you are a time traveler, I am going to need the following: one, a modified mind-warping warp-dimensional generator number 52 space 4359A series wristwatch with memory adapter; two, a reliable carbon-based or silicon-based time-transducing capacitor."
 
 [00:30:01] Art Bell:  
 I see.
@@ -161,10 +161,10 @@ Well, who was in the address line? Millions of people.
 Yeah, as to it was anybody that had simple, it like had simple city, simple name, simple this, simple that.
 
 [00:30:23] Art Bell:  
-I see, I see. It's like they were searching for someone
+I see, I see. It's like they were searching for someone.
 
 [00:30:25] Caller 3 (Steve):  
-Because it started out that if you're a time traveler, I'm looking for a reliable.
+Because it started out, it said, "If you're a time traveler, I'm looking for a reliable -"
 
 [00:30:29] Art Bell:  
 I understand. I just wondered how it was addressed. Apparently, to some mass. In other words, like he had part of somebody's email address and was going to just blitz everybody.
@@ -218,10 +218,16 @@ Absolutely, I definitely have opinions about this.
 Okay. We've got a hum on these lines, but we'll proceed. Okay. Okay. So what do you think about this chip? I mean, you heard a pretty accurate, straightforward description of it here.
 
 [00:32:56] Caller 4:  
-Did, and I think a lot of the people that are coming out talking about the chip, saying that it's the mark of the beast and stuff like that, are just delusional. You can't stop the advancement of society. I don't think the chip is necessarily a good thing, but at the same token, I mean, let's not get all biblical on it. I think that's a little ridiculous.
+I did, and I think a lot of the people that are coming out talking about the chip, saying that it's the mark of the beast and stuff like that, are just delusional. You can't stop the advancement of society. I don't think the chip is necessarily a good thing, but at the same token, I mean, let's not get all biblical on it. I think that's a little ridiculous.
 
 [00:33:16] Art Bell:  
-Is it though? I mean, I think it is. I mean, that that really, you know, that really is what the Bible says.
+Is it, though?
+
+[00:33:17] Caller 4:  
+I mean, I think it is.
+
+[00:33:18] Art Bell:  
+I mean, that really, you know, that really is what the Bible says.
 
 [00:33:22] Caller 4:  
 Yep, but I mean, the Bible says a lot of things that aren't true and very contradictory at the same time.
@@ -308,7 +314,7 @@ I think you do.
 Well, how? I mean, you're eventually going to expire, right? We're all mortal.
 
 [00:36:02] Caller 5 (Ross):  
-Well, I think sometimes people's emotions tie them in to somehow to other people, and they stay stuck. And also, you know, the Buddhists they figured something out. If I think as a group of people, they've really looked into the phenomena, and
+Well, I think sometimes people's emotions tie them in to somehow to other people, and they stay stuck. And also, you know, the Buddhists they figured something out. If I think as a group of people, they've really looked into the phenomena, and -
 
 [00:36:24] Art Bell:  
 You think they've managed so that when they die, that Buddhists never become ghosts.
@@ -320,25 +326,25 @@ Well, have you heard of the Tibetan Book of the Dead?
 Yeah.
 
 [00:36:30] Caller 5 (Ross):  
-Well, the Buddhists refer to the phenomena as the hungry ghost phenomena, and they think that.
+Well, the Buddhists refer to the phenomena as the hungry ghost phenomena, and they think that -
 
 [00:36:39] Art Bell:  
-All right, I'm actually I'm willing to consider this. You know, who else knew a lot about the dead would be the Egyptians. Egyptians. They know a lot more than we've figured out yet.
+All right, I'm actually - I'm willing to consider this. You know, who else knew a lot about the dead would be the Egyptians. Egyptians. They know a lot more than we've figured out yet.
 
 [00:36:49] Caller 5 (Ross):  
 Right.
 
 [00:36:50] Art Bell:  
-So you could have a pretty good point. You might have some way, if you knew what you were, knew what you were doing, to avoid becoming a ghost. That's pretty interesting.
+So you could have a pretty good point. You might have some way, if you knew what you were doing, to avoid becoming a ghost. That's pretty interesting.
 
 [00:37:00] Caller 5 (Ross):  
-Yeah, I think it also has something to do with your interpretation of your dreams. So, like, you know, there's a fine line between when you fall asleep and when you, when you're awake. And the Tibetan Book of the Dead refers to these as like, is to when you breathe your final breath, you go into a bardo state, and they describe each state, and so they kind of give you like an idea what to look for.
+Yeah, I think it also has something to do with your interpretation of your dreams. So, like, you know, there's a fine line between when you fall asleep and when you're awake. And the Tibetan Book of the Dead refers to these as like, is to when you breathe your final breath, you go into a bardo state, and they describe each state, and so they kind of give you like an idea what to look for.
 
 [00:37:24] Art Bell:  
 Okay, but what about the children, sir? There are so many children, and surely you could not expect a child of two or three or four or five years old, for example, to be sufficiently advanced spiritually to avoid ghostdom. And as a matter of fact, when I have these EVP people on, which I will at the end of the week, you will hear more times than not the voice of a child.
 
 [00:37:50] Caller 5 (Ross):  
-Well, they're probably karmically somehow they got they get stuck. But I think also we can help these people out because a lot of times I don't think people know that they're ghosts.
+Well, they're probably karmically, somehow they got - they get stuck. But I think also we can help these people out because a lot of times I don't think people know that they're ghosts.
 
 [00:37:58] Art Bell:  
 By what means?
@@ -356,7 +362,7 @@ But you want to light your family's.
 But sir, then maybe they just have well-fed ghosts, and ours are hungry.
 
 [00:38:45] Caller 5 (Ross):  
-Well, there's a bunch of hungry ghost ghosts cruising around, but
+Well, there's a bunch of hungry ghosts cruising around, but -
 
 [00:38:47] Art Bell:  
 I don't. That doesn't mean they avoided ghostdom. They're just over there well-fed.
@@ -380,7 +386,7 @@ This is John in Scottsdale. How are you?
 Okay, I'm all right.
 
 [00:39:33] Caller 6 (John):  
-Ah, wonderful, wonderful. It's a privilege to talk to you. Just back to the chip.
+Ah, wonderful, wonderful. It's a privilege to talk to you. Just back to the chip -
 
 [00:39:38] Art Bell:  
 Yeah. Oh yes.
@@ -398,7 +404,7 @@ I'm trying to encourage people.
 Well, maybe, maybe.
 
 [00:40:16] Caller 6 (John):  
-Well, I think there's a significant amount of the population that is you know is ready, willing, and able to accept anything that you foist upon them. But
+Well, I think there's a significant amount of the population that is you know is ready, willing, and able to accept anything that you foist upon them. But -
 
 [00:40:26] Art Bell:  
 Would that be you?
@@ -416,7 +422,7 @@ At least.
 Of that number, what percentage do you think would, on first blush, almost go for it?
 
 [00:40:42] Caller 6 (John):  
-Twenty percent, maybe.
+20%, maybe.
 
 [00:40:44] Art Bell:  
 One, that's one in five.
@@ -605,7 +611,7 @@ So these particles should decay. I mean, in the world of physics, they should de
 Well, okay. What Einstein told us. Let's take it back to something that's a little more personal. You in a spaceship, okay? Einstein told us that if you travel out in a spaceship and you're going very close to the speed of light, and if I'm watching you, your clocks appear to be slow compared to mine. So when my clock ticks, you know, goes for an hour, your clock may only tick for a second. Okay, that's what it looked like. It looked to me like, oh, your clock is running very slowly. My clock has clicked 3,600 seconds, and yours has only clicked one. There's something wrong with your clock. But what it really means is, in fact, that time is relative. That in your frame. For example, if you went to the center of the galaxy, which is about 40,000 light years away, and very close to the speed of light, if I were watching you, it'd take 40,000 years. Okay, it'd be pretty boring, but it'd take 40,000 years for you to get there. But in your frame, if you're traveling very fast, that whole trip could just take two weeks. And it really would. It's not science fiction. If you were traveling close enough to the speed of light, that trip for you would literally just take two weeks. And whereas obviously for someone on the ground or a civilization on the ground would take 40,000 years. And so and it's absolutely true that that's what would happen. And so for these muons-
 
 [00:59:55] Art Bell:  
-So no, let me get this straight. You could take a two-week trip, and you now you're back, and 40,000 years have elapsed.
+So no, let me get this straight. You could take a two-week trip, and you - now you're back, and 40,000 years have elapsed.
 
 [01:00:04] Lawrence M. Krauss:  
 Yes.
@@ -680,7 +686,7 @@ And so, if you want to move faster than 3% of the speed of light,
 Then you need to spit faster.
 
 [01:03:58] Lawrence M. Krauss:  
-Wait, exactly. You need to spit faster, and of course, the fastest you can spit is spitting things out at the speed of light, like shining a laser beam.
+Right, exactly. You need to spit faster, and of course, the fastest you can spit is spitting things out at the speed of light, like shining a laser beam.
 
 [01:04:05] Art Bell:  
 Sure.
@@ -728,7 +734,7 @@ Are exotic and in fact require lots of power. But they're not. But they still do
 Wait. Gravitationally repulsive. All right, fine. Why does that allow time travel in reverse?
 
 [01:10:00] Lawrence M. Krauss:  
-Well, let's see. Well, in order to explain that, I'd have to give you an example of a time machine, which I'm happy to do if you want to if you want to work with me here.
+Well, let's see. Well, in order to explain that, I'd have to give you an example of a time machine, which I'm happy to do if you want to work with me here.
 
 [01:10:07] Art Bell:  
 I'm working with. Okay.
@@ -758,7 +764,7 @@ And you push down in the opposite hemisphere, you push really hard. Those two po
 I've come to observe, Professor, that people of your sort work with ants a lot in analogies. They really a lot.
 
 [01:11:02] Lawrence M. Krauss:  
-Oldies but goodies. What can I say? In any case, that two-dimensional wormhole is sort of an analogy to what might exist in principle in the real universe. If you put a lot of energy and matter in one place, you curve space tremendously. And if you might imagine somewhere ostensibly very far away, a similar thing happens, and somehow this shortcut connects these two places, like Jodie Foster's wormhole in Contact. Now, it sounds nice. Now, the question is, could you actually build a wormhole? Well, the answer is, we know you cannot if normal matter and energy are all there is. In fact, calculations have been done to show that the problem is if you put a lot of matter and energy in one place, it's gravitationally attractive and it will collapse to form a black hole. We know that as gravitation will collapse. Okay, and we can prove that at either end of the wormhole, the mouth of the wormhole will collapse into a black hole out of which nothing can escape in a time shorter than it takes to go through the wormhole. So there are no traversable wormholes in nature, unless you have gravitationally repulsive material. Well, if you have that, you could fill the wormhole up with that kind of energy, and it would hold the mouth of the wormhole open. So you could create stable wormholes if you had gravitationally repulsive material. Now, what does all this have to do with time travel? Well, it turns out if you had a wormhole, you could have a time machine. If you had a traversable wormhole, and here's the way. It's going to sound like a used car salesman, so just bear with me here. If you're at one end of the wormhole, and you're just sitting there, okay, and you have a friend at the other end of the wormhole on the other side of the galaxy somewhere, okay, and you could you look at a telescope, and you see her there at the other end of the wormhole. Okay,
+Oldies but goodies. What can I say? In any case, that two-dimensional wormhole is sort of an analogy to what might exist in principle in the real universe. If you put a lot of energy and matter in one place, you curve space tremendously. And if you might imagine somewhere ostensibly very far away, a similar thing happens, and somehow this shortcut connects these two places, like Jodie Foster's wormhole in Contact. Now, it sounds nice. Now, the question is, could you actually build a wormhole? Well, the answer is, we know you cannot if normal matter and energy are all there is. In fact, calculations have been done to show that the problem is if you put a lot of matter and energy in one place, it's gravitationally attractive and it will collapse to form a black hole. We know that as gravitation will collapse. Okay, and we can prove that at either end of the wormhole, the mouth of the wormhole will collapse into a black hole out of which nothing can escape in a time shorter than it takes to go through the wormhole. So there are no traversable wormholes in nature, unless you have gravitationally repulsive material. Well, if you have that, you could fill the wormhole up with that kind of energy, and it would hold the mouth of the wormhole open. So you could create stable wormholes if you had gravitationally repulsive material. Now, what does all this have to do with time travel? Well, it turns out if you had a wormhole, you could have a time machine. If you had a traversable wormhole, and here's the way. It's going to sound like a used car salesman, so just bear with me here. If you're at one end of the wormhole, and you're just sitting there, okay, and you have a friend at the other end of the wormhole on the other side of the galaxy somewhere, okay, and you could - you look at a telescope, and you see her there at the other end of the wormhole. Okay,
 
 [01:12:47] Art Bell:  
 Right.
@@ -785,7 +791,7 @@ Ah.
 And all you have to do is walk through the wormhole, and you come out the other end, and you're five years earlier. And so the idea is, if you had stable wormholes, you could, in principle, have a time machine. But as you can see, the problem is we know you cannot have stable wormholes with normal matter and energy. We know it; it's been proved mathematically. There's no doubt. So if you want to do it, you have to come up with some weird, very weird kind of energy, which is not like anything we create on Earth. We don't know.
 
 [01:13:50] Art Bell:  
-Yes, I want to ask you a question. Is the creation? I've heard rumors, Professor, that there are people like yourself working on the actual creation of a black hole, or a
+Yes, I want to ask you a question. Is the creation? I've heard rumors, Professor, that there are people like yourself working on the actual creation of a black hole, or a -
 
 [01:14:06] Lawrence M. Krauss:  
 Baby universe, or wormhole.
@@ -827,7 +833,7 @@ Yes,
 Then we can use the known laws of physics as we explore them in elementary particle physics accelerators and at nuclear reactors, etc., to try and predict what we would see. And the amazing thing is, we can say, well, when the universe was one second old, it had a temperature of about ten billion degrees, if this idea is correct.
 
 [01:17:58] Art Bell:  
-Right, and
+Right, and -
 
 [01:17:59] Lawrence M. Krauss:  
 That happens to be the temperature where nuclear reactions will take place. We can actually calculate if you start out with all these this hot, dense configuration with quarks and protons and electrons and all flying around, and then it cooled down to 10 billion degrees. How much, as nuclear reactions happen, how much of the light elements would be produced, starting out with hydrogen and then helium and then lithium, et cetera?
@@ -863,7 +869,7 @@ Or do you? In other words, is there a point where you say, "Sorry, this doesn't 
 Absolutely. I mean, that's what makes science interesting. We don't understand everything, and so we know, we fully know that the laws of physics, as we now understand them, cannot be applied before a certain time.
 
 [01:20:42] Art Bell:  
-They began at that instant. The present laws of physics began at that instant, but
+They began at that instant. The present laws of physics began at that instant, but -
 
 [01:20:48] Lawrence M. Krauss:  
 Well, they began at that instant, but we don't know. In fact, we don't even know if they began at that instant. We know that they break down. They begin to make predictions that are nonsensical before a certain time, and we know that we'll need some new theory that will allow us to extrapolate back earlier. So we have many ideas of what that theory might be and what the predictions might be, but we really don't know.
@@ -908,7 +914,7 @@ Exactly. Motion. Motion is the way we measure it. Exactly. But motion requires m
 Yes.
 
 [01:22:24] Lawrence M. Krauss:  
-But it could be at very very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with notions of a baseball and when a batter hits it, don't apply anymore. When you're talking about electrons and atoms, we've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
+But it could be at very, very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself, breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with notions of a baseball and when a batter hits it, don't apply anymore. When you're talking about electrons and atoms, we've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
 
 [01:23:32] Art Bell:  
 Well, professor, do you contemplate the probability of a giant nothingness prior to that instant, a giant waiting theater for the paints to be applied?
@@ -926,7 +932,7 @@ Uh huh.
 Well, in a multiverse, we go back and we kill grandma, and in one timeline, in one universe, you pop out of existence as Grandma dies. Now, in the other instantly created universe, it's a different story altogether.
 
 [01:24:57] Lawrence M. Krauss:  
-You're right. I mean, that's that has been proposed as one of the ways around this paradox.
+You're right. I mean, that's - that has been proposed as one of the ways around this paradox.
 
 [01:25:01] Art Bell:  
 Is it? Do you think?
@@ -980,7 +986,7 @@ Yeah.
 How would that work with respect to the linear time that's going on in the world and the events that are going on in the world?
 
 [01:31:53] Lawrence M. Krauss:  
-Well, it just the time would be circular instead of linear.
+Well, it just - the time would be circular instead of linear.
 
 [01:31:56] Art Bell:  
 Circular. It would become circular only for you, or it would become circular for all.
@@ -998,7 +1004,7 @@ At least, yeah. Well, at least the world of that person's experience.
 Oh my!
 
 [01:32:19] Lawrence M. Krauss:  
-It would mean that nature itself, because remember, space and time are both dynamical in general relativity, and so you go through a circle in space, and in principle, you might imagine you go through a circle in time. But if space time is circular, then it's a property of space time, and so you know it allows time travel, but it doesn't. But it's very specific about how it allows it. So
+It would mean that nature itself, because remember, space and time are both dynamical in general relativity, and so you go through a circle in space, and in principle, you might imagine you go through a circle in time. But if space time is circular, then it's a property of space time, and so you know it allows time travel, but it doesn't. But it's very specific about how it allows it. So -
 
 [01:32:40] Art Bell:  
 Well, they do say history repeats itself, right? So maybe somebody already blew it for us.
@@ -1007,7 +1013,7 @@ Well, they do say history repeats itself, right? So maybe somebody already blew 
 Exactly, maybe.
 
 [01:32:48] Art Bell:  
-But that that really that's a kind of a pathetic ending for the world, isn't it?
+But that really - that's a kind of a pathetic ending for the world, isn't it?
 
 [01:32:54] Lawrence M. Krauss:  
 Well, it's not it's certainly not what you'd like with time travel.
@@ -1142,7 +1148,7 @@ With a radio signal, as you know from the fact that you can broadcast so effecti
 Right.
 
 [01:45:08] Lawrence M. Krauss:  
-You know, which is less than the chance of one in a hundred million of detecting life on Earth when you know what to look. And we don't even know where to look or what to listen for. So it's a huge long shot to even communicate, much less travel.
+You know, which is less than the chance of one in a hundred million of detecting life on Earth when you know what to look at. And we don't even know where to look or what to listen for. So it's a huge long shot to even communicate, much less travel to the Earth.
 
 [01:45:23] Art Bell:  
 Well, as you know, the SETI group was looking very near mostly the hydrogen frequency. Now SETI has begun to move toward optical SETI.
@@ -1163,7 +1169,7 @@ And so, it's a big marker.
 It's a big marker, and so it's a very sensible idea. But it may be wrong. It may be that other civilizations want to have a searchlight or like a lighthouse or something. But what you have to realize is that all of this is worth looking for, but the odds are very small. And as small as the odds are of communicating, they're almost infinitely smaller of actually traversing in a realistic time.
 
 [01:46:32] Art Bell:  
-When you look at when you look at our present civilization and the direction we're moving right now, for how much longer do you think we will be emitting immense amounts of electromagnetic radiation? In other words, radio, television. A hundred years from now, two hundred years from now, will we still be? Are we going to be in the old mode of broadcasting in the air? Are we going to have radars running? Or in another hundred or two hundred years, will we move have moved totally past all that?
+When you look at our present civilization and the direction we're moving right now, for how much longer do you think we will be emitting immense amounts of electromagnetic radiation? In other words, radio, television. A hundred years from now, two hundred years from now, will we still be? Are we going to be in the old mode of broadcasting in the air? Are we going to have radars running? Or in another hundred or two hundred years, will we move - have moved totally past all that?
 
 [01:47:04] Lawrence M. Krauss:  
 Well, of course, the great thing about the future is one doesn't know what's going to happen. But I think that actually I think it's reasonable to assume that we will continue to broadcast and use electromagnetic radiation to communicate. It's the most efficient way to do that. But what we'll find probably is we have the power outputs we need to generate are smaller because we'll find more. You know, we'll be able to develop more efficient receivers. But I mean, radiation. We can detect electromagnetic radiation very efficiently. We if with the Arecibo radio telescope, if we wanted, if there was a light bulb on Jupiter emitting radiation with the 100-watt light bulb, we could easily detect it with the Arecibo radio telescope. It's not. I mean, electromagnetic radiation is incredibly easy to detect. And so.
@@ -1178,10 +1184,10 @@ Maybe, and if that were the case, then of course it makes the situation even har
 Well, unless we learn to look at some other frequency or something. Now, hold on, Professor. We're at the bottom of the hour. I'm Art Bell. This is Coast-
 
 [01:50:31] Art Bell:  
-Still stuck on the concept of Lucy with scales. The I Love Lucy show. Now, if a dinosaur did live, perhaps it would have been. You get it right. Professor Lawrence M. Krauss is my guest. He's a theoretical physicist and he is a professor of astronomy as well. An absolutely fascinating interview, which will continue right after the sax. You gotta reverence for that sax. We'll be right back.
+Still stuck on the concept of Lucy with scales. The I Love Lucy show. Now, if a dinosaur did live, perhaps it would have been. You get it right. Professor Lawrence M. Krauss is my guest. He's a theoretical physicist and he is a professor of astronomy as well. An absolutely fascinating interview, which will continue right after the sax. You gotta have reverence for that sax. We'll be right back.
 
 [01:52:11] Art Bell:  
-Professor Krauss, welcome back. Since you're an astronomer and theoretical physicist as well, it seems to me appropriate to ask you about this. Lately, the new theory is that not only is the Big Bang did the Big Bang occur, but everything is now beginning to actually accelerate away from everything else, so that in the end, it's going to be kind of a thing where I actually read a story where the light from distant stars will begin to blink out. The night sky will begin to say that which is really close to us. The night sky will begin to be devoid of stars. Everything will move away from everything else until we finally freeze to death in the darkness.
+Professor Krauss, welcome back. Since you're an astronomer and theoretical physicist as well, it seems to me appropriate to ask you about this. Lately, the new theory is that not only is the Big Bang - did the Big Bang occur, but everything is now beginning to actually accelerate away from everything else, so that in the end, it's going to be kind of a thing where I actually read a story where the light from distant stars will begin to blink out. The night sky will begin to - save that which is really close to us - the night sky will begin to be devoid of stars. Everything will move away from everything else until we finally freeze to death in the darkness.
 
 [01:53:01] Lawrence M. Krauss:  
 Yeah, I think I wrote that.
@@ -1268,7 +1274,7 @@ Yeah, I'm totally against it. Okay, I like Pluto. In fact,
 Yeah, I do too.
 
 [01:59:58] Lawrence M. Krauss:  
-And there are lots of other objects out there, further than Pluto in our solar system, and what you call planets, and what you we don't if they're smaller than Pluto are they planet? So there could and as our telescopes become more sensitive, we can find dimmer and dimmer objects. But a star has a lot of mass, and has a lot and whether it's faint or not, it produces a significant gravitational effect and I and therefore nearby in our solar system there's no there are no other stars because the gravitational effect would be just huge. Now we are detecting farther away. We're suddenly we are beginning to be able to detect objects that are very dim, that may be failed stars, but they're not. They're not going to affect the. They're not affecting the dynamics of our solar system.
+And there are lots of other objects out there, further than Pluto in our solar system, and what you call planets, and what you we don't if they're smaller than Pluto are they planet? So there could and as our telescopes become more sensitive, we can find dimmer and dimmer objects. But a star has a lot of mass, and has a lot and whether it's faint or not, it produces a significant gravitational effect and I and therefore nearby in our solar system there's no there are no other stars because the gravitational effect would be just huge. Now we are detecting farther away. We're suddenly we are beginning to be able to detect objects that are very dim, that may be failed stars, but they're not. They're not going to affect the - they're not affecting the dynamics of our solar system.
 
 [02:00:50] Art Bell:  
 Well, let me ask you this: Is there such a thing as a rogue planet or a rogue star? In other words, something that is traveling independent of other immediate objects that it's been affected by?
@@ -1277,7 +1283,7 @@ Well, let me ask you this: Is there such a thing as a rogue planet or a rogue st
 Well, in a sense, yes. We all are. I mean, in our galaxy, this is another thing that's kind of interesting for people to realize: is that we're moving relative to background stars because you know we're all moving you know around the galaxy, but we're moving independent of each other. So, in fact, stars that are nearby us now will, in 100 million years, be on the other side of the galaxy. So we are we're moving apart from other solar systems, and there are stars that are moving close to us, and there are stars that are moving far away.
 
 [02:01:37] Art Bell:  
-Even a fairly close call has a fairly profound
+Even a fairly close call has a fairly profound -
 
 [02:01:44] Lawrence M. Krauss:  
 Oh, absolutely.
@@ -1295,7 +1301,7 @@ Unstable. Yeah, very, very profound effect. So would we see this coming, or coul
 Well, with stars, it's not a worry. I mean, at least in a cosmic time, we don't have to worry. But smaller objects, we certainly have to worry about. There are a thousand objects, small. I'm talking about asteroid-sized objects, 10 kilometers and larger, that are known to exist that are on potential Earth-crossing orbits, and with absolute certainty we can say that we're going to be hit at some point in the future because on average, an asteroid that's 10 kilometers or larger hits the Earth about once every hundred million years, and the last big one we know of was about 65 million years ago. So depending upon whether you're a betting man or not.
 
 [02:03:21] Art Bell:  
-Well, but suppose there was something as large as a planet, and you know we haven't seen it all yet. So
+Well, but suppose there was something as large as a planet, and you know we haven't seen it all yet. So -
 
 [02:03:28] Lawrence M. Krauss:  
 Yes, but we can, in fact, but within, but we know for certain that in the region, within the distance of Neptune to us, okay, there are no other planets, okay.
@@ -1364,10 +1370,10 @@ Well, the nice thing about is it doesn't. Well, it takes patience, but it doesn'
 Yeah, I know, but by the time you're the size for Frank's telescope, you don't have ten years.
 
 [02:08:14] Lawrence M. Krauss:  
-Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of one in a million of getting hit. And so you know
+Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of one in a million of getting hit. And so, you know -
 
 [02:09:12] Art Bell:  
-That's pretty well. Those are good odds for us, but cosmically they're pretty bad odds.
+That's pretty - well, those are good odds for us, but cosmically they're pretty bad odds.
 
 [02:09:16] Lawrence M. Krauss:  
 And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere two billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of a thousand degrees.
@@ -1388,7 +1394,7 @@ Good morning, everybody. Professor Lawrence M. Krauss is my guest. Very distingu
 Once again, here's Professor Lawrence M. Krauss. There are what are the most likely scenarios, Professor, for man doing himself in? Aside, and I mean by that, I guess man doing himself in, or the extinction? No, no, I don't mean that. I mean the extinction of man, whether by his own hand or by another hand, you know, a hammer from space, whatever. We've already talked about it. You know, what are the most likely scenarios?
 
 [02:15:10] Lawrence M. Krauss:  
-Well, I think in order to completely get rid of. I mean, life is very robust, and that's one thing people should realize is that in the history of the Earth, there have been many mass extinctions, but none of them, as far as we know, have ever extinguished all life on Earth. It's amazing when you look at the there have been times where there have been dramatic overhauls, but even there, some life forms have survived. So it's very robust. And now, now we're of course there are a lot of life forms that are more robust than us, like cockroaches.
+Well, I think it's hard to imagine in order to completely get rid of - I mean, life is very robust, and that's one thing people should realize is that in the history of the Earth, there have been many mass extinctions, but none of them, as far as we know, have ever extinguished all life on Earth. It's amazing when you look at the there have been times where there have been dramatic overhauls, but even there, some life forms have survived. So it's very robust. And now, now we're of course there are a lot of life forms that are more robust than us, like cockroaches.
 
 [02:15:46] Art Bell:  
 Yeah, I've been asking about us, though.
@@ -1415,7 +1421,7 @@ Yes.
 But of course, that's not true at all. We're just a branch, and what's next? Well, we'll affect it ourselves, and we. Yeah. I actually expect if I when I think of the science fiction future that we will combine self-aware computers with biology to make new life forms.
 
 [02:19:41] Art Bell:  
-Didn't we just I think was IBM that succeeded in teleporting a bit of light from here to there. So then did they really do that?
+Didn't we just succeed? I think it was IBM that succeeded in teleporting a bit of light from here to there. So then did they really do that?
 
 [02:19:56] Lawrence M. Krauss:  
 Well, yes.
@@ -1514,7 +1520,7 @@ Okay. First of all, the idea of life transporting around not so much intergalact
 If you accelerate continuously at 1g, it would take, you know, of order a year or two to reach light speed. That's a true statement.
 
 [02:26:41] Caller 7 (Jeff):  
-Right. And
+Right. And -
 
 [02:26:42] Lawrence M. Krauss:  
 But of course you have to have fuel that would continue to do it. That's the problem.
@@ -1586,7 +1592,7 @@ So you know they almost invented the term.
 What about the replicator?
 
 [02:31:29] Lawrence M. Krauss:  
-Well, you know the replicator is a version of the transporter that just works on omelets and that sort of thing. And it takes. See, the idea is, if I'm going to if I'm going to transport you, at some point, I have to have your entire pattern stored in a computer, right? So I can recreate you at the other end.
+Well, you know the replicator is a version of the transporter that just works on omelets and that sort of thing. And it takes. See, the idea is, if I'm going to transport you, at some point, I have to have your entire pattern stored in a computer, right? So I can recreate you at the other end.
 
 [02:31:47] Art Bell:  
 That's right. Hopefully, accurately.
@@ -1604,16 +1610,16 @@ My guest is Professor Lawrence M. Krauss, and as I a few moments ago told you, h
 Professor, you're back on the air once again.
 
 [02:35:57] Lawrence M. Krauss:  
-Nice to be there again. And it is nice to be back on,
+Nice to be there again.
 
 [02:36:00] Art Bell:  
-And I would like to if I you know I'm I ran a very interesting story in the first hour. There's a company. This may just be totally out of your field, but maybe you'd comment on it. It's called Applied Digital Solutions, and they have they've come along with the first implantable chip in human beings that will be used for they say security going in and out of buildings and all sorts of applications in the private sector, even nuclear power plant security there and that kind of thing. You have a chip, and in fact they say you could even buy and sell things with it.
+And it is nice to be back on. And I would like to, if I - you know, I'm - I ran a very interesting story in the first hour. There's a company. This may just be totally out of your field, but maybe you'd comment on it. It's called Applied Digital Solutions, and they have they've come along with the first implantable chip in human beings that will be used for they say security going in and out of buildings and all sorts of applications in the private sector, even nuclear power plant security there and that kind of thing. You have a chip, and in fact they say you could even buy and sell things with it.
 
 [02:36:41] Lawrence M. Krauss:  
 Yeah, I can well sort of I can imagine. I mean, we already sort of use chips for dogs, right? I mean, in a lot of places, you can. It's a kind of identification for animals.
 
 [02:36:50] Art Bell:  
-Yeah, but now they're offering $50 discount to the first 100,000 people, who go for the chip here.
+Yeah, but now they're offering a $50 discount to the first 100,000 people who go for the chip here.
 
 [02:36:57] Lawrence M. Krauss:  
 And what's in it for the people? I shouldn't. I'm an eternal skeptic. I want what's in it for the people.
@@ -1622,7 +1628,7 @@ And what's in it for the people? I shouldn't. I'm an eternal skeptic. I want wha
 Well, I don't know ease of. I don't know payment. I mean, you don't have to carry credit cards or something, and then you pay a monthly $10 database maintenance charge. God knows what happens if you get behind. I used to stop paying monthly to erase you. Come back and get the chip. You know, society is moving in an interesting direction, isn't it?
 
 [02:37:25] Lawrence M. Krauss:  
-Well, I mean, yeah, I think it. Well, I hope in on good days. I think it Yeah, I mean, I think the future, you know, is there's going to be the next century is going to be full of incredible things, and it's also scary too.
+Well, I mean, yeah, I think it. Well, I hope in on good days. I think it - yeah, I mean, I think the future, you know, is there's going to be the next century is going to be full of incredible things, and it's also scary too.
 
 [02:37:40] Art Bell:  
 So I interview a very interesting man like yourself, named Dr. Michio Kaku. I'm sure you know him.
@@ -1679,10 +1685,10 @@ Uh huh.
 What about when the ship? One thing. What about when the ship returns?
 
 [02:39:27] Lawrence M. Krauss:  
-Yeah, that's a very good question. Well, it's a very good question. In fact, what I'm going to tell you is even more strange. Okay. So be prepared. So when the ship's moving away, you look at it, and indeed it looks like that clock is slowing down compared to you. But you know, if you're sitting on the ship and you're looking back at the Earth, guess what you see? It looks like the clock on the Earth is traveling slow compared to your clock. It's completely reciprocal. So you might say, well, if that's the case, how can anyone age faster or slower than anyone else? It turns out that when the so when the ship is traveling in one direction, it's completely reciprocal. When it's traveling back, it's again completely reciprocal. But it turns out all of the aging happens when it turns around. So, you know, it is absolutely true that if you traveled out at near the speed of light for 100 years and then came back for 100 years, the person on the ground would have aged 200 years.
+Yeah, that's a very good question. Well, it's a very good question. In fact, what I'm going to tell you is even more strange. Okay. So be prepared. So when the ship's moving away, you look at it, and indeed it looks like that clock is slowing down compared to you. But you know, if you're sitting on the ship and you're looking back at the Earth, guess what you see? It looks like the clock on the Earth is traveling slow compared to your clock. It's completely reciprocal. So you might say, well, if that's the case, how can anyone age faster or slower than anyone else? It turns out that when the so when the ship is traveling in one direction, it's completely reciprocal. When it's traveling back, it's again completely reciprocal. But it turns out all of the aging happens when it turns around. So, you know, it is absolutely true that if you traveled out at near the speed of light for 100 years and then came back for 100 years, the person on the ground would have aged 200 years, and you wouldn't have aged hardly at all.
 
 [02:40:25] Art Bell:  
-But
+But -
 
 [02:40:25] Lawrence M. Krauss:  
 All the aging.
@@ -1748,10 +1754,10 @@ Yeah, too much. It cost about $50,000. I did. I actually got off the grid, profe
 Yeah, it's not practical now, but of course, if there was a market for everyone to do it, you can bet the costs would be a lot less,
 
 [02:45:39] Art Bell:  
-Right? Well, I guess the market doesn't get generated until the price goes way know, well, you know,
+Right? Well, I guess the market doesn't get generated until the price goes way up.
 
 [02:45:45] Lawrence M. Krauss:  
-I think it's a cycle. I think if there was, first of all, obviously more R&D being put in, the cost would be less. But I also think if there was the potential to sell to a huge market, you'd see the cost go down.
+Well, you know, I think it's a cycle. I think if there was, first of all, obviously more R&D being put in, the cost would be less. But I also think if there was the potential to sell to a huge market, you'd see the cost go down.
 
 [02:46:01] Art Bell:  
 Oh yes.
@@ -1862,7 +1868,7 @@ That's amazing. That's amazing, but and so I would bet that that's the case. Tha
 So if you had been the scientist sitting in the seat that Jodie Foster sat in, getting the question that was going to get you the ride, you'd be staying home.
 
 [02:52:11] Lawrence M. Krauss:  
-Well, yeah, I guess I would. Yeah, I guess I'd be. Yeah, I Carl Sagan and I kind of shared that. I think. Yeah, and I think it's just well, what amazes me about the world is that we can understand so much of it, and it's miraculously interesting with simple laws of physics. And I have not yet seen any evidence to go beyond the laws of physics into anything supernatural to understand anything I've ever studied in my life. That doesn't mean it doesn't exist. Okay, it just doesn't mean that I haven't seen any evidence for anything. And so, therefore, unless there's some evidence, I'm the eternal skeptic. I think.
+Well, yeah, I guess I would. Yeah, I guess I'd be. Yeah, I Carl Sagan and I kind of shared that. I think. Yeah, and I think it's just - well, what amazes me about the world is that we can understand so much of it, and it's miraculously interesting with simple laws of physics. And I have not yet seen any evidence to go beyond the laws of physics into anything supernatural to understand anything I've ever studied in my life. That doesn't mean it doesn't exist. Okay, it just doesn't mean that I haven't seen any evidence for anything. And so, therefore, unless there's some evidence, I'm the eternal skeptic. I think.
 
 [02:53:03] Art Bell:  
 Well, there are some very legitimate scientists that have suggested that the evidence of UFOs, while shaky in its bulk, at some point, at some small percentage, justifies a very scientific inquiry, perhaps even demands one.
@@ -1892,7 +1898,7 @@ And it's been a pleasure for me.
 Go-
 
 [02:53:59] Lawrence M. Krauss:  
-Even here in the dark,
+Even here in the dark.
 
 [02:54:00] Art Bell:  
 Professor. Go to the light. Go to the light. Good night.
