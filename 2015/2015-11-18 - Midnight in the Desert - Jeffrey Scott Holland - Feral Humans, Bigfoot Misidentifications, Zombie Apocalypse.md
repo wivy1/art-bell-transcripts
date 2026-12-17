@@ -281,7 +281,7 @@ What was this? Excuse me. What was this person or creature doing when you saw it
 Shuffling around, hunched over, you know, meandering through the woods in a circuitous ant like, you know, not walking as a person would from point A to point B with intent, just sort of, you know, puttering around aimlessly,
 
 [00:30:01] Art Bell:  
-Aimlessly. Yeah. In so this was Kentucky, right?
+Aimlessly. Yeah. And so this was Kentucky, right?
 
 [00:30:04] Jeffrey Scott Holland:  
 Yes, Red River Gorge near Slade, Kentucky, in Powell County.
@@ -2358,10 +2358,10 @@ Let me hear that again. Come on, bark it up. Now they're gone. And just yesterda
 Hello,
 
 [02:22:57] Art Bell:  
-People are supposed to be on the alert when they call a radio program, and then they hear the that you know the audio coming to them on the phone. This should alert you to the fact that we might come to you shortly. So go ahead, sir.
+People are supposed to be on the alert when they call a radio program, and then they hear the audio coming to them on the phone. This should alert you to the fact that we might come to you shortly. So go ahead, sir.
 
 [02:23:11] Caller 25:  
-Yeah, okay. Hear me out.
+Yeah, can you hear me all right?
 
 [02:23:12] Art Bell:  
 I do indeed. Yes.
@@ -2379,10 +2379,10 @@ Well, I guess I'm a feral security guard because we don't get out of here for mo
 Or put another way, you bite back.
 
 [02:23:49] Caller 25:  
-Oh yeah, you betcha we do. You bet. I don't know if you remember me. You and me talked a lot. I used to work you a lot on ham radio. We done slow scan. I worked you forty.
+Oh yeah, you betcha we do. You bet. I don't know if you remember me. You and me talked a lot. I used to work you a lot on ham radio. We done slow scan. I worked you on 40.
 
 [02:24:01] Art Bell:  
-Now he's talking to ham radio folks.
+Now he's talking to ham radio, folks.
 
 [02:24:04] Caller 25:  
 Yeah, I think I was the second one to ever talk to you after you put your loop for 17 meters on your motorhome.
