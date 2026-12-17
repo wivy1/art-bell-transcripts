@@ -139,13 +139,13 @@ Yes. Okay, my story. I was an army brat. My father was in the Canadian Forces, a
 Yes.
 
 [00:08:57] Caller 2 (Dan):  
-And so my mother originally was from Glasgow, Scotland, and she had come over as a young girl. So she had been in Canada for thirty years or so, or twenty-five years, and her only contact at home was in the old days. Was you know, he didn't phone. It was the old form airmail letters, and they went back and forth over the years. But she had never seen her family or visited Scotland before. So one evening, this is back and we're in Alberta. We had gone to bed. We'd been bed for hours, and my mother went up to bed, and in the tradition of the '50s, my father locked up and secured all the windows, and he followed her to bed. And sometime in the small hours of the morning, my mother woke up and was really felt an urge to go downstairs and pour herself a glass of water from the kitchen sink. Something she can't ever remember having done before. So she simply used the light from the staircase to get down the stairs. And as she got to the bottom of the stairs, she just froze because sitting in her armchair in the living room was an old woman. And the old woman calmly gazed at her. My mother. It was probably a few seconds. My mother said she was felt she was rooted there for minutes. And then she was terrified. She ran up the stairs and she broke into the her and my father's bedroom crying. And he woke up and he said, "Okay, well, I'll go downstairs and find out what's going on." So he came down the stairs and checked all the doors, all the windows, and of course there was no one in the house.
+And so my mother originally was from Glasgow, Scotland, and she had come over as a young girl. So she had been in Canada for thirty years or so, or twenty-five years, and her only contact at home was in the old days. Was you know, he didn't phone. It was the old form airmail letters, and they went back and forth over the years. But she had never seen her family or visited Scotland before. So one evening, this is back and we're in Alberta. We had gone to bed. We'd been in bed for hours, and my mother went up to bed, and in the tradition of the '50s, my father locked up and secured all the windows, and he followed her to bed. And sometime in the small hours of the morning, my mother woke up and was really felt an urge to go downstairs and pour herself a glass of water from the kitchen sink. Something she can't ever remember having done before. So she simply used the light from the staircase to get down the stairs. And as she got to the bottom of the stairs, she just froze because sitting in her armchair in the living room was an old woman. And the old woman calmly gazed at her. My mother. It was probably a few seconds. My mother said she was felt she was rooted there for minutes. And then she was terrified. She ran up the stairs and she broke into the her and my father's bedroom crying. And he woke up and he said, "Okay, well, I'll go downstairs and find out what's going on." So he came down the stairs and checked all the doors, all the windows, and of course there was no one in the house.
 
 [00:10:42] Art Bell:  
 Nothing, huh?
 
 [00:10:43] Caller 2 (Dan):  
-No one. So the next morning, when they got up, my mother was still pretty upset. She hadn't got much sleep. My father said, "Well, I can stay home today and you know take care of the kids, whatever, and I'll go to work and just be with you know." And she said, "No, no, go ahead to work. I'll be okay. Have coffee with friends, and I'll get over it." So he went off to work, and he came back within an hour because when he arrived at work, there was a telegram on his desk, and he opened the telegram, and the telegram said that my grandmother, my mother's mother, had died the night before when lightning struck the tenement houses in Glasgow.
+No one. So the next morning, when they got up, my mother was still pretty upset. She hadn't got much sleep. My father said, "Well, I can stay home today and you know take care of the kids, whatever, and I'll go to work and just be with you, you know." And she said, "No, no, go ahead to work. I'll be okay. Have coffee with friends, and I'll get over it." So he went off to work, and he came back within an hour because when he arrived at work, there was a telegram on his desk, and he opened the telegram, and the telegram said that my grandmother, my mother's mother, had died the night before when lightning struck the tenement houses in Glasgow.
 
 [00:11:27] Art Bell:  
 Wow!
@@ -157,7 +157,7 @@ In the ensuing fire.
 And so there she was.
 
 [00:11:30] Caller 2 (Dan):  
-And she was well. My mother hadn't seen, visited her, but I mean, the old lady she saw would have put her in the long brown hair. Now, then, when she looked back, it would have been exactly as she would picture my.
+And she was well. My mother hadn't seen, visited her, but I mean, the old lady she saw would have put her in the long brown hair. Now, then, when she looked back, it would have been exactly as she would picture my mother.
 
 [00:11:43] Art Bell:  
 Do you think it's that the departed wants, I don't know, somehow to comfort the living, let them know there is still an existence? I'm still here. Something I don't know.
@@ -172,7 +172,7 @@ That's right.
 And you had at the end of the program, you summed up by saying that you know, when the before the souls depart, they can they want to visit the friends they perhaps want to.
 
 [00:12:15] Art Bell:  
-All right, buddy. I really appreciate the call. That's what would make sense to me. You would want to communicate, of course, to you the closest one to you to let in some way to let that person know that you're all right, that it's not all over, that things are going to be okay, and they too will be okay. Very few, by percentage, make it. But that's pretty interesting story, I would say, wouldn't you? I'm presuming they compared photographs, and that the identity was firmly made. But you can see why somebody would want to get back. Wildcard line, you're on the air. Good morning.
+All right, buddy. I really appreciate the call. That's what would make sense to me. You would want to communicate, of course, to you the closest one to you to let in some way to let that person know that you're all right, that it's not all over, that things are going to be okay, and they too will be okay. Very few, by percentage, make it. But that's a pretty, pretty interesting story, I would say, wouldn't you? I'm presuming they compared photographs, and that the identity was firmly made. But you can see why somebody would want to get back. Wildcard line, you're on the air. Good morning.
 
 [00:12:55] Caller 3 (Glenn):  
 Good morning. This is Glenn from North Bend, Oregon.
@@ -631,7 +631,7 @@ Okay. Well, you asked for some somebody to send you email on ghost stories. I've
 All right. Well, we only have time for the scariest of them all.
 
 [00:32:53] Caller 6 (Ivy):  
-All right. Well, we were living with my in-laws at the time I was married, and I was working the night shift, and it was my night off. Everybody else upstairs sleeping, and I was sitting in the semi-darkened living room, lit only by streetlight outside, meditating on nothing in particular. Suddenly, there was a presence in the room by the TV. Nearly everyone's had the experience of sitting in a crowded auditorium and felt someone staring at the back of their head. Sure. Sure. That one person. That's how I sense entities. Anyhow, I've had several such experiences, but this one was very strong. I also sense basic emotions such as anger, fear, confusion, and so on, and I was sensing great fear. I saw nothing but the inside of the room. I said something like, "It's okay, go outside, and someone will be there to meet you." In just an instant, whatever or whoever it was beside my chair, and gave me a hug that almost knocked the wind out of me.
+All right. Well, we were living with my in-laws at the time I was married, and I was working the night shift, and it was my night off. Everybody else upstairs sleeping, and I was sitting in the semi-darkened living room, lit only by streetlight outside, meditating on nothing in particular. Suddenly, there was a presence in the room by the TV. Nearly everyone's had the experience of sitting in a crowded auditorium and felt someone staring at the back of their head. Sure. Sure. That one person. That's how I sense entities. Anyhow, I've had several such experiences, but this one was very strong. I also sense basic emotions such as anger, fear, confusion, and so on, and I was sensing great fear. I saw nothing but the inside of the room. I said something like, "It's okay, go outside, and someone will be there to meet you." In just an instant, whatever or whoever it was, was beside my chair and gave me a hug that almost knocked the wind out of me.
 
 [00:33:51] Art Bell:  
 A hug.
@@ -808,7 +808,7 @@ Absolutely. Absolutely, because I would hear when my children were at school, I 
 Right.
 
 [00:44:20] Caller 8 (Peggy):  
-And I would find things like the flour would be in the refrigerator, the milk would be in the pantry. I would put things down and I'd turn around to get them and they weren't there and I'd go crazy looking for them. I think this was the kids kind of playing.
+And I would find things like the flour would be in the refrigerator, the milk would be in the pantry. I would put things down and I'd turn around to get them and they weren't there and I'd go crazy looking for them. I think this was the kids kind of playing with them.
 
 [00:44:37] Art Bell:  
 Yeah, I've got it. I you know these shows end up scaring me every damn time. This is really doing it for me already. I see this theme and here you are again with children and what a tragedy. Well, did it ever all end or is this something that's just going on and on?
@@ -904,7 +904,7 @@ Yeah, and so I had laid down finally that morning, you know, to get some sleep, 
 Really?
 
 [00:50:02] Caller 9 (Sharon):  
-And I'm saying, oh my God! Then I knew what had happened. My mother was a real dress nut. She used to make us dresses all the time we were young.
+And I'm saying, oh my God! Then I knew what had happened. My mother was a real dress nut. She used to make us dresses all the time when we were young.
 
 [00:50:10] Art Bell:  
 Yes.
@@ -1222,7 +1222,7 @@ That was it. Well, anyway, everybody that would come over, you know, cousins and
 All right.
 
 [01:09:08] Caller 13 (Kela):  
-So I would, I just jokingly to myself, you would say thanks, Joe, especially if somebody come over that I didn't want to come up to my room, you know, and didn't think anything about it. Well, I went to visit my cousin in her new house after she'd had her baby, and because me and my cousin were real close, well, we still are. But anyway, I was rocking her baby in the living room, and my cousin, you have to understand, from upstairs she was skittish anyway. I called her Shaky Jake because anything scared her.
+So I would, I just jokingly to myself, you know, would say thanks, Joe, especially if somebody come over that I didn't want to come up to my room, you know, and didn't think anything about it. Well, I went to visit my cousin in her new house after she'd had her baby, and because me and my cousin were real close, well, we still are. But anyway, I was rocking her baby in the living room, and my cousin, you have to understand, from upstairs she was skittish anyway. I called her Shaky Jake because anything scared her.
 
 [01:09:42] Art Bell:  
 Huh.
@@ -1396,7 +1396,7 @@ Well, my wife still thinks I am.
 How so? All right. So what happened?
 
 [01:21:41] Caller 16 (Murray):  
-Well, I was going to school in Fulton, Missouri, a place called Westminster College, and TV ended there. We were, you know, pretty bad shape at that time. Didn't couldn't afford cable, so TV shuts off pretty early, and you have to find something else to do.
+Well, I was going to school in Fulton, Missouri, a place called Westminster, Westminster College, and TV ended there. We were, you know, pretty bad shape at that time. Didn't couldn't afford cable, so TV shuts off pretty early, and you have to find something else to do.
 
 [01:22:02] Art Bell:  
 Right.
@@ -1882,7 +1882,7 @@ And with that, I became so afraid. I remember opening my mouth, but no sound cam
 Well, sure. You know, the moment something tells you don't be afraid, your reaction is going to be, "I've got something to be afraid of."
 
 [01:47:10] Caller 21 (Donna):  
-Finally, when the voice came out, my father came running to me. And he comforted me, but he really didn't even know what to say. I know that he and my mother talked about it after that, and then, of course, there were other incidences in that house. And as I grew older, then my father would start to talk to me about how he had experienced things just like that in this house. But the thing that, and I've tried to analyze this, and listening to your programs, I'm wondering now if what I experienced there in that room that night was maybe a sort of time travel, because I refused to sleep in that room ever, ever again.
+Finally, when the voice came out, my father came running to me. And he comforted me, but he really didn't even know what to say. I know that he and my mother had talked about it after that, and then, of course, there were other incidences in that house. And as I grew older, then my father would start to talk to me about how he had experienced things just like that in this house. But the thing that, and I've tried to analyze this, and listening to your programs, I'm wondering now if what I experienced there in that room that night was maybe a sort of time travel, because I refused to sleep in that room ever, ever again.
 
 [01:47:59] Art Bell:  
 Certainly, one of the things. Thank you very much. That you can't rule out about these incidents, and that is that it is some sort of time travel, some sort of portal, some sort of accidental entry into some other realm. That certainly is a possibility. But then again, so many of these things seem to be personalized, you know, as in a relative coming back to let you know that they're okay, or even the children. But occasionally, these stories, you know, they don't make sense in terms of any contemporary reason for a contact, and so it could be some sort of slip, some sort of entry into some other realm or dimension, accidental or whatever, and that might account for some of these things. Wildcard line, you're on the air. Good morning.
@@ -1930,7 +1930,7 @@ And there was a medicine bottle, and I looked on it; it was dated 1943.
 Wow!
 
 [01:51:10] Caller 22 (Linda):  
-And I then the hair just stood up on my neck, and I said, "We've got to get out of here." I was just freaked out, so we crawled back out, and we were afraid to tell anybody because you know we went into the house, we didn't take anything, but later on, looking back at it was like stepping into a different time.
+And I then the hair just stood up on my neck, and I said, "We've got to get out of here." I was just freaked out, so we crawled back out, and we were afraid to tell anybody because you know we went into the house, we didn't take anything, but later on, looking back at it, it was like stepping into a different time.
 
 [01:51:30] Art Bell:  
 You know, I sometimes wonder there are a lot of people in this world that just go missing. I mean, they're just never heard from again; no bodies ever found. You know, they just go missing. There are many, many, many cases like that, and you've got to wonder if occasionally somebody like yourself has an experience like you had, except doesn't come back.
@@ -1978,7 +1978,7 @@ This is Pat, and I'm calling from San Antonio, Texas. Listening on the big blowt
 Boy, it is too. What a signal! Welcome.
 
 [01:54:19] Caller 23 (Pat):  
-Yeah. This happened to me. True story. Many years ago now. It's not a ghost story. I'd say it's more of some kind of demonic story. But here's how it goes. I was at my grandmother's house. My mom and her cooking in the kitchen, making some kind of dinner, and they give me the scraps of the meal to take out to the dog. So I step out the door, go around to the dog, we had one of those big shepherd wolf dogs. Well, he starts growling at me. I mean, I played with this dog every day. Never ever growled at me. Was real gentle dog, but he's growling and barking, so I won't even go near him because he's acting real vicious. I put the food down, turn around, start to go back into the door. Something grabs my arm from behind. I turn around and there's nothing there. My arm starts to burn, and there's something yanking on it. So I'm right in the doorway. I immediately grab the other side of the door and put my wrap my legs around it as this thing's trying to pull me. And I start screaming my lungs out. I mean, I can hardly breathe them, even when I think about this happening to me.
+Yeah. This happened to me. True story. Many years ago now. It's not a ghost story. I'd say it's more of some kind of demonic story. But here's how it goes. I was at my grandmother's house. My mom and her are cooking in the kitchen, making some kind of dinner, and then they give me the scraps of the meal to take out to the dog. So I step out the door, go around to the dog, we had one of those big shepherd wolf dogs. Well, he starts growling at me. I mean, I played with this dog every day. Never ever growled at me. Was real gentle dog, but he's growling and barking, so I won't even go near him because he's acting real vicious. I put the food down, turn around, start to go back into the door. Something grabs my arm from behind. I turn around and there's nothing there. My arm starts to burn, and there's something yanking on it. So I'm right in the doorway. I immediately grab the other side of the door and put my wrap my legs around it as this thing's trying to pull me. And I start screaming my lungs out. I mean, I can hardly breathe them, even when I think about this happening to me.
 
 [01:55:23] Art Bell:  
 No, there you go. I mean, I always look for the right reaction from people. And if that happened to me, that's exactly what I'd be doing: screaming and squirming.
