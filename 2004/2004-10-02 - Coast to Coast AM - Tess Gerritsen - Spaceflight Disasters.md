@@ -89,7 +89,7 @@ All right. One more quick thing for you. You want a techie novel to read? One th
 Yes.
 
 [00:26:29] Caller 1 (Jason):  
-It's a novel called " The Metamorphosis of Prime Intellect."
+It's a novel called "The Metamorphosis of Prime Intellect."
 
 [00:26:33] Art Bell:  
 All right.
@@ -166,7 +166,7 @@ How can they all of a sudden say that now they own five hundred miles to the nor
 They would seem to be saying that. Yes.
 
 [00:29:37] Caller 2:  
-I mean, just kind of all of a sudden, out of the blue, after so many years, to just all of a sudden say, " Well, we own it."
+I mean, just kind of all of a sudden, out of the blue, after so many years, to just all of a sudden say, "Well, we own it."
 
 [00:29:43] Art Bell:  
 Yeah.
@@ -267,7 +267,7 @@ That will never be known. Basically, the person after one of the other patients,
 It may have been because he believed that we have stumbled upon. And I got the impression from that psychologist you had on that this was something that he kind of just stumbled upon.
 
 [00:35:07] Art Bell:  
-Maybe, sir. That's why death is always supposed to be a mystery to us. And what that man just said was very interesting, and that is that, from a sort of a theoretical point of view, what if everybody decided that there was life beyond this life? There absolutely was life beyond this life. They would be with their loved ones. I wonder if that would induce a lot of suicides, and a lot of people who had sort of a partial experience to the degree that they now absolutely believed, and so just shed their skin and said, " That's it, I'm out of here, on to the next one." Maybe that's why death is supposed to remain such a mystery. What do you think? First time caller line, you're on the air. Hi.
+Maybe, sir. That's why death is always supposed to be a mystery to us. And what that man just said was very interesting, and that is that, from a sort of a theoretical point of view, what if everybody decided that there was life beyond this life? There absolutely was life beyond this life. They would be with their loved ones. I wonder if that would induce a lot of suicides, and a lot of people who had sort of a partial experience to the degree that they now absolutely believed, and so just shed their skin and said, "That's it, I'm out of here, on to the next one." Maybe that's why death is supposed to remain such a mystery. What do you think? First time caller line, you're on the air. Hi.
 
 [00:35:55] Caller 5:  
 Hi, Mr. Bell. How you doing today?
@@ -468,7 +468,7 @@ Well, they had tried an experimental docking with the Progress rocket, and thing
 Right.
 
 [00:50:22] Tess Gerritsen:  
-But I remember thinking at the time, " Oh my God, there are three dead men up there."
+But I remember thinking at the time, "Oh my God, there are three dead men up there."
 
 [00:50:26] Art Bell:  
 They never really tell you the whole story. They issue, you know, carefully worded press releases.
@@ -510,13 +510,13 @@ Only what I had been reading, you know, in the popular literature, in newspapers
 I would think, for example, you might go and talk to somebody in NASA or NASA itself. Did you try that?
 
 [00:52:40] Tess Gerritsen:  
-I did. And NASA. This is how I approach them. It's a little funny story. I just picked up the phone and I called up the public affairs officer at Johnson Space Center and I said, " I'm a novelist. I want to write a book about a biological disaster aboard the International Space Station. Can you help me out?" And he said, " A disaster?" And I said, " Yes." And he said, " Do you know what the purpose of my office is here? It's to make NASA look good."
+I did. And NASA. This is how I approach them. It's a little funny story. I just picked up the phone and I called up the public affairs officer at Johnson Space Center and I said, "I'm a novelist. I want to write a book about a biological disaster aboard the International Space Station. Can you help me out?" And he said, "A disaster?" And I said, "Yes." And he said, "Do you know what the purpose of my office is here? It's to make NASA look good."
 
 [00:53:06] Art Bell:  
 Right.
 
 [00:53:06] Tess Gerritsen:  
-So he said, " What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, " That doesn't sound too good." I said, and also a shuttle crashes and everybody dies aboard that. He said, Why should I help you?
+So he said, "What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, "That doesn't sound too good." I said, and also a shuttle crashes and everybody dies aboard that. He said, Why should I help you?
 
 [00:53:22] Art Bell:  
 Yes.
@@ -765,7 +765,7 @@ They can be activated, and that's to protect people on the ground.
 Holy smokes!
 
 [01:09:21] Tess Gerritsen:  
-And the astronauts know this, and in fact, they make a point of meeting these officers before their mission just to give them a human face to look at them and say, " This is who you're killing if you have to do this."
+And the astronauts know this, and in fact, they make a point of meeting these officers before their mission just to give them a human face to look at them and say, "This is who you're killing if you have to do this."
 
 [01:09:31] Art Bell:  
 Why would they do? You would think that would make it harder for them to do their jobs.
@@ -789,7 +789,7 @@ And I understand that they show pictures of their children, et cetera, at that k
 I see.
 
 [01:09:49] Tess Gerritsen:  
-Now down to the number, I ask that question. Now, when I did my research for Gravity, this was in ninety-seven, ninety eight. This was before Columbia. I asked several people. I said, " What? How dangerous is it?" I've heard, you know, in the press they say anywhere from oh, you know, one in a thousand things will go wrong, and the man who I asked finally looked at me and he says, " You want to know the honest truth? What we believe, we believe that one out of fifty missions will end in disaster."
+Now down to the number, I ask that question. Now, when I did my research for Gravity, this was in ninety-seven, ninety eight. This was before Columbia. I asked several people. I said, "What? How dangerous is it?" I've heard, you know, in the press they say anywhere from oh, you know, one in a thousand things will go wrong, and the man who I asked finally looked at me and he says, "You want to know the honest truth? What we believe, we believe that one out of fifty missions will end in disaster."
 
 [01:10:18] Art Bell:  
 Wow.
@@ -804,7 +804,7 @@ Mm hmm.
 So I mean, I guess you can say one out of fifty. Well, you know, take your chances; you get a great ride. But it's-I mean, that's pretty dangerous to me.
 
 [01:10:36] Art Bell:  
-That is pretty dangerous. I guess they have to be insured, but I wonder if an insurance company probably would go, " No, thank you." Especially for somebody, you know, relatively young, which an astronaut would be-young, healthy,
+That is pretty dangerous. I guess they have to be insured, but I wonder if an insurance company probably would go, "No, thank you." Especially for somebody, you know, relatively young, which an astronaut would be-young, healthy,
 
 [01:10:49] Tess Gerritsen:  
 Right?
@@ -932,7 +932,7 @@ And they really are burdened to that degree. Nearly every waking hour. In other 
 Exactly and I know that there have been a couple of cases where the astronauts just said I'm overwhelmed I did not know it would take so long to do this particular experiment and they get way behind in their schedules.
 
 [01:18:58] Art Bell:  
-I wonder what NASA does when they just get a call saying, " Look, we're overworked. We're taking the day off." Click.
+I wonder what NASA does when they just get a call saying, "Look, we're overworked. We're taking the day off." Click.
 
 [01:19:05] Tess Gerritsen:  
 Well, in that particular case, they couldn't do anything about it. It was only for a day.
@@ -958,7 +958,7 @@ I think they well they are psychologically screened on the ground, but some of t
 So not only do you have to worry about physical health, but you have to worry about mental health as well.
 
 [01:20:07] Tess Gerritsen:  
-That's right, and you know that's part of the reason I think we really do need an orbiting space station. A lot of people will say, " Well, why can't you do this stuff with by computer or remote control?" These things, these tests with you know psychology, with human habitation you're not going to know what it's like to send a man to Mars unless you've had him in similar situation for months, and that's where ISS comes in.
+That's right, and you know that's part of the reason I think we really do need an orbiting space station. A lot of people will say, "Well, why can't you do this stuff with by computer or remote control?" These things, these tests with you know psychology, with human habitation you're not going to know what it's like to send a man to Mars unless you've had him in similar situation for months, and that's where ISS comes in.
 
 [01:20:32] Art Bell:  
 Well, I'm going to fall back on your book again a little bit to sort of ask this again. Are you really certain that in every case? I mean, there are all these cultures that are sent up to the space station that the astronauts themselves are not just keepers of some of them without knowing everything that's possible.
@@ -970,7 +970,7 @@ You know, when I wrote that book, I was looking at payloads and how they are del
 Yes.
 
 [01:21:02] Tess Gerritsen:  
-Um, to NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA. But when they are delivered to the launch site, nobody actually checks to make sure that the payload that was promised is what is delivered from the laboratory. So it is possible to slip something in that way. And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, " Is this possible?" And they said, " Yeah, that's kind of a little loophole there. We hadn't thought about."
+Um, to NASA, and I discovered that the payloads-I mean, the experiments-are actually are are approved on paper by a science committee at NASA. But when they are delivered to the launch site, nobody actually checks to make sure that the payload that was promised is what is delivered from the laboratory. So it is possible to slip something in that way. And in fact, I heard later that one of the astronauts who had read the book went to payloads director and said, "Is this possible?" And they said, "Yeah, that's kind of a little loophole there. We hadn't thought about."
 
 [01:21:36] Art Bell:  
 Oh, you're kidding?
@@ -979,7 +979,7 @@ Oh, you're kidding?
 No, I'm not. That's what I heard from the movie producer who actually bought the rights to the film. That she had called in an astronaut to be a consultant, and they confirmed that that was a problem.
 
 [01:21:46] Art Bell:  
-Well, you know, while I would recommend this for all of my audience, I know they're going to just absolutely love Gravity. I would think it would be the very last book I would ever hand to an astronaut, ever. I mean, they could change their minds completely and say, " Listen." On the other hand, I'd rather stay home.
+Well, you know, while I would recommend this for all of my audience, I know they're going to just absolutely love Gravity. I would think it would be the very last book I would ever hand to an astronaut, ever. I mean, they could change their minds completely and say, "Listen." On the other hand, I'd rather stay home.
 
 [01:22:09] Tess Gerritsen:  
 No, you have to understand what the kind of people who are astronauts. A lot of them are pretty darn fearless and amazing, amazing people. So I don't think this is going to discourage them. And you know, there are a lot of people who want to be astronauts who don't get into the corps. A lot of people who work at Mission Control are probably people who had dreams of being astronauts and just didn't qualify.
@@ -1365,7 +1365,7 @@ Yeah, but people are scared of different things. Now I know you liked Gravity, a
 Huh.
 
 [01:44:44] Tess Gerritsen:  
-But a lot of women did not read that book, and you know, you're talking about what scares people. I can tell you what scares women. One woman got up at a book signing and told me that she wasn't interested in the space program. She wanted me to write about something that did interest her, and I said, " What's that?" And she said, " Serial killers and twisted sex." And so I went around asking my readers, " Do you like serial killer books?" And the women all almost universally said, " Yes, we love them, but we only want to read serial killer books where the victims are women." And I said, " What about when the victims are men?" And they said, " We don't care about those."
+But a lot of women did not read that book, and you know, you're talking about what scares people. I can tell you what scares women. One woman got up at a book signing and told me that she wasn't interested in the space program. She wanted me to write about something that did interest her, and I said, "What's that?" And she said, "Serial killers and twisted sex." And so I went around asking my readers, "Do you like serial killer books?" And the women all almost universally said, "Yes, we love them, but we only want to read serial killer books where the victims are women." And I said, "What about when the victims are men?" And they said, "We don't care about those."
 
 [01:45:25] Art Bell:  
 What?
@@ -1492,25 +1492,25 @@ So that was that was the basis for the first serial killer novel, *The Surgeon*,
 Oh my God!
 
 [01:54:08] Tess Gerritsen:  
-And here's the part about the male fantasy that kind of creeps me out. I went on book tour for that book, and one of my readers came up to me-a very normal-looking man-and as I was signing his book, he bent over and he whispered in my ear. He said, " Thank you for writing this book," and I said, " Why?" And he said, " You let me enjoy my fantasies," and he walked out of the door.
+And here's the part about the male fantasy that kind of creeps me out. I went on book tour for that book, and one of my readers came up to me-a very normal-looking man-and as I was signing his book, he bent over and he whispered in my ear. He said, "Thank you for writing this book," and I said, "Why?" And he said, "You let me enjoy my fantasies," and he walked out of the door.
 
 [01:54:32] Art Bell:  
 Oh man, that must have totally creeped you out.
 
 [01:54:35] Tess Gerritsen:  
-And I just thought, " Whoa, there are people out there who actually think the way my villain does." But you know, when when you think about-I'm not talking about crazy serial killers. I'm talking about sane ones. So there are a number who are perfectly sane.
+And I just thought, "Whoa, there are people out there who actually think the way my villain does." But you know, when when you think about-I'm not talking about crazy serial killers. I'm talking about sane ones. So there are a number who are perfectly sane.
 
 [01:54:49] Art Bell:  
 Oh no, no, no. Maybe we better stop right there. What do you mean? There's a certain number that are. How how could it ever be sane to be a serial killer?
 
 [01:55:00] Tess Gerritsen:  
-Well, it depends on your definition of sanity. I mean, these people do not. They're not schizophrenic. They don't have hallucinations. They know right from wrong. They just have no sense of morality. That's not really considered insanity, so to speak. I've come to the conclusion, you know, looking at what happens around the world when there are wars and terrible things happen to societies, and there's a number of people out there killing, that there are walking among us almost a subspecies of human being, who they're predators. They're born predators, and they've always been predators. And they look at the rest of us as prey. They walk around a shopping mall and they say, " Well, there's a zebra and there's a gazelle, and I could get her and I could get her," but they don't do anything about it because they are aware of the consequences.
+Well, it depends on your definition of sanity. I mean, these people do not. They're not schizophrenic. They don't have hallucinations. They know right from wrong. They just have no sense of morality. That's not really considered insanity, so to speak. I've come to the conclusion, you know, looking at what happens around the world when there are wars and terrible things happen to societies, and there's a number of people out there killing, that there are walking among us almost a subspecies of human being, who they're predators. They're born predators, and they've always been predators. And they look at the rest of us as prey. They walk around a shopping mall and they say, "Well, there's a zebra and there's a gazelle, and I could get her and I could get her," but they don't do anything about it because they are aware of the consequences.
 
 [01:55:48] Art Bell:  
 How common? How common do you think that is?
 
 [01:55:50] Tess Gerritsen:  
-Oh, I think it's rare, but I think that they're out there. And the reason I came up with this is that I, you know, during the fighting in Kosovo when all that civil war was breaking out, there were a lot of slayings. And there was one FBI expert I saw on TV once who said, " It's not all ethnic slayings." He doesn't think that all the stuff that's going on is war-related. He thinks that society has broken down to such an extent that the killers have come out to play. They realize that
+Oh, I think it's rare, but I think that they're out there. And the reason I came up with this is that I, you know, during the fighting in Kosovo when all that civil war was breaking out, there were a lot of slayings. And there was one FBI expert I saw on TV once who said, "It's not all ethnic slayings." He doesn't think that all the stuff that's going on is war-related. He thinks that society has broken down to such an extent that the killers have come out to play. They realize that
 
 [01:56:18] Art Bell:  
 Everybody who might have been harboring such a fantasy
@@ -1564,7 +1564,7 @@ Well, you think about leprosy. Now, I was fascinated by that since I was a child
 Of course.
 
 [01:58:22] Tess Gerritsen:  
-Right. His mother and sister were put in prison by the Romans, and years later the Roman guard comes and opens up the gate to see if these prisoners are still alive, and the gate squeals open, and there's this scary music, and the guard backs up and says, " Oh my God, they're lepers." Well, for an impressionable kid like I was, that really that made me think, " Oh, there must be something really, really terrible, ter terrible about this disease, leprosy."
+Right. His mother and sister were put in prison by the Romans, and years later the Roman guard comes and opens up the gate to see if these prisoners are still alive, and the gate squeals open, and there's this scary music, and the guard backs up and says, "Oh my God, they're lepers." Well, for an impressionable kid like I was, that really that made me think, "Oh, there must be something really, really terrible, ter terrible about this disease, leprosy."
 
 [01:58:47] Art Bell:  
 Right.
@@ -1831,7 +1831,7 @@ And my goal when I wrote Gravity was to write a book in which, you know, where a
 Right.
 
 [02:14:11] Tess Gerritsen:  
-That was a pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, " What does this mean?" And he said, " Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
+That was a pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, "What does this mean?" And he said, "Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
 
 [02:14:38] Art Bell:  
 So wait a minute. You got a pretty high level of cooperation then, in the end, huh?
@@ -1855,7 +1855,7 @@ And you know I hate those calls, right?
 Of course.
 
 [02:15:04] Tess Gerritsen:  
-So I said, " What did I get wrong, sir?" And he said, " Well, in chapter such and such, you have your hero drive into the Building 30 parking lot and park his car." And I said, " Yeah," and he said, " I've worked here twenty years and I've never found an empty space in that lot."
+So I said, "What did I get wrong, sir?" And he said, "Well, in chapter such and such, you have your hero drive into the Building 30 parking lot and park his car." And I said, "Yeah," and he said, "I've worked here twenty years and I've never found an empty space in that lot."
 
 [02:15:19] Art Bell:  
 That was it, huh? Yeah, all of it seemed very technically accurate. So you know that must have taken a lot of homework. It had to have taken. I mean, you had the medical part of it down, sure, but
@@ -1990,7 +1990,7 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It it's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, " What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
+They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It it's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
 
 [02:22:11] Art Bell:  
 Ah, oh, very controversial one indeed. And I'd not ventured quite that far until this moment. Wildcard line, you're on the air with Doctor Gerritsen. Hello.

@@ -23,7 +23,7 @@ Hey, I'm born, raised in Fort Worth.
 All right. How in the world did you get started in the whole UFO field? It's like you came out of nowhere. It's not that I don't know you, Jim, but I had never heard of you before, and all of a sudden you've got this gigantic hit book.
 
 [00:10:54] Jim Marrs:  
-Well, actually, in fact, I wanted to correct something you said earlier. That yeah, I've spent the past two years working on my new book, Alien Agenda. But I've been interested in keeping up with the UFO phenomenon since the fifties, since I was a kid. The thing that actually prompted me to well, two prompted me to write this book. One was with the success of my last book, Crossfire, which had to do with the Kennedy assassination and subsequent government coverup. I asked people all over the place. I said, " Well, what do you think is the next big, deep, dark secret government coverup?" And you know, it was almost unanimous. All they said, UFOs.
+Well, actually, in fact, I wanted to correct something you said earlier. That yeah, I've spent the past two years working on my new book, Alien Agenda. But I've been interested in keeping up with the UFO phenomenon since the fifties, since I was a kid. The thing that actually prompted me to well, two prompted me to write this book. One was with the success of my last book, Crossfire, which had to do with the Kennedy assassination and subsequent government coverup. I asked people all over the place. I said, "Well, what do you think is the next big, deep, dark secret government coverup?" And you know, it was almost unanimous. All they said, UFOs.
 
 [00:11:39] Art Bell:  
 Oh yeah.
@@ -59,7 +59,7 @@ Right.
 They were encountering it, according to Adams and others. They were encountering beings they just simply could not explain. In fact, some of them got so disturbed they got blown out of the program. Was it?
 
 [00:14:10] Jim Marrs:  
-That's right. And some of their superiors said, " I don't want to hear about this." Yeah. It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the fifties, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, " Did you see the UFO?" And his reply was, " Yes, but I turned my head because I don't believe in those things." Now that's mindset.
+That's right. And some of their superiors said, "I don't want to hear about this." Yeah. It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the fifties, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, "Did you see the UFO?" And his reply was, "Yes, but I turned my head because I don't believe in those things." Now that's mindset.
 
 [00:15:00] Art Bell:  
 Actually, it's kind of like my wife. I'm serious. We have seen two, Jim, and she does not want to see those things. She doesn't like to talk about them, and because of the nature of the material that I deal with in the last three years, we have four years. We've seen two, and I made her come on the air both times reluctantly to back me up.
@@ -89,7 +89,7 @@ I think you're touching on it there, and I think this is one of the things that 
 You came into all this as a journalist, skeptical, hopefully impartial. And people will ask me this question all the time, so I'll ask you. It's on your little sheet here. Do you now believe in aliens and UFOs?
 
 [00:17:33] Jim Marrs:  
-Okay, I started off skeptical, and now I would have to classify myself as a skeptical believer. Because here, I will say this: UFOs. That the controversy over the reality of UFOs is over and done with. Okay, just forget that they're real. They're here. They represent materials, objects. This is, and this is nothing new. This was the official position of government prior to 1947. They said, " Yeah, there's something flying in the air. They're real." So, and the thing that proves this, because for a long time, I too paid very serious attention to the idea that perhaps sightings and even abductions were the result of some sort of a mass psychosis, some sort of a hallucination, you know, produced by who God knows what, you know. But the thing that raises that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape of a UFO.
+Okay, I started off skeptical, and now I would have to classify myself as a skeptical believer. Because here, I will say this: UFOs. That the controversy over the reality of UFOs is over and done with. Okay, just forget that they're real. They're here. They represent materials, objects. This is, and this is nothing new. This was the official position of government prior to 1947. They said, "Yeah, there's something flying in the air. They're real." So, and the thing that proves this, because for a long time, I too paid very serious attention to the idea that perhaps sightings and even abductions were the result of some sort of a mass psychosis, some sort of a hallucination, you know, produced by who God knows what, you know. But the thing that raises that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape of a UFO.
 
 [00:18:35] Art Bell:  
 So, it's a fact.
@@ -122,13 +122,13 @@ All right, Jim. Hang tight. We'll be right back to you. My guest is Jim Marrs, a
 I get so stuck on music. It's another piece, you know. I'm so stuck on this right now. Good morning, everybody. I'm Art Bell, and my guest is Jim Marrs. He wrote Alien Agenda. In other words, whoever they are, what the hell do they want? We'll get back to them in a moment.
 
 [00:24:35] Art Bell:  
-Back now to Jim Marrs and Alien Agenda. Jim, I agree with you. I've seen two of these damn things. There is no question about it. They're here. They are something, but people will ask me, " Do you believe in UFOs? Do I believe we are being visited?" And I say, " No, you know, I'm not. I wouldn't say I believe because that that implies that implies a leap of faith."
+Back now to Jim Marrs and Alien Agenda. Jim, I agree with you. I've seen two of these damn things. There is no question about it. They're here. They are something, but people will ask me, "Do you believe in UFOs? Do I believe we are being visited?" And I say, "No, you know, I'm not. I wouldn't say I believe because that that implies that implies a leap of faith."
 
 [00:25:03] Jim Marrs:  
 Yeah, right.
 
 [00:25:04] Art Bell:  
-And I'm not ready to leap yet, but I'm very interested, and I do believe there is something here. So my question is, your book title, " Alien Agenda."
+And I'm not ready to leap yet, but I'm very interested, and I do believe there is something here. So my question is, your book title, "Alien Agenda."
 
 [00:25:15] Jim Marrs:  
 Right.
@@ -167,7 +167,7 @@ I think you're absolutely right. In fact, I'm not sure if you're aware of this, 
 Well, Linda Moulton Howe, who's on my Dreamland program every Sunday, has been a very very serious investigator into this phenomenon, whatever it is, and it is painfully real. She's got a couple of books out with photographs that are undeniable. People don't like to look at that kind of stuff, but the fact is, it's occurring, and it was occurring with precision cutting years ago, before we had the ability to precision cut in the way we do now, but not then.
 
 [00:28:47] Jim Marrs:  
-That's true. That's true. In fact, that's one of the areas that I began really working hard as a newspaper reporter here in Texas was back in the '70s with the cattle mutilations, and I chased that story ever which way. In fact, I was attended the first and only cattle mutilation conference out in New Mexico, where the feds pretty much muzzled everybody and said, " No, just sit down, be quiet," and everybody kind of did. But I talked to ranchers and law enforcement people and conservationists out in the hallways and they had some incredible stories such as the 30 year veteran rancher who said they're telling us these are just the work of predators. He said, but how can a predator pull a cow's heart out through a half inch hole in its neck?
+That's true. That's true. In fact, that's one of the areas that I began really working hard as a newspaper reporter here in Texas was back in the '70s with the cattle mutilations, and I chased that story ever which way. In fact, I was attended the first and only cattle mutilation conference out in New Mexico, where the feds pretty much muzzled everybody and said, "No, just sit down, be quiet," and everybody kind of did. But I talked to ranchers and law enforcement people and conservationists out in the hallways and they had some incredible stories such as the 30 year veteran rancher who said they're telling us these are just the work of predators. He said, but how can a predator pull a cow's heart out through a half inch hole in its neck?
 
 [00:29:38] Art Bell:  
 Yeah, wow,
@@ -224,10 +224,10 @@ Yes, sir.
 They create the CIA, they create the National Security Council, and what this does is take all anything that they consider national security, and obviously UFOs would be that, and it sweeps it around, puts it under the rug, puts it under a curtain of secrecy, and by doing this, they bypassed Congress, the public, the media, and the whole government position towards UFOs then changed to one of ridicule and dismissal.
 
 [00:33:44] Art Bell:  
-All right. Well, then that would imply that something real did occur. Something happened at Roswell. Moreover, at that moment, the government decided, " Aha, we've got something. We're going to have to examine it." The lid of secrecy comes down, the cloak of secrecy, and it's really been there ever since.
+All right. Well, then that would imply that something real did occur. Something happened at Roswell. Moreover, at that moment, the government decided, "Aha, we've got something. We're going to have to examine it." The lid of secrecy comes down, the cloak of secrecy, and it's really been there ever since.
 
 [00:34:03] Jim Marrs:  
-You've got it. That's it. And it had to be. Listen. Well, let me give you a quick little story that I discovered while researching for my book, Alien Agenda. Back during World War II, the Japanese experimented with what they called fuego balloons, which were balloon clusters carrying incendiary bombs, and they sent them aloft and got them in the upper air currents over the Pacific, and they drifted over, and their plan was to hopefully that these things would come down and maybe start big forest fires on in the Northwest or something. Sure, one of them actually made it all the way into the Midwest. I think it landed in Kansas or Missouri or somewhere. But the point of the story is, is that a female reporter at that time found out about this story. Thought, what a hell of a story, and it was. And was getting ready to publish something about it when the FBI went to her during and asked her. Said, " Look, this is wartime. If you publish this story, the Japanese will know where these balloons are landing. They'll have an idea of what's happening. You'll be given aid and comfort to our enemy. You know, please don't write this story." And of course, as any of us would have done, she didn't print the story. She waited until after the war to run her story. Now that's the way that secrecy should be done in a free and open and democratic society. But at Roswell, we have the specter of government agents, military people, threatening children and teenagers with their lives. Told one woman who was a teenage girl at the time that if she ever talked about what she had heard and saw and knew about what happened at Roswell, that they would find her bones bleaching in the desert.
+You've got it. That's it. And it had to be. Listen. Well, let me give you a quick little story that I discovered while researching for my book, Alien Agenda. Back during World War II, the Japanese experimented with what they called fuego balloons, which were balloon clusters carrying incendiary bombs, and they sent them aloft and got them in the upper air currents over the Pacific, and they drifted over, and their plan was to hopefully that these things would come down and maybe start big forest fires on in the Northwest or something. Sure, one of them actually made it all the way into the Midwest. I think it landed in Kansas or Missouri or somewhere. But the point of the story is, is that a female reporter at that time found out about this story. Thought, what a hell of a story, and it was. And was getting ready to publish something about it when the FBI went to her during and asked her. Said, "Look, this is wartime. If you publish this story, the Japanese will know where these balloons are landing. They'll have an idea of what's happening. You'll be given aid and comfort to our enemy. You know, please don't write this story." And of course, as any of us would have done, she didn't print the story. She waited until after the war to run her story. Now that's the way that secrecy should be done in a free and open and democratic society. But at Roswell, we have the specter of government agents, military people, threatening children and teenagers with their lives. Told one woman who was a teenage girl at the time that if she ever talked about what she had heard and saw and knew about what happened at Roswell, that they would find her bones bleaching in the desert.
 
 [00:35:43] Art Bell:  
 Yep.
@@ -293,7 +293,7 @@ That's right. That's right. And the big difference is, is down in Mexico, the TV
 Right, they take it seriously.
 
 [00:41:22] Jim Marrs:  
-Now, what's going on here? And I address this in Alien Agenda because you know the old stereotype was that the saucer lands and the little guy gets out and what does he say? He says, " Take me to your leader." Well, who's our leader? Who speaks for Earth? We don't really have anybody speaks for Earth, and that's another point too. I don't think anybody, I don't think any extraterrestrial species is going to sit down and try to deal face to face with the human race until there's till we have a spokesman, till there's somebody speaks for us.
+Now, what's going on here? And I address this in Alien Agenda because you know the old stereotype was that the saucer lands and the little guy gets out and what does he say? He says, "Take me to your leader." Well, who's our leader? Who speaks for Earth? We don't really have anybody speaks for Earth, and that's another point too. I don't think anybody, I don't think any extraterrestrial species is going to sit down and try to deal face to face with the human race until there's till we have a spokesman, till there's somebody speaks for us.
 
 [00:41:56] Art Bell:  
 You know, you've got a very good point there. I'm sitting here trying to think about that now. Who does speak for Earth?
@@ -392,7 +392,7 @@ You believe that still to be accurate today?
 No, I really don't. I think that when that report was issued, which was back somewhere around 1952, I think there may be some validity to that. I think people were not ready. I think our sophistication wasn't there, our scientific knowledge wasn't there. And like I said, polls showed that the vast majority of people at that time disbelieved that there was any life outside the Earth. Today, the polls show the exact opposite. Most everybody thinks that yeah, it stands to reason, it makes sense that there would be other life out in the universe. And then plus with all of the conditioning that we've had, particularly and I like your term the quickening because I think it is a quickening. I think that we have just snowballed along, and now with the X-Files and the Dark Skies and the Men in Black and all the things that's going on, you look around, you can't go anywhere without seeing an alien on a T-shirt or something. I think we would be more open to this.
 
 [00:54:53] Art Bell:  
-Well, think about this, Jim. On of all places, the Travel Channel. There was a little factoid yesterday, and they said, " Did you know that from the moment the Wright brothers took their first flight until the Apollo astronauts first stepped on the moon, there was 66 years?" Now that's really something to think about. We went from barely getting off the ground to the moon in 66 years.
+Well, think about this, Jim. On of all places, the Travel Channel. There was a little factoid yesterday, and they said, "Did you know that from the moment the Wright brothers took their first flight until the Apollo astronauts first stepped on the moon, there was 66 years?" Now that's really something to think about. We went from barely getting off the ground to the moon in 66 years.
 
 [00:55:23] Jim Marrs:  
 That's right. And if you would go back just to that the beginning of that 66 years, where they were just the Wright brothers were just being putting a machine up above the surface of the Earth just a little bit and showed them a television, a color television. They would have thought it was magic.
@@ -491,7 +491,7 @@ I think NASA has. Yes, I think they have. I think they have sequestered photogra
 Yeah, you're referring, I believe, to STS-48. STS-48,
 
 [01:02:56] Jim Marrs:  
-Absolutely. And of course, NASA comes back and says, " Oh well, these are just ice crystals from a water dump, you know, and they're floating beside the shuttle." But the problem is, if you watch the entire four minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
+Absolutely. And of course, NASA comes back and says, "Oh well, these are just ice crystals from a water dump, you know, and they're floating beside the shuttle." But the problem is, if you watch the entire four minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
 
 [01:03:39] Art Bell:  
 Let me tell you something, Jim. I'm good friends with, I'm sure you know, Richard C. Hoagland.
@@ -533,7 +533,7 @@ Well, I think that right now we see the government, you know, in a deep state of
 Uh huh. Well, I wonder how people are going to react if there were an undeniable, unambiguous presence suddenly, and the government admitted to it. If an event of that magnitude occurred, the churches, the people who go to work every day, the government itself, the scientists, every institution, what would begin to happen on Earth? Do you think?
 
 [01:10:28] Jim Marrs:  
-There would be a lot of fear, and when people get fearful, they do crazy things. They will give up their thinking. They will give up their rights. They will just, you know, say, " Please protect me, somebody."
+There would be a lot of fear, and when people get fearful, they do crazy things. They will give up their thinking. They will give up their rights. They will just, you know, say, "Please protect me, somebody."
 
 [01:10:43] Art Bell:  
 Yeah. Okay. Well, that might be the goal of government anyway. So there are a number of people who say, whether UFOs are real or not, there may come a time when the government would, if necessary, stage an event for the very purpose that you just named.
@@ -545,7 +545,7 @@ Certainly has happened before. The Nazis themselves burned down the Reichstag, t
 Well, we've certainly seen it in foreign affairs. Vietnam is another good example. Exactly the Gulf of Tonkin. We wanted something to happen. We made it happen.
 
 [01:11:27] Jim Marrs:  
-Well, here's the thing. You know, I'm a Vietnam era guy. In fact, I was in the army during Vietnam. I didn't. I didn't go overseas, but I had hoped that we would have learned something from that because going into Vietnam, we were pretty naive and we pretty well believed what we were told and we believed, you know. But coming out of Vietnam, I thought we had wised up some. But then you see the Gulf War. Okay, and here's a guy who had been a two-bit, tin-pot dictator, but he was our two-bit, tin-pot dictator. And then all of a sudden, he on his international bank loans and becomes a the new Hitler. And people, you know, and to me, it was a very blatant. It was an economic situation. Saddam Hussein goes to our ambassador, April Glaspie, and says, " What are y'all going to do if I invade Kuwait?" And he was told, " Well, that's an Arab question. We don't have any particular thought on that." What does that sound like? It sounded like do what you want to do. And yet, when he does it, all of a sudden, President Bush is drawing a line in the sand. And I was absolutely astounded. I look around here and I see all the people I live around and my neighbors and friends and everybody, and everybody's tying yellow ribbons. They're just they're falling for it. And then, of course, we defeat the third largest military force in the world in a matter of you know weeks. And then, as we're about to close it all down and claim the final victory, I don't know. I guess he picked up the telephone, told those international bankers he'd start paying his interest, and it all stopped. Right? Yep. He's still there. So you know what's that all about?
+Well, here's the thing. You know, I'm a Vietnam era guy. In fact, I was in the army during Vietnam. I didn't. I didn't go overseas, but I had hoped that we would have learned something from that because going into Vietnam, we were pretty naive and we pretty well believed what we were told and we believed, you know. But coming out of Vietnam, I thought we had wised up some. But then you see the Gulf War. Okay, and here's a guy who had been a two-bit, tin-pot dictator, but he was our two-bit, tin-pot dictator. And then all of a sudden, he on his international bank loans and becomes a the new Hitler. And people, you know, and to me, it was a very blatant. It was an economic situation. Saddam Hussein goes to our ambassador, April Glaspie, and says, "What are y'all going to do if I invade Kuwait?" And he was told, "Well, that's an Arab question. We don't have any particular thought on that." What does that sound like? It sounded like do what you want to do. And yet, when he does it, all of a sudden, President Bush is drawing a line in the sand. And I was absolutely astounded. I look around here and I see all the people I live around and my neighbors and friends and everybody, and everybody's tying yellow ribbons. They're just they're falling for it. And then, of course, we defeat the third largest military force in the world in a matter of you know weeks. And then, as we're about to close it all down and claim the final victory, I don't know. I guess he picked up the telephone, told those international bankers he'd start paying his interest, and it all stopped. Right? Yep. He's still there. So you know what's that all about?
 
 [01:13:01] Art Bell:  
 And we're probably going to have to go back and do it all over again.
@@ -575,7 +575,7 @@ We're all aware of the abductions because the people who have had these have had
 Right.
 
 [01:14:57] Jim Marrs:  
-Therefore, they turn to professional help. They go on the talk shows. They go public. They say what has happened to me, and that's what we know about abductions. And that's the kind of people that Dr. Mack and Budd Hopkins and others are dealing with. What I discovered in researching my book Alien Agenda is that there's a whole lot of folks out there who say, " Well, I've had an experience like that," but I thought it was kind of neat, and I agreed to go along. In fact, I've agreed to work with them, and I wasn't traumatized. And as a result, they don't seek professional help. They don't seek the public ridicule by going public with their story. And if my reading on all that's correct, then this abduction or contact type situation is much more widespread than you know, at first.
+Therefore, they turn to professional help. They go on the talk shows. They go public. They say what has happened to me, and that's what we know about abductions. And that's the kind of people that Dr. Mack and Budd Hopkins and others are dealing with. What I discovered in researching my book Alien Agenda is that there's a whole lot of folks out there who say, "Well, I've had an experience like that," but I thought it was kind of neat, and I agreed to go along. In fact, I've agreed to work with them, and I wasn't traumatized. And as a result, they don't seek professional help. They don't seek the public ridicule by going public with their story. And if my reading on all that's correct, then this abduction or contact type situation is much more widespread than you know, at first.
 
 [01:15:47] Art Bell:  
 Well, you got to figure this way: a lot of people fearing ridicule would not come forward. Right. Probably the majority of right would not come forward.
@@ -668,7 +668,7 @@ Well, I've got Goldwater on tape, thanks to a friend of mine at KCMO in Kansas C
 Right.
 
 [01:22:55] Art Bell:  
-And asked him about this specifically, and Curtis LeMay literally cussed him out and told him, " Don't you ever, ever ask about that again." That was Barry Goldwater,
+And asked him about this specifically, and Curtis LeMay literally cussed him out and told him, "Don't you ever, ever ask about that again." That was Barry Goldwater,
 
 [01:23:08] Jim Marrs:  
 And there's a ranking member of Congress. Now, if a ranking member of Congress can't find out what's really going on, you know why do people make fun of the average citizen when they complain that they can't find out what's going on?
@@ -692,7 +692,7 @@ And of course, Jimmy Carter has been one of our better ex-presidents, and he was
 Right.
 
 [01:23:58] Art Bell:  
-This fellow went out of his way to capture Carter's attention, you know, eye contact, and he said, " President Carter, you promised to tell all you knew about UFOs, and then didn't do it. Why?" And Carter just sat there and looked at this fellow, and tears formed in the side of his, in the corner of his eyes. It's quite a story, and so it may be that some presidents have known some things, right? But what can you imagine, Jim, that could be so dramatic that they could be told that would stop them from fulfilling a campaign promise or telling us what they wanted to tell us? What could be so profound?
+This fellow went out of his way to capture Carter's attention, you know, eye contact, and he said, "President Carter, you promised to tell all you knew about UFOs, and then didn't do it. Why?" And Carter just sat there and looked at this fellow, and tears formed in the side of his, in the corner of his eyes. It's quite a story, and so it may be that some presidents have known some things, right? But what can you imagine, Jim, that could be so dramatic that they could be told that would stop them from fulfilling a campaign promise or telling us what they wanted to tell us? What could be so profound?
 
 [01:24:44] Jim Marrs:  
 Mindset, and let me explain what I'm talking about pretty quickly here. You may or may not be aware of this. I'm sure you will pretty quickly. There's a book coming out by a fellow named Philip Corso, and Corso has impeccable military credentials, very high ranking. In fact, was with in intelligence and connected to the Eisenhower White House. And this book is going to really be a bombshell because he claims that he actually held the Roswell debris in his hand and actually saw the bodies, and that it was a flying saucer and that it was bodies. Okay, and he's going to support the whole thing, the whole story that we've all already heard. But along with that, he, I have heard from a of mine that has spoken with him, that he says that the secrecy surrounding all this was necessary because these folks are evil and hostile. And I'm going, you know, how's that? And I said, what? What did he say that supports his idea that these people are evil and hostile? And the fellow who had spoken with him said, well, he said that they came and hovered over our military installations and our nuclear installations, and when we told them to halt, they wouldn't halt, and you know, we fired at them, and they went away, and but then they came back, and they just we couldn't control them. They were there.
@@ -731,7 +731,7 @@ Now Goldwater knows that something's being covered up because when he tried to a
 I'm not in on it.
 
 [01:31:49] Jim Marrs:  
-I'm not either. I'm on the outside looking in. But there's been enough evidence that's popped up over the last 50 years that I think any reasonable person would have to say there's something going on. As anybody would, in fact, this is why I think my book, Alien Agenda, may be just the ticket for people who have seen UFOs or who know people who have had an experience and that really know and believe that there's something going and the biggest problem they have is with their friends and relatives and neighbors who say, " Oh, you don't believe that old UFO stuff, do you?" You know. Well, this is the book to give to those people, and let them read it cover to cover, and then have them look you in the eye and tell you there's nothing going on. I just don't think you could that you could do that if you were any kind of reasonable person.
+I'm not either. I'm on the outside looking in. But there's been enough evidence that's popped up over the last 50 years that I think any reasonable person would have to say there's something going on. As anybody would, in fact, this is why I think my book, Alien Agenda, may be just the ticket for people who have seen UFOs or who know people who have had an experience and that really know and believe that there's something going and the biggest problem they have is with their friends and relatives and neighbors who say, "Oh, you don't believe that old UFO stuff, do you?" You know. Well, this is the book to give to those people, and let them read it cover to cover, and then have them look you in the eye and tell you there's nothing going on. I just don't think you could that you could do that if you were any kind of reasonable person.
 
 [01:32:34] Art Bell:  
 All right, let me warn you what we're about to do. We're going to go to the phones. I don't screen calls, Jim. I have no idea what's coming up, so you're facing the general raw public.
@@ -770,7 +770,7 @@ Yeah, there is a surprising amount of consistency in some of those stories and l
 Oh, absolutely! You know, this knowledge had to come from sometime in the past, and so some connection. You know, the sciences they had. You know, these are natives running around supposedly. You know, with no mathematics and so forth, but yet they had the star systems mapped out even before we were able to find them.
 
 [01:34:33] Jim Marrs:  
-That's right, and in all these ancient cultures, you know, when you ask the question, " Well, where did they learn all this?" Almost without exception, they say, " Well, the gods from the sky came down and gave us this information."
+That's right, and in all these ancient cultures, you know, when you ask the question, "Well, where did they learn all this?" Almost without exception, they say, "Well, the gods from the sky came down and gave us this information."
 
 [01:34:46] Caller 1 (Dan):  
 What about the one down around Austin? And then I think they saw it in Dallas. Oh, probably about three or four weeks ago. Oh, anybody?
@@ -872,7 +872,7 @@ I think they're what they're going to do is just eventually evolve themselves ou
 That's right.
 
 [01:41:47] Jim Marrs:  
-You know, and so what's going to happen is I think eventually our life and our culture will kind of evolve and move on along, and they're going to be back there screaming, " Hey, wait for us! We're your leaders."
+You know, and so what's going to happen is I think eventually our life and our culture will kind of evolve and move on along, and they're going to be back there screaming, "Hey, wait for us! We're your leaders."
 
 [01:41:58] Art Bell:  
 Jim, do you think time travel is possible?
@@ -887,7 +887,7 @@ Well, the classic question was always, if time travel is possible, where are all
 Right.
 
 [01:42:39] Art Bell:  
-And I had an interesting character on the show, a show I'll never forget, Terence McKenna, I asked him that, and he said, " Well, they'll be here as soon as time travel is invented." It's an interesting concept.
+And I had an interesting character on the show, a show I'll never forget, Terence McKenna, I asked him that, and he said, "Well, they'll be here as soon as time travel is invented." It's an interesting concept.
 
 [01:42:55] Jim Marrs:  
 That's a conundrum, isn't it?
@@ -1097,7 +1097,7 @@ And I'm sure. See, again, you have to understand we're talking about different s
 I could understand that theory, Mr. Marrs, but you know, my point is what I want to get across, and I want to get your opinion on this. If I can express it properly, is that to get a species to, regardless of what type of species, what type of galaxy or planetary system they come from, or whatever their elements may be, chemically or biologically, whatever, it would seem to me that beyond any kind of monetary, social evolution, they've been through the value system of inventing and creating and getting through the however many years it takes for them to evolve into space travel. It would seem to me that it would be beyond the need for, say, plucking natural resources from a distant galaxy or destroying life of other forms just to see them squirm, it would seem to me it would be even more than curiosity. Just to even fathom what their agenda would be would almost be one hundred and one percent pure speculation.
 
 [02:00:12] Jim Marrs:  
-You make a good point, and I certainly acknowledge that. And I chose the title of my book, " Alien Agenda," because it's just-it's attention-getting. It gets your attention, and that's what I'm attempting to deal with. But I certainly make no claims that I'm laying down gospel here, and that this is it. In fact, what I'm hoping and what I'm thinking, I'm doing here is just barely opening the door on a public dialogue as to what is the agenda of these things. I think what I do by trailing all the way back to the ancient astronauts coming on forward through the government secrecy, through the Robertson panel, through the Condon report, detailing the whole history of the thing, I think I can prove to any reasonable-minded person that there's something valid going on. There's a real, tangible reality happening here, and then so, and then I launch into some ideas and concepts about what this alien agenda may be. But I, you're absolutely right. It does get into the area of conjecture, and what I'm hoping I'm doing here is simply opening up a public dialogue. For instance, in the case of the Kennedy assassination, for so many years it was just socially unacceptable to even talk about it. But by the late '80s, all of a sudden, it was on the table, and now it's socially acceptable to talk about the Kennedy assassination. And I wanted to do the same thing with the UFO issue.
+You make a good point, and I certainly acknowledge that. And I chose the title of my book, "Alien Agenda," because it's just-it's attention-getting. It gets your attention, and that's what I'm attempting to deal with. But I certainly make no claims that I'm laying down gospel here, and that this is it. In fact, what I'm hoping and what I'm thinking, I'm doing here is just barely opening the door on a public dialogue as to what is the agenda of these things. I think what I do by trailing all the way back to the ancient astronauts coming on forward through the government secrecy, through the Robertson panel, through the Condon report, detailing the whole history of the thing, I think I can prove to any reasonable-minded person that there's something valid going on. There's a real, tangible reality happening here, and then so, and then I launch into some ideas and concepts about what this alien agenda may be. But I, you're absolutely right. It does get into the area of conjecture, and what I'm hoping I'm doing here is simply opening up a public dialogue. For instance, in the case of the Kennedy assassination, for so many years it was just socially unacceptable to even talk about it. But by the late '80s, all of a sudden, it was on the table, and now it's socially acceptable to talk about the Kennedy assassination. And I wanted to do the same thing with the UFO issue.
 
 [02:01:40] Art Bell:  
 Now, Jim, what do you think of CSETI and Dr. Greer's effort? Now, he's trying to get together a lot of high-level military people who have signed oaths, have done that, and has gone back to Washington and has tried to present incontrovertible evidence, collectively, I guess, or cumulatively, that cannot be ignored, demanding a congressional investigation of some kind.
@@ -1109,7 +1109,7 @@ But you know, his problem is the same with Hoagland's. They're doing some really
 Right.
 
 [02:02:44] Jim Marrs:  
-Okay, he said that there was only two stories that required prior approval. In other words, he had to take them upstairs to somebody, some brass, to get the approval on it. One of them was terrorism, and I think we can kind of understand why that's there. And but interestingly, he said most of the time. Oh, occasionally they say, " Well, go easy on this," or " Don't talk about this aspect." But most of the time, those stories went ahead and moved on. You know, he said the second topic was UFOs, and he said when it came to UFOs, the stories never came back. In other words, they never got on the network news, and this is what's contributing mightily to the confusion and the controversy that's going on over the UFO issue. Is because there is control, very tight control, over the distribution of the information.
+Okay, he said that there was only two stories that required prior approval. In other words, he had to take them upstairs to somebody, some brass, to get the approval on it. One of them was terrorism, and I think we can kind of understand why that's there. And but interestingly, he said most of the time. Oh, occasionally they say, "Well, go easy on this," or " Don't talk about this aspect." But most of the time, those stories went ahead and moved on. You know, he said the second topic was UFOs, and he said when it came to UFOs, the stories never came back. In other words, they never got on the network news, and this is what's contributing mightily to the confusion and the controversy that's going on over the UFO issue. Is because there is control, very tight control, over the distribution of the information.
 
 [02:03:31] Art Bell:  
 Oh, now that's a hot piece of information, Jim. That's really hot. Yeah, you're pretty sure of that.
@@ -1139,7 +1139,7 @@ That for mindset.
 That's the way they cover it.
 
 [02:04:28] Jim Marrs:  
-That's their mindset. Their mindset is is that I live in reality and you don't. And yet, I think if you go and take a an honest poll of the vast majority of people in this country, they're going to say, " Hey, I live the real life, and the media lives in their ivory tower somewhere and has no concept of what's really going on."
+That's their mindset. Their mindset is is that I live in reality and you don't. And yet, I think if you go and take a an honest poll of the vast majority of people in this country, they're going to say, "Hey, I live the real life, and the media lives in their ivory tower somewhere and has no concept of what's really going on."
 
 [02:04:48] Art Bell:  
 Boy, is that true?
@@ -1325,7 +1325,7 @@ Yeah. You mean like just winked out of existence or disappeared off into the gra
 No, it winked out of existence. Oh. And then a little time after that, there were several other creatures that were bigger than this one, more adult sized, and I was wondering, you know, you said that they are observing us, perhaps, and maybe that they are looking for not a spokesperson for Earth, but for them. You know that they're observing somebody earlier in the evening. This morning, someone mentioned that maybe there were people. They were looking for people to go along with them.
 
 [02:18:20] Jim Marrs:  
-That's entirely possible. I've got a fascinating story that I recount an alien agenda about a man who was abducted, I guess, and but kind of got into what was going on and asked to drive the craft. And later was they tried to recruit him to be a UFO pilot, and he was going to go along with it until he found out. He said, " Well, I have to go get my family," and he said, " Oh no, no families. You know, you can't bring your family." So he said, " Well, then I have to turn it down." And this was not. This was a. This is a credible military intelligence officer.
+That's entirely possible. I've got a fascinating story that I recount an alien agenda about a man who was abducted, I guess, and but kind of got into what was going on and asked to drive the craft. And later was they tried to recruit him to be a UFO pilot, and he was going to go along with it until he found out. He said, "Well, I have to go get my family," and he said, "Oh no, no families. You know, you can't bring your family." So he said, "Well, then I have to turn it down." And this was not. This was a. This is a credible military intelligence officer.
 
 [02:19:04] Art Bell:  
 Well, let me ask you about something that we have not yet touched on. This call, though, makes me want to ask you about it. There is maybe this creature called the chupacabra.
@@ -1391,7 +1391,7 @@ But I would like to actually talk about an incident I saw about three years ago 
 Oh yes.
 
 [02:21:29] Caller 10 (Phil):  
-Towards Spring Mountain, and I my friend had an has an RX-7, and I was looking through his sunroof, and I glanced out his sunroof, and I just stared at this object. I just it just I didn't really think too much of it, and after about, I'd say about five seconds of staring at it, I freaked out and I said, " Dave, pull over the car. There's a UFO." And so he didn't believe me, and I kept stressing to pull over the car. I kept stressing. Anyway, we ended up pulling over the car, and this object was just phenomenal. I, if I had to estimate the size of it was, God, it was, boy, I would say the size of about two football fields. Where? The design of it was like an airplane, but it wasn't an airplane. It looked something like it was like a some type of new air force plane, but it just hovered. It sat in one place and hovered over the city. It was just phenomenal.
+Towards Spring Mountain, and I my friend had an has an RX-7, and I was looking through his sunroof, and I glanced out his sunroof, and I just stared at this object. I just it just I didn't really think too much of it, and after about, I'd say about five seconds of staring at it, I freaked out and I said, "Dave, pull over the car. There's a UFO." And so he didn't believe me, and I kept stressing to pull over the car. I kept stressing. Anyway, we ended up pulling over the car, and this object was just phenomenal. I, if I had to estimate the size of it was, God, it was, boy, I would say the size of about two football fields. Where? The design of it was like an airplane, but it wasn't an airplane. It looked something like it was like a some type of new air force plane, but it just hovered. It sat in one place and hovered over the city. It was just phenomenal.
 
 [02:22:48] Art Bell:  
 I know of that sighting caller. Thank you, and he is correct. I've heard many reports of that sighting. Of course, you've got to bear in mind that in Las Vegas or here where I am, in Pahrump, we're in areas where secret technology is being tested, and so it's a lot fuzzier the distinction between what might be alien and what might be right our stuff or alien reconstructed back engineered craft, right?
@@ -1733,10 +1733,10 @@ Well, I'll tell you, Jim. I'll tell you what I did once, and it was about two we
 Mm-hmm.
 
 [02:44:00] Art Bell:  
-Then I wonder what would happen if we gathered a bunch of us together, and telepathically tried to call down a craft. Just tried to call them down. Said, " Make yourselves visible." So we did that. Two weeks later, we had Phoenix.
+Then I wonder what would happen if we gathered a bunch of us together, and telepathically tried to call down a craft. Just tried to call them down. Said, "Make yourselves visible." So we did that. Two weeks later, we had Phoenix.
 
 [02:44:20] Jim Marrs:  
-Ah! See, that's that comes back to the old line that says, " Be careful what you wish for, because you might just get it."
+Ah! See, that's that comes back to the old line that says, "Be careful what you wish for, because you might just get it."
 
 [02:44:26] Art Bell:  
 I know.
@@ -1748,7 +1748,7 @@ That's kind of my thought. I've had some thoughts about that too. Like I said, I
 Good landing spot.
 
 [02:44:41] Jim Marrs:  
-Oh yeah, it'd be perfect landing spot. I've often wondered, you know, what would I do if something really did come down there and land? And you know, I think it's kind of like combat. I think it's one of those situations where you can think, " Whoa, I'd do this or I'd do that," you know. But I don't think anybody really knows what they do until they experience.
+Oh yeah, it'd be perfect landing spot. I've often wondered, you know, what would I do if something really did come down there and land? And you know, I think it's kind of like combat. I think it's one of those situations where you can think, "Whoa, I'd do this or I'd do that," you know. But I don't think anybody really knows what they do until they experience.
 
 [02:44:58] Art Bell:  
 You're exactly right, and I mean here I talk about this kind of stuff. I went through the first, oh, actually forty some odd years of my life and never saw a thing on Tord. Now I've seen two things, and in both case, after the first one, I said, " By God, next time I'm going to be ready. Next time I'm going to wave and say hi. Well, next time I'm going to have a camera. I'm going to do this. I'm going to do that. I was all cocky, and it's like when it happens, you freeze.
@@ -1811,7 +1811,7 @@ Great. Okay. And now it's been proven that's true. So see, all the life on Earth
 So we may be ET.
 
 [02:48:28] Jim Marrs:  
-Yeah, that's another thing. See, we that's kind of how I end up Alien Agenda. I paraphrase the great possum philosopher Pogo, who said, " You know, we have found the alien agenda, and it's all about us."
+Yeah, that's another thing. See, we that's kind of how I end up Alien Agenda. I paraphrase the great possum philosopher Pogo, who said, "You know, we have found the alien agenda, and it's all about us."
 
 [02:48:44] Art Bell:  
 Yep. There you are. All right, wild card line. You are on the air with Jim Marrs.
@@ -1892,7 +1892,7 @@ Everybody, rush out because, like I said, this is the book you want to get. If y
 Right.
 
 [02:53:40] Jim Marrs:  
-The thing where you read it cover to cover and look you in the eye and say, " Oh, there's nothing happening," then they're a better man than me.
+The thing where you read it cover to cover and look you in the eye and say, "Oh, there's nothing happening," then they're a better man than me.
 
 [02:53:46] Art Bell:  
 It has been a pleasure having you.

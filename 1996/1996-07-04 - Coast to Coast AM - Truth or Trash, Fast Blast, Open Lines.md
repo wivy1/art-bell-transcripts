@@ -529,7 +529,7 @@ So I did, and there was a young man, I'd say 22, 23. He had gotten the screen do
 Right?
 
 [00:33:48] Caller 12 (Beth):  
-And I screamed at him, " Get out of here now, or I'll kill you!"
+And I screamed at him, "Get out of here now, or I'll kill you!"
 
 [00:33:55] Art Bell:  
 That should have impressed him.
@@ -1316,13 +1316,13 @@ Tom Selleck. And my girlfriend at the time, she was the type of person that used
 Famous, yes.
 
 [00:59:51] Caller 30 (RC):  
-So she's there, grabbing my arm and stuff, and I'm just like, " Take it easy, take it easy." So we get our ice cream, and and we leave out there. She was so she was so shocked that she couldn't even say hi to him or anything. So we get out to the car, and I've got my ice cream. I look at her, I go, " Where's your ice cream?" And she's like, " I don't know." She ended up leaving it inside. So she wants me to go back in there and get it for her. I'm like, " There's no way I'm going back in there to go get that for you. You go get it yourself." So she still wouldn't go in. I go, " Okay, fine. I'll go in there with you." So we go back into the into the ice cream store, and she goes up to the counter, and it's not there anywhere.
+So she's there, grabbing my arm and stuff, and I'm just like, "Take it easy, take it easy." So we get our ice cream, and and we leave out there. She was so she was so shocked that she couldn't even say hi to him or anything. So we get out to the car, and I've got my ice cream. I look at her, I go, "Where's your ice cream?" And she's like, "I don't know." She ended up leaving it inside. So she wants me to go back in there and get it for her. I'm like, "There's no way I'm going back in there to go get that for you. You go get it yourself." So she still wouldn't go in. I go, "Okay, fine. I'll go in there with you." So we go back into the into the ice cream store, and she goes up to the counter, and it's not there anywhere.
 
 [01:00:30] Art Bell:  
 Sure.
 
 [01:00:30] Caller 30 (RC):  
-And she's she she can't figure out. And he taps her on the shoulder and says, " Excuse me, I am who you think I am, and you put your ice cream cone in your purse." Ha
+And she's she she can't figure out. And he taps her on the shoulder and says, "Excuse me, I am who you think I am, and you put your ice cream cone in your purse." Ha
 
 [01:00:41] Art Bell:  
 Ha ha ha ha ha ha!
@@ -1436,7 +1436,7 @@ Yeah.
 All right.
 
 [01:05:00] Caller 37 (Lance):  
-I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, " Do you think he saw us?" The second one said, " No, I don't think so." The first one said, " Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I I went back home. I was living in a on the mainland. Next morning, God went bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
+I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I I went back home. I was living in a on the mainland. Next morning, God went bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
 
 [01:05:59] Art Bell:  
 And and what was the real date?
@@ -1591,13 +1591,13 @@ I started to panic, and I'm starting to think up of excuses to tell the stage ma
 Know how that works. Yeah, believe me, I know.
 
 [01:10:18] Caller 42 (Reverend):  
-So, and then you know, see, I was pretty irresponsible as a kid. You know, so I've been late a couple times before, and I'm walking along, and I'm trying to think of some excuse, and I'm thinking of my stage manager's reaction. When I remember last week, she had said something, or I had made a send excuse, and she said, " Yeah, sure you did." Right. And I was thinking of that. Now, keep in mind, this is the theater is at the science museum, so at this point in the day, there are school buses lined up with kids taking field trips, right?
+So, and then you know, see, I was pretty irresponsible as a kid. You know, so I've been late a couple times before, and I'm walking along, and I'm trying to think of some excuse, and I'm thinking of my stage manager's reaction. When I remember last week, she had said something, or I had made a send excuse, and she said, "Yeah, sure you did." Right. And I was thinking of that. Now, keep in mind, this is the theater is at the science museum, so at this point in the day, there are school buses lined up with kids taking field trips, right?
 
 [01:10:47] Art Bell:  
 Right.
 
 [01:10:47] Caller 42 (Reverend):  
-And just as I'm about ten feet from the door, I thought of this her saying, " Yeah, sure you did." All of a sudden, I hear out loud, " Yeah, sure you did." Huh. I look over to the back seat of a bus, and there I come eye to eye, gaze right into this kid's eyes. He's smiling ear to ear, and he slowly turns and looks back in the bus. Huh.
+And just as I'm about ten feet from the door, I thought of this her saying, "Yeah, sure you did." All of a sudden, I hear out loud, "Yeah, sure you did." Huh. I look over to the back seat of a bus, and there I come eye to eye, gaze right into this kid's eyes. He's smiling ear to ear, and he slowly turns and looks back in the bus. Huh.
 
 [01:11:13] Art Bell:  
 So he read your mind.
@@ -1663,7 +1663,7 @@ And while it was spinning, and all the time that I had been concentrating with m
 Yes.
 
 [01:14:10] Caller 43 (Pete):  
-Okay. Ah, this particular mosquito attack was a kind of a prominent thing because these these damn mosquitoes. He was telling me that he'd seen these same types of mosquitoes. They were huge, like helicopters, little miniature ones, of course. But he said that they were a tiger mosquito, and he said, " Yeah, he'd heard about them and seen them." He said they they don't they go right straight for you and zoom in on the blood. They don't hover around a little bit and decide to land somewhere. They just hammer on you. I says, " Yeah, that's that's the thing." Well, two days later, I went to see my son, and my son and I are visiting with each other, and out of the blue, as if that my son had mentally through mental telepathy or something. heard or been in that room somehow or the other started talking about this story that I had told my friend about the mosquitoes and he was laughing about how funny it was and this flat blew my mind because I had not told that to him I mean prior to
+Okay. Ah, this particular mosquito attack was a kind of a prominent thing because these these damn mosquitoes. He was telling me that he'd seen these same types of mosquitoes. They were huge, like helicopters, little miniature ones, of course. But he said that they were a tiger mosquito, and he said, "Yeah, he'd heard about them and seen them." He said they they don't they go right straight for you and zoom in on the blood. They don't hover around a little bit and decide to land somewhere. They just hammer on you. I says, "Yeah, that's that's the thing." Well, two days later, I went to see my son, and my son and I are visiting with each other, and out of the blue, as if that my son had mentally through mental telepathy or something. heard or been in that room somehow or the other started talking about this story that I had told my friend about the mosquitoes and he was laughing about how funny it was and this flat blew my mind because I had not told that to him I mean prior to
 
 [01:15:18] Art Bell:  
 I'm not sure how all this relates Pete Levitron mosquitoes
@@ -1958,7 +1958,7 @@ It is the absolute truth.
 It is.
 
 [01:29:55] Caller 50 (Cindy):  
-It is the truth, and when I told my other friends about it, they said, " You know what? This would only happen to you." It is the truth.
+It is the truth, and when I told my other friends about it, they said, "You know what? This would only happen to you." It is the truth.
 
 [01:30:04] Art Bell:  
 All right, you've stumped the panel. Thank you. The Twilight Zone does exist.
@@ -1991,7 +1991,7 @@ And this happened to Mickey Rooney. Okay. He found himself in basic training, an
 Know. Oh, jeez.
 
 [01:31:45] Caller 56 (David):  
-So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, " Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips. I think it's bleep, sir.
+So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, "Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips. I think it's bleep, sir.
 
 [01:32:03] Art Bell:  
 Oh no! All right, that is worthy. That's disgusting. God, that goes with the toothpaste, the toothbrush story, which those of you who just joined us this hour will be will have been lucky enough not to have heard. East of the Rockies, the Mickey Rooney story: Truth or Trash?
@@ -2080,13 +2080,13 @@ I was going down the highway and I seen this this car pulled over, and so I pull
 A real gentleman.
 
 [01:34:38] Caller 61 (Ron):  
-And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, " Well, why don't you give me your address, and I'll send you a Christmas card." So I said, " Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old twenty-five inch color TV.
+And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, "Well, why don't you give me your address, and I'll send you a Christmas card." So I said, "Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old twenty-five inch color TV.
 
 [01:35:02] Art Bell:  
 You're kidding!
 
 [01:35:03] Caller 61 (Ron):  
-And on top of the TV there was a card. Picked it up and it said, " Mrs. Nat King Cole."
+And on top of the TV there was a card. Picked it up and it said, "Mrs. Nat King Cole."
 
 [01:35:09] Art Bell:  
 Really?
@@ -2266,7 +2266,7 @@ To to you know pass them out around this gated community, so my wife and I can g
 I've got you.
 
 [01:39:26] Caller 65 (Eric):  
-So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, " How can I say this? I can't really say it on the radio." He he basically says, " I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
+So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, "How can I say this? I can't really say it on the radio." He he basically says, "I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
 
 [01:40:10] Art Bell:  
 Did you get anything out of it?
@@ -2443,7 +2443,7 @@ And well, my wife and me were both sitting on the couch, and we had the light on
 I can imagine.
 
 [01:47:13] Caller 71 (Angel Eyes):  
-And I says, " Oh my God! Well, that's the end of that, you know."
+And I says, "Oh my God! Well, that's the end of that, you know."
 
 [01:47:17] Art Bell:  
 Right, of course.
@@ -2461,7 +2461,7 @@ He went belly well sideways, you know.
 Yeah, now fish goes sideways here.
 
 [01:47:36] Caller 71 (Angel Eyes):  
-And oh, me and my wife were just looking at that, and I says, " Well, I guess he couldn't take the shock of being transferred."
+And oh, me and my wife were just looking at that, and I says, "Well, I guess he couldn't take the shock of being transferred."
 
 [01:47:44] Art Bell:  
 Yeah.
@@ -2682,7 +2682,7 @@ I have to have people seal a barograph, which is a pressure recording instrument
 Right, I've got you.
 
 [01:53:38] Caller 75 (Rich):  
-Bunch of stuff like that. So here I am. It's kind of windy, so I take off my parachute, put it on the right wing tip to hold it down, and I look up and these trees and this building is off yonder. And I look over there and I said, " Boy, I'm just going to have to walk over there and see if I can get somebody on the phone."
+Bunch of stuff like that. So here I am. It's kind of windy, so I take off my parachute, put it on the right wing tip to hold it down, and I look up and these trees and this building is off yonder. And I look over there and I said, "Boy, I'm just going to have to walk over there and see if I can get somebody on the phone."
 
 [01:53:58] Art Bell:  
 Sure.
@@ -2874,13 +2874,13 @@ Ivy.
 Ivy plant.
 
 [02:00:33] Caller 78 (Raven):  
-Yeah. Okay. Beautiful, beautiful. She brought it and said, " Look what I found."
+Yeah. Okay. Beautiful, beautiful. She brought it and said, "Look what I found."
 
 [02:00:36] Art Bell:  
 Right.
 
 [02:00:38] Caller 78 (Raven):  
-So I'm not into plants, but I decided, " Hey, why not take care of it, nurse it, the whole thing."
+So I'm not into plants, but I decided, "Hey, why not take care of it, nurse it, the whole thing."
 
 [02:00:43] Art Bell:  
 Right.
@@ -2904,13 +2904,13 @@ We sit down, have the dinner with them.
 Yeah.
 
 [02:01:36] Caller 78 (Raven):  
-And we got talking, and they said, " Well, how's everything going? How's the neighborhood and all that?" We said, " Fine." And they said, " How's your cat and all that?" And the wife got shook up and said, " So, all of a sudden, you died." And oh well, what happened? How did it happen? And we said, " Well, it's the strangest thing. It got tied up in this ivy plant, and the bested it choked, and was eating on it."
+And we got talking, and they said, "Well, how's everything going? How's the neighborhood and all that?" We said, "Fine." And they said, "How's your cat and all that?" And the wife got shook up and said, "So, all of a sudden, you died." And oh well, what happened? How did it happen? And we said, "Well, it's the strangest thing. It got tied up in this ivy plant, and the bested it choked, and was eating on it."
 
 [02:01:58] Art Bell:  
 Yeah.
 
 [02:01:59] Caller 78 (Raven):  
-They both turned white as ghosts. She got up. The woman got up, went to the bathroom. The husband sat there, and said, " You won't believe what happened. That plant was ours. We threw it away." And I said, " Well, we got it. The wife confiscated it." He said, " No, you don't understand." Four days before we were to move, we have a ferret, and they let it run around the house and all of that, and they couldn't find that at all. Boxes are stacked. They went over to where the plant was, and the ferret was dead.
+They both turned white as ghosts. She got up. The woman got up, went to the bathroom. The husband sat there, and said, "You won't believe what happened. That plant was ours. We threw it away." And I said, "Well, we got it. The wife confiscated it." He said, "No, you don't understand." Four days before we were to move, we have a ferret, and they let it run around the house and all of that, and they couldn't find that at all. Boxes are stacked. They went over to where the plant was, and the ferret was dead.
 
 [02:02:27] Art Bell:  
 Oh my!
@@ -3296,7 +3296,7 @@ Well, at least you got the name right. Wild card line. You're on the air.
 Yesterday's history. Tomorrow's a mystery. Today is a gift. That's why we call it the present.
 
 [02:15:23] Art Bell:  
-East of the Rockies. You're on the air. Happy Fifth of July, everybody. Yes, indeed. It is the day after the birthday. Somebody sent me a fax earlier and said, " Are are we are we counting them up or are we counting down?" West of the Rockies. You're on the air.
+East of the Rockies. You're on the air. Happy Fifth of July, everybody. Yes, indeed. It is the day after the birthday. Somebody sent me a fax earlier and said, "Are are we are we counting them up or are we counting down?" West of the Rockies. You're on the air.
 
 [02:15:38] Caller 125:  
 Hi, Art.
@@ -3530,7 +3530,7 @@ Hi. You need to tell Linda that since they didn't find that drum, that that was 
 I'm gonna have to think about that one. First time caller line, you're on the air.
 
 [02:22:43] Caller 151:  
-Yeah, when Cain killed Abel, his daddy looked up and said, " Oh my God, we're being quickened."
+Yeah, when Cain killed Abel, his daddy looked up and said, "Oh my God, we're being quickened."
 
 [02:22:48] Art Bell:  
 Wildcard line, you're on the air.
@@ -3988,7 +3988,7 @@ Art Bell is taking calls from morons at Redial. That's Redial. First time thinke
 East of the Rockies, you're on the air.
 
 [02:38:18] Caller 213:  
-Yeah, the red phone rings and Clinton answers the phone and he says, " Hillary, it's World War Three. What are we going to do? Oh, let me ask Eleanor."
+Yeah, the red phone rings and Clinton answers the phone and he says, "Hillary, it's World War Three. What are we going to do? Oh, let me ask Eleanor."
 
 [02:38:29] Art Bell:  
 First-time caller line, you're on the air.
@@ -4012,13 +4012,13 @@ Yeah, hello, Art. The secret of life is just mind over matter. If you don't mind
 That's true. East of the Rockies, you're on the air.
 
 [02:38:59] Caller 217:  
-Yes, Hillary Clinton wrote a book called " It Takes a Village." Is this title somehow Freudian?
+Yes, Hillary Clinton wrote a book called "It Takes a Village." Is this title somehow Freudian?
 
 [02:39:06] Art Bell:  
 Ah, probably. First-time caller line, you're on the air. What was that? Well, we got two of them. Wildcard line, you're on the air.
 
 [02:39:17] Caller 218 (Jericho):  
-Yeah, Jericho from Seattle. Years from now, when aliens do finally show up, they're going to say, " Planet Earth, human beings. Oh, yeah, should have made some good movies. Other than that, yeah."
+Yeah, Jericho from Seattle. Years from now, when aliens do finally show up, they're going to say, "Planet Earth, human beings. Oh, yeah, should have made some good movies. Other than that, yeah."
 
 [02:39:28] Art Bell:  
 Well, that's about all we've got left. Some say is our motion pictures. East of the Rockies, you're on the air.

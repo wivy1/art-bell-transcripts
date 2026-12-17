@@ -29,7 +29,7 @@ They said, now what does that mean? You know, really accusatory, something evil,
 Something nasty,
 
 [00:06:45] Jim Berkland:  
-And I said, " Well, I explained it's the sun, moon, and Earth lining up twice a month at new and full moon times." And she said, " Well, before you get it, you better check the big book and see if anybody else has it." And I said, " Are you kidding?" Well, I went to the big book, and there were fifteen people that beat me to it.
+And I said, "Well, I explained it's the sun, moon, and Earth lining up twice a month at new and full moon times." And she said, "Well, before you get it, you better check the big book and see if anybody else has it." And I said, "Are you kidding?" Well, I went to the big book, and there were fifteen people that beat me to it.
 
 [00:07:02] Art Bell:  
 So you would have to be Sizig number sixteen.
@@ -47,7 +47,7 @@ Well, but Sizig quake is a little more fitting, I think.
 All right.
 
 [00:07:18] Jim Berkland:  
-Well, I had it on my car for about two weeks, and all of a sudden the cop pulled me over, and I thought, " Now what have I done?" He said, " I just had to know what that meant."
+Well, I had it on my car for about two weeks, and all of a sudden the cop pulled me over, and I thought, "Now what have I done?" He said, "I just had to know what that meant."
 
 [00:07:28] Art Bell:  
 Really? And so you told him you explained.
@@ -89,7 +89,7 @@ I worked for the County of Santa Clara as their first and only county geologist 
 21 years.
 
 [00:09:06] Jim Berkland:  
-And then, 1989, one week exactly after the World Series earthquake, they called me into a person-to-person conference, and they said, " Jim, because of your recent pronouncements, I'm very troubled. I want you to go home for a few days and not speak to the media about earthquakes."
+And then, 1989, one week exactly after the World Series earthquake, they called me into a person-to-person conference, and they said, "Jim, because of your recent pronouncements, I'm very troubled. I want you to go home for a few days and not speak to the media about earthquakes."
 
 [00:09:24] Art Bell:  
 I know what had you done. First of all, take me back before that event. I mean, somehow you predicted this earthquake,
@@ -125,7 +125,7 @@ And we had seagulls lining up in parks like troops on on parade in row and file,
 Now you also follow lost dog reports, don't you?
 
 [00:10:18] Jim Berkland:  
-Very, very much. Though that was introduced to me back in 1979 by a physicist with Xerox who called me up while I was home meeting and he said, Mr. Berkland, you know I've been following your predictions and I agree with you with your upcoming seismic window, because the cats are disappearing again. And I said, " What?" He said, " Yes, I look at the lost and found column in the local paper, and I see it lengthens just before local quakes." Well, I almost hung up on him because I'm a scientist, you know, and this was so outlandish. And I've weathered many outlandish ideas and suggestions from others, but this one threw me until suddenly it's like I really had that light bulb sort of appear over my head. Our cat Rocky had disappeared six days before the strongest quake since 1911, and I hadn't associated him disappearing with the earthquake that followed the 5.9 on August 6, 1979. But I had mailed on August 2 a letter to the U.S. Geological Survey in Denver predicting that between the seventh and fourteenth we would have such a quake.
+Very, very much. Though that was introduced to me back in 1979 by a physicist with Xerox who called me up while I was home meeting and he said, Mr. Berkland, you know I've been following your predictions and I agree with you with your upcoming seismic window, because the cats are disappearing again. And I said, "What?" He said, "Yes, I look at the lost and found column in the local paper, and I see it lengthens just before local quakes." Well, I almost hung up on him because I'm a scientist, you know, and this was so outlandish. And I've weathered many outlandish ideas and suggestions from others, but this one threw me until suddenly it's like I really had that light bulb sort of appear over my head. Our cat Rocky had disappeared six days before the strongest quake since 1911, and I hadn't associated him disappearing with the earthquake that followed the 5.9 on August 6, 1979. But I had mailed on August 2 a letter to the U.S. Geological Survey in Denver predicting that between the seventh and fourteenth we would have such a quake.
 
 [00:11:20] Art Bell:  
 Did you get an answer?
@@ -143,13 +143,13 @@ Yes.
 Lucky?
 
 [00:11:34] Jim Berkland:  
-Yes. And then they said, if you tell some media person I told you this, I'll deny it. And he has been true to his word. And I didn't get it in writing. But when they issued their final report on this, so they were taking predictions from numerologists and astrologers and dreamers and anyone that wanted to file a prediction. And when they came out with their final report, they said no one achieved the required 99 percentile level, and no scientist even bothered to submit a prediction. I called him up immediately and I said, " I'm not chopped liver. I'm a fellow in the Geological Society and a member of half a dozen other scientific groups. I've published more than fifty scientific papers, so I am a scientist." And he said, " Well, what I really meant to say was that an insufficient number of scientists had filed predictions to make it statistically meaningful." Well, that's a little different.
+Yes. And then they said, if you tell some media person I told you this, I'll deny it. And he has been true to his word. And I didn't get it in writing. But when they issued their final report on this, so they were taking predictions from numerologists and astrologers and dreamers and anyone that wanted to file a prediction. And when they came out with their final report, they said no one achieved the required 99 percentile level, and no scientist even bothered to submit a prediction. I called him up immediately and I said, "I'm not chopped liver. I'm a fellow in the Geological Society and a member of half a dozen other scientific groups. I've published more than fifty scientific papers, so I am a scientist." And he said, "Well, what I really meant to say was that an insufficient number of scientists had filed predictions to make it statistically meaningful." Well, that's a little different.
 
 [00:12:21] Art Bell:  
 I see.
 
 [00:12:22] Jim Berkland:  
-But he never changes in his final report. And they've done this time after time, and that's why in this this month's newsletter, I've just stopped being on the defensive. I've gone offensive, and said, " If they're so damn good, what's their record?"
+But he never changes in his final report. And they've done this time after time, and that's why in this this month's newsletter, I've just stopped being on the defensive. I've gone offensive, and said, "If they're so damn good, what's their record?"
 
 [00:12:37] Art Bell:  
 Well, that's a good question. Actually, do they have one? Has USGS ever indulged in official prediction, and if so, what is there? With
@@ -227,7 +227,7 @@ Well, did you notice in the column right next to his picture in several papers, 
 All right, we are not as much in touch with these primitive. I think they're primitive senses that animals have, but we too are animals, and so people, some people anyway, feel these things, don't they?
 
 [00:17:05] Jim Berkland:  
-Yes, and it's funny. I used to find it much easier to accept that animals could detect these things, and then I started getting calls from people, especially the people with headaches. Now, nine separate people have called me and they say, " Well, we've heard you do with animals, but you know, don't let this get around." But I get these terrible headaches, and they start three or four days in advance of a local quake. And I tell my family about it, and they laugh and then you know make fun of me. And then just a few hours or a few minutes before the quake itself, the pain and pressure disappear, and that's when I know the quake is imminent. I get the same story again and again. And the first two such stories came first one in 1982 and the next one in 1986. And in between, exactly halfway between, there was a meeting of the American Geophysical Union in San Francisco, and they announced for the first time the discovery of the mineral magnetite In the human body, and it's right between the eyebrows where this pain, this headache, is centered, and that's where the pineal gland is, and that's where the mystical third eye is supposed to be, and where the Indian ladies paint the red spot. There's a lot going on there that we don't understand, but some people are still attuned in with their primitive sense.
+Yes, and it's funny. I used to find it much easier to accept that animals could detect these things, and then I started getting calls from people, especially the people with headaches. Now, nine separate people have called me and they say, "Well, we've heard you do with animals, but you know, don't let this get around." But I get these terrible headaches, and they start three or four days in advance of a local quake. And I tell my family about it, and they laugh and then you know make fun of me. And then just a few hours or a few minutes before the quake itself, the pain and pressure disappear, and that's when I know the quake is imminent. I get the same story again and again. And the first two such stories came first one in 1982 and the next one in 1986. And in between, exactly halfway between, there was a meeting of the American Geophysical Union in San Francisco, and they announced for the first time the discovery of the mineral magnetite In the human body, and it's right between the eyebrows where this pain, this headache, is centered, and that's where the pineal gland is, and that's where the mystical third eye is supposed to be, and where the Indian ladies paint the red spot. There's a lot going on there that we don't understand, but some people are still attuned in with their primitive sense.
 
 [00:18:18] Art Bell:  
 Ooh, that's fascinating.
@@ -365,7 +365,7 @@ Mm-hmm. Oh, yes.
 And and others who do it and do it fairly reliably. What over the years would you say you can document your accuracy rating to be?
 
 [00:24:44] Jim Berkland:  
-At least 75 percent. Back in 1985, it was as high as 83 percent, and then people kind of said, " Well, Jim, you're only giving us four, five, or six seismic windows per year, and I want to plan this trip or plan washing in the upper windows of my two-story apartment or something. What's happening next month?" So I began to give the best window for each month, and so I don't just deal with the cream at the top. I deal with the best window of each month, and that has made my average drop.
+At least 75 percent. Back in 1985, it was as high as 83 percent, and then people kind of said, "Well, Jim, you're only giving us four, five, or six seismic windows per year, and I want to plan this trip or plan washing in the upper windows of my two-story apartment or something. What's happening next month?" So I began to give the best window for each month, and so I don't just deal with the cream at the top. I deal with the best window of each month, and that has made my average drop.
 
 [00:25:20] Art Bell:  
 However, we happen to be at the cream of the crop.
@@ -467,7 +467,7 @@ It's gone beyond scorn to real resentment and anger in some cases. One of my ers
 Yes.
 
 [00:29:24] Jim Berkland:  
-And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, " All right!" The people suddenly looked at me and and wondered. And so I said, " Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, " It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after twenty minutes, he was able to get through. It was his own station there, and it turned out to be a four point seven, the strongest in three years in the Bay Area, so that was quite pleasing to me because my my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, " Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, " I don't want to deal with that," and he walked out the first door.
+And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after twenty minutes, he was able to get through. It was his own station there, and it turned out to be a four point seven, the strongest in three years in the Bay Area, so that was quite pleasing to me because my my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
 
 [00:31:06] Art Bell:  
 Oh, isn't science wonderful? So,
@@ -614,7 +614,7 @@ It doesn't take much. If if you had a dump truck with the sand in there filled u
 Well, I've heard a lot of talk lately about scientists wanting to put explosives in fault lines.
 
 [00:37:39] Jim Berkland:  
-Yeah, that. In fact, we first heard about that. I was going to Berkeley, and an engineering mining professor said, " Well, there's some talk about spot welding the the San Andreas with an H bomb."
+Yeah, that. In fact, we first heard about that. I was going to Berkeley, and an engineering mining professor said, "Well, there's some talk about spot welding the the San Andreas with an H bomb."
 
 [00:37:52] Art Bell:  
 Spot spot welding it with an H?
@@ -709,7 +709,7 @@ It is huge. Yes, yes, it'll be quite a bit larger. In fact, that's the only time
 Right.
 
 [00:44:43] Jim Berkland:  
-But if the the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, " I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, " Would you repeat that again to my video camera, please?"
+But if the the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
 
 [00:45:40] Art Bell:  
 All right, look, let's get back to it because they want to hear it. So you've given us a window now through the sixth of July, a particularly dangerous time, and you predict to occur within this time the following:
@@ -760,7 +760,7 @@ Means nothing. Means nothing. The Jupiter effect is ineffectual, and it was show
 Yes,
 
 [00:50:44] Jim Berkland:  
-On Good Friday of nineteen sixty four, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied thirty five feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, " Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
+On Good Friday of nineteen sixty four, was on the day of the full moon, and it occurred when the Cook Inlet was extremely low tide. The tide varied thirty five feet, and it was at the time of day when it was extremely low, and that differential stress probably helped to trigger that quake. It would have happened anyway in a few days or weeks, but the actual extreme tides helped to pick that day. And on that day at Seward, I had a call from a lady who said, "Stick with what you're doing." I was in Seward, and there were no seagulls flying over the waterfront. They all disappeared, and there were rats and mice running around in the streets in the daytime.
 
 [00:51:26] Art Bell:  
 All right, and before people think you've totally lost your mind, there is there's good science behind this. In other words, animals, as as do people, by the way, have a little area. Identify that for us again, if you would. Different animals and humans, I guess, of magnetic influence in their head.
@@ -1042,13 +1042,13 @@ And in 1983 in July in that issue, they projected ahead to November of ' 87, fou
 Right.
 
 [01:11:39] Jim Berkland:  
-I noticed that my pendulum-I have just a carpenter's plumb bob on about a five-foot catgut, right, hanging from the ceiling. It was swaying about two inches, and everybody was leaving around dusk. And I said, look at that-it was doing that same thing back in 1979 when they had the six and a half magnitude quake down at the in Brawley. And sure enough, it was the Superstition Hills fault that cut loose with a 6.3 near dusk, just as predicted by Dr. Knopoff and Steve Kilston, the astronomer, in their article. And the next morning, near dawn, as predicted by them, a 6.8 followed. So they got two quakes in November of 87, predicted four years in advance. And Steve Kilston, the astronomer, was elated. I've heard him speak. I sat in the audience and heard him talking about syzygies and perigees and perihelions and saying, " The U.S. Geological Survey won't return my calls."
+I noticed that my pendulum-I have just a carpenter's plumb bob on about a five-foot catgut, right, hanging from the ceiling. It was swaying about two inches, and everybody was leaving around dusk. And I said, look at that-it was doing that same thing back in 1979 when they had the six and a half magnitude quake down at the in Brawley. And sure enough, it was the Superstition Hills fault that cut loose with a 6.3 near dusk, just as predicted by Dr. Knopoff and Steve Kilston, the astronomer, in their article. And the next morning, near dawn, as predicted by them, a 6.8 followed. So they got two quakes in November of 87, predicted four years in advance. And Steve Kilston, the astronomer, was elated. I've heard him speak. I sat in the audience and heard him talking about syzygies and perigees and perihelions and saying, "The U.S. Geological Survey won't return my calls."
 
 [01:12:32] Art Bell:  
 Well,
 
 [01:12:32] Jim Berkland:  
-So and then Dr. Knopoff had an interesting reaction. He's emeritus professor of seismology at UCLA, a world reputation to uphold. And after the quake, he was quoted as saying, " I've just spent the last four years trying to convince my colleagues I hadn't actually predicted the quake, and the damn thing happened."
+So and then Dr. Knopoff had an interesting reaction. He's emeritus professor of seismology at UCLA, a world reputation to uphold. And after the quake, he was quoted as saying, "I've just spent the last four years trying to convince my colleagues I hadn't actually predicted the quake, and the damn thing happened."
 
 [01:12:55] Art Bell:  
 All right, here you go. Here's another one. East of the Rockies, you're on the air with Jim Berkland. Where are you, please?
@@ -1125,7 +1125,7 @@ No, I just was aware of what they're doing up in the Tehachapi's, and it was int
 That's right. And
 
 [01:17:38] Jim Berkland:  
-I said, " Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
+I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
 [01:18:09] Unknown Speaker 5:  
 Yep.
@@ -1478,7 +1478,7 @@ I. And two deer were down in my backyard at noon, less than a week ago.
 Yeah. See, my my my fax machine right now is going absolutely crackers with the exact kind of thing this lady just said. huh. Exactly. So.
 
 [01:38:21] Jim Berkland:  
-Well, see, this is what I've been hoping to get a clearinghouse for this kind of exotic information, and it could be based on the seismic window known for your particular area. As I say, most of the windows are for the United States are the same window we have that I've been talking about. But if you lived in the Salton Sea, you would find it didn't fit. I had one woman that around here that was just panicked about earthquakes, and I said, " Well, you could get another place down by Brawley, and you could move down there during the windows here, and move up back up here during the windows down there."
+Well, see, this is what I've been hoping to get a clearinghouse for this kind of exotic information, and it could be based on the seismic window known for your particular area. As I say, most of the windows are for the United States are the same window we have that I've been talking about. But if you lived in the Salton Sea, you would find it didn't fit. I had one woman that around here that was just panicked about earthquakes, and I said, "Well, you could get another place down by Brawley, and you could move down there during the windows here, and move up back up here during the windows down there."
 
 [01:38:57] Caller 7 (Linda):  
 Mm hmm.
@@ -1601,7 +1601,7 @@ This kind of thing. Yeah, you can slip in and it can move and and crush you. And
 Well,
 
 [01:48:51] Jim Berkland:  
-And they went to the city council and the geologist saying, " Hey, what kind of a lesson does it take here?" And the city council person said, " Don't you have any faith in Alaska?"
+And they went to the city council and the geologist saying, "Hey, what kind of a lesson does it take here?" And the city council person said, "Don't you have any faith in Alaska?"
 
 [01:48:59] Art Bell:  
 Totally irrelevant. Ah, that's a great comment. First time caller line, you're on the air with Jim Berkland. Hello.
@@ -1732,7 +1732,7 @@ I'm
 Getting closer to the
 
 [01:53:32] Art Bell:  
-Birds. Look, I I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, " Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
+Birds. Look, I I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
 
 [01:54:30] Jim Berkland:  
 Well, that's the kind of reaction that you read about in the book " When the Snakes Awake" by Helmut Tributsch. Now, this is the Bible when it comes to bioseismic effects, and I just anybody can get hold of that in the library, and I hope they reprint it in soft cover. It was only about a ten dollar book. He could not publish in this country because they said it's full of anecdotes, a bunch of old wives' tales. So he published in his native German. It was so good that the Massachusetts Institute of Technology Press translated it and made it available to us. And it is fantastic. And it explains, you know, about the magnetic field changes and the earthquake fogs, earthquake lights, earthquake sounds. All of these things are real, and they were totally discredited by, you know, high science for many years. The fellow that called in from Colorado may or may not know about the controversy in the early 60s, 1962. Colorado began to shake with over 700 earthquakes over the next five years.
@@ -1747,7 +1747,7 @@ And they'd never felt a quake before. Well, it happened to be just about two mon
 Great.
 
 [01:55:47] Jim Berkland:  
-And it went down through the upper Paleozoic rocks down into the basement below, which they thought was perfectly safe, out of sight, out of mind. And all of a sudden, the quakes began and began to do some damage. And one lone geologist, David Evans, I don't know if he's still alive, spoke up and he said, " You know, we didn't have these quakes till they started pumping that water down there. I think it's kind of lubricating the faults and increasing the pore pressure and creating earthquakes." And the high scientists denied it. Absolutely not. Do you realize that's like saying we could raise the Rockies with an eyedropper? And so then they had to shut the pumps down for maintenance, and the earthquakes stopped. Wow! And after a few weeks, they started them up again, and the quakes began after a lag time of a few days. And then they said, " Oh, we thought so all the time." So now it's become, you know, known worldwide. You can cause earthquakes by changing the water, the fluid pressure.
+And it went down through the upper Paleozoic rocks down into the basement below, which they thought was perfectly safe, out of sight, out of mind. And all of a sudden, the quakes began and began to do some damage. And one lone geologist, David Evans, I don't know if he's still alive, spoke up and he said, "You know, we didn't have these quakes till they started pumping that water down there. I think it's kind of lubricating the faults and increasing the pore pressure and creating earthquakes." And the high scientists denied it. Absolutely not. Do you realize that's like saying we could raise the Rockies with an eyedropper? And so then they had to shut the pumps down for maintenance, and the earthquakes stopped. Wow! And after a few weeks, they started them up again, and the quakes began after a lag time of a few days. And then they said, "Oh, we thought so all the time." So now it's become, you know, known worldwide. You can cause earthquakes by changing the water, the fluid pressure.
 
 [01:56:37] Art Bell:  
 All right, let me talk for a second because I promised to do it about Stan Deyo in Australia. Stan has stayed very close to us. He's a great guy. He has been looking at these naval satellite photographs, heat imaging photographs, and he has been making predictions based on what he calls heat plumes that show up on the satellite imagery, and inevitably, where it gets hot and then hotter and hotter, he predicts a quake, and sure enough, something happens on a fairly regular basis. His prediction, even though he's not been doing it for a long time, he's been very accurate. Would you think there might be something to that?
@@ -1834,7 +1834,7 @@ In near New Madrid, in Missouri.
 Yeah, it
 
 [01:59:41] Jim Berkland:  
-Was in September, and they said, " Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
+Was in September, and they said, "Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
 
 [02:00:11] Art Bell:  
 So that was a big, big miss, is what it was.
@@ -2093,7 +2093,7 @@ Yes.
 Oh, you would you like to comment on on Mr. Hoagland's nineteen point five?
 
 [02:08:14] Jim Berkland:  
-Yeah. In fact, I called him when I suddenly noticed that the giant crater in Yucatán is at 19.5 degrees, and none of his publications have talked about that. And he says, " Now that is interesting."
+Yeah. In fact, I called him when I suddenly noticed that the giant crater in Yucatán is at 19.5 degrees, and none of his publications have talked about that. And he says, "Now that is interesting."
 
 [02:08:26] Art Bell:  
 Really?
@@ -2105,7 +2105,7 @@ Yeah. As
 A matter of fact, I've got a call into Richard. I think he's back from Europe, or he might be taking off again. I'm not sure, but he is intriguingly an interest. He's just a very interesting person to listen to, and I'm beginning to buy into an awful lot of what he says.
 
 [02:08:44] Jim Berkland:  
-Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, " Hey, this thing doesn't look natural."
+Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, "Hey, this thing doesn't look natural."
 
 [02:08:53] Unknown Speaker 15:  
 Huh.
@@ -2120,7 +2120,7 @@ Yes,
 A nose a mile long. So, not too far off from Earthling concept.
 
 [02:09:20] Art Bell:  
-There was a program called " The Mysterious Origins of Mankind." Did you see that?
+There was a program called "The Mysterious Origins of Mankind." Did you see that?
 
 [02:09:25] Jim Berkland:  
 Ah, I think I may have seen one or two. All
@@ -2465,7 +2465,7 @@ And it was just like another race. I was asked to testify to the Earthquake Pred
 Yes.
 
 [02:29:02] Jim Berkland:  
-And I brought in at the start of my talk a whole list of scientific pronouncements over the previous 15 years that we are 10 years away from effective earthquake prediction. In the next year, we're still a decade away from earthquake prediction, and kept every year the goal would recede ten years, and then I brought out this clipping from Russia, and it said the Soviet scientists now believe they are five years away from effective earthquake prediction. And I leaned over this table with all these graybeards around, and I said, " Gentlemen, we have an earthquake prediction gap." And nobody laughed, and I realized when I was up again.
+And I brought in at the start of my talk a whole list of scientific pronouncements over the previous 15 years that we are 10 years away from effective earthquake prediction. In the next year, we're still a decade away from earthquake prediction, and kept every year the goal would recede ten years, and then I brought out this clipping from Russia, and it said the Soviet scientists now believe they are five years away from effective earthquake prediction. And I leaned over this table with all these graybeards around, and I said, "Gentlemen, we have an earthquake prediction gap." And nobody laughed, and I realized when I was up again.
 
 [02:29:39] Art Bell:  
 Yeah, you're exactly right. First time caller line. You're on the air with Jim Berkland. Hi.
@@ -2643,7 +2643,7 @@ Which is one of the techniques. And I've heard things about moving ships and so 
 Yes,
 
 [02:35:24] Jim Berkland:  
-And they said, " Should we move the fleet out into the Pacific?" And he felt this great sense of power that he never experienced before. Since he said, " No, no, in the harbor is the best place to be."
+And they said, "Should we move the fleet out into the Pacific?" And he felt this great sense of power that he never experienced before. Since he said, "No, no, in the harbor is the best place to be."
 
 [02:35:35] Art Bell:  
 Huh? I guess it would be. There'd be some some protection there. Oh

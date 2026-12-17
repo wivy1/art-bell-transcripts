@@ -128,7 +128,7 @@ Long time no talk. Been listening for years. Called in a few times, but just got
 Very quick.
 
 [00:19:54] Caller 3:  
-My friend constantly sees ghosts, and he did growing up. But one instance in particular was funny. One, he kept seeing the same woman in his bedroom over and over, and so one night he got the courage to ask her what she was doing there, ask her who she was. He woke up, and there she was, kind of at the end of the room there, and he was laying in bed, and so he said, " Who are you?" She looked at him, circled the room three times, and then came right up in his face, inches from his face, scared him to death almost. He just about died in his bed from this old woman who had was haunting his room.
+My friend constantly sees ghosts, and he did growing up. But one instance in particular was funny. One, he kept seeing the same woman in his bedroom over and over, and so one night he got the courage to ask her what she was doing there, ask her who she was. He woke up, and there she was, kind of at the end of the room there, and he was laying in bed, and so he said, "Who are you?" She looked at him, circled the room three times, and then came right up in his face, inches from his face, scared him to death almost. He just about died in his bed from this old woman who had was haunting his room.
 
 [00:20:31] Art Bell:  
 Just right up to his face, right. And then what? He disappeared then, or what?
@@ -260,7 +260,7 @@ Right. Which came from The Coming Global Superstorm. So our book was the genesis
 Okay. I think it's. What I wanted to ask you: Did you have a vision before you wrote the movie or the story itself?
 
 [00:28:40] Art Bell:  
-God, that is such a. All right, I'm going to try and answer that for you. You know, damn it, I'm not. I am not. I will hold out any sort of visionary. I really don't think I am. However, yes. I would call it more of a knowing. There was no deep voice that said, " Hey, Art, wait till you see what's going to happen. You ought to write a book." None of that. But what there was was a knowing, just a knowing, and I can't tell you how I knew. Maybe I had read enough stories by then. Maybe I was being influenced by what I was reading and the shows I have been doing. I really, I, I don't know. But there was a knowing, a sort of a knowing that caused that book to emerge. And of course, you should know that because I've been talking to you about it on the air for how many years now.
+God, that is such a. All right, I'm going to try and answer that for you. You know, damn it, I'm not. I am not. I will hold out any sort of visionary. I really don't think I am. However, yes. I would call it more of a knowing. There was no deep voice that said, "Hey, Art, wait till you see what's going to happen. You ought to write a book." None of that. But what there was was a knowing, just a knowing, and I can't tell you how I knew. Maybe I had read enough stories by then. Maybe I was being influenced by what I was reading and the shows I have been doing. I really, I, I don't know. But there was a knowing, a sort of a knowing that caused that book to emerge. And of course, you should know that because I've been talking to you about it on the air for how many years now.
 
 [00:29:41] Art Bell:  
 So no psychic flashes or visions or anything of that sort. Just a kind of a knowing. First time caller line. You're on the air. Hello.
@@ -686,10 +686,10 @@ You know, that's a great question, Art. As a doctor that treats cancer, I'm well
 Yeah.
 
 [00:50:50] Jeffrey Long:  
-And yet, when I was looking up an article pertinent to treating cancer patients in the Journal of the American Medical Association, one of the world's most prestigious medical journals, I found to my amazement one day an article entitled " Near Death Experiences," and I was immediately taken aback. I said, " I've never heard about this in my residency training in medical school. What's this all about?" So I read the article, and it was regarding near death experiences and some of the early research that had gone on in the 1980s. And I was immediately amazed. I said, " This is absolutely incredible. If this really happens, knowing what I know about medicine, there's absolutely no way that this could happen."
+And yet, when I was looking up an article pertinent to treating cancer patients in the Journal of the American Medical Association, one of the world's most prestigious medical journals, I found to my amazement one day an article entitled "Near Death Experiences," and I was immediately taken aback. I said, "I've never heard about this in my residency training in medical school. What's this all about?" So I read the article, and it was regarding near death experiences and some of the early research that had gone on in the 1980s. And I was immediately amazed. I said, "This is absolutely incredible. If this really happens, knowing what I know about medicine, there's absolutely no way that this could happen."
 
 [00:51:28] Art Bell:  
-Doctor Long, was there a medical explanation proffered for you know the stories that were chronicled there? In other words, a hard nosed medical? I mean, I've seen people on 20/20 get up and doctors explain, " Look, it's the brain dying from the outside going in. Of course, they see a light, and at the end of what appears to be a tunnel, and that sort of thing, because the brain tissues are dying." That's what I heard.
+Doctor Long, was there a medical explanation proffered for you know the stories that were chronicled there? In other words, a hard nosed medical? I mean, I've seen people on 20/20 get up and doctors explain, "Look, it's the brain dying from the outside going in. Of course, they see a light, and at the end of what appears to be a tunnel, and that sort of thing, because the brain tissues are dying." That's what I heard.
 
 [00:51:57] Jeffrey Long:  
 You know, let's talk about that specific example because that's often used. The theory that they tell you, Art, is that when you're dying, the brain's oxygen level gradually drops, and as a consequence, especially when the blood level drops, as you would expect during the time when the heart stops, the blood flow to the retina, the portion of the eye responsible for vision, would gradually, the blood flow would gradually decrease, especially from the outside in, and that might result in the sensation of a light that would potentially a light that would actually gradually grow larger. The problem with physicians that advocate that point of view and other skeptics with similar arguments is that they're simply not talking to people that had a near-death experience. That's sort of trying to explain the tunnel experience of a near-death experience, the light that gets brighter and brighter as if you're going through a tunnel towards light.
@@ -821,7 +821,7 @@ I've met Vicki in person. She actually lives in Seattle. I live in Tacoma.
 Just how did you hear about her, Doctor?
 
 [01:02:59] Jeffrey Long:  
-I actually heard about her once I got involved in the near-death experience research and interacting with other people. I was aware she lived in the area. There's a Friends of IANDS, the International Association for Near-Death Studies group that meets up in Seattle, and I was absolutely stunned to see Vicki appear one day and give her presentation. What Vicki will do for people that ask if she's blind is take off her sunglasses and say, " See, as you can see from eyes, I can't see." Oh my gosh, there's nothing with her eyes. She has the her eyes look like you know she was damaged at birth. There's no vision at all in those eyes. And but I was absolutely astounded when she shared her account, and you know that, and certainly other researchers have investigated her account too. Vicki's been sharing her account for a long, long time, and it's really dramatic. To go from not being able to see at all any time to what she encountered, vision-wise, is absolutely astounding.
+I actually heard about her once I got involved in the near-death experience research and interacting with other people. I was aware she lived in the area. There's a Friends of IANDS, the International Association for Near-Death Studies group that meets up in Seattle, and I was absolutely stunned to see Vicki appear one day and give her presentation. What Vicki will do for people that ask if she's blind is take off her sunglasses and say, "See, as you can see from eyes, I can't see." Oh my gosh, there's nothing with her eyes. She has the her eyes look like you know she was damaged at birth. There's no vision at all in those eyes. And but I was absolutely astounded when she shared her account, and you know that, and certainly other researchers have investigated her account too. Vicki's been sharing her account for a long, long time, and it's really dramatic. To go from not being able to see at all any time to what she encountered, vision-wise, is absolutely astounding.
 
 [01:03:59] Art Bell:  
 All right. Well, then that's coming right up. Hold it right there, Doctor. Doctor Jeffrey Long, who is a radiation oncologist, deals very frequently with people right on the edge. We're talking about near-death experiences. Vicki Noratuk will join us in a moment. She had one. Only thing is, she's been blind, totally blind, since birth. I'm Art Bell.
@@ -1004,7 +1004,7 @@ And the VW bus was just like an accordion, is the way they described it to me. B
 Not being sighted, Did you in the seconds that preceded the accident, did you have any warning, any understanding of what was happening at all?
 
 [01:14:06] Vicki Noratuk:  
-Well, the woman sitting next to me, the one that landed on top of me, screamed, " Look out! Look out!" And then that was it. And then the next thing I knew, I was my body was lying on the street, and what would be me? I was going in and out of my mouth several times, and it was like the only analogy I can think of is the body was like the peel, and I was like the banana. But I had all of my consciousness there, as far as my thoughts and impressions and feelings. But I was not in that body.
+Well, the woman sitting next to me, the one that landed on top of me, screamed, "Look out! Look out!" And then that was it. And then the next thing I knew, I was my body was lying on the street, and what would be me? I was going in and out of my mouth several times, and it was like the only analogy I can think of is the body was like the peel, and I was like the banana. But I had all of my consciousness there, as far as my thoughts and impressions and feelings. But I was not in that body.
 
 [01:14:37] Art Bell:  
 You said going in and out of your mouth.
@@ -1073,13 +1073,13 @@ Yes. And as weird as this sounds, it meant nothing. I felt very detached from th
 You know what? I can understand that since you had never seen that body before, blind since birth, you would it would give it would be easier to feel detached, wouldn't it? I guess.
 
 [01:17:40] Vicki Noratuk:  
-I imagine, but I gather that this is common to some near death experiencers, so that they feel this detachment. But I was up looking down at everything. I was up on the ceiling with my what would be termed as my back up against the ceiling, and I had a body that was made of light, and it was similar to my own body except that it was made out of light, and that's the only way I can describe it to you. And the one doctor said, " Well, it's a pity now that she could be deaf as well as blind because she's got blood on her left eardrum." And I thought, " Oh man, is that me they're talking about? Am I dead or what?"
+I imagine, but I gather that this is common to some near death experiencers, so that they feel this detachment. But I was up looking down at everything. I was up on the ceiling with my what would be termed as my back up against the ceiling, and I had a body that was made of light, and it was similar to my own body except that it was made out of light, and that's the only way I can describe it to you. And the one doctor said, "Well, it's a pity now that she could be deaf as well as blind because she's got blood on her left eardrum." And I thought, "Oh man, is that me they're talking about? Am I dead or what?"
 
 [01:18:16] Art Bell:  
 Really?
 
 [01:18:16] Vicki Noratuk:  
-And I was trying to make sense of the whole thing. And then the female doctor said, " Well, we don't even know if she's going to survive, and she could be in a permanent vegetative state if she does." And that made me mad. And I floated down, and I felt like I was shouting to her, and I said, " Can't you understand? I'm fine. I'm right here. Why don't you understand that? I'm fine. There's nothing wrong with me." And I felt wonderful. I mean, really, really wonderful. And I reached out, what would be analogous to my right hand, to touch her. You know, like you take hold of somebody's arm or shoulder or something to try to get their attention.
+And I was trying to make sense of the whole thing. And then the female doctor said, "Well, we don't even know if she's going to survive, and she could be in a permanent vegetative state if she does." And that made me mad. And I floated down, and I felt like I was shouting to her, and I said, "Can't you understand? I'm fine. I'm right here. Why don't you understand that? I'm fine. There's nothing wrong with me." And I felt wonderful. I mean, really, really wonderful. And I reached out, what would be analogous to my right hand, to touch her. You know, like you take hold of somebody's arm or shoulder or something to try to get their attention.
 
 [01:18:54] Art Bell:  
 Yes.
@@ -1109,7 +1109,7 @@ One nurse was very sympathetic and believed me, and I told her that I'd been dea
 Right.
 
 [01:19:59] Vicki Noratuk:  
-And so this wasn't really talked about that much. But one nurse said, " Oh, you must have hit your head a lot harder than people thought you did," and she implied that I was kind of nuts. So I just didn't talk to her.
+And so this wasn't really talked about that much. But one nurse said, "Oh, you must have hit your head a lot harder than people thought you did," and she implied that I was kind of nuts. So I just didn't talk to her.
 
 [01:20:09] Art Bell:  
 Uh huh. Doctor, did Vicki code?
@@ -1130,7 +1130,7 @@ She wouldn't have read about this and have concocted it in any way in her own mi
 Yeah, there's no way anybody would have understood or even heard about these experiences. But Vicki, I understand you had a you know things were very serious as far as your heart and breathing.
 
 [01:20:48] Vicki Noratuk:  
-I was told that they couldn't bring me back for four minutes, and they kept saying, " We can't bring her back. We can't bring her back."
+I was told that they couldn't bring me back for four minutes, and they kept saying, "We can't bring her back. We can't bring her back."
 
 [01:20:54] Art Bell:  
 Meaning, Vicki, that you had stopped breathing, your heart had stopped for four minutes.
@@ -1148,7 +1148,7 @@ And my meanwhile, my oldest, dearest friend Anne down in Oregon woke up from a s
 Uh huh.
 
 [01:21:24] Vicki Noratuk:  
-And she said, " Vicki's dead. Vicki's dead." And I was coming home from an engagement at a club when this happened. It was like one thirty in the morning or so, between one thirty and two in the morning. And Doug said, " Oh, come on. She's just on her way home, and she hasn't gotten here yet. Go back to sleep, and you've just had a bad dream." And then the people from Harborview called him about 20 minutes later and told him that I probably wouldn't survive and that he needed to get down there. And he called her back and apologized to her.
+And she said, "Vicki's dead. Vicki's dead." And I was coming home from an engagement at a club when this happened. It was like one thirty in the morning or so, between one thirty and two in the morning. And Doug said, "Oh, come on. She's just on her way home, and she hasn't gotten here yet. Go back to sleep, and you've just had a bad dream." And then the people from Harborview called him about 20 minutes later and told him that I probably wouldn't survive and that he needed to get down there. And he called her back and apologized to her.
 
 [01:21:53] Art Bell:  
 Oh my God! I bet she'll never be the same.
@@ -1172,7 +1172,7 @@ Yes, but not. I mean, not quite that close. But I mean, we were very attuned to 
 It. How do you process, or do you process the information looking down on your own body with somebody telling you, you know, or you're hearing that you're you might not come back, or you might be a vegetable, or whatever. But you're gone. I mean, that's really something to try and digest and process.
 
 [01:23:10] Vicki Noratuk:  
-Well, I was very much alive, so the way I felt about it, I was fine, and so I really didn't care too much about the body. Frankly, I just sort of thought, " Oh well, I can't communicate with these people." But I did feel frustrated about the fact that I couldn't get through to them. And I thought, " Well, I'm out of here. I can't get through to these people and let them know that I'm all right." And immediately, I went up through the ceiling as if it were nothing at all.
+Well, I was very much alive, so the way I felt about it, I was fine, and so I really didn't care too much about the body. Frankly, I just sort of thought, "Oh well, I can't communicate with these people." But I did feel frustrated about the fact that I couldn't get through to them. And I thought, "Well, I'm out of here. I can't get through to these people and let them know that I'm all right." And immediately, I went up through the ceiling as if it were nothing at all.
 
 [01:23:34] Art Bell:  
 Can you recall how shocked you were at having sight and seeing things that you had only previously imagined or heard?
@@ -1196,7 +1196,7 @@ Yes, and then all of a sudden I was in this tube thing going very, very, very fa
 Huh. Ah, do you think that this may have coincided with the coding? In other words, when your heart stopped,
 
 [01:24:41] Vicki Noratuk:  
-Probably I don't know, but I all I know is that it happened, and I was going very quickly toward this light, and I heard the most beautiful sound, like wind chimes, and I heard all kinds of songs being sung, and you could hear them individually and collectively at the same time, and they were praises to God. And I was going toward this light and this beautiful sound, but before that, I went past this awful area, like you were talking about earlier, and it had this terrible sulfuric odor to it, and there were people that were miserable in it, and there was another place that there were people that were just kind of weird. They just didn't seem to have any motivation, and I wanted to shake them and say, " Don't you understand the meaning of life? Come on, you guys, get with the program."
+Probably I don't know, but I all I know is that it happened, and I was going very quickly toward this light, and I heard the most beautiful sound, like wind chimes, and I heard all kinds of songs being sung, and you could hear them individually and collectively at the same time, and they were praises to God. And I was going toward this light and this beautiful sound, but before that, I went past this awful area, like you were talking about earlier, and it had this terrible sulfuric odor to it, and there were people that were miserable in it, and there was another place that there were people that were just kind of weird. They just didn't seem to have any motivation, and I wanted to shake them and say, "Don't you understand the meaning of life? Come on, you guys, get with the program."
 
 [01:25:24] Art Bell:  
 Well, that sounds like you went through hell or a hellish kind of place, followed by I don't know, maybe someplace in between.
@@ -1298,7 +1298,7 @@ Yes.
 What do you remember, or what do you know? What can you tell us of these people?
 
 [01:34:29] Vicki Noratuk:  
-I knew instantly who they were. They were two deceased classmates that I had known when I was a child. And blind kids can be very cruel too. And Debbie and Diane were there to meet me. And when I was little, they would make fun of me for associating with Debbie and Diane because they were both profoundly retarded. Well, Debbie wasn't so much. So she was hydrocephalic, but she wasn't altogether as up with everything as you know. The kids thought, " Oh, yeah, she's weird." She was not. She was a wonderful kid, and I loved her. And Diane, she was profoundly retarded, but she was. I was one of the few people that she would allow to hug her, and I had to protect her from putting sucker sticks up her nose and things like that, and I was always watching out for her and feeling her hands to make sure what she was holding and making sure she was safe. And she passed away when she was six years old. She had a seizure in the bathtub and died. And she was there to meet me, and they were both beautiful. They were totally well, and they were fine. And I knew immediately who they were.
+I knew instantly who they were. They were two deceased classmates that I had known when I was a child. And blind kids can be very cruel too. And Debbie and Diane were there to meet me. And when I was little, they would make fun of me for associating with Debbie and Diane because they were both profoundly retarded. Well, Debbie wasn't so much. So she was hydrocephalic, but she wasn't altogether as up with everything as you know. The kids thought, "Oh, yeah, she's weird." She was not. She was a wonderful kid, and I loved her. And Diane, she was profoundly retarded, but she was. I was one of the few people that she would allow to hug her, and I had to protect her from putting sucker sticks up her nose and things like that, and I was always watching out for her and feeling her hands to make sure what she was holding and making sure she was safe. And she passed away when she was six years old. She had a seizure in the bathtub and died. And she was there to meet me, and they were both beautiful. They were totally well, and they were fine. And I knew immediately who they were.
 
 [01:35:36] Art Bell:  
 Was there any communication?
@@ -1316,7 +1316,7 @@ Yes.
 Were you very troubled?
 
 [01:36:33] Vicki Noratuk:  
-And so this experience healed a lot of that. And she was there to meet me because prior to her death, I did go down and see her. She died two years before this, she died in 1971. And she asked my forgiveness before she died, and she said, " I'm off my rocker. I'm off my rocker." And I said, " Yeah, Grandma, I know you are." And so she asked me to forgive her and said that she was sorry for everything that she had done, and that she honestly believed I was Grandpa in a female body. And I told her, " You did some terrible things to me, but I do forgive you," which I honestly did. And she was there, reaching her arms out to me, and she, before she was actually dead, she repented of everything, and she asked me to pray with her, and she said that she wanted God to forgive her for everything. And so then Jesus was there, and He held up His hand and said, "No, you may not go to my father's house now. It is not your time yet."
+And so this experience healed a lot of that. And she was there to meet me because prior to her death, I did go down and see her. She died two years before this, she died in 1971. And she asked my forgiveness before she died, and she said, "I'm off my rocker. I'm off my rocker." And I said, "Yeah, Grandma, I know you are." And so she asked me to forgive her and said that she was sorry for everything that she had done, and that she honestly believed I was Grandpa in a female body. And I told her, "You did some terrible things to me, but I do forgive you," which I honestly did. And she was there, reaching her arms out to me, and she, before she was actually dead, she repented of everything, and she asked me to pray with her, and she said that she wanted God to forgive her for everything. And so then Jesus was there, and He held up His hand and said, "No, you may not go to my father's house now. It is not your time yet."
 
 [01:37:33] Art Bell:  
 How do you know? How do you know that was Jesus?
@@ -1358,7 +1358,7 @@ Well, I couldn't say what all people would experience because the only thing I c
 All right. And he said, " Not time yet. Every sparrow I know, and when it falls, and then what?
 
 [01:40:16] Vicki Noratuk:  
-And then he said that I needed to go back to have my children to give birth to my children. And another thing he said was, " You have been through many hard things, and you will go through many more. Some of which man will call unforgivable, but you must forgive. Loving and forgiving are the key to life." And he told me that I was to go back and to teach people about loving and forgiving, and that I would be put in many situations where that would be severely tested.
+And then he said that I needed to go back to have my children to give birth to my children. And another thing he said was, "You have been through many hard things, and you will go through many more. Some of which man will call unforgivable, but you must forgive. Loving and forgiving are the key to life." And he told me that I was to go back and to teach people about loving and forgiving, and that I would be put in many situations where that would be severely tested.
 
 [01:40:55] Art Bell:  
 Mm-hmm.
@@ -1388,7 +1388,7 @@ How something could be built without nails, and I knew that he was a carpenter, 
 Yeah, good question. Did you get the answer?
 
 [01:42:13] Vicki Noratuk:  
-Yes, I knew it then. I didn't bring the knowledge back with me, but I remember having it. And I told him that I didn't want to leave him, and I didn't want to leave the knowledge. But he told me that I would have it again someday when I came back, when it was my time. But that this was not my time. Then he said, " First, watch this," and he showed me a review of my entire life from my birth up until the car crash when I was twenty-two years old. And in that, I experienced not only my own emotions but everyone else's.
+Yes, I knew it then. I didn't bring the knowledge back with me, but I remember having it. And I told him that I didn't want to leave him, and I didn't want to leave the knowledge. But he told me that I would have it again someday when I came back, when it was my time. But that this was not my time. Then he said, "First, watch this," and he showed me a review of my entire life from my birth up until the car crash when I was twenty-two years old. And in that, I experienced not only my own emotions but everyone else's.
 
 [01:42:48] Art Bell:  
 Yes, I've heard this.
@@ -1442,7 +1442,7 @@ Yeah, plus the emotional stuff.
 Yeah, the emotional stuff would have overwhelmed everything else. It seems to me. I mean, that would occupy your mind totally. Yeah. To descend into a person who'd been psychotic and suddenly understand that psychotic nature, boy, would be, I guess, the only way you could forgive. But I mean, you were given these incredible opportunities that most people aren't. The majority of people don't have NDEs and are never given this depth of understanding.
 
 [01:46:20] Vicki Noratuk:  
-Yes, and that's why I was commanded. I feel that this, what I'm doing right now, is a part of answering that command. But he told me, he said, " Tell people what has happened to you, and tell them that I am." are the exact words that he used to me.
+Yes, and that's why I was commanded. I feel that this, what I'm doing right now, is a part of answering that command. But he told me, he said, "Tell people what has happened to you, and tell them that I am." are the exact words that he used to me.
 
 [01:46:41] Art Bell:  
 Yes. Well, that's quite a burden in itself, Doctor Long. When you heard all of this to the point we've heard it now, how did you react?
@@ -1457,7 +1457,7 @@ Yes, it's remarkable. Hold tight. The whole thing is remarkable. Dr. Jeffrey Lon
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:48:58] Art Bell:  
-It is, and this is one of those things in life to listen to. And gosh, I don't know, folks, it's going to sink in out there in many different ways. My guest is Vicki Noratuk, and of course, Doctor Jeffrey Long, a radiation oncologist. And you're hearing the story of Vicki's NDE. She's blind from birth, and just a little off topic, but not very far. NBC TV's Maria Shriver interviewed Las Vegas magician, animal tamer, Roy Horn on Wednesday. It was Wednesday, September fifteenth. And you know, of course, about Roy and what happened to him, right? Well, maybe you've not heard. I just recently heard that Roy was having apparently was having a stroke. Was in the middle of a stroke when that cat picked him up. That cat knew he was having a stroke, and of course damaged him when it picked him up. But it knew he was in distress. It's an incredible whole thing is incredible. Anyway, art it says a procedure was performed in which doctors removed part of Horn's skull so it would allow the brain to swell. The section of skull was sewn into his abdomen, until it was replaced two weeks later on the operating table. Horn told Shriver he had a near death experience. He said, " I saw a bank of white light, then I saw all my beloved animals." Horn said, " For a moment, I stepped out of my body." That's Roy Horn. Once again, Doctor Jeffrey Long, who is a radiation oncologist, and Vicki Noratuk, who blind since birth, had a near death experience in following immediately following a car accident. She was dead, really dead, for four minutes, and she's telling us what happened in those four minutes. And by the way, Doctor Long, had you heard the story about Roy Horn?
+It is, and this is one of those things in life to listen to. And gosh, I don't know, folks, it's going to sink in out there in many different ways. My guest is Vicki Noratuk, and of course, Doctor Jeffrey Long, a radiation oncologist. And you're hearing the story of Vicki's NDE. She's blind from birth, and just a little off topic, but not very far. NBC TV's Maria Shriver interviewed Las Vegas magician, animal tamer, Roy Horn on Wednesday. It was Wednesday, September fifteenth. And you know, of course, about Roy and what happened to him, right? Well, maybe you've not heard. I just recently heard that Roy was having apparently was having a stroke. Was in the middle of a stroke when that cat picked him up. That cat knew he was having a stroke, and of course damaged him when it picked him up. But it knew he was in distress. It's an incredible whole thing is incredible. Anyway, art it says a procedure was performed in which doctors removed part of Horn's skull so it would allow the brain to swell. The section of skull was sewn into his abdomen, until it was replaced two weeks later on the operating table. Horn told Shriver he had a near death experience. He said, "I saw a bank of white light, then I saw all my beloved animals." Horn said, "For a moment, I stepped out of my body." That's Roy Horn. Once again, Doctor Jeffrey Long, who is a radiation oncologist, and Vicki Noratuk, who blind since birth, had a near death experience in following immediately following a car accident. She was dead, really dead, for four minutes, and she's telling us what happened in those four minutes. And by the way, Doctor Long, had you heard the story about Roy Horn?
 
 [01:51:25] Jeffrey Long:  
 Yes, I was aware of that. Yes, near death experiences happen. I would suspect that the beloved animals he saw that were the tigers were probably the tigers that were deceased that had died previously.
@@ -1520,7 +1520,7 @@ That's really the boundary. That's the point of no return, if you will.
 How did it finish for you? I mean, I don't know what happened physically, but I assume that sort of coincided with the end of your NDE, or it probably did, right? You probably came rushing back at some point.
 
 [01:56:35] Vicki Noratuk:  
-Well, yes. After the life review, and when he said, " Watch this," and I felt everything that everyone else felt, as well as what I had felt, and had the detailed review of everything that had happened to me from birth up until 22 years of age, then I was sent back, and it was like reversing the way that I had come in this tube, I was sucked back into it and sent back here.
+Well, yes. After the life review, and when he said, "Watch this," and I felt everything that everyone else felt, as well as what I had felt, and had the detailed review of everything that had happened to me from birth up until 22 years of age, then I was sent back, and it was like reversing the way that I had come in this tube, I was sucked back into it and sent back here.
 
 [01:57:09] Art Bell:  
 And was there anything associated? I mean, you had motion; you were in a tunnel when you went. What about coming back? Was there a similar trip or what?
@@ -1703,16 +1703,16 @@ Right. I had a long discussion about that with a near death experience researche
 What about atheists?
 
 [02:07:58] Jeffrey Long:  
-Atheists have about an equal probability. What's really interesting, even are one of my more interesting near-death experiences are the occasional atheists that we get who encounter Jesus. And one atheist in a near-death experience I remember vividly argued with Jesus and said, " I don't believe in you." And Jesus communicated. Do you believe that? Is that a hallmark moment? But the
+Atheists have about an equal probability. What's really interesting, even are one of my more interesting near-death experiences are the occasional atheists that we get who encounter Jesus. And one atheist in a near-death experience I remember vividly argued with Jesus and said, "I don't believe in you." And Jesus communicated. Do you believe that? Is that a hallmark moment? But the
 
 [02:08:21] Art Bell:  
 It is
 
 [02:08:22] Jeffrey Long:  
-The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, " I know, but I believe in you, and it's okay." And so, atheist, it's very very hard for atheist to remain atheist after they've had a near death experience like this.
+The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, "I know, but I believe in you, and it's okay." And so, atheist, it's very very hard for atheist to remain atheist after they've had a near death experience like this.
 
 [02:08:40] Art Bell:  
-But it is Jesus then allegedly says back, " But I don't, but it's okay."
+But it is Jesus then allegedly says back, "But I don't, but it's okay."
 
 [02:08:47] Jeffrey Long:  
 Words to that, concepts to that effect. I mean, it's basically when people encounter Jesus in near death experiences. First of all, I don't know that I've ever encountered a near death experience where this entity states they are Jesus. That's just simply not reported. What happens is people say this is a knowing or an understanding, like so much else they encounter far along in their near death experience.
@@ -1883,7 +1883,7 @@ You know, my impression was that she did, but I don't. I can't confirm that beca
 Yes.
 
 [02:19:05] Jeffrey Long:  
-In other times where multilocation like that's been reported, a number of these people do ask them directly: " Were you here? Were you doing this at this time?" And every one of the experiences that I'm aware of has been confirmed.
+In other times where multilocation like that's been reported, a number of these people do ask them directly: "Were you here? Were you doing this at this time?" And every one of the experiences that I'm aware of has been confirmed.
 
 [02:19:17] Art Bell:  
 Doctor, how much of this adds up to really hardcore proof? I mean, stuff you can lay down and say: " All right, look, she read me a serial number. Look, she related something somebody said in the operating room that absolutely positively could not have been heard or seen.
@@ -1898,7 +1898,7 @@ Well, this must touch many emergency room workers. It must touch not just you, b
 You know, Art, that's really interesting since near-death experience has become much more known. When they're resuscitating people, doctors that are astute to this, and most of the people that working with critical care do run into this periodically, they're actually much more polite. That you know they won't say anything disparaging about whoever they're trying to resuscitate, because if you've ever been a doctor and made any disparaging remarks, and had the patient come back and confront you with that, and that has happened, that's embarrassing for the doctor. So, just a little bit more sensitivity working with people that are being resuscitated or dying actively, and a little more compassion, I think, has been the result of these kind of accounts.
 
 [02:21:37] Art Bell:  
-Well, let's say take the average emergency room doctor who's been working there, you know, on the front lines for five or six or seven years, I understand they don't last real long working in those environments. Period. That takes the young and the brave, I guess. Yeah. But for those that have been working that period of time, could they would? Would there ever be an instance where they would say, " Oh, balderdash," you know, this is such baloney, or would they all be convinced?
+Well, let's say take the average emergency room doctor who's been working there, you know, on the front lines for five or six or seven years, I understand they don't last real long working in those environments. Period. That takes the young and the brave, I guess. Yeah. But for those that have been working that period of time, could they would? Would there ever be an instance where they would say, "Oh, balderdash," you know, this is such baloney, or would they all be convinced?
 
 [02:22:06] Jeffrey Long:  
 Well, first of all, they almost certainly, if they've been working that long, are going to encounter people that had near-death experiences. Art, you said earlier you worked as an emergency medical technician a while,
@@ -1946,7 +1946,7 @@ Doctor Long. When having put all these together, all these stories, how much do 
 I think what we don't know far exceeds what we do know. You're really, as best I can tell, with near-death experiencers. To just really cut it to the quick, these are people that are earthly beings that are in, even if their thinking is greatly accelerated and their processing enormously speeded up, they're basically finite beings encountering something infinite. So it's you know to come back, it's like the knowledge Vicki was shown, the enormous body of knowledge and understanding, and it's the analogy I used. It's like trying to put an ocean of knowledge into the teacup that our brains are. It just won't fit.
 
 [02:26:04] Art Bell:  
-Well, she had hers again in '73, which was prior to Raymond Moody's Dr. Moody's beginning to write about all this. These days, modern days, if somebody has one, people would say, " Well, you know, so many in the American public have heard about NDEs that it is suggested to them that this is what should happen, and so it's what happens."
+Well, she had hers again in '73, which was prior to Raymond Moody's Dr. Moody's beginning to write about all this. These days, modern days, if somebody has one, people would say, "Well, you know, so many in the American public have heard about NDEs that it is suggested to them that this is what should happen, and so it's what happens."
 
 [02:26:27] Jeffrey Long:  
 Okay, these are called copycat experiences because you've heard about near-death experience, therefore that affects what they describe in their experience in some way. Glad you brought that up, Art. I actually did a study and have actually published it in the Journal of Near-Death Studies. What I did is this study is again using the data from our web form on near-death experiences. I studied a population of I think we had about 60 people that had their near-death experiences before 1975. This is before Raymond Moody wrote about near-death experience. Nobody knew about near-death experience before 1975. And I compared the experience elements that they had during their near-death experience with a population of well over 200 people that had near-death experiences after 1975. In other words, they would have had some potential to be aware that near-death experiences is a described entity and know something about what it is.
@@ -2111,13 +2111,13 @@ And I, it was the most peaceful feeling that I had. I had the white light, the t
 And apparently, you decided to come back to us.
 
 [02:40:54] Caller 14 (Sharon):  
-I did, and but I had my mother had said to me, " You can come with us or go back."
+I did, and but I had my mother had said to me, "You can come with us or go back."
 
 [02:40:59] Art Bell:  
 Why did you decide to come back?
 
 [02:41:02] Caller 14 (Sharon):  
-I said, " I want to be with my baby."
+I said, "I want to be with my baby."
 
 [02:41:05] Art Bell:  
 Yes. Well, there you are, Doctor. Did you report this to anybody, like Doctor Long or anybody else?
@@ -2177,7 +2177,7 @@ I think the final push might come from the fact that you look carefully at what 
 Yes.
 
 [02:46:03] Jeffrey Long:  
-And at the end of that, he said, " Dad, this can't be brain chemistry. You don't need advanced degrees. You just simply need to understand that it's absolutely manifestly impossible. The skeptics just look silly trying to come up with an alternative explanation for something that's obvious and manifest reality."
+And at the end of that, he said, "Dad, this can't be brain chemistry. You don't need advanced degrees. You just simply need to understand that it's absolutely manifestly impossible. The skeptics just look silly trying to come up with an alternative explanation for something that's obvious and manifest reality."
 
 [02:46:18] Art Bell:  
 There are many who are fast blasting me. You know, the message on the computer here that they've had NDEs without having had to be coded or you know getting that close to physically dying, they've had what has been described here tonight. How many people, without physical death, report having an experience like this?
