@@ -928,7 +928,7 @@ Huh. Maybe I... Actually, it might make it difficult on you. Pull you into that 
 [00:43:54] Art Bell:  
 All right, west of the Rockies, you're on the air with Ken Goddard. Hi.
 
-[00:43:59] Unknown Speaker 2:  
+[00:43:59] Art Bell:  
 Hello there.
 
 [00:44:00] Art Bell:  
