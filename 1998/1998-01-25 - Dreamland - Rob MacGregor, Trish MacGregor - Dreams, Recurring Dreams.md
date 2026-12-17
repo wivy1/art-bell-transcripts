@@ -134,7 +134,7 @@ Participated for a while in Leonard Buchanan's web. He has that wonderful web pa
 Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having but
 
 [00:07:44] Art Bell:  
-Very close, right? Very close. All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page thirteen, it says you spend about a third of your life asleep. That means in a lifespan of seventy-five years, you sleep the equivalent of twenty-five years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
+Very close, right? Very close. All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page 13, it says you spend about a third of your life asleep. That means in a lifespan of 75 years, you sleep the equivalent of 25 years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
 
 [00:08:26] Trish MacGregor:  
 That's it.
