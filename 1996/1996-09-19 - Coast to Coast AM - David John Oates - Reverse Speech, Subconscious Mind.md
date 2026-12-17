@@ -1298,13 +1298,7 @@ That's exactly right. That's exactly.
 I mean, it is what it is.
 
 [01:19:21] David John Oates:  
-Absolutely correct. I mean, how bold do you want me to get here? You
-
-[01:19:24] Art Bell:  
-Know, well, I
-
-[01:19:27] David John Oates:  
-Could get into a bit of trouble if I keep on
+Absolutely correct. I mean, how bold do you want me to get here? You know, well, I could get into a bit of trouble if I keep on going.
 
 [01:19:30] Art Bell:  
 Well, don't get me in trouble, but okay, we're on
