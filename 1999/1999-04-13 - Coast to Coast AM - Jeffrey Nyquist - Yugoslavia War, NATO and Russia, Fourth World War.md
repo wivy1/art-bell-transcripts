@@ -1563,7 +1563,7 @@ Well, what I can say is that we still live in a world of nation states, and the 
 [01:55:43] Art Bell:  
 It's an awfully good point, awfully good point. First time-
 
-[01:55:47] Ross Mitchell:  
+[01:55:47] Ross Mitchell (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [01:55:53] Art Bell:  
