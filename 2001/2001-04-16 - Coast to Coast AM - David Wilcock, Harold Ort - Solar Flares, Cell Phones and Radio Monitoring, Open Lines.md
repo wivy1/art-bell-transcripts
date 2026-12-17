@@ -1469,16 +1469,16 @@ I love these names. I just love these names, and these people operate on shortwa
 Yeah, they operate on shortwave so they get a worldwide audience. You know, these radios are readily available, and, you know, setting up- and if I can work Germany with 20 watts, imagine what you can do with 150 or 200. And they're typically evenings, obviously. Yes, holiday we- or weekends, holiday weekends, Halloween weekends, a big- any weekend. But 6955, tune it in, or 6950, upper or lower sideband on that Sangean, and you're in business. But yeah, a lot of parodies when Bill Clinton- and we're going back into it, of course- but with the Bill Clinton-Monica Lewinsky thing, the pirate radio scene was outrageous, outrageous.
 
 [01:29:52] Art Bell:  
-I noticed that some of these pirate radio stations will even send you a card of confirmation and you've got one here which I love, which is on- in The Pirate's Den. You show this Radio Free Euphoria card, QSL card, confirmation.
+I noticed that some of these pirate radio stations will even send you a card of confirmation. And you've got one here, which I love, which is on- in *The Pirate's Den*. You show this Radio Free Euphoria card. QSL card. Confirmation.
 
 [01:30:09] Harold Ort:  
-The cards are sometimes collectors' items, there or they will be soon. They're more entertaining sometimes, and or as entertaining as the programming. Very unique, very colorful. Some of these guys and gals are even sending out electronic, you know, email QSL cards.
+The cards are sometimes collectors' items, there- or they will be soon. They're more entertaining sometimes, and- or as entertaining as the programming. Very unique, very colorful. Some of these guys and gals are even sending out electronic, you know, email QSL cards.
 
 [01:30:26] Art Bell:  
 Really?
 
 [01:30:27] Harold Ort:  
-Yes, yes, it's incredible, and very honestly, they would have been good candidates for LPFM. My surveys have indicated that they probably- the ones that are the pirates on shortwave would more certainly have moved to a licensed low-power FM frequency.
+Yes, yes, it's incredible, and very honestly, they would have been good candidates for LPFM. My surveys have indicated that they probably- the ones that are, the pirates on shortwave, would more certainly have moved to a licensed low-power FM frequency.
 
 [01:30:45] Art Bell:  
 For those who have shortwave radios, a lot of action takes place around 6955, right?
@@ -1505,10 +1505,10 @@ Really?
 Some are licensed. Some are you know paid broadcast, just having fun. But some of the programming is very unique. Some of it's a little racy, you know. But what isn't today, you know? But anyway, that's yeah, very interesting stuff.
 
 [01:31:28] Art Bell:  
-Yep. And so you list every month what you've heard or what your people have heard. Yeah, readers. You have somebody that sends, puts this column together, or how does it work?
+Yep. And so you list every month what you've heard or what your people have heard. Yeah, readers. You have somebody that sends- puts this column together, or how does it work?
 
 [01:31:41] Harold Ort:  
-Yeah, Eddie puts it all together. Ed Teach puts it all together, and he compiles all of the reader loggings or reception, you know, reports. And we need more, of course. But you know what it is- you've got a magazine with, you know, 10 bazillion circulation out there, and you know you've got 15 or 20 people that are regular, what we call reporters, sending in material. They think, well, it's like I'll write my congressman. Nobody, you know, somebody else will do it, but that's not always the case. So we can use more, certainly.
+Yeah, Eddie puts it all together. Ed Teach puts it all together, and he compiles all of the reader loggings or reception, you know, reports. And we need more, of course. But you know what it is? You've got a magazine with, you know, 10 bazillion circulation out there, and you know you've got 15 or 20 people that are regular, what we call reporters, sending in material. They think, well, it's like, "I'll write my congressman." Nobody- you know, somebody else will do it. But that's not always the case. So we can use more, certainly.
 
 [01:32:08] Art Bell:  
 Now is the FCC as intent on busting these people as they are in other areas of radio? Are they actively chasing after these pirates?
