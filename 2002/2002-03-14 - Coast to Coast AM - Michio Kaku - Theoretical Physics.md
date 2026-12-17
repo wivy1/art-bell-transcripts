@@ -547,7 +547,7 @@ Not every animal, for example, is aware of its surroundings. Monkeys are, porpoi
 Right.
 
 [00:37:07] Michio Kaku:  
-And the question is, do computers have self-awareness? And the answer at the present time is no. Not yet. Aware of who I am, who, where am I, what am I doing here? Computers don't ask that question yet, right?
+And the question is, do computers have self-awareness? And the answer at the present time is no. Not yet. Aware of who I am, where am I, what am I doing here? Computers don't ask that question yet, right?
 
 [00:37:18] Art Bell:  
 Not yet.
@@ -811,7 +811,7 @@ Let's give it out, and I guarantee you will get so many charts. What is your ema
 Well, `mkaku.org`, `m-k-a-k-u.org` is my webpage, and my email address is on it.
 
 [00:54:41] Art Bell:  
-Oh, by the way, I'm getting a lot of fast blast computer messages here as we're on the air, saying that there are a bunch of people in. I guess you have a chat room on your website.
+Oh, by the way, I'm getting a lot of Fast Blast computer messages here as we're on the air, saying that there are a bunch of people in. I guess you have a chat room on your website?
 
 [00:54:50] Michio Kaku:  
 That's right. People can chat on my on my web page.
@@ -1173,7 +1173,7 @@ Or black hole. Either you have lots of negative energy or positive energy. Black
 Just like Contact, the movie.
 
 [01:18:03] Michio Kaku:  
-It's like the movie Contact. So a wormhole machine and a time machine are basically the same thing. Okay, a wormhole will connect you to a distant point in space. A time machine connects to a distant point in time, and they are basically the same.
+It's like the movie Contact. So a wormhole machine and a time machine are basically the same thing. Okay, a wormhole will connect you to a distant point in space. A time machine connects you to a distant point in time, and they are basically the same.
 
 [01:18:17] Art Bell:  
 Okay, I have dominated you. Let's let a few people get in here and ask questions. First time caller line, you're on the air with Dr. Kaku. Hi.
@@ -1254,7 +1254,7 @@ That are just really out there now and way beyond. Oh, just really moving. Excep
 Mm-hmm.
 
 [01:23:43] Art Bell:  
-And nobody understands why. I mean, it's like it's like they're hitting this something or another that's beginning to slow these spacecraft down.
+And nobody understands why. I mean, it's like they're hitting this something or another that's beginning to slow these spacecraft down.
 
 [01:23:53] Michio Kaku:  
 Mm-hmm.
@@ -1269,7 +1269,7 @@ Well, I don't know. I'll have to look into this. There are solar winds out there
 I think it's beyond that. In other words, they've accounted for that, and they cannot account for the slowdown in the spacecraft. It's a very interesting.
 
 [01:24:14] Michio Kaku:  
-I said, well, I don't know, but the Voyager spacecraft have left the solar system and actually given us a family picture of the all the planets together. One family photograph of all the planets together.
+I said, well, I don't know, but the Voyager spacecraft have left the solar system and have actually given us a family picture of all the planets together. One family photograph of all the planets together.
 
 [01:24:23] Art Bell:  
 Isn't that incredible?
@@ -1287,7 +1287,7 @@ Aha. Well, I guess there is some resemblance.
 There is, kind of, actually. Okay, onward we move. First-time caller line, you're on the air with Professor Kaku. Hello.
 
 [01:25:13] Caller 2 (Kara):  
-Yes, I'm Kara from Denver, listening on KHOW. I had a question about Tesla and Einstein. I understand from actually the After Dark newsletter that the the Tesla's unified field theory was placed in front of, or maybe they actually met. I'm not sure, in front of Einstein, and he could not understand it. He could not make heads or tails. And I wondered if you might be able to comment on that, Dr. Kaku.
+Yes, I'm Kara from Denver, listening on KHOW. I had a question about Tesla and Einstein. I understand from actually the After Dark newsletter that Tesla's unified field theory was placed in front of, or maybe they actually met. I'm not sure, in front of Einstein, and he could not understand it. He could not make heads or tails. And I wondered if you might be able to comment on that, Dr. Kaku.
 
 [01:25:45] Michio Kaku:  
 Well, I have the complete works of Tesla in a book that came out recently. And Tesla, of course, was this genius that came out with radio frequency generators, and he also pushed alternating currents while Edison was pushing direct currents. And we all know who won the battle between Tesla and Edison. It was Tesla. And every every time you put a a thing into your wall socket, you have you owe a debt to to Nikola Tesla. Now Tesla had some ideas that were very prophetic, and also some ideas that haven't panned out yet. He thought, for example, that you can get energy from nothing, and that idea was poo-pooed for many years. But now we know from the latest cosmology experiments and the data from our satellites that nothingness has energy. It's the energy that is accelerating the universe. The universe is expanding, and it's actually accelerating right now. And the acceleration of the universe is due to the fact that there's anti-gravity. This energy of nothing is pushing the galaxies apart. So this development is only about two or three years old, but it's the biggest sensation in cosmology: the fact that the universe is expanding very, very rapidly. So that's sort of like a combination of some of Tesla's ideas of the energy of nothing, put into Einstein's equations, because Einstein also had that idea back in 1917 with his cosmological constant theory.
