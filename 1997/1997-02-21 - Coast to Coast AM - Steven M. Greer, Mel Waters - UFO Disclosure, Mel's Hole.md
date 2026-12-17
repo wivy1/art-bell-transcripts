@@ -470,10 +470,10 @@ Just off the record, a portal possibly to to the world below.
 But hey, by the way, did you hear about the Indonesian? There you go. Wow! Ding, ding, ding, ding, ding.
 
 [01:07:08] Art Bell:  
-Wow! Very good, very good, sir. Thank you. I really appreciate that. Well, all right, there it is. And we don't record that officially. I want
+Wow! Very good, very good, sir. Thank you. I really appreciate that. Well, all right, there it is. And we don't record that officially. I want to.
 
 [01:07:20] Art Bell:  
-To. I have got to interview this guy. What do you think about this? I mean, this does sound pretty weird, huh?
+I have got to interview this guy. What do you think about this? I mean, this does sound pretty weird, huh?
 
 [01:07:26] Caller 6:  
 Well, sure.
@@ -485,7 +485,7 @@ I think I ripped part of my lip off. Oh man! All right, sir. Thank you very much
 Right, take care.
 
 [01:07:35] Art Bell:  
-I did. My panic. I ripped part of my lip off. That's really pathetic. "Dear Art, concerning the fax you received regarding the bottomless hole, if this is a true story, then Mel is an idiot." That's not fair. "I can't imagine thinking it was appropriate to throw things like a refrigerator down holes that they thought led to their groundwater supply. If the hole really is eighty thousand feet deep, then I would imagine there is a university nearby that would love to study it." True. Troy in Sacramento. Piece of my lip is gone. I've got this all over my hands now. This really, really sucks. This is the worst superglue incident that I've ever had, and I've had many in my lifetime. See, I was in a hurry because we're in the break. Unbelievable. Now I'll get to sit here and pick this off for the rest of the program. West of the Rockies, you're on the air. Hello.
+I did. My panic. I ripped part of my lip off. That's really pathetic. "Dear Art, concerning the fax you received regarding the bottomless hole, if this is a true story, then Mel is an idiot." That's not fair. "I can't imagine thinking it was appropriate to throw things like a refrigerator down holes that they thought led to their groundwater supply. If the hole really is 80,000 feet deep, then I would imagine there is a university nearby that would love to study it." True. Troy in Sacramento. God, piece of my lip is gone. I've got this all over my hands now. This really, really sucks. This is the worst superglue incident that I've ever had, and I've had many in my lifetime. See, I was in a hurry because we're in the break. Unbelievable. Now I'll get to sit here and pick this off for the rest of the program. West of the Rockies, you're on the air. Hello.
 
 [01:08:44] Caller 7 (Smoker Dave):  
 Hello, Art. Let me kill the radio here real quick.
@@ -494,10 +494,10 @@ Hello, Art. Let me kill the radio here real quick.
 Thank you.
 
 [01:08:47] Caller 7 (Smoker Dave):  
-And I'm sorry about your lip incident
+And I'm sorry about your lip incident there.
 
 [01:08:51] Art Bell:  
-There. Well, you know what happened? It flowed all over my fingers, and I thought that was you know it almost dries instantly, but it wasn't dry, and so I put it up to start to pick it off, you know the way you do, and instead it flowed right over my lip, and then I I closed my lip and the rest you can imagine.
+Well, you know what happened? It flowed all over my fingers, and I thought that was you know it almost dries instantly, but it wasn't dry, and so I put it up to start to pick it off, you know the way you do, and instead it flowed right over my lip, and then I closed my lip and the rest you can imagine.
 
 [01:09:08] Caller 7 (Smoker Dave):  
 Neat trick for talk show host.
@@ -515,16 +515,16 @@ Yeah.
 And hello to everybody at work. I'm kind of amazed that you can't see Hale-Bopp above the mountain range yet.
 
 [01:09:19] Art Bell:  
-Well, yeah, but I've got a look. I've got a five thousand five hundred foot mountain between Pahrump and Las Vegas directly east of me.
+Well, yeah, but I've got a- Look, I've got a 5,500-foot mountain between Pahrump and Las Vegas directly east of me.
 
 [01:09:27] Caller 7 (Smoker Dave):  
-Because I I've been even able to point it out to my boss at work from where I work at like four thirty five o'clock in the morning we can see it even in city lights here.
+Because I've been even able to point it out to my boss at work from where I work at like 4:30, 5 o'clock in the morning. We can see it even in city lights here.
 
 [01:09:38] Art Bell:  
-Well, I envy you,
+Well, I envy you.
 
 [01:09:39] Caller 7 (Smoker Dave):  
-And I'm going out in about a couple hours here with my four and a half inch Meade telescope.
+And I'm going out in about a couple hours here with my 4.5-inch Meade telescope.
 
 [01:09:44] Caller 7 (Smoker Dave):  
 Have you been getting better with that?
@@ -542,10 +542,10 @@ I found the moon. Give me a break. That's all I found is the moon.
 So the first time I took it out, I got Polaris, and then I got Mars, and tonight will be the second night I'm taking it out. And I'm going to go out and try to get Hale-Bopp on it here in a couple hours.
 
 [01:10:06] Art Bell:  
-Well, if I don't look, if it doesn't get high enough, as I say, I've got this big mountain range. And what do you estimate Hale-Bopp to be above the horizon now? About twenty degrees. Yeah,
+Well, if I don't look, if it doesn't get high enough, as I say, I've got this big mountain range. And what do you estimate Hale-Bopp to be above the horizon now? About 20 degrees?
 
 [01:10:14] Caller 7 (Smoker Dave):  
-It's about twenty degrees, and actually, you can still see it. I mean, here with the city lights, we can only see the very brightest stars, and you just look for a bright star that looks fuzzy.
+Yeah, it's about 20 degrees, and actually, you can still see it. I mean, here with the city lights, we can only see the very brightest stars, and you just look for a bright star that looks fuzzy.
 
 [01:10:27] Art Bell:  
 All right. Yes, I've got you. Thank you very much. And then I would assume once you get a telescope on it that you can see a very definitive tail. I'm jealous. As I say, I've got this large mountain range that rises directly to the east of me, and eventually, of course, it's going to move to the west. Then I'll have it made. But I'm jealous, jealous. East of the Rockies, you're on the air. Hello.
@@ -557,7 +557,7 @@ Yes, this is Mike from the View.
 Hello, Mike.
 
 [01:10:53] Caller 8 (Mike):  
-Last time I called you was a week ago today when you were talking to JC.
+Last time I called you was a week ago today when you were talking to J.C.
 
 [01:10:58] Art Bell:  
 Mm-hmm. That was fun, wasn't it? Ah, very different. Yes, typical of what we do on the show. Different.
@@ -575,7 +575,7 @@ I caught part of a show quite a while ago that you did on Bigfoot, and you had a
 Oh yeah, I've got it.
 
 [01:11:18] Caller 8 (Mike):  
-Could you can you play that for me?
+Could you- Can you play that for me?
 
 [01:11:20] Art Bell:  
 Well, it's pretty scary stuff.
@@ -587,13 +587,13 @@ Yes.
 Why?
 
 [01:11:25] Caller 8 (Mike):  
-Well, I have a friend I that goes to school in the University of Wisconsin in Madison.
+Well, I have a friend that goes to school in the University of Wisconsin in Madison.
 
 [01:11:32] Art Bell:  
 Yeah.
 
 [01:11:33] Caller 8 (Mike):  
-And he is, I I'm not exactly sure what he does, but his specialty, he's doing his master's thesis in animal. I guess you call it languages.
+And he is, I'm not exactly sure what he does, but his specialty, he's doing his master's thesis in animal, I guess you call it, languages.
 
 [01:11:48] Art Bell:  
 Yeah.
@@ -608,13 +608,13 @@ All right, all right, all right, all right, all right. Here is the first one. Th
 Yeah, that was the one that I heard.
 
 [01:12:22] Art Bell:  
-That's right. The other one that I have is a very very serious yeti yell, and I have had experts on the air.
+That's right. The other one that I have is a very, very serious Yeti yell, and I have had experts on the air.
 
 [01:12:30] Caller 8 (Mike):  
 Okay.
 
 [01:12:31] Art Bell:  
-Experts on on the yeti who have heard this and say yes, oh yes, that is genuine. Okay. You know, a number of people have studied. So here comes the the genuine yeti yell, and nobody would ever want to hear this in the dead dark night in the middle of a forest. Here it is. Well, there it is. What does that say to you?
+Experts on the Yeti who have heard this and say, "Yes, oh yes, that is genuine." Okay. You know, a number of people have studied it. So here comes the genuine Yeti yell, and nobody would ever want to hear this in the dead dark night in the middle of a forest. Here it is. Well, there it is. What does that say to you?
 
 [01:13:15] Caller 8 (Mike):  
 Well, I was wondering. I'm recording this right now.
@@ -623,34 +623,31 @@ Well, I was wondering. I'm recording this right now.
 Well, what does that say to you? When you hear that, what does that say to you?
 
 [01:13:22] Caller 8 (Mike):  
-Don't come any closer and go
-
-[01:13:24] Caller 8 (Mike):  
-As far away as possible.
+"Don't come any closer and go as far away as possible."
 
 [01:13:25] Art Bell:  
 At least that, huh?
 
 [01:13:28] Caller 8 (Mike):  
-But he was. when I when this tape comes out, it'll be good enough. But you know, recording off the radio doesn't give you a very good copy.
+But he was- When I- when this tape comes out, it'll be good enough. But you know, recording off the radio doesn't give you a very good copy.
 
 [01:13:38] Art Bell:  
 That's true.
 
 [01:13:38] Caller 8 (Mike):  
-Even on the
+Even on the-
 
 [01:13:39] Art Bell:  
-If you if you have a computer, I think they've got a sound clip of that up on the website.
+If you have a computer, I think they've got a sound clip of that up on the website.
 
 [01:13:44] Caller 8 (Mike):  
-Okay, okay, all right. That that would be that would probably be all I need because it can be. He wanted it needed to be digital, so he can break it down.
+Okay, okay, all right. That would be- That would probably be all I need because it can be. He wanted it- needed to be digital, so he can break it down.
 
 [01:13:54] Art Bell:  
 I see.
 
 [01:13:55] Caller 8 (Mike):  
-So he can you know do all whatever they do to animal cries.
+So he can, you know, do all whatever they do to animal cries.
 
 [01:13:59] Art Bell:  
 All right. Well, I'll look forward to your report. Get back to us.
@@ -659,7 +656,7 @@ All right. Well, I'll look forward to your report. Get back to us.
 I will.
 
 [01:14:02] Art Bell:  
-All right. Take care, my friend. Piece of my lip in the ash right here. It hurts. I've got this stuff all over me now. Stinking superglue. You know it doesn't have to be like water. I've had this other superglue that's a little bit better. It's superglue gel or something, but it's still bad and it still grows on you. But this stuff, this is like water. I mean, this just flowed over me like turning on a spigot. Now, now I've got to wait for my lip to heal. First time caller line, you're on the air. Hello.
+All right. Take care, my friend. Actually, a little piece of my lip in the ashtray here. God, it hurts. I've got this stuff all over me now. Stinking superglue. You know it doesn't have to be like water. I've had this other superglue that's a little bit better. It's superglue gel or something, but it's still bad and it still grows on you. But this stuff, this is like water. I mean, this just flowed over me like turning on a spigot. Now, now I've got to wait for my lip to heal. First-time caller line, you're on the air. Hello.
 
 [01:14:40] Caller 9 (Mel):  
 Yes, sir. Thanks for taking my call. Mm-hmm. Mel from KOMO country up there in Seattle.
@@ -680,7 +677,7 @@ Wayne Green.
 Yeah.
 
 [01:14:59] Caller 9 (Mel):  
-And is there some way that I can get the? I didn't. I have a chance to write down his address or phone number.
+And is there some way that I can get the- I didn't have a chance to write down his address or phone number.
 
 [01:15:06] Art Bell:  
 Well, I don't have it offhand, but what I would recommend is getting a copy of the program.
@@ -701,7 +698,7 @@ Been tempted to try it myself lately.
 Uh huh. Yeah, I guess you got from the plane trip, huh?
 
 [01:15:32] Art Bell:  
-That's yeah. I'm so angry. I'm so angry about that.
+That's- Yeah. I'm so angry. I'm so angry about that.
 
 [01:15:35] Caller 9 (Mel):  
 Yeah. Well, the same thing happens to me every time I go on a trip. I get sick.
@@ -725,16 +722,13 @@ And now, on top of everything else, I mean, it's when it rains, it pours. I've r
 Yeah, I heard you superglued it.
 
 [01:15:56] Art Bell:  
-I did. Yeah, during the break. Well,
+I did. Yeah, during the break.
 
 [01:15:59] Caller 9 (Mel):  
-That stuff is dries awful quick.
+Well, that stuff is- dries awful quick.
 
 [01:16:00] Art Bell:  
-I've
-
-[01:16:01] Art Bell:  
-Glued my fingers together before. I appreciate the call, sir. It was a natural reaction. I just put my, you know, I. You want to get it when it's just dried, you know, before it really sinks in, right? And I had a couple of fingers here about glued together, so I put it up to my mouth to try and pull it off and moss. And that's that's when it flowed across my lip. Oh, bad move, bad move for a talk show host. I'm going to be interviewing somebody next week. I believe, named Emily Lau. Emily is an elected Hong Kong representative, and she's going to talk to us. I believe Monday. Now it's tentative, all right, because we're talking about a connection to the other side of the world, something we can do. And she's really sticking her neck out because I think Emily's liable to end up in jail, and I've talked to my source about this very carefully, thoroughly. He wants to go on the air. She wants to talk about this. She is an elected representative of what is left of the Hong Kong government now. Prior to the takeover in July, so we are going to talk to Emily. I think at great risk to her physical self, but it's her choice. First time caller line, you're on the air. Hello.
+I've glued my fingers together before. I appreciate the call, sir. It was a natural reaction. I just put my, you know, I. You want to get it when it's just dried, you know, before it really sinks in, right? And I had a couple of fingers here about glued together, so I put it up to my mouth to try and pull it off en masse. And that's when it flowed across my lip. Oh, bad move, bad move for a talk show host. I'm going to be interviewing somebody next week, I believe, named Emily Lau. Emily is an elected Hong Kong representative, and she's going to talk to us, I believe Monday. Now it's tentative, all right, because we're talking about a connection to the other side of the world, something we can do. And she's really sticking her neck out because I think Emily's liable to end up in jail, and I've talked to my source about this very carefully, thoroughly. But she wants to go on the air. She wants to talk about this. She is an elected representative of what is left of the Hong Kong government now prior to the takeover in July. So we are going to talk to Emily. I think at great risk to her physical self, but it's her choice. First-time caller line, you're on the air. Hello.
 
 [01:17:32] Caller 10:  
 Hi, Art. Thanks for taking my call.
@@ -749,10 +743,10 @@ I'm in Sault Ste. Marie, Ontario, Canada.
 Yes, sir.
 
 [01:17:39] Caller 10:  
-It's been nearly two years now since you last had Gordon Michael Scallion on, and we're getting close to the time where these major Earth changes are going to are supposed to be taking place. Do you plan to have him on?
+It's been nearly two years now since you last had Gordon Michael Scallion on, and we're getting close to the time where these major Earth changes are going to- are supposed to be taking place. Do you plan to have him on?
 
 [01:17:52] Art Bell:  
-I've got a message into Gordon Michael Scallion. I've not heard back from him. I know that he has been flat out of touch with the media. when I hear from him, if I can get him on the air, you know I will.
+I've got a message in to Gordon Michael Scallion. I've not heard back from him. I know that he has been flat out of touch with the media. When I hear from him, if I can get him on the air, you know I will.
 
 [01:18:06] Caller 10:  
 Okay, one more question, quick question.
@@ -761,7 +755,7 @@ Okay, one more question, quick question.
 Sure.
 
 [01:18:10] Caller 10:  
-I'm thinking of investing in a satellite dish, Dish Network, and I heard you once say that there's you may be going on there where we can.
+I'm thinking of investing in a satellite dish, Dish Network, and I heard you once say that there's- you may be going on there where we can-
 
 [01:18:17] Art Bell:  
 We may, yes.
@@ -776,7 +770,7 @@ Still in the works. Yes. The Dish Network. I love Dish, by the way. I've got it 
 Okay, thanks a lot.
 
 [01:18:38] Art Bell:  
-Okay, sir, take care. I guess they can buy it up there in Canada, huh? should see how much myself I have glued. That was really dumb. West of the Rockies, you're on the air. Hello.
+Okay, sir, take care. I guess they can buy it up there in Canada, huh? You should see how much of myself I have glued. That was really dumb. West of the Rockies, you're on the air. Hello.
 
 [01:18:54] Caller 11:  
 Hi.
@@ -803,13 +797,13 @@ Yeah. Yeah. If you put it on the superglue that's dried, it should help to take 
 Well, it's a little late for my lip.
 
 [01:19:16] Caller 11:  
-I'm sorry.
+I'm sorry about that.
 
 [01:19:16] Art Bell:  
-In other words, there's actually a portion of my lip. Actually, I can see it here in my ashtray. That's really
+In other words, there's actually a portion of my lip. Actually, I can see it here in my ashtray.
 
 [01:19:22] Caller 11:  
-Gross.
+That's really gross.
 
 [01:19:23] Art Bell:  
 It is gross, isn't it?
@@ -818,7 +812,7 @@ It is gross, isn't it?
 Anyway,
 
 [01:19:26] Art Bell:  
-So you. It was an emergency. I mean, you're on a break. You come back. You're sitting here mummily because part of your lip is glued together. I know. You've got two choices.
+So you- It was an emergency. I mean, you're on a break. You come back. You're sitting here mumbling because part of your lip is glued together. I know. You've got two choices.
 
 [01:19:35] Caller 11:  
 Mercury must be retrograde or something.
@@ -830,7 +824,7 @@ Oh.
 Anyway, good luck to you.
 
 [01:19:38] Art Bell:  
-It's a full moon too, and.
+It's a full moon too, isn't it?
 
 [01:19:40] Caller 11:  
 Glad you're feeling better.
@@ -866,7 +860,7 @@ Okay.
 First thing is, I got to visit CBC a few weeks ago.
 
 [01:20:03] Art Bell:  
-You did.
+You did?
 
 [01:20:03] Caller 12 (Cynthia):  
 Yes, I was up in Medford, Oregon, with my family on some family business.
@@ -878,7 +872,7 @@ I've heard they've got a sign out there.
 Yeah. I took a picture and everything.
 
 [01:20:12] Art Bell:  
-You did. I've never been up there. Can imagine that?
+You did? I've never been up there. Can you imagine that?
 
 [01:20:16] Caller 12 (Cynthia):  
 I have relatives that live up there.
@@ -893,7 +887,7 @@ Yes, it's a big, huge sign, and it's on the middle of a street, and it's not a v
 Right.
 
 [01:20:27] Caller 12 (Cynthia):  
-And there it is, you know, and it's in a. They have the offices in three little homes, like Craftsman style houses.
+And there it is, you know, and it's in a- They have the offices in three little homes, like Craftsman-style houses.
 
 [01:20:34] Art Bell:  
 Right.
@@ -917,7 +911,7 @@ Yes.
 I think they'll own the whole block soon.
 
 [01:20:46] Caller 12 (Cynthia):  
-Yes. The other thing is, did you receive a package in the mail from with a CD in it? CD in it today, maybe yesterday, from a band called Stacey Machine.
+Yes. The other thing is, did you receive a package in the mail from- with a CD in it today, maybe yesterday, from a band called Stacey Machine?
 
 [01:20:58] Art Bell:  
 No, but we're gonna go back up to the post office in the morning. So I imagine it's waiting up there.
@@ -977,13 +971,13 @@ And did anybody ever tell you that you're parodied in it?
 No.
 
 [01:21:39] Caller 12 (Cynthia):  
-You are. Where? I'm serious.
+You are.
 
 [01:21:40] Art Bell:  
-Where? Where? Where?
+Where? Are you serious? Where? Where? Where?
 
 [01:21:41] Caller 12 (Cynthia):  
-There's a character in there. He's kind of a wheel and deal and Vegas guy, and I was, you know, he's he's played by Jack Nicholson, who also plays the president in the movie.
+There's a character in there. He's kind of a wheeling-dealing Vegas guy, and I was, you know, he's played by Jack Nicholson, who also plays the president in the movie.
 
 [01:21:53] Art Bell:  
 Yeah.
@@ -995,25 +989,19 @@ And I was looking at him, and he has your mustache. And then I was like paying a
 Yep.
 
 [01:22:10] Caller 12 (Cynthia):  
-And and then at the very very end, I was looking at the credits, and I noticed that they kept calling him Art throughout the entire movie, that he was until he. And then at the very end, the credits said his name was Art Land.
+And then at the very, very end, I was looking at the credits, and I noticed that they kept calling him Art throughout the entire movie, that he was until he- And then at the very end, the credits said his name was Art Land.
 
 [01:22:27] Art Bell:  
 Really?
 
 [01:22:27] Caller 12 (Cynthia):  
-So Vegas is Art Land.
+So Vegas is Art Land. Isn't that great?
 
-[01:22:30] Art Bell:  
-That great?
-
-[01:22:32] Caller 12 (Cynthia):  
-Humorous,
-
-[01:22:33] Art Bell:  
-Yes. I've heard a very great deal about that movie. All right,
+[01:22:32] Art Bell:  
+Humorous, yes. I've heard a very great deal about that movie.
 
 [01:22:36] Caller 12 (Cynthia):  
-You really have to see it.
+All right, you really have to see it.
 
 [01:22:38] Art Bell:  
 All right, thank you. Yes, you're right. I really have to see it. Look, we're going to Alaska. It's filling fast. If you want to come to Alaska with us, and we're going on the definitive real Alaskan cruise, really going into the interior of Alaska. You want to see the real Alaska? You come along on this one, folks.
