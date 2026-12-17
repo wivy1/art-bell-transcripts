@@ -121,8 +121,8 @@ Well, sir, I have a suggestion. Saturday nights are very boring, so if you come 
 [00:34:47] Art Bell:  
 In other words, have me work the seventh day.
 
-[00:34:51] Unknown Speaker 1:  
-You enjoy it, aren't you? Enjoy it.
+[00:34:51] Caller 3:  
+You enjoy it, Art. You enjoy it.
 
 [00:34:53] Art Bell:  
 I know, I know, but you can get too much of a good thing in seven days a week, sir. Basically, my comment is. I love it. But I like your titles, sir. Bell Book and Candle, and you know, I I'm going to do something on witchcraft, but I want I want a witch, I want a witch. I just got. I've got a bulletin here, and we will hold this until the top of the hour. Yes, we'll hold this to the top of the hour. Should I promo it? No. We'll just hold it. I think I've got a surprise coming for you at the top of the hour. We'll see.
@@ -323,11 +323,8 @@ Oh, they want to drill the box open?
 [00:49:38] Patrick Combs:  
 All right. Here I was in an airport on my way on vacation, and that's when the bank called me. I get three calls all at once from my bank on my voicemail. It said urgent, as soon as possible. You know, you got to call us right now.
 
-[00:49:51] Unknown Speaker 2:  
-I'm
-
 [00:49:51] Art Bell:  
-Sure.
+I'm sure.
 
 [00:49:52] Patrick Combs:  
 So I call, and and the the third I tell the first two people that I'm going to give the money back as soon as I get back from my vacation. The third person was security officer, and he told me he's running the show and the way things go. And he first he asked me to return home right then and there to fly back home.
@@ -375,10 +372,7 @@ Well, then, then where is the fraud?
 Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I was an absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
 
 [00:51:59] Art Bell:  
-Sure,
-
-[00:51:59] Unknown Speaker 2:  
-Sure.
+Sure, sure.
 
 [00:52:00] Patrick Combs:  
 And I called the best lawyer in the Bay Area who specializes in bank check fraud, and I told him my story, which is very scary to do because you're like, "What am I going to tell myself here?" And he'll take me to prison. And he laughed and he said, "You didn't commit fraud." He said, "Your bank legally lost the money."
@@ -507,15 +501,15 @@ Yes, and they had every right in the world to do that.
 But they didn't.
 
 [00:57:18] Patrick Combs:  
-No. You know, tellers. tell people. People are writing me from all over the world, and they're reading my website, and I'd like to give it out to your listeners later on. Oh, you you
+No. You know, tellers. tell people. People are writing me from all over the world, and they're reading my website, and I'd like to give it out to your listeners later on.
 
 [00:57:30] Art Bell:  
-May.
+Oh, you you may.
 
 [00:57:31] Patrick Combs:  
 So they can see the check for themselves, and the correspondence from the banks, and they can see the deposit slip, and everything. But tellers have written to me now, and I've written back and asked them, "How do you think this could possibly have happened?"
 
-[00:57:44] Unknown Speaker 3:  
+[00:57:44] Art Bell:  
 Yes.
 
 [00:57:44] Patrick Combs:  
@@ -1106,10 +1100,10 @@ Yes.
 [01:26:35] Art Bell:  
 Good. Stay right there. We've got a newscast to do. Relax, and we'll come back to you after that. A tenth of a millionaire, maybe.
 
-[01:26:59] Unknown Speaker 4:  
+[01:26:59] Unknown Speaker 1:  
 And I think I like it. Oh
 
-[01:27:43] Unknown Speaker 5:  
+[01:27:43] Unknown Speaker 2:  
 Yeah.
 
 [01:28:17] Art Bell:  
@@ -1333,10 +1327,10 @@ Hello, Greg.
 And I agree with the guy that just preceded me that called in. You know, whatever the situation is with the bank, the big guy, whatever the situation is, somebody made a mistake there. And just because it's a mistake, and maybe because the legal grounds are there, that does not mean that that money is that man. It's a wrong situation. It doesn't belong to him. And morally, there's an obligation to give that money back. Even if he winds up in a court situation saying that the money is his, giving it to charity isn't any appeasement. He should just turn around and give it back to the bank if he's got any character at all. All right.
 
 [01:44:46] Art Bell:  
-All right. Is it reasonable that he would ask of the bank all? You know, all he has asked of the bank. It doesn't
+All right. Is it reasonable that he would ask of the bank all? You know, all he has asked of the bank?
 
 [01:44:52] Caller 12 (Greg):  
-Matter what he's asked, Art.
+It doesn't matter what he's asked, Art.
 
 [01:44:53] Art Bell:  
 Well, but wait, he asked for a letter. That seems reasonable. And he asked to get his his account restored.
@@ -1344,19 +1338,19 @@ Well, but wait, he asked for a letter. That seems reasonable. And he asked to ge
 [01:45:00] Caller 12 (Greg):  
 I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally. No, you're confused yourself
 
-[01:45:10] Unknown Speaker 6:  
+[01:45:10] Unknown Speaker 3:  
 Over whether you're asking yourself a legal question or a moral question.
 
 [01:45:13] Caller 12 (Greg):  
 Morally is precedes everything else. Otherwise, you're into situational ethics.
 
-[01:45:18] Unknown Speaker 6:  
+[01:45:18] Unknown Speaker 3:  
 Then, then you get.
 
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
-[01:45:24] Unknown Speaker 6:  
+[01:45:24] Unknown Speaker 3:  
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
@@ -1603,7 +1597,7 @@ Yes.
 [01:57:38] Caller 16 (Lori):  
 I have a problem with legally and morally. Morally, that money's not his, and and even if he's trying to teach him a lesson, it's not his money to get to teach him that lesson. I think that that's what's wrong with society now. We're going downhill because legally is a lot lower than morally.
 
-[01:57:59] Unknown Speaker 7:  
+[01:57:59] Unknown Speaker 4:  
 Agreed.
 
 [01:58:00] Caller 16 (Lori):  
@@ -1687,7 +1681,7 @@ I have no idea. That's an interesting question.
 [02:02:52] Art Bell:  
 And if it is, I bet they're looking real hard at the software now.
 
-[02:02:52] Unknown Speaker 8:  
+[02:02:52] Unknown Speaker 5:  
 Mm-hmm.
 
 [02:02:58] Art Bell:  
@@ -1771,7 +1765,7 @@ By a lawyer or two. All very interesting. You're just one of those people who ha
 [02:08:03] Patrick Combs:  
 Art, my book is called Major in Success. It it's about being successful in your career and in your life. And the highest compliment that I that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
 
-[02:08:30] Unknown Speaker 9:  
+[02:08:30] Art Bell:  
 Right.
 
 [02:08:31] Patrick Combs:  
@@ -1804,7 +1798,7 @@ I, Art, I absolutely would.
 [02:10:27] Art Bell:  
 All right. Thank you so much. Take care of my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
 
-[02:11:26] Unknown Speaker 10:  
+[02:11:26] Unknown Speaker 6:  
 You're
 
 [02:12:10] Art Bell:  
@@ -2304,17 +2298,8 @@ So, like, could I boost its power in any way?
 [02:32:35] Art Bell:  
 Now, see, depend depend on you to ask a question that I can't deal with. All right, so I don't want to answer.
 
-[02:32:40] Unknown Speaker 11:  
-Oh,
-
-[02:32:41] Caller 25:  
-You know what?
-
-[02:32:41] Art Bell:  
-The
-
-[02:32:42] Caller 25:  
-Guy with the check. I am so jealous that I did not think of that first.
+[02:32:40] Caller 25:  
+Oh, you know what? The guy with the check. I am so jealous that I did not think of that first.
 
 [02:32:47] Art Bell:  
 Well, I appreciate your honesty. You know what? I know. And I'm not saying that the people who came down on this case really hard were jealous, but I'll bet you, I'll bet you some of them were, huh?
@@ -2326,13 +2311,10 @@ I know. Bloomingdale's. Look out. That's all I'd have to say.
 All right. Well, thank you.
 
 [02:33:03] Caller 25:  
-Good
-
-[02:33:04] Caller 25:  
-Night.
+Good night.
 
 [02:33:04] Art Bell:  
-Good night. See you later. This this check could be yours. Non negotiable. New way of looking at all that, huh?
+Good night. See you later. This this check could be yours. Non-negotiable. New way of looking at all that, huh?
 
 [02:34:08] Art Bell:  
 Here is a fax from a very talented person. This is the guy who's doing my book cover. The cover for my book. He's the artist, and he says, " Hey Art, Patrick has probably saved banks a lot with this one incident. He's saving them money. I can't believe an arrogant bank officer can't admit their mistake and have lunch with Patrick. I can only hope that somebody associated with his bank heard your show, and the word gets back to the bank. One listened to this, and they would know the guy is very intelligent. He beat them, and now he appears smarter than them. Also, when are you going to let me know about the cigarette on the book cover?"
@@ -2552,25 +2534,19 @@ You know, I'll see what I can do about that.
 Would you, if you know, the trouble is it can't come in some kind of format other than an actual GIF. It's got to come GIF or I can't use it.
 
 [02:46:02] Caller 29 (Milton):  
-Okay, yours is what Art Bell AOL com.
+Okay, yours is what, Art Bell AOL com?
 
 [02:46:05] Art Bell:  
-Art Bell at aol dot com. That's my email address.
+artbell@aol.com. That's my email address.
 
 [02:46:10] Caller 29 (Milton):  
 Okay, but like I was saying, you know, if the machine reads all the MICR line down at the bottom, does any check you'll be able to see it.
 
-[02:46:20] Unknown Speaker 12:  
-Well,
-
-[02:46:21] Art Bell:  
-All right. What about this? How do banks know? I have occasionally made a mistake, and First Interstate always caught it. You know, forgetting to endorse a check.
+[02:46:20] Art Bell:  
+Well, all right. What about this? How do banks know? I have occasionally made a mistake, and First Interstate always caught it. You know, forgetting to endorse a check.
 
 [02:46:31] Art Bell:  
-He
-
-[02:46:32] Art Bell:  
-Didn't endorse the check.
+He didn't endorse the check.
 
 [02:46:34] Caller 29 (Milton):  
 Well, that I believe was a teller's mistake because they're really the only ones who would catch that.
@@ -2653,14 +2629,14 @@ East of the Rockies, you're on the air. Good morning. Hello there. Goodbye. On t
 [02:49:59] Caller 31:  
 Hi, Art. I'm calling from Fairbanks, where we get your first two hours last.
 
-[02:50:04] Unknown Speaker 13:  
+[02:50:04] Unknown Speaker 7:  
 Nice.
 
 [02:50:04] Caller 31:  
-This question has been asked. I apologize, but my point with Patrick is why is it not the company's fault who issued this check? If He's correct that non-negotiable does not make a check non-negotiable.
+This question has been asked. I apologize, but my point with Patrick is why is it not the company's fault who issued this check? If he's correct that non-negotiable does not make a check non-negotiable.
 
 [02:50:20] Art Bell:  
-Apparently,
+Apparently not.
 
 [02:50:20] Caller 31:  
 Why shouldn't they be responsible for paying for it?
