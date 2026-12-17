@@ -379,13 +379,13 @@ Damn! Do you know that you're only like fifth caller to discover that, sir.
 No, I'm serious.
 
 [00:33:50] Art Bell:  
-I'm serious too. You're only the fifth one in, in the history of the show. You're only you're only the fifth caller. It's
+I'm serious too. You're only the fifth one in, in the history of the show. You're only you're only the fifth caller.
 
 [00:33:56] Caller 6 (Bill):  
-All pre-recorded
+It's all pre-recorded then.
 
 [00:33:57] Art Bell:  
-Then. That's right. It's like the movie Matrix, and none of what's happening is really happening.
+That's right. It's like the movie Matrix, and none of what's happening is really happening.
 
 [00:34:08] Caller 6 (Bill):  
 So it's all been done before then. I mean, oh,
@@ -409,10 +409,10 @@ It's a reality. It's all right. It's amazing that you, as a caller, one of the f
 That's not right, though.
 
 [00:34:28] Art Bell:  
-Well, I mean, what's right, what's wrong these days? I
+Well, I mean, what's right, what's wrong these days?
 
 [00:34:32] Caller 6 (Bill):  
-Mean, if Earth people are going to be calling pe other people, I mean, it should be it shouldn't be a voice recording. It should be a human being that they want to talk to.
+I mean, if Earth people are going to be calling pe other people, I mean, it should be it shouldn't be a voice recording. It should be a human being that they want to talk to.
 
 [00:34:48] Art Bell:  
 I'm sorry, the time for human beings is coming to an end.
