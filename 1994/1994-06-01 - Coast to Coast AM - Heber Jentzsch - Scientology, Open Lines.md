@@ -1635,37 +1635,37 @@ Lois Davis, San Jose, and I've got a phone number here, and that is a strange st
 
 And I wonder if any of the rest of you have had something odd, that odd, happen to you, or perhaps that very thing, kind of an odd, off-the-wall story, huh? Or the ceiling. Wildcard line, you're on the air.
 
-[02:11:54] Caller 24 (Charlie):  
+[02:11:54] Caller 24 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [02:11:56] Art Bell:  
 Yeah, speaking of unscrewed light bulbs.
 
-[02:11:58] Caller 24 (Charlie):  
+[02:11:58] Caller 24 (Charlie Liberal):  
 Yeah, yeah, right. First of all, you were mentioning this redistribution of wealth throughout the world.
 
 [02:12:06] Art Bell:  
 Oh yes.
 
-[02:12:07] Caller 24 (Charlie):  
+[02:12:07] Caller 24 (Charlie Liberal):  
 Actually, I think it's a crying shame. You look at the distribution of wealth on this planet. It's absolutely disturbing. It's terrible.
 
 [02:12:19] Art Bell:  
 Well, let's not beat around the bush here, Charlie. Do you think a income tax from richer nations to poorer nations is a good idea?
 
-[02:12:27] Caller 24 (Charlie):  
+[02:12:27] Caller 24 (Charlie Liberal):  
 I don't think income tax is the right word. I do believe that that wealth should be redistributed. I think it can be done. That, that rich company, rich countries, could give up just a little bit of wealth to bring up poorer countries, which would make the world in general more stable.
 
 [02:12:50] Art Bell:  
 Well, we already have that, Charlie. It's called foreign aid. This is something beyond that.
 
-[02:12:56] Caller 24 (Charlie):  
+[02:12:56] Caller 24 (Charlie Liberal):  
 Well, I don't think so. I think what you would do is just make foreign aid mandatory and probably increase it a little bit. Don't forget, a lot of the countries that are poor around the world are poor because of the imperialistic policies that were adopted by some of the richer countries, such as Great Britain, the Soviet Union, the United States, all the way up until the middle of this twentieth century. So, in other words, a lot of countries are poor. You have a lot of instability around the world because of what richer countries have done.
 
 [02:13:28] Art Bell:  
 So we virtually enslaved third world countries to enrich ourselves is that about right?
 
-[02:13:33] Caller 24 (Charlie):  
+[02:13:33] Caller 24 (Charlie Liberal):  
 Somalia is a Somalia is a perfect example. The instability there is directly a result of the Cold War. No question about it. And the poverty there is a result of the Cold War. So is starvation. And so if we caused all this instability and all this poverty and all this starvation, I think we have the richer countries have a obligation take care of that situation. You cause poverty, you should reinvest.
 
 Not only that, but investing. This is what you conservatives don't understand. This is what's so sickening about you guys. You don't understand that when you make someone's life better, when you invest in other countries, they become more stable, less warlike. The world becomes more stable, and actually, we probably would end up doing, making money on the deal, not losing.
@@ -1673,25 +1673,25 @@ Not only that, but investing. This is what you conservatives don't understand. T
 [02:14:20] Art Bell:  
 Well, you know the thing I just don't understand if that's true, Charlie. We give foreign aid at a pretty good clip to a lot of countries around the world, and for the most part, they hate our guts. Now, why would that be?
 
-[02:14:31] Caller 24 (Charlie):  
+[02:14:31] Caller 24 (Charlie Liberal):  
 That's not true.
 
 [02:14:31] Art Bell:  
 It is real.
 
-[02:14:32] Caller 24 (Charlie):  
+[02:14:32] Caller 24 (Charlie Liberal):  
 Who is that true with?
 
 [02:14:34] Art Bell:  
 That's true throughout South America. That's true in much of Europe. That's true in Asia. That's true all over the world, Charlie. A lot of countries that we give foreign aid to are the ones that, frankly, vote against us in the UN.
 
-[02:14:47] Caller 24 (Charlie):  
+[02:14:47] Caller 24 (Charlie Liberal):  
 Well, there's a difference between hate and lack of respect. The United States has no respect because it's two faced. It says one thing and does another, and people see that as being obvious. So I think what I don't have a problem with foreign aid. I think foreign aid should be mandatory, but I think
 
 [02:15:02] Art Bell:  
 Mandatory foreign aid.
 
-[02:15:03] Caller 24 (Charlie):  
+[02:15:03] Caller 24 (Charlie Liberal):  
 But I think the United States should, if it says something, do it and not be doing the immoral things that it. Because we, you know, people around the world see that we support killer, dangerous individuals. They see that. So we talk out of one side of our mouth and do something else.
 
 Let me say, lastly, that as far as this Pope having the nerve to actually talk to Bill Clinton about abortion, you know, I honestly believe that if I were president of the United States and the Pope were talking to me, I would say, you know, something. You really don't know what the hell you're talking about. Okay.
@@ -1699,7 +1699,7 @@ Let me say, lastly, that as far as this Pope having the nerve to actually talk t
 [02:15:40] Art Bell:  
 I'd be disinclined to use the word hell.
 
-[02:15:43] Caller 24 (Charlie):  
+[02:15:43] Caller 24 (Charlie Liberal):  
 Well, there's always starvation in the world. There's all and the people are having babies left and right. Whether it's Somalia, whether it's Mexico, and you're going to sit there on your high horse, thinking you're better than anybody else, and tell these people in these countries that they shouldn't practice abortion or whatever it takes.
 
 [02:16:01] Art Bell:  
