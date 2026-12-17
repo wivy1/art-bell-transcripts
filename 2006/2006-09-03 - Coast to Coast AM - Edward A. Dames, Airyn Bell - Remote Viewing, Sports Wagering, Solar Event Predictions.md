@@ -37,7 +37,7 @@ Hello.
 The world's better with you, though. You're the best.
 
 [00:22:46] Art Bell:  
-I appreciate that. Thank you. I hope
+I appreciate that. Thank you. I hope so.
 
 [00:22:48] Caller 1:  
 All the way from Columbia, South Carolina. I listen to you religiously every weekend.
