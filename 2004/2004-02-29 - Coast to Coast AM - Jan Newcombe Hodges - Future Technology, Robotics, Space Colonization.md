@@ -1818,7 +1818,7 @@ But when we get to biocomputers, we're going to have a problem there. Who in the
 [01:43:55] Art Bell:  
 Maybe at some point, the computers begin to write for themselves.
 
-[01:44:00] Unknown Speaker 2:  
+[01:44:00] Jan Newcombe Hodges:  
 Ha!
 
 [01:44:01] Jan Newcombe Hodges:  
@@ -2465,7 +2465,7 @@ Yep.
 [02:18:33] Caller 12 (Steve):  
 Got it.
 
-[02:18:34] Unknown Speaker 3:  
+[02:18:34] Unknown Speaker 2:  
 Yeah.
 
 [02:18:35] Jan Newcombe Hodges:  
@@ -2834,7 +2834,7 @@ What else goes behind that cell phone call you just made?
 [02:30:51] Art Bell:  
 All right, hold on. Jan Newcombe Hodges is my guest. His book is A Primer for Tomorrow. Tamashii: Primer for Tomorrow. That would be your soul.
 
-[02:32:05] Unknown Speaker 4:  
+[02:32:05] Unknown Speaker 3:  
 One could take your place. And if you get hurt, by the
 
 [02:32:36] Ross Mitchell:  
@@ -3103,7 +3103,7 @@ Thank you.
 [02:46:54] Art Bell:  
 I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 5:  
+[02:47:13] Unknown Speaker 4:  
 Yeah.
 
 [02:47:14] Art Bell:  
