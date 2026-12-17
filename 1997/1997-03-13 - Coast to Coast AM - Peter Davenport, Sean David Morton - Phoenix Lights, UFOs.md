@@ -384,13 +384,13 @@ Yes, the ancient Mayans, and they have, and they are much more concerned with do
 So maybe from the id, in other words, from within us. Indeed. Could be. All right, Sean David Morton is my guest, and there's much more, so stay right where you are. You're listening to the American CBC Radio Network. Got something I've got to read here. Comes from Michael, friend of mine. Please ask Sean about December fifth, nineteen ninety seven. He's the person who began the rumor of the great opening on December fifth. At a UFO convention in November of ninety six, he said the following: one, that he was given exclusive permission by Zahi Hawass to film the opening of the chambers underneath the Sphinx, too. That there was an entryway at the front of the Sphinx that was being guarded, and from this entryway were coming the sounds of chanting. God, you remember Richard Hoagland said that three. That there were Japanese and German film crews while drilling to place right light poles in the ground. Get this now. Found five layers underneath the Sphinx. Upon reaching the bottom of the fifth layer, the diamond-headed drill was destroyed, hitting a surface harder than was going over early with Doctor a Doctor Sherwood, and the doctor were supposed to participate in what he called a chakra ritual down the Nile. This was in preparation for their possible entry into the guarded entryway. And five, lastly, he said Doctor Sherwood is able to predict the appearance of crop circle formations. Apparently, he predicted the date, location, and shape of the Julia crop circle in England.
 
 [00:50:10] Art Bell:  
-So, back to Sean David Morton. Sean, is of that true or none?
+So, back to Sean David Morton. Sean, is that some of that true or none of it?
 
 [00:50:17] Sean David Morton:  
-We've got our work cut out for us with all that. Or
+We've got our work cut out for us with all that.
 
 [00:50:19] Art Bell:  
-None of it true. What's the deal?
+Or none of it true. What's the deal?
 
 [00:50:21] Sean David Morton:  
 Let me let me tell you what happened when we were in Egypt. The reason that I went there originally was because we had been approached specifically by some financiers who were interested in funding a major television project about a number of the new discoveries in Egypt.
@@ -402,22 +402,22 @@ So was that Mr. Schor?
 No, no. As a matter of fact, Joseph Schor is a whole other story. And
 
 [00:50:44] Art Bell:  
-All right, all right. So it was somebody
+All right, all right. So it was somebody else?
 
 [00:50:46] Sean David Morton:  
-Else. Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about twelve days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December 16th until December [unclear: 17th].
+Yes, but the people that we that we, I mean, for example, I met with Zahi Hawass. I met with the one of the directors of the Supreme Council of Antiquities. I met with. I spent literally about twelve days on the plateau, scouring the plateau with various guides with kids that I knew from when I went to school there back in 1975 76. And there's just there's a lot of hogwash that's just coming out of out of Egypt now. I was there from December 16th until December [unclear: 17th].
 
 [00:51:15] Art Bell:  
-All right, fine. Let us take let's take it point by point. You were given exclusive permission by Zahi Hawass to film the opening. Okay. Originally,
+All right, fine. Let us take let's take it point by point. You were given exclusive permission by Zahi Hawass to film the opening.
 
 [00:51:23] Sean David Morton:  
-Now let me let me explain specifically. Okay, there was there was a numbers of sets of information that I was being given. The first set of information came from Dr. John Sherwood. We were given exclusive permission by Zahi Hawass specifically to film on the Giza Plateau. That's that was a confusion. Okay,
+Okay, originally, now let me let me explain specifically. Okay, there was there was a numbers of sets of information that I was being given. The first set of information came from Dr. John Sherwood. We were given exclusive permission by Zahi Hawass specifically to film on the Giza Plateau. That's that was a confusion.
 
 [00:51:39] Art Bell:  
-Not the chambers beneath the Sphinx, but at Giza. So okay,
+Okay, not the chambers beneath the Sphinx, but at Giza. So...
 
 [00:51:44] Sean David Morton:  
-There are chambers beneath beneath the Sphinx. Let me tell you what what there is, and I will tell you what the rumor is. When I originally went there, John Sherwood was basically telling people that he was going to that that they had found this tunnel, that there was a door there specifically, and the reason there was all this hype about the doors because Zahi Hawass a couple of years ago had made a video in which he was standing in front of some sort of door at the end of a of a corridor, claiming that Indiana Jones would Indiana Jones would die to be here. What's on the other side of this door? Who can say? Who can tell? When I mentioned this to Zahi Hawass, he said it was just a publicity thing to get publicity for the opening of a number one new tomb that they found actually just just east of the Great Pyramid, and another entire set of about sixty five tombs that are about two thousand yards due east of the. Is it due east? I'm sorry, due south of the of the Sphinx itself.
+Okay, there are chambers beneath beneath the Sphinx. Let me tell you what what there is, and I will tell you what the rumor is. When I originally went there, John Sherwood was basically telling people that he was going to that that they had found this tunnel, that there was a door there specifically, and the reason there was all this hype about the doors because Zahi Hawass a couple of years ago had made a video in which he was standing in front of some sort of door at the end of a of a corridor, claiming that Indiana Jones would Indiana Jones would die to be here. What's on the other side of this door? Who can say? Who can tell? When I mentioned this to Zahi Hawass, he said it was just a publicity thing to get publicity for the opening of a number one new tomb that they found actually just just east of the Great Pyramid, and another entire set of about sixty five tombs that are about two thousand yards due east of the. Is it due east? I'm sorry, due south of the of the Sphinx itself.
 
 [00:52:49] Art Bell:  
 All right, I'm going to tell you. Linda Moulton Howe interviewed Zahi Hawass, and with respect to was anybody going to open or look at anything, and other than a chamber that had been opened twenty years ago, he said no. The rest of it is bull. Nothing is going to be opened this year. Nothing. Absolutely
