@@ -104,7 +104,7 @@ So now you know you've got a comet. At this point, one question would be: Why do
 Usually, the large telescopes at the observatories like Kitt Peak, Palomar, Mauna Kea, and all these places around the world-they're very large instruments with very small fields, and they're dedicated to looking at very specific objects, and they're not engaged in survey work. You know, covering large areas of the sky. Somebody has research projects where they're looking at very specific objects.
 
 [00:10:18] Art Bell:  
-So then, it's actually more likely than an amateur would discover a comet than one of the university telescopes.
+So then, it's actually more likely that an amateur would discover a comet than one of the university telescopes?
 
 [00:10:25] Alan Hale:  
 Yes, it is.
@@ -248,7 +248,7 @@ And I guess it is everybody's comet, isn't it? And it's something they better ge
 I'm not sure I entirely agree with that contention, although I guess I have a biased viewpoint. As I said, I would like to see this thing get as much publicity as it absolutely could. And if you had been around me, say the past three or four weeks or so, and listened to my phone ring off the wall, you would dispute the contention as not getting any publicity.
 
 [00:22:02] Art Bell:  
-Well, what I said-that I guess I meant-I don't see it. Well, all right, you give me the name. What was the name of that big comet that pooped out?
+Well, when I said that, I guess I meant I don't see it. Well, all right, you give me the name. What was the name of that big comet that pooped out?
 
 [00:22:10] Alan Hale:  
 You-you may be referring to Comet Kohoutek back in the early nineteen seventies.
@@ -487,7 +487,7 @@ Yes.
 Uh huh.
 
 [00:39:15] Alan Hale:  
-I don't know if you had a chance to actually see those. Those big scars were visible at a pretty small telescope. It was amazing, fantastic thing to see.
+I don't know if you had a chance to actually see those. Those big scars were visible in a pretty small telescope. It was amazing, fantastic thing to see.
 
 [00:39:23] Art Bell:  
 So then it leads me to the question: Should, which it will not, Hale-Bopp impact Earth or the Moon or something even Mars? What would happen?
@@ -1228,7 +1228,7 @@ Specifically the infrared.
 Infrared. Okay.
 
 [01:28:09] Alan Hale:  
-Yeah, the main the installation infrared camera. I'm not directly affiliated with Hubble, but my understanding is is that there's a certain shakedown period to test the the new instruments, make sure that everything's functioning normally. You know, that there no serious problems have developed from installing the new instruments, and I presume, although I'm not really in the in the know right here, that we're still in the middle of that shakedown period as far as observing Hubble with Hubble is concerned right now. We have a problem in that you don't want to take a chance on pointing this expensive high-tech equipment at the sun and burning out all your detectors because you would do that immediately if it even got close to the sun. So there are constraints on how close can we point this instrument to the sun that we don't want to take a chance of getting anything closer. And that figure, as I understand it, is 50 degrees. And unfortunately, Hubble is within 50 degrees of the sun right now. In fact, has been for three or four months, and will continue to be within that fifty-degree forbidden zone, as it were, for another several months, and does not leave that until later this year.
+Yeah, the main the installation infrared camera. I'm not directly affiliated with Hubble, but my understanding is is that there's a certain shakedown period to test the the new instruments, make sure that everything's functioning normally. You know, that there no serious problems have developed from installing the new instruments, and I presume, although I'm not really in the in the know right here, that we're still in the middle of that shakedown period as far as observing Hale-Bopp with Hubble is concerned right now. We have a problem in that you don't want to take a chance on pointing this expensive high-tech equipment at the sun and burning out all your detectors because you would do that immediately if it even got close to the sun. So there are constraints on how close can we point this instrument to the sun that we don't want to take a chance of getting anything closer. And that figure, as I understand it, is 50 degrees. And unfortunately, Hale-Bopp is within 50 degrees of the sun right now. In fact, has been for three or four months, and will continue to be within that fifty-degree forbidden zone, as it were, for another several months, and does not leave that until later this year.
 
 [01:29:28] Art Bell:  
 So, when Hale-Bopp is close, we are not going to be able to point Hubble at it.
@@ -1372,7 +1372,7 @@ Well, I've got something I want to do. I formed this organization, the Southwest
 Oh, that's awful.
 
 [01:37:14] Alan Hale:  
-It is, and a lot of again, we're inspired by Apollo. But as you pointed out, there's been this major cutback.
+It is, and a lot of us, again, we're inspired by Apollo. But as you pointed out, there's been this major cutback.
 
 [01:37:21] Art Bell:  
 Sure.
@@ -1627,7 +1627,7 @@ Really.
 Really. And you can get some gorgeous pictures that way if you have a bright enough comet.
 
 [01:51:39] Art Bell:  
-Aha! Instead of and see, I went out and bought this camera attachment for my my Meade, and I've been so disappointed what I saw in the Meade that that's a very very good idea. So you say regular thirty-five. What speed film?
+Aha! Instead of and see, I went out and bought this camera attachment for my my Meade, and I've been so disappointed in what I saw in the Meade that that's a very very good idea. So you say regular thirty-five. What speed film?
 
 [01:51:53] Alan Hale:  
 Pretty fast. I've been using four hundred or a thousand.
@@ -1831,7 +1831,7 @@ Yes, sir.
 Well, good chance it was. And there's nothing else, Doctor. Is there in our sky right now with a long tail?
 
 [01:57:48] Alan Hale:  
-Nothing with a long tail. And there's a couple of the planets are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But in Hale-Bopp is in the northeast. Of course, the the two planets are just points of light. At least to the eye, they are.
+Nothing with a long tail. And there's a couple of the planets that are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But in Hale-Bopp is in the northeast. Of course, the the two planets are just points of light. At least to the eye, they are.
 
 [01:58:08] Art Bell:  
 May I ask about? We're so low on time now, but I want to ask about this. Venus, of course, is very bright. Morning sky, Venus, or evening. If you look at it and just stare at Venus with your eyes, there is an optical thing that begins to occur, and Venus looks very much like it's moving up and down, sideways, and all over the place, and it's some sort of optical illusion, I guess. That that what is it that does that?
