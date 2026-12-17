@@ -572,7 +572,7 @@ And I got a real eerie feeling, and the landscape, the trees looked different ri
 Uh-huh.
 
 [00:37:51] Caller 9 (Dawn):  
-So just like little things like that, just keep coming up, and yeah, and I just I don't you know I wonder like I'm been listening to your show trying to see if other people are sharing the same experiences, and I don't know if it's just recently or.
+So just like little things like that, just keep coming up, and yeah, and I just I don't you know I wonder like I've been listening to your show trying to see if other people are sharing the same experiences, and I don't know if it's just recently or.
 
 [00:38:03] Art Bell:  
 Well, the answer to that is yes, they are, and here's where you'll hear about it.
@@ -854,7 +854,7 @@ Eric Burdon is here tonight, now, and in a moment we'll get right back to him. S
 Once again, here is Eric Burdon. Eric, you formed the Animals. How'd that happen? How'd it all come together?
 
 [01:05:11] Eric Burdon:  
-It was a conglomeration of several bands that were in playing in my hometown, Newcastle, and Alan Price was recruited as piano player. Chas Chandler, the oldest member of the band, was the bass player. Hilton Valentine, guitar player, John Steele, drummer. John Steele and I went to art school together, and formulated jazz outfits in at college, and then we started listening to jukeboxes and listening to blues, rhythm and blues, and of course Elvis Presley, people like that, and realized that that was what we really were wanting to, you know.
+It was a conglomeration of several bands that were in playing in my hometown, Newcastle, and Alan Price was recruited as piano player. Chas Chandler, the oldest member of the band, was the bass player. Hilton Valentine, guitar player, John Steel, drummer. John Steel and I went to art school together, and formulated jazz outfits at college, and then we started listening to jukeboxes and listening to blues, rhythm and blues, and of course Elvis Presley, people like that, and realized that that was what we really were wanting to, you know.
 
 [01:05:59] Art Bell:  
 Presley was a big influence.
@@ -1646,7 +1646,7 @@ No, we're talking about Presley a while ago, and this record, sort of different 
 All right. Well, once again, back to Eric Burdon. Eric, the House of the Rising Sun. I did want to ask you quickly about that. Did you ever get down to the real House of the Rising Sun in New Orleans?
 
 [02:09:46] Eric Burdon:  
-Yeah, I found, eventually located what I believed to be the original House of the Rising Sun. It's owned by a very well-known attorney in New Orleans, and it's located on St. Louis Street, and has been carefully restored to its pristine original state. And I was lucky enough to be invited there to dinner one night, and to my surprise, the gathering of people there were basically comprised of about 40 Catholic nuns, two high-ranking police officers, and a couple of high court judges.
+Yeah, I found, eventually located what I believe to be the original House of the Rising Sun. It's owned by a very well-known attorney in New Orleans, and it's located on St. Louis Street, and has been carefully restored to its pristine original state. And I was lucky enough to be invited there to dinner one night, and to my surprise, the gathering of people there were basically comprised of about 40 Catholic nuns, two high-ranking police officers, and a couple of high court judges.
 
 [02:10:36] Art Bell:  
 Oh my!
