@@ -126,10 +126,10 @@ That's kind of an end around move, I think.
 But anyway, we're alive and well, and still kicking it here in Berkeley.
 
 [00:29:07] Art Bell:  
-And when you see Mr. Dunifer, say tell him I said hi. Okay.
+And when you see Mr. Dunifer, say tell him I said hi.
 
 [00:29:11] Caller 2 (Paul):  
-Yeah, I just saw him today. He's doing well.
+Okay, yeah, I just saw him today. He's doing well.
 
 [00:29:13] Art Bell:  
 Okay.
