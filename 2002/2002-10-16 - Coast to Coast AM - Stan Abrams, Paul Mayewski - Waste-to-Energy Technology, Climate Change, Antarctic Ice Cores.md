@@ -35,7 +35,7 @@ We're going to shred the tires. We're going to remove about 95% of the wire, and
 Into gas.
 
 [00:10:38] Stan Abrams:  
-Okay. And then we
+Okay. And then we-
 
 [00:10:38] Art Bell:  
 Well, usually when a tire burns, Stan, we all know, it's a rotten, horrible fire. I mean, a tire fire is like the worst in terms of, I guess, carcinogens and smoke and stuff like that that it puts into the air.
@@ -89,13 +89,13 @@ Well, that's a great question, and let me explain it to you. And I'd like to giv
 Oh, of course.
 
 [00:12:25] Stan Abrams:  
-We're going to burn approximately 12 million tires at Tonopah
+We're going to burn approximately 12 million tires at Tonopah a year.
 
 [00:12:29] Art Bell:  
 A year?
 
 [00:12:30] Stan Abrams:  
-A year. A year. Okay. And that 12 million tires, when we burn them and we burn them through our process, we will break down the gas streams and we will strip off certain things. We go in with a tire that is shredded. We take the wire off. We recycle the wire. The wire that we'll receive off those 12 million tires is going to be several thousand tons that will be recycled. It's high grade wire, and will be put back into. It's going to be actually 18,000 tons and be put back into the market as high grade steel.
+A year. Okay. And that 12 million tires, when we burn them and we burn them through our process, we will break down the gas streams and we will strip off certain things. We go in with a tire that is shredded. We take the wire off. We recycle the wire. The wire that we'll receive off those 12 million tires is going to be several thousand tons that will be recycled. It's high grade wire, and will be put back into. It's going to be actually 18,000 tons and be put back into the market as high grade steel.
 
 [00:13:08] Art Bell:  
 So, so there's really that much steel in there. Holy mackerel! No, and of course you have what belted tires. You've got a wire. It's kind of a wire mesh or something, isn't it?
@@ -122,10 +122,10 @@ Holy mackerel!
 All right. Then we will also strip the gas stream, and we'll make carbon black, which is the basic pure carbon. We get 93% pure carbon out of our process without doing anything. That carbon black is used for many things, many household things. Besides being able to sell it back into the tire industry, and if we were to sell it back into the tire industry, we could make another 4.5 million new tires. But instead of doing that, we would rather sell it and purify it and sell it for water filters for your house.
 
 [00:14:41] Art Bell:  
-Oh yes, carbon black. And
+Oh yes, carbon black.
 
 [00:14:42] Stan Abrams:  
-Carbon black in a water filter, which is an average pound per house, we could do 31 million houses of filters. We could do 31 million if you consider each lady in the audience would use one pound of makeup a year, mascara, i.e. That would be base. The base of that is carbon black.
+And carbon black in a water filter, which is an average pound per house, we could do 31 million houses of filters. We could do 31 million if you consider each lady in the audience would use one pound of makeup a year, mascara, i.e. That would be base. The base of that is carbon black.
 
 [00:15:03] Art Bell:  
 See, now I didn't know that.
@@ -167,7 +167,13 @@ Of course. And we did a we did an article one time in which the newspaper report
 I can imagine.
 
 [00:16:50] Stan Abrams:  
-Well, yeah, we had to answer a lot of people trying to figure out how did we convert that tire into a tomato. I don't know. Well, they were kind of chewy, but they were good.
+Well, yeah, we had to answer a lot of people trying to figure out how did we convert that tire into a tomato.
+
+[00:16:55] Art Bell:  
+I don't know.
+
+[00:16:56] Stan Abrams:  
+Well, they were kind of chewy, but they were good.
 
 [00:16:57] Art Bell:  
 All right. All right. My question again. Go ahead. So I want to know is what's left at the end. In other words, what do you emit? Is it environmentally pleasing?
@@ -203,7 +209,7 @@ Well, if we do 12 million at this, we're building another site in Keyes, Oklahom
 Okay.
 
 [00:18:25] Stan Abrams:  
-This is going to actually take. I apologize. This is going to take about 17 million tires at your site in
+This is going to actually take. I apologize. This is going to take about 17 million tires at your site in-
 
 [00:18:31] Art Bell:  
 In Tonopah.
@@ -299,7 +305,7 @@ We get computer messages here, and Debbie in Corvallis, Oregon, of the ham radio
 How important is what Stan Abrams is doing? Is how important is it? I wrote a book about sudden climate change, a scary one called The Coming Global Superstorm, along with Whitley Strieber, and that's about to be a big motion, 125 million dollar type motion picture. It's in production right now. Part science fiction, perhaps, but unfortunately, a big part, a big dose of reality. Our climate is going to change. It's done it before. It's going to do it again. And whether or not you believe we have a hand in that, and I believe that we do, but whether or not you believe that doesn't matter. What's at issue here is supremely important to our survival. Period. Our survival. I mean, there's only so much fossil fuel in the ground. Period. A finite amount is not something the human being generally understands. A finite anything, because we don't think that way. We think forever we're going to be able to continue pull these disintegrated dinosaurs or whatever they are up from the ground and run our cars and the world. That's just not the case. In fact, you know, we got a war over this kind of stuff, Stan. It's not the case. Is there's only so much oil in the ground, right?
 
 [00:26:11] Stan Abrams:  
-That's correct. And you know, I'm glad you brought that up because for every ton of passenger tires, which is about, you know, twenty tires are, I mean, hundred tires are in a ton. There's twenty pounds per tire. That's equivalent to when we combust them in this format. Is equivalent to five barrels of oil that we're saving.
+That's correct. And you know, I'm glad you brought that up because for every ton of passenger tires, which is about, you know, 20 tires are, I mean, 100 tires are in a ton. There's 20 pounds per tire. That's equivalent to when we combust them in this format. Is equivalent to five barrels of oil that we're saving.
 
 [00:26:30] Art Bell:  
 Wow,
@@ -344,13 +350,7 @@ Yeah, I know we've got a problem there. I and you're telling me over half of the
 That's correct.
 
 [00:29:03] Art Bell:  
-At the rate of equivalent to three barrels of oil per
-
-[00:29:07] Stan Abrams:  
-Ton.
-
-[00:29:09] Art Bell:  
-Well, this sure does sound good. You know, in a you'll probably never answer this because you're an advocate for the process. But I mean, one of my questions has to be: there's got to be a hole in this somewhere, Stan.
+At the rate of equivalent to three barrels of oil per ton. Well, this sure does sound good. You know, in a you'll probably never answer this because you're an advocate for the process. But I mean, one of my questions has to be: there's got to be a hole in this somewhere, Stan.
 
 [00:29:24] Stan Abrams:  
 Well,
@@ -368,10 +368,10 @@ Yeah.
 And the biggest problem is education with the public. The problem is going back to 1970s and 80s when the mass burners were in production in the East Coast, and they were really bad. They were incinerators that had to be shut down, and we're very careful in calling ourselves a combustor, and not an incinerator. And the reason is because those were burning at very low temperatures, and they were causing a lot of grief. They were putting out the carcinogens.
 
 [00:29:58] Art Bell:  
-Really, really ugly stuff. That's why that was my first question to you.
+Really, really ugly stuff. That's why that was my first question to you, of course.
 
 [00:30:03] Stan Abrams:  
-Of course, that's correct. And the EPA has gotten smart over the last thirty years, and they've really cracked down and regulated these things so that we have to be clean, and we are clean, and we're well under it. We just were in Ireland a year and a half ago and did a test with the Ireland EPA for the EC and the EU tests, and they're stronger than the United States tests, believe it or not. And we passed those with 75% clearance, and it's good. You have to be on the cutting edge in order to survive. But in the last three four years, they have tightened the EPA regs really really tight, and they should. But that also eliminates a lot of people that can do things. But if you can do it, then you should do it, and it should be done right.
+That's correct. And the EPA has gotten smart over the last thirty years, and they've really cracked down and regulated these things so that we have to be clean, and we are clean, and we're well under it. We just were in Ireland a year and a half ago and did a test with the Ireland EPA for the EC and the EU tests, and they're stronger than the United States tests, believe it or not. And we passed those with 75% clearance, and it's good. You have to be on the cutting edge in order to survive. But in the last three four years, they have tightened the EPA regs really really tight, and they should. But that also eliminates a lot of people that can do things. But if you can do it, then you should do it, and it should be done right.
 
 [00:30:47] Art Bell:  
 And you're saying you can clearly, you can do it.
@@ -401,7 +401,7 @@ Well, they're very profitable because if you just analyze the fact that we're go
 Well, I tell you what you do. Compare the amount of money your plant will make for me to the amount of money that a regular old fossil fuel type plant would make.
 
 [00:32:27] Stan Abrams:  
-Okay, let me put it this way: a fossil fuel plant, which will burn coal or gas, will pay for their coal or gas to make that energy, and probably the least expensive cost will be at two and point eight to three cents a kilowatt.
+Okay, let me put it this way: a fossil fuel plant, which will burn coal or gas, will pay for their coal or gas to make that energy, and probably the least expensive cost will be at 2.8 to 3 cents a kilowatt.
 
 [00:32:42] Art Bell:  
 Okay.
@@ -413,7 +413,7 @@ And ours cost about a penny and a half.
 Ooh.
 
 [00:32:46] Stan Abrams:  
-Now, but that's not where it stops because we have negative cost fuel, so that means we don't pay for our fuel, and that's why we can get down to a penny and a half cap of cost recovery. But the other part of this is we sell off all these byproducts I was telling you about, the CO2 for carbonation, the carbon black for these different industries.
+Now, but that's not where it stops because we have negative cost fuel, so that means we don't pay for our fuel, and that's why we can get down to a penny and a half. It's capital cost recovery. But the other part of this is we sell off all these byproducts I was telling you about, the CO2 for carbonation, the carbon black for these different industries.
 
 [00:33:05] Art Bell:  
 So does that actually fuel wise put you into the black?
@@ -443,10 +443,10 @@ Well, it's more the public education that the people feel the NIMBY thing. You k
 Well, you know, like nobody wants power plants in their backyard. No, right. That's normal thing. Any kind of power plant, probably. Well, but your power plant is going to give off less nasty gases, and it's going to utilize virtual trash to do it. One way or the other, whether it's tires or trash, trash, it's trash.
 
 [00:34:04] Stan Abrams:  
-That's correct. You know, now we like solar and we like wind. In fact, we are working with some solar people that'll that will even incorporate probably in the Tonopah project. And as part of the project, just to bring them along with us, and but there's one, there's a couple differences. You know, not all the time there's wind, and not all the time there's solar. Although
+That's correct. You know, now we like solar and we like wind. In fact, we are working with some solar people that'll that will even incorporate probably in the Tonopah project. And as part of the project, just to bring them along with us, and but there's one, there's a couple differences. You know, not all the time there's wind, and not all the time there's solar.
 
 [00:34:26] Art Bell:  
-We do pretty well in that regard here in Nevada. Let me tell you right now.
+Although we do pretty well in that regard here in Nevada, let me tell you right now.
 
 [00:34:29] Stan Abrams:  
 Yeah, I know. I know. You're right, but you know they're not there all the time, and we do have waste streams all the time. And one of the things is when we burn a waste stream, it goes away. You know, we are destroying something that nobody else wants, and it helps clean the environment.
@@ -491,7 +491,7 @@ It is a big expense, but again, and I can't emphasize so much. The reason we hav
 It's that good, huh?
 
 [00:37:01] Stan Abrams:  
-Yes, we were able to develop what we call low temperature baghouses, which
+Yes, we were able to develop what we call low-temperature baghouses, which-
 
 [00:37:06] Art Bell:  
 Low-temperature baghouses. Explanation, please.
@@ -521,7 +521,7 @@ That's right.
 That's really interesting. So the cost of the baghouses and the process itself. How high is that? How does that weigh against your profit?
 
 [00:38:08] Stan Abrams:  
-Well, this project is probably a 26 to 27 million dollar project to build a 26 or 27 megawatt plant, but includes all of our scrubbing and our bypass and our byproduct manufacturing CO2 plants and everything else. So, it really does not. When you add the other profit centers in there, yes, it reduces our investment and our returns are greater because we are able to apply the different the multi profit centers to the project. Where if you take a typical gas fired or oil fired coal fired plant, they have one income stream, and that is to make electricity.
+Well, this project is probably a $26 million to $27 million project to build a 26 or 27 megawatt plant, but includes all of our scrubbing and our bypass and our byproduct manufacturing CO2 plants and everything else. So, it really does not. When you add the other profit centers in there, yes, it reduces our investment and our returns are greater because we are able to apply the different the multi profit centers to the project. Where if you take a typical gas fired or oil fired coal fired plant, they have one income stream, and that is to make electricity.
 
 [00:38:53] Art Bell:  
 Right. You're really sure about these other profit centers? You've looked through the process carefully enough to know there's no big gotchas in there.
@@ -629,13 +629,13 @@ Well, I was always interested in science. I started out in college as a geology 
 May I ask you a quick question? I've traveled the world, but the one place I've not been is the Antarctic. I've come close to booking a trip on a number of occasions. You can do it from Australia, and we've come very close to doing it. What's it like?
 
 [00:49:55] Paul Mayewski:  
-Antarctica is a spectacular place. It's one and a half times the size of the United States. Obviously, largest white surface on the Earth. It has magnificent mountain ranges that extend up well over ten thousand feet through the ice in places.
+Antarctica is a spectacular place. It's one and a half times the size of the United States. Obviously, largest white surface on the Earth. It has magnificent mountain ranges that extend up well over 10,000 feet through the ice in places.
 
 [00:50:11] Art Bell:  
 Wow!
 
 [00:50:13] Paul Mayewski:  
-Dramatic icebergs floating around the coastal areas, beautiful islands offshore. Not too many plants and animals. And when you're in the interior of the Antarctic ice sheet, and often at elevations between eight and ten or eleven thousand feet, it's like being on a giant frozen sea.
+Dramatic icebergs floating around the coastal areas, beautiful islands offshore. Not too many plants and animals. And when you're in the interior of the Antarctic ice sheet, and often at elevations between 8,000 and 10,000 or 11,000 feet, it's like being on a giant frozen sea.
 
 [00:50:32] Art Bell:  
 So there's barely, I suppose, any kind of life at all, even the very small life.
@@ -653,10 +653,10 @@ It's a consequence, probably, of the fact that there's a great deal of fresh wat
 All right. In the beginning of the show, I said, in a way, you're into time travel. That's not really that far off, is it? When you we're going to talk about ice cores here in a second, or right now, and when you look at an ice core, you really are looking back through time, aren't you?
 
 [00:51:28] Paul Mayewski:  
-Absolutely. It's there are several opportunities that one has to do that. You can look at rocks and study rocks, and would be able to go back millions and millions of years. You can look at tree rings, which allow you to go back several hundred years, perhaps a few thousand years, and the great value of ice cores is the fact that we can go back year by year, tens of thousands of years, in some cases more than a hundred thousand years, on year by year, almost tree ring like levels. Most importantly, though, within each one of those years is captured all of the gas content, the dissolved chemistry in the atmosphere, dust particles, particles from volcanoes, and they can tell us amazing stories about how the Earth has changed.
+Absolutely. It's there are several opportunities that one has to do that. You can look at rocks and study rocks, and would be able to go back millions and millions of years. You can look at tree rings, which allow you to go back several hundred years, perhaps a few thousand years, and the great value of ice cores is the fact that we can go back year by year, tens of thousands of years, in some cases more than 100,000 years, on year by year, almost tree ring like levels. Most importantly, though, within each one of those years is captured all of the gas content, the dissolved chemistry in the atmosphere, dust particles, particles from volcanoes, and they can tell us amazing stories about how the Earth has changed.
 
 [00:52:16] Art Bell:  
-How accurate, as a matter of curiosity, is something that happened 50,000 years ago? I mean, if you look at an ice core and I don't know what it is you find, but you find something that would indicate that, you know, like a I don't know hell something crashed in from space or some major event occurred. You can really read that act in the ice core.
+How accurate, as a matter of curiosity, is something that happened 50,000 years ago? I mean, if you look at an ice core and I don't know what it is you find, but you find something that would indicate that, you know, like a I don't know hell something crashed in from space or some major event occurred. You can really read that fact in the ice core?
 
 [00:52:44] Paul Mayewski:  
 We can certainly read an awful lot of things into the ice core. Evidence of meteor impacts a little bit more complicated. We haven't necessarily found evidence of that in the ice cores, but we could find evidence, for example, of a major forest fire event, giant storm at sea. We could tell whether or not a volcano erupted. We could tell what the temperature was like. And to answer your question about the 50,000 years, I'll just back up a little bit in the earlier parts or I should say, the more recent parts of the ice core record, we have several ways we can actually calibrate the record. In 1815, there was a major eruption called the Tambora volcanic eruption.
@@ -683,7 +683,7 @@ Yes, but obviously, as you go back farther and farther in time, there are fewer 
 Right, but then you've calibrated essentially anyway.
 
 [00:54:12] Paul Mayewski:  
-Yes, but to answer your question about 50,000 years, by the time you get back that far, there are fewer ways to calibrate, so there would be error on 50,000 years of perhaps 1,000 to 2,000 years, perhaps a little bit more, perhaps not. However, if you looked at a chunk of ice that was five hundred years long, you could actually say that it was absolutely five hundred years long because we can count each one of the years in there. It may tend to float a little bit in time. If you go to the younger part of the record, the errors would be significantly smaller. Ten thousand years ago, the error might only be in very very good ice cores, a hundred or two hundred years.
+Yes, but to answer your question about 50,000 years, by the time you get back that far, there are fewer ways to calibrate, so there would be error on 50,000 years of perhaps 1,000 to 2,000 years, perhaps a little bit more, perhaps not. However, if you looked at a chunk of ice that was 500 years long, you could actually say that it was absolutely 500 years long because we can count each one of the years in there. It may tend to float a little bit in time. If you go to the younger part of the record, the errors would be significantly smaller. 10,000 years ago, the error might only be in very very good ice cores, 100 or 200 years.
 
 [00:54:56] Art Bell:  
 How do you go to some of these places that it says you go to here? I mean, the Tibetan Plateau, the Himalayas. I mean, are you out there climbing mountains, or how? What do you do? Or does somebody else climb for you, or what?
@@ -707,7 +707,7 @@ Ah, there's a lot of risk in crossing the street in a city too. Well, like anyth
 I'm sure you do. What then? What do we learn from ice cores? I mean, we're having this giant argument in the modern world right now about the state of our climate and our atmosphere, and whether we're undergoing or about to undergo some sort of a more permanent change in the weather that will that could conceivably change the Earth's weather, perhaps even in our lifetimes, some say. And whether we have a hand, whether man has a hand in it, or whether it's just a natural cyclical event, or one that's enhanced by the hand of man, do you have any thoughts on that process, that controversy?
 
 [00:56:31] Paul Mayewski:  
-Well, this is exactly what our research is directed toward. We're trying to understand how the climate system works, what controls the climate system, and once we do understand that better, we would be able to make better predictions. Up until probably one or two hundred years ago, if one were to study the climate system, you wouldn't necessarily have to take into account human activities, the emissions of human activities into the atmosphere, changes in greenhouse gases and a variety of other things would have been significantly smaller up until 100 or so years ago.
+Well, this is exactly what our research is directed toward. We're trying to understand how the climate system works, what controls the climate system, and once we do understand that better, we would be able to make better predictions. Up until probably 100 or 200 years ago, if one were to study the climate system, you wouldn't necessarily have to take into account human activities, the emissions of human activities into the atmosphere, changes in greenhouse gases and a variety of other things would have been significantly smaller up until 100 or so years ago.
 
 [00:57:06] Art Bell:  
 Right.
@@ -719,19 +719,19 @@ So studying the problem might have been a little bit easier. As of the last hund
 Have you made any determination yet? What do you think?
 
 [00:57:37] Paul Mayewski:  
-Well, it's obviously it's not a simple answer. It's not a short story. Although to put it in as brief a nutshell as possible, and hopefully talk about it for a while longer after that. Natural climate variability has great extremes. We can look back in the record, and this is something we've discovered from our work in Greenland. At times when the temperatures in Greenland may have shifted 20 degrees centigrade, many degrees Fahrenheit, in very short periods of time. Those eras of very extreme change in climate or abrupt climate change events came in moderately regular patterns, approximately every 1,500 years, and they were largest during a time when ice sheets in the northern hemisphere were large, and when I say large, I mean much of Canada, all of Canada was covered by ice. The ice sheets extended down to southern Ohio. Places in even coastal New England were covered by a thousand to fifteen hundred feet of ice. And the extent of that ice in the last glacial cycle, which is about a hundred thousand year cycle, got to its maximum roughly eighteen or twenty thousand years ago. And then, within a period of about two to three thousand years, the ice disintegrated very rapidly, leaving us with conditions in the northern hemisphere that look much more similar to what we have today. The last of the big masses that were going to leave, left about seven or eight thousand years ago, leaving basically just Greenland.
+Well, it's obviously it's not a simple answer. It's not a short story. Although to put it in as brief a nutshell as possible, and hopefully talk about it for a while longer after that. Natural climate variability has great extremes. We can look back in the record, and this is something we've discovered from our work in Greenland. At times when the temperatures in Greenland may have shifted 20 degrees centigrade, many degrees Fahrenheit, in very short periods of time. Those eras of very extreme change in climate or abrupt climate change events came in moderately regular patterns, approximately every 1,500 years, and they were largest during a time when ice sheets in the northern hemisphere were large, and when I say large, I mean much of Canada, all of Canada was covered by ice. The ice sheets extended down to southern Ohio. Places in even coastal New England were covered by 1,000 to 1,500 feet of ice. And the extent of that ice in the last glacial cycle, which is about a 100,000-year cycle, got to its maximum roughly 18,000 or 20,000 years ago. And then, within a period of about 2,000 to 3,000 years, the ice disintegrated very rapidly, leaving us with conditions in the northern hemisphere that look much more similar to what we have today. The last of the big masses that were going to leave, left about 7,000 or 8,000 years ago, leaving basically just Greenland.
 
 [00:59:21] Art Bell:  
 All right, all right. Question for you: Assuming that occurred, and I'm certain that's fact. What drove that? In other words, there was no hand of man there to make the ice suddenly magically leave Ohio and Canada, the real ice sheets, and move way north. There was no hand of man. So, what do you think drove that then?
 
 [00:59:45] Paul Mayewski:  
-It's part of a repeating cycle of hundred thousand year buildup of large ice sheets and then rapid decay and conditions more like what we have now. Those rapid disintegrations are a consequence of many things that happen in the climate system, probably the most important of those is the where we are within our position relative to the sun, and that changes over time. It changes on hundred thousand year cycles, forty thousand year cycles, twenty thousand year cycles. The amount of energy that comes from the sun varies as a consequence of where we are in the gravitational field of the sun, being pulled around by the sun and other planets.
+It's part of a repeating cycle of 100,000-year buildup of large ice sheets and then rapid decay and conditions more like what we have now. Those rapid disintegrations are a consequence of many things that happen in the climate system, probably the most important of those is the where we are within our position relative to the sun, and that changes over time. It changes on 100,000-year cycles, 40,000-year cycles, 20,000-year cycles. The amount of energy that comes from the sun varies as a consequence of where we are in the gravitational field of the sun, being pulled around by the sun and other planets.
 
 [01:00:25] Art Bell:  
 Well, so we would normally think of sun cycles in 11- or 22-year increments, not. But what you're suggesting is that there are increments and cycles that are much longer and more dramatic than the short ones.
 
 [01:00:39] Paul Mayewski:  
-Absolutely, and these have been known for a long time, not just not from the ice core records, but from records taken in the deep sea, and when you take those cycles and superimpose on them a variety of other things, and those include the circulation of the ocean and which may very well go through natural cycles, circulation in the atmosphere, the response of large masses of ice to changes in energy output from the sun, because it takes large masses of ice thousands of years to build up or decay. If in as a result of these changes in energy output from the sun, they you eventually reach a critical point at which a lot of the ice in the northern hemisphere and in the lower latitudes and also surrounding Antarctica tends to decay, and that eventually leads to time periods that are on the order of about ten or eleven thousand years, and we live in one of those. We live actually fairly close to the end of one of those, but during those times of ten or eleven thousand years, when the ice is at a more minimal stage and in this hundred thousand year cycle, again a time that we live in right now, we still have dramatic changes in climate, but they're no longer these very big ones, twenty degrees centigrade in places like Greenland. They're now smaller. They're on the order of one to two to four or five degrees centigrade, several degrees Fahrenheit, and it is within those changes that civilization, as we know it, has emerged and potentially been dramatically affected. Our most recent change in climate, about a little less than a degree centigrade or so over the last century, is within the range of those natural changes. But the question is, has it come at a natural time, or is there something else that's affected that change?
+Absolutely, and these have been known for a long time, not just not from the ice core records, but from records taken in the deep sea, and when you take those cycles and superimpose on them a variety of other things, and those include the circulation of the ocean and which may very well go through natural cycles, circulation in the atmosphere, the response of large masses of ice to changes in energy output from the sun, because it takes large masses of ice thousands of years to build up or decay. If in as a result of these changes in energy output from the sun, they you eventually reach a critical point at which a lot of the ice in the northern hemisphere and in the lower latitudes and also surrounding Antarctica tends to decay, and that eventually leads to time periods that are on the order of about 10,000 or 11,000 years, and we live in one of those. We live actually fairly close to the end of one of those, but during those times of 10,000 or 11,000 years, when the ice is at a more minimal stage and in this 100,000-year cycle, again a time that we live in right now, we still have dramatic changes in climate, but they're no longer these very big ones, 20 degrees centigrade in places like Greenland. They're now smaller. They're on the order of one to two to four or five degrees centigrade, several degrees Fahrenheit, and it is within those changes that civilization, as we know it, has emerged and potentially been dramatically affected. Our most recent change in climate, about a little less than a degree centigrade or so over the last century, is within the range of those natural changes. But the question is, has it come at a natural time, or is there something else that's affected that change?
 
 [01:02:41] Art Bell:  
 In other words, affected the onset or the speed of the cycle?
@@ -749,7 +749,7 @@ Yes.
 There's one thing that I don't understand. You're speaking in terms with the retreat of the ice or even the onset, I would presume, of the ice of thousands of years to achieve it, and then you're talking about smaller cycles within even those cycles. Do I have that down?
 
 [01:03:09] Paul Mayewski:  
-Yes, that's absolutely true. And then superimposed on all of those cycles is an awful lot of behavior that is much more chaotic that we don't necessarily understand. But if you put all of these cycles together, you can explain for the last hundred thousand years of the record, quite a bit of the record, and make predictions on the order of what might happen in several hundred years. Now, granted, a prediction of what will happen several hundred years ago is not necessarily something that's going to change the way we live or have a dramatic effect on it.
+Yes, that's absolutely true. And then superimposed on all of those cycles is an awful lot of behavior that is much more chaotic that we don't necessarily understand. But if you put all of these cycles together, you can explain for the last 100,000 years of the record, quite a bit of the record, and make predictions on the order of what might happen in several hundred years. Now, granted, a prediction of what will happen several hundred years ago is not necessarily something that's going to change the way we live or have a dramatic effect on it.
 
 [01:03:43] Art Bell:  
 Any prediction you mean several hundred years from now?
@@ -812,10 +812,10 @@ Could this be a threshold kind of event, Doctor? In other words, that it sort of
 Yeah, I think your analogy for a threshold effect is very very important. It may very well turn out that the climate system, which is controlled by a variety of things, every now and then gets to a threshold, and it could be something that is not even very large that pushes it over that threshold. If you get to that threshold, so that even the warming of the last few decades, perhaps relatively small compared to the natural shifts that can occur in climate, would be enough to push us over a threshold and to suddenly plummet us for a series of years, decades into a new climate regime. It wouldn't necessarily operate the same way all over the world, but we do know enough about the system to realize that that threshold effect could be very important.
 
 [01:15:36] Art Bell:  
-Okay, well you essentially admitted it yourself earlier, but natural cycle cycles well and good. Ice cores, of course, because the human part or equation of this is so new. Don't take into account. I understand about two billion pounds of greenhouse gases injected into the atmosphere every year. That's a lot. That's really a lot. Now,
+Okay, well you essentially admitted it yourself earlier, but natural cycles, well and good. Ice cores, of course, because the human part or equation of this is so new, don't take into account, I understand, about 2 billion pounds of greenhouse gases injected into the atmosphere every year. That's a lot. That's really a lot. Now,
 
 [01:16:03] Paul Mayewski:  
-Yeah, your point is correct. We really don't have in the even in the ice core record an absolute analog for what's happened in the last hundred years. The levels of greenhouse gases, CO2 and methane, have risen far more rapidly in the last hundred years than they have in tens of thousands, if not a couple of million years. So our best bet for understanding what will happen in the future is to understand all of the natural patterns
+Yeah, your point is correct. We really don't have in the even in the ice core record an absolute analog for what's happened in the last hundred years. The levels of greenhouse gases, CO2 and methane, have risen far more rapidly in the last hundred years than they have in tens of thousands, if not a couple of million years. So our best bet for understanding what will happen in the future is to understand all of the natural patterns-
 
 [01:16:32] Art Bell:  
 That occurred.
@@ -863,10 +863,10 @@ Mount Everest is definitely high enough, and it also has flat regions in it, whi
 I understand that academically, what I'm about to ask you is perhaps better not answered because of the controversial nature of it. But is it your personal belief, with all the work that you've done, that we could reasonably be very close to a threshold event?
 
 [01:20:00] Paul Mayewski:  
-Yes, I think it depends what a threshold event means and how big a response that we could have, and what's meant by close. And that all sounds as if I'm pushing it away. But I
+Yes, I think it depends what a threshold event means and how big a response that we could have, and what's meant by close. And that all sounds as if I'm pushing it away.
 
 [01:20:11] Art Bell:  
-Push it away too. Well, very controversial.
+But I'd push it away too. Well, very controversial.
 
 [01:20:14] Paul Mayewski:  
 I think we've complicated the climate system more than it has ever been complicated in the last several tens or hundreds of thousands of years, if not longer. And we shouldn't be surprised if we find a big change occurring over several year periods. For example, and I'm not saying that this is because of human activity, but one of the big things that's happened in the last hundred years is that the frequency of El Niño has increased in the 1990s.
@@ -935,7 +935,7 @@ At Lake Vostok, there's a very famous core that provides us not at Lake Vostok, 
 Wow!
 
 [01:25:21] Paul Mayewski:  
-And as they drill down into that record, they realize from remote sensing, looking basically through the ice that there was a lake beneath that, so they stopped a hundred or two hundred feet above that lake with the ice coring program, the climate interpretation program, and are now trying to figure out ways to penetrate into that lake. It's a lake that's several hundred feet thick. It's several tens of kilometers or miles long, and they'd like to find out if something is living in that lake. It's certainly an environment that's never been explored before.
+And as they drill down into that record, they realize from remote sensing, looking basically through the ice that there was a lake beneath that, so they stopped 100 or 200 feet above that lake with the ice coring program, the climate interpretation program, and are now trying to figure out ways to penetrate into that lake. It's a lake that's several hundred feet thick. It's several tens of kilometers or miles long, and they'd like to find out if something is living in that lake. It's certainly an environment that's never been explored before.
 
 [01:25:59] Art Bell:  
 So there is some feeling there could be something living down there?
@@ -950,13 +950,19 @@ That would be some fairly shocking news for the world if there was suddenly news
 It's probably about 12,000 feet down, something along that order.
 
 [01:26:29] Art Bell:  
-Thousand feet down. Yep. So that's well over two miles. Well over two miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
+Thousand feet down.
+
+[01:26:31] Paul Mayewski:  
+Yep.
+
+[01:26:31] Art Bell:  
+So that's well over two miles. Well over two miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
 
 [01:29:07] Art Bell:  
-So you gotta wonder, they're gonna find us a few million years from now, like mid stride, you know, with a Quarter Pounder in our mouths, frozen instantly, and if they do, what do you think they'll make of that?
+So you gotta wonder, they're gonna find us a few million years from now, like mid-stride, you know, with a Quarter Pounder in our mouths, frozen instantly, and if they do, what do you think they'll make of that?
 
 [01:30:57] Art Bell:  
-So, doctor, they're not lively like behind me in mid stride, right, with a little piece of Quarter Pounder frozen in my mouth or something like that. We're not in that kind of situation here in the U.S. anyway.
+So, doctor, they're not likely to find me in mid-stride, right, with a little piece of Quarter Pounder frozen in my mouth or something like that. We're not in that kind of situation here in the U.S. anyway.
 
 [01:31:06] Paul Mayewski:  
 No, no, no.
@@ -1079,10 +1085,10 @@ It was the first time that we were we drilled this record or recovered this reco
 When I lived in Alaska for a number of years, and we talked for a moment about permafrost melting. That's really quite alarming. What's going on up there right now? Absolutely, quite alarming. And you know, I had some amazing emails from people who live in Alaska. They're even, you know, they're living it and they're alarmed. You know, usually it seems like changes of this magnitude shouldn't occur, so that we can watch them with our short mortal lives. You want to think of these things in terms of thousands of years, but these mortals up in Alaska are noticing a lot, doctor, and that's kind of worrisome. That the changes can be occurring that quickly. So, what are your thoughts on that?
 
 [01:45:44] Paul Mayewski:  
-Well, this is one of the things that we alerted the scientific community to through our Greenland ice core record: is that there really are natural climate events which can operate very, very quickly, and therefore could also be affected by human input to climate change. And I think that by alerting people to the fact that there could be these dramatic changes in climate, we looked for them, or have looked for them now, and are now looking for causes. The important thing that we found is that these changes can occur easily within a lifetime, and these are the very big changes we're talking about, and definitely in less than ten years, and
+Well, this is one of the things that we alerted the scientific community to through our Greenland ice core record: is that there really are natural climate events which can operate very, very quickly, and therefore could also be affected by human input to climate change. And I think that by alerting people to the fact that there could be these dramatic changes in climate, we looked for them, or have looked for them now, and are now looking for causes. The important thing that we found is that these changes can occur easily within a lifetime, and these are the very big changes we're talking about, and definitely in less than ten years, and-
 
 [01:46:30] Art Bell:  
-I mean, even the ice fields-the ice fields there are retreating. I was-I was in Anchorage ten years ago, and I went back, and I went, "Oh my God, what happened to the ice? It just-it went way, way back." In a number of
+I mean, even the ice fields there are retreating. I was in Anchorage ten years ago, and I went back, and I went, "Oh my God, what happened to the ice? It just-it went way, way back." In a number of-
 
 [01:46:43] Paul Mayewski:  
 It's happening all over. It's happening literally all over the world.
@@ -1121,10 +1127,10 @@ White bird must fly or she will die. Aren't we kind of like white bird? If all o
 Once again, the exceptionally well-prepared Dr. Paul Mayewski. Doctor, isn't it your job, if you understand or believe that you understand what is going to happen, then we do have to adapt. For example, if the climate is going to become much colder in North America, then the farm belt is going to move. I mean, it's not going to be right out there in the middle of our country anymore, and that would mean a significant shift in everything. So small, even small degrees of change would have incredible impact. Well, on America, for example, wouldn't it, or couldn't it?
 
 [01:52:24] Paul Mayewski:  
-Absolutely. We have evidence going back several thousand years that previous civilizations have been, no doubt, affected by changes in climate. Classic example would be the disappearance of the Norse from Greenland in about A.D. 1400 with the advent of what we call the Little Ice Age, the last time that glaciers began to advance and there was a drop in temperature. And at that time, there was so much more sea ice surrounding Greenland that ships couldn't come from Europe to resupply the Norse, and they disappeared. On the other hand, they had gone to Greenland in about A.D. 1000 when the climate was much much milder, and there wasn't so much sea ice, and they could, on a yearly basis, be visited by ships coming from Europe,
+Absolutely. We have evidence going back several thousand years that previous civilizations have been, no doubt, affected by changes in climate. Classic example would be the disappearance of the Norse from Greenland in about A.D. 1400 with the advent of what we call the Little Ice Age, the last time that glaciers began to advance and there was a drop in temperature. And at that time, there was so much more sea ice surrounding Greenland that ships couldn't come from Europe to resupply the Norse, and they disappeared. On the other hand, they had gone to Greenland in about A.D. 1000 when the climate was much much milder, and there wasn't so much sea ice, and they could, on a yearly basis, be visited by ships coming from Europe and resupplying.
 
 [01:53:16] Art Bell:  
-And so they just disappeared.
+So they just disappeared.
 
 [01:53:18] Paul Mayewski:  
 Yes, they did, and it's a combination in this particular case of a stress induced by climate and the fact that they never adjusted to living in that environment the way the local Inuit or Eskimo people had, and when the colder climates came, the Inuit and Eskimo who didn't need supplies from Europe were fine. They continued to live to the obviously for a long time after that. But the Norse who maintained a lifestyle that required that resupply couldn't continue.
@@ -1145,7 +1151,7 @@ You're absolutely correct. Those will be the people who feel the change first. P
 Or, for example, a city like New Orleans, which is basically down below sea level now. Now, it wouldn't take a great deal of rise in sea level, for example, to make New Orleans a, well, basically a part of the ocean, the Gulf. Yep. So, so you know, but and climate is tied directly into that, isn't it? Somehow.
 
 [01:57:53] Paul Mayewski:  
-Yes, it is. Sea level has, in fact, been rising for the last few thousand years because of the fact that we have this gradual disappearance of ice sheets prior to the build-up in these hundred thousand-year cycles, and glaciers are melting more rapidly now, most likely because of greenhouse gas warming, and all of those things do contribute to sea level.
+Yes, it is. Sea level has, in fact, been rising for the last few thousand years because of the fact that we have this gradual disappearance of ice sheets prior to the build-up in these 100,000-year cycles, and glaciers are melting more rapidly now, most likely because of greenhouse gas warming, and all of those things do contribute to sea level.
 
 [01:58:19] Art Bell:  
 For example, there are some islands, I believe, probably not too far from Indonesia. Anyway, that part of the world where there is no island anymore. I mean, the people had to leave because the water erased the island, more or less. And so, when you see that happening, you do ask yourself, gee, I wonder if this is a trend that eventually is going to end up being a problem for New Orleans and other coastal areas. Is that what you see happening?
@@ -1187,7 +1193,7 @@ Ah, it doesn't. In terms of whether or not there'll be change, it doesn't matter
 That's what I thought.
 
 [02:02:41] Paul Mayewski:  
-Absolutely. In terms of how we might be able to limit this change, and things such as air quality and water quality, the debate about where what causes that is very important because we have the capability only through reducing emissions of actually making the changes. There are many people who would suggest, well, if we broke it, maybe we can fix it. But that's much, much more complicated, much more dangerous. The best thing to do is
+Absolutely. In terms of how we might be able to limit this change, and things such as air quality and water quality, the debate about where what causes that is very important because we have the capability only through reducing emissions of actually making the changes. There are many people who would suggest, well, if we broke it, maybe we can fix it. But that's much, much more complicated, much more dangerous. The best thing to do is-
 
 [02:03:13] Art Bell:  
 Besides, I don't think it's going to happen. You know, here in America, we want two cars, we want a nice house, we want this, we want that. All of that, you know, ends up in creating lots of emissions and consumption. And believe me, the rest of the world, even the third world, the poor third world, they want what we've got, and they're striving toward it. And if they get it, then well, I don't have to finish that. Really, I mean, this process is going to continue. We're not going to stop. What's called progress,
@@ -1316,10 +1322,10 @@ At the bottom there is ice that could be a couple of million years old, but we h
 There you go, caller.
 
 [02:18:40] Caller 2:  
-Okay, and what about the? Can you see what the solar, the sun has done in the last hundred thousand years. How it affected the Earth and the water?
+Okay, and what about the? Can you see what the solar, the sun has done in the last 100,000 years. How it affected the Earth and the water?
 
 [02:18:50] Paul Mayewski:  
-That's a very good question. There are two ways that we're our climate is affected by the sun. One is over time, in hundred thousand year and forty thousand year and twenty thousand year cycles, our position relative to the sun changes. And the closer we get, obviously, the more energy we get from the sun. There are times when we are very close, and times that we're very far. The other thing that's very important, and this operates on faster periods, maybe the 11-year cycle and an 80-year cycle, are changes in the amount of energy that the sun actually gives off. It's like it's a big heat engine doesn't always give off the same amount of energy, and that varies over time. And that has a great deal to do with how the natural climate of the last few thousand years has operated, and I would say that changes in the energy output of the sun probably account for between 40% and 60% of natural climate change over the last ten thousand years.
+That's a very good question. There are two ways that we're-our climate is affected by the sun. One is over time, in 100,000-year and 40,000-year and 20,000-year cycles, our position relative to the sun changes. And the closer we get, obviously, the more energy we get from the sun. There are times when we are very close, and times that we're very far. The other thing that's very important, and this operates on faster periods, maybe the 11-year cycle and an 80-year cycle, are changes in the amount of energy that the sun actually gives off. It's like it's a big heat engine doesn't always give off the same amount of energy, and that varies over time. And that has a great deal to do with how the natural climate of the last few thousand years has operated, and I would say that changes in the energy output of the sun probably account for between 40% and 60% of natural climate change over the last 10,000 years.
 
 [02:19:44] Art Bell:  
 Really interesting. I'm a sun watcher, doctor, because I'm a ham radio operator, and so I watch very closely what's going on with the sun. And I also watch predictions that our scientists make of the sun cycle and what it's going to do, and how big a sun cycle it's going to be, and how active, and how much solar storming we're going to have. And this last one that we're having right now has been sort of fooling the scientists. It was supposed to be peaking and going down, then all of a sudden it was a double peak, and then there's even more activity. I mean, at times some pretty wild activity from the sun lately. You think that has a big effect on our climate?
@@ -1469,16 +1475,16 @@ Hi, Art. I've got a comment and a question. Sure, Doc. About four or five years 
 Yes.
 
 [02:39:49] Caller 4:  
-Okay, so you're familiar with what I'm talking about. Yeah, you dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last seven or eight thousand years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if I were, oh, the whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked four or five degrees, it would still be happy vacation weather compared to what happened in the past?
+Okay, so you're familiar with what I'm talking about. Yeah, you dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if our whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked four or five degrees, it would still be happy vacation weather compared to what happened in the past?
 
 [02:40:30] Art Bell:  
 Is that accurate, doctor?
 
 [02:40:32] Paul Mayewski:  
-Certainly, a lot of things you talk about are accurate. The changes more than ten thousand years ago were much more dramatic than anything we project for greenhouse gases. The idea that the last ten thousand years have been stable is not correct. We found from the Greenland ice core, and are now finding from other records that in the last ten thousand years we've gone through these smaller oscillations in temperature, two to five degrees centigrade. The type that we're talking about from greenhouse gas warming, and during the last ten thousand years, we can demonstrate that even these smaller changes. You're right; they're not as big as the very large ones, but even these smaller changes have had a dramatic effect on the course of civilization.
+Certainly, a lot of things you talk about are accurate. The changes more than 10,000 years ago were much more dramatic than anything we project for greenhouse gases. The idea that the last 10,000 years have been stable is not correct. We found from the Greenland ice core, and are now finding from other records that in the last 10,000 years we've gone through these smaller oscillations in temperature, two to five degrees centigrade. The type that we're talking about from greenhouse gas warming, and during the last 10,000 years, we can demonstrate that even these smaller changes. You're right; they're not as big as the very large ones, but even these smaller changes have had a dramatic effect on the course of civilization.
 
 [02:41:16] Caller 4:  
-Yeah, well, when I say stable, I mean relatively stable compared to the past record. If we had a spike that they had like ten, fifteen thousand years ago, nothing would survive. So this whole point of greenhouse gases and all that is pretty much moot. I mean, you would agree with that?
+Yeah, well, when I say stable, I mean relatively stable compared to the past record. If we had a spike that they had like 10,000, 15,000 years ago, nothing would survive. So this whole point of greenhouse gases and all that is pretty much moot. I mean, you would agree with that?
 
 [02:41:34] Paul Mayewski:  
 No, no, I wouldn't. The we've had there were very large events in the past. If you lived in a place that was affected by those events, yes, your life would dramatically change. You'd get out of there or be in big trouble. But that does not mean that smaller events of a couple of degrees centigrade increase or decrease, drying cycles, changes in El Niño frequency doesn't mean that they're not important. Just because something is smaller magnitude, doesn't mean that it's inconsequential. It really depends upon where you are, and whether or not you'll be affected by that. And certainly, people who live in extreme environments in places like Alaska are feeling very big changes now. They don't need to have a 10 degree centigrade change in temperature to have a big impact on their lives. A one degree centigrade or two degree centigrade change in temperature has a big impact.
@@ -1493,7 +1499,7 @@ Yeah. Well, no. Yeah. Well, the point was just the wild fluctuations that you gu
 All right. Well, actually, that in itself is a good question. Is there any? Why should we believe, doctor, that what was true back then regarding those fluctuations, which you said did occur, wouldn't occur again?
 
 [02:42:58] Paul Mayewski:  
-Well, the likelihood that they would be as big as the ones that we recorded in our record more than ten thousand years ago is pretty small. Until we build back up large masses of ice in the northern hemisphere, those events were large because the conditions on Earth were different. There was much more ice cover. The more ice cover, the whiter the surface, the more radiation is reflected away. And the and those large ice sheets, because of their color and because of the way they move around and can create icebergs can actually amplify to a great degree the size of these events because in the last ten thousand years we don't have those large ice sheets around, we don't expect the events to be that big. It doesn't mean, however, that they're not important, and the caller is absolutely right. The purpose of that in certainly one very big way that one of the most important things that the Greenland record showed was that natural climate variability could operate in very dramatic ranges and in very short periods of time, and that really opened our eyes up to the fact that natural climate is important. It's not a slow-moving process, and it made us much more realistic about how we should explain future climate. Yes, greenhouse gas warming is real, but underpinning that is also natural climate variability. So that increasing the temperatures in the lower atmosphere could actually be, to some degree, cancelled out by natural activity, or it could also be magnified by natural activity. The bottom line is, we have made a change, and we've complicated the situation more. And even though the actual numbers are smaller than they could be, they're still big enough to have great impact on us.
+Well, the likelihood that they would be as big as the ones that we recorded in our record more than 10,000 years ago is pretty small. Until we build back up large masses of ice in the northern hemisphere, those events were large because the conditions on Earth were different. There was much more ice cover. The more ice cover, the whiter the surface, the more radiation is reflected away. And the and those large ice sheets, because of their color and because of the way they move around and can create icebergs can actually amplify to a great degree the size of these events because in the last 10,000 years we don't have those large ice sheets around, we don't expect the events to be that big. It doesn't mean, however, that they're not important, and the caller is absolutely right. The purpose of that in certainly one very big way that one of the most important things that the Greenland record showed was that natural climate variability could operate in very dramatic ranges and in very short periods of time, and that really opened our eyes up to the fact that natural climate is important. It's not a slow-moving process, and it made us much more realistic about how we should explain future climate. Yes, greenhouse gas warming is real, but underpinning that is also natural climate variability. So that increasing the temperatures in the lower atmosphere could actually be, to some degree, cancelled out by natural activity, or it could also be magnified by natural activity. The bottom line is, we have made a change, and we've complicated the situation more. And even though the actual numbers are smaller than they could be, they're still big enough to have great impact on us.
 
 [02:44:50] Art Bell:  
 All right, First-Time Caller line, you're on the air with Dr. Mayewski. Hi.
@@ -1553,7 +1559,7 @@ Thank you. I was curious. Have you guys looked out with that strong? You live in
 Yes.
 
 [02:46:26] Caller 6:  
-And I'm wondering if your guest does. I hold that three million candlepower up, and it looks like a snowstorm all week. And the flakes are so big. I was daydreaming. I almost must stuck my tongue out until I saw that they're black and they look like.
+And I'm wondering if your guest does. I hold that 3 million candlepower up, and it looks like a snowstorm all week. And the flakes are so big. I was daydreaming. I almost must stuck my tongue out until I saw that they're black and they look like.
 
 [02:46:39] Art Bell:  
 So you're talking about shining a very strong beam of light up into the air and seeing a very great deal of particulate matter, huh?
@@ -1613,7 +1619,7 @@ Yes, hello.
 Yes, yes.
 
 [02:51:13] Art Bell:  
-I've been calling. Where, where, where were you?
+I've been calling you. Where were you?
 
 [02:51:16] Caller 8:  
 I forgot which line I called in. I have a question for your guest.
