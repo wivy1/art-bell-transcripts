@@ -329,10 +329,10 @@ So we're not going to reveal the specific location until we get you down there w
 These hieroglyphics, Dan, when you took them to Zahi and he read them, what did he say? What?
 
 [00:23:17] Dannion Brinkley:  
-It came from the Ptolemaic period. It is as they make the etchings. Yes. Different from other time periods. Ptolemaic. Greek occupation would have
+It came from the Ptolemaic period. It is as they make the etchings. Yes. Different from other time periods. Ptolemaic. Greek occupation.
 
 [00:23:30] Art Bell:  
-Been about what year?
+Would have been about what year?
 
 [00:23:31] Dannion Brinkley:  
 For probably 429 BC to about 200 AD.
@@ -425,7 +425,7 @@ They were built and put into a sacred temple as a part of what it would be to un
 This is not a sacred indigenous American native site, is it? Well, where is it, Robert? I don't know.
 
 [00:29:11] Robert Ghost Wolf:  
-No, this is not. This the stories of the native people. When we understand what's been being said for five hundred years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami circle. Yes. Was that this is the way they built their computers back then? This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity. Because a lot for Art Bell.
+No, this is not. This is much older. This is the stories of the native people. When we understand what's been being said for five hundred years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami circle. Yes. Was that this is the way they built their computers back then? This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity. Because a lot for Art Bell.
 
 [00:31:06] Art Bell:  
 Well, I'm just here as a conduit to let you guys tell the story, and this is some damn story.
@@ -509,16 +509,16 @@ Intuitively. There's much more to this find than we have here, but we're not rea
 What you've got right here is going to blow everything up.
 
 [00:38:32] Dannion Brinkley:  
-What I think about it, Art, I don't know. Atlantis had to go in this last day, at least twenty five thousand years ago.
+What I think about it, Art, I don't know. Atlantis had to go in this last day, at least twenty five thousand years ago. None of the artifacts that I have seen date back that far.
 
 [00:38:41] Art Bell:  
-None of the artifacts that I have seen date back that far. Well, if we were asking our friend in Egypt, he would say, " Of course not."
+Well, if we were asking our friend in Egypt, he would say, " Of course not."
 
 [00:38:51] Dannion Brinkley:  
 Yeah, I mean, we're going to have to go find somebody that's been dead for a thousand years to lock him up for stealing that artifact. Yeah, and he's going to prove that is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
 
 [00:39:36] Art Bell:  
-Unless you're willing to speculate about the Atlantean culture or Then you're lost. I mean, there's no way to explain. There is no way to explain how these things could end up in Middle America. Is there more to be yet excavated, Robert?
+Unless you're willing to speculate about the Atlantean culture or a hoax, then you're lost. I mean, there's no way to explain. There is no way to explain how these things could end up in Middle America. Is there more to be yet excavated, Robert?
 
 [00:39:58] Robert Ghost Wolf:  
 There's a lot more. A lot more. There's a lot more. We've just scratched the surface. But if this one exists, the culture, the history, tradition, myth says there are twelve of them.
@@ -1508,7 +1508,7 @@ Oh, hi, Art and Robert. This is Bob in San Diego.
 Yes, sir.
 
 [01:56:25] Caller 12 (Bob):  
-I looked at both of your sites earlier this evening, just briefly. On Art, I notice you have mainly the artifacts, and Robert, on yours, aren't there some external shots of like carvings in the hills, like griffin or stinky sorts of things? Some cool things that are shots that you took of the area.
+I looked at both of your sites earlier this evening, just briefly. On Art, I notice you have mainly the artifacts, and Robert, on yours, aren't there some external shots of like carvings in the hills, like griffin or Sphinxy sorts of things? Some cool things that are shots that you took of the area.
 
 [01:56:44] Robert Ghost Wolf:  
 No, this that was the Colorado.
