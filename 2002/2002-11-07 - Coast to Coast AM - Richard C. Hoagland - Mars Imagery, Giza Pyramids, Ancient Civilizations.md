@@ -93,7 +93,7 @@ But I think they had to be seen.
 I appreciate the call, sir.
 
 [00:14:10] Caller 1 (Raymond):  
-Okay, Slawnar.
+Okay, so long, Art.
 
 [00:14:11] Art Bell:  
 Take care. Bye. Bye. Yeah, you want to see them there on my website. They probably are classified, or if they aren't classified, they probably wish they were. I don't know. Someone slipped them to me, and I did. I thought pretty hard about it before I put them up there. For exactly the reason that this caller just brought up. You know, somebody's gonna say, "Oh, those poor people." Well, those poor people brought down buildings in New York City. They hit the Pentagon. Thousands of people died, Americans, and you know, you got to keep it in perspective. Wildcard line, you're on the air. Hello.
@@ -111,7 +111,7 @@ And I was want to tell you something that happened to me here while back. I driv
 You're sure? You're sure about that?
 
 [00:16:26] Caller 2:  
-I'm positive. It was the very same guy. And I never really told anybody about this but I think it was I thought about it and thought about it for a long time and
+I'm positive. It was the very same guy. And I never really told anybody about this but I think it was I thought about it and thought about it for a long time and -
 
 [00:16:39] Art Bell:  
 You in a truck right now?
@@ -135,10 +135,10 @@ Long time.
 Yeah, I don't know. There are people who would say, I mean, apparently that was the little girl's father, and the mom was trapped.
 
 [00:16:58] Caller 2:  
-It was, yeah. I did. There was a, I was like
+It was, yeah. I did. There was a - I was like -
 
 [00:17:02] Art Bell:  
-So what do you, you called 911 or what?
+So what do you - you called 911 or what?
 
 [00:17:05] Caller 2:  
 Yeah, I did. I called, what I called was, in Tennessee he was called like star highway patrol or something like that.
@@ -200,7 +200,13 @@ Yeah, I bet it is. I bet they're real.
 Yeah, refueled those guys over the pond quite a few times.
 
 [00:25:01] Art Bell:  
-Mm-hmm. Well, it is what it is. It is. So, you know, people will judge this in many ways. It'll be interesting to see what the reaction is.
+Mm-hmm. Well, it is what it is.
+
+[00:25:04] Caller 3:  
+It is.
+
+[00:25:05] Art Bell:  
+So, you know, people will judge this in many ways. It'll be interesting to see what the reaction is.
 
 [00:25:12] Caller 3:  
 Well, I'm pretty sure that's authentic stuff, Art.
@@ -242,7 +248,13 @@ I'm sure.
 And when I was six years old, I was trapped in the house fire, and I was very well. I'm still religious, but anyway, an angel came to me and told me I was going to live, and she wrapped her wings around me. And next thing I knew, I was out of the house. The only other person in the house fire at that time was my dad and me.
 
 [00:26:38] Art Bell:  
-You know, the only thing I would say to that though, and something for you to think about too, an angel came to you, wrapped her wings around you, and said you were going to live. Yeah, okay, I got all that. I got all that. But what about all the children that burn up in fires? I know. What happens? Where are their angels? You know.
+You know, the only thing I would say to that though, and something for you to think about too.
+
+[00:26:41] Caller 4:  
+Uh-huh.
+
+[00:26:42] Art Bell:  
+An angel came to you, wrapped her wings around you, and said you were going to live. Yeah, okay, I got all that. I got all that. But what about all the children that burn up in fires? I know. What happens? Where are their angels? You know.
 
 [00:26:54] Caller 4:  
 You know, I question that myself. You know, because we just lost a 14 year old daughter. She was hit by Amtrak, and I question that, you know. But this is very true, and like I said, I was six years old, and it was on Christmas morning, and it was very real.
@@ -359,7 +371,7 @@ And I'm really sorry to see you go, but George does a great job as well.
 Yes, he does. He will do just fine, sir. Anyway, what's up?
 
 [00:31:23] Caller 7:  
-Yes, sir. Back in 1960, '63. I'm 62, I'm 58 years old. I have a. I had a girlfriend back then, and she and I were. I live. I live in Amarillo, Texas, and she and I were heading out by the VA hospital. And
+Yes, sir. Back in 1960, '63. I'm 62, I'm 58 years old. I have a. I had a girlfriend back then, and she and I were. I live. I live in Amarillo, Texas, and she and I were heading out by the VA hospital. And -
 
 [00:31:48] Art Bell:  
 I know where that is. I lived in Amarillo.
@@ -371,10 +383,10 @@ Okay, we were going out there to, you know, do what young kids do, neck and so f
 Now, when you're necking, you don't want bright lights.
 
 [00:32:18] Caller 7:  
-Well, we were still driving; we hadn't even gotten there. Oh,
+Well, we were still driving; we hadn't even gotten there.
 
 [00:32:20] Art Bell:  
-I see. You were only pre-necking.
+Oh, I see. You were only pre-necking.
 
 [00:32:22] Caller 7:  
 Well, in anticipation. At any rate, we were heading out there, and that light was so bright it lit up the whole field.
@@ -398,7 +410,13 @@ Oh, maybe God knew you were on the way to go neck or whatever, even more right, 
 Well, I saw the light, and she and I were scared to death. And you know, we went straight home.
 
 [00:33:04] Art Bell:  
-Well, see, there you are. It worked. All right, thank you. Thank you, sir. Take care. Wildcard line, you're on the air. Good morning.
+Well, see, there you are. It worked. All right, thank you.
+
+[00:33:07] Caller 7:  
+Thank you, sir.
+
+[00:33:08] Art Bell:  
+Take care. Wildcard line, you're on the air. Good morning.
 
 [00:33:11] Caller 8:  
 Hi, Art.
@@ -604,19 +622,37 @@ Oh yes.
 And if you click on image number one.
 
 [00:47:05] Art Bell:  
-So everybody knows you go to `ArtBell.com`, then you click on program tonight's guest info, Richard C. Hoagland's name, and here we are, related images number one through fourteen. Yep. Okay.
+So everybody knows you go to `artbell.com`, then you click on program tonight's guest info, Richard C. Hoagland's name, and here we are, related images number one through fourteen.
+
+[00:47:18] Richard C. Hoagland:  
+Yep.
+
+[00:47:18] Art Bell:  
+Okay.
 
 [00:47:19] Richard C. Hoagland:  
 Go to number one.
 
 [00:47:20] Art Bell:  
-Number one. Underground buildings. Yep. Okay. Oh, here we are. Yeah, this is the one. This is the one. Oh, this is kind of interesting. Now, downtown Cairo, Egypt, on the left, and downtown Mars on the right.
+Number one. Underground buildings.
+
+[00:47:23] Richard C. Hoagland:  
+Yep.
+
+[00:47:24] Art Bell:  
+Okay. Oh, here we are. Yeah, this is the one. This is the one. Oh, this is kind of interesting. Now, downtown Cairo, Egypt, on the left, and downtown Mars on the right.
 
 [00:47:36] Richard C. Hoagland:  
 Good old Cydonia.
 
 [00:47:38] Art Bell:  
-Yeah. God. Bottom. Darn, these look like buildings.
+Yeah. God.
+
+[00:47:39] Richard C. Hoagland:  
+And at the bottom -
+
+[00:47:40] Art Bell:  
+Darn, these look like buildings.
 
 [00:47:42] Richard C. Hoagland:  
 Don't they?
@@ -643,7 +679,7 @@ And the one of Cydonia was a composite of an image taken or released, you should
 That's a city.
 
 [00:48:51] Richard C. Hoagland:  
-That is a city under the surface. Now, the last time we discussed.
+That is a city under the surface. Now, the last time we discussed this -
 
 [00:48:57] Art Bell:  
 All right. So that we're clear on this, the image on the right, Richard, the upper right-hand image, the one that's so incredibly clear, was taken when, by whom?
@@ -655,16 +691,22 @@ Well, we don't know when it was taken. It was released on July 24th, the officia
 Well, I was willing to go along with the possibility that you were hoaxed, I mean, you and I talked privately, and I said, "Richard, are you sure?" But then, when you came up with the Russian photograph, that was too much for even me.
 
 [00:49:39] Richard C. Hoagland:  
-Okay, so now what you want to do is you want to go to image number three. Okay.
+Okay, so now what you want to do is you want to go to image number three.
 
 [00:49:44] Art Bell:  
-Why? Why am I skipping number two?
+Okay. Why? Why am I skipping number two?
 
 [00:49:46] Richard C. Hoagland:  
 Because we'll go back to two in a second.
 
 [00:49:48] Art Bell:  
-All right. All right. Russian. Here we go. Russian Phobos. Yeah. Okay. Yeah.
+All right. All right.
+
+[00:49:49] Richard C. Hoagland:  
+Russian Phobos.
+
+[00:49:50] Art Bell:  
+Here we go. Russian Phobos. Yeah. Okay. Yeah.
 
 [00:49:53] Richard C. Hoagland:  
 Now this is a comparison with the Upper Cydonia region. On the far left, in the middle, is the fort, and the upper toward the upper right corner is the face.
@@ -688,7 +730,13 @@ That's what it is.
 And the image on the right, the black and white, is from the 1989 Phobos 2 mission, where the Russians flew a infrared thermal infrared scanner, somewhat cruder than the THEMIS camera on the Odyssey spacecraft because it's the THEMIS image resolution is roughly 100 meters. The Russian imagery here is somewhat bigger. I think it's maybe 500 meters, something on that order, but it's on the same order of magnitude. It's in the factor of 10. And this is a totally different region.
 
 [00:50:58] Art Bell:  
-Doesn't matter. It's obviously the same stuff. Can I ask you a question, Richard?
+Doesn't matter. It's obviously the same stuff.
+
+[00:51:00] Richard C. Hoagland:  
+It's the same kind of city.
+
+[00:51:00] Art Bell:  
+Can I ask you a question, Richard?
 
 [00:51:01] Richard C. Hoagland:  
 Of course.
@@ -751,10 +799,10 @@ Krauss.
 It's entirely possible, you know, that civilizations don't last very long, anyway, any of them. That eventually they all get hit by something, and what you see here on these photographs, if it's real, if these really are cities, then that's what happens. Whatever it is, is buried.
 
 [00:55:14] Richard C. Hoagland:  
-That's why we got to go back, because in the first- yeah,
+That's why we got to go back, because in the first -
 
 [00:55:18] Art Bell:  
-But one, one, one, one. My question was this, Richard. I never quite got to it.
+Yeah, but one - my question was this, Richard. I never quite got to it.
 
 [00:55:22] Richard C. Hoagland:  
 Okay.
@@ -769,13 +817,13 @@ Yep.
 50,000 years later.
 
 [00:55:38] Richard C. Hoagland:  
-Well, because these are all estimates, the error bars are so large that when I say two fifty,
+Well, because these are all estimates, the error bars are so large that when I say 250,
 
 [00:55:43] Art Bell:  
 Yeah.
 
 [00:55:43] Richard C. Hoagland:  
-It's like saying three hundred.
+It's like saying 300.
 
 [00:55:44] Art Bell:  
 Okay.
@@ -889,10 +937,10 @@ It's kind of weird. It's gone. It's missing. So that got me very, very curious. 
 How do you manage that?
 
 [01:01:19] Richard C. Hoagland:  
-Ah, that's a cute trick, right? Well, for one thing,
+Ah, that's a cute trick, right?
 
 [01:01:22] Art Bell:  
-Is it manipulated?
+Well, for one thing, is it manipulated?
 
 [01:01:24] Richard C. Hoagland:  
 It has been manipulated.
@@ -919,7 +967,7 @@ Why?
 Why lie?
 
 [01:02:06] Richard C. Hoagland:  
-Well, until we go through some of the data, I can't answer that because you're not going to understand it or believe it until we get to the MacGuffin, as Alfred Hitchcock used to say, see what's on the image because there's some really cool stuff on this image, even though it has been.
+Well, until we go through some of the data, I can't answer that because you're not going to understand it or believe it until we get to the MacGuffin, as Alfred Hitchcock used to say, see what's on the image because there's some really cool stuff on this image, even though it has been -
 
 [01:02:22] Art Bell:  
 Yeah, actually, there were a couple of things that I was going to ask you about. On the right-hand image, there's almost what looks like a hole, but with the fact that it's an infrared night shot, and I know that the heat signature shows up as bright. It almost looks like a volcano.
@@ -940,19 +988,19 @@ All right, hold on, Richard. We're at the bottom of the hour. My guest is Richar
 You know, no matter what you believe about all of this, if you'll just take a moment, go to your computer, go to `artbell.com`, program tonight's guest info, and look at picture number one beneath Richard C. Hoagland's name. Picture number one is actually several photographs. The two most important in my mind, the top two, on the left, a very nice clear photograph of downtown Cairo, Egypt, from the air, and then on the right, a photograph taken by the spacecraft, the IR photograph of what apparently sits beneath the sand on Mars. Now, how could anybody, deny that what we're looking at is a city? So that means 250,000 or 300,000 or 500,000 years ago, there was a city on Mars. It was above ground. It was bustling. It was full of people, and that may have been all over the planet, not just at Cydonia, but it may have been all over the planet. Very likely was, and then something terrible happened.
 
 [01:06:30] Art Bell:  
-All right. Hopefully, there's a fairly reasonably quickly way, a quick way to get through this. The Russians, Richard says, lied. Not the Russians. I'm sorry, NASA. About when this photograph was released. For what reason, we don't know yet. I mean,
+All right. Hopefully, there's a fairly reasonably quickly way, a quick way to get through this. The Russians, Richard says, lied. Not the Russians. I'm sorry, NASA. About when this photograph was released. For what reason, we don't know yet.
 
 [01:06:46] Richard C. Hoagland:  
-Isn't it astonishing that you'd make a slip like that? Because that's what you would think. And you know, I mean, what's wrong when our own agency is the agency we find? And again, I want to specify: we're not talking the entire agency; we're talking about a group of individuals within it that are able to control the policy, the dialogue, and that everybody else kind of.
+I mean, isn't it astonishing that you'd make a slip like that? Because that's what you would think. And you know, I mean, what's wrong when our own agency is the agency we find? And again, I want to specify: we're not talking the entire agency; we're talking about a group of individuals within it that are able to control the policy, the dialogue, and that everybody else kind of -
 
 [01:07:08] Art Bell:  
 Yeah, that's amazing.
 
 [01:07:09] Richard C. Hoagland:  
-Either doesn't know what's going on, or they just
+Either doesn't know what's going on, or they just do know what's going on.
 
 [01:07:11] Art Bell:  
-Do know what's going on. It's true. All right, Richard. Number one, come on out with it. How do you know they lied?
+It's true. All right, Richard. Number one, come on out with it. How do you know they lied?
 
 [01:07:17] Richard C. Hoagland:  
 Okay, go to image number four.
@@ -1117,13 +1165,7 @@ Then the question you have to ask yourself is, well, where does it come from? No
 Okay, where does it come from?
 
 [01:11:19] Richard C. Hoagland:  
-Where does it come from? Where and when?
-
-[01:11:22] Art Bell:  
-What drawer did they have this thing in down there?
-
-[01:11:25] Richard C. Hoagland:  
-That they decided, for whatever reason, to reveal to us. Remember, this is not right out in the open. This is kind of like leaking in public, where you put things out.
+Where does it come from? Where and when? What drawer did they have this thing in down there that they decided, for whatever reason, to reveal to us? Remember, this is not right out in the open. This is kind of like leaking in public, where you put things out.
 
 [01:11:35] Art Bell:  
 Yes.
@@ -1174,7 +1216,7 @@ One part of it.
 It was looking at the outyears and the impact of the space program on all facets of our society.
 
 [01:13:18] Art Bell:  
-And one of them would be, one of them
+And one of them would be, one of them -
 
 [01:13:21] Richard C. Hoagland:  
 Was extraterrestrial contact with that, with either real beings, with real ruins, or with radio signals.
@@ -1183,7 +1225,7 @@ Was extraterrestrial contact with that, with either real beings, with real ruins
 And Brookings concluded. Can you summarize what they concluded?
 
 [01:13:34] Richard C. Hoagland:  
-Yeah, don't go there. I mean, I work with Margaret Mead at the American Museum of Natural History at the Hayden Planetarium in New York. We had some wonderful spirit of conversations before she passed from this mortal coil, and her biggest fear was that if we were confronted with implacable evidence of an advanced extraterrestrial society, even in the form of ruins nearby with libraries that we could read someday,
+Yeah, don't go there. I mean, I work with Margaret Mead at the American Museum of Natural History at the Hayden Planetarium in New York. We had some wonderful spirited conversations before she passed from this mortal coil, and her biggest fear was that if we were confronted with implacable evidence of an advanced extraterrestrial society, even in the form of ruins nearby with libraries that we could read someday,
 
 [01:14:03] Art Bell:  
 Yes,
@@ -1216,7 +1258,13 @@ Yes,
 Pretty interesting stuff because whoever those scriptwriters are, they obviously talked to Chris Carter, who did X-Files.
 
 [01:15:27] Art Bell:  
-Sci Fi Channel is beginning to do a lot of interesting. They're finally getting their chop. They're actually going to go and do an archaeological dig at Roswell. At Roswell, yeah,
+Sci Fi Channel is beginning to do a lot of interesting things.
+
+[01:15:30] Richard C. Hoagland:  
+They're finally getting their chop.
+
+[01:15:32] Art Bell:  
+They're actually going to go and do an archaeological dig at Roswell. At Roswell, yeah,
 
 [01:15:37] Richard C. Hoagland:  
 Isn't that astonishing?
@@ -1309,13 +1357,7 @@ I believe it. I absolutely know it.
 And what do you think? And when the clock gets to 2012, Richard, what happens?
 
 [01:19:09] Richard C. Hoagland:  
-I don't know. I just know there's a clock.
-
-[01:19:11] Art Bell:  
-Now,
-
-[01:19:12] Richard C. Hoagland:  
-Chris Carter, in his last X-Files episode, claimed that's when open contact is established. Given that the contact will probably come from members of our own family, meaning blood relations out there among the stars and planets, if the ruins we're looking at on Mars are what I think they are, I could see that there has to be foreshadowing. There has to be foundation laid. There has to be general cultural awareness of the possibility. Otherwise, there would be one hell of a shock.
+I don't know. I just know there's a clock. Now, Chris Carter, in his last X-Files episode, claimed that's when open contact is established. Given that the contact will probably come from members of our own family, meaning blood relations out there among the stars and planets, if the ruins we're looking at on Mars are what I think they are, I could see that there has to be foreshadowing. There has to be foundation laid. There has to be general cultural awareness of the possibility. Otherwise, there would be one hell of a shock.
 
 [01:19:47] Art Bell:  
 Well, let's look at Brookings for a moment. I can understand that if ships were, you know, to begin to land in our biggest cities all around the world, there would be panic on a level that would be unacceptable. On just about everybody thought about it, would think it would be unacceptable. On the other hand, if news of an ancient civilization half million years ago that existed on Mars were suddenly to come to light, shocking and interesting and fascinating and intriguing and thought-provoking as that might be, there is nothing particularly threatening about a bunch of skeletons on Mars.
@@ -1492,22 +1534,22 @@ Yes.
 Now you don't do this with a national treasure.
 
 [01:32:47] Art Bell:  
-And approximately when would this? This was in
+And approximately when would this happen?
 
 [01:32:49] Richard C. Hoagland:  
-'87. And after all this went on, that's when I'm sitting, you know, a few months later,
+This was in '87. And after all this went on, that's when I'm sitting, you know, a few months later,
 
 [01:32:54] Art Bell:  
 Richard. They think the actual drilling, jackhammering, went on in '87?
 
 [01:32:59] Richard C. Hoagland:  
-Eighty-seven. Yeah. And this was the time when there was a bunch of Americans that went there and used some high technology to excavate the solar boat pit outside the pyramids. There are two solar boat pits, huge wooden boats that were literally buried. They were taken apart carefully and buried in pieces. And the standard Egyptological theory is that they were for the pharaoh, you know, his solar boat that would be symbolically reassembled in his afterlife, and he would use it to sail across the sky.
+'87. Yeah. And this was the time when there was a bunch of Americans that went there and used some high technology to excavate the solar boat pit outside the pyramids. There are two solar boat pits, huge wooden boats that were literally buried. They were taken apart carefully and buried in pieces. And the standard Egyptological theory is that they were for the pharaoh, you know, his solar boat that would be symbolically reassembled in his afterlife, and he would use it to sail across the sky.
 
 [01:33:30] Art Bell:  
 Have you ever met Zahi?
 
 [01:33:32] Richard C. Hoagland:  
-No, no,
+No, no.
 
 [01:33:32] Art Bell:  
 You haven't. All right, Zahi is quite a character.
@@ -1711,7 +1753,7 @@ Of course, it proves they've been hiding something really, really cool that was 
 That was radioactive.
 
 [01:41:43] Richard C. Hoagland:  
-Yep. That packed in radioactive sand to keep it, you know, shockproof from earthquakes and fuel the pyramid as a machine, produced electricity to make it do whatever it was supposed to do. And some night when we have more time, I'll go into.
+Yep. That packed in radioactive sand to keep it, you know, shockproof from earthquakes and fuel the pyramid as a machine, produced electricity to make it do whatever it was supposed to do. And some night when we have more time, I'll go into -
 
 [01:41:58] Art Bell:  
 Oh, I always, Richard. I always have time. What do you think?
@@ -1807,22 +1849,22 @@ But we don't know what they were working on. Remember, there's huge hundreds and
 They were obviously working on something at Giza. I mean, you can right. Archaeological digs are now digging up gigantic feeding facilities and kitchens, and you know the kind of logistics that would have been required for an enormous working force. Richard, that's pretty strong evidence. Now, who's to say?
 
 [01:44:31] Richard C. Hoagland:  
-Well, it's strong evidence they were building something, but we don't know what. Now they may have been building, they may have been building the Chephren Pyramid and or the Mycerinus Pyramid, which are the two pyramids flanking the Great Pyramid.
+Well, it's strong evidence they were building something, but we don't know what. Now they may have been building the Chephren Pyramid and or the Mycerinus Pyramid, which are the two pyramids flanking the Great Pyramid.
 
 [01:44:42] Art Bell:  
-Well, as I suggested, perhaps they were essentially Tom Sawyer by those who immigrated from Mars.
+Well, as I suggested, perhaps they were essentially Tom Sawyered by those who immigrated from Mars.
 
 [01:44:50] Richard C. Hoagland:  
 You almost said the M word,
 
 [01:44:52] Art Bell:  
-Martians. Yeah, I almost said the Martian. Hold on, Richard. Surely something did, something awful happened to the Martians. I think that's clear when you look at these photographs of what was.
+Martians. Yeah, I almost said the Martians. Hold on, Richard. Surely something did, something awful happened to the Martians. I think that's clear when you look at these photographs of what was.
 
 [01:47:37] Art Bell:  
 Well, it looks like we really broke one tonight. If you'll go to the Drudge site, you'll see the Drudge has picked up our story, our photographs, the C-130 photographs that I referenced at the beginning of the program, and Drudge has put a link to my site and those photographs. So it looks like, for the first time in all known history, I may have eclipsed Drudge a little bit. Thanks for picking it up, Matt. He's got a link back to our photographs, the ones of the C-130s and the Al Qaeda in transport that I referenced at the beginning of program. Richard C. Hoagland, back in a moment. Stay right there.
 
 [01:48:40] Art Bell:  
-Once again, Richard C. Hoagland and Richard James from Anchorage, Alaska, fast blast me the following. Pretty interesting stuff in view of what we were talking about. He said perhaps the radiation is the reason that the people, in quotes, got sick the first time the pyramid was entered. You'll recall the mummy's curse, or what they thought was the mummy's curse, when the pyramid was first entered. People did, in fact,
+Once again, Richard C. Hoagland. And Richard James from Anchorage, Alaska, Fast Blast me the following. Pretty interesting stuff in view of what we were talking about. He said perhaps the radiation is the reason that the people, in quotes, got sick the first time the pyramid was entered. You'll recall the mummy's curse, or what they thought was the mummy's curse, when the pyramid was first entered. People did, in fact,
 
 [01:49:04] Richard C. Hoagland:  
 Yeah, except it wasn't the pyramid. The pyramid's been entered for hundreds and hundreds and hundreds of years. We don't know how far back you know people were going in. We know the Arabs were going in in the ninth century. Yes. You know, Al-Ma'mun's story.
@@ -1918,7 +1960,7 @@ That's right.
 Okay, I have been asking how many years now for you to please find that piece because it's a crucial part of the hyperdimensional puzzle.
 
 [01:51:37] Art Bell:  
-It is somewhere in the house, Richard. I have searched and I have searched and searched. It's here somewhere. I guarantee.
+It is somewhere in the house, Richard. I have searched and I have searched and searched. It's here somewhere, I guarantee you.
 
 [01:51:44] Richard C. Hoagland:  
 You need to find it because what I think is going on, and again, when you do find it, I want you to do it again in video.
@@ -1981,7 +2023,7 @@ So it was probably maybe what would you say ten times brighter than it normally 
 Yeah, real shockingly bright.
 
 [01:54:12] Richard C. Hoagland:  
-Well, the light is proportional to the radioactive decay, so the number of fissions per second per minute was probably a factor of ten greater. So the half life was reduced by a factor of ten. You got to find this piece. It's a real important piece, and I don't think Zahi's going to let us go back and get any others.
+Well, the light is proportional to the radioactive decay, so the number of fissions per second per minute was probably a factor of ten greater. So the half-life was reduced by a factor of 10. You got to find this piece. It's a real important piece, and I don't think Zahi's going to let us go back and get any others.
 
 [01:54:33] Art Bell:  
 Not a chance.
@@ -2062,13 +2104,19 @@ Well, that's a kind of contact, and I would say that while that would shake up a
 Unless there is technology there which could be extraordinarily important here, you know we tend to turn every high technology into a weapon system.
 
 [01:57:52] Art Bell:  
-Well, you know what NASA would say. They would say, "Look, you're out of your mind." If we had evidence of a city on Mars or libraries that we could go and visit, we'd be screaming from the top of the building here in Houston for all to hear that we need the money for a manned mission to Mars to go read what's in the libraries. I mean, we are NASA. That's our business to go into space. We love manned missions. We are NASA. We'd scream it at the top of our lungs.
+Well, you know what NASA would say. They would say, "Look, you're out of your mind. If we had evidence of a city on Mars or libraries that we could go and visit, we'd be screaming from the top of the building here in Houston for all to hear that we need the money for a manned mission to Mars to go read what's in the libraries. I mean, we are NASA. That's our business to go into space. We love manned missions. We are NASA. We'd scream it at the top of our lungs."
 
 [01:58:22] Richard C. Hoagland:  
 And they're lying. Let's go back to the pictures. Click on picture number five.
 
 [01:58:29] Art Bell:  
-Okay, you got it. It'll take a moment.
+Okay.
+
+[01:58:30] Richard C. Hoagland:  
+You got it?
+
+[01:58:30] Art Bell:  
+It'll take a moment.
 
 [01:58:31] Richard C. Hoagland:  
 Okay, but you have broadband, right?
@@ -2098,13 +2146,19 @@ Uh-huh.
 Which helps me from keeping them, you know, from breaking in. I mean, they are constantly trying to break into this poor little computer, whoever they are, and they just can't do it because it keeps knocking it off the air.
 
 [01:58:51] Art Bell:  
-Yeah, two words, Richard. Firewall. Of course, of course. Firewall.
+Yeah, two words, Richard. Firewall.
+
+[01:58:55] Richard C. Hoagland:  
+Of course, of course.
+
+[01:58:55] Art Bell:  
+Firewall.
 
 [01:58:56] Richard C. Hoagland:  
 Anyway, have you got number five up?
 
 [01:58:59] Art Bell:  
-No, I'm you sitting here and I'm bouncing all over the place, and in fact, trying to get my to back to my site right now, and it's very very busy.
+No, I'm you sitting here and I'm bouncing all over the place, and in fact, trying to get back to my site right now, and it's very, very busy.
 
 [01:59:09] Richard C. Hoagland:  
 Okay.
@@ -2119,7 +2173,7 @@ Nobody's looking.
 Yeah, somebody's looking.
 
 [01:59:13] Richard C. Hoagland:  
-Well, what you're going to see when it comes up, and for people who actually been able to get it, you know, downloaded, it's a composite of three images. The two top images are a black and white on the left, and a color version on the right of a nighttime infrared that was taken on March 21st of this year, released in October in the PDS data dump that we were all anticipating, and it was the closest nighttime image to Cydonia until Gorelick BAMF, whatever his real name is, released the image on the 31st, claiming that was the nighttime IR he had taken on the 24th of October. Mm-hmm. He got it up there.
+Well, what you're going to see when it comes up, and for people who actually have been able to get it, you know, downloaded, it's a composite of three images. The two top images are a black and white on the left, and a color version on the right of a nighttime infrared that was taken on March 21st of this year, released in October in the PDS data dump that we were all anticipating, and it was the closest nighttime image to Cydonia until Gorelick BAMF, whatever his real name is, released the image on the 31st, claiming that was the nighttime IR he had taken on the 24th of October. Mm-hmm. You got it up there?
 
 [01:59:53] Art Bell:  
 I'm sorry. Which number?
@@ -2143,7 +2197,7 @@ Each of these images released in three bands of color. The nighttime images. Did
 Well, I yeah, I think I can see green and blue.
 
 [02:00:19] Richard C. Hoagland:  
-Oh yeah, green and blue and purpleish and all that.
+Oh yeah, green and blue and purplish and all that.
 
 [02:00:21] Art Bell:  
 Yeah.
@@ -2299,7 +2353,7 @@ And what I've done is to put a little compass between them.
 I see that.
 
 [02:02:48] Richard C. Hoagland:  
-And I've shown an angle of 35 degrees north above the east-west line, which is the line that goes
+And I've shown an angle of 35 degrees north above the east-west line, which is the line that goes -
 
 [02:02:54] Art Bell:  
 Correct.
@@ -2329,7 +2383,13 @@ That is the maximum angle at which the sun will set in the summer.
 Okay,
 
 [02:03:08] Richard C. Hoagland:  
-This is summer solstice sunset. Yep, the upper green line.
+This is summer solstice sunset.
+
+[02:03:11] Art Bell:  
+Yep.
+
+[02:03:12] Richard C. Hoagland:  
+The upper green line.
 
 [02:03:13] Art Bell:  
 Yes,
@@ -2353,7 +2413,13 @@ Well, we're sitting there, all right. So what I've done, and now you want to go 
 Okay. Number eight. Okay.
 
 [02:03:50] Richard C. Hoagland:  
-What I did was simply look at the slopes, the cliffs, and there's this little feature that we call the island because it looks like a big island, you know, like a flat mesa. Deep cliff sitting in the middle of the Cydonia plain. Yep. And if you look at the right-hand image, you'll see that it's brightly lit on its southwestern face.
+What I did was simply look at the slopes, the cliffs, and there's this little feature that we call the island because it looks like a big island, you know, like a flat mesa. Steep cliffs sitting in the middle of the Cydonia plain.
+
+[02:04:01] Art Bell:  
+Yep.
+
+[02:04:02] Richard C. Hoagland:  
+And if you look at the right-hand image, you'll see that it's brightly lit on its southwestern face.
 
 [02:04:08] Art Bell:  
 Correct. So that'd be where the sun would be.
@@ -2464,10 +2530,10 @@ It is.
 Why would they conceal that they had taken the picture then? Well, for one thing, in January, what was NASA doing with the Odyssey mission? They weren't even in the right orbit yet to begin their formal mapping. They were doing, and there's some linked releases from JPL that are going to be in our story tomorrow evening. They were talking about tweaking the orbit, doing little burns here, doing little burns there, circularizing, adjusting, et cetera, et cetera. That's when they took this image. In other words, the first thing NASA did when it got to Mars, and after the aerobraking, it took these pictures of Cydonia, and then lied to us about it. It didn't admit it. It stuck a guy named BAMF slash Gorelick over at Enterprise, claiming that they couldn't take any pictures.
 
 [02:06:32] Art Bell:  
-I remember
+I remember.
 
 [02:06:33] Richard C. Hoagland:  
-In the infrared in the night
+In the infrared in the night -
 
 [02:06:35] Art Bell:  
 I remember.
@@ -2479,10 +2545,10 @@ Because it was too cold.
 I recall.
 
 [02:06:37] Richard C. Hoagland:  
-Well, we have now proven that he lied about that, and he's lied about this. Why would an official of the U.S. government keep
+Well, we have now proven that he lied about that, and he's lied about this. Why would an official of the U.S. government keep palming off lies on us?
 
 [02:06:45] Art Bell:  
-That's my, it's my question.
+Damn it, Richard. That's my, it's my question.
 
 [02:06:49] Richard C. Hoagland:  
 Okay. And that is. To hide the truth, which is this confirms an extraterrestrial set of ruins at Cydonia.
@@ -2506,7 +2572,13 @@ All right, we need to get there pretty quickly, though.
 Comprehension, yes. Okay, go to number ten. I'm sorry, number nine.
 
 [02:11:03] Art Bell:  
-Number nine. Number nine. Okay. All right, I'm there.
+Number nine.
+
+[02:11:04] Richard C. Hoagland:  
+Number nine.
+
+[02:11:05] Art Bell:  
+Okay. All right, I'm there.
 
 [02:11:09] Richard C. Hoagland:  
 All right. Remember how when you looked at the overall IR image, I pointed out that you can't really see the face at all.
@@ -2653,7 +2725,7 @@ It looks like we'll go back to it. It looks like a big rectangular box.
 Okay.
 
 [02:14:00] Richard C. Hoagland:  
-It looks like one by one point five box.
+It looks like a 1 by 1.5 box.
 
 [02:14:06] Art Bell:  
 It does actually. Yeah.
@@ -2974,7 +3046,7 @@ Yes,
 It was completely separate from the Mayan calendar, but it has the same basis in real celestial geometry, in other words, it isn't an accident that that date is an important date because it has to do with lineups between where the Earth is, where the Sun is, and where certain parts of the galaxy are. And if this is being paced by a larger aspect of this physics I keep talking about, then those celestial relationships are going to have to be important. They're going to be factored in.
 
 [02:27:26] Art Bell:  
-Twenty twelve will be an interesting break date. Hold it right there, Richard. We'll be right back from the High Desert. This is Coast to Coast AM. Always something, isn't it?
+2012 will be an interesting break date. Hold it right there, Richard. We'll be right back from the High Desert. This is Coast to Coast AM. Always something, isn't it?
 
 [02:30:14] Art Bell:  
 All right, Richard doesn't know it yet, but he's about to be taking calls. So if you want to talk to Richard C. Hoagland, now is your opportunity. Those are the numbers, and in just a moment we'll rock. Stay right where you are.
@@ -2989,10 +3061,10 @@ Well, look, we have reached a watershed, I think, with this new data. We have pr
 Yes.
 
 [02:31:28] Richard C. Hoagland:  
-The problem is, do we want it on their terms or our terms? I have spent about 20 years, a generation, working at this, and I've not done it alone. I've had a lot of very important help, both technical and people, you know, extraordinary people, for instance, from your audience. And I want to really thank an awful lot of people who have, you know, stepped up to the plate and sent us $5, or $10, or $20, or even those stunningly shocking $1,000 checks that occasionally come in for people who believe as I do that the American system is at stake. If we really believe in representative government, then we have to demand accountability. We have to demand, you know, that people tell us the truth on something certainly as important as the past and future.
+The problem is, do we want it on their terms or our terms? I have spent about 20 years, a generation, working at this, and I've not done it alone. I've had a lot of very important help, both technical and people, you know, extraordinary people, for instance, from your audience. And I want to really thank an awful lot of people who have, you know, stepped up to the plate and sent us $5, or $10, or $20, or even those stunningly shocking $1,000 checks that occasionally come in for people who believe as I do that the American system is at stake. If we really believe in representative government, then we have to demand accountability. We have to demand, you know, that people tell us the truth on something certainly as important as the past and future -
 
 [02:32:18] Art Bell:  
-So you're saying you need help
+So you're saying you need help?
 
 [02:32:19] Richard C. Hoagland:  
 Of all mankind, and of course we need help.
@@ -3007,7 +3079,13 @@ Because what we need to do, beginning, you know, at the turn of the year, is lau
 I agree.
 
 [02:32:48] Richard C. Hoagland:  
-So if people want to support Enterprise, the first thing you can do, my dear friend Art, is go and find that damn piece of pyramid. That's what you can do. I'll do what I can. That is your mission, should you choose to accept it, Mr. Bell. Second, everybody can go and get a copy of The Monuments of Mars. I predicted in the fifth edition, in the foreword that I wrote, exactly what we are seeing in this nighttime IR image, a stunningly different face, thermally anomalous from its surroundings, from its background, from its terrain, indicating overwhelmingly that it's got to be made of something weird. It's not rock, and the likelihood is it's made of artificial stuff. Number three, what people can do is to actually just send money. You know that old joke about you know what can you do? Well, just send money. $5, $10, whatever. Send it to the Enterprise Mission at P.O. Box 3550, Edgewood, New Mexico, 87015. That's P.O. Box 3550, Edgewood, New Mexico, 87015. And if you didn't write that down, it's on the website, which takes me to the third thing or is the fourth thing you can do.
+So if people want to support Enterprise, the first thing you can do, my dear friend Art, is go and find that damn piece of pyramid. That's what you can do.
+
+[02:32:56] Art Bell:  
+I'll do what I can.
+
+[02:32:57] Richard C. Hoagland:  
+That is your mission, should you choose to accept it, Mr. Bell. Second, everybody can go and get a copy of The Monuments of Mars. I predicted in the fifth edition, in the foreword that I wrote, exactly what we are seeing in this nighttime IR image, a stunningly different face, thermally anomalous from its surroundings, from its background, from its terrain, indicating overwhelmingly that it's got to be made of something weird. It's not rock, and the likelihood is it's made of artificial stuff. Number three, what people can do is to actually just send money. You know that old joke about you know what can you do? Well, just send money. $5, $10, whatever. Send it to the Enterprise Mission at P.O. Box 3550, Edgewood, New Mexico, 87015. That's P.O. Box 3550, Edgewood, New Mexico, 87015. And if you didn't write that down, it's on the website, which takes me to the third thing or is the fourth thing you can do.
 
 [02:34:06] Art Bell:  
 Yes.
@@ -3232,13 +3310,13 @@ Well, so would a lot of other people.
 If enough people get together, we will.
 
 [02:42:19] Caller 15 (Leslie):  
-Well, there's one little hitch in that. Your little problem with a little item that Major Adams has been talking about in art. Our little mysterious Planet X is coming through next year.
+Well, there's one little hitch in that. Your little problem with a little item that Major Ed Dames has been talking about in art. Our little mysterious Planet X is coming through next year.
 
 [02:42:30] Richard C. Hoagland:  
 I don't buy it.
 
 [02:42:31] Caller 15 (Leslie):  
-You don't.
+You don't?
 
 [02:42:32] Richard C. Hoagland:  
 Planet X. Let me tell you what Planet X is, folks.
@@ -3271,10 +3349,16 @@ Well, I mean mainstream ABC kind of stories. You've seen them, right?
 No.
 
 [02:43:20] Art Bell:  
-You have not seen that one about either a very dark sun or a very large planet.
+You have not seen them?
+
+[02:43:21] Richard C. Hoagland:  
+I haven't seen that one.
+
+[02:43:23] Art Bell:  
+About either a very dark sun or a very large planet.
 
 [02:43:27] Richard C. Hoagland:  
-Oh yeah, well those are much rather out, and there in circular orbits, and they were out in 1998 when you and I were doing some things.
+Oh yeah, well those are much farther out, and they're in circular orbits, and they were out in 1998 when you and I were doing some things.
 
 [02:43:34] Art Bell:  
 Yes,
@@ -3388,10 +3472,10 @@ Yeah. So not radioactive in the sense that you would take a look.
 If the pyramid was radioactive, as people walk through there, then it's a chunk of limestone.
 
 [02:46:57] Art Bell:  
-Would be a lot of sick people. You'd have
+Would be a lot of sick people.
 
 [02:46:58] Richard C. Hoagland:  
-A lot of dead tourists.
+You'd have a lot of dead tourists.
 
 [02:47:00] Art Bell:  
 Yeah. Absolutely. Well, all right. Time is short. Anything else you want to get through at the very end here?
