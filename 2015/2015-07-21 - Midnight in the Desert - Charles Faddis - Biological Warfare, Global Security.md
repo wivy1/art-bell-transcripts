@@ -487,7 +487,7 @@ That's. I mean, so that that Iraq, some. I mean, that Iraq somehow would, that t
 Okay. Yes, but is it fair to say Saddam bad, ISIS worse? Hold your thought on that. We've got to take a break. We'll be right back. Charles Faddis, CIA guy, now retired. We'll be back.
 
 [00:53:45] Ross Mitchell:  
-Take a ride, exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
+Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial one nine five two two two five fifty two seventy eight. That's one nine five two. Call Art.
 
 [00:54:01] Art Bell:  
 Well, I you know I've got to tell you, don't call now. Don't waste your dime because we're going to open the lines after a while, and then you can call. Calling now is, you know, I just wanted to hear Ross's voice. My guest is Charles Faddis. He's retired CIA, and I say spy. You don't like that word, or can you get along with that word?
