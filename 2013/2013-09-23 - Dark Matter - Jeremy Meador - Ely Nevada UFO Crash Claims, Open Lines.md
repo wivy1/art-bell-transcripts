@@ -446,10 +446,10 @@ Yeah. Well, something interesting I forgot to tell you was the Ogden newspaper f
 And the one that was sighted in Utah-that was at about 10:30 in the morning, right?
 
 [00:53:02] Jeremy Meador:  
-Yeah, the military from Hill Air Force Base actually reported that it was at 10:30 in the morning. Their time is when they had initially seen the thing on
+Yeah, the military from Hill Air Force Base actually reported that it was at 10:30 in the morning. Their time is when they had initially seen the thing on fire.
 
 [00:53:11] Art Bell:  
-Fire. Okay. Well, we may have had our own Roswell here. Is that? Yeah. Is that what you conclude after all your investigation? Do you conclude that what happened here in Nevada and Ely was, in fact, a Roswell for Nevada?
+Okay. Well, we may have had our own Roswell here. Is that? Yeah. Is that what you conclude after all your investigation? Do you conclude that what happened here in Nevada and Ely was, in fact, a Roswell for Nevada?
 
 [00:53:33] Jeremy Meador:  
 Definitely. I have stories of alien bodies from the southern crash site, but the northern one, I don't have any stories of bodies up to there.
@@ -1367,10 +1367,10 @@ There, I'd say it was. I mean, like, not right in front of us, but I mean, it ha
 Well, there's nothing like having your own experience, and according to surveys, most Americans, I believe, have had their own experience. A majority of Americans have seen or been in close contact with something that they can't explain.
 
 [02:14:07] Caller 6:  
-Yep, and we checked the papers and the news the next day. There was nothing reported, so my buddy and I we decided. Well, maybe we'll just sit on this and keep it to ourselves, and not tell nobody about
+Yep, and we checked the papers and the news the next day. There was nothing reported, so my buddy and I we decided. Well, maybe we'll just sit on this and keep it to ourselves, and not tell nobody about it.
 
 [02:14:21] Art Bell:  
-It. Probably a wise decision. Thank you very much. Another thing that I would like to complain about or make note of, and that is that you know, with social media now, everybody's on Facebook, right? Everybody's twitting about Twitter. All of these different, or on the computer, and when you're on the computer, when you're on Facebook, when you're doing the social media thing, you're not looking up, and that's one of the main reasons that people don't see UFOs. Take our sky here in Nevada, very clear, On any given night, you can see the Milky Way from one horizon all the way to the other horizon. It's that clear, millions of stars. And if you sit outside and spend a little less time on Facebook or your computer or whatever you're doing, and actually look up, you're going to see something. Now, it may not be as dramatic as some of what you've heard about here, but you're going to see something. You'll just have to wait for a while. It may turn out to be a satellite. It may turn out to be an airplane. It may turn out to be something strange, and you may see a UFO. But one thing's for sure: if you're on Facebook, you're not going to see it. Dark matter, you're on the air. Hello. Hello. Going once. Going twice. Gone. Dark matter, you're on the air. Hello.
+Probably a wise decision. Thank you very much. Another thing that I would like to complain about or make note of, and that is that you know, with social media now, everybody's on Facebook, right? Everybody's twitting about Twitter. All of these different, or on the computer, and when you're on the computer, when you're on Facebook, when you're doing the social media thing, you're not looking up, and that's one of the main reasons that people don't see UFOs. Take our sky here in Nevada, very clear, On any given night, you can see the Milky Way from one horizon all the way to the other horizon. It's that clear, millions of stars. And if you sit outside and spend a little less time on Facebook or your computer or whatever you're doing, and actually look up, you're going to see something. Now, it may not be as dramatic as some of what you've heard about here, but you're going to see something. You'll just have to wait for a while. It may turn out to be a satellite. It may turn out to be an airplane. It may turn out to be something strange, and you may see a UFO. But one thing's for sure: if you're on Facebook, you're not going to see it. Dark matter, you're on the air. Hello. Hello. Going once. Going twice. Gone. Dark matter, you're on the air. Hello.
 
 [02:16:09] Caller 7 (Tony):  
 Yes. Am I on the air?
@@ -1421,10 +1421,10 @@ Of a EVP.
 Oh.
 
 [02:17:35] Caller 7 (Tony):  
-Of a of a voice of a
+Of a voice.
 
 [02:17:37] Art Bell:  
-Voice. Okay. All right. Yeah. So you were in you were in a graveyard and you had a recorder with you.
+Okay. All right. Yeah. So you were in you were in a graveyard and you had a recorder with you.
 
 [02:17:43] Caller 7 (Tony):  
 That's correct. Well, my friend had a recorder. It was actually from his cell phone, but you can actually hear it very well. Actually, I have uploaded it on the website a couple. I want to say sometime last week because I've always been very scared. Honestly, that's the way I felt. I've always been kind of very scared, kind of shy away to see if I could put out paranormal evidence out to my friends. Okay,
