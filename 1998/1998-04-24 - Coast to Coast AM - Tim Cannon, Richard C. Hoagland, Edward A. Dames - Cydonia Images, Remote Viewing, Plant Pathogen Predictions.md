@@ -227,7 +227,7 @@ Well, if the folks who are faxing you and emailing you this afternoon are not us
 You know what I would actually like to do after you do the demonstration next week. I would like to talk to the people who have had the privilege of being in the room and having you show them exactly what you mean. And I want to talk to that group of people versus people who randomly view the photographs on the web. So I'll probably be doing that next week. Anyway, you're going to be there when and all the rest.
 
 [00:29:52] Richard C. Hoagland:  
-Tomorrow night at six o'clock at the Del Mar Hilton, and there are a few tickets left. I was told to tell people that up to noon tomorrow. That'll be the cutoff for getting tickets at this eight hundred number, which is one eight eight eight three three eight eight five eight one. That's 1-888-338-8581. And noon is the cutoff tomorrow for tickets through that number.
+Tomorrow night at six o'clock at the Del Mar Hilton, and there are a few tickets left. I was told to tell people that up to noon tomorrow. That'll be the cutoff for getting tickets at this eight hundred number, which is 1-888-338-8581. That's 1-888-338-8581. And noon is the cutoff tomorrow for tickets through that number.
 
 [00:30:19] Art Bell:  
 All right.
