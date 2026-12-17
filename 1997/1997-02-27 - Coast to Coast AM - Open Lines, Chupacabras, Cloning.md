@@ -993,7 +993,7 @@ Yes, good morning, Art. This is Craig in Old Town, Maine.
 Old Town, Maine. Where is that?
 
 [01:23:47] Caller 14 (Craig):  
-That's you wouldn't happen to know where Bangor is, would you?
+You wouldn't happen to know where Bangor is, would you?
 
 [01:23:50] Art Bell:  
 Yeah, I do.
