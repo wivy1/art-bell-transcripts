@@ -265,7 +265,7 @@ All right, I'm okay. Hold on, we're at the bottom of the hour, and I'm going to 
 [00:21:29] KSTP Announcer (recording):  
 You're listening to AM 1500 KSTP, Saint Paul, Minneapolis. AM 1500 KSTP, Saint Paul, Minneapolis.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:22:17] Art Bell:  
@@ -1975,7 +1975,7 @@ Yeah, yeah, QRM from satellites. That's right. Interference. Well, actually, I'm
 [02:25:18] Art Bell:  
 All right, we'll be right back.
 
-[02:26:15] Ross Mitchell:  
+[02:26:15] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:29:31] Art Bell:  
