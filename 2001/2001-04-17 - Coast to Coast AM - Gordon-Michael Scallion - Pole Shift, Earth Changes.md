@@ -517,7 +517,7 @@ That's wonderful. That's really positive. And I-
 [00:39:49] Art Bell:  
 Either that or complete- either that or it's complete BS, and we're going to die. I really don't know, but it would be worth a try, wouldn't it? I'm Art Bell. This is Coast to Coast AM.
 
-[00:41:21] Ross Mitchell:  
+[00:41:21] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:57] Art Bell:  
@@ -676,7 +676,7 @@ In a 24-hour time period, I think it's very possible things have happened, as th
 [01:01:16] Art Bell:  
 All right. Well, that's part of what we're going to be talking about tonight. Hold on, Gordon. We're at the bottom of the hour. My guest is Gordon-Michael Scallion, and we are going to be talking about something that may disturb some of you, and if you are disturbed by this kind of intuitive information, some of which could be pretty worrisome depending on how you look at it, and there are two ways to look at it, then you may not want to listen.
 
-[01:02:14] Ross Mitchell:  
+[01:02:14] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:02] Art Bell:  
@@ -814,7 +814,7 @@ This summer, I think we're going to see unprecedented, you know, earth movements
 [01:22:50] Art Bell:  
 All right, hold tight. We're at the top of the hour. We'll be right back. Gordon-Michael Scallion is here on Art Bell. This is Coast to Coast AM. We'll get into the summer here in a moment. Stay right where you are.
 
-[01:23:57] Ross Mitchell:  
+[01:23:57] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:24:43] Art Bell:  
@@ -964,7 +964,7 @@ And places that were kind of, let's say, temperate, you know, might change very 
 [01:43:32] Art Bell:  
 I'll tell you what. Hold the example. We're at the bottom of the hour already. Holy smokes! Gordon-Michael Scallion is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:44:49] Ross Mitchell:  
+[01:44:49] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:45:24] Art Bell:  
@@ -1132,8 +1132,8 @@ Yes, good to go.
 [02:04:36] Art Bell:  
 All right. All right. Stay right there. Gordon-Michael Scallion is my guest. I'm Art Bell, and this is Coast to Coast AM. Morning.
 
-[02:06:07] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[02:06:07] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:06:42] Art Bell:  
 We're getting a show in the heavens tonight. Some of the heavens. This from Larry, a retired chief petty officer, not a cook. He says, "Just getting home from work, could not miss the show in the sky. It was just fantastic. Blue to pink light, and the lights were coming in waves across the sky. I live 60 miles south of Yellowstone Park and have a great view of the Tetons from my location, to give you an idea of where I live." So it's putting on a show for us tonight. Fairly synchronistic, wouldn't you say? Once again, here is Gordon-Michael Scallion, and Gordon, your book is available pretty much, I guess, worldwide, right?
