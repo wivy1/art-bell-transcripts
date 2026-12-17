@@ -1068,7 +1068,13 @@ Well, they're good people, then. All right, thank you very much.
 Let's get some chemtrails in those magazines.
 
 [02:20:56] Art Bell:  
-Yeah, indeed. East of the Rockies, you're on the air. West of the Rockies. Call toll free 1-800-618-8255. Michael, I'm going to have to take that out. We have one pretty important.
+Yeah, indeed. East of the Rockies, you're on the air.
+
+[02:20:59] Art Bell (recording):  
+West of the Rockies. Call toll free 1-800-618-8255.
+
+[02:21:05] Art Bell:  
+Michael, I'm going to have to take that out. We have one pretty important rule.
 
 [02:21:10] Caller 9 (Michael):  
 Okay, don't hang up on me, please.
