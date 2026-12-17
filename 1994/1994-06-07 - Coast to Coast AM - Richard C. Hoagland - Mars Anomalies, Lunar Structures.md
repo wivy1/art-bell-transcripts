@@ -1893,10 +1893,10 @@ Well, they're boggled because, I frankly think they're more boggled by the polit
 Yes, Ohio. 2001,
 
 [01:40:50] Richard C. Hoagland:  
-Boys and girls. Well,
+Boys and girls.
 
 [01:40:52] Art Bell:  
-It's not far from the obelisk, is it?
+Well, it's not far from the obelisk, is it?
 
 [01:40:54] Richard C. Hoagland:  
 Well, did you know, by the way, and here's a cute little thing, that Arthur's original idea for the monolith in 2001. Remember the teaching machine?
