@@ -300,13 +300,13 @@ Ten years ago.
 That might have been that. That might have been, sir, a regional thing, but certainly not national. With-
 
 [00:32:24] Caller 5 (Corey):  
-You said the world.
+You said the world's honeybees.
 
 [00:32:26] Art Bell:  
 27 states now affected here in the U.S.
 
 [00:32:30] Caller 5 (Corey):  
-You said the world honeybees, and you even grabbed a piece of paper. You should go back and check it out. It was.
+You said the world's honeybees, and you even grabbed a piece of paper. You should go back and check it out. It was.
 
 [00:32:36] Art Bell:  
 You're right. I will. I certainly will.
@@ -393,7 +393,7 @@ Hi.
 Hi, and I'm calling to congratulate you on the soon-to-be here little Asia.
 
 [00:36:57] Art Bell:  
-Ah, thank you. Have you seen the? Have you seen the photograph?
+Ah, thank you. Have you seen the photograph?
 
 [00:37:01] Caller 8 (Cheryl):  
 Ah, no, I'm not able. I do not have a computer yet, and then.
@@ -470,7 +470,7 @@ And from that we can infer that there are things orbiting this star. In fact, th
 Well, they say here that this is a very old star, I guess, and it would this planet would have had billions of years of possible evolution ahead of us.
 
 [00:43:43] Sean Carroll:  
-Yeah, very small stars burn their fuel more slowly, and therefore they last longer. So the amount of time you have for anything to happen around a smaller star is going to be a much longer time. Our sun is a medium sized star as sizes go, but as numbers go, there's a lot more smaller stars than there are bigger stars. So this is probably a pretty typical thing. I would say that the exciting thing here is not necessarily this particular planet, although it is exciting, but the fact that this is one of the hundred or so closest stars to the sun where we found this planet, and there's a hundred billion stars in our galaxy, so if we're allowed to extrapolate, which we're not, but if we were, this is saying that there's of order a billion such planets in our galaxy.
+Yeah, very small stars burn their fuel more slowly, and therefore they last longer. So the amount of time you have for anything to happen around a smaller star is going to be a much longer time. Our sun is a medium sized star as sizes go, but as numbers go, there's a lot more smaller stars than there are bigger stars. So this is probably a pretty typical thing. I would say that the exciting thing here is not necessarily this particular planet, although it is exciting, but the fact that this is one of the hundred or so closest stars to the sun where we found this planet, and there's 100 billion stars in our galaxy, so if we're allowed to extrapolate, which we're not, but if we were, this is saying that there's of order a billion such planets in our galaxy.
 
 [00:44:36] Art Bell:  
 Well, you can do that on this program.
@@ -497,7 +497,7 @@ Yeah. So, if life, given a certain set of circumstances-a good atmosphere, reaso
 Well, I have no idea how likely it is, but we learn more and more by making observations like this. What we know about this particular planet, I wouldn't even be willing to say that it's habitable. It's it has the right distance from its host star to have a habitable temperature, but this is still a very different planet from Earth. It's a little bit heavier. It orbits its star once every 13 days, so it has a two-week-long year. We have no idea how long it takes for this planet to rotate on its own axis. So, for all we know, it might be tidally locked, just like the Moon always shows the same face to the Earth. This planet might always show the same face to its star. And it has these two giant planets also in the solar system. The inner one has a period around the star of only five days. So, once every five days, you see the star, this planet zipping around its star. And also, the star is a variable. The star is not almost precisely constant like the Sun is. It fluctuates ever so slightly. So this is a wild system to be on. It is. There's a lot of variety in the universe, but nevertheless, maybe even with all those things, maybe this planet has an atmosphere. Maybe it has water. All of those things are quite possible, knowing what we know about it. So yeah, we don't know. It could be that there that life happens all the time. It could be that life is so rare that you would need a billion billion planets before you had chance to get one of them with life on it. But this is how we find out. You know, we make the measurements. We now are learning more and more about how frequently this happens, under what conditions it happens, and obviously we're going to be listening in to that system.
 
 [00:47:15] Art Bell:  
-Ah, yes. Shostak from SETI said that they had very, very briefly taken a look at this star, and they didn't hear anything. But it was a very brief look. And now, obviously, with this discovery, he says they will now go back and take a very intense look and listen, as it were.
+Ah, yes. Seth Shostak from SETI said that they had very, very briefly taken a look at this star, and they didn't hear anything. But it was a very brief look. And now, obviously, with this discovery, he says they will now go back and take a very intense look and listen, as it were.
 
 [00:47:40] Sean Carroll:  
 Sure. I mean, it's a natural thing to do. If there's only one other person in your extended network, as MySpace says, then you're going to look there. But I don't know. I mean, my own guess is that it's very, very unlikely that there is the kind of life on this planet that we would notice by tuning in our radio telescopes, just because I think that if that kind of life were all over the place, we would have already noticed by tuning in our radio telescopes somewhere. But I admit that that's just a guess. It's a feeling based on the statistics. But I would be very happy to be proven wrong. So I'm very enthusiastic for those guys to go and listen in as well as they can.
@@ -506,13 +506,13 @@ Sure. I mean, it's a natural thing to do. If there's only one other person in yo
 Well, I make a comment here that if there was life there and they were at our level of technology, and I would assume they'd be beyond us if there was life, but if they were at our level of technology, they might be able to just hear some of our strongest military transmitters.
 
 [00:48:40] Sean Carroll:  
-Right, but like you say, the chance that they're at our level of technology is very close to zero. We've only been at our level of technology that we're able to build a radio telescope for less than a hundred years. So if they're a billion years past us or a billion years less evolved, then they're not very close. We're at a very, very interesting and special time in the history of the human race. We're on this very, very steep trajectory of technological development, and hopefully we'll keep going. We could crash and burn. We don't know any of these things. What we do know is that it would be really, really surprising to find another solar system with life that was about tied with us. They'll much more likely either be way ahead or far behind.
+Right, but like you say, the chance that they're at our level of technology is very close to zero. We've only been at our level of technology that we're able to build a radio telescope for less than 100 years. So if they're a billion years past us or a billion years less evolved, then they're not very close. We're at a very, very interesting and special time in the history of the human race. We're on this very, very steep trajectory of technological development, and hopefully we'll keep going. We could crash and burn. We don't know any of these things. What we do know is that it would be really, really surprising to find another solar system with life that was about tied with us. They'll much more likely either be way ahead or far behind.
 
 [00:49:26] Art Bell:  
 Could we survive on that planet, given the assumptions being made about this planet right now, that it might have, or perhaps double the gravity we have, would we be able to survive?
 
 [00:49:39] Sean Carroll:  
-We don't know enough to be able to say that. I mean, certainly you can survive in double the gravity exactly as well as you could survive if you know someone put a hundred or a couple hundred pounds on your back. It would not be fun. It would not be good. You might not have a long lifespan. We have no idea what the atmosphere is. The temperature range seems to be good. It's like it's about like Chicago actually. The temperature range, but the atmosphere could be anything. The amount of water on the planet could either be negligible or it could completely cover the surface. So it's possible. It would be uncomfortable, and it might be completely unfeasible. But still, this is only one out of a hundred planets we're talking. One out of a hundred stars we're talking about.
+We don't know enough to be able to say that. I mean, certainly you can survive in double the gravity exactly as well as you could survive if you know someone put a hundred or a couple hundred pounds on your back. It would not be fun. It would not be good. You might not have a long lifespan. We have no idea what the atmosphere is. The temperature range seems to be good. It's like it's about like Chicago actually. The temperature range, but the atmosphere could be anything. The amount of water on the planet could either be negligible or it could completely cover the surface. So it's possible. It would be uncomfortable, and it might be completely unfeasible. But still, this is only one out of 100 planets we're talking about. One out of 100 stars we're talking about.
 
 [00:50:24] Art Bell:  
 Okay. Quick question: Based on what you just said, that our survival rate at double the gravity might not be as long at less gravity, at say a third or a fourth of Earth gravity, would our survival rate be, our longevity rate be better than it is here?
@@ -602,7 +602,7 @@ Well, that's okay. Why should we be able to conceive it? The universe is a big p
 Okay, what is it that makes us so convinced that there was a Big Bang? I know there is the lingering radiation from it that we can apparently measure, and there must be more.
 
 [00:59:01] Sean Carroll:  
-That's right. There's a series of things. The first thing is that Einstein's theory of general relativity, which has been tested many many ways itself, basically says there's almost no other choice. That if you have a universe filled with the stuff that we think is in the universe, and it's then it's either going to be expanding or contracting. You have a fifty-fifty chance.
+That's right. There's a series of things. The first thing is that Einstein's theory of general relativity, which has been tested many many ways itself, basically says there's almost no other choice. That if you have a universe filled with the stuff that we think is in the universe, and it's then it's either going to be expanding or contracting. You have a 50-50 chance.
 
 [00:59:23] Art Bell:  
 All right, I tell you what, doctor. Hold it right there. I see that we're upon a break. My guest is Doctor Sean Carroll, and we're talking about this new Earth-like planet that's been found. And now we've sort of moved on to the Big Bang, the beginning of it all, I guess, since it still is a theory, well established, but indeed still a theory. From the High Desert and the Great American Southwest, I'm Art Bell. Here I am. The Big Bang has always been, as I'm sure it has been for many of you, an absolute fascination for me. After all, it's how everything, time, all the suns, all the planets, all the everything that is here now, there, became. Before that, we have no idea what was, if anything. Certainly, no time. There was not time. There could not be time, until you had at least a couple of objects that you could measure against each other out of motion, distance, that sort of thing. So prior to that, there could not have been time. Actually, we don't know what there was or wasn't. We'll be right back.
@@ -706,7 +706,7 @@ There could have been empty space. There could have been a pre-existing universe
 Is there anything that explains how something the magnitude of a Big Bang could actually even occur? Anything that doesn't, or even does, include a maker, a God?
 
 [01:12:20] Sean Carroll:  
-Well, as scientists, what we're looking for is an explanation that is as simple as possible while making firm quantitative predictions. So once you bring things into the equation that we don't know how to describe in those terms, then scientists sort of are at a loss about what to do. So our goal is to ask the question: Is it possible to explain the origin of the universe and why the Big Bang is like it is, and what happened before, without using any of those categories of explanation? Can we have a purely mechanistic, materialistic explanation for things? And you know, it might sound very difficult. Maybe the answer is no. But I'm very optimistic that the answer is yes, especially when I think that a hundred years ago we knew nothing correct about cosmology, and now we have this remarkable picture that has been tested many, many different ways, and is a very complete story of what happened in the universe in between one second after the Big Bang and 14 billion years after the Big Bang. So we'll have to see. I think that you know we certainly have good ideas. One of those good ideas might be right. It is absolutely conceivable that someday we'll understand, in purely scientific terms, what happened not only a fraction of a second after the Big Bang, but at the Big Bang and before.
+Well, as scientists, what we're looking for is an explanation that is as simple as possible while making firm quantitative predictions. So once you bring things into the equation that we don't know how to describe in those terms, then scientists sort of are at a loss about what to do. So our goal is to ask the question: Is it possible to explain the origin of the universe and why the Big Bang is like it is, and what happened before, without using any of those categories of explanation? Can we have a purely mechanistic, materialistic explanation for things? And you know, it might sound very difficult. Maybe the answer is no. But I'm very optimistic that the answer is yes, especially when I think that 100 years ago we knew nothing correct about cosmology, and now we have this remarkable picture that has been tested many, many different ways, and is a very complete story of what happened in the universe in between one second after the Big Bang and 14 billion years after the Big Bang. So we'll have to see. I think that you know we certainly have good ideas. One of those good ideas might be right. It is absolutely conceivable that someday we'll understand, in purely scientific terms, what happened not only a fraction of a second after the Big Bang, but at the Big Bang and before.
 
 [01:13:48] Art Bell:  
 The mind of God, as it were.
@@ -721,7 +721,7 @@ I know it's troubling, but-
 It's not troubling. I mean, George Smoot, who won the Nobel Prize just last year, sold a lot of newspapers in 1992. He was one of the people. He was a lead investigator on NASA's COBE satellite. Was a satellite that measured properties of the background radiation left over from the Big Bang. It used to be that we knew that it was there. Penzias and Wilson won the Nobel Prize in the '70s for discovering it, but it was perfectly smooth. You looked in every direction, and the microwave background radiation, which is what we call it, looked the same in every direction. But we knew that couldn't be precisely right. We knew that there had to be tiny little deviations from place to place. And Smoot was the one who built the instrument that discovered them. And when they were discovered, he said, "It's like seeing the face of God." And the word "like" was very important there. But that is what-that's the kind of reaction that it invokes when you're faced with these wonderful things about the universe that are helping you understand things that you never could have understood before, it's a natural kind of reaction.
 
 [01:15:10] Art Bell:  
-Is our understanding of all of this accelerating at a great rate? It would seem so. As you mentioned, a hundred years ago, what did we know compared to today? So, given another hundred or two hundred or five hundred years, the answer may be in that space.
+Is our understanding of all of this accelerating at a great rate? It would seem so. As you mentioned, 100 years ago, what did we know compared to today? So, given another hundred or two hundred or five hundred years, the answer may be in that space.
 
 [01:15:31] Sean Carroll:  
 Well, absolutely, yeah. I'm on record myself as predicting that the greatest achievement of the next fifty years in cosmology will be that we will understand what happened at the Big Bang. I have no way of backing up that statement. It's a feeling and it's an optimistic hope. It's very hard to know what will happen in the future of science. We're very, very bad historically at predicting what will happen, even twenty years in the future. Fifty years ago, we weren't using computers to do science or to do much of anything else. And now, where would we be without computers? A hundred years ago, we didn't know about general relativity. We didn't know about nuclear physics. We didn't know what stars were. We knew they were far away and kind of like the sun, but we didn't know where they got their energy from. So there's been a tremendous amount of progress, a mind-boggling amount of progress. On the other hand, progress comes in fits and starts. It's not predictable.
@@ -757,7 +757,7 @@ How sure are we that if we? I know they're working on it at CERN. If we create a
 We're very sure, actually, because and the reason why we're sure is because the kinds of things that happen at particle accelerators, so CERN is going to is one of the two highest energy particle accelerators in the world. The one near Chicago called Fermilab is the highest energy one currently working. CERN is going to break its record next year, and they're going to collide protons with each other at tremendous energies. And you might worry that they make black holes and the black holes swallow up the Earth and so forth. That's a reasonable worry to have until you realize that similar collisions happen in outer space all the time. Cosmic rays are nothing other than very very high energy protons, and they bump into each other, and nothing disastrous has happened. If these black holes did spiral out of control, we would have known it a long time ago. I mean, the truth is that the even though by particle physics standards, this is a lot of energy that we're putting into these particles. What matters to us-
 
 [01:19:40] Art Bell:  
-Doctor, I've got to cut you off there. I'm sorry. We've got a break. We'll be right back with Dr. Carroll. What if we could travel out to the end of what we know as the edge of the universe, whatever it is-fourteen, fourteen and a half, fifteen billion years out, light years out? We could get out there. Actually, get out that far. What would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed. A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
+Doctor, I've got to cut you off there. I'm sorry. We've got a break. We'll be right back with Dr. Carroll. What if we could travel out to the end of what we know as the edge of the universe, whatever it is, 14, 14 and a half, 15 billion years out, light years out? If we could get out there, actually get out that far, what would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed. A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
 
 [01:20:36] Sean Carroll:  
 That one we think we know, and the answer is we're not expanding into anything.
@@ -886,7 +886,7 @@ So it's really a fundamental building block. It's part. It's not just another pa
 And there's no way to project what practical application might come from an understanding of whatever it is that that particle is.
 
 [01:38:09] Sean Carroll:  
-No, there's no way to project. It's possible that for the foreseeable future, you would not have had any practical application? I certainly can't think of a way to have a practical application, but no one understood the practical application of the electron when it was discovered either. So it's not the reason why we do this. The reason why an honest particle physicist will say, "Why should we spend a billion dollars building your accelerator?" They're going to say, "Well, because we want to know the answer, because we're curious, because we want to discover things." That's the real reason to do it. And if that's not worth the money, then don't do it. But a lot of us think it is worth the money when you say that that's an amount of money spent over a period of many, many years, and we learn a lot of things along the way.
+No, there's no way to project. It's possible that for the foreseeable future, you would not have had any practical application? I certainly can't think of a way to have a practical application, but no one understood the practical application of the electron when it was discovered either. So it's not the reason why we do this. The reason why an honest particle physicist will say, "Why should we spend $1 billion building your accelerator?" They're going to say, "Well, because we want to know the answer, because we're curious, because we want to discover things." That's the real reason to do it. And if that's not worth the money, then don't do it. But a lot of us think it is worth the money when you say that that's an amount of money spent over a period of many, many years, and we learn a lot of things along the way.
 
 [01:38:55] Art Bell:  
 Well, I suppose if I were heading a committee and I were to ask you, look, if we discover this, what are the possible applications? I'd be looking for some sort of concrete answer to justify the expense, right?
@@ -922,7 +922,7 @@ Well, what you can do is you can certainly arrange things very, very delicately 
 So I'm not sure what you just said. I guess you're saying in some special local circumstance, it might be possible to essentially travel back in time.
 
 [01:42:42] Sean Carroll:  
-No, it's that in a closed system, entropy always goes up.
+No, it's that the rule is that in a closed system, entropy always goes up.
 
 [01:42:49] Art Bell:  
 Right.
@@ -934,7 +934,7 @@ However, there's plenty of not closed systems. You can arrange systems to be inf
 What about forward? What if you wanted to increase the speed and actually go forward in time?
 
 [01:43:58] Sean Carroll:  
-Well, that's easy. That's one of the fun things about time is that it is just a technology problem, as we put it before, to go into the future faster than you normally do. Einstein taught us how to do this. I mean, there's the sort of cheap and easy way to do it, which is to go into suspended animation, but that doesn't quite count. The more interesting way to do it is to move near the speed of light. If you move around, even just around in circles, at a speed close to the speed of light, then when you're done and you stop and you talk to your friends, you will have experienced less time to have passed than they will. The problem is you can't go back. So if you move at the speed of light for some what feels to you like a week, and you do it so effectively that you come back and everyone else has seen a hundred years go by,
+Well, that's easy. That's one of the fun things about time is that it is just a technology problem, as we put it before, to go into the future faster than you normally do. Einstein taught us how to do this. I mean, there's the sort of cheap and easy way to do it, which is to go into suspended animation, but that doesn't quite count. The more interesting way to do it is to move near the speed of light. If you move around, even just around in circles, at a speed close to the speed of light, then when you're done and you stop and you talk to your friends, you will have experienced less time to have passed than they will. The problem is you can't go back. So if you move at the speed of light for some what feels to you like a week, and you do it so effectively that you come back and everyone else has seen 100 years go by,
 
 [01:44:54] Art Bell:  
 You're permanently ahead.
@@ -952,7 +952,7 @@ That idea is much less likely now. There was never a point that any respectable 
 How can we prove, or are we going to be able to prove the existence of this energy, pin it down, perhaps even use it? This energy causing this ever expanding universe.
 
 [01:47:26] Sean Carroll:  
-Well, that's a very good question. A lot of brain power and technology right now within professional cosmology is being devoted to probing this idea of the dark energy. What is it like? Is it absolutely constant, or does it change ever so slightly from place to place and from time to time? Can we someday detect it directly? Yes. Can we sort of measure photons off it somehow? No.
+Well, that's a very good question. A lot of brain power and technology right now within professional cosmology is being devoted to probing this idea of the dark energy. What is it like? Is it absolutely constant, or does it change ever so slightly from place to place and from time to time? Can we someday detect it directly? Yes. Can we sort of bounce photons off it somehow? No.
 
 [01:47:54] Art Bell:  
 Yeah.
@@ -1288,7 +1288,7 @@ So these are good questions. I think that they're very different answers for the
 The possibility of another star?
 
 [02:26:36] Sean Carroll:  
-Sure, why not? There's a hundred billion stars in the galaxy. They're all moving around. Occasionally, they will collide, or occasionally they will pass by each other at very close range. But the point is that even though there are so many stars, the galaxy is a very, very big place. So these collisions happen very, very infrequently. It's not something to worry about in terms of the list of interesting things you should worry about, it's low on that list, but it's certainly something you can contemplate.
+Sure, why not? There's 100 billion stars in the galaxy. They're all moving around. Occasionally, they will collide, or occasionally they will pass by each other at very close range. But the point is that even though there are so many stars, the galaxy is a very, very big place. So these collisions happen very, very infrequently. It's not something to worry about in terms of the list of interesting things you should worry about, it's low on that list, but it's certainly something you can contemplate.
 
 [02:27:07] Art Bell:  
 But probably would rather not.
@@ -1318,7 +1318,7 @@ Why doesn't it puddle on the ground?
 Ah, why doesn't it puddle? Okay, so let's tackle that one. The short answer is that light is made of particles, which always move at the speed of light. That's the rule, and they can move a little bit slower if they're inside some medium. So, for example, light moving through glass or water moves slightly slower than the speed of light. The speed of light really means the speed of light through vacuum, but light does not stay still. It does not collect. It will bounce off. It could be absorbed. It could be deflected. But it's not just going to collect in some area. It's not a liquid. It'll just bounce off.
 
 [02:28:41] Art Bell:  
-Puddle.
+It won't puddle.
 
 [02:28:42] Sean Carroll:  
 Or it will not puddle.
@@ -1381,7 +1381,7 @@ Good.
 Have a quick question for you, and then I'll hang up and listen to your answer. I heard a theory, and I just want to know if it's true, and if you could explain it, right quick. I don't know if I have the numbers right, but I heard that if you go into space with a rocket and you travel at the speed of light for six years, then take six more years to slow down, turn around, go six more years at the speed of light, and then slow down and enter the Earth, that in that 24 period, 24-year period, you would be 3,000 years ahead. Is that true?
 
 [02:33:37] Sean Carroll:  
-Well, that's not precisely true, for the sort of nitpicky sounding reason that you cannot travel at exactly the speed of light. You can travel very, very close. So the numbers you quote will be true for some speed, which will be 99.999 something like that percent of the speed of light, but not exactly it. But the basic lesson is exactly true. If you move out close to the speed of light, turn around and come back close to the speed of light, you will feel much less time to have passed than the people you left behind and have come back to see again. And this is something that was worked out over a hundred years ago by Einstein and his friends, and we've been able to measure it because we have elementary particles that decay. They have a certain lifetime to decay. They decay, you know, once every one millionth of a second, or something like that, and we push them up close to the speed of light, and suddenly they last for minutes or longer, and that's because their internal clocks are running at a different rate than we are here, stationary on Earth.
+Well, that's not precisely true, for the sort of nitpicky sounding reason that you cannot travel at exactly the speed of light. You can travel very, very close. So the numbers you quote will be true for some speed, which will be 99.999 something like that percent of the speed of light, but not exactly it. But the basic lesson is exactly true. If you move out close to the speed of light, turn around and come back close to the speed of light, you will feel much less time to have passed than the people you left behind and have come back to see again. And this is something that was worked out over 100 years ago by Einstein and his friends, and we've been able to measure it because we have elementary particles that decay. They have a certain lifetime to decay. They decay, you know, once every one millionth of a second, or something like that, and we push them up close to the speed of light, and suddenly they last for minutes or longer, and that's because their internal clocks are running at a different rate than we are here, stationary on Earth.
 
 [02:34:44] Art Bell:  
 Doctor, using certain propulsion techniques, is it not possible that we could launch something that eventually, with continued not a great deal of energy used, but continued propulsion of some sort, would get close to the speed of light eventually?
