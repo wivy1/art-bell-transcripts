@@ -1441,11 +1441,8 @@ I suspect that that's true, but it's probably very much psychological and condit
 [01:52:21] Art Bell:  
 Hey, listen, I lived in Anchorage, Alaska, for three years, and trust me when I tell you, Alaska parties all winter long. I mean, the booze flows. There's nothing but parties all winter long.
 
-[01:52:31] Unknown Speaker 10:  
-Yeah,
-
 [01:52:31] Ramon E. Lopez:  
-And there are studies that have shown that exposing people during those long dark days to to sun lamps and things like that does improve their mood and their their physiology. We evolved as tropical animals, so yeah, there's there are so many connections, and so many of them are so subtle. It's really hard to say what's causing what and what the real links are. But yes, the sunlight does affect our mood and our well-being, and the link between mind and body is very strong.
+Yeah, and there are studies that have shown that exposing people during those long dark days to to sun lamps and things like that does improve their mood and their their physiology. We evolved as tropical animals, so yeah, there's there are so many connections, and so many of them are so subtle. It's really hard to say what's causing what and what the real links are. But yes, the sunlight does affect our mood and our well-being, and the link between mind and body is very strong.
 
 [01:53:05] Art Bell:  
 There are even those who would suggest that it create that it affects overall behavior. In other words, that under certain conditions we have wars. I mean, not just individual behavior, but but but collective behavior. Now, I realize that's a big reach, but if it affects an individual, it affects all individuals. If it affects all individuals, then you could speculate, I suppose, that that large events like war and and or peace or whatever might be some direct or indirect effect from the sun.
@@ -1612,7 +1609,7 @@ Yes,
 [02:04:10] Ramon E. Lopez:  
 And and they've flown a couple of spacecraft with with that, including satellites that use electric propulsion rather than chemical propulsion.
 
-[02:04:20] Unknown Speaker 11:  
+[02:04:20] Unknown Speaker 10:  
 Wow,
 
 [02:04:20] Ramon E. Lopez:  
@@ -1804,7 +1801,7 @@ Well, again, though that that that would depend on whether you're under one of t
 [02:21:45] Ramon E. Lopez:  
 Well, you will get an increased amount of ultraviolet radiation, yeah, and that translates directly into increased skin skin cancer rates.
 
-[02:21:53] Unknown Speaker 12:  
+[02:21:53] Unknown Speaker 11:  
 Which
 
 [02:21:54] Art Bell:  
@@ -1960,7 +1957,7 @@ Eight minutes. Well, the thing goes off in the sun, and we don't know that it's 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
-[02:32:53] Unknown Speaker 13:  
+[02:32:53] Unknown Speaker 12:  
 Mm-hmm.
 
 [02:32:54] Art Bell:  
@@ -1969,7 +1966,7 @@ Ah, very interesting. In fact, as you're listening, it can just suddenly go dead
 [02:33:49] Ramon E. Lopez:  
 Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does get disturbed by by these magnetic storms, and then it doesn't can't be used as you described it as a nice mirror type of surface to bounce radio signals off and to increase your range. And it's not only just the bouncing of radio signals; it's any radio signal that's got to go through the ionosphere can be distorted. So, for example, if you depend on GPS, you may have some trouble getting a GPS lock during one of these periods of ionospheric disturbance because the the scintillation of the radio signals through the ionosphere are making it difficult to get a good fix.
 
-[02:34:31] Unknown Speaker 14:  
+[02:34:31] Unknown Speaker 13:  
 Well,
 
 [02:34:31] Art Bell:  
@@ -2005,7 +2002,7 @@ So oil companies also pay attention to space weather forecasts, and they are mon
 [02:36:11] Art Bell:  
 Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
 
-[02:36:19] Unknown Speaker 15:  
+[02:36:19] Unknown Speaker 14:  
 Wow.
 
 [02:36:20] Ramon E. Lopez:  
