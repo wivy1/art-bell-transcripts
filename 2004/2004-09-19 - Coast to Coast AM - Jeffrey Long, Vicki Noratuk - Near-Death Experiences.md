@@ -139,8 +139,8 @@ Yeah, she just then disappeared after she came right up to his face.
 [00:20:40] Art Bell:  
 Yeah, well, I don't know. All right, thank you very much. Uh huh. You take care. See, there's a case where you would say evil, wicked, evil, right? But I don't think I really don't think we'd be all that hard to fool. Do you? A couple of wings, we're sold.
 
-[00:22:50] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[00:22:50] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:31] Art Bell:  
 It is, and I. By the way, I just watched the latest installment of Dead Like Me with Ellen Muth, who I got to interview last week. This is where I found this music, you know, on Dead Like Me, which airs on Showtime. You guys got to see it. I mean, it's right down your alley. What a wonderful show! Ellen is cute as a bug, and it's kind of strange because during the interview last week, you may recall I asked her if, in one of the episodes coming up, she might lose her cosmic virginity, and lo and behold, just about an hour ago, it happened. We'll be right back. Music, kind of sets the mood. You know, it really does. Music, and that's one thing Ellen agreed, very much agreed with last night. It almost wasn't the same episode, minus the music, she said. And there's just something about this music that really trips my trigger. Just kind of-I don't know what it is. It just sets the mood for me." Wildcard line, you're on the air.
@@ -640,7 +640,7 @@ Yeah. Oh, yeah, yeah. And I'm, I'm right away. Something just hit me. Just somet
 [00:42:34] Art Bell:  
 Well, I get the exact same sense of the evil content of that. Maybe again, it's kind of like the HAARP things. It's is it psychological or is it well is there really something evil there from the high desert in the middle of the night where we do business? This is Coast to Coast AM.
 
-[00:44:25] Ross Mitchell:  
+[00:44:25] Ross Mitchell (recording):  
 Take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:07] Art Bell:  
@@ -829,7 +829,7 @@ I actually heard about her once I got involved in the near-death experience rese
 [01:03:59] Art Bell:  
 All right. Well, then that's coming right up. Hold it right there, Doctor. Doctor Jeffrey Long, who is a radiation oncologist, deals very frequently with people right on the edge. We're talking about near-death experiences. Vicki Noratuk will join us in a moment. She had one. Only thing is, she's been blind, totally blind, since birth. I'm Art Bell.
 
-[01:06:03] Ross Mitchell:  
+[01:06:03] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:43] Art Bell:  
@@ -1210,7 +1210,7 @@ Well, the first one was the confused people, and then I went past the really hel
 [01:25:45] Art Bell:  
 Vicki, hold tight, hold tight. We're at the top of the hour. My guests are Doctor Jeffrey Long and Vicki Noratuk, blind since birth. What she's describing right now is the beginning of a near death experience. She coded for four minutes. From the high desert in the middle of the night. I'm Art Bell.
 
-[01:27:50] Ross Mitchell:  
+[01:27:50] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:31] Art Bell:  
@@ -1456,7 +1456,7 @@ Well, Art, I was absolutely astonished. You know, there's so much to this near-d
 [01:47:14] Art Bell:  
 Yes, it's remarkable. Hold tight. The whole thing is remarkable. Dr. Jeffrey Long and Vicki Noratuk.
 
-[01:48:17] Ross Mitchell:  
+[01:48:17] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:48:58] Art Bell:  
@@ -2017,7 +2017,7 @@ Doctor Moody's contribution was to find over sixty of these accounts, and at tha
 [02:30:46] Art Bell:  
 Oh, that's something I want to talk about is decisions. In other words, a lot of NDEers are given the opportunity to make decisions about whether they stay or whether they go back. Decisions, decisions. Life and apparently death are full of them. I'm Art Bell.
 
-[02:33:13] Ross Mitchell:  
+[02:33:13] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:33:54] Art Bell:  
