@@ -1118,7 +1118,7 @@ That's right.
 Wow. All right, number 16.
 
 [01:09:29] Barbara McBeath:  
-This was recorded by Barry, and it was in a old theater that we recorded several odd things in this place. They call their ghost George, but this is a German language, and I've been told by a couple of different people. One guy told us that it-I have no idea what it's saying. But one guy said that it was the national German. It wasn't the dialect of German or anything. It was the original, natural German language, and it's talking about freedom.
+This was recorded by Barry, and it was in an old theater that we recorded several odd things in this place. They call their ghost George, but this is a German language, and I've been told by a couple of different people. One guy told us that it-I have no idea what it's saying. But one guy said that it was the national German. It wasn't a dialect of German or anything. It was the original, natural German language, and it's talking about freedom.
 
 [01:10:09] Art Bell:  
 So what we're going to hear is in German. So we're not going to understand it, right?
@@ -1145,7 +1145,7 @@ All right,
 And it sounds like German.
 
 [01:10:46] Art Bell:  
-Certainly was a voice though.
+It certainly was a voice, though.
 
 [01:10:47] Barbara McBeath:  
 Yes.
@@ -1163,7 +1163,7 @@ Well, sure. Why not have a little variety of mausoleum every now and then?
 But and this one's extremely clear. It's one of the best, clearest, loudest voices we have. Everybody had walked inside of the mausoleum, and Barbara was still outside. And this voice just says, "Hello, I'll come back."
 
 [01:11:21] Art Bell:  
-Hello, I'll come back.
+"Hello, I'll come back"?
 
 [01:11:23] Brendan Cook:  
 Uh-huh. Almost like he was greeting us, and then-
@@ -1952,7 +1952,7 @@ You know, we've thought about that, and at one time we had the opportunity to do
 Oh, I thought you were going to say marriage. All right, here we go. Let's take some calls. First-time caller line, you're on the air with Barbara McBeath and Brendan Cook.
 
 [01:49:12] Caller 1:  
-Hi. Yeah, Art, how you doing? Brendan, Barbara, I'm glad I got in. I got right through. Two points. One is on number 10 on your disc there. I think that voice is saying, "Behind us, behind us," I believe, but it's so fast that you can hardly pick it up.
+Hi. Yeah, Art, how you doing? Brendan, Barbara, I'm glad I got in. I got right through. Two points. One is on number 10 on your disc there. I think that voice is saying, "Behind us, behind us, behind us," I believe, but it's so fast that you can hardly pick it up.
 
 [01:49:34] Art Bell:  
 Behind us, what? And what did you think it was saying?
@@ -1994,13 +1994,13 @@ I'm out of state. I'm from Muskogee, Oklahoma, but I'm up here in Wisconsin wher
 Right.
 
 [01:50:23] Caller 1:  
-You have a station out of Tulsa that carries you? Do you know?
+Do you have a station out of Tulsa that carries you, do you know?
 
 [01:50:26] Art Bell:  
-We do. I think it's in Tulsa, huh? Might be KTOK. I'm not sure. I'd have to check my list. Okay,
+We do. I think it's in Tulsa, huh? Might be KTOK. I'm not sure. I'd have to check my list.
 
 [01:50:36] Caller 1:  
-I'm going to try KTOK when I get back home. Then, well, thank you very much, Art.
+Okay, I'm going to try KTOK when I get back home then. Well, thank you very much, Art.
 
 [01:50:40] Art Bell:  
 All right, and keep listening on the air. There, let's see if let's see while we're at it here, Oklahoma. Let's see Tulsa, Tulsa, Tulsa, Tulsa. Well, not finding it. All right, we'll keep looking and continue with the calls. Wildcard line, you're on the air.
