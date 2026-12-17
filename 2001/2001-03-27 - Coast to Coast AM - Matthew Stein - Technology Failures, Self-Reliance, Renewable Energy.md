@@ -1574,7 +1574,7 @@ That's correct.
 Just in case, you know, even if it was just for an ice storm for a few days, or whether it's something longer, just have it on your bookshelf. I mean, I urge people to read it because I think you'll find a lot of fascinating stuff in it, and I think it'll open your eyes in many directions that you really weren't very aware of. But to have it just in case is- it's. I can't think of one comprehensive book, you know, that would cover more things and help you out more than this book just in case. And certainly, each chapter has a resource guide. So if you find you're intrigued by a chapter and you want to go further, then the resource guide at the end of the chapter will show you what book to buy. Because you know, to do a real in-depth on any one topic in a chapter requires a whole book in itself. So I mean, there's a lot in my book, but I couldn't do everything.
 
 [02:07:28] Art Bell:  
-You couldn't do it all.
+You couldn't do it all?
 
 [02:07:29] Matthew Stein:  
 No.
@@ -1583,7 +1583,7 @@ No.
 Will there be another book?
 
 [02:07:31] Matthew Stein:  
-It depends on if this book pays itself off. Then I can definitely write another book. You know.
+It depends on if this book pays itself off, then I can definitely write another book. You know.
 
 [02:07:38] Art Bell:  
 I see.
@@ -1595,13 +1595,13 @@ I mean, when you take two years of time and you got a family and a business,
 It took you two years to write this.
 
 [02:07:44] Matthew Stein:  
-Well, I have it was three years from conception to publication. I figured there's two years of labor in it, but there was a nine-month period where I basically pushed my engineering to the side, did about 10 hours a week in engineering, and I put 70 hours a week on the average into writing the books.
+Well, I have... it was 3 years from conception to publication. I figured there's two years of labor in it, but there was a nine-month period where I basically pushed my engineering to the side, did about 10 hours a week in engineering, and I put 70 hours a week on the average into writing the books.
 
 [02:08:01] Art Bell:  
 Holy smokes!
 
 [02:08:02] Matthew Stein:  
-So I mean, it was a massive effort. I figure I've got two years of labor, actual labor into the book, and it was like I said, a nine-month period where I basically rented a separate office away from my normal office and holed myself up in there.
+So I mean, it was a massive effort. I figure I've got two years of labor, actual labor, into the book. And there was, like I said, a nine-month period where I basically rented a separate office away from my normal office and holed myself up in there.
 
 [02:08:16] Art Bell:  
 Right. When did your book become available to the public?
@@ -1616,13 +1616,13 @@ Thanksgiving.
 Yeah, I mean it wasn't available on `barnesandnoble.com`, `amazon.com` until roughly the first of the year.
 
 [02:08:26] Art Bell:  
-So then your book was in you were working on it when Y2K was approaching.
+So then your book was in... you were working on it when Y2K was approaching.
 
 [02:08:32] Matthew Stein:  
-Yeah, I was working on it before I got the inspiration before I'd ever heard of Y2K.
+Yeah, I was working on it before. I got the inspiration before I'd ever heard of Y2K.
 
 [02:08:36] Art Bell:  
-Yeah, but you must have been saying to yourself, "Oh God, I should be having this book should be out now. Look what's going to happen."
+Yeah, but you must have been saying to yourself, "Oh, God, I should be having... this book should be out now. Look what's going to happen."
 
 [02:08:45] Matthew Stein:  
 But I didn't. I couldn't afford to until I had it. I didn't actually sign the contract on the book until the fall of 1999. And by then it was way too late for Y2K. And I, you know, being a family man and having a family to support and a business to run, I couldn't just put everything on hold and rack up the debt until I had a contract. Now I did get a call. Like I talked to an agent and tried to sell him before anyone heard of Y2K. And you know, he wasn't too interested, and told me to get my book, how to write a proposal, and all that. And I put a lot of time in. Then I got a frantic call from him in February of 1999, and he said, "Hey, did you write the book? Did you get it written? You know." And I think he had million dollar signs in his eyes. Now we gotta go press right now. Oh God, if you've got it written, I can sell it for a million bucks today. But it's like, no, you know, I got a life to run and a business to run and a family to support. So I miss Y2K, and everyone's thinking, "Oh boy, you really blew it, buddy. You missed Y2K." But you know, the book needed to be written. The message needs to be out there, and it's very appropriate. And sure, I could have made a lot on Y2K, but I probably would have been forced to cut the book and not have the book I wanted.
