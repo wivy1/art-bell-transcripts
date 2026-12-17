@@ -140,22 +140,22 @@ This is what the lady photographed.
 Right. So here's the X file, if you will. If you're writing a drama, which I like to stay in the reality end. Sure. Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like three miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Then now if a camera the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
 
 [00:18:16] Art Bell:  
-Anything, anything but
+Anything, anything but, usually.
 
 [00:18:18] Robert Kiviat:  
-Usually. Exactly. Never that there's an object out there that you know what, guys? We don't know what this is. Now the explanations for what they saw in space that we aired last year, and the new one. I mean, God only knows what they're going to say about the new one, but the old one from last year, and actually was shot three years or videotape three years before. I have to say to you that the answers that we're getting are rather nonsensical, and I say that with all due respect. Things like, well, the camera was trying to make sense again of a of an object far away and you know some of the answers I've gotten and not from NASA particularly because keep in mind NASA is a huge organization and there's many scientists that have been affiliated and there's many that will talk to you either on the record or off the record about UFOs.
+Exactly. Never that there's an object out there that- you know what, guys? We don't know what this is. Now the explanations for what they saw in space that we aired last year, and the new one. I mean, God only knows what they're going to say about the new one, but the old one from last year, and it actually was shot three years, or videotaped three years before. I have to say to you that the answers that we're getting are rather nonsensical, and I say that with all due respect. Things like, well, the camera was trying to make sense again of a of an object far away and you know some of the answers I've gotten and not from NASA particularly because keep in mind NASA is a huge organization and there's many scientists that have been affiliated and there's many that will talk to you either on the record or off the record about UFOs.
 
 [00:19:02] Art Bell:  
 Robert, real quickly, at best, how much of the screen was filled with this object at the best point?
 
 [00:19:09] Robert Kiviat:  
-Great question. When you have a let's say you have a 19-inch television screen, at some point right directly in the middle, it's about six or seven inches.
+Great question. When you have a- let's say you have a 19-inch television screen. At some point, right directly in the middle, it's about six or seven inches.
 
 [00:19:16] Art Bell:  
 Really, really, that's pretty big.
 
 [00:19:19] Robert Kiviat:  
-I love that because again, you're asking the key question I was getting to with my little rambling about the NASA issue. NASA has been very open, at least to me, at least some of their best people, about talking to me about these possibilities, but for the first time, I'd like to see if this could be the time they come on and say, "Let's look at this very seriously." You see detail, you see structure.
+I love that because again, you're asking the key question I was getting to with my little rambling about the NASA issue. NASA has been very open, at least to me, or at least some of their best people, about talking to me about these possibilities, but for the first time, I'd like to see if this could be the time they come on and say, "Let's look at this very seriously." You see detail, you see structure.
 
 [00:19:40] Art Bell:  
 Oh yes.
@@ -176,7 +176,7 @@ Robert, hold on a moment. We're at the bottom of the hour. We'll be right back. 
 Robert Kiviat is here, Bob Kiviat, who's been responsible for a lot of what you've seen: Alien Autopsy: Fact or Fiction, Miracles and Visions: Fact or Fiction, Prophecies of the Millennium, UFOs-the best evidence ever caught on tape-and on and on and on. And now, he's found this housewife in Great Britain who has this incredible hunk of footage of a craft, which you will be seeing, and you can sort of get a sense of it. It's very much like one NASA took, as he mentioned. It's on my website under a program and tonight's guest info, and you can link right over to the BBC article which has a photograph of the video that Bob has that he's bought the he's paid the license fee for. And then I tell you, without providence, absolutely without providence, I have one up there that will take your breath away. Under what's new video, UFO video from North Bay, Ontario, will take your breath away. But there is zero providence on it, and I don't know if I'd say zero confidence. It's one of the best fakes I've ever seen, or it's the real thing. You decide. It's up there right now. Back now to Bob Kiviat, and Bob, I'm curious. This housewife, why did she go outside with a camcorder in the first place? I mean, how did she happen to catch this?
 
 [00:23:09] Robert Kiviat:  
-Well, it's a good question. Our understanding is that she actually was watching TV. It's wonderful. Watching television and she's glancing off in the distance past the TV, one side or the other, and there she sees something. And she mentions to her husband to take a look, and he kind of hears it unfold on the tape, and she kind of gets interested as she sees this as a viewfinder, and then it starts to behave very strangely, and you hear it kind of narrate the whole thing.
+Well, it's a good question. Our understanding is that she actually was watching TV. It's wonderful. She's watching television and she's glancing off in the distance past the TV, one side or the other, and there she sees something. And she mentions to her husband to take a look, and you kind of hear it unfold on the tape, and she kind of gets interested as she sees this as a viewfinder, and then it starts to behave very strangely, and you hear her kind of narrate the whole thing.
 
 [00:23:36] Art Bell:  
 I see.
