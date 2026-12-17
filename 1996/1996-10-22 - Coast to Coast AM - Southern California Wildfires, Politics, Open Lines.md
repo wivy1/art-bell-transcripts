@@ -2225,7 +2225,7 @@ And when I heard about that crop circle, I just said, "Oh, geez, I wonder what i
 [01:36:16] Art Bell:  
 You know. you would. I guess you'd be able to see that from the aircraft. I
 
-[01:36:19] Unknown Speaker 3:  
+[01:36:19] Art Bell:  
 Think that might catch somebody's attention. Yeah.
 
 [01:36:21] Art Bell:  
@@ -2573,7 +2573,7 @@ Charlie, liberal in California.
 [01:49:10] Art Bell:  
 Well,
 
-[01:49:11] Unknown Speaker 4:  
+[01:49:11] Unknown Speaker 3:  
 Well, well. Well,
 
 [01:49:12] Caller 36 (Charlie Liberal):  
