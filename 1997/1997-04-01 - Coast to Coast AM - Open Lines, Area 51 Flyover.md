@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Area 51 Flyover  
 
 [00:00:00] Art Bell:  
-Again, let me tell you: "Art, Answer the wild card line. My boyfriend is in a small plane north of Las Vegas, ready to fly into Area 51. He's been trying to call you by cell phone," and here he is. You're on the air. Hello.
+Again, let me tell you: "Art, answer the wild card line. My boyfriend is in a small plane north of Las Vegas, ready to fly into Area 51. He's been trying to call you by cell phone," and here he is. You're on the air. Hello.
 
 [00:00:17] Caller 1 (Jimmy Joe):  
 Hello, there. Is this Art Bell?
@@ -16,7 +16,7 @@ Yes, sir. It is.
 Yeah, my name-I won't give you my last name.
 
 [00:00:22] Art Bell:  
-Okay, wait, wait a minute, sir. Hold on. The the fax is signed by somebody named who?
+Okay, wait, wait a minute, sir. Hold on. The fax is signed by somebody named who?
 
 [00:00:28] Caller 1 (Jimmy Joe):  
 Jill.
@@ -43,7 +43,7 @@ Well, it's a Long-EZ. It's got 120 horsepower, Lycoming in it. But we had it bor
 Indian Springs, yes.
 
 [00:01:09] Caller 1 (Jimmy Joe):  
-Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty. Is that what you call it? In Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site, our Dallas Air Force Base.
+Yeah. Well, I've been flying now for about 45, 49 minutes here between Beatty. Is that what you call it? In Indian Springs, and I figure I'll just go on up here and try to get into this Area 51. I'm right south of this Nevada test site, or Nellis Air Force Base.
 
 [00:01:29] Art Bell:  
 Listen.
@@ -61,7 +61,7 @@ Well, you know, I've been in a lot of air force bases, and I'm in the air force 
 How long, how long do you estimate it's going to be before you?
 
 [00:02:12] Caller 1 (Jimmy Joe):  
-I think about 14, 12, minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like Northwell. Got a lot of desert up here, don't you boys?
+I think about 14, 12, 14 minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like Northwell. Got a lot of desert up here, don't you boys?
 
 [00:02:42] Art Bell:  
 A lot of desert, yes.
@@ -91,13 +91,13 @@ I want to get to the bottom of this. I'm American. My family has been American f
 All right, then why? Why are you doing it at night?
 
 [00:03:36] Caller 1 (Jimmy Joe):  
-Because that's the best place to get in here.
+Because that's the best way to get in here.
 
 [00:03:39] Art Bell:  
 But even if you manage, even if you manage to overfly the area, what do you?
 
 [00:03:43] Caller 1 (Jimmy Joe):  
-I'm in the restricted zone. just entered the restricted zone. I see a bunch of lights out there. Looks like some kind of a searchlight coming on.
+I'm in the restricted zone. I just entered the restricted zone. I see a bunch of lights out there. Looks like some kind of a searchlight coming on.
 
 [00:03:51] Art Bell:  
 You're in the restricted zone now.
@@ -145,7 +145,7 @@ I think this old boy's gonna head up here for me.
 I wouldn't be surprised.
 
 [00:07:04] Caller 1 (Jimmy Joe):  
-Oh, he's gonna be up here right directly because he's in F sixteen, sure, Phil. He's coming to hold on here.
+Oh, he's gonna be up here right directly because he's in F sixteen, sure as hell. He's coming to hold on here.
 
 [00:07:11] Art Bell:  
 I would advise you to turn your.
@@ -172,7 +172,7 @@ Well, if I were you, I'd turn it on.
 Folks are listening to Art Bell.
 
 [00:07:40] Art Bell:  
-Does everybody listen to Art Bell? Well, maybe if you're making you're making a bad calculation because if they're not listening, you're going to be shot down.
+Does everybody listen to Art Bell? Well, maybe if you're making a bad calculation because if they're not listening, you're going to be shot down.
 
 [00:07:53] Caller 1 (Jimmy Joe):  
 I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine. I'm cutting with the engine. Well, just like twin tornadoes, If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't gonna get me. My bad, damn veterans. Ain't gonna get me there. They didn't get you up there. They're not going to get you up here now. Looks like some kind of rail gun coming up out of that elevator, that flat area over there, that the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing something. They're shooting at me now. Oh God. No, baby, I'm going in. I think I'm going in.
@@ -181,4 +181,4 @@ I don't know what he's going to do here. He's rocking his wings at me right now.
 Huh.
 
 [00:09:04] Art Bell:  
-Well, I'm not sure what we just heard. All I can tell you is I got a fax that read, "Art, answer the wild card line." My boyfriend is in a small plane north of Las Vegas and ready to fly into Area 51. He's been trying to call you by cell phone. I withheld the signature at the bottom of the fax so I could be sure that if I did get the person, I could verify it. Indeed, it was signed by Jill. Now, whether what you just heard.
+Well, I'm not sure what we just heard. All I can tell you is I got a fax that read, "Art, answer the wild card line. My boyfriend is in a small plane north of Las Vegas and ready to fly into Area 51. He's been trying to call you by cell phone." I withheld the signature at the bottom of the fax so I could be sure that if I did get the person, I could verify it. Indeed, it was signed by Jill. Now, whether what you just heard was a hoax or the real thing, I have no way of telling you, and I have no way of knowing. You tell me.
