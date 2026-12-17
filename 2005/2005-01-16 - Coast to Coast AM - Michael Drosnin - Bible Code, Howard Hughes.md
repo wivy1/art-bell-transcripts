@@ -19,7 +19,7 @@ All right, so now this is kind of interesting. You remember when Galaxy 4, that 
 
 And then this from Seattle, an expensive MRI machine. I know about those. With my bad back, I've been inside one, and they're pretty cool, actually. Anyway, a very expensive one of these machines. They have an incredible magnet in them, as you know. Sustained about $200,000 in damage when a metal floor buffer. Try and imagine this: a metal floor buffer was mistakenly placed nearby, and was sucked in by the machine's powerful magnets. The accident happened January 3rd when a member of the housekeeping staff improperly took the buffer near the machine despite a warning not to use metal objects near it. Virginia Mason spokesperson did not respond to repeated Associated Press phone messages for comment. Left Monday night with the hospital switchboard ops. The MRI imaging machines are very sophisticated diagnostic tools to provide detailed pictures of the body's interior. And in this case, you can only imagine when they turned that on. It must have gone in there like a rocket ship. Well, obviously, with $200,000 damage. Yikes! Love bomb.
 
-East of the Rockies. You're on the air. Hello. Hello. Are you there? Going once. Going twice. Going three times. Oh, you are there. Are you? No, you're not. Now you're not. Let's go here to the wild card line. You're on the air instead.
+East of the Rockies. You're on the air. Hello. Hello. Are you there? Going once. Going twice. Going three times. Oh, you are there. Are you? No, you're not. Now you're not. Let's go here to the Wildcard line. You're on the air instead.
 
 [00:18:10] Caller 1 (Michael):  
 Hello.
@@ -91,7 +91,7 @@ Okay, don't give us any names. I'm very sorry to hear that. You never want to an
 I'm calling from Indio, California, so it's not very far when you look on a national map from Ventura.
 
 [00:19:34] Art Bell:  
-Oh, that's right. It's exactly right. Well,
+Oh, that's right. It's exactly right. Well -
 
 [00:19:37] Caller 1 (Michael):  
 Out here in the desert, we really had like three inches of rain in about two days' time. And remember, here in the Palm Springs area, three inches of rain is usually like a year's rainfall.
@@ -106,10 +106,10 @@ Such as the La Conchita area, they said something about eight to nine inches, an
 Well, you know, we can, in a way, in a lot of ways, we should thank our lucky stars that it was not worse, and it surely could have been worse. In other words, with all of that rain, with the fires having occurred the previous year, and that amount of rain, frankly, I expected bad as it is, and tragic as what happened is, I expected a lot worse. And I thought a lot of the areas that had burned, just incredibly burned, maybe we got slightly lucky. In other words, perhaps there was just enough time for a little bit of greenery to sprout out after the fires and before the rain, just enough greenery to keep real disaster from having occurred. I don't know. Well, what happened certainly is a real disaster, but it could have been worse. We're going to take a quick break here at the bottom of the hour, and then I'm going to fulfill a promise. No, we don't want that. We want to rock like that. Anyway, from the high desert, everybody, where I'm happy to say it's now dry and the humidity is down. I'm Art Bell, and this is Coast to Coast AM. In the darkness.
 
 [00:22:23] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:32] Ramona Bell:  
-Well, this is not Art Bell, but this is his better half. Hi, everyone. I'm Ramona Bell, and I want to introduce you to someone very close and very special to me. She hasn't been out here in Pahrump in quite a while, and had quite a shock when she first saw the place again after almost seven years, I think, Ama. And I would like you to- Art has introduced you to his mom, and now I want you to meet my mom. This is my mom, Julie Nichols. Hold on.
+Well, this is not Art Bell, but this is his better half. Hi, everyone. I'm Ramona Bell, and I want to introduce you to someone very close and very special to me. She hasn't been out here in Pahrump in quite a while, and had quite a shock when she first saw the place again after almost seven years, I think, Ama. And I would like you to - Art has introduced you to his mom, and now I want you to meet my mom. This is my mom, Julie Nichols. Hold on.
 
 [00:24:02] Julie Nichols:  
 Hey, hey, hey! This is Julie Nichols. Hi, everybody at the Santa Ana P&DC. This is me. I told you I was going to say hi. Anyway, I hope you guys have a good night. Thank you so much.
@@ -163,7 +163,7 @@ Yes, sir.
 If I wanted to call you again, which number would I be calling?
 
 [00:26:16] Art Bell:  
-You'd have to call this one. That'd be the only one that you could reach us from all the way to Guam. That's a long haul. I'll tell you what. We began affiliation in Guam. I think it's been about two or three years now, and it's certainly satisfying to hear that they've got us on live now in Guam. They've done that on quite a number of occasions, and so yo and good morning in Guam. If you go out the international number, go ahead and try and get through. First time caller line, you're on the air. Good morning.
+You'd have to call this one. That'd be the only one that you could reach us from all the way to Guam. That's a long haul. I'll tell you what. We began affiliation in Guam. I think it's been about two or three years now, and it's certainly satisfying to hear that they've got us on live now in Guam. They've done that on quite a number of occasions, and so yo and good morning in Guam. If you go out the international number, go ahead and try and get through. First-time caller line, you're on the air. Good morning.
 
 [00:26:50] Caller 3 (Tanya):  
 Hello, this is Tanya from Phoenix.
@@ -181,7 +181,7 @@ Sure.
 My question was on the last night you had talks of the Bible Code, a guy that was supposed to be coming to your show?
 
 [00:27:04] Art Bell:  
-Oh, how about tonight in about twenty minutes, Michael Drosnin, who wrote the Bible Code.
+Oh, how about tonight in about 20 minutes, Michael Drosnin, who wrote the Bible Code.
 
 [00:27:11] Caller 3 (Tanya):  
 Oh, really? Awesome. Okay.
@@ -355,7 +355,7 @@ Yeah, they're out there. I have no idea and don't want to know. You're going to 
 Yeah. Yeah. Okay.
 
 [00:37:11] Art Bell:  
-All right. Yeah, you're right. I'm very, very displeased, disgruntled, and unhappy with the conspiracy theory people who think that President Bush ordered 9/11 to happen. I mean, I'll just lay it on the table. I think it's a bunch of crap. Even that doesn't say it sufficiently. I can't do it on the radio. We get in trouble these days. I mean, it's really a bunch of crap. I'm willing to entertain a lot of conspiracy theories. I'll entertain that. Doesn't mean I believe them. But this one is so far out of the ballpark that I may not be a great fan of President Bush, but I am a fan of the United States of America, and I'm a fan of the honor of the presidency. And I don't think for one, not one second, do I imagine that one of our presidents, any of our presidents, would ever order their own biggest city and their own citizens killed. I don't think that for one second. I think it's an insult to intelligence. I think the people that are doing it are wrong. I get messages from them constantly calling me a traitor. That's the kind of language they use. You traitor! Why don't you look at the evidence? Well, I've looked at all these so-called evidence, and it's a pile of crap. And so now I'm going to get a million emails again. I don't care. The whole thing really ticks me off. There's a lot of things that I might be willing to entertain. A lot of things I might be willing to believe, and that's not one of them. So no, I don't think President Bush did that. And I anyway, you know, I could go on for a long time about that, and I'm not going to. First time caller line, you're on the air. Hello.
+All right. Yeah, you're right. I'm very, very displeased, disgruntled, and unhappy with the conspiracy theory people who think that President Bush ordered 9/11 to happen. I mean, I'll just lay it on the table. I think it's a bunch of crap. Even that doesn't say it sufficiently. I can't do it on the radio. We get in trouble these days. I mean, it's really a bunch of crap. I'm willing to entertain a lot of conspiracy theories. I'll entertain that. Doesn't mean I believe them. But this one is so far out of the ballpark that I may not be a great fan of President Bush, but I am a fan of the United States of America, and I'm a fan of the honor of the presidency. And I don't think for one, not one second, do I imagine that one of our presidents, any of our presidents, would ever order their own biggest city and their own citizens killed. I don't think that for one second. I think it's an insult to intelligence. I think the people that are doing it are wrong. I get messages from them constantly calling me a traitor. That's the kind of language they use. You traitor! Why don't you look at the evidence? Well, I've looked at all these so-called evidence, and it's a pile of crap. And so now I'm going to get a million emails again. I don't care. The whole thing really ticks me off. There's a lot of things that I might be willing to entertain. A lot of things I might be willing to believe, and that's not one of them. So no, I don't think President Bush did that. And I anyway, you know, I could go on for a long time about that, and I'm not going to. First-time caller line, you're on the air. Hello.
 
 [00:39:03] Caller 7:  
 Hello.
@@ -406,7 +406,7 @@ Yes, chemtrails. That's exactly it. First time I have seen them. I have heard yo
 All right. All right. Let me do the best I can to give you a guess. There's no way to know. We've been told that there is aluminum particulate in whatever is being sprayed. I have no absolute evidence that they're really doing this. I, you know, it would appear as though they are. It would appear as though chemtrails are real. There really is something to this. Now, what are they doing? One could imagine all sorts of things. Perhaps they're vaccinating us against something they know might come around and get us. That would be sort of benign, right? Or another idea is that they are putting material into the atmosphere to then be affected in some manner by HAARP, that's H-A-A-R-P, which radiates intense RF energy from Alaska and they think that perhaps some chemical combined with the intense radiation coming back off the ionosphere would in some manner affect our weather. Now all of this is not that far out on a limb, even though it sounds that way and weather control and all that sort of thing. Not when you consider that those who actually work in the HAARP project have suggested that what they're doing may indeed be able to affect the weather in some manner or another. So, I don't dismiss it. And with the strange HF conditions, and baby, they are strange. We have experienced months now of the ionosphere not being, as we all remember, the ionosphere being. That is very, very reliable at certain frequencies. It's been non-existent. I mean, as I mentioned last night, within an hour of sunset, you can't talk to the people you normally talk to. Something is wrong with the ionosphere. Now, could it be HAARP? That's it's got to be considered a good and educated guess. Well, coming up in a moment, Michael Drosnin, author of The Bible Code, and now Citizen Hughes, all about Howard Hughes. We'll be right back.
 
 [00:44:16] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:58] Art Bell:  
 Good morning across the globe. This is a particularly auspicious evening to interview Michael Drosnin to have that honor, because you know The Aviator won for Best Picture. You knew that, right? I didn't have to tell you. The Golden Globes were Sunday, 1/16. This is the night we interview Michael Drosnin on his new book, Citizen Hughes, and so much more. Michael Drosnin is a former reporter for the Washington Post and the Wall Street Journal. He is the author of three New York Times bestsellers, which include Citizen Hughes, The Bible Code, and The Bible Code II: The Countdown. I wonder if we can dredge anything out of him about that. I doubt it. His book, Citizen Hughes, is based on exclusive access to nearly everything that Hughes ever put in writing. In fact, the book is half in his own words, Howard's. So it's really Howard telling his own story of the hidden years, the secret life of the world's richest and most secretive man, from the only reliable source, really, Hughes himself. It's also the only Hughes book that was a bestseller. In fact, outsold all the other twenty Hughes books combined. Michael currently lives and works in New York City. So both of these topics, you know, as a talk show host, it has been absolutely inevitable, personally and from a professional standpoint, that something for a show like this, something with the impact of the Bible Code, would not have a severe impact. And we have discussed it with countless guests and callers. And then the second subject, every bit as fascinating to me. You know, I live here in the desert, and this was where Howard called home there toward the end, right? And the influence he had on my area, you just can't imagine the influence he had on this area, Las Vegas area. It was incredible. I think I told a bit of a story the other night about Howard buying a TV station in Las Vegas so they could run his late, you know, his favorite movies late at night. That's all really true, and even more, so much more. You're going to hear it all tonight on both those subjects. So stay right where you are. My guess is Michael's been interviewed to death on the Bible Code, but first time here, Michael Drosnin, welcome to the show. It's an honor.
@@ -430,7 +430,7 @@ No, out here talking with people in Hollywood about a couple of movies.
 Yeah, figures. Your books convert very well, don't they, into motion pictures? How do you feel about the Best Picture Award?
 
 [00:48:09] Michael Drosnin:  
-Well, I'm happy for Marty Scorsese, who, of course, is a great director. Although I don't really think this was one of his great movies, the real Howard Hughes is so much better than anything you can possibly make up.
+Well, I'm happy for Marty Scorsese, who, of course, is a great director. Although I don't really think this was one of his great movies, the real Howard Hughes story is so much better than anything you can possibly make up.
 
 [00:48:28] Art Bell:  
 All right, hold it right there. I mean, we're going to attack the Howard Hughes angle very hard in a little while. But you know, as I said, I do this show, and Michael, your book, The Bible Code. I'm telling you, man, it affected this show. You know, for ever since it came out, I mean, other guests, people talking about it, controversy about it. So, a couple of questions about it. Let's do that, and then move to Howard Hughes. Like, for example, where and when did you discover the Bible Code?
@@ -472,7 +472,7 @@ And since I'm a reporter, I need evidence.
 But Michael, how could you go through the process of discovering that this was real beyond any question, even satisfying a very sophisticated reporter like yourself that it's true, and not-I don't know-you know, you said you don't believe in God, but not to start to have qualms. I mean, it's too incredible. It can't be, and yet you're telling me it is. Well, so that's so impossible that wouldn't you start to have little qualms?
 
 [00:53:56] Michael Drosnin:  
-Not qualms, because that would suggest fear. It doesn't arouse fear at all. A certain amount of awe,
+Not qualms, because that would suggest fear. It doesn't arouse fear at all. A certain amount of awe.
 
 [00:54:04] Art Bell:  
 Awe and wonder.
@@ -523,7 +523,7 @@ There-
 But I did not believe it in my heart or in my gut.
 
 [00:57:33] Art Bell:  
-But that was enough
+But that was enough.
 
 [00:57:34] Michael Drosnin:  
 Until that moment.
@@ -604,7 +604,7 @@ No, of course not. I talk about that with people who run countries and people wh
 Some you never do. Michael, hold on, we're at the bottom of the hour. This is. Yeah, the perfect book. Designed to be deciphered 3,000 years later. I wonder what's in the third book. I worry about that. I think. This is Coast to Coast AM. We'll be right back.
 
 [01:06:33] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:14] Art Bell:  
 It is indeed. I'll tell you what we'll spend the next segment also on the Bible Code, but then we're going to spend the final two hours on Howard Hughes. I live in the desert. That man had a profound influence on this part of the desert where I live, and in fact the whole world-absolutely incredible stuff. Michael Drosnin is my guest, and he'll be right back. Once again, Michael Drosnin. Michael, you put a lot more emphasis, I believe, on the longer codes. There are some short codes, short messages, and then some incredibly long ones. And you really emphasize the long ones. Why?
@@ -700,7 +700,7 @@ Coming true.
 Keeps coming true.
 
 [01:16:22] Michael Drosnin:  
-You may not want to believe in it, but when it keeps coming true,
+You may not want to believe in it, but when it keeps coming true -
 
 [01:16:27] Art Bell:  
 That's right.
@@ -751,7 +751,7 @@ Not easily.
 We live obviously in a time of extraordinary danger.
 
 [01:17:57] Art Bell:  
-Yes,
+Yes.
 
 [01:17:57] Michael Drosnin:  
 And I think that's why the code exists and why we're finding it at this particular moment.
@@ -781,7 +781,7 @@ Or not. You know, I'm kind of like you.
 It is our choice.
 
 [01:20:54] Art Bell:  
-I'm not very.
+I'm not very -
 
 [01:20:55] Michael Drosnin:  
 We decide. Now, some people ask me when I tell them the dangers ahead. When I, they say, ask the question: Where is the good news? And I said, the good news is that some intelligence reached across time, cared enough about us to leave us the information that we would need in order to survive. But the Bible code is not like the Bible itself. It doesn't contain any threat of divine punishment or any promise of divine salvation. It is simply information, and it's up to us how we use it. And if we use it intelligently, then yes, of course we will survive. And I believe we will use it intelligently. I have, as I said, if not faith in God, that remains a mystery to me. Great faith in mankind, and I do believe we will survive.
@@ -790,7 +790,7 @@ We decide. Now, some people ask me when I tell them the dangers ahead. When I, t
 Michael, I'm like you. I'm not very religious, particularly not at all. And I don't know about God. I hope there's a God, but I'm sort of there, you know. I hope there's a God. I have to be able to lay my hands on things to believe them, and I guess that's kind of like a reporter in a way. Anyway, you mentioned prayer, and there are these studies going on at Princeton about human consciousness. There are these studies going on, these scientific studies, double-blind studies about prayer, where people, you know, prayed for seem to do better than the people who aren't prayed for. And so, I wonder if you've looked into that.
 
 [01:22:50] Michael Drosnin:  
-I'm aware of it. I'm curious. Look. If you're a reporter, you're endlessly curious. And if I weren't curious, I wouldn't have gotten involved with the Bible Code in the first place. But
+I'm aware of it. I'm curious. Look. If you're a reporter, you're endlessly curious. And if I weren't curious, I wouldn't have gotten involved with the Bible Code in the first place. But -
 
 [01:23:06] Art Bell:  
 Okay, let me explain this to you. This is really interesting, Michael.
@@ -808,7 +808,7 @@ So it has both sides to it, certainly. This kind of talk gets me in trouble, but
 Do me a favor, as a reporter, go look into something called the Human Consciousness Project at Princeton. This is using computers. They've got computers scattered all over the world, and Michael, they've shown the graph. These computers all report back to Princeton, and the computer at Princeton, you know, normally spitting out random numbers. Thirty minutes before 9/11, it went off the charts. Looking at other big human events prior to their actual occurrence, these like a seismograph, it goes off the charts. This is verifiable, Michael, and it's through time. It's through time, so it's worth looking at as a reporter when you're talking about consciousness and prayer and all the rest of that. This thing at Princeton is worth your investigation, and that that might modify some of your views in this area, only because it's scientifically verifiable. Listen, hold on. When we come back, we're going to move on to Howard Hughes. God, what a fascinating, absolutely fascinating man Howard Hughes was, and how much influence he had. Here, in fact, I'll read you the back of Citizen Hughes when we get back from the High Desert. Stay right where you are.
 
 [01:28:15] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:56] Art Bell:  
 It is top of the morning, everybody. My guest is Michael Drosnin, author of Bible Code, Bible Code II, and soon the Bible Code III. And the Bible Code III sounds a little ominous, kind of like the third secret of Fatima or something. We're going to turn now to his latest book, what a well, not really his latest book, I guess, but Citizen Hughes, Howard Hughes. I live in the desert, and if I go out my front porch, which I frequently do at night, and I look to the east, I see the glow of that great city of Las Vegas. It lights the night sky, whether there are clouds to reflect it or not. It's an amazing, amazing city, and it's the one he chose to live in. Now, let me read just from the back of this book. It'll set up what we're about to do. I think at the height, it's on the back of the book. I always read the back of the books. How about you?
@@ -923,7 +923,7 @@ Yeah.
 But the truth has a tremendous power. The press, when it plays its proper role, has a tremendous power, and the authorities are very leery of going after the press when the press is not timid. It's only when the press is timid that the authorities go after it, as they do these days.
 
 [01:41:12] Art Bell:  
-Totally, no questioning in your mind about the authenticity of what was given to you?
+Totally, no question in your mind about the authenticity of what was given to you?
 
 [01:41:18] Michael Drosnin:  
 Oh, there's none at all. In fact, no one ever denied that the documents were real, and everyone who knew, who had any basis for knowing, confirmed it. The man who received most of the memos from Hughes, no friend of mine, by the way, confirmed it on national television that these were authentic documents. He also confirmed that he had indeed given the bribes to the presidents, as I said he had.
@@ -935,7 +935,7 @@ By the way, what was he bribing the president for? Can you?
 Howard Hughes told him to. Howard Hughes, I would not say was an actual evil man, because he did not seek to do others harm. He was terrified of the entire world outside. I know that's hard for people to believe that the richest man in the world could also be the most frightened man in the world.
 
 [01:42:31] Art Bell:  
-Did he have?
+Did he have cause?
 
 [01:42:31] Michael Drosnin:  
 But that fact was the case.
@@ -962,7 +962,7 @@ Well, one might say if you're going to hide out from the world, why the Las Vega
 One is asking, why there? Why? Yes, why?
 
 [01:45:09] Michael Drosnin:  
-And the only answer is,
+And the only answer is -
 
 [01:45:11] Art Bell:  
 What happens in Las Vegas stays.
@@ -1034,7 +1034,7 @@ He tried to bribe the government into doing what was right.
 All right, hold it right there. We'll be right back. It's the bottom of the hour. Unbelievable stuff. And I think this song sings it just the right way. Actually, as you're thinking about a man like Howard Hughes and what you've heard so far.
 
 [01:49:47] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:28] Art Bell:  
 Paranoia strikes deep. Seems appropriate, and then it creeps into your life. I wonder if that's how it happened to Howard Hughes. Michael Drosnin knows. We'll be right back. Was Howard Hughes, Michael, able to influence the United States government's testing policies?
@@ -1088,7 +1088,7 @@ No, he didn't want a bomb, literally, but that's how Johnson saw it.
 As in telling him to-
 
 [01:53:36] Michael Drosnin:  
-And he was outraged.
+And he was outraged by this.
 
 [01:53:37] Art Bell:  
 Stop the testing?
@@ -1109,7 +1109,7 @@ Soulmate.
 And what Nixon did first, he tried shuttle diplomacy. Offered to send Henry Kissinger to come to Las Vegas to meet with Howard to negotiate this issue.
 
 [01:54:19] Art Bell:  
-Oh,
+Oh.
 
 [01:54:21] Michael Drosnin:  
 And Hughes reacted with rage.
@@ -1163,7 +1163,7 @@ I'm not sure it would have mattered.
 Beard down to his navel.
 
 [01:56:26] Art Bell:  
-From what you've told me about the money,
+From what you've told me about the money -
 
 [01:56:28] Michael Drosnin:  
 Never wore clothes.
@@ -1181,7 +1181,7 @@ Why? Why did he?
 Because he could not let go of anything that was his. We are talking about madness at a level you can't even begin to imagine.
 
 [01:56:46] Art Bell:  
-Now, listen. As you read these in his own words,
+Now, listen. As you read these in his own words -
 
 [01:56:50] Michael Drosnin:  
 I have the original papers.
@@ -1217,10 +1217,10 @@ And at that point, what was the descent state of his descent into madness?
 Oh, it was total. By then, he'd already spent ten years building himself up to this point.
 
 [01:57:35] Art Bell:  
-So,
+So -
 
 [01:57:36] Michael Drosnin:  
-And in living in a bungalow at the Beverly Hills Hotel, and endlessly watching the same movies over and over, he saw one movie a hundred times.
+And in living in a bungalow at the Beverly Hills Hotel, and endlessly watching the same movies over and over, he saw one movie 100 times.
 
 [01:57:50] Art Bell:  
 I heard that he started one of our channels in Las Vegas, bought a TV station.
@@ -1250,7 +1250,7 @@ Out of their minds, clearly. And then finally, he said, "I understand that some 
 Yes.
 
 [01:59:10] Michael Drosnin:  
-"In order to resolve this problem, I suggest that we no longer list the names of the late night movies. This should make everybody happy." These exact words. Now,
+"In order to resolve this problem, I suggest that we no longer list the names of the late-night movies. This should make everybody happy." These exact words. Now -
 
 [01:59:24] Art Bell:  
 Wow!
@@ -1295,7 +1295,7 @@ You've got to be kidding-
 Was television.
 
 [02:01:16] Art Bell:  
-So
+So -
 
 [02:01:16] Michael Drosnin:  
 He never looked outside. Never went outside.
@@ -1307,7 +1307,7 @@ But he would have proposed to program for the entire nation.
 Well, he would have been programming for himself only, and the entire nation would have watched. Howard is what is called a solipsist, someone who only truly believes in his own existence. This is who he was. He believed in other people in only one sense as a threat to him. He had no concern for anyone else, but he had immense concern for himself.
 
 [02:01:53] Art Bell:  
-Well, you know what you read me so far
+Well, you know what you read me so far -
 
 [02:01:54] Michael Drosnin:  
 He was so focused on his own being.
@@ -1316,7 +1316,7 @@ He was so focused on his own being.
 Yeah, what you read me so far, Michael. You know it may have been madness in intent from by our standards, but I mean it was quite lucid actually. So it was only kind of madness, right?
 
 [02:02:10] Michael Drosnin:  
-Everything about him was like that. There was always a method in his madness. There was a lucidity,
+Everything about him was like that. There was always a method in his madness. There was a lucidity.
 
 [02:02:18] Art Bell:  
 Exactly.
@@ -1349,7 +1349,7 @@ Yes.
 Howard had- I'm not sure how we would even estimate the amount, because the value of all Las Vegas, which he bought, also ballooned incredibly.
 
 [02:03:59] Art Bell:  
-Yes,
+Yes.
 
 [02:04:00] Michael Drosnin:  
 The value of- he was the sole owner of one of the top ten defense contractors. He owned it completely. He owned a movie studio, an airline, and more land than anyone else in the country. He owned the patent on the drill that was needed to drill every oil well in the world.
@@ -1364,7 +1364,7 @@ That was the source of his money.
 That would do it.
 
 [02:04:28] Michael Drosnin:  
-His father invented the drill bit,
+His father invented the drill bit.
 
 [02:04:30] Art Bell:  
 That would do it.
@@ -1382,7 +1382,7 @@ Absolutely, he's orphaned at the age of eighteen. His father dies. His mother ha
 My God!
 
 [02:05:18] Michael Drosnin:  
-So this, his staff of personal nursemaid attendants,
+So this, his staff of personal nursemaid attendants -
 
 [02:05:22] Art Bell:  
 All Mormons.
@@ -1400,7 +1400,7 @@ And I got the first interviews with them as well as the secret papers, so I coul
 Oh.
 
 [02:05:43] Michael Drosnin:  
-But
+But -
 
 [02:05:44] Art Bell:  
 How did they even?
@@ -1412,7 +1412,7 @@ The Mormon commented to me, "It isn't good for man to be able to do anything he 
 Yep.
 
 [02:05:56] Michael Drosnin:  
-Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane. What's the secret of Howard Hughes? Why did he go crazy? And
+Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane. What's the secret of Howard Hughes? Why did he go crazy? And -
 
 [02:06:13] Art Bell:  
 Is that the answer?
@@ -1457,13 +1457,13 @@ Of course, a man who has everything becomes ultimately terrified, and then tries
 Almost entirely. Almost entirely.
 
 [02:07:37] Art Bell:  
-Well,
+Well -
 
 [02:07:38] Michael Drosnin:  
 There is no record of anyone turning down his money. Let me put it that way.
 
 [02:07:42] Art Bell:  
-Did researching all of this in the end make you cynical? And if it didn't, how could it not? About I don't know about human beings. If everybody
+Did researching all of this in the end make you cynical? And if it didn't, how could it not? About I don't know about human beings. If everybody -
 
 [02:07:52] Michael Drosnin:  
 Not about human beings, it made me certainly more cynical about the true nature of power in America. It made me- Howard, in his own way, revealed it by writing memos expressing himself so bluntly, of course he thought they would remain forever secret. But who else would say, "I want you to find the real, honest to God, bagman at the White House." I mean, no one else puts it that way, even if it's their goal. And I assure you, it is the goal of many wealthy.
@@ -1484,7 +1484,7 @@ This is like the Nixon tapes, the Watergate tapes, from the other side of the le
 Exactly. Yeah, it actually kills me to hear that. And that's what brought on the cynical question: if everybody can be bought, everybody can be bought, or if they're not bought, something can be bought to make them do what you want them to do anyway. In other words, ultimately there's a way to absolutely get it. Everybody, we're at a break point. Hold on, Michael. Man, if that doesn't make you cynical, I don't know what would, realizing that if you have enough money, there's nothing on earth that could stop you. Nothing. Very thought provoking. More about Howard Hughes with Michael Drosnin in a moment or so. Ah.
 
 [02:11:31] Ross Mitchell:  
-Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:10] Art Bell:  
 You know, in about an hour, when I'm off the air, I'll go into the other room, living room, and I'll set up my state of the art, high definition satellite receiver to watch one of those playoff games that I haven't seen yet. You know what it is? It's a Hughes satellite receiver. That's right, a Hughes satellite receiver. Not to mention all the Hughes birds that were launched into orbit. Hughes one, two, three, four. There's designations for them all. Hughes satellites-they were everywhere. Apparently, so was Howard Hughes. Classic story of a descent into madness. By the way, Chad in Alamogordo, New Mexico-you know-you can send me the fast blast. Says, "Project Cannikin, Art, was a nuclear test conducted on Amchitka Island, Alaska, at 11:00 a.m. Bering Standard Time, November 6, 1971. Cannikin, a slightly less than five megaton device was the largest underground nuclear test conducted in the United States." Something I didn't know. Michael, welcome back.
@@ -1547,7 +1547,7 @@ Well, when those tests were going on, Michael, what were the writings like? I me
 He would grip the side of his bed in white knuckled terror, and you could see actually in the handwriting how frightened he was. His handwriting was usually very clear and legible, but when he was in the grip of nuclear terror, it became wildly erratic, and he would go through the countdown as the test approached, writing memo after memo to the man who spread his money around for him to buy off every politician in sight.
 
 [02:17:35] Art Bell:  
-And can you talk about that man at all? By the way,
+And can you talk about that man at all? By the way -
 
 [02:17:41] Michael Drosnin:  
 His name is Robert Maheu. He was not a businessman. Howard Hughes chose as his right hand man in these hidden years, not a businessman at all, but a tough guy, a man who had been an FBI agent. But that doesn't begin to touch who Robert Maheu was. He was the go-between for the CIA and the Mafia in the Castro assassination plot. I don't know if you recall that, but there was a time when the CIA actually did conspire with the Mafia to kill Fidel Castro.
@@ -1568,7 +1568,7 @@ This is who Howard Hughes chose to be his right-hand man and the man to whom he 
 I can't even imagine receiving a note like that-not my wildest dreams. And what would you do once you did receive it?
 
 [02:18:48] Michael Drosnin:  
-Now, even Robert Maheu, tough guy, hardened,
+Now, even Robert Maheu, tough guy, hardened -
 
 [02:18:54] Art Bell:  
 Yeah, but-
@@ -1601,7 +1601,7 @@ Right.
 This was Nixon with the Hughes money, and so finally Richard Nixon sent his burglars into the Watergate building, where Democratic National Committee headquarters were located, into Larry O'Brien's office. And what was the goal? To find out what O'Brien knew about Nixon and Hughes, and to get the proof that O'Brien was on the payroll, so that he could neutralize O'Brien. This was Watergate.
 
 [02:22:16] Art Bell:  
-Oh my God! Of course,
+Oh my God! Of course.
 
 [02:22:18] Michael Drosnin:  
 It would not have happened absent Howard Hughes. The Hughes Nixon Kennedy triangle was what lay behind Watergate, so Howard Hughes trying to buy the government of the United States instead brought it down. Remarkable, isn't it?
@@ -1646,7 +1646,7 @@ Incredible undoing of the government that he had triggered. Absolutely unaware o
 How could a man?
 
 [02:24:09] Michael Drosnin:  
-One day,
+One day -
 
 [02:24:09] Art Bell:  
 How could a man so manipulative and aware of government turn his back on what's happening?
@@ -1694,7 +1694,7 @@ It won Best Picture. Leonardo DiCaprio won the award. But I am telling you that 
 Could you-
 
 [02:26:32] Michael Drosnin:  
-It's not even the real story of the young Howard Hughes,
+It's not even the real story of the young Howard Hughes -
 
 [02:26:35] Art Bell:  
 Could you?
@@ -1733,7 +1733,7 @@ Don't you think that it's still too soon? I mean, I know that perhaps the statut
 My book was a top New York Times bestseller for months.
 
 [02:27:48] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:27:49] Michael Drosnin:  
 It became a bestseller all over again in paperback, and now it's been republished with The Aviator, and is once more on its way to becoming a bestseller.
@@ -1745,13 +1745,13 @@ Well, how could you?
 The powers that be cannot stop a free press. Only a free press can stop itself. In America, the book is actually- Citizen Hughes is right now being published all over Europe as well, to come out with the movie, which comes out a month later there. It's getting a whole new life, and a whole new generation has been introduced to Howard Hughes by The Aviator, so I'm very thankful for the movie. But I have to say, this is not the true Howard Hughes story, and the real story is so much better. You cannot even begin to imagine how extraordinary the true story is. No one could make it up. No one would dare to tell a story like this.
 
 [02:28:59] Art Bell:  
-I know,
+I know.
 
 [02:29:00] Michael Drosnin:  
 If it were not true.
 
 [02:29:00] Art Bell:  
-I know it's hard to believe. Even I'm having a hard time with some of this. But you know, how could you not worry just on the eve of the publication of this book about some repercussions? Because
+I know it's hard to believe. Even I'm having a hard time with some of this. But you know, how could you not worry just on the eve of the publication of this book about some repercussions? Because -
 
 [02:29:12] Michael Drosnin:  
 No, no, no, I never worry.
@@ -1790,10 +1790,10 @@ And there is also an awfully good question: Why he didn't show up for his final 
 All right, hold it right there. We're at the bottom of the hour, and it's a good thing I think that we only have one more segment because he may not worry, but listening to this, I'm starting to get worried.
 
 [02:31:20] Art Bell:  
-Anyway, listen, everybody, stay right where you are. My guest is a very shocking Michael Drosnin. We spent the first hour with Bible Code. That is totally worth hearing. And of course, what we're doing right now with respect to Howard Hughes, well, it's beginning to worry me, and I don't worry easily. We'll be right back.
+Anyway, listen, everybody, stay right where you are. My guest is a very shocking Michael Drosnin. We spent the first hour with Bible Code. You're going to be able to hear that coming up in repeat in the next hour. That is totally worth hearing. And of course, what we're doing right now with respect to Howard Hughes, well, it's beginning to worry me, and I don't worry easily. We'll be right back.
 
 [02:33:30] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:11] Art Bell:  
 I don't think there's anything I could bring you on the radio that would be wilder than what you're hearing right now, more unbelievable than you're hearing right now, more hard to digest than what you're hearing right now. And I understand some of you are rebelling at it. I mean, you just absolutely flat refuse to believe some of the things you've been hearing tonight, and I understand that reaction. Nevertheless, these things really happened. My guest is Michael Drosnin. What a night! Citizen Hughes is the name of the book. I'm sure by now, if you don't want to go buy this, I well, I don't know about you. How could you not want to buy this book after just hearing all of this? And there's so much more. Now, I was trying to ask a, I thought a controversial question. It turns out to be totally innocuous when Michael trumps me with, "Well, the president did evade service." God, I was starting to ask about CBS, and so I want. Let me try one more time. Were they at CBS, in your opinion, Michael, taken in more easily because of their own bias?
@@ -1832,7 +1832,7 @@ He feared.
 There's a very big difference. In fact, if you would describe the difference between Hughes and Nixon, and they're kind of like star-crossed twins. Nixon had power and wanted money. Hughes had money and wanted power.
 
 [02:37:50] Art Bell:  
-And I suppose
+And I suppose -
 
 [02:37:51] Michael Drosnin:  
 They were perfect combination.
@@ -1889,7 +1889,7 @@ Sure. My two questions are: the hair clippings that were taken from Howard every
 Okay.
 
 [02:39:37] Caller 8 (Richard):  
-And the other point is
+And the other point is -
 
 [02:39:40] Michael Drosnin:  
 What? What? What a horrifying idea this is. You know, you are overestimating the number of times Howard Hughes had a haircut.
@@ -1961,7 +1961,7 @@ Oh yes, I wonder how were there any notations on? Did he deal with the mob like 
 Well, it helped that his negotiator was the man who had been the go-between for the CIA and the Mafia in the Castro assassination plot, and that the specific person in the mob who was involved was a man named Johnny Roselli, who was the mob's ambassador to Las Vegas. He had more control over Las Vegas than any single figure in the mob, and Maheu and he were, well, as they say in the mob, amico nostra. That's how Johnny Roselli put it to the people Howard wanted to buy from. He's saying Bob here, Bob Maheu, is one of us. So it helped tremendously.
 
 [02:44:07] Art Bell:  
-This is
+This is -
 
 [02:44:09] Michael Drosnin:  
 Hughes himself couldn't care less. For him, it was just whoever owned it. He wanted it. He paid for it. He got it.
@@ -1982,7 +1982,7 @@ Thanks for taking my call. Actually, you've touched on pretty much everything th
 No, no, never, never once.
 
 [02:44:47] Caller 9:  
-Yeah, he only spoke over the phone. I thought was interesting.
+Yeah, he only spoke over the phone, which I thought was interesting.
 
 [02:44:49] Michael Drosnin:  
 Mainly, he received these handwritten memos, which he was not allowed to keep.
@@ -2024,7 +2024,7 @@ Well, he had written maybe a bit premature, I believe, right?
 I want it done now. Also, Maheu at first, Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very short memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
 
 [02:47:15] Art Bell:  
-Really direct. Yes, I can only imagine those moments when he was
+Really direct. Yes, I can only imagine those moments when he was -
 
 [02:47:18] Michael Drosnin:  
 He managed even to shock Maheu.
@@ -2075,7 +2075,7 @@ Anything that goes to motive goes to who's involved, and I can't do that.
 Huh? Because whoever would be involved would have either political motive, power motive, or money motive. One of those two, and it doesn't seem like either one's been achieved.
 
 [02:49:41] Michael Drosnin:  
-Let me tell you this much, because it's in my book, so I can say it. The man who ultimately ended up with the papers was the professional thief who was brought in to do the job, and he never knew the motive of the person
+Let me tell you this much, because it's in my book, so I can say it. The man who ultimately ended up with the papers was the professional thief who was brought in to do the job, and he never knew the motive of the person -
 
 [02:50:03] Art Bell:  
 Who ordered it.
@@ -2096,7 +2096,7 @@ Well, don't you wonder yourself then about? I mean, no apparent motive has been 
 Of course, it has.
 
 [02:50:30] Art Bell:  
-Well,
+Well -
 
 [02:50:31] Michael Drosnin:  
 A wonderful thing has been achieved.
@@ -2126,7 +2126,7 @@ Yes.
 In order to bring out the truth about the war in Vietnam and the fact that our government had lied about it, and the New York Times and the Washington Post published those papers, knowing that they were stolen, because the public's right to know was far more important. I hope that I did the same thing. I didn't commit a crime. I solved a crime, and I persuaded the burglar to help me bring the truth to the people by making public Howard Hughes's secrets.
 
 [02:51:28] Art Bell:  
-Then one might conclude that was the motive, and you were- no, and you were the end to that motive. Why wouldn't that now be the most?
+Then one might conclude that was the motive, and you were- no, and you were the end to that motive. Why wouldn't that now be the motive?
 
 [02:51:39] Michael Drosnin:  
 I turned it into the motive. It was not the original motive.
@@ -2144,13 +2144,13 @@ All right.
 But it became the result of the break-in. So something very good was achieved.
 
 [02:52:02] Art Bell:  
-True. Listen, this has been incredible. I don't know how to thank you for being here, and I hope I can. It's you know the way you've led your life. Something else incredible is going to happen to you. You don't go from the Bible Code to Hughes like this. And
+True. Listen, this has been incredible. I don't know how to thank you for being here, and I hope I can. It's you know the way you've led your life. Something else incredible is going to happen to you. You don't go from the Bible Code to Hughes like this. And -
 
 [02:52:15] Michael Drosnin:  
 I have to say it's been interesting.
 
 [02:52:18] Art Bell:  
-There'll be
+There'll be -
 
 [02:52:18] Michael Drosnin:  
 Definitely. And I feel so fortunate. I have always done exactly what I've wanted to, and somehow managed to make it work. And it's been a life of one adventure after another, none of which were intended. I did not start out to write a book about Howard Hughes. I was investigating a CIA clandestine project, and it led me to this break-in.
