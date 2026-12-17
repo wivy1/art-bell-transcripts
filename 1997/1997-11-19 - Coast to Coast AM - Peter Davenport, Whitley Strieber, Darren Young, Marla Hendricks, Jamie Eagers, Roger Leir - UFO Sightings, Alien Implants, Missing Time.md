@@ -157,7 +157,7 @@ That's true. And this is one of the reasons I get sort of short tempered with pe
 [00:19:25] Art Bell:  
 Also, you know their press ask questions. I like that about Chile and other countries. Yeah. Anyway, soon, maybe with luck, we'll be a democracy. Stand by. This is Coast to Coast AM.
 
-[00:19:44] Ross Mitchell:  
+[00:19:44] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [00:20:32] Art Bell:  
@@ -322,7 +322,7 @@ It's nighttime in orbit for the crew members of the Space Shuttle Columbia, who 
 [00:46:49] Jim Slade (ABC News):  
 After a spectacular launch, Columbia settled in where it's been 23 times before, on orbit, ready to begin a long ride. The six member crew was unpacking equipment within an hour after their arrival, ready to concentrate on experiments designed to learn how humans and plants can.
 
-[00:47:25] Ross Mitchell:  
+[00:47:25] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:47:42] Art Bell:  
@@ -562,7 +562,7 @@ Sure, you betcha.
 [01:07:14] Art Bell:  
 Take care, my friend. That's Darren Young, who grew up in Glenrock. When we come back, two more Glenrock people. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:07:59] Ross Mitchell:  
+[01:07:59] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:08:16] Art Bell:  
@@ -805,8 +805,8 @@ And you can hear each of us talking and saying, "Oh gosh, it's just beautiful," 
 [01:28:02] Art Bell:  
 All right, I want to finish this up. We're at the top of the hour, so everybody hold tight through the break, and we will be back. And we've got Marla Hendricks, Jamie Eager, both Glenrock people. As the saga of Glenrock continues, we'll finish up in a moment. My guest throughout the night tonight is Whitley Strieber, and you will hear his story and the story of implants. Roger Leir, Dr. Roger Leir, who's been a pioneer implant surgeon, is going to be our guest shortly.
 
-[01:29:39] Ross Mitchell:  
-U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:29:39] Ross Mitchell (recording):  
+To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:29:51] Art Bell:  
 It is, and by the way, we're about to consummate a deal with Talk Radio in England, and portions of this program every night then will be on the air all over England and Wales and Northern Ireland, and that's coming up shortly as we sort of edge toward a more international kind of grasp. Isn't that intriguing? I'm looking forward to it. Good morning, everybody. My guest is Whitley Strieber, and we have been discussing the Glenrock people. Darren Young, first, Marla Hendricks, and Jamie Eager, both still with us, who have missing time. They saw a UFO. As a matter of fact, during the missing time, they videotaped a UFO. That's right. During missing time, they videotaped a UFO. We have a still photograph of that UFO and the unusual cloud formation they've been talking about, along with their reports of missing time, we're going to finish up with that in a moment. Then we're going to turn our attention toward implants. As you know, Whitley Strieber has one in his ear. Hundreds, thousands, tens of thousands, hundreds of thousands of Americans, or maybe more, may also have implants. Dr. Roger Leir is probably the pioneer implant surgeon in the U.S. We'll be talking to Dr. Leir shortly. And Marla Hendricks and Jamie Eager, welcome back. All we didn't get finished properly, so let us do that now. Missing time, and here you videotape during the missing time. We've got a photograph, a still photograph, which does not do justice to a moving UFO, but it is on the website at `www.artbell.com`. Go take a look. Whitley, is there anything else we should be asking these young ladies?
@@ -1201,7 +1201,7 @@ Yes, very definitely. Derrel had investigated over 250 cases, and this was one o
 [02:10:35] Art Bell:  
 I do indeed. It's like giving birth, actually. Yeah, sure is. All right, Doctor. This is a great cliffhanger. Whitley and Doctor Leir, hold on. We're at the top of the hour. We're going to break here, and when we come back, we'll find out exactly what. I guess we'll find out what was in that foot, and we'll find out more about implants. Strange things. Do you believe? Are you a skeptic? Keep listening. This is Coast to Coast AM.
 
-[02:11:24] Ross Mitchell:  
+[02:11:24] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:12:07] Art Bell:  
@@ -1303,8 +1303,8 @@ What else? What could it possibly be? It has to be. That's the only other. It's 
 [02:30:24] Art Bell:  
 All right, Doctor, hold it right there. My guests Whitley Strieber and Doctor Roger Leir, and we're talking about implants. We can barely put biological materials in our own bodies without having some sort of reaction. As witness, the people who receive hearts and lungs and various body parts and have to take drugs to prevent rejection. Fascinating. I'm Art Bell. This is Coast to Coast AM.
 
-[02:31:34] Ross Mitchell:  
-Talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[02:31:34] Ross Mitchell (recording):  
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:31:50] Art Bell:  
 Yes, that's actually Nye County, Nevada, the wild, the new old West, as it says when you come into town. It's a pretty wild area, and we call it the Kingdom of Nye. Listen, what you're hearing right now, of course, is Cusco. It's from their latest Apurimac III, and the bad news is all posters and the limited edition box sets of CDs and cassettes signed by Cusco are gone, all gone, gone, gone, gone. But the good news is, if you didn't order before, you do have one more chance. Higher Octave has got a pre-Christmas sale offer that you absolutely can't pass up. Here it is: you can get any of the ten Cusco CDs or cassettes for just $12.98 from now through November 29th, and that includes the brand new Apurimac III. Just call 1-800-562-8283, and if you order two or more Cusco CDs or cassettes, you can get the best of Cusco for just $5 more. Did you hear that? I said the best of Cusco for $5 more. But remember, you only have from now through the 29th of November when Higher Octave goes off the air and a new sponsor takes their place on the show. Once again, get any Cusco CD and cassette for just $12.98 plus shipping and handling. Buy two and get the best of Cusco for $5 more. Pick up the phone now and make your call. It's 1-800-562-8283. 1-800-562-8283. Okay, interesting facts, aren't? Just a brief personal observation with respect to Whitley. Having read all of his nonfiction, seen him lecture both in person and video, listened to him a number of times on coast. That which is so strikingly admirable is the incredible courage that he has displayed facing the unknown, both from the cosmos and within himself. Oh, I'll order this tape, but frankly, I don't know if I've got the guts to call for contact. Although there have been a number of times in my life that I've been in quote jackpots unquote, I am too heavily invested in control. Yeah, this really is. I want to be careful here because the tape he's offering you've got to order it by name, and it's called Pure Balance, and the public has never seen it before, ever. He's held onto it, and it's only being offered on this show, and it's only being offered now. And he's autographing each copy, and the incredible thing of I call it pure dynamite. It's don't call it that when you order pure dynamite because it is a way for you to actually invite contact. All right, to me that's pure dynamite. On the other hand, though, it's also a way to get out of contact if you're in it and don't want to be. So the name, the technical name of the tape, is Pure Balance. Every one of them personally autographed by Whitley Strieber. All of $24.90. Call 1-800-350-4639. There's an automated thingy there now. Visa, Mastercard. If you don't want to deal with that, you can call during the day and get a human being. The number is again 1-800-350-4639. You're writing that down. I hope so. 1-800-350-4639. Now we're going back to Whitley Strieber and Dr. Roger Leir and Dr. Leir. I'm not a doctor. I'm not a physician. I was a medic in the Air Force, but I know this. I know that our biological beings have a hard enough time accepting other biological pieces and parts, hearts, lungs, things that are transplanted that require tremendous drugs to prevent the body from rejecting them. And so, as you point out, these objects, whatever the hell they were not inflaming the area at all, which seems utterly impossible and can only be accounted for, I would think, by this fibrous whatever it was that was around it, this mysterious fibrous stuff. Would that be your impression?
@@ -1528,7 +1528,7 @@ That's correct. Yes, the boxes will be autographed.
 [03:10:51] Art Bell:  
 Excellent. All right. This tape is called Pure Balance, and you want to order it by that name, Pure Balance. Art Bell is calling it Pure Dynamite because that's obviously what it is. $24.90. Twenty-four ninety. That includes the you know the shipping and handling to get it to you. And the number again is one eight hundred three five zero six three nine, footage never ever seen by the American public before that Whitley's been holding on to. And I think the most dynamic part of it is, if you want it, it will lead you toward a way to having a close encounter. My only caution would be, be careful what you wish for. But as far as an opportunity to get you know this tape, even if you get it, don't look at it, put it in the corner and wait. I'd do it now. 1-800-350-4639. We'll be right back.
 
-[03:12:27] Ross Mitchell:  
+[03:12:27] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [03:12:49] Art Bell:  
