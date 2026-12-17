@@ -223,7 +223,7 @@ I believe that particular section. There were an area not too far away from ther
 [00:42:14] Art Bell:  
 All right, Dale, hold tight. We will be right back. We're at the top of the hour. You've got a good rest, and I can use it too. This is Coast to Coast AM.
 
-[00:42:45] Ross Mitchell:  
+[00:42:45] Ross Mitchell (recording):  
 To talk with Art Bell, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [00:43:11] Art Bell:  
