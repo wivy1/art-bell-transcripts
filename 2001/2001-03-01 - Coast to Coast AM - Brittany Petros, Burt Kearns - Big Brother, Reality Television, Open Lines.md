@@ -2601,7 +2601,7 @@ Yeah, where are the Surgeon General warnings, huh?
 Yeah, exactly, exactly. So I would encourage everybody to take a look at that book. I'm not sure if it's still in print, but again, it's called "Four Arguments for the Elimination of Television." It's pretty interesting. All right, and it's from a guy named Jerry Mander. So thanks for letting me talk to you guys.
 
 [02:41:13] Art Bell:  
-You're very welcome, Burt. You do a lot of television. Do you watch TV?
+You're very welcome. Burt, you do a lot of television. Do you watch TV?
 
 [02:41:17] Burt Kearns:  
 I do watch television. I have a four-year-old, so I watch Rugrats. I watch the Cartoon Network.
@@ -2757,7 +2757,7 @@ It's either a negative or a positive thing. From I mean, Fight Club could either
 Well, the media often takes its lumps and takes its hits when it does do that, and when it gets caught doing that, whether you know inadvertently or not, the media is a tremendous influence. And you take a movie like Fight Club, which was a you know a parody, a satire of our culture and where we've gone. And yes, along the way in that movie, they show how to simply make a bomb. And in the name of entertainment, Fight Club was very was criticized highly, and Fox took a lot of lumps for that. Rupert Murdoch personally took a lot of lumps for the message, the many messages that were in the movie Fight Club.
 
 [02:45:42] Art Bell:  
-Your book, Tabloid Baby, is 490 pages something like that?
+Your book, Tabloid Baby, is 490 pages, something like that?
 
 [02:45:47] Burt Kearns:  
 490 pages.
@@ -2766,10 +2766,10 @@ Your book, Tabloid Baby, is 490 pages something like that?
 That's a big book. You had a lot to talk about, didn't you?
 
 [02:45:52] Burt Kearns:  
-I had a lot to say, and it's a lot of it. It's a lot of bite-sized stories that you can pick up and pick up the book at any point, and it'll just drop you into another year in the last decade. And I did have a lot to say about my life and you know where it took me and how I wound up in tabloid television and what it did to me, and what it did to America, because I think my story is just you know a microcosm of a much larger one of what how tabloid television influenced our country and our society.
+I had a lot to say. And a lot of it, it's a lot of bite-sized stories that you can pick up- and pick up the book at any point, and it'll just drop you into another year in the last decade. And I did have a lot to say about my life and you know where it took me and how I wound up in tabloid television and what it did to me, and what it did to America, because I think my story is just you know a microcosm of a much larger one of how tabloid television influenced our country and our society.
 
 [02:46:27] Art Bell:  
-It's a great book, Burt, and people can get it of course by going to my website and then going to `amazon.com`. But I assume it's available in bookstores across the country?
+It's a great book, Burt, and people can get it, of course, by going to my website and then going to `amazon.com`. But I assume it's available in bookstores across the country?
 
 [02:46:35] Burt Kearns:  
 It's available in bookstores and it's available through the website `tabloidbaby.com`, where you can get a great discount on it.
@@ -2781,7 +2781,7 @@ Ah.
 And it's a, I'm told it's a good read.
 
 [02:46:47] Art Bell:  
-Ah, oh, it's a great read. I, I've done exactly as you suggested, and just at several places. You know, there's no way I could read the whole thing before we got on the air here. So I've, you know, been into it, and no matter where you turn, it's interesting. All right, listen, Burt, it's been a real pleasure having you on. I really wanted to do a show on reality TV, and you did it for me.
+Ah, oh, it's a great read. I've done exactly as you suggested, just at several places. You know, there's no way I could read the whole thing before we got on the air here. So I've, you know, been into it, and no matter where you turn, it's interesting. All right, listen, Burt, it's been a real pleasure having you on. I really wanted to do a show on reality TV, and you did it for me.
 
 [02:47:10] Burt Kearns:  
 Thank you so much for having me on.
