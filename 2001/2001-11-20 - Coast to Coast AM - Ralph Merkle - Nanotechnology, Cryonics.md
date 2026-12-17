@@ -136,10 +136,10 @@ I personally subscribe to the old Earth, you know, theory that the universe is b
 But what if, but yes, sir. But what if man is proven to have been around long before the Bible says he was created? Now, isn't that a bit of a problem?
 
 [00:17:23] Caller 2:  
-Well, if it can be proven, then we'll deal with then. But I don't think it's been proven yet. You know.
+Well, if it can be proven, then we'll deal with it then. But I don't think it's been proven yet. You know.
 
 [00:17:27] Art Bell:  
-If it were to be proven, just for the sake of inquiring of your mind, if it were to be proven, how would you? But if it were to be proven, sir, that's the question. You use the word proof yourself, so I'm just giving you a hypothetical. If it were to be proven, how would that affect what you think?
+If it were to be proven, just for the sake of inquiring of your mind, if it were to be proven, how would you... but if it were to be proven, sir, that's the question. You use the word proof yourself, so I'm just giving you a hypothetical. If it were to be proven, how would that affect what you think?
 
 [00:17:46] Caller 2:  
 It wouldn't affect it at all. It would just show that the Book of Genesis is a mystery, you know. And you know, all truth is of God, you know. So,
@@ -148,7 +148,7 @@ It wouldn't affect it at all. It would just show that the Book of Genesis is a m
 But now you believe it to be a fact, right? Genesis, what you read in Genesis, to be a fact, and so if there's proof that it's wrong, you would simply say it would prove the book is a mystery.
 
 [00:18:05] Caller 2:  
-No, if they can prove that man you know predates our current views, it doesn't refute Genesis. It just shows that we haven't fully you know uncoated Genesis and fully interpreted it.
+No, if they can prove that man you know predates our current views, it doesn't refute Genesis. It just shows that we haven't fully, you know, uncoded Genesis and fully interpreted it.
 
 [00:18:17] Art Bell:  
 I see. So we haven't quite read it right.
@@ -157,7 +157,7 @@ I see. So we haven't quite read it right.
 True. Yeah.
 
 [00:18:21] Art Bell:  
-Okay. I listen. I appreciate your point of view, and I thank you for calling.
+Okay, listen, I appreciate your point of view, and I thank you for calling.
 
 [00:18:24] Caller 2:  
 Thank you.
@@ -454,13 +454,13 @@ Uh-huh.
 Because I, you know, I'm a true believer in God and a higher force, you know, whatever you may want to call him.
 
 [00:28:52] Art Bell:  
-Okay, well, his name has to be God. I mean, if my last caller were on the line, he would tell you it must be.
+Okay, well, his name has to be God. I mean, if my last caller were on the line, he would tell you it must be God.
 
 [00:28:56] Caller 4 (Valerie):  
 His name is God.
 
 [00:28:58] Art Bell:  
-I appreciate the call. Thank you. Yes, has to be God. No other name will do. Is that true in today's modern world that there's a difference between a spiritual person and a religious person. I think there is a lot of people seem to sort of cherry pick what they want to believe, reject a lot of traditional values and faiths, and nevertheless claim they are spiritual in their own way. And I guess that's right. Wildcard line, you're on the air.
+I appreciate the call. Thank you. Yes, it has to be God. No other name will do. Is that true in today's modern world that there's a difference between a spiritual person and a religious person? I think there is. A lot of people seem to sort of cherry pick what they want to believe, reject a lot of traditional values and faiths, and nevertheless claim they are spiritual in their own way. And I guess that's right. Wildcard line, you're on the air.
 
 [00:29:32] Caller 5:  
 Hi. Hi, Art. Is that fight between you and J.C. on pay per view? By the way.
