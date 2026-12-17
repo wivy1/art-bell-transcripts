@@ -50,13 +50,13 @@ How you doing?
 I'm all right.
 
 [00:20:09] Caller 1:  
-I'm sorry, sir. Look here, we're down here in Georgia, and
+I'm sorry, sir. Look here, we're down here in Georgia, and -
 
 [00:20:12] Art Bell:  
 Yes, down where the ice came.
 
 [00:20:13] Caller 1:  
-Yes, and we weren't supposed to get this stuff. It was supposed to only go fifty miles north of us. And guess what? We woke up Saturday morning, and we got it. We got it good.
+Yes, and we weren't supposed to get this stuff. It was supposed to only go 50 miles north of us. And guess what? We woke up Saturday morning, and we got it. We got it good.
 
 [00:20:29] Art Bell:  
 Yes. Well, it fits right in with some of this weird weather not happening where it's supposed to happen. Story, right?
@@ -77,10 +77,10 @@ Oh, blue laser. It's not out yet. But I'm certainly looking forward to it. It's 
 You all listen very carefully. The numbers we use here on the weekend are a little different. Here they are.
 
 [00:23:08] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:50] Art Bell:  
-Here nightly at your service. Good morning, everybody. We're going to go back to open lines for the next segment. Then, at the top of the hour, we host Patrick Heron, and I believe he's coming to us all the way from Dublin. So that'll be interesting, and he's got a lot of interesting stuff to say about the Nephilim. Have you? And I've certainly been very curious about the Nephilim. So I think that it is his view that they built the pyramid. Boy, would he have a fight with Zahi Hawass? Anyway, coming at the top of the hour, open lines, twists now and then. To the line reserved for those who are calling for a first time ever a noble effort indeed. First time caller line, you're on the air. Hi.
+Here nightly at your service. Good morning, everybody. We're going to go back to open lines for the next segment. Then, at the top of the hour, we host Patrick Heron, and I believe he's coming to us all the way from Dublin. So that'll be interesting, and he's got a lot of interesting stuff to say about the Nephilim. Have you? And I've certainly been very curious about the Nephilim. So I think that it is his view that they built the pyramid. Boy, would he have a fight with Zahi Hawass? Anyway, coming at the top of the hour, open lines, twists now and then. To the line reserved for those who are calling for a first time ever, a noble effort indeed. First-time caller line, you're on the air. Hi.
 
 [00:24:53] Caller 2 (Paul):  
 Okay. All right. This is Paul in Fremont.
@@ -104,7 +104,7 @@ Mm-hmm.
 It was such a perfect right angle.
 
 [00:25:18] Art Bell:  
-Well, you've got to admit
+Well, you've got to admit -
 
 [00:25:19] Caller 2 (Paul):  
 It really stood out.
@@ -143,7 +143,7 @@ And it reminded me when I was in the Marine Corps of radio jamming.
 Well, I don't know whether you listen on any of the lower frequencies, but I'm telling you, and I've been telling everybody else, something is woefully wrong with the ionosphere. By seven o'clock at night, local time, in whatever time zone you reside in, 75 meters is just dead for short skip. It's gone. It's like the ionosphere said, "That's it."
 
 [00:26:48] Caller 2 (Paul):  
-No, yeah, I've heard you talk about that before, and I checked it out, and you're right. It just-it's like somebody hit the switch.
+No, yeah, I've heard you talk about that before, and I checked it out, and you're right. It just- it's like somebody hit the switch.
 
 [00:26:53] Art Bell:  
 I know, just actually, exactly like somebody just hit a switch. Maybe they did. Thank you. Thank you very much for the call. There's something odd going on up there. I don't know. I really don't know what it's all about. Could be HAARP, or it's could be HAARP-like, or it could be some other phenomena associated with degradation of some of the atmospheric layers that we have. But something is going on. I can't speak for all the layers. There are scientists who do that. I just read you a little bit about the ozone layer. Wildcard line, you're on the air. Hello.
@@ -254,10 +254,10 @@ Oh yes, yes, yes, yes. Actually, you know, when you called, I quickly went to th
 Yeah.
 
 [00:32:22] Art Bell:  
-Yeah. It was
+Yeah. It was -
 
 [00:32:24] Caller 5 (Jamie):  
-Well my well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of
+Well my well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of -
 
 [00:32:47] Art Bell:  
 Well most of those photographs that you saw though were things that were done at gunpoint, so I doubt it was a result of a drug. However, I didn't even know they had anything that would do that. I mean, what do they do? Are they dropping the little blue pill or something? Or what? What did they contemplate doing? What could possibly? That laughter came from the other room. What? Well, I guess I'll not pursue that. International line, you're on the air. Hello.
@@ -302,7 +302,7 @@ All right.
 We'll send you an email.
 
 [00:34:22] Art Bell:  
-All right, buddy. Take care. Oh. I don't know. I it brings a mental picture of a four little mini domes for our furred friends. First time caller line, you're on the air. Good morning.
+All right, buddy. Take care. Oh. I don't know. I it brings a mental picture of a four little mini domes for our furred friends. First-time caller line, you're on the air. Good morning.
 
 [00:34:41] Caller 7 (Matt):  
 Good morning, Art.
@@ -323,7 +323,7 @@ The high desert up here. Yeah, I was calling about the avian flu.
 Yes.
 
 [00:34:50] Caller 7 (Matt):  
-And I do believe that it's a.
+And I do believe that it's a -
 
 [00:34:52] Art Bell:  
 You're going to have to speak good and close to your phone. That's much better. Yes, everybody who calls should know. If you take a phone and you put it down by your chin, that's the way it sounds. If your lips are touching it, that's how it sounds. So there you go.
@@ -392,10 +392,10 @@ Ah, yes.
 And did you? Were you aware that on some of the radio stations we lost you?
 
 [00:37:22] Art Bell:  
-No, I wasn't aware of that. But sometimes there are radio stations that have planned maintenance that occurs at night, and so they go off. Others perhaps say, " Oh my God, he's going to talk about HAARP." And so they go. And
+No, I wasn't aware of that. But sometimes there are radio stations that have planned maintenance that occurs at night, and so they go off. Others perhaps say, "Oh my God, he's going to talk about HAARP." And so they go off.
 
 [00:37:36] Caller 8 (Janice):  
-I call them. I called them, and I.
+And I call them. I called them, and I -
 
 [00:37:38] Art Bell:  
 What did they say?
@@ -479,19 +479,19 @@ Hello. Yeah, I was disappointed yesterday. You had the Michael Horn on the radio
 That's right. Turn your radio all the way off, please.
 
 [00:40:52] Caller 11:  
-And he was talking to. Oh, he was talking about Billy Meier.
+And he was talking to - Oh, he was talking about Billy Meier.
 
 [00:40:58] Art Bell:  
 Oh yeah.
 
 [00:40:58] Caller 11:  
-Now I'm a long-time listener, first-time caller. I every time he would talk about EFP or anything like that, I would call and research it. And in this case, I checked into Billy Meier about his ex-wife denouncing him, et cetera, and I find it to be a hoax. And then I was on the phone, and yet you didn't take any calls. Was that a
+Now I'm a long-time listener, first-time caller. I - every time he would talk about EFP or anything like that, I would call and research it. And in this case, I checked into Billy Meier about his ex-wife denouncing him, et cetera, and I find it to be a hoax. And then I was on the phone, and yet you didn't take any calls. Was that a -
 
 [00:41:17] Art Bell:  
 No. When we have a guest who's only on for one hour, sir, which was the case with Michael Horn last night, there's not time to take calls. We do that with, you know, our three hour guests, or you know, and then a couple of hours of discussion or whatever, hour and a half, and then we go to the phones. But when we have a very short guest on like that, we don't have time to take calls. That's all.
 
 [00:41:38] Caller 11:  
-All right. I'm very. I was really charged up because I really wanted to challenge Mr. Horn.
+All right. I'm very - I was really charged up because I really wanted to challenge Mr. Horn.
 
 [00:41:43] Art Bell:  
 Well, then in that case, you should have been pleased when I, I think, provided him with a very stiff challenge at the bottom of the first hour there.
@@ -503,7 +503,7 @@ Yes, in yes, in reference to the underground video. Nevertheless, Mr. Bell, I ap
 Ah, you're very welcome. Take care. By the way, that underground video. I got an email from somebody today who said, "You know, that was Kal Korff. Beginning to end, it was Kal Korff." Now, I have no way of knowing if that is true. Kal Korff is a debunker. Aside, not really a skeptic. He might use the word skeptic, but really, Kal Korff is a debunker. I mean, he is as fervently on the other side of things as those who suggest the incredible. I mean, he's just totally on the other side. And no matter what it is, if it is associated with anything paranormal, ufology, any of the rest of it, he is fervently opposed to it, and that would be the word debunker. That's Kal Korff, all right. Oh, Kal. Anyway, we're going to break here. When we come back, we're going all the way across this country and across the Atlantic to Ireland. Stay right where you are.
 
 [00:45:11] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:52] Art Bell:  
 This would be the worldwide part of it. Patrick Heron was born in Dublin, Ireland, in 1952. He became interested in Bible prophecy concerning the end times around 1996. In 1997, his first book, "Apocalypse Soon," which we're going to discuss tonight, by the way, was published and became a bestseller in Ireland. And then he followed it up with "Apocalypse 2000." Patrick's latest book, "The Nephilim and the Pyramid of the Apocalypse," which Patrick believes is the first ever book proving overwhelmingly who built the pyramids and why. Patrick has a BSc and MA in business studies from Trinity College Dublin, and a Bachelor of Theology degree from the College of Biblical Research, Rome, Italy. Indiana. Patrick is not associated with any particular church or denomination. Now that's very interesting. Not associated with any particular church or denomination. Patrick Heron in a moment. It's a very long way to Ireland, indeed. Here is Patrick Heron. Patrick, welcome to the program.
@@ -638,7 +638,7 @@ Yeah, and it's one that those in Egypt can't answer. I went down the same path, 
 Absolutely. I mean, the Egyptians tell us that it was built by a pharaoh called Khufu, known to the Greeks as Cheops. Now, Khufu reigned for 23 years, and with at least two million blocks incorporated in the building of the Great Pyramid of Giza, in order to finish the job in his 23-year reign, they would have to move a block into place every five minutes to complete the job in his 23 years. Now, I don't know about over there in the California, Art, but when the local county council or the corporation go out and dig a hole in the road outside my house and then do some work and finish it and fill it in again, it usually takes them like weeks, if not months.
 
 [00:59:41] Art Bell:  
-Yes,
+Yes.
 
 [00:59:42] Patrick Heron:  
 A little incongruous to believe that these guys, these primitive men, were able to build the Great Pyramid without the use of a wheel or pulleys or machines of any description.
@@ -671,16 +671,16 @@ Well, I mean, any historian will tell you, Art, that mythology has its genesis a
 Probably.
 
 [01:02:45] Patrick Heron:  
-It's just that the stories have been distorted somewhere as they've come down through the centuries. And the point is that there's hundreds, if not thousands, of these buildings all over the world from primordial times that we're just now accounting for. Even here in Ireland, we've got a place called Newgrange, which is several a big round stone mound with a passage into it. And once a day, on the twenty-first of December, the winter solstice, the sun shines in and illuminates the inner chamber. And this is an incredible building, just one day in the year. So the builders of that obviously knew of celestial things and dates.
+It's just that the stories have been distorted somewhere as they've come down through the centuries. And the point is that there's hundreds, if not thousands, of these buildings all over the world from primordial times that we're just now accounting for. Even here in Ireland, we've got a place called Newgrange, which is several - a big round stone mound with a passage into it. And once a day, on the 21st of December, the winter solstice, the sun shines in and illuminates the inner chamber. And this is an incredible building, just one day in the year. So the builders of that obviously knew of celestial things and dates.
 
 [01:03:19] Art Bell:  
 And where is that in Ireland?
 
 [01:03:21] Patrick Heron:  
-It's just about thirty miles from Dublin. It's just three quarters of an hour away from where I live here. And not just Newgrange, there's hundreds of other dolmens, souterrains, cairns, huge stones on top of one another, other stone configurations all over this country. And invariably, in them, they'll find ashes and bones of humans because invariably these guys were involved in them sacrifices, blood sacrifices to druids and stuff like that, and we'll come to that in due course. Because that's all part of the of what's going on with these Nephilim, the fallen angels.
+It's just about 30 miles from Dublin. It's just three quarters of an hour away from where I live here. And not just Newgrange, there's hundreds of other dolmens, souterrains, cairns, huge stones on top of one another, other stone configurations all over this country. And invariably, in them, they'll find ashes and bones of humans because invariably these guys were involved in them sacrifices, blood sacrifices to druids and stuff like that, and we'll come to that in due course. Because that's all part of what's going on with these Nephilim, the fallen angels.
 
 [01:03:56] Art Bell:  
-Well, then, what have we got in Egypt when you walk among the burial ground? Is it those who were pressed into service in conjunction with Nephilim, or was
+Well, then, what have we got in Egypt when you walk among the burial ground? Is it those who were pressed into service in conjunction with Nephilim, or was -
 
 [01:04:08] Patrick Heron:  
 Well, it's very possible, but you have to understand that the pyramid, the great pyramids, have been there since what, 3500 BC?
@@ -695,7 +695,7 @@ And so that's 5,500 years ago. I mean, there's a lot of people living around tha
 Ah, yes, but there were specific inscriptions regarding you know foremen and people who had different described jobs, in building the pyramids. Hold tight here. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast.
 
 [01:06:50] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:32] Art Bell:  
 From Dublin, Ireland. Patrick Heron is my guest, and he's talking. We're now talking about who built the pyramids in Egypt. I've got a thought too on that coming up. As does Patrick. Stay right there. I don't know about the rest of you, but I am kind of a hands-on guy. I tend to believe what is in front of my eyes, what I can see and touch, and understand. Now, with regard to Giza and the pyramid, I was there, pyramids I guess I was there, and I got to go places where most people don't get to go. At the time I was there, they had just made the discovery of this gigantic field adjacent. You know, it was a pretty good ride, I guess, actually in a four wheel vehicle adjacent to Giza, uncovered with just hundreds, no thousands, of graves and tombs that were inscribed many times to the families or in honor of the families or the person who died, and many times a translated Egyptian clearly indicated what job they had with respect to the construction of the pyramids. Now nobody knows, including Zahi Hawass and the very best Egyptian scholars, how it was done. Not a soul knows. So, what's easier to believe-that the Egyptians did it with help from elsewhere-that would, for me, that would be easier to believe. Since I do know there were some Egyptians absolutely involved in the construction of the pyramids, but then again, Patrick, I don't rule out the possibility that knowledge was used in that construction that was not of Earth at that time nor now, for that matter. So, you know, have you been to Giza?
@@ -731,7 +731,7 @@ And move on in the discussion of the Nephilim, because according to my calculati
 Yes.
 
 [01:11:56] Patrick Heron:  
-And everybody was drowned except for Noah and his family. Now you can't drown spirit men, so we're told that these spirit men, these fallen angels, these Nephilim, are locked up in a subterranean jail, and it's called many things in the scriptures. It's called gloomy dungeons. It's called a prison. It's called the abyss. It's called the pit of the abyss. And once in the New Testament, it's called Tartarus or Tartarus. Now this is very very interesting that it's called referred to as Tartarus because this in Greek and Roman and Egyptian mythology it talks about Tartarus being the subterranean prison of the Titans and the gods that rebelled against Zeus.
+And everybody was drowned except for Noah and his family. Now you can't drown spirit men, so we're told that these spirit men, these fallen angels, these Nephilim, are locked up in a subterranean jail, and it's called many things in the scriptures. It's called gloomy dungeons. It's called a prison. It's called the abyss. It's called the pit of the abyss. And once in the New Testament, it's called Tartarus or Tartarus. Now this is very, very interesting that it's called referred to as Tartarus because this in Greek and Roman and Egyptian mythology it talks about Tartarus being the subterranean prison of the Titans and the gods that rebelled against Zeus.
 
 [01:12:39] Art Bell:  
 I know a lot of people I'd like sent there right now.
@@ -799,7 +799,7 @@ What happens in that neck of the woods is what world peace is contingent upon, a
 The Nephilim, are they still in existence now?
 
 [01:19:52] Patrick Heron:  
-Well, that's a good question. There was two eruptions of these Nephilim: one before the flood, and then again after the flood. And you might remember at the time after Moses led the children of Israel out of captivity in Egypt, and they were there for four hundred years, I think, and then they wandered in the desert for forty years. And he sent in twelve spies into the land of Canaan because this was promised to Abraham that they were go, they were to go in to possess this land, and they send in twelve spies, and the twelve spies came back, and ten out of the twelve spies said, "There's no way we could take this place." It says we saw the Nephilim there, the sons of Anak, who come of the Nephilim, and it says we looked like grasshoppers compared to these guys because they're huge, and it says they carried a clump of grapes with them to bring them back to show them how rich the land was because it was flowing with milk and honey, and this one cluster of grapes was so big that two guys had to carry it on the staff between them, which might suggest genetic engineering, but later on Joshua did lead Israel in there. They defeated all these giants in Canaan at that time, and it says they killed Og, the king of Bashan, and they defeated. They took sixty of the giant cities of Bashan. It says and killed all the giants. And there's a lot of information about this. Some of them escaped to Gath and Ashdod, but they killed. Took sixty of the giant cities and killed Og, and we're given the measurements of Og's bed in cubits, and it translates in feet into about 18 and a half feet long and about eight feet wide.
+Well, that's a good question. There was two eruptions of these Nephilim: one before the flood, and then again after the flood. And you might remember at the time after Moses led the children of Israel out of captivity in Egypt, and they were there for four hundred years, I think, and then they wandered in the desert for forty years. And he sent in twelve spies into the land of Canaan because this was promised to Abraham that they were go, they were to go in to possess this land, and they send in twelve spies, and the twelve spies came back, and ten out of the twelve spies said, "There's no way we could take this place." It says we saw the Nephilim there, the sons of Anak, who come of the Nephilim, and it says we looked like grasshoppers compared to these guys because they're huge, and it says they carried a clump of grapes with them to bring them back to show them how rich the land was because it was flowing with milk and honey, and this one cluster of grapes was so big that two guys had to carry it on the staff between them, which might suggest genetic engineering, but later on Joshua did lead Israel in there. They defeated all these giants in Canaan at that time, and it says they killed Og, the king of Bashan, and they defeated. They took sixty of the giant cities of Bashan. It says and killed all the giants. And there's a lot of information about this. Some of them escaped to Gath and Ashdod, but they killed. Took sixty of the giant cities and killed Og, and we're given the measurements of Og's bed in cubits, and it translates in feet into about 18 and a half feet long and about 8 feet wide.
 
 [01:21:28] Art Bell:  
 Excuse me, how long?
@@ -808,10 +808,10 @@ Excuse me, how long?
 18 and a half feet long.
 
 [01:21:31] Art Bell:  
-Eighteen and a half.
+18 and a half.
 
 [01:21:33] Patrick Heron:  
-18 and a half feet long and about eight feet wide.
+18 and a half feet long and about 8 feet wide.
 
 [01:21:35] Art Bell:  
 I wonder if some of these Nephilim later joined the Raiders football team.
@@ -823,7 +823,7 @@ You could probably do with some of them, could you?
 The original question was: Are they still alive? Alive might be the wrong word. Are they still with us now?
 
 [01:21:52] Patrick Heron:  
-Well, yeah. I was coming to that. We're told specifically that the original Nephilim, the post, the pre-flood Nephilim, are locked up, but we're not told that the guys that came after the flood are locked up. And I, in fact, surmise in my book that they are still at large, and that this would account for a lot of the UFO activity and other stuff you've going on today, because it would seem that if we're to believe writers such as Graham Hancock and Robert Bauval and others, that a lot of the pyramids and the ancient monuments that we have in places like Mexico and Guatemala and Peru and Cambodia and other places are much newer. They reckon Angkor Wat was occupied up till four hundred years ago-
+Well, yeah. I was coming to that. We're told specifically that the original Nephilim, the post, the pre-flood Nephilim, are locked up, but we're not told that the guys that came after the flood are locked up. And I, in fact, surmise in my book that they are still at large, and that this would account for a lot of the UFO activity and other stuff you've going on today, because it would seem that if we're to believe writers such as Graham Hancock and Robert Bauval and others, that a lot of the pyramids and the ancient monuments that we have in places like Mexico and Guatemala and Peru and Cambodia and other places are much newer. They reckon Angkor Wat was occupied up till 400 years ago-
 
 [01:22:30] Art Bell:  
 Patrick. Patrick, hold on a second. I have a lot of people who call this program, who see moving large shadow-like creatures out of the corner of their eye. They see them very quickly. Some people have begun to see them straight on, but for the most times, they're in the very corner of your vision, and you can see them sort of flitting and moving as a shadow might move very, very quickly. And if they still are present, I wonder if that is the form they might appear to be in.
@@ -883,7 +883,7 @@ Ankh Hor Wat.
 I am indeed.
 
 [01:25:35] Patrick Heron:  
-That's right, and that comes from the word ankh and Hor, H-O-R. And Graham Hancock in one of his books says the word ankh in the Egyptian means living. It's that sort of a cross with the round thing that you see the gods holding in the funerary rites, living. And word Hor is Horus, so he thinks Ankh-Hor means Horus lives. Well, perhaps Horus does live, and perhaps he's one of the post flood Nephilim. They're still at large and are maybe hiding out in some dark mystical forest high in the deepest Cambodia, out of the sight and reach of the onslaught of men.
+That's right, and that comes from the word ankh and Hor, H-O-R. And Graham Hancock in one of his books says the word ankh in the Egyptian means living. It's that sort of a cross with the round thing that you see the gods holding in the funerary rites, living. And word Hor is Horus, so he thinks Ankh-Hor means Horus lives. Well, perhaps Horus does live, and perhaps he's one of the post-flood Nephilim. They're still at large and are maybe hiding out in some dark mystical forest high in the deepest Cambodia, out of the sight and reach of the onslaught of men.
 
 [01:26:14] Art Bell:  
 Is there any appearance associated with them?
@@ -895,7 +895,7 @@ Well, I have some stories about appearances of these guys. For instance, I spoke
 I'll tell you what. I'll tell you what, Patrick. We're at the top of the hour here, where we have to take a break. So we'll get right back to their appearance. I'm particularly interested in that because, well, because we have these reports of things seen in forests around the U.S. from the southeast, actually the area of Florida and the southeast, the marshes, the those kinds of areas to the American Northwest, and we do have descriptions of these creatures, and they're big, and they're hairy. I wonder if there's any connection. Patrick Heron from Dublin, Ireland. We'll be right back.
 
 [01:28:46] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:27] Art Bell:  
 Ah, yes, the internet. That brings to mind something and a bit of a challenge for Patrick Heron. He's my guest from Dublin, Ireland. We're talking about all kinds of mythology. You know, the ones who fell or were expelled from heaven. The mythologies of Greece, Rome, Egypt, that sort of thing. I have very hard time believing it. Believe things I can put my hand on, and we can't put our hand on this. We really can't. You can put your hand though on the tombs of those who built the pyramids. I'm not saying it's not true. I'm just saying I have a very, very hard time believing it, but then again, that's me. A gem of a little bit of a truth at the basis of all this, perhaps. Oh, but you have the internet, no doubt, right? How much current, contemporary mythology do we have in the world? That's just a bunch of absolute bunk, but is nevertheless believed by many and circulated daily on the internet. There's a ton of it out there. Another, in other words, we can't even keep our own myths straight in the today time. We just can't do it. So why are we to believe a myth that is thousands and thousands of years old? I mean, I guess put another way, Patrick, why? How do you believe in all this?
@@ -1049,7 +1049,7 @@ Except when the manure hits the fan, when the apocalypse finally begins, it's go
 That's right.
 
 [01:46:04] Patrick Heron:  
-La Palma is this incredible island in the Canary Islands off Northwest Africa. It's a volcanic, active volcano, and they know it's going to blow sooner or later. They don't know when. It could be one year. It could be two hundred years.
+La Palma is this incredible island in the Canary Islands off Northwest Africa. It's a volcanic, active volcano, and they know it's going to blow sooner or later. They don't know when. It could be one year. It could be 200 years.
 
 [01:46:20] Art Bell:  
 Quite right, and they imagine that a portion of it would slide into the sea, putting a wall of water onto the east coast. That's imminently possible.
@@ -1070,7 +1070,7 @@ Then why could not the savior have avoided all that was said to be about to happ
 Well, maybe he couldn't. Maybe he had to go through what he had to go through in order to get us to where we are going in the future.
 
 [01:47:26] Art Bell:  
-Perhaps so. But that that was a I don't know. It was unchangeable, or it appears to be unchangeable. So why should we not imagine that what you're talking about with regard to the apocalypse is every bit as unchangeable?
+Perhaps so. But that was a - I don't know. It was unchangeable, or it appears to be unchangeable. So why should we not imagine that what you're talking about with regard to the apocalypse is every bit as unchangeable?
 
 [01:47:43] Patrick Heron:  
 It is absolutely unchangeable. It's totally inevitable, but it's avoidable. The bad news is the Titanic has gone down.
@@ -1085,7 +1085,7 @@ Well, I'll come to that later on, Art. The point is that the bad news is that th
 All right, we've got a hold there. We're at the bottom of the hour. Something like that, I would guess. That may have been more than just the second trumpet. All right, everybody, stay right where you are. We'll be right back.
 
 [01:50:20] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:02] Art Bell:  
 Ron in Chicago says, "Hey Art, come on. You know we're in these so-called end times, the quickening. Hello, forget the could be any time argument. Let's get as deep into what we can know about these times. And by the way, don't forget to get to how can we avoid it." So, seems like a good idea to me. We'll head in that direction. Patrick, I think it's a good idea what Ron in Chicago here is suggesting, and that is when this begins, when the horns actually begin to sound. Can you tell us what it will be like?
@@ -1133,7 +1133,7 @@ And apparently, the first three and a half years will be a sort of a pseudo peac
 Well, I hate to sound like a cherry picker, but you know, the earlier part of the program and what we discussed, I had a kind of a big problem with a lot of it because I think it is mythology. However, when it gets to this part of the Bible, I have some very serious personal reservations that a lot of it's true. Now I don't know why. I mean, that makes me a cherry picker. I believe some of it. I don't believe some of it. But this part of the Bible, for some reason, something tells me that it's real.
 
 [01:56:55] Patrick Heron:  
-Well, let me just tell you about this guy who's called in the Book of Revelation, the beast. He goes on to become what was called the Antichrist. Was supposed to be a great political leader, and it says here in one part in Revelation 7, it says the beast which you saw once was now is not, and will come up out of the abyss and go to his destruction. And the inhabitants of the world whose names have not been written in the book of life from the creation of the world will be astonished when they see the beast because he once was now is not, yet will come again. This is the guy I was talking to you earlier about who it says in Revelation is the king of the spirits or the angels or the spirit men that now reside in this gloomy dungeon or prison called Tartarus, and we're told that in his name in Hebrew is Abaddon and Greek Apollyon, which means the destroyer. And it says he goes to his destruction. The reason it says he goes to destruction, most people thought, was because he's going to be destroyed. No, that's not it. He's going to destroy the world by the end of the seven years. Half the population of the world is going to be wiped out, which in today's terms is about three million. But it says
+Well, let me just tell you about this guy who's called in the Book of Revelation, the beast. He goes on to become what was called the Antichrist. Was supposed to be a great political leader, and it says here in one part in Revelation 7, it says the beast which you saw once was now is not, and will come up out of the abyss and go to his destruction. And the inhabitants of the world whose names have not been written in the book of life from the creation of the world will be astonished when they see the beast because he once was now is not, yet will come again. This is the guy I was talking to you earlier about who it says in Revelation is the king of the spirits or the angels or the spirit men that now reside in this gloomy dungeon or prison called Tartarus, and we're told that in his name in Hebrew is Abaddon and Greek Apollyon, which means the destroyer. And it says he goes to his destruction. The reason it says he goes to destruction, most people thought, was because he's going to be destroyed. No, that's not it. He's going to destroy the world by the end of the seven years. Half the population of the world is going to be wiped out, which in today's terms is about three million. But it says -
 
 [01:58:06] Art Bell:  
 That would be three billion.
@@ -1145,7 +1145,7 @@ Three billion, excuse me.
 Yes.
 
 [01:58:09] Patrick Heron:  
-Three billion. Now it says here twice in this verse, the beast which you saw once was now is not, and will come up out of the abyss, because he once was, now is not. Yet will come again. What that is talking about, as I said to you earlier, Apollyon is the Greek spelling of who we would call Apollo, and Apollo was one of the main leaders of the pantheon of Greek gods way back in the time we spoke about. There's temples all over the place to the to this god Apollo, and Apollo in primeval times was the epitome of the beauty of man.
+Three billion. Now it says here twice in this verse, the beast which you saw once was now is not, and will come up out of the abyss, because he once was, now is not. Yet will come again. What that is talking about, as I said to you earlier, Apollyon is the Greek spelling of who we would call Apollo, and Apollo was one of the main leaders of the pantheon of Greek gods way back in the time we spoke about. There's temples all over the place to this god Apollo, and Apollo in primeval times was the epitome of the beauty of man.
 
 [01:58:44] Art Bell:  
 Okay, Patrick.
@@ -1244,10 +1244,10 @@ By the way, Patrick, what is the name of your book?
 The name of my book is The Nephilim. N-E-P-H-I-L-I-M. The Nephilim, subtitled The Pyramid of the Apocalypse, and it costs $13.99.
 
 [02:10:23] Art Bell:  
-$13.99. All right, Patrick, hold tight. We're going to get to the phone in a moment. Let people call and see what they have to say, but the message from Patrick is clear. The what was it he called it? The muck is about to hit the fan, and the trumpet approaches the lips.
+$13.99. All right, Patrick, hold tight. We're going to get to the phone in a moment. Let people call and see what they have to say, but the message from Patrick is clear. The - what was it he called it? The muck is about to hit the fan, and the trumpet approaches the lips.
 
 [02:12:31] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
 Occasionally, it is as valid for us to examine the kind of material that Patrick Heron's bringing us right now as it is anything else we discuss on this program. It is as mythological, hard to believe, intriguing, and certainly possible as anything else we talk about. With that in mind, if you have any questions for Patrick, he'll be right back. By the way, folks, as was requested by a caller earlier, you can reach me at one of two places: either `artbell@aol.com` or `artbell@mindspring.com`. It's that easy, and I try to answer most of my email. I get an awful lot of email, so if you can catch my attention in the header with respect to somehow, you know, telling me what it's all about, so I understand the importance of it. When you get thousands of emails, you've got to kind of use a triage system. So that would be indeed helpful. All right, Patrick Heron is here from all the way from Dublin, Ireland. Our reach is pretty big here, and we're talking about well now the end times. There is just one thing before we go to the phones, which we're about to do, Patrick, and that is this program, Coast to Coast AM, deals many times, Patrick. I'm sure you're aware in ufology, in these unidentified objects that, without question, are in our skies and have been there a very long time, they are something, Patrick. We don't know what. That's what we're trying to find out. And I'm sure that, from your perspective, as a Christian, you must have something to say about it. They must, in some way, resonate with the material that you study.
@@ -1256,7 +1256,7 @@ Occasionally, it is as valid for us to examine the kind of material that Patrick
 Absolutely, Art. I believe my book will answer all those questions pertaining to UFOs, the paranormal, parapsychology, psychics, tarot card reading. It's all the same gamut. It's all the same thing. All the answers we're told that we wrestled not with flesh and blood, but from spiritual wickedness in high places. Everything is coming from the same source. There's the Bible doesn't teach that there's one God, Art. It says there's two main gods. One is the God and Father of the Messiah, the true God, and the other one is called the God of this world, and he has many other appendages: Lucifer, the devil, the adversary, the deceiver, etc. And you'll probably remember the time the Messiah was taken up in a very high mountain to be tempted by the devil, and it said he showed him all the glories of the world in a moment of time. Now it takes a lot of power to do that, and he said to the Messiah, he said, all this power will I give you, and the authority goes with them, for it was delivered unto me, and to whomsoever I will, I give it. If you'll bow down and worship me, all will be yours. Well, I'm wearing a shirt here, Art, and I couldn't give you this shirt if I didn't have it. So we're told that in one place he's called the God of this world. He's the God of this world. He's the one with the power and authority over the world and everybody and everything that is in it today. And that's why the place is so screwed up. And you're under his influence and power until such time as you believe in the Messiah. Then you're redeemed. You're taken out, and he can't touch you anymore.
 
 [02:17:03] Art Bell:  
-Well, at the moment he's directing me to go to the phones, and I'm powerless not to. First time caller line. You're on the air with Patrick Heron in Dublin. Hello.
+Well, at the moment he's directing me to go to the phones, and I'm powerless not to. First-time caller line. You're on the air with Patrick Heron in Dublin. Hello.
 
 [02:17:12] Caller 12:  
 Oh hi, Art. I just want to say that it's been a pleasure to listen to you and George. You've become companions for me at night. I've been listening to you now for about six months, and I enjoy your show very much.
@@ -1310,10 +1310,10 @@ Okay.
 Let me just finish that thought because, you know, it speaks about this celestial city that this is where the Messiah went to. I mean, you ask questions very often. I know on Coast to Coast, is there intelligent life on other planets? Yes, there is. There's a place out there called heaven. Quote end the quote. In it resides, and this is painted in very clear words in the Book of Revelation. It says that there's the Messiah sitting on the right hand of his Father. It says they're surrounded by twenty-four other thrones with twenty-four elders on them. We don't know who those guys are.
 
 [02:20:49] Art Bell:  
-Patrick,
+Patrick -
 
 [02:20:49] Patrick Heron:  
-An innumerable amount of these spirit men called angels
+An innumerable amount of these spirit men called angels -
 
 [02:20:52] Art Bell:  
 Patrick, Patrick, is it your view that there are, or there cannot be, other intelligent life forms in the universe?
@@ -1436,7 +1436,7 @@ Yeah, we've leprechauns and we've big lads as well.
 Caller, anything else?
 
 [02:25:24] Caller 14:  
-Yeah, what is your take on Fimbulwinter, where there's supposed to be three long years of winter? That's without any summer or anything in between. They're supposed to be like the summer of the axe, the summer. I mean, the winter of the wolf, the winter of the axe, and the winter of the sword. Where
+Yeah, what is your take on Fimbulwinter, where there's supposed to be three long years of winter? That's without any summer or anything in between. They're supposed to be like the summer of the axe, the summer. I mean, the winter of the wolf, the winter of the axe, and the winter of the sword. Where -
 
 [02:25:42] Patrick Heron:  
 I don't know, caller, anything about that. All I know is what's written between Genesis and Revelation, and it does say that the stars of the heaven are going to be all messed up and are going to fall, and it's going to be rolled back. So a lot of hairy things are coming down. You know, a lot of bad things are coming down the track.
@@ -1445,7 +1445,7 @@ I don't know, caller, anything about that. All I know is what's written between 
 All right, west of the Rockies, you're on the air with Patrick Heron. Hi.
 
 [02:26:05] Caller 15 (Bruce):  
-Hi, Patrick. Bruce in Portland, Oregon, hailing from the west coast of the U.S. Here.
+Hi, Patrick. Bruce in Portland, Oregon, hailing from the west coast of the U.S. here.
 
 [02:26:13] Art Bell:  
 Yes, Bruce.
@@ -1484,7 +1484,7 @@ Yeah, but you have to realize that there is great truth in people that were in o
 But, caller-
 
 [02:30:51] Caller 15 (Bruce):  
-In order to avert that which you are.
+In order to avert that which you are -
 
 [02:30:54] Art Bell:  
 Caller! Caller!
@@ -1508,7 +1508,7 @@ Much as does the Muslim.
 Yes.
 
 [02:31:13] Caller 15 (Bruce):  
-Or
+Or -
 
 [02:31:14] Art Bell:  
 Yes, yes, yes, yes, yes. So, don't you see then the impossibility of what you're saying?
@@ -1526,7 +1526,7 @@ No, it is not impossible, and it is the great hope. It is what the future and th
 Caller, hold on, and Patrick, hold on. I'll bring you both back. Bottom of the hour from the High Desert. I'm Art Bell.
 
 [02:34:17] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:58] Art Bell:  
 It is, and my guest from Dublin, Ireland, Patrick Heron. We'll get back to him in a moment. We have a very interesting caller online, I think, with a spectacular idea-absolutely spectacular. But I maintain, nevertheless, impossible. When we have people in the world, this is a very interesting caller. When we have people in the world, right now we do have these people in the world who believe so thoroughly in what they believe in that, in fact, it is their belief that if they cannot convert us, then they have to kill us, and they have concluded we are not convertible, or at least enough of them have that they're actively trying to kill us. What I'm trying to get to here, caller, is that is the depth of their faith, and this morning you've had a sample of the depth of Patrick's faith. So, what you're talking about is really impossible, unless you can. I mean, you're welcome to try and convince me or Patrick, but I doubt you will. Go ahead.
@@ -1571,13 +1571,13 @@ Right.
 After that, the Lord is coming back, and he's going to put stuff. There's going to be a bloody rebirth into paradise regained.
 
 [02:39:14] Art Bell:  
-All right, first
+All right, first -
 
 [02:39:14] Patrick Heron:  
 That's when things are going to get better.
 
 [02:39:16] Art Bell:  
-First time caller line. Your turn with Patrick Heron in Dublin. Hello.
+First-time caller line. Your turn with Patrick Heron in Dublin. Hello.
 
 [02:39:20] Caller 16 (John):  
 How you doing, Art Bell?
@@ -1607,22 +1607,22 @@ Patrick. Do as he asked. By all means, plug your book.
 Thank you. The name of the book is called The Nephilim. N-E-P-H-I-L-I-M. Nephilim. And my name is Patrick Heron. H-E-R-O-N. A wading bird.
 
 [02:39:58] Art Bell:  
-And I assume, Patrick, that your book is available on `Amazon.com` and all the normal.
+And I assume, Patrick, that your book is available on `amazon.com` and all the normal -
 
 [02:40:04] Patrick Heron:  
-It's on. I'll tell you. It's published by Xulon Press. X-U-L-O-N Press. There's a toll free number for it, Art.
+It's on - I'll tell you. It's published by Xulon Press. X-U-L-O-N Press. There's a toll-free number for it, Art.
 
 [02:40:10] Art Bell:  
 Okay. Go ahead.
 
 [02:40:12] Patrick Heron:  
-1-866-909-BOOK. That's 1-866-909-BOOK. And you can dial that 24/7. You can go to `Amazon.com` and punch in Nephilim. N-E-P-H-I-L-I-M. It costs $13.99, but it's cheaper on Amazon. If you want a signed copy from yourself- from yours truly, from me, you can go to my website, which is `www.NephilimApocalypse.com`. `N-E-P-H-I-L-I-M-A-P-O-C-A-L-Y-P-S-E.com`. And by the way, if there's any other radio stations or TV stations or newspapers that want to interview me or review my book or do anything, then I'm available. And also, we talked about Graham Hancock earlier, Art, and you interviewed him several times. You said.
+1-866-909-BOOK. That's 1-866-909-BOOK. And you can dial that 24/7. You can go to `amazon.com` and punch in Nephilim. N-E-P-H-I-L-I-M. It costs $13.99, but it's cheaper on Amazon. If you want a signed copy from yourself- from yours truly, from me, you can go to my website, which is `www.nephilimapocalypse.com`. `N-E-P-H-I-L-I-M-A-P-O-C-A-L-Y-P-S-E.com`. And by the way, if there's any other radio stations or TV stations or newspapers that want to interview me or review my book or do anything, then I'm available. And also, we talked about Graham Hancock earlier, Art, and you interviewed him several times, you said.
 
 [02:41:00] Art Bell:  
 Yes.
 
 [02:41:01] Patrick Heron:  
-Well, he has a fantastic website called `GrahamHancock.com`, and I'm on as author of the month, guest author of the month for March. So there's going to be a discussion about the Nephilim and the Pyramid of the Apocalypse there. By the way, I never quite mentioned the Pyramid of the Apocalypse very briefly. Art, may I?
+Well, he has a fantastic website called `grahamhancock.com`, and I'm on as author of the month, guest author of the month for March. So there's going to be a discussion about the Nephilim and the Pyramid of the Apocalypse there. By the way, I never quite mentioned the Pyramid of the Apocalypse very briefly. Art, may I?
 
 [02:41:22] Art Bell:  
 Yes.
@@ -1646,7 +1646,7 @@ Jim from Edmonton, listening on the internet.
 Yes.
 
 [02:42:19] Caller 17 (Jim):  
-Yeah, I'm no particular faith either. I guess I kind of share that with Patrick there, a researcher.
+Yeah, I'm no particular faith either. I guess I kind of share that with Patrick there. I'm a researcher.
 
 [02:42:25] Art Bell:  
 Well, I'm not convinced. I'm not at all convinced. I think Patrick has a very great deal of specific faith.
@@ -1658,7 +1658,7 @@ Well, I don't think any of us can get rid of that, or we wouldn't continue to wa
 Thank you.
 
 [02:42:38] Caller 17 (Jim):  
-Might be interested to get a little bit more into William Henry's stuff to fill in some Nephilim information. I mean, as far as I'm concerned, Nephilim are a group of aliens, showed up a period of time ago, and
+Might be interested to get a little bit more into William Henry's stuff to fill in some Nephilim information. I mean, as far as I'm concerned, Nephilim are a group of aliens, showed up a period of time ago, and -
 
 [02:42:51] Art Bell:  
 See right away you're in trouble with Patrick now.
@@ -1679,7 +1679,7 @@ I said that.
 Yeah, they're watching for the new star.
 
 [02:43:48] Art Bell:  
-Is that what it is? All right. Thank you very much. So you know, you would have argued. Well, your response is going to be obvious. I mean, I asked you earlier about aliens, about life on other planets. We now know there are planets around many, if not most, suns, Patrick, and you said no. That we're the- you said
+Is that what it is? All right. Thank you very much. So you know, you would have argued. Well, your response is going to be obvious. I mean, I asked you earlier about aliens, about life on other planets. We now know there are planets around many, if not most, suns, Patrick, and you said no. That we're the- you said -
 
 [02:44:13] Patrick Heron:  
 I agree with your caller, Art, and I agree with you.
@@ -1691,7 +1691,7 @@ How could you possibly? You just a little while ago you said that no, there is n
 No, what I said was is that there is life, intelligent life on other places, and the place is called heaven, and this is where these.
 
 [02:44:29] Art Bell:  
-Yes, but not. But then I said, but not okay, heaven, but not on other planets. And you,
+Yes, but not. But then I said, but not okay, heaven, but not on other planets. And you -
 
 [02:44:35] Patrick Heron:  
 Well, I don't think there are. I think we're the only show in town.
@@ -1736,7 +1736,7 @@ He was. I think I just answered that. He said he was going to this place, but he
 That leads me to my second question. There are so many contradictions in the Bible, and that's because it's been rewritten by quite a lot of people, a lot of people in the Catholic Church and other people throughout the ages. We don't know all of who the people that have rewritten the Bible. We don't even know what it looked like to begin with, and I don't know how you can take it as gospel.
 
 [02:47:06] Patrick Heron:  
-Well, you know, it's up to whether you believe in the Messiah in Jesus or not, and I would have to disagree, which I don't think there's any contradictions in the Bible from Genesis to Revelation.
+Well, you know, it's up to whether you believe in the Messiah in Jesus or not, and I would have to disagree with you. I don't think there's any contradictions in the Bible from Genesis to Revelation.
 
 [02:47:16] Caller 18 (Leah):  
 You don't think anyone's rewritten it throughout the ages? Anyone's messed with it at all?
@@ -1847,7 +1847,7 @@ Well, you know, honey, if I showed you the Titanic and told you not to get on it
 It's positive.
 
 [02:52:41] Patrick Heron:  
-Well, that's exactly what this book is doing. I'm showing people what's coming down the line. I don't have all the answers, and I often wonder about the devil and why he exists at all. But that's
+Well, that's exactly what this book is doing. I'm showing people what's coming down the line. I don't have all the answers, and I often wonder about the devil and why he exists at all. But that's -
 
 [02:52:52] Caller 18 (Leah):  
 You're saying. Okay, you're relating this to the Titanic. You're saying if you showed me the Titanic and told me not to get on it, you're relating that to your book. And so, so you're saying through your book, you're telling people not to be involved in this Armageddon that's coming. How is that possible?
