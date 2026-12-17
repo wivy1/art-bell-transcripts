@@ -485,7 +485,7 @@ They're cogent flames. I mean, they're they really are. They're intellectual fla
 When you want to take half the pieces off the board and say, "Oh, we're not going to talk about those," and they're all down there at Cydonia, and we discovered them. That's not intellectually honest.
 
 [00:31:59] Art Bell:  
-Well, is hyperdimensional physics tied inextricably up with Sidonia?
+Well, is hyperdimensional physics tied inextricably up with Cydonia?
 
 [00:32:04] Richard C. Hoagland:  
 No, it stands on its own. I'm merely using that as an evidence of the doorway, the Martian doorway, that reacquainted us with this geometry. The fact is that it's predictive. Where Dr. Greenberg really doesn't understand this is that we've gone light years past using that geometry to prove or disprove the reality of the monuments of Mars. We have gone on to observe astrophysical phenomenon and specific changes in fundamental constants predicted by the hyperdimensional model that stems from that geometry that are light years now beyond Cydonia itself. So the Cydonia issue is almost passe. If Cydonia disappeared tomorrow, if Malin and Company could somehow wave a wand and prove there's nothing down there,
