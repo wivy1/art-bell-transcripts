@@ -711,7 +711,13 @@ It was very real.
 All right. Yes, I've got that right. Well, I don't. I don't. I guess, in a sense, that might qualify as time travel, but that's awfully loose. Now, what am I talking about when I'm talking about time travel? I'm talking about real, real time travel, which I suppose is laughable unto itself in a way, isn't it? Because we don't really know that time travel is real. I just strongly suspect that it is, very strongly, and we will encounter one. Her experience was interesting, though, wasn't it? What a surprise! You're going to meet dead people. Well, she must not have heard correctly because it turns out she was the one that was dead, and that was her death. And she's going to go to a line when she dies. I, I just, I can't even imagine that. Lines are bad enough in life, but now we're going to have to face them in death as well. I mean, somehow, you feature this misty, never-ending line of people who've just died, you know, waiting for their processing or whatever. Wildcard line, you're on the air. Hello.
 
 [00:51:27] Caller 7 (Joe):  
-Good morning, Art. Good morning. This is Joe listening on KLBJ, Austin, Texas.
+Good morning, Art.
+
+[00:51:28] Art Bell:  
+Good morning.
+
+[00:51:28] Caller 7 (Joe):  
+This is Joe listening on KLBJ, Austin, Texas.
 
 [00:51:32] Art Bell:  
 Ah, yes, indeed. Welcome.
