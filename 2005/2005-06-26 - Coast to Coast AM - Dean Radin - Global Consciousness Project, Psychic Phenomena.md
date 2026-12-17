@@ -140,7 +140,7 @@ Every day the snake does not scurry away from me.
 And it makes you think what?
 
 [00:15:13] Caller 2:  
-It makes me think that it's a sign or an omen, and I don't understand. After fifty years, roaming through swamps.
+It makes me think that it's a sign or an omen, and I don't understand. After 50 years roaming through swamps.
 
 [00:15:27] Art Bell:  
 Perhaps, sir, it is the reincarnated collective soul of all those you killed while hunting.
@@ -278,7 +278,7 @@ I do, sir.
 Listening to what?
 
 [00:22:06] Caller 6 (Sherry):  
-To you. And unfortunately, I was not aware of you until just a few weeks ago.
+To you. And unfortunately, and regrettably, I was not aware of you until just a few weeks ago.
 
 [00:22:12] Art Bell:  
 Well, KNYE is what you were supposed to say.
@@ -566,7 +566,7 @@ I just did.
 Okay.
 
 [00:37:03] Caller 14:  
-Three things. I'll be as brief as I can. First, I'm definitely going to miss you, and I'll be looking forward to winning you back.
+Three things. I'll be as brief as I can. First, I'm definitely going to miss you, and I'll be looking forward to when you're back.
 
 [00:37:10] Art Bell:  
 Thank you.
@@ -983,7 +983,7 @@ Well, I'll tell you that'll be the day when traditional physicists are explainin
 I think it's going to be sooner than we might think.
 
 [01:08:36] Art Bell:  
-That'll be the day, won't it? It's going to be hard for them, or maybe it won't.
+That'll be the day, won't it? It's going to be hard for them, or maybe it won't be hard.
 
 [01:08:41] Dean Radin:  
 No, no, I actually don't think it's going to be hard at all.
@@ -1112,7 +1112,7 @@ Well, you know, the conventions are designed for public discussion.
 Right.
 
 [01:14:37] Dean Radin:  
-And mostly your scientists and scholars who are giving the presentations, but it's for a public audience. There are other conferences which are designed for scientific audiences, and I think that's really where the leading edge action is taking place. And there's some very interesting things to report about that.
+And mostly your scientists and scholars who are giving the presentations, but it's for a public audience. There are other conferences which are designed for scientific audiences, and I think that's really where the leading-edge action is taking place. And there's some very interesting things to report about that.
 
 [01:14:55] Art Bell:  
 Oh?
@@ -1151,7 +1151,7 @@ Uh huh.
 And since I'm a bit of a lightning rod for these things, I get contacted by lots of people all over the place.
 
 [01:16:06] Art Bell:  
-Obviously, many of you are very interested in all of this. *The Conscious Universe* is Dean's book. You ought to grab that. `Amazon.com`. *The Conscious Universe* - that's a starting point. The conference coming up is another. Dean, again with the conference, please. When is it going to be? And more importantly, how do people line up to get in, or what do they have to do?
+Obviously, many of you are very interested in all of this. *The Conscious Universe* is Dean's book. You ought to grab that. `amazon.com`. *The Conscious Universe* - that's a starting point. The conference coming up is another. Dean, again with the conference, please. When is it going to be? And more importantly, how do people line up to get in, or what do they have to do?
 
 [01:16:28] Dean Radin:  
 The conference is officially titled Consciousness and Healing. It's July 6 through 11 in Arlington, Virginia, which is right next to Washington, D.C. And the place to go, easy place to go to register, is the IONS website, which is `www.ions.org`, and it's featured on the homepage, so you'll see it right off the bat.
@@ -1181,7 +1181,7 @@ That's right.
 And the universe is not ending. So I think it's a very exciting time where the rationality and precision of thinking in science is beginning to address issues which are very deep interest to a lot of people.
 
 [01:18:12] Art Bell:  
-I wonder how many years away the day is when a scientist says, "We can now explain how somebody reads somebody else's mind. We can tell you how it happens or the way it happens." Maybe not so long.
+I wonder how many years away the day is when a scientist says, "We can now explain how somebody reads somebody else's mind. We can tell you how it happens or the way it happens." Maybe not so long, huh?
 
 [01:18:27] Dean Radin:  
 I would say that we're within two or three decades.
@@ -1376,7 +1376,7 @@ So far, Y2K had the largest effect. I looked at the seven years of New Year's th
 Right.
 
 [01:35:37] Dean Radin:  
-As it turns out, that for the time zones that are over the Pacific Ocean and pieces of the Atlantic, there's hardly anybody there. And then for the rest over landmasses, there's lots of people. So I created a partition of approximately six billion people in some of the time zones, and somewhere around five or six million people in the remainders, mostly islands in the Pacific, and if we're dealing with something that is related to human consciousness, then we would expect a much larger effect for the six billion people than for the six million people.
+As it turns out, that for the time zones that are over the Pacific Ocean and pieces of the Atlantic, there's hardly anybody there. And then for the rest over landmasses, there's lots of people. So I created a partition of approximately 6 billion people in some of the time zones, and somewhere around 5 or 6 million people in the remainders, mostly islands in the Pacific, and if we're dealing with something that is related to human consciousness, then we would expect a much larger effect for the 6 billion people than for the 6 million people.
 
 [01:36:13] Art Bell:  
 Absolutely.
@@ -1586,13 +1586,13 @@ Okay. The first one was we have at the `gotpsi.org` site. This was a set of game
 Everybody's going to want to know. You better spell it out carefully. The GotPsi, how do you-
 
 [01:49:45] Dean Radin:  
-GotPsi. It's a takeoff after Got Milk?. So it's G-O-T-P-S-I dot org.
+GotPsi. It's a takeoff after "Got Milk?" So it's G-O-T-P-S-I dot org.
 
 [01:49:51] Art Bell:  
 Ah.
 
 [01:49:52] Dean Radin:  
-`GotPsi.org`.
+`gotpsi.org`.
 
 [01:49:53] Art Bell:  
 G-O-T-P-S-I dot org.
@@ -1610,7 +1610,7 @@ On that test, you can create a daily performance measure of the degree to which 
 So you're watching in both directions.
 
 [01:51:29] Dean Radin:  
-Oh yeah, yeah. It could- they could either hit higher, they could hit low. Basically, they were missing, and the missing effect is much, much stronger than any other direction in this data. I mean, there's nothing else like it in this database.
+Oh yeah, yeah. It could - they could either hit high or they could hit low. Basically, they were missing, and the missing effect is much, much stronger than any other direction in this data. I mean, there's nothing else like it in this database.
 
 [01:51:42] Art Bell:  
 Huh.
@@ -1784,7 +1784,7 @@ Right. So you can imagine if you describe that event and people get all excited 
 No.
 
 [02:02:03] Dean Radin:  
-Well, so that seems to be what happens here. That we find people occasionally are just incredibly good, but they don't really know how they did it. You know, they spontaneously did it somehow, and then when they're asked to try to do it again,
+Well, so that seems to be what happens here, that we find people who occasionally are just incredibly good, but they don't really know how they did it. You know, they spontaneously did it somehow, and then when they're asked to try to do it again,
 
 [02:02:18] Art Bell:  
 They can't.
@@ -1802,7 +1802,7 @@ Right.
 Right. So is that true across the board in psi? When you, I mean, across the world, we hear of these people with these incredible talents. And are there some of them that absolutely on demand can perform? I know there are yogis who can control their heartbeat and other aspects of their physiology. Right.
 
 [02:02:46] Dean Radin:  
-Right. Yes, some people can do it on demand. There- Nobody's a hundred percent, but some people are above chance often enough, and can do it on demand often enough that they have real talent. And also, the card tests are probably the worst kind of test to do this for.
+Right. Yes, some people can do it on demand. There - nobody's 100%, but some people are above chance often enough, and can do it on demand often enough that they have real talent. And also, the card tests are probably the worst kind of test to do this for.
 
 [02:03:06] Art Bell:  
 Why?
@@ -1826,7 +1826,7 @@ Well, there's a difference between demonstrating an ability for purposes of scie
 So that's the appeal you would make to them - that this is science - and you would indeed keep their confidentiality very carefully.
 
 [02:04:41] Dean Radin:  
-I would insist on it. Yeah, it would be a condition of the test, because I mean, it's-I'm not in the business, nor do I have any interest in promoting somebody's performance career. So that would be part of the test.
+I would insist on it. Yeah, it would be a condition of the test, because I mean, it's - I'm not in the business, nor do I have any interest in promoting somebody's performance career. So that would be part of the test.
 
 [02:04:58] Art Bell:  
 Okay, I've got a whole lot of people who would like to ask you questions. So let's dip in and see what we get. First-time caller line, you're on the air with Dean Radin. Good morning. Hello.
@@ -1859,7 +1859,7 @@ Huh.
 Looking at each other directly in the eye, knowing that we just dreamt the same exact thing, hearing my voice in each other's head when we woke up, and I don't sing, but I've always wanted to. And I just that made me think of it.
 
 [02:05:49] Art Bell:  
-Global consciousness. Well, I no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is. I guess it might be part of that Love Study you talked about.
+Global consciousness. Well, I - no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is. I guess it might be part of that Love Study you talked about.
 
 [02:05:59] Dean Radin:  
 Yeah, I would call that entangled minds.
@@ -1868,10 +1868,10 @@ Yeah, I would call that entangled minds.
 Entangled minds, right?
 
 [02:06:03] Dean Radin:  
-It's of all spontaneous psychic events, half of them occur in the dream state. So this is a good example of a telepathic connection in the dream state.
+It's - of all spontaneous psychic events, half of them occur in the dream state. So this is a good example of a telepathic connection in the dream state.
 
 [02:06:17] Art Bell:  
-Not that uncommon.
+Not that uncommon?
 
 [02:06:19] Dean Radin:  
 No, not very uncommon at all. I mean, if half of all reported spontaneous effects occur in the dream state, and there are tens of thousands of such cases, this is probably more common than people know.
@@ -1898,7 +1898,7 @@ I understand that.
 Even humans don't have the words.
 
 [02:06:58] Caller 17 (Stephen):  
-I know, but I had a thing happen to me. Eighteenth of May, my dog has been, of course, sick, and she went outside to lay in the veranda, lay in the backyard for a while. And when I went outside to look for her, I couldn't find her, and found her laying next to her brother's grave. So I got her up, and of course she was close to twelve years old. I brought her back inside. Was about to stir up some chicken breasts for her, and she looked at me, and she died just right there. She laid her head down and died.
+I know, but I had a thing happen to me. 18th of May, my dog has been, of course, sick, and she went outside to lay in the veranda, lay in the backyard for a while. And when I went outside to look for her, I couldn't find her, and found her laying next to her brother's grave. So I got her up, and of course she was close to 12 years old. I brought her back inside. Was about to stir up some chicken breasts for her, and she looked at me, and she died just right there. She laid her head down and died.
 
 [02:07:32] Art Bell:  
 Right there, yeah.
@@ -1976,10 +1976,10 @@ And you've documented, didn't you say, 186 events?
 Uh huh. And that currently the chance of it being all an accident-
 
 [02:10:34] Dean Radin:  
-50,000 to one.
+50,000 to 1.
 
 [02:10:35] Art Bell:  
-50,000 to one, and that number has been much higher.
+50,000 to 1, and that number has been much higher.
 
 [02:10:40] Dean Radin:  
 Yeah, it has fluctuated.
@@ -2108,10 +2108,10 @@ Does it help?
 Yeah, and I just wanted to make a comment. Actually, if we can measure consciousness, if it is a very radiant energy source, perhaps we could use that to map the universe as far as you know finding beacons of life and consciousness on other planets, right?
 
 [02:16:00] Art Bell:  
-Oh, you know that's a leap, but I mean,
+Oh, you know that's a leap, but I mean -
 
 [02:16:03] Dean Radin:  
-No, I think it's yes, I would agree.
+No, I think it's - yes, I would agree.
 
 [02:16:07] Art Bell:  
 I was going to say, why not? Yes, absolutely. Wildcard line, you're on the air with Dean Radin.
