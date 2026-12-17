@@ -5,7 +5,7 @@
 **Topics:** Bigfoot, Patterson-Gimlin Film  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's plentiful time zones. Welcome to Midnight in the Desert. I'm Art Bell. Well, this should be an interesting show. I don't know how much you know about Bigfoot, but we're about to teach you a lot more. In a moment, rules of the show: no bad language, and only one call per show. That's fairly standard stuff. Thank yous for the show, also pretty standard, actually. Telos, great sound. Joe Talbot, right here in Pahrump, and Telos, amazing stuff. Keith Rowland, my webmaster, my producer, Heather Wade. BellGab website, people love Art Bell. Mid, that's MidnightInDesert `midnightindesert.com`, StreamGuys, `lv.net`. Peter Eberhardt up in Anchorage who does the advertising. If you're interested in advertising, that's the guy to get hold of. And advertising on here is very productive because we don't have much of it. So because we don't have much, what you do have obviously gets heard. All right. So last night's show, I got one response of thousands that I really loved this particular one. I mean, some loved it, some hated it. It really went the whole gauntlet. This one I enjoyed, though. "Art, I enjoyed the debate last night. I do have a suggestion for the flat Earth expedition to the sun." You know that expedition, she says, where they, where he says they prove irrefutably the sun is 3,000 miles above the flat Earth. He says they should go at night so no one gets hurt. Oh boy!
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's plentiful time zones. Welcome to Midnight in the Desert. I'm Art Bell. Well, this should be an interesting show. I don't know how much you know about Bigfoot, but we're about to teach you a lot more. In a moment, rules of the show: no bad language, and only one call per show. That's fairly standard stuff. Thank yous for the show, also pretty standard, actually. Telos, great sound. Joe Talbot, right here in Pahrump, and Telos, amazing stuff. Keith Rowland, my webmaster, my producer, Heather Wade. BellGab website, people who love Art Bell. Mid, that's MidnightInDesert `midnightindesert.com`, StreamGuys, `lv.net`. Peter Eberhardt up in Anchorage who does the advertising. If you're interested in advertising, that's the guy to get hold of. And advertising on here is very productive because we don't have much of it. So because we don't have much, what you do have obviously gets heard. All right. So last night's show, I got one response of thousands that I really loved this particular one. I mean, some loved it, some hated it. It really went the whole gauntlet. This one I enjoyed, though. "Art, I enjoyed the debate last night. I do have a suggestion for the flat Earth expedition to the sun." You know that expedition, she says, where they, where he says they prove irrefutably the sun is 3,000 miles above the flat Earth. He says they should go at night so no one gets hurt. Oh boy!
 
 All right, from the Anomalist (I watch them daily), dot com. the complete Patterson-Gimlin film footage. Now we've got some hot stuff up there tonight. Reference Bigfoot, and Anomalist says be sure not to miss it because this is an absolute must-see as Bigfoot evidence explains. Very few people have ever watched the entire film, the Patterson film, ever before. Already, some people are seeing some inconsistencies or anomalies. Most notably, the presence of another person at 53 seconds into the footage to the far left. The film jumps a bit, and the figure changes position, which rules out it being a tree stump, obviously. Patterson and Gimlin have always insisted they were alone on the trip. So, if that is a third person, who is it? That's kind of an obvious duh, I would say. We definitely have the right man to be talking about this with tonight. His name is Michael Rugg. That's R U G G. He is co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Discovery Museum located in the Santa Cruz Mountains of California. The purpose of this museum is to educate the public at large about the probability of Bigfoot and the current best guesses as to its inhabitants and its place in the natural world. He's been collecting information and artifacts while studying known bipedal primates since the early 1950s. So he's been at this a while. When the first photos of unknown tracks on Mount Everest appeared in Western newspapers. Since 2003, he's dedicated his full-time attention to the mystery primate phenomenon via the Bigfoot Discovery Museum that he runs. And I think we've got him on the line with us on the phone. Hello there, Mike.
 
@@ -34,7 +34,7 @@ No.
 Yeah, nope, haven't. All right, Mike. How did you come to get started in Bigfoot research? I mean, there has to be a precipitating event of some kind, like seeing this creature or something.
 
 [00:05:26] Michael Rugg:  
-Mm-hmm. Well, you know, the beginning of that is really hard to nail down, but I think it probably has to do with having a sighting as a child. I found that throughout my childhood, I had a particular fascination with apes, apes of all kinds. I read every Tarzan novel cover to cover. I used to want to go to the zoo all the time and hang out with the chimps and the gorillas and so on and so forth. And then, not too many years ago, I was reading an excerpt in, I think, one of John Green's books, and a lady was describing a sighting she had up in Northern California, and it made me have this flashback memory. And the memory that flashed into my head was that I actually saw Bigfoot. And the way the story goes is it was in probably 1950, and I was with my parents, my mom, my dad. My dad was a fisherman. My mom was a driftwood collector.
+Mm-hmm. Well, you know, the beginning of that is really hard to nail down, but I think it probably has to do with having a sighting as a child. I found that throughout my childhood, I had a particular fascination with apes, apes of all kinds. I read every Tarzan novel cover to cover. I used to want to go to the zoo all the time and hang out with the chimps and the gorillas and so on and so forth. And then, not too many years ago, I was reading an excerpt in, I think, one of John Green's books, and a lady was describing a sighting she had up in Northern California, and it made me have this flashback memory. And the memory that flashed into my head was that I actually saw a Bigfoot. And the way the story goes is it was in probably 1950, and I was with my parents, my mom and my dad. My dad was a fisherman. My mom was a driftwood collector.
 
 [00:06:29] Art Bell:  
 Mike, may I ask your age?
@@ -88,7 +88,7 @@ And was you know in need of help, so I took care of her until she died at 102.
 Not bad.
 
 [00:09:13] Michael Rugg:  
-When yeah, when she first moved in, she was still pretty lucid, and so I asked her, you know, when was the last time we went up to Humboldt, you know, and went fishing and so forth, and she said, "Oh well, that would have been prior to 1952." Now when I had my flashback, I was kind of reticent to admit it to anybody. I kept it to myself because I had my own doubts, and I have found now interviewing hundreds and hundreds of Bigfoot witnesses, it is quite common for people to doubt themselves because, you know, the nature of this phenomena. So, I didn't really mention it, and so I asked my mother, "Do you recall, you know, me telling you of seeing a hairy man on the beach up there?" And she said, "No, I don't remember that." But what she did was she established that the timing would have been around 1950 or '51, and so it makes sense that I would have forgotten such a thing because my original thought was, "Oh, I must have been 10 years old after my father's heart attack when I saw that thing," and that didn't make sense. How could I have forgotten such a thing? And when I was 10 years old, that would be 1956. By then, people were talking about the Abominable Snowman, so it wouldn't have been something that I had no reference for. But when I saw this thing, I didn't have a name for it. I didn't have any way of knowing what it was, because it wasn't something within my sphere. And it wasn't until a couple years later, when the announcement of the Abominable Snowman footprints went around the world and started the whole mystery primate thing.
+When yeah, when she first moved in, she was still pretty lucid, and so I asked her, you know, when was the last time we went up to Humboldt, you know, and went fishing and so forth, and she said, "Oh well, that would have been prior to 1952." Now when I had my flashback, I was kind of reticent to admit it to anybody. I kept it to myself because I had my own doubts, and I have found now interviewing hundreds and hundreds of Bigfoot witnesses, it is quite common for people to doubt themselves because, you know, the nature of this phenomena. So, I didn't really mention it, and so I asked my mother, "Do you recall, you know, me telling you of seeing a hairy man on the beach up there?" And she said, "No, I don't remember that." But what she did was she established that the timing would have been around 1950 or '51, and so it makes sense that I would have forgotten such a thing because my original thought was, "Oh, I must have been 10 years old after my father's heart attack when I saw that thing," and that didn't make sense. How could I have forgotten such a thing? And when I was 10 years old, that would be 1956. By then, people were talking about the Abominable Snowman, so it wouldn't have been something that I had no reference for. But when I saw this thing, I didn't have a name for it. I didn't have any way of knowing what it was, because it wasn't something within my sphere. And it wasn't until a couple of years later, when the announcement of the Abominable Snowman footprints went around the world and started the whole mystery primate thing.
 
 [00:10:54] Art Bell:  
 All right. So you've been studying Bigfoot then, almost I guess all your adult life.
@@ -160,7 +160,7 @@ Yes. That's what I believe. Yes.
 Okay. So a lot of people believe that man slowly came up in our evolution from, frankly, at one point all fours, and then we stood up straight and walked. Does that make Bigfoot or the Abominable Snowman? Does that make them? What's the right word? Some sort of ancestral relationship to us, maybe one that I don't know stopped or slowed down, and while we kept going, I don't know.
 
 [00:19:14] Michael Rugg:  
-Well, there's a whole bunch of different possibilities. Think about this Bigfoot thing and the Yeti thing. It is indeed a global phenomenon. People have been reporting these things from all over the world ever since the beginning of oral history. History-that's something that's always been there-and I think it's because in the history of the evolution of humans, we have had ancestors that coexisted alongside us. In other words, when we evolve from one animal into a new one through a mutation,
+Well, there's a whole bunch of different possibilities. Think about this Bigfoot thing and the Yeti thing. It is indeed a global phenomenon. People have been reporting these things from all over the world ever since the beginning of oral history. It's something that's always been there-and I think it's because in the history of the evolution of humans, we have had ancestors that coexisted alongside us. In other words, when we evolve from one animal into a new one through a mutation,
 
 [00:19:49] Art Bell:  
 Yes,
@@ -319,7 +319,7 @@ Right.
 And we're trying to do the right thing and do it the right way and come up with some truths. So paranormal is considered as well as everything else. But I'll have to say that right now I'm concentrating on the biological Bigfoot and I will continue to do so until I feel that there's something haywire.
 
 [00:35:57] Art Bell:  
-Yeah. Before we get too far into the show, you've got some photographs for us that you put up on, or is linked to `ArtBell.com`. So if they go to `ArtBell.com` right now, you can see what I guess Mike refers to as, or thinks of as, a Bigfoot tooth. Is that correct?
+Yeah. Before we get too far into the show, you've got some photographs for us that you put up on, or is linked to `artbell.com`. So if they go to `artbell.com` right now, you can see what I guess Mike refers to as, or thinks of as, a Bigfoot tooth. Is that correct?
 
 [00:36:16] Michael Rugg:  
 Well, yeah. We like to think that this could very well be a Bigfoot tooth.
@@ -337,7 +337,7 @@ Well, oh, God, I feel so sorry for that human if that's what it is.
 Yeah. Well, I showed it to seven dentists, and all seven of them said this looks like a human upper molar, but it's way too big. So what I have there is a picture of a human molar next to a human mandible. Now that mandible is a cast made from an actual human skull that I got from a museum supply house. The molar tooth, however, and then next to it is the tooth that was discovered in the mountains here, just three miles from the museum. And next to it, I have the Meganthropus jaw, which is a reconstruction done by Grover Krantz of Meganthropus. Meganthropus, the big man, was discovered on the island of Java. It's known from just a few bones. Two of them you can see there. The dark teeth are the actual fossil.
 
 [00:37:20] Art Bell:  
-All right, let me only stop long enough, please, to so everybody can catch up with this. When you go to `ArtBell.com`, at the very top when you get on the page, folks, you'll see a picture of Mike, who kind of looks like. Do you play Santa, you know, at Christmas?
+All right, let me only stop long enough, please, to so everybody can catch up with this. When you go to `artbell.com`, at the very top when you get on the page, folks, you'll see a picture of Mike, who kind of looks like. Do you play Santa, you know, at Christmas?
 
 [00:37:37] Michael Rugg:  
 I was offered a job as a professional Santa.
@@ -478,7 +478,7 @@ Mm-hmm. Yes. What's really interesting is the most recent find, which is on the 
 Wow.
 
 [00:44:08] Michael Rugg:  
-The people there, the Nage people, have been telling scientists for quite some time about the little hairy people that live in the forest. They're described as being, you know, three feet in height, completely grown, running around on two legs, and having no apparent signs of culture of any kind. And they call them the Ebu Gogo. So this is another typical Bigfoot myth, because the Bigfoot around the world come in different sizes. Not only are they described as being particularly large and robust, but there are also gracile varieties, little ones, little foots, and those are spotted in Africa, Central America, North America, and most particularly on islands. And so here's an island, and some scientists went there from Australia, and of course they ignored the tales of the little wildmen in the forest. They didn't go looking for living beings, but they did find a big cave that interested them. So they dug down in this cave, and lo and behold, here's 13 little skeletons of three foot tall diminutive people. And these people have skulls that look like miniature Homo erectus people. And some of the bones are 90,000 years old. Some of the bones are only 13,000 or 12,000 years old.
+The people there, the Nage people, have been telling scientists for quite some time about the little hairy people that live in the forest. They're described as being, you know, three feet in height, completely grown, running around on two legs, and having no apparent signs of culture of any kind. And they call them the Ebu Gogo. So this is another typical Bigfoot myth, because the Bigfoot around the world come in different sizes. Not only are they described as being particularly large and robust, but there are also gracile varieties, little ones, little foots, and those are spotted in Africa and Central America, North America, and most particularly on islands. And so here's an island, and some scientists went there from Australia, and of course they ignored the tales of the little wildmen in the forest. They didn't go looking for living beings, but they did find a big cave that interested them. So they dug down in this cave, and lo and behold, here's 13 little skeletons of three foot tall diminutive people. And these people have skulls that look like miniature Homo erectus people. And some of the bones are 90,000 years old. Some of the bones are only 13,000 or 12,000 years old.
 
 [00:45:25] Art Bell:  
 Do Bigfoot creatures die?
@@ -511,7 +511,7 @@ So what I'm saying is, at my age, I might just, you know, keel over. But yes.
 So, in other words, there's plenty of bones in the fossil record indicating the existence of large bipedal primates, and other than the fact that a lot of these giant skeletons have been hidden away on purpose, we would have more examples of giants.
 
 [00:46:47] Art Bell:  
-Why? Why? Why? Why would somebody hide them away on purpose? Unless you felt you had, as a hunter, killed a human by mistake, or something that would be regarded as perhaps human. Nobody wants to face murder charges. So, yeah, sure. Then you hide them. Otherwise, if you really think you got a Bigfoot, you start screaming and yelling, and maybe even open a museum in competition with Mike.
+Why? Why? Why? Why would somebody hide them away on purpose? Unless you felt you had, as a hunter, killed a human by mistake, or something that would be regarded as perhaps human. Nobody wants to face murder charges. So, yeah, sure. Then you hide them. Otherwise, if you really think you've got a Bigfoot, you start screaming and yelling, and maybe even open a museum in competition with Mike.
 
 [00:47:13] Michael Rugg:  
 Yeah. Well, we have plenty of effigies of Bigfoot here at our museum. We have one carved of redwood, a couple.
@@ -667,10 +667,10 @@ Really, that's a horrible story. Well, all right. So, yes,
 But that's not a typical Bigfoot.
 
 [00:54:48] Art Bell:  
-Okay, okay, I understand. He's a gentle, beautiful creature. This will serve a dual purpose, Mike. This is reported by a very- a person close to me that many of you in the audience know to be the sound of a Bigfoot. It will also help you to understand whether you think Bigfoot is gentle or not. This comes to me via Linda Moulton Howe, and it also serves to check and see that all of you are still awake out there. This is the actual recorded sound of a real Bigfoot. All right, so if you were asleep, welcome back. Glad to have you back. What woke you up was the sound of a Bigfoot, and if in real life that woke you up, and you're still alive, then fine. So, Mike, have you heard that sound before?
+Okay, okay, I understand. He's a gentle, beautiful creature. This will serve a dual purpose, Mike. This is reported by a very- a person close to me that many of you in the audience know to be the sound of a Bigfoot. It will also help you to understand whether you think Bigfoot is gentle or not. This comes to me via Linda Moulton Howe, and it also serves to check and see that all of you are still awake out there. This is the actual recorded sound of a real Bigfoot. All right, so if you were asleep, welcome back. Glad to have you back. Well, what woke you up was the sound of a Bigfoot, and if in real life that woke you up, and you're still alive, then fine. So, Mike, have you heard that sound before?
 
 [00:56:26] Michael Rugg:  
-Yes, I have. We had occasionally recorded something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
+Yes, I have. We had occasion to record something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
 
 [00:56:45] Art Bell:  
 There you've got it.
@@ -718,7 +718,7 @@ And she said was particularly unusual was that she has a barky dog, you know, on
 Yes.
 
 [00:58:44] Michael Rugg:  
-And it's kept outside. And the dog was decidedly quiet. And I have heard this so many times, I can guarantee, the dogs know when the Bigfoot's around. When they can smell it, they are quiet. Ninety-nine percent of dogs.
+And it's kept outside. And the dog was decidedly quiet. And I have heard this so many times, I can guarantee that dogs know when the Bigfoot's around. When they can smell it, they are quiet. Ninety-nine percent of dogs.
 
 [00:59:00] Art Bell:  
 Okay. The Patterson.
@@ -892,7 +892,7 @@ To reach Midnight in the Desert via Skype worldwide, if on a computer, please be
 Well, all right, Donny writes, Art, I stepped away for a few minutes. Did you bring up your Bigfoot map, the one you held? Donny and everybody, listen to me. I've been asked about this a million times. I believe what my friend told me is the truth. I did receive a map to the burial site of the Bigfoot, two of them. My official story is that I lost it in a move. But I will say this: my official story in mind, if I still had the Bigfoot map, I would still tell the official story. It is my position, always has been, and always will be, that it is for Bugs to say, not me. It's too serious a matter. It could be human beings of some sort that the man killed. It's too serious a matter, so you have my official story, and that remains my official story. Do you understand, Mike, what I'm saying?
 
 [01:14:48] Michael Rugg:  
-Yeah, I do. You know, I had heard through a rumor mill that some radio DJ who was kind of in competition with you had set up and did it as a prank to the best of your something. This is what I was told.
+Yeah, I do. You know, I had heard through a rumor mill that some radio DJ who was kind of in competition with you had set this up and did it as a prank to the best of your something. This is what I was told.
 
 [01:15:07] Art Bell:  
 No,
@@ -952,7 +952,7 @@ Yeah, so you get discredited
 In all of these fields, whether it's a baby that looks like an alien, that or it's sighting, or it's a creature, or it's a yes. This occurs all the time to exactly do that to crush somebody.
 
 [01:17:52] Michael Rugg:  
-Yeah, I know. Linda Moulton Howe ran into that when she was working on an HBO special, and Richard Doty told her he was going to give her a movie, and then when the time came, said, "Oh, who are you? I don't know what you're talking about." And I know that she had some problems for a while because of that incident. I, you know, I was at Stanford the same time as Linda.
+Yeah, I know. Linda Moulton Howe ran into that when she was working on an HBO special, and Richard Doty told her he was going to give her a movie, and then when the time came, said, "Oh, who are you? I don't know what you're talking about." And I know that she had some problems for a while because of that incident. I, you know, I was at Stanford at the same time as Linda.
 
 [01:18:16] Art Bell:  
 Mm-hmm. Ah, she is so serious about her work, as you know.
@@ -1075,13 +1075,13 @@ But he says that the feds came to his house, took him out, made him dig up the b
 That's all nonsense. It was not a hoax. I can tell you that because of everything that happened behind the scenes, we were talking to lawyers. We were doing all kinds of things with Bugs. No, no, no, no. This was not any hoax.
 
 [01:31:41] Caller 1 (Will):  
-Well, Ed Hale may be a con job then, but listening to your show, it is the most convincing story and his knowledge about hunting and his story just made a lot of sense. Very credible guy.
+Well, Ed Hale may be a con job then, but listening to your show, it is the most convincing story and his knowledge about hunting and his story, it just made a lot of sense. Very credible guy.
 
 [01:31:53] Art Bell:  
 Yeah. Well, people also thought that Whitley was Victor, and on and on and on. They think they recognize voices. Trust me, Will. I'm telling you from behind the scenes stuff, and there was a lot of it. Was no hoax.
 
 [01:32:08] Caller 1 (Will):  
-Well, thanks you. Thank you very much, Art. And I just can't say how much I enjoy your show. So thank you for taking my call.
+Well, thank you. Thank you very much, Art. And I just can't say how much I enjoy your show. So thank you for taking my call.
 
 [01:32:13] Art Bell:  
 You're very welcome. Thank you for making it. And let's go. Gosh, I don't know. Let's take a chance and go to Amarillo, Texas, on the phone. Hi.
@@ -1414,7 +1414,7 @@ Thank you.
 And great, good luck with the show. I just had a question. There was a recent discovery of some supposed bones that they believe Bigfoot may have been actually chewing on, and I forget the name of the person who discovered them. But they have the bones and the actual marks on the bones are from an extremely large Homo sapien type creature. I was just wondering if you knew about that and if you had anything to say about it.
 
 [01:51:30] Art Bell:  
-Well, I think Michael will have a lot to say about it. Did you go to `ArtBell.com` and take a look at some of the mandibles and the things he's got up there? If not, go to `ArtBell.com`. He's got teeth up there. He's got mandibles. You're really going to want to look.
+Well, I think Michael will have a lot to say about it. Did you go to `artbell.com` and take a look at some of the mandibles and the things he's got up there? If not, go to `artbell.com`. He's got teeth up there. He's got mandibles. You're really going to want to look.
 
 [01:51:46] Caller 8 (Claire):  
 Oh, I'll definitely look. It's a little bit hard because I'm on the iPad and I've got TuneIn on and Skype, and I'm going to definitely take a look at that. I know. I know. Thank you so much, Art, for answering my question. I love you.
@@ -1435,7 +1435,7 @@ Yeah, you know, I have to admit this is a story that I'm not up to date on. I ju
 Right.
 
 [01:52:25] Michael Rugg:  
-But I'll tell you what I've learned is anything on the internet, you can go ahead and flip a coin, it's fifty-fifty if it's worth its weight at all, as far as the Bigfoot stuff.
+But I'll tell you what I've learned is anything on the internet, you can go ahead and flip a coin, and it's fifty-fifty if it's worth its weight at all, as far as the Bigfoot stuff.
 
 [01:52:35] Art Bell:  
 Okay, but this is not something you've heard about. Big story.
@@ -1483,22 +1483,22 @@ Well, well, I would try to find out what time of day it was, and you know where 
 Yes, we've seen it over a period of about two years. The thing migrates through that area.
 
 [01:54:12] Michael Rugg:  
-You said we. How many people were talking about?
+You said we. How many people are we talking about?
 
 [01:54:14] Caller 9:  
-Five to six, and we're just local neighborhood boys. We all had dirt bikes and trail bikes, and we spent a lot of time in the woods.
+Five to six. It was just local neighborhood boys. We all had dirt bikes and trail bikes, and we spent a lot of time in the woods.
 
 [01:54:21] Michael Rugg:  
 And so, when you saw it, what sort? Go ahead and tell us what it was doing.
 
 [01:54:28] Caller 9:  
-Mainly it looked like it was observing us. It was looking at us and watching what we would do it. And it was never violent, except one time, if you could call it violent, they started throwing rocks at us down on the creek. We were having a little cookout, little party type deal,
+Mainly it looked like it was observing us. It was looking at us and watching what we were doing. And it was never violent, except one time, if you could call it violent, they started throwing rocks at us down on the creek. We were having a little cookout, little party type deal,
 
 [01:54:45] Michael Rugg:  
 Huh? Mm-hmm.
 
 [01:54:47] Caller 9:  
-And it started rock started sailing through the top of the trees.
+And it started, rocks started sailing through the top of the trees.
 
 [01:54:50] Michael Rugg:  
 Were you playing loud music or anything?
@@ -1564,7 +1564,7 @@ Yeah.
 You go ahead and say what you want, caller, and then, Michael's.
 
 [01:56:16] Caller 9:  
-Okay. Okay. The night that I observed it was late night, and I was right in the edge of the woods there. And this thing, it was an old abandoned tobacco road. Do you know how a grown-up dirt road looks? How wide it is?
+Okay. Okay. The night that I observed it, it was late night, and I was right in the edge of the woods there. And this thing, it was an old abandoned tobacco road. Do you know how a grown-up dirt road looks? How wide it is?
 
 [01:56:33] Art Bell:  
 Oh yes.
@@ -1633,13 +1633,13 @@ Yes. Well, I asked for sure what drugs she may have been experiencing. She said,
 Wow.
 
 [01:59:44] Michael Rugg:  
-Another man told me he saw Bigfoot. That was, well, he said, "I don't know how to describe it except that my headlights went right through it, but I could see its outline." And I picture the Predator movie, you know, the creature while it's cloaked.
+Another man told me he saw a Bigfoot. That was, well, he said, "I don't know how to describe it except that my headlights went right through it, but I could see its outline." And I picture the Predator movie, you know, the creature while it's cloaked.
 
 [01:59:56] Art Bell:  
 Oh yes.
 
 [01:59:58] Michael Rugg:  
-So, and he had witness with him in the car, and she claimed that she saw the Bigfoot kneeling at the side of the road before it went in front of the headlights, and she could see it and it just looked like a normal flesh and blood Bigfoot.
+So, and he had a witness with him in the car, and she claimed that she saw the Bigfoot kneeling at the side of the road before it went in front of the headlights, and she could see it and it just looked like a normal flesh and blood Bigfoot.
 
 [02:00:10] Art Bell:  
 All right, all right, hold it right there. We're gonna.
@@ -1693,7 +1693,7 @@ Yeah. Hi, Art. This is Ben in Tucson.
 Yes, sir.
 
 [02:03:14] Caller 11 (Ben):  
-Yeah. Oh, just by the way, excellent show. It's incredible shows. Dave Twinkle Toes is shaking in his boots. I got to tell you right now.
+Yeah. Oh, just by the way, excellent shows, incredible shows. Dave Twinkle Toes is shaking in his boots. I got to tell you right now.
 
 [02:03:22] Art Bell:  
 Thank you for the yes. Thank you.
@@ -1747,7 +1747,7 @@ Yes, hello. Get good and close to the microphone on your computer, please.
 Can you hear me now?
 
 [02:06:41] Art Bell:  
-Well, you sound like you're in a tunnel, so you could got to get close to that mic, but I can hear you. Where are you located?
+Well, you sound like you're in a tunnel, so you've got to get close to that mic, but I can hear you. Where are you located?
 
 [02:06:48] Caller 13 (Alastair):  
 I'm in South Africa.
@@ -1795,7 +1795,7 @@ Your that was your cat?
 Yeah.
 
 [02:08:28] Art Bell:  
-All right. Thank you very, very much for the call. That was a cat, really. South Africa. Sorry, sorry, Mike. That was the first call I've had from South Africa. Let's go to. Oh my. Where am I going? Let's see. I think we've got somebody else on Skype, and I think I just succeeded in putting them on. It's my fault. I'm sorry. I put somebody on hold by mistake. Hello there. Whoever you are, you're on the air on Skype. Well, I thought you were anyway. Skinny Bob, I think, is one on the air. Skinny Bob, are you there? No, Skinny Bob is not there. Too bad. Michael, I bet though, is there? Hello, Michael. You're on with Michael.
+All right. Thank you very, very much for the call. That was a cat, really. South Africa. Sorry, sorry, Mike. That was the first call I've had from South Africa. Let's go to. Oh my. Where am I going? Let's see. I think we've got somebody else on Skype, and I think I just succeeded in putting them on. It's my fault. I'm sorry. I put somebody on hold by mistake. Hello there. Whoever you are, you're on the air on Skype. Well, I thought you were anyway. Skinny Bob, I think, is the one on the air. Skinny Bob, are you there? No, Skinny Bob is not there. Too bad. Michael, I bet though, is there? Hello, Michael. You're on with Michael.
 
 [02:09:19] Caller 14 (Michael):  
 Hi, Art. Greetings from Nacogdoches, Texas. Longtime listener, and glad you're back on the air.
@@ -1840,7 +1840,7 @@ That if you could somehow fly over that area quietly in the middle of the night 
 Okay. Well, you know the drone is pretty easy. I've got a drone, though I wouldn't risk it in a forest. Looking down with heat. Anyway, we'll be right back. We've got a break. This is Midnight.
 
 [02:12:06] Leo Ashcraft:  
-For Dark Matter News, I'm Leo Ashcraft. On this day in 1945 at 8:16 a.m. Japanese time, an American B-29 bomber, the Enola Gay, drops the world's first atom bomb over the city of Hiroshima. Approximately 80,000 people are killed as a direct result of the blast, and another 35,000 are injured. At least another 60,000 would be dead by the end of the year from the effects of the fallout. U.S. President Harry S. Truman, discouraged by the Japanese response to the Potsdam Conference's demand for unconditional surrender, made the decision to use the atom bomb to end the war in order to prevent what he predicted would be a much greater loss of life for the United States to invade the Japanese mainland, and so on August 5th, while a conventional bombing of Japan was underway, Little Boy, the nickname of one of the two atom bombs available for use against Japan, was loaded onto Lieutenant Colonel Paul W. Tibbets' plane on Tinian Island in the Marianas. Tibbets' B-29, named the Enola Gay after his mother, left the island at 2:45 a.m. on August 6th. Five and a half hours later, Little Boy was dropped, exploding 1,900 feet over a hospital and unleashing the equivalent of 12,500 tons of TNT. The bomb had several inscriptions scribbled on its shell, one of which reads "Greetings to the Emperor from the Men of Indianapolis." The ship that transported the bomb to the Marianas. There were 90,000 buildings in Hiroshima before the bomb was dropped. Only 28,000 remained after the bombing. Of the city's 200 doctors before the explosion, only 20 were left alive or capable of working. There were 1,780 nurses before, only 150 remained, left to tend to the sick and dying. You're listening to Dark Matter News on Art Bell's Midnight in the Desert. Got paranormal news tips, strange news? Take a look at past and future programs at `DarkMatterNews.com`.
+For Dark Matter News, I'm Leo Ashcraft. On this day in 1945 at 8:16 a.m. Japanese time, an American B-29 bomber, the Enola Gay, drops the world's first atom bomb over the city of Hiroshima. Approximately 80,000 people are killed as a direct result of the blast, and another 35,000 are injured. At least another 60,000 would be dead by the end of the year from the effects of the fallout. U.S. President Harry S. Truman, discouraged by the Japanese response to the Potsdam Conference's demand for unconditional surrender, made the decision to use the atom bomb to end the war in order to prevent what he predicted would be a much greater loss of life for the United States to invade the Japanese mainland, and so on August 5th, while a conventional bombing of Japan was underway, Little Boy, the nickname of one of the two atom bombs available for use against Japan, was loaded onto Lieutenant Colonel Paul W. Tibbets' plane on Tinian Island in the Marianas. Tibbets' B-29, named the Enola Gay after his mother, left the island at 2:45 a.m. on August 6th. Five and a half hours later, Little Boy was dropped, exploding 1,900 feet over a hospital and unleashing the equivalent of 12,500 tons of TNT. The bomb had several inscriptions scribbled on its shell, one of which reads "Greetings to the Emperor from the Men of Indianapolis." The ship that transported the bomb to the Marianas. There were 90,000 buildings in Hiroshima before the bomb was dropped. Only 28,000 remained after the bombing. Of the city's 200 doctors before the explosion, only 20 were left alive or capable of working. There were 1,780 nurses before, only 150 remained, left to tend to the sick and dying. You're listening to Dark Matter News on Art Bell's Midnight in the Desert. Got paranormal news tips, strange news? Take a look at past and future programs at `darkmatternews.com`.
 
 Less than two months after SoftBank's Pepper robot went on sale in Japan, another intelligent humanoid is poised to make its way into Asia. That's because Boston-based Jibo just closed an $11 million strategic investment round to eventually bring its social robot to households in Taiwan, Japan, Korea, and China. Jibo started out as an Indiegogo project for a robotic smart assistant that can help families. After pulling in a whopping $3.7 million from its crowdfunding campaign, massively exceeding its $100,000 target, the company went on to land a $25.3 million funding round led by RRE Ventures in January of this year to kick things up a notch. Jibo said the fully-fledged version will provide a range of different interactions, such as handling reminders, ordering food, taking photos and videos, and other everyday assistant tasks like sending email, connecting with the internet, or facilitating communication. Like Pepper, it could provide a friendly and easy-to-use interface for seniors looking to keep in touch with family or keep their routine organized using the internet.
 
@@ -1913,7 +1913,7 @@ Mhm. Yep, that's a common school of thought, and of course this comes from the f
 I know I've got a million messages through the wormholes. Aki says, why does everybody want to prove they exist? They don't need to be protected, tagged, or studied. People who know they exist know they exist. Just enjoy them and leave them alone. I have no desire to prove to the skeptics what I know. That person is very sure, and they don't care about proving to anybody anything. How about that?
 
 [02:21:15] Michael Rugg:  
-Well, that's fine. You know, this is something that I've toiled with. I've had sleepless nights about it over the course of the last ten years, especially since I started going for this in a big way and came out of the closet with my research. And I start to think, well, these seem to be mild mannered forest people. If we expose them, then what's going to happen to them? And then I realized here recently that oh, too late, the cat's out of the bag. If I drop my Bigfoot research and stop working towards this end. That doesn't mean there isn't going to be somebody or 20 more people trying to do it.
+Well, that's fine. You know, this is something that I've toiled with. I've had sleepless nights about it over the course of the last ten years, especially since I started going for this in a big way and came out of the closet with my research. And I started to think, well, these seem to be mild mannered forest people. If we expose them, then what's going to happen to them? And then I realized here recently that oh, too late, the cat's out of the bag. If I drop my Bigfoot research and stop working towards this end. That doesn't mean there isn't going to be somebody or 20 more people trying to do it.
 
 [02:21:51] Art Bell:  
 Sure.
@@ -1937,7 +1937,7 @@ Well, he'd probably assume it because of Western medicine and the various medici
 Oh, I see.
 
 [02:22:33] Michael Rugg:  
-That we can make our life long. Like I would be dead now if it wasn't for Western medicine. The man hadn't put a thing up my artery and put a stent in my heart. I'd be a dead man. So I have a place for that. Yeah, I think that's what he's referring to.
+That we can make our life long. Like I would be dead now if it wasn't for Western medicine. If a man hadn't put a thing up my artery and put a stent in my heart. I'd be a dead man. So I have a place for that. Yeah, I think that's what he's referring to.
 
 [02:22:50] Art Bell:  
 I do too. Any indication of lifespan of a Bigfoot?
@@ -1952,10 +1952,10 @@ Boy, I would sure love to interview somebody with a claim like that. I really wo
 Roswell. I was curious if there were any protocols for interaction. I'll take my call. My answer off the air.
 
 [02:23:51] Art Bell:  
-Any protocols for? Well, that's a good question, actually. Any protocols for interaction with a Bigfoot?
+Any protocols for interaction? Well, that's a good question, actually. Any protocols for interaction with a Bigfoot?
 
 [02:23:57] Michael Rugg:  
-Oh, you mean what? Well, you do if you bump into one in the woods?
+Oh, you mean what will you do if you bump into one in the woods?
 
 [02:24:01] Art Bell:  
 Yeah.
@@ -1979,7 +1979,7 @@ How about go with Duke?
 Duke. Duke it is. And you know all these things show up on the phone. I have no idea. Anyway, go ahead.
 
 [02:24:40] Caller 18 (Duke):  
-Okay. Duke from Dayton. I'd like to ask Mike a question. Mike, you talked earlier about you had talked to a special effects expert or a Hollywood type guy about the I think was the Patterson film. Okay, that's fine. But I remember 20 plus years ago there was a Alien autopsy video, and there were dozens of these Hollywood types that came out and said there's no way this could be faked. They talked to the guys that did the Star Wars and all these other things, and they all said it couldn't be done. Similarly, they talked to a lot of these photo experts who said there is no way you could fake these films. And one of those guys was on with Art. So how do you, you know, how do you compare the two?
+Okay. Duke from Dayton. I'd like to ask Mike a question. Mike, you talked earlier about you had talked to a special effects expert or a Hollywood type guy about the, I think it was the Patterson film. Okay, that's fine. But I remember 20 plus years ago there was an Alien autopsy video, and there were dozens of these Hollywood types that came out and said there's no way this could be faked. They talked to the guys that did the Star Wars and all these other things, and they all said it couldn't be done. Similarly, they talked to a lot of these photo experts who said there is no way you could fake these films. And one of those guys was on with Art. So how do you, you know, how do you compare the two?
 
 [02:25:31] Art Bell:  
 Caller. I think we're way past the time when you can even talk about that. I mean, they can do anything they want with CGI now. CGI now, it's just impossible. It's too good.
@@ -2003,7 +2003,7 @@ No, no, no, Art. I wouldn't put it that way. Let me try again.
 All right.
 
 [02:26:04] Caller 18 (Duke):  
-If Mike is saying he talked to a Hollywood special effects guy who told him there's no way in 1960 or whatever that that capability existed to make that suit or whatever he thought it was.
+If Mike is saying he talked to a Hollywood special effects guy who told him there was no way in 1960 or whatever that that capability existed to make that suit or whatever he thought it was.
 
 [02:26:18] Art Bell:  
 Yes.
@@ -2015,13 +2015,13 @@ How does he compare that to 30 years later in 1990 when the technology was much 
 Well, in the first place, you're talking about alien autopsy movies, and I'm talking about the Patterson-Gimlin film. So I really can't speak to the alien thing. I never believed that. You know that's beside the point.
 
 [02:26:56] Caller 18 (Duke):  
-No, no, but Mike, what I'm-
+No, no, but Mike, what I'm saying is-
 
 [02:26:58] Michael Rugg:  
-I'm saying is the Patterson
+Nothing to do with the Patterson film.
 
 [02:27:00] Caller 18 (Duke):  
-No, Mike. But what I'm saying is, you're using an expert.
+No, Mike. But what I'm saying is that you're using an expert.
 
 [02:27:04] Michael Rugg:  
 No, no, no, no. Just because some men said that this is that and that's that, that doesn't prove anything.
@@ -2177,7 +2177,7 @@ Yeah, it's as fake as Jaime Sommers and the Sasquatch on Bionic Woman. Fake. The
 Now, how do you know that?
 
 [02:32:04] Caller 19 (Kurt):  
-Oh, I just instinct, gut instinct. I know my Lord, and he wouldn't have some maniac run out in the woods. He would not allow that.
+Oh, I just instinct, gut instinct. I know my Lord, and he wouldn't have some maniac running out in the woods. He would not allow that.
 
 [02:32:12] Art Bell:  
 The Lord would not let him- If the Lord had something to do with this.
@@ -2204,10 +2204,10 @@ Not the Lord.
 Bye. Oh my. Oh God, I love this show. All right.
 
 [02:32:39] Michael Rugg:  
-Well, the Bigfoot subject brings out the.
+Well, the Bigfoot subject brings out this.
 
 [02:32:44] Art Bell:  
-Yeah, but the Lord really. Danny, you're on the air. Hi.
+Yeah, but the Lord, really? Danny, you're on the air. Hi.
 
 [02:32:51] Caller 20 (Danny):  
 Hi, Art. Thanks for taking my, I guess, Skype call or whatever you want to call it.
