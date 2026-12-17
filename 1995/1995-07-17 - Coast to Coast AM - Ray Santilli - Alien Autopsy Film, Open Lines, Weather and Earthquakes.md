@@ -5,7 +5,7 @@
 **Topics:** Alien Autopsy Film, Open Lines, Weather and Earthquakes  
 
 [00:00:16] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be across all these time zones. Howdy! From Tahiti and the Hawaiian Islands to the Caribbean to North Pole and down to South America, this is Coast to Coast AM. And after thinking about it a little bit, the title still works. It's just that now we're talking about other coasts. Everybody, good to be here this morning. Lots to talk about.
+From the High Desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be across all these time zones. Howdy! From Tahiti and the Hawaiian Islands to the Caribbean to the North Pole and down to South America, this is Coast to Coast AM. And after thinking about it a little bit, the title still works. It's just that now we're talking about other coasts. Hi, everybody. Good to be here this morning. Lots to talk about.
 
 First of all, notification of some new affiliates on the way. Those of you listening to KAGO in Klamath Falls, Oregon, can begin looking forward to Dreamland coming this next Sunday. Then comes get this is pretty neat. I think WSTP. Now we've got KSTP in Minneapolis, St. Paul. Now we're going to have WSTP in Salisbury, North Carolina. Somehow the Brotherhood of the STPs. Also a biggie out in Saint George, Utah. Coming. It'll be 10,000 watts on 890, and they just come banging into this area. That's KDXU in St. George, Utah. They'll be coming up, I think, July 24th. Same deal for WSTP.
 
