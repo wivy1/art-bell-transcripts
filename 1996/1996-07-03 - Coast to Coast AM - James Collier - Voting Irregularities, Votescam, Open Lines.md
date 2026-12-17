@@ -4181,7 +4181,7 @@ Or I pray to the book every day myself. I don't know. It's you know it's one of 
 Well, I've checked it out on the internet, and that's about the extent of what I've seen. And it's pretty detailed, and all these levels. And let me say that I've checked out your website from beginning to end, every word.
 
 [03:17:41] Art Bell:  
-Now we have got a cool website. If you guys over the weekend want something to do, go check out our website. It's `www.artbell.com`, right? And that chupacabra is something else. Oh, it really is. And that that chupacabra, by the way, is going to be in our newsletter this coming newsletter. So a lot of people have not seen it. Are going to get to see its absolute ugliness. Listen, you're down in New Orleans.
+Now we have got a cool website. If you guys over the weekend want something to do, go check out our website. It's `www.artbell.com`, right? And that chupacabra is something else. Oh, it really is. And that chupacabra, by the way, is going to be in our newsletter this coming newsletter. So a lot of people have not seen it. Are going to get to see its absolute ugliness. Listen, you're down in New Orleans.
 
 [03:18:05] Caller 48 (Mike):  
 Yes, sir.
@@ -4193,10 +4193,10 @@ Listening to Who Dat?
 That's correct. WODT.
 
 [03:18:09] Art Bell:  
-All right. All right. Well, I'm going to modify the usual honors this morning, and instead of saying good night, America, I thought it might be appropriate for you to say something like, "Hey, from New Orleans, Happy Birthday, America." How about that? From New Orleans, from the
+All right. All right. Well, I'm going to modify the usual honors this morning, and instead of saying good night, America, I thought it might be appropriate for you to say something like, "Hey, from New Orleans, Happy Birthday, America." How about that?
 
 [03:18:25] Caller 48 (Mike):  
-Home of the best food in the world, Happy Birthday, America.
+From New Orleans, from the home of the best food in the world, Happy Birthday, America.
 
 [03:18:29] Art Bell:  
 And from the high desert, this is Art Bell. Happy Birthday, America.
