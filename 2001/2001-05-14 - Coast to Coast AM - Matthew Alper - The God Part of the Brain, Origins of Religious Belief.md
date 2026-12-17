@@ -168,10 +168,10 @@ Well, many believe Matthew that we have something called a soul, which transcend
 But if the soul implies identity, then how can we suggest that there's an eternal soul when identity is contingent?
 
 [00:27:04] Art Bell:  
-But Matthew, why can't you imagine a soul that transcends any single identity? That that a soul that may have us coming back again and again. Many believe in reincarnation, for example.
+But, Matthew, why can't you imagine a soul that transcends any single identity? That... that a soul that may have us coming back again and again. Many believe in reincarnation, for example.
 
 [00:27:18] Matthew Alper:  
-Well, again, then one would have to go up against a belief in a spiritual reality as a whole. And again, my only argument now I've said this before. One cannot prove there is no God. One cannot prove there is no spiritual reality. I cannot prove that there is no such thing as a you know a invisible green dragon. Right, you're sitting on my head right now.
+Well, again, then one would have to go up against a belief in a spiritual reality as a whole. And again, my only argument now... I've said this before. One cannot prove there is no God. One cannot prove there is no spiritual reality. I cannot prove that there is no such thing as a, you know, a invisible green dragon sitting on my head right now.
 
 [00:27:43] Art Bell:  
 However, you can now prove that certain areas of the brain are responsible for these feelings, these beliefs.
@@ -299,13 +299,13 @@ Well, Japanese Buddhism, for example, since we fought the Japanese, you may reca
 Yeah, it's again, it's not to say that all spirituality and/or religion is bad, but because we've got this impulse wired into us, it does come with its potential excesses. There's an excess for every impulse, even the musical impulse. You know, you end up with a Mozart, but if you take a person who is hyper-religious, they are going to be exercising their power of thought and their influence in trying to make others accept and embrace this religion with often a ferocity which is destructive, and we call that fanaticism. Fanaticism is the excess of the religious impulse, and it's that fanatic that same fanaticism when people become insecure in their lives. When you have these economic depressions, or even it might not be on a world level, but just a societal level. So you have societies undergoing an economic depression, and then they're prone to being, I guess, influenced by voices of the fanatics, those who would compel others, you know, to compel us to fight those others who we feel have more than ourselves.
 
 [00:42:06] Art Bell:  
-Yes, you believe the God part of the brain to be a product of evolution. Is it possible in your mind that evolution will eventually break the cycle that you just described? That we will, in some way, rise above this.
+Yes, you believe the God part of the brain to be a product of evolution. Is it possible in your mind that evolution will eventually break the cycle that you just described? That we will, in some way, rise above this economic cycle?
 
 [00:42:25] Matthew Alper:  
-The economic cycle. Which cycle?
+Which cycle?
 
 [00:42:28] Art Bell:  
-No, the human reaction to the economic cycle. I wouldn't be so bold as to suggest we could get stop the economic cycle, but the human reaction to it, we might.
+No, the human reaction to the economic cycle. I wouldn't be so bold as to suggest we could get... stop the economic cycle, but the human reaction to it, we might.
 
 [00:42:39] Matthew Alper:  
 Okay, and again, and the only way to stop the human reaction to this would be to understand what it is that we're reacting to, and the only way to understand it is to say, okay, well, what are the origins of religiosity?
@@ -317,7 +317,7 @@ I.e., to grasp what you're saying.
 Exactly.
 
 [00:42:53] Art Bell:  
-I see. I don't. I don't rule it out. I really don't rule it out, and I think that you're a man far ahead of his time. You may be totally wrong, and I hope that you are. But I think your arguments are very, very, very strong, and logical. And I think a lot of times the arguments that would be made stridently against you, and they certainly are not as logical. Frequently, they're illogical and full of emotion, and you tend not to be that way.
+I see. I don't... I don't rule it out. I really don't rule it out. And I think that you're a man far ahead of his time. You may be totally wrong, and I hope that you are, but I think your arguments are very, very, very strong and logical. And I think a lot of times the arguments that would be made stridently against you, and they certainly are, are not as logical. Frequently, they're illogical and full of emotion, and you tend not to be that way.
 
 [00:43:29] Matthew Alper:  
 And you also have to realize that I predicted these things before any of this neurophysiological evidence, and I said that it would come. I called my book "The God Part of the Brain" before there was really any neurophysiological research done suggesting that these different brain parts exist. I just projected that they must be there. And again, what I was basing the argument on is initially was the sociobiological evidence. Like I said, the fact that it's a unit; these are universally enacted experiences and behaviors, as well as the ethnobotanical argument, and that was based more on the fact that we have these chemicals and these plants that stimulate, that evoke these experiences. And as we know, these plants; these you know, they're made up of chemicals. So the mere fact that a chemical could alter our physiology to evoke what we call a transcendental experience, for me, suggested that transcendental experiences are not transcendental at all, but they're rather chemical. They're based in the chemistry of the brain. And then in the last couple of years, with the advent of the functional MRI, where they can now stick people in this box and then like play them music and see which part of the brain becomes active,
