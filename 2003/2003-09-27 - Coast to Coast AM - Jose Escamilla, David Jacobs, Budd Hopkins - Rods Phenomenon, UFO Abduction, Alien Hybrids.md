@@ -1793,13 +1793,13 @@ Yes.
 We look for experience.
 
 [02:47:09] Art Bell:  
-So that's what you do with your experience. You right. Oh my. And
+So that's what you do with your experience. You right. Oh my.
 
 [02:47:13] Caller 2 (Mary):  
-We we go to scripture. we
+And we we go to scripture. we
 
 [02:47:15] Art Bell:  
-Got to go to scripture. Clearly understand that you do. That's
+Got to go to scripture. We clearly understand that you do. That's
 
 [02:47:19] Caller 2 (Mary):  
 That's, and we look we look for what the saints in the past have have brought forth on on how to deal with with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
