@@ -872,7 +872,7 @@ Billions of years ago, are created by the scattering of energy in the local gala
 Richard, hold on. We'll be right back. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:04:14] Ross Mitchell:  
-Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:04:47] Art Bell:  
 All right, here we go back to Richard C. Hoagland, and what I want to do is drag him back down to Earth for a moment. All right, let's for the sake of argument, because I don't want one here, assume that they are wrong, that the redshift thing is wrong, that our theory of the how everything came to be and is wrong. Assume all of that. Assume hyperdimensional physics, and now tell me what the hell's going on in Mexico and Central America, where volcanoes are popping like crazy, the ground is 200 degrees centigrade in places. Volcanism is all over the place. It's causing fires. It's not being reported. The fires finally are being reported, but not one of the causes. What's going on?
