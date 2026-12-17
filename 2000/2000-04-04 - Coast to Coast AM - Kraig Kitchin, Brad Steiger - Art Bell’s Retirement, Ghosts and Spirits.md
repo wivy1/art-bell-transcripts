@@ -137,10 +137,10 @@ Yeah, that's tremendous.
 That one of the great things that we've discovered in the last several months with your schedule and working around it is that there are some very very fascinating hosts that bring a different perspective. And if we can bring that on Saturday with one individual and on Sunday with another individual, the idea that there might be seven nights of exploration on topics. I mean, just even listening to you on Friday night talk about another glacier coming off of the Ross Shelf,
 
 [00:11:56] Art Bell:  
-Unbelievable.
+Unbelievable. Yes.
 
 [00:11:57] Kraig Kitchin:  
-Yes, you know all of the issues, and there are just so many of them. I think there really is room for seven nights a week.
+You know all of the issues, and there are just so many of them. I think there really is room for seven nights a week.
 
 [00:12:06] Art Bell:  
 So do I. I think that's a wonderful idea, and people should understand that you know all of this has, I don't know, it's kind of been a, an ongoing thing. I mean, lots of ideas were kicked around, but in the end, I think all the right ideas have been settled upon, and that is to keep the show exactly the way it is. In fact, to actually expand the program, and so I think we're doing the right thing, Kraig. I and I'm so happy for the program, and I'm so happy that the right decisions were made, and I know you've been deeply involved in that process, probably grinding your teeth late at night.
