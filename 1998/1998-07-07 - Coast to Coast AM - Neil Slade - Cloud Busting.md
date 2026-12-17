@@ -1480,7 +1480,7 @@ Yes, and I'm going to do that. I'm going to do that.
 [01:40:36] Art Bell:  
 Absolutely excellent. All right, hold on right where you are, and we will we'll try and do that when we come back. Sort of give you the quick 101 on how to tap into the deeper levels and go out and try this for yourself. The hardened skeptics have already turned their radios off long since. Goodbye to you. For the rest of you who are curious and understand exactly what we're talking about, you're going to want to stick around and find out. I'm Art Bell and this is Coast to Coast AM.
 
-[01:41:59] Ross Mitchell:  
+[01:41:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:42:27] Art Bell:  
@@ -2026,7 +2026,7 @@ And that's what happened.
 [02:22:36] Art Bell:  
 All right, we've got to hold it right there, and so let's hold it right there. In a moment, we'll be right back, and we'll begin taking calls. Neil Slade is my guest, and if you're still with us at this point, I'm sure that you have questions. You ought to have anyway. So we're going to open the lines, and we're going to begin to take calls. The power of the mind. What do you think? Unlimited. We'll be right back.
 
-[02:24:23] Ross Mitchell:  
+[02:24:23] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:25:06] Art Bell:  
@@ -2680,7 +2680,7 @@ Oh, it absolutely will.
 [03:03:10] Art Bell:  
 All right, hold on, Neil. We're at the bottom of the hour again. To get a copy of this very informative program, you can call 24 hours a day. You're going to just want say you want the Neil Slade program. 1-800-917-4278.
 
-[03:04:11] Ross Mitchell:  
+[03:04:11] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:04:49] Art Bell:  
