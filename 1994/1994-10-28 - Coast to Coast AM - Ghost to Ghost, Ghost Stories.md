@@ -1777,7 +1777,7 @@ But you see, she's given me the impression that as long as we don't harm her hou
 [02:03:25] Art Bell:  
 That's quite a story. Thank you. That is a- those are several, actually, guardian angel-type stories. And there are a number of programs of that sort yet to air. There's been a series of them. Relatives who, I guess, are able to return or who are here, who are watching out for their loved ones. Unreasonable? If there's an afterlife, I don't think so. In fact, entirely reasonable, really. When you think about it, a little frightening, but certainly reasonable. We'll be back.
 
-[02:04:36] Ross Mitchell:  
+[02:04:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, 702-727-1222, 702-727-1222, or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:05:03] Art Bell:  
@@ -2075,7 +2075,7 @@ Well, yeah, of course it did, Art. I mean, I mean, there was immediate, tangible
 [02:21:36] Art Bell:  
 Life. I understand, I understand, sir. I've got to go. I'm at a break. Thank you very much for the call. There's another one.
 
-[02:22:11] Ross Mitchell:  
+[02:22:11] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:22:20] Art Bell:  
