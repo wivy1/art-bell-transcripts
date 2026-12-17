@@ -736,7 +736,13 @@ John, if you were an alien and you had I don't know, millennia, thousands of yea
 Well, we don't know how to take care of the planet, first of all, and we don't know what you know the UFOs. How did they really originate? Did they start civilization on in this you know on Earth? We don't know. Maybe they're checking progress. We don't know certain things. You just can't answer. We don't know what's really going on. But like to answer your question, the world's going to hell here. It's getting worse and worse. The ozone. You can go over a million things.
 
 [00:45:13] Art Bell:  
-So it does seem so, John. All right. So this time he says quadruples. He's right. You know, he did call in February when we had a real spate of UFO sightings, and I said already it's a ding. But the rest of the year, so the year taken as a whole, wouldn't be triple the previous year anyway. He predicts for 2008. Oh hell! I'll give him a ding. Let's make number 5 instead of a bonk. We'll make it a ding. Because I really did say that. February was going crazy then. You remember? East of the Rockies, you're on the air. Hi. Hello. Hello.
+So it does seem so, John. All right. So this time he says quadruples. He's right. You know, he did call in February when we had a real spate of UFO sightings, and I said already it's a ding. But the rest of the year, so the year taken as a whole, wouldn't be triple the previous year anyway. He predicts for 2008. Oh hell! I'll give him a ding. Let's make number 5 instead of a bonk. We'll make it a ding. Because I really did say that. February was going crazy then. You remember? East of the Rockies, you're on the air.
+
+[00:45:47] Caller 13 (Andrew):  
+Hi. Hello.
+
+[00:45:49] Art Bell:  
+Hello.
 
 [00:45:52] Caller 13 (Andrew):  
 Is this Coast to Coast AM?
