@@ -525,7 +525,7 @@ Septuplets haven't been born in the United States for 12 years. Scientists have 
 [01:00:00] Announcer:  
 Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:01:27] Ross Mitchell:  
+[01:01:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:02:05] Art Bell:  
@@ -1149,7 +1149,7 @@ The Texas separatist leader who held off police for seven days earlier this year
 [02:00:04] Announcer:  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
-[02:02:05] Ross Mitchell:  
+[02:02:05] Ross Mitchell (recording):  
 Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, 800-893-0903, 800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now, again, here is Art Bell.
 
 [02:02:40] Art Bell:  
