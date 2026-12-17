@@ -1304,7 +1304,7 @@ Well, I'm going to work on that. Yeah, I'm going to have a talk with my monsters
 Whose dream is it anyway?
 
 [02:27:35] Art Bell:  
-That's right. You'll fall down when I shoot. I love it. All right, Brad. Cold night. We're at the top of the hour. Brad Steiger is my guest, author of nine books. A hundred and thirty nine books. That constantly amazes me. I'm Art Bell, and this is Coast to Coast AM.  Excuse me, got something. Excuse me, down the wrong tube there. And 1500 KSTP.
+That's right. You'll fall down when I shoot. I love it. All right, Brad. Hold tight. We're at the top of the hour. Brad Steiger is my guest, author of 139 books. 139 books. That constantly amazes me. I'm Art Bell, and this is Coast to Coast AM.  Excuse me, got something. Excuse me, down the wrong tube there. And 1500 KSTP.
 
 [02:28:44] Ross Mitchell:  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
