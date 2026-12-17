@@ -109,7 +109,7 @@ Well, thank you.
 [00:17:35] Art Bell:  
 Take care. All right. That's Nita, Doctor Incognita. And I, you know, I don't know if I agree with her. At least not based on what I've received. This landslide that I've received. It's unbelievable. It's just unbelievable. I don't get this kind of response to things. I just don't. Endless reading, and I really kind of agree with the lady who wrote me the first email. A lot of it, more than you would imagine, was viewed by the emailers as a positive experience. Actually, many more than I would have expected. I would have expected the great negative landslide. You know, after all, it's an invasion. It's a sexual experience, not wanted nor solicited. So it's viewed as, you know, rape. Anyway, I'm far from done with this subject, and I guess perhaps I should speak to some of these out-of-body people, shouldn't I? Let's look very quickly at what's going on around the world. We're going to do some open lines coming up here in a minute. Supporters of an anti-American cleric rioted in four Iraqi cities Sunday, battling coalition troops in the worst unrest since the spasm of looting and arson immediately after the fall of Saddam. At least 22 Iraqis, eight U.S. troops, and one Salvadoran soldier dead. What are we going to do over there? Despite escalating violence-that's escalating-that killed 10 U.S. service members over the weekend, the Bush administration is sticking with its timetable to turn over power in Iraq. The chairman of the Senate Foreign Relations Committee Sunday raised the prospect of extending the Bush administration's June 30th deadline. That's the day we're supposed to turn it over. Questioning, in his mind, and I suppose we should question whether the country would be ready for self-rule. What do you think? Are they? It doesn't seem that way. The suicide apartment house blast that killed the alleged ringleader of last month's Madrid train bombings and four other terrorist suspects left the core of that terror group either dead or in jail. Not a bad resolution when you think about it. Hey, the U.S. Department of Energy is planning to give so-called cold fusion. We've talked about that a lot here. Another look, despite years of controversy over the technology, isn't that nice to hear? Finally, they're going to look again. James Decker, deputy director of DOE's Office of Science, said the review actually began last fall. I guess quietly when he met with scientists to discuss the state of cold fusion research. Quote: They told me about a lot of research on cold fusion that's been going on and on since the last review that was conducted about 15 years ago. And he said, looking at all the facts now, a full new review of cold fusion is warranted. So there you go, folks. What was once dismissed as just sort of unrepeatable craziness. Had Pons and Fleischmann was it going to Europe to proceed with the research is now going to be looked at more carefully. The Department of Energy, ours, now feeling that cold fusion might have a few answers in it. Certainly something better have. That's reminding me of tonight's topic. The party is over. All right, it's the weekend. The phone numbers are different. Listen very carefully
 
-[00:23:10] Ross Mitchell:  
+[00:23:10] Ross Mitchell (recording):  
 To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:52] Art Bell:  
@@ -433,7 +433,7 @@ Well, we've had some strange things go on for many, many years in our family. I 
 [00:41:28] Art Bell:  
 Well, the world is just full of this. The paranormal is all around us. It's like the man who called a little while ago, and he said, "You know, when I first began to listen to the show, I thought there were some certifiable nutty people on there, and you do have some, but there's an awful lot of things that sound on the surface crazy when people tell them. The trouble is, like that man, I too have had several experiences that it's not a guessing game with me. I know the paranormal is real. I know that we have many abilities in our living brains that we don't know how to control, we don't know how to initiate, and we certainly don't know how to repeat. Or it wouldn't be called the paranormal if it was repeatable. We would call it science, and maybe we're approaching that day too. Anyway, when we get back, the party's over. The oil party is over. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:33] Ross Mitchell:  
+[00:42:33] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:44:27] Ross Mitchell:  
@@ -604,7 +604,7 @@ You know, you can spend that at any arbitrary rate you want, and you can buy a p
 [01:04:04] Art Bell:  
 All right, hold it right there, and we'll take a break. Richard Heinberg is my guest. His book, you really want to take a look at this called Party's Over: Oil, War and the Fate of Industrial Societies. That would be us.
 
-[01:05:37] Ross Mitchell:  
+[01:05:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:46] Art Bell:  
@@ -1042,8 +1042,8 @@ British Columbia and Alaska and so on. If those ocean currents were to change, w
 [01:46:39] Art Bell:  
 Yes, I've heard that. Okay, Richard, hold tight. We're at the bottom of the hour. My guest is Richard Heinberg. His book is The Party's Over, and this is straight talk about our nation's future, our economic future, and our energy future. And that wrapped up together is our future. Can you tell I like this piece of bumper music? Huh? I love it. It comes from well, it was used in Dead Like Me, which is also a very good series on Showtime. Check it out. Name of the group? Because I keep getting millions of emails about it. Name of the group is Métisse.
 
-[01:48:44] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:48:44] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:51] Art Bell:  
 Good credentials and expert on the world's oil. My guest is Richard Heinberg. He's written a book called "Party's Over: Oil, War and the Fate of Industrial Society." Is that's us? I keep saying, and this we're right in the middle of this party right now. And if you have questions for Richard, relevant questions for somebody like Richard with his expertise, then we'd welcome them, and those are the relevant telephone numbers where you can ask them. In a moment, we'll get it underway. Maybe it's important that people understand that their entire life, oil is around you everywhere. I would urge you look around you right now in the room you're in. You may have a television. Oh, look at that plastic all around that TV. That's oil. That comes from oil. You know, the computer monitor I've got here. Oh, my telephone. Look at that petroleum base. Everything around us, virtually everything around us, is petroleum based. So if we don't have oil, we're going to run out of a lot more than just gas in the tank, aren't we, Richard?
@@ -1354,7 +1354,7 @@ Well, electricity, for example, will become more expensive. We're generating a l
 [02:08:44] Art Bell:  
 That's right. All right, gotcha. All right, hold on. We're at break point here at the top of the hour. Trouble on the way. And, you know, I thought he was going to say 10 or 20 or 30 years, but really, the next two or three years. Well, I don't know. Then what kind of attitude do you have? Get out there and have a blast.
 
-[02:10:12] Ross Mitchell:  
+[02:10:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [02:10:57] Art Bell:  
@@ -1780,7 +1780,7 @@ This is the information that we need to hear.
 [02:30:02] Art Bell:  
 Yeah, I think that I've got that. Richard Heinberg is my guest, and I think I do have it. The Party's Over. His book, you might want to read it: Oil, War and the Fate of Industrial Societies. Us. From the high desert. In the middle of the night. You're listening to Coast to Coast AM.
 
-[02:31:52] Ross Mitchell:  
+[02:31:52] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:34] Art Bell:  
