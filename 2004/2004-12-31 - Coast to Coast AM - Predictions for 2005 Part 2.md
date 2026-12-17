@@ -1113,7 +1113,7 @@ Yes, Art.
 Yes, sir. Where are you calling from, please?
 
 [01:02:22] Caller 16:  
-Calling from Arkansas.
+I'm calling from Arkansas.
 
 [01:02:23] Art Bell:  
 Arkansas. All right. Speak up, good and loud, so everybody can hear you. Your prediction is going to be number 72.
