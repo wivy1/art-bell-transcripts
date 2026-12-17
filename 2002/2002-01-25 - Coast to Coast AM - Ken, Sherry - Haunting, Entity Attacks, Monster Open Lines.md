@@ -132,7 +132,7 @@ Just outside your door,
 Right outside the bathroom door. Yeah,
 
 [00:17:28] Art Bell:  
-Audible, loud, just like you would hear it if there was little girl.
+Audible, loud, just like you would hear it if there was a little girl.
 
 [00:17:32] Ken:  
 Exactly.
@@ -183,7 +183,7 @@ Right after that, my son comes running up the stairs, and I say, you know, Hey, 
 Right.
 
 [00:18:57] Ken:  
-You know, and it's like there's something not right. Sherry kept bringing that up, and I'm like, oh, we got the shade of the trees. You know, you know, Skip usually try to you know make reason out of anything.
+You know, and it's like there's something not right. Sherry kept bringing that up, and I'm like, oh, we got the shade of the trees. You know, you know, skeptics usually try to you know make reason out of anything.
 
 [00:19:08] Art Bell:  
 Yes, of course. The brain struggles to do that.
@@ -237,7 +237,7 @@ I mean, even the stuff that happened to Sherry, that you know, I mean, she would
 Yeah, I guess that's really the way life is. I've had a lot of traumatic events in my life, and they do pass, and you know, life does go on, as the old saying goes. And so, yeah, I understand. Okay.
 
 [00:24:50] Ken:  
-And you know, time and time again, we talked about getting out of there, you know, but it just it it wouldn't, you know, we make up excuses about stuff or or something, or you know, it didn't seem so bad. Yeah, you know, or Sherry would try to leave, like that's it, I've got to get out of here, and I would talk to her, and she would end up staying.
+And you know, time and time again, we talked about getting out of there, you know, but it just it it wouldn't, you know, we'd make up excuses about stuff or or something, or you know, it didn't seem so bad. Yeah, you know, or Sherry would try to leave, like that's it, I've got to get out of here, and I would talk to her, and she would end up staying.
 
 [00:25:11] Art Bell:  
 Right.
@@ -291,7 +291,7 @@ Hi, Sherry.
 Hi.
 
 [00:26:34] Art Bell:  
-Thank you, first of all, for coming on. I really appreciated.
+Thank you, first of all, for coming on. I really appreciate it.
 
 [00:26:38] Sherry:  
 Sure.
@@ -444,7 +444,7 @@ We stayed.
 It would sort of fade from your mind in a way that lessened the importance of what had just happened in some way, causing you to stay.
 
 [00:31:55] Sherry:  
-No, I even would have anxiety. Even I didn't want to go back to the house. I tried to stay away. We bike riders, and we.
+No, I even would have anxiety. Even I didn't want to go back to the house. I tried to stay away. We were bike riders, and we.
 
 [00:32:05] Art Bell:  
 So it didn't fade as much for you.
@@ -489,7 +489,7 @@ Okay, well, I I may ask you to come back. I I don't know, but I I just I wanted 
 I can remember everything just as if I'm standing there. Yep, everything is very clear.
 
 [00:33:27] Art Bell:  
-Okay, let me talk once again to Canufik, please.
+Okay, let me talk once again to Ken, if I could, please.
 
 [00:33:30] Sherry:  
 Okay.
@@ -854,7 +854,7 @@ And because I've seen my buddy, I've never seen him scared, and we've been in a 
 That was enough for you.
 
 [00:48:52] Ken:  
-That was enough for me. So, we went up and we talked for a while. We're going to get together that that Saturday night and go out, get away from the house,
+That was enough for me. So, we went up and we talked for a while. We were going to get together that that Saturday night and go out, get away from the house,
 
 [00:49:05] Art Bell:  
 You know,
@@ -1079,7 +1079,7 @@ Several.
 Yes, there's. Yeah, there's several that look like monsters, and then there's a couple that look like demons, and a human-looking guy that's looking over. Looks like a tombstone.
 
 [00:58:06] Art Bell:  
-A tombstone. In order to get me these photographs, you don't have a scanner on. I don't. Here
+A tombstone. In order to get me these photographs, you don't have a scanner on your own. I don't. Here
 
 [00:58:12] Ken:  
 At home, no. I have to go to a.
@@ -1795,7 +1795,7 @@ Where are you now? Right now, I'm in Syracuse, New York.
 Syracuse. So you were out there on vacation or something, or what?
 
 [01:36:58] Caller 5 (Jason):  
-I went to college there for a whole semester there. I see. In in Mesa, and we had gone camping that weekend, and the weekend before we went out there to swim in Canyon Lake, and and we're like, " Well, let's go back camping and watch the sun come up, " because out there you can see all the stars and stuff.
+I went to college there for a whole semester there. I see. In in Mesa, and we had gone camping that weekend, and the weekend before we went out there to swim in Canyon Lake, and and we were like, " Well, let's go back camping and watch the sun come up, " because out there you can see all the stars and stuff.
 
 [01:37:13] Art Bell:  
 Oh yes,
@@ -2140,7 +2140,7 @@ Well, this happened about I don't know. I think '99, summer '99. I was driving h
 Right.
 
 [01:51:45] Caller 8 (Jay):  
-And I was on Route seven or Interstate seventy six, heading westbound. And it's about three o'clock in the morning. I was visiting friends and was heading home. And at night on the freeway, you know, there's hardly any cars. Maybe just a couple rigs driving by. And I come around the corner. I was doing probably about seventy miles an hour.
+And I was on Route seven or Interstate seventy six, heading westbound. And it's about three o'clock in the morning. I was visiting friends and I was just heading home. And at night on the freeway, you know, there's hardly any cars. Maybe just a couple rigs driving by. And I come around the corner. I was doing probably about seventy miles an hour.
 
 [01:52:03] Art Bell:  
 Were you in a car or a truck?
@@ -2268,7 +2268,7 @@ You're a ham.
 You're a ham. Yeah. Okay.
 
 [01:56:41] Caller 9 (Albert):  
-Finally, I spent a lot of evening hours inside that shed, and you know, nothing unusual happened, other than you know, just listen to to you on the radio. But one night, I was working on a circuit board, and then all of a sudden, I start hearing like a crunching sound on top of the garage roof.
+Finally, I spent a lot of evening hours inside that shed, and you know, nothing unusual happened, other than you know, just listening to to you on the radio. But one night, I was working on a circuit board, and then all of a sudden, I start hearing like a crunching sound on top of the garage roof.
 
 [01:56:57] Art Bell:  
 Crunching.
@@ -2525,7 +2525,7 @@ Okay,
 Just give me one second, and I'll be
 
 [02:15:08] Art Bell:  
-Right back. Sound like you're in else, so just go turn it off. Okay, I got you right now. I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
+Right back. You sound like you're an elf, so just go turn it off. Okay, I got you right now. I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
 
 [02:15:23] Caller 12 (Dave):  
 Still there, sir?
