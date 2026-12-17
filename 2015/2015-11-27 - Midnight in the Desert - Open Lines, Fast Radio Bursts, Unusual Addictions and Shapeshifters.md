@@ -184,7 +184,7 @@ You wouldn't miss the police in case you have an emergency, or the fire departme
 No, sir. Not at all.
 
 [00:18:09] Art Bell:  
-So, let me dig in a little further here. I get feeling that if the apocalypse came, that you would be one of the first out on the street, causing mayhem.
+So, let me dig in a little further here. I get the feeling that if the apocalypse came, that you would be one of the first out on the street, causing mayhem.
 
 [00:18:24] Caller 2 (Joey):  
 No, not causing mayhem. I would actually probably be a defender of people.
@@ -604,7 +604,7 @@ Well, you know, if it works for ten, it works for eleven.
 Well, yeah, there is that. I mean, generally, not always. Some manufacturers put something in. By the way, I'm hearing myself in the background. Some manufacturers put in something special so that those eleven meter guys can't use ten meter amps. You know that, right?
 
 [00:39:37] Caller 6:  
-Right. So won't work on AM.
+Right. So it won't work on AM.
 
 [00:39:41] Art Bell:  
 Can you say tree top tall? I know you can.
@@ -715,7 +715,7 @@ That's why you need a Dungeons and Dragons dating site.
 That sounds almost as bad as an idea of a paranormal dating site. You know.
 
 [00:43:25] Art Bell:  
-You said it. I didn't. Thank you for the call, sir, and good luck with your- Was going to say life and wife is what almost came out. I would say stay single, and when the real time comes, and the real gal comes, you'll know it. Okay, you're now on the air on Skype. Hello there.
+You said it. I didn't. Thank you for the call, sir, and good luck with your- I was going to say life and wife is what almost came out. I would say stay single, and when the real time comes, and the real gal comes, you'll know it. Okay, you're now on the air on Skype. Hello there.
 
 [00:43:50] Caller 8:  
 Hi there.
@@ -1048,7 +1048,7 @@ So
 Okay,
 
 [00:58:29] Caller 11 (Michelle):  
-Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on shelves and everywhere.
+Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on the shelves, not everywhere.
 
 [00:58:39] Art Bell:  
 I would love to have copies of some of those. I, my goodness.
@@ -1279,7 +1279,7 @@ Mm-hmm.
 This is something that really teaches us how to be a Martian.
 
 [01:08:25] Art Bell:  
-Well, it doesn't sound like right now, anyway. Life as Martian, as it were, would be easy. Wouldn't be an easy life.
+Well, it doesn't sound like right now, anyway. Life as a Martian, as it were, would be easy. Wouldn't be an easy life.
 
 [01:08:33] Caller 13 (Plasmon Polariton):  
 It'd be dreadfully cold, and you know, very low pressure. If you ever lost pressure, it'd be just the same as being out of space. Your blood would just boil. It's only one percent pressure. But maybe terraforming over time is a possibility. We could certainly learn if there is a real if that crab is a real creature and it's a living thing. Observing that could teach us a lot about Martian biology and how maybe to adapt the human species.
@@ -1551,7 +1551,7 @@ Or something like that.
 All right. So, so no wait. Let's take it one step at a time. This is radio. We've got a lot of time. You're able to shapeshift. What can you shapeshift into?
 
 [01:23:10] Caller 16:  
-I've like a dog, like. I get a dog.
+I'm like a dog. Like a dog.
 
 [01:23:18] Art Bell:  
 Are you a manly dog, like a German Shepherd?
@@ -1689,7 +1689,7 @@ Well, I was looking at your listening to the thing about the what is it the thin
 Yes.
 
 [01:28:20] Caller 17:  
-And I'm afraid I'm. Oh, for since 1951, I got my amateur license, but before that. Was a kid bootlegging on the air. That wasn't very nice, but nevertheless, I'm addicted to radio.
+And I'm afraid I'm. Oh, for since 1951, I got my amateur license, but before that, I was a kid bootlegging on the air. That wasn't very nice, but nevertheless, I'm addicted to radio.
 
 [01:28:38] Art Bell:  
 Well, you know, I think, frankly, most people who begin in radio start bootlegging something or another. I've done it. I admit it, and I think most people in radio have done that.
@@ -1871,7 +1871,7 @@ That's fine. I'm actually surprised that there hasn't been a lot of people talki
 Well, you know what, sir? I think number one, it takes people time to absorb this, and they go read, and we've got to figure out if it's real. It certainly sounds real. I'm familiar with that telescope. It's one of the biggies that look for this kind of thing. So, yeah, it could be real. I, you know, it's just there's a lot of reactions to this sort of thing. One of them is negative. A lot of people either get scared or they don't know what to make of it. They, it's something you got to process.
 
 [01:39:30] Caller 21:  
-You know, I think it's you know, in our mythos of like you know what we try to determine what first contact would be like. It's always been like say a physical presence or like aliens just here, and then we have to figure out if they're hostile or benevolent,
+You know, I think it's you know, in our mythos of like you know what we try to determine what first contact would be like. It's always been like say a physical presence or like aliens just appear, and then we have to figure out if they're hostile or benevolent,
 
 [01:39:47] Art Bell:  
 Right?
