@@ -74,13 +74,13 @@ And they are connected, associated with this particular device that we thought p
 Associated with, as in, probably constructed and built.
 
 [00:07:08] Edward A. Dames:  
-Yes, yes. It belongs to them, and they use this thing to project these enigma down here, and that's why-
+Yes, yes. It belongs to them, and they use this thing to project these enigma down here, and that's why -
 
 [00:07:15] Art Bell:  
 You have talked in the past, Ed, on many subjects of projection. You know, so this must happen quite a bit. I can think of three or four instances where you suggested some anomaly we looked at was actually a projection.
 
 [00:07:33] Edward A. Dames:  
-Indeed, indeed, and because things like the Bigfoot leave impressions in mud and snow, we- it actually has a density, it has mass. But I thought it was a create- a construct. However, recently we began to look at some of the newer the photos. Re-looked some of the photos that are available.
+Indeed, indeed, and because things like the Bigfoot leave impressions in mud and snow, we - it actually has a density, it has mass. But I thought it was a create - a construct. However, recently we began to look at some of the newer - the photos. Re-looked some of the photos that are available.
 
 [00:07:53] Art Bell:  
 Yeah.
@@ -89,10 +89,10 @@ Yeah.
 And I just had this funny feeling that those photos show more than just a mass of carbon. When I remote view it a second time, I see that it has emotions. That this thing is really living. Make a long story short, this projector out there is more than- it isn't a projector, and it isn't really an assembler.
 
 [00:08:17] Art Bell:  
-Wait a minute! He said this projector out there isn't really a projector,
+Wait a minute! You said this projector out there isn't really a projector.
 
 [00:08:21] Edward A. Dames:  
-Right? It isn't a projector in the sense that I described it two years ago. With more research, it is like a teleportation device, but it does more than that. It this Bigfoot phenomenon. It is a real creature. It is a real Gigantopithecus or whatever you want to call whatever lived in North America a while back. It's real, and it really is a representative of that particular species, a 10-foot-tall sort of an ape man. So what I was interested in is where is this thing picking this particular Gigantopithecus up and transporting it into real time temporarily because it goes away. I mean, the tracks disappear, and you never get to see one of these things. And no-
+Right. It isn't a projector in the sense that I described it two years ago. With more research, it is like a teleportation device, but it does more than that. It this Bigfoot phenomenon. It is a real creature. It is a real Gigantopithecus or whatever you want to call whatever lived in North America a while back. It's real, and it really is a representative of that particular species, a 10-foot-tall sort of an ape man. So what I was interested in is where is this thing picking this particular Gigantopithecus up and transporting it into real time temporarily because it goes away. I mean, the tracks disappear, and you never get to see one of these things. And no-
 
 [00:09:05] Art Bell:  
 It actually has what I think most of the people listening to this program would call paranormal aspects to it. It either disappears or it does something that you know, earth trudging creatures simply wouldn't do. Is so. There's an aspect of what we would call paranormal.
@@ -116,13 +116,13 @@ Yes. Yes.
 Oh, rock on!
 
 [00:10:29] Edward A. Dames:  
-Yeah, the motivation is simply to be able to discern to gain the insight to develop a tool, a higher consciousness tool, to look behind this Wizard of Oz projection and see what is actually creating the enigma. That is laying the groundwork. It's setting the groundwork for two things. One, it's forcing the development of a focused consciousness tool. In this case, remote viewing. It's forcing the development of a higher consciousness tool to see behind the enigma, behind this conundrum, this facade, and that in turn is setting the stage for contact with a higher intelligence, a la
+Yeah, the motivation is simply to be able to discern to gain the insight to develop a tool, a higher consciousness tool, to look behind this Wizard of Oz projection and see what is actually creating the enigma. That is laying the groundwork. It's setting the groundwork for two things. One, it's forcing the development of a focused consciousness tool. In this case, remote viewing. It's forcing the development of a higher consciousness tool to see behind the enigma, behind this conundrum, this facade, and that in turn is setting the stage for contact with a higher intelligence, à la -
 
 [00:11:08] Art Bell:  
 Starman?
 
 [00:11:09] Edward A. Dames:  
-A la Starman. Yes, because what we found now is that we're able, instead of building a device like in the movie and those kind of things.
+À la Starman. Yes, because what we found now is that we're able, instead of building a device like in the movie and those kind of things.
 
 [00:11:16] Art Bell:  
 Yeah.
@@ -140,13 +140,13 @@ And we have a spot in North America, in the continental United States, and it's 
 What is your expectation? What do you believe will occur in June?
 
 [00:11:45] Edward A. Dames:  
-I don't know. I just-
+I don't know. I just -
 
 [00:11:47] Art Bell:  
 What are your hopes?
 
 [00:11:48] Edward A. Dames:  
-My hopes are-
+My hopes are -
 
 [00:11:49] Art Bell:  
 Are you talking about contact in June?
@@ -170,7 +170,7 @@ I don't think there will be unless we corporately can demonstrate a higher intel
 Well, then I think we're doomed.
 
 [00:12:41] Edward A. Dames:  
-Negative. I think that-
+Negative. I think that -
 
 [00:12:43] Art Bell:  
 I don't know.
@@ -611,7 +611,7 @@ They were mixed bag. There were senior noncommissioned officers. They were army 
 Got it. All right, it's a short hour, Ed. It's almost over, and as always, I want to give you a chance to plug whatever you want to plug right now.
 
 [00:36:37] Edward A. Dames:  
-I'm a teacher, a professional educator. I teach on the web at `LearnRV.com`, and if you're interested in the products themselves, there's a toll-free number to dial, and you can buy those products, and you will learn remote viewing.
+I'm a teacher, a professional educator. I teach on the web at `learnrv.com`, and if you're interested in the products themselves, there's a toll-free number to dial, and you can buy those products, and you will learn remote viewing.
 
 [00:36:50] Art Bell:  
 Well, go ahead, give your toll-free number for heaven's sake.
@@ -662,16 +662,16 @@ It is. It's one of the prettiest places on the face of the globe. My God, it's b
 You don't start off with very difficult questions, do you?
 
 [00:39:07] Art Bell:  
-No, I don't. I just you'll have to put up with me. I'm pretty directed when I'm interested in something, and you know, I mean, I read this and it says study of consciousness, and so it's a damn good question, and I know it's probably not answerable. So just you know, do the best you can.
+No, I don't. I just - you'll have to put up with me. I'm pretty directed when I'm interested in something, and you know, I mean, I read this and it says study of consciousness, and so it's a damn good question, and I know it's probably not answerable. So just you know, do the best you can.
 
 [00:39:29] Richard Tarnas:  
-Well, I think first of all, if consciousness is a mystery, it's something that we all experience in every moment. It's the what we're embedded in, in a sense. Nothing that we believe exists exists outside of the medium. Everything that we experience is experienced through the medium of consciousness. So it's a kind of oceanic realm that we're just immersed in all the time. It's kind of like consciousness is the we're the fish in the ocean in the same sense that human beings are in consciousness.
+Well, I think first of all, if consciousness is a mystery, it's something that we all experience in every moment. It's the - what we're embedded in, in a sense. Nothing that we believe exists exists outside of the medium. Everything that we experience is experienced through the medium of consciousness. So it's a kind of oceanic realm that we're just immersed in all the time. It's kind of like consciousness is the - we're the fish in the ocean in the same sense that human beings are in consciousness.
 
 [00:40:18] Art Bell:  
 I have five cats, kitty cats. Are they conscious?
 
 [00:40:25] Richard Tarnas:  
-I believe so. I'm-
+I believe so. I'm -
 
 [00:40:28] Art Bell:  
 I also believe so.
@@ -695,7 +695,7 @@ It seems to me so. As I say, you know much more about it than I do. But from wha
 Well, I just have this feeling it's going to lead down a whole new road. As we discovered nuclear energy, we're kind of beginning to discover consciousness now. It may be some years before it really comes into vogue, but there's something really big going on there. And I and so I guess I'll end it there. But I did want to press you a little bit on it. Let's move on to your books and what you really want to talk about, and what is it you really want to know? What are the arguments made in your books? And let's review what we've got here: Cosmos and Psyche, Intimations of a New World View, and The Passion of the Western Mind: Understanding the Ideas That Have Shaped Our World View. Both very interesting subjects.
 
 [00:45:23] Richard Tarnas:  
-Well, The Passion of the Western Mind was a book that I wrote actually while I was in Big Sur in the 1980s, and that book set out a history of the Western worldview from the ancient Greeks to the postmodern. I wanted to basically give as clear a narrative history as possible about what went into shaping the assumptions with which we currently view the world, and in a sense tell the drama of it. It's a kind of epic drama. Then,
+Well, The Passion of the Western Mind was a book that I wrote actually while I was in Big Sur in the 1980s, and that book set out a history of the Western worldview from the ancient Greeks to the postmodern. I wanted to basically give as clear a narrative history as possible about what went into shaping the assumptions with which we currently view the world, and in a sense tell the drama of it. It's a kind of epic drama. Then -
 
 [00:46:01] Art Bell:  
 All right, give me an idea. What does go into shaping all that we are now? What are the main things?
@@ -707,7 +707,7 @@ Well, an enormous factor, for example, was the Copernican Revolution, which, in 
 Are we ruled by planets, by the sun, by those masses that circle with us and about us and around us? In other words, we're headed down this astrological road. I guess astrology it mentions here. So that's a straight-on question: Are we ruled by this these bodies? Is there really something to astrology? There certainly seems to be, at some level, there seems to be. So, and many people are devoted to it as giving the answers to you know life important life questions, where certain planets are at certain times, and the sun. Are we ruled by those things?
 
 [00:49:56] Richard Tarnas:  
-I think that's probably too cut and dry or simple a question to give a cut and dry simple answer. But I could give a response that reflects more the-
+I think that's probably too cut-and-dry or simple a question to give a cut-and-dry simple answer. But I could give a response that reflects more the -
 
 [00:50:15] Art Bell:  
 Are they giant are they big influences?
@@ -716,7 +716,7 @@ Are they giant are they big influences?
 Yes, I think that the planets and the sun and moon and their movements seem to in their alignments coincide in a meaningful way with the experiences of individuals as well as collective humanity. And this is a conclusion I came to after I've now been studying this for 30 years, and it was an astonishing for me perspective to enter into because I was convinced, as I think virtually anybody is with the 20th-century education, that astrology is the most absolutely-
 
 [00:51:00] Art Bell:  
-Absolute-
+Absolute -
 
 [00:51:01] Richard Tarnas:  
 Ridiculous bunk.
@@ -743,16 +743,16 @@ That's right. That there's a correspondence between the movements of the planets
 Is it changing?
 
 [00:53:07] Richard Tarnas:  
-Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England. There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance.
+Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England. There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance -
 
 [00:53:42] Art Bell:  
-So what's old is
+So what's old is -
 
 [00:53:43] Richard Tarnas:  
 Education that's centered on astrology, much as it was.
 
 [00:53:47] Art Bell:  
-Uh huh. So what's old is new. In other words, it's back in vogue to be studied. I've been to the Vatican, and I remember walking in a very important building, and at the Vatican, and seeing this giant monster globe that was divided into the signs of the zodiac, Richard, and it stopped me in my tracks. I went, "My God, I'm in the Vatican, and here are the astrological signs on a giant globe," and it just hit me like a rock. So, it's always been with us, hasn't?
+Uh huh. So what's old is new. In other words, it's back in vogue to be studied. I've been to the Vatican, and I remember walking in a very important building, and at the Vatican, and seeing this giant monster globe that was divided into the signs of the zodiac, Richard, and it stopped me in my tracks. I went, "My God, I'm in the Vatican, and here are the astrological signs on a giant globe," and it just hit me like a rock. So, it's always been with us, hasn't it?
 
 [00:54:30] Richard Tarnas:  
 That's right, and it was actually taught in the medieval Catholic universities as an essential part of the. Usually, the medical faculty was the one that was teaching it, and then, definitely in the Renaissance, of course, it just saturated the artistic sensibility at that time. So you're right. It's always been with us in one form or another. And the emperors and the popes always had their astrologers. But I think the question as to whether the planets rule us is a fundamental one because the issue of determinism or fatalism, where somehow where the planets are when we're born, fundamentally rules our existence in a way that we're unable to you know do anything about. Or the idea that where the planets are at any given time affects me or affects the world in such a way that we, that we're sort of helpless puppets.
@@ -785,19 +785,19 @@ I think you're the that presumes that it's one or the other, or it's a kind of y
 Well, let me drag it down probably a little bit by saying this: I'm a Gemini, Richard, and I've read several good books that describe the general traits and personality aspects that can be expected of a Gemini, and I must say that the general truths listed for a Gemini, traits and so forth seem incredibly convincing. In other words, when I read my Sun sign characteristics, it nails me to a T. Now, that does seem like a strong force. I mean, it seems like a strong, established truth of some kind. It doesn't mean it doesn't dictate any specific behavior at any specific time, but darn, it seems real.
 
 [00:59:42] Richard Tarnas:  
-Yes, no, I'm not in any way doubting its reality. What I'm rather saying, see, I think the where the resistance, and I think it's a healthy resistance to astrology as being deterministic, doesn't come from something like that where you recognize, you know, certain, you know, personality characteristics, and the fact that you're a Gemini. Rather, it comes from a sense that I have no choice in how I'm going to express, in this case, let's say that the range of ways in which a Gemini could express itself. Let me. I happen to look up your birth chart since your birth date is on the-
+Yes, no, I'm not in any way doubting its reality. What I'm rather saying, see, I think the where the resistance, and I think it's a healthy resistance to astrology as being deterministic, doesn't come from something like that where you recognize, you know, certain, you know, personality characteristics, and the fact that you're a Gemini. Rather, it comes from a sense that I have no choice in how I'm going to express, in this case, let's say that the range of ways in which a Gemini could express itself. Let me. I happen to look up your birth chart since your birth date is on the -
 
 [01:00:25] Art Bell:  
 Did you now?
 
 [01:00:26] Richard Tarnas:  
-Yeah, it was on the internet on the Wikipedia, and well,
+Yeah, it was on the internet on the Wikipedia, and -
 
 [01:00:32] Art Bell:  
-I'll be darned.
+Well, I'll be darned.
 
 [01:00:33] Richard Tarnas:  
-And so, in looking at that, I was able to see that your Sun and Mercury, which are in conjunction in Gemini,
+And so, in looking at that, I was able to see that your Sun and Mercury, which are in conjunction in Gemini -
 
 [01:00:40] Art Bell:  
 You've got it.
@@ -815,13 +815,13 @@ But in addition, those both the Sun and Mercury are in a conjunction, a triple c
 Yeah, that's me.
 
 [01:01:46] Richard Tarnas:  
-Well, when a person has a Sun Uranus conjunction just by itself, this is this tends to be a real rebel, you know, from the right, and it can express itself anywhere from being a juvenile delinquent to being a rebellious scientist like Galileo, who also had the Sun Uranus.
+Well, when a person has a Sun-Uranus conjunction just by itself, this is - this tends to be a real rebel, you know, from the right, and it can express itself anywhere from being a juvenile delinquent to being a rebellious scientist like Galileo, who also had the Sun-Uranus.
 
 [01:02:05] Art Bell:  
 Yeah. So yes, well, anyway, look, these things do seem to be. I guess it's self I'll say self-evident. I cop to everything just about that it says about a Gemini. So that seems, on the face of it, Richard, to be an incredibly strong force. Now, maybe we can modify our behavior at the macro or even micro level, but at the end of the day, it kind of nails you down. That is to say, where the planets and everything were at the moment or the instant of your birth, it seems to be an extremely powerful force. And Western culture and science is in complete denial about it.
 
 [01:02:56] Richard Tarnas:  
-Yes, I think much in line with a lot of the other themes that you treat in this show, there are certain areas of evidence and research that are just so threatening to the orthodox worldview that is maintained by our kind of cultural high priests, so to speak, that-
+Yes, I think much in line with a lot of the other themes that you treat in this show, there are certain areas of evidence and research that are just so threatening to the orthodox worldview that is maintained by our kind of cultural high priests, so to speak, that -
 
 [01:03:21] Art Bell:  
 You use the right word, threatening, by the way.
@@ -851,7 +851,7 @@ Well, it seems to me you've managed to come up with sufficient armor that you ca
 Yes.
 
 [01:04:43] Richard Tarnas:  
-Make your way through life so that you're doing what you're-
+Make your way through life so that you're doing what you're -
 
 [01:04:46] Art Bell:  
 Yeah. In other words, the armor was necessary, Richard.
@@ -881,7 +881,7 @@ I thought it was very courageous. He was a extremely sympathetic. He was a perso
 He did.
 
 [01:07:14] Richard Tarnas:  
-And he also not only treated them as you know worthy of being listened to, but he also let their messages somehow transform his sense of what the universe was about. I mean, he
+And he also not only treated them as, you know, worthy of being listened to, but he also let their messages somehow transform his sense of what the universe was about. I mean, he -
 
 [01:07:33] Art Bell:  
 Learning from. In other words, put another way, Richard, he bought it.
@@ -899,19 +899,19 @@ I do. Yes.
 Yeah. So do I.
 
 [01:07:42] Richard Tarnas:  
-He had too many people telling him that they'd had telling him such similar stories, and they'd had no common, you know, connection before they were reporting these experiences. Now, I think in terms of his effectiveness in the world, he might have been a little bit more effective had he been able to maintain a slightly more distanced or slightly less obvious. If he didn't seem to have bought it quite so obviously, I think he might have been more effective, and I think that's where.
+He had too many people telling him that they'd had - telling him such similar stories, and they'd had no common, you know, connection before they were reporting these experiences. Now, I think in terms of his effectiveness in the world, he might have been a little bit more effective had he been able to maintain a slightly more distanced or slightly less obvious. If he didn't seem to have bought it quite so obviously, I think he might have been more effective, and I think that's where -
 
 [01:08:20] Art Bell:  
 Yeah, but he'd have been less honest. Look, he bought it. He believed what he heard, and so I'm kind of with him on this. I understand that you're saying in the real world, perhaps he would have achieved more credibility by seeming to keep more distance, but that would be sort of intellectually dishonest, right?
 
 [01:08:40] Richard Tarnas:  
-Well, there's two ways of doing it. One is he. I'm not suggesting that he would say anything that he didn't believe, but I'm saying that if he
+Well, there's two ways of doing it. One is he - I'm not suggesting that he would say anything that he didn't believe, but I'm saying that if he -
 
 [01:08:50] Art Bell:  
 He was too passionate for you, huh?
 
 [01:08:51] Richard Tarnas:  
-I well, not for me,
+I - well, not for me.
 
 [01:08:54] Art Bell:  
 Not for you.
@@ -923,22 +923,22 @@ No, for the rest of the world. We both came out of Harvard, and I watched what h
 Oh, he did.
 
 [01:09:05] Richard Tarnas:  
-And in order to, I think, you know, when he began his work, he used the phrase, "This is an authentic-" That is when he began his work with the abductees.
+And in order to, I think, you know, when he began his work, he used the phrase, "This is an authentic -" That is when he began his work with the abductees.
 
 [01:09:16] Art Bell:  
 Yes.
 
 [01:09:16] Richard Tarnas:  
-He said, "This is an authentic mystery." He said, "We don't, you know, they are they bear all the symptoms of having actually had these experiences. So something is going on, and what it is, we don't know."
+He said, "This is an authentic mystery." He said, "We don't, you know, they are - they bear all the symptoms of having actually had these experiences. So something is going on, and what it is, we don't know."
 
 [01:09:30] Art Bell:  
 Right.
 
 [01:09:30] Richard Tarnas:  
-Something is going on, and they these people bear listening to with very seriously. So in I think that starting point was very effective, and I remember that when he used that phrase, it was even published in the you know in the Harvard,
+Something is going on, and they - these people bear listening to very seriously. So in - I think that starting point was very effective, and I remember that when he used that phrase, it was even published in the, you know, in the Harvard -
 
 [01:09:47] Art Bell:  
-But can't you understand, Richard, how that for when for a researcher like him, when it passed the bar of whatever skeptical entry he made into it all, when it passed and when it really passed that bar, and he became convinced that this is really going on, then I don't know. I guess I can understand the kind of passion.
+But can't you understand, Richard, how that for - when, for a researcher like him, when it passed the bar of whatever skeptical entry he made into it all, when it passed and when it really passed that bar, and he became convinced that this is really going on, then I don't know. I guess I can understand the kind of passion.
 
 [01:10:16] Richard Tarnas:  
 Yes, no, I can fully. I mean, basically, I've gone through this the exactly parallel situation with my own research in a similarly controversial area, and I too have come to be convinced of something that I'm. I am now passionately willing to put myself behind. You know.
@@ -977,7 +977,7 @@ Or you know the work that he did even as a biographer of D. H. Lawrence when he 
 Well, Richard, what made him effective on this program was that he was so damn passionate about the whole thing. He it had passed that bar. It was obvious that he believed there was a real phenomena going on here. I mean, it came through loud and clear. So that made him a real hit with radio audiences for good cause.
 
 [01:12:27] Richard Tarnas:  
-Yep. Well, in the I think let's see the reason I brought up John was that both John Mack and I were convinced that the belief that is so you know widespread in the modern scientific community, that human consciousness is the only consciousness around is a delusion, and that it's and that in fact we- that there is a- and in forms of intelligence that transcend the human that are around the human that the cosmos itself seems to be informed by it and an intelligence and the form it took for him was especially through the conviction of the existence of extraterrestrial intelligence. But he also was you know very much into the research that I was doing as well. We often discussed his you know birth chart and transits and the other astrological research that I've been doing.
+Yep. Well, in the - I think, let's see, the reason I brought up John was that both John Mack and I were convinced that the belief that is so you know widespread in the modern scientific community, that human consciousness is the only consciousness around is a delusion, and that it's and that in fact we- that there is a- and in forms of intelligence that transcend the human that are around the human that the cosmos itself seems to be informed by it and an intelligence and the form it took for him was especially through the conviction of the existence of extraterrestrial intelligence. But he also was you know very much into the research that I was doing as well. We often discussed his you know birth chart and transits and the other astrological research that I've been doing.
 
 [01:13:33] Art Bell:  
 Was he able to convince you that there was an extraterrestrial presence, and that is what was being experienced? Did you become convinced of that yourself?
@@ -989,7 +989,7 @@ Yes, I was.
 Oh.
 
 [01:13:46] Richard Tarnas:  
-And I had a, you know, I'd read enough of that kind of material beforehand, and that I didn't have any strong resistance to it. So when he started telling me about it, I felt that this was something that wasn't it wasn't a shock. In fact, it was more of a shock for him than it was for me when he first was entering into it.
+And I had a, you know, I'd read enough of that kind of material beforehand, and that I didn't have any strong resistance to it. So when he started telling me about it, I felt that this was something that wasn't - it wasn't a shock. In fact, it was more of a shock for him than it was for me when he first was entering into it.
 
 [01:14:26] Art Bell:  
 All right. Here's a really good question. This is really a good question, Richard. Welcome back to the program. Oh, let me plug your books again: "The Passion of the Western Mind," Understanding the Ideas That Have Shaped Our Worldview, and "Cosmos and Psyche: Intimations of a New World View." So, anyway, Richard, I loved President Reagan. I thought he was one hell of a president. I really liked him. But that issue aside, Nancy Reagan, his wife, consulted. It was widely known she consulted an astrologer at every critical juncture of her husband- his- her husband's presidency. If it was not the right time for a summit meeting or not the right time to address the nation on a certain subject, then it wasn't done based on astrology. I mean, that's pretty well known. Richard, do you think that Mrs. Reagan was out to lunch, or do you think that she contributed to a successful presidency?
@@ -1139,7 +1139,7 @@ That is the book that sets out the hundreds of pages, actually, of astrological 
 Is all of that driven too by the same planetary bodies?
 
 [01:28:41] Richard Tarnas:  
-That's-
+That's -
 
 [01:28:42] Art Bell:  
 I had a feeling that's where you were going.
@@ -1181,7 +1181,7 @@ Yeah, let's look a little bit more at the present time. Another sure major chara
 Well, it's clearly shaping up again.
 
 [01:35:07] Richard Tarnas:  
-Yeah, that it's
+Yeah, that it's -
 
 [01:35:09] Art Bell:  
 You can feel it moving, Richard. It's coming quick, and the administration should be aware of it. There is a building. You see, I went through. I was in Vietnam. I went through what happened in the aftermath and all of that. So I'm very well aware of how it happened. And it's not anywhere near yet that sort of level, but it is, if nothing changes, clearly headed there.
@@ -1205,13 +1205,13 @@ It's a period. I mean, the kinds of things that you would expect looking over hi
 You think there could be an ecological depression ahead?
 
 [01:37:04] Richard Tarnas:  
-Well, what would you mean by? I could see an ecological.
+Well, what would you mean by - I could see an ecological depression.
 
 [01:37:09] Art Bell:  
 Well, I'm just grabbing at the word depression.
 
 [01:37:11] Richard Tarnas:  
-Depression. Yeah. I mean, I think it's a critical period, and it's. I don't think it's predefined how difficult, how bad it will be, but I think it's going to be quite challenging, and there'll be the now the bigger picture going from like we're just starting a big alignment that is going to go all the way through the rest of the 2000 up through all the way to 2020 through the whole 2010s. The next 15 years is going to have Uranus and Pluto in a square alignment. Now that's the first major dynamic aspect between the same two planets that were in conjunction in the '60s. They're now again coming into this square alignment during the next 15 years, and that suggests that a period of considerable empowerment of reformist forces, forces for change, for radical change, or innovation. It won't be. It's likely to be fairly stressful, with particularly in those years 2008 to 2011. I suspect there'll be more than the usual conflict between what's called, you know, the old and the new, the forces of reaction versus the forces of change. But depending on you know what we bring to it, I think there's going to be quite some of the excitement and the sense of a new horizons opening up that we all experienced in the '60s, or we have heard about if we were born after that period. Will be, I think, again emerging in these next years.
+Depression. Yeah. I mean, I think it's a critical period, and it's - I don't think it's predefined how difficult, how bad it will be, but I think it's going to be quite challenging, and there'll be the now the bigger picture going from like we're just starting a big alignment that is going to go all the way through the rest of the 2000 up through all the way to 2020 through the whole 2010s. The next 15 years is going to have Uranus and Pluto in a square alignment. Now that's the first major dynamic aspect between the same two planets that were in conjunction in the '60s. They're now again coming into this square alignment during the next 15 years, and that suggests that a period of considerable empowerment of reformist forces, forces for change, for radical change, or innovation. It won't be. It's likely to be fairly stressful, with particularly in those years 2008 to 2011. I suspect there'll be more than the usual conflict between what's called, you know, the old and the new, the forces of reaction versus the forces of change. But depending on you know what we bring to it, I think there's going to be quite some of the excitement and the sense of a new horizons opening up that we all experienced in the '60s, or we have heard about if we were born after that period, will be, I think, again emerging in these next years.
 
 [01:38:59] Art Bell:  
 That's kind of I don't know. I guess that's a little bit exciting. However, the more immediate is somewhat concerning.
@@ -1241,7 +1241,7 @@ Yeah, I think if enough individuals can become, you know, aware of what's happen
 Some years ago, Richard, I was somewhat reckless as I stumbled into this whole directed consciousness thing, and I was excited, and I was I began to be aware as we conducted experiment after experiment. These were amazing things, Richard. I'm not joshing here. We had millions of people concentrate very hard during breaks on the program, just as a mass experiment to see, for example, if we could bring rain to Texas in an area where there was nothing but forecast for complete drought, not a chance of moisture, up in Western Canada, same deal, and about a total of nine experiments. And Richard, we it just totally freaked me out. We created rain. I mean, rain within hours. Clouds began to form, and there was no basis for them, according to the meteorologists, and rain fell in areas that we wanted it to fall, that we concentrated on it to fall. It happened. It freaked me out totally, to the point that and I was toying around with the weather, and I was people were starting to say, "Let's give a hurricane a shot" and all the rest of this sort of thing. And that's where I quit. I said, "Good God, this is real. It's obviously some sort of real power, and I have no idea what I'm doing. I'm stumbling around in areas of complete ignorance."
 
 [01:42:33] Richard Tarnas:  
-I see what the situation is. You basically were tuning into a kind of shamanic power that
+I see what the situation is. You basically were tuning into a kind of shamanic power that -
 
 [01:42:40] Art Bell:  
 I don't know.
@@ -1253,22 +1253,22 @@ And but unlike the shamans of other cultures-you had at your command, so to spea
 Yeah.
 
 [01:43:00] Richard Tarnas:  
-It was. I think probably you rightly recognized that it was larger than you knew how to handle. Did you ever have any you know tribal shaman on the show to discuss this particular?
+It was. I think probably you rightly recognized that it was larger than you knew how to handle. Did you ever have any, you know, tribal shaman on the show to discuss this particular program?
 
 [01:43:16] Art Bell:  
-Not. I've had them on certainly, but not to discuss this particular topic. No.
+Not - I've had them on certainly, but not to discuss this particular topic. No.
 
 [01:43:22] Richard Tarnas:  
-It would be interesting to get you know somebody who, because there certainly are people out there who have know, are part of the.
+It would be interesting to get, you know, somebody who, because there certainly are people out there who have - know, are part of the -
 
 [01:43:31] Art Bell:  
-For example, I've had Hopi elders.
+For example, I've had Hopi elders -
 
 [01:43:33] Richard Tarnas:  
 Yes.
 
 [01:43:33] Art Bell:  
-On the program, I mean I did some programs that were so wild, that I had to have a translator on the line, talking to these Hopi elders, and I would love to run this whole concept by them. So it's a pretty good idea.
+On the program. I mean I did some programs that were so wild, that I had to have a translator on the line, talking to these Hopi elders, and I would love to run this whole concept by them. So it's a pretty good idea.
 
 [01:43:52] Richard Tarnas:  
 It seems like it would be a natural because you see they have the experience of working with these kinds of energies, these kinds of intentions, and you know, you have this magnified, technologically magnified power. You know, from all the people that you have contact with and can get intending with you at once. That it might be, and it would certainly be a good conversation to have.
@@ -1316,25 +1316,25 @@ Well, sure, it's the only lens they have.
 Yeah, and I think it seems to be much more plausible and comprehensive an explanation if we see the universe as a fundamentally interconnected whole, and that it's informed by a kind of creative intelligence through and through that extends through every level.
 
 [01:48:40] Art Bell:  
-But we want to understand the mechanism before we can begin to grasp and teach it, we need to understand the mechanism. And right now, they only look at gravitational influences, and that's not enough of a mechanism. So-
+But we want to understand the mechanism before we can begin to grasp and teach it, we need to understand the mechanism. And right now, they only look at gravitational influences, and that's not enough of a mechanism. So -
 
 [01:48:55] Richard Tarnas:  
-But thinking in terms of mechanism is right there a mistake. It's- that's the Newtonian Cartesian paradigm that always thinks in terms of mechanism.
+But thinking in terms of mechanism is right there a mistake. It's - that's the Newtonian Cartesian paradigm that always thinks in terms of mechanism.
 
 [01:49:06] Art Bell:  
 Well, we are stuck there, buddy.
 
 [01:49:08] Richard Tarnas:  
-Well, I'm some degree.
+Well, to some degree.
 
 [01:49:10] Art Bell:  
-I'm stuck there. I mean,
+I'm stuck there. I mean -
 
 [01:49:12] Richard Tarnas:  
 Well, quantum physics, for example, doesn't you know doesn't obey the rules of Newtonian mechanics. And I think what we're looking at here, I think, is something more. It's more mystical. It's more you know. There's a beautiful paragraph from Plotinus, the ancient philosopher, who talked about, he said, the stars are like letters which inscribe themselves at every moment in the sky. Everything in the world is full of signs. All events are coordinated. All things depend on each other. As has been said, everything breathes together.
 
 [01:49:48] Art Bell:  
-Well, listen, I buy it completely because I feel it and I know it in my heart. But, you know, we've got these damn scientists, and
+Well, listen, I buy it completely because I feel it and I know it in my heart. But, you know, we've got these damn scientists, and -
 
 [01:50:00] Richard Tarnas:  
 We do. But good scientists are willing to look at coincidences.
@@ -1382,7 +1382,7 @@ I'm all right, Jim.
 Richard and I say today because it's. I agree. This is the only time of day when you could- I'm having this kind of conversation. I'm awed by the fact that we are having such intelligence in a in human conversation on a large media, considering all that we've gone through in the last few years. And the zeitgeist is such a prominent part of the way I think about the way we humans interact. And Art, I was actually privy. I was not part of. I was certainly part of the listening and the perhaps influencing audience when you were going through those
 
 [01:54:04] Art Bell:  
-You heard it then? You heard-
+You heard it then? You heard -
 
 [01:54:05] Caller 1 (Jim):  
 Oh, oh, amazing. No, I believe that's true, and I you know we describe I'm kind of a functionalist in the way we think about God and how we describe God. And I believe that that collective human spirit and the zeitgeist, Richard. I think you've quite intelligently articulated this on the air, and I'm just you know proud to have people talking about this in an intelligent fashion.
@@ -1391,13 +1391,13 @@ Oh, oh, amazing. No, I believe that's true, and I you know we describe I'm kind 
 All right, well, do you have an actual question?
 
 [01:54:33] Caller 1 (Jim):  
-Yes, I do, Richard. How have you know you talk about the zeitgeist and you've kind of countered you know, Art. I know you've ascribed to the convergence, you know, the convergent validity of that of the.
+Yes, I do. Richard, however, you know, you talk about the zeitgeist and you've kind of countered you know, Art. I know you've ascribed to the convergence, you know, the convergent validity of that, of the -
 
 [01:54:51] Art Bell:  
 Your question, sir.
 
 [01:54:54] Caller 1 (Jim):  
-Like my question is, is that do you feel like the zeitgeist is a collective way of us describing our? I don't think we are separate in our-
+Like my question is, is that do you feel like the zeitgeist is a collective way of us describing our? I don't think we are separate in our -
 
 [01:55:09] Art Bell:  
 You're not doing the question part.
@@ -1493,13 +1493,13 @@ You think it's around?
 Yeah, like with Reagan. I do indeed, sir.
 
 [02:02:31] Richard Tarnas:  
-Could you- you and you could be right. In answer to the question that the caller brought in, I think it's one enormous commonality that we need to look at is that between Christianity and astrology is that both of these perspectives look upon the world as being ultimately informed by a creative intelligence, whether you call that intelligence God, or a you know, or the a cosmic mind. It ultimately is seeing a certain creative order to the cosmos, and that it that has a transcendent sovereignty. And in that sense, there's a great deal of commonality between Catholicism or Christianity and astrology.
+Could you - you and you could be right. In answer to the question that the caller brought in, I think it's one enormous commonality that we need to look at is that between Christianity and astrology is that both of these perspectives look upon the world as being ultimately informed by a creative intelligence, whether you call that intelligence God, or a you know, or the a cosmic mind. It ultimately is seeing a certain creative order to the cosmos, and that it that has a transcendent sovereignty. And in that sense, there's a great deal of commonality between Catholicism or Christianity and astrology.
 
 [02:03:31] Art Bell:  
 Of course, there's potentially a gigantic difference between whether God did the creating or some other very wise intelligence did it, because we have this whole idea about an afterlife, and one would seem to suggest, yeah, and the other would perhaps suggest, well, not necessarily, or it wouldn't certainly offer the promise of it,
 
 [02:03:58] Richard Tarnas:  
-Right? Well, there's, and yeah, there are differences, but the question of an afterlife is one that, I mean, I'd be, I personally am very comfortable with the idea that after we die, that there'll be other modes of being that our consciousness, in one way or another, will enter into. I can't, I don't think that the,
+Right? Well, there's, and yeah, there are differences, but the question of an afterlife is one that, I mean, I'd be, I personally am very comfortable with the idea that after we die, that there'll be other modes of being that our consciousness, in one way or another, will enter into. I can't, I don't think that the -
 
 [02:04:22] Art Bell:  
 I too believe that.
@@ -1559,7 +1559,7 @@ I think astrology is ultimately not, concretely predictive; that it's rather arc
 How many of the supposed great intuitives, Richard, that described the future? And there have been many famous ones throughout the ages who, perhaps, in a language that would be difficult to read, so we wouldn't get in trouble, did it, or in many other ways accurately predicted the future. How many of these guys do you think used? I mean, if you used astrology in the manner that you've described tonight, and you were very sharp, even brilliant, and you were sort of up on the politics of the world and the economy of the world and the trends of the world, and put that together with astrology, you could seem to be amazingly predictive.
 
 [02:07:57] Richard Tarnas:  
-I think that's right, but there. But you're talking about also a different. The other kind of person that you're talking about has a clairvoyant capacity, an ability that's
+I think that's right, but there - but you're talking about also a different. The other kind of person that you're talking about has a clairvoyant capacity, an ability that's -
 
 [02:08:09] Art Bell:  
 Or apparently so.
@@ -1577,7 +1577,7 @@ That's right. Though generally they would be, I think, describing strong tendenc
 Well, then one might want to put it in quatrains, for example.
 
 [02:09:02] Richard Tarnas:  
-That's right. I imagined that you were thinking of Nostradamus
+That's right. I imagined that you were thinking of Nostradamus.
 
 [02:09:07] Art Bell:  
 As one, yeah.
@@ -1586,10 +1586,10 @@ As one, yeah.
 As among others.
 
 [02:09:09] Art Bell:  
-Yeah, I think, but as one, I mean, why not just fog it up a little bit? Because that's it gives you a little fudge factor.
+Yeah, I think, but as one, I mean, why not just fog it up a little bit? Because that's - it gives you a little fudge factor.
 
 [02:09:18] Richard Tarnas:  
-Yeah,
+Yeah.
 
 [02:09:18] Art Bell:  
 And but you still look as though you're right on, and in fact, you are. So, do you think that astrology was mixed in at that point, for example?
@@ -1598,16 +1598,16 @@ And but you still look as though you're right on, and in fact, you are. So, do y
 Yeah, there's no question. I think astrology and a more divinatory or clairvoyant capacity were intertwined.
 
 [02:09:49] Art Bell:  
-Richard, I wonder. I really wonder. What do you say to you know the skeptics out there, the scientists who laugh at you and laugh at astrology and laugh at the whole concept of it? If you if you're you know on a talk show somewhere and you're in a debate and you've got to come up with a snappy answer, what do you say?
+Richard, I wonder. I really wonder. What do you say to, you know, the skeptics out there, the scientists who laugh at you and laugh at astrology and laugh at the whole concept of it? If you're, you know, on a talk show somewhere and you're in a debate and you've got to come up with a snappy answer, what do you say?
 
 [02:10:12] Richard Tarnas:  
-I would say, in my case, I would urge them to look at the evidence that I've compiled in my book, Cosmos and Psyche. Because
+I would say, in my case, I would urge them to look at the evidence that I've compiled in my book, Cosmos and Psyche. Because -
 
 [02:10:21] Art Bell:  
 And they'd say, what evidence?
 
 [02:10:23] Richard Tarnas:  
-And you haven't looked. It's it. Their response is very much like when Galileo had his telescope, and the professor, the Aristotelian professors, and some of the priests were unwilling to look through the telescope because they said they already knew what was out there, and so they weren't going to look through it. And that's not genuinely a very good scientific. It's not a genuine scientific attitude.
+And you haven't looked. It's it. Their response is very much like when Galileo had his telescope, and the professor, the Aristotelian professors, and some of the priests were unwilling to look through the telescope because they said they already knew what was out there, and so they weren't going to look through it. And that's not genuinely a very good scientific - it's not a genuine scientific attitude.
 
 [02:10:55] Art Bell:  
 Don't disturb my vision with reality.
@@ -1646,7 +1646,7 @@ I know that's not yes or no, but.
 In part, okay.
 
 [02:11:48] Caller 4 (Brody):  
-Okay. Let me ask you this then: Do you put any stock into newspaper or website horoscopes based on?
+Okay. Let me ask you this then: Do you put any stock into newspaper or website horoscopes based on -
 
 [02:11:55] Art Bell:  
 Okay, you're almost going to get electrocuted, but yeah, go ahead and answer it if you want, Richard.
@@ -1679,13 +1679,13 @@ I'd say hell yes. How about you?
 Yeah, that sounds exactly right. Hell yes. Terence McKenna was a good friend of mine, and I think he was often on the show, if I'm not mistaken.
 
 [02:13:08] Art Bell:  
-Oh, of course, Terence was on many times,
+Oh, of course, Terence was on many times.
 
 [02:13:11] Richard Tarnas:  
 And didn't he say? I imagine he said something about an Italian restaurant.
 
 [02:13:15] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:13:15] Richard Tarnas:  
 Yeah. Why don't you share that with the caller because that was a great line.
@@ -1694,7 +1694,7 @@ Yeah. Why don't you share that with the caller because that was a great line.
 The caller's gone, but I mean, oh, what an incredible human being he was.
 
 [02:13:24] Richard Tarnas:  
-Yes, we've lost both Terence and John Mack in these last few years. Two people who, you who are good friends of mine and were frequently on this show.
+Yes, we've lost both Terence and John Mack in these last few years. Two people who were good friends of mine and were frequently on this show.
 
 [02:13:35] Art Bell:  
 Been a great period of loss. West of the Rockies, you're on the air with Richard Tarnas. Hi.
@@ -1706,7 +1706,7 @@ Oh, thank you. I was fortunate enough 12 years ago to analyze 4.2 million birth 
 Really? Wow.
 
 [02:13:54] Caller 6:  
-Yeah, I was on a voter fraud analysis, but and
+Yeah, I was on a voter fraud analysis, but - and -
 
 [02:13:57] Art Bell:  
 Anyway, you came up with?
@@ -1715,7 +1715,7 @@ Anyway, you came up with?
 With a tremendous correlation between a lack of divorces and domestic violence. And I'm going to throw out some astrology terms. You can explain them. There's just three. When the woman's moon sign was either conjunct or trine with the husband's sun sign, there was very little domestic violence or divorce. And the same with the husband; it's very important in a relationship. You wonder why so many celebrities and your relationships don't work out because you can be sleeping with literally a toxic vibration. But it's more important to have the woman's moon sign compatible with the husband's sun sign, and vice versa, than it is to have their sun signs compatible. And that's and you have 144, 12 sun signs, 12 moon signs times 144 arch personality types. You're only going to get along with 36 of them.
 
 [02:14:54] Art Bell:  
-All of that was just on the tip of my tongue. Thank you very much. That's a-
+All of that was just on the tip of my tongue. Thank you very much. That's a -
 
 [02:15:00] Richard Tarnas:  
 That's a pretty massive study. It would be nice to see it printed up.
@@ -1853,7 +1853,7 @@ Okay, well, you've got a big cell phone echo, so you're going to have to get to 
 Yeah, I'm in a hallway.
 
 [02:22:19] Art Bell:  
-Oh,
+Oh.
 
 [02:22:20] Caller 9:  
 I'm on a cell phone. In fact,
@@ -1865,10 +1865,10 @@ Yeah, it sounds like you're in a dungeon. But go ahead.
 I was just wondering that, Richard, you mentioned that the moon has a power over the human being. I was just wondering what kind of effect has it had in human history?
 
 [02:22:37] Richard Tarnas:  
-Was the question?
+What's the question?
 
 [02:22:39] Art Bell:  
-You was talking about yes, the moon and how much effect it's had. Looking more at all of human history, that's pretty interesting question.
+You was talking about yes, the moon and how much effect it's had. Looking more at all of human history, that's a pretty interesting question.
 
 [02:22:49] Richard Tarnas:  
 Well, the major historical epochs have coincided with large the outer planetary alignments because those last for several years at a time. While the moon is something that it goes around the Earth every month, and every alignment of the moon lasts only a few hours. So in terms of the major historical epochs, the moon is a minor factor compared with the outer planets.
@@ -1907,7 +1907,7 @@ And yes, I mean the astrological tradition has always held that you get a kind o
 Huh. Sort of a split personality. Be another way to put it.
 
 [02:24:44] Richard Tarnas:  
-Or a kind of blend.
+Split or a kind of blend.
 
 [02:24:47] Art Bell:  
 West of the Rockies. You're on the air with Richard Tarnas. Hello.
