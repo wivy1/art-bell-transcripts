@@ -27,7 +27,7 @@ Well, Western Bigfoot Society is just one of those things that popped up out of 
 Wow!
 
 [00:07:28] Ray Crowe:  
-And they took me out into field, and right off the bat, I was finding things. As a matter of fact, so many that I thought I was being set up. But I finally came to the conclusion: no, it was just coincidental, and there was something out there doing strange things.
+And they took me out into the field, and right off the bat, I was finding things. As a matter of fact, so many that I thought I was being set up. But I finally came to the conclusion: no, it was just coincidental, and there was something out there doing strange things.
 
 [00:07:44] Art Bell:  
 You mean they thought you thought they they were like the the old gold prospectors that would scatter nuggets out in the field?
@@ -105,7 +105,7 @@ And and they have a very sophisticated dart device. It's not the kind that knock
 Thank you.
 
 [00:13:32] Ray Crowe:  
-And I'm the director, and we're just really, really hoping that something comes. He has another year and have to run on this project, and everything's in place that we know of, and reports keep coming in all the time. We don't know whether they're good or whether they're bad.
+And I'm the director, and we're just really, really hoping that something comes. He has another year and a half to run on this project, and everything's in place that we know of, and reports keep coming in all the time. We don't know whether they're good or whether they're bad.
 
 [00:13:51] Art Bell:  
 All right, that's that's one approach. That is a non-lethal approach to Bigfoot. There is a scientist up in Washington State, and in I think it was one of the Seattle papers, and then otherwise in other papers, there was a report that suggested he's saying, "Look, the first Bigfoot any hunter any anybody finds ought to be shot and killed. The
@@ -117,7 +117,7 @@ Second one.
 And the second one, when the second one is shot and killed, whoever did it ought to be hung. No. He's saying for the sake of science that at least one Bigfoot ought to be shot, killed, and I presume dissected and examined at great length. And that's the reasoning behind what he's saying. What do you think about that?
 
 [00:14:37] Ray Crowe:  
-Well, we're talking to of Doctor Crowe, of course, and he's very well known, and his opinions are very well known. We just think they're rather outdated. It all is all you know. Back in the 1930s and so forth, if you wanted to find a new panda or a new whatever, you always brought in a corpse and dissected it.
+Well, we're talking to Doctor Krantz, of course, and he's very well known, and his opinions are very well known. We just think they're rather outdated. It all is all you know. Back in the 1930s and so forth, if you wanted to find a new panda or a new whatever, you always brought in a corpse and dissected it.
 
 [00:14:56] Art Bell:  
 Sure.
@@ -369,7 +369,7 @@ Point being is that had he not gone to investigate that, then it would have gone
 Sure,
 
 [00:38:15] Ray Crowe:  
-Just have to look at the stories. We have one just came in recently, and we'll be going to investigate that very soon, as soon as the roads are open again. They're all
+Just have to look at the stories. We have one that just came in recently, and we'll be going to investigate that very soon, as soon as the roads are open again. They're all
 
 [00:38:25] Art Bell:  
 What it out
@@ -1556,7 +1556,7 @@ I beg your pardon.
 Some of America is good.
 
 [02:24:17] Art Bell:  
-Oh, I didn't say was bad.
+Oh, I didn't say it was bad.
 
 [02:24:18] Caller 18 (Dave):  
 No, I know. I'm just. I just wanted to put that in there.
@@ -1796,7 +1796,7 @@ It's not a tendency. It's just large population.
 I know. I know.
 
 [02:35:51] Caller 22 (Mike):  
-And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
+And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean to you just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
 
 [02:36:04] Art Bell:  
 To to seal to. That's the best I can come up with for the moment. To seal to to seal a bargain, to seal a relationship.
@@ -1925,7 +1925,7 @@ Yes, this is Jim in Baton Rouge.
 Hi, Jim.
 
 [02:43:06] Caller 24 (Jim):  
-I really enjoy your show. I'm a have a newspaper route, and so that's how I get to listen to most of it. Unfortunately, station here cuts off a little early.
+I really enjoy your show. I'm a have a newspaper route, and so that's how I get to listen to most of it. Unfortunately, station here cuts you off a little early.
 
 [02:43:16] Art Bell:  
 Well, Baton Rouge is kind of east.
@@ -2003,7 +2003,7 @@ But you couldn't get to it because it was just like a mirage. As soon as you'd g
 Yeah, that's right.
 
 [02:45:58] Caller 24 (Jim):  
-And actually, I chased a couple of the ends of it, and was incredible to look through it and actually, you know, see the rocks and the grass and I guess cattle. Actually, in a couple of instances, and they all had kind of a golden glow. But it was, I think, because you were looking through the crystals.
+And actually, I chased a couple of the ends of it, and it was incredible to look through it and actually, you know, see the rocks and the grass and I guess cattle. Actually, in a couple of instances, and they all had kind of a golden glow. But it was, I think, because you were looking through the crystals.
 
 [02:46:17] Art Bell:  
 Huh.
