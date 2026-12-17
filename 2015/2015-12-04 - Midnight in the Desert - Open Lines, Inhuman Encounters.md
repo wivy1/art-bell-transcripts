@@ -4,11 +4,11 @@
 **Topics:** Open Lines, Inhuman Encounters  
 
 [00:00:00] Art Bell:  
-Oh boy, Fridays are for fun. But we'll get to that in a minute. When I was so absorbed. We had a little trouble before the show. Keith's Z/IP unit, the Z/IP unit down there, the way this show is sent is from here to Keith by what's called a Z/IP unit made by Telos, amazing machines. And his went belly up. It just said, " I quit. I die." And so I actually thought for a while I was not going to be on the air tonight because it wasn't going to work. And then we got it working. Then I decided, well, I'm going to listen to Year of the Cat because I love the sax so much. And I got so carried away that I went right past. You know, I did a nice time check at 57:57, and then zoomed right past the opening by about ten seconds for the show. So that's probably the kind of night it's going to be tonight. It's open lines. Now we have three rules on Friday nights: no bad language, one call per show, except at the end when we do fast blast. At the end of the program, all rules. Let's see. Yeah, what the hell? All rules go out the window when we do fast blast. So there, you get to say one sentence. We're going to have a fast blast talk tonight. A special talk segment for fast blast at the end. So let me begin with the news, and then we'll get to the weird. Okay, it obviously was, as I told you the other night, it would turn out to be ISIS inspired, if not directed, inspired. The FBI announced Friday it is investigating the mass shooting at a Southern California office party as an act of terrorism, but the agency's director said there is no indication that the slain husband and wife, who killed fourteen, were part of a larger plot or members of a terrorist cell per se. While authorities did not cite specific evidence that led them to the terrorism focus, U.S. law enforcement officials revealed the wife, Tashfeen Malik. Malik it is, Tashfeen Malik, had under a Facebook alias pledged allegiance to the Islamic State group and its leader, just as she did, as she picked up the gun to shoot people. A Facebook official said that Malik praised Islamic State in a post at 11 a.m. Wednesday. That's when all this happened, when the couple were believed to have stormed a San Bernardino social service and opened fire. So, as I told you on Wednesday, and I tell you again tonight, it's here. It's in the homeland now. So They also destroyed hard drives in the apartment. They destroyed, smashed cell phones. So obviously, trying to get rid of evidence. It was interesting. The landlord in their building invited the and there was no reason he couldn't do it, but he invited the press in. Here's how the story goes: He invited the press in, and boy did they go in, take pictures of the apartment. I think it had been turned over by the FBI. Nevertheless, the story goes that after he did that, a black SUV-it's always black, right? Always an SUV - pulled up, scooped up the landlord and took him away for I don't know a discussion. I'm not sure, you know, whatever.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, and welcome to once again another edition of Midnight in the Desert. All 25 time zones, I guess there's 25 out there, covered like a blanket by this program. My name is Art Bell. Oh boy, Fridays are for fun. But we'll get to that in a minute. When I was so absorbed. We had a little trouble before the show. Keith's Z/IP unit, the Z/IP unit down there, the way this show is sent is from here to Keith by what's called a Z/IP unit made by Telos, amazing machines. And his went belly up. It just said, "I quit. I die." And so I actually thought for a while I was not going to be on the air tonight because it wasn't going to work. And then we got it working. Then I decided, well, I'm going to listen to Year of the Cat because I love the sax so much. And I got so carried away that I went right past. You know, I did a nice time check at 57:57, and then zoomed right past the opening by about ten seconds for the show. So that's probably the kind of night it's going to be tonight. It's open lines. Now we have three rules on Friday nights: no bad language, one call per show, except at the end when we do fast blast. At the end of the program, all rules. Let's see. Yeah, what the hell? All rules go out the window when we do fast blast. So there, you get to say one sentence. We're going to have a fast blast talk tonight. A special talk segment for fast blast at the end. So let me begin with the news, and then we'll get to the weird. Okay, it obviously was, as I told you the other night, it would turn out to be ISIS inspired, if not directed, inspired. The FBI announced Friday it is investigating the mass shooting at a Southern California office party as an act of terrorism, but the agency's director said there is no indication that the slain husband and wife, who killed fourteen, were part of a larger plot or members of a terrorist cell per se. While authorities did not cite specific evidence that led them to the terrorism focus, U.S. law enforcement officials revealed the wife, Tashfeen Malik. Malik it is, Tashfeen Malik, had under a Facebook alias pledged allegiance to the Islamic State group and its leader, just as she did, as she picked up the gun to shoot people. A Facebook official said that Malik praised Islamic State in a post at 11 a.m. Wednesday. That's when all this happened, when the couple were believed to have stormed a San Bernardino social service and opened fire. So, as I told you on Wednesday, and I tell you again tonight, it's here. It's in the homeland now. So They also destroyed hard drives in the apartment. They destroyed, smashed cell phones. So obviously, trying to get rid of evidence. It was interesting. The landlord in their building invited the and there was no reason he couldn't do it, but he invited the press in. Here's how the story goes: He invited the press in, and boy did they go in, take pictures of the apartment. I think it had been turned over by the FBI. Nevertheless, the story goes that after he did that, a black SUV-it's always black, right? Always an SUV - pulled up, scooped up the landlord and took him away for I don't know a discussion. I'm not sure, you know, whatever.
 
-As investigators search for any motive behind the deadly rampage in San Bernardino, politicians are searching for a way to talk about it. The details of the California massacre are pointing now to Islamic militants, of course, raising questions about domestic extremism. Quickly knocking both Republicans and Democrats straight off their talking points, upending what has become a grim and predictable ritual in American politics. Democrats who vowed to use every mass shooting as a moment to call for new gun laws were temporarily tempering their rallying cries. Republicans who point to mental health services as the solution had begun to blame extremist views. Oh, this is interesting. The lighting in here is dimming. So, in other words, the talking heads that normally go on CNN and Fox, either to call for confiscation of all these awful guns, are caught in a position now since it's international terrorism, where they're not sure what to say because it sounds a little silly to be talking about collecting all the guns, right? If this is international terrorism, that frankly, in San Bernardino, where probably nobody except the cops had guns, it might have been stopped or lessened. So, those liberals had to go away and rethink their points, their talking, get new talking points. But the very serious side of this is, it's here now, and I guess a mass shooting is a mass shooting is a mass shooting, right? In the end, people are dead. It's awful, horrible. People have such little regard for human life, huh? Oh, hey, girls! The government is deliberating whether to propose selective service changes that would make women eligible for the military draft. One, two, three, four. The White House said on Friday, " They really are." Pentagon says it will no longer bar women from combat jobs. So, in other words, ladies, if war comes, you could be drafted if this were to change. Put into a uniform, loaded down with usually many pounds of equipment. Get your gun and go off to war. Now, the latest country to decide it will bomb ISIS over Syria is Germany. Germany stepped up its contribution to the fight in the Islamic against the Islamic State on Friday, with lawmakers overwhelmingly voting, as did Great Britain, in favor of sending reconnaissance jets, a tanker plane, and a frigate. So I'm starting to think, with all the countries flying jets over Syria, it's going to be busier airspace than LAX on a busy day. You know, how are they going to keep everybody separated? It's going to be pretty crazy.
+As investigators search for any motive behind the deadly rampage in San Bernardino, politicians are searching for a way to talk about it. The details of the California massacre are pointing now to Islamic militants, of course, raising questions about domestic extremism. Quickly knocking both Republicans and Democrats straight off their talking points, upending what has become a grim and predictable ritual in American politics. Democrats who vowed to use every mass shooting as a moment to call for new gun laws were temporarily tempering their rallying cries. Republicans who point to mental health services as the solution had begun to blame extremist views. Oh, this is interesting. The lighting in here is dimming. So, in other words, the talking heads that normally go on CNN and Fox, either to call for confiscation of all these awful guns, are caught in a position now since it's international terrorism, where they're not sure what to say because it sounds a little silly to be talking about collecting all the guns, right? If this is international terrorism, that frankly, in San Bernardino, where probably nobody except the cops had guns, it might have been stopped or lessened. So, those liberals had to go away and rethink their points, their talking, get new talking points. But the very serious side of this is, it's here now, and I guess a mass shooting is a mass shooting is a mass shooting, right? In the end, people are dead. It's awful, horrible. People have such little regard for human life, huh? Oh, hey, girls! The government is deliberating whether to propose selective service changes that would make women eligible for the military draft. One, two, three, four. The White House said on Friday, "They really are." Pentagon says it will no longer bar women from combat jobs. So, in other words, ladies, if war comes, you could be drafted if this were to change. Put into a uniform, loaded down with usually many pounds of equipment. Get your gun and go off to war. Now, the latest country to decide it will bomb ISIS over Syria is Germany. Germany stepped up its contribution to the fight in the Islamic against the Islamic State on Friday, with lawmakers overwhelmingly voting, as did Great Britain, in favor of sending reconnaissance jets, a tanker plane, and a frigate. So I'm starting to think, with all the countries flying jets over Syria, it's going to be busier airspace than LAX on a busy day. You know, how are they going to keep everybody separated? It's going to be pretty crazy.
 
-This is from the internet. Flying humanoid over Indonesia may be Orang-Bati. That's what they call it, according to Mysterious Universe. Now, that's a headline you don't really see every day, right? Flying human. Any follower of Fortean news stories knows that flying humanoids aren't anything new, although they turn out to mostly be hoaxes. But there is an Orang-Bati. You ask, pretty much exactly what it sounds like-a legendary creature that is part orangutan, part bat, and part human. Question mark appropriately put after that, or maybe just a giant bat. Well, okay. So on an open lines Friday night, literally anything goes. No bad language, right? One call per show until the end. Two drink maximum. Let me give you the numbers, and then I've got just a couple of more things that I want to get out here real quickly. Our public number. This is the one you're going to want to write down, right? And be really sure that you've got it right. Is area code 952-225-5278. Once again, national number, good for all. Area code 952-225-5278. Whatever you've got to say, fair game. Now we have a first-time caller line. If you have never called this program before, here it is. Area code 775-285-5800. That's 775-285-5800. And now I will establish a special line tonight. We're going to call it the inhuman encounter line. Now, what I mean by that is those of you who have come face to face with something clearly not human. That could include anything. It could include grays. It could well all of them. Anything clearly not human. Now that doesn't mean your dog or your cat, right? Or a cow down the street. We're looking for obviously something human-like but not human. Does that make sense? Probably not. Oh, I spoke to John Lear earlier tonight, and I would like to wish John Lear happy birthday, John. John is now seventy-three years old. So, hey John, happy birthday! John said he wants to come on. He's got a lot he wants to tell us. He's not feeling real well these days, but he is. It is his birthday, so he decided he said, " Not tonight. Maybe next week." We'll sort of check on John next week, see how he is. But John Lear, seventy-three years old today. Let's see. There was something else. Yeah. I was really entranced with the Todd Robbins show the other night. I don't know how many of you heard Todd, but what an amazing man! Just absolutely amazing. It's like one of those things I can't get out of my mind. So I'm not saying I'm going to do it. I'm saying I'm thinking about it. I've got a light bulb right here. I tried to show it briefly on the on earlier on Periscope. Listen, in a minute, it's not going to tell you. There you go. My light bulb. You know what it says on top of it? It's hard to read because it's almost worn off. But it says 700 lumens, and above that it says appropriately hungry. Now I'm fairly sure that Hungary is the country in which it was manufactured, but I'm not positive about that. The 700 lumens part I am. I don't know what that equates to. Maybe 65 watts, something like that. Looks like about a 65-watt standard light bulb. And I figured this: look, if Tony Robbins can eat a light bulb, why not me? I listened and I've watched the video several times now, training myself. And obviously, what you have to do is bite it right near the metal base, right, and then try and eat the rest of the thing, which is going to take a little bit of effort. But I think the base bite is going to be the hardest part. So, hear it. There it is. So maybe we'll get to that. I'm going. You know, I'm trying to work up the nerve. But you know, when I saw printed on the top of it " Hungry," I thought, " Yeah, baby, gotta do it. It's the right one. It's calling to me. It says ' Hungry.' Hungry? Should be a question mark after that. Hungry?
+This is from the internet. Flying humanoid over Indonesia may be Orang-Bati. That's what they call it, according to Mysterious Universe. Now, that's a headline you don't really see every day, right? Flying human. Any follower of Fortean news stories knows that flying humanoids aren't anything new, although they turn out to mostly be hoaxes. But there is an Orang-Bati. You ask, pretty much exactly what it sounds like-a legendary creature that is part orangutan, part bat, and part human. Question mark appropriately put after that, or maybe just a giant bat. Well, okay. So on an open lines Friday night, literally anything goes. No bad language, right? One call per show until the end. Two drink maximum. Let me give you the numbers, and then I've got just a couple of more things that I want to get out here real quickly. Our public number. This is the one you're going to want to write down, right? And be really sure that you've got it right. Is area code 952-225-5278. Once again, national number, good for all. Area code 952-225-5278. Whatever you've got to say, fair game. Now we have a first-time caller line. If you have never called this program before, here it is. Area code 775-285-5800. That's 775-285-5800. And now I will establish a special line tonight. We're going to call it the inhuman encounter line. Now, what I mean by that is those of you who have come face to face with something clearly not human. That could include anything. It could include grays. It could well all of them. Anything clearly not human. Now that doesn't mean your dog or your cat, right? Or a cow down the street. We're looking for obviously something human-like but not human. Does that make sense? Probably not. Oh, I spoke to John Lear earlier tonight, and I would like to wish John Lear happy birthday, John. John is now seventy-three years old. So, hey John, happy birthday! John said he wants to come on. He's got a lot he wants to tell us. He's not feeling real well these days, but he is. It is his birthday, so he decided he said, "Not tonight. Maybe next week." We'll sort of check on John next week, see how he is. But John Lear, seventy-three years old today. Let's see. There was something else. Yeah. I was really entranced with the Todd Robbins show the other night. I don't know how many of you heard Todd, but what an amazing man! Just absolutely amazing. It's like one of those things I can't get out of my mind. So I'm not saying I'm going to do it. I'm saying I'm thinking about it. I've got a light bulb right here. I tried to show it briefly on the on earlier on Periscope. Listen, in a minute, it's not going to tell you. There you go. My light bulb. You know what it says on top of it? It's hard to read because it's almost worn off. But it says 700 lumens, and above that it says appropriately hungry. Now I'm fairly sure that Hungary is the country in which it was manufactured, but I'm not positive about that. The 700 lumens part I am. I don't know what that equates to. Maybe 65 watts, something like that. Looks like about a 65-watt standard light bulb. And I figured this: look, if Tony Robbins can eat a light bulb, why not me? I listened and I've watched the video several times now, training myself. And obviously, what you have to do is bite it right near the metal base, right, and then try and eat the rest of the thing, which is going to take a little bit of effort. But I think the base bite is going to be the hardest part. So, hear it. There it is. So maybe we'll get to that. I'm going. You know, I'm trying to work up the nerve. But you know, when I saw printed on the top of it "Hungry," I thought, "Yeah, baby, gotta do it. It's the right one. It's calling to me. It says 'Hungry.'" Hungry? Should be a question mark after that. Hungry?
 
 All right. Anything goes. Open lines. It's Friday night. Good luck to us all. Oh man, every line is full except my special line. Now come on, the inhuman encounter line. You mean to say we have no people out there that have encountered a gray? Or a scaly one, or somebody, anybody who's had an inhuman encounter. This is a face-to-face encounter with something clearly not human. It could be, I don't know, vampire, alien, a hybrid, humanoid, any humanoid of, well, not any human, but humanoid. And she has, please don't eat the light bulb. Well, I don't know. I'm going to contemplate that. If he can do it, I can do it. All right, and the rest of the talk is: you can get us on Skype tonight if you wish. If you're new to the program, Skype is the way to go. If you get it right, so this is the master talk tonight. If you have an iPhone or if you have an Android, lesser still nice, you can download Skype. It's free, absolutely free. When you get it installed, look, become familiar with it. It's a free program, and you can call around the world with it. When you get into Skype, you add us as a contact. That's right. You actually add us as a contact. The little plus sign there. Push that, and then put in. If you're in North America, MITD51, MITD51. If you're outside the country, outside North America, that is MITD55, MITD55. That's worldwide, and it's free. You could be other side of the planet and call us up free of charge. It's you know what a deal, huh? So, has a lot of news. You can comment on the news if you wish. It's pretty dire. It was ISIS. We've got it here at home now, and or you can come and. Oh wait, we do have somebody who has encountered something non-human. Hello, you're on the air. First up, actually.
 
@@ -19,7 +19,7 @@ Thank you, Art. Good to hear your voice. This is Tim from Colby.
 Hey, Tim.
 
 [00:15:35] Caller 1 (Tim):  
-And I just wanted to share one with you. I heard you said no one was calling on this line, so I'll tell you about a story that happened to me when I was about fifteen years old. Out driving around with a friend, and it was probably about two o'clock in the morning. It was his first car, and we get pulled over because we're swerving. And the cop checks us, makes sure that we're not drinking or anything.
+And I just wanted to share one with you. I heard you said no one was calling on this line, so I'll tell you about a story that happened to me when I was about 15 years old. Out driving around with a friend, and it was probably about two o'clock in the morning. It was his first car, and we get pulled over because we're swerving. And the cop checks us, makes sure that we're not drinking or anything.
 
 [00:15:59] Art Bell:  
 Well, wait a minute! You're swerving. Why are you swerving?
@@ -49,7 +49,7 @@ Okay, well, getting on with my story here. He told us to pull over, get some air
 Right.
 
 [00:16:38] Caller 1 (Tim):  
-We go to a local park that's out of the way, and there's a little creek area out there. We pull up and we find like 24 beers, and we don't touch them, but we go down by the creek just to stretch our legs and get some air. And
+We go to a local park that's out of the way, and there's a little creek area out there. We pull up and we find like 24 beers, and we don't touch them, but we go down by the creek just to stretch our legs and get some air. And-
 
 [00:16:50] Art Bell:  
 Wait a minute, wait a minute, 24 beers sitting all by themselves, just abandoned.
@@ -73,13 +73,13 @@ And yeah, and they were red. I know how much you like that.
 Not at all, and from a tree top, even worse.
 
 [00:17:39] Caller 1 (Tim):  
-Well, and they were. It was odd because they were far further spaced apart than a human's head would allow. So whatever it was, either had eyes that were really far to the side, or something. But we watched this thing jump from tree to tree, and when we saw that, and we got a better view of whatever this thing was, it was fully humanoid in shape, but it made an impossible leap. It was probably about twenty feet from tree to tree. And you know, this is Kansas we're talking about here. We don't exactly have any apes or anything like that.
+Well, and they were. It was odd because they were far further spaced apart than a human's head would allow. So whatever it was, either had eyes that were really far to the side, or something. But we watched this thing jump from tree to tree, and when we saw that, and we got a better view of whatever this thing was, it was fully humanoid in shape, but it made an impossible leap. It was probably about 20 feet from tree to tree. And you know, this is Kansas we're talking about here. We don't exactly have any apes or anything like that.
 
 [00:18:12] Art Bell:  
 Yeah. Could you get a sense of the size at this point?
 
 [00:18:16] Caller 1 (Tim):  
-I would say it was at least six foot and
+I would say it was at least six foot and-
 
 [00:18:20] Art Bell:  
 Wow.
@@ -322,7 +322,7 @@ Oh yeah.
 I was back on the East Coast, and during my dream, it's I'm on a jet, and I'm looking out. There's no one on the jet. It's pure white outside the windows, like you might see if you're above the clouds. And I could actually see out the cockpit. That was open, and I went to get up, and a voice said, "Sit down, Dave." And I sat down, and the next thing it appears is that we just landed somewhere.
 
 [00:28:59] Art Bell:  
-I just I'm just a little bit confused. You said
+I just I'm just a little bit confused. You said-
 
 [00:29:03] Caller 3 (Dave):  
 Sure.
@@ -385,13 +385,13 @@ I am in Spokane, Washington.
 Okay.
 
 [00:31:01] Caller 4 (Marie):  
-And I have been listening to your show since I was nine years old.
+And I have been listening to your show since I was 9 years old.
 
 [00:31:07] Art Bell:  
 And so now you're up and collecting social security, right?
 
 [00:31:11] Caller 4 (Marie):  
-No, I'm thirty-two.
+No, I'm 32.
 
 [00:31:15] Art Bell:  
 Yeah. All right. Yeah, everybody just cannot resist to say something to make me feel my age.
@@ -631,7 +631,7 @@ The Mouse Utopia Project.
 No, I haven't.
 
 [00:43:05] Caller 7:  
-It's kind of like. Yeah, it's really interesting. Basically, they took like twenty four mice, twelve females, twelve males, and this guy built this huge space for them, worth three thousand. It was basically a population experiment using mice, and there was some really fundamentally crazy things that happened in this space for the mice. But I don't really want to go into that. I really wanted to talk about what Loretta Lynch said today about going after people who, I guess, use anti-Muslim rhetoric. That's a scary proposition that the Attorney General is basically going to clamp down on free speech right after an Islamic Muslim attack on our soil. I just thought that was really weird.
+It's kind of like. Yeah, it's really interesting. Basically, they took like 24 mice, 12 females, 12 males, and this guy built this huge space for them, worth 3,000. It was basically a population experiment using mice, and there was some really fundamentally crazy things that happened in this space for the mice. But I don't really want to go into that. I really wanted to talk about what Loretta Lynch said today about going after people who, I guess, use anti-Muslim rhetoric. That's a scary proposition that the Attorney General is basically going to clamp down on free speech right after an Islamic Muslim attack on our soil. I just thought that was really weird.
 
 [00:43:52] Art Bell:  
 Well, I don't know that they can do that because we have free speech, sir.
@@ -652,7 +652,7 @@ Well, then she should go after people saying anti-Christian things, anti-Jewish 
 Yeah, it just blows my mind that you have the Attorney General of the United States say that.
 
 [00:44:42] Art Bell:  
-Sir. Yeah, okay. Well, I appreciate your call and your sentiment and thought, but ain't going to happen. We still have this thing just barely, but we have this thing called the Constitution, right? I am Art Bell, so you can call that number. That's the national number. Welcome, everybody. I noted the news at the top of the show. I know a lot of stations join here in the second hour. Why I don't know. It seems like it should be hour one, hour two, hour three, but it happens. So we know it was ISIS now, without question. She, the wife, that is, sent out a Facebook message saying that she pledged her allegiance to the Islamic State at about eleven in the morning, and then killed a lot of people along with her husband, who I think she probably was responsible for radicalizing, but that's just my guess. And so it's here in the homeland, but that's not really what we're talking about. We're talking about well, anything you want. This is your program, Friday night. It's all you. Whatever you want to talk about, fair game. I do have one special line. It is my inhuman encounter line. Very productive, I might add. Thus far, those of you who have had a face-to-face encounter with something clearly not human. It would be area code 575-208-7787 575-208-7787. Let us now go to that line, and see what we can find. Hello. Hello. Hello. Hi.
+Sir. Yeah, okay. Well, I appreciate your call and your sentiment and thought, but ain't going to happen. We still have this thing just barely, but we have this thing called the Constitution, right? I am Art Bell, so you can call that number. That's the national number. Welcome, everybody. I noted the news at the top of the show. I know a lot of stations join here in the second hour. Why I don't know. It seems like it should be hour one, hour two, hour three, but it happens. So we know it was ISIS now, without question. She, the wife, that is, sent out a Facebook message saying that she pledged her allegiance to the Islamic State at about eleven in the morning, and then killed a lot of people along with her husband, who I think she probably was responsible for radicalizing, but that's just my guess. And so it's here in the homeland, but that's not really what we're talking about. We're talking about well, anything you want. This is your program, Friday night. It's all you. Whatever you want to talk about, fair game. I do have one special line. It is my inhuman encounter line. Very productive, I might add. Thus far, those of you who have had a face-to-face encounter with something clearly not human. It would be area code 575-208-7787, 575-208-7787. Let us now go to that line, and see what we can find. Hello. Hello. Hello. Hi.
 
 [00:46:37] Caller 8:  
 Hello.
@@ -670,7 +670,7 @@ I hear you, along with an echo of myself. Somehow, I'm getting myself. You don't
 No, I did. I just turned it off.
 
 [00:46:49] Art Bell:  
-Bless you. And let that be a lesson to all: do not call with speaker phone. Sounds terrible. But now you sound great.
+Bless you. And let that be a lesson to all: do not call with speakerphone. Sounds terrible. But now you sound great.
 
 [00:47:01] Caller 8:  
 Oh, wonderful! Hey, it's my birthday, my 59th birthday, and my husband said, "Call Art tonight and tell him your story."
@@ -754,7 +754,7 @@ Oh yeah, Tony Robbins.
 I was down at the Barnum and Bailey Circus over there.
 
 [00:51:15] Art Bell:  
-Yeah, he ate a light bulb, and he's
+Yeah, he ate a light bulb, and he's-
 
 [00:51:17] Caller 9 (Wolfman Mike):  
 Yeah.
@@ -1078,7 +1078,7 @@ How about getting stoned to death? That's you know got to be rough.
 Yeah, that's oh yeah, that's well got to be rough. That's probably not. So
 
 [01:05:23] Art Bell:  
-You know, actually, what I think is that all religion. You know, listen to the song " Imagine" by John Lennon. Listen to that. I'm not saying all religion should be gone because, frankly, you know, we Americans believe in the freedom of religion. But would it be a better planet without religion? Maybe. Or maybe if we were but one religion and we were not so radical about it, I don't know. I really don't know. I just know that most wars Originate with religion. Most bad stuff that happens, it seems like, occur because of somebody's perversion of what they think their god says. I know that certainly all wars are preceded with people holding Bibles up as they march off to war, and/or Qurans or whatever, right? So, religions caused us a lot of trouble, frankly. To Anchorage, Alaska, we go. Hello,
+You know, actually, what I think is that all religion. You know, listen to the song "Imagine" by John Lennon. Listen to that. I'm not saying all religion should be gone because, frankly, you know, we Americans believe in the freedom of religion. But would it be a better planet without religion? Maybe. Or maybe if we were but one religion and we were not so radical about it, I don't know. I really don't know. I just know that most wars Originate with religion. Most bad stuff that happens, it seems like, occur because of somebody's perversion of what they think their god says. I know that certainly all wars are preceded with people holding Bibles up as they march off to war, and/or Qurans or whatever, right? So, religions caused us a lot of trouble, frankly. To Anchorage, Alaska, we go. Hello,
 
 [01:06:37] Caller 12:  
 Hey, Art.
@@ -1123,7 +1123,7 @@ Hello.
 Hey, Larry. Where are you?
 
 [01:09:09] Caller 13 (Larry):  
-How are you, Art? That girl is her fifty-ninth birthday. She gets to call Art out. Me, I've been trying to call since 1998.
+How are you, Art? That girl is her 59th birthday. She gets to call Art Bell. Me, I've been trying to call since 1998.
 
 [01:09:18] Art Bell:  
 Where are you, Larry?
@@ -1228,7 +1228,7 @@ I do.
 They were looking for him into this one cave, and I think all of them. There was what maybe twelve or something. I think the caller said that went in, and they all passed. They all died.
 
 [01:11:57] Art Bell:  
-Actually, they heard radio traffic. If you recall. Listen, Larry, Larry, Larry. I'm sorry. I'm going to have to go. I should not have taken that call, but because you've been trying so long, I slaughtered the rule. And so, once again, with Skype, here's the way it works, ladies and gentlemen. If you're in North America, that means Canada and the U.S. It's MITD51. If you're outside of North America, in the rest of the world, it's MITD55. Now there can be no exceptions, and you just heard me sort of make one. My light bulb coming up shortly, ladies and gentlemen. Stand by. If Mr. Robbins can do it, I know I can do it. This thing actually looks delicious. Says hungry right on it. Seven hundred lumens of hunger.
+Actually, they heard radio traffic. If you recall. Listen, Larry, Larry, Larry. I'm sorry. I'm going to have to go. I should not have taken that call, but because you've been trying so long, I slaughtered the rule. And so, once again, with Skype, here's the way it works, ladies and gentlemen. If you're in North America, that means Canada and the U.S. It's MITD51. If you're outside of North America, in the rest of the world, it's MITD55. Now there can be no exceptions, and you just heard me sort of make one. My light bulb coming up shortly, ladies and gentlemen. Stand by. If Mr. Robbins can do it, I know I can do it. This thing actually looks delicious. Says hungry right on it. 700 lumens of hunger.
 
 [01:13:01] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. According to a retired NASA climate scientist, instead of just watching for rising sea levels, we might also need to look out for flying rocks. In a recent observation, the scientist was in the Bahamas with another geologist studying two mysterious boulders. The boulders weigh approximately a thousand tons, sit around 22 feet high, and how they got there still remains a mystery. But the two scientists have an idea. They say that with the age difference of the rocks versus their surrounding terrain, the boulders could have just been tossed out of the sea due to recent global temperature changes. In his hypothetical scenario, a catastrophic global superstorm could have deposited the rocks some 118,000 years ago, when the global temperature was warmer and ocean water levels changed rapidly. As colder waters from collapsing polar ice caps meet warmer waters in the tropics, this could set off a chain of events to cause underwater landslides. These landslides, coupled with larger waves, could have been enough to have deposited the rocks where they stand today. Read more about this fascinating story on `mysteriousuniverse.com`. First time in history, astronomers have detected magnetic fields just outside the event horizon of the black hole at the center of our own Milky Way galaxy. Using the Event Horizon Telescope project, a collection of space telescopes from around the world, scientists were able to finally witness what had only been speculated before by astrophysicists. Rather than a black hole being much like a giant vacuum, they're more like cosmic engines at the center of galaxies, which convert energy from infalling matter into intense radiation. If the black hole is spinning, it can generate strong jets which can blast across thousands of light years and shape whole galaxies. With this research, scientists just confirmed that these engines are indeed powered by intense magnetic fields. Read more about this study at `phys.org`. Footage of a bizarre creature in a British cemetery has emerged. According to the Express, the footage, which was captured around 10 years ago, claims to have spotted the humanoid-looking creature years after filming. In the video, the camera pans slowly around the cemetery. Upon slower replay, it reveals a large-headed, grayish-brown creature with large eye sockets and very long, thin arms. It peeks out from behind a headstone and then hides. What are we seeing here? Could it be a puppet, someone in costume, or perhaps a cemetery-haunting cryptid? Take a look for yourself over on express.co.uk. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin with Dark Matter Network News.
@@ -1261,7 +1261,7 @@ The first crunch, yeah,
 Yeah, the first crunch. I knew that would be the one. I mean, after you've crunched it a few times, you can't. You just don't get that same glassy sound. I don't eat light bulbs.
 
 [01:18:44] Caller 14 (Joseph):  
-But anyways, I wanted to say first off that I know you get this a lot, but I finally found my mentor in life. You know, because I've been trying to do amateur radio my whole life, and I found the show when I was thirty three. So
+But anyways, I wanted to say first off that I know you get this a lot, but I finally found my mentor in life. You know, because I've been trying to do amateur radio my whole life, and I found the show when I was 33. So-
 
 [01:18:57] Art Bell:  
 Really,
@@ -1282,10 +1282,10 @@ Huh?
 But I don't have any stories as far as goes with my adult life. But when I was a kid, I saw all kinds of things. I was super afraid of the dark, and I'm kind of still am to be honest with you. But I would stare at things. You know how you're a kid. I don't know if I'm the only one. I would stare at things, and those things would come to life, or I would imagine things, and they would be there. And I'll never forget those things. I don't remember my dreams today, but I remember those things. And so they would happen every night. And you remember when you were talking to that guy about? I forget the name of it. Was talking about right when you fall asleep, you start having these visions, these crazy visions between sleep and awake.
 
 [01:19:57] Art Bell:  
-Okay, I don't not so much crazy visions. I start thinking
+Okay, I don't not so much crazy visions. I start thinking-
 
 [01:20:02] Caller 14 (Joseph):  
-Chaotic,
+Chaotic?
 
 [01:20:03] Art Bell:  
 Kind of chaotic, crazy thoughts. And I sometimes I'll wake up a little bit and I'll say to myself, "Wow, I was just about to go to sleep, and-" that's how I know I'm actually going to sleep. I start thinking these random nutty thoughts.
@@ -1366,7 +1366,7 @@ Idaho, sir, you are breaking up on us, and that's really a shame because I'd lov
 I'm on my cell phone. I'm standing next to my Wi-Fi. Am I coming through clearer now?
 
 [01:24:38] Art Bell:  
-You're talking into the phone, not the speaker. You don't have it on speaker phone, right?
+You're talking into the phone, not the speaker. You don't have it on speakerphone, right?
 
 [01:24:43] Caller 15:  
 Ah, no, I don't believe I do. Let me check.
@@ -1414,7 +1414,7 @@ A mule.
 Yes. It was called the Idaho Gem Project.
 
 [01:27:13] Art Bell:  
-You
+You-
 
 [01:27:14] Caller 15:  
 Now,
@@ -1423,13 +1423,13 @@ Now,
 And you know this for sure?
 
 [01:27:17] Caller 15:  
-The Idaho Gem Project, for sure, is it's all it's completely on the record. They've cloned a few mules. They actually
+The Idaho Gem Project, for sure, is it's all it's completely on the record. They've cloned a few mules. They actually-
 
 [01:27:27] Art Bell:  
 Well, cloning animals is a fairly well known ability, but you're about to tell me that they cloned this person, right?
 
 [01:27:37] Caller 15:  
-Well, that what we came to find out was it wasn't they per se that cloned him. It was a member of, and I like I said, I don't want to use names. It was a member of the team, the driving force behind it. The, I guess, doc, the doctor who was a the head of the program
+Well, that what we came to find out was it wasn't they per se that cloned him. It was a member of, and I like I said, I don't want to use names. It was a member of the team, the driving force behind it. The, I guess, doc, the doctor who was a the head of the program-
 
 [01:28:07] Art Bell:  
 Just couldn't resist, huh?
@@ -1441,7 +1441,7 @@ He, yes, and we figured this out through classes with him, and at first it was s
 Well, a clone would bear an exact resemblance.
 
 [01:28:35] Caller 15:  
-Well, right, except for thirty years, forty years younger.
+Well, right, except for 30 years, 40 years younger.
 
 [01:28:41] Art Bell:  
 Oh,
@@ -1450,7 +1450,7 @@ Oh,
 So, but he but they looked very similar.
 
 [01:28:47] Art Bell:  
-I'd be all for this if you could like download your mind into the thirty-year younger body, and then I'd be all for it.
+I'd be all for this if you could like download your mind into the 30-year younger body, and then I'd be all for it.
 
 [01:28:55] Caller 15:  
 Well, they were two separate individuals.
@@ -1465,7 +1465,7 @@ Yeah.
 So you're saying an illegal human cloning has been done, and you were a witness to it.
 
 [01:29:11] Caller 15:  
-I was not witness to the cloning. I was only Four years old, five years old when the cloning took place. I'm in my mid twenties now. My friend unfortunately passed away when he was 21. Of some rare cancer.
+I was not witness to the cloning. I was only 4 years old, 5 years old when the cloning took place. I'm in my mid-20s now. My friend unfortunately passed away when he was 21. Of some rare cancer.
 
 [01:29:29] Art Bell:  
 Mm-hmm.
@@ -1651,7 +1651,7 @@ No, this is she is getting in the car, and I'm turning around to finally look.
 Okay.
 
 [01:38:27] Caller 17:  
-And I saw it
+And I saw it.
 
 [01:38:30] Art Bell:  
 Finally.
@@ -1678,7 +1678,7 @@ So scared, she squeaked.
 She did. It was-it was insane.
 
 [01:39:24] Art Bell:  
-All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it. Let's go to the first time caller line. You're on the air,
+All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it. Let's go to the first-time caller line. You're on the air.
 
 [01:41:04] Caller 18 (Larry):  
 Art Bell.
@@ -1930,10 +1930,10 @@ Thank you.
 The point is that he it was a it came back for three consecutive nights. I mean, it did its thing, and I flinched. What happened was I flinched, and it went in through it was like went in through my heart and spread out through my upper chest.
 
 [01:49:04] Art Bell:  
-Well, how do you know it was a maybe it was a she and you've had a
+Well, how do you know it was a maybe it was a she and you've had a-
 
 [01:49:07] Caller 20 (Fontaine):  
-No? It felt like a he. All my I'm pretty good at reading stuff, and you have to be to do this stuff. And it was a he. And my impression,
+No, it felt like a he. All my I'm pretty good at reading stuff, and you have to be to do this stuff. And it was a he. And my impression,
 
 [01:49:17] Art Bell:  
 I would not think less of you if it was a she.
@@ -1966,7 +1966,7 @@ Well, that
 Really that one came in.
 
 [01:50:54] Art Bell:  
-So yeah, she could have been, have missed out on the big one. The big O, right? Let's go to. I can't pronounce this. Can you pronounce your name for me,
+So yeah, she could have been, have missed out on the big one. The big O, right? Let's go to. I can't pronounce this. Can you pronounce your name for me?
 
 [01:51:08] Caller 21 (Max):  
 Aaryn Kasra?
@@ -1978,7 +1978,7 @@ Okay.
 Yeah, it's actually Max. I'm from Winnipeg, Canada.
 
 [01:51:14] Art Bell:  
-Really, it's A A R Y N K A S R A. You don't want to fool or something like that. Anyway, how you doing?
+Really? It's A-A-R-Y-N K-A-S-R-A. You don't want to fool or something like that. Anyway, how you doing?
 
 [01:51:24] Caller 21 (Max):  
 I'm good. It's an honor to talk to you. I've been listening to for like 20 years. So yeah, I don't really have a question. I just called in because I just got Time Traveler subscription.
@@ -2182,7 +2182,7 @@ So saying the Lord is holy saved you.
 It absolutely did, and again, back to some of the other callers. What they were saying about religion, man, I'm right on board.
 
 [02:01:09] Art Bell:  
-All right, well, you obviously are
+All right, well, you obviously are.
 
 [02:01:11] Caller 18 (Larry):  
 About that name.
@@ -2194,7 +2194,7 @@ Yeah, you obviously are right on board. Now, I've never met anybody who, at a mo
 Dark Matter Network News. This is Amy Martin. The Supreme Court has halted the development of a 30-meter telescope project in Hawaii. For now, building is on hold as the permit has been rescinded. The project must wait until a public hearing is conducted, which will allow Hawaiian native protesters to be heard. Mauna Kea, the highest point in Hawaii, is seen by some as a sacred home to deities, and some claim it should only be used for religious ceremonies. A California resident reports seeing a bizarre creature in a field following a sonic boom. According to MUFON report number 71925, the person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative. It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought I could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, "I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. "It was just starting to get dark," he said. "I decided I had better leave because I had no lights, and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, "The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish-black hair, eight feet tall, and having the face like a worn leather couch. This has been Amy Martin with Dark Matter Network News.
 
 [02:04:21] Art Bell:  
-About ten minutes before the end of the show, we're going to begin doing what I call fast blast. And here's the way it's going to work: We're going to do it tonight only on the telephone, telephone lines only. Therefore, prepare to jot down a number. I'm going to give them out here in a second. And when I answer the phone, I'm going to say you're on the air, and that's all I'm going to say. And you're going to hear a little ding sound. Then you're going to hear me say I'm on the air. Don't say how are you, Art. Don't say hi, Art. Just give me one sentence that's meaningful. All right. Don't say anything bad because if you do, I will push the button on you, and then your sentence will not be heard by anybody. Do not give out a website because we're not allowing websites to be given out any more because of people who give out triple X websites. I don't want anybody misled into well, heaven knows what, right? So those are the rules. One sentence. Say your sentence, whatever it is. Don't say hi, Art. Don't say how are you, Art. Don't even say Roswells. Nothing. Just give me your sentence. One sentence. I'm going to give you about ten seconds, and I'm going to move on to the next call. Now, all of that said, here are the numbers. The public number is area code 952-225-5278. Are you getting this? 952-225-5278. Keep dialing because we're going to move so fast that you know once we begin, you'll get through. Then also, you can use area code 575-208-7787. That is presently our creature line. Area code 575-208-7787. And finally, the first time caller line is also available at area code 775-285-5800. One more time, 775-285-5800. And we're about ten or fifteen minutes away from that point. And when we get there, we're just going to go through lines like there's no tomorrow. Let's go to Denver and say, yo, you're on the air.
+About ten minutes before the end of the show, we're going to begin doing what I call fast blast. And here's the way it's going to work: We're going to do it tonight only on the telephone, telephone lines only. Therefore, prepare to jot down a number. I'm going to give them out here in a second. And when I answer the phone, I'm going to say you're on the air, and that's all I'm going to say. And you're going to hear a little ding sound. Then you're going to hear me say I'm on the air. Don't say how are you, Art. Don't say hi, Art. Just give me one sentence that's meaningful. All right. Don't say anything bad because if you do, I will push the button on you, and then your sentence will not be heard by anybody. Do not give out a website because we're not allowing websites to be given out any more because of people who give out triple X websites. I don't want anybody misled into well, heaven knows what, right? So those are the rules. One sentence. Say your sentence, whatever it is. Don't say hi, Art. Don't say how are you, Art. Don't even say Roswells. Nothing. Just give me your sentence. One sentence. I'm going to give you about ten seconds, and I'm going to move on to the next call. Now, all of that said, here are the numbers. The public number is area code 952-225-5278. Are you getting this? 952-225-5278. Keep dialing because we're going to move so fast that you know once we begin, you'll get through. Then also, you can use area code 575-208-7787. That is presently our creature line. Area code 575-208-7787. And finally, the first-time caller line is also available at area code 775-285-5800. One more time, 775-285-5800. And we're about ten or fifteen minutes away from that point. And when we get there, we're just going to go through lines like there's no tomorrow. Let's go to Denver and say, yo, you're on the air.
 
 [02:06:46] Caller 24:  
 Hi, Art. I've never been on a radio show before, so I'm real nervous.
@@ -2323,7 +2323,7 @@ Hey, I just wanted to say before you go to bed tonight, everybody just go huge s
 That's right. Hello, you're on the air.
 
 [02:13:04] Caller 37:  
-Hello, I just wanted to tell you that you're my fiance's third favorite person in the world.
+Hello, I just wanted to tell you that you're my fiancé's third favorite person in the world.
 
 [02:13:09] Art Bell:  
 I'll have to figure out how I feel about that. You're on the air. Hello.
@@ -2371,7 +2371,7 @@ I've seen a were-rabbit. It's Wolfman Mike again from shout-out DM Talk.
 All right, a lot of people up there. I guess you're on the air. Hello. Going once, going twice, gone.
 
 [02:14:43] Caller 44:  
-Evil came to me when I was four years old.
+Evil came to me when I was 4 years old.
 
 [02:14:45] Art Bell:  
 Really? All right. Thank you. Hello, you're on the air.
@@ -2419,7 +2419,7 @@ Why do you always sound like David Brinkley, Art?
 Do you really think so? You're on the air. Hello.
 
 [02:15:52] Caller 52:  
-Yes. Watch the initial version of the Manchurian Candidate with Frank Sinatra. Incredible movie. Watch the first fifteen minutes and pay attention to the bibliography of the brain control.
+Yes. Watch the initial version of the Manchurian Candidate with Frank Sinatra. Incredible movie. Watch the first 15 minutes and pay attention to the bibliography of the brain control.
 
 [02:16:05] Art Bell:  
 All right.
@@ -2479,7 +2479,7 @@ How dare you?
 I do dare. How dare you? Hello. You're on the air.
 
 [02:17:15] Caller 60:  
-God came to me when I was four years old, as well.
+God came to me when I was 4 years old, as well.
 
 [02:17:19] Art Bell:  
 And you're on the air. Hello,
@@ -2665,7 +2665,7 @@ Beat Michigan State tomorrow, boys. Good night.
 Okay. Thank you. Hello. You're on the air.
 
 [02:20:59] Caller 81:  
-Fifteen minutes of creativity can inspire you.
+15 minutes of creativity can inspire you.
 
 [02:21:02] Art Bell:  
 Yep. Ah, you're on the air. Hello.
@@ -2713,13 +2713,13 @@ Hey, LMAO. Hey, LMAO.
 Over the limit. You're on the air. Hello.
 
 [02:22:15] Caller 88:  
-Art, I love you. Roswell's to you, baby.
+Art, I love you. Roswells to you, baby.
 
 [02:22:19] Art Bell:  
 Thank you.
 
 [02:22:19] Caller 88:  
-`Infowars.com`.
+`infowars.com`.
 
 [02:22:22] Art Bell:  
 You're on the air. Hello.
