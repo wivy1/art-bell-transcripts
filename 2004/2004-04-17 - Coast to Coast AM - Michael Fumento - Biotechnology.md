@@ -169,13 +169,13 @@ I didn't really meet anything, but it made a lot of sense. Like I didn't really 
 [00:20:42] Art Bell:  
 Well, I would say, yes and no. Nightmarish, perhaps yes, but actually, in a way, comforting to just know there's something over there on the other side. I wonder if you've considered it from that point of view. In other words, there must be something after you get the movie of your life that will cause much regret on your part.
 
-[00:21:11] Ross Mitchell:  
+[00:21:11] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
 [00:21:18] Art Bell:  
 No, no, no. Would you do it if you could? Go to the edge of death. Just to see what it's like. I don't think so.
 
-[00:23:03] Ross Mitchell:  
+[00:23:03] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:44] Art Bell:  
@@ -472,10 +472,10 @@ Sure, but possibly that isn't the- you know, the possible future might be someth
 [00:41:59] Art Bell:  
 It might be, but it also might be the Mad Max world. I believe that's the exact phrase that Ed used, wasn't it? That for a period of time there'd be a Mad Max world, and I have mixed feelings about whether or not I'd want to survive in that atmosphere. How about the rest of you? Have you ever thought of that? About that? That if civilization, such as we know it, and law and order, as such as we know it, crumbled, and it was sort of a man-eat-man kind of deal, and the strongest shall survive, would that be an atmosphere in which you would want to live, or would you rather be consumed by that which would cause the Mad Max scenario? I don't know. All of that's worth a little thought, isn't it? From the High Desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
 
-[00:42:51] Ross Mitchell:  
+[00:42:51] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[00:44:40] Ross Mitchell:  
+[00:44:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
@@ -661,7 +661,7 @@ But some of these are actually broad, very broad, so that they're for say prosta
 [01:04:37] Art Bell:  
 Remarkable stuff. Michael Fumento is my guest, and we're talking about the bio evolution that's underway right now. This isn't science fiction, although it was science fiction. This is stuff you thought perhaps might be in our future, but actually a lot of it, a great deal of it, is here, right now. This is Coast to Coast AM.
 
-[01:06:08] Ross Mitchell:  
+[01:06:08] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:16] Art Bell:  
@@ -913,7 +913,7 @@ Yes.
 [01:26:11] Art Bell:  
 Michael, hold on a moment. We'll be right back. We're going to take a break. Michael Fumento is my guest. We're talking about biotechnology from the High Desert in the middle of the very dark night. This is Coast to Coast AM.
 
-[01:27:50] Ross Mitchell:  
+[01:27:50] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:32] Art Bell:  
@@ -1852,7 +1852,7 @@ All right, sure.
 [02:30:54] Art Bell:  
 Stay right there. Fascinating stuff, actually. Michael Fumento is my guest, and his area of expertise is a fascinating one. We're all going to be learning a whole lot more about biotechnology in the very near future. From the High Desert in the middle of the night, this is Coast to Coast AM in the air.
 
-[02:32:22] Ross Mitchell:  
+[02:32:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:03] Art Bell:  
