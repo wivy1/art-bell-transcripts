@@ -1570,7 +1570,7 @@ Okay.
 [01:21:06] Art Bell:  
 All right. All right, Sue Ann. See you later. This is CBC.
 
-[01:21:44] Ross Mitchell:  
+[01:21:44] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:06] Art Bell:  
@@ -1741,7 +1741,7 @@ And going, you know, "I'm going to change my life." And I have seen them change 
 [01:41:36] Art Bell:  
 Caroline, I got a call from London a few days ago from Robert Bauval, and you know he's co-author with Graham Hancock, as you well know. And he was, I'm going to use the word freaked out. He said there is some of the most dramatic news about the Sphinx and the pyramids, and incredibly dramatic news. And he wouldn't tell me what it was. Hold on, we're at the bottom of the hour here, and we'll come right back to you. Maybe you've got a hint of what it is, and we'll ask you when we come back. Or maybe you don't, and we'll hold the suspense. I don't know. Talking a little bit about the Sphinx and the pyramids at Giza. I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:42:51] Ross Mitchell:  
+[01:42:51] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:16] Art Bell:  
@@ -2029,7 +2029,7 @@ Was a dam builder across a river deep and wide, where steel and water did collid
 [02:04:01] Unknown Speaker 3:  
 Hello.
 
-[02:04:02] Ross Mitchell:  
+[02:04:02] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:04:45] Art Bell:  
@@ -2293,7 +2293,7 @@ Not with the passion and intensity that he does. Again, you know, things happen 
 [02:22:16] Art Bell:  
 All right. Well, how about one more half hour? Can you do one more? Yeah, sure. All right, good. Stay right there. Caroline Davies is my guest. We're discussing Egypt, Giza, the Sphinx, the pyramids. This is the American CBC Radio Network.
 
-[02:23:05] Ross Mitchell:  
+[02:23:05] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:23:29] Art Bell:  
