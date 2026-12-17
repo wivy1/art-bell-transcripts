@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, David John Oates  
 **Topics:** Kent Interview Analysis, Reverse Speech  
 
-[00:00:24] Ross Mitchell:  
+[00:00:24] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255.
 
 [00:01:06] Art Bell:  
@@ -250,7 +250,7 @@ No, but he actually eventually gave me that phone booth to call.
 [00:19:17] Art Bell:  
 Okay, so you actually returned a call to that area code. Okay, well that's just as good then. So he fled from Ohio to New England. We'll hold it right there, and we'll let the rest of this story unwind. And hold on, because David Oates is coming up with the reversals that clinched it all. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:10] Ross Mitchell:  
+[00:20:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. 702-727-1222.
 
 [00:20:25] Art Bell:  
