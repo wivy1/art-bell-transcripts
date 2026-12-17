@@ -530,7 +530,7 @@ It worked, Art, and our programs were clean until you know, basically clean, and
 I mean, how did you even convince some network executive to do something as outrageous for the time as the Dating Game? I mean, he must said, "Are you out of your mind?"
 
 [00:29:38] Chuck Barris:  
-Well, it was Leonard Goldberg actually was head of daytime programming at the American Broadcasting Company, and you know this show really didn't seem to be all that outrageous. Here was a an nice, clean cut little girl talking to three guys. One guy was a handsome guy. One guy was kind of not so handsome, and some other character and a celebrity. I always try to get a celebrity in there. And she would ask him. It sounds good. I mean, it doesn't sound like that. And it was good. It was a really sweet, kind of a nice program. As and everybody did it. I mean, every person out there, you know, every budding young star or whatever did the show. And there was there wasn't anything really dirty about it. You can make it that way, and they have.
+Well, it was Leonard Goldberg actually was the head of daytime programming at the American Broadcasting Company, and you know this show really didn't seem to be all that outrageous. Here was a an nice, clean cut little girl talking to three guys. One guy was a handsome guy. One guy was kind of not so handsome, and some other character and a celebrity. I always try to get a celebrity in there. And she would ask him. It sounds good. I mean, it doesn't sound like that. And it was good. It was a really sweet, kind of a nice program. As and everybody did it. I mean, every person out there, you know, every budding young star or whatever did the show. And there was there wasn't anything really dirty about it. You can make it that way, and they have.
 
 [00:30:31] Art Bell:  
 Have you seen Meet My Parents?
@@ -584,7 +584,7 @@ No, no.
 You didn't.
 
 [00:32:15] Chuck Barris:  
-As a matter of fact, no, I didn't, and I don't know. And now, in retrospect, one of the things I think about a lot in these days is why did not? Why did I take it so hard? I mean, that's kind of wimpy thing to do, you know. So he can't take the heat. Get out of the kitchen, and I ran out of the kitchen. I mean, after about four years, the Gong Show, I just couldn't deal with it, and it really crumbled me up. And I took off, you know, I left for Europe, and I went and got rid of the company, and I-
+As a matter of fact, no, I didn't, and I don't know. And now, in retrospect, one of the things I think about a lot in these days is why did not? Why did I take it so hard? I mean, that's kind of wimpy thing to do, you know. So he can't take the heat. Get out of the kitchen, and I ran out of the kitchen. I mean, after about four years of the Gong Show, I just couldn't deal with it, and it really crumbled me up. And I took off, you know, I left for Europe, and I went and got rid of the company, and I-
 
 [00:32:49] Art Bell:  
 And now you moved to France or something, right?
@@ -1385,7 +1385,7 @@ In general, yeah.
 That you open your doors up, you know, to the public in this kind of offbeat, weird sort of way. Like, what kind of ridiculous thing can you do on our show that'll be funny? One of the things that used to amaze me is when they got to me, and they were still really not airable. I would just talk to these people. I'd say, you know, what possessed you to think of this act? I mean, why did you think this would be airable on coast to coast television? I was just amazed at their thinking.
 
 [01:27:12] Art Bell:  
-Well, do you think it's generally true that a large segment of the population, or at least enough of the population, will do anything at all to get to have face time on television or whatever?
+Well, do you think it's generally true that a large segment of the population, or at least enough of the population, will do anything at all to have face time on television or whatever?
 
 [01:27:27] Chuck Barris:  
 Yes, I do. I don't know what great what percentage that is. It's a small percent.
@@ -2006,7 +2006,7 @@ Oh yeah, you know we're never allowed to use the same act twice on a show or the
 But if you got a really good one, there wouldn't be anything.
 
 [02:08:10] Chuck Barris:  
-Well, it didn't have to be the same show. They could go. Well, sometimes they get married, come back and do a Newlywed Game if they had a crazy act that'd go on a Gong Show. You know they were intertwined.
+Well, it didn't have to be the same show. They could go. Well, sometimes they get married, come back and do a Newlywed Game if they had a crazy act, they'd go on a Gong Show. You know they were intertwined.
 
 [02:08:21] Art Bell:  
 Oh boy, East of the Rockies, you're on there with Chuck Barris. Hello.
