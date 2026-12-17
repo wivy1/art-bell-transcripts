@@ -290,7 +290,7 @@ Yeah, politics.
 Show is built around the important stuff.
 
 [00:10:53] Art Bell:  
-Hey, your abs. Richard, hold on. We're at the bottom of the hour. Hey, Al. Well, he's right about that. Well, so the only reason they didn't jump up and down real hard is because of politics. Because they don't have any orders from Washington yet. Should we make this a big story? What should we say about it? Please tell us what to do. Oh, I miss the old NASA. I'm Art Bell.
+Hey, you're absolutely- Richard, hold on. We're at the bottom of the hour. Yeah, well, he's right about that. Well, so the only reason they didn't jump up and down real hard is because of politics. Because they don't have any orders from Washington yet. Should we make this a big story? What should we say about it? Please tell us what to do. Oh, I miss the old NASA. I'm Art Bell.
 
 [00:12:00] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -497,7 +497,7 @@ In the infrared, of course, the warm stuff is this is nighttime IR. The warm stu
 Right.
 
 [00:19:30] Richard C. Hoagland:  
-And what we see are a series of basins, catchments, with these incredibly regular walls surrounding them. NASA calls them mesas, but they can't explain why the mesas, if they're made of rock, have dust on top on a planet where the wind blows 300 miles an hour. Art, I mean, there's no dust on my tables out here where the wind blows. It's just 40 miles an hour, and these incredibly intricate geometric walls look, in fact, like walls. Well, we put together a model which basically says that this region at the catastrophe when Mars, you know, had it when the planet it orbited blew up, the fragments all hit Mars, the oceans sloshed, the tides roared, the waters, you know, incredible floods, biblical type floods, with trillions of tons of mud and sediments in the detritus, flooded all the low lying areas and flooded this region. And these were ancient archeologies, huge enclosed city like environments that would be basically compared to LA. If you flooded LA.
+And what we see are a series of basins, catchments, with these incredibly regular walls surrounding them. NASA calls them mesas, but they can't explain why the mesas, if they're made of rock, have dust on top on a planet where the wind blows 300 miles an hour. Art, I mean, there's no dust on my tables out here where the wind blows. It's just 40 miles an hour, and these incredibly intricate geometric walls look, in fact, like walls. Well, we put together a model which basically says that this region at the catastrophe when Mars, you know, had it when the planet it orbited blew up, the fragments all hit Mars, the oceans sloshed, the tides roared, the waters, you know, incredible floods, biblical type floods, with trillions of tons of mud and sediments in the detritus, flooded all the low lying areas and flooded this region. And these were ancient arcologies, huge enclosed city-like environments that would be basically compared to LA. If you flooded LA.
 
 [00:20:38] Art Bell:  
 That is what it looks like,
@@ -524,10 +524,10 @@ Yes,
 That this makes perfect, perfect, perfect sense. He also admitted. Now we've got a story on the web, you know, where we're comparing this image with the Cydonia images because I think that we're looking at two versions of the same structures. The ones at Cydonia didn't suffer the tremendous wave and wind and water action of the catastrophe, because it's now obvious that they were built after the great floods. This image that you're looking at is before; Cydonia is after, and if it's after, it was abandoned because of other factors, and it has been whittled away by wind erosion, by sand, by dust storms, not by massive amounts of water. So what NASA has done tonight is given us the keys to ferreting out the intricate history of Mars and Earth and how they are intertwined. Because I firmly believe that when this you know what fan that the refugees had to come here, and basically we're them. We are the Martians.
 
 [00:23:05] Art Bell:  
-I think almost any reasonable person has got to admit that's a possibility. Again, we're going to bump into the old familiar. The old familiar here, of course, Richard, and that's you know creation and no God did it this way. But you know, just looking at the bare facts, if there's that much water on Mars, and that water was above the planet at some point, then it's likely there was life. It's really likely there was life. It's almost
+I think almost any reasonable person has got to admit that's a possibility. Again, we're going to bump into the old familiar. The old familiar here, of course, Richard, and that's you know creation and no God did it this way. But you know, just looking at the bare facts, if there's that much water on Mars, and that water was above the planet at some point, then it's likely there was life. It's really likely there was life.
 
 [00:23:37] Richard C. Hoagland:  
-Impossible not to imagine there's life in every place on this planet where we have water. We have life. We have found life in the water in nuclear reactors. Simmering, bluish, Cherenkov radiation-filled nuclear reactors have microbes that love it because there's water there. We have microbes that live in Yellowstone hot springs at temperatures approaching the boiling point of water, I know we have microbes and larger organisms that live, you know, five miles down in the deepest.
+It's almost impossible not to imagine there's life in every place on this planet where we have water. We have life. We have found life in the water in nuclear reactors. Simmering, bluish, Cherenkov radiation-filled nuclear reactors have microbes that love it because there's water there. We have microbes that live in Yellowstone hot springs at temperatures approaching the boiling point of water, I know we have microbes and larger organisms that live, you know, five miles down in the deepest.
 
 [00:24:07] Art Bell:  
 Where they actually thought life would be totally, absolutely, the scientists said completely impossible. They've got these smokers down there, and by God, they've got life all around them. And big life,
@@ -1970,7 +1970,7 @@ Well, then I can't give you a plug.
 Patent application.
 
 [01:44:14] Art Bell:  
-Yeah, I can't even give you a plug for it if you if you're not.
+Yeah, I can't even give you a plug for it if you're not.
 
 [01:44:17] James Cox:  
 What I'm doing is selling the back issues are available.
