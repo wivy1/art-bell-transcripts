@@ -2483,13 +2483,7 @@ Yeah, I know. I had several calls about that before the program. I missed the mo
 Reaffirm that you do get a copy.
 
 [02:53:14] Art Bell:  
-I I don't have a copy yet, so
-
-[02:53:17] Caller 24:  
-I love I'd
-
-[02:53:17] Art Bell:  
-Love one.
+I I don't have a copy yet, so I'd love one.
 
 [02:53:18] Caller 24:  
 If I can find you a copy, then we'll trade for the Without Warning. Without Warning.
