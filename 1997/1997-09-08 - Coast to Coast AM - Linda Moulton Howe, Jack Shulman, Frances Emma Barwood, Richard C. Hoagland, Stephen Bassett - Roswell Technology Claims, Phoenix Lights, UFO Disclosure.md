@@ -73,8 +73,8 @@ Well, we talked about it today, and Shulman is not one to specify.
 [00:21:16] Art Bell:  
 All right, hold tight. We'll be right
 
-[00:21:55] Ross Mitchell:  
-Dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[00:21:55] Ross Mitchell (recording):  
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:22:12] Art Bell:  
 It is. I'm Art Bell. Welcome everybody. Linda Moulton Howe back in just a moment. Don't forget the American Computer Company's site, which has this incredible information on it. It is available on my site now. Go up there and you can jump right across to it. It's `www.artbell.com`. Incredible story. Linda, Philadelphia, Pennsylvania, and Linda Moulton Howe with an-
@@ -253,8 +253,8 @@ Been brought there.
 [00:42:39] Art Bell:  
 Had been brought there. All right, we're going to have to hold it right there. From the high desert, you're listening to Coast AM, I'm Art Bell.
 
-[00:42:54] Ross Mitchell:  
-If you were on the Kingdom of Nye, this is Coast to Coast AM with Art Bell.
+[00:42:54] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell.
 
 [00:43:23] Art Bell:  
 And that's it. And here I am once again. Now we're going to go back to Linda Moulton Howe, and we're going to finish report, the eyewitness report she had of this wedge-shaped craft seen way back when in 1947. Linda, you're back on the air once again.
@@ -430,8 +430,8 @@ And you know, and it was astounding to me because I didn't say it was a UFO. I d
 [01:04:01] Art Bell:  
 Oh, it was huge, all right. And just for asking that question, now they have started up again the recall to get you out of office, which is ridiculous because you're going to be out in three months anyway. But later today, in some time zones, or in your time zone tomorrow, there's going to be an election, a recall election, to try and get you out of office just because you dared ask a question. All right, hold on, everybody. We'll be right back. I have three guests, and it's going to be quite a night.
 
-[01:05:18] Ross Mitchell:  
-On Coast to Coast AM from outside the U.S. First, dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:05:18] Ross Mitchell (recording):  
+To talk with Art Bell on Coast to Coast AM from outside the U.S. First, dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:05:35] Art Bell:  
 We are the ones. Let me just mark. You know, if we're beginning to recall city council people just because they ask questions, then we have deteriorated to a greater degree in this nation than I thought possible. Frances, what do you consider the odds to be on your recall election tomorrow?
@@ -631,7 +631,7 @@ Yes. And then they went. He went down to the FBI office after a couple of weeks,
 [01:24:51] Art Bell:  
 Frances, hold tight. We'll finish this story after the top of the hour. That would be, I guess. I wonder if they wore black back then. What do you think? Sounds like men in black to me. The FBI came in and actually took the pictures away, huh? So we're fortunate to have a scan of what was on the front page of the Republic newspaper way back when. Go take a look on my website.
 
-[01:25:29] Ross Mitchell:  
+[01:25:29] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:25:50] Art Bell:  
@@ -703,7 +703,7 @@ I'm not dead yet. Well, you know what's interesting is if something curious happ
 [01:44:45] Art Bell:  
 You know, it's a good point. Yeah, I've got to absolutely agree with that. It's one or the other. All right, you three, hang tight. We'll be back after the bottom of the hour. Frances Barwood, Richard Hoagland, Steve Bassett are my guests. I'm Art Bell, and this is Coast to Coast.
 
-[01:46:17] Ross Mitchell:  
+[01:46:17] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:46:33] Art Bell:  
@@ -925,7 +925,7 @@ Thanks, Art.
 [02:06:47] Art Bell:  
 All right, and Steve, you're going to stick around for a while, all right? When we come back, I like to get into the particulars of this politics of UFOs. I'll probably take you somewhere you don't want to go. We'll be right back. This is Coast to Coast AM.
 
-[02:06:59] Ross Mitchell:  
+[02:06:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:59] Art Bell:  
@@ -1024,7 +1024,7 @@ All right, let's hold it right there. We're at the bottom of the hour, so hang t
 [02:27:13] KSTP Station ID:  
 The talk station, AM 1500, KSTP.
 
-[02:27:24] Ross Mitchell:  
+[02:27:24] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art from the Kingdom of Nye.
 
 [02:28:02] Art Bell:  
