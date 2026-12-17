@@ -1739,10 +1739,10 @@ The Great Storm.
 So in
 
 [01:46:58] Caller 15:  
-Other words, it will have to sign itself of an earthquake that follows a line from Central United States coming up to Michigan, right straight to
+Other words, it will have to sign itself of an earthquake that follows a line from Central United States coming up to Michigan, right straight to Manhattan.
 
 [01:47:09] Art Bell:  
-Manhattan. To Manhattan.
+To Manhattan?
 
 [01:47:10] Caller 15:  
 Yes, the Great Storm comes after because of the radiation cloud.
@@ -1892,22 +1892,25 @@ May.
 There may have been a couple of zeros after that. Right.
 
 [01:50:04] Caller 16:  
-And I know you have an eye for a pretty woman. She is the most gorgeous woman I've ever met. Really.
+And I know you have an eye for a pretty woman. She is the most gorgeous woman I've ever met.
 
 [01:50:12] Art Bell:  
-That's a hell of a story. Now, do you think that was your daughter?
+Really? That's a hell of a story. Now, do you think that was your daughter?
 
 [01:50:17] Caller 16:  
 No, she was not not not
 
 [01:50:20] Art Bell:  
-Not not the woman you married. I'm saying you you saw her later than with her daughter. At the time we were married, her daughter was 11 years old. The last time I saw her was 13 years later.
+Not the woman you married. I'm saying you saw her later than with her daughter.
+
+[01:50:26] Caller 16:  
+At the time we were married, her daughter was 11 years old. The last time I saw her was 13 years later.
 
 [01:50:34] Art Bell:  
-Did
+Did she?
 
 [01:50:35] Caller 16:  
-She? Her daughter was 24.
+Her daughter was 24.
 
 [01:50:36] Art Bell:  
 All right. Well, look. Now, the obvious question is, I mean, at some point, you had to be curious and you had to ask her, didn't you?
@@ -1937,7 +1940,19 @@ Ah, not really.
 Well, I don't know what.
 
 [01:51:46] Caller 17:  
-I'm an alien. Are you an alien? Where you want to call me that? Oh well, all right. We'll see. Let's see. You earn the title. Where are you from? Why are you so curious about us?
+I'm an alien.
+
+[01:51:47] Art Bell:  
+Are you an alien? Where are you?
+
+[01:51:49] Caller 17:  
+You want to call me that?
+
+[01:51:50] Art Bell:  
+Oh well, all right. We'll see. Let's see. You earn the title. Where are you from?
+
+[01:51:54] Caller 17:  
+Why are you so curious about us?
 
 [01:51:57] Art Bell:  
 Well, I don't know. It's a natural kind of curiosity. I've always been curious about these sorts of things. It's my nature.
@@ -1954,11 +1969,14 @@ Yes, we've raided your planet for hundreds of years.
 [01:52:11] Art Bell:  
 Mean you're from the devil? Is that what you're saying?
 
-[01:52:16] Unknown Speaker 5:  
-Crap.
+[01:52:16] Caller 17:  
+Perhaps.
 
 [01:52:18] Art Bell:  
-No. Now, see, now you're sounding like a guy who might be from Zeta Reticuli. Either you are or you are not from the devil. You said. Have you seen the cattle mutilations? Have you seen?
+No. Now, see, now you're sounding like a guy who might be from Zeta Reticuli. Either you are or you are not from the devil. You said.
+
+[01:52:25] Caller 17:  
+Have you seen the cattle mutilations? Have you seen the cattle?
 
 [01:52:29] Art Bell:  
 I've seen a lot. Yes, I've seen a lot of the photographs of them. Yes.
@@ -1970,16 +1988,17 @@ You have this technology.
 Are you a cattle mutilator?
 
 [01:52:38] Caller 17:  
-What do
-
-[01:52:39] Caller 17:  
-You think?
+What do you think?
 
 [01:52:41] Art Bell:  
 I think you are.
 
-You sound like a cattle mutilator to me. We're right outside your area too.
+You sound like a cattle mutilator to me.
 
+[01:52:44] Caller 17:  
+We're right outside your area too.
+
+[01:52:47] Art Bell:  
 It figures. So's everything else.
 
 [01:52:49] Caller 17:  
@@ -2007,13 +2026,16 @@ Not light years, but you are very remote. All you humans are.
 Right, thank you. I, I detect that if you were to continue with that, your voice would suddenly fail and your throat would constrict, and we'd have a medical emergency. West of the Rockies, you're on the air.
 
 [01:53:28] Caller 18 (John):  
-Oh, oh, Hello. Hello. Hi, Art. Hello.
+Oh, oh, Hello. Hello. Hi, Art.
 
-[01:53:33] Unknown Speaker 6:  
+[01:53:32] Art Bell:  
+Hello.
+
+[01:53:33] Caller 18 (John):  
 Sorry to bother you.
 
 [01:53:36] Art Bell:  
-Sorry to bother me.
+Sorry to bother me?
 
 [01:53:37] Caller 18 (John):  
 Well,
@@ -2327,10 +2349,10 @@ Well, I have the unique distinction of being both immortal and alien.
 Wow.
 
 [02:05:01] Caller 21:  
-It's kind of an interesting scenario. It's
+It's kind of an interesting scenario.
 
 [02:05:04] Art Bell:  
-Hard to know. It's hard to know where to start. Well,
+It's hard to know. It's hard to know where to start. Well,
 
 [02:05:07] Caller 21:  
 Well, okay, I'll start on okay. The alien part is I have a very unearthly urge to call late night talk shows and explain my alien nature, and as immortal as far as
@@ -2419,7 +2441,7 @@ You wanted to, but you never did.
 [02:07:28] Art Bell:  
 I never did.
 
-[02:07:28] Unknown Speaker 7:  
+[02:07:28] Unknown Speaker 5:  
 Okay,
 
 [02:07:29] Caller 23 (Tim):  
@@ -2449,7 +2471,7 @@ Yes, sir. You're on the air. Turn your radio off.
 [02:08:44] Caller 24:  
 Is off now.
 
-[02:08:45] Unknown Speaker 8:  
+[02:08:45] Unknown Speaker 6:  
 That's
 
 [02:08:46] Art Bell:  
@@ -2488,7 +2510,7 @@ So then, as a 99th degree Mason, I could I could safely become president.
 [02:09:39] Caller 24:  
 Right.
 
-[02:09:40] Unknown Speaker 9:  
+[02:09:40] Unknown Speaker 7:  
 Okay.
 
 [02:09:40] Art Bell:  
@@ -2591,13 +2613,7 @@ Of course.
 Well, that's
 
 [02:12:20] Caller 25 (Matt):  
-How would
-
-[02:12:20] Art Bell:  
-You
-
-[02:12:21] Caller 25 (Matt):  
-Prove it otherwise? You'd be dead, right?
+How would you prove it otherwise? You'd be dead, right?
 
 [02:12:23] Art Bell:  
 That's correct. So you wouldn't be around to say see.
@@ -2810,10 +2826,7 @@ This is rather funny. The hotels in London are parked right alongside London Air
 Yes, actually, I.
 
 [02:20:57] Caller 28:  
-To run out
-
-[02:20:58] Caller 28:  
-Of the hotel to turn the cars on.
+To run out of the hotel to turn the cars on.
 
 [02:20:59] Art Bell:  
 I was very very lucky, and I got an opportunity to fly the Concorde to Paris. And when it took off from Las Vegas, it also knocked a whole bunch of people right up against the fence. And listen, my friend, thank you and thank you for your very sharp listening abilities. Okay. Take care. That's London, England, on our international line. Cool. You see, isn't this amazing? I always thought if I tried this, there would be a tremendous response, and frankly, it's much greater than than I even thought. And on my immortal alien line, you're on the air. Hello.
@@ -2854,10 +2867,10 @@ I don't suppose you look anything like Shannen Doherty, huh?
 I don't, but she is a beautiful girl, isn't she?
 
 [02:22:07] Art Bell:  
-Oh
+Oh gosh. Yes.
 
 [02:22:08] Caller 29 (Gabriella):  
-Gosh. Yes. Maybe I'll I'll tell you my story, and maybe you can help me figure it out. I was a just a common actual prostitute in the twenties, and I was
+Maybe I'll tell you my story, and maybe you can help me figure it out. I was a just a common actual prostitute in the twenties, and I was
 
 [02:22:21] Art Bell:  
 In the Roaring Twenties.
@@ -2892,19 +2905,19 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:23:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:23:45] Unknown Speaker 10:  
+[02:23:45] Unknown Speaker 8:  
 Shadows
 
 [02:23:46] Unknown Speaker 2:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:23:57] Unknown Speaker 11:  
+[02:23:57] Unknown Speaker 9:  
 Moon,
 
 [02:24:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
-[02:25:21] Unknown Speaker 12:  
+[02:25:21] Unknown Speaker 10:  
 I don't like this radio program.
 
 [02:25:29] Art Bell:  
@@ -2931,14 +2944,11 @@ Double sugar.
 [02:26:32] Caller 29 (Gabriella):  
 Yes, and both have obviously died.
 
-[02:26:35] Unknown Speaker 13:  
-Pat
-
-[02:26:36] Art Bell:  
-Passed on.
+[02:26:35] Art Bell:  
+Pat- passed on.
 
 [02:26:36] Caller 29 (Gabriella):  
-I've I've outlived them.
+I've outlived them.
 
 [02:26:38] Art Bell:  
 Inherited their
@@ -3025,10 +3035,10 @@ So now do you do you get do you are you now at the point where you avoid relatio
 Yes.
 
 [02:29:45] Art Bell:  
-See, that's very sad. It
+See, that's very sad.
 
 [02:29:46] Caller 29 (Gabriella):  
-Is very sad. I agree, but I don't. I don't know. It's very hard to to see those people die. So I just try and avoid that. But it's very interesting to try and learn. I mean, the way things are revolving, the quickening, as you put it, I listen to your show quite often. It's so apparent. I don't know what's going to happen. I feel that.
+It is very sad. I agree, but I don't. I don't know. It's very hard to to see those people die. So I just try and avoid that. But it's very interesting to try and learn. I mean, the way things are revolving, the quickening, as you put it, I listen to your show quite often. It's so apparent. I don't know what's going to happen. I feel that.
 
 [02:30:08] Art Bell:  
 Well, it would certainly be more apparent to you than it would to me. I've had a short span to look at it.
@@ -3064,19 +3074,22 @@ Yeah, it is. It's-I like my name, but I was. Well, I-I was I was going to say I 
 Now I'm going to be watching. I'm going to be watching for a 22 year old now.
 
 [02:30:56] Caller 29 (Gabriella):  
-Well, I'm sure you'll have plenty of 22 year olds. Yeah, so that's regardless. You'll probably pass, and I'll meet you, and I'll just never know.
+Well, I'm sure you'll have plenty of 22-year-olds.
+
+[02:30:59] Art Bell:  
+Yeah, so that's regardless. You'll probably pass, and I'll meet you, and I'll just never know.
 
 [02:31:04] Caller 29 (Gabriella):  
 Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I I don't know if I'll do that now, but.
 
-[02:31:30] Unknown Speaker 14:  
+[02:31:30] Unknown Speaker 11:  
 Right.
 
 [02:31:31] Art Bell:  
-Well, see now you've cast out, so you can come to the book signing in Portland because they don't really know whether you're going to be there or not. So how
+Well, see now you've cast out, so you can come to the book signing in Portland because they don't really know whether you're going to be there or not.
 
 [02:31:39] Caller 29 (Gabriella):  
-Can I signal you? I can't. I have to be very discreet. There's no way I can tell you who I was.
+So how can I signal you? I can't. I have to be very discreet. There's no way I can tell you who I was.
 
 [02:31:45] Art Bell:  
 We need a secret sign.
@@ -3096,7 +3109,7 @@ Thank you, my dear.
 [02:31:54] Caller 29 (Gabriella):  
 All right.
 
-[02:31:54] Unknown Speaker 15:  
+[02:31:54] Unknown Speaker 12:  
 Bye bye. Bye.
 
 [02:31:57] Art Bell:  
@@ -3112,13 +3125,19 @@ And I'll tell you something about KSFO.
 Yes.
 
 [02:32:12] Art Bell:  
-The ratings are out. Yeah. And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in in a book in a ratings book, sir. That's
+The ratings are out. Yeah. And we went from like about a number-I'm talking about my time slot now-from like about a number thirteen ranked to like tied for number two in a book in a ratings book, sir.
 
 [02:32:26] Caller 30 (Scott):  
-Three months.
+That's three months?
 
 [02:32:27] Art Bell:  
-Yeah. Wow. Is that cool or is that cool?
+Yeah.
+
+[02:32:28] Caller 30 (Scott):  
+Wow.
+
+[02:32:29] Art Bell:  
+Is that cool or is that cool?
 
 [02:32:32] Caller 30 (Scott):  
 You're doing something right.
@@ -3127,13 +3146,13 @@ You're doing something right.
 Yeah, I'm doing something. Anyway.
 
 [02:32:35] Caller 30 (Scott):  
-Yeah. remember I asked you about one of your pieces of buffer music a couple of times, and we weren't quite able to identify it.
+Yeah. Remember I asked you about one of your pieces of buffer music a couple of times, and we weren't quite able to identify it.
 
 [02:32:43] Art Bell:  
-I think that it's classical gas by
+I think that it's Classical Gas by Anderson.
 
 [02:32:46] Caller 30 (Scott):  
-Anderson. Can I can I can I play about ten seconds of it?
+Can I play about ten seconds of it?
 
 [02:32:49] Art Bell:  
 Go ahead.
@@ -3148,16 +3167,28 @@ No, that's that's all right. Hot talk five sixty. That's just low. My affiliate,
 And, uh,
 
 [02:33:18] Art Bell:  
-Yeah, that's it.
+Yeah, that's it. That's it, right?
 
 [02:33:18] Caller 30 (Scott):  
-That's it, right? Yeah. How do you spell that?
+Yeah. How do you spell that?
 
 [02:33:21] Art Bell:  
-N y m a n, and I'm trying to think of his first name now, and I'm sorry I can't. But yeah, that's the piece. You know, is that the composer or the? His last name is Nyman. N y m a n. You know the name of the piece? I'm sorry, not this instant. But now that we've identified it, I guarantee we'll nail it down.
+N-Y-M-A-N, and I'm trying to think of his first name now, and I'm sorry I can't. But yeah, that's the piece.
+
+[02:33:30] Caller 30 (Scott):  
+You know, is that the composer or the?
+
+[02:33:32] Art Bell:  
+His last name is Nyman. N-Y-M-A-N.
+
+[02:33:35] Caller 30 (Scott):  
+You know the name of the piece?
+
+[02:33:36] Art Bell:  
+I'm sorry, not this instant. But now that we've identified it, I guarantee we'll nail it down.
 
 [02:33:44] Caller 30 (Scott):  
-And is it available on CD. You think?
+And is it available on CD, you think?
 
 [02:33:46] Art Bell:  
 Yes.
@@ -3216,7 +3247,7 @@ Asking. No, no, no,
 [02:36:32] Caller 31 (Mike):  
 No,
 
-[02:36:32] Unknown Speaker 16:  
+[02:36:32] Unknown Speaker 13:  
 No,
 
 [02:36:32] Art Bell:  
@@ -3250,18 +3281,13 @@ All right. Well, I appreciate the call, and all I guess I can say is, aren't we 
 Yes, I am. I am from Star System Zero Nine Point Zero Two, Universe Ninety Eight, Galaxy Seven. I'm Commander.
 
 [02:37:16] Art Bell:  
-I
-
-Know where that is, and you're a commander.
+I know where that is, and you're a commander?
 
 [02:37:19] Caller 32:  
-Yes, of Exhibition Three, Operation
-
-[02:37:20] Caller 32:  
-Lightsaber.
+Yes, of Exhibition Three, Operation Lightsaber.
 
 [02:37:21] Art Bell:  
-oh. sounds a little like Apocalypse Now. If we don't do something, eh? Well,
+Oh. Sounds a little like Apocalypse Now. If we don't do something, eh? Well,
 
 [02:37:28] Caller 32:  
 When we first arrived here, we got hit by lightning and we crashed in a place called Roswell.
@@ -3300,10 +3326,7 @@ Yeah, they have to special order my shoes.
 I see, and so you sound young. I mean, the crash, of course, was back in the forties. So
 
 [02:38:25] Caller 32:  
-Well, I had to alter my voice to sound more like
-
-[02:38:29] Caller 32:  
-Human.
+Well, I had to alter my voice to sound more like human.
 
 [02:38:30] Art Bell:  
 That would make sense. Well, okay, so you you implied that something is coming up for Earth that we've got to try to avoid, or you're going to help us avoid?
@@ -3405,10 +3428,7 @@ Yes. But we missed.
 Well, it's.
 
 [02:40:41] Caller 32:  
-We're
-
-[02:40:42] Caller 32:  
-Doing the best we can.
+We're doing the best we can.
 
 [02:40:44] Art Bell:  
 Yeah, sounds like it. Well, look, I appreciate. I guess I appreciate your call. It's a hell of a way to end up the start the weekend. Thank you very much. So. We're nothing but a bunch of atmospheric replenishers, ultimately. A wild card line. You're on the air.
@@ -3503,14 +3523,11 @@ I expect to be around a long time.
 [02:43:52] Art Bell:  
 The old picture of Dorian Gray, you know.
 
-[02:43:54] Unknown Speaker 17:  
-No,
-
 [02:43:54] Caller 34 (Don):  
-No, no. I, I, I believe I have a mission, and I believe I know what it is.
+No, no, no. I believe I have a mission, and I believe I know what it is.
 
 [02:43:58] Art Bell:  
-And.
+And?
 
 [02:43:59] Caller 34 (Don):  
 And I can't tell you what it is.
