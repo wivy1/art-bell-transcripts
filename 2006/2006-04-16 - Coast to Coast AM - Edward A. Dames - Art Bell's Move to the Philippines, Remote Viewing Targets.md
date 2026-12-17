@@ -974,7 +974,7 @@ The workshop, my next workshop for beginners, if you want to learn how to remote
 Huh.
 
 [01:17:49] Edward A. Dames:  
-That's for you. Can order that online, or you can call a toll free number that's manned 24 hours a day, and that number is one eight six six six zero seven eight four three nine.
+That's for you. Can order that online, or you can call a toll free number that's manned 24 hours a day, and that number is 1-866-607-8439.
 
 [01:18:02] Art Bell:  
 Okay, that's I think a different number than you've given out previously. Is that correct?
@@ -983,7 +983,7 @@ Okay, that's I think a different number than you've given out previously. Is tha
 Negative.
 
 [01:18:07] Art Bell:  
-It's not. Okay, one eight six six, six zero seven eight four three nine. And at that number, you'll be able to either order DVDs, inquire about workshops, the workshops, or get involved in any way you want.
+It's not. Okay, 1-866-607-8439. And at that number, you'll be able to either order DVDs, inquire about workshops, the workshops, or get involved in any way you want.
 
 [01:18:21] Edward A. Dames:  
 And if you if you want to take your time and do some research, go to `learnrv.com`. Go go to my teaching forum. That's free. I teach advanced skills on to all of my students, and that training is free. And I'm there all the time.
@@ -995,7 +995,7 @@ All right, as close as the net. So being in Ukraine won't change a thing.
 Negative. Nor has it.
 
 [01:18:40] Art Bell:  
-All right. So one more time, folks: eight six six, six zero seven eight four three nine. Crop circles. Now, one one way you're claiming in here, it seems like that you're going to say when one is going to form, which means people could set up ringside seats and actually watch a crop circle form.
+All right. So one more time, folks: 866-607-8439. Crop circles. Now, one one way you're claiming in here, it seems like that you're going to say when one is going to form, which means people could set up ringside seats and actually watch a crop circle form.
 
 [01:19:01] Edward A. Dames:  
 Correct.
@@ -1340,10 +1340,10 @@ I, the money issue, and the travel issue, has turned me off, and I'd like to get
 All right, we can arrange that for you, Ed. Go ahead and give your plug again.
 
 [01:39:45] Edward A. Dames:  
-Well, the DVD sets-if you have a DVD player and you're not a technophobe-that's the best way to go. It's superb instruction, step-by-step instruction, and learn more about that at `learnrv.com`, where I teach, or you can call and order the DVDs at that toll-free number, eight six six six zero seven eight four three nine.
+Well, the DVD sets-if you have a DVD player and you're not a technophobe-that's the best way to go. It's superb instruction, step-by-step instruction, and learn more about that at `learnrv.com`, where I teach, or you can call and order the DVDs at that toll-free number, 866-607-8439.
 
 [01:40:04] Art Bell:  
-All right, learn RV, which is easy, `learnrv.com`, or the toll-free number eight six six six zero seven eight four three nine.
+All right, learn RV, which is easy, `learnrv.com`, or the toll-free number 866-607-8439.
 
 [01:40:15] Edward A. Dames:  
 And if you-I have a workshop in May, a beginner's workshop in Las Vegas, and if you want to come to that, I'll make sure that you learn.
