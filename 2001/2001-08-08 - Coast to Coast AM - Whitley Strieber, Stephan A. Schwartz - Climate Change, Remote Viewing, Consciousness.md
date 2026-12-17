@@ -157,7 +157,7 @@ Oh no, in terms of geologic time, I mean, these things go on for thousands of ye
 Forty years could bring down a civilization.
 
 [00:15:23] Whitley Strieber:  
-Yeah, well, it did in this case, and that's what we are absolutely weather dependent. And wherever you live in the world, when the climate changes, everything else is going to change too. Everything.
+Yeah, well, it did in this case, and that's what we are: absolutely weather-dependent. And wherever you live in the world, when the climate changes, everything else is going to change too. Everything.
 
 [00:15:38] Art Bell:  
 All right. So many people, when you talk about global warming, rapid climate change, they go. Oh, it's such baloney! We've only been keeping records as a human race for a little while, anyway, and it's just a politically inspired baloney.
@@ -439,7 +439,7 @@ The next five years, I think that we are going to see. I do not agree that we wi
 Well, we shall continue to report on this, despite what people may scream and yell at us. Whitley, again, you're on an author tour right now, and I want to get that in again later. Today, you're going to be where, where, and when?
 
 [00:41:40] Whitley Strieber:  
-Well, I'm going to be at the Boulder Bookstore at 7:30 in the evening tomorrow, or to now it's today, in Boulder, Colorado. Then on Monday, I'm going to be at Booksmith in San Francisco at seven, and then on Thursday, I'm going to be at Brentano's Century City in L.A. Also at seven, and that night I'm going to be on Politically Incorrect, which I'm really looking forward to because I love that show and it's probably going to be a lot of fun.
+Well, I'm going to be at the Boulder Bookstore at 7:30 in the evening tomorrow, or to… now it's today, in Boulder, Colorado. Then on Monday, I'm going to be at Booksmith in San Francisco at seven, and then on Thursday, I'm going to be at Brentano's Century City in L.A., also at seven. And that night I'm going to be on Politically Incorrect, which I'm really looking forward to because I love that show and it's probably going to be a lot of fun.
 
 [00:42:09] Art Bell:  
 What are you going to be talking about?
