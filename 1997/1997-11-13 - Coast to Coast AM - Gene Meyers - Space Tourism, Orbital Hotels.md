@@ -2093,4 +2093,7 @@ Okay. Take care.
 All right, you too. Talk to you later.
 
 [03:24:00] Art Bell:  
-Right, we'll do it again. That's Gene Meyers, and so if you're in the media and you want a piece of this, you're going to want to call Gene tomorrow at area code 626, and the number is 338-3656. Let me give that to you again, because the way to turn this in into reality, to turn it from talk to reality, ideas have power, real power, is to simply get the word out to the people. So by all means, if you're in a position to do that, and you want to increase your circulation, or you want higher ratings for your TV show, I mean, I'm just laying it out here, folks. You're going to want to definitely talk to Gene Meyers at area code 626-338-3656. And so that's it. Tomorrow night, Whitley Strieber. I'm Art Bell from the High Desert. Good night.
+Right, we'll do it again. That's Gene Meyers, and so if you're in the media and you want a piece of this, you're going to want to call Gene tomorrow at area code 626, and the number is 338-3656. Let me give that to you again, because the way to turn this in into reality, to turn it from talk to reality, ideas have power, real power, is to simply get the word out to the people. So by all means, if you're in a position to do that, and you want to increase your circulation, or you want higher ratings for your TV show, I mean, I'm just laying it out here, folks. You're going to want to definitely talk to Gene Meyers at area code 626-338-3656. And so that's it.
+
+[03:24:59] Art Bell:  
+Tomorrow night, Whitley Strieber. I'm Art Bell from the High Desert. Good night.
