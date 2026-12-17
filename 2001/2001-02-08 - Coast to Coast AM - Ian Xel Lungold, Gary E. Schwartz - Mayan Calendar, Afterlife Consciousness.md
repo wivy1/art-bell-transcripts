@@ -17,7 +17,7 @@ Good morning. Every now and then, I take somebody like yourself that just faxes 
 Absolutely.
 
 [00:05:36] Art Bell:  
-Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we ought to get that straight. Does is there any? Do you have a preference, or could it be either or? Either or. Either or.
+Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we ought to get that straight. Does… is there any… do you have a preference, or could it be either or? Either or. Either or.
 
 [00:05:53] Ian Xel Lungold:  
 Yes.
@@ -44,7 +44,7 @@ Yes.
 Okay.
 
 [00:06:22] Ian Xel Lungold:  
-As a matter of fact, the Mayan calendar has nine different levels described of consciousness or stages of evolution that are of various lengths of time. And this is how we can prove that creation is actually accelerating. Is by measuring these levels,
+As a matter of fact, the Mayan calendar has nine different levels described of consciousness or stages of evolution that are of various lengths of time. And this is how we can prove that creation is actually accelerating, is by measuring these levels.
 
 [00:06:46] Art Bell:  
 Accelerating. So when you say creation, do you mean the actual changing of the human? In what ways are we changing?
@@ -140,19 +140,19 @@ Right.
 Good point. Okay.
 
 [00:11:31] Ian Xel Lungold:  
-And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into thirteen equal sections. And we can look at their both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that match the purpose of these thirteen sections throughout all of the eight levels that we've so far passed through.
+And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into thirteen equal sections. And we can look at both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that match the purpose of these thirteen sections throughout all of the eight levels that we've so far passed through.
 
 [00:12:13] Art Bell:  
-All right, and so then you, again, you took this calendar and somehow squared it with the Gregorian.
+All right, and so then you, again, you took this calendar and somehow squared it with the Gregorian?
 
 [00:12:20] Ian Xel Lungold:  
-As a matter of fact, before I came into this last bit of information, I received a formula, and I say received because it was an idea that came all at once, an inspiration. I guess is another word to say that provided a formula which converts the Gregorian calendar to the actual Mayan calendar, and it was a very very simple formula. It's so simple that anybody who over the age of eight can easily do it. And what people have been looking for 500 and some odd years, I came up with in about 30 seconds one afternoon.
+As a matter of fact, before I came into this last bit of information, I received a formula, and I say received because it was an idea that came all at once, an inspiration, I guess is another word to say, that provided a formula which converts the Gregorian calendar to the actual Mayan calendar, and it was a very, very simple formula. It's so simple that anybody over the age of eight can easily do it. And what people have been looking for for 500 and some odd years, I came up with in about 30 seconds one afternoon.
 
 [00:12:55] Art Bell:  
 You want to share it?
 
 [00:12:57] Ian Xel Lungold:  
-I can share it. In fact, I am sharing it as widely as possible from my website through a thing called the Mayan Calendar and Conversion Codex. And it's a very simple paper folded product that, that in just a few moments, can convert any Gregorian day to the Mayan calendar.
+I can share it. In fact, I am sharing it as widely as possible from my website through a thing called the Mayan Calendar and Conversion Codex. And it's a very simple paper-folded product that, that in just a few moments can convert any Gregorian day to the Mayan calendar.
 
 [00:13:19] Art Bell:  
 All right. So once you've done that, what have you achieved for us that is meaningful for us?
