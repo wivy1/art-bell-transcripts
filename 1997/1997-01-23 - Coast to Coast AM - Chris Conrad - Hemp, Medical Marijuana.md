@@ -905,7 +905,7 @@ Ah, hello, Art. This is Michelle from Orlando.
 [01:39:31] Art Bell:  
 Orlando, Florida.
 
-[01:39:33] Unknown Speaker 1:  
+[01:39:33] Art Bell:  
 All right.
 
 [01:39:33] Caller 7 (Michelle):  
