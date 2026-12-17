@@ -241,10 +241,16 @@ I have no idea.
 I didn't know that snakes spit. Well, I guess some snakes do, but I hope I'm pronouncing it right. A chupa seems to be that's the right Chupala Verdega. Art, help us out. It's been seen, photographed. Apparently, it's been seen jumping on some spitting snakes of some sort. I wish I had more. Maybe I'll fax something to you when I. I think my brother may even have a picture of his boss had taken a picture of one.
 
 [00:31:53] Art Bell:  
-I would very much enjoy that. Okay, thank you. All right, I'll look forward to it. A relative of the chupacabra that eats spitting snakes. I did not know that snakes spit. Nor am I aware of there of any natural predator for them. Now, I guess. Wildcard line, you're on the air. Hi. Hi.
+I would very much enjoy that. Okay, thank you. All right, I'll look forward to it. A relative of the chupacabra that eats spitting snakes. I did not know that snakes spit. Nor am I aware of there of any natural predator for them. Now, I guess. Wildcard line, you're on the air. Hi.
 
-[00:32:19] Caller 4 (Bernie):  
-Hello. Glad to get a hold of you here.
+[00:32:18] Caller 4 (Bernie):  
+Hi.
+
+[00:32:19] Art Bell:  
+Hello.
+
+[00:32:20] Caller 4 (Bernie):  
+Glad to get a hold of you here.
 
 [00:32:21] Art Bell:  
 Welcome, sir.
