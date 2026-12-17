@@ -17,7 +17,7 @@ Here comes Sally Vander Veer, and just so you know, if you just tuned in, she is
 Hello, Art. Thanks for having me on the show tonight.
 
 [00:04:09] Art Bell:  
-I'm so happy to have you. I mean, few years ago you'd had to use a voice changer to talk here.
+I'm so happy to have you. I mean, a few years ago you'd have had to use a voice changer to talk here.
 
 [00:04:16] Sally Vander Veer:  
 Probably, and I really appreciate that you're a trailblazer as far as covering this subject on the radio with such a wide platform. I really appreciate the opportunity.
@@ -446,7 +446,7 @@ Exactly.
 So there's an awful lot to talk about here, and if a state is considering legalization, they can what? They can expect more tax revenue. How sizable, really, is it tax-wise for Colorado? I mean, are you really building new schools? Are you really, you know, over the next decade or so? How much money?
 
 [00:34:10] Sally Vander Veer:  
-I don't know over the next decade. On this year, though, Colorado, the state of Colorado, is on pace to collect $125 million.
+I don't know over the next decade. This year, though, Colorado, the state of Colorado, is on pace to collect $125 million.
 
 [00:34:18] Art Bell:  
 Wow!
@@ -614,7 +614,7 @@ Yeah.
 Eventually, it will probably go up.
 
 [00:42:20] Sally Vander Veer:  
-I'm not going to take. We can't take credit.
+I'm not going to take. We can't take credit for it.
 
 [00:42:22] Art Bell:  
 I know. I get it. I get it. But you must worry that it will go up because then you would have to take blame.
