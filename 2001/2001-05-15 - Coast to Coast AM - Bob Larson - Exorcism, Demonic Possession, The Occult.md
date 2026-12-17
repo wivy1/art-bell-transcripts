@@ -419,7 +419,7 @@ Bad idea.
 Darwin Award winner. We'll be right back. Reverend Bob Larson is my guest. I'm Art Bell.
 
 [00:43:10] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:48] Art Bell:  
 Last warning: this hour we're going to begin playing some audio from actual exorcisms, and to many of you this is going to be very disturbing. So, last warning. All right, now we're going to do something we've never done before. We're going to play a series of audio clips the Reverend Larson has provided of actual exorcisms. Let's do it, Reverend. This first clip that we're about to play-I presume that you have some background for us on what we're hearing.
