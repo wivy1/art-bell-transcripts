@@ -963,25 +963,43 @@ Joshua Tree. All right. In California, nanotechnology is does that have applicat
 I don't. I'm somewhat familiar with Eric Rexler's work, and I respect him as a colleague and a person that I had worked with in the past, who has proposed nanotechnology. I think that that's just another way of saying that these are technologies based on very minuscule scales. And indeed, free energy has to do with interactions with this zero point field, which is really the what the 19th century physicists call the ether, or that which precedes the manifestation of matter and energy. And there have been a lot of words used for this. Nanotechnology, I'm sure, would come into play with this, just like quantum theory. Quantum physics now, I think, is going to be useful in pointing out that yes, not only is the zero point field real, but that quantum theory itself and some of the paradoxes within it can be reconciled. And you ask an excellent question, and that's worth researching.
 
 [01:34:33] Art Bell:  
-All right, west of the Rockies. Without much time, you're on the air with Doctor O'Leary. Where are you calling from, please? Yes, Bakersfield. Hi, Art. I just want to ask: Did you get my tape in the mail? I I did, yes. I sent it from Bakersfield. Ah, yes. Thank you very much. First-time caller line. You're on the air with Doctor O'Leary. Hello. Hello, where are you?
+All right, west of the Rockies. Without much time, you're on the air with Doctor O'Leary. Where are you calling from, please?
 
-[01:34:50] Linda Moulton Howe:  
+[01:34:38] Caller 13:  
+Yes, Bakersfield. Hi, Art. I just want to ask: Did you get my tape in the mail?
+
+[01:34:42] Art Bell:  
+I I did, yes.
+
+[01:34:43] Caller 13:  
+I sent it from Bakersfield.
+
+[01:34:44] Art Bell:  
+Ah, yes. Thank you very much. First-time caller line. You're on the air with Doctor O'Leary.
+
+[01:34:48] Caller 14:  
+Hello.
+
+[01:34:49] Art Bell:  
+Hello, where are you?
+
+[01:34:50] Caller 14:  
 I'm Lexington.
 
 [01:34:52] Art Bell:  
 Lexington, Kentucky. Do you have a question? Do you have a question, there, hon?
 
-[01:34:58] Caller 13:  
+[01:34:58] Caller 14:  
 I'm turning down my radio. Well, I was thinking about the nanotechnology thing.
 
 [01:35:04] Art Bell:  
 Yes.
 
-[01:35:05] Caller 13:  
-And I was thinking, well, when are they going to have
+[01:35:05] Caller 14:  
+And I was thinking, well, when are they going to have that out?
 
 [01:35:14] Art Bell:  
-That out? Doctor, the question is when will nanotechnology become start to become a physical reality? Do you have any thoughts on that?
+Doctor, the question is when will nanotechnology become start to become a physical reality? Do you have any thoughts on that?
 
 [01:35:22] Dr. Brian O'Leary:  
 Well, I again I'm not an expert in this field, but my guess is that all of these technologies that are being discussed will fuse into a whole new science that will include nanotechnology, free energy, the interaction of consciousness with the environment, so that we can create our own realities and interdimensionality. These are all things that are knocking on our door, and so it's more than just one one area. These are all areas that I think will come together to form a new science, just as we come into the new millennium.
@@ -989,7 +1007,7 @@ Well, I again I'm not an expert in this field, but my guess is that all of these
 [01:35:54] Art Bell:  
 All right, maybe time for one quick one. West of the Rockies, you're on the air with Doctor O'Leary in Maui. Hi.
 
-[01:36:00] Caller 14 (Jack):  
+[01:36:00] Caller 15 (Jack):  
 Love to talk to you. This has been the most awesome week, and Doctor O'Leary just topped it off. I cannot even believe it. This is Jack calling from Reading.
 
 [01:36:11] Art Bell:  
@@ -998,7 +1016,7 @@ Reading, uh, all right, Jack. Any-
 [01:36:12] Dr. Brian O'Leary:  
 Well, thank you, Jack.
 
-[01:36:13] Caller 14 (Jack):  
+[01:36:13] Caller 15 (Jack):  
 No problem.
 
 [01:36:14] Art Bell:  
