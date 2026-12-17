@@ -23,7 +23,7 @@ And by the way, last night we had Doctor, uh, Doctor Carl Baugh, and you've got 
 
 You know, there is one thing about last night. I, you know, I'm not a creationist. At least my idea of creation is that God's hand caused the lightning bolt to hit the soup that caused the life to begin. That's how I believe in creation, and I think that you know you're hearing what I believe right now. But I think that some of what's in Genesis is metaphoric. That it's I I don't take it that literally. I think it's metaphoric. Do I think there's a creator and you know or whatever you want to call God? You bet I do. Sure I do. But I don't take it that literally, and I think that a God would be able to act in extremely subtle ways, as we consider the manner of creation. I mean, Big Bang, probably, you know, but that that would be a very godlike thing to do. The Big Bang, right? As I said last night, it seems to me that's a place that people like last night's guest and theoretical physicists, or some of them anyway, could come together because they sure don't understand that instant of creation from nothing. What we would call nothing, something smaller than a quark becoming all that is now, you know, that's a that's a leap of faith. So it seems to me these different believers could get together in that area, and we could agree that there are certain timelines that seem scientifically sound that don't meet up with the six thousand year criterion, right? But nevertheless, that doesn't mean it's not the hand of God. You know, I don't I don't take the days as literal. For example, God created Earth. You know, all that is went through the various steps, right? Six days, six Earth days. It says six days, but that could be easily metaphorical, and could be God has a lot more days than that. Could be a million years to one day, right? Or any other combination thereof. So, so I kind of leave it. I believe in both. I believe in a creator. I think I believe in the Big Bang and most of the solid science about our past. In fact, there's probably a whole lot more science that, frankly, hasn't has either a been covered up or b has not been uncovered yet. Depending on how you want to believe it, that we've been around before many times, perhaps, and that our civilization is but one in a long train of them. I don't know, but it's good to think about this stuff. It does your brain good to think about this stuff. You've got to get to the my website to hear this audio clip. My God, it's a riot.
 
-[00:18:42] Ross Mitchell:  
+[00:18:42] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies 1-800-825-5033 First time callers may reach Art at 1-775-727-1222 and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:19:17] Art Bell:  
@@ -570,7 +570,7 @@ And about that time, I drive from between Boise and Pocatello, Idaho, every nigh
 [00:36:27] Art Bell:  
 Well, let me tell you something. I'll tell you something. That whole area out there, Utah, Oregon, Idaho, it's going berserk right now. I I talked to. I'll tell you. I talked to two major researchers today, Linda Moulton Howe and Colm Kelleher at NIDS. I talked to both of them today, and I'm waiting to hear from this farmer. I really want to hear from this farmer. If this farmer would be so kind as to contact me, I'm not going to turn over his email address until I have his permission to do so. You know, he indicated he doesn't want a big deal for his family. The guy runs a farm. You know, he doesn't want a circus, and you can't blame him. But both of these entities, Linda Moulton Howe and and NIDS in Las Vegas, contacted me. So if this farmer would be so kind as to please, it wasn't a very wild encounter, no question. If you would please be kind enough to contact me by email with your phone number, I will chat with you first. And if you want to come on the air, fine. If you don't, fine. If you want to talk to an investigator, just say the word, and I can pass your info along. I just didn't want to do it without your permission, seeing how you sort of feel as though you would like to maintain your privacy and not risk a circus. And believe me, believe me, I understand that. That's going to be true of most people reporting this kind of thing. I mean, put yourself in their position. They're a farmer. They have work to do out in the field every day. do they need reporters and tourists trampling their fields and trying to get stories? They sure don't. They don't care about that kind of stuff. They care about plowing fields, getting crop yields, and lots of things that we don't think about. That's what they care about. And so, a lot of times, these sources don't want to come forward. And honestly, you can't blame them. So the offers out there on the table. Want to contact me? I've got people who want to talk to you, sir, including me, on the air, off the air. I'll just simply put you in contact with the investigative agencies that won't cause you any trouble. That that would be Linda or NIDS or both, and we'll. we'll see what we can find out for you. Pretty strange story, though. All right, we're going to break, and then we've got a guest coming up at the top of the hour. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
-[00:40:17] Ross Mitchell:  
+[00:40:17] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:40:51] Art Bell:  
@@ -929,7 +929,7 @@ It looks like the descendant of Ardipithecus, although not everybody would agree
 [00:58:01] Art Bell:  
 All right, I listen. Hold hold on. Yes, I'm sure that's absolutely true, and that's why. Well, that's why. Guests like last night, their opinion fits in there with one one of those.
 
-[00:59:33] Ross Mitchell:  
+[00:59:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:08] Art Bell:  
@@ -1210,7 +1210,7 @@ They are. Nobody knows what they do with these huge brains. But in Polynesia, th
 [01:19:16] Art Bell:  
 Might be the answer. The answer might be not what we do, Professor. Hold on. We're at the top of the hour, and we are talking about time, aren't we? Time. time, time. Six thousand years ago, six million years ago, eighteen million years ago. I don't know.
 
-[01:21:37] Ross Mitchell:  
+[01:21:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:22:12] Art Bell:  
@@ -1554,7 +1554,7 @@ This was being done without drugs. It was being done without hallucinogens, and 
 [01:38:45] Art Bell:  
 That would make sense if it's one of our abilities. Is just something dormant, and you've figured out how to awaken it. Hold on, Professor. We're at the bottom of the hour. Professor Hank Wesselman is my guest. A very interesting fellow indeed, with a lot to say, and we've got a lot of material to get through, and of course we'll get to your questions as well. Wasn't it Gordon-Michael Scallion in talking about the the children of the Blu-ray or something the other night? A lot of people talking about what's going on. This is Coast.
 
-[01:40:34] Ross Mitchell:  
+[01:40:34] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:41:09] Art Bell:  
@@ -1827,7 +1827,7 @@ Well, but see, the religious, the religion game, seems to be part of the. Well, 
 [01:59:58] Art Bell:  
 See, the religion game seems to be part of the war game. Because everybody who goes to war, they hold up their god and as justification for going out to bashing the other guy's skull. Right?
 
-[02:01:44] Ross Mitchell:  
+[02:01:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:02:17] Art Bell:  
@@ -2132,7 +2132,7 @@ Uh huh. I would probably disagree. That doesn't mean that there are not evil spi
 [02:18:07] Art Bell:  
 That might be an interesting question when we get back, Doctor. Hold on, Doctor Hank Wesselman is my guest from the High Desert. This, of course, is Coast to Coast AM.
 
-[02:19:37] Ross Mitchell:  
+[02:19:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:20:12] Art Bell:  
