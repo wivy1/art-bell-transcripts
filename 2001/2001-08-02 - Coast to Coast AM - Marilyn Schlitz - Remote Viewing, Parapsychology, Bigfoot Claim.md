@@ -1133,7 +1133,7 @@ Hey, Art. You know when your show's like late at night and really mysterious and
 Yeah.
 
 [00:40:22] Caller 8 (Paul):  
-That'd be a good time to hear the like you play little ballerina blue for bumper music.
+That'd be a good time to hear the... Like, you used to play Little Ballerina Blue for bumper music.
 
 [00:40:27] Art Bell:  
 Oh yes, I still do.
