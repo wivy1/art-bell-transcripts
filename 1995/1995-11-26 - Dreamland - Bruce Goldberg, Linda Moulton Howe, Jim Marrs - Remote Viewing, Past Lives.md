@@ -23,7 +23,13 @@ Well, the first thing to understand is that we're not talking about little green
 All right, I'd like to interrupt for a second, Jim. I want to ask you two things about remote viewing. It was never my understanding that remote viewing could look through time as well as across space. I always thought it was a sort of I can see what's going on, for example, in Moscow through the eyes of somebody else or through my own ability. But I'd never heard before that remote viewing could occur across time.
 
 [00:02:08] Jim Marrs:  
-All right, let me address that. That's question one. That's one of the things they discovered while working at SRI with this phenomenon. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine human psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. so they begin to realize. Did some other experimentation and and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
+All right, let me address that.
+
+[00:02:09] Art Bell:  
+That's question one.
+
+[00:02:10] Jim Marrs:  
+That's one of the things they discovered while working at SRI with this phenomenon. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine human psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. so they begin to realize. Did some other experimentation and and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
 
 [00:03:14] Art Bell:  
 Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it. The psychic warfare program, right? Yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
@@ -47,10 +53,10 @@ I would doubt so.
 Yeah, is there any private research going on? Can either one of you answer that might yield documentation?
 
 [00:05:10] Jim Marrs:  
-Unfortunately, there's none that I know of, and this is something that definitely needs to be done. This is a very labor-intensive type operation. To make it work and to increase the accuracy of the remote viewing, you need to target maybe a dozen remote viewers against one target, and then you synthesize the information, find the threads of commonality, and your the accuracy of what they're seeing increases and pushes upwards close to the hundred percent accuracy. But to do this requires trained people using methodology with lots of time, a concerted program, and and and that requires money. Money. The military and the CIA, of course, keep their experiments to themselves, and the government and most standard traditional science scientists would say, " Oh, well, this doesn't work anyway," and so the money's not there to do it. All
+Unfortunately, there's none that I know of, and this is something that definitely needs to be done. This is a very labor-intensive type operation. To make it work and to increase the accuracy of the remote viewing, you need to target maybe a dozen remote viewers against one target, and then you synthesize the information, find the threads of commonality, and your the accuracy of what they're seeing increases and pushes upwards close to the hundred percent accuracy. But to do this requires trained people using methodology with lots of time, a concerted program, and and and that requires money. Money. The military and the CIA, of course, keep their experiments to themselves, and the government and most standard traditional science scientists would say, "Oh, well, this doesn't work anyway," and so the money's not there to do it.
 
 [00:05:55] Art Bell:  
-Right. Well, we're almost out of time. Linda knows some people that have money that that that sometimes invest. Yeah, that invest in this kind of thing from time to time. Linda, do you know of anything privately going on?
+All right. Well, we're almost out of time. Linda knows some people that have money that sometimes invest. Yeah, that invest in this kind of thing from time to time. Linda, do you know of anything privately going on?
 
 [00:06:08] Linda Moulton Howe:  
 I don't know anything privately in this area, but Jim says that as of the spring of this year, he knew that there were funded remote viewing exercises going on in the government.
@@ -59,7 +65,7 @@ I don't know anything privately in this area, but Jim says that as of the spring
 All right, you two, we're out of time. Linda, give your information contact information, please.
 
 [00:06:24] Linda Moulton Howe:  
-All right, the 800 toll-free number for information about my work is 807-9993. That's 807-9993, and you can write to me. can write to me at Linda Moulton Howe, Post Office Box 538, in Huntingdon Valley, Pennsylvania, zip code 19006. I'm interested in anybody's information out there, whether it's in government remote viewing. People can talk to me off the record or eyewitness encounters with some of the phenomena we discuss on Dreamland. And my fax number is area code 215, 4919842. That's 2154919842. And in the coming year, as Jim's books come out, Art, I think it'd be very interesting to look at remote viewing and some other areas he's going to deal with the phenomena related to UFOs.
+All right, the 800 toll-free number for information about my work is 800-707-9993. That's 800-707-9993, and you can write to me at Linda Moulton Howe, Post Office Box 538, in Huntingdon Valley, Pennsylvania, zip code 19006. I'm interested in anybody's information out there, whether it's in government remote viewing. People can talk to me off the record or eyewitness encounters with some of the phenomena we discuss on Dreamland. And my fax number is area code 215, 4919842. That's 2154919842. And in the coming year, as Jim's books come out, Art, I think it'd be very interesting to look at remote viewing and some other areas he's going to deal with the phenomena related to UFOs.
 
 [00:07:40] Art Bell:  
 All right. Well, Linda, get us privately some contact information for Jim, and maybe we'll have him on as a guest.
@@ -80,10 +86,7 @@ Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's
 Of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:08:55] Art Bell:  
-We
-
-[00:08:56] Art Bell:  
-Have a genuine mystery here. I just got a fax from Dean in Hawaii, and I'll read it to you verbatim. Aloha, Art. Just wanted to let you know I've heard nothing about the 8.5 reported quake on Friday night, Saturday morning. Now I heard it via the ABC news feed. Yet when I called their office in New York, they denied making the report. I did hear it. So did many others. What was it? Any clues? No, Dean. I've got and I saved on purpose the Reuters report that I got. You'll hear it on the show following this one as it came in from so many people. It is the oddest earthquake, sort of. You know, you don't want to use the word cover up, but I'm telling you all right now, something very weird occurred with the report of this quake. Incidentally, I did hear it after finishing the show Friday night, Saturday morning. I heard it on the Associated Press as well, so I've got it from at least four, three or four major news sources, and I've got it from all of you who you know heard it on so many sources. So I don't know what the deal is. I'm just a talk show host. I take reports. I've got news sources, and I've got all of you. So something occurred, and something's going on that they're not telling us about. I don't know what it is. When we come back, Doctor Bruce Goldberg. We all know that information. Doctor Bruce Goldberg, who is a dentist, a hypnotherapist, an author, a parapsychologist, he has written a book called *The Search for Grace*. It was turned into a TV movie. I know a lot of you may have seen it. A very well-documented case of murder and reincarnation. Dr. Goldberg has a very wide, wide expanse of experience in these areas, and so let us go to Dr. Goldberg now, who is located. Let me find out where he is. Dr. Goldberg, where are you?
+We have a genuine mystery here. I just got a fax from Dean in Hawaii, and I'll read it to you verbatim. Aloha, Art. Just wanted to let you know I've heard nothing about the 8.5 reported quake on Friday night, Saturday morning. Now I heard it via the ABC news feed. Yet when I called their office in New York, they denied making the report. I did hear it. So did many others. What was it? Any clues? No, Dean. I've got and I saved on purpose the Reuters report that I got. You'll hear it on the show following this one as it came in from so many people. It is the oddest earthquake, sort of. You know, you don't want to use the word cover up, but I'm telling you all right now, something very weird occurred with the report of this quake. Incidentally, I did hear it after finishing the show Friday night, Saturday morning. I heard it on the Associated Press as well, so I've got it from at least four, three or four major news sources, and I've got it from all of you who you know heard it on so many sources. So I don't know what the deal is. I'm just a talk show host. I take reports. I've got news sources, and I've got all of you. So something occurred, and something's going on that they're not telling us about. I don't know what it is. When we come back, Doctor Bruce Goldberg. We all know that information. Doctor Bruce Goldberg, who is a dentist, a hypnotherapist, an author, a parapsychologist, he has written a book called *The Search for Grace*. It was turned into a TV movie. I know a lot of you may have seen it. A very well-documented case of murder and reincarnation. Dr. Goldberg has a very wide, wide expanse of experience in these areas, and so let us go to Dr. Goldberg now, who is located. Let me find out where he is. Dr. Goldberg, where are you?
 
 [00:10:57] Bruce Goldberg:  
 I am in Woodland Hills, California, a suburb of Los Angeles, which has not yet fallen into the ocean.
@@ -113,10 +116,10 @@ All right. So in other words, from your point of view, this validates your work.
 Right. But not only that, but I'm also commenting on him that he's correct about the research that remote viewing isn't just going from point A to point B now currently, but it also can you can go back and forward in time, and it would not be inconceivable to review the Kennedy assassination or the Lincoln assassination.
 
 [00:12:47] Art Bell:  
-Well, I'm still kicking myself. I meant to ask him who did shoot from the front, but slipped my mind. The
+Well, I'm still kicking myself. I meant to ask him who did shoot from the front, but slipped my mind.
 
 [00:12:53] Bruce Goldberg:  
-Man who said duck.
+The man who said duck.
 
 [00:12:53] Art Bell:  
 I, you know, I my theory on the Kennedy thing is we're never going to know. I mean, it just doesn't matter. There are so many theories piled on theories now that one more, even the absolute truth, we'd never know it if it hit us in the noggin.
@@ -133,10 +136,10 @@ Is is that you know the evidence has been so tampered and lost brains and and an
 It is. It is first time I've heard the president's brain is missing.
 
 [00:13:42] Bruce Goldberg:  
-No, I've heard that before too. That's been around too. But the point is that see, we couldn't, nobody could document that because you can't get into the the particular location to find it out. It's not open until nineteen twenty twenty-nine or twenty thirty-nine. So therefore, all you heard were rumors in some you know men's room in in the Pentagon somewhere. You
+No, I've heard that before too. That's been around too. But the point is that see, we couldn't, nobody could document that because you can't get into the particular location to find it out. It's not open until the year 2029 or 2039. So therefore, all you heard were rumors in some you know men's room in the Pentagon somewhere, you know.
 
 [00:13:58] Art Bell:  
-Know. Well, it'd be a lot easier for me to assimilate that remark if it if it referred to a contemporary president.
+Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:14:05] Bruce Goldberg:  
 Oh, what we can do remote viewing would make a difference. But see, remote viewing is also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five stage sleep cycle is a dream. What we call dream level, which really is a form of an out of body experience. So really, every night we go to remote viewing when we go to sleep.
@@ -157,13 +160,19 @@ Well, also because of the latency. More importantly than that, yes, that's true.
 Well, that's right. Yes. Right.
 
 [00:15:53] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the the all positive hour. You
+So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:16:13] Art Bell:  
-Know. No, that's true.
+No, that's true.
 
 [00:16:13] Bruce Goldberg:  
-You're dealing with a lot of negative stuff. That's right. And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get old they get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be, you
+You're dealing with a lot of negative stuff.
+
+[00:16:15] Art Bell:  
+That's right.
+
+[00:16:15] Bruce Goldberg:  
+And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get old they get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be, you
 
 [00:16:50] Art Bell:  
 Know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
@@ -342,14 +351,13 @@ Well, the first thing to understand is that we're not talking about little green
 All right, I'd like to interrupt for a second, Jim. I want to ask you two things about remote viewing. It was never my understanding that remote viewing could look through time, as well as across space. I always thought it was a sort of I can see what's going on, for example, in Moscow through the eyes of somebody else, or through my own ability. But I'd never heard before that remote viewing could occur across time.
 
 [00:31:58] Jim Marrs:  
-So let me
+So let me address that.
 
-[00:31:59] Jim Marrs:  
-Address that.
+[00:31:59] Art Bell:  
+That's question one.
 
-That's
-
-Question one. That's one of the things they discovered while working at SRI with this phenomena. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine-honed psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they began to realize, did some other experimentation, and and concluded that this remote viewing ability is not necessarily limited by time. there are several other examples I could give to you, but that was one of the things they determined.
+[00:32:00] Jim Marrs:  
+That's one of the things they discovered while working at SRI with this phenomena. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine-honed psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they began to realize, did some other experimentation, and and concluded that this remote viewing ability is not necessarily limited by time. there are several other examples I could give to you, but that was one of the things they determined.
 
 [00:33:04] Art Bell:  
 Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it. The psychic warfare program, right? Yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
@@ -391,10 +399,7 @@ I don't know anything privately in this area, but Jim says that as of the spring
 All right, you two, we're out of time. Linda, give your information contact information, please.
 
 [00:36:15] Linda Moulton Howe:  
-All
-
-[00:36:16] Linda Moulton Howe:  
-Right, the eight hundred toll free number for information about my work is eight hundred seven zero seven nine nine nine three. That's eight hundred seven zero seven nine nine nine three, and you can write to me at Linda Moulton Howe, Post Office Box five thirty eight, in Huntingdon Valley, Pennsylvania, zip code 19006. I'm interested in anybody's information out there, whether it's in government remote viewing. People can talk to me off the record or eyewitness encounters with some of the phenomena we discuss on Dreamland. And my fax number is area code 215 491 9842. That's 215 491 9842. And in the coming year, as Jim's books come out, Art, I think it'd be very interesting to look at remote viewing and some other areas he's going to deal with the phenomena related to UFOs.
+All right, the 800 toll-free number for information about my work is 800-707-9993. That's 800-707-9993, and you can write to me at Linda Moulton Howe, Post Office Box five thirty eight, in Huntingdon Valley, Pennsylvania, zip code 19006. I'm interested in anybody's information out there, whether it's in government remote viewing. People can talk to me off the record or eyewitness encounters with some of the phenomena we discuss on Dreamland. And my fax number is area code 215 491 9842. That's 215 491 9842. And in the coming year, as Jim's books come out, Art, I think it'd be very interesting to look at remote viewing and some other areas he's going to deal with the phenomena related to UFOs.
 
 [00:37:31] Art Bell:  
 All right. Well, Linda, get us privately some contact information for Jim, and maybe we'll have him on as a guest.
@@ -438,10 +443,10 @@ All right. So in other words, from your point of view, this validates your work.
 Right. But not only that, but I'm also commenting on him that he's correct about the research that remote viewing isn't just going from point A to point B now currently, but it also can you can go back and forward in time, and it would not be inconceivable to review the Kennedy assassination or the Lincoln assassination.
 
 [00:42:37] Art Bell:  
-Well, I'm still kicking myself. I meant to ask him who did shoot from the front, but slipped my mind. The
+Well, I'm still kicking myself. I meant to ask him who did shoot from the front, but slipped my mind.
 
 [00:42:43] Bruce Goldberg:  
-Man who said duck.
+The man who said duck.
 
 [00:42:44] Art Bell:  
 I, you know, I, my theory on the Kennedy thing is we're never going to know. I mean, it just doesn't matter. There are so many theories piled on theories now that one more, even the absolute truth, we'd never know it if it hit us in the noggin.
@@ -453,10 +458,10 @@ Well, you know, in 1978, the House Committee on Assassinations conceded it was a
 It is. It is first time I've heard the president's brain is missing.
 
 [00:43:33] Bruce Goldberg:  
-No, I've heard that before too. That that that's been that's been around too. But the point is that see, we couldn't, nobody can document that because you can't get into the the particular location to find it out. It's not open until into year 2029 or 2039. So therefore, all you heard were rumors in some you know men's room in in the Pentagon somewhere. You
+No, I've heard that before too. That's been around too. But the point is that see, we couldn't, nobody can document that because you can't get into the particular location to find it out. It's not open until the year 2029 or 2039. So therefore, all you heard were rumors in some you know men's room in the Pentagon somewhere, you know.
 
 [00:43:49] Art Bell:  
-Know. Well, it'd be a lot easier for me to assimilate that remark if it if it referred to a contemporary president.
+Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:43:54] Bruce Goldberg:  
 Oh, what we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens? The title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five stage sleep cycle is a dream, what we call dream level, which really is form of an out of body experience. So really, every night we go remote viewing when we go to sleep.
@@ -477,13 +482,19 @@ Well, also because of the latency. More importantly than that, yes, that's true.
 Well, that's right. Yes. All right.
 
 [00:45:44] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the the all positive hour. You know.
+So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:46:03] Art Bell:  
 No, that's true.
 
 [00:46:04] Bruce Goldberg:  
-You're dealing with a lot of negative stuff. That's right. And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get older get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately, mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be,
+You're dealing with a lot of negative stuff.
+
+[00:46:05] Art Bell:  
+That's right.
+
+[00:46:06] Bruce Goldberg:  
+And so therefore, you're. This is like when people before they go to bed at night, when they think about the reason why most dreams are actually many nightmares, and in fact we call them night terrors. It's all kinds of things that happen at night. The reason why people wake up more burnt out than when they went to bed, and more neurotic, by the way, you'll notice most people as they get older get more neurotic, not more positive, is because they program themselves before going to bed with all the worries and frustrations and anxieties that they're fed, unfortunately, mostly by the media, but they're also their personal lives too. So this really is more important in your negative programming than it is the coffee or even the any other things that you might be,
 
 [00:46:41] Art Bell:  
 You know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
@@ -561,24 +572,28 @@ Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of
 Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the the window to get it is very narrow. The number to get it is one eight hundred eight six four seven nine nine one. Get the number one eight hundred eight six four seven nine nine one now or something. Give me a Richter scale test which there will not be a quake.
 
 [00:58:39] Bruce Goldberg:  
-Okay,
+Okay, I'm going by what my patients tell me. Now I don't ask my patients Richter readings. This is what they're saying, and this is what I'm saying here. I'm saying that there will be no earthquakes of a greater magnitude than 7.0 in California in a populated area that will cause property damage and death. That you're hearing by everybody else.
 
-[00:58:40] Bruce Goldberg:  
-I'm going by what my patients tell me. Now I don't ask my patients Richter readings. This is what they're saying, and this is what I'm saying here. I'm saying that there will be no earthquakes of a greater magnitude than seven point zero in California in a populated area that will cause property damage and death. That you're hearing by everybody else. Until the year 2050. Well, that's what my patients are telling me. The biggest, the biggest, the biggest earthquakes that occur, and then this is only on one parallel universe of which there are different options, so we can change that too. Is the year 2050 earthquakes that hit Los Angeles and San Francisco, and by the way, New York also in
+[00:58:58] Art Bell:  
+Until the year 2050?
 
-[00:59:14] Bruce Goldberg:  
-The year 2050. This is what I reported in past lives, future lives. This is what patients have told me. I don't sightly these. Those they are what people have told me. I don't see those. That's what patients have reported to me. Fair enough. Fair enough. And we will so record that kind of group. I guess that's a group prediction, isn't it? Well,
+[00:58:59] Bruce Goldberg:  
+Well, that's what my patients are telling me. The biggest earthquakes that occur, and then this is only on one parallel universe of which there are different options, so we can change that too. Is the year 2050 earthquakes that hit Los Angeles and San Francisco, and by the way, New York also in the year 2050. This is what I reported in past lives, future lives. This is what patients have told me. I don't sightly these. Those they are what people have told me. I don't see those. That's what patients have reported to me.
+
+[00:59:27] Art Bell:  
+Fair enough. Fair enough. And we will so record that kind of group. I guess that's a group prediction, isn't it?
 
 [00:59:34] Bruce Goldberg:  
-That's what we call it.
-
-It's a it's
-
-[00:59:36] Bruce Goldberg:  
-A statement that is made by several different sources. Actually, hundreds of them over the last 18 years of people who do not know each other or have had or do have any contact with each other now. That's what we call corroboration.
+Well, that's what we call it. It's a statement that is made by several different sources. Actually, hundreds of them over the last 18 years of people who do not know each other or have had or do have any contact with each other now. That's what we call corroboration.
 
 [00:59:49] Art Bell:  
-Well, that is what we call it. That's right. All right. Let's take a couple calls, shall we? Sure. All right. East of the Rockies. You're on the air with Dr. Goldberg. Hi.
+Well, that is what we call it. That's right. All right. Let's take a couple calls, shall we?
+
+[00:59:52] Bruce Goldberg:  
+Sure.
+
+[00:59:52] Art Bell:  
+All right. East of the Rockies. You're on the air with Dr. Goldberg. Hi.
 
 [00:59:56] Caller 2 (Mike):  
 Yeah.
@@ -587,9 +602,7 @@ Yeah.
 Where are you calling from, sir?
 
 [00:59:58] Caller 2 (Mike):  
-This
-
-Is Mike.
+This is Mike.
 
 [00:59:59] Art Bell:  
 Welcome.
@@ -598,19 +611,13 @@ Welcome.
 Hi. I was wondering with these future progressions and so forth, is this an effective way to maybe garner some technology in the future and bring it back?
 
 [01:00:12] Bruce Goldberg:  
-Well, actually, it is because you know most scientific
-
-[01:00:15] Bruce Goldberg:  
-Discoveries, if you look at them, have really come from dream levels, and people have used this. Edison used it. Da Vinci used it. You name it. Einstein did it too. Was his was his mentality with the theory of relativity? So yes, you can do that, and with all the online cyber maniacs and such going on, people can look upon the 21st century, 22nd century, and so on and beyond, or even going back to going ahead to 20 and 30 years, and actually pick out technology in their respective fields that they want and use it. I have no problem with that. People have people have done it.
+Well, actually, it is because you know most scientific discoveries, if you look at them, have really come from dream levels, and people have used this. Edison used it. Da Vinci used it. You name it. Einstein did it too. Was his was his mentality with the theory of relativity? So yes, you can do that, and with all the online cyber maniacs and such going on, people can look upon the 21st century, 22nd century, and so on and beyond, or even going back to going ahead to 20 and 30 years, and actually pick out technology in their respective fields that they want and use it. I have no problem with that. People have people have done it.
 
 [01:00:43] Art Bell:  
 All right. Well, I have done Now let me tell you what I've done, doctor. It's very interesting. I'm an electronic nut. I've enjoyed electronics all my life. Became a ham at 12 years old, and I have been fixing electronic gadgets all my life. And I'm a madman when it comes to it. In other words, I either fix it or break it beyond any possibility of repair. Okay. And I'm that kind of madman. I keep going at it until I get it. That's impossible. Or that's right. That's right. And many times I've worked on something and worked on worked on it. Spent the whole day on it. I'm pounding on walls, hitting my head on the wall, and going nuts. And I finally give up and I say, " Damn it, that's it," and go to bed. And the next morning, this has happened many times. I wake up and I know what it is. I know exactly what was wrong, and I go straight to it and fix it.
 
 [01:01:30] Bruce Goldberg:  
-What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in
-
-[01:01:44] Bruce Goldberg:  
-New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's that's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you
+What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's that's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you
 
 [01:02:16] Unknown Speaker 1:  
 Doing?
@@ -640,13 +647,13 @@ Yes, my name is David, and I'm calling from Murfreesboro, Tennessee.
 Yes, sir.
 
 [01:03:50] Caller 3 (David):  
-I'd like to ask Mr. Goldberg a question. Sure,
+I'd like to ask Mr. Goldberg a question.
 
 [01:03:52] Bruce Goldberg:  
-David. Okay.
+Sure, David.
 
 [01:03:53] Caller 3 (David):  
-Have you supposed to see any earthquakes in like the Tennessee area?
+Okay. Have you supposed to see any earthquakes in like the Tennessee area?
 
 [01:03:57] Bruce Goldberg:  
 You understand, I don't see earthquakes. My patients report me the materials. I don't have from my materials and from my progressions with patients. Tennessee has never come up with earthquakes at all.
@@ -676,10 +683,10 @@ I'm a firm believer in regression. There's a lot of evidence. There's no no ques
 Let me give you something that I reported in Past Lives, Future Lives. There's a newscaster who is now at actually ABC New York, who was in WBAL in Baltimore years ago in the 80s, and he read out news items that would go on. He did a noon talk show, which is the first half of it was a news show, and he read off news items a week before they occurred, and he read off nine of them, and these were items that were not major national items. These were like a small plane crash, a fire in the city, a car accident, a trip off the beltway, as they call it, in the Baltimore area, and six of those nine came true. He even got the name of the person who was killed in the fire.
 
 [01:05:21] Caller 4 (Fritz):  
-Why don't you send something into the Dreamland show and we keep
+Why don't you send something into the Dreamland show and we keep trying?
 
 [01:05:25] Bruce Goldberg:  
-Trying? Let me say the problem here. You know, I'm asked this a lot. You can imagine every time I do this, I get people calling me with, " I'm going to Santa Anita." You know, well, can I have a gold stock or something? Here's the problem. Number one is that when people report that, yes, I don't doubt the accuracy, but the problem here, and this is where we have to spend a few moments on this, there are some things called parallel universes. If you get, for example, the proverbial lottery number, and you're on frequency number one, and there are five major frequencies, but there is an infinite number mathematically, but to keep it simple, let's just consider them as five. And you get the lottery number on frequency number two, but you're on frequency number one. It ain't going to happen. Doesn't mean it's not right. It means that it's not right in the parallel universe in which you're in. The universal laws, the karmic laws, state that you can't cheat the system. If you're supposed to know something, you'll know it. If you're going to use it for strictly capitalistic or materialistic gain, and you're not supposed, you're looking for the easy way out, it's not going to happen because then you wouldn't grow karmically. Then why be on the earth plane?
+Let me say the problem here. You know, I'm asked this a lot. You can imagine every time I do this, I get people calling me with, " I'm going to Santa Anita." You know, well, can I have a gold stock or something? Here's the problem. Number one is that when people report that, yes, I don't doubt the accuracy, but the problem here, and this is where we have to spend a few moments on this, there are some things called parallel universes. If you get, for example, the proverbial lottery number, and you're on frequency number one, and there are five major frequencies, but there is an infinite number mathematically, but to keep it simple, let's just consider them as five. And you get the lottery number on frequency number two, but you're on frequency number one. It ain't going to happen. Doesn't mean it's not right. It means that it's not right in the parallel universe in which you're in. The universal laws, the karmic laws, state that you can't cheat the system. If you're supposed to know something, you'll know it. If you're going to use it for strictly capitalistic or materialistic gain, and you're not supposed, you're looking for the easy way out, it's not going to happen because then you wouldn't grow karmically. Then why be on the earth plane?
 
 [01:06:21] Art Bell:  
 All right, then let's keep it out of the capitalistic, materialistic realm for a second and stay with Fritz's question. Okay. In other words, give us a good headline in the next six months, year, somewhere. I
@@ -703,10 +710,10 @@ I understand. Wildcard line, you're on the air with Dr. Goldberg. Hi.
 How you doing? All right, this is Diane from Oceanside, California.
 
 [01:07:10] Art Bell:  
-Hello, Diane. Hi,
+Hello, Diane.
 
 [01:07:10] Bruce Goldberg:  
-Diane.
+Hi, Diane.
 
 [01:07:11] Caller 5 (Diane):  
 Hi, Bruce. How are you?
@@ -735,18 +742,11 @@ Absolutely. I just went up to Washington D.C. here recently and was at United Na
 [01:08:15] Bruce Goldberg:  
 You have a question, Diana.
 
-[01:08:16] Unknown Speaker 3:  
-I
-
-[01:08:17] Caller 5 (Diane):  
-Beg your pardon?
+[01:08:16] Caller 5 (Diane):  
+I beg your pardon?
 
 [01:08:17] Bruce Goldberg:  
-Did you have
-
-A
-
-Question?
+Did you have a question?
 
 [01:08:19] Caller 5 (Diane):  
 No, I just wanted to tell Art that I had seen you and that I there are definitely parallel universes. I do use your tapes, Doctor, and the the ones for relaxation and also for you know for the you know going into a trance. I do that.
@@ -833,15 +833,16 @@ I can predict this call is ended.
 So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
 
 [01:09:48] Caller 7 (Bonnie):  
-Hi, Art. This is Bonnie from Clear Lake. Hello, Bonnie. I happen to think that Brad Steiger and Gordon-Michael Scallion are blessed, and I think this Mister Goldberg is a
+Hi, Art. This is Bonnie from Clear Lake.
 
-[01:09:59] Caller 7 (Bonnie):  
-Charlatan.
+[01:09:50] Art Bell:  
+Hello, Bonnie.
 
-That's
+[01:09:52] Caller 7 (Bonnie):  
+I happen to think that Brad Steiger and Gordon-Michael Scallion are blessed, and I think this Mister Goldberg is a charlatan.
 
 [01:10:00] Art Bell:  
-Doctor Goldberg.
+That's Doctor Goldberg.
 
 [01:10:00] Caller 7 (Bonnie):  
 Have him on again,
@@ -853,10 +854,10 @@ Doctor Goldberg.
 Well, Bonnie, I appreciate your response, but again, everybody's entitled to their opinion. I think in five years you'll find out who's right. Simple as that.
 
 [01:10:10] Caller 7 (Bonnie):  
-Yeah, but you're taking the voice of some patients. I'm taking the voice. I'm taking
+Yeah, but you're taking the voice of some patients.
 
 [01:10:15] Bruce Goldberg:  
-The corroboration of thousands of patients.
+I'm taking the voice. I'm taking the corroboration of thousands of patients.
 
 [01:10:17] Unknown Speaker 7:  
 Man
@@ -904,10 +905,7 @@ Well, of course not. This is why you know. Like, but I appreciate what Art, who 
 All right, but let me follow up. Make it simple for the audience, as you just suggested. There was a study, Dr. Goldberg, about clinicians who interviewed young children about sexual abuse. Right. And it was absolutely remarkable regarding the injection of the interviewer's questions and thoughts and ideas in formulating the responses they got. That is what we're talking about.
 
 [01:12:37] Bruce Goldberg:  
-Well, he's
-
-[01:12:38] Bruce Goldberg:  
-Talking about like a false memory syndrome.
+Well, he's talking about like a false memory syndrome.
 
 [01:12:39] Art Bell:  
 That's well, that's exactly right, and it relates to what we're talking about. But that's
@@ -922,27 +920,22 @@ Okay?
 And you were just watching it now. Somebody else is doing the experiment, and you were sitting in a in a chair 15 feet away from it, where you could have no effect at all on the dials, whatever's going on, the variables. Yes. You're just watching it. If you turn your head away and don't watch the experiment, somebody else does. Your reality is different. You're not looking at that experiment, means you haven't observed it. In reality, that experiment didn't happen. That's what quantum physics says. Actually, proved it mathematically. You have to observe it for it to be a realization. But in reality, in your mind, you have not created that reality, and you create there is a void.
 
 [01:13:31] Art Bell:  
-Yeah, but there's a delay. We must lineate between the physical sciences and and the kind of science you are talking about. This is a
+Yeah, but there's a delay. We must delineate between the physical sciences and the kind of science you are talking about.
 
 [01:13:38] Bruce Goldberg:  
-Physical science. Quantum physics is a proven hard
-
-[01:13:41] Bruce Goldberg:  
-Science.
-
-Yes, just
+This is a physical science. Quantum physics is a proven hard science. Yes, just as electronics, it just as physics and just as a medicine.
 
 [01:13:44] Art Bell:  
-As electronics, it just as physics and just as a medicine. Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
+Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
 [01:14:05] Unknown Speaker 8:  
 Radio that
 
 [01:14:09] Ross Mitchell:  
-Makes a difference. Talk radio. W T A Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio
+Makes a difference. Talk radio. Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:14:45] Art Bell:  
-Network. The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's a very, very, very narrow window-a special opportunity for you to get a an autographed copy of my book. They made me do a thousand of them, and Between now and December fourth, you can get one. Make a good Christmas present for you or somebody else, I suppose. If you would like a an autographed copy of my book, The Art of Talk, behind the scenes for eleven years of this talk program and a whole lot more, you've got a call right now. Supplies will be exhausted shortly. I'm sure I'll be coming on before December fourth and telling you that it's all over. And so that's a caveat. If they're sold out, they're sold out. But they will be able to tell you when you call whether or not you can get one. The number is one eight hundred eight six four seven nine nine one. We can ask Dr. Goldberg about this. There are several ways this currency change definitely can affect your savings, your investments, and all the rest of it. So pick up the phone and get the free information they offer. The number is use my name. The number is one eight hundred eight seven seven nine seven nine nine. No obligation, no cost, just free information. One eight hundred eight seven seven nine seven nine nine. Back now to Doctor Goldberg, Doctor. Yes. we we kind of left off at the top of the hour, in the middle of this. In other words, I was asking, and so in a way was the caller, whether or not as a clinician, you in effect at times consciously or even unconsciously, and I'm sure you've mull this over. Lead a patient. Well, I
+The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's a very, very, very narrow window-a special opportunity for you to get a an autographed copy of my book. They made me do a thousand of them, and Between now and December fourth, you can get one. Make a good Christmas present for you or somebody else, I suppose. If you would like a an autographed copy of my book, The Art of Talk, behind the scenes for eleven years of this talk program and a whole lot more, you've got a call right now. Supplies will be exhausted shortly. I'm sure I'll be coming on before December fourth and telling you that it's all over. And so that's a caveat. If they're sold out, they're sold out. But they will be able to tell you when you call whether or not you can get one. The number is one eight hundred eight six four seven nine nine one. We can ask Dr. Goldberg about this. There are several ways this currency change definitely can affect your savings, your investments, and all the rest of it. So pick up the phone and get the free information they offer. The number is use my name. The number is one eight hundred eight seven seven nine seven nine nine. No obligation, no cost, just free information. One eight hundred eight seven seven nine seven nine nine. Back now to Doctor Goldberg, Doctor. Yes. we we kind of left off at the top of the hour, in the middle of this. In other words, I was asking, and so in a way was the caller, whether or not as a clinician, you in effect at times consciously or even unconsciously, and I'm sure you've mull this over. Lead a patient. Well, I
 
 [01:16:34] Bruce Goldberg:  
 Can I can speak for myself, and in fact, you know, when I tape, I do a lot of, as you know, television interviews and radio interviews where I do live regressions on the air and live on tape as well on television. And what I do is, and I love doing that because it shows that it's like you know, it's like being in court. The way I do not ask leading questions. In fact, I will say, where are you? What do you perceive? I don't say you're in 1820 in an English carriage right now, aren't you? See, that's leading. What I I simply say, where are you? What's going on? What do you see? What do you perceive? What's what's happening? And I just ask them the questions, and they give me the answers. So in reality, now, am I thinking? Am I tuning into them psychically? I'll tell you right now, no, because I never get any visions or any intonations what a patient is going to tell me. Patients very often will read my mind. In fact, that telepathy is one of the characteristics of a medium level hypnotic trance.
@@ -951,22 +944,25 @@ Can I can speak for myself, and in fact, you know, when I tape, I do a lot of, a
 But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the super conscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and and maximize their own destiny in the shortest period of time.
 
 [01:17:55] Art Bell:  
-You say you can do that. You've done that on television, right? Oh
+You say you can do that. You've done that on television, right?
 
 [01:17:57] Bruce Goldberg:  
-Yes. As a matter of fact, you
+Oh, yes.
 
 [01:17:59] Art Bell:  
-Can do it on radio also. Well,
+As a matter of fact, you can do it on radio also?
 
 [01:18:00] Bruce Goldberg:  
-Yeah. See, I have to be in the same room. I can't do it on the telephone. I have to be in the same studio with someone.
+Well, yeah. See, I have to be in the same room. I can't do it on the telephone. I have to be in the same studio with someone.
 
 [01:18:05] Art Bell:  
-You know, I I couldn't let myself do that.
+You know, I couldn't let myself do that.
 
 [01:18:08] Bruce Goldberg:  
-Well, you see, I I tell you, actually, you could. No, I couldn't.
+Well, you see, I tell you, actually, you could.
+
+[01:18:11] Art Bell:  
+No, I couldn't.
 
 [01:18:12] Bruce Goldberg:  
 If I work with you, if I was in the same room with you, if I was like, if I was in Pahrump, or if I was in wherever you're doing the studio now, if I if we were in the same room together, this could do. I'll tell you what I'll do. I'll tell you something that I will I will do. I will. This is like think of it as a Christmas present. I will send out in tomorrow's mail a cassette album that I have with all my tapes with regression, progression, out of body experience, soul plane ascension, age regression, etc. I will send you a complete series of the tapes which you can use yourself in the privacy of your own home. You can use it on one of your fancy radios that you advertise.
@@ -1017,22 +1013,22 @@ Well, it's not that I'm feuding with him. It's the two things. The two problems 
 Do. I mean, those
 
 [01:21:53] Art Bell:  
-Are things I quit. Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing? Well, it's
+Are things I quit. Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing?
 
 [01:22:27] Bruce Goldberg:  
-A question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get I get hundreds of calls.
+Well, it's a question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get I get hundreds of calls.
 
 [01:22:34] Art Bell:  
-Well, it doesn't matter. It seems generally true based on what he
+Well, it doesn't matter. It seems generally true based on what he said.
 
 [01:22:36] Bruce Goldberg:  
-Said. The problem I have, if you're talking about just his work itself, the problem I have with his work is that is that his work is based upon a. I wouldn't say it's a false hypothesis. The way he presents it, if you read his book, if you the way he presents it is one no choices other than his one option. He puts himself into research, which is the worst thing a scientist should ever do. In fact, if you do that, you're not a scientist. It would be like me trying to be involved with the patient personally. All right,
+The problem I have, if you're talking about just his work itself, the problem I have with his work is that is that his work is based upon a. I wouldn't say it's a false hypothesis. The way he presents it, if you read his book, if you the way he presents it is one no choices other than his one option. He puts himself into research, which is the worst thing a scientist should ever do. In fact, if you do that, you're not a scientist. It would be like me trying to be involved with the patient personally. All right,
 
 [01:23:01] Art Bell:  
-But you you you right. You're back on Dr. Snow. I asked you a more general question about about
+But you- right. You're back on Dr. Snow. I asked you a more general question.
 
 [01:23:06] Bruce Goldberg:  
-You. Do you mean?
+About feuding, you mean?
 
 [01:23:06] Art Bell:  
 Yeah, that's right.
@@ -1112,28 +1108,31 @@ Yes, I'm here.
 All right, we're rockin' west of the Rockies. You're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
 
 [01:29:33] Caller 9:  
-I'm calling from Vancouver, Washington. All my friends are going to turn down the radio right now. All
+I'm calling from Vancouver, Washington. All my friends are going to turn down the radio right now.
 
 [01:29:36] Art Bell:  
-Right, that's good. And
+All right, that's good.
 
 [01:29:37] Caller 9:  
-Pardon me, I'm getting over a cold here. about the earthquake, going back to that, I called. I can't believe nobody thought of this. I called the little TV station here, Channel Eight, and I asked them if they had information about the earthquake. I hadn't heard anything. They told me that the Japanese Geological Survey people said it was a five point eight. Oh, a reverse of the eight point five. That's right.
+And pardon me, I'm getting over a cold here. About the earthquake, going back to that, I called. I can't believe nobody thought of this. I called the little TV station here, Channel Eight, and I asked them if they had information about the earthquake. I hadn't heard anything. They told me that the Japanese Geological Survey people said it was a 5.8.
+
+[01:29:56] Bruce Goldberg:  
+Oh, a reverse of the 8.5.
+
+[01:29:59] Caller 9:  
+That's right.
 
 [01:29:59] Art Bell:  
-Well, that's sure in the way it's broken. I could give you six examples of major U.S. press that got it as 8.5. Maybe we could
+Well, that's sure in the way it's broken. I could give you six examples of major U.S. press that got it as 8.5.
 
 [01:30:05] Bruce Goldberg:  
-Do some remote viewing on
+Maybe we could do some remote viewing on dyslexia.
 
 [01:30:10] Caller 9:  
-Dyslexia. Yeah. Yeah, just like that'd be very interesting. Yeah, and for Dr. Goldberg here, I'm surprised. I have to say this. I'm surprised as a scientist. I do follow Gordon-Michael Scallion, of course, and I've been listening to Art Bell's show for a while. That you were talking about Gordon Michael and his predictions, but you have never researched his stuff. I guess you don't know them. That he does talk about various dimensions. He even goes up to seven dimensions. And I think it was two or three months ago in his Earth Changes Report magazine, he discusses the different dimensions and the way they will change in the future.
+Yeah. Yeah, just like that'd be very interesting. Yeah, and for Dr. Goldberg here, I'm surprised. I have to say this. I'm surprised as a scientist. I do follow Gordon-Michael Scallion, of course, and I've been listening to Art Bell's show for a while. That you were talking about Gordon Michael and his predictions, but you have never researched his stuff. I guess you don't know them. That he does talk about various dimensions. He even goes up to seven dimensions. And I think it was two or three months ago in his Earth Changes Report magazine, he discusses the different dimensions and the way they will change in the future.
 
 [01:30:44] Bruce Goldberg:  
-Well, I was referring to was on July fifteenth of ninety four. He was on Encounters. What he was talking about was, of course, the map. Of course, the famous map was on there, and this map. But his whole mentality was prepare for the worst. Start packing away the canned food. There's not much we can do about it, and it's going to be a major Armageddon before the year two thousand. It was mentioned as a soundbite over and over again during his interview, and that was seen by you know, well, it's Fox, but it was seen by probably ten, fifteen million people, which is a lot more than his readership for his newsletters, and that was my concern because that also coincided with the ancient prophecies and the NBC stuff and some of the other stuff that has been gloom and doom oriented over and over again. You know, every time one of those shows airs, I get the calls. You know, because people know that I'm the positive one here, and I get the calls of people going through almost major depression and anxiety disorders because they're afraid that their life is going to end. I had a patient, a former patient, who called after seeing one of our shows and was going to move out of the state because of this, of the airing of the encounter show. Okay, but I have a responsibility to try to say, look, please calm down. Just like you know, just sit down a minute. This is not necessarily going to be the reality. So just, just. So what I'm saying is that there doesn't seem to be a counterbalance on the encounter show and on the the ancient prophecy. They didn't have a counterbalancing aspect. It was basically gloom and doom, and just look at it and suffer, and let's see what the ratings are. They weren't balancing out with people like me on it, and that's the problem I have with the one side opinion. It was all
-
-[01:32:10] Bruce Goldberg:  
-Negative.
+Well, I was referring to was on July fifteenth of ninety four. He was on Encounters. What he was talking about was, of course, the map. Of course, the famous map was on there, and this map. But his whole mentality was prepare for the worst. Start packing away the canned food. There's not much we can do about it, and it's going to be a major Armageddon before the year two thousand. It was mentioned as a soundbite over and over again during his interview, and that was seen by you know, well, it's Fox, but it was seen by probably ten, fifteen million people, which is a lot more than his readership for his newsletters, and that was my concern because that also coincided with the ancient prophecies and the NBC stuff and some of the other stuff that has been gloom and doom oriented over and over again. You know, every time one of those shows airs, I get the calls. You know, because people know that I'm the positive one here, and I get the calls of people going through almost major depression and anxiety disorders because they're afraid that their life is going to end. I had a patient, a former patient, who called after seeing one of our shows and was going to move out of the state because of this, of the airing of the encounter show. Okay, but I have a responsibility to try to say, look, please calm down. Just like you know, just sit down a minute. This is not necessarily going to be the reality. So just, just. So what I'm saying is that there doesn't seem to be a counterbalance on the encounter show and on the the ancient prophecy. They didn't have a counterbalancing aspect. It was basically gloom and doom, and just look at it and suffer, and let's see what the ratings are. They weren't balancing out with people like me on it, and that's the problem I have with the one-sided opinion. It was all negative.
 
 [01:32:11] Caller 9:  
 Okay, two things. What does Armageddon mean?
@@ -1148,10 +1147,10 @@ Know it. Well, on the other hand, though biblically, Doctor, it does describe su
 Course, it does. But but the point is that even even even Nostradamus, when he talks about his form of an Armageddon, even he talks about how going into the year twenty one something after a major nuclear war, which of course didn't happen because it was supposed to begin in nineteen eighty eight according to Nostradamus in May, that it was a very positive, beautiful world, and the 21st century was beautiful, et cetera. Even he said that, which the Bible does too. After the Armageddon, so to speak. What that means is reversed. People don't get that. All they get this is this is the calls I get. You have to be from my perspective. The calls I get are people who are shaking on the phone. Their voices are hoarse. I'm saying. They're sitting there looking for their Prozac, you know, and they're saying, " Doctor, my life is over. What am I going to do? I don't know if I can see you. You may be the last person on the earth. I say this to. I mean, when I hear that, I see myself. I've got a responsibility here.
 
 [01:33:29] Art Bell:  
-All
+All right.
 
 [01:33:29] Caller 9:  
-Right, all right.
+All right.
 
 [01:33:30] Caller 9:  
 One more question for you.
@@ -1169,19 +1168,19 @@ I've heard a great deal about it. All right, thank you very much. Yes, I have he
 The coast a with our step
 
 [01:34:17] Unknown Speaker 9:  
-And our bed. Okay, here
+And our bed.
 
 [01:34:19] Art Bell:  
-Again I am. We talk about something that is hard to put your finger on. I've got a fax here from somebody else who sent me a USGS report that is now reporting the earthquake originally reported as 8.5 as 8. Excuse me, 6.4 at a depth of 33 kilometers in the islands K U R I L Kuril, I believe, islands of the former Soviet Union. So I've had this now reported at every magnitude under the sun, literally under the sun, and they do indeed report it as 6.4. So I have no idea what to believe. Somebody called a little while ago. I'm sure you heard them and said 5.8 and thought it was a case of dyslexia. I have no idea what Booze is. You will hear the original reports on the Coast Show that is going to repeat if you get it following this program this morning. Absolutely incredible, nothing short of incredible. GMX, hard water, no problem. GMX
+Okay, here again I am. Boy, talk about something that is hard to put your finger on. I've got a fax here from somebody else who sent me a USGS report that is now reporting the earthquake originally reported as 8.5 as 8. Excuse me, 6.4 at a depth of 33 kilometers in the islands K U R I L Kuril, I believe, islands of the former Soviet Union. So I've had this now reported at every magnitude under the sun, literally under the sun, and they do indeed report it as 6.4. So I have no idea what to believe. Somebody called a little while ago. I'm sure you heard them and said 5.8 and thought it was a case of dyslexia. I have no idea what Booze is. You will hear the original reports on the Coast Show that is going to repeat if you get it following this program this morning. Absolutely incredible, nothing short of incredible. GMX, hard water, no problem. GMX
 
 [01:35:31] Bruce Goldberg:  
 Report being a pure light being, extraterrestrial, by the way. And that's how they originally were trapped in the karmic cycle by sort of like not doing what they were supposed to do. But it's a very controlled kind of experience. I describe a chapter of this in Past Lives, Future Lives about a light people experience. But it's a very very, it's almost like doing a past life regression in a glass bubble. It's very controlled. It's censored. It's a very very difficult experience for the patient. Not harmful, just that's hard to get information. But it's very extraterrestrial because this will go back a million, two million BC, if not before. And some of your listeners out there may have had dreams about that, where they were some sort of light beings, so to speak, not communicating with an extraterrestrial who was, but they themselves were, and that would be what we call the light people regressions, which are infrequent but do exist.
 
 [01:36:21] Art Bell:  
-All right, try this, folks. Let me read it to you, then you react. Art, I'd like to ask your guest what his feelings are about the difference between seeing the future and creating it. It is my experience that when I see the future, there's a great amount of latitude in believing in the foreseen outcome and choosing to change it, if only through our own thoughts. My personal feelings are that if disasters occur. It will be because we have all, in effect, voted for it with our thoughts and emotions for various reasons. You get what you concentrate on. And he gives a note at the bottom. There is an upcoming ABC program on remote viewing, and I'll have to watch for that. Very
+All right, try this, folks. Let me read it to you, then you react. "Art, I'd like to ask your guest what his feelings are about the difference between seeing the future and creating it. It is my experience that when I see the future, there's a great amount of latitude in believing in the foreseen outcome and choosing to change it, if only through our own thoughts. My personal feelings are that if disasters occur, it will be because we have all, in effect, voted for it with our thoughts and emotions for various reasons. You get what you concentrate on." And he gives a note at the bottom. There is an upcoming ABC program on remote viewing, and I'll have to watch for that.
 
 [01:37:01] Bruce Goldberg:  
-Good. There's also an NBC movie for television on UFOs on Monday night, by the way.
+Very good. There's also an NBC movie for television on UFOs on Monday night, by the way.
 
 [01:37:06] Art Bell:  
 Boy, I'll tell you, that's it. Brings another good question, Doctor. Whether it's your field, or ufology, or whatever it is, we are being now. I've been doing this show for years, or a show like it, but we're being all of a sudden inundated. Yeah. As a matter of
@@ -1205,10 +1204,10 @@ Yeah, well, basically he did. I mean, you know, he sort of like went out with fl
 Hold it. If there are any number of possible parallel universes, then when you progress somebody, an individual, you are reading but that individual universe, are you not, or are you reading something that will be collectively true?
 
 [01:41:27] Bruce Goldberg:  
-No, it's individual because, for example, I give a good example. Let me give you a great case. It's the case of a woman I did years ago when I was in Baltimore. She was a working for a public relations firm as a secretary. She was sexually harassed by a boss and gave in to him because she needed the job. She looked like Adrian from Rocky One, you know, mousey looking and although, you know, so she had she had weight problems. She was smoking. She had everything in the world. Now, as it turns out, she goes into the future of this life by about four five years. She sees herself buying into a radio station in Florida, looking differently, having a completely empowered life, and she goes, Doctor, this is about the greatest vanity trip I've ever had. Or what's going to happen? I said, look, it's a reality. Let's check it out. So as it turns out, I don't hear from her. Six months later, she leaves. She doesn't call me back. Her number is disconnected. I hear from her a year and a half later. She says, I want to come. I'm moved to Florida. I want to come home for Thanksgiving, and I'd like to see you and just talk to you and update you on my life. And I said, fine. She comes into my office. She looks totally different. She looks like she looks like a model now. She's a beautiful woman. She lost weight. She stopped smoking. She quit her job. She did buy into a radio station. She ran her own public relations firm. Everything she told me, or just about everything I can think of that was verifiable in her progressions, all came true. All
+No, it's individual because, for example, I give a good example. Let me give you a great case. It's the case of a woman I did years ago when I was in Baltimore. She was a working for a public relations firm as a secretary. She was sexually harassed by a boss and gave in to him because she needed the job. She looked like Adrian from Rocky One, you know, mousey looking and although, you know, so she had she had weight problems. She was smoking. She had everything in the world. Now, as it turns out, she goes into the future of this life by about four five years. She sees herself buying into a radio station in Florida, looking differently, having a completely empowered life, and she goes, Doctor, this is about the greatest vanity trip I've ever had. Or what's going to happen? I said, look, it's a reality. Let's check it out. So as it turns out, I don't hear from her. Six months later, she leaves. She doesn't call me back. Her number is disconnected. I hear from her a year and a half later. She says, I want to come. I'm moved to Florida. I want to come home for Thanksgiving, and I'd like to see you and just talk to you and update you on my life. And I said, fine. She comes into my office. She looks totally different. She looks like she looks like a model now. She's a beautiful woman. She lost weight. She stopped smoking. She quit her job. She did buy into a radio station. She ran her own public relations firm. Everything she told me, or just about everything I can think of that was verifiable in her progressions, all came true.
 
 [01:42:37] Art Bell:  
-Right. Well, then maybe in Gordon-Michael Scallion's world, California does fall into the ocean.
+All right. Well, then maybe in Gordon-Michael Scallion's world, California does fall into the ocean.
 
 [01:42:42] Bruce Goldberg:  
 And people who follow him. This is the problem I have. And people are
@@ -1217,10 +1216,10 @@ And people who follow him. This is the problem I have. And people are
 Those people follow them; they fall into. They can
 
 [01:42:47] Bruce Goldberg:  
-Just like the Poseidon Adventure. When they follow the doctor, they wound up drowned. You
+Just like the Poseidon Adventure. When they follow the doctor, they wound up drowned, you know.
 
 [01:42:50] Art Bell:  
-Know. All right. East of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
+All right. East of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
 
 [01:42:54] Caller 10:  
 Hey. I have a question for the doctor.
@@ -1360,31 +1359,22 @@ Don't remember them, but you go into REM for three hours a night.
 Well, as a child, I can remember dreams, but I have not remembered dreams in probably thirty years. Okay, Dad, I have a hard time going to sleep, also. Right.
 
 [01:47:52] Bruce Goldberg:  
-Okay, now insomnia is a big issue, and there is a tape I have, which is also on how to very simply, very naturally guide you into very natural sleep, because you have to deal with these. If you have insomnia, you automatically are very compromised in your emotional and energy cleansing of your day-to-day life. Insomnia is a real no-no. So it's very simple to get rid of. I mean,
-
-[01:48:14] Bruce Goldberg:  
-It is absolutely one of the easiest things I deal with.
+Okay, now insomnia is a big issue, and there is a tape I have, which is also on how to very simply, very naturally guide you into very natural sleep, because you have to deal with these. If you have insomnia, you automatically are very compromised in your emotional and energy cleansing of your day-to-day life. Insomnia is a real no-no. So it's very simple to get rid of. I mean, it is absolutely one of the easiest things I deal with.
 
 [01:48:14] Caller 12:  
-Well, once I go to sleep, I can sleep. But like I said, it takes me an hour. Right, it just takes more
+Well, once I go to sleep, I can sleep. But like I said, it takes me an hour.
 
 [01:48:19] Bruce Goldberg:  
-Than 20 minutes. If it takes more than 20 minutes to fall asleep, then you have type one insomnia. If you wake up in the middle of the night or every hour and a half or two hours during your REM cycle, that's called type two. And if you wake up at three or four in the morning and you can't get back to sleep, that's the worst type. That's type three. Those are all very negative to your emotional growth.
+Right, it shouldn't take you more than 20 minutes. If it takes more than 20 minutes to fall asleep, then you have type one insomnia. If you wake up in the middle of the night or every hour and a half or two hours during your REM cycle, that's called type two. And if you wake up at three or four in the morning and you can't get back to sleep, that's the worst type. That's type three. Those are all very negative to your emotional growth.
 
 [01:48:34] Art Bell:  
-Boy, I've been all all three of those. Yeah, but you have a weird
+Boy, I've been all three of those.
 
 [01:48:37] Bruce Goldberg:  
-Schedule.
+Yeah, but you have a weird schedule.
 
 [01:48:38] Bruce Goldberg:  
-You're violating every rule in the world of
-
-[01:48:40] Bruce Goldberg:  
-Biology, neurology
-
-[01:48:42] Bruce Goldberg:  
-Here.
+You're violating every rule in the world of biology, neurology here.
 
 [01:48:42] Art Bell:  
 I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi. Hi. Where are you calling from?
@@ -1432,13 +1422,10 @@ Because if you're empowered, you won't choose to be a child who's sexually abuse
 Much. So, the ones that have brought it on themselves,
 
 [01:51:14] Bruce Goldberg:  
-Right? Just as people who are dying a car crash or or a plane crash or a military operation or dying by some just maniac on the road. Wait
+Right? Just as people who are dying a car crash or or a plane crash or a military operation or dying by some just maniac on the road.
 
 [01:51:21] Art Bell:  
-A minute!
-
-[01:51:22] Art Bell:  
-Wait a minute! Wait a minute! When a 747 goes down, which hasn't, thank God, recently, and there are 500 people on board,
+Wait a minute! Wait a minute! Wait a minute! When a 747 goes down, which hasn't, thank God, recently, and there are 500 people on board,
 
 [01:51:27] Bruce Goldberg:  
 Every one of them chose to die, every single one of them. You choose the moment of death.
@@ -1450,10 +1437,10 @@ Incredible thing to say.
 Well, it's also true, though. It's based upon not only my research but also my colleagues in the field will tell you that too. Is because, comically, the rules of karma is that see, the rules of karma says that you really do have complete control over your destiny, and that's the only incentive a quality citizen and to empower yourself, because if you had no control, then nobody would give a flying hoot, and everybody would just go killing each other and just making all kinds of breaking all kinds of laws, because they wouldn't have to pay for them. If you choose them and have to actually take amends to everything that you do, that's the ultimate. Cosmic justice is the ultimate law of the universe, and the ultimate, the only way we can actually keep our society and our civilization intact.
 
 [01:52:08] Art Bell:  
-All right, fascinating, doctor. We're out of time. I'm sorry, it has been wonderful. You know, we'll have you back again, and we sure have ended it at a fascinating point, doctor. Thank you. My
+All right, fascinating, doctor. We're out of time. I'm sorry, it has been wonderful. You know, we'll have you back again, and we sure have ended it at a fascinating point, doctor. Thank you.
 
 [01:52:20] Bruce Goldberg:  
-Pleasure.
+My pleasure.
 
 [01:52:20] Art Bell:  
 Good night, doctor. Bruce Goldberg has been my guest, and boy, that ought to give you a lot to chew on. Remember, if you want to renew your newsletter at the present good rate. The number to call is 1-800-917-4278. That's 1-800-917-4278. For a very limited time, very very limited, we're offering autographed versions of my book for Christmas. It's just kind of a very special Christmas deal. It's the Art Bell Art of Talk book, and you will love it. It's an extremely high quality book. If you want an autographed version between now and December fourth, frankly, it better be now because I might be back next week saying they are already all gone. It is distinctly possible. Don't wait. Make a great Christmas present for anybody who enjoys listening to the strange goings on that happen here and on all my programs, for that matter. The number to call to order it right now is 1-800-864-7991. Keep trying, so you get through. 1-800-864-7991. From an area near Dreamland in the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
