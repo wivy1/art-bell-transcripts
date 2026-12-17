@@ -64,7 +64,7 @@ Well, I think it would be a no-win situation if we went to war with them. So eit
 Well, and so you feel that way so strongly that you would say, "No weapons in space." Period.
 
 [00:23:40] Caller 1:  
-I don't know if we know what we're getting into, or maybe we do. But
+I don't know if we know what we're getting into, or maybe we do. But -
 
 [00:23:46] Art Bell:  
 Let's try this angle.
@@ -178,13 +178,13 @@ This is Louise calling from British Columbia.
 Yet another Canadian. What? What are the odds?
 
 [00:27:02] Caller 2 (Louise):  
-Fascinating that it hasn't been in our papers or hasn't been talked about on our local radio or TV.
+Fascinating that it hasn't been in our papers or hasn't been talked about on our local radio or TV yet.
 
 [00:27:10] Art Bell:  
-Yeah.
+Really?
 
 [00:27:10] Caller 2 (Louise):  
-Really. So this is really good that we're getting it from you, and thank you for doing it. Maybe now we can jar them and ask them what's going on.
+So this is really good that we're getting it from you, and thank you for doing it. Maybe now we can jar them and ask them what's going on.
 
 [00:27:18] Art Bell:  
 I look at a story like this and I go, "Hey, it doesn't get any hotter than this."
@@ -268,7 +268,7 @@ You know what I was thinking?
 What?
 
 [00:29:59] Caller 3 (Mark):  
-Now I just came up with this, so you'll have to excuse my.
+Now I just came up with this, so you'll have to excuse myself.
 
 [00:30:03] Art Bell:  
 Well, let me get a couple basics out of the way. What is your first name?
@@ -289,7 +289,7 @@ Okay, and now you're thinking.
 Well, you know, there's an international treaty against arms in space. Now, what you said earlier about-I mean, let's be honest-if they can travel these great distances to get to us, they could clearly squash us like a bug.
 
 [00:30:25] Art Bell:  
-Well, there is that thinking. If, but, maybe they're physical, total weaklings. Maybe they're pushovers. Maybe a lot of things. Maybe they're crawling little turtles who have somehow evolved, and
+Well, there is that thinking. If, but, maybe they're physical, total weaklings. Maybe they're pushovers. Maybe a lot of things. Maybe they're crawling little turtles who have somehow evolved, and -
 
 [00:30:42] Caller 3 (Mark):  
 That doesn't stop their little laser beams from cutting our heads off. I mean, come on, they've clearly got incredibly advanced technology.
@@ -499,13 +499,13 @@ I recall.
 They don't even have an impact.
 
 [00:37:32] Art Bell:  
-An impact actually, it wouldn't take thousands. If you watch Discovery Channel, you'll discover that just one good sized one would do in the Earth and all life.
+In fact, actually, it wouldn't take thousands. If you watch Discovery Channel, you'll discover that just one good-sized one would do in the Earth and all life.
 
 [00:37:43] Caller 4 (Jeff):  
 Well, we took out the one, and then the three, and then they just sent thousands.
 
 [00:37:47] Art Bell:  
-Yeah, yeah, I know, but we it wouldn't take thousands to do it. It would just take one big rock.
+Yeah, yeah, I know, but we - it wouldn't take thousands to do it. It would just take one big rock.
 
 [00:37:52] Caller 4 (Jeff):  
 Oh yeah.
@@ -558,22 +558,22 @@ All right. Now it gets harder. You always serve up the softball fast. Here it co
 And perhaps the biggest, where's the gold? He's told you again and again that he would show up with gold bars, and when asked, he delays and dodges. Last time I checked, he was supposed to show up again at your house. Was that wasn't in June for a great photo op. Again, where's the gold? So, you know, we've got that. We'll deal with those one at a time, and then move on from there. Now, all of that is certainly true. On the other hand, Ed, as pointed out by another emailer, has had some pretty good hits too. Some of his predictions, in fact, have been right on the money. According to Scott, it's just plain scary. I think his best one ever may have been when he said there was a big struggle in that Egyptian Airlines cockpit before it crashed into the Atlantic Ocean. Then the cockpit voice recorders, you'll recall, proved he was exactly right, but he's had some big fat zeros too. Now let's deal with these Ed one at a time. I think the audience deserves answers.
 
 [00:44:27] Edward A. Dames:  
-Well, which one would you like to? Which topic would you like to address?
+Well, which one would you like to - which topic would you like to address first?
 
 [00:44:30] Art Bell:  
 Let's take them in order. Number one would be the space shuttle.
 
 [00:44:35] Edward A. Dames:  
-The space shuttle I talked about on your show, not on
+The space shuttle I talked about on your show, not on -
 
 [00:44:38] Art Bell:  
 That is correct. Yes.
 
 [00:44:39] Edward A. Dames:  
-On your show, I said that two-thirds of the data ensemble were enough for me to conclude that that was the milestone for the beginning of a solar hyperactivity. That the space shuttle being up during a meteor shower, during a time when the sun was producing super flares, the one thing that was missing was the idea of the shuttle being forced down by the meteor shower. That did not happen, but it was still I felt enough in terms of through a lens darkly, which remote viewing is, to hallmark the beginning of the kill shot sequence. We I covered that
+On your show, I said that two-thirds of the data ensemble were enough for me to conclude that that was the milestone for the beginning of a solar hyperactivity. That the space shuttle being up during a meteor shower, during a time when the sun was producing super flares, the one thing that was missing was the idea of the shuttle being forced down by the meteor shower. That did not happen, but it was still I felt enough in terms of through a lens darkly, which remote viewing is, to hallmark the beginning of the kill shot sequence. We - I covered that.
 
 [00:45:29] Art Bell:  
-To call it all right, but the fact that nothing at all untoward occurred to the shuttle.
+To call it. All right, but the fact that nothing at all untoward occurred to the shuttle.
 
 [00:45:36] Edward A. Dames:  
 It isn't about the shuttle, though, Art. It's about the sequence of events.
@@ -624,10 +624,10 @@ If you remember on your show, I said. In fact, after your show, George Noory cal
 All right, all right, and then the final biggie here. He says perhaps the biggest. Where's the gold?
 
 [00:48:39] Edward A. Dames:  
-Yeah, that one. That first one was on private property. We could we had no access to it. That was a treasure that was actually a stolen state-, some stolen gold on a robbery. So we left Flagstaff, Arizona, not being able to get on the private property, which was not on the topographic maps we had in the overhead. There were two; they did not show that the property was private where we located this missing this stash. The second one, we announced the latitude and longitude, the exact geographic position of gold dust in Nevada, not that far from Pahrump, and two people went to stake the claim on that because my team and I did not want to own a gold mine to extract gold dust from the soil.
+Yeah, that one. That first one was on private property. We could - we had no access to it. That was a treasure that was actually a stolen state-, some stolen gold on a robbery. So we left Flagstaff, Arizona, not being able to get on the private property, which was not on the topographic maps we had in the overhead. There were two; they did not show that the property was private where we located this missing this stash. The second one, we announced the latitude and longitude, the exact geographic position of gold dust in Nevada, not that far from Pahrump, and two people went to stake the claim on that because my team and I did not want to own a gold mine to extract gold dust from the soil.
 
 [00:49:31] Art Bell:  
-Why not? Everybody wants to own a gold mine
+Why not? Everybody wants to own a gold mine.
 
 [00:49:33] Edward A. Dames:  
 Because it would have taken all our time. That's not what I want to do.
@@ -978,7 +978,7 @@ So that's part number one. The second is a decision on where to put it. Now it's
 You know, I really would like to see us doing it for humanitarian, adventurous, take the next step for mankind reasons, but that's not going to be it, is it?
 
 [01:08:29] Edward A. Dames:  
-Well, that's the SETI program. That's the opposite. Actually, looking for them.
+Well, that's the SETI program. That's the opposite end. Actually, looking for them.
 
 [01:08:33] Art Bell:  
 No, no, I'm talking just about going to the moon and setting up a nice bubble house or whatever we do, you know, for peaceful purposes. But it's just not going to be, is it?
@@ -1005,7 +1005,7 @@ It would seem to suggest that.
 No, no, that didn't happen. Are they here? Are you know?
 
 [01:09:47] Art Bell:  
-Well, in other words, that some people at some level, far above, top secret, know about all of this. Know they're in who they are, what their intention is, that sort of thing.
+Well, in other words, that some people at some level, far above top secret, know about all of this. Know they're in - who they are, what their intention is, that sort of thing.
 
 [01:09:55] Edward A. Dames:  
 Negative.
@@ -1020,10 +1020,10 @@ No, I know. No, I don't believe it, and I know it not to be true.
 This article also assumes that they will be basically good guys. They use the word ethical.
 
 [01:10:10] Edward A. Dames:  
-Well, we can talk. There's only two alien types that I know of that deal with this planet. Now there may be many more, but I only know I am only aware of two types, and they're
+Well, we can talk. There's only two alien types that I know of that deal with this planet. Now there may be many more, but I only know - I am only aware of two types, and they're -
 
 [01:10:23] Art Bell:  
-Of the two types that you're aware of. Would you apply the word ethical to both?
+Of the two types that you're aware of, would you apply the word ethical to both?
 
 [01:10:28] Edward A. Dames:  
 Geez, to one the one that's associated with the UFO photo that you, the Bulgarian TV photo.
@@ -1038,7 +1038,7 @@ I and David Rosetta, one of my team members, his photograph is up on your websit
 Look at the website here. Hold on. I didn't realize you had that up there tonight.
 
 [01:11:42] Edward A. Dames:  
-No, I have my team members up there. The first I wanted the.
+No, I have my team members up there. The first - I wanted to -
 
 [01:11:44] Art Bell:  
 Are you saying you've got a photograph on the website?
@@ -1071,7 +1071,7 @@ So that's all you gave him-that number you just gave us, right? And from that, h
 He knew in a matter of twenty minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
 
 [01:13:44] Art Bell:  
-Yeah,
+Yeah.
 
 [01:13:45] Edward A. Dames:  
 Is a planet that's far, far away, way, way far away.
@@ -1119,7 +1119,7 @@ Wonderful.
 Yeah. Now, what I was interested in after David and I actually confirmed it for ourselves that this thing was associated with life forms. What were they doing here? What was so important about this planet here? And that's what really surprised me.
 
 [01:18:52] Art Bell:  
-Why's food?
+Flies? Food?
 
 [01:18:54] Edward A. Dames:  
 No, ah, you know what? Let me explain this to you. It appears that they have no interest in us, in humans.
@@ -1134,7 +1134,7 @@ We're very anthropocentric. I mean, you would think that. Well, look, we've got 
 Huh.
 
 [01:19:14] Edward A. Dames:  
-And
+And -
 
 [01:19:15] Art Bell:  
 And how about a timeshare in Bermuda?
@@ -1155,7 +1155,7 @@ We're not flying around their planet; they're flying around ours.
 It isn't really flying around; it's projecting into our planet, and they cannot interact with matter.
 
 [01:20:23] Art Bell:  
-Projecting around them, anyway, moving around.
+Projecting around then, anyway, moving around.
 
 [01:20:25] Edward A. Dames:  
 Right, right. They get into a chamber or a vessel, and they there's a type of a switchboard that with one of their many arms they manipulate, and I don't know how they do this because I don't understand the technology, and they can point this thing around the galaxy and pop in wherever they want. How they do that, I do not know, because I don't understand physics. I don't even understand what they're looking at because in remote viewing, if you don't have a memory or an experience, you can't perceive something. I have no label. I have no way of objectifying what these things, these beetles. You know, I don't mean John.
@@ -1350,10 +1350,10 @@ It was tilted.
 There you have it, folks. The Space Needle tilted. You're sure this wasn't Paris, right? It was definitely the needle.
 
 [01:31:42] Edward A. Dames:  
-Yeah, well, I mean it's a hard it's hard news to broadcast, but it's Seattle.
+Yeah, well, I mean it's a hard - it's hard news to broadcast, but it's Seattle.
 
 [01:31:52] Art Bell:  
-If you lived in that area, Seattle, Tacoma, you would move.
+If you lived in that area, Seattle, Tacoma, you would move?
 
 [01:31:58] Edward A. Dames:  
 I wouldn't want to be downtown.
@@ -1596,13 +1596,13 @@ It can be misused, and it's I it's it can be misused. That's why. Now, if it has
 Well, the Chinese are developing it as hard as they can using children. Horrible as that is.
 
 [01:45:08] Edward A. Dames:  
-Yes, that- that's correct. So
+Yes, that - that's correct. So -
 
 [01:45:10] Art Bell:  
-I'm just saying
+I'm just saying -
 
 [01:45:11] Edward A. Dames:  
-I don't teach this to the.
+I don't teach this to the -
 
 [01:45:12] Art Bell:  
 And causing what kind of effects, in your opinion? What are they able to do specifically?
@@ -1611,7 +1611,7 @@ And causing what kind of effects, in your opinion? What are they able to do spec
 Right now, all the effects are there in China because they're practicing and training to fight. They're training to against calibrated targets there in laboratories. But once it goes outside of the laboratory, probably the best targets would be geosynchronous satellite systems. Anything that has a sense of magnetic field because mind can really affect magnetic fields. It's done the right way, and also there's one specific material, one interesting material that's extremely responsive to mind interaction.
 
 [01:45:53] Art Bell:  
-And that is,
+And that is?
 
 [01:45:54] Edward A. Dames:  
 I can't. It's proprietary. I can't say what it is. Yeah, cannot say what that is because we're researching it right now. Remember the old CIA research and about of the size. Well,
@@ -1839,19 +1839,19 @@ Will you see enough on that DVD to decide if you really want to invest and go th
 You're not just looking. It's an actual application. You're actually doing it. It's a teaching DVD. I only teach. I don't demonstrate.
 
 [01:54:54] Art Bell:  
-Okay, but you'll know enough in the first DVD to know if you want to progress to the rest. All right, so there you are. Okay. That said, unless you have anything else you want, you really have to get on. I'd like to progress to call. So is there anything else that we haven't covered or need to fill in here?
+Okay, but you'll know enough in the first DVD to know if you want to progress to the rest. All right, so there you are. Okay. That said, unless you have anything else you want, you really have to get on, I'd like to progress to call. So is there anything else that we haven't covered or need to fill in here?
 
 [01:55:15] Edward A. Dames:  
 No, but just in case we don't have time at the end of this, I just want to let you know that I'm heading back to Ukraine, so I will. I'll see you after the holidays, and I wish you well.
 
 [01:55:25] Art Bell:  
-Carolyn says by computer, hi. Oh, Ed has great taste. I'm a half Ukrainian, and everyone knows Ukrainian women are hot,
+Carolyn says by computer, "Hi. Oh, Ed has great taste. I'm a half Ukrainian, and everyone knows Ukrainian women are hot."
 
 [01:55:34] Edward A. Dames:  
 Like the Beatles said. Yeah, back in the USSR, Ukrainian girls really knocked me out. They leave the West behind. I have to agree.
 
 [01:55:45] Art Bell:  
-Oh man, first time caller line. You're on the air with Major Ed Dames. Good morning.
+Oh man, first-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [01:55:51] Caller 5 (Michael):  
 Oh, good morning.
@@ -1878,7 +1878,7 @@ Anyway, like I said, I'm from Brentwood, Tennessee, a little town outside of Nas
 All right, all right. There you go, Ed.
 
 [01:56:42] Edward A. Dames:  
-Well, there's a lot I could say about this technically, but it's not remote viewing. We're actually just turn we're turning our attention onto something.
+Well, there's a lot I could say about this technically, but it's not remote viewing. We're actually just turn - we're turning our attention onto something.
 
 [01:56:49] Art Bell:  
 Remote influencing, technically, right?
@@ -1911,19 +1911,19 @@ Oh, you didn't. Oh, sorry.
 No, it's proprietary.
 
 [01:58:44] Art Bell:  
-You said that was what classified proprietary.
+You said that was what? Classified proprietary?
 
 [01:58:47] Edward A. Dames:  
 Proprietary, yes, because we're working on a device.
 
 [01:58:49] Art Bell:  
-So you really don't want to mention it.
+So you really don't want to mention it?
 
 [01:58:51] Edward A. Dames:  
-I can't.
+I can't. No, I can't, Art.
 
 [01:58:53] Art Bell:  
-No, I cannot. All right. Wildcard line, you're on the air with Major Ed Dames. Hello.
+All right. Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [01:58:58] Caller 6 (BD):  
 Good evening, gentlemen. BD from Las Vegas. My question for Ed tonight, Art, is what separates this whole technique that he uses from what has been around for thousands of years through the use of like shamanic abilities.
@@ -1986,13 +1986,13 @@ Okay, now Ed, I just want to say it's an honor to speak with you. Finally, you w
 No.
 
 [02:00:52] Caller 7 (Brad):  
-Okay,
+Okay.
 
 [02:00:52] Edward A. Dames:  
 So that's one of the most difficult things. The past and the present are far easier.
 
 [02:00:56] Caller 7 (Brad):  
-Okay, so I guess my two quick questions then are: first, do you remote view anything good for us? Because I know as George.
+Okay, so I guess my two quick questions then are: first, do you remote view anything good for us? Because I know, as George -
 
 [02:01:07] Art Bell:  
 What a very good question. Do you ever remote view anything good?
@@ -2004,7 +2004,7 @@ And second off, on 9/11, there were a lot of things that went on in airplanes ac
 God, that's a beauty.
 
 [02:01:33] Edward A. Dames:  
-I'll go backwards. The remote viewing is a lot of work. You can ask if you go to my website, the `LearnRV.com`, and you would see those individuals up there on our site now. The photos. Ask them. You don't have to ask me. Ask them how much work this is. Whether or not they, you know, you really have to want information.
+I'll go backwards. The remote viewing is a lot of work. You can ask if you go to my website, the `learnrv.com`, and you would see those individuals up there on our site now. The photos. Ask them. You don't have to ask me. Ask them how much work this is. Whether or not they, you know, you really have to want information.
 
 [02:01:53] Art Bell:  
 Okay, granted, it's a lot of work. Ed, have you ever remote viewed anything good?
@@ -2064,7 +2064,7 @@ Well, that's what I'm saying.
 That's always true.
 
 [02:04:20] Edward A. Dames:  
-I can't do that if I keep pulling my team away and looking at you know.
+I can't do that if I keep pulling my team away and looking at, you know -
 
 [02:04:23] Art Bell:  
 All right, all right. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -2076,13 +2076,13 @@ You two guys are really funny tonight. I'm getting that. You know, I'm getting a
 Well, that's true.
 
 [02:04:54] Edward A. Dames:  
-Oh, that's your back to back, actually.
+Oh, that's your back-to-back, actually.
 
 [02:04:56] Caller 8 (Ann):  
-Pardon.
+Pardon?
 
 [02:04:57] Edward A. Dames:  
-Back to back lottery.
+Back-to-back lottery.
 
 [02:04:58] Caller 8 (Ann):  
 Back to back.
@@ -2136,7 +2136,7 @@ And you, where are you calling from, by the way?
 Negril, Jamaica.
 
 [02:07:44] Art Bell:  
-Jamaica.
+Jamaica?
 
 [02:07:45] Caller 9:  
 Yes.
@@ -2157,19 +2157,19 @@ Oh, really?
 Yes. What about him?
 
 [02:08:11] Caller 9:  
-And no, no. I was just trying to validate whether my mind was on the you know the right set of-
+And no, no. I was just trying to validate whether my mind was on the, you know, the right set of -
 
 [02:08:17] Art Bell:  
 Yes, you are.
 
 [02:08:17] Caller 9:  
-Yeah, that I saw on TV and I saw some interesting things about it, and I ended up walking away with mixed feelings about it
+Yeah, that I saw on TV and I saw some interesting things about it, and I ended up walking away with mixed feelings about it.
 
 [02:08:25] Art Bell:  
 And you're talking about remote viewing in general?
 
 [02:08:27] Caller 9:  
-Yeah, in general, and it and it's okay to have I think you know some of these cynical or skeptical feelings because I think that jerks out the truth the hardest way. Could I ask you for instance?
+Yeah, in general, and it's okay to have, I think, you know, some of these cynical or skeptical feelings because I think that jerks out the truth the hardest way. Could I ask you, for instance?
 
 [02:08:41] Art Bell:  
 Yes, yes, yes.
@@ -2220,7 +2220,7 @@ Well, that's fair. And just one last question.
 Yes.
 
 [02:09:49] Caller 9:  
-And it's and as I said, I think it's okay to be cynical a little bit. It's not out of a bad intention. It truly is not.
+And it's - and as I said, I think it's okay to be cynical a little bit. It's not out of a bad intention. It truly is not.
 
 [02:09:56] Art Bell:  
 Okay. Okay. Lay it on.
@@ -2229,7 +2229,7 @@ Okay. Okay. Lay it on.
 I agree.
 
 [02:09:58] Caller 9:  
-I just was. Yeah. And
+I just was. Yeah. And -
 
 [02:10:00] Edward A. Dames:  
 And I'm okay with it. You know, I'm with you on this.
@@ -2253,7 +2253,7 @@ Really?
 Really? It's part of the problem of time again. Mind is outside of time, so we really can't deduce anything except that we just don't understand if there are any time markers involved.
 
 [02:11:47] Art Bell:  
-Okay, that's an honest answer. First time caller line, you're on the air with Major Ed Dames. Good morning. Hello.
+Okay, that's an honest answer. First-time caller line, you're on the air with Major Ed Dames. Good morning. Hello.
 
 [02:11:56] Caller 10:  
 Hello there.
@@ -2265,10 +2265,10 @@ Yes, sir.
 Major Ed Dames. I noticed you said that you're moving to the Ukraine.
 
 [02:12:03] Art Bell:  
-Ukraine,
+Ukraine.
 
 [02:12:04] Edward A. Dames:  
-Not the. There's no article.
+Not "the." There's no article.
 
 [02:12:06] Art Bell:  
 Just Ukraine.
@@ -2277,7 +2277,7 @@ Just Ukraine.
 Just Ukraine.
 
 [02:12:08] Art Bell:  
-He's sensitive about that now that he has a.
+He's sensitive about that now that he has a -
 
 [02:12:11] Caller 10:  
 Sorry.
@@ -2478,7 +2478,7 @@ All right, well that's very interesting. I don't know a thing about it, but boy,
 Well, there's a National Academy of Sciences a network too, and that is one that actually I can't get into this too much. It's one that was important to us in terms of costing us some information at one time. A leak.
 
 [02:18:46] Art Bell:  
-Oh, bet that could be sure.
+Oh, I'll bet that could be, sure.
 
 [02:18:48] Edward A. Dames:  
 Yeah, yeah.
@@ -2550,13 +2550,13 @@ Mm-hmm.
 I'm not sure where that is.
 
 [02:20:12] Edward A. Dames:  
-Is that take a look at the a map of British Columbia, and it's to the west, it's to the east of the Rockies, and in the southern part of BC.
+Is that - take a look at a map of British Columbia, and it's to the west - it's to the east of the Rockies, and in the southern part of BC.
 
 [02:20:23] Caller 13 (Rosemary):  
 Oh, South BC.
 
 [02:20:24] Edward A. Dames:  
-That's we know this because we actually looked at places in North America.
+That's - we know this because we actually looked at places in North America.
 
 [02:20:28] Art Bell:  
 I think I've heard you talk about that previously.
@@ -2577,7 +2577,7 @@ Correct, correct. Now we're looking at heat, mostly heat. We're not looking at t
 Got it. International line, you are on the air with Major Ed Dames. Where are you calling from, please?
 
 [02:21:22] Caller 14 (Jeff):  
-Yeah. Hi, my name's Jeff. I'm an expatriate calling from Rotorua, New Zealand. That's five miles away from the presently very quiet Mount Tarawera.
+Yeah. Hi, my name's Jeff. I'm an expatriate calling from Rotorua, New Zealand. That's 5 miles away from the presently very quiet Mount Tarawera.
 
 [02:21:33] Art Bell:  
 Wow, that close to it, huh?
@@ -2592,13 +2592,13 @@ No, except that we. I actually sketched accurately the actual mountain, the crat
 The volcanic activity reports. There has been, I mean, the earthquake that you just mentioned to the lady before. There have been none. Where is your source for that?
 
 [02:22:31] Edward A. Dames:  
-No, no, they're in the area, probably a hundred or two hundred miles to the north, east. That area right there. That's been the only spot that's been shaking.
+No, no, they're in the area, probably 100 or 200 miles to the north, east. That area right there. That's been the only spot that's been shaking.
 
 [02:22:41] Caller 14 (Jeff):  
 One last question: The eruptions are dangerous because of lava projectiles and ash. What would be the radius of this particular danger?
 
 [02:22:50] Edward A. Dames:  
-We don't know. All we know is that there's a risk of a serious risk of loss of life. That's all.
+We don't know. All we know is that there's a risk of - a serious risk of loss of life. That's all.
 
 [02:22:57] Caller 14 (Jeff):  
 Thanks for having an international line, Art. I've always enjoyed your show and your vigilance.
@@ -2610,7 +2610,7 @@ You're very welcome. Keep a watch out for us, will you?
 Yep, I'll call back.
 
 [02:23:07] Art Bell:  
-All right, take care. All the way from New Zealand, first time caller line. You're on the air. Hi.
+All right, take care. All the way from New Zealand, first-time caller line. You're on the air. Hi.
 
 [02:23:12] Caller 15 (John):  
 Hello.
@@ -2658,13 +2658,13 @@ Good morning, and greetings to you both. Thank you so much for being there.
 You're very welcome. Where are you?
 
 [02:24:53] Caller 16 (Lena):  
-Your program. This is Lena calling from Southern Manitoba, Canada.
+I appreciate your program. This is Lena calling from southern Manitoba, Canada.
 
 [02:24:56] Art Bell:  
-All right, you're going to have to yell at me because you're not too loud. Your question.
+All right, you're going to have to yell at me because you're not too loud. Your question?
 
 [02:25:00] Caller 16 (Lena):  
-I actually had a comment about predictions because I've been getting premonitions and dreams and visions, and I called you on your prediction line, and of course it was all about water, and we've had a lot of flooding here and a lot of problems with water. But what I'm wanting to ask Major Ed Dames about is something I've been sitting on here for a few decades about some gold. Now I know you fellows are pretty interested in gold, and this gold has been here for some time, and I'm quite certain that they haven't got it yet, we've had a lot of diversions and occurrences and events over the years that only add to the situation, making me realize that they're definitely after the gold. And I'm just wanting to know whether Major Ed Dames could reevaluate and see whether or not that that's what they're going after with all this digging going on around here, or-
+I actually had a comment about predictions because I've been getting premonitions and dreams and visions, and I called you on your prediction line, and of course it was all about water, and we've had a lot of flooding here and a lot of problems with water. But what I'm wanting to ask Major Ed Dames about is something I've been sitting on here for a few decades about some gold. Now I know you fellows are pretty interested in gold, and this gold has been here for some time, and I'm quite certain that they haven't got it yet, we've had a lot of diversions and occurrences and events over the years that only add to the situation, making me realize that they're definitely after the gold. And I'm just wanting to know whether Major Ed Dames could reevaluate and see whether or not that that's what they're going after with all this digging going on around here, or -
 
 [02:25:53] Art Bell:  
 Around here?
@@ -2679,7 +2679,7 @@ Which is again, please, where?
 Not far from the city of Winnipeg in southern Manitoba.
 
 [02:26:04] Art Bell:  
-I've been doing a lot of digging there. Ed, anything know anything about that?
+All right, so they've been doing a lot of digging there. Ed, anything - know anything about that?
 
 [02:26:09] Edward A. Dames:  
 Nope, I do not.
