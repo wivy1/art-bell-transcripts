@@ -905,13 +905,13 @@ That's what he mailed, and I said that's end, E N D N. I said, you know, I'm a S
 What about Phaedra?
 
 [00:59:18] Lee Hazlewood:  
-Phaedra is my favorite loser Greek goddess. When all the books you look at about Greek mythology, there's probably if there's three quarters of a page on Phaedra, you know, other goddesses, gods, there's pages and pages. But if there's three quarters on Phaedra, I mean, she was born unlucky, died unlucky, died young, and everything else. And I always kind of felt sorry for Phaedra, and because I was a great fan of Greek mythology. In fact, I used to read that to Mark and read Greek mythology stories to Mark and his sister when they were growing up, rather than fairy tales. They enjoyed them a lot more. I know they're a little more adult than Mary had a little lamb and all that kind of stuff. But still, that's what I did. And Phaedra's my favorite loser goddess. And I thought sometime in my life I'm going to get that in a song. And when I wrote this song, it was a piece of special material for the TV special Movin' with Nancy. And...
+Phaedra is my favorite loser Greek goddess. When all the books you look at about Greek mythology, there's probably if there's three quarters of a page on Phaedra, you know, other goddesses, gods, there's pages and pages. But if there's three quarters on Phaedra, I mean, she was born unlucky, died unlucky, died young, and everything else. And I always kind of felt sorry for Phaedra, and because I was a great fan of Greek mythology. In fact, I used to read that to Mark and read Greek mythology stories to Mark and his sister when they were growing up, rather than fairy tales. They enjoyed them a lot more. I know they're a little more adult than Mary had a little lamb and all that kind of stuff. But still, that's what I did for them. And Phaedra's my favorite loser goddess. And I thought sometime in my life I'm going to get that in a song. And when I wrote this song, it was a piece of special material for the TV special Movin' with Nancy. And that's how it was.
 
 [01:00:25] Art Bell:  
 Well, the way Nancy sings, her name is Phaedra will stand the hairs up on the back of your neck. I mean that's some special song.
 
 [01:00:33] Lee Hazlewood:  
-It's supposed to be eerie. I think the arrangement helps it, and of course Nancy helped it too. As Nancy always says, "I did all those damn songs that Lee wrote, but I never knew what any of them was about." You know, and God loved her for it.
+It's supposed to be eerie. I think the arrangement helps it, and of course Nancy helped it too. As Nancy always says, "I did all those damn songs that Lee wrote, but I never did know what any of them was about." You know, and God loved her for it.
 
 [01:00:45] Art Bell:  
 Well, maybe we're going to talk to her. I'll ask her, and I guess that's the answer I'm going to get, huh?
@@ -1193,7 +1193,7 @@ For many people, yes, there will be pockets though that will come up. As far as 
 Huh.
 
 [01:28:18] Mark Hazlewood:  
-I mean, I expect, I fully expect, you know, cities to spring up again after a few decades with the different technology, high technology. It'll all come back at one point in a different way, though. But I suppose for the majority, it'll be more real, simpler, easier. Probably a more down-to-earth society. Something to look forward to, in my opinion. I mean, after you know all the calamities come and go, and it's years later.
+I mean, I expect, I fully expect, you know, cities to spring up again after a few decades with the different technology, high technology. It'll all come back at one point in a different way, though. But I suppose for the majority, it'll be more rural, simpler, easier. Probably a more down-to-earth society. Something to look forward to, in my opinion. I mean, after you know all the calamities come and go, and it's years later.
 
 [01:28:50] Art Bell:  
 Well, I suppose that's one way to look at it.
@@ -1205,7 +1205,7 @@ Well, that's why I see the perfection. That's why I don't doubt it, because I se
 Is there any biblical support for any of what you're saying?
 
 [01:29:09] Mark Hazlewood:  
-Well, the boiling down the hundreds of intuitives that I've read, I boil it down seventeen. One of those seventeen is simply a combination of biblical prophecies. In fact, I've been in touch with, you might say, the far right politically, that believe in the Bible word for word, and they're starting to embrace this because Ezekiel 37 through 39 and Revelation, if you read carefully, the ancient historical texts that identifies what happens when this planet goes by and what they expect, it fits right in with those. So yes, that is a piece of the pie here. The intuitives have gotten into the Bible.
+Well, the boiling down the hundreds of intuitives that I've read, I boiled it down to seventeen. One of those seventeen is simply a combination of biblical prophecies. In fact, I've been in touch with, you might say, the far right politically, that believe in the Bible word for word, and they're starting to embrace this because Ezekiel 37 through 39 and Revelation, if you read carefully, the ancient historical texts that identifies what happens when this planet goes by and what they expect, it fits right in with those. So yes, that is a piece of the pie here. The intuitives have gotten into the Bible.
 
 [01:29:58] Art Bell:  
 Well, not figures. I mean, those who interpret literally and take every word to be absolute. I can see how they would make this fit together. No question about it. Isn't it liable to spark all kinds of social weirdness if people believe this? You know, dangerous stuff. People going berserk, or do you think it'll just sort of generally be accepted as the lambs accept their fate?
@@ -1709,7 +1709,7 @@ So I think you and your cats are going to ride it out.
 I will try to make life comfortable for my cats, and we will just take what comes.
 
 [02:04:45] Art Bell:  
-You know, I don't disagree with that attitude. You know, I really don't disagree. That might surprise you, Mark, but to some degree, I don't disagree with that attitude. I live here in the desert, not too very far from Death Valley, and if what you say is true, this was once the desert of the sea out here. You know, I mean, the sea was here long ago, and the sea could be here again. And I don't think, Mark, that I would pick up and move sticks. You know, I'd stick it out and probably be gurgling.
+You know, I don't disagree with that attitude. You know, I really don't disagree with it. That might surprise you, Mark, but to some degree, I don't disagree with that attitude. I live here in the desert, not too very far from Death Valley, and if what you say is true, this was once the desert of the sea out here. You know, I mean, the sea was here long ago, and the sea could be here again. And I don't think, Mark, that I would pick up and move sticks. You know, I'd stick it out and probably be gurgling.
 
 [02:05:23] Mark Hazlewood:  
 Well, I don't disagree with y'all's attitude whatsoever.
