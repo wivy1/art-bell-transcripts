@@ -5,15 +5,15 @@
 **Topics:** Physics of the Impossible, Future Technology  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever in the world's time zones you may reside. Each and every one covered by this program, Coast to Coast AM. I'm Art Bell, filling in this night for George Noory, who takes a night of vacation off. Congratulations! It's a pretty long haul-five days a week-and he needs it. So enjoy it, George. In the meantime, next hour we will interview the irrepressible, incredible Michio Kaku, Professor Kaku, about the Physics of the Impossible. My God, what a good show this is going to be! I never thought that I'd see Dr. Kaku write about such subjects. Things like, you know, invisibility, telepathy, teleportation, force field, phasers-you know, Star Trek stuff. Ah, particularly teleportation. I just read the book *Jumper*. I don't know if any of you have read that yet. It's going to be a motion picture, and it's a doozy. It's really a doozy. So, if you get the opportunity, like with most things, first read the book. It's out on the shelves right now, called *Jumper*, and you're really going to enjoy it. And then probably will enjoy the movie less. Who knows?
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever in the world's time zones you may reside. Each and every one covered by this program, Coast to Coast AM. I'm Art Bell, filling in this night for George Noory, who takes a night of vacation off. Congratulations! It's a pretty long haul - five days a week - and he needs it. So enjoy it, George. In the meantime, next hour we will interview the irrepressible, incredible Michio Kaku, Professor Kaku, about the Physics of the Impossible. My God, what a good show this is going to be! I never thought that I'd see Dr. Kaku write about such subjects. Things like, you know, invisibility, telepathy, teleportation, force field, phasers - you know, Star Trek stuff. Ah, particularly teleportation. I just read the book *Jumper*. I don't know if any of you have read that yet. It's going to be a motion picture, and it's a doozy. It's really a doozy. So, if you get the opportunity, like with most things, first read the book. It's out on the shelves right now, called *Jumper*, and you're really going to enjoy it. And then probably will enjoy the movie less. Who knows?
 
-At any rate, all the ABs are well. Art Bell, Asia Bell, Airyn Bell, and so are the three fur bags. All healthy and well. The webcam - tonight's webcam shot. I think you're going to enjoy. It's something a little unusual. Now Asia is just about in her tenth month, and most of you who have had children will know that around the tenth month they decide, "I'm going to stand up." Moreover, if I can do it, I'm going to walk. And she seems to be in a big hurry to do exactly that. And even though the house has been childproofed, the corners rounded, wall-to-wall carpeting on the floor. Inevitably, as they first try to motivate, they fall down a lot. And after about the first two or three lumps on her head, bumps on her head, I decided this is ridiculous. So I began looking on the web, trying to look for a helmet, a baby helmet, and they really they don't have them. Well, they do, but they don't have them in the U.S. Nearly as I could discern, every time I got a baby helmet or anything approaching it was had to go all the way to Europe to get it. Thought, darn! Finally, I gave up and I, from London, I ordered a baby helmet. Thing is just featherweight; it barely weighs anything. But now, when she takes a fall, the helmet takes it rather than her precious little head. I just couldn't handle it. Little bump here, a little bump there, big cry, you know. So now we have a helmet, and in my opinion, anybody who has an infant who is beginning to stand and walk is out of their minds for not getting a baby helmet. Now, perhaps I'm giving away a million dollar idea here, but if there is not a U.S. distributor, there darn well ought to be. How many accidents are there per year? Many. When you get a little more than a bump, so I feel a lot better about it. She barely even notices it's there, and there's a photograph to prove it. So, it took about ten days to get here from London, but her little head is now protected. Okay, so that's the helmet story. Somebody will be, no doubt, become a distributor here and make a lot of money. Ought to be for sale at Walmart or whatever.
+At any rate, all the ABs are well. Art Bell, Asia Bell, Airyn Bell, and so are the three fur bags. All healthy and well. The webcam - tonight's webcam shot. I think you're going to enjoy. It's something a little unusual. Now Asia is just about in her tenth month, and most of you who have had children will know that around the tenth month they decide, "I'm going to stand up." Moreover, if I can do it, I'm going to walk. And she seems to be in a big hurry to do exactly that. And even though the house has been childproofed, the corners rounded, wall-to-wall carpeting on the floor. Inevitably, as they first try to motivate, they fall down a lot. And after about the first two or three lumps on her head, bumps on her head, I decided this is ridiculous. So I began looking on the web, trying to look for a helmet, a baby helmet, and they really they don't have them. Well, they do, but they don't have them in the U.S. Nearly as I could discern, every time I got a baby helmet or anything approaching it was had to go all the way to Europe to get it. Thought, darn! Finally, I gave up and I, from London, I ordered a baby helmet. Thing is just featherweight; it barely weighs anything. But now, when she takes a fall, the helmet takes it rather than her precious little head. I just couldn't handle it. Little bump here, a little bump there, big cry, you know. So now we have a helmet, and in my opinion, anybody who has an infant who is beginning to stand and walk is out of their minds for not getting a baby helmet. Now, perhaps I'm giving away a million-dollar idea here, but if there is not a U.S. distributor, there darn well ought to be. How many accidents are there per year? Many. When you get a little more than a bump, so I feel a lot better about it. She barely even notices it's there, and there's a photograph to prove it. So, it took about 10 days to get here from London, but her little head is now protected. Okay, so that's the helmet story. Somebody will be, no doubt, become a distributor here and make a lot of money. Ought to be for sale at Walmart or whatever.
 
-Now, if any of you want to get hold of me, I always forget to do this well into the show. So I am Art Bell at `mindspring.com`. A-R-T-B-E-L-L all run together at `mindspring.com`, or conversely, Art Bell at `aol.com`. Either way, it'll get here. Now, in terms of our plans, next month we're going to go to Europe. It's going to be a lot of fun. We're going to take a we're going to take a cruise to Europe, and as a matter of fact, I believe it even touches the African continent, so we'll be all over the place for about a month. Then back here to the U.S. and then later in the year, somewhat later in the year, back to Southeast Asia.
+Now, if any of you want to get hold of me, I always forget to do this well into the show. So I am Art Bell at `mindspring.com`. A-R-T-B-E-L-L, all run together at `mindspring.com`, or conversely, Art Bell at `aol.com`. Either way, it'll get here. Now, in terms of our plans, next month we're going to go to Europe. It's going to be a lot of fun. We're going to take a we're going to take a cruise to Europe, and as a matter of fact, I believe it even touches the African continent, so we'll be all over the place for about a month. Then back here to the U.S. and then later in the year, somewhat later in the year, back to Southeast Asia.
 
 Never a pleasant duty, but let's look at the world news. I have been watching the Democrat primary intensely. It's been very interesting. If Hillary Rodham Clinton is feeling any heat at all from the pundits, the party elders to throw in the towel, you'd never know it. She has crowds, energy level, upbeat demeanor. Looks like she's going to keep going. She says she will keep going. We shall see. Raúl Castro says that Cubans can now have cell phones. Now that had been something that basically had been banned in Cuba. Only Fidel and you know his guys had cell phones. Now the average person may have a cell phone. Obama has received something of a boost in Pennsylvania. Look at this. It looks as though he's received an endorsement from Pennsylvania Senator Bob Casey Jr. So we'll see if that affects the numbers. Supposedly Hillary leads double digit in Pennsylvania, at least up until this. I've got to admit, shy of Ron Paul, that you know, and I just-I know that's not happening. I think that I'm pretty much of an Obama supporter. I have watched him carefully. I've listened to the speeches. I've watched the sparks fly. Well, I don't know if they're full sparks, kind of half sparks fly between Obama and Clinton. And I think I'm an Obama guy. How about that, huh? President Bush declared on Friday that Iraq stands at a what he calls a defining moment, as it struggles to put down heavily armed Shiite militias in yet new flare-ups of violence that threaten to undercut whatever security gains and sway his decision about U.S. troop drawdowns, it may bear on in Baghdad. They're attacking the supposed safe Green Zone. Not good. So it had been going a little bit better, and now it's not going quite so well. In a moment, we'll take a look at some of the rest of the news. Bill Broden of Albany, New York, says, "Hey, Art, when my wife and I were first married, we baby-proofed the whole house, and I'll be damned if a couple of them didn't get in anyway." Very good.
 
-Anybody out there know who started radio? Huh? Anybody? A lot of people are saying KDKA, right? And oh, I suppose they may have had. There's an argument between KDKA and somebody out in Ohio about who had the first broadcast. But really, it was a ham operator on October 17th of 1919, year of our Lord. Westinghouse engineer Frank Conrad, indeed, an amateur radio operator, decides to save his voice by placing a microphone in front of his phonograph, and you know, just playing some records, thus inadvertently producing the first musical radio broadcast, his fellow amateur radio operators urge him to do more. So he begins borrowing records from a nearby music store in exchange for mentioning their names during the broadcast. Thus, inadvertently creating the first radio commercials. Technically, a trade deal, I guess, huh? I would like to note the passing of Sir Arthur C. Clarke. I wasn't on the air as it happened, and certainly a visionary. I think best known for the naming of the Clarke Belt. That's right. He envisioned satellites at 22,300 miles up, servicing our needs for television, communications, and what have you. And it was thusly named the Clarke Belt. He also, of course, produced 2001: A Space Odyssey. Dead at ninety years of age. So I thought I should say something about that. He lived, you know, in Sri Lanka.
+Anybody out there know who started radio? Huh? Anybody? A lot of people are saying KDKA, right? And oh, I suppose they may have had. There's an argument between KDKA and somebody out in Ohio about who had the first broadcast. But really, it was a ham operator on October 17th of 1919, year of our Lord. Westinghouse engineer Frank Conrad, indeed, an amateur radio operator, decides to save his voice by placing a microphone in front of his phonograph, and you know, just playing some records, thus inadvertently producing the first musical radio broadcast, his fellow amateur radio operators urge him to do more. So he begins borrowing records from a nearby music store in exchange for mentioning their names during the broadcast. Thus, inadvertently creating the first radio commercials. Technically, a trade deal, I guess, huh? I would like to note the passing of Sir Arthur C. Clarke. I wasn't on the air as it happened, and certainly a visionary. I think best known for the naming of the Clarke Belt. That's right. He envisioned satellites at 22,300 miles up, servicing our needs for television, communications, and what have you. And it was thusly named the Clarke Belt. He also, of course, produced 2001: A Space Odyssey. Dead at 90 years of age. So I thought I should say something about that. He lived, you know, in Sri Lanka.
 
 Here's a good one. Our country, the United States, has decided to outsource its passports. Ha ha ha! What the hell's the matter with us? We're going to outsource electronic passports to overseas companies, including one in Thailand that was victimized by Chinese espionage, raising concerns that cost savings, whatever they are, might be put ahead of national security. My God, I can't even read any more of that. We're going to outsource our passports, including a company that screwed our national, screwed up our national security with the Chinese. Oh my God! I'm really convinced that the good Lord puts us down here on Earth, and we slowly age, and as we age, as we get older, and then older, we get finally more and more disgusted with what's going on until finally, at whatever age-seventy, eighty, ninety, hundred, whatever-when we're ready to go, we say, "Lord, take me." They're outsourcing passports. Take me.
 
@@ -25,10 +25,10 @@ Sounds like Ed Dames, but a dangerous new fungus with the ability to destroy ent
 
 One more item, if I might, I thought this was really pretty interesting. Actually, about gun control: two illegal aliens, Ralph Resendez, 23, and Enrico Garza, 26, probably thought they'd easily overpower home alone, 11-year-old Patricia Harrington. After her father had left their two-story home, seems the crooks never learned two things: one, they were in Montana, a lot of guns in Montana, and Patricia had been a clay shooting champion since she was nine. Patricia was in her upstairs room. Two men broke through the front door of the house, so she ran to her father's room, grabbed his 12-gauge Mossberg 500 shotgun. Resendez was the first to get up the steps. He caught a point-blank blast, buckshot, suffered fatal wounds to his abdomen and genitals. When Garza ran to the foot of the stairs, he took a blast to the left shoulder, staggered out into the street. He bled to death before medical help could arrive. It was found out later that Resendez was armed with a stolen 45-caliber handgun that he apparently had taken from another home invasion robbery. The victim that time, 50-year-old David Burian, not quite so lucky. He died from stab wounds to the chest. But 11-year-old Patricia Harrington put a stop to that little crime spree. One thing you don't do here in the West, anyway, is break into somebody's home. On the Wild West, now I draw the line short of the California border, but anywhere to the east of that, and well, I don't know. I'd have to look at a line going toward the east. You just don't mess around. People out here, almost all of them, well, not all, but nearly all have guns. You can pretty well depend on finding a gun in every house, and pretty much somebody willing to use it if they have to, even at 11 years of age.
 
-All right. Very quickly, I will recite what will be given to you in a minute or so. Anyway, west of the Rockies, if you'd like to call in, say something. Open lines, unscreened. Open lines. 800-618-8255. Anywhere east of the Rockies, 1-800-825-5033. That's 1-800-825-5033. If you're a first time caller, we love you, and we'll pay special attention to your line, which is area code 818-501-4721. That's area code 818-501-4721. And of course, wildcard lines. We have many of those at area code 818-501-4109, 818-501-4109. Internationals, anywhere in the world, 800-893-0903. From the high desert, I'm Art Bell. Maybe they ought to call Department of Homeland Outsourcing.
+All right. Very quickly, I will recite what will be given to you in a minute or so. Anyway, west of the Rockies, if you'd like to call in, say something. Open lines, unscreened. Open lines. 800-618-8255. Anywhere east of the Rockies, 1-800-825-5033. That's 1-800-825-5033. If you're a first-time caller, we love you, and we'll pay special attention to your line, which is area code 818-501-4721. That's area code 818-501-4721. And of course, wildcard lines. We have many of those at area code 818-501-4109, 818-501-4109. Internationals, anywhere in the world, 800-893-0903. From the high desert, I'm Art Bell. Maybe they ought to call Department of Homeland Outsourcing.
 
 [00:20:04] Art Bell:  
-How you doing, everybody? It's going to be a very very good night, and I'm looking forward to it because Michio Kaku. And by the way, his book, Physics of the Impossible, I'm told is something like number eighteen on the bestseller list already, and I'm just hearing about it. I'm sure many of you are just hearing about it. So it climbed that list awfully quickly. We'll be right back. Sharon from Aptos, California says, "Hey, Art, I don't know if the helmet's a good idea for Little Asia. I wonder if it might be important for the physiological development of the human body to fall and go boom. Since we all go through that, maybe you can ask Doctor Kaku about the science of babies falling." There's no way, Sharon, that I think it can be a good idea. The human brain sort of sits on, you know, a few little sort of physiological, you know, shock absorbers, and I know it can go back and forth a little bit, but I just can't believe it's a good idea nor an aid to development. But what do I know? I just you know I hated seeing the little bumps. West of the Rockies. You are on the air. Good morning. Hello.
+How you doing, everybody? It's going to be a very, very good night, and I'm looking forward to it because Michio Kaku. And by the way, his book, Physics of the Impossible, I'm told is something like number 18 on the bestseller list already, and I'm just hearing about it. I'm sure many of you are just hearing about it. So it climbed that list awfully quickly. We'll be right back. Sharon from Aptos, California says, "Hey, Art, I don't know if the helmet's a good idea for Little Asia. I wonder if it might be important for the physiological development of the human body to fall and go boom. Since we all go through that, maybe you can ask Doctor Kaku about the science of babies falling." There's no way, Sharon, that I think it can be a good idea. The human brain sort of sits on, you know, a few little sort of physiological, you know, shock absorbers, and I know it can go back and forth a little bit, but I just can't believe it's a good idea nor an aid to development. But what do I know? I just you know I hated seeing the little bumps. West of the Rockies. You are on the air. Good morning. Hello.
 
 [00:21:20] Caller 1 (Dag):  
 Hello.
@@ -151,10 +151,10 @@ Hey, how you doing, Art? I'm in L.A.
 Hi, Bob.
 
 [00:26:31] Caller 4 (Bob):  
-Wow, you know it's amazing since your life has turned around and you have the new one. You sound twenty years younger.
+Wow, you know it's amazing since your life has turned around and you have the new one. You sound 20 years younger.
 
 [00:26:36] Art Bell:  
-Well, I feel twenty years younger.
+Well, I feel 20 years younger.
 
 [00:26:38] Caller 4 (Bob):  
 Yeah, you don't have to worry about getting old. You'll make it way into your nineties.
@@ -175,7 +175,7 @@ Yeah, yeah, I know. I know it is. I'm only like 40 something. I'm still thinking
 I was worried that they'd figure a way to sever my head, put it on a box, stuff it in front of a microphone, and keep me eternally here.
 
 [00:27:14] Caller 4 (Bob):  
-Hey, maybe they could probably use your brain, hook up to a computer, and keep you going forever.
+Hey, maybe they could probably use your brain hooked up to a computer and keep you going forever.
 
 [00:27:20] Art Bell:  
 See, that's exactly what I'm talking about.
@@ -208,7 +208,7 @@ Well, I think this country could use a little uniting right now.
 Definitely, yeah, and a lot of these countries that they take it personally that when we attack a Muslim country, for instance, you know they always want eye for an eye, thinking it's a racial thing. When we you know attack their country, it's a religious thing or right religious or whatever. But if we have a president that has some background that has some ancestry that's Islamic, you know, a Muslim, then you know a lot of these other.
 
 [00:28:57] Art Bell:  
-So then we can go to war, and it won't seem racial. That's cool. We are we're very much a warrior-like people, you know, and I don't know that the color or the background of the president we have will make very much difference to those attacked. Of course, we might have a slightly different policy. Who knows? First-time caller line, you're on the air. Good morning.
+So then we can go to war, and it won't seem racial. That's cool. We're very much a warrior-like people, you know, and I don't know that the color or the background of the president we have will make very much difference to those attacked. Of course, we might have a slightly different policy. Who knows? First-time caller line, you're on the air. Good morning.
 
 [00:29:21] Caller 5:  
 Yes, I'd like to get on with Art.
@@ -298,7 +298,7 @@ We're in trouble.
 Yeah.
 
 [00:32:15] Art Bell:  
-You know. Put simply, I'm not talking about a recession or depression or whatever it's going to be. We're in just some big trouble right now. It was forecast by many. As a matter of fact, tomorrow night's guest in the first hour is going to be talking all about that. He forecasted many years ago, right on this program. Michael Shedlock forecasted right on this program, and so we'll have him back. We like to do that with guests who have a great deal of success in forecasting something, even if it's somewhat in the negative category. If they're successful, then they deserve another shot. First time caller line, you're on the air. Good morning. Turn your radio. Turn your radio off, please. That's number one. Turn that radio off.
+You know. Put simply, I'm not talking about a recession or depression or whatever it's going to be. We're in just some big trouble right now. It was forecast by many. As a matter of fact, tomorrow night's guest in the first hour is going to be talking all about that. He forecast it many years ago, right on this program. Michael Shedlock forecast it right on this program, and so we'll have him back. We like to do that with guests who have a great deal of success in forecasting something, even if it's somewhat in the negative category. If they're successful, then they deserve another shot. First-time caller line, you're on the air. Good morning. Turn your radio. Turn your radio off, please. That's number one. Turn that radio off.
 
 [00:33:05] Caller 7 (Brian):  
 It's off.
@@ -340,7 +340,7 @@ No.
 You know, I'm not real sure about Obama.
 
 [00:33:56] Art Bell:  
-You're trying to say they're out for themselves.
+Are you trying to say they're out for themselves?
 
 [00:33:58] Caller 7 (Brian):  
 Yes. Oh, definitely.
@@ -445,7 +445,7 @@ It is yes that, and I remember the other show that you did in there. Apparently,
 That wasn't a show I did. That was a story that ran on United Press International, and it was, of course, a recording that I received as well, which just scares the pants off people.
 
 [00:37:49] Caller 9 (Carmen):  
-It was creepy. But yeah, that was the first show I ever heard. Was the one about Mel's Hole about thirteen years ago, and then I've been hooked ever since.
+It was creepy. But yeah, that was the first show I ever heard. Was the one about Mel's Hole about 13 years ago, and then I've been hooked ever since.
 
 [00:37:58] Art Bell:  
 So you know that we don't really understand what's beneath our feet. What's really way down there, we don't know.
@@ -469,7 +469,7 @@ Well, Art, glad to be on your show again.
 It's great to have you. I had no idea you were going to write this book.
 
 [00:40:50] Michio Kaku:  
-Yeah, and first of all, let me thank all your listeners out there and supporters. You know, you guys have supported the book, Physics of the Impossible, and you boosted it to number 12 on the New York Times bestseller list.
+Yeah, and first of all, let me thank all your listeners out there and supporters. You know, you guys have supported the book, Physics of the Impossible, and you've boosted it to number 12 on the New York Times bestseller list.
 
 [00:41:03] Art Bell:  
 Number 12 now?
@@ -481,7 +481,7 @@ Yeah, that's right. It'll come out officially next week, but our publisher got t
 Wow.
 
 [00:41:10] Michio Kaku:  
-12 on the New York Times bestseller list, and I'd like to thank you and all your listeners for supporting my work.
+Number 12 on the New York Times bestseller list, and I'd like to thank you and all your listeners for supporting my work.
 
 [00:41:16] Art Bell:  
 Well, thank you. Why did you decide to write this book?
@@ -601,13 +601,13 @@ Well, that's why we have to make sure that the good guys get this technology fir
 How is it that you do that?
 
 [00:52:28] Michio Kaku:  
-Well, like I said, it's very expensive to get visible light to become invisible because these little implants, these little impurities, they have to be the size of like a transistor in a supercomputer, very very tiny. And in fact, the same technology that we use to etch transistors, like a million transistors on your fingernail, that same technology is now being used to create these little impurities inside plastic, so that light can then bend in a way consistent with invisibility. So right now we've only done it at the microscopic realm for visible light, but the proof of principle was done just a few months ago.
+Well, like I said, it's very expensive to get visible light to become invisible because these little implants, these little impurities, they have to be the size of like a transistor in a supercomputer, very, very tiny. And in fact, the same technology that we use to etch transistors, like a million transistors on your fingernail, that same technology is now being used to create these little impurities inside plastic, so that light can then bend in a way consistent with invisibility. So right now we've only done it at the microscopic realm for visible light, but the proof of principle was done just a few months ago.
 
 [00:53:05] Art Bell:  
 Well, what happens when you begin to apply some of the principles involved in nanotechnology with this?
 
 [00:53:11] Michio Kaku:  
-Oh yeah, well that's going to be where the big breakthroughs are. Once we master nanotechnology, then we may be able to bend this into different shapes-not just cylinders, but all sorts of different shapes-to wrap it around objects and to reform it. Once we can control atoms, okay, then we can start to make invisibility on a tremendously flexible scale, different shapes, different contours, different colors. We'll be able to play with invisibility with nanotechnology.
+Oh yeah, well that's going to be where the big breakthroughs are. Once we master nanotechnology, then we may be able to bend this into different shapes - not just cylinders, but all sorts of different shapes - to wrap it around objects and to reform it. Once we can control atoms, okay, then we can start to make invisibility on a tremendously flexible scale, different shapes, different contours, different colors. We'll be able to play with invisibility with nanotechnology.
 
 [00:53:41] Art Bell:  
 Maybe it would all be backwards from the movies. Maybe when nanotechnology jumps in, as we got dressed, we disappear.
@@ -685,7 +685,7 @@ Yes, there are some limitations. The first limitation right now is we can only d
 Right.
 
 [00:57:52] Michio Kaku:  
-In reality, you're going to have a receiving station.
+In reality, you're going to have to have a receiving station.
 
 [00:57:55] Art Bell:  
 So, in other words, you can only go where you have gone.
@@ -706,7 +706,7 @@ Okay, in order that Harry would see.
 Right. So that is also a problem with metamaterials that your two eyeballs would be floating, even if you are totally invisible. The way to get around this is you have to use what are called beam splitters or glass at a 45-degree angle, so only a little bit of light, only a little bit of light comes in and out, so that you can see out. Otherwise, you cannot see out. You're completely enclosed inside a cylinder as light wraps around you.
 
 [01:00:36] Art Bell:  
-So you'd probably need a special pair of sunglasses.
+So you probably need a special pair of sunglasses.
 
 [01:00:39] Michio Kaku:  
 You would have to need some kind of device so that the enemy or the people outside cannot see the fact that you are two eyeballs floating in midair without a body. So that is a technical problem that we still have to work on.
@@ -757,13 +757,13 @@ Yeah, that's right. In fact, I was in Seattle last month. I actually spoke befor
 Did you bring up the silicon, you know, waste, the Rust Belt?
 
 [01:05:40] Michio Kaku:  
-Yeah. Well, I told them, and they said, "Yeah, we're gradually beginning to acknowledge that you physicists were right. You know, you physicists have been telling us for years, 'Watch out for around 2020.'" And yeah, yeah, they're coming around to that fact now. They're preparing. Microsoft is preparing by going into parallel processing. Once we get to chips that are no longer as powerful, you know, twice as powerful as the previous year, they're going to stack them in parallel, and then software will have to work in parallel simultaneously. That's difficult. It's difficult to coordinate things in parallel. Our brain does it, by the way. Our brain is a parallel processor. You know, you can eat and look and laugh. It's all at the same time if you want.
+Yeah. Well, I told them, and they said, "Yeah, we're gradually beginning to acknowledge that you physicists were right. You know, you physicists have been telling us for years, 'Watch out for around 2020.'" And yeah, yeah, they're coming around to that fact now. They're preparing. Microsoft is preparing by going into parallel processing. Once we get to chips that are no longer as powerful, you know, twice as powerful as the previous year, they're going to stack them in parallel, and then software will have to work in parallel simultaneously. That's difficult. It's difficult to coordinate things in parallel. Our brain does it, by the way. Our brain is a parallel processor. You know, you can eat and look and laugh at this all at the same time if you want.
 
 [01:06:23] Art Bell:  
 Actually, they've already begun that process, haven't they?
 
 [01:06:27] Michio Kaku:  
-Microsoft is beginning to look very seriously now at parallel processing because they see the end. You know, they got to prepare for many years in the future, and they see that around 2020 we'll be computing on atoms. Your Pentium chip has a layer about 20 atoms across. That's the thinnest layer in your Pentium chip on your desk, by 2020 it'll be five atoms across. And when that happens, the quantum theory takes over. You don't know where the electron is anymore, and the electron leaks out, and your laptop short circuits, kaput.
+Microsoft is beginning to look very seriously now at parallel processing because they see the end. You know, they've got to prepare for many years in the future, and they see that around 2020 we'll be computing on atoms. Your Pentium chip has a layer of about 20 atoms across. That's the thinnest layer in your Pentium chip on your desk, by 2020 it'll be five atoms across. And when that happens, the quantum theory takes over. You don't know where the electron is anymore, and the electron leaks out, and your laptop short circuits, kaput.
 
 [01:06:59] Art Bell:  
 I'm sick of buying computers anyway.
@@ -835,7 +835,7 @@ Probably more accurate, but again, you could also say that if somebody is very a
 Same problem a conventional lie detector has, actually.
 
 [01:13:19] Michio Kaku:  
-However, I think eventually we'll have an encyclopedia of thought that when people think of a certain emotion, love, hate, jealousy, we'll know what that brain pattern looks like, and we'll simply look it up in a dictionary, and we'll say, oh, the person feels jealous now. Oh, the person feels anxiety. So this is coming. In other words, using brain scans to read the mind of a person. Now this does not mean that we can read words. One pixel on an MRI scan corresponds to millions of neurons, but if you think of the word "the," that may only correspond to a few thousand neurons. So I don't think we're going to be able to pick up individual thoughts racing through the brain, but I think that gross activities like lying, emotions, can eventually be picked up by brain scans, and this would give us a certain form of telepathy. We'll be able to read the mind of people who are paralyzed, people who are maybe in a coma, or maybe even criminals-who knows?
+However, I think eventually we'll have an encyclopedia of thought that when people think of a certain emotion, love, hate, jealousy, we'll know what that brain pattern looks like, and we'll simply look it up in a dictionary, and we'll say, oh, the person feels jealous now. Oh, the person feels anxiety. So this is coming. In other words, using brain scans to read the mind of a person. Now this does not mean that we can read words. One pixel on an MRI scan corresponds to millions of neurons, but if you think of the word "the," that may only correspond to a few thousand neurons. So I don't think we're going to be able to pick up individual thoughts racing through the brain, but I think that gross activities like lying, emotions, can eventually be picked up by brain scans, and this would give us a certain form of telepathy. We'll be able to read the mind of people who are paralyzed, people who are maybe in a coma, or maybe even criminals - who knows?
 
 [01:14:21] Art Bell:  
 Wow.
@@ -856,16 +856,16 @@ So we really don't know enough about what he's thinking right now. It's gotten t
 It's gotten to that point. Yeah. So yeah, Stephen is at the point where he's lost control of his vocal cords, and basically eye movements. Eye movements is the only way that we have of communicating with him, and his disease is fatal. He's lived much longer than the life expectancy of somebody with ALS or Lou Gehrig's disease. But you know, he still cracks jokes. He still keeps the spirit up. He still makes bets. He loses most of his bets, but he still makes bets.
 
 [01:15:43] Art Bell:  
-It's just amazing to me, the human spirit-that given that much deterioration, still chooses life.
+It's just amazing to me, the human spirit - that given that much deterioration, still chooses life.
 
 [01:15:51] Michio Kaku:  
-Yeah, the willpower-it's really a testament to a person's will that if they really will something into existence, chances are you'll have some success. And here is a man who's totally paralyzed, who's still doing research. He's still publishing papers.
+Yeah, the willpower - it's really a testament to a person's will that if they really will something into existence, chances are you'll have some success. And here is a man who's totally paralyzed, who's still doing research. He's still publishing papers.
 
 [01:16:09] Art Bell:  
 Back for a moment to teleportation. Were that to become viable, even with a machine at this end and that end, it would so overturn the economy. The airlines would be gone. And now I'm talking about a mature teleportation, but you can just imagine it would change. It would change everything as we know it.
 
 [01:16:30] Michio Kaku:  
-Yeah, well, that point is still centuries away, but yeah, transportation-buses, trains. Think of the environment. One reason why we ruin the environment is because so many pollutants in the air.
+Yeah, well, that point is still centuries away, but yeah, transportation - buses, trains. Think of the environment. One reason why we ruin the environment is because so many pollutants in the air.
 
 [01:16:44] Art Bell:  
 That's right.
@@ -877,13 +877,13 @@ And that could be a thing of the past. All these emissions created by transporta
 Yeah, well, it's all such a race, Professor. I mean, I just read a story a little while ago about the North Pole, after all, is one thing, but when the Antarctic begins to chafe away in large chunks as it's seemingly doing right now, then I think we're in real trouble, and that's something I'd kind of like to talk with you a little bit about when we get back. I know you're big on the environment, and there's still a giant. Well, the scientists say it's all true. Global warming is real. We'll ask if it is. Here I am. My guest is Professor Michio Kaku, and his book is Physics of the Impossible, rocketing to number 12 on the bestseller list. Not there yet, but he's received information that's where it's going next. I had heard 18, but headed for 12, so this is going to be a big one for the professor, and so it should be. Actually, the impossibilities are classed by the professor. Class I impossibilities, Class II and Class III impossibilities, and I have a specific question about Class III. But first, the environment coming up next. Well, all right, Professor. Gosh, so many of these things, like teleportation, is certainly a prime example, and many of these other impossibilities that look as though they might be on the horizon would solve so many of our problems. For example, what's going on in the world right now? We already know the ice at the North Pole seems to be melting away quite rapidly. Now we're hearing that large chunks of the Antarctic are beginning to fall away. Now that's those are the ice cubes that are outside the glass being chunked in, so that seems pretty serious to me. Are these things that are coming going to come, in your opinion, quickly enough?
 
 [01:18:58] Michio Kaku:  
-Well, I think every climatologist has been shocked at the rate at which the atmosphere has been changing. If you go back to the literature, ten years, there were dire predictions made ten years ago, and if you go back to them from today's perspective, you realize that they were all off. They were much too conservative.
+Well, I think every climatologist has been shocked at the rate at which the atmosphere has been changing. If you go back to the literature 10 years, there were dire predictions made 10 years ago, and if you go back to them from today's perspective, you realize that they were all off. They were much too conservative.
 
 [01:19:19] Art Bell:  
 That's right.
 
 [01:19:20] Michio Kaku:  
-Ten years ago, nobody predicted that we would have a potential loss of the entire North Polar region by mid-century, and yet that seems to be coming. It's a foregone conclusion now among many climatologists. A foregone conclusion that we have already passed the point of no return concerning the North Polar ice sheet. And future maps of the world, pictures of the Earth from outer space, will no longer show the North Polar region. It'll just be clear ice for most of the year.
+10 years ago, nobody predicted that we would have a potential loss of the entire North Polar region by mid-century, and yet that seems to be coming. It's a foregone conclusion now among many climatologists. A foregone conclusion that we have already passed the point of no return concerning the North Polar ice sheet. And future maps of the world, pictures of the Earth from outer space, will no longer show the North Polar region. It'll just be clear ice for most of the year.
 
 [01:19:52] Art Bell:  
 Serious as that may be, once the ice down south begins to melt, we've got a real problem because that ice, of course, is all on land or that is, say, above water level, and will add to the ocean level. So when you begin to hear about big chunks breaking off down there, it's time to worry.
@@ -901,7 +901,7 @@ And Wall Street will be pretty much underwater, and many of the familiar landmar
 Yes. So, so again, the question is: with all these wonderful things on the horizon, they look awfully far out there when you look at the pace of deteriorating climate.
 
 [01:20:51] Michio Kaku:  
-Mm-hmm. That's right. I think every climatologist underestimated the rapidity with which the seasons are changing. The rapidity with which the polar regions are changing, the recession of glaciers is changing, the migration of insects is changing, the certain areas becoming more desert and extreme swings of the weather. Who would have thought that ten years ago? All the predictions ten years ago were much much too conservative as we now know.
+Mm-hmm. That's right. I think every climatologist underestimated the rapidity with which the seasons are changing. The rapidity with which the polar regions are changing, the recession of glaciers is changing, the migration of insects is changing, the certain areas becoming more desert and extreme swings of the weather. Who would have thought that 10 years ago? All the predictions 10 years ago were much, much too conservative as we now know.
 
 [01:21:22] Art Bell:  
 So I perhaps I ought not press you on this, but you know these changes. It just doesn't seem like they're going to come fast enough.
@@ -928,7 +928,7 @@ Yes.
 That remains to be seen. I tend to think that a solar hydrogen economy is about 10, 15 years away. The cost of oil keeps rising, the cost of solar hydrogen keeps dropping, and within 10 to 15 years, the two curves are going to cross. And when the two curves cross, that's when we start to make the transition to a solar hydrogen economy. And beyond that, maybe fusion on a thirty-year timescale, maybe fusion power. The French are putting all their eggs in the fusion basket. They're building the world's most advanced fusion reactor, the ITER, in southern France. And all the industrialized nations are chipping in money, betting that in the far future, now mid-century, perhaps fusion could kick in. My worry is that fusion may kick in too late, and by that point, we'll pass many points of no return. So it'll be beyond our capabilities to stop the melting of the North Polar region, the breakup of the South Pole, rising sea levels, growing dust bowls, migration of insects, changing of the seasons. Not be fast enough.
 
 [01:23:17] Art Bell:  
-I note that you class your impossibilities as one, two, and three. And I remember that you had a Type I planet, a Type II planet, a Type III-well, not planets, but civilizations.
+I note that you class your impossibilities as one, two, and three. And I remember that you had a Type I planet, a Type II planet, a Type III - well, not planets, but civilizations.
 
 [01:23:30] Michio Kaku:  
 Civilizations, yes.
@@ -1003,13 +1003,13 @@ So I come home, park the car, go inside, turn on the TV, watch the news. I begin
 Right.
 
 [01:30:37] Art Bell:  
-So I said another four-letter word, got up, disturbed the newscast which I wanted to see, went over, opened the curtains, looked out. Car was fine, but wait! Here's a guy on the sidewalk, walking down, and I watched him. I think it might have been during a commercial break. I watched him walk down the sidewalk, get into the car in front of mine, start the engine, put it in reverse, and crash into my car.
+So I said another four-letter word, got up, disturbed the newscast which I wanted to see, went over, opened the curtains, looked out. The car was fine, but wait! Here's a guy on the sidewalk, walking down, and I watched him. I think it might have been during a commercial break. I watched him walk down the sidewalk, get into the car in front of mine, start the engine, put it in reverse, and crash into my car.
 
 [01:31:06] Michio Kaku:  
 Oh!
 
 [01:31:07] Art Bell:  
-Ah, yeah. No joke, no lie, no exaggeration. It freaked me out so badly, I sunk to my knees, but revived myself quickly enough to yell at him, "Hey, I saw that." Okay, okay, I'm stopping. You know, it was no big deal-a bent fender and so forth, but nothing awful. But I tell you, Professor, I swear to you, what I just said is exactly true.
+Ah, yeah. No joke, no lie, no exaggeration. It freaked me out so badly, I sunk to my knees, but revived myself quickly enough to yell at him, "Hey, I saw that." Okay, okay, I'm stopping. You know, it was no big deal - a bent fender and so forth, but nothing awful. But I tell you, Professor, I swear to you, what I just said is exactly true.
 
 [01:31:32] Michio Kaku:  
 Wow, that's really spooky, huh?
@@ -1018,7 +1018,7 @@ Wow, that's really spooky, huh?
 Ah, spooky.
 
 [01:31:35] Michio Kaku:  
-Mm
+Mm-hmm.
 
 [01:31:36] Art Bell:  
 Ah, and it wasn't, you know, it wasn't as if I saw something that was going to occur a year from now.
@@ -1048,7 +1048,7 @@ Mm hmm. Yeah. Well, it really does kind of shake you up, you know, when you conf
 Well, okay, so in the world of physics, what could account for that?
 
 [01:32:22] Michio Kaku:  
-Well, there is something in the theory of light called advanced solutions. This was an embarrassment for a hundred years, but these solutions communicate with the future. We all know that when you send light across a room, you know, light progresses in a normal way. Light does not go into the future, but if you look at what are called Maxwell's equations, they have retarded solutions, which we see all around us, which travel the speed of light. But then we also have advanced solutions that allow you to communicate with the future. So, in principle, you could have a telephone conversation between the future and the past, and somebody could give you all the stock quotations of the future. Now, this was an embarrassment for a hundred years. Maxwell's equations are the foundation of modern society: radio, television, antennas. If you're an engineer or physicist, you have to memorize Maxwell's equations, or you cannot get your advanced degree. It's as simple as that. But Maxwell's equations have these advanced solutions. So, for a while, some people thought that maybe it is possible to have a telephone conversation with the future or the past using these solutions.
+Well, there is something in the theory of light called advanced solutions. This was an embarrassment for 100 years, but these solutions communicate with the future. We all know that when you send light across a room, you know, light progresses in a normal way. Light does not go into the future, but if you look at what are called Maxwell's equations, they have retarded solutions, which we see all around us, which travel the speed of light. But then we also have advanced solutions that allow you to communicate with the future. So, in principle, you could have a telephone conversation between the future and the past, and somebody could give you all the stock quotations of the future. Now, this was an embarrassment for 100 years. Maxwell's equations are the foundation of modern society: radio, television, antennas. If you're an engineer or physicist, you have to memorize Maxwell's equations, or you cannot get your advanced degree. It's as simple as that. But Maxwell's equations have these advanced solutions. So, for a while, some people thought that maybe it is possible to have a telephone conversation with the future or the past using these solutions.
 
 [01:33:31] Art Bell:  
 But all of these things are light or sublight, right? So,
@@ -1102,7 +1102,7 @@ You cannot go faster than the speed of light, so this shock wave, this gamma ray
 Well, that's what I was going to next ask. Would it be instantaneous? Would there be some pre-shock? Would there be?
 
 [01:40:51] Michio Kaku:  
-Yeah, you would get some indication. Whereas your telescope would look into the past, see the light as it comes, and you would gradually see the initial explosion take place. But once the gamma ray burst comes out, like a gun, like a rifle bullet, right? Okay, then you're going to be fried very soon. Now we track these things in other galaxies, millions of light years away, they peak very rapidly. The spike lasts only for a few minutes. And by the way, in the 1970s, the Pentagon was shocked when they saw these things for the first time in outer space. They thought it was the Russians. They thought the Russians were detonating hydrogen bombs in outer space. Until we physicists, told the Pentagon that these are coming from other galaxies. And the Pentagon said, "Well, nothing can reach us from another galaxy." Well, here they are, gamma ray bursters. They are, in some sense, black holes in formation.
+Yeah, you would get some indication. In other words, your telescope would look into the past, see the light as it comes, and you would gradually see the initial explosion take place. But once the gamma ray burst comes out, like a gun, like a rifle bullet, right? Okay, then you're going to be fried very soon. Now we track these things in other galaxies, millions of light years away, they peak very rapidly. The spike lasts only for a few minutes. And by the way, in the 1970s, the Pentagon was shocked when they saw these things for the first time in outer space. They thought it was the Russians. They thought the Russians were detonating hydrogen bombs in outer space. Until we physicists, told the Pentagon that these are coming from other galaxies. And the Pentagon said, "Well, nothing can reach us from another galaxy." Well, here they are, gamma ray bursters. They are, in some sense, black holes in formation.
 
 [01:41:45] Art Bell:  
 Okay. Well, a little morbid curiosity. How much time do you imagine we might have between when the best telescopes saw it begin to happen and the gamma rays hit us?
@@ -1126,7 +1126,7 @@ Oh, it wouldn't be pleasant at all. First of all, the ozone layer would be blown
 How quickly would it? I mean, these events do pass fairly quickly, don't they? A matter of days?
 
 [01:44:11] Michio Kaku:  
-Well, the actual burst itself is very short-lived. We're talking about a few minutes. That's why we missed it for so long. These intense spikes from distant galaxies that the Pentagon finally discovered with their Vela satellite back in the 1970s-they peak very rapidly. But like I said before, they can be visible throughout the universe. If WR 104 blows up, it will illuminate the entire universe. Everywhere, every point in the universe, at some point, will see the aftershocks of the explosion of WR 104. That's why we see them in distant galaxies, not just 8,000 light years away, tens of millions to billions of light years away. We see them. These gamma ray bursters, like I said, are second only to the Big Bang.
+Well, the actual burst itself is very short-lived. We're talking about a few minutes. That's why we missed it for so long. These intense spikes from distant galaxies that the Pentagon finally discovered with their Vela satellite back in the 1970s - they peak very rapidly. But like I said before, they can be visible throughout the universe. If WR 104 blows up, it will illuminate the entire universe. Everywhere, every point in the universe, at some point, will see the aftershocks of the explosion of WR 104. That's why we see them in distant galaxies, not just 8,000 light years away, tens of millions to billions of light years away. We see them. These gamma ray bursters, like I said, are second only to the Big Bang.
 
 [01:44:58] Art Bell:  
 Well, it almost sounds as though you'd rather get a direct hit than a grazing blow.
@@ -1183,7 +1183,7 @@ Professor, where are we with respect to superconductors nearing room temperature
 Well, liquid nitrogen was the benchmark. Liquid nitrogen is very cold, but it's cheap as milk. So we physicists love liquid nitrogen because it's so cheap. We can now create superconductors that are superconducting at liquid nitrogen temperatures. So now, even in high school laboratories, we can create superconductors for high school kids now, because we have high temperature superconductors. They're called high-Tc that become superconducting at liquid nitrogen temperatures, which even high school kids can access. But room temperature superconductors, we don't have that yet. That could spark a second industrial revolution. I mean, think about it: million gauss magnetic fields that we can play with. By the way, the unit of magnetism is one tesla. Just as a footnote, we physicists want to make sure that Tesla lives forever, and so we named the unit of magnetism one tesla. When you get your brain scan, you get hit with 10,000 gauss of magnetism. That's one T of magnetism. So we want to make sure that Tesla, even though his patents were stolen from him, basically, we want to make sure that his name will live forever.
 
 [01:49:55] Art Bell:  
-Well, I think it will. Perpetual motion machines, Class III. Now that I can buy. How I mean, perpetual motion machine simply ignores everything we even think we know. It just can't be-
+Well, I think it will. Perpetual motion machines, Class III. Now that I can buy. How, I mean, a perpetual motion machine simply ignores everything we even think we know. It just can't be-
 
 [01:50:11] Michio Kaku:  
 Right.
@@ -1192,7 +1192,7 @@ Right.
 Or can it?
 
 [01:50:13] Michio Kaku:  
-Well, I get telephone calls from the Wall Street Journal asking me to evaluate certain inventors who are raking in millions of dollars-not just a few thousand, but millions of dollars-and there's several of these people convincing wealthy people that they can extract energy from nothing, just from nothing. I get the energy crisis.
+Well, I get telephone calls from the Wall Street Journal asking me to evaluate certain inventors who are raking in millions of dollars - not just a few thousand, but millions of dollars - and there's several of these people convincing wealthy people that they can extract energy from nothing, just from nothing. I get the energy crisis.
 
 [01:50:32] Art Bell:  
 I know, I know. I get the calls all the time.
@@ -1258,13 +1258,13 @@ I sure do.
 In that, you tackle SETI. Now, you may not know a thing about this, but just a few weeks ago, there was a fascinating story that did appear on CNN and elsewhere for a short time, in which they claimed that SETI had received a signal or some signal that they considered might be extraterrestrial, and their comment was that it was extremely complex and would take a long time, perhaps years, to understand. And that story just sort of died. Now you got to want. You have to wonder about something like that, and I do. Had you heard that story?
 
 [01:57:58] Michio Kaku:  
-No, but I think we're going to get more stories like that because Paul Allen, the Microsoft billionaire, has donated about $25 million to pump funds and energy into the SETI project by creating a battery of radio telescopes in Hat Creek, north of San Francisco, which could open up a new era for SETI. You know, we've only scanned about a thousand stars or so with any degree of accuracy, and that's puny. I mean, within our own galaxy, there's a hundred billion stars, and we've only scanned about a thousand stars with any kind of credibility. This allows us to scan a thousand times more stars, having this sudden influx of money, and then Kepler goes up in orbit later this year. That'll find Earth-like twins in outer space. We're going to have an existential shock, knowing that up to 600 Earth-like twins will be picked up by the Kepler satellite. And when we see the familiar constellations at night, we're going to have this epiphany, realizing that somebody could be looking back at us from the familiar constellations.
+No, but I think we're going to get more stories like that because Paul Allen, the Microsoft billionaire, has donated about $25 million to pump funds and energy into the SETI project by creating a battery of radio telescopes in Hat Creek, north of San Francisco, which could open up a new era for SETI. You know, we've only scanned about 1,000 stars or so with any degree of accuracy, and that's puny. I mean, within our own galaxy, there's 100 billion stars, and we've only scanned about 1,000 stars with any kind of credibility. This allows us to scan 1,000 times more stars, having this sudden influx of money, and then Kepler goes up in orbit later this year. That'll find Earth-like twins in outer space. We're going to have an existential shock, knowing that up to 600 Earth-like twins will be picked up by the Kepler satellite. And when we see the familiar constellations at night, we're going to have this epiphany, realizing that somebody could be looking back at us from the familiar constellations.
 
 [01:59:09] Art Bell:  
 Yes, indeed.
 
 [01:59:10] Michio Kaku:  
-And that's going to focus the SETI project. You know, once we identify which planet, which star has an Earth-like planet going around them, then we can focus our SETI project with all our battery of radio telescopes, compliments of Paul Allen, and perhaps really pick up something. You know, so I'm a little bit more optimistic now that money is being pumped into it, and Kepler is going up in orbit. So I think we're going to get more of these things. Now, just to be fair, just because you pick up a signal doesn't mean that it's real. There was a signal called the Wow signal years ago.
+And that's going to focus the SETI project. You know, once we identify which planet, which star has an Earth-like planet going around them, then we can focus our SETI project with all our battery of radio telescopes, compliments of Paul Allen, and perhaps really pick up something. You know, so I'm a little bit more optimistic now that money is being pumped into it, and Kepler is going to go up in orbit. So I think we're going to get more of these things. Now, just to be fair, just because you pick up a signal doesn't mean that it's real. There was a signal called the Wow signal years ago.
 
 [01:59:44] Art Bell:  
 Oh yes.
@@ -1282,7 +1282,7 @@ I think so. I think microbial life is fairly common throughout the galaxy. You k
 Sure.
 
 [02:00:37] Michio Kaku:  
-Intelligent life is probably rare because you know the dinosaurs existed for 200 million years or so, and that we have not a single species of intelligent dinosaurs, and they were around for a long time, so I think intelligence is difficult to get off the ground. But nonetheless, there are so many stars in the galaxies, and so many galaxies out there. You know, we can track about a hundred billion galaxies, each one having a hundred billion stars. So the total number of stars in the visible universe is da da, one hundred billion times one hundred billion.
+Intelligent life is probably rare because you know the dinosaurs existed for 200 million years or so, and that we have not a single species of intelligent dinosaurs, and they were around for a long time, so I think intelligence is difficult to get off the ground. But nonetheless, there are so many stars in the galaxies, and so many galaxies out there. You know, we can track about 100 billion galaxies, each one having 100 billion stars. So the total number of stars in the visible universe is da da, 100 billion times 100 billion.
 
 [02:01:09] Art Bell:  
 So there's probably intelligent life.
@@ -1306,13 +1306,13 @@ I don't think he meant to steal them for a gain. He just kind of stole them to p
 Yeah, so I have no hard feelings at all. I think it was a good thing. He popularized antimatter, popularized the concept of warping space and time. That was a good thing.
 
 [02:02:13] Caller 10:  
-Okay, a couple questions. Has there ever been any type of theory called a Dyson sphere?
+Okay, a couple questions. Has there ever been any type of theory called the Dyson sphere?
 
 [02:02:20] Michio Kaku:  
 Yeah, that's for a Type II civilization.
 
 [02:02:22] Caller 10:  
-Okay, could that actually happen, where you encapsulate an entire galaxy into a sphere?
+Okay, could that actually happen, where you would encapsulate an entire galaxy into a sphere?
 
 [02:02:28] Michio Kaku:  
 Well, a Type I civilization harnesses the power of an entire planet. You know, they control the weather, they control volcanoes. We're about a hundred years from being Type I. You mentioned Type II, that is stellar, like the Federation of planets with the Enterprise. Yeah, that's a typical Type II civilization. Type III civilization would be galactic, like the Empire of Star Wars or the Borg of Star Trek. Galactic civilizations would be Type III. The Dyson sphere is a sphere that surrounds a star, allows you to use all the energy of a star, and that would be a Type II civilization because they can manipulate stars. They are immortal, by the way. Nothing known to science can destroy a Type II civilization. Comets can be deflected, ice ages can be delayed, even the death of their mother star is not catastrophic for Type II. They can either reignite their star, or move their planet, or simply leave.
@@ -1333,7 +1333,7 @@ Right. So Star Trek is a typical Federation of planets is a Type II civilization
 Okay. All right, caller. Thank you very much. Force fields, Professor. Ronald Reagan would have loved this one. Would it be possible one day to protect a country, America, for example, and have some sort of field that literally would protect us against something entering from space, something re-entering that had been fired from another country or whatever.
 
 [02:04:31] Michio Kaku:  
-Well, we have something called plasma windows that mimic the force fields found in Star Trek. They use force fields to separate the air inside the Enterprise from the vacuum of outer space. That saves money, so they don't have to have expensive airlocks that cost money for Paramount Studios to put in airlocks everywhere. So, with plasma windows, that is a sheet of hot gas. We can actually do that now. We can actually, on a small scale, create a partial vacuum on the Earth and surround the vacuum with the plasma shield, and so we can then manipulate air on one hand at atmospheric pressure and a vacuum on the other hand. That's why it was created. You can then reinforce it, for example, with carbon nanotubes with nanotechnology, you can have a crisscross, a fishnet, consisting of carbon nanotubes. It would be invisible, and that would also help to reinforce this shield. And then you could even have crisscrossing laser beams to incinerate anything that goes through.
+Well, we have something called plasma windows that mimic the force fields found in Star Trek. They use force fields to separate the air inside the Enterprise from the vacuum of outer space. That saves money, so they don't have to have expensive airlocks that cost money for Paramount Studios to put in airlocks everywhere. So, with plasma windows, that is a sheet of hot gas. We can actually do that now. We can actually, on a small scale, create a partial vacuum on the Earth and surround the vacuum with a plasma shield, and so we can then manipulate air on one hand at atmospheric pressure and a vacuum on the other hand. That's why it was created. You can then reinforce it, for example, with carbon nanotubes with nanotechnology, you can have a crisscross, a fishnet, consisting of carbon nanotubes. It would be invisible, and that would also help to reinforce this shield. And then you could even have crisscrossing laser beams to incinerate anything that goes through.
 
 [02:05:32] Art Bell:  
 Wow!
@@ -1360,13 +1360,13 @@ Well, one anomaly is attracting a lot of attention just in the last month. That'
 I was wondering when the laughter on that subject would stop, Professor. How much of a difference is there between what should have been and what we now know to be true?
 
 [02:08:14] Michio Kaku:  
-Well, when you look at these satellites, I think they analyzed five satellites that whipped around the Earth. The difference is small. You're talking about one part in maybe a million, one part in ten million.
+Well, when you look at these satellites, I think they analyzed five satellites that whipped around the Earth. The difference is small. You're talking about one part in maybe a million, one part in 10 million.
 
 [02:08:24] Art Bell:  
 Right.
 
 [02:08:24] Michio Kaku:  
-However, Newton's laws of gravity are easily good to one part in like almost a billion. So we're off by a factor of a thousand or so. So this is embarrassing, and already now physicists are beginning to write papers trying to explain the Pioneer anomaly, which is bigger than we thought. This is something that we cannot sense because, of course, gravity is invisible. There's no appreciable solar wind that could blow you know these satellites adrift. So maybe there's something that we don't know this anomaly that the Pioneer anomaly may not just be for deep space; it may be for the Earth as well.
+However, Newton's laws of gravity are easily good to one part in like almost a billion. So we're off by a factor of 1,000 or so. So this is embarrassing, and already now physicists are beginning to write papers trying to explain the Pioneer anomaly, which is bigger than we thought. This is something that we cannot sense because, of course, gravity is invisible. There's no appreciable solar wind that could blow you know these satellites adrift. So maybe there's something that we don't know this anomaly that the Pioneer anomaly may not just be for deep space; it may be for the Earth as well.
 
 [02:09:04] Art Bell:  
 But with respect to Pioneer, there is beginning to be quite a chasm, quite a difference, isn't there?
@@ -1384,7 +1384,7 @@ Some other theory, yeah. Maybe some of your listeners can come up with something
 Perhaps. Joel in Miami, you're on the air with Dr. Kaku. Hi.
 
 [02:09:45] Caller 12 (Joel):  
-Hi, Mr. Bell. My gosh, it's such a pleasure to talk to you. I haven't been on in 15 years, except for three times, and suddenly I managed. I'd say almost as if this is time to do and make my breakthrough here because I've been into physics for 40 years. I want to get my head around the many worlds interpretation, but it's not for an explanation because I've gone through this one thousand times, a thousand times, and unfortunately, every time I make a choice like that, I guess I'm making another universe. I have a question: If seven billion people are on this planet and each of them make a thousand choices a day, we're talking a trillion new universes. And multiply that out every day, you can see what I'm saying. And animals make choices; they make choices. Are animals involved in this probabilistic conundrum? And worst of all, if the universe is, as the Eastern teachings tell us, and I deal with that a lot, I go back to the Eastern teachings and the Western teachings. If it's alive, if it's a living being, I really don't even want to contemplate creating the physical body of a universal being a thousand times a day. I mean, how do I get? What is really going on here? There's got to is it an external event or in some way an internalized series of universes? I don't know, but I need some kind of yeah. Go ahead, thank you.
+Hi, Mr. Bell. My gosh, it's such a pleasure to talk to you. I haven't been on in 15 years, except for three times, and suddenly I managed. I'd say almost as if this is time to do and make my breakthrough here because I've been into physics for 40 years. I want to get my head around the many worlds interpretation, but it's not for an explanation because I've gone through this 1,000 times, 1,000 times, and unfortunately, every time I make a choice like that, I guess I'm making another universe. I have a question: If 7 billion people are on this planet and each of them make 1,000 choices a day, we're talking a trillion new universes. And multiply that out every day, you can see what I'm saying. And animals make choices; they make choices. Are animals involved in this probabilistic conundrum? And worst of all, if the universe is, as the Eastern teachings tell us, and I deal with that a lot, I go back to the Eastern teachings and the Western teachings. If it's alive, if it's a living being, I really don't even want to contemplate creating the physical body of a universal being 1,000 times a day. I mean, how do I get? What is really going on here? There's got to is it an external event or in some way an internalized series of universes? I don't know, but I need some kind of yeah. Go ahead, thank you.
 
 [02:10:59] Michio Kaku:  
 Okay, first of all, the quantum theory is the most successful theory known to science. It's tested to one part in ten billion. It makes laser beams possible, electronics, satellites, the internet. You're listening to my voice, compliments of the quantum theory, because transistors and all of electronics use the quantum theory. The problem is, as you correctly pointed out, is based on a foundation of sand, because we have this problem of many worlds. That is, the universe keeps splitting into different universes, not just with humans, not just with animals, but every cosmic ray, every incident, every meteor could conceivably create new universes. Now, this goes back to the cat problem. The Schrödinger cat problem is perhaps the deepest paradox in all of physics. This is the number one paradox. If I have a cat in a box and the cat is connected to a gun and the gun is connected to uranium, we know that uranium is a quantum object. That's why we have atomic bombs. So we have to add the wave function of uranium which fired, and add the wave function of uranium which didn't fire. But the uranium is connected to a gun, and the gun is connected to a cat. So the question is, is the cat dead or alive? Well, we don't know. You have to add the wave function of a dead cat to the wave function of a live cat. The cat is neither dead nor alive. Now that may sound stupid, but that's how we describe electrons.
@@ -1405,7 +1405,7 @@ Yeah. So the question is, if our universe keeps on splitting apart, then Elvis P
 You've mentioned Elvis now a number of times.
 
 [02:13:43] Michio Kaku:  
-Yeah, it's like Twilight Zone. And you know, as the person correctly pointed out, if there's six, seven billion people on the planet Earth, then each of them are splitting apart. You know, your mind starts to swim after a while.
+Yeah, it's like Twilight Zone. And you know, as the person correctly pointed out, if there's 6, 7 billion people on the planet Earth, then each of them are splitting apart. You know, your mind starts to swim after a while.
 
 [02:13:56] Art Bell:  
 Isn't it possible then that the concept of death intertwines with this?
@@ -1429,10 +1429,10 @@ Yeah, but believe it or not, Nobel laureates subscribe to this theory. This is n
 So then, it's possible that when I go to Google one day on this new computer, it will go to another universe for the response.
 
 [02:15:27] Michio Kaku:  
-That's right. You will access other universes, and that's what quantum computing is all about.
+That's right. You will access other universes, and that's what quantum computing is all about, computing in other universes.
 
 [02:15:33] Art Bell:  
-And on that note, we'll be right back. Physics of the Impossible, and it's taken off at near light speed, if not a bit better. Dr. Michio Kaku is my guest, and in a moment, we'll ask him why this particular book has taken off in a way that one might not have imagined. Be right back. Be interesting to collect your feelings, Professor. On, you know, you've had many very popular books, but this one has clearly taken off at near light speed. Why do you think that is?
+And on that note, we'll be right back. Physics of the Impossible, and it's taken off at near light speed, if not a bit better. Dr. Michio Kaku is my guest, and in a moment, we'll ask him why this particular book has taken off in a way that one might not have imagined. Be right back. It'd be interesting to collect your feelings, Professor, on, you know, you've had many very popular books, but this one has clearly taken off at near light speed. Why do you think that is?
 
 [02:16:07] Michio Kaku:  
 Yeah, it's kind of a mystery. The book has only been out two weeks, and last week it was number 18, and this next week it will hit 12 on the New York Times bestseller list. I think that all of us, when we go to the movies and see the Hollywood blockbusters like Star Wars and Terminator and E.T., they're all related to science fiction, and you're thrilled with the special effects. But then later, you have this empty feeling that, well, is any of it true? Was it all just a fairy tale? Are we all suckers for Hollywood scriptwriters' fevered imagination? And there's no book. There's no book that addresses whether or not these things are possible, because most physicists, quite frankly, are too embarrassed to talk about starships and extraterrestrial intelligence and UFOs. And personally, I get a little irritated when the topic of UFOs come up, and my fellow physicists laugh, snicker, their eyes roll up to the sky.
@@ -1441,7 +1441,7 @@ Yeah, it's kind of a mystery. The book has only been out two weeks, and last wee
 Oh, I know.
 
 [02:17:03] Michio Kaku:  
-Yeah, and you know they say that the distance between stars is so great that UFOs can't possibly negotiate these distances. But that assumes that aliens are just Type I civilizations, maybe a hundred, two hundred years ahead of us, but if they're a thousand years ahead of us, if they're Type II, if they're Type III, and they're like a hundred thousand years more advanced than us, then it may be child's play for them to negotiate the vast distances of our galaxy.
+Yeah, and you know they say that the distance between stars is so great that UFOs can't possibly negotiate these distances. But that assumes that aliens are just Type I civilizations, maybe 100, 200 years ahead of us, but if they're 1,000 years ahead of us, if they're Type II, if they're Type III, and they're like 100,000 years more advanced than us, then it may be child's play for them to negotiate the vast distances of our galaxy.
 
 [02:17:30] Art Bell:  
 Which is as likely as not, right?
@@ -1489,7 +1489,7 @@ Any idea how far we might be from that now, based on the skyrocketing cost?
 10 to 15 years ahead still. And meanwhile, the atmosphere is crumbling, and you know, Chicken Little was right, maybe. But the two curves will cross in about 10, 15 years, and I just hope that's in time to put the brakes on the rising temperature of the planet Earth. It's a race against time. That's what I'm trying to say.
 
 [02:24:12] Art Bell:  
-What I worry about as well. Wildcard line, you're on the air with Professor Kaku. Hi. Hello.
+That's what I worry about as well. Wildcard line, you're on the air with Professor Kaku. Hi. Hello.
 
 [02:24:20] Caller 14:  
 Yeah. Hi. I'm sorry.
@@ -1504,10 +1504,10 @@ My question for the professor is: in regards to black holes, I really don't. Thi
 More or less. That's a transporter, right? On Star Trek.
 
 [02:25:06] Caller 14:  
-Okay. So the black holes-they do the same thing, or do they shred it? And what comes out is just destroyed.
+Okay. So the black holes - do they do the same thing, or do they shred it? And what comes out is just destroyed.
 
 [02:25:11] Michio Kaku:  
-Okay. Well, it's a controversy. First of all, falling into a black hole is not very pleasant. Surrounding the black hole, there's a sphere called the event horizon. It's the point of no return. Once you pass the event horizon, it's like a Roach Motel-you check in and never check out again. But then the question that you raise is, well, where do you go? Okay, this has split the physics community. Stephen Hawking said that you're lost forever; information is lost forever. The Encyclopaedia Britannica thrown through the event horizon, this imaginary sphere, would gobble up the Encyclopaedia Britannica, and all is lost. String theory, which is what I do for a living, says no; that information is never lost. You would have an afterglow, a shock wave coming out of the black hole. And just two years ago, Stephen Hawking changed his mind and said, "Well, maybe you string theorists are right." He now believes that information is not lost. But then the question is, where did the Encyclopaedia Britannica go when you throw it into a black hole?
+Okay. Well, it's a controversy. First of all, falling into a black hole is not very pleasant. Surrounding the black hole, there's a sphere called the event horizon. It's the point of no return. Once you pass the event horizon, it's like a Roach Motel - you check in and never check out again. But then the question that you raise is, well, where do you go? Okay, this has split the physics community. Stephen Hawking said that you're lost forever; information is lost forever. The Encyclopaedia Britannica thrown through the event horizon, this imaginary sphere, would gobble up the Encyclopaedia Britannica, and all is lost. String theory, which is what I do for a living, says no; that information is never lost. You would have an afterglow, a shock wave coming out of the black hole. And just two years ago, Stephen Hawking changed his mind and said, "Well, maybe you string theorists are right." He now believes that information is not lost. But then the question is, where did the Encyclopaedia Britannica go when you throw it into a black hole?
 
 [02:26:14] Caller 14:  
 Right.
@@ -1567,7 +1567,7 @@ And next is the liver. We will grow a liver from a mold from your own cells, pro
 I'm going to say, "I'll drink to that." All right, to St. Louis and Scott. You're on with Dr. Kaku. Hi.
 
 [02:31:16] Caller 16 (Scott):  
-Hi, it's great to hear you again.
+Hi, Art. It's great to hear you again.
 
 [02:31:18] Art Bell:  
 Thank you,
@@ -1588,7 +1588,7 @@ Well, when we send space probes into outer space, in some sense, they are time t
 Okay, that explains it. I just thought it's kind of we're going backwards, so I just thought that was a form of time travel, maybe not into a specific time.
 
 [02:32:46] Michio Kaku:  
-Yeah, well, these satellites actually go a little bit into the future. Astronauts, when they go for about a year in outer space, they're you know about a microsecond into the future. So that's traveling into the future via Einstein's special theory of relativity, we do that with our rocket ships every day. Going back into the past-that's the big one. Whether or not we can go into the past and change the past-that is the source of a lot of interest right now among physicists.
+Yeah, well, these satellites actually go a little bit into the future. Astronauts, when they go for about a year in outer space, they're you know about a microsecond into the future. So that's traveling into the future via Einstein's special theory of relativity, we do that with our rocket ships every day. Going back into the past - that's the big one. Whether or not we can go into the past and change the past - that is a source of a lot of interest right now among physicists.
 
 [02:33:15] Art Bell:  
 All right, very quickly, west of the Rockies to Dale in Las Vegas. Hi, Dale.
