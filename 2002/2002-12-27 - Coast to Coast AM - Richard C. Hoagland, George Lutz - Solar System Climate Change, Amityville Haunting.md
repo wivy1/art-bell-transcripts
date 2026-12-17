@@ -1895,7 +1895,7 @@ Yes, he did.
 Hold on, George. George Lutz is my guest. He, along with his family, lived the Amityville horror. Tonight you're hearing what really went on in that house. From the high desert, I'm Art-
 
 [02:07:29] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:34] Art Bell:  
 The Amityville Horror, the real thing. George Lutz is here. He, with his family, lived the Amityville Horror, the real thing. That's what we're talking about tonight. We'll get right back to it. Stay right there. Don't fear the Reaper. I don't fear death, but I do fear evil. There's a big difference, I think. Now, George, I'm going to revisit this again, and I know you've never really answered this publicly. When I asked you about your state of mind through this, and whether you ever thought that you were perhaps on the edge, or even considering, even flitting through your mind that you might do something bad, there was a story that you took your gun. You had a gun.
