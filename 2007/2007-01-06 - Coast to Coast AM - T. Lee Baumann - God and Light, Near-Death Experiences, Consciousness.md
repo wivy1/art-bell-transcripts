@@ -169,7 +169,13 @@ But as it you know dropped its moisture and headed out over east of the divide, 
 Yeah, that's what they've been doing here too. I I really don't know what to tell you except that it's awful and it's going to get a lot worse before it gets better. It's going to get a lot worse before it gets better. I I really don't know what to do about all of this. actually, we can't do anything, can we? The weather is the one thing that we truly cannot affect. All right, east of the Rockies we go. That would be Greg in Cincinnati. Hi, Greg.
 
 [00:27:24] Caller 5 (Greg):  
-Hey, Greg or Art. It's great to hear you from the high desert again. Thank you. It's indeed a hallowed place. listen, I had a some questions on some follow up information on a couple of your regular guests. The first one would be Alex Jones. I've
+Hey, Greg or Art. It's great to hear you from the high desert again.
+
+[00:27:29] Art Bell:  
+Thank you.
+
+[00:27:30] Caller 5 (Greg):  
+It's indeed a hallowed place. Listen, I had a some questions on some follow up information on a couple of your regular guests. The first one would be Alex Jones. I've
 
 [00:27:42] Art Bell:  
 Never had I've never had Alex Jones on as a guest.
