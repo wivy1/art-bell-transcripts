@@ -164,7 +164,7 @@ You say it builds nests.
 Yes. Yes. Very similar to what we're finding among gorillas. You know, there's been they use vacant buildings. They, you know, it's not they don't use caves as much as some other types of animals, but they there has been incidents where different beds and different kind of nesting structures have been found in the Pacific Northwest and British Columbia.
 
 [00:17:21] Art Bell:  
-Very interesting. Listen, I'm sure to commercials a whole. Bigfoot makes nests, huh? That's really interesting.
+Very interesting. Listen, I'm short of commercials. Bigfoot makes nests, huh? That's really interesting.
 
 [00:17:28] Loren Coleman:  
 Yeah. Well, there's you were asking for different kinds of evidence, and that's one of them. You know, the footprints is another. The hair samples.
@@ -819,7 +819,7 @@ Right.
 You have any comments you want to make on that? A hoax. A hoax.
 
 [00:58:25] Loren Coleman:  
-Yeah, it looks like a little plastic thing in some water. No. generated.
+Yeah, it looks like a little plastic thing in some water. Computer-generated.
 
 [00:58:33] Art Bell:  
 He brings up an interesting point, though. Do you think that our government, at any level, officially might be aware that there are these creatures?
@@ -1178,7 +1178,7 @@ Well, you're going to have a whole bunch of people that think that they need to 
 That's right. West of the Rockies, you are on the air with Loren Coleman. Good morning.
 
 [01:22:49] Caller 8 (Art):  
-Hi. Let's see. So this question for Art Bell guest.
+Hi. Let's see. So this is a question for Art Bell's guest.
 
 [01:22:52] Art Bell:  
 Ah, yes, he's right here. You're going to have to speak up good and loud for us.
