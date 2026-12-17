@@ -626,7 +626,7 @@ Well, I've had a number of guests, sir, who have suggested that these creatures,
 Yeah, I didn't exactly have a name for it until I heard that one guest on your show, right? Who said how they did feed on fear?
 
 [00:37:22] Art Bell:  
-Well, tomorrow night I've got a guest who claims she's been studying these for the doctor for 11 years. Can you believe that, 11 years?
+Well, tomorrow night I've got a guest who claims she's been studying these for the doctor for 11 years. Can you believe that? 11 years.
 
 [00:37:33] Caller 8:  
 Wow. Well, can I finish this dream that I had?
@@ -641,7 +641,7 @@ Well, it was like a lucid dream. It was definitely an altered state of conscious
 Yeah, that would be a waking dream.
 
 [00:37:46] Caller 8:  
-Okay. Well, as this figure approached me, it got closer and closer, and his fear was just increasing exponentially. I was never so scared in my life. And this figure came over to the bed, and it got like had this big thick quilt on top of me, and I was like pulling it up to my eyes, and I was just peering over the top of the covers.
+Okay. Well, as this figure approached me, it got closer and closer, and this fear was just increasing exponentially. I was never so scared in my life. And this figure came over to the bed, and it got, like... I had this big thick quilt on top of me, and I was like pulling it up to my eyes, and I was just peering over the top of the covers.
 
 [00:38:06] Art Bell:  
 Right.
@@ -713,10 +713,10 @@ He tiptoes. He looks at the TV set, and then he turns and he looks at us, and sh
 Sure.
 
 [00:41:19] Caller 9 (Art):  
-But it was no suit on. It was like fully like if he was a body. It's hard to explain. It's all his body muscles. He was fully his toes, his hands, fully solid. No shadow given off. But he was all completely dark.
+But there was no suit on. It was like fully like if he was a body. It's hard to explain. It's all his body muscles. He was fully his toes, his hands, fully solid. No shadow given off. But he was all completely dark.
 
 [00:41:40] Art Bell:  
-Well, look, I absolutely believe you, sir. You're one of obviously many, many, many, many. What do you think? Since I've got you here, and your guess is every bit as good as mine, what do you think is happening?
+Well, look, I absolutely believe you, sir. You're one of obviously many, many, many, many. What do you think, since I've got you here, and your guess is every bit as good as mine, what do you think is happening?
 
 [00:41:55] Caller 9 (Art):  
 Well, I've been listening to your show for a long time, but trying to call you, and I got I was just getting excited from this other person, but I hear everybody has their dreams. There, or I was fully awake. I was.
