@@ -1878,7 +1878,7 @@ No, I'm not.
 [01:57:44] Art Bell:  
 Well, in that case, you need to call the phone company and, and tell them you have hum.
 
-[01:57:51] Unknown Speaker 4:  
+[01:57:51] Caller 20:  
 Hum.
 
 [01:57:52] Art Bell:  
@@ -2073,7 +2073,7 @@ The matsut... excuse me?
 [02:04:41] Caller 23:  
 Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a hold of you to put this forum out there because a lot of people don't understand this. It's a multi-million-dollar business, and it's all virtually underground.
 
-[02:05:00] Unknown Speaker 5:  
+[02:05:00] Unknown Speaker 4:  
 Yep.
 
 [02:05:01] Caller 23:  
@@ -2094,7 +2094,7 @@ It's discouraging, and it's just... it doesn't need to be. But the federal gover
 [02:06:02] Art Bell:  
 Well, that might be a little unfair. I, I doubt that they would condone the shooting of anybody.
 
-[02:06:08] Unknown Speaker 6:  
+[02:06:08] Unknown Speaker 5:  
 Absolutely,
 
 [02:06:09] Caller 23:  
