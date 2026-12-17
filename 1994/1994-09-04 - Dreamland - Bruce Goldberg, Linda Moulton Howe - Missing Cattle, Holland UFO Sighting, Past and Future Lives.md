@@ -403,10 +403,10 @@ You know, this is this is the thing that said to myself, "I'm going to now devot
 [00:41:27] Art Bell:  
 All right, well that's how it all happened. Hold on, doctor, we'll be right back to you. My guest is Doctor Bruce Goldberg. He'll be back in a second.
 
-What does happen to us? Past lives, future lives. Are there rules to reincarnation? Is everybody reincarnated? What's the deal? Well,
+What does happen to us? Past lives, future lives. Are there rules to reincarnation? Is everybody reincarnated? What's the deal?
 
 [00:43:52] Bruce Goldberg:  
-The deal is actually more fully explained. I'll summarize it for you. But in my older my older book, Past Lives, Future Lives, the Ballantine publication, I go. There's a chapter where I talk about what happens in between lives and how you choose your next life. And in fact, there are techniques and tapes that are available that people can actually go through that experience. I call that the superconscious and the soul plane. We can talk about that later too.
+Well, the deal is actually more fully explained. I'll summarize it for you. But in my older my older book, Past Lives, Future Lives, the Ballantine publication, I go. There's a chapter where I talk about what happens in between lives and how you choose your next life. And in fact, there are techniques and tapes that are available that people can actually go through that experience. I call that the superconscious and the soul plane. We can talk about that later too.
 
 But basically, what happens is that when the soul, you have to understand the soul is equivalent to this radio signal. This radio signal is electromagnetic radiation. Television signal is also the same kind of radiation. It's harmless radiation.
 
@@ -459,10 +459,10 @@ Would you lie? Would you lie here while you die, please?
 I don't think you're going to see too many ads in the paper. Please sign up and you know call this number 1-800-DEAD. You know
 
 [00:46:01] Art Bell:  
-How many? Do you know how many individuals were involved in that study? I
+How many? Do you know how many individuals were involved in that study?
 
 [00:46:04] Bruce Goldberg:  
-Really don't. I read the original study years ago, about twenty years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was it was a real bona fide study, and it can be.
+I really don't. I read the original study years ago, about twenty years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was it was a real bona fide study, and it can be.
 
 [00:46:16] Art Bell:  
 That's incredible. All right, we're at the top of the hour, so I've got to pause here. Dr. Bruce Goldberg is my guest. Past lives, future lives-that incidentally, title of a book he's also written. We'll be back.
