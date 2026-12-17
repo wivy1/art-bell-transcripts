@@ -59,7 +59,7 @@ And so I finally, I don't know if I heard about Professor Stanley McDaniel. Firs
 Ah.
 
 [00:08:57] Jim Berkland:  
-And so I had just given a talk at the director's colloquium a few months earlier, and I thought that would give me a little in, and I could hear his talk. And so I called over to their program manager, and he says, " I don't know what you're talking about." And I said, " Well, I heard Richard Hoagland say he was going to be speaking here on Tuesday, and I would like to hear him speak. Can anyone else go in there other than just NASA people?" He said, " I don't know anything about it. I'll look into it and call you back." Right. About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mount
+And so I had just given a talk at the director's colloquium a few months earlier, and I thought that would give me a little in, and I could hear his talk. And so I called over to their program manager, and he says, "I don't know what you're talking about." And I said, "Well, I heard Richard Hoagland say he was going to be speaking here on Tuesday, and I would like to hear him speak. Can anyone else go in there other than just NASA people?" He said, "I don't know anything about it. I'll look into it and call you back." Right. About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mount
 
 [00:09:45] Art Bell:  
 I see,
@@ -137,7 +137,7 @@ Yeah.
 Well, certain groups out there would say, "No matter what, obviously, tricks of light and shadow."
 
 [00:15:35] Jim Berkland:  
-Yeah, we've been hearing that from the very beginning, and this does explain, though, why suddenly Dr. Malin and said, " Oh yes, we really want to show everything there, and we will show it to the public immediately." Instead of before, they said, " We're not even interested in Cydonia, and if we do take pictures, we're going to look through them and we'll let you know in a month or two."
+Yeah, we've been hearing that from the very beginning, and this does explain, though, why suddenly Dr. Malin and said, "Oh yes, we really want to show everything there, and we will show it to the public immediately." Instead of before, they said, "We're not even interested in Cydonia, and if we do take pictures, we're going to look through them and we'll let you know in a month or two."
 
 [00:15:58] Art Bell:  
 That's what they said. No, right? Big turnaround.
@@ -782,7 +782,7 @@ Well, I think what you have said tonight, Richard, demands an explanation from D
 Go ahead with serious proof. Yeah, go ahead with your investigation. You're going to do a legal investigation.
 
 [00:55:13] Richard C. Hoagland:  
-Well, I have some news on that front. I had a fax this morning from a representative of another grand jury in another county, who is offered now to help me put this investigation together in this county. And this is a responsible public official. He is responsible for waste control and all that, and he's been fighting a fight on another issue. But he listens to you every night, and he was so supportive in terms of helping us get this off the ground. He said, " I could probably get enough signatures to get this before a judge in a day or succeed with the legal venue of holding these people accountable for spending our money and lying to us."
+Well, I have some news on that front. I had a fax this morning from a representative of another grand jury in another county, who is offered now to help me put this investigation together in this county. And this is a responsible public official. He is responsible for waste control and all that, and he's been fighting a fight on another issue. But he listens to you every night, and he was so supportive in terms of helping us get this off the ground. He said, "I could probably get enough signatures to get this before a judge in a day or succeed with the legal venue of holding these people accountable for spending our money and lying to us."
 
 [00:55:54] Art Bell:  
 Well, you may not. I mean, if what you have told us holds up, Richard, and it sounds like it's going to, then you may not have to go through the legal hoops, which would be very difficult and take a long time because of the public outrage. Now, let me ask you this, Richard: Can the average person, the non-geologist, non-scientist, non-rocket scientist, can they go up there and see what you're saying easily, reasonably, easily?
@@ -896,7 +896,7 @@ April has always been one of the top three months for earthquakes on the West Co
 Well, I've just got a inside feeling there's about to be an earthquake. I've been saying so. Now I did get a fax from Jack Coles. Who is Jack Coles?
 
 [01:05:48] Jim Berkland:  
-He's a radio technician that used to work with the good guys in San Jose, and I saw his ad in the paper. Oh, about 1985 or so, that he was offering his services as an earthquake predictor, and I thought, well, I'll check this guy out, and so I called his number, and he answered. He said, " Oh, Mr. Berkland, I've been calling you for years." He said, " Funny you should call." Just as the phone rang, I got a confirmation of a quake of about four magnitude to hit here about nine thirty tomorrow morning, and I thought, " Give me a break! I mean, no one is that precise." Well, about nine forty-five the next day, a 4.2 hit fifty miles from San Jose.
+He's a radio technician that used to work with the good guys in San Jose, and I saw his ad in the paper. Oh, about 1985 or so, that he was offering his services as an earthquake predictor, and I thought, well, I'll check this guy out, and so I called his number, and he answered. He said, "Oh, Mr. Berkland, I've been calling you for years." He said, "Funny you should call." Just as the phone rang, I got a confirmation of a quake of about four magnitude to hit here about nine thirty tomorrow morning, and I thought, "Give me a break! I mean, no one is that precise." Well, about nine forty-five the next day, a 4.2 hit fifty miles from San Jose.
 
 [01:06:29] Art Bell:  
 Well, he okay, so that's Jack Coles. Jack Coles sent me a fax at the top. It says, " Early warning earthquake detection, quake watch, east by southeast of Pacific Ring of Fire, no less than eleven sets of main signals, low-frequency radio spikes caused by crushing rock, quartz crystal, occurred on March 31, 1998. Now, based on this, he's saying the forecast is at 76% in his opinion.
@@ -1004,7 +1004,7 @@ No surprise, we already knew about it.
 It says an earthquake fault that runs under Dodger Stadium, Central
 
 [01:13:30] Jim Berkland:  
-Elysian Park Fault. We've known about it for years. We didn't know how active it was until after the Whittier quake in 1987 on October 1st. And I had just dropped my daughter off at UCLA and said, " Hey, we're due for a big quake." And she said, " Oh, great, Dad! You know I like quakes." And I said, " This may be bigger than what you want."
+Elysian Park Fault. We've known about it for years. We didn't know how active it was until after the Whittier quake in 1987 on October 1st. And I had just dropped my daughter off at UCLA and said, "Hey, we're due for a big quake." And she said, "Oh, great, Dad! You know I like quakes." And I said, "This may be bigger than what you want."
 
 [01:13:47] Art Bell:  
 Yeah, the Washington Post, Jim, says the fault could generate an earthquake of magnitude 6.5 to 6.8. This is from the Washington Post now. If that were to occur in Los Angeles, what would it do?
@@ -1097,7 +1097,7 @@ There you go. And we're in a bottleneck. We can barely handle all the traffic co
 And you might be interested. There's a fellow (who has a television show on Earth changes) called Mitch Battros. I don't know if you've heard of him, but I've been on his show a few times in the last few months. And I he asked me about my opinion early on, and I wrote him my great sense of anticipation was diminished by this version of the NASA flyby photo. I'm sure was deliberately timed to be under a high sun so that the features had no shadow. The second edition of Martian Enigmas by Carlotto, and should point out his pages 111 under different lighting conditions. The first two rows of photos on each page show rather nondescript physiognomy, but none are quite as bad as the latest NASA versions. It would be interesting to hear what comes up on Art Bell tonight. I'm sure that Richard Hoagland is fuming. Let us hope for lower sun angles with the next two flybys. Also, hope for shots of some of the other multiple pyramid, the city, and so forth.
 
 [01:25:12] Art Bell:  
-Well, a lot of the analysts have been strangely, really silent, and they've made some very tentative statements like " Let's wait and see" and so on and so on. And tonight, it's breaking wide open. I mean, it's really breaking wide open. I wonder if this seemingly incontrovertible evidence comes back, or whether they will just do as they have so many times and ignore new evidence, strong evidence.
+Well, a lot of the analysts have been strangely, really silent, and they've made some very tentative statements like "Let's wait and see" and so on and so on. And tonight, it's breaking wide open. I mean, it's really breaking wide open. I wonder if this seemingly incontrovertible evidence comes back, or whether they will just do as they have so many times and ignore new evidence, strong evidence.
 
 [01:25:43] Jim Berkland:  
 Some of us are mad as hell and aren't going to take it anymore.
@@ -1208,13 +1208,13 @@ And also, I had a messy desk. Yes, I had a messy desk.
 A messy desk.
 
 [01:30:39] Jim Berkland:  
-Yeah, and I was behind in my work. Well, I'd taken a month, and I came back after a month. Naturally, I was a little behind in my work. By the by, October seventeenth, when the quake hit, I was three days behind. I was catching up rapidly. So, the hearings went on for about a year and a half, and a total waste of time when I should have been doing, you know, significant things. And then I was told by my boss, " I don't want the word earthquake to even be mentioned in this office anymore."
+Yeah, and I was behind in my work. Well, I'd taken a month, and I came back after a month. Naturally, I was a little behind in my work. By the by, October seventeenth, when the quake hit, I was three days behind. I was catching up rapidly. So, the hearings went on for about a year and a half, and a total waste of time when I should have been doing, you know, significant things. And then I was told by my boss, "I don't want the word earthquake to even be mentioned in this office anymore."
 
 [01:31:05] Art Bell:  
 Oh, really?
 
 [01:31:05] Jim Berkland:  
-Look, I've got landslides and I've got earthquakes as main geologic hazards we deal with here, and there's no way I can deal with that. So he said, " Okay, you can talk about them, but you can't predict them." So that's when I started my newsletter. And by the way, as in past times on your show, to anyone that sends me a self-addressed, stamped envelope,
+Look, I've got landslides and I've got earthquakes as main geologic hazards we deal with here, and there's no way I can deal with that. So he said, "Okay, you can talk about them, but you can't predict them." So that's when I started my newsletter. And by the way, as in past times on your show, to anyone that sends me a self-addressed, stamped envelope,
 
 [01:31:25] Art Bell:  
 Brace yourself.
@@ -1283,7 +1283,7 @@ Well, he was a. What happened occurred in April, and back in May 2nd to May 9th 
 Yes, we did.
 
 [01:33:19] Jim Berkland:  
-Okay, it was on the first day of my window, and I had some very nice letters from people thanking me for alerting them to that period. One lady said, " I didn't let my kids go to the Kingdome last night to see the baseball game, and of course they stopped the game and evacuated the stadium." And an officer for emergency services said, " I'm sure glad I got your newsletter because you talked about the importance of maintaining equipment, not just having it." And I realized we hadn't done a thing with our generators since the floods a couple months earlier, so I went out and I greased them up and gassed them up and oiled them up, and they're all ready to go. And the power went off that night. That's what I hope to achieve: to demystify earthquakes, get people to do something about preparedness. Preparedness is far more important than prediction.
+Okay, it was on the first day of my window, and I had some very nice letters from people thanking me for alerting them to that period. One lady said, "I didn't let my kids go to the Kingdome last night to see the baseball game, and of course they stopped the game and evacuated the stadium." And an officer for emergency services said, "I'm sure glad I got your newsletter because you talked about the importance of maintaining equipment, not just having it." And I realized we hadn't done a thing with our generators since the floods a couple months earlier, so I went out and I greased them up and gassed them up and oiled them up, and they're all ready to go. And the power went off that night. That's what I hope to achieve: to demystify earthquakes, get people to do something about preparedness. Preparedness is far more important than prediction.
 
 [01:33:59] Caller 2 (Nick):  
 Are you forecasting anything for the in the near future for up here?
@@ -1433,7 +1433,7 @@ Lots of things. Unexpectedly, they may rise 15 or 10, 20 feet, or they may drop,
 Why does these water wells suddenly become inoperative in an earthquake?
 
 [01:44:51] Jim Berkland:  
-Well, it shuts off the aquifer. That happened in this very house I'm sitting. It fell in back in 1943, and it operated until 1980, and suddenly, with the Livermore earthquake that I mentioned, my cat came back with the power. The water well dried up. We couldn't. We had to quickly get the well driller to come out and buzz down a 450 foot. And I, of course, claimed as a casualty loss from the earthquake. And the IRS said, " No way." I said, " Well, this type of thing does happen associated with a lot of earthquakes. It's not that unusual." Well, maybe if some geologist would sign a statement along that line, I said, " I don't think that'll be too much trouble." And maybe it was. Yeah, it was legitimate. I did a little research paper, and the same thing happened with the Hatchby earthquake and the 1906 quake, and so.
+Well, it shuts off the aquifer. That happened in this very house I'm sitting. It fell in back in 1943, and it operated until 1980, and suddenly, with the Livermore earthquake that I mentioned, my cat came back with the power. The water well dried up. We couldn't. We had to quickly get the well driller to come out and buzz down a 450 foot. And I, of course, claimed as a casualty loss from the earthquake. And the IRS said, "No way." I said, "Well, this type of thing does happen associated with a lot of earthquakes. It's not that unusual." Well, maybe if some geologist would sign a statement along that line, I said, "I don't think that'll be too much trouble." And maybe it was. Yeah, it was legitimate. I did a little research paper, and the same thing happened with the Hatchby earthquake and the 1906 quake, and so.
 
 [01:45:43] Art Bell:  
 Good for you. Good for you.

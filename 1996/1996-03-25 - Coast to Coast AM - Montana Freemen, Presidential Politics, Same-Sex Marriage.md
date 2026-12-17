@@ -823,7 +823,7 @@ How about abomination in the eyes of the Lord? I'm just going from your Christia
 Well, what was your question again?
 
 [01:20:15] Caller 16 (John):  
-I said, " How about an abomination in the eyes of the Lord?"
+I said, "How about an abomination in the eyes of the Lord?"
 
 [01:20:21] Caller 15 (Ryan):  
 There's no abomination being taking place here.
@@ -1056,7 +1056,7 @@ Well, there's a problem genetically. I think that there's a genetic, we have lik
 Yeah, but who's? Wait a minute now. Now
 
 [01:26:47] Caller 17 (Anson):  
-You're thinking morally, and I'm headed there. I'm just saying that you, it would be we would consider it sick. All of us, we would look at it and we'd go, " Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business. All
+You're thinking morally, and I'm headed there. I'm just saying that you, it would be we would consider it sick. All of us, we would look at it and we'd go, "Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business. All
 
 [01:27:03] Art Bell:  
 Right. So in other words, you're so in other words, hold it. In other words, and you're saying, despite the genetic problems or the the possibility of a malformation or whatever, they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
@@ -1203,7 +1203,7 @@ Do you agree that God created this planet?
 Not in the way you think He did, but yeah, for that.
 
 [01:32:47] Caller 18 (Alice):  
-However, He did. I, you know, I don't think He just said, " Okay, let that planet be Earth," you know, et cetera. It's just years and years and years. Yeah, I think He did it through
+However, He did. I, you know, I don't think He just said, "Okay, let that planet be Earth," you know, et cetera. It's just years and years and years. Yeah, I think He did it through
 
 [01:32:57] Caller 17 (Anson):  
 Evolution.
@@ -1242,7 +1242,7 @@ Okay, I'm, I'm pretty versed in geology.
 Okay. So everything kind of evolves around one another, but neither of these things are the same. What do I want to say? The same, like the same sex. Okay, they are. They all have their part in life.
 
 [01:34:01] Caller 17 (Anson):  
-Well, ma'am, it's all life. Everything is life, and I don't want to get into the debate of life. What I'm trying to say is the. It always comes back to the Bible, and they continually say, and I hear this over and over tonight. God said there should be no same-sex marriages. God said this. Now, the fact is, none of us quite know exactly what God said. The only thing we know is what God put in each of our hearts, and I think that the one things that we can pretty much pick out of the Bible that work are the " Do unto others as you would have done to yourself." Don't judge. You know, basically, if God said anything, He said, " Don't be jerks to each other. Just love each other. Live and live the life I've given you. Don't try to crawl in everyone else's lives. Live your own and live it to the fullest." Now, you just can't go around saying that that God is going to strike these people down or that there's judgment. Don't even hope for that. Stay out of that because if there is a God, so help me if there is, and I hope He is everything you've said He is, He will catch the people that are coming up into heaven. That are all these little devout Christians that were like, " God, I was there. I stomped all those gays into the dirt and I told them not to live like this."
+Well, ma'am, it's all life. Everything is life, and I don't want to get into the debate of life. What I'm trying to say is the. It always comes back to the Bible, and they continually say, and I hear this over and over tonight. God said there should be no same-sex marriages. God said this. Now, the fact is, none of us quite know exactly what God said. The only thing we know is what God put in each of our hearts, and I think that the one things that we can pretty much pick out of the Bible that work are the " Do unto others as you would have done to yourself." Don't judge. You know, basically, if God said anything, He said, "Don't be jerks to each other. Just love each other. Live and live the life I've given you. Don't try to crawl in everyone else's lives. Live your own and live it to the fullest." Now, you just can't go around saying that that God is going to strike these people down or that there's judgment. Don't even hope for that. Stay out of that because if there is a God, so help me if there is, and I hope He is everything you've said He is, He will catch the people that are coming up into heaven. That are all these little devout Christians that were like, "God, I was there. I stomped all those gays into the dirt and I told them not to live like this."
 
 [01:35:13] Art Bell:  
 All right, listen, you two, hold it.
@@ -1335,7 +1335,7 @@ Call it. I mean, you know, I just don't. There's just a lot of things I don't. I
 You
 
 [01:38:45] Caller 17 (Anson):  
-Have those beliefs, and I'm going to disagree with a lot of other people. You should live by them by yourself. You should not try to force them on other people. We have. There's a thing in our country, well, supposed to be. I don't think it actually exists. The separation of church and state. The state can go ahead and let people get married. They're choosing to love. They want to. They want to share that. They want to know that that more people recognize it than just themselves. That their country is behind them. That's what the separation's there for. Not because Christianity says, " Well, the hell with that," and stomps their foot down. No, it's not any of their business. It's the state's business and it's the couple's business. And Alice, if they're choosing love, you just let them love, honey. And you go do whatever it is that you do, and and they won't bug you. And you don't bug. How could it hurt you? How could it hurt anyone in this country to allow gay couples to get married? Who in this world is going to get hurt because of that? Tell me that. No one. And don't give me that crap about spreading AIDS.
+Have those beliefs, and I'm going to disagree with a lot of other people. You should live by them by yourself. You should not try to force them on other people. We have. There's a thing in our country, well, supposed to be. I don't think it actually exists. The separation of church and state. The state can go ahead and let people get married. They're choosing to love. They want to. They want to share that. They want to know that that more people recognize it than just themselves. That their country is behind them. That's what the separation's there for. Not because Christianity says, "Well, the hell with that," and stomps their foot down. No, it's not any of their business. It's the state's business and it's the couple's business. And Alice, if they're choosing love, you just let them love, honey. And you go do whatever it is that you do, and and they won't bug you. And you don't bug. How could it hurt you? How could it hurt anyone in this country to allow gay couples to get married? Who in this world is going to get hurt because of that? Tell me that. No one. And don't give me that crap about spreading AIDS.
 
 [01:39:40] Art Bell:  
 Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
@@ -1421,7 +1421,7 @@ Would you want to?
 I guess because we're just a small town. Oh, small towns don't have gay people. I don't know why. There might be in St. Louis, which ain't too far from us, you know.
 
 [01:42:10] Caller 17 (Anson):  
-Right, but you wouldn't want you wouldn't if somebody said, " Okay, we're going to vote to see if it's okay for these people to get married." You'd say, " No, it's against God's law," and I'm going to vote for no.
+Right, but you wouldn't want you wouldn't if somebody said, "Okay, we're going to vote to see if it's okay for these people to get married." You'd say, "No, it's against God's law," and I'm going to vote for no.
 
 [01:42:19] Unknown Speaker 5:  
 No,
@@ -1550,7 +1550,7 @@ Okay. Well, I tell you what. I just want to tell you real quick. I was in Alaska
 Right.
 
 [01:47:38] Caller 19 (Lance):  
-And and there was I had generator out there for electricity. Yes. And I called my mother up and she goes, " What are you doing?" And I said, " I found this guy on the radio called Art Bell," and she goes, " I listened to him every night."
+And and there was I had generator out there for electricity. Yes. And I called my mother up and she goes, "What are you doing?" And I said, "I found this guy on the radio called Art Bell," and she goes, "I listened to him every night."
 
 [01:47:52] Art Bell:  
 Really.
@@ -1580,7 +1580,7 @@ Well, fantastic. And you, you got your newsletter, and you don't look anything l
 What did you think I would look like?
 
 [01:48:31] Caller 19 (Lance):  
-Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I see the picture, I said, " That is that Art Bell." Sure enough, maybe I pictured a Rush Limbaugh. Oh, don't take that as an insult.
+Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I see the picture, I said, "That is that Art Bell." Sure enough, maybe I pictured a Rush Limbaugh. Oh, don't take that as an insult.
 
 [01:48:45] Art Bell:  
 No, no, no, no, nowhere close to Rush Limbaugh. Okay.
@@ -1760,7 +1760,7 @@ Sounds to me like you're still talking about the same topic.
 Well, you know, God created man. Man was lonely. Asked God to create woman. Okay, fine. Everything's great and dandy. Man destroys God. Woman inherits the earth.
 
 [01:59:24] Art Bell:  
-All right, all right. Thank you. I there was a little bit somebody sent me last week which I really liked. It was a man having a conversation with God. Actually, it was Adam. Adam having a conversation with God, and he said, " God, I'm lonely. I'm lonely." God said, " I shall create for you the most beautiful, wondrous creature, attentive to your every need. As a matter of fact, Adam, she will think of your need before you even have it. She will anticipate and bring to you everything you want. She will be the perfect woman," Adam said. " Okay, cool. What do I need to What do I need to give up for this?" And God said, " Well, your left foot, your left hand, and your left testicle." And Adam thought very seriously about it for a while and said, " God, what can I get for a rib?" First time caller line. You're on the air. Hello.
+All right, all right. Thank you. I there was a little bit somebody sent me last week which I really liked. It was a man having a conversation with God. Actually, it was Adam. Adam having a conversation with God, and he said, "God, I'm lonely. I'm lonely." God said, "I shall create for you the most beautiful, wondrous creature, attentive to your every need. As a matter of fact, Adam, she will think of your need before you even have it. She will anticipate and bring to you everything you want. She will be the perfect woman," Adam said. "Okay, cool. What do I need to What do I need to give up for this?" And God said, "Well, your left foot, your left hand, and your left testicle." And Adam thought very seriously about it for a while and said, "God, what can I get for a rib?" First time caller line. You're on the air. Hello.
 
 [02:00:27] Caller 22 (Rafael):  
 Hi. How you doing, Art?
@@ -2198,7 +2198,7 @@ Nobody's advanced the proposition that perhaps God made the Earth old to confuse
 Ah ha ha.
 
 [02:17:38] Caller 27 (Chuck):  
-Why would he- he would put all these quandaries out there because if God were to come down and say, " Look, I'm the omnipotent being. Worship me." Where goes our free will, his gift to us? It's out the window, because only a fool would say, "Oh, heck no. Uh-uh."
+Why would he- he would put all these quandaries out there because if God were to come down and say, "Look, I'm the omnipotent being. Worship me." Where goes our free will, his gift to us? It's out the window, because only a fool would say, "Oh, heck no. Uh-uh."
 
 [02:17:49] Art Bell:  
 That's right.
@@ -2291,7 +2291,7 @@ Okay, it's possible because you have to remember Pascal's argument. You know, wh
 Well, let's put it this way: there, there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.
 
 [02:20:34] Caller 27 (Chuck):  
-Precisely. Oh, and by the way, your thumb. At first, I was thinking, " All right, shut up, quit whining." Couldn't be that bad. I take it all back.
+Precisely. Oh, and by the way, your thumb. At first, I was thinking, "All right, shut up, quit whining." Couldn't be that bad. I take it all back.
 
 [02:20:44] Art Bell:  
 Well,
@@ -2409,7 +2409,7 @@ Whether it be economical or or whatever factor they want to do.
 Yes.
 
 [02:28:06] Caller 29 (Mike):  
-They have the choice to do that, but on the other, they have really no choice. Then they want to go say, " Well, we can always adopt one." And you're right in what you said that the cards are stacked against them.
+They have the choice to do that, but on the other, they have really no choice. Then they want to go say, "Well, we can always adopt one." And you're right in what you said that the cards are stacked against them.
 
 [02:28:17] Art Bell:  
 I think so. Yes.

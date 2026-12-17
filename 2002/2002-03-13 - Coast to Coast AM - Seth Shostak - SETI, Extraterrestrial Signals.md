@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 A lot of you aren't going to believe this. This comes from the Guardian in the United Kingdom, and I've always said if you want all the news, you've got to go to the Brits and around the world. And generally, lately the Brits have been really shining in this category. This is something I've always wanted. It's the stuff of science fantasy, but a respected American surgeon says that within five years he will be able to graft wings and or a tail onto a human being, it's called radical plastic surgery. Dr. Joe Rosen is not a quack. He works at the acclaimed Dartmouth Medical Center and has been a scientific advisor to NASA. He is fond of making statements such as, " Human wings will be here. Mark my words. He believes in all seriousness that within five years he'll be able to graft wings onto a human being's body. This is possible, he says, because our brains adapt to create new neural maps for new body parts. When we have a limb amputated, as you know, our neural map of that limb gradually fades away. But for a while, if you lose an arm or a hand, you're going to feel that arm or that hand. It's going to be exactly as though it were physically still with you. Right. Well, this doctor claims this is so interesting that if you go into a surgeon and allow them to put wings on you, that slowly but surely the wings will become a functional part of your body. Surgical techniques already in existence can be used to stretch torso fat. Ah, torso fat, and so they can make the wings out of your torso fat and rib bones to create a wing. Now, again, I hear I hear my wife laughing in the other room. Some of us would have bigger wings than others, but haven't you always thought? Wouldn't it be cool to fly? To be able to stop that in there, to be able to spread your wings. She's losing it in the other room. You probably can't hear. To be able to spread your wings and and and just go either go running and sort of take off in flight, as Superman would have, or I suppose you'd have to get a good flap up, right, and be able to push some air under those wings. Actually, they're probably saying that in the beginning, why you might not be able to fly at all. But what they're saying is your neural pathways would adjust to these new limbs, and there's nothing, nothing that would stop us from having wings. So apparently they're going to go ahead with it if the medical ethics board will allow it. The doctor says that he would carry out these procedures, and that as in the case of an Italian doctor bent on hell bent on cloning human beings shows, once the technology is there, it's going to go forward. This very interesting story. It's a, it's in the Guardian. If you want to go take a look for it yourself, but it's kind of a lifelong. I've had dreams, so many flying dreams. I think we all have, but the best ones are with wings, soaring as would Jonathan Livingston Seagull, with the incredible feeling of flight. Now I I don't know whether I want to achieve that by having wings grafted onto my body and having my stretched out to to cover my wings. It sounds a little gross. I know, but. your wings, flap and fly.
 
 [00:22:49] Art Bell:  
-I think my wife made a crack. We, I went into the other room during the break and said, " Well, what got to you?" The part about stretching the fat for the wings. She said, " Yeah, you'd fly a lot farther than I would." By the way, it was 24 hours ago. The weather bureau began to say we were going to have 60 mile an hour plus winds in excess of 60 miles an hour. So Ramona and I went down to the radio station, prepared to dig in, you know, and we were going to report on this horrendous event approaching Pahrump, Nevada. Well, somehow it never happened. Indeed, all the dust was in the air, about thirty or forty miles an hour, but that's okay for out here. Sixty? That's not cool at all. We just kept waiting. Forecast never changed. It never changed, and they kept saying it would happen. And in the end, it never happened.
+I think my wife made a crack. We, I went into the other room during the break and said, "Well, what got to you?" The part about stretching the fat for the wings. She said, "Yeah, you'd fly a lot farther than I would." By the way, it was 24 hours ago. The weather bureau began to say we were going to have 60 mile an hour plus winds in excess of 60 miles an hour. So Ramona and I went down to the radio station, prepared to dig in, you know, and we were going to report on this horrendous event approaching Pahrump, Nevada. Well, somehow it never happened. Indeed, all the dust was in the air, about thirty or forty miles an hour, but that's okay for out here. Sixty? That's not cool at all. We just kept waiting. Forecast never changed. It never changed, and they kept saying it would happen. And in the end, it never happened.
 
 [00:24:13] Art Bell:  
 It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It it begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
@@ -135,7 +135,7 @@ Song called "Learning to Fly." Coming down is the hardest thing. I'm thinking it
 Yeah.
 
 [00:30:22] Caller 3:  
-You get up there, suddenly you're thinking, " Well, darn! You know, how am I going to land this thing?" You know, that's what I'm thinking.
+You get up there, suddenly you're thinking, "Well, darn! You know, how am I going to land this thing?" You know, that's what I'm thinking.
 
 [00:30:32] Art Bell:  
 The way a bird lands. Just have you ever watched a bird land?
@@ -195,7 +195,7 @@ Yep, yep, yep,
 And that's that was the problem with doing that in the in the first place because we painted ourselves into a wall just as much as you know we did with him.
 
 [00:32:07] Art Bell:  
-Well, what bothers me about listening to the president is that his words. a subtle shift in policy, you know. It's kind of blatant. It's like saying, " Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
+Well, what bothers me about listening to the president is that his words. a subtle shift in policy, you know. It's kind of blatant. It's like saying, "Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
 
 [00:32:25] Caller 3:  
 Well, yeah. I mean, he's he's showing us the recipe to the double speak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
@@ -210,7 +210,7 @@ Hey, I got one other quick thing for you, man.
 Sure, sure.
 
 [00:32:37] Caller 3:  
-Bumper music. You got to go with a David Bowie song called " Five Years," which is a song about the end of the world is coming in five years and how the world reacts to it.
+Bumper music. You got to go with a David Bowie song called "Five Years," which is a song about the end of the world is coming in five years and how the world reacts to it.
 
 [00:32:46] Art Bell:  
 My kind of song.
@@ -539,7 +539,7 @@ Well, I guess it's late enough in the evening that I can tell you. In fact, it w
 Right?
 
 [00:51:49] Seth Shostak:  
-Right. And it had a small micro switch on it, a small little toggle switch. It had a cord that came out of it and a neon bulb. And you would plug this thing into the wall, flip the switch, and the bulb would light. And that's it. That's that's it. That's all it did. However, as I said, it was conceived in the time when there was a popular song called " Mellow Yellow," in which Donovan.
+Right. And it had a small micro switch on it, a small little toggle switch. It had a cord that came out of it and a neon bulb. And you would plug this thing into the wall, flip the switch, and the bulb would light. And that's it. That's that's it. That's all it did. However, as I said, it was conceived in the time when there was a popular song called "Mellow Yellow," in which Donovan.
 
 [00:52:12] Art Bell:  
 Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside the banana, so it radiated light.
@@ -875,7 +875,7 @@ I told him you'd say that.
 Yes. Well, I suspect that's not a surprise.
 
 [01:20:47] Seth Shostak:  
-Huh. And indeed, I get lots of emails, in fact, from folks who say, " Well, look, you're barking up the wrong tree." Now, that's always possible. It would be hubris of the first water to say that. Well, our method of trying to find out if there is any intelligence out there is the only reasonable way to do it. We think it is the most reasonable way, but that's our approach. It involves worldwide. I think SETI involves a few dozen scientists, maybe not even that many. It's a very, very small project.
+Huh. And indeed, I get lots of emails, in fact, from folks who say, "Well, look, you're barking up the wrong tree." Now, that's always possible. It would be hubris of the first water to say that. Well, our method of trying to find out if there is any intelligence out there is the only reasonable way to do it. We think it is the most reasonable way, but that's our approach. It involves worldwide. I think SETI involves a few dozen scientists, maybe not even that many. It's a very, very small project.
 
 [01:21:16] Art Bell:  
 Well, that in itself is a very good question. Why are there not more of you?
@@ -899,7 +899,7 @@ No, it was. It amounted to about three cents per taxpayer per year.
 So
 
 [01:21:59] Seth Shostak:  
-I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, " Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
+I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
 
 [01:23:03] Art Bell:  
 No, I'm not an advocate of that at all. I'm not at all. I think that what you're doing is very, very, very important and may yet yield results. Although SETI began in 1960. Now that's four decades of looking real hard, and still you have not heard anything that you call a sustainable Wow signal. How far how far through it are you, and is there now reason to be discouraged?
@@ -1034,7 +1034,7 @@ Yeah, because the pulsar is such a regular clock, it's easy to detect very sligh
 Well, because we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.
 
 [01:35:36] Seth Shostak:  
-That's right. We do. We know that there are other worlds. It's just not, you know, a bunch of guys saying, " Oh, well, you know, planets are probably a dime a dozen." I mean, now we know what the price is.
+That's right. We do. We know that there are other worlds. It's just not, you know, a bunch of guys saying, "Oh, well, you know, planets are probably a dime a dozen." I mean, now we know what the price is.
 
 [01:35:44] Art Bell:  
 Yeah, yeah.
@@ -1067,7 +1067,7 @@ Right.
 And since we've only checked out 600, not 600 million, but 600, obviously we're very, very far, very far shy of that number.
 
 [01:38:04] Art Bell:  
-So then, the people who are critical of SETI and say, " Look, you've been looking all these years, haven't found anything. You have only just begun." Is the is the real truth?
+So then, the people who are critical of SETI and say, "Look, you've been looking all these years, haven't found anything. You have only just begun." Is the is the real truth?
 
 [01:38:15] Seth Shostak:  
 Know, Karen Carpenter was right. We've only just begun, and you might say, well, look at the rate you're going, it's going to take twenty thousand years before you find a needle.
@@ -1148,7 +1148,7 @@ It's slower than when you have two telescopes, and it takes longer to decide. He
 Yes.
 
 [01:41:44] Seth Shostak:  
-And so we've had lots of interesting signals so far. They've all turned out to be interference, but you know, just a minute ago, Joe yelled, " We're going off," which
+And so we've had lots of interesting signals so far. They've all turned out to be interference, but you know, just a minute ago, Joe yelled, "We're going off," which
 
 [01:41:55] Art Bell:  
 Going off. What does that mean?
@@ -1223,7 +1223,7 @@ Well, in the end, if your blood pressure rises sufficiently,
 Yeah.
 
 [01:44:02] Seth Shostak:  
-What you do is you get on the horn and you'll start calling up people at other observatories and say, " Look, sorry to interrupt your observing there, but would you be willing to look at this star system with your receiver and check it out?"
+What you do is you get on the horn and you'll start calling up people at other observatories and say, "Look, sorry to interrupt your observing there, but would you be willing to look at this star system with your receiver and check it out?"
 
 [01:44:14] Art Bell:  
 How willing if you make that kind of a call, which you don't do frequently, because you obviously can't cry wolf in the observatory world, or they won't go look. How how often have you come to that point?
@@ -1304,7 +1304,7 @@ Huh? I mean, after all, you really would want to hear kind of what it sounds lik
 You know, I sort of wonder what would happen if they began to get a wild signal as we were actually on the air. I mean, it's possible. He just said they're going off, which means that they're tuning off the signal and that won't come back to it. Now we'll explain how that occurs in a moment. But if they actually found a signal as they were talking to us, I wonder what would happen.
 
 [01:51:38] Art Bell:  
-Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, " We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intense look, and he's bent toward the screen. Seth,
+Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, "We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intense look, and he's bent toward the screen. Seth,
 
 [01:52:03] Seth Shostak:  
 Well, he is. Willie, what are you looking at over there? Oh, he's he's checking out the web. Actually, our equipment runs the telescope, so the telescope operators have an easy time when we're down here.
@@ -1448,7 +1448,7 @@ Could be.
 Maybe even more.
 
 [02:00:27] Art Bell:  
-All right. All right. From Roswell, Gene in Roswell, he says, " Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?"
+All right. All right. From Roswell, Gene in Roswell, he says, "Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?"
 
 [02:00:58] Seth Shostak:  
 Right. Well, two things, Gene. First off, that very large array up the road from you, there in lovely Socorro, it's actually not in Socorro, but that's the nearest town of any size. Right. About an hour's drive outside of Socorro, the very large array, and that was also in the movie contact, by the way. It's not very good for doing SETI. It's the wrong kind of instrument for doing SETI. It was it was used for SETI in the movie because it's very photogenic, and but it's actually not used for SETI. But any other question is.
@@ -1511,7 +1511,7 @@ Yeah, well, I like that Chucky Sheen film. I actually did The Arrival. I thought
 Yeah. Oh yes.
 
 [02:05:08] Seth Shostak:  
-So it didn't do so well in the theaters, but I thought it was a good storyline. But I think that in fact, Contact is the more accurate portrayal of what would actually happen. You know, to somehow say, " Hey, we'll build the hardware because we know we can make, you know, some sort of contact that we can have communication." That's pretty unrealistic. Keep keep in mind that if we find a civilization, it's not going to be ten light years away. It just doesn't seem that that's going to be the case. We've looked at all the stars that are ten light years away, and in fact, we've looked at just about all the stars that are within.
+So it didn't do so well in the theaters, but I thought it was a good storyline. But I think that in fact, Contact is the more accurate portrayal of what would actually happen. You know, to somehow say, "Hey, we'll build the hardware because we know we can make, you know, some sort of contact that we can have communication." That's pretty unrealistic. Keep keep in mind that if we find a civilization, it's not going to be ten light years away. It just doesn't seem that that's going to be the case. We've looked at all the stars that are ten light years away, and in fact, we've looked at just about all the stars that are within.
 
 [02:05:40] Art Bell:  
 You know, since you bring that up, Seth, can you see Zeta Reticuli from where you are?
@@ -1756,7 +1756,7 @@ And that will lead them toward the ability to get an address and so forth.
 Absolutely.
 
 [02:26:42] Art Bell:  
-Okay, good. there's an interesting question here that you submitted, and I don't know why. It says, " Can I use a radio from the C. Crane Company to try to listen for extraterrestrials?" Why did you put that in there?
+Okay, good. there's an interesting question here that you submitted, and I don't know why. It says, "Can I use a radio from the C. Crane Company to try to listen for extraterrestrials?" Why did you put that in there?
 
 [02:26:55] Seth Shostak:  
 I I guess I put it in there to see if you were going to read those questions.
@@ -1873,7 +1873,7 @@ And you know, if you want to map Venus, if you want to point this thing at Venus
 Right.
 
 [02:35:38] Seth Shostak:  
-So when they built it, they said, " Look, this thing's got to be as close to the equator as it can be, and we want it in a place that's politically stable." It was built by Cornell University, and the choices were Puerto Rico, and I think even Cuba was in the running in those days, and Hawaii.
+So when they built it, they said, "Look, this thing's got to be as close to the equator as it can be, and we want it in a place that's politically stable." It was built by Cornell University, and the choices were Puerto Rico, and I think even Cuba was in the running in those days, and Hawaii.
 
 [02:35:55] Art Bell:  
 And gee, aren't you glad you didn't pick Cuba?
@@ -1933,7 +1933,7 @@ It is. It's ongoing now, and that will get better very quickly because it's kind
 Is there any contention between the groups?
 
 [02:39:27] Seth Shostak:  
-Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they they say, " Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be it would be wonderful if we had more people involved. That's, as I say, mostly a question of money.
+Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be it would be wonderful if we had more people involved. That's, as I say, mostly a question of money.
 
 [02:39:48] Art Bell:  
 All right. West of the Rockies. You're on the air with Dr. Seth Shostak. Hello. No, I'm sorry, I didn't push the button. Now you're on the air. Hello. Hello. Yes, sir.
@@ -2040,7 +2040,7 @@ Yes, sir.
 Yes, I'd like to explore a little bit further what you were talking about before you went to the break. About what if we go through this for the next three hundred thousand years and nothing.
 
 [02:45:46] Art Bell:  
-And nothing. All right. Well, I I can even expand on that. Actually, he's right. It's a good question. Wally in Duluth, Minnesota says, " Remember, we were saying, well, you know, hundred years goes by, nothing. The possibility that we're all alone." He says, " Wally says, depressing? Not. It would prove how important each human being really is, unlike what evolutionists teach." And so, can you understand, Dr. Shostak, that creationists and people of a religious bent would find that very comforting, actually?
+And nothing. All right. Well, I I can even expand on that. Actually, he's right. It's a good question. Wally in Duluth, Minnesota says, "Remember, we were saying, well, you know, hundred years goes by, nothing. The possibility that we're all alone." He says, "Wally says, depressing? Not. It would prove how important each human being really is, unlike what evolutionists teach." And so, can you understand, Dr. Shostak, that creationists and people of a religious bent would find that very comforting, actually?
 
 [02:46:24] Seth Shostak:  
 Yeah, I wonder if they all would. I think that's personal philosophy. Whether you find it comforting to know that we're alone, and of course you could never really know that we're alone. All you would know is that well, we haven't found anything. But you know, even in some sense, if you felt confident that we were alone, would that be more comforting to think that this entire universe, you know, consisting of ten thousand billion billion stars that we can see,

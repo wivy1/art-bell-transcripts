@@ -116,7 +116,7 @@ I mean it's alive. That bug is alive.
 Oh, the bug is alive. Y2K. Why don't you just say Y2K is real? You know it's simpler to say it that way. Maybe not when you have all that knowledge. This is CBC. I'm Art Bell.
 
 [00:17:45] Art Bell:  
-And you know, as we went into the last break, I said, " This is CBC." You remember that? Well, technically it is. It's a Chancellor Broadcasting Corporation, which is a wholly owned corporation of Premiere Radio Networks, which is wholly owned by the Jacor Corporation, which I think is about to be owned by Clear Channel Corporation. So I'm not sure what we are anymore. I know when I say CBC, it confuses people. We're all over Canada, and of course they, what? CBC would never hear anything like this, never. And so I have to be careful about that. Hey, the big show coming up on Friday, the 99 Disclosure 99 Show will have. Boy, what a crowd! Stephen Bassett, Joe Firmage. You know Steve Bassett; he's a lobbyist, the only UFO lobbyist in the country in Washington D.C., Joseph Firmage, who is a gazillionaire, and I don't think he's been interviewed. I don't think Joe has been interviewed before. I'm looking forward to that. He's published these MJ12 documents, and it's that should be very interesting. He's got a lot to say. Dr. Steven Greer, he's got many announcements to make. Richard C. Hoagland, Peter Gersten, our country's only UFO attorney that I know of, William Birnes, publisher of UFO magazine, co-author of The Day After Roswell, he's got new info on Colonel Corso, the late. James and I cannot pronounce his last name. E R J A V E C, and he is an environmental geologist specializing in mapping and computer graphics, and a member of the S P S R group, Society for Planetary SETI Research. Ooh, that'll be interesting. And Jim Marrs, author of Alien Agenda. That's quite a lineup. That is some kind of lineup. It's Friday night. Tomorrow night, open lines as we have right now. Once again, reminding you, the secret numbers for tonight are 32, 53, 21. We'll be right back.
+And you know, as we went into the last break, I said, "This is CBC." You remember that? Well, technically it is. It's a Chancellor Broadcasting Corporation, which is a wholly owned corporation of Premiere Radio Networks, which is wholly owned by the Jacor Corporation, which I think is about to be owned by Clear Channel Corporation. So I'm not sure what we are anymore. I know when I say CBC, it confuses people. We're all over Canada, and of course they, what? CBC would never hear anything like this, never. And so I have to be careful about that. Hey, the big show coming up on Friday, the 99 Disclosure 99 Show will have. Boy, what a crowd! Stephen Bassett, Joe Firmage. You know Steve Bassett; he's a lobbyist, the only UFO lobbyist in the country in Washington D.C., Joseph Firmage, who is a gazillionaire, and I don't think he's been interviewed. I don't think Joe has been interviewed before. I'm looking forward to that. He's published these MJ12 documents, and it's that should be very interesting. He's got a lot to say. Dr. Steven Greer, he's got many announcements to make. Richard C. Hoagland, Peter Gersten, our country's only UFO attorney that I know of, William Birnes, publisher of UFO magazine, co-author of The Day After Roswell, he's got new info on Colonel Corso, the late. James and I cannot pronounce his last name. E R J A V E C, and he is an environmental geologist specializing in mapping and computer graphics, and a member of the S P S R group, Society for Planetary SETI Research. Ooh, that'll be interesting. And Jim Marrs, author of Alien Agenda. That's quite a lineup. That is some kind of lineup. It's Friday night. Tomorrow night, open lines as we have right now. Once again, reminding you, the secret numbers for tonight are 32, 53, 21. We'll be right back.
 
 [00:20:37] Art Bell:  
 All right, just to give you a little bit of a taste of what we might be talking about tonight with Michael Theroux. He has worked on, and I am really looking forward to this plant consciousness experiments. Boy, am I interested in that! And you know, I've got a story that I'll tell him, and we'll see if I'm right or whether that's some sort of myth, cryptography. I don't know what that is. Y2K, global warming, biological communications, Taos Hum research, martial arts, Tesla and wireless ground radio experiments, ELF, VLF experiments, electro medicine, colloidal silver, etheric weather engineering. Now there's got to be something interesting in there somewhere for you. There sure is for me. Beginning with plant consciousness experiments, I have been for a very, very long time very interested in that. So I'm looking forward to the interview. Now we will ask him very quickly. Of course, he did host the website for Robert A. M. Stephens, who is pretty much closed topic on this program, and we're not going to spend much time on that. I guarantee. He's had his twenty-one minutes of fame. West of the Rockies, you're on the air. Hello.
@@ -317,7 +317,7 @@ That's correct. What is your point?
 In his pictures, the depth of field is great.
 
 [00:25:33] Art Bell:  
-Okay, well, okay, I appreciate your call, sir. It's a typical. Now look, I'm not saying that the Reed encounter was real. It could be a hoax. Who the hell knows? But people complain. This guy was complaining because the pictures were too good. And there's no winning. I mean, there really is no winning if the pictures are fuzzy. They say, " How come things of the, you know, this kind are always fuzzy and you can't make out any detail?" Well, here we have clear pictures, and people are complaining about that. So there's no way to win. Maybe if you could come up with sort of a halfway between fuzzy and absolutely clear picture, people wouldn't have anything to say. I don't know. They'd still bitch. First time caller line, you're on the air. Hi.
+Okay, well, okay, I appreciate your call, sir. It's a typical. Now look, I'm not saying that the Reed encounter was real. It could be a hoax. Who the hell knows? But people complain. This guy was complaining because the pictures were too good. And there's no winning. I mean, there really is no winning if the pictures are fuzzy. They say, "How come things of the, you know, this kind are always fuzzy and you can't make out any detail?" Well, here we have clear pictures, and people are complaining about that. So there's no way to win. Maybe if you could come up with sort of a halfway between fuzzy and absolutely clear picture, people wouldn't have anything to say. I don't know. They'd still bitch. First time caller line, you're on the air. Hi.
 
 [00:26:20] Caller 3 (Bert):  
 Hi there, Art. This is Bert from Greenville, Mississippi, listening on WREC out of Memphis.
@@ -602,7 +602,7 @@ Hello, Art. Pleasure to be on your show.
 Yeah, great to have you. Probably should have had you a long time ago. What actually called my attention to you was the whole Stephens thing, and I'm I plan on spending very small amount of time on that right now. But I guess I've got to. It's one of those things like you've got to cover it. You put up a website for the now infamous Stephens at some point, and I guess maybe you'd like to tell us the story just briefly, if you would, of how and why you got involved with Stephens.
 
 [00:42:45] Michael Theroux:  
-Okay. Well, Robert Stephens had contacted me some time ago, I believe it was in late November, and he started talking about all the things that everybody knows that you know he's been talking about, and some of them sounded quite interesting. And at one point, I said, " You know, how come you don't have a website?" And he said he didn't have the time. And I said I'd be willing to put up a website for him.
+Okay. Well, Robert Stephens had contacted me some time ago, I believe it was in late November, and he started talking about all the things that everybody knows that you know he's been talking about, and some of them sounded quite interesting. And at one point, I said, "You know, how come you don't have a website?" And he said he didn't have the time. And I said I'd be willing to put up a website for him.
 
 [00:43:12] Art Bell:  
 You are a webmaster, then.
@@ -647,7 +647,7 @@ Actually, all he really claimed to be was not even a contractor for NASA. But wh
 That's correct. As a matter of fact, I looked at Kennedy Space Center's website and looked at the contractor list, and I could I couldn't find him anywhere on there.
 
 [00:45:48] Art Bell:  
-Then there were a number of other little tip offs, like the newspaper that he supposedly communicated with in Montana that began all of this, and the publisher who said he told Peter Gersten, " Well, I didn't talk to him." And then there was there were several other little tip offs, I guess, things that simply, and then finally, of course, this is the most incredible part of all, and this is what I would like to ask you about, Michael. He is like he just gave it up at some point. The evidence had mounted so high that he just he said, " That's it, you've got me. I'm a fraud. Everything I told you was a lie." And you know that's you got to admit that's really a puzzling end to it. You know, it's just like everything. Yeah, you got me. I'm a fraud.
+Then there were a number of other little tip offs, like the newspaper that he supposedly communicated with in Montana that began all of this, and the publisher who said he told Peter Gersten, "Well, I didn't talk to him." And then there was there were several other little tip offs, I guess, things that simply, and then finally, of course, this is the most incredible part of all, and this is what I would like to ask you about, Michael. He is like he just gave it up at some point. The evidence had mounted so high that he just he said, "That's it, you've got me. I'm a fraud. Everything I told you was a lie." And you know that's you got to admit that's really a puzzling end to it. You know, it's just like everything. Yeah, you got me. I'm a fraud.
 
 [00:46:42] Michael Theroux:  
 It is. It's very strange. I-
@@ -656,7 +656,7 @@ It is. It's very strange. I-
 Do you have any thoughts on it?
 
 [00:46:46] Michael Theroux:  
-Well, I spoke to him on the phone after I came up with all of this information. I asked him several questions. He didn't deny that. As a matter of fact, he tried to you know say that most of the things about himself were still true. He but he said, well, this is what you know. If that's the case, take down my website because I told him I'd have to take it down because you know none of these things were panning out to be true, and he said, " Okay, call me a fraud, a liar, whatever. That's that. And it is very strange."
+Well, I spoke to him on the phone after I came up with all of this information. I asked him several questions. He didn't deny that. As a matter of fact, he tried to you know say that most of the things about himself were still true. He but he said, well, this is what you know. If that's the case, take down my website because I told him I'd have to take it down because you know none of these things were panning out to be true, and he said, "Okay, call me a fraud, a liar, whatever. That's that. And it is very strange."
 
 [00:47:29] Art Bell:  
 Okay. Well, it was a ripple, and I think you know that by the time we're reviewing 1999 at the end of the year, it's not even going to be thought about, or at best, will be little asterisks at the bottom of a page on the year. So I guess that's done. I've got other things I would like to talk about, and the first on the list, I really, really have been interested. I was told a story, which I would like to tell you. You need to tell me if it's true or false, or what you know regarding the possibility of consciousness at some level of plants. I mean, this is something you've done some research on, and the story I heard is as follows: there are several scientists garbed in white coats, and they have a plant there, or several plants, I don't know, and they have electrodes hooked up to them, and so they're able to monitor something or another about the plant. I'm sure you can get specific. And these various white guys in coats come and go, and they watch the graph, and the plant is not thinking. I shouldn't really say plants don't think. This plant doesn't seem to be reacting in any particularly unusual way. Then one of the guys in a white coat comes in, takes a head of lettuce, and chops it square in half, and the plant goes on the screen, berserk, and that scientist then leaves, and the scientists and the other white coats come and go, and the plant's okay again, thinking everything's okay. Then this time they bring in the fellow who chopped the lettuce in half, and the plant. Is it not proper to talk about consciousness when you're referring to plants? I mean, that seems kind of a stretch. Consciousness, my God, that implies to me awareness of self.
@@ -692,7 +692,7 @@ That's right.
 Holy mackerel! How sure are you that these were valid experiments?
 
 [00:52:12] Michael Theroux:  
-Well, like I said, we recreated them, and one of the things that we are very careful about in our research is, and one of the main things that we look for is that the experiment can be reproducible. Now, we didn't just set up an experiment and say, " Oh, look! It happened again, just like it said in the book, and that's the end of it." We did the experiments over and over.
+Well, like I said, we recreated them, and one of the things that we are very careful about in our research is, and one of the main things that we look for is that the experiment can be reproducible. Now, we didn't just set up an experiment and say, "Oh, look! It happened again, just like it said in the book, and that's the end of it." We did the experiments over and over.
 
 [00:52:38] Art Bell:  
 Wow.
@@ -884,7 +884,7 @@ So it's kind of the same sort of thing.
 Yes.
 
 [01:06:08] Art Bell:  
-You're right about that, and there will be computer crashes during the year, and people will be going nuts, saying, " Damn, Y2K got me," and really it was just a hard drive that went south or something.
+You're right about that, and there will be computer crashes during the year, and people will be going nuts, saying, "Damn, Y2K got me," and really it was just a hard drive that went south or something.
 
 [01:06:18] Michael Theroux:  
 Yeah, I made the analogy some time ago about the Michelangelo virus scare, and the same thing happened there. And anything that happened on the date that that virus was supposed to become active,
@@ -929,7 +929,7 @@ And the system went down.
 Yep.
 
 [01:07:38] Michael Theroux:  
-And it went down throughout the whole chain of pharmacies. But they said, and it took 30 minutes to get that system back up. And I said to myself, " What only took 30 minutes? That's pretty good."
+And it went down throughout the whole chain of pharmacies. But they said, and it took 30 minutes to get that system back up. And I said to myself, "What only took 30 minutes? That's pretty good."
 
 [01:07:51] Art Bell:  
 Well, that's pretty good. I, you know, what Gary says is that when you look at the amount of code that has to be rewritten and you look at the number of embedded chips that would have to be replaced, even if they went to work on this like the Manhattan Project between now and then, it's long ago too late. I take it you don't subscribe to that, or do you think there is something to that?
@@ -1118,7 +1118,7 @@ Of the picture. And there's no explanation for that as far as I'm concerned.
 Well, no, because, and I'm, you know, I'm just a talk show host, but you can readily see the stars moving as you would expect them to move with respect to the relatively stationary sun as SOHO is looking at it, and yet this one object that they say is Mars or whatever they say it is, just sort of sits there and vacillates. I mean, it's just too. It's beyond all rational explanation.
 
 [01:24:27] Michael Theroux:  
-Yeah, I haven't. I haven't personally looked into it that much. I looked at it and I said, " Wow, there's definitely something going on here." We're we were fortunate enough to get those pictures.
+Yeah, I haven't. I haven't personally looked into it that much. I looked at it and I said, "Wow, there's definitely something going on here." We're we were fortunate enough to get those pictures.
 
 [01:24:40] Art Bell:  
 Yeah, we were, and you almost have to imagine they slipped through. Boy. Okay, back to global warming. You obviously then don't think that there is a profound change going on. We do know, after all, that the Earth has gone through ice ages, and then I guess warming trends, and then back to ice ages again. You think we're simply observing a small cycle within a much larger cycle? You don't think this is sort of the beginning of a really major change toward ice age or?
@@ -1178,13 +1178,13 @@ Yeah, the satellite data I'm speaking of, there's a website, a direct link from 
 Tasmania.
 
 [01:29:18] Michael Theroux:  
-Yes, and his data is certainly different. He's got a huge website on this. He's really done his homework on it, and he presents both sides. But when you get done looking at it, you have to, or at least in my case, I said, " Wow, it doesn't look good for the global warming camp."
+Yes, and his data is certainly different. He's got a huge website on this. He's really done his homework on it, and he presents both sides. But when you get done looking at it, you have to, or at least in my case, I said, "Wow, it doesn't look good for the global warming camp."
 
 [01:29:41] Art Bell:  
 In other words, he concludes what?
 
 [01:29:46] Michael Theroux:  
-Well, the name of his site is called " Still Waiting for Greenhouse."
+Well, the name of his site is called "Still Waiting for Greenhouse."
 
 [01:29:50] Art Bell:  
 Still waiting for greenhouse.
@@ -1268,13 +1268,13 @@ For instance, these rings were appearing over Amarillo, Texas, Brownsville, Texa
 Right,
 
 [01:38:19] Michael Theroux:  
-All over the country, you'll see these things. And but it seemed a bit to you know be more frequent around Amarillo, Texas. So I called National Weather Service in Amarillo, and I talked with a technician there, and he told me, " Yes, we know all about it. We have a faulty automatic gain control, and the parts are on order, and we'll have it fixed."
+All over the country, you'll see these things. And but it seemed a bit to you know be more frequent around Amarillo, Texas. So I called National Weather Service in Amarillo, and I talked with a technician there, and he told me, "Yes, we know all about it. We have a faulty automatic gain control, and the parts are on order, and we'll have it fixed."
 
 [01:38:41] Art Bell:  
 Yeah.
 
 [01:38:41] Michael Theroux:  
-Well, there were a few more images the next few days, and then they disappeared, and I haven't seen anything since. So, you know, if I'm to follow up on that, I should give them a call back and say, " Did you get the parts in? And did you fix it? Because you know we haven't seen anything." So, I think the thing is that I called all of these people that work directly with NEXRAD and asked them the questions? You know, we don't have to believe them, of course, and but I didn't receive any indication that they seemed really concerned about it, unless they were all you know trying to cover something up. But they didn't seem real concerned about it. They seemed to you know be able to explain what they were seeing by you know either malfunctions in the radar, things like a phenomenon called bright band, which is you know freezing precipitation that falls within the radar beam at a certain elevation and causes a ring. And I have examples of that on my website too. So they seem to have explanations for many things, and like I said, we don't have to believe them. There, you know, there could be another reason for that, but you know, at least we have that from them.
+Well, there were a few more images the next few days, and then they disappeared, and I haven't seen anything since. So, you know, if I'm to follow up on that, I should give them a call back and say, "Did you get the parts in? And did you fix it? Because you know we haven't seen anything." So, I think the thing is that I called all of these people that work directly with NEXRAD and asked them the questions? You know, we don't have to believe them, of course, and but I didn't receive any indication that they seemed really concerned about it, unless they were all you know trying to cover something up. But they didn't seem real concerned about it. They seemed to you know be able to explain what they were seeing by you know either malfunctions in the radar, things like a phenomenon called bright band, which is you know freezing precipitation that falls within the radar beam at a certain elevation and causes a ring. And I have examples of that on my website too. So they seem to have explanations for many things, and like I said, we don't have to believe them. There, you know, there could be another reason for that, but you know, at least we have that from them.
 
 [01:39:59] Art Bell:  
 Have you taken a recent perusal of the Enterprise Mission site?
@@ -1358,7 +1358,7 @@ Yeah, that's true. I have I've seen a number of explanations for that too. I mea
 Right.
 
 [01:45:48] Michael Theroux:  
-Mind, you know, being able to read others' thoughts with devices, all kinds of things. And I would suspect because he said a lot of those things that when the government said, " Well, we've got to go in there and see what he has," I don't know that he actually had anything, but they certainly did confiscate everything.
+Mind, you know, being able to read others' thoughts with devices, all kinds of things. And I would suspect because he said a lot of those things that when the government said, "Well, we've got to go in there and see what he has," I don't know that he actually had anything, but they certainly did confiscate everything.
 
 [01:46:09] Art Bell:  
 Was Tesla a genuine genius or a nutcase or both?
@@ -1382,7 +1382,7 @@ Well, that's an extension of the plant research that we did. There was a researc
 Right.
 
 [01:47:22] Michael Theroux:  
-What Dr. Lawrence did was to take. He did some original experiments with plants. This guy was a researcher that worked in the space industry. He worked in the defense industry. This is back in the '60s. He worked on missile guidance systems, things like this, and he wanted to develop something that, you know, some kind of a tracking system that would, you know, be able to look at all kinds of environmental conditions and say, " This is where I need to go, or I can adapt." And he started looking into plants, plant sensors, you know, possibly having the ability to do this. This was even before Cleve Backster's research.
+What Dr. Lawrence did was to take. He did some original experiments with plants. This guy was a researcher that worked in the space industry. He worked in the defense industry. This is back in the '60s. He worked on missile guidance systems, things like this, and he wanted to develop something that, you know, some kind of a tracking system that would, you know, be able to look at all kinds of environmental conditions and say, "This is where I need to go, or I can adapt." And he started looking into plants, plant sensors, you know, possibly having the ability to do this. This was even before Cleve Backster's research.
 
 [01:48:04] Art Bell:  
 Now, now let me be straight. You're talking about communication with plants.
@@ -1979,7 +1979,7 @@ Did you?
 I certainly did.
 
 [02:39:08] Art Bell:  
-And that one kind of stopped me a little bit. I said, " Whoa."
+And that one kind of stopped me a little bit. I said, "Whoa."
 
 [02:39:11] Michael Theroux:  
 You know, there have been theories presented that it's actually coming from something in the earth that nature is producing. That it may be insects. I doubt it.
@@ -2000,7 +2000,7 @@ Yeah.
 Actually pulling the crop out and putting it in a microwave oven, but even that doesn't quite produce the same molecular change.
 
 [02:40:07] Michael Theroux:  
-And I'm familiar with that, and I would suggest that that's one of the ways to identify whether or not one of them is real. I understand some crop circle researchers have been fooled in the past, though, and have even stated that you know we did the classic tests to you know the molecular tests. I'm not exactly sure what the test is, but we did all of the tests on it, and it's definitely an authentic crop circle. And then someone came forward and said, " Well, no, here's how I did it. This is I have the film of it, you know." And unfortunately, I don't know what to say about that. But I think that, yeah, I think that's definitely a valid test.
+And I'm familiar with that, and I would suggest that that's one of the ways to identify whether or not one of them is real. I understand some crop circle researchers have been fooled in the past, though, and have even stated that you know we did the classic tests to you know the molecular tests. I'm not exactly sure what the test is, but we did all of the tests on it, and it's definitely an authentic crop circle. And then someone came forward and said, "Well, no, here's how I did it. This is I have the film of it, you know." And unfortunately, I don't know what to say about that. But I think that, yeah, I think that's definitely a valid test.
 
 [02:40:53] Art Bell:  
 I don't. I can't imagine what would be producing essentially a microwave level signal that could affect a wheat field over a mile or more. It's just a it's a real puzzle to me, and I guess it will remain that way. Wildcard line, you're on the air with Michael Theroux. Hi, where are you?
@@ -2138,7 +2138,7 @@ Well, it's difficult at this stage to say whether or not plant communications wo
 And the faster-than-light is not an electrical or radio thing, really. It's it kind of actually relates to the ether that you were talking about earlier.
 
 [02:49:45] Michael Theroux:  
-Eric Dollard wrote a paper some time ago called " The Hysteresis of the Aether."
+Eric Dollard wrote a paper some time ago called "The Hysteresis of the Aether."
 
 [02:49:49] Caller 13:  
 Uh huh.
@@ -2246,7 +2246,7 @@ Yeah, that was ridiculous.
 Yeah,
 
 [02:56:27] Michael Theroux:  
-I mean anybody must have listened to that and just said, " Wait a minute, what's going on here?"
+I mean anybody must have listened to that and just said, "Wait a minute, what's going on here?"
 
 [02:56:36] Art Bell:  
 It's like they planned to send Colonel Haynes out, and at the end of the day, have more people believe than believed before they came out to close the case.

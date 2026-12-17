@@ -503,7 +503,7 @@ More money. We're not in the business of losing information. Banks aren't in the
 Right.
 
 [00:33:43] Caller 4:  
-And I think everyone is pretty much set. Maybe in the third world we're going to have some problems. But whenever people start talking about Y2K and specific problems related to computers, I will say, " Well, what was the problem that you did identify before you upgraded your software, before you corrected the glitch?" Most people have no idea.
+And I think everyone is pretty much set. Maybe in the third world we're going to have some problems. But whenever people start talking about Y2K and specific problems related to computers, I will say, "Well, what was the problem that you did identify before you upgraded your software, before you corrected the glitch?" Most people have no idea.
 
 [00:34:06] Art Bell:  
 Well,
@@ -590,7 +590,7 @@ Well, I think
 911 systems. To me, that definitely falls in the in the category of safety.
 
 [00:38:01] Caller 5 (Larry):  
-Well, what's scarier about all that is? Wouldn't you think that before they cleared his speech, someone would have said, " Wait a minute, we're in conflict with something else that came out of our office here a few days earlier."
+Well, what's scarier about all that is? Wouldn't you think that before they cleared his speech, someone would have said, "Wait a minute, we're in conflict with something else that came out of our office here a few days earlier."
 
 [00:38:10] Art Bell:  
 Yeah, I would. I would think that.
@@ -599,10 +599,10 @@ Yeah, I would. I would think that.
 That that bothers me. I think more than than the substance of what what.
 
 [00:38:16] Art Bell:  
-But see, I imagine a conversation that says, " Well, look, we can't say that, right? Right. We don't want to panic anybody, so we're going to make a general statement that the savings and the safety of the American people are assured."
+But see, I imagine a conversation that says, "Well, look, we can't say that, right? Right. We don't want to panic anybody, so we're going to make a general statement that the savings and the safety of the American people are assured."
 
 [00:38:32] Caller 5 (Larry):  
-Well, your updated forecast tonight of what you think might happen is what I've been saying all along, and I think that that is what's going to happen. I think almost nothing at the stroke of midnight, except maybe a few pranksters here and there. But come Monday morning, come the mid-size or the smaller-size companies that says, " I had a heck with it. We'll take the ostrich approach or deal with it when it happens."
+Well, your updated forecast tonight of what you think might happen is what I've been saying all along, and I think that that is what's going to happen. I think almost nothing at the stroke of midnight, except maybe a few pranksters here and there. But come Monday morning, come the mid-size or the smaller-size companies that says, "I had a heck with it. We'll take the ostrich approach or deal with it when it happens."
 
 [00:38:51] Art Bell:  
 That's right. They're going to be dealing with
@@ -695,7 +695,7 @@ Quite well, thank you. I-
 You do cut it kind of closely on your show.
 
 [00:48:28] Art Bell:  
-Oh man, I'll tell you. I I called Bally's, and they are very protective of you, George. I got a lady who said, " Well, I can't do that. Let me get my supervisor." Really? Yeah, they should get a supervisor, and they well, we don't know if we can do that. We'll have to screen that call.
+Oh man, I'll tell you. I I called Bally's, and they are very protective of you, George. I got a lady who said, "Well, I can't do that. Let me get my supervisor." Really? Yeah, they should get a supervisor, and they well, we don't know if we can do that. We'll have to screen that call.
 
 [00:48:42] George Carlin:  
 Oh, yeah.
@@ -1262,7 +1262,7 @@ Uh huh. That's why they're buying generators, huh?
 Well, listen. I've got a really nice generator here.
 
 [01:16:44] Art Bell:  
-Huh. And I didn't get worried until my power company came out and and came in and said, " Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom
+Huh. And I didn't get worried until my power company came out and and came in and said, "Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom
 
 [01:17:04] George Carlin:  
 Line.
@@ -1421,7 +1421,7 @@ All
 Right. Somebody sends a fax and they're really right. They say even the most cynical person, frequently, and and you're in that position now, would would have some words to say about love. I mean, obviously you're newly in love. Yes. And you're plunging, tumbling right into it again, and so you must feel pretty positive about that.
 
 [01:32:53] George Carlin:  
-Well, the the only things that I really believe in, because I don't believe in my country, I don't believe in religion and God and institutions that man has made. I don't believe in commerce, but I believe in in friendship, romantic love, and and family, of course, which which is bound into friendship. Sure. Yes, I I believe heartily, and that that goes back to the my affection for individual existence and individuals and and the life of the the sole person. It's as I say when they begin to when they get into numbers larger than four or five. Even even sometimes a group of two will alter how a person is. You know, you've heard a woman will say, " Well, Mike's not the same when he's with those guys," or the guys will say, " Well, he now that he's got married, he's a different guy."
+Well, the the only things that I really believe in, because I don't believe in my country, I don't believe in religion and God and institutions that man has made. I don't believe in commerce, but I believe in in friendship, romantic love, and and family, of course, which which is bound into friendship. Sure. Yes, I I believe heartily, and that that goes back to the my affection for individual existence and individuals and and the life of the the sole person. It's as I say when they begin to when they get into numbers larger than four or five. Even even sometimes a group of two will alter how a person is. You know, you've heard a woman will say, "Well, Mike's not the same when he's with those guys," or the guys will say, "Well, he now that he's got married, he's a different guy."
 
 [01:33:45] Art Bell:  
 Right.
@@ -1463,7 +1463,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [01:34:41] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, " Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to to to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem not only because I earned big, so I'm not pure. I don't, you know, I don't, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to to to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem not only because I earned big, so I'm not pure. I don't, you know, I don't, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [01:36:26] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -1478,7 +1478,7 @@ He actually had a lot of good points. Well,
 Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this in this culture we've evolved and I think I think there's a place for people who decide to take lives in order to make a point. Well,
 
 [01:36:58] Art Bell:  
-There's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, " I don't give a damn whether I live or die."
+There's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."
 
 [01:37:09] George Carlin:  
 Yeah.
@@ -1742,13 +1742,13 @@ That's right. I oh yes, I remember.
 Well,
 
 [01:54:33] George Carlin:  
-I had I made eight of them when I was about 12 years old, and I've kept them all these years. And we put them on this CD, and it's got my you know it's just like hearing a prototype of what I wound up doing later-it's all these little routines and comedy impressions and newscasts and sports things-and you can hear my old New York accent. I say, " Good evening, this is George Carlin with the news," and it warms my heart. And I think a fan would might be interested in it. There are six of those little records on there.
+I had I made eight of them when I was about 12 years old, and I've kept them all these years. And we put them on this CD, and it's got my you know it's just like hearing a prototype of what I wound up doing later-it's all these little routines and comedy impressions and newscasts and sports things-and you can hear my old New York accent. I say, "Good evening, this is George Carlin with the news," and it warms my heart. And I think a fan would might be interested in it. There are six of those little records on there.
 
 [01:55:03] Art Bell:  
 Oh, that's neat.
 
 [01:55:03] George Carlin:  
-Yeah, and so the album-it's just my box set. You know, they don't have to know the name of it. It happens to be called " The Little David Years," but asking for it by my name is enough. And I just want people who care care about my stuff because I know those fans exist to have access to this. And like I say, a wonderful first communion
+Yeah, and so the album-it's just my box set. You know, they don't have to know the name of it. It happens to be called "The Little David Years," but asking for it by my name is enough. And I just want people who care care about my stuff because I know those fans exist to have access to this. And like I say, a wonderful first communion
 
 [01:55:21] Art Bell:  
 Gift. Yeah, right. All right. So these are available, like in record stores, or is there an eight hundred number or something?
@@ -1772,7 +1772,7 @@ Now. Yeah,
 That's quite a project. So, really, you always knew, or you were always who you are now. You're just sort of a progression of what you were.
 
 [01:55:48] George Carlin:  
-That's right. When I was 11 years old in fifth grade, they they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, " What do you want to be?" You know, " What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, " I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
+That's right. When I was 11 years old in fifth grade, they they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
 
 [01:56:23] Art Bell:  
 Is that what you did?
@@ -1850,7 +1850,7 @@ Yes, I've always said that's my goal, and I know that the brain. I learned somet
 Doesn't matter.
 
 [01:59:01] George Carlin:  
-Yeah, *Psycho-Cybernetics*, and and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put ninety-four years in there once because my uncle or great uncle, Uncle Martin, used. He was ninety-four and he was doing push-ups in my kitchen when I was a kid. And I said, " Ninety-four sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
+Yeah, *Psycho-Cybernetics*, and and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put ninety-four years in there once because my uncle or great uncle, Uncle Martin, used. He was ninety-four and he was doing push-ups in my kitchen when I was a kid. And I said, "Ninety-four sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
 
 [01:59:43] Art Bell:  
 Yeah, but they really aren't. They're not just talking about immortality. They're talking about taking you back to your prime and stopping the aging process. Wow.
@@ -2045,7 +2045,7 @@ I'm calling from L.A. Mac.
 Hi Mac. How are you doing? I'm George.
 
 [02:05:44] Caller 9 (Mac):  
-Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. Doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, " Yeah, could you hand me that crap pen?" But you say, " Oh, yeah, I really got to take a red." The teacher yells at you.
+Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. Doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
 
 [02:06:21] Art Bell:  
 Right. That's right. Yes, that is right.
@@ -2132,7 +2132,7 @@ But you can walk that line so well. I I guess that's just a part of being good a
 No, you know something. I watched it in a hotel and fell asleep in the middle of it. Not because it was bad, but because it was late. I know the movie that you're talking
 
 [02:11:31] Art Bell:  
-About. Well, being a skeptic of the paranormal, I would suggest that movie to you at a moment when you can say, " Wait, look, it has been, boy, has it been fun having you on the air." You promised two hours, and that's exactly what you have given me. It's two hours.
+About. Well, being a skeptic of the paranormal, I would suggest that movie to you at a moment when you can say, "Wait, look, it has been, boy, has it been fun having you on the air." You promised two hours, and that's exactly what you have given me. It's two hours.
 
 [02:11:43] George Carlin:  
 Well, thank you. You know, I really thank you for the chance to to be myself and to show my flaws and weaknesses and to show some of my strengths and to tell you the things I feel. And I do love your show, and I hope you do it forever and ever.
@@ -2474,7 +2474,7 @@ News Watch Magazine, yes. And they say it's coming. Yes. Well, how does that? Bu
 Well, it's not. It's not a magazine. It's a magazine, but it's a radio station, and they have their facts straight. Everything that they everything they say is backed up by comments from people, and I don't have time to get into it, you
 
 [02:31:16] Art Bell:  
-Know. Well, okay. I I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, " Right on, got to be the truth." That doesn't necessarily mean it is the truth.
+Know. Well, okay. I I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, "Right on, got to be the truth." That doesn't necessarily mean it is the truth.
 
 [02:31:42] Caller 11:  
 Yeah, yeah, you're right. But I, I don't, I don't believe everything they say.

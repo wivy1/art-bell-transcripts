@@ -34,7 +34,7 @@ Well, I have always been intrigued by the world around me, and I am also sad as 
 Yes.
 
 [00:04:06] Linda Moulton Howe:  
-Mysterious marine deaths are in the news again. On Wednesday, January 27th, 11 bottlenose dolphins were found dead off southern Thailand, and no one knows why. The dolphins were all young males, about five and a half feet long. A spokesman at the Phuket Marine Biotech Center said, quote: " It is rare and strange to find dolphins this young and strong dying in such large numbers." Unquote. The center has received six of the dead dolphins to determine the cause of death. The Thai Gulf is home to several hundred bottlenose dolphins, so it is important to find out what is killing them. Also making headlines this week were scientists who finally hit bedrock about two-thirds of a mile beneath the Antarctic in what's known as Siple Dome, an immense bulge of ice 500 miles north of the South Pole. It took three years of drilling. The project is sponsored by the National Science Foundation in Washington D.C. The goal is to find out if there was any time in Earth's past when the Antarctic ice cap was completely gone. Next year, the research team hopes to dig up several feet of underlying bedrock to see if that was ever exposed to sunlight or cosmic rays.
+Mysterious marine deaths are in the news again. On Wednesday, January 27th, 11 bottlenose dolphins were found dead off southern Thailand, and no one knows why. The dolphins were all young males, about five and a half feet long. A spokesman at the Phuket Marine Biotech Center said, quote: "It is rare and strange to find dolphins this young and strong dying in such large numbers." Unquote. The center has received six of the dead dolphins to determine the cause of death. The Thai Gulf is home to several hundred bottlenose dolphins, so it is important to find out what is killing them. Also making headlines this week were scientists who finally hit bedrock about two-thirds of a mile beneath the Antarctic in what's known as Siple Dome, an immense bulge of ice 500 miles north of the South Pole. It took three years of drilling. The project is sponsored by the National Science Foundation in Washington D.C. The goal is to find out if there was any time in Earth's past when the Antarctic ice cap was completely gone. Next year, the research team hopes to dig up several feet of underlying bedrock to see if that was ever exposed to sunlight or cosmic rays.
 
 [00:05:27] Art Bell:  
 Yes, I saw them landing on CNN, by the way.
@@ -261,7 +261,7 @@ Now, yes, the Soviet MiGs, I think, Art, have covered a tremendous number of obj
 They seem to account for a lot.
 
 [00:24:28] Linda Moulton Howe:  
-And telling Sergeant Stone and his Army colleagues that the triangle was a Russian MiG and not as big as they had seen with their own eyes is consistent with the official policy of denial outlined in that 1954 SOM1-01 training manual. In fact, it says in section one titled " Security," paragraph twelve, " Press blackout." Quote: Discredit witnesses. If at all possible, witnesses will be held incommunicado until the extent of their knowledge and involvement can be determined. Witnesses will be discouraged from talking about what they have seen, and intimidation may be necessary to ensure their cooperation. If witnesses have already contacted the press, it will be necessary to discredit their stories. This can best be done by the assertion that they have either misinterpreted natural events, are the victims of hysteria or hallucinations, or are the perpetrators of hoaxes. Deceptive statements: It may become necessary to issue false statements to preserve the security of the site. Meteors, downed satellites, weather balloons, and military aircraft are all acceptable alternatives. Unquote. Sergeant Stone's experience raises several questions. What was the strong radiation detected by the Geiger counter that should have been lethal but wasn't? Which U.S. government agency has the gun camera film of the enormous triangle-shaped craft while it hovered over the U.S. and East German guard towers that summer of 1989? Was this the same type of craft that flew over Phoenix, Arizona, on March 13, 1997? Who or what is in these triangles, and why are they flying in Earth's skies? Sergeant Stone remembers at least three destinations for highly classified reports that he was involved in preparing about the triangle craft, and they went to Bolling Air Force Base near Washington, D.C., Fort Belvoir, Virginia, and the National Security Agency at Fort Meade.
+And telling Sergeant Stone and his Army colleagues that the triangle was a Russian MiG and not as big as they had seen with their own eyes is consistent with the official policy of denial outlined in that 1954 SOM1-01 training manual. In fact, it says in section one titled "Security," paragraph twelve, "Press blackout." Quote: Discredit witnesses. If at all possible, witnesses will be held incommunicado until the extent of their knowledge and involvement can be determined. Witnesses will be discouraged from talking about what they have seen, and intimidation may be necessary to ensure their cooperation. If witnesses have already contacted the press, it will be necessary to discredit their stories. This can best be done by the assertion that they have either misinterpreted natural events, are the victims of hysteria or hallucinations, or are the perpetrators of hoaxes. Deceptive statements: It may become necessary to issue false statements to preserve the security of the site. Meteors, downed satellites, weather balloons, and military aircraft are all acceptable alternatives. Unquote. Sergeant Stone's experience raises several questions. What was the strong radiation detected by the Geiger counter that should have been lethal but wasn't? Which U.S. government agency has the gun camera film of the enormous triangle-shaped craft while it hovered over the U.S. and East German guard towers that summer of 1989? Was this the same type of craft that flew over Phoenix, Arizona, on March 13, 1997? Who or what is in these triangles, and why are they flying in Earth's skies? Sergeant Stone remembers at least three destinations for highly classified reports that he was involved in preparing about the triangle craft, and they went to Bolling Air Force Base near Washington, D.C., Fort Belvoir, Virginia, and the National Security Agency at Fort Meade.
 
 [00:26:50] Art Bell:  
 Cut, Linda. You know, if I saw something like that on the border with the Soviet Union in '89, and they told me that was a MiG. That would demoralize the hell out of me. If that's a MiG, we're in deep doo doo. I mean, isn't that true?
@@ -303,7 +303,7 @@ Looking out through the rear window, and started counting. And they were estimat
 Remarkable. All right, give us your fax number so people can get in touch with you and a mailing address.
 
 [00:31:25] Linda Moulton Howe:  
-My fax number is area code 215-491-9842. Again, that's 215-491-9842. And my mailing address for those of you who would prefer to write is Linda Moulton Howe H O W E at Post Office Box 300 Jamison J A M I S O N Pennsylvania abbreviated P A zip code 18929. That's Post Office Box 300 Jamison P A 18929. And I will look forward to any information that anyone who has had military or intelligence or any other encounters, experiences with these triangles, or any information about what might be in them. When I asked Clifford Stone if he had ever heard from anyone when he was in Germany about what might be in those triangles, he said that at some point that they were told that our government, which I'm assuming would be the MJ12 types, knew that there were entities and that they considered them to be not hostile, but on a scientific mission. And when I said, " Well, how in the world would our government know it was inside these large triangles, what its agenda was?" Clifford Stone said he had no idea, but that that is what he had been told at one point that for some reason there had been some understanding of some kind of communication, and remember there was this period when these large triangles were seen in various parts of Europe, later over the United States.
+My fax number is area code 215-491-9842. Again, that's 215-491-9842. And my mailing address for those of you who would prefer to write is Linda Moulton Howe H O W E at Post Office Box 300 Jamison J A M I S O N Pennsylvania abbreviated P A zip code 18929. That's Post Office Box 300 Jamison P A 18929. And I will look forward to any information that anyone who has had military or intelligence or any other encounters, experiences with these triangles, or any information about what might be in them. When I asked Clifford Stone if he had ever heard from anyone when he was in Germany about what might be in those triangles, he said that at some point that they were told that our government, which I'm assuming would be the MJ12 types, knew that there were entities and that they considered them to be not hostile, but on a scientific mission. And when I said, "Well, how in the world would our government know it was inside these large triangles, what its agenda was?" Clifford Stone said he had no idea, but that that is what he had been told at one point that for some reason there had been some understanding of some kind of communication, and remember there was this period when these large triangles were seen in various parts of Europe, later over the United States.
 
 [00:33:23] Art Bell:  
 Belgium had a ton of them.
@@ -345,7 +345,7 @@ He is trying to let people know that they're not trying to strip Pluto. They're 
 Well, the way CNN is reporting it is that they're considering stripping it of its planetary status, and I-I thought that was a little outrageous.
 
 [00:38:34] Linda Moulton Howe:  
-Well, I think that Brian Marsden and other astronomers that they got tired of all the flap over it, and so you will hear Monday night on Coast that he is saying, " No, we are really just trying to give it a social security number out there, and getting across the idea that it really is quite different."
+Well, I think that Brian Marsden and other astronomers that they got tired of all the flap over it, and so you will hear Monday night on Coast that he is saying, "No, we are really just trying to give it a social security number out there, and getting across the idea that it really is quite different."
 
 [00:38:54] Art Bell:  
 You know what,
@@ -493,13 +493,13 @@ Yeah,
 Get a little long in the tooth, there, aren't you? I mean, you got to be careful if you're going to do what the Antichrist is supposed to do while here on Earth. Well, you better make a.
 
 [01:01:53] Caller 2:  
-Well, my writing, you know, follows me. My philosophy follows me. My observations and so on and so forth. But I just out of curiosity, I was almost afraid to send a letter, and I sent the letter to my mother, and I asked in the letter, " Could you remember when I was born?" No. And I was almost afraid to you know open the letter, hoping you know I should at nine o'clock in the morning or midnight, or something like that, and when she said dawn,
+Well, my writing, you know, follows me. My philosophy follows me. My observations and so on and so forth. But I just out of curiosity, I was almost afraid to send a letter, and I sent the letter to my mother, and I asked in the letter, "Could you remember when I was born?" No. And I was almost afraid to you know open the letter, hoping you know I should at nine o'clock in the morning or midnight, or something like that, and when she said dawn,
 
 [01:02:19] Art Bell:  
 Dawn,
 
 [01:02:20] Caller 2:  
-I said, " Oh, but it is the other six."
+I said, "Oh, but it is the other six."
 
 [01:02:22] Art Bell:  
 I saw dusk to dawn.
@@ -652,7 +652,7 @@ Where we are,
 Offhand, do you know any exactly correct predictions of Major Ed Dames? Because I was on his site looking through his track record.
 
 [01:06:21] Art Bell:  
-Oh yes, absolutely, I do. Oh, you bet I do. Yes, I do. Listen on the radio. I have yet to see one fail. Now, people would say, " Well, what about the thing he said-the canister that was coming down over Africa?" Well, that has not yet manifested itself, or has it? Depending on the headline you read. But sure, listen years ahead of the beginning of the death of frogs. Ed Dames predicted that the first sign that you would see of the coming serious changes would be the frogs. The frogs would begin to die, he said, and they did. And there were many more. Oh yes, Ed Dames said many things that have already manifested themselves. And I also I have any number of private communications that confirm that he has found lost or unfortunately dead children and that sort of thing. Dated, I've got all that. So there's oh, there's a lot, sure. Now, what's going to happen tomorrow night with regard to Satan? I don't know. Remote viewing Satan, I sort of urged him not to do that, but he's off and running. On our Antichrist line, you're on the air. Hello.
+Oh yes, absolutely, I do. Oh, you bet I do. Yes, I do. Listen on the radio. I have yet to see one fail. Now, people would say, "Well, what about the thing he said-the canister that was coming down over Africa?" Well, that has not yet manifested itself, or has it? Depending on the headline you read. But sure, listen years ahead of the beginning of the death of frogs. Ed Dames predicted that the first sign that you would see of the coming serious changes would be the frogs. The frogs would begin to die, he said, and they did. And there were many more. Oh yes, Ed Dames said many things that have already manifested themselves. And I also I have any number of private communications that confirm that he has found lost or unfortunately dead children and that sort of thing. Dated, I've got all that. So there's oh, there's a lot, sure. Now, what's going to happen tomorrow night with regard to Satan? I don't know. Remote viewing Satan, I sort of urged him not to do that, but he's off and running. On our Antichrist line, you're on the air. Hello.
 
 [01:07:49] Caller 4:  
 Hi, how are you doing?
@@ -973,7 +973,7 @@ Yes.
 All right. Well, you certainly have started me out well on my Antichrist line, and I guess you've told me basically what you're able to tell me, so I'll say thank you. I think one question. What would be the one question that would decide my fate? I might rather make a deal.
 
 [01:18:21] Art Bell:  
-Like an angel, I'm told that that's exactly how the Antichrist will come, seeming just like an angel in every way except, you know. So anyway, we've got a line laid back for the apparently large group out there who feel they are the Antichrist and there are quite a few. So we'll get back to that and open lines all night long in a moment tomorrow night. Ed Dames, as I told you, and I really think you ought not miss tomorrow night's show. Let me tell you why. When I talked to Ed, he sounded not exactly like Ed. I mean, I sort of formed a mental picture of Ed with about five days' growth of beard on and kind of ragged and just not himself. Ed, you usually you can listen to him, you can see him. He's impeccably dressed. He speaks elegantly, and he sounded like the life had been sucked right out of him. Well, tomorrow night we're going to find out what actually happened. The Reverend Falwell says of the Antichrist, " This is a quote. Quote: If he's going to be the counterfeit of God, he has to be Jewish." Falwell said, continuing the quote, " The only thing we know is he must be male and Jewish." And on the Antichrist line, you are on the air. Hello.
+Like an angel, I'm told that that's exactly how the Antichrist will come, seeming just like an angel in every way except, you know. So anyway, we've got a line laid back for the apparently large group out there who feel they are the Antichrist and there are quite a few. So we'll get back to that and open lines all night long in a moment tomorrow night. Ed Dames, as I told you, and I really think you ought not miss tomorrow night's show. Let me tell you why. When I talked to Ed, he sounded not exactly like Ed. I mean, I sort of formed a mental picture of Ed with about five days' growth of beard on and kind of ragged and just not himself. Ed, you usually you can listen to him, you can see him. He's impeccably dressed. He speaks elegantly, and he sounded like the life had been sucked right out of him. Well, tomorrow night we're going to find out what actually happened. The Reverend Falwell says of the Antichrist, "This is a quote. Quote: If he's going to be the counterfeit of God, he has to be Jewish." Falwell said, continuing the quote, "The only thing we know is he must be male and Jewish." And on the Antichrist line, you are on the air. Hello.
 
 [01:20:14] Caller 5:  
 Well, first of all, Arthur, I'd like to make a distinction. You mentioned that there are many, and yes, that's true. There are many on your lines tonight who think that they are. But I also would like to add that there are supposedly, you know, many who are the true thing too. So, as Nostradamus predicted, Adolf Hitler as being one, and Hitler believed in mysticism and believed in that prediction so much that before he marched on France, he dropped pamphlets over that country with Nostradamus's predictions.
@@ -1621,7 +1621,7 @@ Yes, they are. Well, I did. I asked a question though, because I was trying to s
 What did you ask?
 
 [01:41:13] Caller 12 (Emily):  
-I asked, " What do you think the Antichrist is-a person, an energy, an entity, or a concept?"
+I asked, "What do you think the Antichrist is-a person, an energy, an entity, or a concept?"
 
 [01:41:23] Art Bell:  
 You went into a chat room to ask that question.
@@ -2896,13 +2896,13 @@ Exactly, exactly. Like, okay, for one thing, this Y2K thing that's coming up. Th
 Right.
 
 [02:20:05] Caller 24:  
-And you know, she's like, " Well, how do you get all this?" And it's like, " Well, first of all, I get it off the Art Bell show. Then I go to the website, and I get it all off the computer and off of other things."
+And you know, she's like, "Well, how do you get all this?" And it's like, "Well, first of all, I get it off the Art Bell show. Then I go to the website, and I get it all off the computer and off of other things."
 
 [02:20:14] Art Bell:  
 That's right.
 
 [02:20:14] Caller 24:  
-She says, " Well, how come there's nothing on the news?" So, well, I don't know. Think about it. You know, maybe they don't want you to know a whole lot right now, or maybe they don't want any panics at this moment.
+She says, "Well, how come there's nothing on the news?" So, well, I don't know. Think about it. You know, maybe they don't want you to know a whole lot right now, or maybe they don't want any panics at this moment.
 
 [02:20:26] Art Bell:  
 They don't.
@@ -2989,7 +2989,7 @@ Now this is beginning to get interesting. Yes,
 You know, but you know, it was just because of a kind minister in Salt Lake City. You know,
 
 [02:22:39] Art Bell:  
-It's hard to imagine any minister that would say, " Son, I've been observing you. You're the Antichrist." Now, what? That's not exactly.
+It's hard to imagine any minister that would say, "Son, I've been observing you. You're the Antichrist." Now, what? That's not exactly.
 
 [02:22:48] Caller 25:  
 Well, I fell in love with somebody in his congregation. So he was trying to warn her about me because I was the Antichrist.
@@ -3028,7 +3028,7 @@ Bland. You know, well, you know, I
 Circumstantial is what I would say.
 
 [02:23:29] Caller 25:  
-I'm coming out with a radio program called " The Voice of the Antichrist." I'm going to move back to Salt Lake City. And from high atop-
+I'm coming out with a radio program called "The Voice of the Antichrist." I'm going to move back to Salt Lake City. And from high atop-
 
 [02:23:34] Art Bell:  
 You think you're - you think-
@@ -3064,7 +3064,7 @@ Well, hey, I got a new book coming out-
 Yes.
 
 [02:23:51] Caller 25:  
-Called " Does God Believe in the Trinity," and people can write my post office box.
+Called "Does God Believe in the Trinity," and people can write my post office box.
 
 [02:23:58] Art Bell:  
 No, you don't. No doubt, six, six, six, as I know. Yeah, right. Going up to Salt Lake City, the voice of the Antichrist. Right, check. Do you know how fast you'll get run out of Salt Lake City? You won't last ten seconds up there, buddy. Well, all right. On my Antichrist line, you are on the air.
@@ -3256,7 +3256,7 @@ Well, put this way, Art, I don't believe anything. I don't believe anything. I t
 That's with one L.
 
 [02:33:51] Caller 26:  
-Yeah, well, to right, and to belie to b e l I e is to deceive. If you belie someone, you deceive them. If you believe, you are the victim of the deception. So when you believe, when you say, " What do I believe? What do you believe? What does anybody believe?" Everybody says, " What do you believe?" Well, I don't believe anything, and that's why, because the whole society, the whole all of our concepts are turned completely around. Society sacrifices their children to the Great Lord of Darkness by letting them get mind controlled into this system, by sending them to the state indoctrinated indoctrination centers, school systems that fill them full of their morals and dogma and their lie about what humanity is supposed to be. And the churches. And the churches, because the churches are they're a deception. Because if somebody thinks, " Gee, I need to figure out what God is all about," what do they do? Pick up the phone book and look inside there. Where are you going to go? All these different churches. They say we're the right one. We're the right one, and they're all based on a lie.
+Yeah, well, to right, and to belie to b e l I e is to deceive. If you belie someone, you deceive them. If you believe, you are the victim of the deception. So when you believe, when you say, "What do I believe? What do you believe? What does anybody believe?" Everybody says, "What do you believe?" Well, I don't believe anything, and that's why, because the whole society, the whole all of our concepts are turned completely around. Society sacrifices their children to the Great Lord of Darkness by letting them get mind controlled into this system, by sending them to the state indoctrinated indoctrination centers, school systems that fill them full of their morals and dogma and their lie about what humanity is supposed to be. And the churches. And the churches, because the churches are they're a deception. Because if somebody thinks, "Gee, I need to figure out what God is all about," what do they do? Pick up the phone book and look inside there. Where are you going to go? All these different churches. They say we're the right one. We're the right one, and they're all based on a lie.
 
 [02:35:07] Art Bell:  
 So God doesn't have an eight hundred number.
