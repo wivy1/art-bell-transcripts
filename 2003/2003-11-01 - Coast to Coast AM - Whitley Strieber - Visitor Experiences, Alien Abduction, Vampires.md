@@ -517,10 +517,10 @@ Thank you.
 [00:41:47] Art Bell:  
 Arrivederci. All right. We're going to take a break here at the top of the hour, and when we come back, Whitley Strieber will be here, and we'll continue the conversation we're having right now.
 
-[00:42:05] Ross Mitchell:  
+[00:42:05] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505.
 
-[00:43:40] Ross Mitchell:  
+[00:43:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:15] Art Bell:  
@@ -862,10 +862,10 @@ And the vampires, my vampires, are the blonds.
 [01:03:32] Art Bell:  
 Predators and prey. All right, Whitley, hold on. We're at the bottom of the hour. Yeah, he knows a lot about vampires. And if you read between the words, I think he was being a little like the very careful scientists that we were talking about earlier. They have careers to protect, and so they have to be careful what they say. And I heard a little bit of that in Whitley.
 
-[01:03:59] Ross Mitchell:  
+[01:03:59] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
-[01:05:14] Ross Mitchell:  
+[01:05:14] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:55] Art Bell:  
@@ -1213,8 +1213,8 @@ An exact description of that process is in that tape made all those years ago by
 [01:25:33] Art Bell:  
 Remarkable. Whitley, stay right there. We're at the top of the hour. Take a break. That's a lot to talk about. You know, it's a lot to come on the radio and talk about. That's a very brave thing to do. But in search of the real facts and what's really going on, I certainly applaud Whitley for bringing that forward. From the High Desert, I'm Art Bell, and this is Coast.
 
-[01:26:14] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:26:14] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:27:30] Art Bell:  
 Sometimes I'm not bad at multitasking, and during the last break, I took a picture, a digital picture of Ramona with our wild little. Actually, he's not wild. He's as domestic as they come. Yeti, he's quite a character. This Catavars Yeti. I took a picture of Ramona and Yeti, and it's kind of cute. And so I processed it and I sent it up to the web, and that's where it is right now on my webcam. Sax is really nice, isn't it? Anyway, it's kind of a cute picture on my webcam right now. Tonight's program is with Whitley Strieber, and you're hearing things from Whitley you've never heard before. You've definitely never heard before about his abduction. We'll get back to Whitley in a moment. You know, Whitley, there's some things that I'm wondering. For example, when you get to hear suddenly you get to hear a tape like that that's been gone for so many years. I wonder does it jog parts of your brain? Does that whole experience come back in little flashes and pieces and parts? And does something like that help or what?
@@ -1429,7 +1429,7 @@ Somebody did that.
 [01:46:42] Art Bell:  
 Yep. Hold on. Hold on for a moment. Oh yeah, sure. There's a reason. It's all happening for a reason. Well, you're listening to the experience of a man, who really was abducted. Of course, that launched him on a very long, lifelong career, really, which continues to this moment. My guest is Whitley Strieber.
 
-[01:48:24] Ross Mitchell:  
+[01:48:24] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:48:59] Art Bell:  
@@ -2023,8 +2023,8 @@ And then Bill Mallow, brilliant scientist, an impeccable reputation, one of the 
 [02:29:14] Art Bell:  
 All right. Well, I'm just saying that, and a lot more, and it goes on. There's a lot of talk going on, Whitley. A lot of talk, kind of private right now, but there's a lot of it. All right, from the High Desert, my guest is Whitley Strieber. We will go to phones when we get back. This, of course, in the nighttime, is Coast to Coast AM. Proud to be here. I'm Art Bell.
 
-[02:31:07] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[02:31:07] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:31:43] Art Bell:  
 Yes, actually, a night with Whitley Strieber like you've never had before-a very, very interesting evening. We will get to the phones in this next segment. I absolutely promise. I get these great computer messages from all of you called Fast Blast. You can send me one up on the website, and I thought this one from Meredith was really good. Meredith says, "Kind of curious if the author thought the movie," meaning the author, meaning of course Whitley, "thought the movie 'Communion' starring Christopher Walken was an accurate representation of his experience, or closer." You know, it's a good question. A lot of people would want to know that, Whitley.
