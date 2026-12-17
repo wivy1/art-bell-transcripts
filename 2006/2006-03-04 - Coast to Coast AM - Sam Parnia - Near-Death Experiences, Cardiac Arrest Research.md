@@ -224,7 +224,7 @@ And I've been, you know, like happy to be around. You know, like it makes you ap
 Yes.
 
 [00:25:50] Caller 3:  
-Take a deep breath and you know, get up in the morning. Your eyes pop open and you say, "Wow, I made it through another one."
+Take a deep breath and you know, get up in the morning and your eyes pop open and you say, "Wow, I made it through another one."
 
 [00:25:55] Art Bell:  
 Well, I, I, okay, thank you. It's interesting when I get up in the morning. I'm just, I'm slow to enter the world. I can't say that my eyes pop open and I say, "What a beautiful day, my God! Look at the sun streaming through." No, the way it works for me is, I wake up, stumble out, grab a cup of coffee, and sit there and try and inject life into my veins. And then, sometime later, an hour or two later, I'm able to observe the world in approximately that fashion and say, "Whoa, beautiful!" West of the Rockies, you're on the air. Hello,
@@ -410,7 +410,7 @@ Yes, Eric.
 Back about twelve years ago, I, me and my dad and a close family friend of ours were traveling back to my hometown of Troy, and we saw something that maybe you could shed some light on because I know that you got a lot of UFO experience there with you.
 
 [00:35:40] Art Bell:  
-Not really. I mean, I've talked about the subject great deal and seen a couple. That's about it.
+Not really. I mean, I've talked about the subject a great deal and seen a couple. That's about it.
 
 [00:35:45] Caller 7 (Eric):  
 Well, maybe maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you got to understand there weren't nobody on this highway.
@@ -722,7 +722,7 @@ That means exactly that the function of the brain has stopped at that time, whic
 Is it possible, doctor, that what we are calling a flat line is only up to the limit of what we can measure. In other words, I guess I'm asking: Could there be electrical impulses that the equipment we have is unable to measure, still going on?
 
 [00:58:48] Sam Parnia:  
-It's certainly possible with obviously with every apparatus, every device that we design, they have a certain limit of detection.
+It's certainly possible with obviously with every apparatus, with every device that we design, they have a certain limit of detection.
 
 [00:58:57] Art Bell:  
 Yes, exactly.
@@ -896,7 +896,7 @@ These people are coming back and describing very specific details of what was go
 Is there any medical explanation for a person's being able to do that? Is there any medical explanation?
 
 [01:13:25] Sam Parnia:  
-Well, that's what we're trying to understand right now, and it's very difficult to explain because our current views-these are only views, I must point out-about the relationship between our mind or consciousness, and by that I mean everything that makes us unique as individuals: our sense of self-awareness, our thoughts, our feelings, our emotions.
+Well, that's what we're trying to understand right now, and it's very difficult to explain because our current views-and these are only views, I must point out-about the relationship between our mind or consciousness, and by that I mean everything that makes us unique as individuals: our sense of self-awareness, our thoughts, our feelings, our emotions.
 
 [01:13:47] Art Bell:  
 Right.
@@ -920,7 +920,7 @@ Absolutely.
 That's the easy way out.
 
 [01:14:56] Art Bell:  
-Yeah, I guess it is the easy way out. I remember again, going back to 60 Minutes. They did have an operating room in which they put a number up on some high point in the operating room for exactly the reason you're talking about, because so many people have been coming back and explaining what had been happening to them. So when we get back from this break, by the way, if you would like to grace me with an email, I certainly have the time to read them all and am indeed doing so. So there's two ways to get hold of me: Art Bell, that's A R T B E L L at mindspring dot com, or `ArtBell@aol.com`. The Mindspring address is probably the prime one, ArtBell at `Mindspring.com`. Now, the good doctor has raised several times this rising above the place where you're being worked on, and actually being able to observe and then later describe with actual brain death what was going on. Now, there's really no way to medically explain that. There's simply no way. Again, on the 60 Minutes show, doctor, they showed they interviewed a doctor in an operating room, and they had lost many patients on the table, and so they actually went to the trouble of putting a large sign up on top of some piece of medical equipment, so that if somebody did rise up in the room to the ceiling, they would be able to note the number and then later report it. And they used as negative as evidence that it really wasn't happening: the fact that nobody had yet come back and reported that number. Had you heard about that?
+Yeah, I guess it is the easy way out. I remember again, going back to 60 Minutes. They did have an operating room in which they put a number up on some high point in the operating room for exactly the reason you're talking about, because so many people have been coming back and explaining what had been happening to them. So when we get back from this break, by the way, if you would like to grace me with an email, I certainly have the time to read them all and I am indeed doing so. So there's two ways to get hold of me: Art Bell, that's A R T B E L L at mindspring dot com, or `ArtBell@aol.com`. The Mindspring address is probably the prime one, ArtBell at `Mindspring.com`. Now, the good doctor has raised several times this rising above the place where you're being worked on, and actually being able to observe and then later describe with actual brain death what was going on. Now, there's really no way to medically explain that. There's simply no way. Again, on the 60 Minutes show, doctor, they showed they interviewed a doctor in an operating room, and they had lost many patients on the table, and so they actually went to the trouble of putting a large sign up on top of some piece of medical equipment, so that if somebody did rise up in the room to the ceiling, they would be able to note the number and then later report it. And they used as negative as evidence that it really wasn't happening: the fact that nobody had yet come back and reported that number. Had you heard about that?
 
 [01:16:55] Sam Parnia:  
 Yes, in fact, we we actually did a study ourselves.
@@ -992,10 +992,10 @@ That's right.
 But as I said, a Gallup survey has suggested that maybe four to five percent of the population have had one at some point in their life. So you can imagine that's a lot of people.
 
 [01:27:14] Art Bell:  
-Well, and and I don't know how many told Gallup no when it was really yes. So even there, that's
+Well, and and I don't know how many told Gallup no when it was really yes. So even there, I'm not...
 
 [01:27:20] Sam Parnia:  
-Also a good point. Yes, absolutely.
+That's also a good point. Yes, absolutely.
 
 [01:27:23] Art Bell:  
 So it could be a higher percentage, and I would bet that it's a higher percentage than we think. What? Just give us the very brief rundown of what one can expect with an NDE. What is? What are the most widely reported observations of those having an NDE?
@@ -1334,7 +1334,7 @@ I didn't know if that was me or not.
 It's you.
 
 [01:59:16] Caller 8:  
-All right. I've sure had a hard time trying to get to talk to you, but I have a lot of answers. I just don't know if it's the time to release them, and if there's somewhere I can't get online, I'm.
+All right. I've sure had a hard time trying to get to talk to you, but I have a lot of answers. I just don't know if it's the time to release them, and if there's somewhere I can't get online, I'm going to...
 
 [01:59:28] Art Bell:  
 All right. Well, do you have a question for my guest?
@@ -1586,7 +1586,7 @@ It probably is very difficult. Depends on what what the gentleman can do. We're 
 Yes,
 
 [02:18:24] Sam Parnia:  
-That's a that's a very interesting question. You're asking a lot of people describe seeing deceased relatives. It's almost as if when they're going through a dying process, as if those relatives are there to comfort them through that experience, almost to welcome them there, and they will often see perhaps say a mother or a father that they were very close to, they may have conversation with that person.
+That's a that's a very interesting question. You're asking a lot of people describe seeing deceased relatives. It's almost as if when they're going through a dying process, as if those relatives are there to comfort them through that experience, almost to welcome them there, and they will often see perhaps say a mother or a father that they were very close to, they may have a conversation with that person.
 
 [02:18:48] Art Bell:  
 Yes.
@@ -1604,7 +1604,7 @@ And it's carried out in a similar manner.
 How frequently are these, you know, unexpected relatives? I guess that's a way to put it. To meet people that you would not necessarily have the expectation of meeting or be surprised to be meeting. Does that question make sense?
 
 [02:19:35] Sam Parnia:  
-Yes. Yes, I think. Well, I couldn't give you an actual percentage, but the majority of times it's usually people who are closer. Although I have had people who've told me that they saw, say, this deceased aunt, or or maybe a friend, or somebody who isn't necessarily as close as we would expect, say, you know, a mother or father or a brother or sister.
+Yes. Yes, I think. Well, I couldn't give you an actual percentage, but the majority of times it's usually people who are closer. Although I have had people who've told me that they saw, say, this deceased aunt, or or maybe a friend, or somebody who isn't necessarily as close as we would expect, say, you know, a mother or father or a brother or a sister.
 
 [02:19:53] Art Bell:  
 And you get up there and say, "My God, it's Aunt well, Aunt Doris."
@@ -1658,7 +1658,7 @@ And so, what we have to understand is that as human beings, we're very limited i
 Wow. East of the Rockies, you're on the air with Dr. Parnia. Good morning.
 
 [02:23:55] Caller 13:  
-Good morning, Art and Dr. Parnia. In response to the initial fast blast that indicated some questions about where consciousness is coming from, I wanted to cite the work of John Lorber from Sheffield University that did research on hydrocephalics and found that certain had very high IQs but virtually no brain, just about a millimeter or so of neural tissue lining the inside of the skull. So this flies in the face of the late great Wilder Penfield and his centrencephalic coordination of consciousness, or John C. Eccles and the parietal lobe, and etc. And it really disturbs a number out there that research brain activity when you find that there's virtually no gray matter or lobes or fissures to speak of, and you're talking about people having higher than normal IQs, and lastly, I wanted to respond to the diagnostic procedures for measuring this kind of very delicate activity. Well, far beyond MRI, as nuclear magnetic resonance is superconducting quantum interference technology or SQUIDs, these measure bioelectromagnetic phenomena down to the ionic structure. And coupled with the work of people like William A. Tiller, one of my favorite guests on your show, Art, his work on the power within the vacuum of an atom and the redundancy built throughout the universe makes superluminal communication possible, action at a distance, and it ties in well with the work of Jack Sarfatti and Henry Stapp and Karl Pribram that's looked at the holographic universe. I thought these might be some interesting directions to pursue. Karl Pribram, Jack Sarfatti, yes, Tony Maytiller would be a good person to have on at some point.
+Good morning, Art and Dr. Parnia. In response to the initial fast blast that indicated some questions about where consciousness is coming from, I wanted to cite the work of John Lorber from Sheffield University that did research on hydrocephalics and found that certain had very high IQs but virtually no brain, just about a millimeter or so of neural tissue lining the inside of the skull. So this flies in the face of the late great Wilder Penfield and his centrencephalic coordination of consciousness, or John C. Eccles and the parietal lobe, and etc. And it really disturbs a number out there that research brain activity when you find that there's virtually no gray matter or lobes or fissures to speak of, and you're talking about people having higher than normal IQs, and lastly, I wanted to respond to the diagnostic procedures for measuring this kind of very delicate activity. Well, far beyond MRI, as nuclear magnetic resonance is superconducting quantum interference technology or SQUIDs, these measure bioelectromagnetic phenomena down to the ionic structure. And coupled with the work of people like William A. Tiller, one of my favorite guests on your show, Art, his work on the power within the vacuum of an atom and the redundancy built throughout the universe makes superluminal communication possible, action at a distance, and it ties in well with the work of Jack Sarfatti and Henry Stapp and Karl Pribram that's looked at the holographic universe. So I thought these might be some interesting directions to pursue. Karl Pribram, Jack Sarfatti, yes, Tony Maytiller would be a good person to have on at some point.
 
 [02:25:38] Art Bell:  
 All right, discuss
@@ -1688,7 +1688,7 @@ I'm sure that in in theory, of course, yes. The answer to that question is yes. 
 Well, I I think that it may be, and it's probably worth investigation. But again, I understand your narrow field. Caller, I'm sorry. Anything else?
 
 [02:28:07] Caller 14 (Susan):  
-Yeah, I would just sort of like to comment on my own experience, and that's that. I do believe that consciousness exists in a place other, in in addition to existing in the mind and being measurable in the mind. That it it's also felt in the seat of the soul, and that that's the part that we talk about that that continues on. My own personal experience is that you know I saw lots of things that you know family members that I knew were related to me but had no idea who they were in tunnels saw and you know had communication with my grandmother and something you know much greater than me behind her at the same time that forever changed my life. And when I listen to you know trying to approach it from a scientific point of view, and while I understand your guest is a clinician, what I'd like to tell you from my own personal experience is that I I don't know that I could ever have it with my mind, but I certainly understand it with my soul.
+Yeah, I would just sort of like to comment on my own experience, and that's that. I do believe that consciousness exists in a place other, in in addition to existing in the mind and being measurable in the mind. That it it's also felt in the seat of the soul, and that that's the part that we talk about that that continues on. My own personal experience is that you know I saw lots of things that you know family members that I knew were related to me but had no idea who they were in tunnels saw and you know had communication with my grandmother and something you know much greater than me behind her at the same time that forever changed my life. And when I listen to you know trying to approach it from a scientific point of view, and while I understand your guest is a clinician, what I'd like to tell you from my own personal experience is that I I don't know that I could ever have understood it with my mind, but I certainly understand it with my soul.
 
 [02:29:21] Art Bell:  
 I've got you. I've got you. And on that note, doctor, we're out of time. But boy, what a guest you have been! What happens when we die? Is the name of the book. You should go find it on Amazon or wherever you can find it. What happens when we die? By Doctor Sam Parnia, doctor. I want to thank you for being here. Just a terrific guest.
