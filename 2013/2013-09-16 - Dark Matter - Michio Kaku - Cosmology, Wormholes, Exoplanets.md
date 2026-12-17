@@ -676,8 +676,8 @@ That's right. Some people think that maybe it's already occurred because we're t
 [01:33:07] Art Bell:  
 Right. Oh, I get it. I get it. And you know what? I wasn't worried when we started this program tonight. Now I'm worried. Professor, stay right where you are, and we will be right back. Now I'm actually worried. How about you?
 
-[01:35:07] Ross Mitchell:  
-From geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. Do call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
+[01:35:07] Ross Mitchell (recording):  
+Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. Do call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:35:21] Art Bell:  
 Pretty cool number, huh? 1-855-REAL-UFO. But don't call yet. Don't do it. What happens is you just you call and you let it ring. It'll ring for twenty rings and then you'll get frustrated and say bad things about me. And so just don't call. Just relax. We'll get to calls here shortly. Right now, I'm still contemplating two stars coming together. They can actually see them coming together. The gamma ray burst that will occur when that happens, and the fact that they're pointed at us like a gun barrel. First, I ever heard of this. Some of you out there may want to Google WR100. Is it four or one hundred nine?
