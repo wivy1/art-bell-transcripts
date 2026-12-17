@@ -2134,7 +2134,7 @@ California.
 Yes,
 
 [02:42:01] Caller 25:  
-At KST.
+At KSTE.
 
 [02:42:04] Art Bell:  
 Yes,
