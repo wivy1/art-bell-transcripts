@@ -336,7 +336,13 @@ I mean, what do you imagine? I mean, either the thing was a clever hoax or it re
 Yeah, that's true. Okay, well, thank you, and I'm glad to hear you're back on the air every now and then.
 
 [00:37:23] Art Bell:  
-Thank you, thank you very much. Take care, east of the Rockies. You're on the air. Hi. Hi. Now turn your radio off, please.
+Thank you, thank you very much. Take care, east of the Rockies. You're on the air. Hi.
+
+[00:37:27] Caller 8:  
+Hi.
+
+[00:37:28] Art Bell:  
+Now turn your radio off, please.
 
 [00:37:29] Caller 8:  
 Radio's off.
