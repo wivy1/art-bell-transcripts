@@ -678,7 +678,7 @@ Not bad. Not bad at all.
 [00:59:12] Art Bell:  
 What are you hauling? Chips.
 
-[00:59:15] Unknown Speaker 1:  
+[00:59:15] Art Bell:  
 Chips.
 
 [00:59:15] Caller 11:  
@@ -1086,7 +1086,7 @@ It's at one time I I had went last year, and what I saw there was something that
 [01:18:13] Art Bell:  
 Well, nothing has changed. I mean, there may be a new name, but doing drugs is doing drugs. But it sounds to me like you're doing more ranton than raven.
 
-[01:18:22] Unknown Speaker 2:  
+[01:18:22] Unknown Speaker 1:  
 Yeah,
 
 [01:18:23] Caller 17 (Matt):  
@@ -1455,7 +1455,7 @@ Okay, it would have meant about let's see, three million acres of private, publi
 [01:41:24] Art Bell:  
 Well, that's interesting. I've never been exactly sure about all that, but no humans, huh? Biosphere.
 
-[01:41:33] Unknown Speaker 3:  
+[01:41:33] Unknown Speaker 2:  
 I
 
 [01:41:34] Art Bell:  
@@ -2570,7 +2570,7 @@ I mean, I couldn't scream; I had to hum loud enough for.
 [02:31:36] Art Bell:  
 You sure it wasn't your cat, right?
 
-[02:31:37] Unknown Speaker 4:  
+[02:31:37] Unknown Speaker 3:  
 Oh,
 
 [02:31:38] Caller 36:  
