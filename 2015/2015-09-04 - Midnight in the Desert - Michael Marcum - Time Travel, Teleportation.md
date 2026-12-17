@@ -2721,10 +2721,10 @@ Yeah, and that really is what you want, isn't it? You want to continue the resea
 Yeah.
 
 [02:53:39] Art Bell:  
-That must be you starting your computer up to continue your research. No, it's it was
+That must be you starting your computer up to continue your research.
 
 [02:53:43] Michael Marcum:  
-An automatic restart of the computer. It's having to be sitting in front of. So.
+No, it's- it was an automatic restart of the computer. It's having to be sitting in front of. So.
 
 [02:53:49] Art Bell:  
 I understand. All right. Let's go to Hartsville, South Carolina. Is that right?
