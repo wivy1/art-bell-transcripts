@@ -210,7 +210,7 @@ Real helpful. Real helpful. I appreciate the news. I'm up against the top of the
 [00:27:45] Art Bell:  
 Brace yourself, folks.  The news coming up is really shocking.
 
-[00:28:14] KSTP Station ID:  
+[00:28:14] KSTP Station ID (recording):  
 The Talk Station, AM 1500 KSTP.
 
 [00:28:30] Ross Mitchell:  
@@ -375,7 +375,7 @@ Because I don't want any chance of these sites being disclosed until I sit down 
 [00:47:19] Art Bell:  
 I'm not sure you can trust anybody with this, Robert. Well, I'm serious about that. Look, we're at the bottom of the hour, so everybody gets hung up just a little bit. But don't worry, folks. When we come back, we're going to describe to you what's up there. Prepare yourselves, I'm telling you. From the high desert, I'm Art Bell. Robert Ghost Wolf is my guest, and this is Coast to Coast AM.
 
-[00:48:00] KSTP Station ID:  
+[00:48:00] KSTP Station ID (recording):  
 Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of Twin Cities Radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Weekdays, two to five on AM 1500 KSTP.
 
 [00:48:43] Ross Mitchell:  
@@ -597,7 +597,7 @@ Plus, I went a step farther than that. As I disclosed where all the sites were, 
 [01:08:22] Art Bell:  
 That's right. Hold it right there. It's a good place to hang everybody up. I'm telling you, you've got to see this. Robert Ghost Wolf has found a Sphinx in the Rocky Mountains. I'm Art Bell. This is Coast to Coast AM.
 
-[01:08:39] KSTP Station ID:  
+[01:08:39] KSTP Station ID (recording):  
 AM 1500 KSTP.
 
 [01:09:02] Ross Mitchell:  
@@ -1029,7 +1029,7 @@ They're incomplete. And maybe part of what the work that I'm doing, that Richard
 [01:49:17] Art Bell:  
 All right, hold it right there. Take a good rest. This is a man who's been up and who has been climbing in the wilderness now for a very long time, just back and presenting you with the of what he has found, and it really is something past the word. The photographs are on my website at `www.artbell.com`. Scroll down to Robert Ghost Wolf, the name. You'll see the link. Click on it, take a look. Let us know.
 
-[01:49:49] KSTP Station ID:  
+[01:49:49] KSTP Station ID (recording):  
 AM fifteen.
 
 [01:49:51] Ross Mitchell:  
@@ -1158,7 +1158,7 @@ It's like this is what I found. This is what you people kept asking me to start 
 [02:08:47] Art Bell:  
 I couldn't agree more. All right, Robert, hold on. All right, we are now going to go to the phones. If you have a question for Robert Ghost Wolf, now would be a good time, and I can see you're already all warmed up for it, so that's coming next. Robert Ghost Wolf and you. This is Coast to Coast AM. I'm Art Bell.
 
-[02:09:14] KSTP Station ID:  
+[02:09:14] KSTP Station ID (recording):  
 Broadcasting to 20 states and five Canadian provinces with 50,000 watts of Twin Cities Radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
 [02:09:49] Art Bell:  
