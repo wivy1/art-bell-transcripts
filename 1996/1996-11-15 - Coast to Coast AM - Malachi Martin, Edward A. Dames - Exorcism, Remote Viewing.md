@@ -2635,7 +2635,7 @@ Normal bookstore.
 Any normal bookstore, huh?
 
 [02:50:28] Malachi Martin:  
-And if they want to order it, they can order it at one eight hundred three two three nine eight seven two.
+And if they want to order it, they can order it at 1-800-323-9872.
 
 [02:50:36] Art Bell:  
 Wait a minute. One eight hundred seven two. One eight hundred three two three.
