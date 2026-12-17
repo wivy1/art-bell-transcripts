@@ -1124,22 +1124,28 @@ Well, I'm sure it would have. Yes, Richard. Again, if you concluded that the tim
 Yes,
 
 [01:22:07] Art Bell:  
-And that it was time to unwind this, perhaps slowly, then wouldn't would it not make sense that the religious leaders, like the Pope, would begin to say things that would slowly lead the religious community into a more comfortable belief that, for example, evolution or something other than creation, as the Bible states, it might be possible and might be consistent with Christianity. That would be the religious sector. That our scientific sector would begin to date things and say, " Look, it's much older. Mankind is much older than we imagined. The artifacts much older than we imagined, and they would begin to come up with evidence like the rock from Mars and life from elsewhere, and it all begins to unfold.
+And that it was time to unwind this, perhaps slowly, then wouldn't would it not make sense that the religious leaders, like the Pope, would begin to say things that would slowly lead the religious community into a more comfortable belief that, for example, evolution or something other than creation, as the Bible states, it might be possible and might be consistent with Christianity. That would be the religious sector. That our scientific sector would begin to date things and say, "Look, it's much older. Mankind is much older than we imagined. The artifacts much older than we imagined." And they would begin to come up with evidence like the rock from Mars and life from elsewhere, and it all begins to unfold.
 
 [01:22:59] Richard C. Hoagland:  
-Time release after
+Time-release aspirin.
 
 [01:23:00] Art Bell:  
-Time release. Yeah, I
+Time release.
 
 [01:23:01] Richard C. Hoagland:  
-Mean it is a consistent picture. And remember, the church as an institution has done this before. The church ultimately accommodated to Galileo, not the other way around.
+Yeah, I mean, it is a consistent picture. And remember, the church as an institution has done this before. The church ultimately accommodated to Galileo, not the other way around.
 
 [01:23:14] Art Bell:  
-This was a remarkable statement by the Pope, though. Yeah, it is, and there are ripples coming all over the place from it. I've been hearing in the last couple days, Richard. Believe me, a lot of Christians are very upset.
+This was a remarkable statement by the Pope, though.
+
+[01:23:16] Richard C. Hoagland:  
+Yeah, it is.
+
+[01:23:17] Art Bell:  
+And there are ripples coming all over the place from it. I've been hearing them the last couple days, Richard. Believe me, a lot of Christians are very upset.
 
 [01:23:25] Richard C. Hoagland:  
-Well, you know, having been a Roman Catholic and and having reconciled, you know, the apparently irreconcilable a long time ago, you can't have truth arguing with truth. You know, the God that I imagine is a God that you know basically didn't create paradox and contradiction. The paradox and contradiction come from the fallibility of human beings in attempting to impose their interpretations on the reality of the universe itself. And since science is a process of figuring it out, of admitting and understanding human fallibility, that's why when you keep comparing my positions on your show now to what I said four or five weeks ago, and I gently remind you that this is a moving target, this is a scientific process, and what I always say is an approximation because we're not infallible. This is a human activity of uncovering the truth, and it's a never-ending process. You never get to the end of the journey.
+Well, you know, having been a Roman Catholic and having reconciled, you know, the apparently irreconcilable a long time ago, you can't have truth arguing with truth. You know, the God that I imagine is a God that you know basically didn't create paradox and contradiction. The paradox and contradiction come from the fallibility of human beings in attempting to impose their interpretations on the reality of the universe itself. And since science is a process of figuring it out, of admitting and understanding human fallibility, that's why when you keep comparing my positions on your show now to what I said four or five weeks ago, and I gently remind you that this is a moving target, this is a scientific process, and what I always say is an approximation because we're not infallible. This is a human activity of uncovering the truth, and it's a never-ending process. You never get to the end of the journey.
 
 [01:24:19] Art Bell:  
 I know, I I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you've
