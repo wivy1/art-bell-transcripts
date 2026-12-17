@@ -481,7 +481,7 @@ Good night.
 He also wrote another book that was my favorite of all time, called Warday. Don't know how many of you ever read that, but ooh, what a book! Okay, we're going to take a break here at the top of the hour, as usual, and then Stephan A. Schwartz is going to be my guest. He was here just before I went on vacation. Vacation. I call that a vacation. And he'll be back because there are so many things that intrigued me that we never did get a chance to touch on. Stephan A. Schwartz coming up next. This is Coast to Coast AM.
 
 [00:45:22] Art Bell:  
-Good morning, everybody. Coming up in a moment, a return by popular request, Stephan A. Schwartz, a remote viewer, and much more is going to be my guest tonight. He was here just prior to going on vacation. And he's back because a lot of what he had to say was absolutely riveting, and we just didn't get to enough of what he had to offer. So I told him on that show, "Want to have you back?" Had to postpone it a few times, but back he is tonight, and all of that'll be coming up in just a moment. So stay right where you are.
+Good morning, everybody. Coming up in a moment, a return by popular request, Stephan A. Schwartz, a remote viewer, and much more is going to be my guest tonight. He was here just prior to going on vacation. And he's back because a lot of what he had to say was absolutely riveting, and we just didn't get to enough of what he had to offer. So I told him on that show, "Want to have you back." Had to postpone it a few times, but back he is tonight, and all of that'll be coming up in just a moment. So stay right where you are.
 
 [00:48:16] Art Bell:  
 Now Stephan A. Schwartz, and by the way, for those who are used to going to a website when I talk about a guest, forget it. It looks like we have killed yet another website. All you have to do is post the link on our website, and down she goes. And Stephan's website has gone down. Only about the fifty millionth victim of an awful lot of hits. So, who is Stephan A. Schwartz? A remote viewer, to be sure, responsible for the Alexandria Project. You may recall that we talked about it last time. Volume two is the Secret Vaults of Time, Mind Rover through Time and Space. He's written so many really good books that bear examination. Through Time and Space, we're going to go there. He has done all kinds of television and film, Mind Over Matter, interspecies communications, MCA Universal. That's kind of an interesting one. Crop circles. Oh, we could certainly talk about that. Healing. I'm very interested in healing lately. Psychic detectives, the Alexandria Project, so much more. A general circulation articles for Harper's, Intuition, Kindred Spirit, New Age Journal, Omni, Smithsonian, Washington Post, New York Times, Washington Star, Virginian-Pilot, Washingtonian, Venture Inward, Has ghostwritten, get this now, has ghostwritten for Admiral Elmo Zumwalt, Chief of Naval Operations, Admiral James Holloway, Chief of Naval Operations, Richard M. Nixon, James Schlesinger, Secretary of Defense, and John Warner, as Secretary of the Navy and as Chairman of the Bicentennial Commission, has been on expeditions all over the world: Jamaica, Grand Bahamas, Lake Erie. This man is really something. Is a member of all kinds of prestigious clubs around the world. Here is Stephan A. Schwartz. Stephan, welcome back.
@@ -496,7 +496,7 @@ I'm much better, thank you.
 Oh, good.
 
 [00:50:27] Art Bell:  
-Stephan, gee, where to even begin? You have written. You've been involved in some television and film involving the subject of time, haven't you?
+Stephan, gee, where to even begin? You have written... You've been involved in some television and film involving the subject of time, haven't you?
 
 [00:50:40] Stephan A. Schwartz:  
 Time, but mostly the issue of consciousness, and particularly the issue of remote viewing.
@@ -505,13 +505,13 @@ Time, but mostly the issue of consciousness, and particularly the issue of remot
 Mm-hmm. But remote viewing claims to be able to virtually ignore time in its doing. In other words, the present, the future, the past, they're all virtually intermingled. I hear from most.
 
 [00:51:02] Stephan A. Schwartz:  
-Well, I think that's true. I mean, what we know, we don't know a lot. But the little bit that we do know, is that there is some aspect of human consciousness that has the demonstrated ability to move through time and space. I mean, we know from just rigorously, I mean, just extraordinarily high quality research, with every conceivable kind of control and randomization, that people are able to do this. That they can describe persons and places and events that either have not yet happened, that lie in the future, or that existed at some distant time in the past. Just if you look at the evidence, it just isn't really a very credible position to argue that it does not exist.
+Well, I think that's true. I mean, what we know, we don't know a lot, but the little bit that we do know is that there is some aspect of human consciousness that has the demonstrated ability to move through time and space. I mean, we know from just rigorously, I mean, just extraordinarily high-quality research with every conceivable kind of control and randomization that people are able to do this, that they can describe persons and places and events that either have not yet happened, that lie in the future, or that existed at some distant time in the past. Just if you look at the evidence, it just isn't really a very credible position to argue that it does not exist.
 
 [00:51:59] Art Bell:  
 Okay, all of this over the years must have led you at times, I would imagine, to speculate about the nature of time itself. What is time if it is so vulnerable to you know directed consciousness? So vulnerable, then what should we think about time or imagine about time?
 
 [00:52:21] Stephan A. Schwartz:  
-Well, I would say this actually, and that is that, I think, this is really the realm of the will and that time space is the longitude and latitude of intention. That what we're doing here is making choices, and the sort of latitude and longitude of those choices lies in time space. Clearly, I mean, I don't understand. Nobody understands time. I certainly don't understand time. But clearly, there is this aspect of us that seems to exist outside of the reference of time. I mean, when you ask someone to describe like a horse race, right? And they, I came up in 1976 or '77. I came up with an idea and worked with Ed May, who was then at SRI, and we designed a protocol called Associated Remote Viewing, where we asked people to describe an event, and then we, without their even knowing it, randomly assigned a value to that event. So let's say the horse one that the child's high chair represents horse one, and the football represents horse two. So that we know that people are not very good at getting analytical information through this information channel. I mean, it does happen. I have seen extraordinary occurrences of people getting, you know, license plates or numbers on machinery.
+Well, I would say this, actually, and that is that this is really... I think this is really the realm of the will, and that time-space is the longitude and latitude of intention. That what we're doing here is making choices, and the sort of latitude and longitude of those choices lies in time space. Clearly, I mean, I don't understand. Nobody understands time. I certainly don't understand time. But clearly, there is this aspect of us that seems to exist outside of the reference of time. I mean, when you ask someone to describe like a horse race, right? And they, I came up in 1976 or '77. I came up with an idea and worked with Ed May, who was then at SRI, and we designed a protocol called Associated Remote Viewing, where we asked people to describe an event, and then we, without their even knowing it, randomly assigned a value to that event. So let's say the horse one that the child's high chair represents horse one, and the football represents horse two. So that we know that people are not very good at getting analytical information through this information channel. I mean, it does happen. I have seen extraordinary occurrences of people getting, you know, license plates or numbers on machinery.
 
 [00:54:10] Art Bell:  
 That's interesting. A lot of remote viewers claim that's impossible. That you
@@ -529,13 +529,13 @@ Well, there are two answers to that. I think the first is that my own view is th
 Is missing. Well, but the average dot-commer certainly would be bear food.
 
 [00:56:36] Stephan A. Schwartz:  
-Well, not necessarily. Let me just stay with me a minute.
+Well, not necessarily. Let me just... Stay with me a minute.
 
 [00:56:39] Art Bell:  
 Okay.
 
 [00:56:39] Stephan A. Schwartz:  
-Just stay with me a minute. This takes a second to get there. What's really happening is that this is a information channel and an ability, a human ability, a normal ability that we have all the time. It gets culturally context, by which I mean when we were hunter gatherers, what really mattered was knowing where the gazelle was. That was what kept you and your family alive.
+Just stay with me a minute. This takes a second to get there. What's really happening is that this is an information channel and an ability, a human ability, a normal ability that we have all the time. It gets culturally context, by which I mean when we were hunter gatherers, what really mattered was knowing where the gazelle was. That was what kept you and your family alive.
 
 [00:57:04] Art Bell:  
 Sure.
