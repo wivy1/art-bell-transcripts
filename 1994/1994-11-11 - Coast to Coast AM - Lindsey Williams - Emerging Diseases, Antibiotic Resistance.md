@@ -1095,7 +1095,7 @@ I did my research and read some books, and I finally found somebody by contactin
 All right, and you sought to have these removed because you thought they were the the causative agent of your allergies.
 
 [01:36:21] Caller 8 (Ron):  
-Well, not necessarily that they were the cause of my allergies, but also had suffered from depression for a lot of years, and so I I I felt it was worth the try, and it was worth spending the money.
+Well, not necessarily that they were the cause of my allergies, but also had suffered from depression for a lot of years, and so I felt it was worth the try, and it was worth spending the money.
 
 [01:36:32] Art Bell:  
 And you are saying it worked?
