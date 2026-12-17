@@ -1193,7 +1193,7 @@ That is something that is part of string theory and seems quite plausible. These
 Is there an easy way to explain string theory to the average person?
 
 [01:52:17] Paul J. Steinhardt:  
-Well, I think its most essential elements can be understood. You know, if you think about went back a hundred years, you know that at the time that we that the periodic table had been discovered, and it was known that there was some sort of peculiar pattern to the nature of the different elements, and we eventually have discovered that that had to do with the fact that the elements are composed of sub constituents known as protons and neutrons and electrons, and it had to do with the different way they can arrange themselves. Well, in a similar way, we've discovered there's a whole zoo of elementary particles, and is there some simpler way? Is there some way of simplifying that what seems to be comp- that seems to be very complex zoo of particles? And so the idea of string theory is that really what we think of as the different particles are really all the same thing. They're all a string rather than a particle, and what makes them seem different to us is that they correspond to that same string vibrating with sort of different frequencies, or different wavelengths, or different modes. And that if we could study things microscopically, we'd see that the fact that was that everything was made of the same thing, namely a string. So that's the first idea of string theory is that everything reduces to a vibrating string.
+Well, I think its most essential elements can be understood. You know, if you think about went back a hundred years, you know that at the time that we that the periodic table had been discovered, and it was known that there was some sort of peculiar pattern to the nature of the different elements, and we eventually have discovered that that had to do with the fact that the elements are composed of sub constituents known as protons and neutrons and electrons, and it had to do with the different way they can arrange themselves. Well, in a similar way, we've discovered there's a whole zoo of elementary particles, and is there some simpler way? Is there some way of simplifying that what seems to be comp- that seems to be a very complex zoo of particles? And so the idea of string theory is that really what we think of as the different particles are really all the same thing. They're all a string rather than a particle, and what makes them seem different to us is that they correspond to that same string vibrating with sort of different frequencies, or different wavelengths, or different modes. And that if we could study things microscopically, we'd see that the fact that was that everything was made of the same thing, namely a string. So that's the first idea of string theory is that everything reduces to a vibrating string.
 
 [01:53:42] Art Bell:  
 So we're just seeing little parts of that string.
@@ -1508,7 +1508,7 @@ Yes. Go ahead.
 Okay.
 
 [02:22:37] Caller 2:  
-Instead of the most of the intergalactic recession velocities that we currently observe are manifest in a red shift, but are there not? And I believe even M31 does not it exhibit a blue shift or don't at least some galaxies exist that demonstrate, or-
+Instead of the most of the intergalactic recession velocities that we currently observe are manifest in a red shift, but are there not? And I believe even M31 does not exhibit a blue shift or don't at least some galaxies exist that demonstrate, or-
 
 [02:22:57] Art Bell:  
 I believe they do that there is a blue shift that has been observed, Professor. How would that fit in?
@@ -1520,7 +1520,7 @@ So there's two effects that affect the red shift and blue shift. One is the over
 Right.
 
 [02:23:19] Paul J. Steinhardt:  
-That produces a redshift. Then there's a second effect, which is objects can actually move through space. So instead of sitting on the rubber sheet, they can move, as galaxies do. So when you talk about the nearest galaxies to us, like Andromeda, that galaxy is down is actually being pulled back from the expansion of the universe by the gravity of our own galaxy, or actually the two- the gal- the gravity that connects Andromeda to the Milky Way. So in fact, although the distant galaxies are expanding away from us, Andromeda is actually beginning to orbit us, and will eventually we will the two galaxies will collide in the long term future.
+That produces a redshift. Then there's a second effect, which is objects can actually move through space. So instead of sitting on the rubber sheet, they can move, as galaxies do. So when you talk about the nearest galaxies to us, like Andromeda, that galaxy is actually being pulled back from the expansion of the universe by the gravity of our own galaxy, or actually the two- the gal- the gravity that connects Andromeda to the Milky Way. So in fact, although the distant galaxies are expanding away from us, Andromeda is actually beginning to orbit us, and will eventually we will the two galaxies will collide in the long term future.
 
 [02:23:59] Art Bell:  
 Oh my!
