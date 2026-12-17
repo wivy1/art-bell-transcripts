@@ -170,7 +170,7 @@ The book is called Alien Jigsaw. Her book, it is a chronicle of the first 32 yea
 
 And in a moment, Katharina Wilson. If you'd like to call us, you're welcome to do it. We'll get the telephone lines open just as soon as humanly possible. But we want to get Katharina's story out. So coming up, right after the break, abductee, author, Katharina Wilson. You're listening Dreamland on the CBC Radio Network.
 
-[00:20:29] Ross Mitchell:  
+[00:20:29] Ross Mitchell (recording):  
 With your calls to Dreamland, with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
@@ -458,7 +458,7 @@ That's- yeah, that's a tough question. I feel on one level that I do know the re
 [00:41:29] Art Bell:  
 All right, Katharina, hold that thought. We're going to go do the news. You won't hear anything. Don't let that worry you. We'll be right back to you, Katharina Wilson. We'll pick it up at that point. This is Dreamland.
 
-[00:42:04] Ross Mitchell:  
+[00:42:04] Ross Mitchell (recording):  
 We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:42:35] Art Bell:  
@@ -669,7 +669,7 @@ Right. I agree with that. It's the old saying: if it's not broken, don't fix it.
 [01:02:22] Art Bell:  
 All right, missing time. That's another good topic, and we'll jump on that in just a moment, and begin to open the telephone lines. Katharina, hold on just a moment. My guest is Katharina Wilson, and she has been abducted many times. If you have questions for her or about abduction or one of your own experiences, we're going to open up the lines in just a moment. Stay right where you are. This is Dreamland.
 
-[01:02:57] Ross Mitchell:  
+[01:02:57] Ross Mitchell (recording):  
 One two two two, or the wildcard line at seven oh two seven. This is the CBC Radio Network.
 
 [01:03:03] Art Bell:  
@@ -1362,7 +1362,7 @@ Now as far as the government goes, I'm not by any means saying that it's okay fo
 [01:43:11] Art Bell:  
 All right, Katharina, hold that thought. We're at the bottom of the hour. We'll be right back. Katharina Wilson is my guest, and when I meant as a third party, Katharina, you might think about this as we come back from the break. I meant as a non-human third party. We'll be back.
 
-[01:43:46] Ross Mitchell:  
+[01:43:46] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:44:10] Art Bell:  
