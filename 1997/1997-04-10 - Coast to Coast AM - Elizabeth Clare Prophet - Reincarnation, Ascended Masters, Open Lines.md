@@ -1334,7 +1334,7 @@ Yeah, phone number is four zero six eight four eight seven four four one.
 Wait a minute. Wait a minute. Everybody scrambling for pens. That's four zero six.
 
 [01:52:41] Elizabeth Clare Prophet:  
-I can give you my eight hundred number: one eight hundred four three seven three three six six.
+I can give you my eight hundred number: 1-800-437-3366.
 
 [01:52:47] Art Bell:  
 Three seven, three three six six. Okay, that's one eight hundred four three seven three three, six
