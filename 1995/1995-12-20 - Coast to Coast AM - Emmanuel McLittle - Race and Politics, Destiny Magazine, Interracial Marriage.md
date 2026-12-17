@@ -2427,7 +2427,7 @@ Yes.
 People would call what number? Say it twice at least.
 
 [02:49:19] Emmanuel McLittle:  
-One eight hundred five four five five eight four two. Only after eight o'clock in the morning. That's one eight hundred five four five fifty eight forty two and stomach for all common sense is helpful.
+1-800-545-5842. Only after eight o'clock in the morning. That's one eight hundred five four five fifty eight forty two and stomach for all common sense is helpful.
 
 [02:49:39] Art Bell:  
 All right, east of the Rockies, you're on the air with Emmanuel McLittle. Hi.
