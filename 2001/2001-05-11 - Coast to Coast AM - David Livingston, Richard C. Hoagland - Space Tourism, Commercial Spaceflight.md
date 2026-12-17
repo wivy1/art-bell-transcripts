@@ -1790,10 +1790,10 @@ Oh, absolutely not. And earlier Richard mentioned the NASA not coming into agree
 That's so embarrassing. All right, gentlemen, hold on. We've got one more hour in front of us, and I'm presuming since they referenced the next segment, that there's going to be a next segment, so I won't even ask. I will expect the URL to go to my webmaster. That's webmaster at artbell dot com. So David, if you can fire that over, that'd be great. This is a report when we get it up there, folks. That NASA actually did on the commercialization of space, but they don't want you to see it. We're going to arrange for you to see it. We'll be right back.
 
 [02:37:25] Art Bell:  
-Good morning, everybody. Doctor David Livingston is here along with Richard C. Hoagland. We're talking about the viability of space, and by the way, commercially in space. That means you and me in space. The document they don't want you to see. We've got a link to it on the website now. That document is on my website now. It's entitled General Public Space Travel and Tourism. Actually, has been there for about an hour. Keith got it up right away as soon as we discussed it. Bless his heart. So, if you want to see it and or download it, here is your opportunity. If NASA won't put it on their website, I've got no problem putting it on mine. General public space travel and tourism. How do you get to it? Just go to tonight's guest. Look for the name David Livingston, Doctor David Livingston, and look down. It's the first link. Lo and behold, general public space travel and tourism. And the crack of the return, gentlemen, we're back on the air again, and so that document is up there, and people can go get it.
+Good morning, everybody. Doctor David Livingston is here along with Richard C. Hoagland. We're talking about the viability of space, and by the way, commercially in space. That means you and me in space. The document they don't want you to see. We've got a link to it on the website now. That document is on my website now. It's entitled General Public Space Travel and Tourism. Actually, it's been there for about an hour. Keith got it up right away as soon as we discussed it. Bless his heart. So, if you want to see it and or download it, here is your opportunity. If NASA won't put it on their website, I've got no problem putting it on mine. General public space travel and tourism. How do you get to it? Just go to tonight's guest. Look for the name David Livingston, Doctor David Livingston, and look down. It's the first link. Lo and behold, general public space travel and tourism. And the crack of the return, gentlemen, we're back on the air again, and so that document is up there, and people can go get it.
 
 [02:39:06] Richard C. Hoagland:  
-I want to make a couple of points about, you know, the cost factor and how we can get you and me into orbit. Right. Because I think David is is being, you know, the conservative academic tonight, and I applaud him for that because, for a lot of people who this may have been an unbelievable idea, like his, you know, thesis advisors, they need someone who is conservative and who's giving them the worst case scenario. But what you don't know is that NASA, meaning we, have paid for a tremendous number of technological studies and engineering developments that are basically just gathering dust and sitting on the shelf tonight.
+I want to make a couple of points about, you know, the cost factor and how we can get you and me into orbit, Art. Right. Because I think David is is being, you know, the conservative academic tonight, and I applaud him for that because, for a lot of people who this may have been an unbelievable idea, like his, you know, thesis advisors, they need someone who is conservative and who's giving them the worst case scenario. But what you don't know is that NASA, meaning we, have paid for a tremendous number of technological studies and engineering developments that are basically just gathering dust and sitting on the shelf tonight.
 
 [02:39:50] Art Bell:  
 Right.
@@ -1868,7 +1868,7 @@ Well, I go back to what Eisenhower said about the military-industrial complex. I
 Well, I think it's deeper than that.
 
 [02:44:41] David Livingston:  
-I think it's deeper than
+I think it's deeper than that.
 
 [02:44:43] Art Bell:  
 Maybe it is. But I mean, really, the fact that NASA has its own little domain up there, private domain, and they want to kind of keep it that way, and the industry that supports NASA that gets all this money, well, they're sure not going to take any other point of view, right? So, and we all suspect the military is involved heavily.
@@ -1952,7 +1952,7 @@ Which means somebody has to be in the loop to know where to point the camera.
 By the way,
 
 [02:48:37] Richard C. Hoagland:  
-I had to. That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up. The Hollywood front. The Hollywood front. So is this why NASA has not been serious about democratizing space, even though they keep giving a lip service, and why they buried this report, and why Goldin and Mikulski and Senator Bond and the others universally could not say enough bad things about Dennis Tito, because of course he's their worst nightmare.
+I had to. That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up. The Hollywood front. The Hollywood front. So is this why NASA has not been serious about democratizing space, even though they keep giving it lip service, and why they buried this report, and why Goldin and Mikulski and Senator Bond and the others universally could not say enough bad things about Dennis Tito, because of course he's their worst nightmare.
 
 [02:49:20] Art Bell:  
 You know, though, Richard, the only thing bigger than NASA and bigger than all of this, and the only thing big enough, in my opinion, to keep all of this bottled up would be the fossil fuel industry.
@@ -2168,7 +2168,7 @@ Yes, we do.
 Okay.
 
 [02:59:03] Richard C. Hoagland:  
-David, going to go first.
+David, you want to go first?
 
 [02:59:05] David Livingston:  
 Well, I want to say something that's a little bit of a different tone, and then Richard, you can do it. But there really is no doubt that we're coming off this planet to live, work, and play, and I'm almost 55, and it's going to be in my lifetime, assuming I live a normal lifetime. And the Dan Goldins of the world, and the NASAs of the world, and the amount of money of the world may make it take a little longer, but it's in the process of happening right now. It's unfolding. It's no longer a question. It is going to happen. And what I want to put out there is, we need to be really concerned and attentive to what we export from this planet, because we have a lot of models for business and a lot of models for our culture that we just simply can't afford to seed space with. The greed models, the secrecy models that we've been talking about tonight. We don't want this to be the way of our future generation in space, because we're going to have people living on the moon, we're going to have colonies in low Earth orbit, we're eventually going to have people on Mars, and we can't seed the human race in space with what we've been talking about tonight. We have to do better, and we have to take the best that the human spirit has to offer, and the best that the human quality is for business, and not the worst. And all of us get a choice on what this space economy is going to look like. And so as we lobby our people in Congress, and as we fight for space commerce, and as we cheer Dennis Tito and the ones that come after him on, and as we look for the alternative launch industry, just keep in mind what we want it to look like, and make sure we're striving for the best.
@@ -2228,7 +2228,7 @@ I want to give out two fax numbers tonight, and David, you will back me up on th
 Boy, did we get hell for that!
 
 [03:04:41] Richard C. Hoagland:  
-But we got the pictures.
+But we got the pictures, remember?
 
 [03:04:43] Art Bell:  
 Yeah, that's right. We did. It worked.
@@ -2303,7 +2303,7 @@ I actually have a third person to contact too.
 Okay,
 
 [03:08:11] David Livingston:  
-Congressman Dana Rohrabacher from California. He's very strong advocate of commercial space, and while I don't have his fax number, his House office number is area code 202-225-2415, and he's in room 2338 of the House office building.
+Congressman Dana Rohrabacher from California. He's a very strong advocate of commercial space, and while I don't have his fax number, his House office number is area code 202-225-2415, and he's in room 2338 of the House office building.
 
 [03:08:29] Art Bell:  
 Yes, he's a very strong supporter.
