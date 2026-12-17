@@ -224,7 +224,7 @@ What
 There's
 
 [00:22:13] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 and the wild card line is open at 1775 727 1295. To reach us on the toll free international line, call your AT and T operator and have them dial 800 893 0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:48] Art Bell:  
 It certainly is. In a moment, the claw makes its final scratch. Doctor Roger Leir is my guest, and we'll wind this up and move on to other aspects of abductions and things, little things left behind. If you'll just stay right there. Once again, into the night with Doctor Roger Leir. Doctor, welcome back. All right, the final scratch of the claw.
@@ -527,7 +527,7 @@ Good night, Doctor Leir. It is a very odd world we live in, isn't it? All right.
 All your love, all your love. All your
 
 [00:43:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:19] Art Bell:  
 It is indeed a brand new weekend version. How y'all doing? And by the way, we're here all of Saturday and all of Sunday night. And so, if your radio station doesn't carry all of Saturday and all of Sunday night, call them up and say, "Hey, what's up? What are you doing in the middle of the night when you could be doing something much better?" Right on the mark is Richard C. Hoagland, a former space science museum curator. It's hard to picture him in that role. A former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter C. Cronkite, CBS News. Past nineteen years, Hoagland has been leading an outside scientific team in a critically acclaimed independent analysis of possible intelligently designed artifacts on Mars, and annoying legions of people. In the past four years, he and his team's investigators have been quietly extended to include over 30 years of previously hidden data from NASA. That's part why he's annoyed people. NASA, the Soviet and Pentagon missions to the Moon. Now, he's a remarkable man, and what I would suggest as a beginning point for all of us that are computer capable is that you immediately go to your computer for the conversation that's about to ensue, and go to `enterprisemission.com`. There'll be a link certainly on the coast to coast AM website. Get to `enterprisemission.com`, and you're going to want to. And I know that everything's going to go berserk here. You're going to want to go to the page that shows. There's a link there that says *The Light Finally Dawns at Cydonia*, and you're going to want to get that picture on your computer screen for what's coming, and it's coming next. And here is Richard C. Hoagland. Yay, Richard!
@@ -989,7 +989,7 @@ Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.
 Wonder what it would be like for man I wonder what it would be like for a man to blast off in a rocket and actually head there. We'll be right back.  no trouble in my life No foolish dream to make me cry.
 
 [01:05:25] Ross Mitchell:  
-West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:59] Art Bell:  
 Well, all right, I see that we've totally toasted Richard's site. A lot of people are complaining they can't get in. Sorry about that, Richard. Well, I don't know if I can get through myself, which I can't. I would have taken it and slammed it up on my webcam so you all could get to it. So what we're going to have to do when we get back, for the benefit of the audience who can't get there, is to tell them once again in good detail, sort of with a story, until they can get there, exactly what that face looks like. Coming right up. Richard, the Enterprise website's belly up four, four paws in the air here.
@@ -1499,7 +1499,7 @@ If some of it is related to us, what does it mean for all of us, and when do we 
 Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
 
 [01:26:47] Ross Mitchell:  
-Want to take a ride? Well, call Art Bell from West of the Rockies at one eight hundred six one eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:23] Art Bell:  
 Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and who's God he is anyway. That kind of thing. Stay right there. Once again, Richard C. Hoagland. Here he is, Richard.
@@ -1817,7 +1817,7 @@ Incorrectly interpreted. That was my out. That we're not talking about there not
 See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to to the church side of this is look, you know, you need to think more broadly than this because scripture.
 
 [01:46:20] Art Bell:  
-I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, man, and ET. T. From the high desert in the middle of the night, this is Coast to Coast A M.
+I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, Man, and ET. From the high desert in the middle of the night, this is Coast to Coast AM.
 
 [01:46:38] Ross Mitchell:  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
@@ -1829,7 +1829,7 @@ Remember
 Skies
 
 [01:47:59] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:54] Art Bell:  
 Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
@@ -2186,7 +2186,7 @@ Yes.
 Now that that alone will generate a reason for people to come back in the next hour. You two hold on. I don't even know about this one myself. That there was more opposition from Buddhists than there was the Christians. I'm really going to have to try and understand that one. Anyway, we've got a good group together to do that. Mike Heiser and of course Richard C. Hoagland. We're talking about God, man, and ET, which is also going to be the subject of their big get together, which they'll tell you more about from the high desert in the middle of the night. This is Coast to Coast AM.
 
 [02:09:34] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:10] Art Bell:  
 Yeah, you're going home, but where's home? Maybe that's the question. God, man and ET is what we're talking about with Mike Heiser and Richard C. Hoagland. We'll get right back to them. Once again, Richard C. Hoagland and Mike Heiser. I'm Art Bell, gentlemen. Before we launch back into this, because it's hard to stop once you start, go ahead and promo God, Man, and ET. When it's going to happen? How they get tickets? That kind of thing. One more time.
@@ -2212,7 +2212,7 @@ We are taping it, and if you go to Mike's site, you'll see a videotape discount.
 Yeah, a lot of people are going to want to do that.
 
 [02:11:51] Richard C. Hoagland:  
-Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, nine hours total-is. is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
+Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, nine hours total-is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
 
 [02:12:29] Art Bell:  
 All right, Richard, you mentioned Buddhists.
@@ -2488,7 +2488,7 @@ Even for me,
 Richard. You know you're a cool cat, but I'm not sure there's any feline in you at all. So Mike like that anyway. If you look at the face, of course, it's half humanoid and half, well, feline. Actually, kind of feline. And so if there's a direct line, there ought to be a little bit of in us somewhere, right? From the high desert in the nighttime. This is coast to coast AM.
 
 [02:30:46] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:31:23] Art Bell:  
 A walloping version of it, indeed. The reason, perhaps, we haven't gone to Mars, at least with the mission we can see, the reason we perhaps haven't done a lot of other things, don't know a lot of other things, is what we're talking about right now, the fact that frankly a lot of people don't want to know. Once again, Richard C. Hoagland and Michael Heiser. It looks like you guys get a chance to yet one last time promote because Susan here brings up a good point. Every time you promote this, you have left out the geographic location of the presentation you're going to make. God, man, and E.T. Where is it going to be?
@@ -2512,7 +2512,7 @@ Okay, it's on the it's the University of Wisconsin-Parkside campus, which is in 
 Okay. And again, you know, if you can't make it there, then there's going to be a videotape available, and I I suspect because yeah, several seven tapes, seven tapes,
 
 [02:32:39] Richard C. Hoagland:  
-Hours and hours, and the number for that is 1-800-350-4639 1-800-350-4639. If you call now, you'll get a nice tape recording. Leave your number. They'll call you back. They'll take down your information, and you will get a discount for pre-ordering up until two weeks from now, which is the twenty-fifth, the day of the conference.
+Hours and hours, and the number for that is 1-800-350-4639. 1-800-350-4639. If you call now, you'll get a nice tape recording. Leave your number. They'll call you back. They'll take down your information, and you will get a discount for pre-ordering up until two weeks from now, which is the 25th, the day of the conference.
 
 [02:33:03] Art Bell:  
 Richard, if and Mike, if if Brookings, just for the sake of discussion, if Brookings was right then, and they're right now, and you wanted to change that, how would you do it?
@@ -2818,7 +2818,7 @@ It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the numb
 That's a good deal. All right.
 
 [02:49:06] Richard C. Hoagland:  
-There are links on Enterprise main page, and if you want an eight hundred number to get the videos, if you can't make it to Kenosha, it's 1-800-350-4639.
+There are links on Enterprise main page, and if you want an 800 number to get the videos, if you can't make it to Kenosha, it's 1-800-350-4639.
 
 [02:49:18] Art Bell:  
 All right, you two. Good night.
