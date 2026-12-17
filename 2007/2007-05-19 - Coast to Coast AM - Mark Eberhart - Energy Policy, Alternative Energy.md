@@ -713,7 +713,7 @@ I see.
 The title actually came from my questions that I started asking when I was five years old, when I was thinking about things and watching things break and wondering why they happened. And so the book was about how that question it influenced my life, but more importantly, how it's been a question that's influenced so much of science and engineering for almost you know 10, 15 thousand years. The question to try to deal with things breaking and how that's shaped science and engineering.
 
 [00:42:50] Art Bell:  
-Professor, A lot of us feel that things are designed to break, and that the if we design them so they didn't break, the economy would collapse eventually.
+Professor, A lot of us feel that things are designed to break, and that if we design them so they didn't break, the economy would collapse eventually.
 
 [00:43:01] Mark Eberhart:  
 Yeah, I've heard that, and to a certain extent that's true. We can design things that don't break that take a lot more punishment than they do today. I mean, one of the things that's quite clear is that today I just doled out $1,500 to replace a to correct a small dent on my car, and you sit there and go, why should that why should it be that much? When of course we could build cars that stood up to a great deal more punishment. Take for an example when you look at the cars that they use in racing. I mean they'll smash into a wall at 200 miles an hour and by and large the people inside come off okay most of the time.
@@ -1271,10 +1271,10 @@ So we would need millions of years to generate new oil in the manner you just de
 Absolutely, yeah. Now we can
 
 [01:38:08] Art Bell:  
-Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later.
+Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later, yes?
 
 [01:39:09] Mark Eberhart:  
-Yes, possibly, but you know, the my dinosaurs is actually in coal beds. Your coal probably has a part of dinosaurs in it. They do find fossils in coal beds.
+Yes, possibly, but you know, the dinosaurs is actually in coal beds. Your coal probably has a part of dinosaurs in it. They do find fossils in coal beds.
 
 [01:39:22] Art Bell:  
 Well, then the process that created oil, to some degree, is always underway.
@@ -1763,7 +1763,7 @@ Wow! Wow! Bob in Reno, Nevada. You're on with the professor. Hi.
 Good morning, Art, and good morning, Professor. Two things I wanted to talk about was what you just discussed: was the battery powered cars and solar electricity. In about 1979, in Popular Science magazine, there was an article about a solar tower they made in France, and it was built on two mountains. There was a ravine separating them. The towers were approximately six stories high. The parabolic mirror was focused on a window across the ravine into the other tower, onto a steel square, a blank. It was about four feet by four feet and about six inches thick. And it focused the beam on that. And in about 15, 20 minutes, it melted a hole through there, six inches in diameter. So I'm saying, why can't we harness that power somehow? The technical part of it, it's no big deal, and just generate tons of steam and spin a lot of turbines.
 
 [02:33:45] Mark Eberhart:  
-Yeah, absolutely. And as I mentioned, that's what we call that is solar thermal. And people, there are plants now producing megawatts of solar thermal power, and its cost to comparable to burning fossil fuels.
+Yeah, absolutely. And as I mentioned, that's what we call that is solar thermal. And people, there are plants now producing megawatts of solar thermal power, and it's cost-comparable to burning fossil fuels.
 
 [02:34:04] Art Bell:  
 Boy, a lot of good ideas have been run by us tonight, and I guess if you combine them, you actually get somewhere, Professor. It has been a pleasure having you on the program. Your book, your most recent book, is what?
