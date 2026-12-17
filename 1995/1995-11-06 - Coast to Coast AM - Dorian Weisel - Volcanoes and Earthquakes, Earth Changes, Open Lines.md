@@ -1494,10 +1494,10 @@ West of the Rockies, you're on the air with Dorian Weisel. Hi.
 Yes, this is Dorothy from Puyallup,
 
 [01:58:16] Art Bell:  
-KBI,
+KVI,
 
 [01:58:17] Caller 13 (Dorothy):  
-Como Country.
+KOMO Country.
 
 [01:58:18] Art Bell:  
 Hi, Dorothy.
