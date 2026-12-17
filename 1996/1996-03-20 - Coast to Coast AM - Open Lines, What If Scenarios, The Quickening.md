@@ -210,10 +210,10 @@ Yes. huh.
 And just a little perspective: if, for instance, it were growing at the rate of one foot in a thousand years, which is reasonable, I would think, then that means, since its inception five billion years ago, the Earth's diameter has gone from six to eight thousand miles.
 
 [00:34:29] Art Bell:  
-Yes. I
+Yes.
 
 [00:34:31] Caller 3 (Ken):  
-Wonder what Scallion would think about how that might affect his earthquakes.
+I wonder what Scallion would think about how that might affect his earthquakes.
 
 [00:34:34] Art Bell:  
 I'm sure he'd have a lot to say. My question to you would be: having thought this aspect of it out as you have, and it's a good theory, is there anything that would suggest the Earth losing mass by any means?
