@@ -1645,13 +1645,13 @@ Yeah,
 They will do everything to protect themselves.
 
 [02:00:36] Caller 6 (Scott):  
-Yeah, and one of the speeches that Al Pacino gives as head of this international law firm, you know, somebody asked why the law? As this evil character, he said, "Well, the law reaches into everything: business, finance, entertainment,
+Yeah, and one of the speeches that Al Pacino gives as head of this international law firm, you know, somebody asked, "Why the law?" As this evil character, he said, "Well, the law reaches into everything: business, finance, entertainment-"
 
 [02:00:54] Art Bell:  
 Everywhere,
 
 [02:00:55] Caller 6 (Scott):  
-And on and on and on." And I'm telling you, if you haven't seen it, it's on cable every now and again. Watch it because I think it will resonate with you.
+"And on and on and on." And I'm telling you, if you haven't seen it, it's on cable every now and again. Watch it because I think it will resonate with you.
 
 [02:01:03] Art Bell:  
 I agree. It was a great film. You know it, right?
