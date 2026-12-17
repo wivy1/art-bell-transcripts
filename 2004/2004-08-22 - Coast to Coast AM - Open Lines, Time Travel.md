@@ -875,10 +875,10 @@ No.
 Okay.
 
 [01:24:08] Art Bell:  
-No, I'd rather you didn't. Right.
+No, I'd rather you didn't.
 
 [01:24:10] Caller 12 (Scott):  
-I have a video of that concert. It's the most astounding thing you've ever seen.
+Right. I have a video of that concert. It's the most astounding thing you've ever seen.
 
 [01:24:15] Art Bell:  
 Okay. Why are you telling me all this on the air? I mean, how does it relate to what we're talking about?
@@ -2023,10 +2023,10 @@ Well, they lost 23 minutes.
 23 minutes.
 
 [02:34:33] Caller 24 (Crystal):  
-The same twenty, yeah,
+The same 23. Yeah, and then...
 
 [02:34:34] Art Bell:  
-And then ah ha ha. In other words, you're saying that that entire city lost 23 minutes, as well as you in your car beneath that?
+Ah ha ha. In other words, you're saying that that entire city lost 23 minutes, as well as you in your car beneath that?
 
 [02:34:44] Caller 24 (Crystal):  
 We did not lose it, Art. They lost.
