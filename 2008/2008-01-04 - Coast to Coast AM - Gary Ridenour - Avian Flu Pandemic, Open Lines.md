@@ -257,10 +257,10 @@ Happy birthday! Anything else?
 Well, I love, like I said, UFOs and stuff. I'm see going into a little bit different direction tonight.
 
 [00:22:50] Art Bell:  
-A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Our 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First time caller line. You're on the air. Hello. Hey,
+A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Our 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First time caller line. You're on the air. Hello.
 
 [00:23:15] Caller 7:  
-Art. How you doing?
+Hey, Art. How you doing?
 
 [00:23:17] Art Bell:  
 I'm doing okay. You're on a cell phone in a car, truck, or something.
