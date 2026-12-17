@@ -169,7 +169,7 @@ Well, the- you want to call it a-
 Scheme.
 
 [00:38:02] Art Bell:  
-Well, I know the- look, I know the trend underway right now is unmistakable. It is toward an eventual one world type of control, and that's just the way it's going. Now, how long it's going to take to get there? I don't know. I hope not in my lifetime. I've always hoped that, but it is inevitable. As early human society began by one tribe trading with another tribe, and then we had towns and towns traded with towns, and then we had cities and cities traded with other cities, and there was commerce. And then soon, lo and behold, there were other nation states, and pretty soon there was commerce between those nation states. Then we had regions. We had Europe. You know the common joining in Europe economically, and then we had NAFTA, love it or hate it, we've got it. As this hemisphere attempts to bind together in a trading block, and certainly Asia has bonded together as a trading block, and now the blocks trade back and forth. And as the world gets smaller because of telecommunications, because of instant communication, because of a million different things, eventually the borders will crumble, and there will be, in essence, one world of some sort. Now I'm not looking forward to it because it's going to mean a lot of things we may not like. I hope personally it's all modeled after the United States of America, with the rights and constitutional privileges that the world could eventually enjoy. That's the way I hope it turns out. But I understand what this man is worried about. I simply say it's inevitable. You know, this process that is underway that I just described is an inevitable and natural process. And someday, after we're gone, planets will trade with each other, and there will form regions and, if you will, federations. And so it will continue. If we don't blow ourselves off the face of the Earth. West of the Rockies, you're on the air. Hello.
+Well, I know the- look, I know the trend underway right now is unmistakable. It is toward an eventual one world type of control, and that's just the way it's going. Now, how long it's going to take to get there? I don't know. I hope not in my lifetime. I've always hoped that, but it is inevitable. As early human society began by one tribe trading with another tribe, and then we had towns and towns traded with towns, and then we had cities and cities traded with other cities, and there was commerce. And then soon, lo and behold, there were other nation-states, and pretty soon there was commerce between those nation-states. Then we had regions. We had Europe. You know the common joining in Europe economically, and then we had NAFTA, love it or hate it, we've got it. As this hemisphere attempts to bind together in a trading bloc, and certainly Asia has bonded together as a trading bloc, and now the blocs trade back and forth. And as the world gets smaller because of telecommunications, because of instant communication, because of a million different things, eventually the borders will crumble, and there will be, in essence, one world of some sort. Now I'm not looking forward to it because it's going to mean a lot of things we may not like. I hope personally it's all modeled after the United States of America, with the rights and constitutional privileges that the world could eventually enjoy. That's the way I hope it turns out. But I understand what this man is worried about. I simply say it's inevitable. You know, this process that is underway that I just described is an inevitable and natural process. And someday, after we're gone, planets will trade with each other. They will form regions and, if you will, federations. And so it will continue. If we don't blow ourselves off the face of the Earth. West of the Rockies, you're on the air. Hello.
 
 [00:40:23] Caller 3 (Max):  
 Hello. This is Max. I'm calling from Globe, Arizona, but I'm listening from KKOB in Albuquerque.
@@ -181,7 +181,7 @@ Albuquerque.
 Yes, sir. My C. Crane, yes, sir. I'm sorry to say, Art, but your show was just dropped here in Globe.
 
 [00:40:37] Art Bell:  
-Well, what happened was that, of course, they're in the market. It was they're in the Phoenix market, sir, as you know.
+Well, what happened was that, of course, they're in the market. It was- they're in the Phoenix market, sir, as you know.
 
 [00:40:44] Caller 3 (Max):  
 Yeah.
@@ -193,7 +193,7 @@ And it was just unsupportable to have it on in Globe and have it on in Phoenix.
 Well,
 
 [00:40:50] Art Bell:  
-Because they had to. You see, they had to divide up the Arbitron numbers when surveys come in. All the credit went to our Phoenix affiliate, KFYI, is what happened, and so nothing you can do about that. You get them too close together, and that can happen.
+Because they had to- you see, they had to divide up the Arbitron numbers. When surveys come in, all the credit went to our Phoenix affiliate, KFYI, is what happened, and so nothing you can do about that. You get them too close together, and that can happen.
 
 [00:41:06] Caller 3 (Max):  
 I have my C. Crane. I don't care.
