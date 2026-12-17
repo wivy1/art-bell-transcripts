@@ -64,7 +64,7 @@ No, no, no. He told his daughter that.
 [00:17:53] Richard C. Hoagland:  
 Oh, that's nuts.
 
-[00:17:54] Unknown Speaker 1:  
+[00:17:54] Richard C. Hoagland:  
 Anyway,
 
 [00:17:55] Art Bell:  
@@ -1604,7 +1604,7 @@ Also very disturbing from my point of view. You're on the air with Whitley Strie
 [02:48:47] Caller 5:  
 Hello.
 
-[02:48:47] Unknown Speaker 2:  
+[02:48:47] Unknown Speaker 1:  
 Hello.
 
 [02:48:48] Art Bell:  
