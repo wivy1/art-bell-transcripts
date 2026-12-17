@@ -1931,10 +1931,10 @@ Thank you, I appreciate it.
 Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back. The talk station, AM fifteen hundred KSTP.
 
 [02:45:18] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, one eight hundred six one eight eight two five 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. That's who we are.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:45:58] Art Bell:  
-Top of the morning, everybody.  Richard, are you there?
+That's who we are. Top of the morning, everybody.  Richard, are you there?
 
 [02:46:11] Richard C. Hoagland:  
 I'm here.
