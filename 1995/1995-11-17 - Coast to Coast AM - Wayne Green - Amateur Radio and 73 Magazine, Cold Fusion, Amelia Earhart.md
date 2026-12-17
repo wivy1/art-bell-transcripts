@@ -4,7 +4,7 @@
 **Guest:** Wayne Green  
 **Topics:** Amateur Radio and 73 Magazine, Cold Fusion, Amelia Earhart  
 
-[00:00:19] Ross Mitchell:  
+[00:00:19] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:00:40] Art Bell:  
@@ -348,7 +348,7 @@ Well, I respond to that and say, well, when these people come on the air, it's h
 [00:18:35] Art Bell:  
 It is true. Wayne, hold that thought for a moment. We've got a break here at the bottom of the air, and we'll be right back. Relax, get a cup of tea or coffee or something, and we'll be right back to you, Wayne Green, publisher of 73 magazine, non-trivial guy. We'll be right back.
 
-[00:20:44] Ross Mitchell:  
+[00:20:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:21:08] Art Bell:  
@@ -901,7 +901,7 @@ Well, that's the kind of things I talk about in my editorial.
 [00:59:36] Art Bell:  
 All right. Well, then let's talk about them. We'll be right back. Wayne Green is my guest, editor of the Ham Magazine, 73, and we are going to get phone lines open. Everybody, be patient. I have got a fax that is going to lead Wayne into a very, very controversial area. Not that he's going to mind, because he's Wayne Green, and I'm going to issue a warning here in a moment to all of you, but we are not going to avoid it. We are going to talk about it in just a moment. Stay right there.
 
-[01:00:42] Ross Mitchell:  
+[01:00:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:06] Art Bell:  
