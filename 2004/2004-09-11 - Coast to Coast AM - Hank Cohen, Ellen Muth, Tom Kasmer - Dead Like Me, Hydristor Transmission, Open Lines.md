@@ -1002,7 +1002,7 @@ During the same December.
 Yes. Right.
 
 [01:02:50] Tom Kasmer:  
-You can install a heat pump and cut that bill to three hundred dollars for the same level of coldness and the heat in the house that you'd like.
+You can install a heat pump and cut that bill to $300 for the same level of coldness and the heat in the house that you'd like.
 
 [01:02:58] Art Bell:  
 Okay.
@@ -1368,10 +1368,10 @@ You mean many times chemicals are involved.
 Well, they have been involved.
 
 [01:23:51] Art Bell:  
-I read between the lines here, being
+I read between the lines here, being honest.
 
 [01:23:53] Caller 5:  
-Honest, right? So to speak, or tweak. No, I've you know I've engaged in that activity, but it's been you know months and months, and it's not. It may be a byproduct of that, but I because I just don't know what it is. You've never none of your whacked out, excuse me, none of your perfectly normal callers have said anything about this because I'd like to think that it's a normal occurrence, but I guess it's not.
+Right? So to speak, or tweak. No, I've you know I've engaged in that activity, but it's been you know months and months, and it's not. It may be a byproduct of that, but I because I just don't know what it is. You've never none of your whacked out, excuse me, none of your perfectly normal callers have said anything about this because I'd like to think that it's a normal occurrence, but I guess it's not.
 
 [01:24:15] Art Bell:  
 Well, I'm still not totally clear on what's happening here. You say,
@@ -2144,7 +2144,7 @@ That's a yes.
 We've seen them twice.
 
 [02:06:04] Art Bell:  
-Twice. Yeah. All right. And this was on or just off I eighty. About where?
+Twice. Yeah. All right. And this was on or just off I-80. About where?
 
 [02:06:11] Caller 15 (Chad):  
 It's past Lincoln, Nebraska. I really couldn't tell. I know it was between Lincoln and York.
@@ -2831,10 +2831,10 @@ Well, they do change, don't they?
 Yes. I wanted to mention something about the political situation. I was surprised a couple days ago. I went on the Bureau of Public Debt website from a link, and I found out that the debt this year is not 422 billion added, like we've been told. It was 585 billion.
 
 [02:40:42] Art Bell:  
-And we're going in debt very quickly. It's much
+And we're going in debt very quickly.
 
 [02:40:44] Caller 27:  
-Faster than what they're telling us. Yeah, this is the Federal Government Bureau of Public Debt website, but the media won't report that figure.
+It's much faster than what they're telling us. Yeah, this is the Federal Government Bureau of Public Debt website, but the media won't report that figure.
 
 [02:40:49] Art Bell:  
 Well, and one of the reasons we're doing that is because we are at war, and wars cost a hell of a lot of money.
