@@ -243,7 +243,7 @@ On the peninsula, as they call it.
 Beautiful area. Yes. All right. Well, now there is some people say spelunkers, some say cavers, and maybe they are the same thing. Maybe there is a difference. Somebody sent me a fax earlier tonight. I think I mentioned yesterday you were a spelunker. Somebody said, "Look, cavers save the lives of spelunkers." So this is some sort of inside thing. Can you clear that up for me?
 
 [00:21:38] Bonnie Crystal:  
-Sure, Art. The thing about calling it spelunker or caver is really a matter of those that are cavers call each other cavers. Those that don't really know, they usually call us spelunkers. And back, you know, in grade school, we learned the words spelunker and comes from the Latin and Greek of spelunk and cave, which is speleo. And spelunker is kind of an American adaptation for one who goes merrily on their way through a cave. But cavers, the ones who actually do the cave exploration and study caves, look at spelunkers as someone who's a flashlight caver, who carries a flashlight and goes into a cave, and maybe ends up, you know, partying or getting lost in the cave.
+Sure, Art. The thing about calling it spelunker or caver is really a matter of those that are cavers call each other cavers. Those that don't really know, they usually call us spelunkers. And back, you know, in grade school, we learned the words spelunker and comes from the Latin and Greek of spelunk and cave, which is speleo. And spelunker is kind of an American adaptation for one who goes merrily on their way through a cave. But cavers, the ones who actually do the cave exploration and study caves, they look at spelunkers as someone who's a flashlight caver, who carries a flashlight and goes into a cave, and maybe ends up, you know, partying or getting lost in the cave.
 
 [00:22:42] Art Bell:  
 Oh, really?
@@ -1032,7 +1032,7 @@ Yeah.
 You know, it can take four hours to climb up a rope, and you're- you know, you climb for a ways. You have to rest. You're suspended in the darkness, in the middle of this passage in the ground in a deep, deep cave, and there's nothing around you.
 
 [01:16:11] Art Bell:  
-So then, what I suggest, it is not impossible. We've not found all the caves. We've not found all the entrances to the earth, have we?
+So then, what I suggested is not impossible. We've not found all the caves. We've not found all the entrances to the earth, have we?
 
 [01:16:20] Bonnie Crystal:  
 We haven't found them all. In fact, the group that I cave with, we find an average of three or four caves a year.
@@ -1377,7 +1377,7 @@ And we try to look down the passage, but sometimes our lights are not bright eno
 Oh my gosh!
 
 [01:33:50] Bonnie Crystal:  
-So you get off this rope and you start swimming, and you make it over to the bank of this underground lake, where it's kind of muddy on the bank and you know sandy. And we notice these tracks, and we said we thought we were the first ones here. We noticed, well, you know, it was animal tracks.
+So you get off this rope and you start swimming, and you make it over to the bank of this underground lake, where it's kind of muddy on the bank and you know sandy. And we noticed these tracks, and we said, "Well, we thought we were the first ones here." We noticed, well, you know, it was animal tracks.
 
 [01:34:08] Art Bell:  
 Animal tracks, lizard tracks.
@@ -1467,7 +1467,7 @@ Right, that was a Japanese invention.
 Was it?
 
 [01:41:06] Bonnie Crystal:  
-And they- originally we were using amber lights, amber LEDs, for caving, and we- I worked on these in about 10 years ago, and we were using those. But then the white ones came out, and now we use the white ones a lot now.
+And they- originally we were using amber lights, amber LEDs, for caving, and we- I worked on these about 10 years ago, and we were using those. But then the white ones came out, and now we use the white ones a lot now.
 
 [01:41:25] Art Bell:  
 I can imagine having a few of those in your backpack is a comforting feeling. I mean, if all else-
@@ -2049,7 +2049,7 @@ Well, I know that here where I live, Bonnie, I live sort of in the middle of the
 Right.
 
 [02:14:19] Art Bell:  
-Normally, you would never notice that because there would be enough ambient something or another going on around you to prevent that. But when you got into utter total quiet for a while, you hear the humming of your own ears. Do your ears adjust to that absolute silence after a while, or because you're with a group, does that not occur?
+Normally, you would never notice that because there would be enough ambient something or another going on around you to prevent that. But when you go out into utter total quiet for a while, you hear the humming of your own ears. Do your ears adjust to that absolute silence after a while, or because you're with a group, does that not occur?
 
 [02:14:39] Bonnie Crystal:  
 Being with a group, there are noises of moving through the passage. Now, there is one or two exceptions to finding noises underground. Sometimes there is the flow of water.
