@@ -1142,7 +1142,7 @@ And even though if they called in and said, " I found one," and it really was th
 That's right. Exactly. You got
 
 [02:01:54] Art Bell:  
-It. All right. CNN the other day did an interesting survey. They found that sixty plus percentage of people surveyed, in this case Republicans, think that they want a president who is religious, a president who worships the same God They do, and such a president would make a far better leader. Surprised?
+It. All right. CNN the other day did an interesting survey. They found that sixty plus percentage of people surveyed, in this case Republicans, think that they want a president who is religious, a president who worships the same God they do, and such a president would make a far better leader. Surprised?
 
 [02:02:20] Michio Kaku:  
 No, I mean it's a free country. People are definitely allowed to you know have opinions like this. My only point of view is that as a scientist, I always believe that you know scientific investigation presents us with the best options, and the best possible hope for you know cures for diseases and solutions for problems. But then the taxpayer, has to look at this data and make up their own mind as to what they want to do about it.
