@@ -1341,13 +1341,13 @@ I suspect that the people we would, you know, I think that the government would 
 Well,
 
 [01:30:03] Seth Shostak:  
-They would know about. It's not specified in the protocol whom you would call, and you know maybe you would call the highest person that you knew personally. We know, you know, I mean, there's some senators that you know, obviously your local representatives, and then presumably they tell everybody else. But it doesn't matter because everybody who's connected with this experiment now has been sitting at their email terminals.
+They would know about it. It's not specified in the protocol whom you would call, and you know maybe you would call the highest person that you knew personally. We know, you know, I mean, there's some senators that you know, obviously your local representatives, and then presumably they tell everybody else. But it doesn't matter because everybody who's connected with this experiment now has been sitting at their email terminals.
 
 [01:30:25] Art Bell:  
 I know that's the case you make.
 
 [01:30:27] Seth Shostak:  
-Yeah, that's true, and we've seen it happen, and they, you know, of course they're writing all their relatives and their friends, and their friends are writing their friends, and you know, and that's why the media call because there's this, you know, there's this wave of information that goes out whenever we get anything interesting.
+Yeah, that's true, and we've seen it happen. And they, you know, of course, they're writing all their relatives and their friends, and their friends are writing their friends, and you know, and that's why the media call, because there's this... you know, there's this wave of information that goes out whenever we get anything interesting.
 
 [01:30:42] Art Bell:  
 I know, but it would be so easy, Seth, to shut it down essentially.
@@ -1356,10 +1356,10 @@ I know, but it would be so easy, Seth, to shut it down essentially.
 Well, but-
 
 [01:30:47] Art Bell:  
-And then issue a statement saying, "Oh, it was an unfortunate mistake. It was just another satellite. It looked really promising. It was our second big Wow signal, and it's not really anything." Media go, ha ha, right? Okay, goodbye. And it would be buried.
+And then issue a statement saying, "Oh, it was an unfortunate mistake. It was just another satellite. It looked really promising. It was our second big Wow signal, and it's not really anything." Media go, “Ha ha, right? Okay, goodbye.” And it would be buried.
 
 [01:31:05] Seth Shostak:  
-Well, I don't buy into that because remember, it isn't just the guys at Arecibo. But maybe you could shut Arecibo down. They you know they do that in the movies, all right? Now all those people that are working there have been told from day one. Look, there's nothing secret about what we do, so you don't have to worry about keeping anything quiet here. But now suddenly you're telling me that they're going to shut them down. Maybe you could do that, but remember, we call up another observatory, which might be in California, or it might be, you know, in Canada, or it might be in England, or who knows where. It's somewhere else, and of course, those people haven't been told that there's anything secret about that.
+Well, I don't buy into that because remember, it isn't just the guys at Arecibo. But maybe you could shut Arecibo down. They... you know, they do that in the movies, all right? Now all those people that are working there have been told from day one, “Look, there's nothing secret about what we do, so you don't have to worry about keeping anything quiet here.” But now suddenly you're telling me that they're going to shut them down. Maybe you could do that, but remember, we call up another observatory, which might be in California, or it might be, you know, in Canada, or it might be in England, or who knows where. It's somewhere else, and of course, those people haven't been told that there's anything secret about that.
 
 [01:31:38] Art Bell:  
 But there's a lot of cooperation in these matters. For example, in Great Britain, they have rules that would make us blush with the constitution we have. I mean, they can shut things up over there. They can shut the media up very simply and do it all the time.
@@ -1368,10 +1368,10 @@ But there's a lot of cooperation in these matters. For example, in Great Britain
 Yeah, but the thing is that those guys at the observatory, they all know, and the number of people at an observatory that would know is at least several dozen. Now,
 
 [01:32:06] Art Bell:  
-Okay, all right.
+Okay.
 
 [01:32:07] Seth Shostak:  
-So now they begin to email their friends. The point is that if this were the discovery of the Enigma machine or something like that, or you know, some sort of artifact lying there in the desert or on the ground. There, I mean, it's conceivable you could scoop that baby up and take it somewhere, and nobody could ever see it or learn anything about it. That's possible. That's possible. But this evidence is right up there in the sky, and now there are two groups of people, large groups of people, who have been telling as many people as they know where it is.
+All right. So now they begin to email their friends. The point is that if this were the discovery of the Enigma machine or something like that, or you know, some sort of artifact lying there in the desert or on the ground there, I mean, it's conceivable you could scoop that baby up and take it somewhere, and nobody could ever see it or learn anything about it. That's possible. That's possible. But this evidence is right up there in the sky, and now there are two groups of people, large groups of people, who have been telling as many people as they know where it is.
 
 [01:32:40] Art Bell:  
 Well, it is up there, but you've got to know where to listen and where to point.
@@ -1401,25 +1401,25 @@ You know, it's called The Arrival.
 The Arrival, yeah.
 
 [01:33:33] Seth Shostak:  
-Chuckie Sheen. Yeah, exactly. So that's why you know I think that there's just no way to hide this. It's not something you can hide. There's no way of stopping you know evidence of this any more than there's some way of stopping evidence of the existence of Jupiter's moons. All you need to do is build a little instrument, and you can prove that to yourself, no matter where you are. And so I think it's going to be out there now. You know I don't doubt that the government is going to take a lot of interest in this because mainly they won't know whether it's important or not.
+Chuckie Sheen. Yeah, exactly. So that's why you know I think that there's just no way to hide this. It's not something you can hide. There's no way of stopping you know evidence of this any more than there's some way of stopping evidence of the existence of Jupiter's moons. All you need to do is build a little instrument, and you can prove that to yourself, no matter where you are. And so I think it's going to be out there. Now, you know, I don't doubt that the government is going to take a lot of interest in this because mainly they won't know whether it's important or not.
 
 [01:34:06] Art Bell:  
 Oh, they would know. No, no, no, Seth, they would know it is important. Go back to the Brookings study. I know that you know about that, right? Yeah. Which suggests that it would upset all kinds of people to such a degree that it might be better not to tell them at all. I mean that's what would support the kind of secrecy that I'm talking about.
 
 [01:34:26] Seth Shostak:  
-Yeah well there's that that people couldn't handle the news but and that's a maybe a legitimate point. I mean, maybe knowing that we're not alone and there's another civilization out there would be so disruptive that it would just be bad news. I mean, it's the kind of news that people don't need to hear.
+Yeah, well, there's that, that people couldn't handle the news, but- and that's maybe a legitimate point. I mean, maybe knowing that we're not alone and there's another civilization out there would be so disruptive that it would just be bad news. I mean, it's the kind of news that people don't need to hear.
 
 [01:34:44] Art Bell:  
 Yes,
 
 [01:34:45] Seth Shostak:  
-I can imagine you know a government making that decision. I can hardly imagine that every government makes that decision. And of course, you know, any government that decides no, let's just tell folks. I mean, that-
+I can imagine you know a government making that decision. I can hardly imagine that every government makes that decision. And of course, you know, any government that decides, "No, let's just tell folks." I mean, that-
 
 [01:34:53] Art Bell:  
 Well, why would you imagine every government would be informed? I mean, that would be that would come under the cloak of national security for at least a period of time.
 
 [01:35:02] Seth Shostak:  
-Yeah, well, it would be the case. I mean, that that sound would sound reasonable to me if it were so that, for example, America had a monopoly on big radio telescopes, but we don't. I mean, you know, the Chinese are about to build 10 Arecibos, or at least they claim they're going to.
+Yeah, well, it would be the case. I mean, that, that sound- would sound reasonable to me if it were so that, for example, America had a monopoly on big radio telescopes, but we don't. I mean, you know, the Chinese are about to build 10 Arecibos, or at least they claim they're going to.
 
 [01:35:17] Art Bell:  
 Are they really?
@@ -1434,10 +1434,10 @@ No, I hadn't heard that.
 Yeah, there was a big Chinese delegation at the Arecibo Observatory when I was there about two years ago.
 
 [01:35:27] Art Bell:  
-And they're going to build 10 of them.
+And they're going to build 10 of them?
 
 [01:35:28] Seth Shostak:  
-They propose to do that. They haven't started construction, but.
+They propose to do that. They haven't started construction, but-
 
 [01:35:32] Art Bell:  
 Oh, those Chinese.
@@ -1461,7 +1461,7 @@ And the Europeans are talking about building a square kilometer radio telescope,
 No, but it's all again. It's in the knowing where to look. The Chinese wouldn't be the first we'd call, I'm sure.
 
 [01:36:10] Seth Shostak:  
-No problem. I doubt that they would be the first to call, but it is to say, since the news spread so rapidly in the initial stages, when you're still not sure.
+No problem. I doubt that they would be the first to call, but it is to say, since the news spreads so rapidly in the initial stages, when you're still not sure.
 
 [01:36:19] Art Bell:  
 Mm-hmm.
