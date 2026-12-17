@@ -260,7 +260,7 @@ Oh, they're billions of years old.
 Yeah, that's why I was joking. I sort of, and I said, you know, they'll birth one of these things, and it'll come out with big teeth and bite them in the ankle or somewhere else.
 
 [00:36:13] Caller 3 (Jason):  
-Have you seen the movie The Sixth Day with Arnold Schwarzenegger?
+Have you seen the movie The 6th Day with Arnold Schwarzenegger?
 
 [00:36:17] Art Bell:  
 Not yet.
@@ -353,10 +353,10 @@ That's true.
 You know, like flat screen TVs, handheld. I was at my girlfriend's high school dance thing the other day, and I seen a kid that was sitting there with this Palm Planner. It just right in his hand, a little. It was like a little laptop, and he just touched it with a little pin.
 
 [00:39:16] Art Bell:  
-You're talking about Palm Pilot.
+You're talking about PalmPilot.
 
 [00:39:18] Caller 3 (Jason):  
-I guess I think that's what it was, and I just couldn't help but think it's like, and I pointed at my girlfriend and said, Autumn, now look at that. Can you honestly think that there's not people out there that are holding things from us? Now I made her watch that movie with me, that sixth The Sixth Day, because she's like, that's stupid. I don't want to watch anything like that. Now I after the movie, I'm like, now are you telling me that there's not anything that's clicking and saying, "We'll all be damned." Maybe that could be. I mean, like you said, they are already saying they can bring back the bugs. Let me.
+I guess I think that's what it was, and I just couldn't help but think it's like, and I pointed at my girlfriend and said, Autumn, now look at that. Can you honestly think that there's not people out there that are holding things from us? Now I made her watch that movie with me, that sixth- The 6th Day, because she's like, that's stupid. I don't want to watch anything like that. Now I after the movie, I'm like, now are you telling me that there's not anything that's clicking and saying, "We'll all be damned." Maybe that could be. I mean, like you said, they are already saying they can bring back the bugs. Let me.
 
 [00:39:50] Art Bell:  
 I'll tell you something interesting about the cell phone you're on. CNN reported earlier today that cell phones require some rare mineral only available in one place in Africa, and so of course we're over there mining it like there's no tomorrow.
@@ -488,7 +488,7 @@ All right, your listeners can reference pretty much everything we'll talk about 
 And we've got that link.
 
 [00:49:23] Michael Heiser:  
-Right. If they go up there, they should look for the link that says position papers. And when they go to that, they need for this question that you just asked me go to the file. I have a PDF file there entitled "The Image of God," and that is the issue that's been understood. The reason Christians, in particular, have been shook up by this whole question of extraterrestriality is that they have mistakenly concluded that the image of God means intelligence or rationality or the ability to communicate on a higher brain activity level. That is a mistake. That is not what the text says. My position is articulated on the website, and I have a specific point of Hebrew grammar to defend this. The image of God is that which makes humankind unique. So if it's intelligence and we run into an intelligent extraterrestrial,
+Right. If they go up there, they should look for the link that says position papers. And when they go to that, they need for this question that you just asked me go to the file. I have a PDF file there entitled "The Image of God," and that is the issue that's been misunderstood. The reason Christians, in particular, have been shook up by this whole question of extraterrestriality is that they have mistakenly concluded that the image of God means intelligence or rationality or the ability to communicate on a higher brain activity level. That is a mistake. That is not what the text says. My position is articulated on the website, and I have a specific point of Hebrew grammar to defend this. The image of God is that which makes humankind unique. So if it's intelligence and we run into an intelligent extraterrestrial,
 
 [00:50:12] Art Bell:  
 Yes,
@@ -578,7 +578,7 @@ Right now, think of it in these terms. Now we've all heard stories, especially w
 Yes.
 
 [00:56:20] Michael Heiser:  
-Okay, so people are running around, you know, in this era, they don't know what to think of the Christians yet. You know, what are you guys? Are you know are you polytheists or you're monotheists? They were willing. The Christians were willing to be put to death by the Romans. This is actually part of where my dissertation is. They were willing to be put to death to be to remain a monotheist, despite the fact that they worship the God of Israel and Christ as God. To them, it was no contradiction. Okay, we what we have done in Western religion is we have articulated a concept of monotheism that is not on Semitic terms. Okay, you have a high God. You know, of course, out of this comes binitarianism. You have, you know, two beings at the same level, and that is in the Old Testament. It's very easy to show. I actually did this one time without knowing that I was teaching a group of Jewish people. We went through some angelic passages in the Old Testament, showing them binitarianism in the Old Testament, kind of freaked them out. Took me by surprise too when I found out who they were.
+Okay, so people are running around, you know, in this era, they don't know what to think of the Christians yet. You know, what are you guys? Are you know are you polytheists or you're monotheists? They were willing. The Christians were willing to be put to death by the Romans. This is actually part of where my dissertation is. They were willing to be put to death to be to remain a monotheist, despite the fact that they worship the God of Israel and Christ as God. To them, it was no contradiction. Okay, we what we have done in Western religion is we have articulated a concept of monotheism that is not on Semitic terms. Okay, you have a high God. You know, of course, out of this comes binitarianism. You have, you know, two beings at the same level, and that is in the Old Testament. It's very easy to show. I actually did this one time without knowing it. I was teaching a group of Jewish people. We went through some angelic passages in the Old Testament, showing them binitarianism in the Old Testament, kind of freaked them out. Took me by surprise too when I found out who they were.
 
 [00:57:24] Art Bell:  
 What I've said about Brookings is that I think it's as true today as it was the day it was written. Now
@@ -1061,7 +1061,7 @@ Okay, all right, hold it right there. But such errors could also apply to the ca
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
-Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, "How dare you absurd the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about forty five minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
+Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, "How dare you usurp the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about forty five minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
 
 [01:48:28] Michael Heiser:  
 Right, right. Well, you asked an excellent question just before the break.
