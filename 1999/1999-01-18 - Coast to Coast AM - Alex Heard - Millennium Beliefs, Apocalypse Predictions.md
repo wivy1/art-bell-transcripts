@@ -260,7 +260,7 @@ Of course.
 She and you know she's coming from another tradition. She's a New Age kind of person. And for listeners who don't know, she believes that she established contact in real time with Nostradamus, who helped her. He was an ancient, long ago French prophet who helped her piece together what the Antichrist looks like. And as she describes it, he's alive too, but he's living in Egypt. She doesn't say he's Jewish or anything like that. But you're right. That's there are a lot of people who think that's who they are.
 
 [00:13:21] Art Bell:  
-There are a lot of people who-
+There are a lot of people who think they are.
 
 [00:13:22] Alex Heard:  
 And there are also a lot of people who think they're the two witnesses described in the Book of Revelation.
@@ -2766,7 +2766,7 @@ There you go, Alex.
 There you go. Did you see this or just hear about it?
 
 [02:12:33] Caller 9:  
-Well, I got a chance at first when I first heard about it when we discovered it. There were several of us that took off outside, and you know maybe a half a second. Somebody said, "Yeah, there it is." And then, you know, back to work. The buzzer. So we went back in, and we went back to work, and it was.
+Well, I got a chance at first when I first heard about it when we discovered it. There were several of us that took off outside, and you know maybe a half a second. Somebody said, "Yeah, there it is." And then, you know, back to work. The buzzer. So we went back in, and we went back to work, and it was easy to do.
 
 [02:12:53] Alex Heard:  
 Did anybody get a picture?
