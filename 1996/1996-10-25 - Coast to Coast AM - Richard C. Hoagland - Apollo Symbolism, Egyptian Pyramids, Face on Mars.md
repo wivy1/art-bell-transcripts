@@ -395,13 +395,13 @@ All right.
 The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the in the Independent Mars Investigation ( SMI), we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
 
 [00:32:16] Art Bell:  
-So you're not claiming to have found Mariner Nine data.
+So you're not claiming to have found Mariner 9 data.
 
 [00:32:18] Richard C. Hoagland:  
-No, we have not found Mariner Nine Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner Nine was in '71 and Viking was in '76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner Nine data.
+No, we have not found Mariner 9 Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner 9 was in '71 and Viking was in '76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner 9 data.
 
 [00:32:51] Art Bell:  
-Do we know that Mariner Nine overflew the area?
+Do we know that Mariner 9 overflew the area?
 
 [00:32:55] Richard C. Hoagland:  
 Yes, yes we do.
@@ -410,19 +410,13 @@ Yes, yes we do.
 We do.
 
 [00:32:56] Richard C. Hoagland:  
-Mariner Nine overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerids and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Marin or not.
+Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Mariner 9.
 
 [00:33:22] Art Bell:  
 Okay.
 
 [00:33:23] Richard C. Hoagland:  
-The more extraordinary possibility, and I'm going to I'm going to get into some very extraordinary possibilities to give people a feeling for how wide we have to cast our net based on the remarkable data we now have confirmed. The most remarkable possibility of all. I'm going to come back to this again and again and again through the morning. Is that what's going on in Egypt is not the first effort to find secret rooms and archives under
-
-[00:33:49] Art Bell:  
-The
-
-[00:33:49] Richard C. Hoagland:  
-Giza plateau.
+The more extraordinary possibility, and I'm going to get into some very extraordinary possibilities to give people a feeling for how wide we have to cast our net based on the remarkable data we now have confirmed. The most remarkable possibility of all - I'm going to come back to this again and again and again through the morning - is that what's going on in Egypt is not the first effort to find secret rooms and archives under the Giza Plateau.
 
 [00:33:51] Art Bell:  
 They've already been there, done that.
@@ -431,28 +425,19 @@ They've already been there, done that.
 Maybe a hundred years ago.
 
 [00:33:55] Art Bell:  
-A hundred years ago.
+A hundred years ago?
 
 [00:33:56] Richard C. Hoagland:  
-Sure. The Middle East opened up about a hundred years ago. We discovered in the 1700s. You know, Napoleon was interested in Egypt, and when was the Champollion? You know, broke the code of hieroglyphics.
+Sure. The Middle East opened up about a hundred years ago. We discovered in the 1700s. You know, Napoleon was interested in Egypt, and when was it that Champollion, you know, broke the code of hieroglyphics?
 
 [00:34:10] Art Bell:  
 Yes.
 
 [00:34:11] Richard C. Hoagland:  
-But archaeology, British archaeologists, French archaeologists, German archaeologists, have been crawling over, under, and around and through Egypt for at least
-
-[00:34:22] Art Bell:  
-200
-
-[00:34:22] Richard C. Hoagland:  
-Years.
+But archaeology, British archaeologists, French archaeologists, German archaeologists, have been crawling over, under, and around and through Egypt for at least 200 years.
 
 [00:34:23] Art Bell:  
-Secret knowledge. All right, Richard, you've got to hold it right there. We'll be back to you, and we'll try and wring the rest from him. I've got got a little fax here. It says, " Mr. Bell, strangle him now. You have him in your grasp. What about all that stuff about the moon? Hoagland must die. Hoagland must die. Sphinx or no Sphinx, Hoagland must be put to sleep. Mr. Kavorkian, we need you now. Richard C. Hoagland, back in a
-
-[00:34:48] Richard C. Hoagland:  
-Moment.
+Secret knowledge. All right, Richard, you've got to hold it right there. We'll be back to you, and we'll try and wring the rest from him. I've got a little fax here. It says, "Mr. Bell, strangle him now. You have him in your grasp. What about all that stuff about the moon? Hoagland must die. Hoagland must die. Sphinx or no Sphinx, Hoagland must be put to sleep. Mr. Kevorkian, we need you now." Richard C. Hoagland, back in a moment.
 
 [00:34:53] Art Bell:  
 NASA cannot possibly send a hitman after Richard C. Hoagland. It's not in their budget. All right, Richard.
@@ -467,10 +452,10 @@ Oh,
 We seem to be evoking interesting feelings this morning.
 
 [00:35:09] Art Bell:  
-Well, there's there's more substantial faxes, but I can't resist the fun. We'll get to those. Richard, somebody may have been in the Sphinx chambers a hundred years ago.
+Well, there's more substantial faxes, but I can't resist the fun. We'll get to those. Richard, somebody may have been in the Sphinx chambers a hundred years ago.
 
 [00:35:18] Richard C. Hoagland:  
-Well, even earlier. I have a couple of facts here from from some of our own sources, and they point out that the Middle East has been combed over and crawled over by people ever since the Crusades, who were fanatically and frantically looking for the Holy Grail. And when you're really on a mission, and you're financed by various kings and princes, and under the banners of religion and taking back the Holy Land and all that, who knows what could have been found and squirreled away and saved? I mean, we all know those rumors of all the things in the catacombs under the Vatican, the so-called libraries.
+Well, even earlier. I have a couple of faxes here from some of our own sources, and they point out that the Middle East has been combed over and crawled over by people ever since the Crusades, who were fanatically and frantically looking for the Holy Grail. And when you're really on a mission, and you're financed by various kings and princes, and under the banners of religion and taking back the Holy Land and all that, who knows what could have been found and squirreled away and saved? I mean, we all know those rumors of all the things in the catacombs under the Vatican, the so-called libraries.
 
 [00:35:51] Art Bell:  
 Right.
@@ -506,25 +491,13 @@ Our data tonight is different and better than it was when you and I did the show
 All right, Hawass, Zahi Hawass. He is the antiquities curator. He's the guy who's in charge at Giza. Is that correct?
 
 [00:38:19] Richard C. Hoagland:  
-The
-
-[00:38:19] Art Bell:  
-Giza
-
-[00:38:20] Richard C. Hoagland:  
-Plateau.
+The Giza Plateau.
 
 [00:38:20] Art Bell:  
-All right. Linda Moulton Howe did an interview following our last show. In it, she interviewed Mr. Hawass, who said about the following: Richard, I'm paraphrasing, but he said accused people of doing bad science, talked about Bauval and Hancock and included them in the group bad science, and there were some threats made and so forth and so on. Then he said, " Look, there's nothing in those chambers. Those chambers, he said, were opened. I forget back in the 1920s or something, and they're going to open them, and there's going to be nothing in those chambers. That's what he said with Linda Moulton Howe.
+All right. Linda Moulton Howe did an interview following our last show. In it, she interviewed Mr. Hawass, who said about the following: Richard, I'm paraphrasing, but he said accused people of doing bad science, talked about Bauval and Hancock and included them in the group bad science, and there were some threats made and so forth and so on. Then he said, "Look, there's nothing in those chambers. Those chambers," he said, "were opened. I forget back in the 1920s or something, and they're going to open them, and there's going to be nothing in those chambers." That's what he said with Linda Moulton Howe.
 
 [00:39:00] Richard C. Hoagland:  
-Okay,
-
-[00:39:01] Art Bell:  
-So
-
-[00:39:02] Richard C. Hoagland:  
-That's one man's opinion.
+Okay, so that's one man's opinion.
 
 [00:39:03] Art Bell:  
 One man's opinion.
@@ -533,13 +506,13 @@ One man's opinion.
 I mean, are we all talking about the same chambers?
 
 [00:39:08] Richard C. Hoagland:  
-Well, probably not. I mean, if you look at the stelae, which is basically a flat, carved, engraved stone, flat slab, tablet, that's erected between the paws of the Sphinx, right in front of its its breast, which is very old, thousands of years old. It shows on this flaking stelae, which is the technical term for it, carved, you know, thousands of years before the present. A Sphinx crouching on the top of a chamber, which has multiple cavities and rooms and caverns and tunnels.
+Well, probably not. I mean, if you look at the stelae, which is basically a flat, carved, engraved stone, flat slab, tablet, that's erected between the paws of the Sphinx, right in front of its breast, which is very old, thousands of years old. It shows on this flaking stelae, which is the technical term for it, carved, you know, thousands of years before the present. A Sphinx crouching on the top of a chamber, which has multiple cavities and rooms and caverns and tunnels.
 
 [00:39:48] Art Bell:  
 Yes.
 
 [00:39:48] Richard C. Hoagland:  
-It it I mean there is a literally schematic depiction of the Sphinx on a plateau, honeycombed with cavities. And I imagine, you know, given some of the hints we've had from the recent investigations, ground penetrating radar and seismographs and the like, that there are a lot of potential cavities that either could or could not contain interesting or uninteresting artifacts and or records and or stuff.
+It - I mean there is a literally schematic depiction of the Sphinx on a plateau, honeycombed with cavities. And I imagine, you know, given some of the hints we've had from the recent investigations, ground penetrating radar and seismographs and the like, that there are a lot of potential cavities that either could or could not contain interesting or uninteresting artifacts and or records and or stuff.
 
 [00:40:15] Art Bell:  
 How much do we know about that, Richard? The X-ray work that has been done, I think it's University of Florida has been doing and others have done. What do we know? How many chambers or what have we seen? Can you tell us that?
@@ -920,7 +893,7 @@ All right. I clearly see where you're going, Richard. I want to redo something. 
 No, that's not quite true. I am basically taking out insurance against all possibilities. That's what good science has to do.
 
 [01:06:15] Art Bell:  
-Well, I've got more insurance for you, and I want to see if you think this is reasonable, Richard. This is from Michael in Indiana. If the pictures coming from JPL from Mars in ten months will be doctored or might be doctored, the technology exists today in the hands of radio amateurs and others, satellite earth station owners, to aim their dishes at Mars and track its procession and record the signals on audio tape or high five VCRs to feed into their computers for processing. All that's required is inside information on the frequencies used and the modulation schemes. And people with satellite dishes 12 foot or better, and I've got one of those, 12 and a half footer, could take them out of their polar, polar look, and point them at Mars, lock on Mars, and the signal, and do the recordings. What do you think?
+Well, I've got more insurance for you, and I want to see if you think this is reasonable, Richard. This is from Michael in Indiana. If the pictures coming from JPL from Mars in ten months will be doctored or might be doctored, the technology exists today in the hands of radio amateurs and others, satellite earth station owners, to aim their dishes at Mars and track its procession and record the signals on audio tape or hi-fi VCRs to feed into their computers for processing. All that's required is inside information on the frequencies used and the modulation schemes. And people with satellite dishes 12 foot or better, and I've got one of those, 12 and a half footer, could take them out of their polar, polar look, and point them at Mars, lock on Mars, and the signal, and do the recordings. What do you think?
 
 [01:07:12] Richard C. Hoagland:  
 Well, I mean he's absolutely right up to the point that I'm going to mention next. Okay. Because you see, we have no guarantee that the signals coming from that spacecraft have not already been doctored,
@@ -1166,7 +1139,7 @@ Which is connected to Egypt. We land on the moon at Tranquility, on the date whi
 Right.
 
 [01:26:15] Richard C. Hoagland:  
-And with the ephemerids, recreate the sky at any time plus or minus thousands of years, with proper motions and precessions and all the geometric factors calculated automatically.
+And with the ephemerides, recreate the sky at any time plus or minus thousands of years, with proper motions and precessions and all the geometric factors calculated automatically.
 
 [01:26:26] Art Bell:  
 Exactly how it would have looked.
