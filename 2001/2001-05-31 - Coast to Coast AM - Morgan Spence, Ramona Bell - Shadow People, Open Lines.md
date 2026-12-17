@@ -173,10 +173,16 @@ You never know.
 You never know.
 
 [00:29:26] Caller 1:  
-Maybe that's what we're.
+Maybe that's what we're talking about.
 
 [00:29:28] Art Bell:  
-All right. Listen, I really now must leave the line. But thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes, a double deluxe. Oh yes, you will. Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat, no meat. So I said, oh. I opened up the second one, same deal. Opened up the third one, same deal. They're veggie witches. I don't know what they are. They're minus the meat, and it just doesn't work out. So we called them up, and they said, well, come tomorrow and get replacements. We don't just idly drive 20 miles, you know, to get replacement burgers, veggie witches. Wildcard line, you're on the air.
+All right. Listen, I really now must leave the line. But thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but I should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes, a double deluxe.
+
+[00:30:19] Ramona Bell:  
+I would never let you.
+
+[00:30:22] Art Bell:  
+Oh yes, you will. Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat, no meat. So I said, oh. I opened up the second one, same deal. Opened up the third one, same deal. They're veggie witches. I don't know what they are. They're minus the meat, and it just doesn't work out. So we called them up, and they said, well, come tomorrow and get replacements. We don't just idly drive 20 miles, you know, to get replacement burgers, veggie witches. Wildcard line, you're on the air.
 
 [00:31:36] Caller 2 (Stephen):  
 Hello. Hello. Stephen, Phoenix.
@@ -1754,7 +1760,7 @@ Good morning. This is Dan in Eugene.
 Hi, Dan. How you doing?
 
 [02:37:35] Caller 10 (Dan):  
-Okay. I've been into the José Argüelles and The Mayan Factor and that sort of thing. And he puts out the concept of the morphogenic field where there's a planet mind, and the like the native Aboriginal Australians. They've been living in the Dreamtime and a close experience with a friend who actually had a dream that he was climbing on a limb, felt was going to fall off on a picnic table. He dreamed this, and he told me about the next day he went to the picnic. He was up on a limb and he went, "Oh my gosh, I'm about to fall off!" I remember this dream. So this close experience made me really believe the trust between us made me believe the experience that he had, and then Jose the planet mind with all of our minds creating electromagnetic impulses. It seems like they're in with all the frequencies. If you kind of start weaving these things together, and you read a little Stephen Hawkins' Brief History of Time.
+Okay. I've been into the José Argüelles and The Mayan Factor and that sort of thing. And he puts out the concept of the morphogenic field where there's a planet mind, and the like the native Aboriginal Australians. They've been living in the Dreamtime and a close experience with a friend who actually had a dream that he was climbing on a limb, felt was going to fall off on a picnic table. He dreamed this, and he told me about the next day he went to the picnic. He was up on a limb and he went, "Oh my gosh, I'm about to fall off!" I remember this dream. So this close experience made me really believe the trust between us made me believe the experience that he had, and then José Argüelles. The planet mind with all of our minds creating electromagnetic impulses. It seems like they're in with all the frequencies. If you kind of start weaving these things together, and you read a little Stephen Hawking's *Brief History of Time*.
 
 [02:38:30] Art Bell:  
 Yes.
@@ -1967,7 +1973,13 @@ But I'm sure you've heard of Air Force personnel complaining about it.
 Yes, I have. And your point is exceptionally well made. Thank you. Let's see if we can sneak one more in here. West of the Rockies, you're on the air with Doctor Spence. Hello.
 
 [02:51:07] Caller 13 (Mark):  
-Hello. Hello. Hi, my name is Mark. I'm calling from British Columbia, Canada.
+Hello. Hello.
+
+[02:51:10] Art Bell:  
+Hi.
+
+[02:51:10] Caller 13 (Mark):  
+My name is Mark. I'm calling from British Columbia, Canada.
 
 [02:51:13] Art Bell:  
 Yes, Mark.
@@ -1976,7 +1988,7 @@ Yes, Mark.
 I just wanted to share a couple stories with you about my experiences with the shadow people. I it was probably about a year ago, I guess. I was sleeping with my girlfriend, and I was in at the end of my dream, and I saw this big glowing orange sphere like flying towards me, and I had the choice to like go towards it or wake myself up. And I woke up, and I beside my bed there was a dark shape standing there, and it kind of morphed its shape and started going down towards the floor, and it turned into a dog, and then it disappeared.
 
 [02:51:58] Art Bell:  
-Turned into a. I'm sorry.
+Turned into a- I'm sorry?
 
 [02:52:00] Caller 13 (Mark):  
 It was kind of shaped like a dog. It was like I don't know, like a wolf or something, but it was hard to make out like it was some sort of canine.
