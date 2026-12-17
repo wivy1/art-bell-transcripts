@@ -2553,7 +2553,7 @@ Okay, that's Psi Tech Incorporated. P.O. box three seven six two, Beverly Hills,
 And for art, and then I have a question for Ed. For art, of course, this program is going to be popular beyond belief. You've got a lot of new listeners. Your number for getting tapes of the show.
 
 [03:12:18] Art Bell:  
-Oh, okay, that's true. To get a copy of this program or any other with a guest, number is one eight hundred nine one seven four two seven eight.
+Oh, okay, that's true. To get a copy of this program or any other with a guest, number is 1-800-917-4278.
 
 [03:12:27] Caller 26:  
 Nine one seven four two seven eight.
