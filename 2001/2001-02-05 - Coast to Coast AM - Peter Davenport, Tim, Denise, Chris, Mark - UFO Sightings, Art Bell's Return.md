@@ -1474,7 +1474,7 @@ All right, Peter, stay right there. There's a lot yet ahead, so stay right where
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:27:21] Art Bell:  
-You know there are some rides perhaps you'd rather not take. He's been hearing about those this morning. There's more to come, a lot more. Peter Davenport from the National UFO Reporting Center in Seattle, Washington, is my guest. I'm Art Bell, and yes, I am back. If you want to know what I've been doing, with all this time, check into my website at `www.artbell.com`. Spigot is open wide now, and we think you can get in. So, check it out. There's a lot of new material up there, some pretty cool stuff. And oh, by the way, I want comments on the new webcam and the new larger, the new enlarged picture. Wonder what you think of that, Peter Davenport. Right back.
+You know there are some rides perhaps you'd rather not take. You've been hearing about those this morning. There's more to come, a lot more. Peter Davenport from the National UFO Reporting Center in Seattle, Washington, is my guest. I'm Art Bell, and yes, I am back. If you want to know what I've been doing with all this time, check into my website at `www.artbell.com`. The spigot is open wide now, and we think you can get in. So, check it out. There's a lot of new material up there, some pretty cool stuff. And oh, by the way, I want comments on the new webcam and the new larger, the new enlarged picture. I wonder what you think of that. Peter Davenport, right back.
 
 All right, back up to Seattle, and Peter Davenport. Peter, welcome back.
 
@@ -1485,7 +1485,7 @@ Thank you, Art. It's always good to be here.
 Okay, I know we've got a lot to do, so let's do it.
 
 [02:28:16] Peter Davenport:  
-We sure do. You know, one of the things that our audiences, one disadvantage they have is they know these people only by their voices.
+We sure, sure do. You know, one of the things that our audiences… one disadvantage they have is they know these people only by their voices.
 
 [02:28:26] Art Bell:  
 Sure.
@@ -1509,7 +1509,7 @@ I'm going to see if we can convince them to make an appearance so they can tell 
 All right, and that's going to be when again?
 
 [02:29:32] Peter Davenport:  
-It's going to be Memorial Day weekend. I think that's the 25th to the 28th of May this year. They can get details on a website, which interestingly is called the `seattleartbellchatclub.com`. Seattle Art Bell, that's one word, Art `seattleartbellchatclub.com`. And anybody who'd like to join us on the Memorial Day weekend up here in Seattle can get details at that website. That's what I'm going to try to do, and I think it would be pretty interesting.
+It's going to be Memorial Day weekend. I think that's the 25th to the 28th of May this year. They can get details on a website, which interestingly is called the `seattleartbellchatclub.com`. Seattle Art Bell, that's one word, `seattleartbellchatclub.com`. And anybody who'd like to join us on the Memorial Day weekend up here in Seattle can get details at that website. That's what I'm going to try to do, and I think it would be pretty interesting.
 
 [02:30:02] Art Bell:  
 Well, that'll draw quite a crowd, I'm sure.
