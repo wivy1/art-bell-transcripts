@@ -383,10 +383,10 @@ Yes. So anyway,
 I was looking at the website, and I'm looking at your message from Fatima or whatever it is.
 
 [00:32:54] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [00:32:55] Caller 6 (Kevin):  
-It's really, really lame.
+And it's really, really lame.
 
 [00:32:57] Art Bell:  
 You think so, huh?
