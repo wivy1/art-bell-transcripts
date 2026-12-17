@@ -1952,7 +1952,13 @@ Which means somebody has to be in the loop to know where to point the camera.
 By the way,
 
 [02:48:37] Richard C. Hoagland:  
-I had to. That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up. The Hollywood front. The Hollywood front. So is this why NASA has not been serious about democratizing space, even though they keep giving it lip service, and why they buried this report, and why Goldin and Mikulski and Senator Bond and the others universally could not say enough bad things about Dennis Tito, because of course he's their worst nightmare.
+I had to. That implies we have either access to that technology, or it is our technology, and the whole NASA program and David, the military program, is kind of like a sham. It's kind of like a fake. It's like one of those western towns where you go and look behind the general store and there's nothing there but a couple of boards holding it up.
+
+[02:48:57] David Livingston:  
+The Hollywood front.
+
+[02:48:59] Richard C. Hoagland:  
+The Hollywood front. So is this why NASA has not been serious about democratizing space, even though they keep giving it lip service, and why they buried this report, and why Goldin and Mikulski and Senator Bond and the others universally could not say enough bad things about Dennis Tito, because of course he's their worst nightmare.
 
 [02:49:20] Art Bell:  
 You know, though, Richard, the only thing bigger than NASA and bigger than all of this, and the only thing big enough, in my opinion, to keep all of this bottled up would be the fossil fuel industry.
@@ -1994,7 +2000,7 @@ He's Cajun. He literally created the spacecraft on which this nation's program h
 Answer is yes.
 
 [02:50:49] Richard C. Hoagland:  
-He looked at me with a twinkle. He says, Hell yes.
+He looked at me with a twinkle. He says, "Hell yes."
 
 [02:50:52] Art Bell:  
 Yeah.
@@ -2018,7 +2024,7 @@ Oh yeah, it's a trivial add-on because once you're in Earth orbit, you're halfwa
 Yes.
 
 [02:51:48] Richard C. Hoagland:  
-Which, by the way, doesn't have to be done, David. Do you know the studies on that?
+Which, by the way, doesn't have to be done. David, do you know the studies on that?
 
 [02:51:51] Art Bell:  
 Uh huh.
@@ -2057,10 +2063,10 @@ I remember Armageddon. In Armageddon, that's exactly what they did. They took tw
 Well, they took two shuttles, but they also had a nuclear stage. Remember, they used nukes.
 
 [02:53:27] Art Bell:  
-I remember that.
+I remember that. Yes.
 
 [02:53:27] Richard C. Hoagland:  
-Yes, but that also was off the shelf.
+But that also was off the shelf.
 
 [02:53:30] Art Bell:  
 Right.
@@ -2105,7 +2111,7 @@ And why didn't Bill Clinton, the night of his State of the Union address, even t
 I don't know
 
 [02:55:31] Richard C. Hoagland:  
-For a joint session of Congress.
+Before a joint session of Congress?
 
 [02:55:32] Art Bell:  
 Right.
