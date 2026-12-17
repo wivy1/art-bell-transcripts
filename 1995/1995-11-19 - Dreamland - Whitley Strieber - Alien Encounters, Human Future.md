@@ -184,7 +184,7 @@ I don't know. I'm not sure. I don't think anyone could would be able to tell.
 It would be at least an open question, I'm sure.
 
 [00:18:59] Whitley Strieber:  
-Things would change. There's no meaningful contingency plans that I'm aware of that that that that speak to the sudden and unexpected and complete destruction of the United States government.
+Things would change. There's no meaningful contingency plans that I'm aware of that speak to the sudden and unexpected and complete destruction of the United States government.
 
 [00:19:12] Art Bell:  
 Should that occur, get your neck out a little further. We're about at the top of the hour here. Let's say Washington evaporated. What would you surmise the U.S. response to be?
@@ -216,9 +216,9 @@ There is since in the past three or four years. There's been a what I would desc
 Hundreds of thousands of people seeing them. Yes.
 
 [00:21:39] Whitley Strieber:  
-Well, yeah, and and and and video being taken that that as I say, that can't be disputed. And in fact, over Colorado just recently, there's been a a UFO, huge UFO, sighted. 
+Well, yeah, and video being taken that that as I say, that can't be disputed. And in fact, over Colorado just recently, there's been a a UFO, huge UFO, sighted. 
 
-And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the twenty six thousand year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, twenty twelve. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for for for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
+And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the twenty six thousand year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, twenty twelve. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
 
 [00:23:07] Art Bell:  
 That's incredible.
@@ -236,7 +236,7 @@ Yeah, I've been feeling that very strongly since I first had my encounters in in
 Can you describe? Would you describe that?
 
 [00:24:48] Whitley Strieber:  
-Well, I can, sure. What it was was a was it the encounter was directly related to the end of the book and forms the last chapter of the book. Which I mean, in other words, it was a direct communication that that that was placed where it was placed in my life to to provide me with the last chapter of the book. And the chapter was literally written the next a couple of days. It happened about I guess two weeks ago. It's about a week and a half ago. It was a week ago last Wednesday. That it that it I mean excuse me a week ago last Sunday that it took place.
+Well, I can, sure. What it was was a was it the encounter was directly related to the end of the book and forms the last chapter of the book. Which I mean, in other words, it was a direct communication that was placed where it was placed in my life to to provide me with the last chapter of the book. And the chapter was literally written the next a couple of days. It happened about I guess two weeks ago. It's about a week and a half ago. It was a week ago last Wednesday. That it that it I mean excuse me a week ago last Sunday that it took place.
 
 [00:25:26] Art Bell:  
 Are you are you a messenger?
@@ -319,7 +319,7 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's here's the thing about time, and about becoming hyperconscious and and and and and getting to the point where human the human mind exits time. Does that mean that we then go back across we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap. I
+But here's here's the thing about time, and about becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap. I
 
 [00:34:29] Art Bell:  
 Was going to say evolutionary leap.
@@ -372,7 +372,7 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think I think that that you do get you do get a a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has has has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think I think that that you do get you do get a a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
 
 [00:38:17] Whitley Strieber:  
 For a.
@@ -487,7 +487,7 @@ That's what Kodak told me, also.
 Yes. So
 
 [00:46:30] Whitley Strieber:  
-Now, now, however, the film stock I have already been have determined could be completely counterfeited today from the get go. Using it can be seamlessly counterfeited. What you have to do is you have to find a way to date the chemicals that are in the stock that that that you're given. That has not been done yet. That type of laboratory analysis has not, to my knowledge, been done. However, I will say this: if the stock is definitely that old and is not a recently constructed counterfeit, then then I think it has to be real because I don't think those eye coverings would be something someone could have dreamed up. Then it's too unusual a detail. See what I mean?
+Now, now, however, the film stock I have already been have determined could be completely counterfeited today from the get go. Using it can be seamlessly counterfeited. What you have to do is you have to find a way to date the chemicals that are in the stock that you're given. That has not been done yet. That type of laboratory analysis has not, to my knowledge, been done. However, I will say this: if the stock is definitely that old and is not a recently constructed counterfeit, then then I think it has to be real because I don't think those eye coverings would be something someone could have dreamed up. Then it's too unusual a detail. See what I mean?
 
 [00:47:19] Art Bell:  
 Oh yes. Well, I've heard people speculate those were in effect sunglasses that, of course, our sun might produce rays that they couldn't handle.
@@ -508,7 +508,7 @@ But yeah. But another thing, though, and don't forget this: there are people wit
 How likely is it that we are confusing altogether beings from another place with beings from another time?
 
 [00:48:25] Whitley Strieber:  
-It's of course possible, and and and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the the chemicals themselves are not just the film, not just the the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an eighty percent chance that it's genuine, but the twenty percent is a big twenty percent because there are people out there with the resources and the motivation to to to to go to the trouble of counterfeiting that film on on on empty celluloid, absolutely counterfeiting it from the get.
+It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the the chemicals themselves are not just the film, not just the the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an eighty percent chance that it's genuine, but the twenty percent is a big twenty percent because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
 
 [00:49:22] Art Bell:  
 Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that? They would do that to first convince
@@ -550,7 +550,7 @@ I'm in Vancouver, British Columbia.
 Very good. Go ahead.
 
 [00:51:18] Caller 1:  
-Oh, yeah. I'd just like to know if if if he's ever read any of Zecharia Sitchin's books.
+Oh, yeah. I'd just like to know if he's ever read any of Zecharia Sitchin's books.
 
 [00:51:26] Whitley Strieber:  
 Yes, The 12th Planet or
@@ -565,7 +565,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an eight ton weight to to to to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an eight ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an eight ton press against granite.
+That that the the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an eight ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an eight ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an eight ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
@@ -653,7 +653,7 @@ What these people are being exposed to it. Because if they are being exposed to 
 Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that it could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.
 
 [01:02:19] Whitley Strieber:  
-Well, indeed, and I was I was also struck by it. I thought it was very strange that that that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
+Well, indeed, and I was I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
 
 [01:02:45] Art Bell:  
 Camp David's very secure too.
@@ -688,7 +688,7 @@ All right, sir.
 All right, we've got it. We've got it. Believe me, we've got the question. Are chemicals?
 
 [01:04:06] Whitley Strieber:  
-Yeah. One pass. Terence McKenna told me the same thing that this listener is telling me that psilocybin brought this motif up, and it's interesting. I mean, I think that there's definitely an interdimensional aspect of this thing, and that there's something about the way the it's almost like a vibratory level in the body that apparently these drugs can change. Some of them can change this, and you begin to be able to look into other worlds. But you can do that without the drugs, I think. But they are-they are a path. I mean, we're not. No, I-I don't know what they're a path into. Whether they're a path into memory, or they're a path into really an ability to look into another world, or or or not. Well, they are
+Yeah. One pass. Terence McKenna told me the same thing that this listener is telling me that psilocybin brought this motif up, and it's interesting. I mean, I think that there's definitely an interdimensional aspect of this thing, and that there's something about the way the it's almost like a vibratory level in the body that apparently these drugs can change. Some of them can change this, and you begin to be able to look into other worlds. But you can do that without the drugs, I think. But they are-they are a path. I mean, we're not. No, I-I don't know what they're a path into. Whether they're a path into memory, or they're a path into really an ability to look into another world, or not. Well, they are
 
 [01:04:54] Art Bell:  
 An altered state.
@@ -869,7 +869,7 @@ And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoi
 There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-it's-it's beyond belief. Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
 
 [01:19:29] Whitley Strieber:  
-You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Help! I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to to to analyze the moon probes.
+You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Help! I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to analyze the moon probes.
 
 [01:19:53] Art Bell:  
 I've heard that.
@@ -913,7 +913,7 @@ Well, mine are blue and they definitely vibrate. They tingle if you hold them in
 Well, it's certainly better than I visited the aliens, and all I got was this lousy T-shirt.
 
 [01:21:38] Whitley Strieber:  
-Yeah, right. Well, the three, the three, in in in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that that that the building block of the universe, a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
+Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe, a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
 All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?

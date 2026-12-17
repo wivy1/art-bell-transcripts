@@ -95,7 +95,7 @@ Everything that has been reported to the police, it's been exactly the same way.
 Is that some people are reporting this strange creature with the spines running from the head down the back and with these large red eyes?
 
 [00:15:36] Unknown Speaker 1 (recording):  
-Okay, you know, looking at a a bullfrog, the way the the the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a a giant frog,
+Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a a giant frog,
 
 [00:16:03] Linda Moulton Howe (recording):  
 A
@@ -107,13 +107,13 @@ Flying giant frog with with sort of mixed with with maybe a monkey or something.
 Did the chickens have the same holes?
 
 [00:16:40] Unknown Speaker 1 (recording):  
-Yes, they did have it. They did have them in between their wings. They had the they had them in between their wings. The thing is that we can't understand that it's it could be it's very strange that this animal attacks different kinds of animals by bunch by bunch and just all at one time. They they they collapse 80 or maybe oh they collapse the 79 chickens all at one time. They attacked it. They they they sucked their blood out and they killed them. And nobody knows how that you know. Of course, to catch one chicken, it's very hard. To kill one, and it's very hard. You know, to kill five or six at the same time, it's very hard. But you know, seventy-nine chickens at one time, it's very difficult. And this is why we are still investigating where all these kinds of different people, different part of the island, are calling us and letting us know that they last night they killed their cow, they killed their horse, they killed the four rabbits the other night. Last night they had a out in Carolina. Somebody killed two rabbits. They the other night they killed they killed four chickens.
+Yes, they did have it. They did have them in between their wings. They had the they had them in between their wings. The thing is that we can't understand that it's it could be it's very strange that this animal attacks different kinds of animals by bunch by bunch and just all at one time. They collapse 80 or maybe oh they collapse the 79 chickens all at one time. They attacked it. They they they sucked their blood out and they killed them. And nobody knows how that you know. Of course, to catch one chicken, it's very hard. To kill one, and it's very hard. You know, to kill five or six at the same time, it's very hard. But you know, seventy-nine chickens at one time, it's very difficult. And this is why we are still investigating where all these kinds of different people, different part of the island, are calling us and letting us know that they last night they killed their cow, they killed their horse, they killed the four rabbits the other night. Last night they had a out in Carolina. Somebody killed two rabbits. They the other night they killed they killed four chickens.
 
 [00:17:56] Linda Moulton Howe (recording):  
 And they all have...
 
 [00:17:58] Unknown Speaker 1 (recording):  
-These puncture holes. Yes, they did. And they and they were in in in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
+These puncture holes. Yes, they did. And they and they were in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
 
 [00:18:26] Linda Moulton Howe:  
 Art Eddie Deese Conde says that the number of animals killed in the last two months is estimated now to be several hundred, and it's reminding me and others there in the media world of the famous vampire of Smokey, which terrorized Puerto Rico in the 1970s.
@@ -455,7 +455,7 @@ That's true.
 You
 
 [00:51:35] Art Bell:  
-Know. But but but when I said that, I meant in our lifetimes, in our children's lifetimes. In other words,
+Know. But when I said that, I meant in our lifetimes, in our children's lifetimes. In other words,
 
 [00:51:42] Moira Timms:  
 If you go by the prophecies, Art, Edgar Cayce said they would be discovered. Now, it is a fact that people in the Department of Antiquities have been sympathetic to Gordon Michael Scallion's approach to things, and the man who I have a personal friend who is friends with the director of the Antiquities. And although I know there's a lot of professional jealousy that goes on in high circles where this kind of professionalism is involved, they want themselves to be the ones to release this stuff or to be the discoverers. They don't want lay people with a lot of chutzpah cracking the code for them. They don't want those people to get the credit for what they later do. So I think that there's enough people expecting and feeling deeply that there is something there that it would be very hard at this time, especially given the revelation of these tunnels, to sit on the rest.

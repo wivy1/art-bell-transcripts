@@ -1419,7 +1419,7 @@ Good morning, Art and Wayne. This is Eric in Fresno on KMJ 580.
 Yes, sir.
 
 [01:28:20] Caller 4 (Eric):  
-And I was just gonna to chime in and and and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
+And I was just gonna to chime in and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
 
 [01:28:50] Wayne Green:  
 Oh, heck, we've got over two dozen satellites up there just for ham radio.

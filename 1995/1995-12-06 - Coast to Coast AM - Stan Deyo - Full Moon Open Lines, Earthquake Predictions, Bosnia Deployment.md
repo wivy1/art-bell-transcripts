@@ -1120,7 +1120,7 @@ Yeah, Charlie, but that's like saying one person's patriot is another person's t
 I don't care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
-In other words, you you you would feel a real loss if they should actually get Gingrich.
+In other words, you would feel a real loss if they should actually get Gingrich.
 
 [01:36:57] Caller 21 (Charlie):  
 Exactly. You know what's going to happen in 1996?

@@ -448,10 +448,10 @@ That was part and parcel of the breakthrough discovery by made by Ingo Swann, th
 An extremely gifted natural psychic who turned his attention on himself and said, " How am I doing this?" and was able to put together a model for how he himself, as a naturally gifted psychic, was communicating his unconscious to his conscious awareness. When he put together this model, which is a set of protocols, behavioral protocols that I teach and that he taught me, we're able to discriminate to teach ourselves how to distinguish imagination all the time from what we call the signal-that is, the data that's associated with our target.
 
 [00:53:22] Art Bell:  
-So the the the signal is just sort of a part of the overall noise level.
+So the signal is just sort of a part of the overall noise level.
 
 [00:53:28] Edward A. Dames:  
-The signal is that little weak voice, if you will, that is associated with the target, as opposed to our own background noise, the day-to-day, moment-to-moment conscious noise that that that we have, you know, in our conscious mind.
+The signal is that little weak voice, if you will, that is associated with the target, as opposed to our own background noise, the day-to-day, moment-to-moment conscious noise that we have, you know, in our conscious mind.
 
 [00:53:42] Art Bell:  
 Is there a way, or you may not want to, and I don't want to push into it, but is there a way to briefly describe to us the methods that methodology you use?
@@ -578,7 +578,7 @@ There were. There was one death, but it was a heart attack. One of the one of th
 All right. From Variety magazine, there was a soldier featured recently who had been shot in the head. Do you know about this man? Apparently, shot in the head and developed psychic abilities after that. Worked on Saddam Hussein for a while, then I guess. In fact, he was used against Saddam Hussein. They said during the Gulf War, and his conscience conscience began to bother him. Do you know anything about this?
 
 [01:06:25] Edward A. Dames:  
-That soldier was my former vice president, and he fabricated the complete story. He was shot in the head in Jordan on a training exercise. He was the safety officer for gunnery practice, and he stood up in front of his men, and he was shot in the helmet. His Kevlar helmet took the round, and he had a headache for two days. that's that's the extent of that. I I I have fired him. He was dishonorably discharged from the U.S. Army, less than honorable discharge, and moved up a court martial. And I I I can't have people like that associated with Psi Tech.
+That soldier was my former vice president, and he fabricated the complete story. He was shot in the head in Jordan on a training exercise. He was the safety officer for gunnery practice, and he stood up in front of his men, and he was shot in the helmet. His Kevlar helmet took the round, and he had a headache for two days. that's that's the extent of that. I have fired him. He was dishonorably discharged from the U.S. Army, less than honorable discharge, and moved up a court martial. And I can't have people like that associated with Psi Tech.
 
 [01:06:58] Art Bell:  
 So you've got to be very careful, don't you? And I assume you go through a tremendous screening process in trying to determine how do you, by the way, determine if somebody is genuine? If I came to you and I said, look, I can read minds, I can see what others are doing, I already have that ability. How would you test me?
@@ -906,7 +906,7 @@ The rest of them, the Office of Naval Intelligence, et cetera, et cetera. Believ
 I do, yes.
 
 [01:33:33] Dr. Rod Lewis:  
-Their their their reasoning for this is that it is the end of the world as a matter of national security. So they're very interested in what's coming up around the pike.
+Their reasoning for this is that it is the end of the world as a matter of national security. So they're very interested in what's coming up around the pike.
 
 [01:33:43] Art Bell:  
 I'm not sure national security even serves serves what will occur properly. Of course, it's national security. It's the world security. It's the
@@ -963,7 +963,7 @@ As a matter of fact, it is interesting you would bring that up. I'm hearing stor
 Exactly.
 
 [01:39:16] Art Bell:  
-I'm hearing stories about a new disease that is jumping from horses to humans in Australia. All kinds of weird building information in these areas, and I guess that goes back to your your theory of Earth and and and us human beings as leeches.
+I'm hearing stories about a new disease that is jumping from horses to humans in Australia. All kinds of weird building information in these areas, and I guess that goes back to your your theory of Earth and us human beings as leeches.
 
 [01:39:37] Dr. Rod Lewis:  
 Well, I said parasite.
@@ -1521,7 +1521,7 @@ Hi, and and I have I have a degree at UCSD in cognitive science. We study the th
 Right. So- excuse me, where are you going with this?
 
 [02:16:45] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at at data that could support in terms in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that that that this is not like my fiance and I reading each other's minds when we just know each other really well.
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at at data that could support in terms in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
 
 [02:17:21] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.
@@ -1581,7 +1581,7 @@ I have a friend who's a Native American medicine man, and he told me about a lot
 Well, all right, there are many paths, aren't there, Doctor? Perhaps to the same destination. Could that be said?
 
 [02:19:59] Dr. Rod Lewis:  
-I think so. It's you know we we we're now becoming a little bit different in our approach towards especially medical issues. You know, we talk about holistic medicine that you not you not only treat the disease but you treat the person as a whole.
+I think so. It's you know we're now becoming a little bit different in our approach towards especially medical issues. You know, we talk about holistic medicine that you not you not only treat the disease but you treat the person as a whole.
 
 [02:20:14] Art Bell:  
 Yes,

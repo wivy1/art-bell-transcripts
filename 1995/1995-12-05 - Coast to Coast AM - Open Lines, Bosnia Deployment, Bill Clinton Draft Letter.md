@@ -960,7 +960,7 @@ Oh yes, yes.
 You kind of cut her off, and I think that those are the kind of people that we ought to be hearing from. Well, she may have had some insight into what was going on and to the ethnic differences and so forth, and you sort of cut her off.
 
 [01:13:13] Art Bell:  
-Well, I sort of cut off a lot of people, sir. We we we only have so much time on the air.
+Well, I sort of cut off a lot of people, sir. We only have so much time on the air.
 
 [01:13:17] Caller 13 (John):  
 Yeah, but she wasn't on that long.
@@ -1368,13 +1368,13 @@ When he calls, we'll do the show.
 Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Likas is coming in Kansas City?
 
 [01:41:18] Art Bell:  
-Yes, I I I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
+Yes, I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
 
 [01:41:32] Caller 21 (Chris):  
 I just wanted to know if you wanted me to ask him any questions for you.
 
 [01:41:39] Art Bell:  
-No, I I I'd just soon take the high road here.
+No, I'd just soon take the high road here.
 
 [01:41:43] Caller 21 (Chris):  
 Just take the high road, huh?
@@ -2748,7 +2748,7 @@ And that little girl was just as perfect as any could be, except her mother's be
 Said. I said that seems impossible.
 
 [02:35:36] Caller 35:  
-I know, but it it it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
+I know, but it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
 
 [02:35:49] Art Bell:  
 Maturing, yes. All right, ma'am, I've got to run, but thank you very much for the call. And this is right down the alley of what you were just saying. Listen very carefully. "The rebirth of the baby is no miracle in the big picture. However, to us it is. I call it the spontaneous regeneration of life created by the mother's love for her child. It was the mother's faith and love and grief that sparked or rekindled the life force from behind the child, on the other side, brought it here, and now. She would make for a great study herself. She's a great mom, teaching us all a lesson in compassion. On the quantum level, the very tiny level, these things happen all the time. It's just rare for us to see or witness them. What is interesting to me is that it took three and a half hours. Realize our time is relative. She's also teaching us that our belief systems can be flexible, and are not set in concrete. I'm sure you'll see and hear more of this kind of miracle, but understand they are not. They are only rare so far in our world. Look around you and examine nature. Even a tiny blade of grass, it is a miracle. It is able to grow out of the ground at all. Stop and think about it. Transforming dirt, water, and sunlight into a living thing must be black magic. The seed is always the unmanifest potential. It is always here. Everything is intentional. It's all part of the quickening." Signed, one of your listeners. It is the most cogent fax I've received this morning on what, to me, is a miracle. East of the Rockies, you're on the air. Hi.

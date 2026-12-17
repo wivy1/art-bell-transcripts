@@ -209,7 +209,7 @@ You know, this is going to surprise you, but over the past several days, Doctor,
 Right, and I and I have picked up some of that same same data, and and you know the the issues come to me, and people have asked, you know, could this be HAARP? And the answer is, yeah, it could be, you know, but that's against
 
 [00:25:16] Nicholas J. Begich:  
-Speculative. But but but I wanted to add to that. On top of the night, we had all this magnetic anomaly baloney going on. I started getting faxes from people. You may have even heard me read one from people who said, you know, it's funny thing, we were in this wonderful mood, and the other day, and on the very day the magnetic business occurred, and all of a sudden, a light-hearted, happy mood turned into a depressed, for no reason, and there was a whole group, a depressed, unusual, strange mood, just like that.
+Speculative. But I wanted to add to that. On top of the night, we had all this magnetic anomaly baloney going on. I started getting faxes from people. You may have even heard me read one from people who said, you know, it's funny thing, we were in this wonderful mood, and the other day, and on the very day the magnetic business occurred, and all of a sudden, a light-hearted, happy mood turned into a depressed, for no reason, and there was a whole group, a depressed, unusual, strange mood, just like that.
 
 [00:25:51] Nicholas J. Begich:  
 Yeah, and that can happen, and... But what it requires in order to happen is it requires an ELF in the low range, in the one to thirty hertz range, is what the research shows, and we point to that research in the text. The text has three hundred and fifty-seven footnoted sources, so as people roll through, they can actually go to those source documents and see for themselves. But when you're operating in that low frequency range, if it's delivered in the right waveform at the right frequency, you can create these effects. Now let's talk about what the military said when we interviewed them about the earth-penetrating tomography application. What they told us...
@@ -1118,7 +1118,7 @@ Well,
 You know, you
 
 [01:58:41] Nicholas J. Begich:  
-Know, I've I've read most of the major religions to some degree in terms of of study, and a lot of the minor religious philosophies, and and and kind of where I'm at is, you know, people kind of arrive at the same point from a lot of different directions, and there's a lot, and you know, we're at the end of the millennium. There's a lot of of speculation
+Know, I've I've read most of the major religions to some degree in terms of of study, and a lot of the minor religious philosophies, and kind of where I'm at is, you know, people kind of arrive at the same point from a lot of different directions, and there's a lot, and you know, we're at the end of the millennium. There's a lot of of speculation
 
 [01:59:01] Nicholas J. Begich:  
 And
@@ -1126,7 +1126,7 @@ And
 Religious quarters, and by psychics, by all kinds of people, and then and then here we are on the science side of that equation, and yet we're we're coming, you know, we're sort of converging on the same sort of conclusions.
 
 [01:59:14] Art Bell:  
-Yeah, I've always really wondered whether someday science will reach out and touch religion, or the other way around. It might happen. We we we got to move quickly here. West of the Rockies, you're on the air with Dr. Begich. Where are you calling from?
+Yeah, I've always really wondered whether someday science will reach out and touch religion, or the other way around. It might happen. We got to move quickly here. West of the Rockies, you're on the air with Dr. Begich. Where are you calling from?
 
 [01:59:26] Caller 11:  
 I'm calling from Fairbanks,
@@ -1144,7 +1144,7 @@ Yes.
 Well, what if the government wanted to go ahead with their plans to establish a new world order? Could this be used to control people's attitudes to accept that?
 
 [01:59:44] Nicholas J. Begich:  
-You know, that book I quoted earlier, called Between Two Ages, by Zbigniew Brzezinski. People who have that political belief structure in terms of new world order will will will immediately zero in on Brzezinski as being one of the big players in that whole line of thinking, in terms of having that happen, if people read that book, it was written in 1970, and it sort of lays out what he expects to happen over the next 25 years. And you know, if you read it, he could have been a psychic because he laid it out so clearly as to what would happen, both culturally, economically, and socially, both in the United States and globally. It's scary.
+You know, that book I quoted earlier, called Between Two Ages, by Zbigniew Brzezinski. People who have that political belief structure in terms of new world order will immediately zero in on Brzezinski as being one of the big players in that whole line of thinking, in terms of having that happen, if people read that book, it was written in 1970, and it sort of lays out what he expects to happen over the next 25 years. And you know, if you read it, he could have been a psychic because he laid it out so clearly as to what would happen, both culturally, economically, and socially, both in the United States and globally. It's scary.
 
 [02:00:23] Art Bell:  
 I would doubt that they could focus specifically an idea into somebody's head, but certainly making making making them all right. We will, but making them generally compliant or placid certainly would seem to be within the realm of the current capability of the the technology you're talking about, they're working on now. Would that be accurate? Do you think?

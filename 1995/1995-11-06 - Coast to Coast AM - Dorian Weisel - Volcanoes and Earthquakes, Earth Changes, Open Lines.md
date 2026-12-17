@@ -521,10 +521,10 @@ As a rising and vibration.
 I know, but see, they use all these flowery words. Gordon does it. Other visionaries do it. Doctor Snow did it yesterday. Transition, change, all for the better. But when you look at the maps that these people produce, you will see that probably nigh onto about a half or more of the population will die. Now there are 260 million people in America alone.
 
 [00:31:35] Art Bell:  
-Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and and and I I I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
+Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
 
 [00:32:01] Caller 5:  
-Well, that that that's what surprises me. Right? Are are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I I'm excited too.
+Well, that's what surprises me. Right? Are are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I I'm excited too.
 
 [00:32:15] Art Bell:  
 Well, I don't know what you mean by excited. I I'm not in a hurry to move on spiritually. I like I kind of enjoy my life here on Earth at the moment, and so if you ask me, would I like it to occur tomorrow? My answer is no.
@@ -643,7 +643,7 @@ This this is the River of Eagles.
 Oh, Eagle River, Alaska.
 
 [00:40:08] Caller 7:  
-Yes, this this this is the Nation of Israel.
+Yes, this is the Nation of Israel.
 
 [00:40:12] Art Bell:  
 It is.
@@ -721,7 +721,7 @@ And Robert Strange McNamara called the planes, made the planes go back from the 
 You're still dancing around here. So, really, what you're saying is you're glad Rabin is dead. You think he ordered the the hit, in essence?
 
 [00:42:10] Caller 7:  
-No, no. What I'm saying is I'm not glad Rabin is, and I think it's a terrible thing. But I'm just saying that this the scripture says that that that he had blood on his hands, and that the wicked shall not enjoy the fullness of their years; that they'll be cut off from the land of the living. And I think he had the blood of our servicemen on his hands.
+No, no. What I'm saying is I'm not glad Rabin is, and I think it's a terrible thing. But I'm just saying that this the scripture says that he had blood on his hands, and that the wicked shall not enjoy the fullness of their years; that they'll be cut off from the land of the living. And I think he had the blood of our servicemen on his hands.
 
 [00:42:27] Art Bell:  
 Well, you know what I think.
@@ -814,7 +814,7 @@ And generically, we all believe Kilauea to be a very benign volcano. Those in th
 Well, in its nearly constant activity, there's some lava flow, right, and smoke and belching and all the rest of it. So there's not much to the theory that you know. A lot of people, for example, with respect to earthquakes in the central part of California, think that if there are a lot of small earthquakes, that is cool because it is relieving tension and preventing a big slippage. Now, I guess that's not true in the world of volcanoes necessarily, huh?
 
 [00:53:03] Dorian Weisel:  
-Well, earthquakes have to be broken down into several categories initially. What is generating the earthquake would have to be brought in right off the bat. Like if rock is moving, you have two rigid pieces of rock that are, in some sense, separate from each other, and one moves adjacent to the other and bangs into it. It creates a ripple, a sound wave, a earthquake that travels through the ground, and we understand that one. When magma moves underground, it too causes sound waves or earthquakes. Generates energy that has to propagate through the rock around it, and those two are in that same generic class called earthquakes. One of the the the earthquakes that are volcanic, if you will, or sizing or are magmatic in their origin are are usually in the form of tremor and have a much different signal if you were to look at this on the way scientists plots this this information, than a rigid earthquake that is a release of energy that's at a very specific instant and then dies out.
+Well, earthquakes have to be broken down into several categories initially. What is generating the earthquake would have to be brought in right off the bat. Like if rock is moving, you have two rigid pieces of rock that are, in some sense, separate from each other, and one moves adjacent to the other and bangs into it. It creates a ripple, a sound wave, a earthquake that travels through the ground, and we understand that one. When magma moves underground, it too causes sound waves or earthquakes. Generates energy that has to propagate through the rock around it, and those two are in that same generic class called earthquakes. One of the earthquakes that are volcanic, if you will, or sizing or are magmatic in their origin are are usually in the form of tremor and have a much different signal if you were to look at this on the way scientists plots this this information, than a rigid earthquake that is a release of energy that's at a very specific instant and then dies out.
 
 [00:54:12] Art Bell:  
 All right, I've got late news that there was a 4.7 tremor or earthquake, whatever you want to call it, exactly one mile under Mount Vesuvius today.
@@ -856,7 +856,7 @@ Well, that's that's hard to place. My my business really is not in the in the fu
 All right.
 
 [00:58:52] Dorian Weisel:  
-What what is going on is is is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5 if not moving into the lower eight point eight point two and point three they published reports talking about an area that is running through the San Bernardino San Bernardino Mountains and specifically spoke about an area called with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
+What what is going on is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5 if not moving into the lower eight point eight point two and point three they published reports talking about an area that is running through the San Bernardino San Bernardino Mountains and specifically spoke about an area called with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
 
 [00:59:54] Art Bell:  
 Right.
@@ -1001,7 +1001,7 @@ I did not go to the government officially. I went to individuals that were.
 No, I understand. Scientists,
 
 [01:12:30] Dorian Weisel:  
-Environment, educational, and scientific, and and in the U.S. Geological Survey, and you know, ask them to review these ideas. I am able to interpret. You know, when when when he calls it wrong, in a sense, you know, on details, it's obvious that he's just trying to fill in the gaps. But he has a very clear picture, and and he shouldn't even have to try to clear and fill in the gaps. He's just got a wonderfully clear picture. I.
+Environment, educational, and scientific, and and in the U.S. Geological Survey, and you know, ask them to review these ideas. I am able to interpret. You know, when he calls it wrong, in a sense, you know, on details, it's obvious that he's just trying to fill in the gaps. But he has a very clear picture, and and he shouldn't even have to try to clear and fill in the gaps. He's just got a wonderfully clear picture. I.
 
 [01:12:58] Art Bell:  
 How did they come back to you? In other words, these scientists at first they pooh-poohed it. Then you say within a week they came back, and how did they approach you when they came back? I mean, in other words,
@@ -1057,7 +1057,7 @@ And that is what drives the plate. And he's right about that. That force is the 
 Now I would like I'm trying to this is a theater of the mind radio, and so here we've got this iron core, and if it shifts to one side, then it puts pressure on the magma universally or specifically.
 
 [01:18:45] Dorian Weisel:  
-I I I I almost see it more like we're talking about spinning objects, and there's a slight wobble, there's a slight out aroundness about the object itself.
+I almost see it more like we're talking about spinning objects, and there's a slight wobble, there's a slight out aroundness about the object itself.
 
 [01:18:54] Art Bell:  
 Yeah,
@@ -1291,7 +1291,7 @@ Or or maybe we we might think of it in terms of the warmer waters going there. W
 It's true,
 
 [01:41:11] Dorian Weisel:  
-And and and so we have essentially given this this concept of of an underlying change. Magma is is is what we know about as lava on the surface of the Earth. Is a process of the Earth cooling over time. The Earth is any other satellite in space. It's in a very cold environment by itself. It has no source of renewable energy, and it is cooling. Any disruption in that in that whole process will will possibly open up the seams, if you will. And so I I I come at the idea of your quickening from another another vantage point. But I think we're verging on the same thing. I think it's now is the time that we are essentially evened out, if you will.
+And so we have essentially given this this concept of of an underlying change. Magma is what we know about as lava on the surface of the Earth. Is a process of the Earth cooling over time. The Earth is any other satellite in space. It's in a very cold environment by itself. It has no source of renewable energy, and it is cooling. Any disruption in that in that whole process will will possibly open up the seams, if you will. And so I come at the idea of your quickening from another another vantage point. But I think we're verging on the same thing. I think it's now is the time that we are essentially evened out, if you will.
 
 [01:42:03] Art Bell:  
 That's what worries me. Everybody coming at it from all these different points of view and reaching the same rough conclusions. West of the Rockies, you're on the air with Dorian. I don't want to say Weisel. Weisel.
@@ -1336,7 +1336,7 @@ Well, the main the main component of ozone depletion is is chlorine, and it's a 
 I thought I thought it was supposed to be CFCs from coolant.
 
 [01:43:42] Dorian Weisel:  
-Yes, but those both what what what I understand to happen is those what you're referring to as CFCs migrate from the surface of the Earth through the ozone layer. They're very light. They go above the ozone layer and they are pounded. They are assaulted by excessive ultraviolet radiation that's on the other side of the ozone layer, and they are altered and turned to chlorine and become heavy and fall back down through the ozone layer. And at that time, they do the damage that they do. And so most of the human of our behavior that is is affecting that process is is is is released here and takes a long time to migrate up to do the damage. Whereas the current space shuttle program is is is releasing these particles at the so at that point.
+Yes, but those both what what what I understand to happen is those what you're referring to as CFCs migrate from the surface of the Earth through the ozone layer. They're very light. They go above the ozone layer and they are pounded. They are assaulted by excessive ultraviolet radiation that's on the other side of the ozone layer, and they are altered and turned to chlorine and become heavy and fall back down through the ozone layer. And at that time, they do the damage that they do. And so most of the human of our behavior that is is affecting that process is released here and takes a long time to migrate up to do the damage. Whereas the current space shuttle program is releasing these particles at the so at that point.
 
 [01:44:30] Art Bell:  
 Fascinating. All right, west of the Rockies, you're on the air with Dorian Weisel.
@@ -1473,7 +1473,7 @@ Eighty kilometers long.
 Yeah.
 
 [01:56:15] Dorian Weisel:  
-Yeah. The shelf broke off. That was before it broke off. It's gone. It's a it's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about cycles of the freezing and the releasing it back into water of water, and and it's now understood that when the water releases, let's say the Earth is warming, we we we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that three hundred feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like two hundred feet of ocean rise without all these other discussions. Just forget the other ones.
+Yeah. The shelf broke off. That was before it broke off. It's gone. It's a it's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about cycles of the freezing and the releasing it back into water of water, and and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that three hundred feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like two hundred feet of ocean rise without all these other discussions. Just forget the other ones.
 
 [01:57:19] Art Bell:  
 Wait, wait a minute. Let me get this straight. Hold it, Dorian. Let me get it straight. Two hundred feet of ocean rise.
@@ -1485,7 +1485,7 @@ Yes.
 Two hundred feet.
 
 [01:57:28] Dorian Weisel:  
-It is just built into the plan, not in your lifetime necessarily, but built in the plan. But scientists now say, when they look at what is the mechanism that releases that water, how fast does it happen? They're saying, wow, we we we we see evidence of hundred foot, two hundred foot changes in sea level in five years, and when the scientists that have came out with their their their their their thought their theories about the ozone depletion, what was seventy five somewhere in that region, they said if our theories are correct, the very first real tangible absolute sign we will see is when the ice shelves in Antarctica start to break up.
+It is just built into the plan, not in your lifetime necessarily, but built in the plan. But scientists now say, when they look at what is the mechanism that releases that water, how fast does it happen? They're saying, wow, we we we we see evidence of hundred foot, two hundred foot changes in sea level in five years, and when the scientists that have came out with their thought their theories about the ozone depletion, what was seventy five somewhere in that region, they said if our theories are correct, the very first real tangible absolute sign we will see is when the ice shelves in Antarctica start to break up.
 
 [01:58:10] Art Bell:  
 West of the Rockies, you're on the air with Dorian Weisel. Hi.
@@ -1701,7 +1701,7 @@ Yeah, I know.
 That's the area you're talking about, there, right?
 
 [02:10:12] Dorian Weisel:  
-Well, you you have to understand you you live in the in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what what what drives that?
+Well, you you have to understand you you live in the in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
 
 [02:10:24] Art Bell:  
 All right, look, we're at the we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.
@@ -2007,7 +2007,7 @@ I was curious: is how they are formed, volcanoes. Is any mountain capable of bec
 Yeah, that's a that's a good question. Really, it is a good question. Could a volcano, Dorian, begin to form anywhere? Literally, is any mountain suspect of becoming a volcano, or is a volcano just as likely to erupt on the old flat ground somewhere?
 
 [02:24:35] Dorian Weisel:  
-No, volcanoes are associated with with some access through the crust of the Earth for that hot material to vent. So you have to have something that that is is is conducive or not. An area like the Himalayas would not be. They're caused by the compression of the Asian continent, as as India, the subcontinent of India, rammed into the continent and and pushed that rock together. So you can imagine very dense material that's very thick as it's been compressed and piled up and compressed. Whereas Hawaii is in the middle of the Pacific Ocean, where the crust is very thin under a big load of the ocean and and stretched very thin. So you have we have the ability for the magma to come out through the crust here. It's got a path of least resistance. Part of the equation involved.
+No, volcanoes are associated with with some access through the crust of the Earth for that hot material to vent. So you have to have something that that is conducive or not. An area like the Himalayas would not be. They're caused by the compression of the Asian continent, as as India, the subcontinent of India, rammed into the continent and and pushed that rock together. So you can imagine very dense material that's very thick as it's been compressed and piled up and compressed. Whereas Hawaii is in the middle of the Pacific Ocean, where the crust is very thin under a big load of the ocean and and stretched very thin. So you have we have the ability for the magma to come out through the crust here. It's got a path of least resistance. Part of the equation involved.
 
 [02:25:30] Art Bell:  
 All right, Dorian, hold on. We'll be right back to you. I'm Art Bell. This is Coast to Coast AM.
@@ -2082,7 +2082,7 @@ Yes.
 Yes. Okay,
 
 [02:30:39] Dorian Weisel:  
-I got another one for you. If if if some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
+I got another one for you. If some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
 
 [02:31:00] Art Bell:  
 Well, I'm right now though. I'm taking what you're saying.
@@ -2094,10 +2094,10 @@ Okay.
 And to you, what is the good part of it?
 
 [02:31:06] Dorian Weisel:  
-The the the idea that that we actually have some specialness about our beings that goes beyond our mortal lifetime.
+The idea that that we actually have some specialness about our beings that goes beyond our mortal lifetime.
 
 [02:31:18] Art Bell:  
-Uh huh. So in other words, the good part of it is we are not limited to our physical bodies. See, I I I think of it a very different way. Anyway, we'll be right back. I think
+Uh huh. So in other words, the good part of it is we are not limited to our physical bodies. See, I think of it a very different way. Anyway, we'll be right back. I think
 
 [02:33:48] Art Bell:  
 When I first heard him, I thought Dorian was a kind of a spiritual kind of I've learned to love the bomb kind of guy who realized he'd be the first to go. But as I listened more to Dorian, I've come to realize that he actually thinks he's in a safe place, a quarter mile from Kilauea's crater. That's where he is, quarter mile from Kilauea's crater on the Big Island of Hawaii. So, so I don't know that he's what I first thought he was. I think actually he thinks he's in a safe place. Maybe he is. What do I know?
@@ -2124,7 +2124,7 @@ Myself, no.
 No.
 
 [02:38:06] Dorian Weisel:  
-I I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the the the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
+I I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
 
 [02:39:04] Art Bell:  
 So, in other words, with regard then to virgins, you are in favor of retention of our national resources.
@@ -2350,7 +2350,7 @@ Some people are seeing some changes in visions, like saying that here in Decembe
 Well, let's stick with the science. He said the water is getting hotter in that area. Hot springs are getting hotter.
 
 [02:49:30] Dorian Weisel:  
-Well, that makes sense. I I told you that it is understood that there is an increase in in in volcanism underneath Yellowstone. So, I mean, what what I basically been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
+Well, that makes sense. I I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
 
 [02:50:01] Art Bell:  
 All right, interesting. First time caller line, you're on the air with Dorian Weisel. Hi.
@@ -2410,7 +2410,7 @@ Yeah, all we're actually all I would say I was trying to do by by sitting here t
 Right. All right. Well, that's you mean kind of like where you live?
 
 [02:53:08] Dorian Weisel:  
-Well, no, where you live, where everyone lives, whether the timescale of its movement or the the the the catastrophicness of any given part of its movement is is a variable, but the Earth is alive. And
+Well, no, where you live, where everyone lives, whether the timescale of its movement or the catastrophicness of any given part of its movement is is a variable, but the Earth is alive. And
 
 [02:53:23] Art Bell:  
 I will tell you this, Gordon Michael Scallion, upon the occasion of his last interview, at the end of the interview, like we're at right now, said, "Follow your gut, follow your instinct." Absolutely, and you agree with that?
