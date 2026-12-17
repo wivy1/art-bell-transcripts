@@ -845,10 +845,10 @@ Absolutely true. So the people who make the arms are pulling the strings. And th
 Probably so. You're talking about you're about the people with the heavy bucks and the people, you know. I could name names, and but it wouldn't mean anything to most people. You wouldn't know these names. The people who are really in charge, you rarely even hear about.
 
 [01:44:28] Art Bell:  
-All right, Jim, hold on. We're at the bottom of the hour. Time flies. This is Coast to
+All right, Jim, hold on. We're at the bottom of the hour. Time flies. This is Coast to Coast AM.
 
 [01:45:16] Ross Mitchell:  
-The Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:46:01] Art Bell:  
 All right, back now to Jim Marrs, and you looked, you studied President Kennedy quite extensively. What did President Kennedy, if anything, know about this whole alien UFO question?
