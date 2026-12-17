@@ -19,7 +19,7 @@ So much time has gone by. There really are quite a number of things that I wish 
 
 In addition to this, I got an email from somebody who watches, you know, New York City news, and I think one of the premier weather forecasters there on one of the big stations in New York. I received information from buoys that said the water was in the 80s. I mean, way, way above where it ought to be, and he simply said, " You know, I don't believe it." And I believe an offer was made for him to check it out for himself, which he, I understand, declined. But the fact of the matter is, something is definitely going on with ocean temperatures right now. It's going to affect the world's weather. It's affecting our weather. It will affect all weather. The ocean has so much of an effect on our climate that even a small variation in what's going on with regard to ocean temperatures and, of course, those all-important currents, will have a magnifying effect on the entire environment. And you wouldn't believe how small the margin of life is on Earth. And by margin, I mean we live within a certain temperature range of things happening. And if that were just to be altered a few degrees one way or the other, we might not be here.
 
-Scientists are gaining insight. The following comes from `CNN.com`. Insight about December's devastating earthquake and tsunami. From the actual sounds, they got the actual sounds of the 9.3 quake in the Indian Ocean. It's really quite an eerie sound. Hear the earth ripping apart like that. We hear it on smaller earthquakes quite frequently, but something of this scale that just goes on for eight minutes or more is very unprecedented, according to Maya Tolstoy, marine geophysicist at Columbia University's Lamont-Doherty Earth Observatory. Said she, " It gave me the chills when I first heard." The dramatic soundtrack of the rupture of the Sumatra-Andaman fault comes from a little-known, sometimes hard-to-access resource. The microphones that capture the sound are simply part of a global network of instruments that monitor the entire world for compliance with the Comprehensive Nuclear Test Ban Treaty. In other words, they're listening for nuclear explosions. But they caught this monster quake, and they describe it as a ripping and tearing sound of the very earth itself. Now, I would solicit anybody's help here who happens to have this, hopefully, an MPEG-3, MP3, or whatever of this. I would very much like to hear the sound of the earth ripping apart, and if I could lay my little paws upon it, you would hear it too. That's got to be a very unusual sound. Again, she refers to it as the earth literally tearing apart for eight minutes. I wonder what that sounded like. Enough to raise the hair on the back of that young scientist's neck.
+Scientists are gaining insight. The following comes from `cnn.com`. Insight about December's devastating earthquake and tsunami. From the actual sounds, they got the actual sounds of the 9.3 quake in the Indian Ocean. It's really quite an eerie sound. Hear the earth ripping apart like that. We hear it on smaller earthquakes quite frequently, but something of this scale that just goes on for eight minutes or more is very unprecedented, according to Maya Tolstoy, marine geophysicist at Columbia University's Lamont-Doherty Earth Observatory. Said she, " It gave me the chills when I first heard." The dramatic soundtrack of the rupture of the Sumatra-Andaman fault comes from a little-known, sometimes hard-to-access resource. The microphones that capture the sound are simply part of a global network of instruments that monitor the entire world for compliance with the Comprehensive Nuclear Test Ban Treaty. In other words, they're listening for nuclear explosions. But they caught this monster quake, and they describe it as a ripping and tearing sound of the very earth itself. Now, I would solicit anybody's help here who happens to have this, hopefully, an MPEG-3, MP3, or whatever of this. I would very much like to hear the sound of the earth ripping apart, and if I could lay my little paws upon it, you would hear it too. That's got to be a very unusual sound. Again, she refers to it as the earth literally tearing apart for eight minutes. I wonder what that sounded like. Enough to raise the hair on the back of that young scientist's neck.
 
 Santa Barbara. Scientists are puzzled by a mysterious Los Padres National Forest hot spot. Get this, where 400-degree ground ignited a wildfire. Now that's a different one, isn't it? Normally, wildfires are ignited by, for example, the lightning we had here yesterday morning. We had one of those whiz bang. If you happen to be asleep at about six thirty in the morning when a bolt ignited about, I don't know, a third of a mile away or less. You know, when normally when lightning goes, I try to be semi scientific and go out and count one thousand one, one thousand two. You know, after the light, and I said one thousand. I didn't even get the one thousand one out. So normally you would expect lightning to ignite a fire that way, and sure enough, a lot of them have ignited in the mountains around me, but this is a hole in the ground with 400-degree temperatures.
 
@@ -143,7 +143,7 @@ Just sticking up, you know.
 But I think something happened, and it might have backfired or whatever.
 
 [00:27:48] Art Bell:  
-But technology gone wrong, ripping the earth.
+But technology gone wrong, ripping the earth apart.
 
 [00:27:54] Caller 2 (Douglas):  
 Something like that. But I, it just seemed like it was so far underground and generating that kind of heat that I thought maybe they were trying to bore a tunnel.
@@ -194,7 +194,7 @@ Okay, couple things. Yeah, honestly, at this age, you probably want to be feedin
 Yeah.
 
 [00:29:45] Caller 3:  
-And you don't want to go too heavy on the mealworms. We're starting to find in the rehabilitation community that mealworms-it's either something with the chitinous skin or their fat content-that they're okay in small quantities. What you really never want to feed them is earthworms or redworms. They're toxic.
+And you don't want to go too heavy on the mealworms. We're starting to find in the rehabilitation community that mealworms - it's either something with the chitinous skin or their fat content - that they're okay in small quantities. What you really never want to feed them is earthworms or redworms. They're toxic.
 
 [00:30:02] Art Bell:  
 We tried earthworms; it didn't work. Anyway.
@@ -416,10 +416,10 @@ I just I believe that based on my personal experience as an abductee since 1952,
 How do you have a violent stoppage?
 
 [00:40:41] Derrel Sims:  
-Well, it's that is still a bit of a mystery to me. My events. Well,
+Well, it's - that is still a bit of a mystery to me. My events -
 
 [00:40:47] Art Bell:  
-Violent is a serious word, so it implies a big something or another, right?
+Well, violent is a serious word, so it implies a big something or another, right?
 
 [00:40:52] Derrel Sims:  
 It really was, Art. I never understood any of the events from childhood, just other than the entities being present. And the last event, my door was actually broken into. The lock was broken off when someone actually kicked it in.
@@ -500,7 +500,7 @@ I thought that was very strange, and it was frightening. And what was curious ab
 Not unusual though in reports.
 
 [00:44:56] Derrel Sims:  
-For sure. But the thing that bothered me it was that I wasn't paralyzed and I wasn't even afraid, and now I was. It and of course after years of looking at my own case, and other over a thousand other cases worldwide, it became apparent to me that the fear was installed, and so was the paralysis.
+For sure. But the thing that bothered me it was that I wasn't paralyzed and I wasn't even afraid, and now I was. It and of course after years of looking at my own case, and other - over 1,000 other cases worldwide, it became apparent to me that the fear was installed, and so was the paralysis.
 
 [00:45:15] Art Bell:  
 Huh.
@@ -524,10 +524,16 @@ Well, it's not. It's not like you woke up. It's not like that at all. It's like 
 Got it.
 
 [00:46:22] Derrel Sims:  
-And the switch was just. It's just strange. It's not like waking up whatsoever.
+And the switch was just - it's just strange. It's not like waking up whatsoever.
 
 [00:46:26] Art Bell:  
-In other words, nothing like that. In other words, back to reality.
+In other words -
+
+[00:46:27] Derrel Sims:  
+Nothing like that.
+
+[00:46:27] Art Bell:  
+In other words, back to reality.
 
 [00:46:29] Derrel Sims:  
 Yes, sir.
@@ -569,7 +575,7 @@ Okay.
 The first thing is which this is real unusual. My parents, I never told them anything. In fact, my 74-year-old mother saw me on the History Channel the other night, and she says, "I knew you do the investigations, but Derrel, they said you were an abductee."
 
 [00:48:27] Art Bell:  
-What were you doing on the History- Oh, you were interviewed as an abductee or an investigator?
+What were you doing on the History Channel? Oh, you were interviewed as an abductee or an investigator?
 
 [00:48:33] Derrel Sims:  
 As an investigator who is also an abductee on this particular show.
@@ -656,13 +662,13 @@ They will hear in their language.
 Unless they were speaking a what? Texan.
 
 [00:51:40] Derrel Sims:  
-They were speaking just
+They were speaking just -
 
 [00:51:44] Art Bell:  
 Well, now, what we gonna do to him this time?
 
 [00:51:46] Derrel Sims:  
-It was very, very clear how the best way to describe it. It was more of an adult language, as far as I was concerned, because I began to listen to them describe a procedure, and I never knew anything about this procedure until about twenty years later.
+It was very, very clear how the best way to describe it. It was more of an adult language, as far as I was concerned, because I began to listen to them describe a procedure, and I never knew anything about this procedure until about 20 years later.
 
 [00:52:06] Art Bell:  
 What kind of procedure?
@@ -887,7 +893,7 @@ I guess I can see that, but again, going back to this doctor, he found he they d
 It was a little ball like object in the individual's hand. And another thing he found was that there were certain times that many of the abductees. We correlated a lot of our information as well, and some of the things we came up with that the specific times, three o'clock in the morning and other times, specifically that abductees report most of their events occurring, not all of them certainly, because some of them are daylight events, as some of mine were when I was hunting, but some of these times, these people are extremely susceptible based on their sleep patterns. Of course, now your debunkers are going to come after that and say, "Well, it's because it's sleep paralysis." Well, anybody that has half a brain knows about sleep paralysis and can figure that out. In fact, one of the parts in our book, a surgical nurse is writing with me, and Pat goes into great detail since she's also a surgical patient of sleep paralysis and other altered states from various kinds of anesthesia drugs and so on, and what they do and what they produce. So it's going to be quite an interesting read from that point of view because she goes into every.
 
 [01:05:13] Art Bell:  
-Well, look, the fact that there's an implant in somebody-that's about enough for me. I've had them described in various ways by a surgeon who's actually cut into them, and they're covered by some sort of web-like material that is really strange and resists even the very sharpest scalpels. And then, sort of, after a while, after it's out, if they can get it, disintegrates. And so, you know, I've heard a lot about this. I mean, there is something to it. Something is being put in people.
+Well, look, the fact that there's an implant in somebody - that's about enough for me. I've had them described in various ways by a surgeon who's actually cut into them, and they're covered by some sort of web-like material that is really strange and resists even the very sharpest scalpels. And then, sort of, after a while, after it's out, if they can get it, disintegrates. And so, you know, I've heard a lot about this. I mean, there is something to it. Something is being put in people.
 
 [01:05:50] Derrel Sims:  
 Well, the objects that we retrieved, we actually took and placed in a scientific setting through the National Institutes of Discovery Science, and had eighteen of their scientists review the work that had been done.
@@ -1043,7 +1049,7 @@ All right.
 Well, the question is, there's other kinds of light.
 
 [01:14:41] Art Bell:  
-Thirty-five seconds, and what I need to know is how you even knew to look with a black light.
+35 seconds, and what I need to know is how you even knew to look with a black light.
 
 [01:14:48] Derrel Sims:  
 I sensed that these entities see in the invisible range, and that's the reason you. It's almost impossible to photograph them because they see your cameras on whenever you set them up, try to catch them.
@@ -1091,10 +1097,10 @@ Tell me.
 I was at a conference in the United States, and a lady came up to me, and about ten o'clock at night, Budd Hopkins and I were all going to several of us were going to dinner, and this elderly lady said, "Mr. Sims, would you work with me? I've been waiting to see you for a long time." And I said, "Well, young lady, we're going to go eat, and this is a previous arranged meeting and all that, and I'll tell you what: if you're here when I get back, if you fill these forms out, I'll be glad to work with you."
 
 [01:18:49] Art Bell:  
-But you were having dinner with
+But you were having dinner with -
 
 [01:18:51] Derrel Sims:  
-Dinner that evening. We're leaving the next morning
+Dinner that evening. We were leaving the next morning.
 
 [01:18:53] Art Bell:  
 With Budd Hopkins.
@@ -1154,7 +1160,7 @@ Well, it she couldn't put together the idea. First of all, there anything? These
 True enough.
 
 [01:22:57] Derrel Sims:  
-This can't happen. So it was him. It had to be. So she said, " I." She said, "Well, I became pregnant. What do you think?" And I said-
+This can't happen. So it was him. It had to be. So she said, "I." She said, "Well, I became pregnant. What do you think?" And I said-
 
 [01:23:08] Art Bell:  
 I think we guys always get the raw deals, is what I think.
@@ -1166,7 +1172,7 @@ I said, "So you-" Then the fetus disappeared in the first trimester. Disappeared
 You made the guess that it disappeared.
 
 [01:23:22] Derrel Sims:  
-I just made the guess because you hear these stories over
+I just made the guess because you hear these stories over -
 
 [01:23:24] Art Bell:  
 Over and over again. It's true.
@@ -1250,7 +1256,7 @@ We're fixing to do that.
 Oh my goodness!
 
 [01:25:52] Derrel Sims:  
-She says, "Well, now wait a minute." She said, "What do you think we'll find?" And I said, "Well, let me work with you a bit. Let me first of all see if there's-I think there's anything to your story."
+She says, "Well, now wait a minute." She said, "What do you think we'll find?" And I said, "Well, let me work with you a bit. Let me first of all see if there's - I think there's anything to your story."
 
 [01:26:04] Art Bell:  
 Retro question-
@@ -1304,7 +1310,7 @@ What I was doing with the Central Intelligence Agency was providing a number of 
 As?
 
 [01:30:54] Derrel Sims:  
-As where I participated
+That's where I participated.
 
 [01:30:56] Art Bell:  
 As a teacher?
@@ -1520,7 +1526,7 @@ Artificial insemination. Apparently, this takes place. Betty and Barney Hill. Th
 Is the DNA going to reveal itself to be in any way non-human or beginning to be non-human in some manner?
 
 [01:40:16] Derrel Sims:  
-Again, I'm sure there are people in the audience love to hear a different story on this. I don't think that's going to be the case.
+Again, I'm sure there are people in the audience who love to hear a different story on this. I don't think that's going to be the case.
 
 [01:40:22] Art Bell:  
 Okay.
@@ -1595,7 +1601,7 @@ Well, we know-
 My other brother marries a lady, and she's an abductee, and her mother's an abductee. He later divorces her, marries another lady, and the entire family are abductees. I mean, and these people are the type people. We don't have those kind of problems.
 
 [01:44:17] Art Bell:  
-All right,
+All right.
 
 [01:44:17] Derrel Sims:  
 They describe everything exactly.
@@ -1628,7 +1634,7 @@ It might be 20 minutes to you.
 Travis necessarily would have considered, but I'm telling you, I really carefully interviewed this man, his boss, and so forth and so on. That really happened. There is no question in my mind that really happened.
 
 [01:46:40] Derrel Sims:  
-Very decent,
+Very decent.
 
 [01:46:40] Art Bell:  
 It's a real story.
@@ -1655,19 +1661,19 @@ And that is?
 I am not here to make anyone believe anything. That is not my purpose. If anyone thinks that's the reason I'm here, you've missed my whole point to being here tonight.
 
 [01:47:35] Art Bell:  
-Well, what is your whole point in being here?
+Well, what is your whole point in being here tonight?
 
 [01:47:38] Derrel Sims:  
-My point in being here is to
+My point in being here is to -
 
 [01:47:40] Art Bell:  
 Are you alerting people?
 
 [01:47:41] Derrel Sims:  
-Show, in fact, there is in fact credible evidence that people can review if they choose to. If they
+Show, in fact, there is, in fact, credible evidence that people can review if they choose to. If they -
 
 [01:47:49] Art Bell:  
-What I mean, Derrel, is are you? Do you feel like you're warning people, informing, just informing people? You want them to know that what that they are here, that they are doing something, but we don't know what.
+What I mean, Derrel, is, are you - Do you feel like you're warning people, informing, just informing people? You want them to know that what? That they are here, that they are doing something, but we don't know what?
 
 [01:48:03] Derrel Sims:  
 I think that they, whoever they are, or have been here for quite a while. I think they've been it through various in various cultures. You can go back, in my opinion, and see their handiwork. You when you go back to the Irish is an example. 45 percent of our abductees are Native American Indian Irish, and which is a staggering number. If you look at this, even in the Irish, you find the stories of their little people, and you find fairies and gnomes, and
@@ -1676,7 +1682,7 @@ I think that they, whoever they are, or have been here for quite a while. I thin
 And you said 45 percent are Irish.
 
 [01:48:38] Derrel Sims:  
-45 percent are Native American Irish that are abductees that we work with. We just were stunned at the number.
+45% are Native American Irish that are abductees that we work with. We just were stunned at the number.
 
 [01:48:45] Art Bell:  
 That is amazing.
@@ -1721,7 +1727,7 @@ Right.
 And I find almost no, maybe less than 1 percent of people who have actually have an object that may be referred to as an implant. And in a number of those, you'll find that many of the objects that you're finding there, assuming that it's a real object and it's not just a mistake on the X-ray or whatever, that in fact many of those are due to something else, such as a guy that claimed he had never had a previous surgery. Yet we found a clavicular screw in his shoulder. Well, I'm sorry, the aliens didn't do that. That's from a previous surgery. You may not have known it. You may have forgotten it, or you may not have told the truth. But fact is, that's a human device there. And implants are extremely rare. I think that the implanted or embedded objects, as I like to use the term, embedded objects are there for a purpose. I think a lot of them that we're finding are leftovers. They're old.
 
 [01:51:34] Art Bell:  
-On that show,
+On that show -
 
 [01:51:35] Derrel Sims:  
 Many of them have been moved.
@@ -1757,10 +1763,10 @@ You do.
 We have never charged anyone for any procedure we've done, either surgical or even the paper we let these people write on. We pay for ourselves. There is no fee.
 
 [01:53:13] Art Bell:  
-When you say " we," you refer to?
+When you say "we," you refer to?
 
 [01:53:16] Derrel Sims:  
-I mean, I have a team of about thirty scientists and doctors and other people that work with me.
+I mean, I have a team of about 30 scientists and doctors and other people that work with me.
 
 [01:53:21] Art Bell:  
 All right.
@@ -1796,10 +1802,10 @@ I don't think so. But I, the fact is that I don't think anyone ultimately really
 Yeah.
 
 [01:54:23] Derrel Sims:  
-That's what the business was about. And if you're not very good at it, then you lose and the other side wins. And I don't see the difference in this phenomena. I don't see the difference. Everywhere I find subterfuge. I find where these people have been deceived. We had a mass abduction of eight people in Houston and in another state. All eight taken at the same time, same place. All described the exact same location. Two of them came back with implanted devices. One of them we retrieve from the lady's eye.
+That's what the business was about. And if you're not very good at it, then you lose and the other side wins. And I don't see the difference in this phenomena. I don't see the difference. Everywhere I find subterfuge. I find where these people have been deceived. We had a mass abduction of eight people in Houston and in another state. All eight taken at the same time, same place. All described the exact same location. Two of them came back with implanted devices. One of them we retrieved from the lady's eye.
 
 [01:54:53] Art Bell:  
-If you had to guess, I know you hate to do that. I realize I'm asking you to guess about what their motivation is in doing all of this. What would you say, Derrel?
+If you had to guess, I know you hate to do that. I realize I'm asking you to guess about what their motivation is in doing all of this. What would you say? Derrel?
 
 [01:55:07] Derrel Sims:  
 Yes, I'm here.
@@ -1808,7 +1814,7 @@ Yes, I'm here.
 What would, if you had to guess about their motivation, what would you say?
 
 [01:55:12] Derrel Sims:  
-Well, the motivation of the individual, first of all,
+Well, the motivation of the individual, first of all -
 
 [01:55:14] Art Bell:  
 Of the entities, what they want, what-
@@ -1886,7 +1892,7 @@ If you don't, and the little genetic engineer, so to speak, picks you up and han
 Yeah.
 
 [02:00:01] Derrel Sims:  
-And my experiences are going to be pretty unpleasant because I didn't cooperate,
+And my experiences are going to be pretty unpleasant because I didn't cooperate.
 
 [02:00:04] Art Bell:  
 Right?
@@ -1910,7 +1916,7 @@ I think that about 25 percent to 30 percent of abductees go along with it. They,
 Right?
 
 [02:00:46] Derrel Sims:  
-I think that's as true as anything in the world. That argument came up between me and Dr. John Mack when I was in Istanbul, Turkey. He said, "What we're finding is vastly different than what you're finding in some respects." He said, "A lot of our experiences are more-they're more of a."
+I think that's as true as anything in the world. That argument came up between me and Dr. John Mack when I was in Istanbul, Turkey. He said, "What we're finding is vastly different than what you're finding in some respects." He said, "A lot of our experiences are more - they're more of a -"
 
 [02:01:03] Art Bell:  
 Would you say you have contempt for these people?
@@ -1928,7 +1934,7 @@ Not at all. I think they have.
 It almost sounded like it.
 
 [02:01:17] Derrel Sims:  
-They have. They-they've made a choice that they-they've chosen to accept, and I have to respect that because there are people who actually do have experiences that are not horrific, and they really were not bad. There are other people had horrific experiences, and they simply were instructed, "You won't remember," and they simply didn't. However, when you use memory retrieval techniques with them, you find quite a different story.
+They have. They've made a choice that they've chosen to accept, and I have to respect that because there are people who actually do have experiences that are not horrific, and they really were not bad. There are other people who had horrific experiences, and they simply were instructed, "You won't remember," and they simply didn't. However, when you use memory retrieval techniques with them, you find quite a different story.
 
 [02:01:44] Art Bell:  
 Many people are critical of memory recovery techniques, as I'm sure you're aware. In hypnosis, the power of suggestion, for example, is very strong, and it can easily be misused. With the net effect being, the person is it is actually suggested to them that they had some specific experience.
@@ -1949,7 +1955,7 @@ Right?
 She said that's true. I said, but it was very real to you. She said that's true. I took another lady without hypnosis, who I knew was an abductee. I'd talked to her earlier that day, and without hypnosis, was able to speak to her just watching her linguistic patterns, and had her access memory that she had had blocked, but she was able to recover that memory very quickly and very powerfully without any hypnosis whatsoever. So I was showing these people that you don't have to have memory recovery doesn't necessarily mean you have to be hypnotized.
 
 [02:03:32] Art Bell:  
-If it's not a trip by hypnosis, then what's another way to bring it on?
+If it's not tripped by hypnosis, then what's another way to bring it on?
 
 [02:03:38] Derrel Sims:  
 Well, first of all, there are different techniques that are actually used for this. Doctor Haines uses a technique, non-hypnosis technique, to recover memory. It's very effective, very conscious.
@@ -1976,13 +1982,13 @@ Not the kind, sweet memory that they were sitting here smiling about the moment.
 So it may be non hypnosis, but it's still a suggestion technique. Yes.
 
 [02:04:48] Derrel Sims:  
-Not really. This particular technique is very the reason the PhD psychologists love it. The reason I've taught it to them is because it's not suggestive and it involves all kinds.
+Not really. This particular technique is very - the reason the PhD psychologists love it. The reason I've taught it to them is because it's not suggestive and it involves all kinds.
 
 [02:05:00] Art Bell:  
-It involved linguistics, right? In other words, putting.
+It involved linguistics, right? In other words, putting -
 
 [02:05:04] Derrel Sims:  
-No, it's not. It's difficult. It's that's why I wish you would have been there because when you see this, it's just stunning to see the difference between hypnosis and something very conscious, non-suggested. But the fact is that you also have memory markers that occur in your memory.
+No, it's not. It's difficult. It's - that's why I wish you would have been there because when you see this, it's just stunning to see the difference between hypnosis and something very conscious, non-suggested. But the fact is that you also have memory markers that occur in your memory.
 
 [02:05:21] Art Bell:  
 All right, maybe I could understand it this way. Suppose I were an abductee. What would you say to me to initiate this process?
@@ -2078,7 +2084,7 @@ And between my eyes, and now in other places. And after these things, I would be
 What - if I may, what did you do with this thing? You-
 
 [02:09:03] Caller 8 (Amanda):  
-I tried to hang on to it, Art, and it disappeared. I mean, I don't know if it was taken or what. But after I had mentioned it to somebody else and talked with it, it's no longer in my possession. What happened to it? I can't tell you exactly. But
+I tried to hang on to it, Art, and it disappeared. I mean, I don't know if it was taken or what. But after I had mentioned it to somebody else and talked with it, it's no longer in my possession. What happened to it? I can't tell you exactly. But -
 
 [02:09:22] Art Bell:  
 All right, Derrel, I bet you've heard a million stories like that, right?
@@ -2198,10 +2204,10 @@ A case in point. Yes, I do, and because in one case the lady here's a perfect ex
 Right.
 
 [02:16:44] Derrel Sims:  
-The lady finally came to me a year later and said, " I want you to work with me." I did, and she described basically a terrible molestation, and she thought it was her own actual doctor. But I, knowing that that wasn't her doctor, finally asked her, " Do you see him?" And she said, " No." And I said, " If you see any part of him, let me know." Well, at that point, she finally. I said, " At that point, a short time later, she saw long white fingers moving toward her, and he molested her. And she says, " What?" She kept crying and crying, crying. But why would he do that to me? I don't. And she was very moral lady. And I said, " Think of him as a tape recorder."
+The lady finally came to me a year later and said, "I want you to work with me." I did, and she described basically a terrible molestation, and she thought it was her own actual doctor. But I, knowing that that wasn't her doctor, finally asked her, "Do you see him?" And she said, "No." And I said, "If you see any part of him, let me know." Well, at that point, she finally - I said - at that point, a short time later, she saw long white fingers moving toward her, and he molested her. And she says, "What?" She kept crying and crying, crying. But why would he do that to me? I don't. And she was very moral lady. And I said, "Think of him as a tape recorder."
 
 [02:17:24] Art Bell:  
-Now I can see how people would come up with that because it would-you know-the mind wants to jump at the most logical thing it can grasp. Something it knows it must have been the doctor. No, I can see how that would happen.
+Now I can see how people would come up with that because it would - you know - the mind wants to jump at the most logical thing it can grasp. Something it knows it must have been the doctor. No, I can see how that would happen.
 
 [02:17:37] Derrel Sims:  
 She actually named her doctor.
@@ -2300,7 +2306,7 @@ The Zetas and the Pleiadians have always worked together.
 Maybe you can give us one little hint then, since you're preparing a book on it. I've asked Derrel the motivation of those who implant human beings. Now I'm asking you, what is the motivation of those who implant human beings?
 
 [02:23:59] Caller 11:  
-There's two different segments. The Pleiadians and Zetas work together, and they have implanted about 10 percent of our population.
+There's two different segments. The Pleiadians and Zetas work together, and they have implanted about 10% of our population.
 
 [02:24:07] Art Bell:  
 Motive, sir. Motive.
@@ -2312,7 +2318,7 @@ Motive is to prepare them because the implant we have can be turned on, and they
 All right. So those who will be sucked up will be notified, or found, or saved by their implant. You heard that one before, Derrel?
 
 [02:24:33] Derrel Sims:  
-Quite a few times. The problem I have with the story of so many people being implanted, specifically Native Americans and so on, you got to realize 45 percent of the people I'm looking at are Native American and Irish, or a combination there, and these people.
+Quite a few times. The problem I have with the story of so many people being implanted, specifically Native Americans and so on, you got to realize 45% of the people I'm looking at are Native American and Irish, or a combination there, and these people.
 
 [02:24:49] Art Bell:  
 You did say that.
