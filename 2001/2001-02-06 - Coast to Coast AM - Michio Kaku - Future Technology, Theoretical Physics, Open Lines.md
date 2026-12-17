@@ -842,7 +842,7 @@ But you're saying your students really are ready for this?
 I think the young are going to be the one propelling this revolution. I do a lot of traveling in Europe, and in Europe it's the young people that are gravitating to the cell phones and to this whole wireless technology, and they're the future, and they accept this technology as if it's like their birthright. They assume that computers are going to be twice as powerful every Christmas. They assume that that's just the way it is, and that they want the latest gadgets. And I think that the young are going to be the ones propelling super fast chips with tremendous computing power, with the ability to recognize human speech, for decades to come.
 
 [00:58:38] Art Bell:  
-Gosh, I'm old enough to remember my dad bringing home the first television, a giant monolith of a thing with a little seven-inch screen, and so to me, television really has been always there. And I assume television, I take it for granted, and in just this short time between when I was born, and perhaps when I pass on or when I'm old and gray, older and grayer, they're going to be assuming this sort of technology. That's incredible.
+Gosh, I'm old enough to remember my dad bringing home the first television, a giant monolith of a thing with a little seven-inch screen. And so to me, television really has been always there, and I assume television. I take it for granted. And in just this short time between when I was born, and perhaps when I pass on or when I'm old and gray, older and grayer, they're going to be assuming this sort of technology. That's incredible.
 
 [00:59:07] Michio Kaku:  
 That's right. When you talk to young people about the fact that you know we oldsters remember a period before television, I mean, it's just unimaginable, because for them they expect to have television in their wristwatches,
@@ -851,7 +851,7 @@ That's right. When you talk to young people about the fact that you know we olds
 And I guess I'll have it pretty soon too.
 
 [00:59:24] Michio Kaku:  
-Fairly soon, right? You can put the internet on a wristwatch now, and the internet, of course, could be placed on a cell phone, but it's going to be placed on wristwatches.
+Fairly soon, right? You can put the internet on a wristwatch now, and the internet, of course, can be placed on a cell phone, but it's going to be placed on wristwatches.
 
 [00:59:33] Art Bell:  
 Well, it's going to have to come with voice command technology because I've seen some of the wristwatches, and nobody but a complete idiot would try to push the buttons.
@@ -1559,7 +1559,7 @@ The bending of space then pushes you down on the chair. So the reason why you're
 That's incredible. I think I understand. I think I can picture that.
 
 [02:02:25] Michio Kaku:  
-Right. So the next time you see a rock depress a bedsheet, that is the primal picture that Einstein had to understand why gravity, in some sense, the force of gravity is an illusion. Is really the bending of space that gives the illusion that there's a force. If you're an ant on a bedsheet, I mean, if you're an ant on a crumpled sheet of paper, an ant on a crumpled sheet of paper would say that there's a force preventing the ant from walking in a straight line. No, we laugh at the ant. We say, "You're a stupid ant. You're not experiencing a force. You're walking on a crumpled sheet of paper."
+Right. So the next time you see a rock depress a bedsheet, that is the primal picture that Einstein had to understand why gravity, in some sense, the force of gravity is an illusion. It's really the bending of space that gives the illusion that there's a force. If you're an ant on a bedsheet, I mean, if you're an ant on a crumpled sheet of paper, an ant on a crumpled sheet of paper would say that there's a force preventing the ant from walking in a straight line. No, we'd laugh at the ant. We'd say, "You're a stupid ant. You're not experiencing a force. You're walking on a crumpled sheet of paper."
 
 [02:03:00] Art Bell:  
 Yes,
@@ -1592,7 +1592,7 @@ All right.
 Well, that's an interesting question. If you believe in what is called Drake's equation, and I understand that Frank Drake has been on this radio program, then you come to the conclusion that about 10,000 planets in the galaxy harbor intelligent beings just like us. About 10,000, and then you know the density of the galaxy. You can calculate, therefore, that the nearest star system that should have intelligent life is not that far away-just a few hundred light years-and that's the stars you see at night. The stars you see at night are about 50 to 300 light years away. Therefore, among the stars you see at night, perhaps one of them has intelligent beings on them. Okay, my attitude is that they're probably so advanced that they don't use radio television the way we use it, and they've gone far beyond that. And therefore, we're looking at the wrong frequencies. They may use all frequencies. They may use a different frequency. So it's no accident that even if there are 10,000 intelligent planets beings in the galaxy, even if they're only 100 to 300 light years away, for me, it's no accident that we haven't picked up any radiation from them.
 
 [02:05:50] Art Bell:  
-Professor, as you mentioned, we now use radio and television. We're using it at the moment. How long do you think we will continue to do so? I.e., when do we go to the next phase?
+Professor, as you mentioned, we now use radio and television. We're using it at the moment. How long do you think we will continue to do so, i.e., when do we go to the next phase?
 
 [02:06:03] Michio Kaku:  
 Well, I think we'll use it for quite a while because it's very cheap. Okay. However, once we start to have colonies in outer space, we may start to use laser beams. Laser beams are more economical because you don't scatter the radiation in all directions, right? You have a narrow beam. For example, on the moon, you could conceivably build a moon base that would then shoot a very directed pulse of radiation toward a colony of colonists on Mars. And if you were a being on a passing asteroid, you'd never pick up the emissions. You would never see anything at all because it's a laser beam pulsing from the moon to Mars, giving us communication with a colony on Mars. So here's a simple example of the way in which you may not want to use radio. Radio is very cheap; that's why we use it. Okay, but it's also very wasteful because all the radiation goes scattering in all directions. We might, we may want to use, you know, stimulated emission lasers rather than using radio. But who knows? You know, we're talking about a civilization like a Type One, 100 years in advance. A Type Two is already a few thousand years in advance of ours, and so their energy supplies and demands are enormous, and they may simply use a different frequency.
