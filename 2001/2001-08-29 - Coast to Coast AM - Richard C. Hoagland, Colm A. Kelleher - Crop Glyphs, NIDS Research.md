@@ -306,25 +306,25 @@ The UFO, the various UFO incidents that have happened in the last couple of mont
 So you know one thing that I think helped in this process was so many of these things for years at least it seemed to me always happened out west Nevada. Well we've got you know special test sites and all kinds of secret stuff out here and so they could always put it off to that. Then it suddenly happened in the skies over New Jersey. Yeah. Different story, right?
 
 [00:35:07] Colm Kelleher:  
-Yeah, that's right. It was maybe it's just the East Coast media kind of thing that caught on to that. But that particular case got an enormous amount of media play. I mean, we were quite amazed at the amount of media play it got. ABC, CNN, and it was not just one night; it just continued for several nights as the story was being updated.
+Yeah, that's right. It was... Maybe it's just the East Coast media kind of thing that caught on to that. But that particular case got an enormous amount of media play. I mean, we were quite amazed at the amount of media play it got. ABC, CNN, and it was not just one night; it just continued for several nights as the story was being updated.
 
 [00:35:32] Art Bell:  
 And if that had happened over Las Vegas or Tucson or Phoenix, would it have had that kind of play?
 
 [00:35:40] Colm Kelleher:  
-Well, the Phoenix 1997 lights were there. Was there was quite a few parallels with the New Jersey sighting that we've been investigating the New Jersey sighting that happened on July 15th, and we see quite a few parallels Between the Phoenix lights and this particular set.
+Well, the Phoenix 1997 lights were... There were quite a few parallels with the New Jersey sighting that we've been investigating, the New Jersey sighting that happened on July 15th, and we see quite a few parallels between the Phoenix lights and this particular set.
 
 [00:36:03] Art Bell:  
 Now, do you mean actual physical parallels or media coverage parallels, or both?
 
 [00:36:08] Colm Kelleher:  
-Well, parallels in the fact that there were hundreds of people who saw the V shape formation of lights. They were there was a lot of media attention. Eventually, the Phoenix lights. You know, USA Today did a fairly big spread, but several months after the event.
+Well, parallels in the fact that there were hundreds of people who saw the V-shaped formation of lights. They were... There was a lot of media attention. Eventually, the Phoenix lights. You know, USA Today did a fairly big spread, but several months after the event.
 
 [00:36:30] Art Bell:  
 That's right. We reported on it here, and it seems to me about three or four months later, kaboom! All of a sudden, it was like it happened last night.
 
 [00:36:37] Colm Kelleher:  
-That's right, and it was. I remember seeing that USA Today article. It was like months late. You're right, and- but the multiple eyewitnesses, the fact that there were multiple lights in a V shape formation reported from a lot of witnesses in different locations around both the New Jersey Turnpike and on Staten Island, there are quite a few parallels.
+That's right, and it was. I remember seeing that USA Today article. It was like months later. You're right, and- but the multiple eyewitnesses, the fact that there were multiple lights in a V-shaped formation reported from a lot of witnesses in different locations around both the New Jersey Turnpike and on Staten Island, there are quite a few parallels.
 
 [00:37:06] Art Bell:  
 Oh, by the way, just back for a second to the wheat fields of England. Can you imagine in your wildest dreams that if the government itself or a government in conjunction with others did not do this, that our government and the English government wouldn't be intensely interested scientifically, militarily, however you want to look at it, at how in the hell this did happen, and if they don't know, then they'd be out there measuring themselves and wanting to know how such formations arrived there, wouldn't you think?
