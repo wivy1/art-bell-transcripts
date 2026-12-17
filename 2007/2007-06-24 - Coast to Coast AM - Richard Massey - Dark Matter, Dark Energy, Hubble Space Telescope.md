@@ -644,7 +644,7 @@ Yeah.
 Yes.
 
 [01:07:55] Richard Massey:  
-Yeah, lots of careers. It takes it takes an enormous amount of people to to run these things. There are thousands and thousands of people involved in that because it's such a huge project, and just just the engineering is is tremendously difficult. So,
+Yeah, lots of careers. It takes it takes an enormous amount of people to run these things. There are thousands and thousands of people involved in that because it's such a huge project, and just the engineering is tremendously difficult. So,
 
 [01:08:09] Art Bell:  
 Well, I'm talking about the theoretical physicists who will some who will no doubt have their careers accelerated, and others who will have to go and rethink everything.
@@ -686,7 +686,7 @@ Right. Yeah. So this is very exciting. I mean, this is the sort of other sexy su
 Sexy, all right.
 
 [01:11:22] Richard Massey:  
-Yeah. And the extrasolar planets are are really exciting to find them, obviously. And in fact, there are there are so many nowadays that just that a discovery of a new planet doesn't make news. It has to be special in some way. And this particular one was was very exciting because it happened to be just in the right place in its solar system. It was not too hot. It's not too cold. It's just right, like the Earth, to for for water to be in the liquid form. If it were too cold, if it were a bit further away from its sun, the the water would freeze, and you'd end up just with ice everywhere. If it were too hot, it would all boil away. But this one is just in the right place, it seems, for water to exist on the surface. And what we certainly know is that all life on Earth, or at least all terrestrial life, needs fresh water to to survive. And it was a crucial ingredient in the in the development of life. So this is one of the big candidates for where we might find some life outside our own planet.
+Yeah. And the extrasolar planets are really exciting to find them, obviously. And in fact, there are there are so many nowadays that just that a discovery of a new planet doesn't make news. It has to be special in some way. And this particular one was very exciting because it happened to be just in the right place in its solar system. It was not too hot. It's not too cold. It's just right, like the Earth, to for water to be in the liquid form. If it were too cold, if it were a bit further away from its sun, the water would freeze, and you'd end up just with ice everywhere. If it were too hot, it would all boil away. But this one is just in the right place, it seems, for water to exist on the surface. And what we certainly know is that all life on Earth, or at least all terrestrial life, needs fresh water to survive. And it was a crucial ingredient in the in the development of life. So this is one of the big candidates for where we might find some life outside our own planet.
 
 [01:12:22] Art Bell:  
 Yes, well, indeed, and that is very exciting. You could perhaps take a human being, transport them to that planet, and they'd find temperatures in the mid seventies or so. They'd probably find running water, probably find foliage, and perhaps life at some level.
@@ -887,10 +887,10 @@ Yes. So I mean the technique that we use to look at this background wallpaper of
 Is the Hubble, Professor, going to be once it's repaired? You would know more about what they're going to do than I certainly would. Is it going to be that much better when it's repaired and updated? And if so, what might we do with it that we have not yet done?
 
 [01:28:11] Richard Massey:  
-So one of the so there are a few new experiments or cameras being put onto the Hubble Space Telescope, and the the problem with it was was really the timing. That at least from from the perspective of dark matter is that we found that we've made a map, which is still only actually a relatively small patch of sky. It's about nine times the size of the full moon, so we've mapped out the dark matter in that, and we've found one example of it's known as the Bullet Cluster, where where the dark matter has behaved in a peculiar way that that helps us to learn learn a bit about its properties.
+So one of the so there are a few new experiments or cameras being put onto the Hubble Space Telescope, and the problem with it was really the timing. That at least from the perspective of dark matter is that we found that we've made a map, which is still only actually a relatively small patch of sky. It's about nine times the size of the full moon, so we've mapped out the dark matter in that, and we've found one example of it's known as the Bullet Cluster, where the dark matter has behaved in a peculiar way that helps us to learn a bit about its properties.
 
 [01:28:46] Art Bell:  
-What what is the bullet?
+What is the bullet?
 
 [01:28:47] Richard Massey:  
 And we can basically carry on making some. We've just started making these discoveries and had a tantalising glimpse of what they might offer.
@@ -1079,7 +1079,7 @@ But supernovae tend... I mean, we do understand why these things happen, and the
 Okay. Well, your work now with dark matter is it on hold until Hubble is repaired?
 
 [01:47:05] Richard Massey:  
-Well, we're going to try and do a few things from the ground. Sadly, we can't do all the mapping really from from the ground. That's just not possible. We can do some very statistical work to to try to figure out in a in a sort of rather more dull sort of way what the what the dark matter is. It doesn't make the pretty pictures, but we can come up with some statistics to rule out various bits of this. Sadly, for the moment, yeah, it is. But a lot of a lot of it, a lot of what we're doing, really has to wait for either Hubble to be repaired or some future telescopes, which we're currently trying to design to do this in a dedicated telescopes to do this kind of analysis over a much over a much larger area and resume the the search for the dark matter.
+Well, we're going to try and do a few things from the ground. Sadly, we can't do all the mapping really from the ground. That's just not possible. We can do some very statistical work to try to figure out in a in a sort of rather more dull sort of way what the what the dark matter is. It doesn't make the pretty pictures, but we can come up with some statistics to rule out various bits of this. Sadly, for the moment, yeah, it is. But a lot of a lot of it, a lot of what we're doing, really has to wait for either Hubble to be repaired or some future telescopes, which we're currently trying to design to do this in a dedicated telescopes to do this kind of analysis over a much over a much larger area and resume the search for the dark matter.
 
 [01:47:47] Art Bell:  
 Okay, this is something my audience has asked, and I've never had the proper answer to it. A lot of people have said, "Why not take the Hubble and point it at the moon and you know, look for the relics, the things we've left on the moon, and so forth?" Is there some reason why the Hubble cannot be used to look at the moon?
