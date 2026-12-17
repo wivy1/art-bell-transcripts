@@ -220,7 +220,7 @@ He actually pulled up some of the recent photos as well, with Ramona standing ou
 [00:23:17] Art Bell:  
 Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. He stopped everybody and let me lie in that thing, and I felt something through my entire bo- I mean, there was no question about it through my whole-
 
-[00:23:34] Announcer:  
+[00:23:34] Announcer (recording):  
 East of the Rockies, call toll-free 1-800-825-5033.
 
 [00:23:40] Art Bell:  
