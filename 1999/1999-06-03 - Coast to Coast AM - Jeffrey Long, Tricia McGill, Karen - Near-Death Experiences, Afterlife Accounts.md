@@ -579,7 +579,7 @@ Yeah, I think to help answer your question, both me and Tricia were flabbergaste
 Yes.
 
 [00:26:53] Jeffrey Long:  
-And especially to use somebody who is totally independent of the two of us to do the past life regression to try to reduce any risk of- in terms of leading her. Neither Tricia nor I had heard of the Tibetan Book of the Dead until after our last broadcast on your show, and then oh my gosh, did your very astute listeners clue us in on what that was all about? And then we had a chance to read it. I think you have to understand that in Tibetan customs, they spend a great deal of time, sort of processing what they're supposed to do when they die, and that's put down in writing in the Tibetan Book of the Dead, and it sort of gives the imagery of what they're supposed to expect. So, as a Buddhist monk, Sarah would have had a great deal of time and energy and effort expended in her training and understanding as to this is the imagery as to what to expect when she dies, and I think that probably had something to do with it.
+And especially to use somebody who is totally independent of the two of us to do the past life regression to try to reduce any risk of bias in terms of leading her. Neither Tricia nor I had heard of the Tibetan Book of the Dead until after our last broadcast on your show, and then oh my gosh, did your very astute listeners clue us in on what that was all about? And then we had a chance to read it. I think you have to understand that in Tibetan customs, they spend a great deal of time, sort of processing what they're supposed to do when they die, and that's put down in writing in the Tibetan Book of the Dead, and it sort of gives the imagery of what they're supposed to expect. So, as a Buddhist monk, Sarah would have had a great deal of time and energy and effort expended in her training and understanding as to this is the imagery as to what to expect when she dies, and I think that probably had something to do with it.
 
 [00:27:39] Tricia McGill:  
 And see, I suggested that the hypnotherapist ask her about certain daily activities and she said that she spent a great deal of time in prayer, and she started naming off these prayers.
@@ -702,7 +702,7 @@ I wouldn't necessarily say that there's really anything that's like critical to 
 But what about religious affiliation? Are you a religious person?
 
 [00:35:03] Karen:  
-That's an interesting question. As I was growing up, my parents placed me- You know, they gave me a Baptist religious background. When I went into elementary school, I began going Southern Baptist background.
+That's an interesting question. As I was growing up, my parents placed me- You know, they gave me a Baptist religious background. When I went into elementary school, I began going into a Southern Baptist background.
 
 [00:35:17] Art Bell:  
 Southern Baptist.
@@ -1164,7 +1164,7 @@ Okay.
 Okay. Let me think. And the reason, you know, the reason why I say that it wasn't that I was judging and that I felt that anyone else was judging whether I did right or wrong. It was taking a look at, you know, at the good that had happened as a result of my being here and what I had actually accomplished. So.
 
 [01:00:40] Art Bell:  
-Okay. These experiences seem so very, very different. Your- Sarah's and what you've told us of yours so far. But the fact of the matter is, you're back with us.
+Okay. These experiences seem so very, very different. Your- Sarah's and what you've told us of yours so far. And what you have told us of yours so far. But the fact of the matter is, you're back with us.
 
 [01:01:05] Karen:  
 Right.
@@ -1284,7 +1284,7 @@ But that most wouldn't. And my mom was just sobbing so much, and I walked away f
 Your emotion was just overwhelming. In other words, your own funeral was too much for you.
 
 [01:07:22] Karen:  
-Yeah. And I saw my husband, and he was far more upset than I realized that he would ever be. I knew that he was going to be okay. And then I saw my son, and at seven and eight months old, you know, they don't realize what's going on. And he was sitting there laughing and, you know, giggling and playing and everything. And you know, it hit me: He doesn't realize anything, and he's not ever going to remember who I am. And he wasn't- I'm sorry. He wasn't ever going to know the love that I had for him.
+Yeah. And I saw my husband, and he was far more upset than I realized that he would ever be. But again, I knew that he was going to be okay. And then I saw my son, and at seven and eight months old, you know, they don't realize what's going on. And he was sitting there laughing and, you know, giggling and playing and everything. And you know, it hit me: He doesn't realize anything, and he's not ever going to remember who I am. And he wasn't- I'm sorry. He wasn't ever going to know the love that I had for him.
 
 [01:08:06] Art Bell:  
 To know you.
@@ -1410,7 +1410,7 @@ Right.
 Yeah, it does sound that way.
 
 [01:15:27] Karen:  
-But you know, as they were telling, you know, this, that I would find happiness in seeing, you know, seeing these struggles and these lessons that they were learning. You know, like I said, I wasn't really going for that. I didn't really, you know, I didn't really feel that that was right, and I was upset. And I was upset still because I'd never see Jake walk. I wouldn't hear him talk. I wouldn't see him, you know, take him to school on his first day of kindergarten. I wouldn't see him graduate from high school. I wouldn't see him get married. You know, all of these important milestones.
+But you know, as they were telling me, you know, this, that I would find happiness in seeing, you know, seeing these struggles and these lessons that they were learning. You know, like I said, I wasn't really going for that. I didn't really believe, you know, I didn't really feel that that was right, and I was upset. And I was upset still because I'd never see Jake walk. I wouldn't hear him talk. I wouldn't see him, you know, take him to school on his first day of kindergarten. I wouldn't see him graduate from high school. I wouldn't see him get married. You know, all of these important milestones.
 
 [01:16:02] Art Bell:  
 Your grandchildren.
@@ -1569,7 +1569,7 @@ There you are.
 Okay.
 
 [01:25:28] Art Bell:  
-All right. Now we've got to know in this half hour somehow- somehow you got back. So I mean here they are doing everything in their power, being patient, showing you all these things how they'll work out. And at some point you're just not responding positively.
+All right. Now, I guess we've got to know in this half hour somehow- somehow you got back. So I mean here they are doing everything in their power, being patient, showing you all these things how they'll work out. And at some point you're just not responding positively.
 
 [01:25:49] Karen:  
 No, I guess not. We started talking again so that they could pull, you know, continue, you know, this transition. They talked to me about the tasks and challenges that Jake was going to face. You know that he had actually chosen this path.
