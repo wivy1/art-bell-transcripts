@@ -2591,7 +2591,7 @@ Exactly. If this isn't prescient on the on the Bradbury model that we get to Mar
 Good point, Richard. My other question is: Are you going to be putting out a new documentary, which will disseminate all of this new information and photographic material?
 
 [02:45:07] Richard C. Hoagland:  
-We have two tapes in progress. One from the Washington press conference, which will be two hours, wonderful, filled through with all kinds of neat stuff that was not at the press conference because we're constantly learning more, and we produce these things, and we'll weave it together so that Sarah McLendon, who was there, you know, is seen in her best light,
+We have two tapes in progress. One from the Washington press conference, which will be two hours, wonderful, filled through with all kinds of neat stuff that was not at the press conference because we're constantly learning more, and we produce these things, and we'll weave it together so that Sarah McClendon, who was there, you know, is seen in her best light,
 
 [02:45:24] Caller 8 (Paul):  
 Right,
