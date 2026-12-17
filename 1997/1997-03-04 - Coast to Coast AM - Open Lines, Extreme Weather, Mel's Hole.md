@@ -4032,7 +4032,7 @@ That's it.
 [02:52:45] Art Bell:  
 Uh huh. That's Maria Muldaur.
 
-[02:52:47] Unknown Speaker 14:  
+[02:52:47] Art Bell:  
 What a classic.
 
 [02:52:48] Art Bell:  
@@ -4551,7 +4551,7 @@ It's cold, about sixteen to twenty degrees below zero. And as we speak, I'm look
 [03:04:08] Caller 66:  
 Ah,
 
-[03:04:08] Unknown Speaker 15:  
+[03:04:08] Caller 66:  
 Yeah. What?
 
 [03:04:08] Caller 66:  
@@ -4742,7 +4742,7 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous.
 
-[03:09:27] Unknown Speaker 16:  
+[03:09:27] Unknown Speaker 14:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell:  
@@ -4757,7 +4757,7 @@ She? You don't have to answer. There's no need
 [03:10:44] Art Bell:  
 To see. Coming to Boulder City
 
-[03:10:46] Unknown Speaker 17:  
+[03:10:46] Unknown Speaker 15:  
 Too. I'll see your belly dance, dancer, and you can be my.
 
 [03:10:53] Art Bell:  
@@ -4910,7 +4910,7 @@ Okay.
 [03:16:15] Art Bell:  
 All right, thank you. Of course, I would love to get them, but. I really, really worry when it's you know a one of a kind thing, and you're sending it, and you want to get it back. That please don't do that. You know, I never thought of that. Go out and buy a scanner, scan the stuff, and take the scanner back the next day.
 
-[03:16:34] Unknown Speaker 18:  
+[03:16:34] Caller 69 (Pat):  
 No.
 
 [03:16:35] Art Bell:  
