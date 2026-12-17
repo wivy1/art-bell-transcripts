@@ -2933,7 +2933,10 @@ Uh huh. The weight of the magnet, of course. All right. East of the Rockies, you
 Oh my gosh.
 
 [02:25:56] Art Bell:  
-Oh my gosh. Yep.
+Oh my gosh.
+
+[02:25:57] James Cox:  
+Yep.
 
 [02:25:59] Caller 7 (Chase):  
 My name's Chase. Okay. I'm 11 years old.
