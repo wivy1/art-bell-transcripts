@@ -750,10 +750,10 @@ West of the Rockies, you're on the air. Hi,
 Caddy.
 
 [01:16:45] Art Bell:  
-Hello,
+Hello.
 
 [01:16:46] Caller 13 (Bill):  
-Art. This is Bill in Redding.
+Art, this is Bill in Redding.
 
 [01:16:49] Art Bell:  
 Yes, sir.
