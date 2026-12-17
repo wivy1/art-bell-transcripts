@@ -62,7 +62,7 @@ It's almost like the crisis of 1979, then.
 Well, I'm telling you again, the Antichrist will dabble in things that will affect you far more than this. Even though this is going to be serious, it's not up to Antichrist level stuff.
 
 [00:31:30] Caller 1 (Jeremy):  
-Don't know.
+I don't know.
 
 [00:31:30] Art Bell:  
 Oh yeah, no, it's not. All right, thanks. It's not. Yeah, you bet. No, I don't think he's the Antichrist. Not President Bush. East of the Rockies, you're on the air. Hello. Hello.
@@ -71,16 +71,28 @@ Oh yeah, no, it's not. All right, thanks. It's not. Yeah, you bet. No, I don't t
 This Teresa.
 
 [00:31:46] Art Bell:  
-Well, hi Teresa. Hi. Hi. Teresa, how are you doing?
+Well, hi, Teresa. Hi.
+
+[00:31:47] Caller 2 (Teresa):  
+Hi.
+
+[00:31:48] Art Bell:  
+Teresa, how are you doing?
 
 [00:31:49] Caller 2 (Teresa):  
-I'm fine. Good.
+I'm fine.
+
+[00:31:50] Art Bell:  
+Good.
+
+[00:31:51] Caller 2 (Teresa):  
+In Tennessee.
 
 [00:31:52] Art Bell:  
 In Tennessee.
 
 [00:31:52] Caller 2 (Teresa):  
-In Tennessee. Yes.
+Yes.
 
 [00:31:53] Art Bell:  
 How's Tennessee?
@@ -215,7 +227,13 @@ Yes, I'm not surprised.
 And so I didn't know it might have been old news to you, but I just thought some of the guys, you listeners, might be interested. And obviously, we've been doing this for quite a while.
 
 [00:35:56] Art Bell:  
-No, no, it's not news. Believe me, I've been following it very closely. Okay. All right. Thank you very much. Sure, I'm following it. That the possibility of aluminum in them and all the rest of it, and also this story which we began following late last week, black mold. All of a sudden, there's this big thing about black mold, and I hadn't heard a word about black mold, but all of a sudden I'm hearing that homes are being torn down, schools are being closed, all over the place in Texas, but not just Texas. Here's a message from Barbara in Sparks. I guess black mold found. Yeah, here it is in northern Nevada. Sparks home occupants had to move out. Enough concern raised by awareness in community to warrant schools to check mold found in two high schools, two middle schools, three elementary schools in small amounts. Still alert in Reno for possible other black mold problems. Reno Gazette articles many days, so there have been a lot of articles about it up in the Reno Gazette. This one snuck up on me. I had not heard about black mold until now. I don't know what it is. I don't want anything to do with it. It apparently, unfortunately, appears to thrive in Nevada. Fui, you would think something like that wouldn't like our state. Generally, probably too dry for mold, you would think. But no, it's here. Black mold. Great. First-time caller line, you're on the air. Hello.
+No, no, it's not news. Believe me, I've been following it very closely.
+
+[00:36:01] Caller 3 (Art):  
+Okay, all right.
+
+[00:36:01] Art Bell:  
+All right. Thank you very much. Sure, I'm following it. That the possibility of aluminum in them and all the rest of it, and also this story which we began following late last week, black mold. All of a sudden, there's this big thing about black mold, and I hadn't heard a word about black mold, but all of a sudden I'm hearing that homes are being torn down, schools are being closed, all over the place in Texas, but not just Texas. Here's a message from Barbara in Sparks. I guess black mold found. Yeah, here it is in northern Nevada. Sparks home occupants had to move out. Enough concern raised by awareness in community to warrant schools to check mold found in two high schools, two middle schools, three elementary schools in small amounts. Still alert in Reno for possible other black mold problems. Reno Gazette articles many days, so there have been a lot of articles about it up in the Reno Gazette. This one snuck up on me. I had not heard about black mold until now. I don't know what it is. I don't want anything to do with it. It apparently, unfortunately, appears to thrive in Nevada. Fui, you would think something like that wouldn't like our state. Generally, probably too dry for mold, you would think. But no, it's here. Black mold. Great. First-time caller line, you're on the air. Hello.
 
 [00:37:51] Caller 4 (Jeff):  
 Hello, Art.
@@ -287,7 +305,7 @@ See what I'm getting. It's very strange, especially for a brain guy.
 Hi, this is Neil Slade. Please leave a message. Thanks.
 
 [00:43:47] Art Bell:  
-Hey Neil, the message is we're on the air and you're not. Where are you? Are you okay? We're concerned. People don't miss broadcast times like that. Now wait a minute. Now I'm getting some kind of strange message. Wire? He's got a disconnected wire. He's fixed. He's home. He's ready. Right. We'll try it again here in a second. We'll get Neil Slade. I'm confident. A wire in the wrong place, huh? Likely story. You probably came out with the eleven, didn't you? All right. So anyway, here's the deal. There is the most amazing video that you've ever seen in your whole life on my website right now, and we have it up there because I fear that Neil's would not handle the traffic. In fact, I know so. We also have his website up there, and just all kinds of interactive discussion areas and all kinds of things. If you'll go to my website right now, the one you want to see, just go to `artbell.com`. Go to program. Go to tonight's guest info. There you will see the name Neil Slade. Scroll down. First thing you'll see will be real video. Fire Brain-Man, high speed and low speed versions. I recommend the high speed if you can do it. It'll blow your mind. This guy, it shows a guy with an electrode hooked up to is a. You see, I'm never going to be able to say that word unless I see it. If I see it, and it's somewhere here in the paperwork, I can pronounce it. Amygdala, amygdala. Why am I blocking that word? Amigla, he's got a wire hooked up, and then you will you'll see the doctor actually shock the cameraman. There's video and sound here. I mean, you can see the whole thing. He'll shock the cameraman, then the sound man. Actually, give him a shock, and then toward the end, the most amazing thing you've ever seen of all, a man will set a newspaper on fire with his hands. He's not even touching the paper when it occurs. It is absolutely amazing. That's on the website right now, and it should be a precursor, or should certainly, if you have a computer, to go with listening to what you're about to hear tonight. Because it's amazing, nothing short of amazing. It is there right now. We'll be right back. I should tell you a little bit about Neil Slade, shouldn't I? Now that we have him here, Neil Slade is a teacher, musical composer, concert performer, author, and for eleven years was primary assistant to brain and behavior researcher T.D.A. Lingo at the Dormant Brain Research Development Laboratories situated high in the Colorado Rocky Wilderness. He's been heard on radio stations around the world, explaining to Londoners and Russians alike how ordinary citizens can turn on fantastic, unprecedented levels of new intelligence, creativity, and pleasure, as well as obviously paranormal abilities such as telepathy, precognition, clairvoyance, clairaudience, whatever that is, and telekinesis, as easily as clicking on a light switch. Slade has even been employed by the Denver Public Schools to teach an entire elementary school student body and the teachers how to circuit past reptile brain attack behaviors and into fun, cooperative trust intelligence by merely learning a few brain basics. His five books on brain self-control are all recommended by the prestigious Mensa International Journal. That's not bad, huh? As well as the respected Bloom, Bloomsbury Review, National Book Review Magazine, and the National Alternative Press. He maintains a very extensive worldwide website, The Amazing Brain Music Adventure, at `www.neilslade.com`. We've got a link up to that right now on the website. But you must see this video, and by now I trust that many of you have. So that when we do get the call part of this show, calling part of this show, you will have seen it, and you'll be able to comment. You've either got to believe the man is doing it as you see it done on video here, or it's some kind of magic trick. Or, as I said earlier, magic may apply simply to those things that our brain can't comprehend as possible. It's magic. Here's Neil Slade, and now Neil, you were telling me something about your dog did this, right? Your dog?
+Hey Neil, the message is we're on the air and you're not. Where are you? Are you okay? We're concerned. People don't miss broadcast times like that. Now wait a minute. Now I'm getting some kind of strange message. Wire? He's got a disconnected wire. He's fixed. He's home. He's ready. Right. We'll try it again here in a second. We'll get Neil Slade. I'm confident. A wire in the wrong place, huh? Likely story. You probably came out with the eleven, didn't you? All right. So anyway, here's the deal. There is the most amazing video that you've ever seen in your whole life on my website right now, and we have it up there because I fear that Neil's would not handle the traffic. In fact, I know so. We also have his website up there, and just all kinds of interactive discussion areas and all kinds of things. If you'll go to my website right now, the one you want to see, just go to `artbell.com`. Go to program. Go to tonight's guest info. There you will see the name Neil Slade. Scroll down. First thing you'll see will be real video. Fire Brain-Man, high speed and low speed versions. I recommend the high speed if you can do it. It'll blow your mind. This guy, it shows a guy with an electrode hooked up to is a. You see, I'm never going to be able to say that word unless I see it. If I see it, and it's somewhere here in the paperwork, I can pronounce it. Amygdala, amygdala. Why am I blocking that word? Amigla, he's got a wire hooked up, and then you will you'll see the doctor actually shock the cameraman. There's video and sound here. I mean, you can see the whole thing. He'll shock the cameraman, then the sound man. Actually, give him a shock, and then toward the end, the most amazing thing you've ever seen of all, a man will set a newspaper on fire with his hands. He's not even touching the paper when it occurs. It is absolutely amazing. That's on the website right now, and it should be a precursor, or should certainly, if you have a computer, to go with listening to what you're about to hear tonight. Because it's amazing, nothing short of amazing. It is there right now. We'll be right back. I should tell you a little bit about Neil Slade, shouldn't I, now that we have him here? Neil Slade is a teacher, musical composer, concert performer, author, and for eleven years was primary assistant to brain and behavior researcher T.D.A. Lingo at the Dormant Brain Research Development Laboratories situated high in the Colorado Rocky Wilderness. He's been heard on radio stations around the world, explaining to Londoners and Russians alike how ordinary citizens can turn on fantastic, unprecedented levels of new intelligence, creativity, and pleasure, as well as obviously paranormal abilities such as telepathy, precognition, clairvoyance, clairaudience, whatever that is, and telekinesis, as easily as clicking on a light switch. Slade has even been employed by the Denver Public Schools to teach an entire elementary school student body and the teachers how to circuit past reptile brain attack behaviors and into fun, cooperative trust intelligence by merely learning a few brain basics. His five books on brain self-control are all recommended by the prestigious Mensa International Journal. That's not bad, huh? As well as the respected Bloom, Bloomsbury Review, National Book Review Magazine, and the National Alternative Press. He maintains a very extensive worldwide website, The Amazing Brain Music Adventure, at `www.neilslade.com`. We've got a link up to that right now on the website. But you must see this video, and by now I trust that many of you have. So that when we do get the call part of this show, calling part of this show, you will have seen it, and you'll be able to comment. You've either got to believe the man is doing it as you see it done on video here, or it's some kind of magic trick. Or, as I said earlier, magic may apply simply to those things that our brain can't comprehend as possible. It's magic. Here's Neil Slade, and now Neil, you were telling me something about your dog did this, right? Your dog?
 
 [00:49:16] Neil Slade:  
 Dogs ate my homework.
