@@ -65,7 +65,7 @@ What kind of behavior do these things exhibit, Jose, that leads you to believe t
 Well, we've had footage now that you know of these things coming out of the ocean, entering the ocean, leaving bubble trails. They appear to swim through the air as opposed to flying through the air. They travel at extremely high velocities, but they're not breaking the air like an airplane would or a missile. I mean, these things are swimming through the atmosphere as if it was a liquid form, which it is. And in that sense, it's just not as dense as the ocean, but they have the capability of using the atmosphere as a liquid medium, where they can just easily just zip through, and we don't know what propels them. We think we have an angle as to how they propel themselves, but we really don't know until we get more definitive proof. And it's been a long run, as you know, Art. You know, I've been on your show quite a few times, and every time that we were on, we said we got a new angle on this, you know. But this thing that happened in Albany, New York.
 
 [00:28:08] Art Bell:  
-Well, a lot of people have attributed this to your cameras or your equipment, but I mean, clearly you had nothing to do with this, and it could not be more clear on the video. I mean, it is a cylindrical object with what appear to be
+Well, a lot of people have attributed this to your cameras or your equipment, but I mean, clearly you had nothing to do with this, and it could not be more clear on the video. I mean, it is a cylindrical object with what appear to be -
 
 [00:28:25] Jose Escamilla:  
 Appendages on the side of the -
@@ -74,7 +74,7 @@ Appendages on the side of the -
 Appendage is a good thing as a living thing, right? Only living things have appendages. But is there any chance that you could be wrong about this? That they might not be living things. That they really might be at a greater distance than we imagine, and they might be craft of some sort.
 
 [00:28:48] Jose Escamilla:  
-You know, I could be totally, hundred percent wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything.
+You know, I could be totally 100% wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything.
 
 [00:29:11] Art Bell:  
 Well, you have video on the side of your argument, you have video of rods very clearly chasing divers inside a cave, right?
@@ -86,7 +86,7 @@ Exactly.
 I mean, literally being playful and zooming around divers, and you wouldn't imagine a craft, as in UFO type extraterrestrial craft or whatever, would ever do such a thing. That's behavior more attributable to something alive.
 
 [00:29:39] Jose Escamilla:  
-Exactly. We even have swallows chasing these things, trying to catch one or eat one, you know. And so that was where the argument was, you know, with our research, we go, well, you know, we have video of what appears to be an object that could be fifty to hundred feet long, but that can't be right, you know. You try to think logically about these things, and then we have things that are anywhere from four, maybe a foot long, being chased by a bird. You know, so
+Exactly. We even have swallows chasing these things, trying to catch one or eat one, you know. And so that was where the argument was, you know, with our research, we go, well, you know, we have video of what appears to be an object that could be 50 to 100 feet long, but that can't be right, you know. You try to think logically about these things, and then we have things that are anywhere from four, maybe a foot long, being chased by a bird. You know, so -
 
 [00:30:03] Art Bell:  
 Do these things eat?
@@ -110,7 +110,7 @@ Exactly.
 And yet we capture them on film, so there's obviously something very real about them. So, could they be attracted to things that are moving much faster than the average talk show host?
 
 [00:32:03] Jose Escamilla:  
-Sure. I mean, you know, these jets are traveling what, you know, two or three thousand miles an hour. I don't know. You know.
+Sure. I mean, you know, these jets are traveling what, you know, 2,000 or 3,000 miles an hour. I don't know. You know.
 
 [00:32:09] Art Bell:  
 Well, no, they're not going that fast. Typically, 525, 530 miles an hour, but still, that's a lot faster than the average anything.
@@ -146,7 +146,7 @@ Well, I spoke with Dan Bazile. He was the news guy that called me, and he says, 
 As a matter of fact, you're right. They frequently accuse you in your research of doing nothing but researching fast little flitting insects. But even in this film in Albany, they've ruled out the insect thing, haven't they? Sure.
 
 [00:34:07] Jose Escamilla:  
-Oh yeah, Brian, a gentleman named Brian Huff, who's a 3D forensics guy. He's the guy that you go to and say, "Well, what happened on the OJ case?" He'll show you what transpired. They look for things of this nature, and he's proven, as far as he's concerned with his research, that this object is genuine. It's definitely going in through the clouds, according to his research. And you know, forensic people don't-they don't mess around.
+Oh yeah, Brian, a gentleman named Brian Huff, who's a 3D forensics guy. He's the guy that you go to and say, "Well, what happened on the OJ case?" He'll show you what transpired. They look for things of this nature, and he's proven, as far as he's concerned with his research, that this object is genuine. It's definitely going in through the clouds, according to his research. And you know, forensic people don't - they don't mess around.
 
 [00:34:32] Art Bell:  
 Obviously, so yeah, they were able to observe it going in and out of the clouds. Well, that takes the "Gee whiz, it's got to be close to the lens and going very quickly by the lens"
@@ -278,7 +278,7 @@ All right, bye bye.
 Bye bye. That's Jose Escamilla on the show for many years now. I'm Art Bell. Coming up after the news is Graham Hancock.
 
 [00:42:43] Art Bell:  
-And now, here from - he's actually in this country right now, I think Chicago - here's Graham Hancock. Graham, hi.
+And now, here from Chicago - he's actually in this country right now, I think Chicago - here's Graham Hancock. Graham, hi.
 
 [00:42:50] Graham Hancock:  
 Hi Art, how are you doing? Nice to talk to you again.
@@ -395,7 +395,7 @@ Yeah.
 As badly at least as information that ET is real.
 
 [00:53:15] Graham Hancock:  
-Oh yes, absolutely. In some ways, even more, because it strikes at the roots of what we think ourselves to be. It causes us to question everything about our own past and therefore everything about our own present and the methods that we use to understand the human predicament, which these days are based on a very hard headed scientific point of view. It's become the new religion. We're persuaded that science has the answers for everything. Well, suppose we suddenly find out that science, the answers that science gave us about the story of our past, is just completely wrong, and we've just been looking at the tip of the iceberg, and that there's a huge depth of history and prehistory behind us, when things happened that we haven't reckoned with at all, it's very disturbing. I think it. I think it's very exciting, but it's also very disturbing. And you can see why people might feel, were they privy to that knowledge, this knowledge is better kept quiet.
+Oh yes, absolutely. In some ways, even more, because it strikes at the roots of what we think ourselves to be. It causes us to question everything about our own past and therefore everything about our own present and the methods that we use to understand the human predicament, which these days are based on a very hard headed scientific point of view. It's become the new religion. We're persuaded that science has the answers for everything. Well, suppose we suddenly find out that science, the answers that science gave us about the story of our past, is just completely wrong, and we've just been looking at the tip of the iceberg, and that there's a huge depth of history and prehistory behind us, when things happened that we haven't reckoned with at all, it's very disturbing. I think it's very exciting, but it's also very disturbing. And you can see why people might feel, were they privy to that knowledge, this knowledge is better kept quiet.
 
 [00:54:13] Art Bell:  
 Does what is suggested and what we see on the side scan radar and all the rest of it, what's suggested down there, does that jive with other stuff that we're finding in the world?
@@ -407,9 +407,9 @@ Yes, it does. I mean, again, this has been a primary focus for me for the last f
 By the way, how did you begin this quest? I mean, why suddenly looking under?
 
 [00:54:43] Graham Hancock:  
-Well, it was partly it was a number of things. It was partly a reaction to my critics, and I have many of those who said, "Listen, Hancock is talking about lost civilizations, and he's comparing strange similarities all around the world. And well and good, but he's not giving us any hard evidence." So I looked long and hard at the mythology of the world, which is dominated by flood myths, and which speaks of a terrible series of cataclysms that destroyed a former civilization. It's amazing how many myths and traditions there are around the world like this. So that what they all have in common is that that civilization was destroyed by water, was destroyed by being covered by the sea, by the ocean. And I asked myself, could this ever have happened within the reasonable past of our culture as we know it? And true enough, it did happen at the end of the ice age between roughly 17,000 and 7,000 years ago. There was this 400-foot rise in sea level, and a staggering amount of land went underwater and disappeared from view.
+Well, it was partly - it was a number of things. It was partly a reaction to my critics, and I have many of those who said, "Listen, Hancock is talking about lost civilizations, and he's comparing strange similarities all around the world. And well and good, but he's not giving us any hard evidence." So I looked long and hard at the mythology of the world, which is dominated by flood myths, and which speaks of a terrible series of cataclysms that destroyed a former civilization. It's amazing how many myths and traditions there are around the world like this. So that what they all have in common is that that civilization was destroyed by water, was destroyed by being covered by the sea, by the ocean. And I asked myself, could this ever have happened within the reasonable past of our culture as we know it? And true enough, it did happen at the end of the ice age between roughly 17,000 and 7,000 years ago. There was this 400-foot rise in sea level, and a staggering amount of land went underwater and disappeared from view.
 
-And archaeologists will tell you, hey, we've got that tape too. We have marine archaeologists, and they've explored underwater. Well, no, they haven't really explored underwater. There is marine archaeology; they do good work, but more than 90 percent of it is concerned with looking for shipwrecks. And the place you look for shipwrecks is not necessarily the place you look for lost civilizations. The marine archaeology that's been done specifically looking for sites on those areas of land that were flooded at the end of the ice age is an extremely tiny proportion of the whole, and set against the more than 10 million square miles of good land that were washed away and covered at the end of the ice age, it's infinitesimally small. They've hardly touched it. Virtually the entire coast of India, vast coastline, has just never been inspected by archaeologists at all. For example, same with Africa, same with Southeast Asia, and oddly enough, in India, in the two places that have been inspected, we found extremely unexpected underwater ruins, which don't make sense at all.
+And archaeologists will tell you, hey, we've got that tape too. We have marine archaeologists, and they've explored underwater. Well, no, they haven't really explored underwater. There is marine archaeology; they do good work, but more than 90% of it is concerned with looking for shipwrecks. And the place you look for shipwrecks is not necessarily the place you look for lost civilizations. The marine archaeology that's been done specifically looking for sites on those areas of land that were flooded at the end of the ice age is an extremely tiny proportion of the whole, and set against the more than 10 million square miles of good land that were washed away and covered at the end of the ice age, it's infinitesimally small. They've hardly touched it. Virtually the entire coast of India, vast coastline, has just never been inspected by archaeologists at all. For example, same with Africa, same with Southeast Asia, and oddly enough, in India, in the two places that have been inspected, we found extremely unexpected underwater ruins, which don't make sense at all.
 
 And I think gradually what's happening as more and more research is done in this field, and I've tried to open the door with this, with Underworld, by going diving myself and seeing this stuff for myself, as more and more is done and people become aware of this possibility, and particularly as scuba divers all around the world become aware that there might be more down there than fish and pretty coral, that we are going to find even more. I think we're at the beginning of a new epoch of exploration, where all the dreams and mysteries and myths of the past turn out to be true, rooted and grounded in truth. And we should be kicking ourselves for not having listened to them long ago.
 
@@ -441,7 +441,7 @@ Can I just pick you up on the book, by the way?
 Of course.
 
 [01:02:25] Graham Hancock:  
-Because the subtitle that you gave the main title is right, Underworld, but the subtitle is actually The Mysterious Origins of Civilization.
+Because the subtitle that you gave - the main title is right, Underworld, but the subtitle is actually The Mysterious Origins of Civilization.
 
 [01:02:32] Art Bell:  
 It changed then.
@@ -519,7 +519,7 @@ Yeah, we've become divers, and I feel good underwater. I never underestimate the
 Exactly. What did you find?
 
 [01:10:23] Graham Hancock:  
-Well, what I've finally come to realise is that although everybody focuses on the one terraced structure, which the Japanese call Iseki Point, literally Monument Point, which lies at depths of between 60 and about 100 feet underwater off the south coast of Yonaguni, that it is not alone. In fact, it's one of a string of structures that run all the way along the south coast of Yonaguni, with a total covering a total distance of about seven miles, and there are five distinct structures laid out along the coast. Four of them are cut out of solid rock, and this is why we keep having the argument about is it man-made or not?
+Well, what I've finally come to realise is that although everybody focuses on the one terraced structure, which the Japanese call Iseki Point, literally Monument Point, which lies at depths of between 60 and about 100 feet underwater off the south coast of Yonaguni, that it is not alone. In fact, it's one of a string of structures that run all the way along the south coast of Yonaguni, with a total covering a total distance of about 7 miles, and there are five distinct structures laid out along the coast. Four of them are cut out of solid rock, and this is why we keep having the argument about is it man-made or not?
 
 [01:11:06] Art Bell:  
 Yes. Yes. Well, how sure are you?
@@ -600,7 +600,7 @@ Maybe that's because life is a circle. Graham Hancock, stand by. We're at the to
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:22:16] Art Bell:  
-A new religion that'll bring you to your knees. I wonder if that's what they're afraid of. Good morning everybody. My name is Art Bell. I've got Graham Hancock here, who's authored many, many, many books about what once was. His latest is Underworld. Check it out on my website. In the meantime, we'll be talking about it. Well, all right. Once again, here is Graham Hancock, a new religion that'll bring you to your knees. I, you know, I think we've already got enough religions, and I think one of the things that might be worried about, Graham, is that we would get exactly that. In other words, if we knew the whole truth, there'd be some something new to in essence worship, and boy, that that cuts across lots of laps out there. I mean,
+A new religion that'll bring you to your knees. I wonder if that's what they're afraid of. Good morning everybody. My name is Art Bell. I've got Graham Hancock here, who's authored many, many, many books about what once was. His latest is Underworld. Check it out on my website. In the meantime, we'll be talking about it. Well, all right. Once again, here is Graham Hancock, a new religion that'll bring you to your knees. I, you know, I think we've already got enough religions, and I think one of the things that might be worried about, Graham, is that we would get exactly that. In other words, if we knew the whole truth, there'd be something new to, in essence, worship, and boy, that cuts across lots of laps out there. I mean,
 
 [01:23:10] Graham Hancock:  
 Yeah, it does. Although I remain convinced that the inquiry into the mystery of what we are and why we're here is first of all essentially a spiritual inquiry, and secondly it's something that the ancients or certain ancient cultures knew better than we do, and that's why I feel that we can only benefit from a revelation of what is hidden from us in our own past. It's just like a person with amnesia cannot experience the world properly. If we can recover what we've lost from the past, then I think we will understand ourselves better and why we're here better, and I can only believe that will lead to a better and not a worse life. The problem with religion, with the idea religion, that it's so often converted into this notion of mindless worship of just blind faith. But when I look at the ancient cultures, that's actually not what I see. I see a religion that stimulates and encourages personal inquiry, and that says you have a brain for a reason. Use it. Don't waste your life.
@@ -615,19 +615,19 @@ Well, it's very for me. It's very clear in the ancient Egyptian religion and how
 Can you explain Gnosticism?
 
 [01:25:54] Graham Hancock:  
-Yes, in a sense, it is seeking the knowledge of the mystery of life, understanding, absolutely understanding why we're here, realizing there is much in common with Buddhism and Hinduism also, realizing that what we see as material life is not reality, or at any rate, is not the only reality. It's a place into which we're plunged. It's a theatre of experience. We're dealt the cards almost according to a lottery. Who knows what we're what kind of life circumstances we're going to get? But only we are in control of the choices we make, confronted by those circumstances and what we do with them. And the ancient Egyptian religion always dwelt on that that that our choices are our own, but we must live with the consequences of those choices.
+Yes, in a sense, it is seeking the knowledge of the mystery of life, understanding, absolutely understanding why we're here, realizing there is much in common with Buddhism and Hinduism also, realizing that what we see as material life is not reality, or at any rate, is not the only reality. It's a place into which we're plunged. It's a theatre of experience. We're dealt the cards almost according to a lottery. Who knows what we're what kind of life circumstances we're going to get? But only we are in control of the choices we make, confronted by those circumstances and what we do with them. And the ancient Egyptian religion always dwelt on that, that our choices are our own, but we must live with the consequences of those choices.
 
 [01:26:46] Art Bell:  
 But it didn't embrace the traditional creation model.
 
 [01:26:54] Graham Hancock:  
-Oh, there is a well, not the creation model as we see it through Christianity, but there indeed is a notion of creation, a very beautiful notion of material reality being sung into existence by the gods. With the voice and the word of a god, specifically the god Thoth, the god of wisdom, brings the world into existence with a word, with a word - and that, you are reminded there of the New Testament notion of the word as something above and beyond just the plain simple meaning of a word. So there is a notion of creation as though this level of reality is created and is created for creatures in material form to face challenges, to confront themselves to learn why they're there. And when you learn the - it seems that the first point of learning why we're here is to understand that it's an illusion, that it is not all there is, that it's only a tiny fragment of reality. Once you understand that, then you understand many other things as well.
+Oh, there is a - well, not the creation model as we see it through Christianity, but there indeed is a notion of creation, a very beautiful notion of material reality being sung into existence by the gods. With the voice and the word of a god, specifically the god Thoth, the god of wisdom, brings the world into existence with a word, with a word - and that, you are reminded there of the New Testament notion of the word as something above and beyond just the plain simple meaning of a word. So there is a notion of creation as though this level of reality is created and is created for creatures in material form to face challenges, to confront themselves to learn why they're there. And when you learn the - it seems that the first point of learning why we're here is to understand that it's an illusion, that it is not all there is, that it's only a tiny fragment of reality. Once you understand that, then you understand many other things as well.
 
 [01:27:58] Art Bell:  
 Okay, well isn't this?
 
 [01:27:59] Graham Hancock:  
-This of course is easier said than done.
+This, of course, is easier said than done.
 
 [01:28:01] Art Bell:  
 Yeah, yeah, isn't it? It's rather easy, then, is it not, to believe that civilizations, perhaps not just 16,000 or more years ago, but even in cycles prior to that, have come and gone, and come and gone, and man has come and gone. Life as we know it, has come, or maybe as we don't know it, has come and gone.
@@ -639,13 +639,13 @@ Yeah, I think that becomes a reasonable conclusion. And then when you bring our 
 Yes.
 
 [01:29:03] Graham Hancock:  
-These ice caps were two miles thick, and they pressed down on the Earth, creating huge basins underneath them, up to 2,000 feet deep, because of the weight of the ice caps, and those ice caps were in motion. They were grinding across the ground like enormous glaciers. So anything that had been there before is thoroughly and completely rubbed away. It is just absolutely inaccessible. We will never know what was there before the ice caps were laid in place.
+These ice caps were 2 miles thick, and they pressed down on the Earth, creating huge basins underneath them, up to 2,000 feet deep, because of the weight of the ice caps, and those ice caps were in motion. They were grinding across the ground like enormous glaciers. So anything that had been there before is thoroughly and completely rubbed away. It is just absolutely inaccessible. We will never know what was there before the ice caps were laid in place.
 
 [01:29:33] Art Bell:  
 Can you imagine, Graham, a civilization of the magnitude that we now have in North America, getting virtually erased?
 
 [01:29:42] Graham Hancock:  
-Yes, I can. I can. I can imagine that so dramatically and comprehensively erased that almost nothing is left. And again, you know, you come back to the flood. It's not just an issue of rising sea levels. The ice that melted on those ice caps didn't just drip away into the sea. It accumulated in enormous lakes on the top of the ice caps. And remember, those lakes are two miles above the land surface. When the border of the lake broke, when the plug or the dam that held that water in place and that might have accumulated 4,000 years of melting, when it broke, and mainstream science accepts this, we had the most awful and cataclysmic floods pouring down off the ice cap. Waves that were running at 1,000 miles an hour, 600 feet high, roaring down the ice caps at fantastic speed, tearing across the lands, creating the Finger Lakes of northern New York State, the scablands of New Jersey in the process, and bursting into the sea, and then raising the sea levels. Anything that stood in the way of those catastrophic floods pouring off the land would just have been swept away forever.
+Yes, I can. I can. I can imagine that so dramatically and comprehensively erased that almost nothing is left. And again, you know, you come back to the flood. It's not just an issue of rising sea levels. The ice that melted on those ice caps didn't just drip away into the sea. It accumulated in enormous lakes on the top of the ice caps. And remember, those lakes are 2 miles above the land surface. When the border of the lake broke, when the plug or the dam that held that water in place and that might have accumulated 4,000 years of melting, when it broke, and mainstream science accepts this, we had the most awful and cataclysmic floods pouring down off the ice cap. Waves that were running at 1,000 miles an hour, 600 feet high, roaring down the ice caps at fantastic speed, tearing across the lands, creating the Finger Lakes of northern New York State, the scablands of New Jersey in the process, and bursting into the sea, and then raising the sea levels. Anything that stood in the way of those catastrophic floods pouring off the land would just have been swept away forever.
 
 [01:30:46] Art Bell:  
 Oh, you know, here's something interesting to think about, Graham. Right now, we have signs that there are disturbing things beginning to occur with our climate.
@@ -795,7 +795,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Incidentally, those wishing to reach me may do so at the following email address: I'm Art Bell. That's A R T B E L L at mindspring dot com. That's `artbell@mindspring.com`. Graham Hancock is my guest. His new book, Underworld, is what we're discussing. Underworld. That would indicate under everything. That is what's left. Somehow, perhaps the water kept all of this in slightly better shape. You know, whether it would be ancient civilizations or perhaps the rocks that built the pyramid that we surely don't understand. In some ways, these people understood either how to make of rock or to move rock that we in ways that we simply cannot fathom today. That is perhaps, except a one minor or major modern example, and that would be the Coral Castle down in Florida. I wonder if you ever got around to looking into that at all, Graham?
 
 [01:43:36] Graham Hancock:  
-No, is the short answer. I've not been to the Coral Castle. Of course, I've read about it and know a bit about it. It seems to me, it seems to me, a fascinating problem. And I completely agree with you. There was an ancient and it seems globally distributed technique for manipulating huge masses of stone.
+No, is the short answer. I've not been to the Coral Castle. Of course, I've read about it and know a bit about it. It seems to me a fascinating problem. And I completely agree with you. There was an ancient and it seems globally distributed technique for manipulating huge masses of stone.
 
 [01:43:59] Art Bell:  
 Yes.
@@ -834,10 +834,10 @@ Ah, very different paths.
 Yeah.
 
 [01:46:28] Art Bell:  
-And I wonder if any path that man takes prevents the cycles that we - that you believe to be true. Pretty big question.
+And I wonder if any path that man takes prevents the cycles that we - that you believe to be true? Pretty big question.
 
 [01:46:40] Graham Hancock:  
-It's a very big. It's a very big question, and you know again, ultimately it brings us back to spiritual issues. Is there a purpose and a meaning to human life, to the life of each individual, or what is it, six or eight billion of us on this planet?
+It's a very big question, and you know again, ultimately it brings us back to spiritual issues. Is there a purpose and a meaning to human life, to the life of each individual, or what is it, six or eight billion of us on this planet?
 
 [01:46:58] Art Bell:  
 Yes.
@@ -855,16 +855,16 @@ No, the ancient Egyptian texts are very clear on this matter. And when you follo
 Would you believe it to be true that not only is there an individual price to be paid, but there is a larger societal price to be paid? That when you reach a certain level of debauchery and corruption and essential uselessness, that things are wiped clean, or is that simply a sort of religious based myth?
 
 [01:49:16] Graham Hancock:  
-No, I don't think it's a I don't think it's a myth. In fact, some of the hard lessons of recent history show it to be so. Well, the Buddhists would call it karma. That there is such a thing as a national karma, as a societal karma, and if a society goes down the road of destruction, of cruelty, of treating human beings as though they are consumable objects, of delighting in misery and pain, if a society goes down that road, sooner or later, it will be destroyed itself. It will either destroy itself or others will destroy it. It cannot stand.
+No, I don't think it's a myth. In fact, some of the hard lessons of recent history show it to be so. Well, the Buddhists would call it karma. That there is such a thing as a national karma, as a societal karma, and if a society goes down the road of destruction, of cruelty, of treating human beings as though they are consumable objects, of delighting in misery and pain, if a society goes down that road, sooner or later, it will be destroyed itself. It will either destroy itself or others will destroy it. It cannot stand.
 
 [01:49:55] Art Bell:  
 Well, where virtually all traces or most traces are gone, then where is the learning? Where's the progression?
 
 [01:50:04] Graham Hancock:  
-Very good question. Very good question. I have to bring that I have to bring that down to the individual level because that's the only level that any individual can really speak on that. The learning is in our own individual lives, and in whatever life throws at us. A person may think that he is lucky to be born rich and prosperous. A person may feel that he is unlucky to be born poor and discriminated against. Yet it's possible that what we regard as a difficult life is the best preparation for what lies beyond, rather than an easy life. That's how it seems to me.
+Very good question. Very good question. I have to bring that down to the individual level because that's the only level that any individual can really speak on that. The learning is in our own individual lives, and in whatever life throws at us. A person may think that he is lucky to be born rich and prosperous. A person may feel that he is unlucky to be born poor and discriminated against. Yet it's possible that what we regard as a difficult life is the best preparation for what lies beyond, rather than an easy life. That's how it seems to me.
 
 [01:50:48] Art Bell:  
-And yet, these people who had perhaps these abilities to move rock with thought or spiritual whatever
+And yet, these people who had perhaps these abilities to move rock with thought or spiritual whatever -
 
 [01:50:59] Graham Hancock:  
 Something went wrong.
@@ -891,13 +891,13 @@ Yeah.
 And the result is sort of a nervous chuckle, and then back onto the internet.
 
 [01:52:14] Graham Hancock:  
-Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such Paul Saufkie, he was called. There was such gravity about him and such depth
+Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such - Paul Saufkie, he was called - there was such gravity about him and such depth -
 
 [01:52:38] Art Bell:  
 Oh, yes.
 
 [01:52:38] Graham Hancock:  
-And such wisdom. Very very extraordinary man, and speaking from his heart about the memories of his people and what these memories tell us for the future.
+And such wisdom. Very, very extraordinary man, and speaking from his heart about the memories of his people and what these memories tell us for the future.
 
 [01:52:51] Art Bell:  
 Which is?
@@ -912,7 +912,13 @@ Yes, that's exactly what they say. I actually did a program in which I interview
 Very, very dire.
 
 [01:53:12] Art Bell:  
-So you sort of listen to that like you do many myths, and you nervously chuckle and you dismiss it. And so where I say again, where is the learning? Well, maybe individual, but not enough.
+So you sort of listen to that like you do many myths, and you nervously chuckle and you dismiss it.
+
+[01:53:20] Graham Hancock:  
+And you move on.
+
+[01:53:21] Art Bell:  
+And so where, I say again, where is the learning? Well, maybe individual, but not enough.
 
 [01:53:28] Graham Hancock:  
 No, there's this sense of powerlessness that we all have when confronted by the gross wrongs of the world that we live in. We feel somehow it's not my responsibility. It's somebody else's problem. And in truth, there's very little that any individual can do to change things on a national scale.
