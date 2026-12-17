@@ -254,7 +254,7 @@ Well, then here's a critical question: Did you ever see any of the lights, parti
 The set of fourteen is a possibility, but to be really honest, with all the excitement of everything going on,
 
 [00:11:21] Art Bell:  
-Hard to remember.
+It's hard to remember.
 
 [00:11:21] Debby:  
 It is just really hard to just give you a really definite answer.
@@ -1172,7 +1172,7 @@ Exactly. That's what freaked me out. So then I'm sitting there thinking, okay, t
 Well, I'd say you're lucky it didn't land on you.
 
 [01:03:57] Caller 6 (Joanne):  
-No kidding, but at least you know, at least it would have been more real to me because I'd have loved to see a float. But of all the incidents that's ever happened to me, that's the only one I could never explain.
+No kidding, but at least you know, at least it would have been more real to me because I'd have loved to see it float. But of all the incidents that's ever happened to me, that's the only one I could never explain.
 
 [01:04:09] Art Bell:  
 Well, if you'd actually seen it, you might never have been the same. Well, think about it.
