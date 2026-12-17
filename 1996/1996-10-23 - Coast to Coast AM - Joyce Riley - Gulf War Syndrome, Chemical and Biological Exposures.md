@@ -1187,19 +1187,13 @@ Within a year, Joyce.
 That sounds very common. I mean, I'm hearing that from everyone. In fact, I would tell you that the Big Red One in Fort Riley, Kansas, I got a call from a public health nurse there that the babies on base that were born to Gulf War veterans, many of them, got a rash either at birth or very short after that time. And she had called me asking what was the link to this. So rashes are very, very common. They are rashes that will not go away with any type of cream. They come back if they do go away, and they usually get worse.
 
 [01:41:22] Caller 9:  
-I hear
+I hear that.
 
 [01:41:26] Joyce Riley:  
-That. Oh, please send me a letter. Tell me about it, and I'll send you the video if you don't already have it. Okay,
+Oh, please send me a letter. Tell me about it, and I'll send you the video if you don't already have it.
 
 [01:41:29] Caller 9:  
-I
-
-[01:41:30] Joyce Riley:  
-Got
-
-[01:41:30] Caller 9:  
-Everything I need to know there. Okay,
+Okay, I got everything I need to know there. Okay.
 
 [01:41:32] Art Bell:  
 All right. Thank you very much, caller. East of the Rockies, you're on the air with Joyce Riley. Hello.
