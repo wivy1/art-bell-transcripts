@@ -4,7 +4,7 @@
 **Guests:** Ed Bannon, Richard C. Hoagland, Edward A. Dames  
 **Topics:** Snuffed Candle Award, EQ Pegasi Hoax, Remote Viewing  
 
-[00:00:01] KSTP Announcer:  
+[00:00:01] KSTP Announcer (recording):  
 Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:28] Art Bell:  
@@ -343,7 +343,7 @@ I do too.
 [00:18:14] Art Bell:  
 All right, good. Stay right there. And there's much, much more for us to cover because you see there is an astronomer in Bangkok in Thailand who says that about three more times round for this comet, the one that we're going to pass through the debris of, and it's going to be a dead center hit on Earth. A hit that he suggests could possibly extinguish all life. This is a respected astronomer, and he said he thinks NASA knows about it.
 
-[00:19:06] KSTP Announcer:  
+[00:19:06] KSTP Announcer (recording):  
 You listen to Dreamland Sunday nights at nine on AM 1500 KSTP.
 
 [00:19:13] Ross Mitchell:  
