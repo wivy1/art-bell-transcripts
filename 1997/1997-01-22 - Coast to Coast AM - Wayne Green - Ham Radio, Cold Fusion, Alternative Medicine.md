@@ -626,7 +626,7 @@ Well, if you read some of the books on my list, you'll find that the bottom 20% 
 [00:40:51] Art Bell:  
 All right, Wayne, hold on. We will be right back, and we will continue from this point. Wayne Green is here. Cold fusion ahead, AIDS cures, that sort of thing. Interested? Stay right where you are. I'm Art Bell.
 
-[00:41:49] Ross Mitchell:  
+[00:41:49] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:10] Art Bell:  
@@ -1524,7 +1524,7 @@ It's going to get better.
 [01:40:49] Art Bell:  
 All right, so that's good news for people who like listening to shortwave as well. All right, Wayne Green is my guest, and if you have questions, come now. We will be back in a moment. You're listening to the American CBC Radio Network along with everything else. We're talking about my favorite subject, radio.
 
-[01:41:14] Ross Mitchell:  
+[01:41:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:42:07] Art Bell:  
@@ -2851,7 +2851,7 @@ Oh, sure. Squadron 16 out there. Yeah. As a matter of fact, the Orion was respon
 [02:41:45] Art Bell:  
 All right, sir. Thank you. Wayne, hold on. We'll be back to you after the top of the hour. Relax. One problem with the internet, and there is one, is that a lot of people don't have it, and we're constantly referencing photographs that we put on the website, and oh, by the way, we've got a new bulletin board up there. `www.artbell.com`. But not everybody has the internet, so how do you see the photographs? The answer is very simple: the Art Bell After Dark newsletter. Newsletter. Here you go. I suggest anybody out there who wants to see all of the things that we talk about night after night, call the following number and order our newsletter. It's unlike any other you've ever seen because it deals with topics, you know, the kind of thing we talk about here that's out on the edge all the time, which is where I like to be. So to get the newsletter, Art Bell After Dark, call 1-800-917-4278. Come on, take that number down. Actually, you can call it right now. That's 1-800-917-4278 for the Art Bell After Dark Newsletter. Wayne Green's coming back. Stay right there. The heavy part
 
-[02:43:29] Ross Mitchell:  
+[02:43:29] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:44:22] Art Bell:  
