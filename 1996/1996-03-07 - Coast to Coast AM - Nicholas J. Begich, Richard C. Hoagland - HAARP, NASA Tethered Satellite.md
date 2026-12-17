@@ -117,7 +117,7 @@ Well, I think what we can reasonably extrapolate, even from known physics, is th
 [00:19:07] Art Bell:  
 Anybody who walks across the room, touches their computer at the wrong time, knows about that. All right, listen, Richard, we're at the bottom of the hour. When we come back, we'll turn to Dr. Nick Begich for a moment and get his take on HAARP, what HAARP is, and how HAARP might be connected, or could be connected, or whether it is connected, and I've got a feeling they agree on that, to what's going on in space right now.
 
-[00:19:41] Ross Mitchell:  
+[00:19:41] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:04] Art Bell:  
@@ -480,7 +480,7 @@ This is the idea of looking into the earth several miles down in the earth, and 
 [01:11:21] Art Bell:  
 Gentlemen, hold it right there for a moment. We're at a break point. We'll be right back. I believe you'll be able to chat the two of you during the news, and we will be back. This is CBC.
 
-[01:11:31] Ross Mitchell:  
+[01:11:31] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:12:10] Art Bell:  
