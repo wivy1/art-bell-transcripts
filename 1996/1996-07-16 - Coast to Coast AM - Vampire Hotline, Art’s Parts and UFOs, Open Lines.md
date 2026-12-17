@@ -106,7 +106,7 @@ No kidding.
 I think that's pretty much of a brain dead person to think something like that.
 
 [00:33:22] Art Bell:  
-Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on arts parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a story. Phoenix. Next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
+Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on Art's Parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a story. Phoenix. Next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
 
 [00:35:14] Art Bell:  
 On the first time caller line, you're on the air. Hello. Hello. Yes.
@@ -1627,7 +1627,7 @@ On the arts part, I was thinking that the the Dan was that the the gentleman's n
 Yes.
 
 [01:47:57] Caller 20:  
-Uh huh. The bismuth. I'm a psychic, and this was not my reading, but another psychic's reading. Yes. And this was what she said to me. What she said, and she didn't know anything about arts parts. I just asked her to concentrate while I was transmitting.
+Uh huh. The bismuth. I'm a psychic, and this was not my reading, but another psychic's reading. Yes. And this was what she said to me. What she said, and she didn't know anything about Art's Parts. I just asked her to concentrate while I was transmitting.
 
 [01:48:15] Art Bell:  
 All right. So she said what?
