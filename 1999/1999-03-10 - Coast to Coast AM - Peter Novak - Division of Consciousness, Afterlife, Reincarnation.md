@@ -1524,7 +1524,13 @@ I know, you know. I know. Well, you know there is, of course, Dreamland, right?
 Don't you know?
 
 [02:02:22] Art Bell:  
-I sat down and I concentrated really, really hard on what to say for Dreamland, how to frame what Dreamland is about, which also now really is what Coast is about too. Listen to the words in the opening to Dreamland. Listen to what I say, because I thought hard about it before I wrote it, and it's right on the money. Listen to this. Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box, things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland. I thought really hard when I wrote that about what I wanted the program to be, what I wanted the whole concept to be, and that explains it very well indeed. And that's really what we do here now as well. Things seen at the edge of vision, and there are a lot of things like that, aren't there? Whether you see them for real or see them in your mind's eye, sometimes you catch a glimpse of them at the edge of vision. Sometimes it's just a mental thing, but they're as real as the telephone lines blinking in front of me. East of the Rockies, you're on the air. Hi.
+I sat down and I concentrated really, really hard on what to say for Dreamland, how to frame what Dreamland is about, which also now really is what Coast is about too. Listen to the words in the opening to Dreamland. Listen to what I say, because I thought hard about it before I wrote it, and it's right on the money. Listen to this.
+
+[02:02:52] Art Bell (recording):  
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box, things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
+
+[02:03:13] Art Bell:  
+I thought really hard when I wrote that about what I wanted the program to be, what I wanted the whole concept to be, and that explains it very well indeed. And that's really what we do here now as well. Things seen at the edge of vision, and there are a lot of things like that, aren't there? Whether you see them for real or see them in your mind's eye, sometimes you catch a glimpse of them at the edge of vision. Sometimes it's just a mental thing, but they're as real as the telephone lines blinking in front of me. East of the Rockies, you're on the air. Hi.
 
 [02:03:52] Caller 13 (Bill):  
 Hi. How you doing?
