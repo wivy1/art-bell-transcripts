@@ -56,7 +56,7 @@ Yes.
 All right. Let's back up a little bit. Your real interest was in spinal cord, I guess, manipulation in order to modify pain signals to the brain, or something like that. Is that correct?
 
 [00:03:48] T. Stuart Meloy:  
-Well, that's the device that that we were using at the time of the discovery is called a spinal cord stimulator. And what that is is a set of electrodes that we can put inside the spinal canal through a needle into the epidural space. Once it's in place there, then it lies or the electrodes lay very in very close proximity to the spinal cord, and they do allow us to modify what people feel, changing say a chronically painful sensation into one that the patient can tolerate more readily. Most patients will describe it as a buzzing sensation.
+Well, that's the device that we were using at the time of the discovery is called a spinal cord stimulator. And what that is is a set of electrodes that we can put inside the spinal canal through a needle into the epidural space. Once it's in place there, then it lies or the electrodes lay very in very close proximity to the spinal cord, and they do allow us to modify what people feel, changing say a chronically painful sensation into one that the patient can tolerate more readily. Most patients will describe it as a buzzing sensation.
 
 [00:04:28] Art Bell:  
 That's interesting. I have L four and L five terrible problems. You know, every now and then the disc comes out and touches the nerve, and oh boy. So that would modify it to something kind of like a buzzing versus rocking, wrenching pain.
@@ -68,7 +68,7 @@ Right, right. That's the idea of a spinal cord stimulator.
 Ah, is this something that can only be done in inpatient, or is it eventually something that can be done outpatient? In other words, you put the device in, and then they're able to control pain.
 
 [00:05:06] T. Stuart Meloy:  
-Well, the generally we do it in a two step process. I mean, first of all, for chronic pain management, we want to make sure that we haven't overlooked some simpler technique that would help you. I mean, you yourself mentioned that that your problem, for example, is intermittent.
+Well, the generally we do it in a two step process. I mean, first of all, for chronic pain management, we want to make sure that we haven't overlooked some simpler technique that would help you. I mean, you yourself mentioned that your problem, for example, is intermittent.
 
 [00:05:22] Art Bell:  
 Sure, we vary, yes.
@@ -89,7 +89,7 @@ What percentage of people, as a matter of interest, are helped by this?
 Generally around 70 to 80 percent. You have to be extremely careful in your patient selection, though, because there's some people that you're just not going to be able to help. Sometimes it's for psychological reasons. Sometimes it's just because you can't match the Stimulation pattern to the pain pattern.
 
 [00:06:48] Art Bell:  
-Since you deal with pain, I have a completely unrelated question to ask you. It may be a tough one. You don't have to answer it. Go ahead. I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, under medicating people who really need to help?
+Since you deal with pain, I have a completely unrelated question to ask you. It may be a tough one. You don't have to answer it. Go ahead. I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, undermedicating people who really need the help?
 
 [00:07:18] T. Stuart Meloy:  
 Well, I need to draw a distinction between two circumstances. One would be pain from a malignant origin, like a cancer, for example, right? And then the second is pain from a non-malignant origin, and we use back pain as an example from a herniated disc.
@@ -98,16 +98,16 @@ Well, I need to draw a distinction between two circumstances. One would be pain 
 Sure.
 
 [00:07:41] T. Stuart Meloy:  
-The answer is that in general, in both circumstances, the patients are being under medicated.
+The answer is that in general, in both circumstances, the patients are being undermedicated.
 
 [00:07:47] Art Bell:  
 This is being done, is it not, to a large degree because the DEA monitors what you doctors write.
 
 [00:07:59] T. Stuart Meloy:  
-There certainly is a certain stigmatization of narcotics just in society as a whole. I'd have to say that in 11 years of practice, that I have not had the question what I'm doing. On the other hand, you know, you went through my resume, and I, you know, if they look me up, then they say, well, he's got fairly extensive background in pain management. Sure, that's a little bit different from a family practitioner who, you know, may be called upon to treat a patient and maybe doing it appropriately, but because of the, again, we as a society attach that kind of therapy, they may run afoul of the law.
+There certainly is a certain stigmatization of narcotics just in society as a whole. I'd have to say that in 11 years of practice, that I have not had the DEA question what I'm doing. On the other hand, you know, you went through my resume, and I, you know, if they look me up, then they say, well, he's got fairly extensive background in pain management. Sure, that's a little bit different from a family practitioner who, you know, may be called upon to treat a patient and maybe doing it appropriately, but because of the, again, we as a society attach that kind of therapy, they may run afoul of the law.
 
 [00:08:50] Art Bell:  
-All right, well, I thought I would ask. In my opinion, some of a few of my friends who pass on were in fact under medicated, and that was the reason the doctors gave, and I kind of stinks. But
+All right, well, I thought I would ask. In my opinion, some of a few of my friends who pass on were in fact undermedicated, and that was the reason the doctors gave, and I thought, "That kind of stinks." But-
 
 [00:09:02] T. Stuart Meloy:  
 I couldn't agree more.
@@ -179,10 +179,10 @@ For pain, yes.
 For a matter of decades.
 
 [00:12:32] Art Bell:  
-A matter of decades. Yeah. So
+A matter of decades.
 
 [00:12:33] T. Stuart Meloy:  
-I've been trying to remember whether it first came out in the late '60s or early '70s, but that far back.
+Yeah. So I've been trying to remember whether it first came out in the late '60s or early '70s, but that far back.
 
 [00:12:41] Art Bell:  
 How widespread is its use?
@@ -236,7 +236,7 @@ And the net effect of that is that you can stimulate the chest wall or stimulate
 Mm-hmm.
 
 [00:15:45] T. Stuart Meloy:  
-Gone through that. What you do is you turn off the power and you ask them what they felt, and it gives you information about where to move the electrode next. I mean, precise, of course. They're telling you you're getting colder instead of warmer. Sure, no pun intended. And in this case, we were getting farther and farther down her leg and farther and farther down her spine. And she exclaimed again. And we cut the power. And I asked her, you know, what was the matter? And there was a pause, and then she said, "You're going to have to teach my husband how to do that." And that that kind of brought the procedure to a halt for a few moments while I tried to ascertain exactly what she was telling me.
+Gone through that. What you do is you turn off the power and you ask them what they felt, and it gives you information about where to move the electrode next. I mean, precise, of course. They're telling you you're getting colder instead of warmer. Sure, no pun intended. And in this case, we were getting farther and farther down her leg and farther and farther down her spine. And she exclaimed again. And we cut the power. And I asked her, you know, what was the matter? And there was a pause, and then she said, "You're going to have to teach my husband how to do that." And that kind of brought the procedure to a halt for a few moments while I tried to ascertain exactly what she was telling me.
 
 [00:16:28] Art Bell:  
 Uh huh.
@@ -248,7 +248,7 @@ But as far as we could tell, if we turned on the power, she had an orgasm. If we
 Sure.
 
 [00:16:49] T. Stuart Meloy:  
-And she has no idea when we're throwing the switch. I mean, so so you know, it was
+And she has no idea when we're throwing the switch. I mean, so you know, it was
 
 [00:16:58] Art Bell:  
 Could be fake, really?
@@ -272,7 +272,7 @@ Well, we do give patients a certain amount of sedation while the procedure is go
 Uh huh. Uh huh. True. It's a good point. So once you figured that out, what you had done? Did you attempted obviously to repeat it immediately?
 
 [00:17:51] T. Stuart Meloy:  
-Well, just to verify that had something to do with the application of the electricity to the electrodes. Once we'd verified that, I moved the electrode back in an effort to capture her leg, and which was the painful area, and we succeeded in that and finished the case.
+Well, just to verify that it had something to do with the application of the electricity to the electrodes. Once we'd verified that, I moved the electrode back in an effort to capture her leg, and which was the painful area, and we succeeded in that and finished the case.
 
 [00:18:14] Art Bell:  
 Uh huh. And then you had a talk with a gynecologist.
@@ -290,19 +290,19 @@ Right.
 And how did he encourage you, or did he?
 
 [00:18:23] T. Stuart Meloy:  
-Well, he just he suggested that if I had a way to pursue it, that that I ought to. He and I are good friends and have remained. I mean, we remain that way. The next step from there. Secondly, I there was a second patient I ran into, and she had lost her stimulation. The ends of the electrodes are not fixed, and if the patient has some kind of violent deceleration, like an accident or a sneezing fit or a coughing fit or vomiting, yeah, they could move. They can move the electrodes.
+Well, he just he suggested that if I had a way to pursue it, that I ought to. He and I are good friends and have remained. I mean, we remain that way. The next step from there. Secondly, I there was a second patient I ran into, and she had lost her stimulation. The ends of the electrodes are not fixed, and if the patient has some kind of violent deceleration, like an accident or a sneezing fit or a coughing fit or vomiting, yeah, they could move. They can move the electrodes.
 
 [00:19:00] Art Bell:  
 Sure.
 
 [00:19:01] T. Stuart Meloy:  
-And typically, the major consequence of that is that they lose the stimulation pattern that that they have.
+And typically, the major consequence of that is that they lose the stimulation pattern that they have.
 
 [00:19:07] Art Bell:  
 Let me guess. When they moved to this particular area.
 
 [00:19:11] T. Stuart Meloy:  
-Well, she came in and saying that she was no longer won't no longer getting her pain relief, and so we got a chest X ray, and lo and behold, the electrodes had moved down about a vertebral body and a half, which you know, given that we normally adjust these things in millimeters, is a huge difference.
+Well, she came in and saying that she was no longer getting her pain relief, and so we got a chest X-ray, and lo and behold, the electrodes had moved down about a vertebral body and a half, which you know, given that we normally adjust these things in millimeters, is a huge difference.
 
 [00:19:31] Art Bell:  
 Was she getting this unusual stimulation?
@@ -320,7 +320,7 @@ No, no, she had a permanently installed device.
 All right, hold on, Doctor. When we get back, we'll continue and we'll give you an amazing fact that you may or may not know about women. A lot of women know about it, but a lot of guys have no idea. My guest is Doctor Meloy, inventor of the orgasm machine. Well, actually, it may not be named that. We'll find out. I'm Art Bell.
 
 [00:21:06] Chuck Sivertsen:  
-Newsroom: A twenty-year-old freshman is arrested for three murders after the murders of two fellow students over the past five months at Gallaudet University in Washington.
+Newsroom: A twenty-year-old freshman is arrested for three murders, actually the murders of two fellow students over the past five months at Gallaudet University in Washington.
 
 [00:21:14] Charles Ramsey:  
 According to our investigation, the motive in both cases was robbery.
@@ -335,7 +335,7 @@ Also, there is sonar recording activity, so that they may be able to piece toget
 Reporter Keoki Kerr in Honolulu. The Senate Judiciary Committee Wednesday starts investigating then President Clinton's pardon of Marc Rich. Plans are to have giant windmills generate electricity for Australian bases at the South Pole. Australian Antarctic scientists say it could reduce greenhouse gases and save money. Chuck Sivertsen, ABC News.
 
 [00:24:43] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:25:46] Art Bell:  
 Ah, good morning everybody, and or good evening if you're here on the West Coast. Doctor Stuart Meloy is my guest, and he has invented a machine that produces in women, and who knows, maybe men, orgasm. Now most guys don't really have to worry a whole lot about that, although I'm sure there's some application with women. A very different story, and we'll tell you about that in a moment. All right, once again, Stuart Meloy, Doctor, welcome back.
@@ -377,7 +377,7 @@ Those are the figures I'm familiar with. I've heard higher figures too. Since al
 Because it's not something a lot of women would admit in any sort of survey, I suppose.
 
 [00:28:04] T. Stuart Meloy:  
-Generally, not a lot of people are reluctant to go to their physician and talk about this at all. One of the interesting things about I've done-I think this is interview number 49-but I've had a lot of I've had a lot of opportunities to speak to large numbers of people, and I just say, look, this is a problem. Do see your gynecologist. You know, there are a lot simpler things that that can be treated than involving a spinal cord stimulator.
+Generally, not a lot of people are reluctant to go to their physician and talk about this at all. One of the interesting things about I've done-I think this is interview number 49-but I've had a lot of opportunities to speak to large numbers of people, and I just say, look, this is a problem. Do see your gynecologist. You know, there are a lot simpler things that can be treated than involving a spinal cord stimulator.
 
 [00:28:33] Art Bell:  
 Yes, I was going to ask. In what percentage of cases where a woman doesn't experience orgasm, will a trip to the doctor and some sort of treatment short of what you do remedy the problem?
@@ -410,7 +410,7 @@ That's right. This wouldn't be.
 This would be a little more distracting.
 
 [00:30:35] Art Bell:  
-Oh, that's all we need. People are talking about virtual reality glasses while driving. Great. Now we can have this. Maybe we can do both at the same time. But it really be your best guess that this device would produce, use that continuous, but at least repeated, orgasm, from the observations thus far? Yeah, holy mackerel, that's a very. What do you call this device, Doctor?
+Oh, that's all we need. People are talking about virtual reality glasses while driving. Great. Now we can have this. Maybe we can do both at the same time. But it really, would it be your best guess that this device would produce, use that continuous, but at least repeated, orgasm, from the observations thus far? Yeah, holy mackerel, that's a very. What do you call this device, Doctor?
 
 [00:31:01] T. Stuart Meloy:  
 I really haven't come up with a name. I mean, what the patent is for the application of spinal cord stimulation to treat orgasmic dysfunction.
@@ -431,7 +431,7 @@ Well, I have to say that you know, if it sounds like I haven't gathered a lot of
 I bet it has,
 
 [00:31:58] T. Stuart Meloy:  
-And triggered mostly by the fact that you know the fact that the patent being granted was picked up in the news about two weeks ago, and then by one one magazine, and then the press release came out about a week ago.
+And triggered mostly by the fact that you know the fact that the patent being granted was picked up in the news about two weeks ago, and then by one magazine, and then the press release came out about a week ago.
 
 [00:32:12] Art Bell:  
 So you have a full patent on this device.
@@ -455,7 +455,7 @@ I really hope so.
 Of course you do. What can you imagine in your mind, in production, what a device like this might cost to make and then to be installed?
 
 [00:32:37] T. Stuart Meloy:  
-And well, the pain management devices that are designed to be used continuously, cost about $15,000 just for the device itself. The devices that that I envision, battery power usage is much more efficient if you use it intermittently. Batteries are not that great at continuous power. That's and the significance of that is that for a device that would only be triggered intermittently. Again, I'm not an engineer, but it's my belief that you could make it smaller and
+And well, the pain management devices that are designed to be used continuously, cost about $15,000 just for the device itself. The devices that I envision, battery power usage is much more efficient if you use it intermittently. Batteries are not that great at continuous power. That's and the significance of that is that for a device that would only be triggered intermittently. Again, I'm not an engineer, but it's my belief that you could make it smaller and
 
 [00:33:17] Art Bell:  
 Cheaper?
@@ -491,13 +491,13 @@ Let's face it. We're talking about pure pleasure here, right? From an ethical st
 I can't see why it would be not ethical. I don't see an ethical problem with it.
 
 [00:35:45] T. Stuart Meloy:  
-Well, I don't see an ethical problem with it if you adequately inform the patient of what it is they're buying, what the risks and consequences are, and you know, I think I'd put a great deal of effort into documenting that and making sure that that they understand where we are in this process.
+Well, I don't see an ethical problem with it if you adequately inform the patient of what it is they're buying, what the risks and consequences are, and you know, I think I'd put a great deal of effort into documenting that and making sure that they understand where we are in this process.
 
 [00:36:03] Art Bell:  
 Now I'm not sure what the ethics of a remote control would be because I've been thinking a lot about a remote control.
 
 [00:36:10] T. Stuart Meloy:  
-That's really captured the press. Yes. Yeah. The range on the remote is is a few centimeters. I mean it'll reach through the skin, but not much farther than that.
+That's really captured the press. Yes. Yeah. The range on the remote is a few centimeters. I mean it'll reach through the skin, but not much farther than that.
 
 [00:36:23] Art Bell:  
 Oh, I can show you how to boost a remote control. That's not so hard.
@@ -533,7 +533,7 @@ Yeah, and there's worse ways to go. Well, you know, I currently is a pain manage
 No, but this is nevertheless joke as we might about it. It is a big contribution to society. I mean, a really big one when you think about the size of the problem.
 
 [00:38:50] T. Stuart Meloy:  
-Well, and also think about relationships. I mean, you know, we have a very high divorce rate. I don't know that to what extent, or lack of satisfactory sex is responsible for everyone's divorce. I mean, there are people who just make their peace with whatever their problems are and go on.
+Well, and also think about relationships. I mean, you know, we have a very high divorce rate. I don't know that to what extent sex is responsible, or lack of satisfactory sex is responsible for everyone's divorce. I mean, there are people who just make their peace with whatever their problems are and go on.
 
 [00:39:12] Art Bell:  
 Oh, sure.
@@ -545,7 +545,7 @@ And but by the same token, you know you can see where maybe a couple's been toge
 Yeah, but that's a male dance.
 
 [00:39:36] T. Stuart Meloy:  
-Well, I understand that, but what I'm saying is that if you could reignite the flame so that both partners, you know, I it's I think a lot of are happy if they can satisfy their partners, and obviously their partners are happy if they can be satisfied. So if you can reignite that mutuality, of course you can strengthen a relationship. And I don't, you know, I say this, and out of my mouth it sounds grandiose, but you know, are we? Is this potentially making our civilization stronger? I'd like to think so.
+Well, I understand that, but what I'm saying is that if you could reignite the flame so that both partners, you know, I it's I think a lot of men are happy if they can satisfy their partners, and obviously their partners are happy if they can be satisfied. So if you can reignite that mutuality, of course you can strengthen a relationship. And I don't, you know, I say this, and out of my mouth it sounds grandiose, but you know, are we? Is this potentially making our civilization stronger? I'd like to think so.
 
 [00:40:08] Art Bell:  
 I would imagine so. This is a, I consider this a very serious discovery. It brings a lot of things to mind and a lot of smiles and all the rest of it. But below all of that, it really is a very serious discovery. And so, how do you proceed now?
@@ -557,10 +557,10 @@ Well, we have been, kind of slowly working with the leading manufacturer of the 
 Really not too far back. I hope.
 
 [00:40:47] T. Stuart Meloy:  
-I don't know. I will say that you know I've worked with that company for you know many years on the pain management side of it, and they make a top notch product. They have caring people. I've been up to visit their facilities, and it's interesting. All their workers understand that their product is going to go in one individual human. Oh, here I don't have enough nice things to say about I've been on this media campaign or blitz, we've had two other manufacturers contact us, and we're you know we're talking to them too because you know I want to help people certainly I took the time and trouble to take out a patent because you know this is an entrepreneurial activity for me of course
+I don't know. I will say that you know I've worked with that company for you know many years on the pain management side of it, and they make a top notch product. They have caring people. I've been up to visit their facilities, and it's interesting. All their workers understand that their product is going to go in one individual human. Oh, here I don't have enough nice things to say about them. Since I've been on this media campaign or blitz, we've had two other manufacturers contact us, and we're you know we're talking to them too because you know I want to help people certainly I took the time and trouble to take out a patent because you know this is an entrepreneurial activity for me, of course.
 
 [00:41:38] Art Bell:  
-Yeah, of course. One important question I guess I should ask before we finish, and that is, I think most Americans are familiar with some studies that were done with mice and rats given an opportunity to push a little button to get cocaine, I think it was, and they would just keep pushing that button until they died. I mean, they wouldn't eat. They would just keep pushing it until they died. That cross into the human pleasure centers?
+Yeah, of course. One important question I guess I should ask before we finish, and that is, I think most Americans are familiar with some studies that were done with mice and rats given an opportunity to push a little button to get cocaine, I think it was, and they would just keep pushing that button until they died. I mean, they wouldn't eat. They would just keep pushing it until they died. How does that cross into the human pleasure centers?
 
 [00:42:09] T. Stuart Meloy:  
 The studies I'm familiar with, they actually hardwired electrodes into the rat's brain.
@@ -596,7 +596,7 @@ Right.
 And we talked about the ethics of implanting somebody who does not have a documented problem. I personally come down on the side of personal responsibility. You know, if this individual is an adult and they're making an informed choice, then they need to live with the consequences. Or not, I mean that's a choice we as individuals make, and I think it's the individual choice that again we're you know we're talking about Western civilization here. That's the deal. It's individuals are smarter than centralized planning.
 
 [00:43:22] Art Bell:  
-I couldn't agree more with you. I'm a libertarian at heart. We do now as without dysfunction, I have no problem. I'm almost jealous. I mean, it would be literally a push of a button, wouldn't it?
+I couldn't agree more with you. I'm a libertarian at heart. I do. Now, as a male without dysfunction, I have no problem. I'm almost jealous. I mean, it would be literally a push of a button, wouldn't it?
 
 [00:43:38] T. Stuart Meloy:  
 Again, we're speculating, but from what I've seen, yes.
@@ -611,7 +611,7 @@ I hope you're right.
 Oh, I think I'm right. How many inquiries from just people have come flooding in? Forget the press side of it for a second. I guess they generated it, but a lot of interest from women.
 
 [00:44:04] T. Stuart Meloy:  
-Yes, I have to say the probably one of the nicest things that happened in all this actually happened on the very first day, the a week ago seemed like the whole world had my phone number, my secretary's phone number, my home phone number, my PA's, my beeper. I mean, it was just banana madness. Yes, and in the midst of this, I was checking my voicemail for the umpteenth time that day, and someone called in and said, "Doctor Meloy, I'm a private citizen. I don't represent anybody. I don't want you to call me back. I just want to tell you that what you're doing, I think, is great. And good luck and God bless." And I have to say that was a little bit of tranquility and thought in an otherwise frenzied atmosphere. And I really, whoever it was, I appreciate it.
+Yes, I have to say the probably one of the nicest things that happened in all this actually happened on the very first day, a week ago Wednesday. It seemed like the whole world had my phone number, my secretary's phone number, my home phone number, my PA's, my beeper. I mean, it was just banana madness. Yes, and in the midst of this, I was checking my voicemail for the umpteenth time that day, and someone called in and said, "Doctor Meloy, I'm a private citizen. I don't represent anybody. I don't want you to call me back. I just want to tell you that what you're doing, I think, is great. And good luck and God bless." And I have to say that was a little bit of tranquility and thought in an otherwise frenzied atmosphere. And I really, whoever it was, I appreciate it.
 
 [00:44:57] Art Bell:  
 Well, Doctor, I would not worry about going forward ethically. I don't think you have a problem. I really don't, and I think there's something about do no harm. This certainly comes under the category of doing no harm. So I want to thank you for being here tonight. Good luck with what you're going to do. I'm going to keep track of it, and I one of these days I'd love to have you back on again if we could.
@@ -629,10 +629,10 @@ Okay. Good night.
 There must have been some rough interviews out there, I guess. Well, I wanted to really know about this, and I thought perhaps you really wanted to know about this too. So perhaps now you do. We'll be right back.
 
 [00:45:55] Ross Mitchell:  
-At 1-800-618-8255. Rockies, 1-800-825-5033. First time callers may reach us at 1-775-727-1222. For international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from our Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach us at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from our Kingdom of Nye.
 
 [00:47:00] Art Bell:  
-It is. Sometimes I'm so anxious to get on the air that I start this show rolling about a minute, actually a minute before it's supposed to roll. Then I look up the clock and I go, " My God, I'm early." I guess better early than late, huh? Coming up in a moment is Major Ed Dames, probably one of the most controversial characters you're ever going to meet. He was in the military remote viewing program, the military program that lasted for 20 years with taxpayer dollars. It was a big secret. They had a Nightline show. They blew the roof off the whole thing on remote viewing a few years ago. I remember that show so well with Ted Koppel. And ever since, we have been intrigued with and have been following remote viewing. And I would say Ed Dames probably is the most controversial remote viewer of the whole original bunch. In fact, they nicknamed him Doctor Doom for a very good reason. And so whenever I have Ed I always issue a warning. If this kind of programming makes you nervous, gives you the heebie-jeebies, scares you, or otherwise affects you negatively, then you should tune out because there's lots of frankly less entertaining things. But other things going on the radio that you can listen to and not be scared and or offended. So having given that warning, coming up in a moment, the amazing Major Ed Dames. How about that? Is Major Ed Dames? Ed, hi.
+It is. Sometimes I'm so anxious to get on the air that I start this show rolling about a minute, actually a minute before it's supposed to roll. Then I look up the clock and I go, "My God, I'm early." I guess better early than late, huh? Coming up in a moment is Major Ed Dames, probably one of the most controversial characters you're ever going to meet. He was in the military remote viewing program, the military program that lasted for 20 years with taxpayer dollars. It was a big secret. They had a Nightline show. They blew the roof off the whole thing on remote viewing a few years ago. I remember that show so well with Ted Koppel. And ever since, we have been intrigued with and have been following remote viewing. And I would say Ed Dames probably is the most controversial remote viewer of the whole original bunch. In fact, they nicknamed him Doctor Doom for a very good reason. And so whenever I have Ed on, I always issue a warning. If this kind of programming makes you nervous, gives you the heebie-jeebies, scares you, or otherwise affects you negatively, then you should tune out because there's lots of frankly less entertaining things. But other things going on the radio that you can listen to and not be scared and or offended. So having given that warning, coming up in a moment, the amazing Major Ed Dames. How about that? Is Major Ed Dames? Ed, hi.
 
 [00:48:32] Ed Dames:  
 Hi, Art. I'm still stuck out here in the geographical center of the Pacific Ocean.
@@ -668,10 +668,16 @@ Ed, why were you not able to foresee that and save yourself?
 Split second. I need forty-five minutes to do a remote viewing session.
 
 [00:49:44] Art Bell:  
-I can't understand. I can't do it on a bicycle. But that is the typical kind of question that people ask about remote viewing, and that's because they don't really understand remote viewing. They think it's some sort of instant psychic ability, and it is not, right? It
+I understand.
+
+[00:49:45] Ed Dames:  
+I can't do it on a bicycle.
+
+[00:49:46] Art Bell:  
+But that is the typical kind of question that people ask about remote viewing, and that's because they don't really understand remote viewing. They think it's some sort of instant psychic ability, and it is not, right?
 
 [00:49:59] Ed Dames:  
-Is not. It's a skill, and it takes. It's a skill like mathematics is a skill. It's the ability is innate, but you have to learn the syntax and the grammar for how unconscious the unconscious segment of our mind communicates to conscious awareness effectively, and that that is a skill. It was a discovery at first, which at $20 million or so of taxpayers' money and twenty years of research, but it is now a skill. I teach. I'm back in the class from art in Los Angeles and in Hong Kong now. I teach in both those places.
+It is not. It's a skill, and it takes. It's a skill like mathematics is a skill. It's the ability is innate, but you have to learn the syntax and the grammar for how unconscious the unconscious segment of our mind communicates to conscious awareness effectively, and that that is a skill. It was a discovery at first, which at $20 million or so of taxpayers' money and twenty years of research, but it is now a skill. I teach. I'm back in the classroom, Art, in Los Angeles and in Hong Kong now. I teach in both those places.
 
 [00:50:32] Art Bell:  
 Hong Kong,
@@ -707,13 +713,13 @@ Yes.
 Oh, you have. All right. The last time I was in Hong Kong, it had not yet gone back to the mainland, and it was a very vibrant city. And I was really curious how much it had changed since it reverted.
 
 [00:51:29] Ed Dames:  
-Well, I have friends who are plugged in with at the governmental levels, and they've told me the changes that they've experienced. My most poignant observation was this: that at the end of the most Chinese business people close their doors, and they go and open up another business. They're extremely prodigiously productive.
+Well, I have friends who are plugged in with at the governmental levels, and they've told me the changes that they've experienced. My most poignant observation was this: that at the end of the day, when most Chinese business people close their doors, and they go and open up another business. They're extremely prodigiously productive.
 
 [00:51:56] Art Bell:  
 Yes, they are. Yes, and any negative changes that you can report. I mean, I remember going up into Communist China, and that was pretty scary stuff. You know, guards everywhere, people following you everywhere. It was pretty scary. It hasn't become like that. It's still got a lot of the old Hong Kong left in it.
 
 [00:52:18] Ed Dames:  
-Apparently so. The there are a couple of there were a couple of comments negative comments about the changeover about the consequences of the changeover that that my friends talk to me about, but my wife and I thoroughly enjoyed the city and the people there are very much ready to learn remote viewing. It's almost as if something that seems to have to us westerners its origins or its genesis in the east is being taken back to them.
+Apparently so. The there are a couple of there were a couple of comments negative comments about the changeover about the consequences of the changeover that my friends talk to me about, but my wife and I thoroughly enjoyed the city and the people there are very much ready to learn remote viewing. It's almost as if something that seems to have to us westerners its origins or its genesis in the east is being taken back to them.
 
 [00:52:56] Art Bell:  
 Interesting. All right, but not many minutes. Just a couple of minutes on. You know, we must assume that some people are sitting there listening, going, "What the hell is remote viewing?" So the quick 101 on what remote viewing really is.
@@ -749,7 +755,7 @@ Oh, absolutely. But that's the point I'm trying to make is that the information 
 Maybe they're able to access it because of that physical difference, and you're able to access it as a learned thing.
 
 [00:55:23] Ed Dames:  
-We have to, as normal operating people, we have to learn how to bypass our thinking mechanism, our creative minds. We have to learn how to get around that and maintain this constant contact with the target and keep our thinking and our creative imagination at bay. The autistic savants, that part of their brain is is not functioning like ours, and they're shunting the creative, time consuming, thinking process, and they're downloading information directly from this font of information that that we call the matrix, the collective unconscious, a specific area of it. So they're bypassing thinking, and especially creative thinking. We have to train ourselves to do what they do.
+We have to, as normal operating people, we have to learn how to bypass our thinking mechanism, our creative minds. We have to learn how to get around that and maintain this constant contact with the target and keep our thinking and our creative imagination at bay. The autistic savants, that part of their brain is not functioning like ours, and they're shunting the creative, time consuming, thinking process, and they're downloading information directly from this font of information that we call the matrix, the collective unconscious, a specific area of it. So they're bypassing thinking, and especially creative thinking. We have to train ourselves to do what they do.
 
 [00:56:12] Art Bell:  
 Well, I certainly have no doubt in my mind that remote viewing is real. After all these years, I am absolutely certain it is real. Here's a fax that I got from a police officer. I won't mention his name nor where, but he says, "Welcome back, Art. Enjoy catching your broadcast. Blah blah blah. Topics and information presented keep me interested while sitting in my patrol car writing reports. There is certainly a lot to see out there if you take the time to look. I've been aware of remote viewing since I first heard it discussed," get this, Ed, "in a homicide investigation cold case seminar." So, I guess police a cold case seminar that would be cases that they've more or less given up on. All the leads have gone cold and they have nowhere else to go, and so apparently some police agencies utilize remote viewing. Is that correct?
@@ -761,7 +767,7 @@ Very few, very few. South Florida, Dade County police in the past have used it, 
 Maybe that's the key, openly.
 
 [00:57:22] Ed Dames:  
-Yes, as you know, if you look on my institute's website, you'll see our Operation Golden Eye, and that deals with one specific case where we were approached by the chief investigator, a police officer on a case to find a missing child. Unfortunately, we were not fast enough, and now we're homing in on the child's killer. This child, a 15-year-old girl, was abducted a year ago, Leah Freeman in Coquille, Oregon, and our job as remote viewers are now to find her killer. And we have narrowed it down to the killer's workplace. It took a lot of work, a lot of work to do that, and a lot of specialized techniques that that we teach our advanced students. And now we're homing in on the individual, his workplace. It's a single individual, a man.
+Yes, as you know, if you look on my institute's website, you'll see our Operation Golden Eye, and that deals with one specific case where we were approached by the chief investigator, a police officer on a case to find a missing child. Unfortunately, we were not fast enough, and now we're homing in on the child's killer. This child, a 15-year-old girl, was abducted a year ago, Leah Freeman in Coquille, Oregon, and our job as remote viewers are now to find her killer. And we have narrowed it down to the killer's workplace. It took a lot of work, a lot of work to do that, and a lot of specialized techniques that we teach our advanced students. And now we're homing in on the individual, his workplace. It's a single individual, a man.
 
 [00:58:13] Art Bell:  
 Have you ever worried, Ed? You know, here you are saying this, and I'm thinking if I'm the killer out there listening to this program right now, and Ed Dames is saying he's got it down to where I work. I've got to perhaps think that I've got to go see Ed Dames.
@@ -785,13 +791,13 @@ Far more effectively in a group.
 Far more effectively. Far more effectively. By what percentage?
 
 [01:00:37] Ed Dames:  
-Oh, you can bring the speed. If I were all of my time on a murder case, it would take me a minimum of six months to hone in on a on let's say a killer or a group of killers locations present location and then that's without even remote viewing the evidence. Whereas with a team of four to six trained remote viewers, and you don't want more than that because then the you have too much data to analyze. With a team of four to six people, I could do the same amount of work in six weeks or less.
+Oh, you can bring the speed. If I were to spend all of my time on a murder case, it would take me a minimum of six months to hone in on a on let's say a killer or a group of killers locations present location and then that's without even remote viewing the evidence. Whereas with a team of four to six trained remote viewers, and you don't want more than that because then the you have too much data to analyze. With a team of four to six people, I could do the same amount of work in six weeks or less.
 
 [01:01:16] Art Bell:  
 And the reliability factor when you use that many people?
 
 [01:01:19] Ed Dames:  
-Well, when you have that many people and you and working independent of each other, and then you inject controls into the where these targets are run blind initially, where the remote part of the remote viewing team has no idea what the target is. This is what they've been taught to do. They're unconscious has been taught to do all the work. Then you're running upwards of a hundred percent on mutually corroborating data.
+Well, when you have that many people and you and working independent of each other, and then you inject controls into the where these targets are run blind initially, where the remote viewing part of the remote viewing team has no idea what the target is. This is what they've been taught to do. Their unconscious has been taught to do all the work. Then you're running upwards of a hundred percent on mutually corroborating data.
 
 [01:01:47] Art Bell:  
 That is a very high average.
@@ -833,7 +839,7 @@ No, but I do. I do know what it is.
 I understand, but I'm wondering how long we're going to have to wait to find out if you're right.
 
 [01:03:42] Ed Dames:  
-According to the to open publications, it's 2002 next year.
+According to the to open-source publications, it's 2002 next year.
 
 [01:03:50] Art Bell:  
 So we're going to have to wait about a year or more.
@@ -857,7 +863,7 @@ My job, the hat, one of the hats I wore in the office of Secretary of Defense le
 Sure.
 
 [01:04:41] Ed Dames:  
-Cases China. So, for instance, what might a new discovery of a particle beam weapon? How what kind of a threat would that pose on a future battlefield? What kind of a threat would genetic engineering in terms of biological warfare pose on a battlefield? Those kinds of things were what I looked at, and then made the decision myself whether or not to target these specific facilities, people, and programs using intelligence sources and methods. Well, my job was also the brief, and many of these unpleasant techniques of death and destruction were briefed at the White House, that's when I got that moniker, my nom de guerre.
+In some cases China. So, for instance, what might a new discovery of a particle beam weapon? How what kind of a threat would that pose on a future battlefield? What kind of a threat would genetic engineering in terms of biological warfare pose on a battlefield? Those kinds of things were what I looked at, and then made the decision myself whether or not to target these specific facilities, people, and programs using intelligence sources and methods. Well, my job was also to brief, and when many of these unpleasant techniques of death and destruction were briefed at the White House, that's when I got that moniker, my nom de guerre.
 
 [01:05:27] Art Bell:  
 So somebody gave you that moniker at the White House?
@@ -869,16 +875,16 @@ Yes, a presidential staff member.
 Well, all right, Doctor. Hold on a moment, Doctor Doom, nicknamed Ed Dames in Hawaii. I'm Art Bell in the High Desert.
 
 [01:05:47] Ross Mitchell:  
-KDWN Las Vegas. Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+KDWN Las Vegas. Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:57] Art Bell:  
-Ah, good morning, everybody. Let me give you an idea of what's coming up on future shows. Tomorrow night is going to be open lines with the exception of the first 30 minutes. Linda Moulton Howe has a report, a scientific report on our landing on an asteroid, the most incredible landing. That'll be 10:00 to 10:30, or in the first half hour of the show for other time zones. Followed by open lines, and we're going to talk about entities tomorrow night. I am now getting flooded with reports of people who work around machines, MRI technicians, suddenly willing to come forward and talk about the fact that they see entities. They've seen things disappear. They've seen a lot of anomalous occurrences around MRI machines, which have gigantic electromagnetic fields. So we're going to talk in general about entities tomorrow night. Those who have dealt with them and have seen them. That'll be in open lines, and that'll be all but the first 30 minutes of the program. The following night, Thursday, is going to be consumed by in the first hour, Richard C. Hoagland on the new pictures of Mars, the face, and more. Actually, followed by a man I had on toward the end of my last reign, David Anderson, Doctor David Anderson, who's president of Time Travel Research Center and Association, and you know the way I feel about time travel. He's actually doing experiments in time travel, so he'll be quite a fellow to talk to. Then on Friday, we're going to speak with Doctor Melvin Morse, who has written a book about near death experiences, and actually may have some tapes for us on patients that he's been associated with. He'll have a lot to say about that. Next Monday it'll be Don Ecker, who publishes UFO magazine, and got some new pictures of the moon that will rock you back, and I'm certainly looking forward to that. Don Ecker, it's been a long time since I've talked to Don Ecker, so we will do that. And let me keep going here, just to give you an idea. Then the next night on Tuesday, we will talk with Brendan Cook and Barbara McBeath on from the. Let me see, what are they? The Ghost Investigators Society, the Ghost Investigators Society, and they are going to have electronic voice tapes for us. As a matter of fact, they're making up a special version of a CD with voices from beyond the grave that they actually have recorded. We'll have 20 or 30 tracks for you. The night after that is Dr. Lorraine Day, and she'll be here talking about mad cow disease. And what she has written about mad cow disease scares the hell out of me. She wrote me a fax saying the following: saying Art, great to have you back. Art, there's another big cover up going on, and that's the mad cow epidemic. Listen to this, and it's related forms in pigs, sheep, chickens, and so forth, which she says will make AIDS seem like a day at the beach. And she goes on, but it's pretty scary stuff. Mad cow disease. Dr. Lorraine Day, well qualified to talk about it. Then on Thursday, a kind of a different show. It should be very, very interesting for a lot of you out there. I know a lot of you are hams or CBers, Or in some way have a license to operate something or another from the Federal Communications Commission. Riley Hollingsworth, who is the enforcer at the FCC, the Federal Communications Commission, has agreed to be a guest, and I'm going to be honored to have him here. So that's what's coming up. But in a moment, Major Ed Dames, the single most controversial remote viewer I think in the world, is going to tell us what it is. Here's a little information for you. Next week on Friday, I am now adding. I've had so many requests that next week Friday we will do Ghost to Ghost AM once again, that's next week. So that maps out the remainder of this week and next week for you. Just one more item. I know I'm holding Ed and holding you all up here, but Keith has returned to the website all of the UFO and alien photographs that we have collected over the years. They are back there as of tonight. So if you've never seen that collection, I think perhaps we have one of the best collections in the world of UFO photographs and alien photographs, and it's back up on the website as of right now, which is `www.artbell.com`. Also up there, some pictures. Bob, when I came back on the air, first night back on the air, Bob and Sue Crane went up to the network. Get this to take photographs of the technicians doing whatever they were doing and the staff up at Medford as the button was pushed. And I came back on the air. This guy takes a six-hour trip in his car to take a photograph of somebody throwing a switch. Anyway, those photographs are up there, and it's more than just throwing a switch. He got the whole staff or a large portion of the staff in photographs, as well as his own wife too. So those photographs are a whole bunch new stuff on the website at `www.artbell.com` right now. Most importantly, this giant collection of UFO photographs and alien photographs that I think really, I guess, with as many years as we have been doing it, has no Real competitor. I mean, there are websites, but we I'll tell you we've got some good stuff. All right. Once again, here is Major Ed Dames. Ed, come back. Welcome back. Indeed, you are. All right. I hate holding people in too much suspense. So you remote viewed IT or Ginger? What is it?
+Ah, good morning, everybody. Let me give you an idea of what's coming up on future shows. Tomorrow night is going to be open lines with the exception of the first 30 minutes. Linda Moulton Howe has a report, a scientific report on our landing on an asteroid, the most incredible landing. That'll be 10:00 to 10:30, or in the first half hour of the show for other time zones. Followed by open lines, and we're going to talk about entities tomorrow night. I am now getting flooded with reports of people who work around MRI machines, MRI technicians, suddenly willing to come forward and talk about the fact that they see entities. They've seen things disappear. They've seen a lot of anomalous occurrences around MRI machines, which have gigantic electromagnetic fields. So we're going to talk in general about entities tomorrow night. Those who have dealt with them and have seen them. That'll be in open lines, and that'll be all but the first 30 minutes of the program. The following night, Thursday, is going to be consumed by in the first hour, Richard C. Hoagland on the new pictures of Mars, the face, and more. Actually, followed by a man I had on toward the end of my last reign, David Anderson, Doctor David Anderson, who's president of Time Travel Research Center and Association, and you know the way I feel about time travel. He's actually doing experiments in time travel, so he'll be quite a fellow to talk to. Then on Friday, we're going to speak with Doctor Melvin Morse, who has written a book about near death experiences, and actually may have some tapes for us on patients that he's been associated with. He'll have a lot to say about that. Next Monday it'll be Don Ecker, who publishes UFO magazine, and he's got some new pictures of the moon that will rock you back, and I'm certainly looking forward to that. Don Ecker, it's been a long time since I've talked to Don Ecker, so we will do that. And let me keep going here, just to give you an idea. Then the next night on Tuesday, we will talk with Brendan Cook and Barbara McBeath on from the. Let me see, what are they? The Ghost Investigators Society, the Ghost Investigators Society, and they are going to have electronic voice tapes for us. As a matter of fact, they're making up a special version of a CD with voices from beyond the grave that they actually have recorded. We'll have about 20 or 30 tracks for you. The night after that is Dr. Lorraine Day, and she'll be here talking about mad cow disease. And what she has written about mad cow disease scares the hell out of me. She wrote me a fax saying the following: saying Art, great to have you back. Art, there's another big cover up going on, and that's the mad cow epidemic. Listen to this, and it's related forms in pigs, sheep, chickens, and so forth, which she says will make AIDS seem like a day at the beach. And she goes on, but it's pretty scary stuff. Mad cow disease. Dr. Lorraine Day, well qualified to talk about it. Then on Thursday, a kind of a different show. It should be very, very interesting for a lot of you out there. I know a lot of you are hams or CBers, Or in some way have a license to operate something or another from the Federal Communications Commission. Riley Hollingsworth, who is the enforcer at the FCC, the Federal Communications Commission, has agreed to be a guest, and I'm going to be honored to have him here. So that's what's coming up. But in a moment, Major Ed Dames, the single most controversial remote viewer I think in the world, is going to tell us what it is. Here's a little information for you. Next week on Friday, I am now adding. I've had so many requests that next week Friday we will do Ghost to Ghost AM once again, that's next week. So that maps out the remainder of this week and next week for you. Just one more item. I know I'm holding Ed and holding you all up here, but Keith has returned to the website all of the UFO and alien photographs that we have collected over the years. They are back there as of tonight. So if you've never seen that collection, I think perhaps we have one of the best collections in the world of UFO photographs and alien photographs, and it's back up on the website as of right now, which is `www.artbell.com`. Also up there, some pictures. Bob, when I came back on the air, first night back on the air, Bob and Sue Crane went up to the network. Get this to take photographs of the technicians doing whatever they were doing and the staff up at Medford as the button was pushed. And I came back on the air. This guy takes a six-hour trip in his car to take a photograph of somebody throwing a switch. Anyway, those photographs are up there, and it's more than just throwing a switch. He got the whole staff or a large portion of the staff in photographs, as well as his own wife too. So those photographs are a whole bunch of new stuff on the website at `www.artbell.com` right now. Most importantly, this giant collection of UFO photographs and alien photographs that I think really, I guess, with as many years as we have been doing it, has no real competitor. I mean, there are websites, but we I'll tell you we've got some good stuff. All right. Once again, here is Major Ed Dames. Ed, come back. Welcome back. Indeed, you are. All right. I hate holding people in too much suspense. So you remote viewed IT or Ginger? What is it?
 
 [01:13:07] Ed Dames:  
 What do you think it is?
 
 [01:13:08] Art Bell:  
-All right. My best guess. You know, I've actually got it written down here. If I can find it, it's way back in my stuff. But I think that it's a personal transportation. All right, here it is. I just found it. Let me read you what I think it is. It stands for Inductance Transportation Vehicle, a Gadget that may eliminate the need for cars in the future. However, if there are a large number of vehicles operating in the same area, it does require magnetic tracks to be installed to prevent the possibility of collisions of magnetic interference with other ITs. The breakthrough technology that runs the IT is Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker, whether the IT becomes popular or not. It could be used extensively in defense, shipping, and many other industries. So that's the best explanation I've seen for it, or the one I liked when I read it. But there's a million of them. What's yours?
+All right. My best guess. You know, I've actually got it written down here. If I can find it, it's way back in my stuff. But I think that it's a personal transportation. All right, here it is. I just found it. Let me read you what I think it is. It stands for Inductance Transportation Vehicle, a neat little mobile gadget that may eliminate the need for cars in the future. However, if there are a large number of vehicles operating in the same area, it does require magnetic tracks to be installed to prevent the possibility of collisions of magnetic interference with other ITs. The breakthrough technology that runs the IT is Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker, whether the IT becomes popular or not. It could be used extensively in defense, shipping, and many other industries. So that's the best explanation I've seen for it, or the one I liked when I read it. But there's a million of them. What's yours?
 
 [01:14:14] Ed Dames:  
 It indeed a personal transportation apparatus.
@@ -893,7 +899,7 @@ Yes, it is. You hold on to it and it goes. It takes you. It's very quiet. There'
 Can you see whether you sit on it or whether you stand on it?
 
 [01:14:45] Ed Dames:  
-You can do either. It depends on how you make it. You can do. It can be. It can be made either way. But once you turn it on, it's extremely stable. It's like riding. Well, it's like has shades of a gyro, a and a yo-yo, very very stabilized and very quiet.
+You can do either. It depends on how you make it. You can do. It can be. It can be made either way. But once you turn it on, it's extremely stable. It's like riding. Well, it's like has shades of a gyroscope and a yo-yo, very very stabilized and very quiet.
 
 [01:15:04] Art Bell:  
 Does it move on the ground or does it levitate in some manner?
@@ -935,10 +941,10 @@ You'll drop your jaw when you see it.
 Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single. It depicts a single wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a.
 
 [01:16:37] Ed Dames:  
-It doesn't look like a. In that regard, it does not look like a scooter. It it's fatter, much much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
+It doesn't look like a. In that regard, it does not look like a scooter. It's fatter, much much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
 
 [01:17:06] Art Bell:  
-They advertised that entire communities might be built around this thing, this it. That seem logical to you?
+They advertised that entire communities might be built around this thing, this IT. Does that seem logical to you?
 
 [01:17:14] Ed Dames:  
 I think if you take a community that is very environmentally oriented, that they would plan to have tracks where these kinds of things would run on and provide as people movers. Yes, that would make sense.
@@ -947,7 +953,7 @@ I think if you take a community that is very environmentally oriented, that they
 Tracks, tracks, tracks. All right, all right. So there it is, and I guess we'll have to wait and see.
 
 [01:17:41] Ed Dames:  
-Now, if we were, I want to hark back to the twenty years ago when I did this as a spy. Our job was to take things like this that that potential enemies were making,
+Now, if we were, I want to hark back to the twenty years ago when I did this as a spy. Our job was to take things like this that potential enemies were making,
 
 [01:17:54] Art Bell:  
 Right?
@@ -1007,7 +1013,7 @@ It is, actually. It's not just people or ghosts. This is a dinosaur ghost. It ha
 My God, why have I never thought of that? A dinosaur ghost. That thing does look like a dinosaur, after all, doesn't it?
 
 [01:21:56] Ed Dames:  
-It is, and it has an electromagnetic and a light signature. You can photograph it when it appears. It's transient and ephemeral. It's almost etheric, an etheric natural phenomenon. Like, it has no mass, like a ghost, and it's a ghost. Yes, it's a dinosaur ghost.
+It is, and it has an electromagnetic and a light signature. You can photograph it when it appears. It's transient and ephemeral. It's almost etheric, an etheric natural phenomenon. Like a ghost. But it has no mass, like a ghost, and it's a ghost. Yes, it's a dinosaur ghost.
 
 [01:22:12] Art Bell:  
 I've never heard anybody say that before. That's a wonderful explanation for Nessie.
@@ -1025,10 +1031,16 @@ I'll give you a better reason later.
 Really? Oh, that's a pretty good one, as far as I'm concerned.
 
 [01:22:27] Ed Dames:  
-But we're what I'm running into, and what is of interest to me of late is is the limitations of mind because that's where technical remote viewing operates in the mind.
+But we're what I'm running into, and what is of interest to me of late is the limitations of mind because that's where technical remote viewing operates in the mind.
 
 [01:22:38] Art Bell:  
-All right, I'm still not quite done with UFOs moving in time. That makes sense to me. I'm still on that point. All right.
+All right, I'm still not quite done with UFOs. Moving in time, that makes sense to me.
+
+[01:22:43] Ed Dames:  
+I'm still on that point.
+
+[01:22:44] Art Bell:  
+All right.
 
 [01:22:44] Ed Dames:  
 The point is that we're reaching some limitations here in terms of our human hardware. What it as humans we have certain constraints. I told you about the way we process information. We're bandwidth limited. We have five normal senses, a sixth sense that we utilize to train remote viewers. But it doesn't appear that all those senses, all that apparatus, is good enough to be able to comprehend something me. Well, that's the other thing over there. But oh, in terms of these thought pieces, knowable. So we have this wonderful, powerful, keen insight in any information pattern. And so that it, in and of itself, is very limited. That there's much more than these patterns of information that we've been receiving. That is not knowable because we as humans do not have the wherewithal, the hardware, and the software to process the information. And some of these classes of enigma, including some classes of UFOs, appear to meet that criteria, where there something may be penetrating or intruding or extruding from another dimension, and because we have never evolved within that dimension and have had no need to process information, no point.
@@ -1079,7 +1091,7 @@ That's exactly what I'm saying.
 Yeah. Okay. All right. Hold on, right there, Ed. We're at the top of the hour already. Angels. That's kind of an interesting topic. I guess they're entities, right?
 
 [01:27:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:28:21] Art Bell:  
 Can you imagine a world with no more secrets? Can you imagine something you can do with your mind that can literally just about maybe accepting other dimensions and angels go find out about anything. That's remote viewing. That's what we're talking about, and we've got the most controversial remote viewer in the world, Major Ed Dames. We'll get right back to it. All right. Now, don't ask me why I like it so much, but the Loch Ness monster, a ghost of a dinosaur, that one really makes sense, doesn't it? The Loch Ness monster is a ghost of a dinosaur. I'll not forget that soon. All right, Ed. Welcome back.
@@ -1097,7 +1109,7 @@ In some cases, yes. In some cases, there are distinctly different humanoid-looki
 But the important one is what they are doing.
 
 [01:30:43] Ed Dames:  
-It's very interesting. Very interesting. Because the majority of the sightings that that the military team, when I was the operations officer and training officer for the military remote viewing team, right, I slipped a lot of these targets in as training targets.
+It's very interesting. Very interesting. Because the majority of the sightings that the military team, when I was the operations officer and training officer for the military remote viewing team, right, I slipped a lot of these targets in as training targets.
 
 [01:31:00] Art Bell:  
 Yes, yes, I know. Probably much to the dismay of whoever was running all that.
@@ -1109,7 +1121,7 @@ Much to the dismay and the chagrin of them, except that the person that was runn
 But you know, how could you not be, Ed? I mean, how long can you spend looking at foreign missile silos, gas canisters in Iraq. What Saddam's doing. Eventually, you've you know you've got the ability to get the answers to these larger questions. It would be irresistible.
 
 [01:31:38] Ed Dames:  
-It's not our job, though. We were not being paid by the taxpayers of the United States to do this. Now I don't know how many times I've said that, and people would just refuse to believe it. But when you're wearing a uniform and you're paid tax dollars to do a job, whether or not you're interested in something is is your business, personal interest, and you might be able to do this on off duty time with the capability, especially if you're a remote viewer. But you can't use, let's say, an F-111 to go take a look at your favorite fishing lakes in Canada.
+It's not our job, though. We were not being paid by the taxpayers of the United States to do this. Now I don't know how many times I've said that, and people would just refuse to believe it. But when you're wearing a uniform and you're paid tax dollars to do a job, whether or not you're interested in something is your business, personal interest, and you might be able to do this on off duty time with the capability, especially if you're a remote viewer. But you can't use, let's say, an F-111 to go take a look at your favorite fishing lakes in Canada.
 
 [01:32:09] Art Bell:  
 So although it's been done, though, Ed. You know it's been done.
@@ -1187,7 +1199,13 @@ Well, our first thought was, of course, it was the Russians.
 Of course.
 
 [01:34:59] Ed Dames:  
-And when we thought, when we realized after studying this, who actually who had studied this? Well, in this case, it would be an Air Force Colonel who was the physical security officer at a particular installation. He would be tasked with "Colonel, what the heck was that?" That's right, How the investigation would start, and it would go uphill from there. Well, in the end, the when those cases are adjudicated, it's deemed not to be the Russians, and so it's dropped because it's not understood.
+And when we thought, when we realized after studying this, who actually who had studied this? Well, in this case, it would be an Air Force Colonel who was the physical security officer at a particular installation. He would be tasked with "Colonel, what the heck was that?"
+
+[01:35:14] Art Bell:  
+That's right.
+
+[01:35:14] Ed Dames:  
+And that's how the investigation would start, and it would go uphill from there. Well, in the end, the when those cases are adjudicated, it's deemed not to be the Russians, and so it's dropped because it's not understood.
 
 [01:35:28] Art Bell:  
 Huh? And do you think that extends now to the entire a response of our government to the whole UFO question? Since it's not understood, since they can't do anything about it, they just don't talk about it.
@@ -1355,10 +1373,16 @@ Same reason, another motivation.
 Wow. Boy, I'll tell you this, Ed. Even if you sit here and say that just can't be true, some of the stuff you say is just the most interesting stuff. The Loch Ness monster is a dinosaur ghost, and now intervention to allow the balance to be reached to get the balance of terror. It makes so much sense. That is the kind of intervention I suppose one might do if you could not directly intervene. You would do that if you really wanted to keep things going down here when they might not otherwise.
 
 [01:45:01] Ed Dames:  
-There is, I think, Jacques Vallee was really the first person who, not as a non remote viewer, a non professional remote viewer, was able to deduce that this was going on. That something like this was going on. That there is something that is steering human society, the trajectory of culture and societies. Something in the background that occasionally intervenes when it has to.
+There is, I think, Jacques Vallée was really the first person who, not as a non remote viewer, a non professional remote viewer, was able to deduce that this was going on. That something like this was going on. That there is something that is steering human society, the trajectory of culture and societies. Something in the background that occasionally intervenes when it has to.
 
 [01:45:31] Art Bell:  
-Wow. Now, what the criteria are? You would opt for believing it to be humans from the future, which validates the concept of time travel, of course, as opposed to or do you not make that distinction?
+Wow.
+
+[01:45:31] Ed Dames:  
+Now, I don't know what the criteria are.
+
+[01:45:34] Art Bell:  
+You would opt for believing it to be humans from the future, which validates the concept of time travel, of course, as opposed to aliens. Or do you not make that distinction?
 
 [01:45:46] Ed Dames:  
 The I do make the distinction. Having using remote viewers to sketch the humanoids inside of these glowing spheres. They're not really glowing spheres. That is just what they appear. Images pick up photography.
@@ -1385,7 +1409,7 @@ I know that mind is that the idea of mind. Our own minds, for instance, you know
 Okay, all right. When we get back, I want to ask about one of your predictions. So stay right where you are. It was a prediction about the mother's milk. Do you all remember that prediction about mother's milk? Well, there may be a connection to something going on now in the world. And maybe more than miles, maybe across time itself, because there really is no time with remote viewing. We'll be right back.
 
 [01:49:32] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:50:11] Art Bell:  
 It certainly is. Good morning, everybody. Remember the entire collection of UFO photographs and aliens, and I'm sure ghosts as well, is going back up on the website. I think the first two are already there, and I'm sure Keith will be getting the ghosts up shortly. We have quite a quite an extensive collection, so if you want a tour of some paranormal visuals, I suggest you give my website a try at `www.artbell.com`. `www.artbell.com`. We're open all night long. She did some liners for me, Ed. And it's funny when she did the liner, we gave her the usual line, you know, from the high desert and the great American Southwest. And Maggie cut the liners, and she said, "If you listen carefully, from the desert of the sea." And we thought that was just cute at first. Then we began getting all kinds of faxes and emails saying, "Hey, Art, you know, your desert used to be a sea." And that's really true. You can find fossils here indicating the water indeed covered the area that is now seemingly very arid in the area where I live near Area 51. And it is a desert, but it used to be a sea. And so out of the mouths of babes, the desert of the sea. Ed, do children sometimes sort of unintentionally grasp those things? They say the damnedest things.
@@ -1427,10 +1451,10 @@ Now we didn't know what the cause was. Actually, we still don't know. We have no
 This would seem to be a good candidate. The way things are going, I mean, I'm just an observation.
 
 [01:55:17] Ed Dames:  
-I think that we there's no need to look any further. I think that that that warning is good enough. Mothers don't give your children at least mothers in the future at some point in the future, and that point may be starting now. Do not feed your children cow's milk. Feed them soy milk or mother's milk, but not cow's milk, because cow's milk in the future, as far as we're concerned, and I still stand by this. I'll put my institute's reputation on the line, on my own reputation on the line. What's left of it is is this is the most dire and the most important and most significant over the horizon prediction and forecast that that I that I have ever had in my business that that cow's milk is going to kill a lot of babies because there's something in the milk that is ostensibly killing that's damaging the immune system or that the immune system of these children cannot take, and it's killing
+I think that we there's no need to look any further. I think that that warning is good enough. Mothers don't give your children at least mothers in the future at some point in the future, and that point may be starting now. Do not feed your children cow's milk. Feed them soy milk or mother's milk, but not cow's milk, because cow's milk in the future, as far as we're concerned, and I still stand by this. I'll put my institute's reputation on the line, on my own reputation on the line. What's left of it, is this. It is the most dire and the most important and most significant over the horizon prediction and forecast that I have ever had in my business that cow's milk is going to kill a lot of babies because there's something in the milk that is ostensibly killing that's damaging the immune system or that the immune system of these children cannot take, and it's killing them.
 
 [01:56:18] Art Bell:  
-Them. That's absolutely consistent with what you've always said. All right,
+That's absolutely consistent with what you've always said. All right,
 
 [01:56:23] Ed Dames:  
 Really, it's very serious, Art. I mean,
@@ -1487,7 +1511,7 @@ Do you remember what the crop circle looked like? Do you recall it?
 Not offhand. Remind me.
 
 [01:59:45] Ed Dames:  
-Yeah, you can go to some websites and you'll see that that there was a circle and through the circle in the wheat field was a line. The line was is there's a line and the line had two other curved arc lines coming from the central axis out towards the circumference of the circle. And then there were some other curved lines outside of the circle that looked like rays passing through it. Make a long story short, this particular crop circle in Whitefish with these two arc lines.
+Yeah, you can go to some websites and you'll see that there was a circle and through the circle in the wheat field was a line. The line was is there's a line and the line had two other curved arc lines coming from the central axis out towards the circumference of the circle. And then there were some other curved lines outside of the circle that looked like rays passing through it. Make a long story short, this particular crop circle in Whitefish with these two arc lines.
 
 [02:00:27] Art Bell:  
 Yes.
@@ -1499,10 +1523,10 @@ What it represents, if you remote view it, the meaning because this is a symbol,
 And so obviously you did.
 
 [02:00:40] Ed Dames:  
-Yes. The lines that are approaching the circle rays or plasma from the sun, our own sun, passing through Earth. That central line that goes through that circle is representative of Earth's axis. But the two other lines that you see are torque, represent torque on the Earth's axis, and the degree that they're separated from the poles is about 12 to 15 degrees, and that's the amount of torque that will be placed on the Earth's magnetic axis and twist it. And this is the event that I'm talking about.
+Yes. The lines that are approaching the circle are rays or plasma from the sun, our own sun, passing through Earth. That central line that goes through that circle is representative of Earth's axis. But the two other lines that you see are torque, represent torque on the Earth's axis, and the degree that they're separated from the poles is about 12 to 15 degrees, and that's the amount of torque that will be placed on the Earth's magnetic axis and twist it. And this is the event that I'm talking about.
 
 [02:01:26] Art Bell:  
-But again, in terms of the timeline, you did seem to associate it with Y2K, or that that it was a an event that overwhelmed Y2K, seemingly placing it at about the Y2K timeline.
+But again, in terms of the timeline, you did seem to associate it with Y2K, or that it was a an event that overwhelmed Y2K, seemingly placing it at about the Y2K timeline.
 
 [02:01:42] Ed Dames:  
 Yes, yes I did. But in terms of you know geographical or even calendrical time, we're still not that far away from Y2K. Y2K I say would be a dud, a non-event.
@@ -1523,7 +1547,7 @@ Well, I all I can say is, in terms of focus, this particular event is catastroph
 And did that crop circle? Were you able to discern from that crop circle what part of the planet would be exposed? Would it be the whole planet, or would one part be hit harder?
 
 [02:03:25] Ed Dames:  
-It's the whole planet because of this reason. On the Earth's magnetic, the Earth there's a twist on the inside of the Earth where the axis twists. So the entire planet there's a torque that's placed on the entire planet. So the entire planet rotates back and that the surface of the planet moves rapidly. Now, if you talk to geophysicists, I have, by the way, what would this effect be? The effect is generally, if the planet were to move like that, after several days the winds would really pick up, and after about a week the winds would pick up to about 300 miles an hour, and take a couple of weeks to die back down. I don't, and you can imagine what wave action would be like. So, coastal regions would be pretty beat up, and there would be a lot of dust in the air. So, minimally, those two things would occur.
+It's the whole planet because of this reason. On the Earth's magnetic, the Earth there's a twist on the inside of the Earth where the axis twists. So the entire planet there's a torque that's placed on the entire planet. So the entire planet rotates back and forth so that the surface of the planet moves rapidly. Now, if you talk to geophysicists, I have, by the way, what would this effect be? The effect is generally, if the planet were to move like that, after several days the winds would really pick up, and after about a week the winds would pick up to about 300 miles an hour, and take a couple of weeks to die back down. I don't, and you can imagine what wave action would be like. So, coastal regions would be pretty beat up, and there would be a lot of dust in the air. So, minimally, those two things would occur.
 
 [02:04:17] Art Bell:  
 Well, 300 mile an hour winds, Ed, would take everything down to the ground.
@@ -1565,7 +1589,7 @@ So these two things, and yes, I've said there's going to be a war in the Korean 
 But the timelines. Let's talk timelines for a second. You said well, a couple years, three years, four years, maybe even ten years from the mark or from the Y2K mark might not be discernible. How far in the future could this be, or can you get a sense of when it's getting closer and closer, warmer and warmer, closer to the event?
 
 [02:06:28] Ed Dames:  
-Yeah, as a matter of fact, there is one way. There's one way. The crop circle notwithstanding, there's one very very interesting way that that I know that we're getting closer to something, and it's this. See if you can follow me now. In my work when in technical remote viewing, we spend a lot of time looking at individuals. Individuals are always interested in their own situation in terms of their own futures. Of course, rightly so. So, eight years ago, five years ago, when I taught this to civilians who were interested in looking at their own let's call a trajectory in time, where they are moving, would describe certain situations in the future. We could describe them for the individual or the student. If it was one of my students running a problem without knowing that they were looking at themselves, would describe a person under the following circumstances and describe these circumstances. Here's a person living somewhere, doing something, working somewhere, married to someone, those kinds of things, right? That's what we can do in remote viewing. But about five years ago, something started to happen. When we were running these types of projects for individuals, some individuals, when they went to describe the places where they would be living and what they would be doing, assuming that they would be alive and not die of old age or an accident, were describing themselves underground, regardless of whether or not the project was to an attempt to discern where they would be living and what employment they would have. They were describing themselves underground. And over the last five years, more and more and more people, no matter what we do, to try to discern where what the optimum pathway for a person would be in terms of livelihood, place to live, those kinds of things. More and more people were simply describing themselves underground, as if the collective unconscious was saying, "Hey, don't worry about the stock market, don't worry about who you'll be with, don't worry about what you'll be doing. You won't even be alive unless you do this." And so that leads me to believe that whatever this is, this catastrophic event that is a killer, it's getting closer. That's all I can say about that.
+Yeah, as a matter of fact, there is one way. There's one way. The crop circle notwithstanding, there's one very very interesting way that I know that we're getting closer to something, and it's this. See if you can follow me now. In my work when in technical remote viewing, we spend a lot of time looking at individuals. Individuals are always interested in their own situation in terms of their own futures. Of course, rightly so. So, eight years ago, five years ago, when I taught this to civilians who were interested in looking at their own, let's call it, a trajectory in time, where they are moving, would describe certain situations in the future. We could describe them for the individual or the student. If it was one of my students running a problem without knowing that they were looking at themselves, would describe a person under the following circumstances and describe these circumstances. Here's a person living somewhere, doing something, working somewhere, married to someone, those kinds of things, right? That's what we can do in remote viewing. But about five years ago, something started to happen. When we were running these types of projects for individuals, some individuals, when they went to describe the places where they would be living and what they would be doing, assuming that they would be alive and not die of old age or an accident, were describing themselves underground, regardless of whether or not the project was to an attempt to discern where they would be living and what employment they would have. They were describing themselves underground. And over the last five years, more and more and more people, no matter what we do, to try to discern where what the optimum pathway for a person would be in terms of livelihood, place to live, those kinds of things. More and more people were simply describing themselves underground, as if the collective unconscious was saying, "Hey, don't worry about the stock market, don't worry about who you'll be with, don't worry about what you'll be doing. You won't even be alive unless you do this." And so that leads me to believe that whatever this is, this catastrophic event that is a killer, it's getting closer. That's all I can say about that.
 
 [02:08:54] Art Bell:  
 How relative a term is getting closer?
@@ -1583,13 +1607,13 @@ Yes, yes. Well, I know it's. I know it's within these people's lifetime. Otherwi
 Very good. Obviously true. Yes.
 
 [02:09:15] Ed Dames:  
-Yeah, it's not like 50 or 500 years out there where we're going to get hit by a meteor or something like that.
+Yeah, it's not like 50 or 500 years out there where we're going to get hit by a meteor or something like that 500 years from now.
 
 [02:09:19] Art Bell:  
-500 years. But you know, Ed, whatever it is, it would be. It's got to be something really awful. I mean, something that would put mankind underground. That's a rough one. Ed, we're at the top of the hour. Hold on, we'll be right back. Well, I told you it was going to be rough, and I warned you. So if you're still here and you're scared to death, that's your problem. There's a couple more hours to go. Stay right where you are.
+But you know, Ed, whatever it is, it would be. It's got to be something really awful. I mean, something that would put mankind underground. That's a rough one. Ed, we're at the top of the hour. Hold on, we'll be right back. Well, I told you it was going to be rough, and I warned you. So if you're still here and you're scared to death, that's your problem. There's a couple more hours to go. Stay right where you are.
 
 [02:11:04] Ross Mitchell:  
-Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:11:35] Art Bell:  
 Well, I warned you it wasn't going to be an easy ride, didn't I? And so, a lot of you who get very angry at Ed Dames and don't like the negative, I don't want to say predictions, the negative vibes, the Californians, whatever it is, all of what you've just heard, attach a time period to it and say that's it. It didn't happen. He's full of it, and there's a lot of anger out there at Ed Dames for that. I know, and he knows. But if you're listening carefully tonight, he says it's all still ahead, and we've got more ahead if you'll stay right where you are. Actually, that's what we've got going on today. Storms in California dumping immense amounts of rain in California and snow in the mountains. Just really, really, really wicked storms going on out there. Let's see. Los Angeles downpours, flooded roads, snow buried mountain passes. Tuesday is the most powerful storm of the season to hit Southern California, and of course, it's headed our way. All right. Once again, Major Ed Dames. Ed, welcome back.
@@ -1631,7 +1655,7 @@ Yeah.
 Yeah, but isn't this a little like saying, "Hey, look, a black hole. Let's go into the event horizon and see what happens."
 
 [02:15:44] Ed Dames:  
-Well, you know, fools rush in where angels fear to tread, and it may have been a foolish act, but I did come out back out of that black hole with something that was very important in terms of that strategy. Yeah, the strategy is fed hatred feeds the strategy, but in terms of detail, I got the detail that I wanted. The strategy is the attack is aimed at young people, at youth, at children worldwide, and that was an important thing. And so, you know, I'm going to let the cat out of the bag tonight. I have put together as the capstone of my 20-year career as a teacher, remote viewing teacher, I put together something for children, and it's called Mindfire. I'm going to release next week, and it is a tool, a kit for children, particularly young people. Adults can use it too, but it's designed so that young people can learn how to remote view. Very, it's easy. It's easy to remote view. It's not something that they have to sit through lectures. It's inexpensive, works like a charm, high quality, very sexy, very attractive, and it's designed so that young people can learn how to see true. They can have second sight, and they can be able to distinguish the true from the false. And that is why this kit is going on the streets very rapidly. It's called Mindfire, and people watch my website. In the next week or so, this thing will pop up, and it'll be out there. I'll send you a kit as a sneak preview. I think you'll love it. All the excuses you've had in the past not to learn remote viewing will go away when you see this. It's essentially a workshop in a box, and it's fun.
+Well, you know, fools rush in where angels fear to tread, and it may have been a foolish act, but I did come out back out of that black hole with something that was very important in terms of that strategy. Yeah, the strategy is fed hatred feeds the strategy, but in terms of detail, I got the detail that I wanted. The strategy is the attack is aimed at young people, at youth, at children worldwide, and that was an important thing. And so, you know, I'm going to let the cat out of the bag tonight. I have put together as the capstone of my 20-year career as a teacher, remote viewing teacher, I put together something for children, and it's called Mindfire. I'm going to release it next week, and it is a tool, a kit for children, particularly young people. Adults can use it too, but it's designed so that young people can learn how to remote view. Very, it's easy. It's easy to remote view. It's not something that they have to sit through lectures. It's inexpensive. It works like a charm, high quality, very sexy, very attractive, and it's designed so that young people can learn how to see true. They can have second sight, and they can be able to distinguish the true from the false. And that is why this kit is going on the streets very rapidly. It's called Mindfire, and people watch my website. In the next week or so, this thing will pop up, and it'll be out there. I'll send you a kit as a sneak preview. I think you'll love it. All the excuses you've had in the past not to learn remote viewing will go away when you see this. It's essentially a workshop in a box, and it's fun.
 
 [02:17:35] Art Bell:  
 But it is remote viewing, though, right?
@@ -1640,7 +1664,7 @@ But it is remote viewing, though, right?
 It is remote viewing in no uncertain terms, and it's quick and easy because young people do not want to sit through a lecture. They want something that's fun. They want I mean, it's like Harry Potter, but it's real. It teaches them how really how to do it. Mind. Adults will love it. The children will be able to use this to bootstrap correct learning.
 
 [02:18:00] Art Bell:  
-You know one of the reasons that I've not wanted a remote view, and I think you really do know them. I'm not sure that I would want to see or know the things that you know and see. That's some pretty heavy weight on anybody's shoulder, and it seems to me that with a lot of what we've covered already tonight, it would so change your life that it would take over the direction of your life. How could it not?
+You know one of the reasons that I've not wanted a remote view, and I think you really do know them. I'm not sure that I would want to see or know the things that you know and see. That's some pretty heavy weight on anybody's shoulder, and it seems to me, Ed, that with a lot of what we've covered already tonight, it would so change your life that it would take over the direction of your life. How could it not?
 
 [02:18:26] Ed Dames:  
 Well, I think that an alternative way of looking at this is that we have been incorrectly educated. We have not been educated correctly. We haven't been educated to see the truth, and that when we do see these truths, that it comes as big surprises to us, and because they're so big and sometimes scary, we go into denial. We'd rather go into denial than face the truth, and more importantly, to be able to come to grips with the truth and be able to do something about it before these things become catastrophic. And this saves lives. It also saves souls.
@@ -1763,7 +1787,7 @@ That's why Mindfire is important because it hones a child's intuition and it let
 Mindfire. That's an interesting name. I wonder how you picked it out, Ed. Hold on, we're at the bottom of the hour. We're going to break here, and then we're going to come back and do more of this. And yes, we will get the lines open. My guest is Major Ed Dames, a remote viewer. I'm Art Bell, and this is Coast to Coast AM, raging through the nighttime.
 
 [02:31:52] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:24] Art Bell:  
 From the Hawaiian Isle of Maui, my guest is Major Ed Dames. He's a remote viewer. He's got something new coming out called Mindfire, which he says will appear on his website in short order, next few days. I've got a few questions for him, and we're going to get the lines open shortly. Let you ask what you want, but it's some pretty dire stuff, as always. All right, I just spoke with Keith Rowland, who earlier today restored all of our UFO and alien photographs to the website. Many of you have not seen them or seen them in a long time. They're all back up there, and we have one of the more extensive collections, I think, in the world. He has just now restored all of the ghost photographs, and we have had many, many over the years. And I want to take this opportunity to ask any of you with photographs of the paranormal, ghosts, aliens, UFOs, or any other aspect of the paranormal, to send me those photographs, and we'll get them up there and make them part of the collection and share them with everybody. That's what the website is for. So if you have such a photograph, please send it to me. I'm Art Bell. That's A-R-T-B-E-L-L at `mindspring.com`. `artbell@mindspring.com`. So there you have it. All right. Once again, Major Ed Dames. Ed, I don't want to belabor this point, but Mike from Kansas City, Missouri, writes to our fast blast setup. Ed, are you sure you're okay? Since you remote viewed Satan, many of your friends at PSI TECH and elsewhere don't seem to think so.
@@ -1775,13 +1799,13 @@ I left my former company for ethical reasons. Art, I was not. If they're speakin
 I'm not sure it's disparaging. They're just saying that they saw a change in you after you did that.
 
 [02:34:38] Ed Dames:  
-Actually, I left that company for ethical reasons. There, I was ethical and moral reasons, and had nothing to do with remote viewing any particular targets. I was not happy with some of the ethical choices that management was making at that company, and therefore left.
+Actually, I left that company for ethical reasons. There, I was ethical and moral reasons, and it had nothing to do with remote viewing any particular targets. I was not happy with some of the ethical choices that management was making at that company, and therefore left.
 
 [02:35:00] Art Bell:  
 I understand, but I mean, recalling now when you did remote view Satan, there was a moment you said when you were virtually in Satan's presence, and when Satan, I don't know if the right word would be turned, but recognized your presence.
 
 [02:35:19] Ed Dames:  
-Yes. For our intents and purposes, yes. When we hit that as a topical idea, yes, the answer is yes. It appears, unlike any other remote viewing target, where you are just a passive observer. Although we know that that whenever you observe something, you become part of the history of that pattern of information. Unlike those types of targets, it appears that this particular target was intelligent and was aware that you were observing it, and that the impact on me was fear.
+Yes. For our intents and purposes, yes. When we hit that as a topical idea, yes, the answer is yes. It appears, unlike any other remote viewing target, where you are just a passive observer. Although we know that whenever you observe something, you become part of the history of that pattern of information. Unlike those types of targets, it appears that this particular target was intelligent and was aware that you were observing it, and that the impact on me was fear.
 
 [02:35:58] Art Bell:  
 I can imagine it would have been.
@@ -1805,10 +1829,16 @@ That's something you want to draw attention to.
 Uh huh. Somebody else, and I think we've really already answered this, but people remember the plant pathogen that you were talking about-things that some sort of something that was going to destroy basically a lot of the green plants on Earth. Do you have any update on is is the timeline on that still out there?
 
 [02:36:49] Ed Dames:  
-I'm talking about a fungi. I'm talking specifically again about a mutation of Claviceps purpurea, a at one of the 33 known species of a fungi that infects grasses. That is of African origin. That specific fungi has now made it to as far as Texas, and phytopathologists are watching it there. That particular species of fungi is the one is the infected infectious agent that I'm talking about. That appears to be something like an endromina strain.
+I'm talking about a fungi. I'm talking specifically again about a mutation of Claviceps purpurea, a at one of the 33 known species of a fungi that infects grasses. That is of African origin. That specific fungi has now made it to as far as Texas, and phytopathologists are watching it there. That particular species of fungi is the one is the infected infectious agent that I'm talking about. That appears to be something like an Andromeda Strain.
 
 [02:37:25] Art Bell:  
-So you're saying it's here going to try and ask you about this again. This is a brick wall that I ran into with you some time ago, and I'll probably run right back into it again. But I've got to ask, chemtrails. What are being called chemtrails? These things in our sky that don't seem to be normal contrails. They don't behave like normal contrails, and there are many, many people out there who think that something's going on, and I might even be one of those people. And I've asked you about this before, and my recollection is you said you can't go there. Still true?
+So you're saying it's here now?
+
+[02:37:27] Ed Dames:  
+Oh, absolutely.
+
+[02:37:29] Art Bell:  
+All right. I'm going to try and ask you about this again. This is a brick wall that I ran into with you some time ago, and I'll probably run right back into it again. But I've got to ask, chemtrails. What are being called chemtrails? These things in our sky that don't seem to be normal contrails. They don't behave like normal contrails, and there are many, many people out there who think that something's going on, and I might even be one of those people. And I've asked you about this before, and my recollection is you said you can't go there. Still true?
 
 [02:38:12] Ed Dames:  
 It's still true. Yeah. True. It's simply because I'm no good to anyone if I'm in a slammer somewhere, and this what is not all obviously not all chemtrails are. Some chemtrails are simply contrails, and we know that,
@@ -1865,7 +1895,7 @@ I listened to that program.
 All right. Then you heard that interview. You heard him say that he thinks they're. He's leaning toward thinking they're legit photographs of a creature nobody's ever seen before. How about that as a target?
 
 [02:40:28] Ed Dames:  
-I'd be glad to do that. And if it is something that is unique of the silicam category zoology, then what we can do as remote viewers are look at this creature. We can bait it. We can set up. We get. We can actually describe what would be bait to this creature. We could tell you what it likes to eat, what it actually does eat, what it what repels it, what attracts it, its repulsions, how it communicates, those kinds of things. We can actually do that, and then we could actually direct where investigators where to place cameras, IR triggered cameras. You know, hunters use these to monitor deer trails. You place a you place cameras that have infrared or proximity switches out on a trail somewhere to count how many deer pass by. And you can set up a camera to look for one of these and to monitor an unattended camera the forest to be able to capture more photographs of this. We would be able to direct those kinds of investigations.
+I'd be glad to do that. And if it is something that is unique of the coelacanth category zoology, then what we can do as remote viewers are look at this creature. We can bait it. We can set up. We get. We can actually describe what would be bait to this creature. We could tell you what it likes to eat, what it actually does eat, what it what repels it, what attracts it, its repulsions, how it communicates, those kinds of things. We can actually do that, and then we could actually direct where investigators where to place cameras, IR triggered cameras. You know, hunters use these to monitor deer trails. You place a you place cameras that have infrared or proximity switches out on a trail somewhere to count how many deer pass by. And you can set up a camera to look for one of these and to monitor an unattended camera the forest to be able to capture more photographs of this. We would be able to direct those kinds of investigations.
 
 [02:41:52] Art Bell:  
 All right. Then please proceed with that one.
@@ -1877,10 +1907,10 @@ Okay. We'll do. We'll take a look at this guy.
 And is it possible understand at all the nature of death, or what lies beyond physical death?
 
 [02:42:08] Ed Dames:  
-In terms of our methods and techniques, no, abysmal failures. We can't do it. It appears that our minds can't comprehend anything past that that point of where mind dissipates, where our consciousness ebbs and we know that there is a glowing essence. It actually has a soft ultraviolet light to it. One might call it the soul that leaves a person when a person dies, but we can't do anything. There's no knowledge that we can attach to that particular light.
+In terms of our methods and techniques, no, abysmal failures. We can't do it. It appears that our minds can't comprehend anything past that point of where mind dissipates, where our consciousness ebbs and we know that there is a glowing essence. It actually has a soft ultraviolet light to it. One might call it the soul that leaves a person when a person dies, but we can't do anything. There's no knowledge that we can attach to that particular light at all.
 
 [02:42:47] Art Bell:  
-Wow! At all, so that's a brick wall
+Wow! So that's a brick wall.
 
 [02:42:52] Ed Dames:  
 For us. Yes, for our technology, for our methods and techniques. But we can do a lot of other things.
@@ -1943,7 +1973,7 @@ Well, they have those that are on software programs too. If we do a lot of work 
 Oh, this is really interesting. If I were to tell you something here, Ed, maybe you can digest it and see if it makes sense to you. But I have recently had guests who have told me that UFO appearances, paranormal events, appear to be connected to the position of Earth relative to the stars. This was said to me the other night, and they're beginning to do some statistical work proving that these events occur when the Earth is facing in a certain direction with respect to the stars, and that little bell went off, ding ding ding ding, and as a matter of fact, even SETI is beginning to consider some work looking for optical stuff instead of the same sort of stuff they're looking for right now, and that would be relative to the you know the position of the stars. Does any of that make sense? I guess it does to you because it sounded just like what you just said, applying it to remote viewing and timelines.
 
 [02:50:02] Ed Dames:  
-Actually, no, there is no connection there. And before, prior to today, I would have said I don't know anything about it, and I can't connect or comment on that. But there applied remote viewing, an applied technical remote viewing. There is some evidence that indicates that there are window that yes, there is something to that. That at certain times of the day and week, for lack of a better term, windows or portals open up.
+Actually, no, there is no connection there. And before, prior to today, I would have said I don't know anything about it, and I can't connect or comment on that. But there is an applied remote viewing, an applied technical remote viewing. There is some evidence that indicates that there are window that yes, there is something to that. That at certain times of the day and week, for lack of a better term, windows or portals open up.
 
 [02:50:34] Art Bell:  
 That's right.
@@ -1967,16 +1997,16 @@ A brilliant man.
 Brilliant man, yes, and he said they're beginning to look at that. In other words, correlate statistically the incidents that occur with the position of Earth relative to certain star fields. Not so outrageous when you really think about it.
 
 [02:51:29] Ed Dames:  
-Well, nothing that he says is outrageous to me. I think he's a brilliant man. Okay, I think that most of the staff there in the institute is is the best. Is the best. It's the best that money can buy.
+Well, nothing that he says is outrageous to me. I think he's a brilliant man. Okay, I think that most of the staff there in the institute is the best. Is the best. It's the best that money can buy.
 
 [02:51:40] Art Bell:  
 All right, hold right there, Ed. Stay right there. When we come back, we're going to open the phone lines, and we're going to be taking even more fast blast comments from all of you. So that's coming next. If you'll just remain right where you are, and if you don't get the last hour, call your radio station and ask them how about that last hour. I'm Art Bell, and this is Coast to Coast AM, raging through the night.
 
 [02:53:14] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the desert, Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call it on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the desert, Kingdom of Nye.
 
 [02:54:09] Art Bell:  
-Well, I don't know why. This song is really important to me. I love this thing.  Gotta listen to the words.  Good morning from the high desert. Ed Dames. Major Ed Dames is here, and we're talking some very serious remote viewing tonight. This is a subject that could be disturbing to some people. I understand that. If it turn it off. But I'm betting you won't. So we'll get back to Ed Dames in just a moment. Stay right where you are. That kind of nicely sets the stage for a return to what we're doing here. Once again, Major Ed Dames. Ed, just a couple of quick ones, and then I'd like to open the phone lines.
+Well, I don't know why. This song is really important to me. I love this thing. Gotta listen to the words. Good morning from the high desert. Ed Dames. Major Ed Dames is here, and we're talking some very serious remote viewing tonight. This is a subject that could be disturbing to some people. I understand that. If it turn it off. But I'm betting you won't. So we'll get back to Ed Dames in just a moment. Stay right where you are. That kind of nicely sets the stage for a return to what we're doing here. Once again, Major Ed Dames. Ed, just a couple of quick ones, and then I'd like to open the phone lines.
 
 [02:55:07] Ed Dames:  
 Let's do it.
@@ -1988,10 +2018,10 @@ All right. Number one, somebody wants to know what China's space program looks l
 Yes.
 
 [02:55:30] Art Bell:  
-Another novel, quick. Yes. Yes, and
+That was an awful quick yes. Yes, and?
 
 [02:55:34] Ed Dames:  
-Their China is the future. Their space program is going to look like ours, since they essentially stole most of what we know.
+China is the future. Their space program is going to look like ours, since they essentially stole most of what we know.
 
 [02:55:44] Art Bell:  
 So, yeah, I've thought that myself, and I don't remote view.
@@ -2015,7 +2045,7 @@ Not that only one major event that was very fascinating in terms of the study. I
 Yes,
 
 [02:56:52] Ed Dames:  
-And yes, we spent some time on that one a number of years ago, and that was a result of a very and a rare volcanic explosion in what today is the Fairbanks, Alaska area, somewhere in Alaska. It's the type of volcanic explosion that comes right. It is extremely powerful. It is not. I forget what the name of it is in geological terms, but it blows straight up from the ground, and the force is so tremendous it pushes the Earth's atmosphere right up into the stratosphere, where a tremendous amount of the superheated air now becomes super cool. Now this takes several hours, right?
+And yes, we spent some time on that one a number of years ago, and that was a result of a very unique and a rare volcanic explosion in what today is the Fairbanks, Alaska area, somewhere in Alaska. It's the type of volcanic explosion that comes right. It is extremely powerful. It is not. I forget what the name of it is in geological terms, but it blows straight up from the ground, and the force is so tremendous it pushes the Earth's atmosphere right up into the stratosphere, where a tremendous amount of the superheated air now becomes super cool. Now this takes several hours, right?
 
 [02:57:43] Art Bell:  
 Sure.
@@ -2039,13 +2069,13 @@ This time it's really dense and it's really cold. It starts to come back down, a
 Well, a little better than a bullet, but not much.
 
 [02:58:35] Ed Dames:  
-Yeah, but like what? Describing that is is interesting because we can recreate as remote viewers. We can recreate these events. Nothing is lost to us.
+Yeah, but like what? Describing that is interesting because we can recreate as remote viewers. We can recreate these events. Nothing is lost to us.
 
 [02:58:45] Art Bell:  
-Sure. All right. I can't resist one last. These are coming in on fast blast, and this is just going to have you repeating something. But it was so cool, your answer to it that I thought we'd repeat it. Jose Escamilla has been on my program in years past. He is. He's talked about shown video of these things that he calls rods, things that you might see out of the corner of your eye occasionally, but hardly ever. They're caught on camera. They appear to move like living things swimming in the atmosphere. It's the only way you can really describe it. I should have Jose again to do it again, explain to everybody what these are, these rods, so-called. But you remote viewed them, and what did you come up with?
+Sure. All right. I can't resist one last. These are coming in on fast blast, and this is just going to have you repeating something. But it was so cool, your answer to it that I thought we'd repeat it. Jose Escamilla has been on my program in years past. He is. He's talked about shown video of these things that he calls rods, things that you might see out of the corner of your eye occasionally, but hardly ever. They're caught on camera. They appear to move like living things swimming in the atmosphere. It's the only way you can really describe it. I should have Jose on again to do it again, explain to everybody what these are, these rods, so-called. But you remote viewed them, and what did you come up with?
 
 [02:59:31] Ed Dames:  
-They are living things. I coined the name Eolium from the Greek god that Eolus, the god of the winds. If you go into a pet store and there's if there's an aquarium and they have any knife fish, look at the a knife fish is it's sort of a cross between a fish and an eel.
+They are living things. I coined the name Eolium from the Greek god, Aeolus, the god of the winds. If you go into a pet store and there's if there's an aquarium and they have any knife fish, look at the a knife fish is it's sort of a cross between a fish and an eel.
 
 [02:59:49] Art Bell:  
 Right.
@@ -2057,16 +2087,22 @@ Look at that dorsal fin on the knife fish as it flows backwards. It's constantly
 That's right.
 
 [02:59:58] Ed Dames:  
-That's what these rods look like above and below only. These are much more diaphanous type of membranes, and the animal itself is it's almost like a plasma. If you hit one with your car windshield, I don't think it would register as anything other than moisture or something like that. Except they're pretty fast. I don't think they'd hit your car. But anyway, they're real. Ironically, we haven't picked them up because they're so fast. They're faster than the eye can process. Anything that's quicker than the eye can process, the human eye, all intents is invisible. It doesn't register. But modern day cameras pick them up. I've always had a suspicion that cats see them. Well, cats can see into the low ultraviolet sometimes, and a cat and a dog of dog, for instance, will be in the corner of the room at night and all of a sudden look up and track something across the room.
+That's what these rods look like above and below only. These are much more diaphanous type of membranes, and the animal itself is it's almost like a plasma. If you hit one with your car windshield, I don't think it would register as anything other than moisture or something like that. Except they're pretty fast. I don't think they'd hit your car. But anyway, they're real. Ironically, we haven't picked them up because they're so fast. They're faster than the eye can process. Anything that's quicker than the eye can process, the human eye, all intents is invisible. It doesn't register. But modern day cameras pick them up.
+
+[03:00:43] Art Bell:  
+I've always had a suspicion that cats see them.
+
+[03:00:47] Ed Dames:  
+Well, cats can see into the low ultraviolet sometimes, and a cat and a dog, a dog, for instance, will be in the corner of the room at night and all of a sudden look up and track something across the room.
 
 [03:00:59] Art Bell:  
 Even more true with a cat. They'll chase it. They'll try to pounce on it, and there's nothing there. I mean, for our eyes anyway.
 
 [03:01:07] Ed Dames:  
-Well, a cat. I question the intelligent portion of the cat, so I'm not going to comment on any longer. But dogs are pretty smart, and they're tracking something.
+Well, a cat. I question the intelligence quotient of the cat, so I'm not going to comment on it any longer. But dogs are pretty smart, and they're tracking something.
 
 [03:01:15] Art Bell:  
-Perfect. Here we go to the phones. First time caller line. You're on the air with Ed Dames. Good morning.
+Perfect. Here we go to the phones. First-time caller line. You're on the air with Ed Dames. Good morning.
 
 [03:01:21] Caller 1:  
 Hello. Hello. Hi, Art. How's it going?
@@ -2096,7 +2132,7 @@ Remote viewing targets a pattern of information, and in terms of Satan, we it's 
 Okay.
 
 [03:02:02] Ed Dames:  
-For instance, Atlantis is a topical search. Is Atlantis a composite of several different memories, corporate memories? Is it was a real place, that kind of thing? And we do a series of probes to determine what look at the question is before we start to devolve answers. And in terms of Satan, it appears that I was looking at a single entity, and a very white, crystalline, cold entity that was intelligent. But in this case, the specific intelligence appeared to know that I was looking at it, which is different than remote viewing a human being, for instance.
+For instance, Atlantis is a topical search. Is Atlantis a composite of several different memories, corporate memories? Is it, was it a real place, that kind of thing? And we do a series of probes to determine what look at the question is before we start to devolve answers. And in terms of Satan, it appears that I was looking at a single entity, and a very white, crystalline, cold entity that was intelligent. But in this case, the specific intelligence appeared to know that I was looking at it, which is different than remote viewing a human being, for instance.
 
 [03:02:41] Caller 1:  
 Yeah, you said he turned.
@@ -2117,7 +2153,7 @@ Yes.
 That would do it.
 
 [03:02:53] Ed Dames:  
-Appeared in my mind the concepts that were in my mind at the time I was remoteing, was that there was an entity that was aware of my presence, and there was a reaction, an emotional reaction in me that was one of fear.
+Appeared in my mind the concepts that were in my mind at the time I was remoting, was that there was an entity that was aware of my presence, and there was a reaction, an emotional reaction in me that was one of fear.
 
 [03:03:17] Art Bell:  
 I see. All right, thank you, sir. All right, thank you very much for the call. And wildcard line, you're on the air with Major Ed Dames. Hi.
@@ -2138,7 +2174,7 @@ Maybe not. See, well, if you're listening, Ed, carefully, you know, not all is r
 I know. So we'll just see how it goes. But Ed, just a couple of things. I'll be in and out about your predictions about the sun. I still think that you're dead right on. As a matter of fact, about the prediction about
 
 [03:03:48] Art Bell:  
-What? I'm sorry
+What? I'm sorry.
 
 [03:03:49] Caller 2:  
 About the sun.
@@ -2153,13 +2189,13 @@ Yeah, they have a pathogen thing too. But you know, there was an article last we
 You're kidding. You read this on Whitley's site.
 
 [03:04:39] Caller 2:  
-All I have to do is go to Whitley's site. It's either the first or second story. It's right there.
+All you have to do is go to Whitley's site. It's either the first or second story. It's right there.
 
 [03:04:44] Art Bell:  
 Oh my God.
 
 [03:04:44] Caller 2:  
-It's from New Zealand, and these guys testified and said that they saw it escape into in the field, and what it was doing was just devouring, and it really, as the article in its title states, that all of the grasses would have been gone, all of the green, whatever would have been gone. Just check it out. I mean, it's a fascinating article. I thought there was a lot of synchronicity there with Ed being on this show. Okay, and my question now here goes real quick: This mid-east thing, I just can't let it go, and I know I talked to you before about this Ed, but the point is to me, since 1993 when this whole Oslo peace process started, we always heard about the Palestinians and the Israelis. Then it went to Israel proper, and there's the stories. The press stories kept coming. It kept focusing down to Jerusalem, and then it kept almost like we were a microscope focusing in. Then it came to the Temple Mount, and there's a lot of articles that never get play in the American press that say there's a tremendous amount of digging underneath that Temple Mount. My question to you is, have you remote viewed the Temple Mount? What is under there, and why is everybody so focused on this one specific geological point on this whole big great planet.
+It's from New Zealand, and these guys testified and said that they saw it escape into in the field, and what it was doing was just devouring, and it really, as the article in its title states, that all of the grasses would have been gone, all of the green, whatever would have been gone. You can just check it out. I mean, it's a fascinating article. I thought there was a lot of synchronicity there with Ed being on this show. Okay, and my question now here it goes real quick: This Mideast thing, I just can't let it go, and I know I talked to you before about this Ed, but the point is to me, since 1993 when this whole Oslo peace process started, we always heard about the Palestinians and the Israelis. Then it went to Israel proper, and there's the stories. The press stories kept coming. It kept focusing down to Jerusalem, and then it kept almost like we were a microscope focusing in. Then it came to the Temple Mount, and there's a lot of articles that never get play in the American press that say there's a tremendous amount of digging underneath that Temple Mount. My question to you is, have you remote viewed the Temple Mount? What is under there, and why is everybody so focused on this one specific geological point on this whole big great planet?
 
 [03:06:02] Art Bell:  
 Boy, good question, Ed.
@@ -2180,10 +2216,10 @@ Oh my! And so that's what all the digging is about.
 Yeah, it's not in Ethiopia. It's there. The reason I'm saying that now, and I didn't say it three years ago, uh huh, is because it's too late now. The fuse has already been lit. When I, you know, I told you when watch the Temple Mount. When the action starts there, that's the beginning. The fuse is lit. And I never told anyone where the in terms of our remote viewing data where the Ark was, but it's there. It's not in Ethiopia. It's not somewhere else. It's there.
 
 [03:06:43] Art Bell:  
-Ed, how close are they to-
+Ed, how close are they to it? Do you know?
 
 [03:06:45] Ed Dames:  
-You know, I don't know.
+I don't know.
 
 [03:06:49] Art Bell:  
 But if current events and this digging, oh my! All right, east of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -2231,7 +2267,7 @@ Boy, I'm thinking about it now.
 I see. All right, not just North America, then Ed. Central and South America, safe havens, safer places than others.
 
 [03:08:07] Ed Dames:  
-No, I never have. No, neither. But the ice age is an interesting thing. The Chinese have of their own. He was he lived a couple thousand years ago, and he wrote a sort of a cartoon book that is extremely famous in China, but subject to as much controversy as the Nostradamus quatrains are in the Western world. It's called the Tui Bei Tu. I speak fluent Chinese. I teach Chinese. I teach remote viewing in Chinese. The Tui Bei Tu. I used one of the pages, the most controversial pages, illustrations in remote viewing. And that particular page was the essentially a return of the Ice Age.
+No, I never have. No, neither. But the ice age is an interesting thing. The Chinese have a Nostradamus of their own. He was he lived a couple thousand years ago, and he wrote a sort of a cartoon book that is extremely famous in China, but subject to as much controversy as the Nostradamus quatrains are in the Western world. It's called the Tui Bei Tu. I speak fluent Chinese. I teach Chinese. I teach remote viewing in Chinese. The Tui Bei Tu. I used one of the pages, the most controversial pages, illustrations in remote viewing. And that particular page was the essentially a return of the Ice Age.
 
 [03:08:58] Art Bell:  
 Richard in Temecula, California, would like to know if you have ever remote viewed Noah's Ark.
@@ -2321,10 +2357,10 @@ Yes, we're going to need help repairing the when the ozone layer. We did a study
 All right, Ed, we're at the bottom of the hour. Hold on, we will be right back. My guest is Major Ed Dames. I'm Art Bell.
 
 [03:14:12] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:14:46] Art Bell:  
-Well, this is absolutely disgusting, but we've got a new photograph for you. Keith Rowland just put it up, and it's a definite stomach turner. It comes under the category of what the hell is that? It's a. I don't know what this is, and I'm not sure I want to know. It's dead. Obviously, it's real dead. And obviously, it was once. That leaves partly a cat. It's real dead though. The problem is that. It appears to have webbed feet. I mean, big webbed feet, like a duck. And oh, it's horrible, absolutely horrible. So if you go to my website right now, and you go under What's New, you'll see another What is it? Click on that, and you'll see the photograph. It's kind of a stomach turner. It should say, "What the hell is that?" Says, "What's that?" Go take a look, and you let me know. And if you discover what it is, I'm not altogether sure. I want to know. And back into the darkest night we plunge with Major Ed Dames. Ed, are you there?
+Well, this is absolutely disgusting, but we've got a new photograph for you. Keith Rowland just put it up, and it's a definite stomach turner. It comes under the category of what the hell is that? It's a. I don't know what this is, and I'm not sure I want to know. It's dead. Obviously, it's real dead. And obviously, it was once. That leaves partly a cat. It's real dead though. The problem is that. It appears to have webbed feet. I mean, big webbed feet, like a duck. And oh, it's horrible, absolutely horrible. So if you go to my website right now, and you go under What's New, you'll see another What is it? Click on that, and you'll see the photograph. It's kind of a stomach turner. It should say, "What the hell is that?" Says, "What's that?" Go take a look, and you let me know. And if you discover what it is, I'm not altogether sure I want to know. And back into the darkest night we plunge with Major Ed Dames. Ed, are you there?
 
 [03:16:04] Ed Dames:  
 I am. Art, let me remind your audience that the spring course schedule for the TRV Institute is posted on my website, and there's a link to my website that Keith Rowland has up.
@@ -2348,7 +2384,7 @@ All right, and also within days at least, the information on Mindfire.
 The announcement about Mindfire will be there on the site.
 
 [03:16:31] Art Bell:  
-All right, good enough. Here we go again. First time caller line. You're on the air with Major Ed Dames. Hi.
+All right, good enough. Here we go again. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [03:16:36] Caller 5 (Yusuf):  
 Hi, Art. Thanks. I really enjoy listening to Mr. Ed Dames. Every time he's on, I've been listening since for years now. Since he's been on, he's influenced my thinking a lot.
@@ -2363,7 +2399,7 @@ Oh, I'm Yusuf, and I'm calling from Illinois.
 Okay.
 
 [03:16:53] Caller 5 (Yusuf):  
-But I am really surprised, considering his interest in religious topics and his exploration of those topics, that that he'd not issue a word of caution about something he's promoting, which is his Mindfire program. And the word of caution simply should be that there are two spiritual families on the earth, and that we cannot simply hand over our child children's spiritual education, which I suppose Mindfire really is. We cannot simply hand it over to any one person without thinking beforehand what the effects will be. For anyone, especially who who's not been brought up in the Christian Western moralistic exoteric traditions of the United States, for anyone who has not been brought up in that to hand their children this teaching, I think without further contemplation of the effects is is really dangerous, and I can't believe Ed would promote this without mentioning that word of caution.
+But I am really surprised, considering his interest in religious topics and his exploration of those topics, that that he'd not issue a word of caution about something he's promoting, which is his Mindfire program. And the word of caution simply should be that there are two spiritual families on the earth, and that we cannot simply hand over our child children's spiritual education, which I suppose Mindfire really is. We cannot simply hand it over to any one person without thinking beforehand what the effects will be. For anyone, especially who who's not been brought up in the Christian Western moralistic exoteric traditions of the United States, for anyone who has not been brought up in that to hand their children this teaching, I think without further contemplation of the effects is really dangerous, and I can't believe Ed would promote this without mentioning that word of caution.
 
 [03:18:03] Art Bell:  
 All right, Ed.
@@ -2381,10 +2417,10 @@ This is a mind.
 May have detrimental effects.
 
 [03:18:35] Ed Dames:  
-This is a mind tool. Has nothing to do with spirit. Has nothing to do with ethics or choices. It allows someone, adults and children, to know when their minds are right, correct, and when it's wrong, and by doing that, it hones that skill. So that in their everyday life, they can look at someone on television, or someone in front of them, and know when that person is telling the truth and when they're not.
+This is a mind tool. It has nothing to do with spirit. It has nothing to do with ethics or choices. It allows someone, adults and children, to know when their minds are right, correct, and when it's wrong, and by doing that, it hones that skill. So that in their everyday life, they can look at someone on television, or someone in front of them, and know when that person is telling the truth and when they're not.
 
 [03:19:00] Caller 5 (Yusuf):  
-I appreciate that, and that part that is a principal idea behind religious teaching. You do want to improve your mind. You want to improve your senses. You want to improve your sense of your of but you see dealing with
+I appreciate that, and that part that is a principal idea behind religious teaching. You do want to improve your mind. You want to improve your senses. You want to improve your sense of what you're dealing with.
 
 [03:19:21] Ed Dames:  
 Not to interrupt you too much. But you see here the difference is that the person must go inside and feel around for the answer. They're not going to the external world to someone's opinion or a library book to find an answer. They have to go inside.
@@ -2432,7 +2468,7 @@ And I would say I would interject the word.
 Hold on. Hold on. Hold on.
 
 [03:20:42] Ed Dames:  
-All right. This is a this is an extremely revolutionary tool. There's nothing like this that has been out on the streets, and it's a pan. Yes, it's a Pandora's box in one respect. But it all that it is doing is honing. It's using a very fun very important skill, an innate ability that that humans have not that have allowed to atrophy.
+All right. This is a this is an extremely revolutionary tool. There's nothing like this that has been out on the streets, and it's a pan. Yes, it's a Pandora's box in one respect. But it all that it is doing is honing. It's using a very fun kit to hone a very important skill, an innate ability that that humans have not that have allowed to atrophy.
 
 [03:21:08] Caller 5 (Yusuf):  
 Yes, I understand, but don't you think that this method has been referred to throughout various teachings in the world as something that's desirable and something we ought to be striving for? And because you present it in one way, doesn't perhaps that another people in another part of the world have had attained the same state of mind through a different method?
@@ -2453,19 +2489,19 @@ About two weeks. All right, so people are going to need to watch your website ve
 Well, I'll announce the venues too. This is an award-winning designer publisher. It's this is a very high-quality product. It's a wonderful thing. It's nothing to be afraid of. It's something that's extremely exciting, and it's just downright fun. I will. I will send you a kit to sneak preview, so you can judge it.
 
 [03:22:07] Art Bell:  
-I'd love that. All right, yes, by all means, do. Wildcard Line, you're on the air with Major Ed Dames. Hi.
+I'd love that. All right, yes, by all means, do. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [03:22:12] Caller 6:  
-Hi, hi, hi, hi, Ed. Little nervous talking to Ed. You're sort of like my idol. I want to thank you first, Ed. As I've been the remote viewers, the amateur remote viewers, since about fourteen, fifteen. All right, except I never actually had a name for it until I heard on Art Bell.
+Hi, hi, hi, hi, Ed. I'm just a little nervous talking to Ed. You're sort of like my idol. I want to thank you first, Ed. As I've been the remote viewers, the amateur remote viewers, since about fourteen, fifteen. All right, except I never actually had a name for it until I heard on Art Bell.
 
 [03:22:33] Ed Dames:  
 Is that a Canadian accent?
 
 [03:22:34] Caller 6:  
-It is. I'm calling from Saskatoon, Saskatchewan, way in the middle of the country. Anyway, I'm not going to ask you about the devil thing because you have seen it, did it, done it. I know how you feel. Don't like to talk about it. But the question I got for you is actually I need some advice. Is I've been honing my skill lately. Like I've been able to look into people, so on and so forth. And like yourself, I ended up deciding to track. My area I wanted to track was child molesters. And I found a few intervened a couple times through a couple times through anonymous letters and so on. And eventually the person was caught, and so on and so forth. But what's been happening lately, within the past months, is normally when I go to do some remote viewing, I'll sit there in meditation, and then I'll go out and remote view. But these images lately have been coming in. I won't even be like I'll be just standing at work, driving the car, shopping, all of a sudden, bang, in they come. No control.
+It is. I'm calling from Saskatoon, Saskatchewan, way in the middle of the country. Anyway, I'm not going to ask you about the devil thing because you have seen it, did it, done it. I know how you feel. Don't like to talk about it. But the question I got for you is actually I need some advice. Is I've been honing my skill lately. Like I've been able to look into people, so on and so forth. And like yourself, I ended up deciding to track. My area I wanted to track was child molesters. And I found a few intervened a couple times through anonymous letters and so on. And eventually the person was caught, and so on and so forth. But what's been happening lately, within the past months, is normally when I go to do some remote viewing, I'll sit there in meditation, and then I'll go out and remote view. But these images lately have been coming in. I won't even be like I'll be just standing at work, driving the car, shopping, all of a sudden, bang, in they come. No control.
 
 [03:23:40] Ed Dames:  
-That's not what remote viewing is about. We are in extreme control, rigorous control.
+That's not what technical remote viewing is about. We are in extreme control, rigorous control.
 
 [03:23:45] Caller 6:  
 How do I get control? Is the question.
@@ -2504,7 +2540,7 @@ Yeah, I can understand.
 In the old days of the remote viewing training in the unit, we the techniques that we use, we did not know when we lost the target either. It was only until I developed technical remote viewing were we able to have the checks and balances and to know when we're on target, know when we're off.
 
 [03:25:25] Art Bell:  
-Yes, I can understand the military could never accept the a natural psychic as anything they could use. All right, east of the Rockies, you're on the air with Major Ed Dames, huh?
+Yes, I can understand the military could never accept the randomness of a natural psychic as anything they could use. All right, east of the Rockies, you're on the air with Major Ed Dames, huh?
 
 [03:25:38] Caller 7 (Sam):  
 Yes, thank you so much, Art. My name is Sam. I'm from St. Louis, Missouri on 97.1 FM, 100,000 watts. Put your name out there. Yes, sir. Ed Dames. My question is would be about terrorism or acts of like cults maybe taking some kind of terroristic acts up on American soil. Do you see anything like this? Have you seen? Is this? I remember you talked about some type of attack there in New York City. What? There a plan for an attack?
@@ -2519,7 +2555,7 @@ Okay. One more comment about something that we was. I was the Illuminati. Ed Dam
 Did you eat breakfast this morning or take the bus?
 
 [03:26:53] Art Bell:  
-All right. West of the Rockies. You're on the air with Major Ed Dames. Hello. Person with your radio on, hello. Going once, going twice, gone. First time caller line, you're on the air. Hello, hello, hi.
+All right. West of the Rockies. You're on the air with Major Ed Dames. Hello. Person with your radio on, hello. Going once, going twice, gone. First-time caller line, you're on the air. Hello, hello, hi.
 
 [03:27:10] Caller 8 (Lori):  
 This Art?
@@ -2552,7 +2588,7 @@ With Art, of course, and Art, welcome back.
 Thank you.
 
 [03:27:33] Caller 8 (Lori):  
-You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What you think our theory is of the afterlife.
+You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What do you think our theory is of the afterlife.
 
 [03:27:49] Art Bell:  
 Well, we kind of did that one a little earlier.
@@ -2570,13 +2606,13 @@ Correct.
 So what you do is you just do non-future or past, future or present, and remote viewing.
 
 [03:28:17] Ed Dames:  
-We look. We can look at physical, tangible event, physical, tangible things in the past, present, or the future, but we cannot look at. We cannot. We do not have chain of custody of esoteric things. Such as a soul. We have no way to relate to it. We can't get a hook into it. Our minds can't grasp it, so we can't follow it.
+We look. We can look at physical, tangible event, physical, tangible things in the past, present, or the future, but we cannot look at it. We cannot. We do not have chain of custody of esoteric things. Such as a soul. We have no way to relate to it. We can't get a hook into it. Our minds can't grasp it, so we can't follow it.
 
 [03:28:43] Art Bell:  
 Well, I'm glad you have no hook into my soul. Wildcard line, you're on the air with Major Ed Dames.
 
 [03:28:48] Caller 9 (Joe):  
-Hi. Hi, Art. How you doing? All right, Joe from Boston. I wish we can get you on an FM station. Say beyond the full six five hours, but they don't do that here in Boston. They screw around. So I've already spoke to affiliate relations. I'm doing my part.
+Hi. Hi, Art. How you doing? All right, Joe from Boston. I wish we could get you on an FM station so you'd be on the full six five hours, but they don't do that here in Boston. They screw around. So I've already spoke to affiliate relations. I'm doing my part.
 
 [03:29:00] Art Bell:  
 All right, my friend. Welcome.
@@ -2591,7 +2627,7 @@ Hi, Joe.
 I'm a blind person, and I'm having a hard time getting in touch with you and getting your tapes and stuff like that. Is there? I don't
 
 [03:29:11] Ed Dames:  
-The tapes that I made company, were very effective for very few people who really wanted to put in a lot of time and learn that.
+The tapes that I made with another company were very effective for very few people who really wanted to put in a lot of time and learn that.
 
 [03:29:21] Caller 9 (Joe):  
 Okay.
@@ -2606,7 +2642,7 @@ But I don't have a computer, and I just wonder: is there any way we can get in t
 All right, let's leave it there and see if there is a contact. Is there a phone number or email or no? I guess not email.
 
 [03:29:51] Ed Dames:  
-Just wait, wait wait a month, you'll be fine. This kit is is inexpensive, and you won't need a computer to get in touch with it. It'll be marketed nationwide, and you won't have to worry about that.
+Just wait, wait wait a month, you'll be fine. This kit is inexpensive, and you won't need a computer to get in touch with it. It'll be marketed nationwide, and you won't have to worry about that.
 
 [03:30:03] Art Bell:  
 Oh, so
@@ -2654,13 +2690,13 @@ Okay, I just had that question because it seems like within the last four or fiv
 All right. Well, the answer to that is no, ma'am. But if you know, you never know. I mean, it's something Ed might be able to take on. But as he said, on an individual basis, we're almost out of time. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [03:31:55] Caller 11 (Mike):  
-Hello. Good night, Art.
+Hello. How's it going tonight, Art?
 
 [03:31:56] Art Bell:  
-It's going okay. Where are?
+It's going okay. Where are you?
 
 [03:31:57] Caller 11 (Mike):  
-Going, Ed. Hey, I had one question. I'm Mike from Yakima.
+How's it going, Ed? Hey, I had one question. I'm Mike from Yakima.
 
 [03:32:01] Art Bell:  
 Yes, Mike.
@@ -2672,7 +2708,7 @@ The one thing is about you had the other night about predictions.
 Yes.
 
 [03:32:08] Caller 11 (Mike):  
-And the one thing I keep having remote viewing of is something about going into like a whole other stage where it's going to erupt from all over all the continents, like where there's cities, there's going to be rocks and mountains and
+And the one thing I keep having remote viewing of is something about the Earth going into like a whole other stage where it's going to erupt from all over all the continents, like where there's cities, there's going to be rocks and mountains and
 
 [03:32:26] Art Bell:  
 Right. In other words, major earth changes is what you're talking about. Well, remote viewing is not a prediction thing. Predictions are made by people who think they're psychic, and sometimes are about as psychic as a brick. Remote viewing is a very different discipline, and I guess that's the way I'd put it, Ed.
@@ -2705,10 +2741,16 @@ Yeah, I'm not sure I want you to either. It's like the new photograph we've got 
 It's a pleasure. It's nice to have a little reunion, kind of a Doctor Doom's Valentine's Day Massacre Radio Show.
 
 [03:33:46] Art Bell:  
-I couldn't have said it better, Ed. Thank you. Good to hear you again, Ed.
+I couldn't have said it better, Ed. Thank you.
 
-[03:33:55] Ed Dames:  
+[03:33:54] Ed Dames:  
+Good to hear you again, Art.
+
+[03:33:55] Art Bell:  
 Yeah, good to hear your voice too.
+
+[03:33:56] Ed Dames:  
+Thank you.
 
 [03:33:57] Art Bell:  
 We'll do it again. Good night, Ed.
