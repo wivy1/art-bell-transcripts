@@ -590,7 +590,7 @@ As a matter of fact, that's exactly what Carl Sagan has had to say on the subjec
 Yeah, there's a very interesting political and economic possibility connected with all this that does raise the issue as to whether or not anybody is actually trying to prevent that from happening.
 
 [00:59:09] Art Bell:  
-All right, gentlemen, we're out of break here at the bottom there.
+All right, gentlemen, we're at a break here at the bottom there.
 
 [00:59:11] Stanley V. McDaniel:  
 Yeah, I was thinking I'll talk about it after the break.
