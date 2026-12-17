@@ -90,10 +90,10 @@ Well, I'm sure glad you made it through.
 That's a whopper, no kidding. That's a beaut. Thank you very much.
 
 [00:26:58] Caller 2 (Dan):  
-You're welcome.
+You're welcome. Good night.
 
 [00:26:59] Art Bell:  
-Good night. Good night. Oh, that's a beaut. Makes you wonder, doesn't it, about what realm of communication may someday be opened between human beings and animals? Wow, what a story! What a story! Waiting for that experience at a sweat lodge. Bang! The experience happens, and it's a cat saying, basically, "Hey, I need a house. I need a family. I need you." And so you drive over to where you knew this cat had been, and there it is, waiting. It jumps in the car, and it's yours from henceforth. That's one hell of a story. Wildcard line, you're on the air. Hello.
+Good night. Oh, that's a beaut. Makes you wonder, doesn't it, about what realm of communication may someday be opened between human beings and animals? Wow, what a story! What a story! Waiting for that experience at a sweat lodge. Bang! The experience happens, and it's a cat saying, basically, "Hey, I need a house. I need a family. I need you." And so you drive over to where you knew this cat had been, and there it is, waiting. It jumps in the car, and it's yours from henceforth. That's one hell of a story. Wildcard line, you're on the air. Hello.
 
 [00:27:38] Caller 3 (Rick):  
 Hey. Good morning, Art.
