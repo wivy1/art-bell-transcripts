@@ -1059,7 +1059,7 @@ And he verified the authenticity of what you did?
 Yes, he said it was not a hoax; that it was an aerial phenomenon. He, you know, he can't identify it as extraterrestrial in origin.
 
 [01:21:52] Art Bell:  
-But aerial phenomena of an unknown origin. All right, good enough. Well, that's the kind of thing that's going to be covered with those kind of witnesses. I mean, that man is now retired fireman. So there you have it. The kind of thing going to be covered by ABC in the coming special on the 24th. So many stories like that. You're on the air, Coast to Coast AM with Art Bell. Hi.
+But aerial phenomena of an unknown origin. All right, good enough. Well, that's the kind of thing that's going to be covered with those kind of witnesses. I mean, that man is now a retired fireman. So there you have it. The kind of thing going to be covered by ABC in the coming special on the 24th. So many stories like that. You're on the air, Coast to Coast AM with Art Bell. Hi.
 
 [01:22:15] Caller 4 (Gene):  
 Hi, Art.
@@ -1458,7 +1458,7 @@ Well, right now he's doing some kind of deal. He's on the job.
 He's on the job, but I mean, is he somebody who could be talked into spilling his guts?
 
 [01:41:15] Caller 6:  
-Well, he does every so often on some chat rooms. Some of my friends.
+Well, he does every so often on some chat rooms with some of my friends.
 
 [01:41:21] Art Bell:  
 Chat rooms, huh?
@@ -1785,7 +1785,7 @@ The rim.
 Yes.
 
 [02:00:12] Caller 9 (Kimberly):  
-And well, as kids, you got tired pretty fast of digging deep. It was like that on both sides, almost like I guess you'd call like a sewer pipe going down, but it was made out of this.
+And well, as kids, you got tired pretty fast of digging deep. It was like that on both sides, almost like I guess you'd call it like a sewer pipe going down, but it was made out of this.
 
 [02:00:23] Art Bell:  
 And you threw things into it like all kids would, right?
@@ -1869,7 +1869,7 @@ You said the edge there, you'd find maybe a rabbit. But the funny thing was, lik
 Oh.
 
 [02:02:57] Caller 9 (Kimberly):  
-One night we were really, I guess we were brave. I don't know, or so used to it that we slept near it, and because even the natives said they could hear the earth spirits sing, and I will always remember this. But you could hear, if it was a humming or just a very almost you couldn't hear, but you could feel it.
+One night we were really, I guess we were brave. I don't know, or so used to it that we slept near it, and because even the natives said they could hear the earth spirits sing, and I will always remember this. But you could hear, I don't know if it was a humming or just a very, almost you couldn't hear it, but you could feel it.
 
 [02:03:21] Art Bell:  
 A machine-like noise.
@@ -2028,7 +2028,7 @@ So that was the payback. Yeah.
 Yeah. It kind of struck me the same way too.
 
 [02:14:43] Caller 11 (Bill):  
-Well, I have kind of. I don't know if this was an incredible hoax or what exactly happened, but this goes back to 1991. And I'm an attorney, and had an appointment to write a will, and a lady comes in, elderly lady, just as sweet as could be. I mean, she was like everyone's grandmother. And -
+Well, I have kind of. I don't know if this was an incredible hoax or what exactly happened, but this goes back to 1991. And I'm an attorney, and had an appointment to write a will, and a lady comes in, an elderly lady, just as sweet as could be. I mean, she was like everyone's grandmother. And -
 
 [02:15:07] Art Bell:  
 So you do will and probate work.
@@ -2136,7 +2136,7 @@ Yeah. Anyway, I wanted to relate something about a story that one of your earlie
 That's right.
 
 [02:20:07] Caller 12 (Beach):  
-That's right. Well, that jogged my memory. My grandfather grew up in the town that was about oh, I'd say 30 to 35 miles north of Bakersfield, California, little town called Taft.
+That's right. Well, that jogged my memory. My grandfather grew up in the town that was about oh, I'd say 30 to 35 miles north of Bakersfield, California, a little town called Taft.
 
 [02:20:18] Art Bell:  
 You're kidding.
@@ -2742,7 +2742,7 @@ And your mom has told you all of this?
 Actually, a large part of it is my memory, and as well as mixed with what my mother remembers of the whole situation.
 
 [02:45:41] Art Bell:  
-Okay, well, that's usually - okay, thank you very much. That's usually how those things are remembered. I wonder how many of you have memories in your very early. For example, I can remember distinctly being in my crib. I can remember holding the slats on my crib. I can remember crawling out of my crib. I can remember going into my mom's brand new cedar closet and finding a bucket of yellow paint. And I can remember painting my mom's cedar closet. And I can remember my mom screaming a lot. I can remember all of that. I painted most of her cedar closet, that at least that which I could reach, and I thought I had done her such a large favor. I mean, this was beautiful, newly installed cedar, you know, with that great cedar smell to it. I just slopped the old yellow paint on it. I was out of my crib, should have been taking a nap. I remember all of that. I think now I'm sure that I remember holding my crib, but my mom has told me the story of painting her cedar closet so many times that I'm not sure now whether I really have that in my own memory or that was transferred to me at such a young age and repeated so frequently because it was so traumatic for my mom that it sort of installed the memory in me, and I bet you have a lot of memories just like that. West of the Rockies, you're on the air.
+Okay, well, that's usually - okay, thank you very much. That's usually how those things are remembered. I, I wonder how many of you have memories in your very early. For example, I can remember distinctly being in my crib. I can remember holding the slats on my crib. I can remember crawling out of my crib. I can remember going into my mom's brand new cedar closet and finding a bucket of yellow paint. And I can remember painting my mom's cedar closet. And I can remember my mom screaming a lot. I can remember all of that. I painted most of her cedar closet, that at least that which I could reach, and I thought I had done her such a large favor. I mean, this was beautiful, newly installed cedar, you know, with that great cedar smell to it. I just slopped the old yellow paint on it. I was out of my crib, should have been taking a nap. I remember all of that. I think now I'm sure that I remember holding my crib, but my mom has told me the story of painting her cedar closet so many times that I'm not sure now whether I really have that in my own memory or that was transferred to me at such a young age and repeated so frequently because it was so traumatic for my mom that it sort of installed the memory in me, and I bet you have a lot of memories just like that. West of the Rockies, you're on the air.
 
 [02:47:21] Caller 18 (Kathy):  
 Oh, hello, Art.
