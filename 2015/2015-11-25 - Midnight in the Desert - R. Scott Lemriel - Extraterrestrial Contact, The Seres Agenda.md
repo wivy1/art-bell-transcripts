@@ -170,10 +170,10 @@ Right.
 So obviously, the normal perceptions of a being operating a young body were suspended. Pretty much like it was when I was three,
 
 [00:29:58] Art Bell:  
-Right, in
+Right.
 
 [00:29:58] R. Scott Lemriel:  
-Salt Lake City. Same thing, no fear.
+In Salt Lake City. Same thing, no fear.
 
 [00:30:02] Art Bell:  
 Well, we do know that in the abduction world, and that's I understand, not what you're saying has happened to you, but in the abduction world, people are followed throughout their lives. In fact, even their offspring, then many times, are also abducted and so forth. So, it doesn't surprise me you had a second experience. I do wonder if you're able to describe what information was presented to you.
@@ -764,7 +764,7 @@ Well, perhaps, but remember, not everybody's had the experiences you say you hav
 No, I know that, but they may have elsewhere in other lives and other worlds before they came here or before they were brought here.
 
 [01:10:23] Art Bell:  
-I've also, I also, but also like to acknowledge that I kind of tend toward believing in reincarnation, and it doesn't always mean that you're reincarnated from a life that once was here on Earth. It could have been elsewhere. So that kind of makes sense to me.
+I would also like to acknowledge that I kind of tend toward believing in reincarnation, and it doesn't always mean that you're reincarnated from a life that once was here on Earth. It could have been elsewhere. So that kind of makes sense to me.
 
 [01:10:39] R. Scott Lemriel:  
 Insightful, Art. You're very insightful.
@@ -863,7 +863,7 @@ Thank you.
 A lot of things I want to understand the treaty, for example, in essence, sort of protects us. Is that fair to say?
 
 [01:21:02] R. Scott Lemriel:  
-Well, yes, to a degree. It doesn't allow the good guys to intervene past a point either. But that treaty's been broken so many times in half a million years' worth of paper it's written on.
+Well, yes, to a degree. It doesn't allow the good guys to intervene past a point either. But that treaty's been broken so many times in half a million years, isn't worth the paper it's written on.
 
 [01:21:13] Art Bell:  
 Oh,
@@ -1313,7 +1313,7 @@ I, the different terms, I project and different things. I have very good physica
 Now, how do you know this? Because supposedly all of this memory of what whatever we were has been wiped.
 
 [01:49:09] Caller 2 (Jerry):  
-Anyway, I was on Nibiru, and my friends there still visit me today. The only reason I say this thing is not for glorification. I don't need any accolade. I'm just saying it's true. A lot of this stuff I don't talk about it usually because people think I'm nuts. Huh. They have no idea what I'm. But I am telling you in my from my heart.
+Anyway, I was on Nibiru, and my friends there still visit me today. The only reason I say this thing is not for glorification. I don't need any accolade. I'm just saying it's true. A lot of this stuff I don't talk about it usually because people think I'm nuts. Huh. They have no idea what I'm talking about. But I am telling you in my from my heart.
 
 [01:49:30] Art Bell:  
 Okay, no. Listen, I do. I believe you. I believe that you believe it. And Scott, you must run into this all the time when you start talking about this sort of thing. You know, people. Well, they think you're nuts, right?
@@ -2009,7 +2009,7 @@ All right. Well, listen, our show is ending, so if you have a question, real qui
 Yeah.
 
 [02:23:14] Art Bell:  
-Do. You have a question?
+Do you have a question?
 
 [02:23:17] Caller 9:  
 Oh yeah, I just wanted. No, I just wanted to salute you. I'm so glad you're back on the air. All right. I actually moved to Perump to be your neighbor, and but you moved away. I've just been fascinated by what you do, and I want you to stay skeptical. Okay. I like it better when you're when you ask the hard questions. All right.
