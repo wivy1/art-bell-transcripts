@@ -322,7 +322,7 @@ I'm Richard. I'm calling from beautiful Phoenix, Arizona.
 And you're in a vehicle or something, right?
 
 [00:40:30] Caller 8 (Richard):  
-I'm in a cell phone. I got a little bit industrial noise in the background right now, and I want to use the company phone at work.
+I'm in a cell phone. I got a little bit of industrial noise in the background right now, and I want to use the company phone at work.
 
 [00:40:37] Unknown Speaker 1:  
 Huh.
@@ -424,7 +424,7 @@ And there's a very interesting case that I report in my book. A woman in the Uni
 So it can work either way. So we don't really then yet understand what kind of communication is going on here, apparently, Rupert, or if there's any communication, or if there's any transmission, or if this is just two atoms doing the same thing at the same time in this great non-locality that the remote viewers talk about.
 
 [00:51:46] Rupert Sheldrake:  
-Well, I think that's going too far. That's taking a sledgehammer to crack a peanut. The going right over to quantum nonlocality, I think, because what this thing is, first of all, it's quite local in the sense that usually if someone's staring at you, you can tell the direction. Usually, when people swing around, they're being watched. They swing around and usually meet the eyes pretty well straight away.
+Well, I think that's going too far. That's taking a sledgehammer to crack a peanut. The going right over to quantum nonlocality, I think, because what this thing is, first of all, it's quite local in the sense that usually if someone's staring at you, you can tell the direction. Usually, when people swing around because they're being watched, they swing around and usually meet the eyes pretty well straight away.
 
 [00:52:08] Art Bell:  
 Right.
@@ -466,7 +466,7 @@ Oh, I see what you mean. That if you're looking from behind,
 Yes.
 
 [00:56:01] Rupert Sheldrake:  
-Well, oh yes, I didn't explain that very well. What I think is happening is that if I'm looking at you, then of course I can't because we're thousands miles apart. But if we were in the same room and I was looking at your back,
+Well, oh yes, I didn't explain that very well. What I think is happening is that if I'm looking at you, then I try- of course I can't because we're thousands of miles apart. But if we were in the same room and I was looking at your back,
 
 [00:56:13] Art Bell:  
 Yes,
@@ -865,7 +865,7 @@ That's the same thing. I've just written a paper on that based on hundreds of te
 However,
 
 [01:41:24] Rupert Sheldrake:  
-And in fact, people are way above that. It's closer to 50%. Now, in these tests, which are very simple, straightforward measure of telepathic ability, some people are definitely stars. You know, they do really well. Other people are at chance levels, and even the people who do really well, they often do really well better with some callers than others. We know telepathy works best with people you know well, and I've proved that in these experiments with strangers, people whose names they know but they've never met, the results are at chance levels. With people they know well, the results are way way above chance. With some callers with whom they have a specially strong bond, they're right almost 100% of the time. So we can actually measure these individual differences quite easily in these telepathy tests, which I think are some of the most successful telepathy tests around.
+And in fact, people are way above that. It's closer to 50%. Now, in these tests, which are a very simple, straightforward measure of telepathic ability, some people are definitely stars. You know, they do really well. Other people are at chance levels, and even the people who do really well, they often do really well better with some callers than others. We know telepathy works best with people you know well, and I've proved that in these experiments with strangers, people whose names they know but they've never met, the results are at chance levels. With people they know well, the results are way way above chance. With some callers with whom they have a specially strong bond, they're right almost 100% of the time. So we can actually measure these individual differences quite easily in these telepathy tests, which I think are some of the most successful telepathy tests around.
 
 [01:42:19] Art Bell:  
 Now, Professor, are you convinced that these things that you're revealing and proving with the testing you're doing, are you convinced that human beings have always always had these abilities? Perhaps at one time utilized them to a far greater extent than we do today, and that we're just sort of rediscovering, reinventing the wheel here.
@@ -955,7 +955,7 @@ Well, I think that governments have ambiguous attitudes. I mean, some people in 
 Well, their business is wasting money. So,
 
 [01:54:48] Rupert Sheldrake:  
-Well, yes, but they, you know, there are some people who just terribly opposed to anything like this. You know, the sort of knee-jerk skeptic types, and they exist in government too. I think what happens is that I know here in Britain that the police forces often use psychics of various kinds, but they don't do it in public. They do it behind the scenes because they know it would create controversy if it was in public view. We just don't know how much is going on behind the scenes in governments and in police forces.
+Well, yes, but they, you know, there are some people who are just terribly opposed to anything like this. You know, the sort of knee-jerk skeptic types, and they exist in government too. I think what happens is that I know here in Britain that the police forces often use psychics of various kinds, but they don't do it in public. They do it behind the scenes because they know it would create controversy if it was in public view. We just don't know how much is going on behind the scenes in governments and in police forces.
 
 [01:55:20] Art Bell:  
 Well, Stephan, as you put it, who was on last night, said to be sure and ask you this night about the parrot experiments. What did he mean?
@@ -1099,7 +1099,7 @@ All right,
 It's not clear how it's related, though. That's you know, I think that's a discussion that would take place over many years as to exactly how you could build bridges between the fields I'm talking about and quantum theory.
 
 [02:17:02] Art Bell:  
-All right, I you know I want to get phone calls, but also Eric in Columbia, Maryland writes fast blast: "Actually, Rupert has written a great deal about birds and magnetic fields and sunspot activity on migration patterns. He does not think magnetic fields explain bird migration, and you may wish to ask him about this in light of recent stories of birds getting lost." And there have been some intriguing, kind of scary stories about migratory birds seemingly losing track, Professor, of where they're going. I don't know if you've been in touch with those stories, but
+All right, I you know I want to get to phone calls, but also Eric in Columbia, Maryland writes fast blast: "Actually, Rupert has written a great deal about birds and magnetic fields and sunspot activity on migration patterns. He does not think magnetic fields explain bird migration, and you may wish to ask him about this in light of recent stories of birds getting lost." And there have been some intriguing, kind of scary stories about migratory birds seemingly losing track, Professor, of where they're going. I don't know if you've been in touch with those stories, but
 
 [02:17:46] Rupert Sheldrake:  
 Yeah, I've followed some of them, and also ones of pigeons on pigeon races getting lost.
@@ -1129,7 +1129,7 @@ I mean, it always wanders a bit, anyway. I don't think that this is because of t
 And maybe somebody's out there testing some sort of electromagnetic weapon.
 
 [02:20:24] Rupert Sheldrake:  
-That could be possible. That's a possibility as well. But I think just regular increase in electromagnetic fields caused by phone and radio transmissions can go a long way to explaining the increase in birds getting lost in recent years.
+That could be possible. That's a possibility as well. But I think just the regular increase in electromagnetic fields caused by phone and radio transmissions can go a long way to explaining the increase in birds getting lost in recent years.
 
 [02:20:43] Art Bell:  
 So your voice may be modulating them out of the sky right now.
@@ -1267,7 +1267,7 @@ Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first 
 Indeed, so Professor Sheldrake is in London. That's a long ways away. So, as I pointed out a little while ago, when you get on the line, get to ask your question, sort of ask it in its entirety, and then pause for the answer. Otherwise, it gets kind of confusing. It is nevertheless an excellent connection, which will resume in a moment. Lot of people out there, I think, after listening through the weekend and too many, so many programs we've done like this, really will want to follow up by reading some of the professor's materials. So, professor, if you could recommend a book that people ought to jump on right now of the ones you've written, what would you most want them to read?
 
 [02:34:21] Rupert Sheldrake:  
-The one most relevant to what we've been discussing on the sixth sense, telepathy, sense of being stared at, premonitions, and the extended mind is my most recent one. The Sense of Being Stared At and Other Aspects of the Extended Mind. The one on morphic resonance-the best summary of that and collective memory, morphic fields-is The Presence of the Past.
+The one most relevant to what we've been discussing on the sixth sense, telepathy, the sense of being stared at, premonitions, and the extended mind is my most recent one. The Sense of Being Stared At and Other Aspects of the Extended Mind. The one on morphic resonance-the best summary of that and collective memory, morphic fields-is The Presence of the Past.
 
 [02:34:44] Art Bell:  
 But The Sense of Being Stared At available now Amazon dot com that sort of place or
@@ -1351,7 +1351,7 @@ Well, it depends on the kind of ability. I mean, certainly finding things is a r
 That's right.
 
 [02:40:50] Rupert Sheldrake:  
-And I would have thought this something could be quite easy to test and be very fascinating to test. So yes, I don't know of any parapsychologists working in San Diego, but there are certainly some working in Northern California. And yeah, I think it would be really interesting to test that.
+And I would have thought it'd be something that could be quite easy to test and be very fascinating to test. So yes, I don't know of any parapsychologists working in San Diego, but there are certainly some working in Northern California. And yeah, I think it would be really interesting to test that.
 
 [02:41:10] Art Bell:  
 Now here's an interesting question for you, Professor. Do you think that there are people in the world with unique, way above average abilities in some of the areas that we've been talking about, who are well aware of their talent, but for obvious reasons because they don't want to be locked up like a lab rat and tested or cut up or probed, they keep this ability to themselves. Is that a logical conclusion?
