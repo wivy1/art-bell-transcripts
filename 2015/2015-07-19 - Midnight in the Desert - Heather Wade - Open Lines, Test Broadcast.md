@@ -1641,7 +1641,7 @@ Yes, this is the joy of live radio.
 [01:46:12] Art Bell:  
 Okay, so you tell me. Maybe you are somebody just said you need to remove some-
 
-[01:47:04] Unknown Speaker 6:  
+[01:47:04] Heather Wade:  
 Stand by, everyone. We'll try and get Art back. I guess he got a little digitally disconnected there. We're going to try to reconnect. Maybe the thunderstorms came in.
 
 [01:47:57] Art Bell:  
@@ -1671,7 +1671,7 @@ I'm so sorry. Art, can you hear me?
 [01:48:39] Art Bell:  
 Well, I hear you, but you're.
 
-[01:48:55] Unknown Speaker 6:  
+[01:48:55] Heather Wade:  
 Oh, we're losing him again. The feared thunderstorms.
 
 [01:49:07] Art Bell:  
@@ -2262,10 +2262,10 @@ Okay, because I wanted to start off by saying, you know, Mr. Bell, how dare you?
 [02:22:26] Art Bell:  
 Well, if we can keep things. Internet-wise. But that's where we're having trouble. Thank you very, very much for the call away from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
 
-[02:23:14] Unknown Speaker 7:  
+[02:23:14] Unknown Speaker 6:  
 Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial six zero five five six two double four double four to listen to the Dark Matter Radio Network on any phone, any time, anywhere.
 
-[02:24:16] Unknown Speaker 8:  
+[02:24:16] Unknown Speaker 7:  
 Imagine no longer being tied down to your computer, but having the freedom to take live talk radio with you anywhere you go. Talkstream Live introduces our first ever iPhone application. The talk shows you follow now follow you and your iPhone is now the fastest and easiest way to stay connected to the best talk radio on the internet. Talkstream Live transforms the way you listen to radio. Listen to live talk shows twenty four hours a day, seven days a week.
 
 [02:26:19] Ross Mitchell:  
