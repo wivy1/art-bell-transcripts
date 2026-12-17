@@ -1829,7 +1829,7 @@ We'll be right back.
 Once again, back to Gregg Braden, author of The Isaiah Effect, a book you can pick up and should obviously to read about what you've been hearing about this morning. Gregg, we've got a lot of callers on the line. I'd like to get to a few of them if we could.
 
 [02:32:48] Gregg Braden:  
-Art, can well before we do that, can I just wrap up a little bit on the what Isaiah was saying in the scrolls, and then I think we're going to tie into that through the questions.
+Art, can- well, before we do that, can I just wrap up a little bit on the- what Isaiah was saying in the scrolls, and then I think we're going to tie into that through the questions.
 
 [02:32:58] Art Bell:  
 All right, all right, go.
@@ -1841,7 +1841,7 @@ So essentially, what this twenty five hundred year old text is saying is what we
 And by the way, you have a picture of that text as one of the pictures you've included for tonight.
 
 [02:33:33] Gregg Braden:  
-Well, I did. I included if listener or listeners, if they have never seen one of the Dead Sea Scrolls, I placed first of all a rolled up scroll. It's the only one of its kind discovered all the Dead Sea Scrolls library, it's the original book of Genesis, and that's the scroll that's still rolled and still intact. And then below that, I've placed a portion of the unrolled Isaiah text, so that listeners they can actually see quality of the text.
+Well, I did. I included- if the listener or listeners, if they have never seen one of the Dead Sea Scrolls, I placed, first of all, a rolled-up scroll. It's the only one of its kind discovered in all the Dead Sea Scrolls library. It's the original book of Genesis, and that's the scroll that's still rolled and still intact. And then below that, I've placed a portion of the unrolled Isaiah text, so that listeners, they can actually see the quality of the text.
 
 [02:34:02] Art Bell:  
 Yes.
@@ -1859,7 +1859,7 @@ Hi. This is Beryl, and I'm from New Haven, Connecticut.
 Yes, ma'am.
 
 [02:35:03] Caller 1 (Beryl):  
-And I love that bumper song. That's one of my favorites. Gregg, I have this feeling, and it's hard to frame the question because it seems like the universe is a seamless garment. But for the first two weeks of August, I was taking care of nine large cats, meaning bobcats, clouded leopards, and Siberian lynx, and I had a tremendous sense of connection to these animals. And I was the only person that ever came into babysit that they accepted right away. And I can't even explain why when I was working with these animals and feeding them, that I just had a feeling that I was encountering an old soul, especially the Siberian lynx, and that's everyone's reaction to him. I also have a great deal of trouble with fibromyalgia, and I'm thinking maybe I can change this by the way I feel about things.
+And I love that bumper song. That's one of my favorites. Gregg, I have this feeling, and it's hard to frame the question because it seems like the universe is a seamless garment. But for the first two weeks of August, I was taking care of nine large cats, meaning bobcats, clouded leopards, and Siberian lynx, and I had a tremendous sense of connection to these animals. And I was the only person that ever came in to babysit that they accepted right away. And I can't even explain why when I was working with these animals and feeding them, that I just had a feeling that I was encountering an old soul, especially the Siberian lynx, and that's everyone's reaction to him. I also have a great deal of trouble with fibromyalgia, and I'm thinking maybe I can change this by the way I feel about things.
 
 [02:35:56] Gregg Braden:  
 Well, I'll say I'm going to answer the two questions. The second one in the live programs that we do, and there's information on our website about everything we've done tonight. Is there's information on the website. We've have we have a video clip inside of a medicineless hospital in Beijing, China, and I talk about this in the book, and the references there as well. If you don't get it here, where through ultrasound we can actually see a non-operable three-inch diameter bladder tumor, bladder cancer, disappear from the screen in two minutes and forty seconds in the presence of practitioners who are there's no physical touch that's involved. They are feeling the feeling as if this woman's bladder is already healed, and we see that mirrored in her body in less than three minutes.
