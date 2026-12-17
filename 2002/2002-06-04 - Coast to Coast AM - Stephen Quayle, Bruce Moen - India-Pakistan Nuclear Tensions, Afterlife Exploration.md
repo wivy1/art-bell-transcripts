@@ -392,7 +392,7 @@ Right.
 So how do you? I'm sorry. So how do you go at it?
 
 [00:39:34] Bruce Moen:  
-Well, I guess I would say first of all that that being an engineer, in re in regarding to to exploring our afterlife, as an engineer, I had to approach it from a critical thinking style, the style of an engineer that says, " I have to have hard physical evidence, or there's there's no way I can believe this."
+Well, I guess I would say first of all that that being an engineer, in re in regarding to to exploring our afterlife, as an engineer, I had to approach it from a critical thinking style, the style of an engineer that says, "I have to have hard physical evidence, or there's there's no way I can believe this."
 
 [00:39:57] Art Bell:  
 Right.
@@ -494,7 +494,7 @@ In that particular case, it did not happen. I have some examples from my own exp
 All right, give me some of those.
 
 [00:49:48] Bruce Moen:  
-Probably within about two years into my trying to to prove this to myself, a person asked me to check on her grandmother. Her grandmother had died about nine months before our conversation. Asked me to check on her grandmother, and using these techniques that I learned in the Monroe Institute's Lifeline program, I made contact with the woman, and it was my impression that this grandmother was sitting in a wooden chair in a kitchen that she hadn't had two thoughts that you could have said were serial in a very long time. Very confused. My impression was that this woman had Alzheimer's. It was that sort of confusion in her in her face. And during the interaction with this woman, she was approached by two other non-physical people. One of whom she looked at and said, " Maggie, Maggie, what are you doing here?" Well, it turned out the deceased woman's mother's name was Margaret, and that everyone, including the deceased woman, called her Maggie. There was one little bit of evidence, and one that at the time I I explained away as just a an interesting coincidence. I didn't feel that really proved it to myself, but over a period of time, there was eventually an experience that that did prove it to me.
+Probably within about two years into my trying to to prove this to myself, a person asked me to check on her grandmother. Her grandmother had died about nine months before our conversation. Asked me to check on her grandmother, and using these techniques that I learned in the Monroe Institute's Lifeline program, I made contact with the woman, and it was my impression that this grandmother was sitting in a wooden chair in a kitchen that she hadn't had two thoughts that you could have said were serial in a very long time. Very confused. My impression was that this woman had Alzheimer's. It was that sort of confusion in her in her face. And during the interaction with this woman, she was approached by two other non-physical people. One of whom she looked at and said, "Maggie, Maggie, what are you doing here?" Well, it turned out the deceased woman's mother's name was Margaret, and that everyone, including the deceased woman, called her Maggie. There was one little bit of evidence, and one that at the time I I explained away as just a an interesting coincidence. I didn't feel that really proved it to myself, but over a period of time, there was eventually an experience that that did prove it to me.
 
 [00:51:08] Art Bell:  
 Let's have it.
@@ -506,7 +506,7 @@ A friend of mine's father was walking across the parking lot to the grocery stor
 Right,
 
 [00:51:21] Bruce Moen:  
-And died after midnight Sunday, early Monday morning. My friend called and said, " Would you please check on my dad? You know, see what's going on with him." And when I used the techniques and made contact with him, got some information that was verified. For example, to my perception, there was another woman there with him in his in his early afterlife experience, who was in her maybe 30s, but his mother, and this made no sense to me as the man was about 87. It turned out that the man's mother had died when he was 11. She came into the scene appearing as if she as she would have at the age she died. But the real clincher for me was that in my communication with him, he was just adamant that that I say the word punky,
+And died after midnight Sunday, early Monday morning. My friend called and said, "Would you please check on my dad? You know, see what's going on with him." And when I used the techniques and made contact with him, got some information that was verified. For example, to my perception, there was another woman there with him in his in his early afterlife experience, who was in her maybe 30s, but his mother, and this made no sense to me as the man was about 87. It turned out that the man's mother had died when he was 11. She came into the scene appearing as if she as she would have at the age she died. But the real clincher for me was that in my communication with him, he was just adamant that that I say the word punky,
 
 [00:52:16] Art Bell:  
 Punky,
@@ -530,7 +530,7 @@ And I assumed that when he said it to me, my immediate reaction was, oh, he's gi
 Yes.
 
 [00:52:36] Bruce Moen:  
-And when I relayed the information to to his daughter, she said, " Well, no, it's a pet name, but it's not what he called me." She said, " From the time I arrived at the hospital after his accident until he died, every time he was conscious, he made me promise I would take care of his little dog, Punky, if he died."
+And when I relayed the information to to his daughter, she said, "Well, no, it's a pet name, but it's not what he called me." She said, "From the time I arrived at the hospital after his accident until he died, every time he was conscious, he made me promise I would take care of his little dog, Punky, if he died."
 
 [00:52:55] Art Bell:  
 Oh my God. Really?
@@ -614,7 +614,7 @@ And you continue with this process until something unexpected happens. For examp
 You mean something that you are not intentionally in this relaxed state, imagining certain setting. You're all of a sudden something that you weren't imagining occurs.
 
 [00:56:33] Bruce Moen:  
-Yes, for example, maybe maybe grandfather says, " Hey, you know, when I was a younger man, I was a bank robber."
+Yes, for example, maybe maybe grandfather says, "Hey, you know, when I was a younger man, I was a bank robber."
 
 [00:56:38] Art Bell:  
 That would do it.
@@ -626,16 +626,13 @@ And and you might stop and think. Now I I know I'm pretending this conversation,
 Yeah, I didn't say that part to myself.
 
 [00:56:47] Bruce Moen:  
-And when something unexpected like that happens, I would say play along with it, act as if grandfather said this. You might say, " Well, really, Gramps, what's the last bank you robbed?"
+And when something unexpected like that happens, I would say play along with it, act as if grandfather said this. You might say, "Well, really, Gramps, what's the last bank you robbed?"
 
-[00:56:59] Art Bell:  
-And
-
-[00:57:00] Bruce Moen:  
-Play along in this conversation.
+[00:56:59] Bruce Moen:  
+And play along in this conversation.
 
 [00:57:05] Art Bell:  
-All right, this Joshua, that's really interesting stuff, Bruce. That really is interesting. I'll give you that. Now, a lot of people are going to say, " Brother, you don't know what you're letting yourself in for." When you put yourself in that state and you invite the dead to have a conversation with you, you are opening a door through which something might come that you will not be happy with. Many people will say that, and to how do you answer that?
+All right. At this juncture, that's really interesting stuff, Bruce. That really is interesting. I'll give you that. Now, a lot of people are going to say, "Brother, you don't know what you're letting yourself in for." When you put yourself in that state and you invite the dead to have a conversation with you, you are opening a door through which something might come that you will not be happy with. Many people will say that, and to how do you answer that?
 
 [00:57:35] Bruce Moen:  
 I would say that in in the ten years I've been doing this, I've certainly encountered dead people, or perhaps a better way of saying is non-physical people.
@@ -670,11 +667,8 @@ Monster from the id.
 [00:58:57] Bruce Moen:  
 Yes. And I would. My suggestion is that that in my experience and exploration, I found that there's something called the law of love and fear. That says love and fear cannot coexist. If I encounter something that causes me to feel fear. If I do something to cause myself to feel love, I don't mean just think about it. I mean feel it and project that love energy to whatever it is that's causing me to feel fear. One of two things will happen. If it's my own fear taking form, it'll just disappear. And this I've seen this happen over and over. The other possibility is that my own fear is sort of making a mask over something that's really there. In which case, the mask disappears, and I see what's really there. The other possibility is I'm dealing with someone who's just not a very nice person who's doing everything they can to cause me to feel fear.
 
-[00:59:57] Art Bell:  
-Love
-
-[00:59:58] Bruce Moen:  
-And fear cannot be in the same place in the same time.
+[00:59:57] Bruce Moen:  
+Love and fear cannot be in the same place in the same time.
 
 [01:00:01] Art Bell:  
 So then you affirm that once that door is open, you might get something you're not ready for.
@@ -698,7 +692,7 @@ Yes. And and suppose I
 Suppose I were to tell you, I think that I believe you, that this can be done, but that I don't particularly want to talk to the dead. I have enough trouble with the living, frankly, and I and I'm not so sure that I actually want to talk to the dead, although I have a, I'm driven to to try and understand if it's real or not, like everybody is, and so that might drive me to it, but I'm not compelled to talk to the dead.
 
 [01:01:45] Bruce Moen:  
-Yes, and and and if those were your feelings, I certainly wouldn't push the issue, because it may be that see our thoughts are things within these non-physical realities like our afterlife, and someone who holds beliefs that there are demons out there waiting for me may encounter them, and that can cause some serious difficulty, even if they're only imagined demons, and so I certainly wouldn't push it.
+Yes, and if those were your feelings, I certainly wouldn't push the issue, because it may be that see our thoughts are things within these non-physical realities like our afterlife, and someone who holds beliefs that there are demons out there waiting for me may encounter them, and that can cause some serious difficulty, even if they're only imagined demons, and so I certainly wouldn't push it.
 
 [01:02:14] Art Bell:  
 Ah, Nevertheless, you have done these explorations. I might not, but you have, and so you would have presumably some answers for us. For example, not everybody gets stuck. One would imagine the majority of the people don't get stuck. You know, I agree. You go good. Okay, so so you might know from your work where a person goes when they die if they don't get stuck. Where do they go? I mean, is there is there heaven, as you know, as we understand it, and hell as we understand it from the preachers, you know the fiery pit of sewage or whatever it is. Is is there a place like that?
@@ -731,10 +725,7 @@ I'm a fallen Lutheran.
 Yeah, I was. I'm a past one, I guess. You know, my only disappointment with the Lutheran Church. It this guy named Martin Luther couldn't quite swallow all the things he was told to believe, and so he decided to try to go out and find the truth for himself. And my only disappointment in the church I was raised in is that it tells its followers to believe what Luther found instead of do what he did.
 
 [01:05:12] Art Bell:  
-Well, then you're not a lot different than Luther yourself, Bruce. Now listen, hold on. We're at the top of the hour. Unconditional love,
-
-[01:05:20] Unknown Speaker 2:  
-Huh?
+Well, then you're not a lot different than Luther yourself, Bruce. Now listen, hold on. We're at the top of the hour. Unconditional love, huh?
 
 [01:05:28] Art Bell:  
 We'll be right back, probably.
@@ -743,7 +734,7 @@ We'll be right back, probably.
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:07:36] Art Bell:  
-It always brings me back to reality when a bullet hits bone. Morning everybody. My guest is Bruce Moen, and we're talking about whether or not there's an afterlife. Where you go when you die. And he's just told you how you can actually talk to the dead if you so desire. Basically, it seems to boil down to putting yourself into a state of relaxation. There are various methods of doing that. Breathing exercises. You can use those. Somebody taught me because I've always had trouble sleeping how to put myself in a relaxed state by, as you're lying in bed all tense and unable to sleep. You start with your finger and you relax your finger intentionally. Just make it relax, and then your hand, and then your arm, and then your chest, and then your other hand, your arm, your chest, your legs. You force them to relax, and before you know it, you did it, and you're asleep. Somewhere in the process, before you've relaxed your entire body, you're going to fall asleep. So that's a relaxation technique as well. And so you get into this relaxation technique, however you put yourself there. It's what it boils down to. And then you begin to use your imagination and set up a scenario where, for example, you are sitting down next to your dead grandfather in a certain setting of your choice. You know, on a riverbed, whatever, on a bridge. Who cares? Wherever, and then you begin a fantasy conversation with this person, and you wait for the unexpected, unintended consequences. He says something to you that didn't come from your imagination, and that begins the process. And you are now talking with the dead. So I want to obviously know a little of the nature of where we go when we die, and that's kind of where we're going here in a moment. Any of you out there want to give this a try? You're welcome to try it at home, but beware of the possible consequences, because of course you, as as as Bruce said, you never quite exactly know who's coming through the door once you get it open. Once again, Bruce Moen, we were talking about where you go when you die, and if you don't get stuck-something we're going to come back to-you were describing the various places where you might go. One of them would be the place of your expectation, or maybe they would-that's all it would be-the place of your expectation. Ah, Bruce.
+It always brings me back to reality when a bullet hits bone. Morning everybody. My guest is Bruce Moen, and we're talking about whether or not there's an afterlife. Where you go when you die. And he's just told you how you can actually talk to the dead if you so desire. Basically, it seems to boil down to putting yourself into a state of relaxation. There are various methods of doing that. Breathing exercises. You can use those. Somebody taught me because I've always had trouble sleeping how to put myself in a relaxed state by, as you're lying in bed all tense and unable to sleep. You start with your finger and you relax your finger intentionally. Just make it relax, and then your hand, and then your arm, and then your chest, and then your other hand, your arm, your chest, your legs. You force them to relax, and before you know it, you did it, and you're asleep. Somewhere in the process, before you've relaxed your entire body, you're going to fall asleep. So that's a relaxation technique as well. And so you get into this relaxation technique, however you put yourself there. It's what it boils down to. And then you begin to use your imagination and set up a scenario where, for example, you are sitting down next to your dead grandfather in a certain setting of your choice. You know, on a riverbed, whatever, on a bridge. Who cares? Wherever, and then you begin a fantasy conversation with this person, and you wait for the unexpected, unintended consequences. He says something to you that didn't come from your imagination, and that begins the process. And you are now talking with the dead. So I want to obviously know a little of the nature of where we go when we die, and that's kind of where we're going here in a moment. Any of you out there want to give this a try? You're welcome to try it at home, but beware of the possible consequences, because of course you, as Bruce said, you never quite exactly know who's coming through the door once you get it open. Once again, Bruce Moen, we were talking about where you go when you die, and if you don't get stuck-something we're going to come back to-you were describing the various places where you might go. One of them would be the place of your expectation, or maybe they would-that's all it would be-the place of your expectation. Ah, Bruce.
 
 [01:10:14] Bruce Moen:  
 Yes.
@@ -848,7 +839,7 @@ Yes.
 What we found was that people who hold that belief system, that belief system of a thief, may be attracted into a place that is populated entirely by thieves who spend their time stealing from everyone else in that hell and being stolen from by everyone else in that hell.
 
 [01:14:03] Art Bell:  
-Wow. as you have spoken to people in heaven or in in in the place they have created for themselves that they they think is heaven. Have you also spoken to people in the place they have created for themselves? Their hell.
+Wow. As you have spoken to people in heaven or in the place they have created for themselves that they think is heaven. Have you also spoken to people in the place they have created for themselves? Their hell.
 
 [01:14:25] Bruce Moen:  
 Yes.
@@ -890,16 +881,16 @@ And and could your sentence to hell, let's say Thief's Hell, be eternal?
 Could it be eternal?
 
 [01:16:19] Art Bell:  
-Yeah. Well, in the in the face of the conversation we had about reincarnation, it's an obvious question.
+Yeah. Well, in the face of the conversation we had about reincarnation, it's an obvious question.
 
 [01:16:24] Bruce Moen:  
 Mm hmm. In my experience, there is one situation in which that is possible, but I would say that it is extremely rare.
 
-[01:16:36] Unknown Speaker 2:  
-Rare
+[01:16:36] Art Bell:  
+Rare.
 
 [01:16:36] Bruce Moen:  
-That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves Hill. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a a master thief who's who's running a game on him called Innocent Sucker.
+That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves' Hell. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a a master thief who's who's running a game on him called Innocent Sucker.
 
 [01:17:24] Art Bell:  
 Oh.
@@ -941,13 +932,13 @@ Well. it to say, it happens. Of course, they pop right back up again. But a litt
 Go right ahead.
 
 [01:18:55] Bruce Moen:  
-So he decided to run counter, innocent sucker. And as the when the day came that he knew he was going to have to go through with it, he again realized the futility of this, of where he was living and what he was doing, and decided he wasn't going to go through with it. He sat in his home, waiting for the person to come in. And when the person broke into the house, he snapped on the lights and revealed that he knew that he was playing innocent sucker. And he said, " Look, there's my most precious thing. Just take it and get out." And he said the next thing that happened was like somebody sort of spit him out of somewhere, and he found himself floating in complete blackness.
+So he decided to run counter, innocent sucker. And as the when the day came that he knew he was going to have to go through with it, he again realized the futility of this, of where he was living and what he was doing, and decided he wasn't going to go through with it. He sat in his home, waiting for the person to come in. And when the person broke into the house, he snapped on the lights and revealed that he knew that he was playing innocent sucker. And he said, "Look, there's my most precious thing. Just take it and get out." And he said the next thing that happened was like somebody sort of spit him out of somewhere, and he found himself floating in complete blackness.
 
 [01:19:33] Art Bell:  
 Oh!
 
 [01:19:34] Bruce Moen:  
-And then began he could he could see a little light beginning to approach, and as the light got closer, he realized that light was the one who ran the con on him. And that person approached him and said, " Hey, look, you know, here's the situation. You were stuck in Thief's Hell, and I am a helper. And I, by monitoring your activities, determined that you had begun to, to lose some of your your beliefs about being a thief. And when you made the choice not to go through with it, since your beliefs no longer matched with Thief's Hell, you were spit out of the place. And so,
+And then began he could he could see a little light beginning to approach, and as the light got closer, he realized that light was the one who ran the con on him. And that person approached him and said, "Hey, look, you know, here's the situation. You were stuck in Thief's Hell, and I am a helper. And I, by monitoring your activities, determined that you had begun to, to lose some of your your beliefs about being a thief. And when you made the choice not to go through with it, since your beliefs no longer matched with Thief's Hell, you were spit out of the place. And so,
 
 [01:20:14] Art Bell:  
 Where is he now?
@@ -1034,10 +1025,10 @@ Perhaps some night we'll do a whole show on your wildest dreams. It's a very int
 I would agree that that that specific incident you're talking about, I I don't want those guys living in a place like that.
 
 [01:28:02] Art Bell:  
-That was just the worst, but I mean, there there might be somebody else who believes that if you kill somebody and cannibalize them and eat them, you you you you you take on the power of their soul, and so that is their belief system. Therefore, that's what they get.
+That was just the worst, but I mean, there there might be somebody else who believes that if you kill somebody and cannibalize them and eat them, you take on the power of their soul, and so that is their belief system. Therefore, that's what they get.
 
 [01:28:20] Bruce Moen:  
-And and in that specific case, what they may get is to upon death enter an area populated entirely by people who share that belief Who who are running around killing and cannibalizing people? You may end up living in a in a in a you might call a cannibal's hell, a place where
+And and in that specific case, what they may get is to upon death enter an area populated entirely by people who share that belief Who who are running around killing and cannibalizing people? You may end up living in a, you might call a cannibal's hell, a place where
 
 [01:28:40] Art Bell:  
 Where where it's truly an eye for an eye.
@@ -1106,10 +1097,10 @@ Consciousness would continue and be aware of this utter loneliness, this utter d
 Yes, that's entirely possible.
 
 [01:30:41] Art Bell:  
-Oh, I I hope there's a few people out there tonight listening to that, and and
+Oh, I I hope there's a few people out there tonight listening to that.
 
 [01:30:48] Bruce Moen:  
-Let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's that's what retrieval is for.
+And let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's that's what retrieval is for.
 
 [01:31:24] Art Bell:  
 Do you think there are angels and demons? That is to say, entities that either were from God or are from God, that are separate from human souls, living or dead.
@@ -1292,7 +1283,7 @@ And in in her specific case, she had carried along with her some of the the habi
 Gotcha.
 
 [01:42:54] Bruce Moen:  
-A week later, I happened to be sitting outside, sipping on some iced tea, and she popped into my mind and said, " I'm back, Bruce. Call your dad, and I have a message for him. And call your sister. I have a message for her."
+A week later, I happened to be sitting outside, sipping on some iced tea, and she popped into my mind and said, "I'm back, Bruce. Call your dad, and I have a message for him. And call your sister. I have a message for her."
 
 [01:43:09] Art Bell:  
 A lot of us, if we're lucky, Bruce, live to be very old age, and we get infirm, and we have health problems, and frankly, by the time we die, we're pretty much wrecks.
@@ -1310,7 +1301,7 @@ I would say that for some people in that condition, they carry at least temporar
 Right.
 
 [01:43:50] Bruce Moen:  
-A place he labeled the Health and Rejuvenation Center, a place where people who carry such habits. You can think of it as a as a as a hospital, as a place where the where people are are assisted. An example. In one of my explorations of this place, I stood in a room and and watch as a man was brought in who had died in a fire, and he was in great pain when he died, and he was brought in and set on sort of a table that looked a little like a an operating table. A bunch of people came into the room, sitting in seats like amphitheater seats. A man walked up to the fellow laying on the table who's under a sheet, and addressed the man saying, " I'm Doctor So and So, and I'm here to treat you today. And I'd like you to know that you have a couple choices. You can you can choose to be healed scar free in an instant, or if you'd like, you can you can take a little while with it." The man under the sheet started laughing at how ridiculous it sounded that he could be healed scar free instantly. After all, he thought he was still physically alive. And so he said, " Well, instantly, of course, doc." And when he said that, the doctor stepped back. The other people in the room began to fill. I mean, the room began to fill Art with a feeling of unconditional love so strong it just it makes my heart beat to remember. And. And those people then beamed the energy of unconditional love into that man who's under the sheet. It lasted for several seconds, and then the doctor with great flourish pulled the sheet off the man. And the next thing he knew, he was standing up right in front of the doctor. Instantly. Looking at him.
+A place he labeled the Health and Rejuvenation Center, a place where people who carry such habits. You can think of it as a hospital, as a place where the where people are are assisted. An example. In one of my explorations of this place, I stood in a room and and watch as a man was brought in who had died in a fire, and he was in great pain when he died, and he was brought in and set on sort of a table that looked a little like a an operating table. A bunch of people came into the room, sitting in seats like amphitheater seats. A man walked up to the fellow laying on the table who's under a sheet, and addressed the man saying, "I'm Doctor So and So, and I'm here to treat you today. And I'd like you to know that you have a couple choices. You can you can choose to be healed scar free in an instant, or if you'd like, you can you can take a little while with it." The man under the sheet started laughing at how ridiculous it sounded that he could be healed scar free instantly. After all, he thought he was still physically alive. And so he said, "Well, instantly, of course, doc." And when he said that, the doctor stepped back. The other people in the room began to fill. I mean, the room began to fill Art with a feeling of unconditional love so strong it just it makes my heart beat to remember. And. And those people then beamed the energy of unconditional love into that man who's under the sheet. It lasted for several seconds, and then the doctor with great flourish pulled the sheet off the man. And the next thing he knew, he was standing up right in front of the doctor. Instantly. Looking at him.
 
 [01:45:34] Art Bell:  
 Instantly healed.
@@ -1400,19 +1391,16 @@ All right,
 Let's talk. Oh, actually, two things. Sure. we've got to get to that, but we didn't finish the story about the man and the woman, who were living together, and he was trying to convince them; otherwise, he'd have to give them the boot.
 
 [01:51:48] Bruce Moen:  
-I'm glad you came back to that. He called himself a preacher, and he said, " I went to their home and I counseled them, and I told them they either had to get married or live in separate houses." He said, " These people always did the same thing to me. They pulled out a Bible, and they opened it to a passage in in which Jesus is being questioned. It's the story of a man marries a woman, he dies, and according to to Hebrew law at the time, if he had a brother, she's now the wife of the brother,
+I'm glad you came back to that. He called himself a preacher, and he said, "I went to their home and I counseled them, and I told them they either had to get married or live in separate houses." He said, "These people always did the same thing to me. They pulled out a Bible, and they opened it to a passage in in which Jesus is being questioned. It's the story of a man marries a woman, he dies, and according to to Hebrew law at the time, if he had a brother, she's now the wife of the brother,
 
-[01:52:17] Art Bell:  
-And
-
-[01:52:18] Bruce Moen:  
-The brother dies, and now he's the wife of she's the wife of the other brother. And in the story, the people who are quizzing Jesus say, ' Now, in this afterlife you claim that exists, whose whose wife is and he said they always pointed out that Jesus' words said, " No one is taken or given in marriage in the kingdom of heaven." He said every time I went to tell them they had to get married or move out, they they would hit me with this passage in the Bible and tell me, " That's the word of Jesus Christ." And if you're telling us something different, we're going with what Jesus said. He said that eventually push came to shove, and one Sabbath morning he decided today was the day. And he they were standing sort of in the in the middle of the congregation, and he asked the couple to stand up, and he told them that today was the day. Either you agree to get married, or you agree to move into separate houses, or I'm going to cast you out. He said the couple came up in front of the congregation, faced the congregation, and said, " If we have to give up our love for each other, or go against the word of Jesus Christ in the Bible to stay here, then cast us out." He said, " I performed the ceremony, and they disappeared right in front of the congregation." And he said, " As far as I knew, I had just sent them to hell." He said he went into his into his office after the service, and he was feeling a little upset about what he had done. After all, these people did love each other, and they did have a point in the word of Jesus. And he said, " I got down on my knees and I started praying to Jesus for to know that what I did was right." And he said it started to get light in my office. He said it got intensely bright in my office, and when I turned around to see what the light was, he said there was Jesus Christ standing in front of me. And Jesus said to me, " The love of Christ is for all, even for those the least of them." And he said, " I knew he was telling me that his love was even for the ones I had cast out." He said this this was terribly upsetting, and in fact he went to other preachers and and told the story about Jesus' visits, and and they didn't know what to make of it. He ended up speaking with some of the old venerated preachers of the time, and they told him they knew what was going on. They said that was not Jesus who came into your office; that was Satan himself who came into his office. He's trying to deceive you. He said this was a problem because one of the rules he had preached was that once you got to heaven, you were safe. Satan could never get in there. And now they were telling him that Satan had come in. He said this this was against the rules. He continued to to be very concerned, and eventually decided that he would accept the word of Jesus, who visited him in the office, and began to preach that message. began to preach that the love of Christ was for all, even for the couple he had cast out, naming that couple, which was against the rules. One of the rules was if you if someone was cast out, you're never to mention their name again. He mentioned their name. He said one Sabbath morning there were two of the oldest, venerated preachers of the line in his congregation, and he said I knew what was going to happen, and it did. He said they stood up as soon as I said the names, and they began to tell me that I was preaching the word of Satan, that I was deceiving my congregation, that I had to agree to stop, or they were going to cast me out. And he said I found it quite ironic. I had to stand in front of my congregation, which had grown. I had to add services. He said I found it quite ironic. He said that I had to tell them if I have to go against the word of Jesus Christ to stay here, then I guess you'll have to cast me out. They came. They came ahead and performed the ceremony, and he fully expects to find himself in hell. He said, " I found myself floating in blackness, and a light began to approach. And as the light got closer, I realized it was the same Jesus Christ who visited my office, who explained to me that I had been in what's called a hollow heaven, and that I had some choices to make. I could go back in, which was forbidden by the rules. I could choose to incarnate again, or I could choose to come and work at a place called the House of God Center in Focus Twenty Seven of all things,
+[01:52:17] Bruce Moen:  
+And the brother dies, and now he's the wife of she's the wife of the other brother. And in the story, the people who are quizzing Jesus say, "Now, in this afterlife you claim that exists, whose wife is she?" And he said they always pointed out that Jesus' words said, "No one is taken or given in marriage in the kingdom of heaven." He said every time I went to tell them they had to get married or move out, they they would hit me with this passage in the Bible and tell me, "That's the word of Jesus Christ." And if you're telling us something different, we're going with what Jesus said. He said that eventually push came to shove, and one Sabbath morning he decided today was the day. And he they were standing sort of in the middle of the congregation, and he asked the couple to stand up, and he told them that today was the day. Either you agree to get married, or you agree to move into separate houses, or I'm going to cast you out. He said the couple came up in front of the congregation, faced the congregation, and said, "If we have to give up our love for each other, or go against the word of Jesus Christ in the Bible to stay here, then cast us out." He said, "I performed the ceremony, and they disappeared right in front of the congregation." And he said, "As far as I knew, I had just sent them to hell." He said he went into his office after the service, and he was feeling a little upset about what he had done. After all, these people did love each other, and they did have a point in the word of Jesus. And he said, "I got down on my knees and I started praying to Jesus for to know that what I did was right." And he said it started to get light in my office. He said it got intensely bright in my office, and when I turned around to see what the light was, he said there was Jesus Christ standing in front of me. And Jesus said to me, "The love of Christ is for all, even for those the least of them." And he said, "I knew he was telling me that his love was even for the ones I had cast out." He said this this was terribly upsetting, and in fact he went to other preachers and and told the story about Jesus' visits, and and they didn't know what to make of it. He ended up speaking with some of the old venerated preachers of the time, and they told him they knew what was going on. They said that was not Jesus who came into your office; that was Satan himself who came into his office. He's trying to deceive you. He said this was a problem because one of the rules he had preached was that once you got to heaven, you were safe. Satan could never get in there. And now they were telling him that Satan had come in. He said this this was against the rules. He continued to to be very concerned, and eventually decided that he would accept the word of Jesus, who visited him in the office, and began to preach that message. began to preach that the love of Christ was for all, even for the couple he had cast out, naming that couple, which was against the rules. One of the rules was if you if someone was cast out, you're never to mention their name again. He mentioned their name. He said one Sabbath morning there were two of the oldest, venerated preachers of the line in his congregation, and he said I knew what was going to happen, and it did. He said they stood up as soon as I said the names, and they began to tell me that I was preaching the word of Satan, that I was deceiving my congregation, that I had to agree to stop, or they were going to cast me out. And he said I found it quite ironic. I had to stand in front of my congregation, which had grown. I had to add services. He said I found it quite ironic. He said that I had to tell them if I have to go against the word of Jesus Christ to stay here, then I guess you'll have to cast me out. They came. They came ahead and performed the ceremony, and he fully expects to find himself in hell. He said, "I found myself floating in blackness, and a light began to approach. And as the light got closer, I realized it was the same Jesus Christ who visited my office, who explained to me that I had been in what's called a hollow heaven, and that I had some choices to make. I could go back in, which was forbidden by the rules. I could choose to incarnate again, or I could choose to come and work at a place called the House of God Center in Focus Twenty Seven of all things,
 
 [01:56:46] Art Bell:  
 Which brings us to Focus Twenty Seven, or maybe we could go at Area Twenty Seven. Sure, right. So Area Twenty Seven, what is that?
 
 [01:56:55] Bruce Moen:  
-It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a in a in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as.
+It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as.
 
 [01:57:49] Art Bell:  
 So then you you certainly are telling me then that in the afterlife, there is physicality as we understand it here. I mean, you're talking steaks the way you want them, and beer and women and sex and all that, right?
@@ -1549,32 +1537,26 @@ Yeah, but
 [02:03:12] Caller 1 (Jenny):  
 He was isolated. He wasn't associating with any others.
 
-[02:03:14] Unknown Speaker 3:  
-Yes,
-
 [02:03:14] Art Bell:  
-I understand, but he was still imposing this, in essence, on himself.
+Yes, I understand, but he was still imposing this, in essence, on himself.
 
 [02:03:18] Caller 1 (Jenny):  
 Yes, sir. Absolutely. Yes, and that's how that's what we create in that focus, self imposed little isolated cells or whatever.
 
-[02:03:27] Unknown Speaker 4:  
+[02:03:27] Unknown Speaker 2:  
 Right.
 
-[02:03:27] Unknown Speaker 5:  
+[02:03:27] Unknown Speaker 3:  
 Right.
 
 [02:03:27] Caller 1 (Jenny):  
 Right. So I sat with him, and I was very worried about talking to him about my beliefs. Oh, for instance, about the possibility of reincarnation and so forth, and that he didn't have to really be here in such isolation. That, and he seemed to take it okay, and he listened. And then I didn't know what else to do, Art. So I just said goodbye and hoped that I would be seeing him again. And when I came out of this relaxed state, this contact with my grandfather, it hit me like a brick wall that I had been presented with my first retrieval experience.
 
-[02:04:05] Art Bell:  
-So
-
 [02:04:05] Caller 1 (Jenny):  
-I went back.
+So I went back.
 
 [02:04:06] Art Bell:  
-You went back.
+You went back?
 
 [02:04:07] Caller 1 (Jenny):  
 I went back to my grandfather. He was still there, and I sat down with him and was determined to perhaps talk with him and just help him to understand that he wasn't guilty for my mother's life and death. He wasn't. He didn't need to be here anymore. He could come with me to a place where he would be with others who were loving.
@@ -1589,7 +1571,7 @@ Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. E
 It certainly is. Good morning, Bruce Moen is my guest, and we've got a young lady on the line who has followed, actually been to his seminars and done as he has suggested can be done. And in in terms of talking to the dead, she has done it. She has done a retrieval. We don't quite have all of the details yet, but it sounds to me like she's suggesting to us that absolutely works. We'll get the rest of the story in a moment. All right. Once again, back to my guest Bruce Moen and this young lady. And young lady, if you would please, you say you went back, and so by all means, please continue.
 
 [02:06:56] Caller 1 (Jenny):  
-Yeah. Art, I went back, and the very next day, as a matter of fact, and I was a little bit apprehensive about sitting down with my grandfather again at his beach and sharing with him my beliefs about the fact that we live, we can live many times in the physical. He doesn't need to be in this isolation anymore, and I'd been reluctant simply because I'd only known my grandfather to be non-religious. He refused to go to church. Right. We never talked about any religious beliefs at all. I went ahead and shared this information with him, and he began. He just listened a great deal, and finally he stood up and he was staring out at the lake. And I didn't quite know what to do next, so I was just standing there, and he turned around and said something that completely changed my life. He said to me, " You know something, Jenny? The Masons believed in reincarnation too."
+Yeah. Art, I went back, and the very next day, as a matter of fact, and I was a little bit apprehensive about sitting down with my grandfather again at his beach and sharing with him my beliefs about the fact that we live, we can live many times in the physical. He doesn't need to be in this isolation anymore, and I'd been reluctant simply because I'd only known my grandfather to be non-religious. He refused to go to church. Right. We never talked about any religious beliefs at all. I went ahead and shared this information with him, and he began. He just listened a great deal, and finally he stood up and he was staring out at the lake. And I didn't quite know what to do next, so I was just standing there, and he turned around and said something that completely changed my life. He said to me, "You know something, Jenny? The Masons believed in reincarnation too."
 
 [02:07:58] Caller 1 (Jenny):  
 Well, two things there, Art. What is this about Masons? I did not know. Was he saying he had been a Mason? And number two, the Masons believe in reincarnation, and he'd even been open to that.
@@ -1604,19 +1586,13 @@ So I was absolutely shocked. In my mind, standing there on this beach with my gr
 Right.
 
 [02:08:44] Caller 1 (Jenny):  
-And they eventually just escorted him on. And I literally was lying down. And when I came out of the state, I was just beside myself. I was shocked. I ran to the computer to learn about Masons, and sure enough, I found out that they accept members of all religious beliefs, including Wicca. I didn't know any of this. I then contacted my aunt, his sole surviving child, my deceased mother's sister, and said, " Was your father, my grandfather, a Mason?" And she wanted to know how I knew this. It had been a tremendous embarrassment to my grandmother that he was involved with this non-Christian thing. You see what I mean? It was a negative thing to a Christian person.
+And they eventually just escorted him on. And I literally was lying down. And when I came out of the state, I was just beside myself. I was shocked. I ran to the computer to learn about Masons, and sure enough, I found out that they accept members of all religious beliefs, including Wicca. I didn't know any of this. I then contacted my aunt, his sole surviving child, my deceased mother's sister, and said, "Was your father, my grandfather, a Mason?" And she wanted to know how I knew this. It had been a tremendous embarrassment to my grandmother that he was involved with this non-Christian thing. You see what I mean? It was a negative thing to a Christian person.
 
 [02:09:37] Art Bell:  
 I understand.
 
 [02:09:38] Caller 1 (Jenny):  
-Okay, and and so she had
-
-[02:09:41] Art Bell:  
-Made thought she had
-
-[02:09:42] Caller 1 (Jenny):  
-Made sure that the grandchildren would not be influenced,
+Okay, and so she had made, I thought she had made sure that the grandchildren would not be influenced by my grandfather.
 
 [02:09:46] Art Bell:  
 Right? So there was your verification.
@@ -1652,10 +1628,10 @@ Well, the way these seminars happen, Art, is that someone typically who visits m
 I see.
 
 [02:11:48] Bruce Moen:  
-The person who hosts attends for free. The one that Jenny attended after her experience was in Friday Harbor, off the coast of Washington State. The person who volunteers to host handles the logistics of a place to hold the workshop and snacks and that sort of thing, and then I come and
+The person who hosts attends for free. The one that Jenny attended after her experience was in Friday Harbor, off the coast of Washington State. The person who volunteers to host handles the logistics of a place to hold the workshop and snacks and that sort of thing, and then I come and do it.
 
 [02:12:06] Art Bell:  
-Do it. Okay, how many of these have you done?
+Okay, how many of these have you done?
 
 [02:12:09] Bruce Moen:  
 Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The the Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, yet they all had experiences in some cases similar to to Jenny's.
@@ -1700,7 +1676,7 @@ Art, this is the best show in America. Number one.
 Glad you appreciate it. Thank you.
 
 [02:15:17] Caller 3:  
-And Bruce, I'm looking forward to reading your books, and I'm very, very interested in, in finding out more about this. This has to tie in with the unconditional love. I've contacted, and I do, without a doubt in my mind, believe that there is life after death, eternal life. And and and I'm very interested into finding out more about that, in reading your books, Bruce, in '79 I sailed across the Gulf and I'm going to go as fast as I can so that you can get this story. This this was a true story that really happened. I sailed across the Gulf from Galveston, Texas. I ended up in on an island west of Key West called the Dry Tortugas. The maintenance man knew the gentleman I sailed over there with. They had met before. He asked him to take me up to Mudd Hill. And Dr. Mud, I don't know if you remember, he was the one who helped John Wilkes Booth save his life, who assassinated Lincoln. And anyways, he was sentenced to life in prison at the Dry Tortugas at Fort Jefferson. So we go up to this cell, where he was held prisoner, and we go in this first room, and it was very warm, and in woman's perfume was as strong as it could be all over this place, like somebody had spilt a bottle of woman's perfume down on the floor. And me and Mark looked at each other, and we just kind of-it was fairly dark. We went into the next room. There were only two rooms in the cell. This room was very cool. No woman's perfume, nothing strange about it, just but a very peaceful feeling in this place. To think, you know, this was a prison cell, and we come back into the room that we had just come out of, that we, you know, had entered, where we smelled the perfume-no woman's perfume at all, none, none whatsoever, and the room was the same temperature as the one we had just left. Well, I couldn't explain it, and I've come in contact with the dead since I was seven years old. My grandmother was a psychic, and I mean, I don't want to go into all that, but at any rate, anyway,
+And Bruce, I'm looking forward to reading your books, and I'm very, very interested in, in finding out more about this. This has to tie in with the unconditional love. I've contacted, and I do, without a doubt in my mind, believe that there is life after death, eternal life. And and and I'm very interested into finding out more about that, in reading your books, Bruce, in '79 I sailed across the Gulf and I'm going to go as fast as I can so that you can get this story. This this was a true story that really happened. I sailed across the Gulf from Galveston, Texas. I ended up in on an island west of Key West called the Dry Tortugas. The maintenance man knew the gentleman I sailed over there with. They had met before. He asked him to take me up to Mudd's cell. And Dr. Mudd, I don't know if you remember, he was the one who helped John Wilkes Booth save his life, who assassinated Lincoln. And anyways, he was sentenced to life in prison at the Dry Tortugas at Fort Jefferson. So we go up to this cell, where he was held prisoner, and we go in this first room, and it was very warm, and in woman's perfume was as strong as it could be all over this place, like somebody had spilt a bottle of woman's perfume down on the floor. And me and Mark looked at each other, and we just kind of-it was fairly dark. We went into the next room. There were only two rooms in the cell. This room was very cool. No woman's perfume, nothing strange about it, just but a very peaceful feeling in this place. To think, you know, this was a prison cell, and we come back into the room that we had just come out of, that we, you know, had entered, where we smelled the perfume-no woman's perfume at all, none, none whatsoever, and the room was the same temperature as the one we had just left. Well, I couldn't explain it, and I've come in contact with the dead since I was seven years old. My grandmother was a psychic, and I mean, I don't want to go into all that, but at any rate, anyway,
 
 [02:17:32] Art Bell:  
 Do you have a question specifically,
