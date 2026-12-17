@@ -134,7 +134,7 @@ I would agree with you. It doesn't mean necessarily that all of them are, but I 
 It seemed to occur with regularity at just the right time, and that should make a reasonable person suspicious.
 
 [00:11:45] Bruce Rux:  
-Mm hmm. Well, when Robert F. Kennedy was assassinated, that same week in the Dick Tracy comic strip, everyone was blaming the things like the Dick Tracy comic strip for having created this kind of thing, because they had just violently gotten rid of Tracy's arch nemesis at that time, and they said, " Well, look, look how comic book violence is influencing our society." But they're not looking at the background of Sirhan Sirhan or of William Joseph Bryan Jr., who we probably knew, and any of these connections.
+Mm hmm. Well, when Robert F. Kennedy was assassinated, that same week in the Dick Tracy comic strip, everyone was blaming the things like the Dick Tracy comic strip for having created this kind of thing, because they had just violently gotten rid of Tracy's arch nemesis at that time, and they said, "Well, look, look how comic book violence is influencing our society." But they're not looking at the background of Sirhan Sirhan or of William Joseph Bryan Jr., who we probably knew, and any of these connections.
 
 [00:12:15] Art Bell:  
 All right, so you firmly believe in that? Then there's one other thing: you've studied motion pictures and no doubt television on the subject of ufology.

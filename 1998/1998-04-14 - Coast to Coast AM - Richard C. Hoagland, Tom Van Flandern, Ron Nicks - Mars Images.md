@@ -524,7 +524,7 @@ Well, could I add a layman's question? Sure. That would be if they built somethi
 It depends on the kind of material, and all I know is that he, as an expert, looked down and saw this stuff, and you know, I've had a couple of geologists, not Ron, but some other geologists, look at it and say it sure doesn't look like anything else on Mars. It looks like two excavated quarry pits, like you know, people backpacking dump trucks up and moving sand in a huge way. We will not know unless we get high res images. But the point is, if we get a strip down across the fort and that part of the city, we would get all of that in one fell swoop, and that would be my bet.
 
 [01:23:27] Art Bell:  
-There are a lot of people, Richard, in the audience who have written to me and have said, " Look, why not go back and on the third attempt reimage the face? What is the argument against that?"
+There are a lot of people, Richard, in the audience who have written to me and have said, "Look, why not go back and on the third attempt reimage the face? What is the argument against that?"
 
 [01:23:40] Richard C. Hoagland:  
 The same lighting, and you can't control the angle. In other words, because they're not wanting to make any burns of the rockets on this craft, because they have to, you know, have it last two years. The real mapping doesn't begin until next year, you know.

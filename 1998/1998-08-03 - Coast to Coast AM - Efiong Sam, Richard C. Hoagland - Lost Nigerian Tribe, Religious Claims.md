@@ -2264,7 +2264,7 @@ Well, yes, you are.
 Okay. You were asking the question about what God is, right?
 
 [02:42:33] Art Bell:  
-No, not really. Somebody called and said, " My mom and dad created me. So, who created God?"
+No, not really. Somebody called and said, "My mom and dad created me. So, who created God?"
 
 [02:42:43] Caller 21:  
 Yeah.

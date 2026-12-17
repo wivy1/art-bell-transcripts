@@ -155,7 +155,7 @@ Go ahead.
 You're not Art. You're not Art, and I'm not on the air, am I?
 
 [00:23:54] Art Bell:  
-Well, there's a trick to this. When I push the button and I say, " East of the Rockies," you're on the air. That line has definite meaning. Think about it. You're east of the Rockies, and you're on the air.
+Well, there's a trick to this. When I push the button and I say, "East of the Rockies," you're on the air. That line has definite meaning. Think about it. You're east of the Rockies, and you're on the air.
 
 [00:24:10] Caller 3:  
 Well, for many years, I practiced architecture and urban planning until retirement age, and at that point, found I was too old to be hired for the ordinary chief architect job or that type of thing. And so, I started looking for an entrepreneurship, consultancies, and this sort of thing. And in the course of that, I got involved with a group called they call themselves Tegonomics. TEG, T-E-G, stands for The Ethical Group, and they're interested in focusing on scams within the American economy. So I started becoming an investigative journalist for them on their behalf,

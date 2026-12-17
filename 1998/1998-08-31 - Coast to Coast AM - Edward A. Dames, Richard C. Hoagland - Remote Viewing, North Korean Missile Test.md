@@ -1205,7 +1205,7 @@ I actually saw it as it happened. Now this was professional television coverage,
 Of course, it happens to us all the time, and we could care less.
 
 [01:24:56] Art Bell:  
-Only she walked away, shaking her head, going, " I'll be damned."
+Only she walked away, shaking her head, going, "I'll be damned."
 
 [01:24:59] Ed Dames:  
 Yeah, we take all takers. We're professionals, aren't? This is what we do. It's an amazing skill. I understand why people are blown away. I'm, you know, it's not that I fall into an oni or have been very cloyed. It's just that we have professionalized this skill, and we're the center for the professionalization of technical remote viewing worldwide. This is what we do.

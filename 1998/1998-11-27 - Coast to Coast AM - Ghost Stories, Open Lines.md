@@ -1237,7 +1237,7 @@ I get up, door knocks again. Open up, and there's a guy at the end of the hallwa
 Yes, sir.
 
 [01:24:30] Caller 12 (Mike):  
-And I looked at the guy. I was, "Hey, bud, you know, I'm trying to get some sleep. I got to go to work tomorrow. Just knock it off. It's not funny." And he kind of laughed and turned and walked down the hallway. So I shut my door, and all night long party at party. I called downstairs and I said, "Look, you know what? I'm going to have to change rooms. This floor is way too noisy." And she says, "You're on the fifth floor?" I went, " Yeah." And she said, "Okay." So I hang up, go to sleep, and I didn't sleep much that night. And I get up the next morning, and I go down to the lobby, and there's a historical society booth right there.
+And I looked at the guy. I was, "Hey, bud, you know, I'm trying to get some sleep. I got to go to work tomorrow. Just knock it off. It's not funny." And he kind of laughed and turned and walked down the hallway. So I shut my door, and all night long party at party. I called downstairs and I said, "Look, you know what? I'm going to have to change rooms. This floor is way too noisy." And she says, "You're on the fifth floor?" I went, "Yeah." And she said, "Okay." So I hang up, go to sleep, and I didn't sleep much that night. And I get up the next morning, and I go down to the lobby, and there's a historical society booth right there.
 
 [01:24:59] Art Bell:  
 Yes.

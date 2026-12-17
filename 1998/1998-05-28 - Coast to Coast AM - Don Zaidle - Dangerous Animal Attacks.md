@@ -1095,7 +1095,7 @@ When you look at them objectively, what you find is that animals are nothing mor
 Oh, what about a black bear shot in the shoulder that rolls in the mud and patches its own wound?
 
 [01:12:59] Don Zaidle:  
-The bear rolled in the mud because the mud was soothing to it. It wasn't because it said, " Okay, I'm going to go roll in the mud and this will pack my wound and I'll get healed." No, the animal was reacting. It was responding reflexively, instinctively, if you will, and doing something that basically felt good.
+The bear rolled in the mud because the mud was soothing to it. It wasn't because it said, "Okay, I'm going to go roll in the mud and this will pack my wound and I'll get healed." No, the animal was reacting. It was responding reflexively, instinctively, if you will, and doing something that basically felt good.
 
 [01:13:16] Caller 2:  
 Or maybe there is more to it than instinct. Maybe it has the ability to learn and just want to survive.

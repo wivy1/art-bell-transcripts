@@ -791,7 +791,7 @@ Okay.
 So he introduced himself to me as Gus, and I thought that I was there for an examination because from everything I have read or heard, that was a purpose of these abductions, to, for an examination lasting for a few minutes to several hours, and so I thought that was there for an examination, and he says, "No, no examination for you."
 
 [00:55:33] Art Bell:  
-And so you're asking at this point, " Why am I here?"
+And so you're asking at this point, "Why am I here?"
 
 [00:55:37] Phillip H. Krapf:  
 Yes, yes.
