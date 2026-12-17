@@ -747,10 +747,10 @@ All right.
 I called you in December, and we talked about the the Yeti yell, you know.
 
 [00:58:05] Art Bell:  
-Yes. Would you turn your radio off for us, sir? Okay,
+Yes. Would you turn your radio off for us, sir?
 
 [00:58:08] Caller 10:  
-Turn the radio off.
+Okay, turn the radio off.
 
 [00:58:09] Art Bell:  
 Yes.
