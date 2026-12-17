@@ -1764,10 +1764,10 @@ God, that's a what a wonderful horror movie that would make.
 Because the dream that I had, I was being cradled as a child would cradle a doll, and I was being told that it won't be much longer. You will be back with us, and then the following night, I had another reptilian dream that I was on a cruise ship at a at a fantastic party, great seafood buffet. And once the party started dwindling down, the one guy that was the most popular said, " Okay, I'm ready to go home. Come on, let's go." And just shed his skin and his reptilian standing there, and showed me how to do the same thing, and we went off the side of the ship.
 
 [02:11:02] Art Bell:  
-Oh, brother! That's really something. All right, it is officially recorded as prediction number forty, and I certainly hope you're wrong. The last thing I would want to see. You ever watched those undead movies? You know when people are suddenly coming alive, and they're making a lot of undead movies. They're actually sort of in a weird, bizarre way enjoyable to watch. But I don't want any of the the either the undead nor reptilians crawling up from under the earth. Thank you very much. Yuck! Let's go to Gary in Connecticut, east of the Rockies. You're on the air,
+Oh, brother! That's really something. All right, it is officially recorded as prediction number forty, and I certainly hope you're wrong. The last thing I would want to see. You ever watched those undead movies? You know when people are suddenly coming alive, and they're making a lot of undead movies. They're actually sort of in a weird, bizarre way enjoyable to watch. But I don't want any of the the either the undead nor reptilians crawling up from under the earth. Thank you very much. Yuck! Let's go to Gary in Connecticut, east of the Rockies. You're on the air.
 
 [02:11:46] Caller 41 (Gary):  
-Art. Great show as usual, and you closing out the year with a tremendous show tonight and tomorrow with these predictions. I love it. I love it, Art.
+Art, great show as usual, and you closing out the year with a tremendous show tonight and tomorrow with these predictions. I love it. I love it, Art.
 
 [02:11:54] Art Bell:  
 Well, I I really like that. You know, it's a little different to allow the average person, and we have many average, very psychic people out there. Instead of having the usual lineup of psychics on the air to do predictions, let all of you do it.
