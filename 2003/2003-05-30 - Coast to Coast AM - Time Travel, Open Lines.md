@@ -24,7 +24,7 @@ China is denying any SARS cover-up whatsoever. They didn't cover anything up. Ch
 
 Now the war. You know, I still, I'm not really, I'm not really sure why we fought the war. I'm very glad that our troops did impeccable manner that they did, and of course they really did do their job. You got to give it, give them that. They did a hell of a job. But you know, I don't know why we fought the war, and I, I still don't. And look at this today, Washington, May 30th. The United States on Friday announced a major expansion of so far fruitless efforts to find chemical or biological arms in Iraq, forming a team now. Get this: a 1,400 U.S., British, and Australian experts who are going to take up the hunt in Iraq. The Pentagon named Army Major General Keith Dayton to head the new Iraq Survey Group, which is going to go and try to find alleged arms that Washington cited as its main justification for the invasion of Iraq in March that toppled President Saddam Hussein. Or at least his statue there on the horse that toppled. No such weapons have been found, and the move was announced just hours after Lieutenant General James Conway, the top U.S. Marine officer in Iraq, said U.S. intelligence was " quote simply wrong" end quote in leading the military to believe that the invading troops were likely to be attacked with chemical weapons. Holy smokes! I mean, you think about that for a second. For a lieutenant general to say something like that is probably possibly career threatening. I would think, wouldn't you? That was, after all, the U.S. But it's why we fought that war to what protect against possibility that they had, or I guess the assurance that they had weapons of mass destruction; that they probably had the intent to use them against us, and/or give them to terrorists who would use them against us. That's why we said we fought the war. And so, if you're a lieutenant general and you make a statement like this, I don't know, you're probably in trouble. Let's look at it again. No such weapons have been found, and the move was announced just hours after Lieutenant General James Conway, the top U.S. Marine officer in Iraq, said U.S. intelligence was " quote simply wrong" " quote in leading the military to believe that the invading troops were likely to be attacked with chemical weapons." So, I wasn't really sure before the war why we fought the war, and I'm still not sure why we fought the war. It's easier to believe, and I know the whole conspiracy thing about oil, right? We fought it for oil. I did hear we're establishing four permanent military bases in Iraq. That'd be right in the middle of the Middle East influence area, right? So that could not have been our reason, right? Oil. Well, we always deny that. We'd say that's not the reason why we had the war, right? Not oil. It was the information on weapons of mass destruction, right? Now the top military guy in Iraq says, that all the deep thinkers in Intel were wrong. So, I don't know. Anyway, I'm glad. I'm certainly glad we won. All right, open lines are ahead, and that means absolutely anything. And I have no idea what that could be. I'm Art Bell. You'll stay where you are and buckle in, please.
 
-[00:22:36] Ross Mitchell:  
+[00:22:36] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:22:45] Art Bell:  
@@ -549,7 +549,7 @@ I know it. This is brand new information. Just came out.
 [00:41:39] Art Bell:  
 I'll say it's holy mackerel! All right, look, we're coming to the top of the hour here, and so I'm going to have to hold it there. Can anybody verify what that man said? Astronaut Ed Mitchell? Did he actually say we were all ordered off the moon by high official? Who could that be, and why would they do it?
 
-[00:43:27] Ross Mitchell:  
+[00:43:27] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:12] Art Bell:  
@@ -920,7 +920,7 @@ Yeah, I think what you'd get out of it would be milliwatts because it's being de
 [01:03:03] Art Bell:  
 But the science has got to be pursued. It's got to be pursued, and it never has been. I've got a break here, and I appreciate your call. And you're dead. You're dead right. In some respects, you're dead right. But this has got to be pursued. It's what Nikola Tesla was working on, and it could be some kind of ultimate answer. Should we decide to pursue it? Good morning. I'm Art Bell.
 
-[01:05:05] Ross Mitchell:  
+[01:05:05] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:05:49] Art Bell:  
@@ -2470,7 +2470,7 @@ Well, it could, you know,
 [02:26:47] Art Bell:  
 Never know. It could be. All right, listen. I got to go. Thank you. And then those women, you know, tempting these tempting women. Could it be? Yeah, sure it could be. Middle of the night, Friday night, Saturday morning. I'm Art Bell.
 
-[02:28:29] Ross Mitchell:  
+[02:28:29] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [02:28:44] Art Bell:  
