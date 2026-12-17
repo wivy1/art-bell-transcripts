@@ -2961,4 +2961,4 @@ Right, thank you.
 Have a good one, Art.
 
 [02:35:17] Art Bell:  
-Right, you too. Bye bye. How can it be over? Ridiculous! All these lines ringing. Listen, everybody, thank you so very much for a wild night, and it'll be the first of many. Open lines are so much fun. From the high desert. I'm Art Bell. Good night.
+Right, you too. Bye bye. How can it be over? Ridiculous! All these lines ringing. Listen, everybody, thank you so very much for a wild night, and it'll be the first of many. Open lines are so much fun. From the high desert, I'm Art Bell. Good night.
