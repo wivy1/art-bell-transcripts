@@ -341,7 +341,13 @@ Oh, oh, oh.
 All right, thank you. You're a good man.
 
 [00:24:15] Art Bell:  
-Uh huh. And continue to be lucky, sir. Good night, my friend. Good night. East of the Rockies, you're on the air. Hello.
+Uh huh. And continue to be lucky, sir.
+
+[00:24:18] Caller 6 (Dave):  
+Good night, my friend.
+
+[00:24:19] Art Bell:  
+Good night. East of the Rockies, you're on the air. Hello.
 
 [00:24:23] Caller 7 (Evelyn):  
 Hello.
