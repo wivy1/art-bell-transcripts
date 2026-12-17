@@ -1240,7 +1240,7 @@ Certainly, absolutely.
 [01:29:26] Art Bell:  
 All right, stay right there, please. Absolutely remarkable, because remember, night vision is sometimes used, not all the time, with infrared assistance, which you cannot optically, you don't see it. Radar, of course, is also unseen by human eyes. What a remarkable thing to think about. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
-[01:29:52] Ross Mitchell:  
+[01:29:52] Ross Mitchell (recording):  
 Now more of your calls on Dreamland with Art Bell.
 
 [01:29:56] Art Bell:  
