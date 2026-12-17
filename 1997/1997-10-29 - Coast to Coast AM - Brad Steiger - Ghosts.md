@@ -295,7 +295,7 @@ No, it was a horrible experience because how do you phone home and tell someone,
 [00:35:55] Art Bell:  
 All right, Brad, hold on, we're at the break point here. We'll be right back. So that should sort of set the tone for the kind of night we're going to have tonight. Brad Steiger is my guest. We will talk of many things as the night continues. I'm Art Bell. This is Coast to Coast AM.
 
-[00:36:41] Ross Mitchell:  
+[00:36:41] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:37:20] Art Bell:  
@@ -772,7 +772,7 @@ You may have heard earlier someone called in and said they were they would like 
 [01:46:44] Art Bell:  
 All right, we'll be right back.
 
-[01:47:15] Ross Mitchell:  
+[01:47:15] Ross Mitchell (recording):  
 Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:48:03] Art Bell:  
@@ -994,7 +994,7 @@ That's fine.
 [02:06:02] Art Bell:  
 It's a perfect we hang them up place. Ready to pull the plug, a dead brain scan, and Jan's here talking to us. This bear is listening to, and so we shall when we return from the break. I'm going to look for rocks from the high desert. This is Coast to Coast AM. My guest is Brad Steiger, and we'll be right
 
-[02:07:22] Ross Mitchell:  
+[02:07:22] Ross Mitchell (recording):  
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial one eight hundred six one eight two five five. That's 1-800-618-8255. Now again, here's Art.
 
 [02:07:37] Art Bell:  
