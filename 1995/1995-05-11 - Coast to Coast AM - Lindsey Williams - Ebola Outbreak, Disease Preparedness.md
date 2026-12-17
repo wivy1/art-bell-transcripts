@@ -1267,7 +1267,7 @@ Hello, Michael.
 Hello. I'd like to say that I agree with your guest's spiritual attitude. I'd like to begin with Our Lady's prophecy in Rwanda of rivers of blood, and then continue by saying that God has already defeated this virus. And I say that if we walk with Him, using the methods that He has mentioned, plus all the methods that we know to be true, that we can conquer this.
 
 [02:14:47] Art Bell:  
-Well, all right. Well, that's the best. You know, Lindsey, I guess I'm going to ask you to comment on something. It's probably unfair to ask you to comment on, and it it it's a question born of that call. Everybody asked it with AIDS, and they will surely ask it of Ebola and all other major diseases of this kind. Although Ebola is the worst. From God, from nature, from, from, is it as though man is a- And I'm trying to recall the last paragraph of the movie Outbreak.
+Well, all right. Well, that's the best. You know, Lindsey, I guess I'm going to ask you to comment on something. It's probably unfair to ask you to comment on, and it's a question born of that call. Everybody asked it with AIDS, and they will surely ask it of Ebola and all other major diseases of this kind. Although Ebola is the worst. From God, from nature, from, from, is it as though man is a- And I'm trying to recall the last paragraph of the movie Outbreak.
 
 But as though man is an invader or a pestilence upon the earth, and the earth, or nature, or God, and that is my question: is reacting to this pestilence naturally with something to remove it?
 
