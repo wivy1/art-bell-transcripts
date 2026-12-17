@@ -1964,37 +1964,37 @@ Good night.
 Well, all right, here comes a ufologist. He is James Gilliland. I'm calling him a ufologist, actually. He's from ECETI. We'll have him tell you what that's all about in a moment as the night progresses and that it's doing very quickly. My, what a busy night!
 
 [01:30:02] Art Bell:  
-All right. Now comes James Gilliland, and I hope I'm doing that justice. His name, that is, James, was raised in a small desert town, spending most of his time in nature. In high school, he was captain of the water polo team, on the swim team, and experienced a wide variety of friends of all kinds. For he never separated himself into any one group. College very diverse. Studied biology, chemistry, physics, psychology, pre-law, pre-dental. Yet didn't acquire a degree or practice professionally. Having diversity was more important than anything else to him, apparently, you know, understanding all aspects of life. His work experience also very diverse. He learned all facets of the construction industry, grocery industry, real estate industry. Owned his own commercial real estate company, which developed and managed shopping centers and other large multi-million-dollar projects. He was also on the board of directors for the Chamber of Commerce. He had a near-death experience, and that is a story unto itself. He's been a speaker at many many events. Has appeared on ABC, in Fox News, KING 5 Evening News Magazine, Elaine Smitha, I believe it is, Daylene Gates, and on and on and on. He's been all over television. His articles and UFO reports have been featured by Magical Blend. Oh, I know that magazine, and UFO Magazine. I know that one, and are a regular feature by major UFO groups like CAUS, MUFON, and UFO Roundup, and so forth. So obviously, a long time ufologist. Welcome to the program, James.
+All right. Now comes James Gilliland, and I hope I'm doing that justice, his name, that is. James was raised in a small desert town, spending most of his time in nature. In high school, he was captain of the water polo team, on the swim team, and experienced a wide variety of friends of all kinds. For he never separated himself into any one group. College, very diverse. Studied biology, chemistry, physics, psychology, pre-law, pre-dental, yet didn't acquire a degree or practice professionally. Having diversity was more important than anything else to him, apparently, you know, understanding all aspects of life. His work experience, also very diverse. He learned all facets of the construction industry, grocery industry, real estate industry. Owned his own commercial real estate company, which developed and managed shopping centers and other large multi-million-dollar projects. He was also on the board of directors for the Chamber of Commerce. He had a near-death experience, and that is a story unto itself. He's been a speaker at many, many events, has appeared on ABC and Fox News, KING 5 Evening News Magazine, Elaine Smitha, I believe it is, Daylene Gates, and on and on and on. He's been all over television. His articles and UFO reports have been featured by Magical Blend- oh, I know that magazine- and UFO Magazine- I know that one- and are a regular feature by major UFO groups like CAUS, MUFON, and UFO Roundup, and so forth. So obviously, a longtime ufologist. Welcome to the program, James.
 
 [01:31:56] James Gilliland:  
 Thank you, Art. It's an honor to be on the show.
 
 [01:31:57] Art Bell:  
-I'm sorry that you're on a little late, about an hour late actually, but we had two things that unwound, had to unwind on the program. One, and I just I thought I'd have you comment on these. One was this incredible story Deek Richards. He seemed to have so many details, so many facts, so so many probable witnesses, and it's such an incredible. I mean, it's Roswell in Germany.
+I'm sorry that you're on a little late, about an hour late, actually, but we had two things that unwound, had to unwind on the program. One, and I just thought I'd have you comment on these. One was this incredible story of Deek Richards. He seemed to have so many details, so many facts, so many probable witnesses, and it's such an incredible- I mean, it's Roswell in Germany.
 
 [01:32:27] James Gilliland:  
-Oh yeah,
+Oh yeah.
 
 [01:32:29] Art Bell:  
 Is that the way it's- How did it?
 
 [01:32:30] James Gilliland:  
-It does sound like that, and the facts do add up. And it'll be interesting when we get a lot more witnesses, if we can get some witnesses, you know, to cooperate his story. That'll be excellent. My, what's interesting is my family came out of New Mexico, and they knew a lot of the people involved in that Roswell crash. And when I talked to my grandmother about it, she knew the sheriff, and I think it was his name Bob Frizell or.
+It does sound like that, and the facts do add up. And it'll be interesting when we get a lot more witnesses, if we can get some witnesses, you know, to corroborate his story. That'll be excellent. My, what's interesting is my family came out of New Mexico, and they knew a lot of the people involved in that Roswell crash. And when I talked to my grandmother about it, she knew the sheriff, and I think it was- was his name Bob Frizell, or-
 
 [01:32:58] Art Bell:  
 That's right, Bob Frizell.
 
 [01:33:01] James Gilliland:  
-He my grandfather actually sold him his farm equipment and a lot of his windmills and you know a lot of things of that nature. And they speak very highly of everybody involved. They said they were as honest as the day is long, and if they said they saw something, you know, they saw something, and they said they were very shaken by the event when it happened. So, you know, I have no doubt that you know definitely an event happened there.
+Yeah, my grandfather actually sold him his farm equipment and a lot of his windmills and, you know, a lot of things of that nature. And they speak very highly of everybody involved. They said they were as honest as the day is long, and if they said they saw something, you know, they saw something, and they said they were very shaken by the event when it happened. So, you know, I have no doubt that, you know, definitely an event happened there.
 
 [01:33:28] Art Bell:  
-Okay, and then this other several days long story we're now following with regard to the Antarctic. I don't know how closely you've been following that one, but it's getting weirder by the minute.
+Okay, and then this other several-days-long story we're now following with regard to the Antarctic. I don't know how closely you've been following that one, but it's getting weirder by the minute.
 
 [01:33:41] James Gilliland:  
-There's a lot of anomalies there. There's it's almost sounds like the Bermuda Triangle, the same kind of magnetic fluctuations there.
+There's a lot of anomalies there. There's- it's almost sounds like the Bermuda Triangle, the same kind of magnetic fluctuations there.
 
 [01:33:51] Art Bell:  
-Yes,
+Yes.
 
 [01:33:52] James Gilliland:  
 They may end up digging up a buried pyramid, you know, with an activated crystal in it, and something of that nature. You never know what they're going to find.
@@ -2003,10 +2003,10 @@ They may end up digging up a buried pyramid, you know, with an activated crystal
 Yeah, it could be anything.
 
 [01:34:01] James Gilliland:  
-The radiation isn't making sense. It sounds like something got away from them.
+The radiation isn't making sense. It sounds like something got away from them there.
 
 [01:34:06] Art Bell:  
-There, and I don't know how you lose critical patients either.
+And I don't know how you lose critical patients either.
 
 [01:34:09] James Gilliland:  
 No, no, it's pretty interesting.
@@ -2015,19 +2015,19 @@ No, no, it's pretty interesting.
 You have to really work at that.
 
 [01:34:14] James Gilliland:  
-Yeah, they, you know, another thing too. When you get these huge, massive solar flares and CMEs, those energies come zinging in right at the poles.
+Yeah, they- you know, another thing, too. When you get these huge, massive solar flares and CMEs, those energies come zinging in right at the poles.
 
 [01:34:23] Art Bell:  
-Right,
+Right.
 
 [01:34:23] James Gilliland:  
-And so these people could be getting fried by just there's just way too much energy and magnetic fluctuations.
+And so these people could be getting fried by just- there's just way too much energy and magnetic fluctuations.
 
 [01:34:31] Art Bell:  
-You know, it's interesting that you would mention that. By the way, I'm getting confirmation that all three main computers on the International Space Station have failed. We're trying to follow that story as it comes in. But I've got a story here which ran in the Wall Street Journal, and this has not been, I guess, sure they're the mainstream press, but I had never heard about it until I got this Wall Street Journal copy of the story. And what it basically says is that airlines, like for example Northwest, which regularly flies over the pole on routes from Detroit to Beijing and Shanghai, they recently began doing these flights. They've all decided to stay south of the pole, and did so for about two weeks. United Airlines, with its Hong Kong to New York route, also avoided the established flight path, closest to the pole, on a few flights by taking another nearby route. Continental twice bypassed the pole on its Hong Kong flight. All of this because of solar flares. And I wonder what they told the passengers.
+You know, it's interesting that you would mention that. By the way, I'm getting confirmation that all three main computers on the International Space Station have failed. We're trying to follow that story as it comes in. But I've got a story here which ran in the Wall Street Journal, and this has not been- I guess, sure, they're the mainstream press, but I had never heard about it until I got this Wall Street Journal copy of the story. And what it basically says is that airlines, like, for example, Northwest, which regularly flies over the pole on routes from Detroit to Beijing and Shanghai, they recently began doing these flights. They've all decided to stay south of the pole, and did so for about two weeks. United Airlines, with its Hong Kong-to-New York route, also avoided the established flight path, closest to the pole, on a few flights by taking another nearby route. Continental twice bypassed the pole on its Hong Kong flight. All of this because of solar flares. And I wonder what they told the passengers.
 
 [01:35:39] James Gilliland:  
-Who knows? I mean, these, you know, there's been some research too done at Stanford where they subjected monkeys to fluctuations in the magnetic fields, and very large fluctuations, and they exhibited behavior, everything from comatose to self mutilation.
+Who knows? I mean, these, you know, there's been some research too done at Stanford where they subjected monkeys to fluctuations in the magnetic fields, and very large fluctuations, and they exhibited behavior, everything from comatose to self-mutilation.
 
 [01:35:56] Art Bell:  
 Really?
@@ -2042,10 +2042,10 @@ Gee, we're all kind of monkeys.
 Exactly.
 
 [01:36:00] Art Bell:  
-Sorta, kinda,
+Sorta, kinda.
 
 [01:36:01] James Gilliland:  
-And so you know it's not these flares and CMEs. They hit the bioelectric fields around the human body. There's Russian research around this too, where it people have emotional outbursts. They start projecting and processing a lot of old wounds and traumas, and it's you know it's what you refer to as the Quickening. Everything's coming up.
+And so, you know, it's not- these flares and CMEs, they hit the bioelectric fields around the human body. There's Russian research around this, too, where it- people have emotional outbursts. They start projecting and processing a lot of old wounds and traumas, and it's, you know, it's what you refer to as the Quickening. Everything's coming up.
 
 [01:36:23] Art Bell:  
 Well, I'll say. All right, I watched your videotape tonight, James.
@@ -2054,13 +2054,13 @@ Well, I'll say. All right, I watched your videotape tonight, James.
 Great.
 
 [01:36:29] Art Bell:  
-So I saw what you're about to describe. Fortunately for James, he had not one, I think, video camcorder, but probably two, because I kept hearing people saying, "Are you getting this? Are you getting?" Would one out there or two?
+So I saw what you're about to describe. Fortunately for James, he had not one, I think, video camcorder, but probably two, because I kept hearing people saying, "Are you getting this? Are you getting this?" Did you have one out there or two?
 
 [01:36:47] James Gilliland:  
-We had actually on the two landings we had. We had one
+We had, actually, on the two landings we had, we had one.
 
 [01:36:51] Art Bell:  
-Landings. Yeah, we have landings. So hold on, folks. We're getting ahead of our story here.
+Landings? Yeah, we have landings. So hold on, folks. We're getting ahead of our story here.
 
 [01:36:55] James Gilliland:  
 Yes.
@@ -2069,10 +2069,10 @@ Yes.
 We're talking about first of all, what period of time represented on the videotape? What period of time? Many days, I would assume.
 
 [01:37:06] James Gilliland:  
-Is well, we've got from we started filming these objects last May, and I was telling people about all the UFO activity here, and nobody was believing me.
+Well, we've got from- we started filming these objects last May, and I was telling people about all the UFO activity here, and nobody was believing me.
 
 [01:37:17] Art Bell:  
-All right, now we get to the here part. Where is here? Where are you talking?
+All right, now we get to the "here" part. Where is "here"? Where are you talking?
 
 [01:37:20] James Gilliland:  
 Okay, we're in Trout Lake, Washington, right at the base of Mount Adams.
@@ -2081,7 +2081,7 @@ Okay, we're in Trout Lake, Washington, right at the base of Mount Adams.
 Okay.
 
 [01:37:24] James Gilliland:  
-And Mount Adams has or the Yakima Reservation, which is my. I look straight out across the reservation. Our ranch is right next to the reservation.
+And Mount Adams has- or the Yakama Reservation, which is my- I look straight out across the reservation. Our ranch is right next to the reservation.
 
 [01:37:33] Art Bell:  
 Uh huh.
@@ -2093,31 +2093,31 @@ It has a very long history of UFO activity and sightings. Doctor J. Allen Hynek,
 About sightings near Mount Adams.
 
 [01:37:59] James Gilliland:  
-Yes. Uh huh. They would be on the east side of Mount Adams. Is where they were seeing these, and it's all well documented on our website at `ECETI.org`.
+Yes. Uh huh. They would be on the east side of Mount Adams is where they were seeing these, and it's all well documented on our website at `eceti.org`.
 
 [01:38:09] Art Bell:  
 All right. What is ECETI?
 
 [01:38:11] James Gilliland:  
-Now ECETI is what it stands for is enlightened contact with extraterrestrials
+Now, ECETI is- what it stands for is Enlightened Contact with Extraterrestrials.
 
 [01:38:16] Art Bell:  
-Sounds like SETI, only SETI.
+Sounds like CSETI, only ECETI.
 
 [01:38:18] James Gilliland:  
-Very similar. The only thing is, is we've taken a step further and we've actually made contact, and we've had some very interesting things where we've got probably over 700 eyewitnesses now that have come here and seen the craft fly over and light up on command. We would,
+Very similar. The only thing is, is we've taken a step further and we've actually made contact, and we've had some very interesting things where we've got probably over 700 eyewitnesses now that have come here and seen the craft fly over and light up on command. We would-
 
 [01:38:37] Art Bell:  
-You know, I must say, if I hadn't seen it, that is the video, I would think you're crackers right now. But folks, I saw these extremely bright objects moving as no satellite could, as no airplane could. In some cases, accelerating instantly to incredible speeds, I saw one of them land on the damn mountain, and I'm talking about Mount Adams. All of this was quite visible on the videotape. However, at no point did it become more than an extremely, at least to the video camera, an extremely bright light moving in ways that aircraft couldn't move. That's how far I can go from what I saw on the videotape.
+You know, I must say, if I hadn't seen it, that is, the video, I would think you're crackers right now. But folks, I saw these extremely bright objects moving as no satellite could, as no airplane could, in some cases accelerating instantly to incredible speeds. I saw one of them land on the damn mountain, and I'm talking about Mount Adams. All of this was quite visible on the videotape. However, at no point did it become more than an extremely, at least to the video camera, an extremely bright light moving in ways that aircraft couldn't move. That's how far I can go from what I saw on the videotape.
 
 [01:39:27] James Gilliland:  
-Exactly. We've had some of this analyzed. We have. I have another tape. Actually, it's on its way to you with even more footage.
+Exactly. We've had some of this analyzed. We have- I have another tape. Actually, it's on its way to you with even more footage.
 
 [01:39:34] Art Bell:  
 Well, James, as you were describing one of the objects, and you would call for it to brighten, and by God, it would brighten, and there were several witnesses there, not just you. That was the other impressive part about it. The object did in fact brighten. How sure are you that object was responding to your request to brighten?
 
 [01:39:53] James Gilliland:  
-Well, we've got eleven hours now of video footage of them flying over, doing the same behavior. And after a while, when it's repeated again and again and again, it you know it's real funny. We just yell, the whole group goes, "Light it up, light it up!" And it'll get right over the ranch here, and then it just lights right up.
+Well, we've got 11 hours now of video footage of them flying over, doing the same behavior. And after a while, when it's repeated again and again and again, it- you know, it's real funny. We just yell, the whole group goes, "Light it up, light it up!" And it'll get right over the ranch here, and then it just lights right up.
 
 [01:40:12] Art Bell:  
 Lights up. What kind of video camera were you using?
@@ -2126,40 +2126,40 @@ Lights up. What kind of video camera were you using?
 I've got a small Sony. It's probably the cheapest model you can get.
 
 [01:40:22] Art Bell:  
-Well, it did very well because it even caught some of the background stars, and that made it easy in some cases to get a reference for how this object was moving,
+Well, it did very well because it even caught some of the background stars, and that made it easy in some cases to get a reference for how this object was moving.
 
 [01:40:31] James Gilliland:  
-Exactly. If we really we're on a shoestring budget here. Basically, we've got one Sony camcorder and two VCRs. Is how we put all this together.
+Exactly. If we really- we're on a shoestring budget here. Basically, we've got one Sony camcorder and two VCRs is how we put all this together.
 
 [01:40:41] Art Bell:  
 I see.
 
 [01:40:42] James Gilliland:  
-We're not like NASA or SETI, but you know we've delivered. Actually, we've delivered the witnesses. We've had astrophysicists up here, scientists, and aeronautic engineers. We've even had Air Force design engineers come out and look at these ships flying over, and they said those aren't ours.
+We're not like NASA or SETI, but, you know, we've delivered. Actually, we've delivered the witnesses. We've had astrophysicists up here, scientists, and aeronautic engineers. We've even had Air Force design engineers come out and look at these ships flying over, and they said, "Those aren't ours."
 
 [01:40:59] Art Bell:  
-Well, I noticed that at one point when you were filming one of the objects, it was particularly bright. You said I'm watching it with one eye through the viewfinder, and my other eye is seeing more than the camera seeing. You were saying it was a gold color, and were you able to discern shape?
+Well, I noticed that at one point when you were filming one of the objects, it was particularly bright. You said, "I'm watching it with one eye through the viewfinder, and my other eye is seeing more than the camera is seeing." You were saying it was a gold color, and were you able to discern shape?
 
 [01:41:16] James Gilliland:  
-Well, that particular object it morphed into as many as four balls, but in the naked eye it was gold color and it kept expanding out. It would morph into four like a long wing with four lights on it, but the camcorder could only pick up one light. Unfortunately, it's if we just if we had a real nice digital camera or some of that nature, we could probably pick up a lot more detail.
+Well, that particular object, it morphed into as many as four balls, but in the naked eye it was gold color and it kept expanding out. It would morph into four like a long wing with four lights on it, but the camcorder could only pick up one light. Unfortunately, it's- if we just- if we had a real nice digital camera or something of that nature, we could probably pick up a lot more detail.
 
 [01:41:45] Art Bell:  
 All right, tell me what's available to be seen on your website.
 
 [01:41:50] James Gilliland:  
-On our website, we have just a load of information there. We have all kinds of photos that have been taken by UFO investigators and guests. The photos were all taken by other people, and there was a reason for that. And I and this is this extends us out further. But in telepathic contact that I've had for quite a while with these beings, they told me they didn't want me to try to prove that these pictures are real. So it leaves me out of the loop. I don't have to prove it because I have the people that took the pictures and their testimony to back up the events.
+On our website, we have just a load of information there. We have all kinds of photos that have been taken by UFO investigators and guests. The photos were all taken by other people, and there was a reason for that. And I- and this is- this extends this out further. But in telepathic contact that I've had for quite a while with these beings, they told me they didn't want me to try to prove that these pictures are real. So it leaves me out of the loop. I don't have to prove it because I have the people that took the pictures and their testimony to back up the events.
 
 [01:42:25] Art Bell:  
 But for some reason, I'm being taken. Let me be sure I'm in the right place here. I'm being taken to something called Self Mastery Earth Institute.
 
 [01:42:35] James Gilliland:  
-Yeah, we'll click on the UFO where it says photos.
+Yeah, we'll click on the UFO where it says "Photos."
 
 [01:42:40] Art Bell:  
-Ah, UFOs and full contact photos and video clips. All right,
+Ah, "UFOs and Full Contact Photos and Video Clips." All right.
 
 [01:42:43] James Gilliland:  
-Video clips,
+Video clips.
 
 [01:42:44] Art Bell:  
 Photos and video clips. All right, I see it. I'm on my way.
@@ -2171,25 +2171,25 @@ Okay, then you'll start coming up with the photos.
 All right.
 
 [01:42:52] James Gilliland:  
-And the video clips there, and we've got some clips of the landings of there was actually two landings, and we've got all kinds of photos of flyovers and things of that nature.
+And the video clips there, and we've got some clips of the landings- of- there was actually two landings, and we've got all kinds of photos of flyovers and things of that nature.
 
 [01:43:04] Art Bell:  
-Well, the I'll say this: the gosh, the video itself was incredibly, just incredibly impressive. Those were not any sort of terrestrial aircraft. That's for certain, and they weren't satellites. So what's left?
+Well, the- I'll say this: the- gosh, the video itself was incredibly, just incredibly impressive. Those were not any sort of terrestrial aircraft. That's for certain, and they weren't satellites. So what's left?
 
 [01:43:23] James Gilliland:  
-Exactly. Well, you know that one was taken 12 miles away the landings because the mountain is about 12 miles away from us. So the sheer candle power that object was putting out and the size of it is immense. And it came over the very top of the mountain and this was almost you know 13,000 foot mountain, came over the top and started descending down, and descended over some sheer cliffs and rock faces and you know it'd be impossible for any kind of conventional vehicle to do anything like that. And the people that have looked at the tape they said the sheer candle power there was no way you could get anything up there mobile with that much candle power.
+Exactly. Well, you know, that one was taken 12 miles away, the landings, because the mountain is about 12 miles away from us. So the sheer candlepower that that object was putting out and the size of it is immense. And it came over the very top of the mountain- and this was almost, you know, a 13,000-foot mountain- came over the top and started descending down, and descended over some sheer cliffs and rock faces, and, you know, it'd be impossible for any kind of conventional vehicle to do anything like that. And the people that have looked at the tape, they said the sheer candlepower- there was no way you could get anything up there mobile with that much candlepower.
 
 [01:44:09] Art Bell:  
-I absolutely agree with you and they changed intensity sometimes they would pulse. Sometimes they would simply get extremely bright and stay that way. They went through all sorts of changes. Right?
+I absolutely agree with you, and they changed intensity. Sometimes they would pulse. Sometimes they would simply get extremely bright and stay that way. They went through all sorts of changes. Right?
 
 [01:44:22] James Gilliland:  
-Well, they would actually morph. It would send a smaller light out, and then that one would get as big as the original.
+Well, they would actually morph. It would send a smaller light out, and then that one would get as big as the original one.
 
 [01:44:27] Art Bell:  
-I saw that happen as a matter of fact.
+I saw that happen, as a matter of fact.
 
 [01:44:30] James Gilliland:  
-And it would morph into as many as three and one. It actually goes into four, but four different objects, and then back to one again. So they can actually bilocate or duplicate their ship. It's phenomenal what these the technology these beings have, and so what we're looking at is definitely nothing you know that we have.
+And it would morph into as many as three, and one, it actually goes into four, but four different objects, and then back to one again. So they can actually bilocate or duplicate their ship. It's phenomenal what these- the technology these beings have, and so what we're looking at is definitely nothing, you know, that we have.
 
 [01:44:53] Art Bell:  
 Okay, your page is slowing down.
@@ -2204,19 +2204,25 @@ Yes. Well, we'll see. It's kind of slow right now. You know, I've got the sound 
 Yes. Yes, we did. Now this actual recording was recorded by a very good friend of mine named Choi.
 
 [01:45:25] Art Bell:  
-You know what, though, I don't have it.
+You know what, though? I don't have it.
 
 [01:45:27] James Gilliland:  
-Oh, you didn't get it.
+Oh, you didn't get it?
 
 [01:45:28] Art Bell:  
-No, I don't think that I've yet received it. I will consult my chief helper in the other room, my lovely wife Ramona. All right. You sent it on a CD.
+No, I don't think that I've yet received it. I will consult my chief helper in the other room, my lovely wife, Ramona.
+
+[01:45:36] James Gilliland:  
+All right.
+
+[01:45:37] Art Bell:  
+You sent it on a CD?
 
 [01:45:39] James Gilliland:  
-No, actually, I think it was.
+No, actually, I think it was-
 
 [01:45:43] Art Bell:  
-Oh, you! I believe you.
+Oh, you- I believe you-
 
 [01:45:45] James Gilliland:  
 I remember what it was. Delana, is it Delana?
@@ -2231,10 +2237,10 @@ Delani, yeah, Delani was actually shooting that over to you somehow.
 Okay.
 
 [01:45:54] James Gilliland:  
-However, she did that. I don't know.
+However she did that, I don't know.
 
 [01:45:56] Art Bell:  
-I don't think that it made it today. Today would have been the day when it would have arrived. I think. And so, if we don't have it, we're going to have to play it for somebody tomorrow. Do you have a recording of that there?
+I don't think that it made it today. Today would have been the day when it would have arrived, I think. And so, if we don't have it, we're going to have to play it for somebody tomorrow. Do you have a recording of that there?
 
 [01:46:07] James Gilliland:  
 No, I have it on the website actually, where it says "Hear the sound of a UFO."
@@ -2252,7 +2258,7 @@ I'm afraid. All right. You know what? I've got it. Bless your heart, honey. Than
 It did arrive.
 
 [01:46:30] Art Bell:  
-It hasn't even been opened yet. I'm going to open it up right now. Voila, a CD. So after we come back from, it's a 36-second clip. And after we come back from the break, I'll be able to play this for everybody. So they did get it here.
+It hasn't even been opened yet. I'm going to open it up right now. Voilà, a CD. So after we come back from- it's a 36-second clip. And after we come back from the break, I'll be able to play this for everybody. So they did get it here.
 
 [01:46:46] James Gilliland:  
 All right.
@@ -2261,13 +2267,13 @@ All right.
 How about that? How do you think, and why do you think that you and your friends, and you've got a witness there who's going to get on the phone when we want him to,
 
 [01:46:56] James Gilliland:  
-Exactly,
+Exactly.
 
 [01:46:57] Art Bell:  
 Have been blessed where you are with such frequent and incredible contact? Any thoughts on that?
 
 [01:47:05] James Gilliland:  
-Yes. It's what's happened is we've risen to the occasion, and there's some very strong protocols when you're dealing with these beings because they're very advanced beings, and they're also very spiritually advanced as well.
+Yes. It's- what's happened is we've risen to the occasion, and there's some very strong protocols when you're dealing with these beings because they're very advanced beings, and they're also very spiritually advanced as well.
 
 [01:47:18] Art Bell:  
 How do you know that?
@@ -2276,10 +2282,10 @@ How do you know that?
 Because I've seen them face to face.
 
 [01:47:21] Art Bell:  
-That's a good answer. You've seen the beings face to face.
+That's a good answer. You've seen the beings face to face?
 
 [01:47:26] James Gilliland:  
-Yes, we've had full blown contact here. It's been going on for about eight years, but we haven't been able to get it out or get anybody to listen to us. So we just kept documenting the evidence over and over and over.
+Yes, we've had full-blown contact here. It's been going on for about eight years, but we haven't been able to get it out or get anybody to listen to us. So we just kept documenting the evidence over and over and over.
 
 [01:47:38] Art Bell:  
 Well, your video documentation is excellent.
@@ -2291,10 +2297,10 @@ Oh, thank you. We got more.
 How many people have copies of this tape?
 
 [01:47:46] James Gilliland:  
-That particular tape has been shot out to probably about forty or fifty people.
+That particular tape has been shot out to probably about 40 or 50 people.
 
 [01:47:54] Art Bell:  
-So forty or fifty have seen this
+So 40 or 50 have seen this.
 
 [01:47:56] James Gilliland:  
 Exactly.
@@ -2303,7 +2309,7 @@ Exactly.
 And what kind of comments do you get other than the ones I gave you?
 
 [01:47:59] James Gilliland:  
-Even skeptics walk away just scratching their head. And one woman watched it, and she went into process, started kind of really flipping out, just could not handle it. It, because she was in denial and real skeptic. And after seeing this,
+Well, even skeptics walk away just scratching their head. And one woman watched it, and she went into process, started kind of really flipping out, just could not handle it because she was in denial and real skeptic. And after seeing this,
 
 [01:48:14] Art Bell:  
 Well, a couple of the clips are like something out of Close Encounters of the Third Kind. Not quite that close, but I mean, when these lights, these bright orbs, just suddenly split and take off.
@@ -2324,43 +2330,43 @@ On the tape.
 Mm-hmm. I haven't filmed that.
 
 [01:48:36] Art Bell:  
-That's what I remember you said. No, I remember you said I'm seeing it just as a bright light in the viewfinder, but with my left eye,
+That's what I remember you said. No, I remember you said, "I'm seeing it just as a bright light in the viewfinder, but with my left eye,
 
 [01:48:46] James Gilliland:  
-Yes,
+Yes.
 
 [01:48:46] Art Bell:  
-I can see it's gold colored.
+I can see it's gold-colored."
 
 [01:48:48] James Gilliland:  
-Yeah, that was a higher one. That the ones there's been so much activity here. Unfortunately, we haven't been able to get it all on film.
+Yeah, that was a higher one. That- the ones- there's been so much activity here. Unfortunately, we haven't been able to get it all on film.
 
 [01:48:55] Art Bell:  
 Ah, you've got enough though. Hold on, if you would please, James Gilliland is my guest. He's a ufologist up in Washington State, which seems to be a hot spot for just about everything. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:51:35] Art Bell:  
-Well, I hate to be the bearer of a self fulfilling prophecy, but I've got to find out. I'm having a terrible time getting on James' site. My guest is James Gilliland, a ufologist, and he's got a lot of photographs and moving video up there that we all want you to see. But I'm having trouble getting on the site, so give it a try. How do you get there? Everybody's asking. How do you get there? Go to my site, `www.artbell.com`. Click on tonight's guest info. You'll see the name right away, James Gilliland. Go down to website, www. It looks like `cazekiel.org`. That's what you want to click on, and then if you would be so kind, you go of course to the videos. You go to the photos and video clips section and see how you do, and if you would be so kind, report back to me on Fast Blast, and let me know whether you're getting through or not. I said it may be a self-fulfilling prophecy. Sending you there to check may cause it to stop utterly, but it was pretty well stopped for me anyway. So, if it's just me, then I want to know that. If it's all of you, then I want to know that, so that we can make some adjustments in the future, if not right now. Anyway, we've got the sound of an extraterrestrial craft on a CD. I've never heard it. We'll all listen together. Coming right up.
+Well, I hate to be the bearer of a self-fulfilling prophecy, but I've got to find out. I'm having a terrible time getting on James' site. My guest is James Gilliland, a ufologist, and he's got a lot of photographs and moving video up there that we all want you to see. But I'm having trouble getting on the site, so give it a try. How do you get there? Everybody's asking. How do you get there? Go to my site, `www.artbell.com`. Click on tonight's guest info. You'll see the name right away, James Gilliland. Go down to website, www. It looks like `cazekiel.org`. That's what you want to click on, and then if you would be so kind, you go of course to the videos. You go to the photos and video clips section and see how you do, and if you would be so kind, report back to me on Fast Blast, and let me know whether you're getting through or not. I said it may be a self-fulfilling prophecy. Sending you there to check may cause it to stop utterly, but it was pretty well stopped for me anyway. So, if it's just me, then I want to know that. If it's all of you, then I want to know that, so that we can make some adjustments in the future, if not right now. Anyway, we've got the sound of an extraterrestrial craft on a CD. I've never heard it. We'll all listen together. Coming right up.
 
 [01:53:35] Art Bell:  
-James, welcome back. I've got good news and medium news. The good news is one person I see out of ten here that I've got on my screen right now did get through. Watched, he says a 31 meg MPEG file, and he says, "Wowzers." That's Dick in Cottage Grove, Oregon. So he saw some video.
+James, welcome back. I've got good news and medium news. The good news is one person I see out of 10 here that I've got on my screen right now did get through. Watched, he says a 31-meg MPEG file, and he says, "Wowzers." That's Dick in Cottage Grove, Oregon. So he saw some video.
 
 [01:53:54] James Gilliland:  
 Okay.
 
 [01:53:54] Art Bell:  
-Most of the other people though are saying things like the site is slow. It's not just you. I'm on cable, or let's see, a sound is downloading now, but at about fifty bytes a second, I may hear it next week if I'm lucky. So that gives you some idea of what's happening to your website right now.
+Most of the other people, though, are saying things like, "The site is slow. It's not just you. I'm on cable," or, let's see, "A sound is downloading now, but at about 50 bytes a second, I may hear it next week if I'm lucky." So that gives you some idea of what's happening to your website right now.
 
 [01:54:13] James Gilliland:  
 Well, we know that a million and a half of your listeners have computers. That's for sure.
 
 [01:54:17] Art Bell:  
-Yeah, that's right. All right, so they're trying to get to what they can get to. All right, so I've got this CD, and by the way, it looks like it has. I'm trying to determine how many tracks are actually on. I guess just one. All right, describe to me where you were when you recorded this, and the circumstances around whatever is on here.
+Yeah, that's right. All right, so they're trying to get to what they can get to. All right, so I've got this CD, and by the way, it looks like it has- I'm trying to determine how many tracks are actually on. I guess just one. All right, describe to me where you were when you recorded this, and the circumstances around whatever is on here.
 
 [01:54:40] James Gilliland:  
-Okay, this particular sound was recorded actually by a friend of mine by the name of Choi, who was very involved with us here, and he was a student at Portland State University, and he came up here and made telepathic contact with them, and he was a kung fu master, chi kung master, totally fearless, very tapped in, studied all the eastern schools, and when he made contact with these beings, he sat there and cried for half an hour, and he said, "This is the strongest energies he's ever felt, you know, anywhere." And his first meeting with them, when they came in and flew over real low, he had a $7,000 video camera with him, and it just sat there hanging at his side, and I told him, I said, "You think you're ready, but you're not ready yet."
+Okay, this particular sound was recorded actually by a friend of mine by the name of Choi, who was very involved with us here, and he was a student at Portland State University, and he came up here and made telepathic contact with them, and he was a kung fu master, chi kung master, totally fearless, very tapped in, studied all the Eastern schools, and when he made contact with these beings, he sat there and cried for half an hour, and he said, "This is the strongest energies he's ever felt, you know, anywhere." And his first meeting with them, when they came in and flew over real low, he had a $7,000 video camera with him, and it just sat there hanging at his side, and I told him, I said, "You think you're ready, but you're not ready yet."
 
 [01:55:31] Art Bell:  
-Along with his mouth on his chin on his chest, I suppose.
+Along with his mouth on- his chin on his chest, I suppose.
 
 [01:55:35] James Gilliland:  
 Exactly. His mouth was wide open. He was just two feet planted and almost in shock.
@@ -2369,40 +2375,46 @@ Exactly. His mouth was wide open. He was just two feet planted and almost in sho
 I understand that.
 
 [01:55:42] James Gilliland:  
-And I told him, I said, "Well, this is your first one, and so you know, I said, you're just getting primed, you know, for when they really come in."
+And I told him, I said, "Well, this is your first one, and so, you know," I said, "you're just getting primed, you know, for when they really come in."
 
 [01:55:49] Art Bell:  
-So then, what he had it running, but not pointed.
+So then what? He had it running, but not pointed to it.
 
 [01:55:52] James Gilliland:  
-Well, no. What he did was they told him there's two videos that he took for us, and one is on the other video that I'm sending you that we have available on our site. And he took one out of a plane window where they said they were going to fly next to the plane, and he shot that. And they did. They flew right next to a commercial plane. He shot it out the window,
+Well, no. What he did was they told him there's two videos that he took for us, and one is on the other video that I'm sending you that we have available on our site. And he took one out of a plane window where they said they were going to fly next to the plane, and he shot that. And they did. They flew right next to a commercial plane. He shot it out the window.
 
 [01:56:16] Art Bell:  
-And he got this. He got this on videotape. Yeah, out of a commercial airline.
+And he got this. He got this on videotape.
+
+[01:56:19] James Gilliland:  
+Yeah.
+
+[01:56:20] Art Bell:  
+Out of a commercial airline.
 
 [01:56:20] James Gilliland:  
-Exactly, and this ship flies right along next to the plane, and it starts shape shifting, which is the weirdest thing, and it turns into a large pillar, like a pillar of light, straight up and down.
+Exactly, and this ship flies right along next to the plane, and it starts shape-shifting, which is the weirdest thing, and it turns into a large pillar, like a pillar of light, straight up and down.
 
 [01:56:33] Art Bell:  
-Yes,
+Yes.
 
 [01:56:34] James Gilliland:  
 And then it turns into an arrowhead, and then it turns into a hand held exactly like the Hebrew symbol for God, and which is phenomenal.
 
 [01:56:45] Art Bell:  
-I think I saw an Outer Limits just like this, except that this little being was might have been Twilight Zone. I don't know where this little being was pounding on the airliner's window, and it was terrifying. This isn't quite that bad, but was anybody else pray tell, besides your friend, seeing this? You know, like the other passengers, the stewardess, the
+I think I saw an Outer Limits just like this, except that this little being was- might have been Twilight Zone, I don't know- where this little being was pounding on the airliner's window, and it was terrifying. This isn't quite that bad, but was anybody else, pray tell, besides your friend, seeing this? You know, like the other passengers, the stewardess, the-
 
 [01:57:06] James Gilliland:  
 Yeah, his, the person next to him was seeing it, and he was really afraid, and he didn't tell anybody because he thought they might steal his tape, and so he didn't tell anybody else or try to verify it.
 
 [01:57:19] Art Bell:  
-But he got the tape
+But he got the tape.
 
 [01:57:20] James Gilliland:  
-Exactly, and we actually have copies of that, and that's all. It's been analyzed by Jim Dilettoso with Village Labs and several other people, and they said there's no evidence whatsoever of a hoax.
+Exactly, and we actually have copies of that, and that's all. It's been analyzed by Jim Dilettoso with Village Labs and several other people, and they said there's no evidence whatsoever of a hoax. It's real.
 
 [01:57:30] Art Bell:  
-All right, all right. Come back now to the sound that I'm going.
+All right, all right. Come back now to the sound that I'm going to do.
 
 [01:57:33] James Gilliland:  
 Now the second thing he filmed was right outside of his window at Portland State University. They brought a mothership in, a great big one, and he sat there and filmed it. Now the film only shows a light in the sky, a very large light.
@@ -2411,7 +2423,7 @@ Now the second thing he filmed was right outside of his window at Portland State
 Right.
 
 [01:57:50] James Gilliland:  
-But the light actually corresponds with the sound, and when the sound starts pulsing faster, the light pulses faster. It's so it ties it in with the ship, and the sound too has some very interesting characteristics to it. Because when people hear it, it seems to alter them in some way, in a very good way. But it triggers either old memories or something. People really just love hearing this.
+But the light actually corresponds with the sound, and when the sound starts pulsing faster, the light pulses faster. It's- so it ties it in with the ship, and the sound, too, has some very interesting characteristics to it. Because when people hear it, it seems to alter them in some way, in a very good way. But it triggers either old memories or something. People really just love hearing this.
 
 [01:58:18] Art Bell:  
 They do. This sound, I've never heard now. So he recorded this. The only thing on video was a very bright light, but obviously the camera was rolling. Now, did anybody utter any language during this that I can't play on the air?
@@ -2423,7 +2435,7 @@ No, no. And actually, what we did is we had to take out the background noise bec
 You're kidding?
 
 [01:58:46] James Gilliland:  
-No,
+No.
 
 [01:58:47] Art Bell:  
 We get around.
@@ -2432,7 +2444,7 @@ We get around.
 No, but it was pretty funny. So we had to take that out to boost up the sound.
 
 [01:58:53] Art Bell:  
-All right. How far above him was this when he taped this? It's.
+All right. How far above him was this when he taped this? It's-
 
 [01:58:57] James Gilliland:  
 I would say probably a couple thousand feet.
@@ -2444,34 +2456,40 @@ A couple thousand feet.
 You know, just a guesstimate.
 
 [01:59:04] Art Bell:  
-And he had invited this thing to arrive.
+And he had invited this thing to arrive?
 
 [01:59:07] James Gilliland:  
 Exactly. What happened was he would go into meditation. We showed him how to connect with them, and that's why we call it enlightened contact with extraterrestrials because we have a technique that we can show people actually how to connect with these beings.
 
 [01:59:23] Art Bell:  
-Okay, then really your work is very much like C. C. Dr. Greer, isn't it?
+Okay, then really your work is very much like CSETI's Dr. Greer, isn't it?
 
 [01:59:27] James Gilliland:  
 Very much. It's very similar.
 
 [01:59:29] Art Bell:  
-Dr. Greer also feels that he can communicate with these beings and cause contact, and they've got quite a few records of it. All right, I'm going to play this sound. I'm dying to hear it. So let's play the sound, and we'll be right back. Here it is, whatever it is. Holy smokes! Holy smokes! You're saying that it was delivering that sound from 2,000 feet up?
+Dr. Greer also feels that he can communicate with these beings and cause contact.
+
+[01:59:36] James Gilliland:  
+Exactly.
+
+[01:59:37] Art Bell:  
+And they've got quite a few records of it. All right, I'm going to play this sound. I'm dying to hear it. So let's play the sound, and we'll be right back. Here it is, whatever it is. Holy smokes! Holy smokes! You're saying that it was delivering that sound from 2,000 feet up?
 
 [02:00:32] James Gilliland:  
-Exactly, right to the camcorder. They have.
+Exactly, right to the camcorder. They have-
 
 [02:00:39] Art Bell:  
 I'd have lost my lunch.
 
 [02:00:40] James Gilliland:  
-Yeah,
+Yeah.
 
 [02:00:40] Art Bell:  
-That's some sound. What do you think we're hearing? We're hearing obviously the drive system, I guess, of some kind of craft or what?
+That's some sound. What do you think we're hearing? We're hearing, obviously, the drive system, I guess, of some kind of craft or what?
 
 [02:00:51] James Gilliland:  
-Well, actually, I'll tell you another mind blower is that sound when I listened to the Elfrad site and the Kent Steadman both have a sound of a pulse coming from the center of the galaxy.
+Well, actually, I'll tell you another mind-blower is that sound- when I listened to the ELFRAD site and the Kent Steadman both have a sound of a pulse coming from the center of the galaxy.
 
 [02:01:06] Art Bell:  
 Yes.
@@ -2486,10 +2504,10 @@ One more time, very short version. It's not exactly steady. You hear it hiccup a
 Yeah, that might be in the reproduction of it because we had to do some work on it to take out the background noise.
 
 [02:01:47] Art Bell:  
-Is that basically an accurate rendition? Otherwise, though, of that sound?
+Is that basically an accurate rendition otherwise, though, of that sound?
 
 [02:01:51] James Gilliland:  
-Yes, yes, it's very accurate. We just remove some of the background noise,
+Yes, yes, it's very accurate. We just removed some of the background noise.
 
 [02:01:54] Art Bell:  
 Like my show on the radio.
@@ -2504,16 +2522,16 @@ I mean, I'd lose it if there was an object above me making that sound with a ver
 Yes. Uh huh.
 
 [02:02:18] Art Bell:  
-So I think you'd probably keep your camera in the right. In fact, I must say you were doing an incredible job on the video, folks. You could see, even though it was nighttime, it was clear enough, or there was enough light, or the camera was good enough, you could see Mount Adams quite clearly. In fact, when you were zoomed in, although it's a long zoom, you could see the trees, you could see the rocks above the tree line, that sort of thing, on Mount Adams. And when one landed, it kind of landed and moved around on the mountain for quite a period of time, didn't it?
+So I think you'd probably keep your camera in the right- in fact, I must say, you were doing an incredible job. On the video, folks, you could see, even though it was nighttime, it was clear enough, or there was enough light, or the camera was good enough, you could see Mount Adams quite clearly. In fact, when you were zoomed in, although it's a long zoom, you could see the trees, you could see the rocks above the tree line, that sort of thing, on Mount Adams. And when one landed, it kind of landed and moved around on the mountain for quite a period of time, didn't it?
 
 [02:02:53] James Gilliland:  
-Yes. Yeah. We had two landings. One lasted about 45 minutes, and the other one lasted probably about an hour and fifteen minutes,
+Yes. Yeah. We had two landings. One lasted about 45 minutes, and the other one lasted probably about an hour and 15 minutes.
 
 [02:03:02] Art Bell:  
-And you tracked these on the ground as best you could as they moved all around the mountain from the tree line up in to above the tree line and then down even toward the base of the mountain.
+And you tracked these on the ground as best you could as they moved all around the mountain from the tree line up to above the tree line and then down even toward the base of the mountain.
 
 [02:03:13] James Gilliland:  
-Right, exactly. One came actually over the top of the mountain, which would be impossible for any kind of a vehicle, and that's also wilderness area. There are no vehicles allowed, not even a helicopter. No motorized vehicles can go up there, and the only way you could go up there if it was a life and death like a rescue, and you have to have a note from the governor and the head of the wilderness department here.
+Right, exactly. One came actually over the top of the mountain, which would be impossible for any kind of a vehicle, and that's also a wilderness area. There are no vehicles allowed, not even a helicopter. No motorized vehicles can go up there, and the only way you could go up there if it was a life-and-death, like a rescue, and you have to have a note from the governor and the head of the wilderness department here.
 
 [02:03:38] Art Bell:  
 Okay, just for the record, if you wouldn't mind, ask Paul to either get on the phone or pick up a phone. He's another witness who was with you during all of this, right?
@@ -2564,16 +2582,19 @@ Your observations, please.
 We're talking about the last landing here?
 
 [02:04:37] Art Bell:  
-I beg your pardon. You broke.
+I beg your pardon? You broke-
 
 [02:04:38] Paul:  
 Are we referring to the last, most recent landing?
 
 [02:04:42] Art Bell:  
-Well, the times that you saw the objects near Mount Adams, around Mount Adams, above Mount Adams, the objects that traveled sometimes moving in impossible ways, sometimes accelerating in impossible ways. Obviously, not satellites. Those objects. Those whatever they were.
+Well, the times that you saw the objects near Mount Adams, around Mount Adams, above Mount Adams, the objects that traveled sometimes moving in impossible ways, sometimes accelerating in impossible ways. Obviously, not satellites. Those objects. Those- whatever they were.
 
 [02:05:02] Paul:  
-Okay. Well, basically, these are, from what I can see, the same craft that we view overhead all the time. That we videotape. That make these impossible right angle turns. That light up on request, as James was mentioning earlier. We saw something kind of funny just last night when two of these craft were flying over and a commercial airplane was coming towards them, and one of them made a real quick like oh a right angle turn like a zip, who knows how many thousands of miles per hour to move out of the way at the last second, and we know that we were just laughing. We're going. We know that pilot must just been blown away, and of course we'd love it if that pilot would call into your program. Okay. Yeah, it was eleven o'clock.
+Okay. Well, basically, these are, from what I can see, the same craft that we view overhead all the time, that we videotape, that make these impossible right-angle turns, that light up on request, as James was mentioning earlier. We saw something kind of funny just last night when two of these craft were flying over and a commercial airplane was coming towards them, and one of them made a real quick, like, oh, a right-angle turn, like a zip, who knows how many thousands of miles per hour to move out of the way at the last second, and we know that- we were just laughing. We're going, "We know that pilot must have just been blown away," and of course we'd love it if that pilot would call into your program. Okay.
+
+[02:05:46] James Gilliland:  
+Yeah, it was 11 o'clock.
 
 [02:05:48] Art Bell:  
 We shouldn't hold our breath on that one.
@@ -2591,37 +2612,37 @@ No. They wait till the last minute to just suddenly veer out of the way.
 I know it's difficult to judge with altitudes, but how seemingly close to the airliner did he come?
 
 [02:06:07] Paul:  
-It looked like within a thousand feet. I mean, as far as height, you know, within I'd say a thousand, two thousand feet. I mean, they were. You couldn't say that they were in direct line of each other, but surely within his view. As in, you know, I wouldn't say they were going to collide, but surely he could see this big orb just hovering there, right in front of him. You know, it was quite close, but I don't think there was ever a real danger of a collision. It was more like just like a contact where they come in and hover there for a minute and say hi, then move out of the way so the pilot doesn't panic.
+It looked like within 1,000 feet. I mean, as far as height, you know, within, I'd say, 1,000, 2,000 feet. I mean, they were- You couldn't say that they were in direct line of each other, but surely within his view. As in, you know, I wouldn't say they were going to collide, but surely he could see this big orb just hovering there, right in front of him. You know, it was quite close, but I don't think there was ever a real danger of a collision. It was more like- just like a contact where they come in and hover there for a minute and say "Hi," then move out of the way so the pilot doesn't panic.
 
 [02:06:42] Art Bell:  
-Paul, how close has your contact been? James has had full contact. Has met with these beings, which we're going to get to yet. How about you? How much contact have you experienced?
+Paul, how close has your contact been? James has had full contact, has met with these beings, which we're going to get to yet. How about you? How much contact have you experienced?
 
 [02:06:55] Paul:  
-The same, but with different group of beings actually. But again, working for the same cause. I wouldn't say it was exactly the same. It was more our my situation was more a one where we were out in a vehicle and kind of contacted by a craft that came in and basically picked up the vehicle. So that was a different group, but yet associated with what's going on here. They're definitely connected. You know, they're all working together.
+The same, but with a different group of beings, actually. But again, working for the same cause. I wouldn't say it was exactly the same. It was more- my situation was more one where we were out in a vehicle and kind of contacted by a craft that came in and basically picked up the vehicle. So that was a different group, but yet associated with what's going on here. They're definitely connected. You know, they're all working together.
 
 [02:07:30] Art Bell:  
-How many are typically, for example, on a cold night up there near Mount Adams? How many of you are there that witness these incredible
+How many are typically, for example, on a cold night up there near Mount Adams? How many of you are there that witness these incredible things?
 
 [02:07:44] Paul:  
-Things? Well, you know, this depends again if it's a weekend and if people are coming up. You know, during this time of year when it warms up and when we can get the word out, a lot of people will come up, and sometimes there's as many as twenty people outside there around the campfire, basically the way we set it up. And well, it's a campfire that faces north towards the mountain, which is where the activity is primarily occurring in that direction. And so I would say, you know, it could be just me and James, or it could be as many as twenty or thirty of us out there, even.
+Well, you know, this depends again if it's a weekend and if people are coming up. You know, during this time of year when it warms up and when we can get the word out, a lot of people will come up, and sometimes there's as many as 20 people outside there around the campfire, basically the way we set it up. And well, it's a campfire that faces north towards the mountain, which is where the activity is primarily occurring in that direction. And so I would say, you know, it could be just me and James, or it could be as many as 20 or 30 of us out there, even.
 
 [02:08:16] Art Bell:  
-Did you twenty or thirty? Did you see- And I should really say the same thing to Doctor Greer sometime. Did you see Independence Day? The both of you.
+Did you- 20 or 30? Did you see- And I should really say the same thing to Doctor Greer sometime. Did you see Independence Day, the both of you?
 
 [02:08:28] Paul:  
 Oh yeah, yes.
 
 [02:08:29] Art Bell:  
-You did. Do you remember the group on top of the building that was waving and screaming and yelling and UFO land here? Land here, you know. Yeah. Come save Earth. All the rest of it. They held up signs, and as I recall, they were the first group that were destroyed by the Independence Day craft, right? Now, have you ever, as a group, wondered about that? I mean, after all, you are inviting things in about which you don't know a great deal, or at least certainly didn't in the beginning, and still may not.
+You did. Do you remember the group on top of the building that was waving and screaming and yelling and "UFO, land here! Land here," you know. Yeah. "Come save Earth." All the rest of it. They held up signs, and as I recall, they were the first group that were destroyed by the Independence Day craft, right? Now, have you ever, as a group, wondered about that? I mean, after all, you are inviting things in about which you don't know a great deal, or at least certainly didn't in the beginning, and still may not.
 
 [02:09:04] Paul:  
 Do you want to take that one, James?
 
 [02:09:06] James Gilliland:  
-I think our biggest threat isn't coming from the ETs; it's coming from our own people, our own government. We just had a warthog fly in here. It said U.S. Marine Corps. Actually, Paul saw it better than I did. He could tell you about it.
+I think our biggest threat isn't coming from the ETs; it's coming from our own people, our own government. We just had a Warthog fly in here. It said "U.S. Marine Corps." Actually, Paul saw it better than I did. He could tell you about it.
 
 [02:09:23] Paul:  
-Yeah, they gave us a low flyover this morning about. Oh, I'm thinking it's about 11 a.m.
+Yeah, they gave us a low flyover this morning about, oh, I'm thinking it's about 11 a.m.
 
 [02:09:27] Art Bell:  
 Yeah, we get those here too.
@@ -2630,7 +2651,7 @@ Yeah, we get those here too.
 Yeah, and you know those warthog bombers. I believe they're called warthogs.
 
 [02:09:32] Art Bell:  
-Yeah,
+Yeah.
 
 [02:09:32] Paul:  
 We used in the Gulf War the low-level bombers.
@@ -2642,19 +2663,19 @@ Yeah, that's right. They go after tanks.
 Yes, and they flipped up and showed us the underside to let us know they were loaded with bombs. Just as they went over at treetop level.
 
 [02:09:43] Art Bell:  
-Oh, that's right.
+Oh, a threat.
 
 [02:09:43] Paul:  
 Yeah, it was a little bit of a message.
 
 [02:09:46] Art Bell:  
-Ah,
+Ah.
 
 [02:09:46] Paul:  
-But you know, black helicopter was here last week trying to do the same thing, and we just we don't worry about it.
+But you know, black helicopter was here last week trying to do the same thing, and we just- we don't worry about it.
 
 [02:09:52] James Gilliland:  
-I have my film actually.
+I have him on film, actually.
 
 [02:09:53] Paul:  
 Yeah, we filmed that one.
@@ -2663,25 +2684,25 @@ Yeah, we filmed that one.
 You have not yet answered my question. In other words, inviting these things in as you are, isn't there the slightest concern that you might not be inviting something that will be happy with you when it gets there?
 
 [02:10:13] James Gilliland:  
-I personally, I've experienced them firsthand, so I don't have a problem with that. And I also know these other ones are looking after me.
+I, personally, I've experienced them firsthand, so I don't have a problem with that. And I also know these other ones are looking after me.
 
 [02:10:21] Art Bell:  
-The best, so no, no negative experiences.
+The best- so no, no negative experiences?
 
 [02:10:24] Paul:  
-It's an energy thing, Art. You know, when they when you're connecting with a ship, even and when they light up. There's a pulse of energy that comes down that literally tingles your whole body and just it creates an excitement that I can only explain as like you'd see a child with a new toy riding a bike for the first time, a six year old kid or whatever. The level of excitement that goes through you and just the rush of real positive energy is just incredible. And in the one that James filmed here about, well, I guess it was about two weeks ago now, you could even see these pulses of this energy coming off of it and they're hitting me directly. And I'm outside building a campfire. You know,
+It's an energy thing, Art. You know, when they- when you're connecting with a ship, even, and when they light up, there's a pulse of energy that comes down that literally tingles your whole body and just- it creates an excitement that I can only explain as like you'd see a child with a new toy riding a bike for the first time, a six-year-old kid or whatever. The level of excitement that goes through you and just the rush of real positive energy is just incredible. And in the one that James filmed here about, well, I guess it was about two weeks ago now, you could even see these pulses of this energy coming off of it and they're hitting me directly. And I'm outside building a campfire.
 
 [02:11:07] Art Bell:  
-If you didn't have photographs, you know, if you didn't have photographs and video and sound, people would think you're crazy as a loon.
+You know, if you didn't have photographs, you know, if you didn't have photographs and video and sound, people would think you're crazy as a loon.
 
 [02:11:14] Paul:  
-Yes, they probably would. Or,
+Yes, they probably would.
 
 [02:11:16] Art Bell:  
-Sorry, loons. All right, gentlemen, hold on, hold on. Instead of bumper music, let us go to the break with this. You're listening to Coast to Coast AM from the high desert.
+Or, sorry, loons. All right, gentlemen, hold on, hold on. Instead of bumper music, let us go to the break with this. You're listening to Coast to Coast AM from the high desert.
 
 [02:13:07] Art Bell:  
-Well, I see I've received about a thousand emails since we went on the air, so I've got a lot of work to do tomorrow. Of course, through these, a lot of them involve Antarctica. I just pulled one at random and printed it out on my printer. It's from Ed, and the subject is New Zealand Navy Guard duty in Antarctica. This is interesting. He says I have a friend in Auckland. He's in the New Zealand Navy. He recently said that he was considering a three-month tour in Antarctica. Doing what, I ask? Guarding the American scientists, he says. What the f-word do they need guarding from in Antarctica? Answer: They just do. What are they doing down there? Can't tell you. You know? Yes. And can't tell you. So that's a conversation that Ed had with somebody. Why would our scientists need guarding in the Antarctic?
+Well, I see I've received about 1,000 emails since we went on the air, so I've got a lot of work to do tomorrow to pore through these. A lot of them involve Antarctica. I just pulled one at random and printed it out on my printer. It's from Ed, and the subject is "New Zealand Navy Guard Duty in Antarctica." This is interesting. He says, "I have a friend in Auckland. He's in the New Zealand Navy. He recently said that he was considering a three-month tour in Antarctica. 'Doing what?' I ask. 'Guarding the American scientists,' he says. 'What the F-word do they need guarding from in Antarctica?' Answer: 'They just do.' 'What are they doing down there?' 'Can't tell you.' 'You know?' 'Yes.' 'And?' 'Can't tell you.'" So that's a conversation that Ed had with somebody. Why would our scientists need guarding in the Antarctic?
 
 [02:16:01] Art Bell:  
 Back down to James Gilliland. James, are you there?
@@ -2690,34 +2711,34 @@ Back down to James Gilliland. James, are you there?
 Yes.
 
 [02:16:05] Art Bell:  
-All right. Somebody asks, Fast Blast. Do they say anything about the concept of death?
+All right. Somebody asks, Fast Blast, "Do they say anything about the concept of death?"
 
 [02:16:14] James Gilliland:  
-They do actually.
+They do, actually.
 
 [02:16:15] Art Bell:  
 Really? What?
 
 [02:16:17] James Gilliland:  
-Basically they live much longer than we do. They live you know around 800 years or so. So the one that I connected with was around 400 years old and looked like she was about you know 29 or
+Basically, they live much longer than we do. They live, you know, around 800 years or so. So the one that I connected with was around 400 years old and looked like she was about, you know, 29 or so.
 
 [02:16:31] Art Bell:  
-But HGH plus
+But HGH plus-
 
 [02:16:32] James Gilliland:  
-Exactly plus plus plus. You know, but they to them it's the wheel basically that nothing ever dies and that your body although it lays down it just disassembles itself back into the you know the elements and that the life force is actually in the atom itself and then the spirit goes on so everything is in a constant renewal you might say it's just transforming
+Exactly. Plus, plus, plus. You know, but they- to them it's the wheel, basically, that nothing ever dies, and that your body, although it lays down, it just disassembles itself back into the, you know, the elements. And that the life force is actually in the atom itself, and then the spirit goes on. So everything is in a constant renewal, you might say. It's just transforming.
 
 [02:17:03] Art Bell:  
 Yep.
 
 [02:17:04] James Gilliland:  
-But they said that nothing you know as a soul you go on and on and on and and it's real important too is what they said there's a lot of us here on earth that are more from the stars in our soul than we are from Earth. Our souls have come here and picked up a body from these other places. So, and a lot of these people are being activated right now. My second contact, that's what that entailed, was a beam of light came right through the wall and hit me square in the chest, and it actually left a burn mark on my chest. And the next thing I know, I was standing aboard the ship, and it was more of a plasma ship. This one, it was more of a spiritual experience, but it left a burn mark on my chest to prove that this was a real event.
+But they said that nothing- you know, as a soul, you go on and on and on. And it's real important, too, is what they said. There's a lot of us here on Earth that are more from the stars in our soul than we are from Earth. Our souls have come here and picked up a body from these other places. So, and a lot of these people are being activated right now. My second contact, that's what that entailed, was a beam of light came right through the wall and hit me square in the chest, and it actually left a burn mark on my chest. And the next thing I know, I was standing aboard the ship, and it was more of a plasma ship. This one, it was more of a spiritual experience, but it left a burn mark on my chest to prove that this was a real event.
 
 [02:17:52] Art Bell:  
-You know that a lot of religious conservatives would say, "You fool! Don't you realize that what you're encountering isn't from anywhere else, any other star system. What you're encountering is the devil, demonic forces. And to that, you would say what?
+You know that a lot of religious conservatives would say, "You fool! Don't you realize that what you're encountering isn't from anywhere else, any other star system? What you're encountering is the devil, demonic forces." And to that, you would say what?
 
 [02:18:09] James Gilliland:  
-Well, I've heard it all, but
+Well, I've heard it all, but-
 
 [02:18:11] Art Bell:  
 Well, I know, but I thought you might want to hear it one more time.
@@ -2726,7 +2747,7 @@ Well, I know, but I thought you might want to hear it one more time.
 Yeah, basically, to me, I look at the vibration of the experience, and if there's love and joy and service involved in it, I don't see how it can go wrong. And there's just the sheer energy because I was trained extensively, extensively in dealing with discarnate spirits and things of that level in my yoga and lama training and things like that. So I do know how to heal and move those kind of energies on.
 
 [02:18:42] Art Bell:  
-So you think you can separate the two, and you know you're not dealing with that
+So you think you can separate the two, and you know you're not dealing with that?
 
 [02:18:45] James Gilliland:  
 Exactly. I don't have any doubts at all.
@@ -2735,19 +2756,19 @@ Exactly. I don't have any doubts at all.
 You're not denying the presence of that or the possible presence of that, but you're saying that's not what this is.
 
 [02:18:53] James Gilliland:  
-No, this isn't what this is, and I tell you what's interesting is this is mentioned throughout the Bible. It's mentioned throughout almost every sacred text. J.J. Hurtak and The Keys of Enoch talks a lot about these kinds of contacts that are happening right here. And as a matter of fact, I spoke at a conference with him, and he came up after I spoke, and he said, you know, thank me very much for the talk and all the photos and everything we had. And he said, what's happening at your ranch is what he's written about, but he said it's happening a little faster than he expected.
+No, this isn't what this is, and I tell you what's interesting is this is mentioned throughout the Bible. It's mentioned throughout almost every sacred text. J.J. Hurtak in The Keys of Enoch talks a lot about these kinds of contacts that are happening right here. And as a matter of fact, I spoke at a conference with him, and he came up after I spoke, and he said, you know, "Thank you very much for the talk" and all the photos and everything we had. And he said, what's happening at your ranch is what he's written about, but he said it's happening a little faster than he expected.
 
 [02:19:27] Art Bell:  
 Do you have videos or tapes available for people who don't have internet?
 
 [02:19:33] James Gilliland:  
-Yeah, we do, and the video is so much better than what's on the internet. It's it comes out much clearer, and we're working on that now. We're getting some live video streaming and things of that nature. We, as again, I said, we're very underfunded. We don't have any funding basically, and we don't have the equipment to really get this information out like it needs to.
+Yeah, we do, and the video is so much better than what's on the internet. It's- it comes out much clearer, and we're working on that now. We're getting some live video streaming and things of that nature. We- as, again, I said, we're very underfunded. We don't have any funding basically, and we don't have the equipment to really get this information out like it needs to.
 
 [02:19:53] Art Bell:  
 Well, let me help you fund. How much do you charge for the tapes?
 
 [02:19:57] James Gilliland:  
-The tapes we have one for $14.99, and that covers all of the TV shows I've been on. It has the photos in it. It has the plane episode where it flies next to the jet and shape-shifts, and it has a lot of other that are happening with kids.
+The tapes, we have one for $14.99, and that covers all of the TV shows I've been on. It has the photos in it. It has the plane episode where it flies next to the jet and shape-shifts, and it has a lot of other contacts that are happening with kids.
 
 [02:20:17] Art Bell:  
 What about some of what you sent me?
@@ -2771,25 +2792,25 @@ Now they can either send a check or money order to the Self Mastery Earth Instit
 Hold it, Self Mastery Earth Institute.
 
 [02:20:44] James Gilliland:  
-Yeah, or just SMEI or
+Yeah, or just SMEI or-
 
 [02:20:46] Art Bell:  
-SMEI would be easier. All right, and
+SMEI would be easier. All right, and-
 
 [02:20:49] James Gilliland:  
 P.O. Box 281, Hood River, Oregon, and it's 97031.
 
 [02:20:58] Art Bell:  
-I'm sorry, I'm slow here. The zip code again, please.
+I'm sorry, I'm slow here. The ZIP code again, please.
 
 [02:21:02] James Gilliland:  
 97031\.
 
 [02:21:05] Art Bell:  
-Okay, SMEI, P.O. Box 281, Hood River, Oregon, zip code 97031. Out of curiosity, from the time they send you a check or money order, whatever, how long will it be before they get their tape?
+Okay, SMEI, P.O. Box 281, Hood River, Oregon, ZIP code 97031. Out of curiosity, from the time they send you a check or money order, whatever, how long will it be before they get their tape?
 
 [02:21:23] James Gilliland:  
-We can send them right out. We're getting low on stock. These are kind of flying out the door. I'm working with this myth with Spiral Into It. Actually, I'm going to be on May first. I'm going to be on his program where he has another video that he made of an interview with me, and he's got a one eight hundred number for that one. If people want to call that number to get that tape where he has a lot of this footage as well. It's a different tape, but it's 1-800-662-1877.
+We can send them right out. We're getting low on stock. These are kind of flying out the door. I'm working with this myth with Spiral Into It. Actually, I'm going to be on May 1st. I'm going to be on his program where he has another video that he made of an interview with me, and he's got a 1-800 number for that one if people want to call that number to get that tape where he has a lot of this footage as well. It's a different tape, but it's 1-800-662-1877.
 
 [02:21:59] Art Bell:  
 Okay. 1-800-662-1877, but that's a different interview.
@@ -2813,16 +2834,16 @@ I have a question for your guests this morning about MIBs. Basically, I'm curiou
 All right, Men in Black is what he's saying. All right. Or do they really exist? And if they do, what are they all about?
 
 [02:22:49] James Gilliland:  
-I'll tell you my own experiences. Here is we do have black helicopters flying around here, and they do appear right after an incident might happen, like the landings. They came right after that happened, and they're very aware of what's going on. And we've actually filmed them, and they're in the videos. We've I just grab a camera and walk out there and start filming them, and they do have some strange hardware that I've never seen before, and nobody else can identify. We've had them fly very low here, around the house, videotape the entire place here, and then drop down to about a couple feet off the ground. And they were so close that I actually saw a mole on the pilot's face. I was looking face to face with them, and they have not one mark on that copter.
+I'll tell you my own experiences here, is we do have black helicopters flying around here, and they do appear right after an incident might happen, like the landings. They came right after that happened, and they're very aware of what's going on. And we've actually filmed them, and they're in the videos. We've- I just grab a camera and walk out there and start filming them, and they do have some strange hardware that I've never seen before, and nobody else can identify. We've had them fly very low here, around the house, videotape the entire place here, and then drop down to about a couple feet off the ground. And they were so close that I actually saw a mole on the pilot's face. I was looking face to face with them, and they have not one mark on that copter.
 
 [02:23:39] Art Bell:  
-You know the way it's going. If you're on a ranch,
+You know, the way it's going, if you're on a ranch-
 
 [02:23:43] James Gilliland:  
-Yes,
+Yes, I know.
 
 [02:23:44] Art Bell:  
-If your ranch isn't nothing more than a burn spot, soon you're going to be lucky. All right, first time caller line. You're on the air with James. Hi,
+If your ranch isn't nothing more than a burn spot soon, you're going to be lucky. All right, first-time caller line. You're on the air with James. Hi.
 
 [02:23:52] Caller 2 (Douglas):  
 Hi, James. This is Douglas from San Angelo, Texas.
@@ -2831,13 +2852,13 @@ Hi, James. This is Douglas from San Angelo, Texas.
 Hello, Douglas.
 
 [02:23:55] Caller 2 (Douglas):  
-It's great to speak with you. I have a question. You said something earlier about them, your contacts that you've had. They might be, you know, ancestors or brothers or sisters from a past calamity in Earth's past, maybe.
+It's great to speak with you. I have a question. You said something earlier about them, your contacts that you've had. They might be, you know, ancestors or brothers or sisters from a past calamity in Earth's past, maybe?
 
 [02:24:10] James Gilliland:  
 Yes.
 
 [02:24:11] Caller 2 (Douglas):  
-Now the past two or three years, I've been having visions, dreams about different sendings, and the only way that I've been able to interpret these is by doing writing. And when I do the writing, it just it comes out. Sometimes I feel like I'm not even the one doing the writing.
+Now the past two or three years, I've been having visions, dreams about different sendings, and the only way that I've been able to interpret these is by doing writing. And when I do the writing, it just comes out. Sometimes I feel like I'm not even the one doing the writing.
 
 [02:24:31] James Gilliland:  
 Yeah, they call it automatic writing.
@@ -2849,25 +2870,25 @@ That's right.
 Yeah, spirit flows through you and you write down the transmission.
 
 [02:24:36] Caller 2 (Douglas):  
-And but it's coming out as sometimes it comes out, you know, things I have to put together later to interpret it. Or but mostly it's coming out as a story.
+And- but it's coming out as- sometimes it comes out, you know, things I have to put together later to interpret it. Or- but mostly it's coming out as a story.
 
 [02:24:46] James Gilliland:  
-Yeah,
+Yeah.
 
 [02:24:47] Caller 2 (Douglas):  
-And I just was wondering if you think that this might- they're attempting some kind of reintegration, or with us, like that we're, you know, that we're they're we're the same race that's just developed differently from them, like they escaped the calamity, or
+And I just was wondering if you think that this might- they're attempting some kind of reintegration, or with us, like that we're, you know, that we're- they're- we're the same race that's just developed differently from them, like they escaped the calamity, or-
 
 [02:25:04] Art Bell:  
 Yeah, are we separately created creatures, or are we of common ancestry?
 
 [02:25:10] James Gilliland:  
-We're common ancestry and common genetics. They- they are. What I tell you, what happened a long time ago, and you know, the myths that aren't really myths about Atlantis and Lemuria, those were originally Pleiadian colonies, and they actually attracted a lot of beings from other nations, and they all lived together harmoniously. But then things got out of hand and technology got out of hand and they started war on each other and they pretty much did themselves in and almost did the planet in. But we've had several. We're going into the fifth world right now. This isn't the first civilization you know that's been here, and that's why they're finding all these pyramids and temples that we can't duplicate today because those are some of the buildings of the you know the ancient ancestors and the very ancient ones are being recycled you know as molten rock because the earth is always bending inward and recycling itself.
+We're common ancestry and common genetics. They- they are. What I tell you, what happened a long time ago, and you know, the myths that aren't really myths about Atlantis and Lemuria, those were originally Pleiadian colonies, and they actually attracted a lot of beings from other nations, and they all lived together harmoniously. But then things got out of hand, and technology got out of hand, and they started warring on each other, and they pretty much did themselves in and almost did the planet in. But we've had several. We're going into the fifth world right now. This isn't the first civilization, you know, that's been here, and that's why they're finding all these pyramids and temples that we can't duplicate today because those are some of the buildings of the, you know, the ancient ancestors, and the very ancient ones are being recycled, you know, as molten rock because the Earth is always bending inward and recycling itself.
 
 [02:26:10] Art Bell:  
 All right, Corey in Austin, Texas. Practical question: What is their life source? What do they consume?
 
 [02:26:18] James Gilliland:  
-As far as I understand, they eat a lot of things just like we do, and a lot of our plant and animal kingdom actually was brought here, and so their environment is much like ours. I haven't gotten that much into their diet, you know, but
+As far as I understand, they eat a lot of things just like we do, and a lot of our plant and animal kingdom actually was brought here, and so their environment is much like ours. I haven't gotten that much into their diet, you know, but-
 
 [02:26:35] Art Bell:  
 Are they meat eaters? Do you know?
@@ -2876,7 +2897,7 @@ Are they meat eaters? Do you know?
 I've heard that some do and some don't. I think most of them are probably much more vegetarian, but I think they do have some form of protein that they get from an animal.
 
 [02:26:51] Art Bell:  
-Good, because if it keeps up the way it is, we'll have to borrow hamburger from them soon.
+Good, because if it keeps up the way it is, we'll have to borrow a hamburger from them soon.
 
 [02:26:56] James Gilliland:  
 Exactly.
@@ -2888,7 +2909,7 @@ Wildcard line, you're on the air with James Gilliland. Hi.
 That'd be like mad alien disease, like mad cow or something.
 
 [02:27:03] Art Bell:  
-I don't. Well, once it's widespread down here, then what price a hamburger, huh?
+I don't know. Well, once it's widespread down here, then what price a hamburger, huh?
 
 [02:27:08] Caller 3 (Tim):  
 Or chicken?
@@ -2903,7 +2924,7 @@ Art, it's, uh, Missing Learjet Tim from Cold Lake, Alberta.
 Yes, sir.
 
 [02:27:13] Caller 3 (Tim):  
-Hey, can I answer that question? Said, why do our scientists need guarding in Antarctica?
+Hey, can I answer that question and say, "Why do our scientists need guarding in Antarctica?"
 
 [02:27:18] Art Bell:  
 Sure, you can try and answer it.
@@ -2912,7 +2933,7 @@ Sure, you can try and answer it.
 I have a question, but this is like, could it be something similar to the movie Ice Station Zebra?
 
 [02:27:25] Art Bell:  
-Yes, of course it could. Could be similar to The Thing too. Who the hell? I have no idea what's going on down there, but we're going to find out somehow.
+Yes, of course it could. Could be similar to The Thing, too. Who the hell- I have no idea what's going on down there, but we're going to find out somehow.
 
 [02:27:34] James Gilliland:  
 You know, the Russians are supposedly there too, aren't they?
@@ -2921,39 +2942,39 @@ You know, the Russians are supposedly there too, aren't they?
 Oh yes.
 
 [02:27:37] James Gilliland:  
-And so we've got several.
+And so we've got several-
 
 [02:27:39] Art Bell:  
-Yes, with a big magnetic anomaly and a lake, and oh, listen, it could. I'm surprised nobody's seen James Arness floating across the ice yet. The way it's going.
+Yes, with a big magnetic anomaly and a lake, and oh, listen, it could be. I'm surprised nobody's seen James Arness floating across the ice yet. The way it's going. Anyway, do you have a question?
 
 [02:27:51] Caller 3 (Tim):  
-I got a question. Yes, I do. And you know what? Something happened tonight that was scared the Jesus out of me. I guess you could say on the air. I got a ride home tonight by a guy whose name was Jeff. He's a cab driver here in town.
+Yes, I do. And you know what? Something happened tonight that was- scared the Jesus out of me, I guess you could say on the air. I got a ride home tonight by a guy whose name was Jeff. He's a cab driver here in town.
 
 [02:28:10] Art Bell:  
 Yes.
 
 [02:28:10] Caller 3 (Tim):  
-And I've got a law enforcement background, and you know, the first time in my life, I wasn't sure whether I was being interviewed or interrogated, and I think that maybe I've called too many times on the wild card line, Art, but I got a bit of a scare tonight, I don't know what's going on.
+And I've got a law enforcement background, and you know, the first time in my life, I wasn't sure whether I was being interviewed or interrogated, and I think that maybe I've called too many times on the wildcard line, Art, but I got a bit of a scare tonight. So I don't know what's going on.
 
 [02:28:31] Art Bell:  
-I hope you didn't leave my tip then.
+Well, I hope you didn't leave my tip then. Anyway-
 
 [02:28:32] Caller 3 (Tim):  
-Anyway, not at all. But my question is this:
+Not at all. But my question is this:
 
 [02:28:34] Art Bell:  
-Yes,
+Yes.
 
 [02:28:35] Caller 3 (Tim):  
 I've read some documents in the past, James. Mm-hmm. And have you ever heard anything about devices? Let me explain what they look like: a German stick grenade from the Second World War, but very miniature. You know what I'm talking about?
 
-[02:28:52] Art Bell:  
+[02:28:52] James Gilliland:  
 You mean like the swastika?
 
 [02:28:54] Caller 3 (Tim):  
 No, a stick grenade. Like it's a wooden handle with a knob at the top. It's a stick grenade. Not like ours. Ours are handheld.
 
-[02:29:02] Art Bell:  
+[02:29:02] James Gilliland:  
 Oh, okay. Oh, stick grenade. Okay. Yes. Okay.
 
 [02:29:04] Caller 3 (Tim):  
@@ -2981,7 +3002,7 @@ Hi, Art. Glenn from South Texas.
 Yes, sir.
 
 [02:29:54] Caller 4 (Glenn):  
-I have two questions for James and a comment. The first question is: have they run that sound through an oscilloscope, and if they'd seen any higher or lower frequencies because there seemed to be some kind of pattern?
+I have two questions for James and a comment. The first question is: have they run that sound through an oscilloscope, and if they've seen any higher or lower frequencies because there seemed to be some kind of pattern?
 
 [02:30:12] James Gilliland:  
 Yeah, they have, and the person to talk to on that would be Jim Dilettoso of Village Labs.
@@ -3005,10 +3026,10 @@ No, not you, caller.
 Oh yes, uh huh.
 
 [02:30:34] Art Bell:  
-You said James. You said send an email. Yeah, you haven't given out any email address. Okay,
+You said, James, you said, "Send an email." Yeah, you haven't given out any email address.
 
 [02:30:40] James Gilliland:  
-Yeah, you can send one. Just you know, click on the site `ECETI.org`.
+Okay, yeah, you can send one. Just, you know, click on the site `eceti.org`.
 
 [02:30:45] Art Bell:  
 Yeah, but that might not be so easy right now. So yeah,
@@ -3017,7 +3038,7 @@ Yeah, but that might not be so easy right now. So yeah,
 Or you can send it to James at cazekiel at C-A-Z-E-K-
 
 [02:30:54] Art Bell:  
-Wait a minute, wait a minute. James at- start again
+Wait a minute, wait a minute. James at- start again.
 
 [02:30:57] James Gilliland:  
 C-A-Z-E-K-I-E-L dot org.
@@ -3032,10 +3053,10 @@ Very good. And my second question: Am I to understand that when you refer to Ple
 They come from that region, but actually they're in a different time than we know it. So if we went there, we wouldn't. That's basically the reference point they give us where they do a jump.
 
 [02:31:40] Caller 4 (Glenn):  
-I see
+I see.
 
 [02:31:42] James Gilliland:  
-Because a jump in time.
+They do a jump in time.
 
 [02:31:43] Caller 4 (Glenn):  
 I'm not much of an amateur ufologist, but I've heard the term. And my comment is that I'm fairly keen with sound. I can recognize when people do voiceovers and I've heard something in popular culture that was almost identical to that sound.
@@ -3044,10 +3065,22 @@ I'm not much of an amateur ufologist, but I've heard the term. And my comment is
 What was it?
 
 [02:32:04] Caller 4 (Glenn):  
-It was in the Charlie Sheen movie The Arrival, and it wasn't when they actually when he heard the signals. It was when they were in the artificial epidermis application room.
+It was in the Charlie Sheen movie The Arrival, and it wasn't when they actually- when he heard the signals. It was when they were in the artificial epidermis application room.
 
 [02:32:17] Art Bell:  
-Oh yes. Oh yes, yes, yes. I remember that underground lair. I would have to compare it.
+Oh yes.
+
+[02:32:17] Caller 4 (Glenn):  
+Underground.
+
+[02:32:19] Art Bell:  
+Oh yes, yes, yes. I remember that.
+
+[02:32:20] Caller 4 (Glenn):  
+Underground lair.
+
+[02:32:21] Art Bell:  
+I would have to compare it.
 
 [02:32:23] James Gilliland:  
 Yeah, I haven't seen that movie, but I'd love to hear that sound.
@@ -3074,10 +3107,10 @@ Wonderful. Watch that. Check it out. Yep. Okay. Well, thanks, guys. That's it.
 All right. Well, thank you very much, and take care. Yeah, it's such a weird sound. And again, people in the audience should know that unless you have a bass system capable of reproducing the sound, it's not going to sound like much to you because it really is all at the low end. I mean, the real low end. Hold on, James. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM.
 
 [02:35:09] Art Bell:  
-Good morning, everybody. James Gilliland is here, and we're talking about the contacts he's had. Now, we're not just talking. He's got a website with video of these vehicles, of these extraterrestrial Pleiadian craft. He's got videos. He's got still of photographs, and we've even got the sound of one. We'll be right back.
+Good morning, everybody. James Gilliland is here, and we're talking about the contacts he's had. Now, we're not just talking. He's got a website with video of these vehicles, of these extraterrestrial Pleiadian craft. He's got videos. He's got still photographs, and we've even got the sound of one. We'll be right back.
 
 [02:35:59] Art Bell:  
-Once again into the night. All right, James Gilliland is here from ECETI, and here he is again. James,
+Once again into the night. All right, James Gilliland is here from ECETI, and here he is again. James?
 
 [02:36:11] James Gilliland:  
 Yes.
@@ -3089,7 +3122,7 @@ All right, let's go international. On the international line, you're on the air 
 I'm calling from Germany, stationed over here with the United States military.
 
 [02:36:20] Art Bell:  
-Yes, sir. Good to hear from you. We've been hearing a lot of reports lately of triangles sighted in Germany. Have you heard anything about that?
+Yes, sir. Good to hear from you. We've been hearing a lot of reports lately of triangles sighted in Germany. Have you ever heard anything about that?
 
 [02:36:29] Caller 5:  
 I've heard about it, but I have not directly seen it.
@@ -3101,31 +3134,31 @@ All right.
 I just wanted to ask James if he's had any questions answered on other civilizations that are out there, especially those much like our own that have not quite developed to the point where they can reach warp technology and time travel and stuff. Just so we know where we are in the plane of the rest of the universe.
 
 [02:36:55] James Gilliland:  
-Yeah, we're kind of at the low end, basically. There are other beings that have the stuff that we've been working with is interstellar and interdimensional, and they're extremely advanced. Some of them, the best way to explain it, there's a vibrational continuum, and everybody, we're all multidimensional beings existing on this vibrational continuum. So though we have a physical body, we also have a mental, emotional, and spiritual body as well, and when a race starts evolving, they evolve more out of the physical body and become more of an energy body, you might say. And as they further evolve, they evolve into a light body, and as they further evolve along the vibrational continuum, they go into just pure consciousness.
+Yeah, we're kind of at the low end, basically. There are other beings that have- the stuff that we've been working with is interstellar and interdimensional, and they're extremely advanced. Some of them, the best way to explain it, there's a vibrational continuum, and everybody, we're all multidimensional beings existing on this vibrational continuum. So though we have a physical body, we also have a mental, emotional, and spiritual body as well, and when a race starts evolving, they evolve more out of the physical body and become more of an energy body, you might say. And as they further evolve, they evolve into a light body, and as they further evolve along the vibrational continuum, they go into just pure consciousness.
 
 [02:37:49] Caller 5:  
-So is that on the same basis as say the astral body when we have out of body experiences? Have they evolved to the point where they exist only within that astral body itself?
+So is that on the same basis as, say, the astral body when we have out-of-body experiences? Have they evolved to the point where they exist only within that astral body itself?
 
 [02:38:00] James Gilliland:  
-It's they're a little bit beyond our frequency. They have to drop their frequency down to work with us, but they do have the technology to do that. So their ships can go, you know, time travel. They can drop their frequency down and experience lower dimensions and higher dimensions as well. So, so they're very advanced beings. And there's, there are other ones out there. It's the whole universe is full of life. And I guess from what from my understanding, there are some people that are still quite primitive. You know, in other systems.
+It's- they're a little bit beyond our frequency. They have to drop their frequency down to work with us, but they do have the technology to do that. So their ships can go, you know, time travel. They can drop their frequency down and experience lower dimensions and higher dimensions as well. So they're very advanced beings. And there's, there are other ones out there. It's- the whole universe is full of life. And I guess from what- from my understanding, there are some people that are still quite primitive. You know, in other systems.
 
 [02:38:38] Caller 5:  
 Right.
 
 [02:38:39] James Gilliland:  
-Because there's I don't know what they're at now. There's something like 400 billion suns in the Milky Way galaxy, and then there's they've lost count on how many billions of galaxies there are. So, so it's just phenomenal the quotient for life out there. It is just so much.
+Because there's- I don't know what they're at now. There's something like 400 billion suns in the Milky Way galaxy, and then there's- they've lost count on how many billions of galaxies there are. So it's just phenomenal, the quotient for life out there. It is just so much.
 
 [02:38:59] Caller 5:  
-And one more question, if I may, has the sound that you have recorded has it been tested, say through depths of water to see what it would sound like through that and through other atmospheric mediums?
+And one more question, if I may. Has the sound that you have recorded, has it been tested, say, through depths of water to see what it would sound like through that and through other atmospheric mediums?
 
 [02:39:13] Art Bell:  
-Oh, that's a very interesting. Thank you, all the way from Germany. Thank you for the call. That's a really interesting question, isn't it?
+Oh, that's a very interesting- thank you, all the way from Germany. Thank you for the call. That's a really interesting question, isn't it?
 
 [02:39:18] James Gilliland:  
-You know, it almost sounds when you listen to the background noise. It sounds like it's in space or underwater.
+You know, it almost sounds, when you listen to the background noise, it sounds like it's in space or underwater.
 
 [02:39:26] Art Bell:  
-Yeah,
+Yeah.
 
 [02:39:27] James Gilliland:  
 It has a real strange sound to it.
@@ -3134,34 +3167,34 @@ It has a real strange sound to it.
 So again, you've got to be able to reproduce with a lot of bass. You've got to have a lot of bass to really hear the full range of this thing. So, that's all I would say. I know that a lot of people aren't hearing it properly on their radios.
 
 [02:39:50] James Gilliland:  
-A lot of this needs more analysis, and it's brand new. I mean, the March 10th landing is very new, and we have shipped it out to certain people, and a couple of them I don't want to mention their name because you know until we get the evidence back, because it might change the outcome.
+A lot of this needs more analysis, and it's brand new. I mean, the March 10th landing is very new, and we have shipped it out to certain people, and a couple of them I don't want to mention their name because, you know, until we get the evidence back, because it might change the outcome.
 
 [02:40:06] Art Bell:  
-All right, yeah, we don't want to do that. First time caller line, you're on the air with James Gilliland. Hi.
+All right, yeah, we don't want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:40:12] Caller 6 (Tim):  
 Hi, James. This is Tim from Longmont. I'm wondering, do these beings believe in a higher power?
 
 [02:40:20] James Gilliland:  
-Yeah, we've talked about that earlier. They do. They believe in God. You might say they have a different image of it than we do. It's much more expansive than the images that most people have on Earth. I'll tell you what's really interesting is that I was given a talk at Mount Shasta, and a yogi was there. And when I showed these really large golden ships, the photographs we have of them, he just jumped up and down. He got all excited, and he started saying the vimanas, the vimanas.
+Yeah, we've talked about that earlier. They do. They believe in God. You might say they have a different image of it than we do. It's much more expansive than the images that most people have on Earth. I'll tell you what's really interesting is that I was given a talk at Mount Shasta, and a yogi was there. And when I showed these really large golden ships, the photographs we have of them, he just jumped up and down. He got all excited, and he started saying, "The vimanas, the vimanas."
 
 [02:40:52] Art Bell:  
 And it's hard to get a yogi excited.
 
 [02:40:54] James Gilliland:  
-Yeah, and he said he goes, those are the gods, you know, the ancient gods that they refer to in their ancient texts. So so it's kind of you know in Ezekiel he covers this quite a bit when he gives some pretty elaborate descriptions of shiny metallic discs coming out of the firmament. And that's true. Do they have calves' feet that are bronze and fire and brimstone coming out from under underneath them. They sound like a thousand rushing rivers when they land. So the in Amos and Job, they talk about the Pleiades and Orion and you know the other systems. So so it's in all the ancient texts and even on our site we have quite a few frescoes that are undeniable that have pictures of Mary and Jesus and Joseph in there with UFOs painted right into the background.
+Yeah, and he said- he goes, "Those are the gods, you know, the ancient gods that they refer to in their ancient texts." So it's kind of, you know, in Ezekiel he covers this quite a bit when he gives some pretty elaborate descriptions of shiny metallic discs coming out of the firmament. And that's true- do- they have calves' feet that are bronze and fire and brimstone coming out from underneath them. They sound like a thousand rushing rivers when they land. So the- in Amos and Job, they talk about the Pleiades and Orion and, you know, the other systems. So it's in all the ancient texts, and even on our site we have quite a few frescoes that are undeniable that have pictures of Mary and Jesus and Joseph in there with UFOs painted right into the background.
 
 [02:41:47] Caller 6 (Tim):  
-Did they explain to you to your understanding the concept of always was?
+Did they explain to you, to your understanding, the concept of "always was"?
 
 [02:41:53] James Gilliland:  
 Of what?
 
 [02:41:54] Art Bell:  
-Always was.
+"Always was."
 
 [02:41:56] James Gilliland:  
-Of always was?
+Of "always was"?
 
 [02:41:57] Art Bell:  
 Yes.
@@ -3173,34 +3206,34 @@ Yes, it's timeless.
 Say what?
 
 [02:42:02] Caller 6 (Tim):  
-I don't understand the always was.
+I don't understand the "always was."
 
 [02:42:03] Art Bell:  
-All right. I well, I don't know if anybody understands always was. In other words, something that has always been is probably as incomprehensible to us as
+All right. I- well, I don't know if anybody understands "always was." In other words, something that has always been is probably as incomprehensible to us as-
 
 [02:42:16] James Gilliland:  
 If you don't do time, you always are.
 
 [02:42:18] Art Bell:  
-As there being no end, you know how high is the sky, Daddy?
+As there being no end, you know, "How high is the sky, Daddy?"
 
 [02:42:22] James Gilliland:  
 Yeah.
 
 [02:42:22] Art Bell:  
-Where does the sky end? Does it come to some sort of brick wall? Well, that's a concept we can't quite grasp. But he was talking about always was. In other words, there has always been something.
+Where does the sky end? Does it come to some sort of brick wall? Well, that's a concept we can't quite grasp. But he was talking about "always was." In other words, there has always been something.
 
 [02:42:34] James Gilliland:  
-Yes. Yeah. They explained it as the best way they could explain to me was they said it's the one consciousness that encompasses all consciousness on all planes and all dimensions throughout the multiverses. It's and that same consciousness is within the individual, and we can expand that. We can believe we're just a personality and a body, or we can expand in consciousness and merge with the one consciousness.
+Yes. Yeah. They explained it as the best way they could explain to me was, they said, it's the one consciousness that encompasses all consciousness on all planes and all dimensions throughout the multiverses. It's- and that same consciousness is within the individual, and we can expand that. We can believe we're just a personality and a body, or we can expand in consciousness and merge with the one consciousness.
 
 [02:43:04] Art Bell:  
 All right, a wild card line. You're on the air with James. Hi.
 
 [02:43:08] Caller 7:  
-Yeah, I got a couple questions here, real quick. He said these things eat meat and other foods too, that like we do.
+Hey, yeah, I got a couple questions here, real quick. He said these things eat meat and other foods too, that like we do.
 
 [02:43:14] Art Bell:  
-Well, I'm the one who's throwing meat. He said primarily they're vegans, but a little bit of meat, I guess. Sometimes
+Well, I'm the one who threw in meat. He said primarily they're vegans, but a little bit of meat, I guess, sometimes.
 
 [02:43:20] Caller 7:  
 Would that explain the cattle mutilations then?
@@ -3209,19 +3242,19 @@ Would that explain the cattle mutilations then?
 Oh, now that's a good question. Cattle mutilations and crop circles are both good questions. Maybe James has some insight into those.
 
 [02:43:31] James Gilliland:  
-Sure. Yeah, I do. It seems that goes into you know a gray area, no pun intended, because there are lower level contacts you might say, and when you start talking about the grays, which are the little guys with the black eyes that most people hear about and talk about, that's where you have the cattle mutilation things going on and things of that nature, and some of the gray contacts seem to be benevolent and they don't have a problem with them, and some of them seem to be malevolent. So it looks as though that they're they were doing a lot of experimentation with cattle because cattle are at the top of the food chain, and they can really check out the environment through the animals higher up on the food chain. Is as far as you know all the contaminants and pollution.
+Sure. Yeah, I do. It seems that goes into, you know, a gray area, no pun intended, because there are lower-level contacts, you might say, and when you start talking about the grays, which are the little guys with the black eyes that most people hear about and talk about, that's where you have the cattle mutilation things going on and things of that nature, and some of the gray contacts seem to be benevolent and they don't have a problem with them, and some of them seem to be malevolent. So it looks as though that they're- they were doing a lot of experimentation with cattle because cattle are at the top of the food chain, and they can really check out the environment through the animals higher up on the food chain, as far as, you know, all the contaminants and pollution.
 
 [02:44:24] Art Bell:  
-Well, if that is what they're checking on, it's no wonder they're concerned. Caller.
+Well, if that is what they're checking on, it's no wonder they're concerned. Caller?
 
 [02:44:28] Caller 7:  
-Yeah. You also said that they step in case of a nuclear war or something like that. So, but what about like a life-threatening diseases that we can't cure? Will they step in with that pretty soon?
+Yeah. You also said that they step in in case of a nuclear war or something like that. So, but what about like a life-threatening diseases that we can't cure? Will they step in with that pretty soon?
 
 [02:44:38] James Gilliland:  
-You know, it's they have. It's sad because if you look at our society, we're pretty much run by the oil company, by the pharmaceutical companies, and you really look at in the war industry, and the enemy of the war industry is peace, and the enemy of the pharmaceutical companies is you know the cure, and you know the oil companies would be free energy, and so people wonder why is our planet so messed up right now? And to me, the answer is obvious: is that we have to start demanding that our leadership choose you know universal peace and brother sisterly love and a strong reverence for life and you know hold them to that as individuals, and then we'll turn this planet around. But the way it's set up right now, you know, anytime you do come out with a cure, if it's a cheap inexpensive cure, you're not going to see it. It's just going to disappear, get squashed, or banned.
+You know, it's- they have. It's sad because if you look at our society, we're pretty much run by the oil company, by the pharmaceutical companies, and you really look at it in the war industry, and the enemy of the war industry is peace, and the enemy of the pharmaceutical companies is, you know, the cure, and, you know, the oil companies would be free energy, and so people wonder, "Why is our planet so messed up right now?" And to me, the answer is obvious: is that we have to start demanding that our leadership choose, you know, universal peace and brother-sisterly love and a strong reverence for life and, you know, hold them to that as individuals, and then we'll turn this planet around. But the way it's set up right now, you know, anytime you do come out with a cure, if it's a cheap, inexpensive cure, you're not going to see it. It's just going to disappear, get squashed, or banned.
 
 [02:45:43] Art Bell:  
-Money rules, and everybody else walks. Old story, still as true today as ever. Unfortunately,
+Money rules, and everybody else walks. Old story, still as true today as ever. Unfortunately.
 
 [02:45:49] Caller 7:  
 I don't understand what is so wrong with stepping in with the evolution of us right now, though. If they're so far ahead of us, why not help us out?
@@ -3230,25 +3263,25 @@ I don't understand what is so wrong with stepping in with the evolution of us ri
 All right. Yeah, I think that's a good question.
 
 [02:45:59] James Gilliland:  
-Yeah, they are on certain levels, but their hands are tied again by free will, and a lot of us have chosen to support this kind of society. We've chosen to be a part of it, and we work within it and draw sustenance from it. So, so it's kind of like you know we can't go in there and force somebody to quit their job, force somebody to not participate in pollution, or for
+Yeah, they are on certain levels, but their hands are tied again by free will, and a lot of us have chosen to support this kind of society. We've chosen to be a part of it, and we work within it and draw sustenance from it. So it's kind of like, you know, we can't go in there and force somebody to quit their job, force somebody to not participate in pollution, or for-
 
 [02:46:23] Art Bell:  
 Yeah, that's all true.
 
 [02:46:25] James Gilliland:  
-Yeah, yeah, you can't go in there and force people to change. People have to make that change within and act on.
+Yeah, yeah, you can't go in there and force people to change. People have to make that change within and enact it.
 
 [02:46:31] Art Bell:  
 Well, but without having the transformational experience that you did, that change is rather unlikely, isn't it?
 
 [02:46:37] James Gilliland:  
-Yes, yes. It's going to be. You know, I think the best thing that ever happened to me was that near death experience, the drowning I experienced, because I was in commercial real estate when it happened, and I had people working for me, and I had the, you know, the fast car, the boat, the truck, all that, you know, all the outer appearances, and, you know, it did a major shift in my life, and I let that go, and I'm fine with it.
+Yes, yes. It's going to be- you know, I think the best thing that ever happened to me was that near-death experience, the drowning I experienced, because I was in commercial real estate when it happened, and I had people working for me, and I had the, you know, the fast car, the boat, the truck, all that, you know, all the outer appearances, and, you know, it did a major shift in my life, and I let that go, and I'm fine with it.
 
 [02:47:06] Art Bell:  
-Gotcha. All right. East of the Rockies, you're on the air with James Gilliland.
+Gotcha. All right. East of the Rockies, you're on the air with James Gilliland. Hi.
 
 [02:47:09] Caller 8 (Eric):  
-Hi. Hi. My name is Eric. I'm calling from Winnipeg, Manitoba.
+Hi. My name is Eric. I'm calling from Winnipeg, Manitoba.
 
 [02:47:13] Art Bell:  
 Yes, sir.
@@ -3257,25 +3290,25 @@ Yes, sir.
 I have a couple of questions I'd like to ask. The first one is with abductions. What did they say about this, the abduction of people and experimentation and so on?
 
 [02:47:23] Art Bell:  
-Here, here.
+Hear, hear.
 
 [02:47:24] James Gilliland:  
-Yeah, they've talked about that, and that goes back to the Greys and some other government projects and things of that nature. So that's kind of again, like I say, it's a gray area. It's intertwined. It's mixed, and the what I'm seeing now is the abduction phenomenon is taking a whole new light, and where it was a lot of fear and experimentation and things of that nature, the majority of it is changing right now, and it's becoming more of a teaching and learning experience, and kind of a symbiotic relationship. It's changing its nature. There still is some negativity going on, you know, in the low-level contacts, but it is diminishing and being phased out.
+Yeah, they've talked about that, and that goes back to the Grays and some other government projects and things of that nature. So that's kind of again, like I say, it's a gray area. It's intertwined. It's mixed, and the- what I'm seeing now is the abduction phenomenon is taking a whole new light, and where it was a lot of fear and experimentation and things of that nature, the majority of it is changing right now, and it's becoming more of a teaching and learning experience, and kind of a symbiotic relationship. It's changing its nature. There still is some negativity going on, you know, in the low-level contacts, but it is diminishing and being phased out.
 
 [02:48:08] Caller 8 (Eric):  
 Okay. Well, as far as physics is concerned, did they say anything about things like going forward in time, back in time, and general physics about the universe that might be interesting?
 
 [02:48:17] Art Bell:  
-Yeah, that's a good question. Any anything about the nature of the universe and physics that either we have wrong or have yet to learn, or
+Yeah, that's a good question. Anything about the nature of the universe and physics that either we have wrong or have yet to learn, or-
 
 [02:48:27] James Gilliland:  
-Yeah, a lot of what they're giving us right now, believe it or not, is in the crop circles, and they're showing us where we went wrong along the line in physics, and they're doing it through sacred geometry, and showing us how we have the formulas incorrect. Actually, I'm having a person here named Nassim Haramein, who's just phenomenal in this area, and he takes you all the way through, explains still point energy, free energy, the you know the universe and creation and the whole nine yards, and talks about the crop circles and what they're trying to show us, and when he lays his the sacred geometry out and shows how you go from the tetrahedron on out in a dual you know universe, the way we have a dual universe, it all lays out, but we're only looking at one side of the spectrum, which is the radioactive side of the universe. It's the big bang or the expanding balloon theory,
+Yeah, a lot of what they're giving us right now, believe it or not, is in the crop circles, and they're showing us where we went wrong along the line in physics, and they're doing it through sacred geometry, and showing us how we have the formulas incorrect. Actually, I'm having a person here named Nassim Haramein, who's just phenomenal in this area, and he takes you all the way through, explains still point energy, free energy, the, you know, the universe and creation and the whole nine yards, and talks about the crop circles and what they're trying to show us, and when he lays his- the sacred geometry out and shows how you go from the tetrahedron on out in a dual, you know, universe, the way we have a dual universe, it all lays out, but we're only looking at one side of the spectrum, which is the radioactive side of the universe. It's the Big Bang or the expanding balloon theory.
 
 [02:49:27] Art Bell:  
 Right?
 
 [02:49:28] James Gilliland:  
-But the problem is with an expanding balloon, you also have to have contraction on the other side, and they're saying there is no contraction. It's like an expanding balloon, and I love what Nassim says. He goes, "Well, what about the lungs blowing it up?" You know, so so this is how you get the still point energy. We have a general active side of the universe and a radioactive side, and the still point is in the middle, and that's where that that just total unlimited energy comes from.
+But the problem is with an expanding balloon, you also have to have contraction on the other side, and they're saying there is no contraction. It's like an expanding balloon, and I love what Nassim says. He goes, "Well, what about the lungs blowing it up?" You know, so this is how you get the still point energy. We have a generoactive side of the universe and a radioactive side, and the still point is in the middle, and that's where that just total unlimited energy comes from.
 
 [02:49:58] Art Bell:  
 All right, west of the Rockies, you're on the air with James Gilliland. Hi.
@@ -3290,31 +3323,31 @@ Hi there.
 Hello, James. I apologize if this has already been discussed because I worked during part of the show, but the question is regarding the sound. I heard not very long ago that the scientists stepped out on the limb and said that cats purr and actually heal themselves with that.
 
 [02:50:28] Art Bell:  
-That's not yes.
+That's a fact, yes.
 
 [02:50:29] Caller 9 (Kanan):  
-And I was when I came in and heard that sound. The first thing that came to my mind is it reminded me of that rolling purr of a cat. Yep. And I just wondered if that could be a sound that they you know put in their environment to get themselves healthy.
+And I was- when I came in and heard that sound, the first thing that came to my mind is it reminded me of that rolling purr of a cat. Yep. And I just wondered if that could be a sound that they, you know, put in their environment to keep themselves healthy.
 
 [02:50:46] James Gilliland:  
-Yeah, there's a cosmic pulse or like a heartbeat that goes throughout the universe that connects everything. And again, this is what's interesting. Is I asked them about that sound. The first thing I asked them, I go, What were you doing over Portland State University, and what they told me was it was called Higher Learning, and so they're working with all the students over there in their dream state and in their sleep state. They're actually preparing them on different levels and teaching them, and it's also yeah, it does have a real healing, calming effect when you hear that.
+Yeah, there's a cosmic pulse or like a heartbeat that goes throughout the universe that connects everything. And again, this is what's interesting, is I asked them about that sound. The first thing I asked them, I go, "What were you doing over at Portland State University?" And what they told me was it was called Higher Learning, and so they're working with all the students over there in their dream state and in their sleep state. They're actually preparing them on different levels and teaching them, and it's also- yeah, it does have a real healing, calming effect when you hear that.
 
 [02:51:21] Caller 9 (Kanan):  
-Yeah, I just immediately like relax. You could feel it in the in your chest. It was just very calming.
+Yeah, I just immediately like relax. You could feel it in your chest. It was just very calming.
 
 [02:51:26] Art Bell:  
 Yeah, I agree with that. Mm-hmm.
 
 [02:51:29] James Gilliland:  
-Well, it does trigger some very ancient knowledge too. It seems because I've seen people listen to that pulse and just go into trance and come back and go, what happened? Where'd I go? And they went into some old memories and started remembering all kinds of things.
+Well, it does trigger some very ancient knowledge, too, it seems, because I've seen people listen to that pulse and just go into trance and come back and go, "What happened? Where'd I go?" And they went into some old memories and started remembering all kinds of things.
 
 [02:51:50] Art Bell:  
-All right, caller.
+All right, caller?
 
 [02:51:51] Caller 9 (Kanan):  
 Yeah, thank you very much.
 
 [02:51:52] Art Bell:  
-Okay, thank you. I think we've got time for one more first-time caller line. You're on the air with James Gilliland. Hi.
+Okay, thank you. I think we've got time for one more. First-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:51:58] Caller 10 (Dawn):  
 Hi, I'm Dawn from Utah.
@@ -3329,10 +3362,10 @@ And I love your show.
 Thank you.
 
 [02:52:02] Caller 10 (Dawn):  
-New listener. I was wondering if they'd ever had a situation. I was on my way to work one time when I was in California about ten years ago, and I know I was on time when I left because I was still living at home at the time and spoke to my mother. But when I clocked into work, I was two hours late. Now I know at some point I lost two hours of time, but I don't know what occurred.
+New listener. I was wondering if they'd ever had a situation. I was on my way to work one time when I was in California about 10 years ago, and I know I was on time when I left because I was still living at home at the time and spoke to my mother. But when I clocked into work, I was two hours late. Now I know at some point I lost two hours of time, but I don't know what occurred.
 
 [02:52:26] Art Bell:  
-So I suppose you went to boss and said, "Listen, boss, I lost two hours."
+So I suppose you went to your boss and said, "Listen, boss, I lost two hours."
 
 [02:52:30] Caller 10 (Dawn):  
 They thought I was an idiot, and I called home to make sure that I was not losing my mind.
@@ -3341,13 +3374,13 @@ They thought I was an idiot, and I called home to make sure that I was not losin
 It's a really original excuse, and I'm remembering it.
 
 [02:52:38] Caller 10 (Dawn):  
-Yes, but I'm wondering if that does happen. They've had people where the what had occurred during that two hours has come to them because to this point I don't know what went on in that two hours that I lost.
+Yes, but I'm wondering if that does happen. They've had people where the- what had occurred during that two hours has come to them because to this point I don't know what went on in that two hours that I lost.
 
 [02:52:51] James Gilliland:  
-Yeah, I'll tell you what happened to me, and it's been documented too. I was working and remodeling a house, and I had to be in Beaverton, Oregon, early in the morning. I took off at eight o'clock, and I made it there at eight fifteen. I was walking in the door, and this is about you know an hour plus drive because I was going from The Dalles, Oregon, it's about an hour and a half drive or so, and I did the whole drive in 15 minutes. And when I walked in the door, I just was, you know, I didn't remember any scenery, anything, and I could not figure out how I got to the off ramp so quickly. And so when I walked in the door, the person I was meeting there, I said, "Call back at the other place where I left." And we called, and I said, "Hey, you're not going to believe this. I'm in Oregon," and they didn't believe me. They thought I was on a cell phone. And to this day, neither one of them believe that I was at you know left one house and was at the other house. They're still struggling with it.
+Yeah, I'll tell you what happened to me, and it's been documented too. I was working and remodeling a house, and I had to be in Beaverton, Oregon, early in the morning. I took off at 8 o'clock, and I made it there at 8:15. I was walking in the door, and this is about, you know, an hour-plus drive because I was going from The Dalles, Oregon, it's about an hour and a half drive or so, and I did the whole drive in 15 minutes. And when I walked in the door, I just was, you know, I didn't remember any scenery, anything, and I could not figure out how I got to the off-ramp so quickly. And so when I walked in the door, the person I was meeting there, I said, "Call back at the other place where I left." And we called, and I said, "Hey, you're not going to believe this. I'm in Oregon," and they didn't believe me. They thought I was on a cell phone. And to this day, neither one of them believe that I was at- you know, left one house and was at the other house. They're still struggling with it.
 
 [02:53:54] Art Bell:  
-Ma'am, I hate to cut you off, but
+Ma'am, I hate to cut you off, but-
 
 [02:53:55] Caller 10 (Dawn):  
 That's fine. At least I know I'm not the only one.
@@ -3371,16 +3404,16 @@ It was quite a job explaining all of this. It's a lot to get out.
 Oh, there's much more.
 
 [02:54:21] Art Bell:  
-I'm sure there is. But for staying up late with us and explaining all of this, and by the way, good luck to your webmaster. That link is up there now, and I suggest you all go take a look at it right now. Okay. Otherwise, the website give it to them. Okay,
+I'm sure there is. But for staying up late with us and explaining all of this, and by the way, good luck to your webmaster. That link is up there now, and I suggest you all go take a look at it right now. Okay. Otherwise, the website, give it to them.
 
 [02:54:36] James Gilliland:  
-It's ECETI dot org.
+Okay, it's `eceti.org`.
 
 [02:54:39] Art Bell:  
-ECETI dot org.
+`eceti.org`.
 
 [02:54:40] James Gilliland:  
-And yeah, and on the front page too are all the places I'll be speaking.
+And yeah, and on the front page, too, are all the places I'll be speaking.
 
 [02:54:44] Art Bell:  
 All right, right, E-C-E-T-I.
@@ -3401,4 +3434,4 @@ Good night, my friends.
 Thank you.
 
 [02:55:00] Art Bell:  
-Take care, James Gilliland. Absolutely incredible, huh?
+Take care. James Gilliland. Absolutely incredible, huh?
