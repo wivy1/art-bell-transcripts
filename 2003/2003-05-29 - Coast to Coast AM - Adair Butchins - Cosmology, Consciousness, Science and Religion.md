@@ -1587,7 +1587,7 @@ Well, that was Adair's analogy, folks, not mine. And he's across the sea, where 
 [02:34:19] Caller 9:  
 Oh, oh, great show, Art. I really appreciate it. Three quick questions for your guest, but first, I have an idea for a line tomorrow night. How about reserving an amateur astronomer line?
 
-[02:34:32] Unknown Speaker 3:  
+[02:34:32] Caller 9:  
 Ah, Planet X! I see it. It's coming. It's coming.
 
 [02:34:35] Art Bell:  
