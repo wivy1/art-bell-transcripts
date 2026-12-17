@@ -77,7 +77,7 @@ Ah, okay. So you had an opportunity just before we get into anything else to see
 Yes.
 
 [00:05:24] Art Bell:  
-We've been debating why the director of the movie is avoiding all press and all interviews, and I've been hearing from my audience about this movie. Now, let me tell you, some of the comments I've had lead me to believe that it might be the reception the movie is getting itself. I mean, I have got, well, all right, I've got. Here's one from somebody who's a theater employee and got to see it early the way you did, and he said, sitting in the theater with a bunch of friends, about 20 minutes into the movie, the hissing began. By the by, the time the people started dying in the movie, people actually were shouting, " I'm glad you're dead." Now it doesn't get any worse than that. Was it really that bad?
+We've been debating why the director of the movie is avoiding all press and all interviews, and I've been hearing from my audience about this movie. Now, let me tell you, some of the comments I've had lead me to believe that it might be the reception the movie is getting itself. I mean, I have got, well, all right, I've got. Here's one from somebody who's a theater employee and got to see it early the way you did, and he said, sitting in the theater with a bunch of friends, about 20 minutes into the movie, the hissing began. By the by, the time the people started dying in the movie, people actually were shouting, "I'm glad you're dead." Now it doesn't get any worse than that. Was it really that bad?
 
 [00:06:14] David Giammarco:  
 At the press screening, there were a lot of titters and giggling and that sort of thing, and certain plot spots in the film. Yes, I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
@@ -152,7 +152,7 @@ It's happening.
 They would destroy any future possibility they would ever have of having NASA consult on a movie.
 
 [00:09:07] Richard C. Hoagland:  
-Oh, a colleague at the other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, " Heck, I'm not going to get into bed with those people." Oh, those probably audit half of them.
+Oh, a colleague at the other part of the government. Because remember, it's one big unhappy family. You screw with one part of the government, and the other part is going to say, "Heck, I'm not going to get into bed with those people." Oh, those probably audit half of them.
 
 [00:09:20] Art Bell:  
 Yeah, sure. I mean, that's a little overdoing it, but I mean, you're right, Richard. It's screwing with the government. No, no question.
@@ -203,19 +203,19 @@ I called them yesterday, and you know, of course, get transferred around the age
 Of course,
 
 [00:12:05] David Giammarco:  
-And finally, I got someone to sort of speak to me, and I believe she was in charge of public affairs, media relations, whatever. And she said, you know, I just asked her, you know, about this film, what the reaction was, and she said, " I'm sorry, we're not allowed to comment on the film."
+And finally, I got someone to sort of speak to me, and I believe she was in charge of public affairs, media relations, whatever. And she said, you know, I just asked her, you know, about this film, what the reaction was, and she said, "I'm sorry, we're not allowed to comment on the film."
 
 [00:12:21] Art Bell:  
 What?
 
 [00:12:21] David Giammarco:  
-And I said, " Really?" And she kind of laughed a bit. She said, " No, we're not allowed to talk about the film." And I said, " So you can't give me a review, thumbs up, thumbs down, you know, kind of joking with her?" And she said, " Well," she said, " a number of people here at NASA have seen the film already." She said, " I can confirm that we did work on it, that we were consultants, we did have a hand in the making of the film."
+And I said, "Really?" And she kind of laughed a bit. She said, "No, we're not allowed to talk about the film." And I said, "So you can't give me a review, thumbs up, thumbs down, you know, kind of joking with her?" And she said, "Well," she said, " a number of people here at NASA have seen the film already." She said, "I can confirm that we did work on it, that we were consultants, we did have a hand in the making of the film."
 
 [00:12:41] Art Bell:  
 Yes.
 
 [00:12:42] David Giammarco:  
-And she said, " Other than that, I can't talk about it." and so I said, " Well, are you aware of this trailer that is running about a 25-year conspiracy and cover-up, and that on March 10th the conspiracy will be exposed?"
+And she said, "Other than that, I can't talk about it." and so I said, "Well, are you aware of this trailer that is running about a 25-year conspiracy and cover-up, and that on March 10th the conspiracy will be exposed?"
 
 [00:12:55] Art Bell:  
 Yes.
@@ -233,7 +233,7 @@ I didn't play it for her. No.
 You should have.
 
 [00:13:03] David Giammarco:  
-And then right away she said, " Is this about the face on Mars?" And I said, " Well, yes, it is."
+And then right away she said, "Is this about the face on Mars?" And I said, "Well, yes, it is."
 
 [00:13:08] Richard C. Hoagland:  
 Amazing. How many cover-ups can there be?
@@ -245,7 +245,7 @@ Yeah, really.
 That's right.
 
 [00:13:11] David Giammarco:  
-And so, and she said, she said, " Oh, I wasn't aware of that." And she said, " You're going to have to talk to somebody else about this." And she said, " I'll get them to call you. Can have your name and number and that sort of thing." And then never heard back from.
+And so, and she said, she said, "Oh, I wasn't aware of that." And she said, "You're going to have to talk to somebody else about this." And she said, "I'll get them to call you. Can have your name and number and that sort of thing." And then never heard back from.
 
 [00:13:24] Art Bell:  
 Yeah, I was going to say, I bet you got a real fast call, huh?
@@ -269,7 +269,7 @@ Right, and we got the chat box.
 After the images came out. NASA very carefully said politically to the press it would have no official comment.
 
 [00:14:40] Art Bell:  
-In my opinion, they didn't come out. It's like going down to the one-hour photo and a lady saying, " Sorry, sir, you know, your roll is all …"
+In my opinion, they didn't come out. It's like going down to the one-hour photo and a lady saying, "Sorry, sir, you know, your roll is all …"
 
 [00:14:48] Richard C. Hoagland:  
 But here's the important here's the important political point: a NASA camera, actually, was the Malin camera on a NASA spacecraft, had taken the pictures. No man, but people like [unclear: Edwin Albee] and you know many others, Mike Carr, all kinds of NASA scientists freely went on talk shows and TV and Dateline and CNN and had all kinds of thoughts and opinions about what the photograph showed. Even if there was quote no official NASA opinion, they were not told you can't talk about those pictures. And on a movie that doesn't count, where the First Amendment, as far as I understand, still holds sway in the District of Columbia, and this does not fall under the Hatch Act, which prevents politicking on federal property. That's what Al Gore got into trouble for a couple years ago. The employees, according to David's first person testimony, are permitted to talk about the film or even express their own opinion. This is bizarre.
@@ -337,7 +337,7 @@ Major classic, Richard. I give.
 During the Siskel and Ebert, now it took a generation for 2001 to become that classic. Almost, you know, from the time it was made to 2001.
 
 [00:20:06] Art Bell:  
-Well, yeah. When people first went to it, the critics said, " What the hell?" And I, people to this very day are saying, " What the hell?" But they still watch it. It's a great movie.
+Well, yeah. When people first went to it, the critics said, "What the hell?" And I, people to this very day are saying, "What the hell?" But they still watch it. It's a great movie.
 
 [00:20:14] Richard C. Hoagland:  
 Well, it's now like modern art, where if you don't understand it, you're with the in crowd. Therefore, you kind of go, go, yes, wonderful, great depth. Look, I think this film will become a classic if for no other reason. We know there's a face on Mars. We know there's a cover up. We know there's an alien ancient civilization with some connections, and this is the first major film dealing in the history of film with that reality. It cannot help but become a classic.
@@ -451,10 +451,10 @@ Sure.
 In this case none of that is available. Brian will just not talk to anybody.
 
 [00:25:15] Richard C. Hoagland:  
-You know the thing that strikes me about this is that normally when you play this game of conspiracy you have a great deal of speculation and almost no facts. Here we have a lot of facts and some interesting speculation based on the facts. Fact number one: NASA bed with Disney and De Palma on the making of this film. Everybody agrees. NASA is not saying, " Oh, we had nothing to do with it." They admit they had a lot to do with it. Fact number two, the director was Brian De Palma, whose brother, the physicist, was intimately connected with this enterprise investigation of the real face on Mars and the mysteries of Cydonia for almost ten years. Now, news tonight regarding that relationship, which we teased a couple nights ago, David.
+You know the thing that strikes me about this is that normally when you play this game of conspiracy you have a great deal of speculation and almost no facts. Here we have a lot of facts and some interesting speculation based on the facts. Fact number one: NASA bed with Disney and De Palma on the making of this film. Everybody agrees. NASA is not saying, "Oh, we had nothing to do with it." They admit they had a lot to do with it. Fact number two, the director was Brian De Palma, whose brother, the physicist, was intimately connected with this enterprise investigation of the real face on Mars and the mysteries of Cydonia for almost ten years. Now, news tonight regarding that relationship, which we teased a couple nights ago, David.
 
 [00:25:58] David Giammarco:  
-Well, thank you, Richard. When I was interviewing Story Musgrave, his handler was a employee, but works with NASA, and he handles a lot of. He's a liaison between Hollywood and NASA when they're involved in Hollywood productions, said to me that Bruce De Palma was on set last June, and he was involved. He was on set in Vancouver when they were shooting, and he was there. And I said, " Did you know that he passed away last summer?" And he didn't even know that.
+Well, thank you, Richard. When I was interviewing Story Musgrave, his handler was a employee, but works with NASA, and he handles a lot of. He's a liaison between Hollywood and NASA when they're involved in Hollywood productions, said to me that Bruce De Palma was on set last June, and he was involved. He was on set in Vancouver when they were shooting, and he was there. And I said, "Did you know that he passed away last summer?" And he didn't even know that.
 
 [00:26:30] Art Bell:  
 Really?
@@ -583,13 +583,13 @@ I mean, I know the trailer was only I think it's only been in the last two weeks
 Right?
 
 [00:33:08] David Giammarco:  
-Because one of the associates at Disney, you know, said, " I wish we had had this trailer, you know, weeks ago."
+Because one of the associates at Disney, you know, said, "I wish we had had this trailer, you know, weeks ago."
 
 [00:33:14] Art Bell:  
 Really?
 
 [00:33:14] David Giammarco:  
-Because they, you know, realized that this was a much better trailer, and they said, " What, you know?" I mean, the trailers up until now had been building it sort of as you know the space cowboys going out, you know, conquering the wild west of you know the new frontier out there in outer space, and it was patterned more after the Armageddon. This one, you know, cuts right to the chase.
+Because they, you know, realized that this was a much better trailer, and they said, "What, you know?" I mean, the trailers up until now had been building it sort of as you know the space cowboys going out, you know, conquering the wild west of you know the new frontier out there in outer space, and it was patterned more after the Armageddon. This one, you know, cuts right to the chase.
 
 [00:33:33] Art Bell:  
 So then it seems to me that if we could get to the production company that churned the second trailer out, there is a story to be told there that might answer some of our

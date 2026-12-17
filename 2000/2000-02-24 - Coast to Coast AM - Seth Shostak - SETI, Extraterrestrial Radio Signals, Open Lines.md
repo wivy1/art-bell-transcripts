@@ -377,7 +377,7 @@ Yeah, I know.
 You know this?
 
 [00:29:22] Art Bell:  
-Oh yeah, I know that. But it doesn't change a thing. In other words, it's so clearly there. You can call it an accident of the stars combined with the background and the lighting, and you'd be correct. But you'd also be correct if you stood back and looked at it and said, " Hey, man, look at the demon." But that's the
+Oh yeah, I know that. But it doesn't change a thing. In other words, it's so clearly there. You can call it an accident of the stars combined with the background and the lighting, and you'd be correct. But you'd also be correct if you stood back and looked at it and said, "Hey, man, look at the demon." But that's the
 
 [00:29:49] Caller 3 (Mike):  
 Beauty. That's not the beauty of it. But that's the irony of it. Is that although it is comprised of physical stars on a flag,
@@ -389,7 +389,7 @@ Yes,
 It does make up a demon.
 
 [00:30:03] Art Bell:  
-Yeah. Well, doesn't it strike you as odd that the stars would arrange themselves so, in the middle of two candidates for the presidency? I mean, of course, we can sit here and we can say it was laid over this way and that way and this way and that way, and you know, all of this came together to produce the face of a demon, or we can look at the picture and say, " Yo, that's the face of a demon."
+Yeah. Well, doesn't it strike you as odd that the stars would arrange themselves so, in the middle of two candidates for the presidency? I mean, of course, we can sit here and we can say it was laid over this way and that way and this way and that way, and you know, all of this came together to produce the face of a demon, or we can look at the picture and say, "Yo, that's the face of a demon."
 
 [00:30:27] Caller 3 (Mike):  
 Well, no, I completely agree. The you know there are also pentagrams.
@@ -401,7 +401,7 @@ Yeah.
 Turned on their side, that make up the face of a demon, which has to lend itself to some thought about What's really going on here?
 
 [00:30:46] Art Bell:  
-Yeah, it's one of those things. Thank you. It's one of those things where you can believe what you wish to believe and what what you are comfortable believing. But explain as you will about the stars and the lighting in the background and all the reasons that you think that image is apparent to people who see it. You've still got to sort of sit back and say, " Yeah, but that happened. I mean, there it is. There's the picture. It's startling. It's demonic." And then you can get down into being a pixel person and arranging the stars and all the rest of it. Well, sure, true, absolutely true, but awfully coincidental. I mean, really coincidental. West of the Rockies, you're on the air. Hello.
+Yeah, it's one of those things. Thank you. It's one of those things where you can believe what you wish to believe and what what you are comfortable believing. But explain as you will about the stars and the lighting in the background and all the reasons that you think that image is apparent to people who see it. You've still got to sort of sit back and say, "Yeah, but that happened. I mean, there it is. There's the picture. It's startling. It's demonic." And then you can get down into being a pixel person and arranging the stars and all the rest of it. Well, sure, true, absolutely true, but awfully coincidental. I mean, really coincidental. West of the Rockies, you're on the air. Hello.
 
 [00:31:34] Caller 4 (Kawasi):  
 Hello, Art Bell. This is Kawasi calling from West of the Rockies, and I'm fumbling for my
@@ -773,7 +773,7 @@ It seems to be working.
 Well, good. Yes, oh, indeed. Yes, the picture is changing, and all right. So here I am looking at these computers, which are, I guess, actively processing data as it's being received,
 
 [01:00:01] Seth Shostak:  
-That's what they do. In fact, we get these, you know, we get signals all the time here. As you can imagine, people often ask me, " Got any signals?" Well, we got signals, you know, at the rate of a few every minute.
+That's what they do. In fact, we get these, you know, we get signals all the time here. As you can imagine, people often ask me, "Got any signals?" Well, we got signals, you know, at the rate of a few every minute.
 
 [01:00:15] Art Bell:  
 Right, but you occasionally. Let me tell everybody how this show got planned. As usual, I got what seemed to be a really authentic message, saying, announcing to the world that SETI got a hit, and so as I usually do, I wake you up in the middle of the night out there in California, and ask you if it's the real thing. And you always tell me, ah, but when I called you this last time, you kind of paused, like something had happened, but it wasn't what they were saying.
@@ -785,13 +785,13 @@ Well, that's true, Art, because what I was trying to remember was the name of th
 Right.
 
 [01:00:58] Seth Shostak:  
-And see, I can't remember it now. But that had been an issue earlier this year, when we started getting all sorts of emails from people saying, " Hey, what about a hit on this particular star system?" And it took me a while to recall what the story on that thing was. It's unfortunately a fairly prosaic story. There was a reporter here when we were observing last March, and he he was writing stories for the Florida Florida Today newspaper, but it doesn't matter.
+And see, I can't remember it now. But that had been an issue earlier this year, when we started getting all sorts of emails from people saying, "Hey, what about a hit on this particular star system?" And it took me a while to recall what the story on that thing was. It's unfortunately a fairly prosaic story. There was a reporter here when we were observing last March, and he he was writing stories for the Florida Florida Today newspaper, but it doesn't matter.
 
 [01:01:29] Art Bell:  
 Right.
 
 [01:01:29] Seth Shostak:  
-In any case, he wrote some story about how one signal came in, and for a while it was looking like a good candidate. But you know, after a couple of minutes of checking, it turned out to be just another telecommunications satellite or some other source of interference. It kind of looked like a satellite, actually. But in any case, it was terrestrial, not extraterrestrial. It was, it wasn't AET. It was AT&T. Okay. So, but this fellow wrote up the story. You know, he made it somewhat dramatic. And the first half of the story described how everybody was getting excited. It's getting excited. It really looked good. And then the last paragraph of the story said, " But in fact, it turned out to be yet more earthly interference."
+In any case, he wrote some story about how one signal came in, and for a while it was looking like a good candidate. But you know, after a couple of minutes of checking, it turned out to be just another telecommunications satellite or some other source of interference. It kind of looked like a satellite, actually. But in any case, it was terrestrial, not extraterrestrial. It was, it wasn't AET. It was AT&T. Okay. So, but this fellow wrote up the story. You know, he made it somewhat dramatic. And the first half of the story described how everybody was getting excited. It's getting excited. It really looked good. And then the last paragraph of the story said, "But in fact, it turned out to be yet more earthly interference."
 
 [01:02:12] Art Bell:  
 Right.
@@ -1049,7 +1049,7 @@ It would only take one, Seth.
 That's right.
 
 [01:15:59] Art Bell:  
-It would only take one. Oh, why are we not actively transmitting? We've talked about this before, and you said there was this little brief transmission made some years ago, and there has been a lot of sentiment-Canadian scientists and others-who say, " Ah, no, no, no, we should not be transmitting. It's dangerous."
+It would only take one. Oh, why are we not actively transmitting? We've talked about this before, and you said there was this little brief transmission made some years ago, and there has been a lot of sentiment-Canadian scientists and others-who say, "Ah, no, no, no, we should not be transmitting. It's dangerous."
 
 [01:16:25] Seth Shostak:  
 Right. Well, yeah, there are several reasons why we don't transmit, but your first point should be addressed. There was a transmission, a famous one, from this telescope in 1974.
@@ -1091,13 +1091,13 @@ Well, we're hoping to see those masts pretty soon.
 That's what you're looking for. Would you give everybody a short biography of yourself? Tell us a little bit about yourself, your educational background, and how you got involved doing what you're doing.
 
 [01:22:04] Seth Shostak:  
-Well, it's a it's a long and fairly tedious story, so I'll just give you the three sentence version of it. My background's in radio astronomy, as a matter of fact, and for many years I was studying galaxies using radio telescopes. Now, when I was a student studying these galaxies, I was sitting alone in a radio observatory in California, in the Owens Valley, and it was three o'clock in the morning, and as was often the case in those days, I was completely alone. I was reading a book that had been written by a Russian physicist by the name of Joseph Shlovsky, but translated into English and added to by Carl Sagan, called " Intelligent Life in the Universe." And the point of this book was that the equipment I was sitting there using in the middle of the night amongst the coyotes and the cows could be used to communicate from one star system to the other, and that struck me as a pretty exciting idea. Didn't do much about it, but it was a pretty exciting idea.
+Well, it's a it's a long and fairly tedious story, so I'll just give you the three sentence version of it. My background's in radio astronomy, as a matter of fact, and for many years I was studying galaxies using radio telescopes. Now, when I was a student studying these galaxies, I was sitting alone in a radio observatory in California, in the Owens Valley, and it was three o'clock in the morning, and as was often the case in those days, I was completely alone. I was reading a book that had been written by a Russian physicist by the name of Joseph Shlovsky, but translated into English and added to by Carl Sagan, called "Intelligent Life in the Universe." And the point of this book was that the equipment I was sitting there using in the middle of the night amongst the coyotes and the cows could be used to communicate from one star system to the other, and that struck me as a pretty exciting idea. Didn't do much about it, but it was a pretty exciting idea.
 
 [01:23:06] Art Bell:  
 Very.
 
 [01:23:07] Seth Shostak:  
-Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, " Are you interested in a job here?" So that's more or less the way it went.
+Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
 
 [01:23:48] Art Bell:  
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
@@ -1202,7 +1202,7 @@ Don't.
 Yeah, if that's the best they can do.
 
 [01:28:51] Art Bell:  
-Yeah, but I mean, just something as sort of a headline to grab you and say, " Yaho, artificial."
+Yeah, but I mean, just something as sort of a headline to grab you and say, "Yaho, artificial."
 
 [01:28:57] Seth Shostak:  
 Yeah, that's true. Now you might do that, but some people have thought about this actually. Are you know, it's maybe early days to worry about what language to use if you're talking to aliens. But some people have thought about it, and the suggestions range from things like you're discussing prime numbers, the value of pi, maybe you know some mathematics, or as in contact, where they kind of start with algebraic equations and you know work that up into a language. That's that's certainly one possibility. Maybe it works out. But personally, I think that the better thing to do would be just to send pictures, send a picture dictionary. You know, here's your word, and here's the picture that it refers to. And you know, you know, the pictures have to be pretty universal. But maybe you could build up a vocabulary that way, and then forget the pictures and just send the words, which would be a much more efficient way of doing things.
@@ -1409,7 +1409,7 @@ There could be truth in that,
 But I know what it takes to get funding.
 
 [01:41:12] Seth Shostak:  
-Yeah. Now I hear you. What you're saying about 10 meters and it sounds like the band's dead, but in fact, all that's happening is everybody sitting around. I have to say, my own experience isn't quite the same. You know, if I get invited to a party and it sounds like it's going to be pretty dull, you know, I might suggest to my wife, " Well, I'll go to the party, but I'm not going to talk to anyone."
+Yeah. Now I hear you. What you're saying about 10 meters and it sounds like the band's dead, but in fact, all that's happening is everybody sitting around. I have to say, my own experience isn't quite the same. You know, if I get invited to a party and it sounds like it's going to be pretty dull, you know, I might suggest to my wife, "Well, I'll go to the party, but I'm not going to talk to anyone."
 
 [01:41:33] Art Bell:  
 And
@@ -1661,7 +1661,7 @@ If you could marshal that kind of energy, yes, I think you could. And so the que
 Oh, not necessarily, not yet. You never know when that signal might arrive. In other words, if they could send the signal, and there's still lots of targets out there, and it doesn't mean they've gotten around all the targets yet.
 
 [01:54:56] Seth Shostak:  
-Well, that's true. That may be. But the thing is to see that the problem is only that if you say, " Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or or did something, or put a big shell around a lot of stars.
+Well, that's true. That may be. But the thing is to see that the problem is only that if you say, "Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or or did something, or put a big shell around a lot of stars.
 
 [01:55:18] Art Bell:  
 Yes.
@@ -1802,7 +1802,7 @@ Yes
 Dot org as organization.
 
 [02:04:43] Art Bell:  
-Okay, Seth S E T H at SETI S E T I dot org. That's easy. Well, I'm sure you're going to get lots of mail with lots of comments. All right. Well, look, we were talking about the politics of reception. Let's finish that one up. I I just the Cold War is over, but we're worried about secrets leaking to China. China is building rockets. The what used to be the Soviet Union is looking more like the Soviet Union these days than less, that the leadership there is kind of hardcore right now. In other words, if there was a signal received, I just can't believe that we wouldn't be extremely concerned that there would not be military value in that signal. And so, before we would tell the Chinese, " Hey, guess what," or the Russians, " Hey, guess what," we would we'd take a you know little time out and we'd have a talk about it at some very high levels. Now, disabuse me of that notion.
+Okay, Seth S E T H at SETI S E T I dot org. That's easy. Well, I'm sure you're going to get lots of mail with lots of comments. All right. Well, look, we were talking about the politics of reception. Let's finish that one up. I I just the Cold War is over, but we're worried about secrets leaking to China. China is building rockets. The what used to be the Soviet Union is looking more like the Soviet Union these days than less, that the leadership there is kind of hardcore right now. In other words, if there was a signal received, I just can't believe that we wouldn't be extremely concerned that there would not be military value in that signal. And so, before we would tell the Chinese, "Hey, guess what," or the Russians, "Hey, guess what," we would we'd take a you know little time out and we'd have a talk about it at some very high levels. Now, disabuse me of that notion.
 
 [02:05:53] Seth Shostak:  
 Well, okay, since since you challenge me to do that, there are two lines of of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
@@ -1823,7 +1823,7 @@ All right, all very straightforward. Now the people we're going to call in in Au
 Sure,
 
 [02:07:14] Seth Shostak:  
-And telling all their relatives, " Hey, look, you know, looks like SETI's finally succeeded here. We got a got a signal, and we find it too." Okay. Now, so my first point is that you might not want to tell, for example, the Chinese or some other organ, some some other nation or group of people or whatever
+And telling all their relatives, "Hey, look, you know, looks like SETI's finally succeeded here. We got a got a signal, and we find it too." Okay. Now, so my first point is that you might not want to tell, for example, the Chinese or some other organ, some some other nation or group of people or whatever
 
 [02:07:33] Art Bell:  
 Potential adversary.
@@ -1859,7 +1859,7 @@ Well, it's an interesting idea, Art, but you know the thing is we've got to conv
 Well, let me give you an example of how it could be done. Washington decides it doesn't want this story to have legs, so it calls the British government and the Australian government, which make a few quick calls to the astronomers in question, and threaten all their funding. You will keep this quiet for a while, and all your funding is at stake.
 
 [02:09:12] Seth Shostak:  
-Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from from Canberra and says, " Sorry guys, we got to put the lid on this. It's either that or your job."
+Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
 
 [02:09:42] Art Bell:  
 Mm-hmm.
@@ -2000,7 +2000,7 @@ Okay, so that's running at the same time that we run this one. So we always use 
 Sure, sure.
 
 [02:14:40] Seth Shostak:  
-Okay. Well, our second telescope was down, and that was really the reason we got confused for so long. But that's not the point. The point is that we thought it was real. So I'm looking around, looking for those guys with the black fedoras and the narrow ties, right? Waiting for some government officials to show up and say, " What are you guys up to here?"
+Okay. Well, our second telescope was down, and that was really the reason we got confused for so long. But that's not the point. The point is that we thought it was real. So I'm looking around, looking for those guys with the black fedoras and the narrow ties, right? Waiting for some government officials to show up and say, "What are you guys up to here?"
 
 [02:15:00] Art Bell:  
 You were emailing all your friends and associates. Well,
@@ -2018,10 +2018,10 @@ Some people
 Were.
 
 [02:15:09] Seth Shostak:  
-But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, " Hi, Seth. Understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
+But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, "Hi, Seth. Understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
 
 [02:15:30] Seth Shostak:  
-And what we told them was, " Well, look, you know, everything we found so far has been interference. So, you know, we'll call you back in a couple of hours." And as it turned out, within a couple of hours, we began to get suspicious that this was the SOHO satellite, which it turned out to be. But the bottom line are two two lessons came out of this. One, you can be sure that the media will know about this before anybody else. And two, when you find a signal, it isn't like in Contact or any of the other movies where suddenly from one moment to the next, it's an aha, we got it.
+And what we told them was, "Well, look, you know, everything we found so far has been interference. So, you know, we'll call you back in a couple of hours." And as it turned out, within a couple of hours, we began to get suspicious that this was the SOHO satellite, which it turned out to be. But the bottom line are two two lessons came out of this. One, you can be sure that the media will know about this before anybody else. And two, when you find a signal, it isn't like in Contact or any of the other movies where suddenly from one moment to the next, it's an aha, we got it.
 
 [02:16:03] Art Bell:  
 How did the New York Times find out about it?
@@ -2108,7 +2108,7 @@ I see.
 Kind of primitive, you know. Anyway, a couple of points. Maybe we have already seen signals and don't recognize them. Maybe that intelligent life is farther out if we send a signal out farther, but maybe the older systems are farther out because they've been going out longer, and you know, so maybe more intelligent life will be looking this way, and maybe some of these UFOs that we've seen don't recognize our signals from an intelligence that's a little bit farther advanced than us.
 
 [02:22:00] Art Bell:  
-Well, that's that's the eternal question that we get when we do this show, and it's irresistible. And a lot of people, Seth, there's an attorney right now named Peter Gersten, who is in the middle of a lawsuit with the Department of Defense on these triangular craft that have been observed. And to be honest, Seth, there are. I know you cringe around the subject of UFOs, but man, I'll tell you, they have detected and seen all kinds of things, going across the Atlantic, fast walkers as they call them, all these unaccountable craft that seem to be traveling in our atmosphere and at impossible speeds, and I might add, turning at impossible angles and all that sort of thing. So inevitably, people often say, " Look, they're already here. What are you looking for?"
+Well, that's that's the eternal question that we get when we do this show, and it's irresistible. And a lot of people, Seth, there's an attorney right now named Peter Gersten, who is in the middle of a lawsuit with the Department of Defense on these triangular craft that have been observed. And to be honest, Seth, there are. I know you cringe around the subject of UFOs, but man, I'll tell you, they have detected and seen all kinds of things, going across the Atlantic, fast walkers as they call them, all these unaccountable craft that seem to be traveling in our atmosphere and at impossible speeds, and I might add, turning at impossible angles and all that sort of thing. So inevitably, people often say, "Look, they're already here. What are you looking for?"
 
 [02:22:50] Seth Shostak:  
 Right. Well, first, first off, just a technical point. I I don't know if it's possible for you to turn up the gain on what I hear because you're about five by three at this end, and that's okay with your voice, but I I can really hardly hear the callers.
@@ -2171,7 +2171,7 @@ Can be explained as atmospheric phenomena or aircraft or whatever-the whole list
 Sure.
 
 [02:26:18] Seth Shostak:  
-And ten percent of them cannot. The ten percent of they-they just come up empty-handed and say, " Well, we don't know what it was."
+And ten percent of them cannot. The ten percent of they-they just come up empty-handed and say, "Well, we don't know what it was."
 
 [02:26:24] Art Bell:  
 Ten percent still represents, using your language, a pretty large number.
@@ -2264,7 +2264,7 @@ No, you can ask whatever you want.
 All right, I'll put one to you. If if this technology came from outer space. then why is it that only the Americans have it? I mean, wouldn't the aliens also be interested in the nightlife in Rio, for example? And maybe the Brazilians have it, or maybe the Iraqis have it, or maybe the Chinese have it. I can't imagine that they confine their attentions to us, although we like to think that. But it just doesn't make much sense to me. So, I would think that there would be, you know, lots of countries that would be having these sorts of experiences and profiting from them.
 
 [02:34:13] Art Bell:  
-Well, that's true. We're talking about movies a lot. Did you ever see a movie called " At Play in the Fields of God"?
+Well, that's true. We're talking about movies a lot. Did you ever see a movie called "At Play in the Fields of God"?
 
 [02:34:22] Seth Shostak:  
 I did not. No,

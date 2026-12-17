@@ -53,7 +53,7 @@ And it was good, by the way. Did you Did you enjoy doing that?
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
 
 [00:03:50] Art Bell:  
-I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in in a little California town, in in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I, I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, " You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, " Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
+I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in in a little California town, in in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I, I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
 
 [00:04:58] Willie Nelson:  
 Yeah, if you're exposed to it over a period of time,
@@ -185,7 +185,7 @@ Jimmy Webb wrote that song.
 And what got all of you? I mean, that's quite quite a collection of the big names: Waylon Jennings, you, Johnny Cash, Chris Christopherson. What got you all together?
 
 [00:15:32] Willie Nelson:  
-Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Chris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, " What are y'all going to Switzerland for to do a Christmas show?" And Wayland said, " Because that's where Jesus was born." And the guy said, " Okay."
+Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Chris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, "What are y'all going to Switzerland for to do a Christmas show?" And Wayland said, "Because that's where Jesus was born." And the guy said, "Okay."
 
 [00:16:05] Art Bell:  
 Okay.
@@ -206,7 +206,7 @@ What do you think about that? I mean, how do you feel about that?
 Do you? Well, I I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all go into school out here. This is a university, and we're in we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going to, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
 
 [00:17:13] Art Bell:  
-I thought you might. I do too. I'm real concerned about the level of the grade level, as you pointed out, that we're at right now. You know, there's a lot of. Seems like there's not much reverence for life out there anymore, and it's getting to be less, not more. A lot of blank-eyed kids out there committing crimes, and you know, one of my favorite examples is when somebody used to go in to rob a Seven Eleven or something. They'd go in with a gun, say, " Give me your money," and the guy'd give him the money and put in a bag. He'd go run, get a car, and take off. Now they go in with a gun to rob Seven Eleven, say, " Give me your money," and they get the money and shoot the guy in the head as an afterthought and get in car and drive away.
+I thought you might. I do too. I'm real concerned about the level of the grade level, as you pointed out, that we're at right now. You know, there's a lot of. Seems like there's not much reverence for life out there anymore, and it's getting to be less, not more. A lot of blank-eyed kids out there committing crimes, and you know, one of my favorite examples is when somebody used to go in to rob a Seven Eleven or something. They'd go in with a gun, say, "Give me your money," and the guy'd give him the money and put in a bag. He'd go run, get a car, and take off. Now they go in with a gun to rob Seven Eleven, say, "Give me your money," and they get the money and shoot the guy in the head as an afterthought and get in car and drive away.
 
 [00:17:56] Willie Nelson:  
 Yeah,
@@ -445,7 +445,7 @@ Bed sleeping. In bed sleeping, yeah. my wife is, you know, I believe in the soul
 Too.
 
 [00:33:59] Art Bell:  
-And and boy, is she my soulmate? But she understands the way I feel about women. And when there's a pretty woman around, she points her out to me. That's an understanding woman. Yeah. Most women would say, " You don't look there."
+And and boy, is she my soulmate? But she understands the way I feel about women. And when there's a pretty woman around, she points her out to me. That's an understanding woman. Yeah. Most women would say, "You don't look there."
 
 [00:34:14] Willie Nelson:  
 Yeah.
@@ -760,7 +760,7 @@ I wanted to wanted to know when you have your next farm aid.
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
 
 [00:51:24] Art Bell:  
-And by the way, I I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, " Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
+And by the way, I I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
 
 [00:51:46] Willie Nelson:  
 Well, I got a few days off, and I'm planning on, you know, heading to my hideout.
@@ -775,7 +775,7 @@ Hello. Hello. Yeah, Willie.
 Yes, sir.
 
 [00:52:03] Caller 2 (Gary Unger):  
-Willie, this is Gary Unger, the real writer of " Born in USA," almost titled " God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
+Willie, this is Gary Unger, the real writer of " Born in USA," almost titled "God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
 
 [00:52:10] Willie Nelson:  
 Yes, sir. Okay.
@@ -861,7 +861,7 @@ Oh, I hope you do, sir. My second question for your millions of fans: please con
 Oh yeah.
 
 [00:53:39] Willie Nelson:  
-Well, there's a movie now that since you brought it up, there's a movie coming out at the end of this month called " Gone Fishing" with me and Joe Pesci and Danny Glover.
+Well, there's a movie now that since you brought it up, there's a movie coming out at the end of this month called "Gone Fishing" with me and Joe Pesci and Danny Glover.
 
 [00:53:48] Caller 3 (Robert):  
 Oh, that's great, Willie.
@@ -1068,7 +1068,7 @@ Thank you so much, and Art Bell, yes, sir. Please, please get him on again and a
 All right. Yeah, be glad to. How about you, Willie? What What kind of thinking did you do about about him about pot before you decided to be public about it?
 
 [01:03:19] Willie Nelson:  
-Well, it's one of those things that once you realize that that you have been lied to about something, you have to decide whether you want to do anything about it or whether you just want to lay down and roll over and say, " Well, those son of a guns lied to me."
+Well, it's one of those things that once you realize that that you have been lied to about something, you have to decide whether you want to do anything about it or whether you just want to lay down and roll over and say, "Well, those son of a guns lied to me."
 
 [01:03:33] Art Bell:  
 Yeah.
@@ -1290,7 +1290,7 @@ Yeah,
 I was. So marijuana takes the place of of booze.
 
 [01:10:03] Willie Nelson:  
-For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, " Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I started switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
+For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I started switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
 
 [01:10:37] Art Bell:  
 Yeah, what kind of drinker were you? A lot of people. Some people get happy. Some people get belligerent.
@@ -1434,7 +1434,7 @@ Zip six six nine. Willie, I I take it anything shows up in Spicewood with your n
 It'll get there.
 
 [01:14:51] Art Bell:  
-I I don't know how the postal department does it, but they've come to know me too, Willie, and people can address things to. I've seen actual. I've seen letters come to me that say, " Art Bell in the desert." Yeah. No zip code. In the desert, and somehow it gets to me. It's crazy.
+I I don't know how the postal department does it, but they've come to know me too, Willie, and people can address things to. I've seen actual. I've seen letters come to me that say, "Art Bell in the desert." Yeah. No zip code. In the desert, and somehow it gets to me. It's crazy.
 
 [01:15:10] Willie Nelson:  
 Yeah.
@@ -1659,7 +1659,7 @@ Don was a great producer who did the Border Borderline album that I did on on Co
 Yeah.
 
 [01:23:38] Willie Nelson:  
-He said, " Why don't we do a reggae album?" And I just wanted, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae. And he said, " Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called " Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
+He said, "Why don't we do a reggae album?" And I just wanted, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae. And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
 
 [01:24:06] Art Bell:  
 How do you like it?
@@ -1822,7 +1822,7 @@ Sure, I'm a big Barry Goldwater fan.
 Yeah, so am I. And I, I, he says so much of exactly what's on his mind that I think the press is getting afraid to go to him anymore.
 
 [01:31:40] Willie Nelson:  
-Well, you know, we've had a few guys around. All politicians haven't been bad. I think I like. Well, I like Barry Goldwater and I like Jimmy Carter and I like Harry Truman. I mean, these were some and Lyndon Johnson. I like these guys who would stand up and and say, " Wait a minute, you know, this is the way it is."
+Well, you know, we've had a few guys around. All politicians haven't been bad. I think I like. Well, I like Barry Goldwater and I like Jimmy Carter and I like Harry Truman. I mean, these were some and Lyndon Johnson. I like these guys who would stand up and and say, "Wait a minute, you know, this is the way it is."
 
 [01:31:59] Art Bell:  
 That's exactly what Barry Goldwater did. First time caller line, you're on the air with Willie Nelson. Hello. Hello there. Oh, whoops! I didn't push the button, so that's not going to work. First time caller line. Now you're on the air. I think.
@@ -1924,7 +1924,7 @@ What was your first question, hon?
 About the Supersuckers? He's been doing some recordings of them.
 
 [01:37:19] Willie Nelson:  
-Yeah, in fact, there was a whole album called " Twisted Willie" that Supersuckers and the Reverend Horton Heat and some more guys got together and did which I thought was great. They did a lot of my songs and they did put their own spin on them. And " Angel Flying Too Close to the Ground" was done with an electric sewing machine playing the rhythm.
+Yeah, in fact, there was a whole album called "Twisted Willie" that Supersuckers and the Reverend Horton Heat and some more guys got together and did which I thought was great. They did a lot of my songs and they did put their own spin on them. And " Angel Flying Too Close to the Ground" was done with an electric sewing machine playing the rhythm.
 
 [01:37:41] Art Bell:  
 Is that right? Hey, I want to. I'm going to switch topics on you real quick and ask you a real serious question. We've had some things happen in this country that're not so good, Willie. Down in Waco,
@@ -2054,7 +2054,7 @@ Well, yeah, she's a great writer, and she's there in Austin. She's an old friend
 But man, I'd love to go down that picnic.
 
 [01:44:29] Willie Nelson:  
-And Billy Joe Shaver, I mean, to me, he's still a young, a young writer. You know, back when with all this stuff about country music was going on, I knew I was in trouble when I heard those people say, " Well, I wish they'd play some of them old guys again, like George Strait and Randy Travis."
+And Billy Joe Shaver, I mean, to me, he's still a young, a young writer. You know, back when with all this stuff about country music was going on, I knew I was in trouble when I heard those people say, "Well, I wish they'd play some of them old guys again, like George Strait and Randy Travis."
 
 [01:44:44] Caller 19 (Gary):  
 Correct. Well, thank you, Willie. It's been a great pleasure.
@@ -2635,13 +2635,13 @@ Well, I think, yeah, I think people can they feel what you feel if you feel it d
 That that's exactly it. That's exactly it. Hold on, Willie. We're at the bottom of the hour. We'll be right back.
 
 [02:03:52] Unknown Speaker 2:  
-I was selling timeshare there at the time. And I saw these buses, and I said, " Surely that's not." And I drove up, and sure enough, it was you. But they said that you were in Wilmington, some place, getting ready for a concert, and I really had a hard time believing that. I thought you were on the golf course somewhere, but they wouldn't tell us where.
+I was selling timeshare there at the time. And I saw these buses, and I said, "Surely that's not." And I drove up, and sure enough, it was you. But they said that you were in Wilmington, some place, getting ready for a concert, and I really had a hard time believing that. I thought you were on the golf course somewhere, but they wouldn't tell us where.
 
 [02:04:08] Art Bell:  
 Do they protect you that way, Willie? Just so you can at least once in a while go off and play around quietly.
 
 [02:04:19] Willie Nelson:  
-Well, you know, it's as soon as the guys hit hit the stage area, well, everybody's kind of saying, " Well, we're Willie," and none of them know nothing.
+Well, you know, it's as soon as the guys hit hit the stage area, well, everybody's kind of saying, "Well, we're Willie," and none of them know nothing.
 
 [02:04:29] Art Bell:  
 So, yeah, that's nice. People in my little town are good about that too. A lot of them know where I am, but they don't say. And you know, they just don't say. West of the Rockies, you're on the air with Willie Nelson. Hi.

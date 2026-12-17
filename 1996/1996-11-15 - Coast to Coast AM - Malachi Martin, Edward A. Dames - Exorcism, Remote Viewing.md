@@ -8,7 +8,7 @@
 It's Art Bell and Father Malachi Martin
 
 [00:00:04] Art Bell:  
-From the High Desert in the Great American Southwest. I bid you all good morning, good evening, as the case may be, across all these time zones, covering an area from the Tahitian and Hawaiian Islands in the West, all the way across Flyover Country to the Caribbean and the U.S. Virgin Islands, soon Puerto Rico, by the way, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight we're going to have Father Doctor Malachi Martin on once again. What a pleasure! And I've got a bit of a surprise for you. You may recall that Dr. Martin was. We're going to figure out Dr. Martin, Father Martin, Malachi. We'll see what he prefers. You may recall that in the last program, Malachi was asked about remote viewing, and his response was that it was nitroglycerin for the soul. After that program, I had a call from Ed Dames, who said, " You know, I'd like to have a word or two with Father Martin about that." And so, just as sort of a forethought, I guess, I spoke with Ed Dames earlier in the evening, and Father Martin has agreed to speak with Ed Dames. So at midnight tonight, or in about an hour, we're going to do exactly that, and that should be nitroglycerin for the radio. It certainly will be interesting. Will Pope John Paul II be forced to resign? Opposing forces battle for power over pivotal issues. Will there be a Mister and Misses Pope? Will women be ordained Catholic priests? Are traditional Christians on the way back to the catacombs? Will homosexual marriages be sanctioned? The long-running covert warfare against Pope John Paul II, led by powerful members of his own hierarchy, including cardinals and bishops in Rome, in the U.S. and around the world, is broken into the open over the past five months. It's going to end within the next 12. The prize is control of one of the world's most powerful positions. So predicts former Vatican insider and best-selling author Dr. Malachi Martin, in his latest national bestseller, Windswept House. It's a Doubleday book, already recognized as quote one of the most powerful books of the decade end quote. As in his earlier bestsellers, Vatican and the Final Conclave, Father Martin again draws aside the thick veil of secrecy that surrounds the world's oldest political power and vast financial empire known as the Vatican. This time, he unveils a deadly global war, a winner-take-all campaign aimed at the target of targets' control of the power cockpit of the world, a war for control of the papacy itself, as the nerve center of the only up-and-running, self-sustaining worldwide governing structure. And this evening, I think what I'm going to do is let Dr. Martin speak for himself. But before he does, Dr. Welcome to the program. How would you prefer to be addressed, Malachi, Doctor Martin, Father Martin.
+From the High Desert in the Great American Southwest. I bid you all good morning, good evening, as the case may be, across all these time zones, covering an area from the Tahitian and Hawaiian Islands in the West, all the way across Flyover Country to the Caribbean and the U.S. Virgin Islands, soon Puerto Rico, by the way, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight we're going to have Father Doctor Malachi Martin on once again. What a pleasure! And I've got a bit of a surprise for you. You may recall that Dr. Martin was. We're going to figure out Dr. Martin, Father Martin, Malachi. We'll see what he prefers. You may recall that in the last program, Malachi was asked about remote viewing, and his response was that it was nitroglycerin for the soul. After that program, I had a call from Ed Dames, who said, "You know, I'd like to have a word or two with Father Martin about that." And so, just as sort of a forethought, I guess, I spoke with Ed Dames earlier in the evening, and Father Martin has agreed to speak with Ed Dames. So at midnight tonight, or in about an hour, we're going to do exactly that, and that should be nitroglycerin for the radio. It certainly will be interesting. Will Pope John Paul II be forced to resign? Opposing forces battle for power over pivotal issues. Will there be a Mister and Misses Pope? Will women be ordained Catholic priests? Are traditional Christians on the way back to the catacombs? Will homosexual marriages be sanctioned? The long-running covert warfare against Pope John Paul II, led by powerful members of his own hierarchy, including cardinals and bishops in Rome, in the U.S. and around the world, is broken into the open over the past five months. It's going to end within the next 12. The prize is control of one of the world's most powerful positions. So predicts former Vatican insider and best-selling author Dr. Malachi Martin, in his latest national bestseller, Windswept House. It's a Doubleday book, already recognized as quote one of the most powerful books of the decade end quote. As in his earlier bestsellers, Vatican and the Final Conclave, Father Martin again draws aside the thick veil of secrecy that surrounds the world's oldest political power and vast financial empire known as the Vatican. This time, he unveils a deadly global war, a winner-take-all campaign aimed at the target of targets' control of the power cockpit of the world, a war for control of the papacy itself, as the nerve center of the only up-and-running, self-sustaining worldwide governing structure. And this evening, I think what I'm going to do is let Dr. Martin speak for himself. But before he does, Dr. Welcome to the program. How would you prefer to be addressed, Malachi, Doctor Martin, Father Martin.
 
 [00:03:49] Malachi Martin:  
 I think, Art, under the circumstances, seeing that I'm known to you and you're known to me and your listeners, I think I'd better be called Malachi Martin. Everybody knows that I'm a Roman Catholic priest, practicing one, and that I have several doctorates. And let's not emphasize either aspect. Just call me by my name, Malachi Martin.
@@ -110,7 +110,7 @@ Urging it not to allow doctor-assisted suicide.
 Yes, he did. He did, and in that he was joined by hundreds of organizations and that sort of business proposing the same thing. And by the way, the Clinton administration itself has decided and declared that it itself discourages the idea of any any action on the part of the Supreme Court of the United States favoring doctor-assisted suicide.
 
 [00:13:34] Art Bell:  
-How would you, doctor, argue against somebody who would say, " Look, I'm in the last stages of a horrible disease. I'm racked by pain. My life is no longer functional in any way that I can measure or want to measure, and I wish not to suffer out these last few days, and wish to take my own life or have somebody assist me in that process, whatever the case may be." In other words, the argument of " It's my life. Whose life is it anyway?"
+How would you, doctor, argue against somebody who would say, "Look, I'm in the last stages of a horrible disease. I'm racked by pain. My life is no longer functional in any way that I can measure or want to measure, and I wish not to suffer out these last few days, and wish to take my own life or have somebody assist me in that process, whatever the case may be." In other words, the argument of " It's my life. Whose life is it anyway?"
 
 [00:14:03] Malachi Martin:  
 Yes. The the the main the the difficulty in answering a question like that, which is easy, is to be answered. Finally, in all honesty, is that this cannot be regarded isolate. isolatedly as a personal problem, because unless one is totally an atheist and one does not believe in any sense that God has any right or has a say in anything, or that God even exists, the difficulty is also that what it would open up, by way and even the American government in its comments to the Supreme Court is of that opinion, and Bernardin was too, and most of the organisations, hundreds of them, that have communicated with the Supreme Court, say the same thing. It opens a Pandora's box, and finally, there's this fact about it that you can nowadays, within the limits of medical practice and medical ethics, you can obtain palliatives for your pain, which will diminish the stress of it all.
@@ -251,7 +251,7 @@ First of all, I'm a man of God in the sense that I'm supposed to be devoted to G
 Right.
 
 [00:27:08] Malachi Martin:  
-I have never yet doubted the divinity of Jesus. I've never doubted the existence of heaven, and of hell and of purgatory. I've never doubted the value of His cross to solve life's problems. I've never doubted the creation of the world by God. No, I've never doubted that. What I have had by way of difficulties were the governing of my own passions and my own fears, above all my fears, because I remember my grandfather saying to me, if I could be personal, he said once when I expressed some fears, I was about 18 at that time and about to leave home forever and not go back. He said, " Measure your love of God by the quantum." He used that word, the quantum of fear in your heart. And it's been a lesson all my life. And I've been dealing with fears that anybody has.
+I have never yet doubted the divinity of Jesus. I've never doubted the existence of heaven, and of hell and of purgatory. I've never doubted the value of His cross to solve life's problems. I've never doubted the creation of the world by God. No, I've never doubted that. What I have had by way of difficulties were the governing of my own passions and my own fears, above all my fears, because I remember my grandfather saying to me, if I could be personal, he said once when I expressed some fears, I was about 18 at that time and about to leave home forever and not go back. He said, "Measure your love of God by the quantum." He used that word, the quantum of fear in your heart. And it's been a lesson all my life. And I've been dealing with fears that anybody has.
 
 [00:28:05] Art Bell:  
 Should people fear God?
@@ -332,7 +332,7 @@ Imagine we wonder about these things all the time we are on this earth.
 I imagine if we are humble at all, if we are realistic and stop having too many illusions, I suppose the great thing is not to be.
 
 [00:36:42] Art Bell:  
-Doctor, I've got to show to you. There, we'll be right back, and when we come back, Major Dames, I'm Art Bell. Well, okay, everybody, buckle down. We're entering unknown territory here. My guest is Dr. Malachi Martin, and he'll be back in a moment. And when he is with us, we'll be side texts Ed Dames. Dr. Martin on the program last time was asked about remote viewing. His comment was, " It was nitroglycerin for the soul," and I think we'll take that matter up in a moment. Now, to the matter at hand, my guest, Dr. Malachi Martin. Doctor, welcome back.
+Doctor, I've got to show to you. There, we'll be right back, and when we come back, Major Dames, I'm Art Bell. Well, okay, everybody, buckle down. We're entering unknown territory here. My guest is Dr. Malachi Martin, and he'll be back in a moment. And when he is with us, we'll be side texts Ed Dames. Dr. Martin on the program last time was asked about remote viewing. His comment was, "It was nitroglycerin for the soul," and I think we'll take that matter up in a moment. Now, to the matter at hand, my guest, Dr. Malachi Martin. Doctor, welcome back.
 
 [00:37:36] Malachi Martin:  
 Thank you very much, Art. Thank you for having me. It's a pleasure.
@@ -742,7 +742,7 @@ Sure.
 Could Ed's understanding or enlightenment protect him against possession?
 
 [01:13:33] Malachi Martin:  
-It could, given merely the words he has used and the phrases he has used and what he has said, I find no trace of the things that betray the innate weakness, or vanity, or pride, or self-reliance. I find a godliness in it, and that is one of the keys to it. He should be protected against it because the grace, our supernatural grace, is there. And all I'm doing is saying that that has been with him apparently all along because he he started his own career as a young man and then getting into the the dark corners and getting the light to see the lurking dangers that were there, to be able to detect an angel of light, which is really the the shadow itself pretending and trying to deceive him. So yes, the answer is yes. He he can do that with impunity, but but then that would mean that if if I were to be fully and completely thorough in that in that answer, I'd have to sit down with Ed and say to him, " All right, now tell me how you pray and how you think and how you behave and how you live and your morality itself." And I have no intention of doing that to Ed because he wouldn't do it to me in public anyway.
+It could, given merely the words he has used and the phrases he has used and what he has said, I find no trace of the things that betray the innate weakness, or vanity, or pride, or self-reliance. I find a godliness in it, and that is one of the keys to it. He should be protected against it because the grace, our supernatural grace, is there. And all I'm doing is saying that that has been with him apparently all along because he he started his own career as a young man and then getting into the the dark corners and getting the light to see the lurking dangers that were there, to be able to detect an angel of light, which is really the the shadow itself pretending and trying to deceive him. So yes, the answer is yes. He he can do that with impunity, but but then that would mean that if if I were to be fully and completely thorough in that in that answer, I'd have to sit down with Ed and say to him, "All right, now tell me how you pray and how you think and how you behave and how you live and your morality itself." And I have no intention of doing that to Ed because he wouldn't do it to me in public anyway.
 
 [01:14:55] Art Bell:  
 All right, Ed, do you want to hang on a little bit longer?
@@ -934,7 +934,7 @@ Reprehensible. What grade of immorality? How far, venial or mortal, is something
 So it it's the book is not an advocacy. Wasn't an advocacy tool for you. You didn't advocate that he should sign us and resign.
 
 [01:32:22] Malachi Martin:  
-No, no, no. I leave it appendent. The book ends on a pendent note, and I've been blamed for that. They said, " Why didn't you decide the issue?" I said, " Well, the issue has not been yet decided by the man who must decide it."
+No, no, no. I leave it appendent. The book ends on a pendent note, and I've been blamed for that. They said, "Why didn't you decide the issue?" I said, "Well, the issue has not been yet decided by the man who must decide it."
 
 [01:32:34] Art Bell:  
 All right. I want to ask you about those three areas: that is, population, the option of marriage for priests, and perhaps the women's movement and their place in the church. We'll be right back. My guest is Dr. Malachi Martin. All right. Here we go. Back now to Dr. Malachi Martin in Manhattan, where it's getting very late. Welcome back to the show, Doctor.
@@ -1039,7 +1039,7 @@ Abstention. Abstention. Yeah.
 All right. There are many fathers said that the reason that Catholicism has this view is because the Church wants more Catholics.
 
 [01:39:06] Malachi Martin:  
-Yes, that was an old shibboleth against the Church, but actually, I've never found a trace of that. I've passed through all the ashrams of training, philosophy, theology, and papal service, and that never enters into it. It's never that. It's the horror of interfering with an act which is of itself a natural entity. And I've never seen any place, by the way, in any of the theoreticians or the theologians, or in the books or in the lectures. And I passed through it all. I spent 18 years training before they allowed me preach a sermon. I've never found a trace of that mentality officially. Now it may be that somebody said, " Well, let's have as many babies as we can, pal."
+Yes, that was an old shibboleth against the Church, but actually, I've never found a trace of that. I've passed through all the ashrams of training, philosophy, theology, and papal service, and that never enters into it. It's never that. It's the horror of interfering with an act which is of itself a natural entity. And I've never seen any place, by the way, in any of the theoreticians or the theologians, or in the books or in the lectures. And I passed through it all. I spent 18 years training before they allowed me preach a sermon. I've never found a trace of that mentality officially. Now it may be that somebody said, "Well, let's have as many babies as we can, pal."
 
 [01:39:52] Art Bell:  
 Well, we did talk about politics earlier.
@@ -1159,7 +1159,7 @@ Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls.
 Really, Rome's pollster.
 
 [01:47:36] Malachi Martin:  
-Oh yes, Rome's pollster. And here, Rome has its pollster in every country, and they take polls on the point, and they don't always listen to the polls, as I say. They don't even pretend they take them, but they do, and they have this index of leading Catholic indicators, which indicate the condition of Catholicism, and it's published there. They finally are beginning to publish that. Now, what do I? This is regards the actual mounting pressures. There are big pressures mounting, and there are underlying faults in the pressure. For instance, it is said by many priests and many bishops, stupidly, by the way, they say, " Well, if we did this, we'd have less deviancy, less pedophilia." Which, of course, is garbage psychologically. Any psychologist or any psychiatrist will tell you that there's more deviancy amongst married people than amongst celibates.
+Oh yes, Rome's pollster. And here, Rome has its pollster in every country, and they take polls on the point, and they don't always listen to the polls, as I say. They don't even pretend they take them, but they do, and they have this index of leading Catholic indicators, which indicate the condition of Catholicism, and it's published there. They finally are beginning to publish that. Now, what do I? This is regards the actual mounting pressures. There are big pressures mounting, and there are underlying faults in the pressure. For instance, it is said by many priests and many bishops, stupidly, by the way, they say, "Well, if we did this, we'd have less deviancy, less pedophilia." Which, of course, is garbage psychologically. Any psychologist or any psychiatrist will tell you that there's more deviancy amongst married people than amongst celibates.
 
 [01:48:23] Art Bell:  
 So
@@ -1197,7 +1197,7 @@ Once again, here I am.
 My guest is Dr. Malachi Martin, and here's the plan. We're going to ask him a little bit about women in the clergy, and then after that, we're going to open up the lines, and I'm going to turn Father Martin over to you, and you can ask him anything you want, ranging from questions with regard to exorcisms to the church, to Rome, to his attitudes about any number of things, and we'll just see what's out there. Now, back to Dr. Malachi Martin. Dr. Martin, maybe this will set it off properly. I just got a fax. It says, " Art, there is no question that there have been horrible injustices toward women throughout history, but it seems today as if the feminists are so determined to achieve equality with men that they do not care whether they concurrently bring down the very institutions they are trying to achieve equality in. How do you feel about that?
 
 [01:53:37] Malachi Martin:  
-I'll tell you. The first thing that strikes me is this, and I've often asked women, very powerful women I know who are leaders in, say, there's a group called Women's Leadership Forum, and I know all the leaders very well personally. I've eaten with them and walked with them and talked with them and discussed things and wobbled with them in a friendly, loving fashion. I've always asked them when they happen to use the expression, " Who wants to be equal to a man?" And if I want to be equal to you, it means that I regard you as superior.
+I'll tell you. The first thing that strikes me is this, and I've often asked women, very powerful women I know who are leaders in, say, there's a group called Women's Leadership Forum, and I know all the leaders very well personally. I've eaten with them and walked with them and talked with them and discussed things and wobbled with them in a friendly, loving fashion. I've always asked them when they happen to use the expression, "Who wants to be equal to a man?" And if I want to be equal to you, it means that I regard you as superior.
 
 [01:54:13] Art Bell:  
 Uh huh. I
@@ -1275,13 +1275,13 @@ Yes, I am. I'm dyed in the wool in that. It has informed my entire existence and
 So you must have a great sympathy then for the Pope who is being assaulted by the liberals.
 
 [02:01:18] Malachi Martin:  
-Yes, I am. But see, I do know that there's this inconsistency in my Pope, which I regret very much. But he has it, and I have to bow in front of consistencies. most of our characters are inconsistency, are inconsistent, and his inconsistencies as follows: that on questions of say abortion, contraception, homosexuality, genetic experiments, anything like that, he is absolutely adamant, absolutely adamant. On everything else, he's liberal. He really is liberal. By the way, if you go to the Holy Father and say to the Holy Father, " May I commission abortion?", he will he gets airborne. You know, sparks fly.
+Yes, I am. But see, I do know that there's this inconsistency in my Pope, which I regret very much. But he has it, and I have to bow in front of consistencies. most of our characters are inconsistency, are inconsistent, and his inconsistencies as follows: that on questions of say abortion, contraception, homosexuality, genetic experiments, anything like that, he is absolutely adamant, absolutely adamant. On everything else, he's liberal. He really is liberal. By the way, if you go to the Holy Father and say to the Holy Father, "May I commission abortion?", he will he gets airborne. You know, sparks fly.
 
 [02:02:00] Art Bell:  
 Sure.
 
 [02:02:00] Malachi Martin:  
-And same thing with contraception. Same thing with homosexuality. Same thing with divorce and remarriage. No, sir, nothing like that. But if you say to the Holy Father, " I would like to see women priests," He becomes pathetic. He will say to you, " I wish I had the power." There's no sudden. He doesn't become airborne. He's not protesting, but he wished he had. And by the way, in year 1995, there was a meeting of 15,000 altar servers. You know those people that serve the masses in the churches. In St. Peter's Square, 15,000 of them, and the Pope came out to address them, and he came out on the famous balcony of St. Peter's. Now there were, by the way, there were 4,000 girl servers there amongst the 15,000, and he knew that. And he said to them in his speech, which was an enthusiastic speech, he said, " I hope that some of you or the majority of you will one day celebrate mass at the altar."
+And same thing with contraception. Same thing with homosexuality. Same thing with divorce and remarriage. No, sir, nothing like that. But if you say to the Holy Father, "I would like to see women priests," He becomes pathetic. He will say to you, "I wish I had the power." There's no sudden. He doesn't become airborne. He's not protesting, but he wished he had. And by the way, in year 1995, there was a meeting of 15,000 altar servers. You know those people that serve the masses in the churches. In St. Peter's Square, 15,000 of them, and the Pope came out to address them, and he came out on the famous balcony of St. Peter's. Now there were, by the way, there were 4,000 girl servers there amongst the 15,000, and he knew that. And he said to them in his speech, which was an enthusiastic speech, he said, "I hope that some of you or the majority of you will one day celebrate mass at the altar."
 
 [02:02:58] Art Bell:  
 Oh my! So he knew
@@ -1341,7 +1341,7 @@ Yes,
 We sort of look up and say, Lord, these people are out of their minds. Get me out of Get me out of here! I'm ready to go.
 
 [02:05:19] Malachi Martin:  
-That is a sentiment that starts as a tiny voice about my age. I'm sure when I get to the end of the 70s, I'll be saying, " Lord, look, please give me a ticket." You know, heaven must be on us all. I suppose it's inevitable because so many of your friends go, so many things change, that you feel that you're no longer really at home. Do you understand me?
+That is a sentiment that starts as a tiny voice about my age. I'm sure when I get to the end of the 70s, I'll be saying, "Lord, look, please give me a ticket." You know, heaven must be on us all. I suppose it's inevitable because so many of your friends go, so many things change, that you feel that you're no longer really at home. Do you understand me?
 
 [02:05:42] Art Bell:  
 Yes, I certainly do.
@@ -1769,7 +1769,7 @@ Same process, but be childlike. Not you must be childlike in your trust, as you 
 Ask him as a father, in other words.
 
 [02:22:35] Malachi Martin:  
-Ask him as a father and say, " You want me to give you glory. You want me to love you. I feel the urge. You've given me this instinct. Now show me how, because I do not know how."
+Ask him as a father and say, "You want me to give you glory. You want me to love you. I feel the urge. You've given me this instinct. Now show me how, because I do not know how."
 
 [02:22:46] Caller 4 (Tim):  
 Okay. Thank you very much.
@@ -2073,10 +2073,10 @@ I see.
 So I mean, it does. It confirms that, but it doesn't give us much more light about Caiaphas. The the only light we have is really from the gospel.
 
 [02:32:14] Caller 7 (Beverly):  
-Well, I thought in the Gospel of Christ saying, " And you shall see me, Christ returning in glory," or whatever they.
+Well, I thought in the Gospel of Christ saying, "And you shall see me, Christ returning in glory," or whatever they.
 
 [02:32:20] Malachi Martin:  
-Yes. Well, he. Well, what he said was this: When Caiaphas, a Jew, I said to him, " Listen, I, I impose a note on you as a Jew, and I'm a, I'm, I'm a priest. Tell me, do you claim to be the Son of God?"
+Yes. Well, he. Well, what he said was this: When Caiaphas, a Jew, I said to him, "Listen, I, I impose a note on you as a Jew, and I'm a, I'm, I'm a priest. Tell me, do you claim to be the Son of God?"
 
 [02:32:32] Caller 7 (Beverly):  
 Yes.
@@ -2106,7 +2106,7 @@ For the Caiaphas, listen or not is something else. Only God can judge him.
 Is it true, also, Father? There should be a sign in the sky.
 
 [02:33:06] Art Bell:  
-Well, I would say so. She said, " Is it true there would be a sign in the sky?" And you certainly alluded to that. With keep your eyes on the sky.
+Well, I would say so. She said, "Is it true there would be a sign in the sky?" And you certainly alluded to that. With keep your eyes on the sky.
 
 [02:33:14] Malachi Martin:  
 Of course, there will be a sign in the sky.
@@ -2249,7 +2249,7 @@ John Fitzgerald.
 Father John Fitzgerald. Fitz, we call him. He's a very good priest. He's at the Queen of Heaven Church, on Claremont Avenue, and he will help you. Tell him that you spoke to Malachi Martin.
 
 [02:38:42] Caller 10:  
-Okay. Well, what do I do about my friend? That I can't believe he did this. And when I called to give information about what he had done, they said, " Well, the case has been settled and closed."
+Okay. Well, what do I do about my friend? That I can't believe he did this. And when I called to give information about what he had done, they said, "Well, the case has been settled and closed."
 
 [02:38:56] Malachi Martin:  
 Well, has it been settled and closed?
@@ -2527,13 +2527,13 @@ That's very important because it makes it so much easier. Otherwise, you could f
 Yeah, but are you sure that you're not sent a little secret potion from the Vatican that keeps you?
 
 [02:45:54] Malachi Martin:  
-No, I wish there was such a secret potion to make my bones, my creaking bones, much less creaky than they are. No, I think it's sheer interest, and I have a good constitution. I've only had really one bad illness. Well, I had an open heart surgery, when the old heart started giving trouble and saying, " Hey, I need some help." And otherwise, though life has been uneventful. I still have my hair, my teeth, and that's all business, you know.
+No, I wish there was such a secret potion to make my bones, my creaking bones, much less creaky than they are. No, I think it's sheer interest, and I have a good constitution. I've only had really one bad illness. Well, I had an open heart surgery, when the old heart started giving trouble and saying, "Hey, I need some help." And otherwise, though life has been uneventful. I still have my hair, my teeth, and that's all business, you know.
 
 [02:46:21] Art Bell:  
 No big secret then.
 
 [02:46:23] Malachi Martin:  
-No, no big, no no big secrets at all. No big secrets at all. Really, I wish I could find something and say, " Oh, it was this, it was that." No, I have nothing. Art, I can communicate it to, except good luck with my health and God's blessing.
+No, no big, no no big secrets at all. No big secrets at all. Really, I wish I could find something and say, "Oh, it was this, it was that." No, I have nothing. Art, I can communicate it to, except good luck with my health and God's blessing.
 
 [02:46:38] Art Bell:  
 Well, you certainly have that. First-time caller line, you're on the air with Doctor Martin. Good morning.
