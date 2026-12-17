@@ -2531,4 +2531,7 @@ Buddy, listen, that's it. We're done. We're out of time. We gotta go. Stephan, i
 It's always fun to talk to you.
 
 [02:50:38] Art Bell:  
-Later, Stephan Schwartz, remote viewing. I'm Art Bell. Take care, and especially in Florida, take care. It's just pounding away down there in the high desert. I'm Art Bell. Good night. I'll see you tomorrow night.
+Later, Stephan Schwartz, remote viewing. I'm Art Bell. Take care, and especially in Florida, take care. It's just pounding away down there.
+
+[02:50:49] Art Bell:  
+From the high desert, I'm Art Bell. Good night. I'll see you tomorrow night.
