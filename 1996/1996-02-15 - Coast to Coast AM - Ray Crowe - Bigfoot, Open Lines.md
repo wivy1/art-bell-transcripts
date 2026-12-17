@@ -141,13 +141,7 @@ Yes, we'll get to that. You've got plenty of time. As a matter of fact, I got a 
 Okay.
 
 [00:15:21] Ray Crowe:  
-Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back downwind,
-
-[00:15:29] Art Bell:  
-But he
-
-[00:15:29] Ray Crowe:  
-Reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and and such, but he he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past, but that could be very well very dangerous
+Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back down when, but he reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and and such, but he he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past, but that could be very well very dangerous
 
 [00:15:59] Art Bell:  
 Also. Well, tranquilizers, I think, have to take into account the mass, weight, size of the animal. Exactly,
@@ -258,13 +252,13 @@ Uh huh. Whereas if it turns out to be human, then of course that would be out an
 Right. Scientific curiosity turns into murder.
 
 [00:29:13] Ray Crowe:  
-Right. And I'm sure that if there ever was brought to trial, it ended up being a circus at any rate. But still, the teeth are there, and maybe one of these days somebody, some hunter is going to do that, go up and knock one of them things off, and say, "Hey, here I am. You know, I've killed one of them things." And of course, immediately somebody will confiscate the body, and it'll end up being dissected, and he won't get anything
+Right. And I'm sure that if there ever was brought to trial, it ended up being a circus at any rate. But still, the teeth are there, and maybe one of these days somebody, some hunter is going to do that, go up and knock one of them things off, and say, "Hey, here I am. You know, I've killed one of them things." And of course, immediately somebody will confiscate the body, and it'll end up being dissected, and he won't get anything out of it other than that.
 
 [00:29:36] Art Bell:  
-Out of it other than. Ah, it'll probably be taken to an air force base somewhere. That's
+Ah, it'll probably be taken to an Air Force base somewhere.
 
 [00:29:40] Ray Crowe:  
-Possible. It's possible. That's already been done.
+That's possible, too. It's possible that's already been done.
 
 [00:29:43] Art Bell:  
 Ah, you know it is. It really is. Of course, it'd be an air base in Ohio, no doubt.
@@ -288,13 +282,13 @@ Oh, you do? do. What can you tell us? What about it? What do you know?
 He thinks it's very good. As a matter of fact, I've had other tapes come in. Two other tapes come in, and the sounds are very similar. There's another. Both these are from Oregon, but then I have another one from North California, and they're still very similar. I think they got an actual creature in there. I think it's a good tape.
 
 [00:31:51] Art Bell:  
-Yeah, so do
+Yeah, so do I.
 
 [00:31:51] Ray Crowe:  
-I. The one that's from North California, they had done a bunch of a test in laboratories and so forth on it, and there were some pitches and things in there that just go outside of the range of anything that anybody else, any other animals, normally makes. This is one of the. I don't know if it's a communication thing. That is, here I am. You know, where's my mate? Or this is my territory. I don't want anybody else here. Even the robin will do that, of
+The one that's from North California, they had done a bunch of tests in laboratories and so forth on it, and there were some pitches and things in there that just go outside of the range of anything that anybody else, any other animals, normally makes. This is one of the. I don't know if it's a communication thing. That is, here I am. You know, where's my mate? Or this is my territory. I don't want anybody else here. Even the robin will do that.
 
 [00:32:21] Art Bell:  
-Course.
+Of course.
 
 [00:32:22] Ray Crowe:  
 So there again, it's a matter we've got to learn more about these things.
@@ -315,19 +309,16 @@ No, you wouldn't.
 But there again, it's because we have this thing in our head that hey, these are deep forest things. The only place they live is in virgin forests, and that's not true. They like the secondary areas best. They come into the outskirts of communities, raid garbage cans, do all kinds of stuff like that. Especially if it's a bad winter and they're hungry.
 
 [00:33:51] Art Bell:  
-Sounds like what a bear would do. Exactly. You
+Sounds like what a bear would do.
 
 [00:33:54] Ray Crowe:  
-Can pretty much pattern these things after the bears, with exception that they're a whole different critter. Right now we have a sort of a stroke of luck going. There's a town called Molalla, Oregon, recently in the news from all the flooding and
+Exactly. You can pretty much pattern these things after the bears, with exception that they're a whole different critter. Right now we have a sort of a stroke of luck going. There's a town called Molalla, Oregon, recently in the news from all the flooding and stuff.
 
 [00:34:07] Art Bell:  
-Stuff. Oh yes.
+Oh yes.
 
 [00:34:09] Ray Crowe:  
-But anyway, on the Molalla River south of town, there's one of the residents down there, and I don't know what his reasons are, but he's been putting cabbages and apples out for these
-
-[00:34:18] Art Bell:  
-Things.
+But anyway, on the Molalla River south of town, there's one of the residents down there, and I don't know what his reasons are, but he's been putting cabbages and apples out for these things.
 
 [00:34:18] Ray Crowe:  
 Consequently, well, they're not really tame, but we get an awful lot of reports out of that area, and they seem to be good reports. We're getting them from responsible people who seem to know what they're doing, and they're going out there. At any rate, most recently, just well, it'd be December now. Was the last report? And the thing it was pouring rain in the campground. And the thing was standing behind the tree, just staring at some campers, and stayed there for quite a while until one of the campers got up and walked towards it, and it faded back into the woods again.
@@ -423,22 +414,22 @@ And try to try to remember what you can as a good witness.
 Yes, exactly. Uh huh. And make some notes. Time of day. What the weather was. How long the creature's hair was. The shape of its head. Of its eyes. Things like that.
 
 [00:41:34] Art Bell:  
-One other quick thing. I had multiple reports that Dan Rather on his nightly newscast on CBS the other night, twice, once at the beginning of the program, once at the end, made a statement that Bigfoot was being added to the endangered species list. Had you heard that? I've
+One other quick thing. I had multiple reports that Dan Rather on his nightly newscast on CBS the other night, twice, once at the beginning of the program, once at the end, made a statement that Bigfoot was being added to the endangered species list. Had you heard that?
 
 [00:41:50] Ray Crowe:  
-Heard this, and I've heard that Dan Rather said that, and I've talked to several people about it. And so far, the best I can get is until they prove it exists, they can't put it on the endangered species list, but you know there might have somebody else have might have done it anyways. I don't really know. Would you? We haven't substantiated
+I've heard this, and I've heard that Dan Rather said that, and I've talked to several people about it. And so far, the best I can get is until they prove it exists, they can't put it on the endangered species list, but you know there might have somebody else have might have done it anyways. I don't really know. Would you? We haven't substantiated that.
 
 [00:42:07] Art Bell:  
-That. Would you say that there is enough proof of the existence of Bigfoot, even just by tales and photos and some moving video, to justify if you if you could do it? Would you put Bigfoot on endangered species
+Would you say that there is enough proof of the existence of Bigfoot, even just by tales and photos and some moving video, to justify if you could do it? Would you put Bigfoot on endangered species list?
 
 [00:42:25] Ray Crowe:  
-List? That that's a tough one to answer. I I just don't really know, Art. Like we say, there's probably thousands of them. Once you put something out, you bring it to official notice. Then museums are going to want to get out there, and naturalists are going to want to get out there and poke around in their private lives, which may or may not be good.
+That's a tough one to answer. I just don't really know, Art. Like we say, there's probably thousands of them. Once you put something out, you bring it to official notice. Then museums are going to want to get out there, and naturalists are going to want to get out there and poke around in their private lives, which may or may not be good.
 
 [00:42:45] Art Bell:  
-True. Ray, listen, we're out of time, and I want to tell the audience all we've done is given a little tease. You're the guy I wanted for Bigfoot, and I've got you. Okay, can
+True. Ray, listen, we're out of time, and I want to tell the audience all we've done is given a little tease. You're the guy I wanted for Bigfoot, and I've got you.
 
 [00:42:52] Ray Crowe:  
-I give a plug?
+Okay, can I give a plug?
 
 [00:42:54] Art Bell:  
 We're going to have you on April fourteenth on Dreamland. Okay,
@@ -502,25 +493,25 @@ Let me see. What Tampa W E N D. Okay. Seven sixty in Tampa, Florida. I'll
 Pass that along.
 
 [01:13:45] Art Bell:  
-Okay. And
+Okay.
 
 [01:13:45] Caller 1:  
-The other thing was maybe something that might poke a hole in the alien autopsy. Yes. As meticulous as the army has been through that, I guess it's a twenty-minute segment that they have been showing on video that they've done. I you never saw a still photographer in the
+And the other thing was maybe something that might poke a hole in the alien autopsy.
+
+[01:13:50] Art Bell:  
+Yes.
+
+[01:13:52] Caller 1:  
+As meticulous as the army has been through that, I guess it's a twenty-minute segment that they have been showing on video that they've done. I- you never saw a still photographer in the room.
 
 [01:14:05] Art Bell:  
-Room. I think in the second video that you have not yet seen, there is a still photographer.
+I think in the second video that you have not yet seen, there is a still photographer.
 
 [01:14:16] Caller 1:  
-Wouldn't he be there for each incision? To
+Wouldn't he be there for each incision, too?
 
 [01:14:18] Art Bell:  
-I
-
-[01:14:19] Caller 1:  
-Have no idea,
-
-[01:14:20] Art Bell:  
-Sir. You know, it doesn't. It doesn't necessarily poke a hole in it. You're seeing just parts and portions of it.
+I have no idea, sir. You know, it doesn't. It doesn't necessarily poke a hole in it. You're seeing just parts and portions of it.
 
 [01:14:25] Caller 1:  
 Yeah. You never saw it for each individual, you know, movement there, like for the opening the skull and all that. You would think each thing would be recorded that way.
@@ -585,11 +576,8 @@ Bumper.
 [01:19:02] Caller 3:  
 Oh yeah.
 
-[01:19:02] Art Bell:  
-That's a
-
 [01:19:03] Caller 3:  
-Beautiful song.
+That's a beautiful song.
 
 [01:19:04] Art Bell:  
 Certainly is.
@@ -631,13 +619,7 @@ Hello, John.
 I just wanted to. I know that our our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the on the radio saying that we have a burn ban in effect now.
 
 [01:25:23] Art Bell:  
-Well, it's been that way all over the country, as you know, and up,
-
-[01:25:27] Caller 4 (John):  
-Down,
-
-[01:25:28] Art Bell:  
-In, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.
+Well, it's been that way all over the country, as you know, and up, down, in, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.
 
 [01:25:41] Caller 4 (John):  
 Yeah, you got that right. I was going to say, hey. All right. Well,
@@ -728,25 +710,25 @@ Okay. Is this sort of a Louis Farrakhan speech? You know, nineteen or whatever i
 No.
 
 [01:35:26] Art Bell:  
-No. No. Well, then, what what do you mean? You're going to have to give it to me quickly and succinctly.
+No. No. Well, then, what do you mean? You're going to have to give it to me quickly and succinctly.
 
 [01:35:32] Caller 5 (Steve):  
 Okay, like the Mayan calendar, for instance.
 
 [01:35:35] Art Bell:  
-What about
+What about it?
 
 [01:35:36] Caller 5 (Steve):  
-It? Numbers play a big role in that, correct?
+Numbers play a big role in that, correct?
 
 [01:35:38] Art Bell:  
-Numbers play a big role in anybody's calendar,
+Numbers play a big role in anybody's calendar, sir.
 
 [01:35:41] Caller 5 (Steve):  
-Sir.
+Okay.
 
 [01:35:42] Art Bell:  
-Okay. Or time. It's one fourteen and twenty five seconds.
+Or time. It's one fourteen and twenty five seconds.
 
 [01:35:45] Caller 5 (Steve):  
 But it all it all relates to each other, correct?
@@ -830,10 +812,10 @@ I never thought I'd. Oh, by the way, Charlie is in the customs. He's not with th
 U.S. Customs. All right. Well, they they also though would be on the lookout for anybody entering illegally with substances or their own bodies.
 
 [01:38:54] Caller 7 (Rittmeister Gerhardt):  
-Knowing Charlie, he's probably there handing them the address to the nearest welfare office. something quite amusing, by the way, which is that William Bennett is a conservative. I
+Knowing Charlie, he's probably there handing them the address to the nearest welfare office. He said something quite amusing, by the way, which is that William Bennett is a conservative.
 
 [01:39:08] Art Bell:  
-Believe him to be.
+I believe him to be.
 
 [01:39:09] Caller 7 (Rittmeister Gerhardt):  
 Listen now, William Bennett was opposed to the very reasonable stipulations of California's Proposition One Eighty Seven.
@@ -851,13 +833,13 @@ Though, this is measured by Rittmeister Gerhard.
 That's right. Okay, and they they are in fact probably stealth Democrats, stealth who who are probably closer to Bob Dole and Bill Clinton than they are to a real conservative. But you know what the hell does Charlie know anyway?
 
 [01:39:51] Art Bell:  
-Who is, in in Rittmeister's opinion, a real conservative?
+Who is, in Rittmeister's opinion, a real conservative?
 
 [01:39:55] Caller 7 (Rittmeister Gerhardt):  
-Why Pat
+Why, Pat Buchanan.
 
 [01:39:58] Art Bell:  
-Buchanan? Well, look, by a lot of measurements, Rittmeister, Pat Buchanan is a somewhat socialist in his view, and not typical of mainline conservatives at all, particularly with his ideas on trade. And Pat Buchanan is a self-styled. He calls it America Firster. It would translate to Of something that I wouldn't agree with, and that is putting up barriers to trade, without regard, without without having as the center of the reason for these fair trade, but just to build the fortress America. In other words, to force jobs back into America, to force these lower paying jobs. It's like it's like fighting Mother Nature. Things are going to be built cheaply in Mexico, and China, and Central and South America as they develop the little gidgets and gadgets that are made are going to be made with that cheap manual labor, whether we take part in it or not? That's my argument against what he wants to do. This is going to happen whether we like it or not. Oh yes, we can in effect close the border. We can do that, and it will force some lower-paying, lower-wage jobs back into the country. Not going to bring back the ten or twelve dollar an hour jobs. It's not going to do that, but it will force these jobs that will then of necessity have to be made here. It'll erect some factories that'll start making these things, but it'll all be false because the rest of the world will be making these things at a much cheaper price, and they will trade among themselves, and America will then be by itself, and for a short time will have a rise in the old factory kind of jobs we used to have, but quickly the world will pass us by. It is my area of disagreement with Pat. That and abortion, and so that's the way I feel about that. And I, I very much otherwise like Pat for a lot of his qualities. He's outspoken. He says exactly what he feels. I admire that in anybody. You know, I do. Alan Keyes, God, he did a hell of a job last night. Just a hell of a job last night. I, I think Alan Keyes was the clear winner of that debate. And I'd sure would like to know how the rest of you feel. What an articulate man! and seeing and hearing him again reminded me of the interview I did with him. I had to drag that thing out and replay it. It was very good, as was his performance last night. East of the Rockies, you're on the air.
+Well, look, by a lot of measurements, Rittmeister, Pat Buchanan is a somewhat socialist in his view, and not typical of mainline conservatives at all, particularly with his ideas on trade. And Pat Buchanan is a self-styled. He calls it America Firster. It would translate to Of something that I wouldn't agree with, and that is putting up barriers to trade, without regard, without without having as the center of the reason for these fair trade, but just to build the fortress America. In other words, to force jobs back into America, to force these lower paying jobs. It's like it's like fighting Mother Nature. Things are going to be built cheaply in Mexico, and China, and Central and South America as they develop the little gidgets and gadgets that are made are going to be made with that cheap manual labor, whether we take part in it or not? That's my argument against what he wants to do. This is going to happen whether we like it or not. Oh yes, we can in effect close the border. We can do that, and it will force some lower-paying, lower-wage jobs back into the country. Not going to bring back the ten or twelve dollar an hour jobs. It's not going to do that, but it will force these jobs that will then of necessity have to be made here. It'll erect some factories that'll start making these things, but it'll all be false because the rest of the world will be making these things at a much cheaper price, and they will trade among themselves, and America will then be by itself, and for a short time will have a rise in the old factory kind of jobs we used to have, but quickly the world will pass us by. It is my area of disagreement with Pat. That and abortion, and so that's the way I feel about that. And I, I very much otherwise like Pat for a lot of his qualities. He's outspoken. He says exactly what he feels. I admire that in anybody. You know, I do. Alan Keyes, God, he did a hell of a job last night. Just a hell of a job last night. I, I think Alan Keyes was the clear winner of that debate. And I'd sure would like to know how the rest of you feel. What an articulate man! and seeing and hearing him again reminded me of the interview I did with him. I had to drag that thing out and replay it. It was very good, as was his performance last night. East of the Rockies, you're on the air.
 
 [01:42:56] Caller 8 (Duke):  
 How you doing, Art?
@@ -978,10 +960,10 @@ Kind of in the middle, and it would stay above lot of times, and sometimes it wo
 Yeah.
 
 [01:53:17] Caller 10 (Tim):  
-Maybe if the dip below, it kind of if they wired up the debaters, so it kind of delivered a little shock, just just enough to where it got to a point where they let out a
+Maybe if the dip below, it kind of if they wired up the debaters, so it kind of delivered a little shock, just enough to where it got to a point where they let out a yelp.
 
 [01:53:27] Art Bell:  
-Yelp. Yeah.
+Yeah.
 
 [01:53:28] Caller 10 (Tim):  
 And then at the end of the debate, you would be able to tell who won by the person that yelped the least.
@@ -1125,10 +1107,10 @@ Sure it is.
 Because I I actually I raise pit bulls myself.
 
 [01:59:53] Art Bell:  
-I
+I see.
 
 [01:59:53] Caller 11 (Tony):  
-See. I'm not a fighting man like a that breeds them to fight each other.
+I'm not a fighting man like a that breeds them to fight each other.
 
 [01:59:59] Art Bell:  
 Yeah.
@@ -1149,25 +1131,31 @@ Alan, I can barely hear you. You're gonna have to get into that phone and shout 
 I'm sorry.
 
 [02:00:50] Art Bell:  
-That's
+That's all right.
 
 [02:00:51] Caller 12 (Alan):  
-All right. How are you doing tonight?
+How are you doing tonight?
 
 [02:00:52] Art Bell:  
 I'm fine.
 
 [02:00:54] Caller 12 (Alan):  
-I have to agree with you. I haven't been a big Alan Keyes fan up till tonight, but I watched the late broadcast on CNN. Yes, sir. And yeah, he just blew me
+I have to agree with you. I haven't been a big Alan Keyes fan up till tonight, but I watched the late broadcast on CNN.
+
+[02:01:02] Art Bell:  
+Yes, sir.
+
+[02:01:04] Caller 12 (Alan):  
+And yeah, he just blew me away.
 
 [02:01:07] Art Bell:  
-Away. He was brilliant.
+He was brilliant.
 
 [02:01:08] Caller 12 (Alan):  
-He was
+He was.
 
 [02:01:08] Art Bell:  
-Absolutely brilliant. Relax. The rest of them were either nervous or dour, like Dole, or not on his game, like Buchanan. Boy, he was way off his game. Didn't do himself a bit of good at a critical moment. God, you know, the New Hampshire primary was Tuesday. He hurt himself.
+Absolutely brilliant. Relaxed. The rest of them were either nervous or dour, like Dole, or not on his game, like Buchanan. Boy, he was way off his game. Didn't do himself a bit of good at a critical moment. God, you know, the New Hampshire primary was Tuesday. He hurt himself.
 
 [02:01:26] Caller 12 (Alan):  
 Yeah. Well, this all came about today, and I think it just rattled him. He wasn't expecting it. I don't find it to be a big deal.
@@ -1263,19 +1251,19 @@ Seminars.
 I know.
 
 [02:07:52] Caller 13 (Mark):  
-You you get to know who's there. Now it's not who's in the audience that they were they were saying. It's who was sponsoring the event and who he was, who else was on the platform in the same evening or afternoon that he was there. Now, I don't think that that has anything to do with Pat Buchanan. I don't
+You you get to know who's there. Now it's not who's in the audience that they were they were saying. It's who was sponsoring the event and who he was, who else was on the platform in the same evening or afternoon that he was there. Now, I don't think that that has anything to do with Pat Buchanan.
 
 [02:08:09] Art Bell:  
-Either.
+I don't either.
 
 [02:08:10] Caller 13 (Mark):  
-And I also I also
+And I also-
 
 [02:08:11] Art Bell:  
-I don't even think that necessarily casts. a negative shadow on on Mr.
+I don't even think that necessarily casts a negative shadow on Mr. Pratt.
 
 [02:08:18] Caller 13 (Mark):  
-Pratt. No, I don't either. But so so we we understand and accept that this is something that the press is doing. However, I also have to say, just because I'm in public life publicly myself in in politics, you you pay a consequence when you do decide to share, you know, a podium platform these podiums. Yeah,
+No, I don't either. But so so we we understand and accept that this is something that the press is doing. However, I also have to say, just because I'm in public life publicly myself in in politics, you you pay a consequence when you do decide to share, you know, a podium platform these podiums. Yeah,
 
 [02:08:41] Art Bell:  
 Yeah,
@@ -1293,10 +1281,10 @@ But the fact is, you know, he's out there beating his drum, and there are some p
 Yeah. Well, all right then. If guilt can be established with that kind of loose association, and I consider that mighty, mighty loose.
 
 [02:09:21] Caller 13 (Mark):  
-Oh, I do too. I'm
+Oh, I do too. I'm with you.
 
 [02:09:23] Art Bell:  
-With you. Then, then I think then Pat Buchanan has no chance because they are going to show other associations.
+Then I think then Pat Buchanan has no chance because they are going to show other associations.
 
 [02:09:30] Caller 13 (Mark):  
 All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
@@ -1340,19 +1328,13 @@ And he was talking about the tax, the consumer tax.
 Yes.
 
 [02:14:58] Caller 14 (Steve):  
-And I don't. haven't heard any of the other politicians talking about it. Wondered how applicable is it. I don't really understand it. How can it be
+And I don't- haven't heard any of the other politicians talking about it. I wondered how applicable is it. I don't really understand it. How can it be enforced?
 
 [02:15:10] Art Bell:  
-Enforced? And well, it's enforced every time somebody buys something. In other words, he was talking about essentially a tax that would tax on consumption. Every time somebody buys something, there's an automatic tax to it. It would eliminate. It would eliminate all other forms of tax, and there would be a tax only on goods and services.
+And well, it's enforced every time somebody buys something. In other words, he was talking about essentially a tax that would tax on consumption. Every time somebody buys something, there's an automatic tax to it. It would eliminate. It would eliminate all other forms of tax, and there would be a tax only on goods and services.
 
 [02:15:31] Caller 14 (Steve):  
-Why? Why is it a feasible plan? Why don't the
-
-[02:15:34] Art Bell:  
-Other
-
-[02:15:35] Caller 14 (Steve):  
-Politicians?
+Why? Why is it a feasible plan? Why don't the other politicians?
 
 [02:15:37] Art Bell:  
 Yes, it is. Yes, it is a feasible plan, sir. Of course, it is. It would, in a very reasonable way, redistribute wealth anyway. That's off on another subject. Hi, Art. The polls are in for February fifteenth, nineteen ninety-six. Now listen to this. Best job in the debate. I'll be damned. Keyes 21 percent. Buchanan fifteen. Dole thirteen. Alexander thirteen. I'll be damned. Keyes won. According to CNN poll, Keyes won by quite a margin. So I guess there's some other people that read it the way I did. I'll be damned. Now, as far as an ABC poll regarding. Who you would like for the nominee? 29% said Dole, 26% said Buchanan, 18% Alexander, 13% Forbes. But that would have been taken prior to the debate, I think. CNN poll choice for nomination: 26% Buchanan, twenty-three Dole, eighteen Alexander, fifteen Forbes. Forbes, I'm sorry, that's from Linda in Metairie, Louisiana. First-time caller line, you're on the air. Hello.
@@ -1439,13 +1421,7 @@ Hey, Art. As I remember, people like Nixon and Reagan both campaigned on the ass
 Well, I I wouldn't go so far as to say it worries me about Buchanan, but I would say that what we saw yesterday was a concession to the reality of politics as usual.
 
 [02:21:20] Caller 17:  
-Yeah, and another thing I wanted
-
-[02:21:23] Art Bell:  
-To ask you:
-
-[02:21:23] Caller 17:  
-Exactly how long was it that you first interviewed Linda Thompson and the Bigelow Corporation decided to fire you, raggedy ass?
+Yeah, and another thing I wanted to ask you: exactly how long was it that you first interviewed Linda Thompson and the Bigelow Corporation decided to fire you, raggedy ass?
 
 [02:21:31] Art Bell:  
 Well, about two
@@ -1460,13 +1436,13 @@ Bigelow didn't fire me at all. The grant ran for a year for your smart-eared lit
 Oh yeah, I remember that.
 
 [02:22:06] Art Bell:  
-No, no, not obviously not, or you wouldn't be. And
+No, no, not obviously not, or you wouldn't be-
 
 [02:22:09] Caller 17:  
-How can that? Or
+And how can that-
 
 [02:22:10] Art Bell:  
-You wouldn't be saying the kinds of things you're saying right now, would you?
+Or you wouldn't be saying the kinds of things you're saying right now, would you?
 
 [02:22:13] Caller 17:  
 Well, how could that? But another thing I don't understand is how can that Radio Free America still be outraged over mass murder? I mean, he acts like there's there's no statute limitations on murder.
@@ -1787,10 +1763,10 @@ Good morning, everybody. I'm Art Bell. Somebody just sent me a fax and said, "Bo
 Good morning, Art.
 
 [02:35:16] Art Bell:  
-Hi,
+Hi.
 
 [02:35:17] Caller 22 (Mike):  
-Mike. In San Francisco.
+Mike in San Francisco.
 
 [02:35:18] Art Bell:  
 Hi, Mike.
@@ -1802,22 +1778,22 @@ Actually, your response to the last fax was a real good segue. I'm going to intr
 Sure, go ahead. That's what we're here for.
 
 [02:35:28] Caller 22 (Mike):  
-Right. I wanted to basically toss around some ideas regarding domestic partnerships. I'm straight, by the way, even though my location might suggest otherwise. Isn't
+Right. I wanted to basically toss around some ideas regarding domestic partnerships. I'm straight, by the way, even though my location might suggest otherwise.
 
 [02:35:40] Art Bell:  
-That awful, in in its own way, that your location might suggest otherwise? You said it. It's
+Isn't that awful, in its own way, that your location might suggest otherwise? You said it.
 
 [02:35:46] Caller 22 (Mike):  
-Population.
+It's population.
 
 [02:35:47] Art Bell:  
 Yeah.
 
 [02:35:47] Caller 22 (Mike):  
-It's not a tendency. It's just large population. I
+It's not a tendency. It's just large population.
 
 [02:35:50] Art Bell:  
-Know. I know.
+I know. I know.
 
 [02:35:51] Caller 22 (Mike):  
 And there's a lot of stereotypes out there. I know. Believe that. Anyway, what does the word "consummate" mean just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
@@ -1883,10 +1859,10 @@ Well, what what would be the? If I think it would add responsibility to to partn
 To them. Ah, I guess I'm just I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
 
 [02:40:16] Caller 22 (Mike):  
-I guess it would stop where the public would let it stop in terms of what they would legislate along the lines of bigamy, for
+I guess it would stop where the public would let it stop in terms of what they would legislate along the lines of bigamy, for example.
 
 [02:40:21] Art Bell:  
-Example. Well, my suggestion, you is the public would realize quickly that once they made that change, there would be many other changes that would be made.
+Well, my suggestion to you is the public would realize quickly that once they made that change, there would be many other changes that would be made.
 
 [02:40:30] Caller 22 (Mike):  
 I I can't argue because we're not there. But as I say, my my main thrust was trying to distinguish the.
@@ -1925,10 +1901,10 @@ And this mother and her father expressed some suspicion that they saw that morni
 Maybe you know, there's a lot of things here that we don't know about the Oklahoma bombing. There may have been some sort of warning issued up that we don't even know about, and if there was, you know, there's going to be a bomb or whatever is somebody would say. There are frequently things like that done before bombings. Maybe they were alerted.
 
 [02:42:27] Caller 23:  
-Yeah, that's that's possible. I
+Yeah, that's possible.
 
 [02:42:29] Art Bell:  
-Don't know.
+I don't know.
 
 [02:42:30] Caller 23:  
 That's possible. Do you know who's going to be on Dreamland Sunday?
@@ -2003,10 +1979,10 @@ In fact, I was standing outside of my pigeon loft with a little water I was chan
 I bet.
 
 [02:45:26] Caller 24 (Jim):  
-Just being out in the open ground there, but it's pretty open in that area, and there were rainbows, double rain, quite often double rainbows actually, and I chased one down because I could see where it
+Just being out in the open ground there, but it's pretty open in that area, and there were rainbows, double rain, quite often double rainbows actually, and I chased one down because I could see where it was.
 
 [02:45:40] Art Bell:  
-Was. You too, huh?
+You too, huh?
 
 [02:45:41] Caller 24 (Jim):  
 Near the dump.
@@ -2018,13 +1994,7 @@ Yeah.
 And just like you said, well, actually, like she said too, it was gold at the end of it.
 
 [02:45:48] Art Bell:  
-I've
-
-[02:45:48] Caller 24 (Jim):  
-I've
-
-[02:45:49] Art Bell:  
-Never found the end of one.
+I've never found the end of one.
 
 [02:45:50] Caller 24 (Jim):  
 But you couldn't get to it because it was just like a mirage. As soon as you'd get to it, it would move away a little bit more.
@@ -2072,10 +2042,10 @@ I. That's right. Unhorrible if it is done by one of our own.
 Yes, but I think it requires us not to stop thinking.
 
 [02:47:54] Art Bell:  
-Right. I
+Right. I agree.
 
 [02:47:54] Caller 25 (Vern):  
-Agree. There are some things, most of which have come by way of your program, that I will just mention. It doesn't take a lot of discussion, but let me mention a few that I think might, if we keep thinking, give us some thoughts other than our immediate reaction. You had on there a man who was hit by lightning.
+There are some things, most of which have come by way of your program, that I will just mention. It doesn't take a lot of discussion, but let me mention a few that I think might, if we keep thinking, give us some thoughts other than our immediate reaction. You had on there a man who was hit by lightning.
 
 [02:48:16] Art Bell:  
 I did, yes.
@@ -2084,10 +2054,10 @@ I did, yes.
 And had an after-death experience.
 
 [02:48:19] Art Bell:  
-That's
+That's right.
 
 [02:48:23] Caller 25 (Vern):  
-Right. He mentioned that he had had CIA connections, worked with some agency. Yeah. You asked him the question: had he killed anyone?
+He mentioned that he had had CIA connections, worked with some agency. Yeah. You asked him the question: had he killed anyone?
 
 [02:48:31] Art Bell:  
 Yes.
