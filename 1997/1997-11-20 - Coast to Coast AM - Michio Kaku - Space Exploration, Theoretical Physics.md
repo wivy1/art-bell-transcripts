@@ -179,7 +179,7 @@ That's why the galaxy could be teeming with all sorts of interesting conversatio
 Well, how about this? In other words, is there a way when you talk to the people at SETI and they're looking at all these millions of frequencies? By the way, they've got this big program now for people with PCs to help them out, help them look. My question is, if we decided we wanted to look for a spread spectrum signal, could we engage a computer, a large one, a Cray, or whatever it would take, to begin looking for some sort of a pattern that it could begin to recognize, and then start toward looking for a key.
 
 [00:24:09] Michio Kaku:  
-That's right, but it costs money, and that's the bottom line. So when I confronted the director of the SETI Institute on the East Coast and the on the West Coast and the SETI League on the East Coast, and I asked them, well, obviously you're looking at the wrong signal. You should look at all signals. And they said, but look, we're very poor on money. We're not funded. The government withdrew funding for our project a few years ago.
+That's right, but it costs money, and that's the bottom line. So when I confronted the director of the SETI Institute on the East Coast and the on the West Coast and the SETI League on the East Coast, and I asked them, well, obviously you're looking at the wrong signal. You should look at all signals. And they said, well, look, we're very poor on money. We're not funded. The government withdrew funding for our project a few years ago.
 
 [00:24:32] Art Bell:  
 Was that wise?
@@ -1562,7 +1562,7 @@ Otherwise, there's 185 Hitlers running around.
 Well, rest easy. Then we're well on our way. Is is what I would say. We have gone from, of course, economies lead political change, and if you look at the way our economies have developed, we have gone from trading with the guy next door to towns trading with each other, counties, cities, states, regions, and now nations. The progression is obvious and well documented, and political change will follow close behind. Would you agree, Doctor?
 
 [02:53:35] Michio Kaku:  
-Yes, and I think the emergence of the European Union is an example of how nations will put aside historic animosities that go back 10,000 years, back to the last ice age, in fact, because they realize their economic survival depends upon grouping together with the euro currency and stuff. So I think that. Well, I'm not sure what governmental form is going to take. All I'm saying is that you can see the beginnings of a planetary civilization on the Earth, whether it's one world or many world, who knows? But we can see the beginnings of a planetary culture, planetary internet, planetary communication systems, planetary trading blocs, and I think that's where the Earth is inevitably going to go simply by looking at the laws of physics.
+Yes, and I think the emergence of the European Union is an example of how nations will put aside historic animosities that go back 10,000 years, back to the last ice age, in fact, because they realize their economic survival depends upon grouping together with the euro currency and stuff. So I think that. Well, I'm not sure what governmental form it's going to take. All I'm saying is that you can see the beginnings of a planetary civilization on the Earth, whether it's one world or many worlds, who knows? But we can see the beginnings of a planetary culture, planetary internet, planetary communication systems, planetary trading blocs, and I think that's where the Earth is inevitably going to go simply by looking at the laws of physics.
 
 [02:54:20] Art Bell:  
 If you had to guess, Doctor, it's interesting to speculate about. We've got one of the better systems, I suppose. I hope that's not just egotistical, but a fact. It seems to be doing rather well at the moment, and we have a republic, a representative democracy. Do you envision something that would be a singular government as a more pure democracy or a representative democracy as we have now?
@@ -1802,7 +1802,7 @@ Wow.
 Anyway, do you have a question?
 
 [03:15:37] Caller 9:  
-Yeah, actually, I got three of them. Dr. Kaku, if life is still prevalent as one would have to assume all over the universe, well, why would you not assume the chances are way more likely we, as a Type Zero civilization, would run into the leftover remnants or petrified technology left over by a once prevalent one, two, or three civilization, effectively giving us their capabilities? That's question one.
+Yeah, actually, I got three of them. Dr. Kaku, if life is so prevalent, as one would have to assume all over the universe, why would you not assume the chances are way more likely we, as a Type Zero civilization, would run into the leftover remnants or petrified technology left over by a once prevalent one, two, or three civilization, effectively giving us their capabilities? That's question one.
 
 [03:16:01] Art Bell:  
 All right. Well, no, I'm going to hold you to question one, caller. We don't have a lot of time, but it is a good one. Why have we not discovered the remnants yet?
@@ -1865,10 +1865,10 @@ Hi. Where are you?
 I'm in a little town called Paisley, Florida.
 
 [03:21:26] Art Bell:  
-Okay. Hi.
+Okay.
 
 [03:21:27] Caller 10:  
-Question about the new experiments that have been done by a Dr. Nicolas Gisin at the University of Geneva. It was on the in relation to the Schrodinger's cat.
+I have a question about the new experiments that have been done by a Dr. Nicolas Gisin at the University of Geneva. It was in relation to the Schrodinger's cat.
 
 [03:21:41] Michio Kaku:  
 Okay.
@@ -1889,7 +1889,7 @@ All right, we're going to have to stop it there, Doctor. Do you know about that?
 Yes, that's right. It's a very famous experiment. You see, we can now take photons and separate. These are packets of light energy and separate them by miles. And if you meddle with one photon, the other photon at the other end knows that it's been tampered with, and that effect travels faster than the speed of light. So, in some sense, you might say, well, maybe Einstein was wrong that you can tamper with light beams faster than the speed of light. But the problem is, you cannot send Morse code this way. You cannot send usable information via quantum effects.
 
 [03:22:46] Art Bell:  
-And on that note, Doctor, we're out of time. That's it. Show's over and all that. Visions is going to the bestseller list. Trust me, it's going to the bestseller list. I predict three weeks. You'll be on.
+And on that note, Doctor, we're out of time. That's it. Show's over and all that. Visions is going to the bestseller list. Trust me, it's going to the bestseller list. I predict three weeks you'll be on.
 
 [03:22:57] Michio Kaku:  
 Well, I hope so. Cross my fingers.
