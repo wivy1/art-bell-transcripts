@@ -1605,61 +1605,61 @@ All right, thank you. I've got a couple things to say about that. I did see the 
 [02:13:11] Art Bell:  
 Wildcard line, you're on the air. Hi,
 
-[02:13:14] Caller 17 (Charlie):  
+[02:13:14] Caller 17 (Charlie Liberal):  
 Charlie Liberal, California.
 
 [02:13:17] Art Bell:  
 Mm-hmm.
 
-[02:13:18] Caller 17 (Charlie):  
+[02:13:18] Caller 17 (Charlie Liberal):  
 I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because because probably ninety nine percent of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
 
 [02:13:55] Art Bell:  
 Well, that'll be the end of their world. But look, Charles, you know there are there really are aside from what you're saying, and I know how you're coming at this. You hear the story out of L.A. this morning?
 
-[02:14:10] Caller 17 (Charlie):  
+[02:14:10] Caller 17 (Charlie Liberal):  
 What story out of L.A.? No, I didn't hear a story out of L.A.
 
 [02:14:13] Art Bell:  
 Really?
 
-[02:14:14] Caller 17 (Charlie):  
+[02:14:14] Caller 17 (Charlie Liberal):  
 But whatever. Here's here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the and the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers. toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved, where you need to go to be saved.
 
 [02:15:16] Art Bell:  
 Charlie, Charlie, I don't think that science is necessarily going to make the world socially better. Nor do I necessarily accuse science, as many do, the Unabomber, for example, for being responsible for the world's ills right now.
 
-[02:15:31] Caller 17 (Charlie):  
+[02:15:31] Caller 17 (Charlie Liberal):  
 I agree. I agree with that. Science is not science is not the total answer. That's true. But we need to look for answers. And when we talk 99 percent of the time about well, the turn of the century is going to be the end of the world. We're not talking about answers. That's what the problem is. These these nutsoes who talk about the end of the world-they're not discussing answers. They're discussing what am I going to do when the world ends, not how I can stop the world from ending.
 
 [02:15:58] Art Bell:  
 Right.
 
-[02:15:59] Caller 17 (Charlie):  
+[02:15:59] Caller 17 (Charlie Liberal):  
 In other words, their total philosophy is wrong.
 
 [02:16:01] Art Bell:  
 Let me, Charlie, Charlie, Charlie, slow up a second. Let me read you something. I want your reaction to this. Just sit there for a second. There was a story that began breaking last night out of Los Angeles. It involved some people, two men. It was thought last night, two Latino men, early last night, who broke into a Hollywood Hills mortuary. They first reported, as I said, they were two Latinos. Now, KMPC reported in the last hour that one is named Gonzalez, obviously of Latino extraction. The other looks dark, but his name actually is Brandon Christopher. Brandon Christopher, the grand nephew of Warren Christopher, the Secretary of State. It is alleged these two broke into the Hollywood Hills mortuary, stole some computers and related equipment, but before they left, they they had sex with two of the dead bodies. One woman in a casket was 45 years old. The other in the preparation room on the table was 75 years old. And there is no law against having sex with the dead in California. Now, how do you deal with that story, Charles?
 
-[02:17:34] Caller 17 (Charlie):  
-Well, it's a terrible story. Although human beings have been doing weird things for thousands of years, and I'm sure humans have been having some humans have been having sex with other other dead people. But I would say that if you look at, we've gone forward in some areas. For example, we don't practice slavery anymore. And unfortunately, we've gone backwards in some areas. That's true. But I don't think you can garner up all this and and say that the end of the world is coming. I'm
+[02:17:34] Caller 17 (Charlie Liberal):  
+Well, it's a terrible story. Although human beings have been doing weird things for thousands of years, and I'm sure humans have been having some humans have been having sex with other other dead people. But I would say that if you look at, we've gone forward in some areas. For example, we don't practice slavery anymore. And unfortunately, we've gone backwards in some areas. That's true. But I don't think you can garner up all this and say that the end of the world is coming.
 
 [02:18:02] Art Bell:  
-Not saying that. I'm saying I'm just observing. Or this story, Charles, also in this morning, in the Sacramento Bee, about a six and seven-year-old, a six-year-old and seven-year-old were in a fight over a Barbie doll. These these gals, girls, little girls. One said, "I'm going to kill you." Went into the other room, got a steak knife, Charlie, and plunged it into the back of the other girl.
+I'm not saying that. I'm saying I'm just observing. Or this story, Charles, also in this morning, in the Sacramento Bee, about a six and seven-year-old, a six-year-old and seven-year-old were in a fight over a Barbie doll. These these gals, girls, little girls. One said, "I'm going to kill you." Went into the other room, got a steak knife, Charlie, and plunged it into the back of the other girl.
 
-[02:18:30] Caller 17 (Charlie):  
+[02:18:30] Caller 17 (Charlie Liberal):  
 Yeah, I know. I know. I know where you're saying. I know where you're coming from. But we have this. We have this unreal belief that in the olden days, or back in human history, everybody was kind and good. Human beings.
 
 [02:18:41] Art Bell:  
 No, I don't. I don't think that's right. In other words, there has always been some debauchery. There has always been a problem, a social problem. But it has, I think, without a doubt, arguably grown profoundly worse.
 
-[02:18:56] Caller 17 (Charlie):  
+[02:18:56] Caller 17 (Charlie Liberal):  
 Well, I think you can, I think you can argue that that both ways. But certainly, certainly,
 
 [02:19:01] Art Bell:  
 Well, then let me hear your argument go the other way.
 
-[02:19:04] Caller 17 (Charlie):  
+[02:19:04] Caller 17 (Charlie Liberal):  
 Well, let's let's put it this way: you can go back in history. The first, the first girl executed was 12 years old when she was executed for killing. I think it was an Indian girl, and she was executed for killing a seven-year-old white girl. And you can you can find acts of butchery and barbarism through throughout American history, such as the time that we were burning people for being witches, such as American slavery, which was probably one of the most brutal things practiced, the wiping out of the Indians and the wiping out of the Aztecs. Human history-if you look through human history-it is full of absolute barbarism. That's that's part of human nature. But humans also have another side that I think we're forgetting. And as we go into the next century, one of those sides is one of those sides is going to take over. Maybe you're right, and it's going to be the barbaric side. But it also could be the positive side, and that is that human beings also have this power to adapt to new things and to change. We no longer practice slavery. We no longer burn people at the stake-at least in most civilized countries. And so, so you know, we could go either way. And I think that we need to start getting off the negativism and start working on some of these social problems that we have, but just because we have serious social problems doesn't mean that that society is about to collapse.
 
 [02:20:24] Art Bell:  
