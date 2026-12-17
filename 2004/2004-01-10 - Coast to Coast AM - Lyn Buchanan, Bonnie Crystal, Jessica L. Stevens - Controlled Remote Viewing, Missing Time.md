@@ -20,7 +20,7 @@ And we got to the top of the mountain, and there were they had the big wind farm
 Yeah, it's incredible, actually.
 
 [00:03:56] Bonnie Crystal:  
-And we saw the windmills, and as we got to the top, we were talking with you on the ham radio.
+And we saw all the windmills, and as we got to the top, we were talking with you on the ham radio.
 
 [00:04:02] Art Bell:  
 It was you and Jess in your car, right?
@@ -92,7 +92,7 @@ And we thought, have they built another one before you get to Mojave? We knew th
 Kramer Junction.
 
 [00:07:20] Bonnie Crystal:  
-And that, and we said to ourselves, how can we be in Kramer Junction? Kramer Junction is after Mojave. And it was right at that time that we heard you on the radio. And talked to you on the ham radio.
+And that, and we said to ourselves, how can we be in Kramer Junction? Kramer Junction is after Mojave. And it was right at that time that we heard you on the radio and talked to you on the ham radio.
 
 [00:07:35] Art Bell:  
 And the first thing you, I think someone asked me was, hey, something just happened to us out here. Something like that. Was you were Jess? Is Jess there with you?
@@ -311,7 +311,7 @@ Yeah, I've got a friend who's a truck driver, and we were talking with him as we
 Oh yeah! All of a sudden, when you're going, when it first happened to me, I was going westbound toward Bakersfield, and all of a sudden I seen a scale house, and I thought, "Well, what the hell happened to Mojave?"
 
 [00:25:15] Art Bell:  
-No, I don't mean so much that exact thing, but missing time. Have you ever had missing time?
+No, I don't mean so much in that exact thing, but missing time. Have you ever had missing time?
 
 [00:25:22] Caller 2:  
 Occasionally, not often.
@@ -341,7 +341,7 @@ And then, what are you saying? Poof! It was just gone.
 Well, what happened is I went to reach for a pair of scissors next to it. I got the scissors and the object fell. It never hit bottom. I saw it go down. Till this day, I can't find it. And this is not the first time these things have happened. I've lost a button off my coat in my hallway. The kitchen was ripped apart because of renovation, and even the radiator was taken apart. And I figured, oh, maybe now I'll find my button.
 
 [00:26:34] Art Bell:  
-Well, I, you know, I must admit, things do disappear, and they seem to go to the land of lost. But then occasionally, some years like you'll move something, sofa or something, you haven't moved in years, and you look behind it and you go, oh wow, look. Well, that's where it went.
+Well, I, you know, I must admit, things do disappear, and they seem to go to the land of lost. But then occasionally, some years like you'll move something, sofa or something that you haven't moved in years, and you look behind it and you go, oh wow, look. Well, that's where it went.
 
 [00:26:49] Caller 3:  
 Well, that's what I thought about the button that fell off my coat a few years ago. They ripped the whole kitchen apart because they were renovating. The counters went, the radiator went. I figured I would find my button then. No, nothing, never to be found ever.
@@ -917,7 +917,7 @@ Gotcha.
 It's one of those small worded things that makes a difference in the military that may not make a difference to anyone else.
 
 [01:04:59] Art Bell:  
-Okay. Well, while we're on the subject of Ed for a second, Ed seems to have, you know, when we're talking about being able to virtually ask any kind of question, the really deep ones we all want to know about, Ed seems to have gone down more that road than perhaps anybody else. You think?
+Okay. Well, while we're on the subject of Ed for a second, Ed seems to have, you know, when we're talking about being able to virtually ask any kind of question, the really deep ones we all want to know about, Ed seems to have gone down more of that road than perhaps anybody else. You think?
 
 [01:05:15] Lyn Buchanan:  
 That is a very seductive road, and many people go down it. The one problem with it is that you have so much pollution in the process that you have really got to know whether or not what you're finding is true.
@@ -1754,7 +1754,7 @@ Well, I mean, it's such a the atmosphere was virtually stripped away. The water,
 I guess it could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
 
 [02:07:55] Art Bell:  
-How do you feel about the Bible, and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?
+How do you feel about, how do you feel about the Bible and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?
 
 [02:08:13] Lyn Buchanan:  
 Oh yeah, and in fact, there's a lot of absolute truth. That's you know, much of it is masked with religious terminology or with religious interpretation, and yet the truth is still there. And the Bible is a good book. It's a really valuable book, and has a lot of information that we need and that we can go by. I wouldn't write that book off in a long time. You know, I it has a lot of potential.
@@ -1949,7 +1949,7 @@ This will bring many to the program.
 Lead, I might say, darn it at this point. But you know, like I said before, we tended not to get anything we weren't tasked with. Somehow, they never saw fit to task us with things like that. You know?
 
 [02:26:52] Art Bell:  
-Yeah, I know. But if you were making up the list, I mean, now knowing, I guess, hearing your laugh that certainly is indeed possible. Wow.
+Yeah, I know. But if you were making up the list, I mean, now knowing, I guess, hearing your laugh, that that certainly is indeed possible. Wow.
 
 [02:27:02] Lyn Buchanan:  
 Well, yeah. If you have a bi-location experience, it's entirely possible. I don't know how much of it would be the target, the target's experience rather than your own, but you know.
@@ -2222,7 +2222,7 @@ But it was a whopper, and it was waking hours and everything else, and it was re
 Oh yeah, but it takes work. It takes practice. And here again, what you experienced was what Ingo calls spontaneous remote viewing. And you know, it's just another name for precognition. You were basically your mind was giving you information about something one minute in the future.
 
 [02:41:42] Art Bell:  
-Boy, was it ever! It was like ocean waves washing over me. Someone's going to hit your car. If you're going to hit your car, I went to the window once, and nobody was there out there. And I said, "This is stupid," and went back to watch the evening news. And washed over me again, same thing. Until it was forced me back to the window, and I watched this guy walk down this sidewalk, get in his car, put it in reverse, hit my car.
+Boy, was it ever! It was like ocean waves washing over me. Someone's going to hit your car. If you're going to hit your car, I went to the window once, and nobody was there out there. And I said, "This is stupid," and went back to watch the evening news, and it washed over me again, same thing. Until it was forced me back to the window, and I watched this guy walk down this sidewalk, get in his car, put it in reverse, hit my car.
 
 [02:42:02] Lyn Buchanan:  
 Yeah. Mhm.
@@ -2249,7 +2249,7 @@ Sure.
 Listen, your book, The Seventh Sense, exciting about remote viewing, available generally now. I would assume in all the usual suspected places.
 
 [02:42:57] Lyn Buchanan:  
-That's right, and Amazon. Being a first-time author, Simon & Schuster didn't really push the book, and so it wound up not being on a lot of shelves. And I was talking to Jim Marrs one day, and he said, "What you do is you advise people that if they have to order the book, order two or three of them, and then when they come in, say, 'Oh, I only need one now,' and the other two wind up on the shelf."
+That's right, and Amazon. And being a first-time author, Simon & Schuster didn't really push the book, and so it wound up not being on a lot of shelves. And I was talking to Jim Marrs one day, and he said, "What you do is you advise people that if they have to order the book, order two or three of them, and then when they come in, say, 'Oh, I only need one now,' and the other two wind up on the shelf."
 
 [02:43:25] Art Bell:  
 So it can be ordered, and it's probably up on Amazon, right?
