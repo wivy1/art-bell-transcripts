@@ -1059,13 +1059,13 @@ And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Evidence o
 [01:52:58] Art Bell:  
 Question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
 
-[01:53:23] Unknown Speaker 6:  
+[01:53:23] Caller 5:  
 I didn't hear that, man. Oh, it's been in the car for about an hour.
 
 [01:53:27] Art Bell:  
 I see.
 
-[01:53:28] Unknown Speaker 6:  
+[01:53:28] Caller 5:  
 Well, if Mr. Hoagland would like to become a mason, and he can pass the credential investigation to become one, that's very, very simple.
 
 [01:53:36] Art Bell:  
@@ -1223,7 +1223,7 @@ Hi, Art. Richard, Steve from South Dakota.
 [01:59:31] Art Bell:  
 Yes, hi, Steve. How are you doing?
 
-[01:59:32] Unknown Speaker 7:  
+[01:59:32] Richard C. Hoagland:  
 I love your cartoon.
 
 [01:59:34] Richard C. Hoagland:  
@@ -1241,7 +1241,7 @@ All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd lik
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
 
-[02:01:47] Unknown Speaker 8:  
+[02:01:47] Unknown Speaker 6:  
 Is a friend
 
 [02:01:48] Richard C. Hoagland:  
@@ -1256,7 +1256,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 9:  
+[02:03:25] Unknown Speaker 7:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1340,7 +1340,7 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 10:  
+[02:09:54] Unknown Speaker 8:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  
