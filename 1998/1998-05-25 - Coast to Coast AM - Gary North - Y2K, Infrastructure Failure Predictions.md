@@ -1967,10 +1967,10 @@ All right, ma'am, we've got to hold it there, and Gary, we've really got to hold
 That's good. And if anybody, one more time, if you really want a quick summary, it's just at collapse at trapped dot com. You can get the report.
 
 [02:36:40] Art Bell:  
-Good night, Gary. Thanks,
+Good night, Gary.
 
 [02:36:41] Gary North:  
-I appreciate it.
+Thanks. I appreciate it.
 
 [02:36:42] Art Bell:  
-Thank you, my friend. Good night. There you have a definitive program on Y2K. Good night.
+Thank you, my friend. Good night. There you have it. Definitive program on Y2K. Good night.
