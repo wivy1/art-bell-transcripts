@@ -1373,7 +1373,7 @@ That's right. That's correct.
 You know, they definitely.
 
 [01:32:35] Art Bell:  
-So you think they might see them? It sounded like a James said something.
+So you think they might see them? It sounded like James said something.
 
 [01:32:40] Jose Escamilla:  
 Yeah. What did you say, Jim? Sensitive to movement.
