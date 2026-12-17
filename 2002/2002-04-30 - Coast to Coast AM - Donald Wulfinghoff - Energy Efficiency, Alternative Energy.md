@@ -686,7 +686,7 @@ I would stay away from cellulose insulation because rats and vermin love it, but
 What kind of R rating can you end up with?
 
 [01:09:12] Donald Wulfinghoff:  
-Oh, I would. It's the stuff doesn't have a particularly high R value for per inch, so you need lots of inches.
+Oh, I would. It's the stuff doesn't have a particularly high R value per inch, so you need lots of inches.
 
 [01:09:20] Art Bell:  
 Right.
