@@ -1289,7 +1289,7 @@ Can I ask you one more question? Sure. Somewhat aside, I haven't been to New Yor
 Well, I don't live in New York. I live overlooking New York, and the main reason is it's the communications capital of the world. If you want to communicate, this is the place to do it.
 
 [02:06:41] Art Bell:  
-Well, that's true. West of the Rockies, you're on the over. Midford, Hobson. not a lot of time. Hi.
+Well, that's true. West of the Rockies, you're on the air with Richard Hoagland. Not a lot of time. Hi.
 
 [02:06:46] Caller 12 (Chris):  
 Hello. I got four quick questions for Richard.
