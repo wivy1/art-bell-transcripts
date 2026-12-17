@@ -4,7 +4,7 @@
 **Guests:** Brendan Cook, Barbara McBeath  
 **Topics:** Electronic Voice Phenomena, Ghost Investigations  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:00:59] Art Bell:  
@@ -277,7 +277,7 @@ That's what I'm saying. I hope so.
 [00:20:02] Art Bell:  
 I don't like that idea. I don't. All right, you two, hold on. Sitting out there, waiting to say something that somebody might pick up on a tape from the other side of the veil. Well, don't know. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:58] Ross Mitchell:  
+[00:20:58] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:21:30] Art Bell:  
@@ -586,7 +586,7 @@ Well, you know, it's interesting that these voices is we a lot of the voices we 
 [00:40:51] Art Bell:  
 Oh, all right. Listen, you two, we're coming toward the top of the hour. Stay right where you are, and we'll be right back to you. Electronic voice phenomena. My guests will be with us next hour. Brendan Cook and Barbara McBeath. That's enough to get you up and turn on the lights, huh? A child's voice. It's dark in here. We're doing electronic voice phenomena tonight, and again, if you're curious, these have all been recorded on empty tapes. So there's no chance that what you're hearing was some sort of pre-recorded thing that leaked through. Brand new tapes. So what do you think it is you're hearing? I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:37] Ross Mitchell:  
+[00:42:37] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:21] Art Bell:  
@@ -1027,7 +1027,7 @@ Okay, you two, hold it right there. We'll be right back.
 [01:01:45] Art Bell:  
 This is a song that'll get in your head. Won't let go. From the high desert, you're listening to electronic voice phenomena on Coast to Coast AM.
 
-[01:03:53] Ross Mitchell:  
+[01:03:53] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:28] Art Bell:  
@@ -1471,7 +1471,7 @@ We're there, you know, sometimes like 11, 12 o'clock at night.
 [01:23:34] Art Bell:  
 Oh, of course, midnight. That's a great time to be in a cemetery. Hold on, we're at the top of the hour, so hold it right there. We'll be right back.
 
-[01:24:22] Ross Mitchell:  
+[01:24:22] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [01:25:37] Art Bell:  
