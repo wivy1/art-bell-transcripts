@@ -2057,7 +2057,13 @@ Okay. I can barely hear you. Fine. Okay.
 Any better?
 
 [03:21:38] Art Bell:  
-Oh, it's much better. Yes, thank you. I was on the speakerphone. So you're in British Columbia.
+Oh, it's much better. Yes, thank you.
+
+[03:21:40] Caller 21:  
+I was on the speakerphone.
+
+[03:21:41] Art Bell:  
+So you're in British Columbia.
 
 [03:21:44] Caller 21:  
 Yes. My question is, he said that this thing will be the brightest thing in the star, especially if it's in new a new moon. And known that many insects and kind of nocturnal birds navigate by the stars and the moon. What is it possible this could have a detrimental environmental impact?
