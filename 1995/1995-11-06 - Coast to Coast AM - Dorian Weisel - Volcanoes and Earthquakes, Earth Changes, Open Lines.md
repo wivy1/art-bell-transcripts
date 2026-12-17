@@ -1728,10 +1728,10 @@ Yep.
 Gee, you would think with the kind of altitude up there, you'd be able to get some pretty good reception.
 
 [02:13:14] Dorian Weisel:  
-Yeah, I just would rather not watch TV. I
+Yeah, I just would rather not watch TV.
 
 [02:13:18] Art Bell:  
-See. Well, that way you'll hear it when it begins.
+I see. Well, that way you'll hear it when it begins.
 
 [02:13:22] Dorian Weisel:  
 Yep.
