@@ -1292,7 +1292,10 @@ Help me!
 Oh, jeez! All right, that goes down already as one of the worst. That's definitely a child, and that's not a happy child. That's a child. I don't know. You guys want to characterize the tone of that voice?
 
 [01:23:13] Brendan Cook:  
-I mean, for me, you really can. It's. I mean, listening to it is self-explanatory. I mean, whether you know really whether you believe it says help me or not, because you know we realize a lot of these voices are subjective, and that by us saying what we think it's saying, then people are going to go, oh, that's what it says. But I mean, especially with that voice, just listening to the tone and the emotion in it, whether you believe it's saying help me or not, it's just not a good voice, and you can tell that it's not happy, and it does sound confused. Here it is again.
+I mean, for me, you really can. It's. I mean, listening to it is self-explanatory. I mean, whether you know really whether you believe it says help me or not, because you know we realize a lot of these voices are subjective, and that by us saying what we think it's saying, then people are going to go, oh, that's what it says. But I mean, especially with that voice, just listening to the tone and the emotion in it, whether you believe it's saying help me or not, it's just not a good voice, and you can tell that it's not happy, and it does sound confused.
+
+[01:23:46] Art Bell:  
+Here it is again.
 
 [01:23:48] Barbara McBeath (recording):  
 Is there someone here? Will you make your presence known to us?
@@ -1690,13 +1693,13 @@ All right. Now, this one, this was also recorded in Deer Lodge Prison. This was 
 Ah, oh, here we go.
 
 [01:54:34] Barry (recording):  
-Is anybody
+Is anybody in here?
 
 [01:54:53] Art Bell:  
 Oh. Oh my God! I do hear it. I hear it too clearly. I hear it so clearly, and boy, the creak of that door. Listen, folks, we're gonna play this one again. Obviously, we do it with most of them. This one's, I think, particularly creepy. But yes, I hear it. Help! I'm in here. Isn't it quite clear? Listen yourself. Listen again. Listen very carefully, if you dare.
 
-[01:55:15] Unknown Speaker 1 (recording):  
-In here?
+[01:55:15] Barry (recording):  
+Is anybody in here?
 
 [01:55:39] Art Bell:  
 Yeah, I'll tell you something else. If you were fabricating that, that's a really good one. If you were fabricating that, you would fabricate it the other way around. You would fabricate it with the voice asking anybody in here, and then that would be the response.
@@ -2446,10 +2449,7 @@ Oh yeah, yeah, of course.
 Number, what would it be? Eighteen.
 
 [02:41:28] Barbara McBeath:  
-Yes. In this one, this is still at the mortician's home, and I was setting up equipment on the stairway, and you're going to hear me call out and say, " Right there," and Roger answers, " Yeah," and I say, " Okay," and then there's this creepiest voice. I can't tell if it's female or male. It says, "
-
-[02:41:56] Unknown Speaker 2:  
-Tell your friend to run."
+Yes. In this one, this is still at the mortician's home, and I was setting up equipment on the stairway, and you're going to hear me call out and say, " Right there," and Roger answers, " Yeah," and I say, " Okay," and then there's this creepiest voice. I can't tell if it's female or male. It says, "Tell your friend to run."
 
 [02:42:46] Brendan Cook:  
 Well, you know, if you couple that with the last voice that says " Please run," yes, and that was actually both recorded on the same night. Kind of makes you wonder what was going on in that house.
