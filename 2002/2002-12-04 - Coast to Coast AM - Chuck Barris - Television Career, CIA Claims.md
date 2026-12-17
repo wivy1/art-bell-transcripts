@@ -5,16 +5,22 @@
 **Topics:** Television Career, CIA Claims  
 
 [00:00:00] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:53] Art Bell:  
 You know what? If what we're doing these days with clones and creation of life and all the rest of it isn't enough to stand the hair on the back of your neck straight up, this photograph on my website right now, it is. This is one of the best or the worst, depending on your point of view, I always have to add, that I've ever seen. I mean, this is just raw stuff. It went up about ten minutes ahead of airtime, like most things. It's totally bad. I mean, this is again no reflection on this man's father. He believes it to be the image of his father, and he thinks there's no mistaking it. But I don't know, man. I look at that face, and again, no offense, sir, but we're talking pure evil here. This looks like pure evil to me. The real McCoy evil. You know, maybe it was just the fellow's attitude in life, the grumpiness. He said grumpiness. That's a pretty mild word. This is really bad. It's under what's new at `artbell.com` right now. You're going to want to take a look at this. Nothing as horrible as this photograph is. I just noticed something else about it. God, it's an evil-looking entity. It would appear to be at the top of a stairwell in what is said to be a remodeled area, and it looks like it's halfway through the wall. No, it's three quarters of the way through the wall on the visual side. The other quarter of it, I don't think you can see. I could be wrong about that, but it looks like it's part way through the wall or door, whatever is there at the top of this stairwell. This thing is pretty awful. In the world of awful, you know, it's like ten on a scale of ten. `www.artbell.com`. It will be the first item under what's new. Let me see. Yep, Dad's Ghost Appears in Photo is what you want to click on when you get there, and also check out the CD that allows you to actually own `ArtBell.com` as it rolls into its last 30 days of history, and there is a lot of history associated with this website. First time caller line, you are on the air. Hello.
 
 [00:04:04] Caller 1 (Paulette):  
-Well, hello. Hi. Hi, I'm just a girl from Nevada.
+Well, hello.
+
+[00:04:05] Art Bell:  
+Hi.
+
+[00:04:06] Caller 1 (Paulette):  
+Hi, I'm just a girl from Nevada.
 
 [00:04:08] Art Bell:  
-Just a girl from Nevada
+Just a girl from Nevada.
 
 [00:04:10] Caller 1 (Paulette):  
 Who has a story.
@@ -38,7 +44,13 @@ You did know? I think. I think a lot of the country knows that there are people 
 What would that be?
 
 [00:04:41] Art Bell:  
-Brothel sprouts. Ah, isn't that awful? Brothel sprouts. Oh God, of course it's not true.
+Brothel sprouts. Ah, isn't that awful?
+
+[00:04:48] Caller 1 (Paulette):  
+Brothel sprouts.
+
+[00:04:49] Art Bell:  
+Oh God, of course it's not true.
 
 [00:04:51] Caller 1 (Paulette):  
 Well, that's pretty cute. Pretty cute. It's a nice way to put it, isn't it?
@@ -56,10 +68,10 @@ Bob Lazar, yes.
 Yes. Well, back in the '70s, about '76 or so, I met him.
 
 [00:05:24] Art Bell:  
-You met Bob.
+You met Bob?
 
 [00:05:25] Caller 1 (Paulette):  
-I met him while I was dealing blackjack in a small town outside. Actually, it was in the state.
+I met him while I was dealing blackjack in a small town outside. Actually, it was in Mesquite.
 
 [00:05:30] Art Bell:  
 He is an incredible person.
@@ -203,7 +215,13 @@ That's what I want.
 All right. All right. Let's. All right, Paulette. Let's keep going. He. Okay. He was allowed to proceed. You were hiding in the back of the car. Then what?
 
 [00:10:12] Caller 1 (Paulette):  
-Yes. And I thought this was all like silly until that moment. You know what I mean? Yes. And then I was scared. I said, "Oh my gosh, I'm hiding in the back, and we are now. You know, these guys are serious. Okay, and they were scared.
+Yes. And I thought this was all like silly until that moment. You know what I mean?
+
+[00:10:17] Art Bell:  
+Yes.
+
+[00:10:18] Caller 1 (Paulette):  
+And then I was scared. I said, "Oh my gosh, I'm hiding in the back, and we are now." You know, these guys are serious. Okay, and they were scared.
 
 [00:10:24] Art Bell:  
 Oh, they are serious.
@@ -257,7 +275,7 @@ What clicked my memory on this, which I have to remember that after this all hap
 Right?
 
 [00:12:25] Caller 1 (Paulette):  
-I remember the third ship, and I thought to myself when I saw it. He said, "This is our sports model." And in fact, that when I wrote my letter to somebody, I wrote that he said, "This is our compact model," but I think the word was sport. And I thought to myself, "That's the economy model." Then I thought, "No, that's not the economy model because you don't need fuel in space because everything works in wheels within wheels and reverse gravity.
+I remember the third ship, and I thought to myself when I saw it. He said, "This is our sports model." And in fact, that when I wrote my letter to somebody, I wrote that he said, "This is our compact model," but I think the word was sport. And I thought to myself, "That's the economy model." Then I thought, "No, that's not the economy model because you don't need fuel in space because everything works in wheels within wheels and reverse gravity."
 
 [00:12:52] Art Bell:  
 So he got you in and he got you out.
@@ -371,16 +389,16 @@ Hello, and boy, that's a tough one to follow.
 Well, give it a try.
 
 [00:16:44] Caller 2 (Chris):  
-Two quick things before I get to my main point. I saw an interview recently with Jerry Lewis, and he apparently has this like remote control device that he uses to trigger some sort of a device. All for his back.
+Two quick things before I get to my main point. I saw an interview recently with Jerry Lewis, and he apparently has this like remote control device that he uses to trigger some sort of a device.
 
 [00:17:02] Art Bell:  
-Yes, I. I'd rather not talk about my back. Anyway, what's up, sir?
+Oh, for his back. Yes, I know. I'd rather not talk about my back. Anyway, what's up, sir?
 
 [00:17:05] Caller 2 (Chris):  
-And then the other thing is, before you leave the air for retirement, I would love to hear your Ouija board story. That for all these years you refuse to tell, and
+And then the other thing is, before you leave the air for retirement, I would love to hear your Ouija board story. That for all these years you refuse to tell.
 
 [00:17:16] Art Bell:  
-I will refuse and take that one to my grave. Anything else, sir?
+And I will refuse and take that one to my grave. Anything else, sir?
 
 [00:17:20] Caller 2 (Chris):  
 Yeah, I recently was watching Entertainment Tonight, and they're doing a movie about Chuck Barris and his story. And I'd be interested in hearing it.
@@ -392,7 +410,7 @@ Oh, you're exactly right, and that movie is about to come out. I mean, it's just
 Oh, it's trash TV!
 
 [00:18:13] Art Bell:  
-God, that's trash TV! But almost everybody watched. Almost everybody watched. Boy, he caught the critics' barbs. I'll tell you, they pierced him more than one time. So, you know, in a lot of ways, Chuck and I are going to have a lot in common. I felt the barb of the long critic stingers as they enter my body. You know, over the years, many, many, many, many times, but people listen. You know. As people watched those programs, most did not admit it. Of course, me watch the Dating Game, a Newlywed Game, or the Gong Show, please. But oh, you bet your butt they watched in droves. As a matter of fact, at one time he had more half hours on television than any other human being on the face of the planet. And to imagine that this man, who produced this kind of and did this kind of television, had a second secret life as a hit man, as a hit man, that's just outrageous. And we're going to be perhaps talking to Chuck in a moment, a few moments east of the Rockies. You're on the air now. A lot of time. Hello.
+God, that's trash TV! But almost everybody watched. Almost everybody watched. Boy, he caught the critics' barbs. I'll tell you, they pierced him more than one time. So, you know, in a lot of ways, Chuck and I are going to have a lot in common. I felt the barb of the long critics' stingers as they enter my body. You know, over the years, many, many, many, many times, but people listen. You know. As people watched those programs, most did not admit it. Of course, me watch the Dating Game, a Newlywed Game, or the Gong Show, please. But oh, you bet your butt they watched in droves. As a matter of fact, at one time he had more half hours on television than any other human being on the face of the planet. And to imagine that this man, who produced this kind of and did this kind of television, had a second secret life as a hit man, as a hit man, that's just outrageous. And we're going to be perhaps talking to Chuck in a moment, a few moments. East of the Rockies, you're on the air. Not a lot of time. Hello.
 
 [00:19:37] Caller 3:  
 Yeah, unfortunately, I've got a Rendlesham Forest, Mount Airy, and a hitman story all connected by the Air Force. I have a good friend of mine who we got out of the Air Force that was a contract hitman. He was a private pilot for a major corporation, which gave him a great entree into South and Central America, and he just sort of cruises in and out on business trips and conducts his own other business.
@@ -401,7 +419,7 @@ Yeah, unfortunately, I've got a Rendlesham Forest, Mount Airy, and a hitman stor
 I guess that's the way it's done.
 
 [00:20:00] Caller 3:  
-And also, the Rendlesham Forest thing took place at RAF Bentwaters, Woodbridge, Split Face.
+And also, the Rendlesham Forest thing took place at RAF Bentwaters, Woodbridge, split base.
 
 [00:20:07] Art Bell:  
 You are aware, of course, that the British are finally going to release the secret report on all of that.
@@ -422,7 +440,7 @@ Wonderful. I've got to run, sir. Okay. You call me again, all right?
 All right.
 
 [00:20:33] Art Bell:  
-And we'll carry on with that. Coming up in a moment, Chuck Barris from the High Desert. I'm Art Bell. Good morning.
+And we'll carry on with that. Coming up in a moment, Chuck Barris. From the High Desert, I'm Art Bell. Good morning.
 
 [00:22:02] Art Bell:  
 Gotta listen to the words here. It's relevant.
@@ -464,13 +482,13 @@ Well, you know, the first five shows I did were unairable, which was amazing. Th
 Unairable?
 
 [00:27:32] Chuck Barris:  
-Unairable because then we had these really cute little Doris Day like girls and handsome guys, but for some reason or other, I which I'll never be able to explain, when it got on the air, they just said the dirtiest things that could come to mind.
+Unairable because then we had these really cute little Doris Day-like girls and handsome guys, but for some reason or other, I which I'll never be able to explain, when it got on the air, they just said the dirtiest things that could come to mind.
 
 [00:27:46] Art Bell:  
 Oh, really?
 
 [00:27:47] Chuck Barris:  
-And in those days, we weren't allowed to say toilet. We couldn't say God. We couldn't say make love. We had to say make whoopee. Where would you? Where was your favorite place with you and your husband? And in the Newlywed Game, we always said make whoopee. But these kids said things that just knocked me out. I would sit up in the wee hours and I try to figure out what possessed them to say this stuff.
+And in those days, we weren't allowed to say toilet. We couldn't say God. We couldn't say make love. We had to say make whoopee. Where would you? Where was your favorite place with you and your husband? And in the Newlywed Game, we always said make whoopee. But these kids said things that just knocked me out. I would sit up in the wee hours at night trying to figure out what possessed them to say this stuff.
 
 [00:28:10] Art Bell:  
 What do you think did?
@@ -482,10 +500,10 @@ I have no idea. I really don't to this day. And so in order to save the program,
 Oh yeah,
 
 [00:28:23] Chuck Barris:  
-Which is my first. I had to get a friend impersonate. I got an actor who impersonated someone from the FCC, and he told the contestants beforehand that you know they would go to jail if they said you know anything distasteful on the air that these were FCC airways.
+Which is my first. I had to get a friend impersonate. I got an actor who impersonated someone from the FCC, and he told the contestants beforehand that you know they would go to jail if they said you know anything distasteful on the air that these were FCC airwaves.
 
 [00:28:42] Art Bell:  
-So what did you do? You got a guy in a suit who looked
+So what did you do? You got a guy in a suit who looked kind of a little bit more-
 
 [00:28:45] Chuck Barris:  
 Yeah, I had a guy in a trench coat, yeah, and a hat, and that's what he did.
@@ -503,7 +521,7 @@ I'm Mr. Brown from the Federal Communications Commission, and here's the way it 
 $10,000 fine and ten years in prison for saying anything you know off color on a government airways.
 
 [00:29:10] Art Bell:  
-And that worked.
+And that worked?
 
 [00:29:10] Chuck Barris:  
 It worked, Art, and our programs were clean until you know, basically clean, and then after that, years went by, and then it became bleeps. You bleeped out dirty words, you bleeped out things, and so forth and so on.
@@ -530,10 +548,10 @@ They don't. They don't move me. I mean, I don't find anything you know exciting 
 Well, that's what a lot of people said about your show, though.
 
 [00:30:52] Chuck Barris:  
-Oh yeah, well,
+Oh yeah.
 
 [00:30:53] Art Bell:  
-I mean, they were so panned. They were so the critics slaughtered you. I mean, they just came after you tooth and tongue.
+Well, I mean, they were so panned. They were so the critics slaughtered you. I mean, they just came after you tooth and tongue.
 
 [00:31:01] Chuck Barris:  
 Yeah. Well, when the Dating Game went on the air, the headline in the Chicago Tribune was "Daytime Television Hits All-Time Low." That was the first Dating Game show that went on the air. Now, I ask you, and it went it hit real hard.
@@ -542,7 +560,13 @@ Yeah. Well, when the Dating Game went on the air, the headline in the Chicago Tr
 Thing was, though, see, the people watched it.
 
 [00:31:16] Chuck Barris:  
-Yeah, they did. I mean, of course, as you said, you know, not many people ever admitted they did, but they did. That's right, obviously. And the it got worse. I mean, the criticism just-it seemed to be something to criticize, and I would, you know, in turn bait the critics. I'd read their, critic their reviews on the air, and particularly on the Gong Show and stuff like that. But internally, it was messing me up royally.
+Yeah, they did. I mean, of course, as you said, you know, not many people ever admitted they did, but they did.
+
+[00:31:22] Art Bell:  
+That's right.
+
+[00:31:22] Chuck Barris:  
+Obviously. And it got worse. I mean, the criticism just-it seemed to be something to criticize, and I would, you know, in turn bait the critics. I'd read their, critic their reviews on the air, and particularly on the Gong Show and stuff like that. But internally, it was messing me up royally.
 
 [00:31:48] Art Bell:  
 And was it really?
@@ -695,10 +719,10 @@ Now, see, I never saw that. I mean, did it?
 No, it was on for a very short time. The ratings were incredible.
 
 [00:45:54] Art Bell:  
-Oh, I mean, what happened? Did the secretary know
+Oh, I mean, what happened? Did the secretary know that?
 
 [00:45:56] Chuck Barris:  
-That the women's organizations around the country rose up and other organizations, and that was about the time when we were really bait for everybody. And that's part of the reason that messed me up, you know, because then that show went off the air, and I realized I kind of overstepped that area myself.
+Well, the women's organizations around the country rose up and other organizations, and that was about the time when we were really bait for everybody. And that's part of the reason that messed me up, you know, because then that show went off the air, and I realized I kind of overstepped that area myself.
 
 [00:46:16] Art Bell:  
 You really think so?
@@ -716,7 +740,13 @@ Oh, it was worse than that. I mean, like the husband would come out first, and h
 Oh God!
 
 [00:46:36] Chuck Barris:  
-And he'd say, "None, never." And then the secretary come out, and she would say, "Three." I got her the ninety for your anniversary, and I got her that. And then the wife would come out and say, "He better had said none," and he would hold his card up with zero, which you know. And then the host, the evil host, would say, "Well, that's not what the secretary said," and the wife would crumble right on the air. Oh God, that was not good. Not good. It wasn't fun.
+And he'd say, "None, never." And then the secretary come out, and she would say, "Three." I got her the ninety for your anniversary, and I got her that. And then the wife would come out and say, "He better had said none," and he would hold his card up with zero, which you know. And then the host, the evil host, would say, "Well, that's not what the secretary said," and the wife would crumble right on the air.
+
+[00:47:01] Art Bell:  
+Oh God!
+
+[00:47:02] Chuck Barris:  
+That was not good. Not good. It wasn't fun.
 
 [00:47:05] Art Bell:  
 Well, you know, I guess a lot of now, boy, we're in the age of reality TV. In fact, you know, really, there's a new show called 30 Seconds to Fame, and you have to have seen that. I mean, everybody has to have pointed that out to you at least, right?
@@ -740,19 +770,25 @@ Oh yeah, yeah. I think it was Maureen Dowd. I'm not sure.
 How'd that go?
 
 [00:48:01] Chuck Barris:  
-Well, that was great because she came out as a cheerleader, and she was great. She handled the show well, and I mean, she wrote a thing good. Everything was good for us in that year in that interview.
+Well, that was great because she came out as a cheerleader, and she was great. She handled the show well, and I mean, she wrote a thing good. Everything was good for us in that year in that interview. So that was good.
 
 [00:48:16] Art Bell:  
-So that was good. Well, the Dating Game came to life during the height of the sexual revolution, right? So I guess I can really understand how a lot of the comments weren't were out of bounds and way beyond what you would expect. But you really, honestly, had an FCC guy or a fake FCC guy there, huh?
+Well, the Dating Game came to life during the height of the sexual revolution, right? So I guess I can really understand how a lot of the comments weren't were out of bounds and way beyond what you would expect. But you really, honestly, had an FCC guy or a fake FCC guy there, huh?
 
 [00:48:37] Chuck Barris:  
 Yeah, but you know, Art, that's not true. Even though it was the '60s, that not everybody was a hippie, and not everybody, you know, not in that young adults and even in the Dating Game we had older people. There wasn't any one particular age, but not everybody. You know, was into you know wild free love and this that and the next thing, and that's where we aim for because we want to stay on the air, and it was that element that went berserk, and that's why we had to get that guy to come on and scare the hell out of him.
 
 [00:49:13] Art Bell:  
-Did that say to you? I mean, did you sort of cringe inwardly, thinking this is what we've come to? I mean, you must have private thoughts while you're doing this thing when that was happening.
+Did that say to you? I mean, did you sort of cringe inwardly, thinking this is what we've come to? I mean, you must have private thoughts while you're doing this thing.
+
+[00:49:23] Chuck Barris:  
+When that was happening?
+
+[00:49:24] Art Bell:  
+Yeah, sure.
 
 [00:49:24] Chuck Barris:  
-Yeah, sure. Oh, it was. You know, I was in debt. I was in hock. I had borrowed money to put to make a run through to put you know try to sell the show. My life was in the balance at that time, and here I got a break and I got a show on the air. And these kids were ruining it,
+Oh, it was. You know, I was in debt. I was in hock. I had borrowed money to put to make a run through to put you know try to sell the show. My life was in the balance at that time, and here I got a break and I got a show on the air. And these kids were ruining it,
 
 [00:49:41] Art Bell:  
 Out of control.
@@ -794,7 +830,13 @@ Well, you know, I wrote "Confessions of a Dangerous Mind" at a bad time, and my 
 Chuck. After I thought that, just to stop you for one second, then I thought, yeah, but you know, that's exactly what they would want you to think. In other words, you would be the least likely to ever be thought of in that category, and that would make you just right.
 
 [00:52:09] Chuck Barris:  
-Well, I'm not going to talk about. I wrote the book. Well, all right, let's and they made the movie, and the movie is you know with George Clooney and Julia Roberts and Drew Barrymore. It's really good, and it's opening up the end of the year. And both those things. Well, the movie tells the story of the book.
+Well, I'm not going to talk about it. I wrote the book.
+
+[00:52:18] Art Bell:  
+Well, all right, let's see.
+
+[00:52:19] Chuck Barris:  
+And they made the movie, and the movie is you know with George Clooney and Julia Roberts and Drew Barrymore. It's really good, and it's opening up the end of the year. And both those things. Well, the movie tells the story of the book.
 
 [00:52:31] Art Bell:  
 Is that going to be a December movie?
@@ -818,10 +860,10 @@ Beat it, beat it. That you know, at the time when I was looking out that hospita
 Most people don't.
 
 [00:53:58] Chuck Barris:  
-Yeah, I know, but this I got that by I mean it was an accident. I went in for a CAT scan for a rotator cuff, and they found it. And that's and I'm telling you, Art, tell your audience to get CAT scans if they ever smoke, because you can't find it on a chest X ray. You'll save lives by just telling people go out and get a CAT scan. Of course, that's what happened to me. The CAT scan caught it so early that it was just an operation. I never had to take chemo or radio or anything like that. They
+Yeah, I know, but this I got that by I mean it was an accident. I went in for a CAT scan for a rotator cuff, and they found it. And that's and I'm telling you, Art, tell your audience to get CAT scans if they ever smoke, because you can't find it on a chest X ray. You'll save lives by just telling people go out and get a CAT scan. Of course, that's what happened to me. The CAT scan caught it so early that it was just an operation. I never had to take chemo or radio or anything like that.
 
 [00:54:29] Art Bell:  
-Caught it right at the very beginning,
+They caught it right at the very beginning.
 
 [00:54:31] Chuck Barris:  
 Very very beginning, and that's what you can find that out if you take a CAT scan. So, but that whole but look how life has changed, and that's not to say that you know tomorrow afternoon it could be you know disastrous, but it Lord give us and take us away, and keeps doing it all the time, and so fast to make your head spin around, and that's what this story with Confessions of a Dangerous Mind is. I mean, here was
@@ -842,10 +884,16 @@ Yes.
 So that traveling would give you an opportunity to do whatever work you had to do aside from what you were doing otherwise.
 
 [00:56:04] Chuck Barris:  
-Well, I just don't want to talk about it. I mean, you know, I'm sort of just stating the obvious. The obvious situation. Sure. I sent dates all over the world. We sent dates to Russia, to oh, that's right, everywhere.
+Well, I just don't want to talk about it. I mean, you know,
+
+[00:56:10] Art Bell:  
+I'm sort of just stating the obvious.
+
+[00:56:12] Chuck Barris:  
+The obvious situation. Sure. I sent dates all over the world. We sent dates to Russia, to everywhere.
 
 [00:56:22] Art Bell:  
-That's right. You did
+Oh, that's right. That's right. You did.
 
 [00:56:23] Chuck Barris:  
 At the end of the date. Every time we sent a date somewhere, there was a chaperone, and the chaperone came from my company. Oh. It was a reward for the kids that worked for me. I mean, here are these kids that are they had to be 21 years old or older.
@@ -884,7 +932,7 @@ Yeah, well, I was an I was well, you know,
 Pretty angry.
 
 [00:58:10] Chuck Barris:  
-Well, I'm not. You know that I'm not so sure. I was so angry. I was having a pretty good time. I was pretty happy. Things were good. It got angry toward the end, but only because people don't.
+Well, I'm not. You know that I'm not so sure I was so angry. I was having a pretty good time. I was pretty happy. Things were good. It got angry toward the end, but only because people don't.
 
 [00:58:21] Art Bell:  
 Yeah, but they don't pick it up and go to France because they're real happy. I mean,
@@ -938,10 +986,10 @@ That never was my feeling. I had a jacket on the back which said "American," and
 The scores,
 
 [01:01:07] Chuck Barris:  
-You know, I couldn't get the baseball scores, the basketball scores, you know, and we didn't have the internet then and stuff like that. So,
+You know, I couldn't get the baseball scores, the basketball scores, you know, and we didn't have the internet then and stuff like that.
 
 [01:01:17] Art Bell:  
-Were you alone most of that time? The time you were in France?
+So were you alone most of that time? The time you were in France?
 
 [01:01:20] Chuck Barris:  
 No, I was married for part of that time, and you know, I had friends there, other writers who were my friends previously who lived there, and gave me the idea going there. It was great. I mean, I lived in the south of France, had this great little house overlooking the Mediterranean, a little little speedboat, and I played pool and the you know bocce in the town square in the afternoon, and it was fun. It was great. But then all of a sudden, like you just looked up. I looked up one day and wondered what I was doing there.
@@ -962,10 +1010,10 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It certainly is, as you know. I get little computer blasts on my screen here as I do the program. Steve in Johnstown, Pennsylvania says, "Hey Art, you know while you were playing Palisades Park, that was Freddy Boom Boom Cannon. I can close my eyes and I can see Chuck Barris dancing with a hat on his head, arms flailing. Chuck made me laugh till I cried many times." That's Steve in Johnstown. I'm sure that's right. Me too. I remember it all. All right, actually this came to me from Adam Leiter, I believe it is. I guess Adam Leiter, and he's promoting all of this Confessions of a Dangerous Mind. The movie coming out shortly. It's going to be a big one too. Miramax Films, the all-star cast including Sam Rockwell, Julia Roberts, George Clooney, Drew Barrymore, about the man's life that we're interviewing right now, Chuck Barris. And what was written to me was the following, with regard to the Gong Show. But it says, in between those outlandish acts that were gonged nightly, and during some of those fabulous getaway dates awarded on the Dating Game, Chuck was serving America in a very different way. He joined the CIA in the early '60s, remained with them straight through his tremendously successful television career. After several years of domestic work, he was sent abroad kill enemies of the American state, claiming to have killed over 30 people, over 30 people. Now he doesn't want to talk about this, you know, and there's not a lot I can do about that. He doesn't want to, so we're going to just have to sort of talk about it and not talk about it, if you know what I mean. I do, I have a question that I think you can answer because you really brought it up yourself, Chuck, and that is, why do you think that in America producing silly but really fun shows is a critical sin, but killing people appears to be understood or even applauded? I mean, what does that say about us?
 
 [01:06:04] Chuck Barris:  
-Aren't that serious?
+Oh, Art, that's serious.
 
 [01:06:06] Art Bell:  
-Yeah, sir.
+Yeah, serious.
 
 [01:06:07] Chuck Barris:  
 That's a heavy question. I really don't know how to go about answering that. What that you know, it's that's very complicated.
@@ -1022,10 +1070,10 @@ The truthfulness of this to my wife, to my family, to anybody else. It's this is
 Ah, and by the way, let's talk about that for a second. Let's assume that all of this really did occur. That's a lot to hold in your head, in your heart, in your soul. That's a lot to hold in. No matter the reasons you may have done it, no matter that it was, you know, for the good of your country, and we all know, God knows, it goes on. We do it like everybody else does. Nobody should imagine for one second that we don't, because we do. We kill, but I mean that's a lot to hold in, isn't it?
 
 [01:09:53] Chuck Barris:  
-Yeah, would be a whole lot for anybody to hold in.
+Yeah.
 
 [01:09:55] Art Bell:  
-And how do you think that's affected you?
+Would be a whole lot for anybody to hold in. And how do you think that's affected you?
 
 [01:09:59] Chuck Barris:  
 Well, listen, we every one of us lives these lives of at times, you know, desperation.
@@ -1058,7 +1106,7 @@ No, you're doing a very good job, and you're really good.
 Did you worry? Did you worry about that at all? I mean, that you might make people.
 
 [01:11:23] Chuck Barris:  
-I'm a worrier. Are I worry about everything?
+I'm a worrier, Art. I worry about everything.
 
 [01:11:26] Art Bell:  
 I do too. Total class type A personality, right?
@@ -1082,7 +1130,7 @@ Well, you know, when I wrote the book, Confessions, which I think is, I kind of 
 Were you surprised that at the time? I mean, are you surprised now? It'd be a better question that at the time it didn't do as much as it's doing now. I mean, here it is roaring back to be a movie and all the rest of it. This is wild. How do why do you think that's occurring?
 
 [01:13:01] Chuck Barris:  
-There was a review in Publishers Weekly that said twenty years later it's a classic. It also said in that same review that it wasn't the right time and that I was immeshed in all. Well, I'll tell you this, Art. One of the reviews back then, twenty years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
+There was a review in Publishers Weekly that said twenty years later it's a classic. It also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, twenty years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
 
 [01:13:25] Art Bell:  
 Yeah.
@@ -1124,10 +1172,10 @@ Oh, well, at the end of the Gong Show, I think that a lot of stuff was coming to
 What did Jerry Falwell say about you? He's coming after a lot of people. Oh, believe me, Jerry. Jerry typically goes out and he says something so intolerably outrageous, and then ends up apologizing for it later. How did he come after you?
 
 [01:16:48] Chuck Barris:  
-Well, well, we just were the devil incarnate, or whatever that means. I think that we were we weren't the stuff I was doing was just not airable to Jerry. And you know, it's funny because at that time, I'm talking back in the late '70s, and it was what he said then carried a lot of weight. Now I think, if at all due respect to Jerry, if he said something was bad, it would probably be considered a good for the program. Times changed, and they keep doing it. They just keep doing it. It's amazing.
+Well, well, we just were the devil incarnate, or whatever that means. I think that we were we weren't the stuff I was doing was just not airable to Jerry. And you know, it's funny because at that time, I'm talking back in the late '70s, and it was what he said then carried a lot of weight. Now I think, if at all due respect to Jerry, if he said something was bad, it would probably be considered a good for the program. Times changed, and they keep doing it. They just keep doing it.
 
 [01:17:32] Art Bell:  
-Wild as that was, anybody ever die on that program?
+It's amazing. Wild as that was, anybody ever die on that program?
 
 [01:17:35] Chuck Barris:  
 Yes, we did have some lady die on the Gong Show. Oh, in the middle of singing Hava Nagila, and she just dropped dead. Come on, her husband said afterwards that if she had a choice of a way to go, that was it.
@@ -1229,7 +1277,7 @@ I will.
 I'll send it to you.
 
 [01:20:35] Art Bell:  
-Actually, you know what? I'd love to have an autograph.
+Actually, you know what? I'd love to have an autographed copy.
 
 [01:20:38] Chuck Barris:  
 I'll send you. I'll send you one tomorrow.
@@ -1256,7 +1304,13 @@ I'll take her. I got pencil ready.
 Yeah, good. Stay right there, Chuck. Chuck Barris is my guest. Actually, as you listen, you've got to admit, very, very, very complex man. Pretty wild stuff. Tomorrow night, by the way, Steven Greer. Then Friday night, Saturday morning, Dr. David Jacobs. It was also a pretty complex. In fact, those are complex men, all of them, from the High Desert. I'm Art Bell. This is Coast to Coast AM. Confessions of a Dangerous Mind. Once again, Chuck Barris. Chuck, that really is a very, very intriguing title for a, you know, even a book or a movie or whatever. Confessions of a. Do you think that you have a dangerous mind?
 
 [01:21:57] Chuck Barris:  
-Oh, I think yeah, I do. I think a lot of people do. I think probably you might. Yeah, I might. It's hard to say who does and who doesn't.
+Oh, I think yeah, I do. I think a lot of people do. I think probably you might.
+
+[01:22:03] Art Bell:  
+Yeah, I might.
+
+[01:22:04] Chuck Barris:  
+It's hard to say who does and who doesn't.
 
 [01:22:07] Art Bell:  
 But you do.
@@ -1280,7 +1334,13 @@ Dangerous mind. Yeah. No, I without, I'm not a big psychoanalytical whatever. It
 Yeah.
 
 [01:22:55] Chuck Barris:  
-We have these thoughts. I mean, I have these thoughts. They're imaginative. They're sometimes they're full of fantasy. Sometimes they're, you know, they're dangerous in the sense that they could cause havoc to friends and loved ones and strangers, and they couldn't. I mean, it's all in perceiving certain things that are happening, and how you know you react to them. Don't you think? You know the old saying, "I could kill that guy." Yes, right. You know, or you know, I'd break his head off or something in a moment of anger. Absolutely, who knows? You know what people are thinking, and
+We have these thoughts. I mean, I have these thoughts. They're imaginative. They're sometimes they're full of fantasy. Sometimes they're, you know, they're dangerous in the sense that they could cause havoc to friends and loved ones and strangers, and they couldn't. I mean, it's all in perceiving certain things that are happening, and how you know you react to them. Don't you think? You know the old saying, "I could kill that guy." Yes, right. You know, or you know, I'd break his head off or something in a moment of anger.
+
+[01:23:33] Art Bell:  
+Absolutely.
+
+[01:23:33] Chuck Barris:  
+Who knows? You know what people are thinking, and
 
 [01:23:37] Art Bell:  
 Don't you think it goes with a very creative mind, Chuck? That very creative minds, type A personalities, these are all, you know, they lend themselves toward also dangerous and dark thinking at times.
@@ -1304,7 +1364,7 @@ But the point is that you know.
 Did you Gong him?
 
 [01:24:44] Chuck Barris:  
-He was gonged, and that's why he claimed that I was. So who would have known? This nice little guy standing there pressing his face against glass. This guy had a dangerous mind. They're all over the place, unfortunately.
+He was gonged, and that's why he claimed that I ruined him. So who would have known? This nice little guy standing there pressing his face against glass. This guy had a dangerous mind. They're all over the place, unfortunately.
 
 [01:24:58] Art Bell:  
 You do get a lot of threats.
@@ -1358,7 +1418,7 @@ Paul Newman. I read somewhere. I don't know if this is true or not. Doesn't give
 Yeah.
 
 [01:29:50] Chuck Barris:  
-And I was walking along Fifth Avenue one day, and this guy walked up alongside me, and he said, "Can I have your autograph?" And I said, "No, I don't give autographs." And he said, "I have a pencil and paper right here. We have to do a sign." I said, "no. I don't do that.
+And I was walking along Fifth Avenue one day, and this guy walked up alongside me, and he said, "Can I have your autograph?" And I said, "No, I don't give autographs." And he said, "I have a pencil and paper right here. We have to do a sign." I said, "No. I don't do that."
 
 [01:30:01] Art Bell:  
 Yeah.
@@ -1430,10 +1490,10 @@ I was out of work and I was really unemployed. I was out of work for about six m
 What was your job? I mean,
 
 [01:35:32] Chuck Barris:  
-My job was to watch Dick. Is it the silliest thing you ever heard at the time? But you were supposed to watch him.
+My job was to watch Dick. Is it the silliest thing you ever heard at the time?
 
 [01:35:39] Art Bell:  
-Well, oh, I mean, what were you waiting for? Some envelope to get you know?
+But you were supposed to watch him? Well, oh, I mean, what were you waiting for? Some envelope to get you know?
 
 [01:35:42] Chuck Barris:  
 Yeah.
@@ -1442,10 +1502,10 @@ Yeah.
 Oh really?
 
 [01:35:44] Chuck Barris:  
-Yeah. My job was to be there with when Dick started his working day, till Dick finished his working day, and just see that everything was perfectly. So that if
+Yeah. My job was to be there with when Dick started his working day, till Dick finished his working day, and just see that everything was perfectly-
 
 [01:35:55] Art Bell:  
-Called upon, you could go in front of some committee somewhere and say, Hey, I watched Dick. You know, every day, all day long, nothing ever happened. I can assure you.
+So that if called upon, you could go in front of some committee somewhere and say, Hey, I watched Dick. You know, every day, all day long, nothing ever happened. I can assure you.
 
 [01:36:02] Chuck Barris:  
 That's right, and then somebody would say, "Well, how about night when you went home?" But then I wouldn't know what to say. But that was neither here nor there because I didn't question it. I needed the job.
@@ -1502,10 +1562,10 @@ Oh, that was bad days in every place because you know all the game shows went of
 Well, in your shows, the shows you did, the Dating Game, and particularly the Dating Game, how much of that was all rehearsed? I mean, was that
 
 [01:38:03] Chuck Barris:  
-You know, nothing was ever rehearsed. Nothing, nothing on any of my shows was ever rehearsed. No,
+You know, nothing was ever rehearsed. Nothing, nothing on any of my shows was ever rehearsed.
 
 [01:38:08] Art Bell:  
-You never wanted anybody who said here'd be a great line.
+No, have you ever went to anybody and said, "Here'd be a great line"?
 
 [01:38:11] Chuck Barris:  
 No, Art, remember I came from the networks. I came. I was a veteran of the payola scandals and of the game show scandals. Yeah. And I knew as a as an entrepreneur, as CEO of my company or whatever, that I had to be perfectly clean because I saw what happened to people that weren't, and I didn't want to lose my shows or lose you know my start in the industry. So I was perfectly clean. And a Dating Game, they never not one thing was rehearsed. The Hollywood game, not one thing was rehearsed. And I remember once NBC had two FBI guys checking out game show producers.
@@ -1595,10 +1655,10 @@ Maybe we're like the Romans. Maybe American television is like you know the Coli
 Well, I don't think it's just American television. I think most of these ideas of these reality shows came from Europe.
 
 [01:47:22] Art Bell:  
-Actually, I think that's right. No, they did, didn't they? I mean, Big Brother, I think
+Actually, I think that's right. No, they did, didn't they? I mean, Big Brother, I think, began-
 
 [01:47:26] Chuck Barris:  
-Began Survivor and Millionaire, and all those shows. They're basically European ideas, and they have worse. I mean, there are shows in Europe, game shows that I don't even know if I couldn't describe that are further out than that.
+Survivor and Millionaire, and all those shows. They're basically European ideas, and they have worse. I mean, there are shows in Europe, game shows that I don't even know if I couldn't describe that are further out than that.
 
 [01:47:44] Art Bell:  
 Really?
@@ -1700,16 +1760,16 @@ And when he did, he always had a sack underneath it.
 Yeah, that's right.
 
 [01:53:27] Art Bell:  
-Okay, thank you very much. You know, this is something that I've wondered about, Chuck, with like 30 Seconds to Fame, which is sort of modern version of the Gong Show. There, it has to be true that some of those acts, and so I'll ask you about your show in the Gong Show. Some of those acts you knew well beforehand, absolutely flat out, were going to be
+Okay, thank you very much. You know, this is something that I've wondered about, Chuck, with like 30 Seconds to Fame, which is sort of modern version of the Gong Show. There, it has to be true that some of those acts, and so I'll ask you about your show in the Gong Show. Some of those acts you knew well beforehand, absolutely flat out, were going to be gongs.
 
 [01:53:53] Chuck Barris:  
-Gongs. Oh, no question about it. Right. Absolutely. We remember the premise of the Gong Show was, you know, we went, I went out to do a show of really good talent. I couldn't find any. All I found was bad talent, so I decided, why waste it? We'll do it the reverse. We'll put bad talent on with a couple of good acts. But we knew we would program acts that we were sure would be gonged, but you know something, Art? It didn't always work out that way. Some acts that we were sure would be gonged, they let go, and it amazed me. But we certainly programmed them to be gonged.
+Oh, no question about it. Right. Absolutely. We remember the premise of the Gong Show was, you know, we went, I went out to do a show of really good talent. I couldn't find any. All I found was bad talent, so I decided, why waste it? We'll do it the reverse. We'll put bad talent on with a couple of good acts. But we knew we would program acts that we were sure would be gonged, but you know something, Art? It didn't always work out that way. Some acts that we were sure would be gonged, they let go, and it amazed me. But we certainly programmed them to be gonged.
 
 [01:54:28] Art Bell:  
-So every now and then they surprised you
+So every now and then they surprised you?
 
 [01:54:31] Chuck Barris:  
-Yeah but we never fixed an act I mean we took the act as it came and we said this is so bad it's got to get gonged you know and we had a rule that they could only play they could play for 45 seconds before they could get gonged. That's where the other show does thirty.
+Yeah but we never fixed an act I mean we took the act as it came and we said this is so bad it's got to get gonged you know and we had a rule that they could only play they could play for 45 seconds before they could get gonged. That's where the other show does thirty seconds.
 
 [01:54:48] Art Bell:  
 30 Seconds to Fame.
@@ -1721,7 +1781,7 @@ No, so because that established the act. But once the forty-second time was up, 
 In 30 Seconds to Fame, I think they gave the contestant who wins $25,000 in the Dating Game, and some of your other games, you didn't give great giant prizes, and when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
 
 [01:55:21] Chuck Barris:  
-Well, for instance, you take the Newlywed Game. If we'd have raised the ante above a washing machine or a refrigerator, newlyweds would have killed each other. They would have had. They would have been, you know, literally manslaughter on a stage. I mean, if we put a if we put a little yacht up there, a little sailboat or a new car, yeah, and some wife got the wrong answer, yeah, she would just be. It wouldn't be funny. The only way to keep those people funny and to keep them light and cool was give them something that they could, you know, they were newlyweds, so give them a prize. But if we got expensive, it didn't work. On the Gong Show, we didn't care about the money. Wasn't the point of the show. We gave like 120 bucks if you're a winner or something like that. I did a show called The $1.98 Beauty Show, which was a takeoff on beauty pageants. We gave them $1.98 and a bouquet of dead flowers to the winner. So prizes were to me, you know, not the reason.
+Well, for instance, you take the Newlywed Game. If we'd have raised the ante above a washing machine or a refrigerator, newlyweds would have killed each other. They would have had. They would have been, you know, literally manslaughter on a stage. I mean, if we put a little yacht up there, a little sailboat or a new car, yeah, and some wife got the wrong answer, yeah, she would just be. It wouldn't be funny. The only way to keep those people funny and to keep them light and cool was give them something that they could, you know, they were newlyweds, so give them a prize. But if we got expensive, it didn't work. On the Gong Show, we didn't care about the money. Wasn't the point of the show. We gave like 120 bucks if you're a winner or something like that. I did a show called The $1.98 Beauty Show, which was a takeoff on beauty pageants. We gave them $1.98 and a bouquet of dead flowers to the winner. So prizes were to me, you know, not the reason.
 
 [01:56:28] Art Bell:  
 You didn't have to do that.
@@ -1733,13 +1793,13 @@ We couldn't on the Newlywed Game. I'm telling you the truth. They would have rea
 But yet they still come on and embarrass each other for cheap prizes.
 
 [01:56:42] Chuck Barris:  
-Yeah. Well, you know something. Marriage. You know, we were right on the money as far as marriage was concerned. 50 percent of the couples that did the Newlywed Game ended up being divorced. And I think in the country.
+Yeah. Well, you know something. Marriage. You know, we were right on the money as far as marriage was concerned. 50% of the couples that did the Newlywed Game ended up being divorced. And I think in the country.
 
 [01:56:55] Art Bell:  
 Oh my God! Really?
 
 [01:56:56] Chuck Barris:  
-I think in the country, it's not far off from the norm. I think the country goes about the same way. I think 50 percent of marriages end in divorce. I'm not sure about that, but in our show it was.
+I think in the country, it's not far off from the norm. I think the country goes about the same way. I think 50% of marriages end in divorce. I'm not sure about that, but in our show it was.
 
 [01:57:08] Art Bell:  
 And was it per? Did you keep stats? In other words, fairly real?
@@ -1769,7 +1829,7 @@ Yeah, yeah, but you can see though that the company would look at your program a
 Well, if you read the book and see the movie, you'll answer those questions.
 
 [01:59:39] Art Bell:  
-All right, hold on, Chuck. We're here at the bottom of the hour already. Chuck Barris is my guest, TV, a TV legend to be sure. I'm Art Bell from the High Deserts. We'll be- Again, from New York, where it's crawling up on five o'clock in the morning. Here is Chuck Barris.
+All right, hold on, Chuck. We're here at the bottom of the hour already. Chuck Barris is my guest, TV, a TV legend to be sure. I'm Art Bell from the High Deserts. We'll be right back. Once again, from New York, where it's crawling up on five o'clock in the morning. Here is Chuck Barris.
 
 [02:00:16] Chuck Barris:  
 I can't believe I'm still here.
@@ -1784,10 +1844,10 @@ Are you kidding? This has really been fun. I mean, this I can't believe I've bee
 Is there any well, like one word or several words you would sum up your whole career with when you think back on it now?
 
 [02:00:35] Chuck Barris:  
-That's a good question. I don't know why lucky comes into it. Lucky? I think that it's been it's just been God. I got. I'm gonna write that down and think about it. My first word comes out as lucky. Lucky prep. I you know I feel like luck and preparation and something else. I can't remember right now. There's always
+That's a good question. I don't know why lucky comes into it. Lucky? I think that it's been it's just been God. I got. I'm gonna write that down and think about it. My first word comes out as lucky. Lucky prep. I you know I feel like luck and preparation and something else. I can't remember right now.
 
 [02:01:01] Art Bell:  
-Talent.
+There's always talent.
 
 [02:01:02] Chuck Barris:  
 Well, it's always talent. I mean, timing. I understand what you're saying. Luck, preparation, and timing, and I've just always, for the most part, been able to hit on those things. You know, if you get the luck and the timing, yeah, you better be prepared. And so, if I could sense that I was coming up on something like that, I would prep for it. But then again, it can twist on it, can change any time, it can go right off.
@@ -1826,7 +1886,7 @@ Korea. This is good morning for all of you, and early morning for others.
 Yes, sir.
 
 [02:02:37] Caller 6:  
-I'm just giddy as a schoolgirl right now because I'm talking to people that my two people that my mother considered to probably be the most dangerous minds in America. She blames Chuck personally for destroying the innocence of my youth, and you are for the things I would discuss at the dinner table in high school. But it's for reference point, I was born in '69. So if you're seven, eight, nine years old, you don't want to ask your mother what making whoopee means.
+I'm just giddy as a schoolgirl right now because I'm talking to people that my two people that my mother considered to probably be the most dangerous minds in America. She blames Chuck personally for destroying the innocence of my youth, and you, Art, for the things I would discuss at the dinner table in high school. But just for a reference point, I was born in '69. So if you're seven, eight, nine years old, you don't want to ask your mother what making whoopee means.
 
 [02:03:07] Art Bell:  
 That's right.
@@ -1895,7 +1955,7 @@ Yeah.
 Oh, excellent. Okay.
 
 [02:05:46] Chuck Barris:  
-The go to the movie. I just want to clarify. You know, when I said you know odd and I meant in a good way that these people were just I would see a Gong Show fan I'd say that's somebody like in my own heart, they were just a little different. Weird normal viewer.
+The go to the movie. I just want to clarify. You know, when I said you know odd and I meant in a good way that these people were just I would see a Gong Show fan I'd say that's somebody like after my own heart. They were just a little different than your normal viewer.
 
 [02:06:04] Art Bell:  
 Oh, I'm totally weird. I'm completely weird. I maybe it's the only way you can do this kind of thing. I don't know. Wildcard line, you're on the air with Chuck Barris.
@@ -1925,7 +1985,13 @@ Yep. I'm gonna shut it down anytime. I wanted to ask. This was kind of interesti
 Yeah, you know something. We never went out and you know put anybody on the show because they were starving actors. But it did give starving actors a lot of opportunity for jobs because if they were an actor, they got paid scale. You know, they got paid whatever their AFTRA or SAG or something. And we pay them, which always was a pleasure to me because you know a lot of guys got their start and really got their food. You know, for a while, we're doing some of our shows. It helped.
 
 [02:07:29] Art Bell:  
-A lot of starving actors out there aren't. No, there are. There are. So you. There were. So then you really and still are. So you really did help them out.
+A lot of starving actors out there, aren't they?
+
+[02:07:32] Chuck Barris:  
+Oh, there are.
+
+[02:07:33] Art Bell:  
+There are. So you. There were. So then you really and still are. So you really did help them out.
 
 [02:07:39] Chuck Barris:  
 Well, it was always kind of nice. I mean, well, I don't know if we really did it on purpose, but when we found out that you know the guy would come up to us or the girl and say you know thanks a lot that was really great. And then if we knew they were available, we try to put them on another show.
@@ -1952,7 +2018,7 @@ Hello, hello, hello.
 Yes, sir. Where are you?
 
 [02:08:27] Caller 9:  
-I'm in Fredericksburg, Virginia, below the Mason-Dixon line. There's four inches of snow in a cotton picking area. It is really colder than blue blazes. I don't believe I'm doing this, and my kids are going to be embarrassed when they're 78 year old dad are on the most eclectic radio show I have ever heard.
+I'm in Fredericksburg, Virginia, below the Mason-Dixon line. There's four inches of snow in a cotton picking area. It is really colder than blue blazes. I don't believe I'm doing this, and my kids are going to be embarrassed when their 78-year-old dad are on the most eclectic radio show I have ever heard.
 
 [02:08:45] Art Bell:  
 It is eclectic, sir.
@@ -1964,7 +2030,7 @@ I'll tell you. And I had my own show for seven years. I thought it was pretty go
 Oh, thank you.
 
 [02:08:53] Caller 9:  
-And Mr. Barris, yes, sir. How? No. What would you suggest individual today, to help them find a way to get into the TV or the radio media, besides stepping out of the box, and remember the fact that there are only two places we could be in the world: one's in heaven, one's in hell. We are not in heaven, therefore, with the other place availability and the open-mindedness that is permeating our country, what would you suggest for that young person?
+And Mr. Barris, yes, sir. How? No. What would you suggest to an individual today, to help them find a way to get into the TV or the radio media, besides stepping out of the box, and remember the fact that there are only two places we could be in the world: one's in heaven, one's in hell. We are not in heaven, therefore, with the other place availability and the open-mindedness that is permeating our country, what would you suggest for that young person?
 
 [02:09:31] Art Bell:  
 All right. Well, you know what? Even a better question, or a better way to ask it, is: Would you even suggest to anybody, Chuck, that they get into broadcasting, whether it be radio or television or the performing arts? What do you say to somebody like that? Do you warn them?
@@ -2081,10 +2147,10 @@ Not a bit. Not a thing. No, I mean, my father was a dentist. My mother was a mot
 Was your family shocked with by your book, and or do you think they will be shocked by the movie?
 
 [02:16:13] Chuck Barris:  
-Well, both my parents are gone, but my parents wouldn't have been shocked if they were alive because they never got no
+Well, both my parents are gone, but my parents wouldn't have been shocked if they were alive because they never got shocked.
 
 [02:16:20] Art Bell:  
-Anybody in your family.
+No, anybody in your family?
 
 [02:16:21] Chuck Barris:  
 Well, yeah, yeah, my sister is, and I'm close to my sister, and I know she's shocked. But my family, my mother and father were very. They were kind of self-centered. They didn't give me too much direction, and I don't think anything. I think they would have been pleased, definitely pleased. But you know, nothing surprised them. My sister is in a practically in a coma. She doesn't know what's going on as far as you know. This is all surprised to her. In you know the stuff that we're that I don't want to talk about.
@@ -2108,16 +2174,22 @@ Is assassination a justified?
 Absolutely. Absolutely. The president, I believe today or yesterday, declared that the CIA is allowed to kill al Qaeda. The there was a an executive order two nine three three three or something like that Reagan instituted that said there should be there will be no more assassinations of foreign whatever. And but this has been apparently rescinded by the president. I do believe there's a it's a necessity. It's got to be. It's tit for tat. I mean, you can't fight a war without this kind of war without this kind of stuff.
 
 [02:18:09] Art Bell:  
-Well, it would appear as though we have an enemy who really doesn't want a lot from us. Despite the fact that they're probably picking up on the Palestinian question, they really that's not really the central core. They just want us dead, pretty much. Yeah. They want us to die, and there's you know there's no bargaining here. They just want to kill us, and so I mean I don't know how else you deal with somebody who wants to kill you other than to get to them first. That's right. Uh huh. Very very quickly because we're out of time. One last question. East of the Rockies, you're on the air with Chuck Barris. Hello.
+Well, it would appear as though we have an enemy who really doesn't want a lot from us. Despite the fact that they're probably picking up on the Palestinian question, they really that's not really the central core. They just want us dead, pretty much. Yeah. They want us to die, and there's you know there's no bargaining here. They just want to kill us, and so I mean I don't know how else you deal with somebody who wants to kill you other than to get to them first.
+
+[02:18:32] Chuck Barris:  
+That's right.
+
+[02:18:35] Art Bell:  
+Uh huh. Very very quickly because we're out of time. One last question. East of the Rockies, you're on the air with Chuck Barris. Hello.
 
 [02:18:39] Caller 12:  
 Hello.
 
 [02:18:40] Art Bell:  
-Hi. We only got a sec, sir. So. All right.
+Hi. We only got a sec, sir. So-
 
 [02:18:41] Caller 12:  
-First, I just got to quickly say, Chuck, you're a genius.
+All right, first, I just got to quickly say, Chuck, you're a genius.
 
 [02:18:44] Chuck Barris:  
 Thank you.
