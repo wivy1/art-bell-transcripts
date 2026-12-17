@@ -5,7 +5,7 @@
 **Topics:** Jasper Outbreak, UFOs, Larsen Ice Shelf  
 
 [00:00:17] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones, from the Hawaiian and Tahitian island chains, all the way eastward to the Caribbean and the U.S. Virgin Islands, south, well into South America, as I just verified, north, all the way to the poles, worldwide on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Great to be here. And this is the program that does what others don't do, and that's almost anything else but O.J. Simpson tonight. I don't want to talk about O.J. Simpson, and so I'll just sort of lay that out for you up front. Thirty-three point five billion dollars. He'll never end up paying it. Simpson has said this is far from over, and that sounds like a threat to the American public. It's over as far as I'm concerned. I've got something else that I'm interested in. As you know, I'm just now back from vacation. It was a good one. I was in Mazatlán, in Mexico, and there was going on there, as there is in New Orleans, their version of carnival. And boy, I'll tell you what, those people throw some kind of party during carnival in in in Mexico and throughout South America, as New Orleans does with Mardi Gras. South America does with what they call carnival, and we had a blast. A lot of fun. So it's good to be back. Here I am. My mom is on the way to the airport right now, flying back to Long Island. And that was a very enjoyable visit. And so here we are, back on the air again, back in the saddle again. All right, here's what's coming up first. You know we're gonna have some open lines tonight, but there are a couple of things I received the following fax. I'll read it to you, and that's how this began because you can imagine why I would be curious about this. It comes from somebody who signs himself a fellow seeker of truth only, in other words, anonymous. Dear Art Bell, I just heard a story that you and we, your listeners, might possibly be interested in. Several days ago in Jasper, Arkansas, elementary school children began dropping like flies near their gym, with symptoms like radiation poisoning. Coaches and paramedics were also affected, and those who later tended to the children away from the gym were also affected immediately. In total, 46 people have been seriously affected. Some early news of this was reported in the Harrison, Arkansas paper, but now there's suppression of news getting out of the area. The area is sealed off, and the Atlanta CDC is there. This information came ostensibly from an MD in Jasper. In a call to Joyce Murphy of Beyond Boundaries, the MD was fearful. Said he thought his phone was bugged. Says most there are fearful of repercussions if they try to get the word of any of this to the outside. Art, to get as close to the source as possible. I suggest you call Joyce Murphy at Beyond Boundaries down in Texas. And so I did exactly that. She is 70 miles from Dallas, Texas. And so coming up in a moment, we will talk to Joyce. And by the way, Beyond Boundaries is a a quarterly. I guess it's quarterly. Yeah, quarterly. Well, January, February, maybe more than that. Beyond Boundaries is a newsletter, a pretty big newsletter, as a matter of fact, and it covers a lot more than what we're going to talk about this evening. Maybe we will touch on some of what else they do. They're all involved in UFOs and all the rest of it. But I really, really want to find what in the world is going on in Arkansas. Now, bear in mind, the fax that I've got here is anonymous. This medical doctor claims to be fearful. I have no way of knowing about the validity of this. We will find out more in a moment. All right. Now we're going Texas down, not far from Dallas, Texas, and we're going to speak to Joyce Murphy, who is involved with the Beyond Boundaries newsletter. Joyce, welcome to the program.
+From the high desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones, from the Hawaiian and Tahitian island chains, all the way eastward to the Caribbean and the U.S. Virgin Islands, south, well into South America, as I just verified, north, all the way to the poles, worldwide on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Great to be here. And this is the program that does what others don't do, and that's almost anything else but O.J. Simpson tonight. I don't want to talk about O.J. Simpson, and so I'll just sort of lay that out for you up front. Thirty-three point five billion dollars. He'll never end up paying it. Simpson has said this is far from over, and that sounds like a threat to the American public. It's over as far as I'm concerned. I've got something else that I'm interested in. As you know, I'm just now back from vacation. It was a good one. I was in Mazatlán, in Mexico, and there was going on there, as there is in New Orleans, their version of carnival. And boy, I'll tell you what, those people throw some kind of party during carnival in Mexico and throughout South America, as New Orleans does with Mardi Gras. South America does with what they call carnival, and we had a blast. A lot of fun. So it's good to be back. Here I am. My mom is on the way to the airport right now, flying back to Long Island. And that was a very enjoyable visit. And so here we are, back on the air again, back in the saddle again. All right, here's what's coming up first. You know we're gonna have some open lines tonight, but there are a couple of things I received the following fax. I'll read it to you, and that's how this began because you can imagine why I would be curious about this. It comes from somebody who signs himself a fellow seeker of truth only, in other words, anonymous. Dear Art Bell, I just heard a story that you and we, your listeners, might possibly be interested in. Several days ago in Jasper, Arkansas, elementary school children began dropping like flies near their gym, with symptoms like radiation poisoning. Coaches and paramedics were also affected, and those who later tended to the children away from the gym were also affected immediately. In total, 46 people have been seriously affected. Some early news of this was reported in the Harrison, Arkansas paper, but now there's suppression of news getting out of the area. The area is sealed off, and the Atlanta CDC is there. This information came ostensibly from an MD in Jasper. In a call to Joyce Murphy of Beyond Boundaries, the MD was fearful. Said he thought his phone was bugged. Says most there are fearful of repercussions if they try to get the word of any of this to the outside. Art, to get as close to the source as possible. I suggest you call Joyce Murphy at Beyond Boundaries down in Texas. And so I did exactly that. She is 70 miles from Dallas, Texas. And so coming up in a moment, we will talk to Joyce. And by the way, Beyond Boundaries is a quarterly. I guess it's quarterly. Yeah, quarterly. Well, January, February, maybe more than that. Beyond Boundaries is a newsletter, a pretty big newsletter, as a matter of fact, and it covers a lot more than what we're going to talk about this evening. Maybe we will touch on some of what else they do. They're all involved in UFOs and all the rest of it. But I really, really want to find what in the world is going on in Arkansas. Now, bear in mind, the fax that I've got here is anonymous. This medical doctor claims to be fearful. I have no way of knowing about the validity of this. We will find out more in a moment. All right. Now we're going to Texas, down not far from Dallas, Texas, and we're going to speak to Joyce Murphy, who is involved with the Beyond Boundaries newsletter. Joyce, welcome to the program.
 
 [00:05:43] Joyce Murphy:  
 Well, thank you, Art. I'm glad to be here.
@@ -53,7 +53,7 @@ Well, I guess yeah. You never end up bagging one, but
 Well, we try.
 
 [00:06:41] Art Bell:  
-They-they have now. They have safaris, you know, where all they do is photograph big game.
+They have now. They have safaris, you know, where all they do is photograph big game.
 
 [00:06:47] Joyce Murphy:  
 Yeah, photo safaris. Well, that's what we do. We photograph UFOs.
@@ -188,13 +188,13 @@ Yeah, and some people, you know, everybody mentions Agent Orange, but I don't kn
 It seems beyond reason to me that all of this, with the exception, you know, of the local media, there could be kept quiet.
 
 [00:12:07] Joyce Murphy:  
-Yeah, that's really amazing. But I don't know. I haven't seen anything in the news. Have you? I heard anything?
+Yeah, that's really amazing. But I don't know. I haven't seen anything in the news. Have you, or heard anything?
 
 [00:12:14] Art Bell:  
-Nary a word. And
+Nary a word.
 
 [00:12:16] Joyce Murphy:  
-Not on the internet. That's amazing.
+And not on the internet. That's amazing.
 
 [00:12:18] Art Bell:  
 Except for this fax. Now.
@@ -215,7 +215,7 @@ I I don't blame them. I don't blame them. I would too. And so the paramedics got
 Who came in contact with the children? Who treated the children? They got sick. And they had so many, they had to, you know, take them to different places. I don't know that area, but I imagine one hospital would be about right, you know, for the size town. I think it is. And so when they got all of the emergency cases they could handle, well, then they started going to the the emergency medical centers and places like that, you know, nearby ones. And
 
 [00:13:26] Art Bell:  
-Joyce, this, you know, this doesn't make sense in in the sense that this should have been in the national media, absolutely. Anytime school children en masse are affected like this, that's a big story, and I I don't know how they could keep that quiet.
+Joyce, this, you know, this doesn't make sense in the sense that this should have been in the national media, absolutely. Anytime school children en masse are affected like this, that's a big story, and I don't know how they could keep that quiet.
 
 [00:13:42] Joyce Murphy:  
 Well, I don't either, because it would be at least a human interest story.
@@ -236,10 +236,10 @@ Well, that's what I would like to know, and I've been very busy trying to get an
 It was mentioned.
 
 [00:14:07] Joyce Murphy:  
-It was
+It was mentioned.
 
 [00:14:07] Art Bell:  
-Mentioned in what way?
+In what way?
 
 [00:14:08] Joyce Murphy:  
 As a range, you know, like a
@@ -260,10 +260,16 @@ That's right. It would have to be a very strange, fast-acting one for everybody 
 How much confidence do you have that this story is real?
 
 [00:15:34] Joyce Murphy:  
-Well, I have met the person who actually called me one time, and you know, he seemed very credible, and then I did back it up by calling, you know, a very trusted researcher, Susan Bedell, and she said yes, it had been in all of the local papers, and that, and she told me the very same story that he had told me. So this has all been in the papers. So I, I would assume that, you know, it's true.
+Well, I have met the person who actually called me one time, and you know, he seemed very credible, and then I did back it up by calling, you know, a very trusted researcher, Susan Bedell, and she said yes, it had been in all of the local papers, and that, and she told me the very same story that he had told me. So this has all been in the papers. So I would assume that, you know, it's true.
 
 [00:16:07] Art Bell:  
-I, you know, this is the kind of thing the Associated Press or Reuters or one of them would absolutely jump on. And I maintain a close relationship with the, the news services, and I haven't seen one word, not one word, and that just seems totally beyond reason. Let's quickly see if we can find somebody in that area, east of the Rockies. You're on the air with Joyce Murphy and Art Bell. Hello. Hello. Hello there.
+I, you know, this is the kind of thing the Associated Press or Reuters or one of them would absolutely jump on. And I maintain a close relationship with the news services, and I haven't seen one word, not one word, and that just seems totally beyond reason. Let's quickly see if we can find somebody in that area. East of the Rockies, you're on the air with Joyce Murphy and Art Bell. Hello.
+
+[00:16:33] Caller 1:  
+Hello.
+
+[00:16:35] Art Bell:  
+Hello there.
 
 [00:16:37] Caller 1:  
 I live in Little Rock.
@@ -290,13 +296,13 @@ One kid comes down with a headache. He goes home. Everybody else says, "I have a
 Okay, I hear that. I know what you're talking about.
 
 [00:17:00] Caller 1:  
-It was abominably warm.
+It was abominably warm-
 
 [00:17:03] Art Bell:  
-But how would this
+But how would this-
 
 [00:17:03] Caller 1:  
-Friday afternoon?
+Friday afternoon.
 
 [00:17:05] Art Bell:  
 Yeah, but how, sir, would that affect the workers, the emergency people who come, and then the people who even come in contact with the clothing of the children? That
@@ -311,13 +317,13 @@ Well, spring fever. Interesting, interesting idea, Joyce. How would you react to
 Well, that can happen. I've been a teacher. I know they can pull that trick. But if this has been in the paper about all these other people getting sick, well, then I would begin to think. Well, maybe there's something to this.
 
 [00:18:32] Art Bell:  
-All right. Well, let's see what we can find out. Opening lines to that area, Joyce. Stand by. We'll be right back to you, I'm Art Bell. This is CBC.
+All right. Well, let's see what we can find out. Opening lines to that area, Joyce. Stand by. We'll be right back to you. I'm Art Bell. This is CBC.
 
 [00:19:47] Ross Mitchell:  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:09] Art Bell:  
-Something strange is going on in Jasper, Arkansas. Spring fever? Well, suggested by one caller, but I don't think so. Now I've got an Associated Press story here, and I will give you the essence of it. And we've got a caller from Jasper, Arkansas, on the line coming up. And by the way, folks, Joyce Murphy of Beyond Boundaries newsletter has a website up, and yes, of course, Quick Draw Keith has already got it up there. So if you want to go up to my website and go see what Beyond Boundaries is all about, and it's about UFOs, fascinating sites. It's there for the linking right now. All you've got to do is go up there, and you'll see it right at the top of my website. My website is www.artbell.com. That's www. artbell. All together, a r t b e l l. com. All right, now back to Joyce Murphy of Beyond Boundaries. Joyce, are you there?
+Something strange is going on in Jasper, Arkansas. Spring fever? Well, suggested by one caller, but I don't think so. Now I've got an Associated Press story here, and I will give you the essence of it. And we've got a caller from Jasper, Arkansas, on the line coming up. And by the way, folks, Joyce Murphy of Beyond Boundaries newsletter has a website up, and yes, of course, Quick Draw Keith has already got it up there. So if you want to go up to my website and go see what Beyond Boundaries is all about, and it's about UFOs, fascinating sites. It's there for the linking right now. All you've got to do is go up there, and you'll see it right at the top of my website. My website is www.artbell.com. That's www.artbell, all together, A-R-T-B-E-L-L dot com. All right, now back to Joyce Murphy of Beyond Boundaries. Joyce, are you there?
 
 [00:21:21] Joyce Murphy:  
 Yes, I am.
@@ -374,7 +380,7 @@ Close. What happened was it wasn't just a headache. Kids came running from the p
 Holy mackerel!
 
 [00:22:29] Caller 2 (Patty):  
-And then, by the time the the principal had called for medical assistance, by the time he came back, there was five or six more kids down. They started taking them from the school to the local clinic here.
+And then, by the time the principal had called for medical assistance, by the time he came back, there was five or six more kids down. They started taking them from the school to the local clinic here.
 
 [00:22:44] Art Bell:  
 Right.
@@ -404,10 +410,10 @@ No.
 And you made a decision then, keep your child out of school.
 
 [00:23:37] Caller 2 (Patty):  
-Well, most the the school had been closed down for I believe like four days when they were doing all the tests, and they called a meeting at the school. And of course we went, and they didn't have any answers for anyone. They didn't know what happened or what caused it. All they said was they assured us that it was gone, but they didn't know what it was.
+Well, most the school had been closed down for I believe like four days when they were doing all the tests, and they called a meeting at the school. And of course we went, and they didn't have any answers for anyone. They didn't know what happened or what caused it. All they said was they assured us that it was gone, but they didn't know what it was.
 
 [00:24:04] Art Bell:  
-Who assured you it was gone? Who who was at the meeting? What what officialdom showed up to explain all that?
+Who assured you it was gone? Who was at the meeting? What officialdom showed up to explain all that?
 
 [00:24:11] Caller 2 (Patty):  
 Dr. Nichols from Little Rock.
@@ -427,10 +433,10 @@ She pretty much ran the investigation, and the superintendent of schools and sev
 [00:24:32] Art Bell:  
 All right.
 
-I guess I guess the thinking is that this occurred, whatever it occurred or whatever it was, occurred on the playground or near it.
+I guess the thinking is that this occurred, whatever it occurred or whatever it was, occurred on the playground or near it.
 
 [00:24:41] Caller 2 (Patty):  
-On the playground, they they pretty much isolated the spot, I guess, where it happened, but they don't know what happened. There's an unknown compound found in urine and blood samples of the children.
+On the playground, they pretty much isolated the spot, I guess, where it happened, but they don't know what happened. There's an unknown compound found in urine and blood samples of the children.
 
 [00:24:55] Art Bell:  
 Oh, really?
@@ -448,7 +454,7 @@ But they don't know what it is.
 They don't know what it is. What about the presence of any military in the area?
 
 [00:25:12] Caller 2 (Patty):  
-There, there were rumors that a low-flying plane had went over.
+There were rumors that a low-flying plane had went over.
 
 [00:25:20] Art Bell:  
 Oh.
@@ -460,7 +466,7 @@ There were rumors that maybe some sort of truck drove by. There's been lots of s
 Are there still any areas in Jasper sealed off?
 
 [00:25:36] Caller 2 (Patty):  
-No, not at this time. There's still meetings happening. There was a meeting tonight, well, Tuesday night. There was a meeting in Harrison at the at the high school there. Some sort of parents advocacy group, I guess, is getting together.
+No, not at this time. There's still meetings happening. There was a meeting tonight, well, Tuesday night. There was a meeting in Harrison at the high school there. Some sort of parents advocacy group, I guess, is getting together.
 
 [00:25:55] Art Bell:  
 Worried, concerned.
@@ -484,10 +490,10 @@ Jasper itself, I think there's 300 people. 300. In the town of Jasper, and then 
 Where are you in the state of Arkansas, roughly compared to a place we would know, Little Rock, for example, or?
 
 [00:26:45] Caller 2 (Patty):  
-North of Little Rock, we're 30 miles from Harrison, which is right, almost on the the border of Missouri.
+North of Little Rock, we're 30 miles from Harrison, which is right, almost on the border of Missouri.
 
 [00:26:56] Art Bell:  
-Okay. Well, I I really I can't tell you how much I appreciate your calling. Is there anything else you want to add at all, since you are there?
+Okay. Well, I really- I can't tell you how much I appreciate your calling. Is there anything else you want to add at all, since you are there?
 
 [00:27:08] Caller 2 (Patty):  
 Oh, we're 90 miles north, Little Rock.
@@ -496,7 +502,7 @@ Oh, we're 90 miles north, Little Rock.
 All right.
 
 [00:27:13] Caller 2 (Patty):  
-Just that it's real strange. It it it came, and you know people are scared. They don't know if it's going to happen again. nobody knows what's going on. Nobody has any answers for any of it.
+Just that it's real strange. It came, and you know people are scared. They don't know if it's going to happen again. Nobody knows what's going on. Nobody has any answers for any of it.
 
 [00:27:25] Art Bell:  
 Well, once they found a quote unknown compound, you would think the CDC, have have they been there? Do you know?
@@ -505,13 +511,13 @@ Well, once they found a quote unknown compound, you would think the CDC, have ha
 They haven't said.
 
 [00:27:37] Art Bell:  
-They haven't said. You know, they they might not say.
+They haven't said. You know, they might not say.
 
 [00:27:39] Caller 2 (Patty):  
 They're not. They're not really telling us a whole lot.
 
 [00:27:42] Art Bell:  
-Is that what's that creating in the area? I would be kind of angry. I would want to know.
+Is that- what's that creating in the area? I would be kind of angry. I would want to know.
 
 [00:27:47] Caller 2 (Patty):  
 Most people, the general idea is that it was some sort of chemical agent, and that a lot of people feel that they know what happened, or that they have some real good idea, and they're not telling it.
@@ -520,25 +526,25 @@ Most people, the general idea is that it was some sort of chemical agent, and th
 And they're not telling. So, in other words, people in the area think the officials know what it is, and they're keeping their mouths shut.
 
 [00:28:09] Caller 2 (Patty):  
-Right. That's the general general feeling here.
+Right. That's the general feeling here.
 
 [00:28:14] Art Bell:  
 Well, on behalf of Joyce Murphy and myself, I really want to thank you for calling in.
 
 [00:28:20] Caller 2 (Patty):  
-Sure.
+Sure. Anytime.
 
 [00:28:20] Art Bell:  
-Anytime. You take care. There, there. You have it, Jasper, Arkansas, Joyce.
+You take care. There you have it. Jasper, Arkansas, Joyce.
 
 [00:28:26] Joyce Murphy:  
-Yeah, that's that's really scary, isn't it?
+Yeah, that's really scary, isn't it?
 
 [00:28:28] Art Bell:  
 Not spring fever.
 
 [00:28:31] Joyce Murphy:  
-Ooh, I wonder why the guy ninety miles away in Little Rock would, you know, how would he know what it was other than just reading the paper?
+Ooh, I wonder why the guy 90 miles away in Little Rock would, you know, how would he know what it was other than just reading the paper?
 
 [00:28:39] Art Bell:  
 Well, obviously, he didn't.
@@ -547,7 +553,7 @@ Well, obviously, he didn't.
 Yeah.
 
 [00:28:43] Art Bell:  
-Is the answer?
+Is the answer.
 
 [00:28:43] Joyce Murphy:  
 Well, I'm, you know, there's there's all things like that. I've raised kids,
@@ -559,16 +565,16 @@ Yeah,
 You know, taught school, and but I don't think so. That headache would have really scared me.
 
 [00:28:54] Art Bell:  
-I mean, there there could be some sort of group psychological thing, but now that they have found a unknown compound in their blood and urine samples, obviously it was real. Something really occurred there, and I hate to even suggest this, Joyce. I don't know if you're familiar, whether you listen to the show or not, but there's
+I mean, there could be some sort of group psychological thing, but now that they have found a unknown compound in their blood and urine samples, obviously it was real. Something really occurred there, and I hate to even suggest this, Joyce. I don't know if you're familiar, whether you listen to the show or not, but there's
 
 [00:29:15] Joyce Murphy:  
-Are why do why we don't get it very easily here? I have to go to real audio.
+Are why do why we don't get it very easily here? I have to go to RealAudio.
 
 [00:29:19] Art Bell:  
 I see. There's a U.S. Title Code 50 that allows the U.S. government with something like 30 days' notification to experiment chemically or biologically on American citizens. And I'm not saying that's what this was because I have no way of knowing. It's just a wild guess. And then there's of course the the question of the UFO as well.
 
 [00:29:46] Joyce Murphy:  
-Yeah. There's one more suggestion too that I've had since I've sort of been discussing this. Back in the 50s, our 40s, or somewhere way back there in the school, I think was pretty old, maybe built in the 50s, according to my source,
+Yeah. There's one more suggestion too that I've had since I've sort of been discussing this. Back in the '50s or '40s, or somewhere way back there, and the school, I think, was pretty old, maybe built in the '50s, according to my source,
 
 [00:30:02] Art Bell:  
 Yes,
@@ -583,10 +589,7 @@ Really, really bizarre stuff. All right, here's an Associated Press report. Let 
 No, I stood back. It's easier to cut, just not say anything.
 
 [00:32:07] Art Bell:  
-So it's over. It's gone.
-
-[00:32:09] Art Bell:  
-Forget about it.
+So it's over. It's gone. Forget about it.
 
 [00:32:09] Joyce Murphy:  
 Yeah, yeah. And I think our government is the best government in the world, and I love my passport and I love my country, but no, they would keep it quiet for 40 years.
@@ -595,7 +598,7 @@ Yeah, yeah. And I think our government is the best government in the world, and 
 Yeah, I think you're probably right-at least 40 years-and then some future cabinet member of some future president's administration would come forward and admit it when it didn't matter anymore.
 
 [00:32:37] Joyce Murphy:  
-Right, when these kids are grandparents.
+Right, when these kids are grandparents, maybe.
 
 [00:32:39] Art Bell:  
 Some future Hazel O'Leary. Joyce, I was just in Mexico. I didn't see any UFOs.
@@ -604,13 +607,13 @@ Some future Hazel O'Leary. Joyce, I was just in Mexico. I didn't see any UFOs.
 Oh, too bad.
 
 [00:32:48] Art Bell:  
-I know, but there's a lot of activity in Mexico-tremendous amount. I'm getting all kinds of calls about crazy things going on in Mexico and Central and Central and South America, and I know that you're going down there shortly.
+I know, but there's a lot of activity in Mexico-tremendous amount. I'm getting all kinds of calls about crazy things going on in Mexico and Central and South America, and I know that you're going down there shortly.
 
 [00:33:04] Joyce Murphy:  
 Yeah.
 
 [00:33:04] Art Bell:  
-What What is going on down there?
+What is going on down there?
 
 [00:33:07] Joyce Murphy:  
 Well, in Mexico, you know, it's really been pretty much ongoing ever since the solar eclipse in 1991.
@@ -619,7 +622,7 @@ Well, in Mexico, you know, it's really been pretty much ongoing ever since the s
 Yes.
 
 [00:33:14] Joyce Murphy:  
-And there, there's just a lot of activity. The plasma craft, for example, comes back to take the flight every time the Pleiades, you know, the star system of Pleiades, lines up in a certain way with the Earth. And we were there in October with with a group and also with a TV show. And we were fortunate enough to actually film not the plasma craft, but we got a dog bone shaped, or cylinder shaped craft that we filmed actually by the volcano from a very far distance away, where
+And there, there's just a lot of activity. The plasma craft, for example, comes back to Tepoztlán every time the Pleiades, you know, the star system of Pleiades, lines up in a certain way with the Earth. And we were there in October with a group and also with a TV show. And we were fortunate enough to actually film not the plasma craft, but we got a dog bone shaped, or cylinder shaped craft that we filmed actually by the volcano from a very far distance away.
 
 [00:33:46] Art Bell:  
 Where exactly?
@@ -631,7 +634,7 @@ At Metepec and Atlixco.
 Where is that?
 
 [00:33:51] Joyce Murphy:  
-That is in the state of Querétaro, and it's right next to the. We were standing right at the foot of the volcano, Mount Popocatépetl.
+That is in the state of Puebla, and it's right next to the- We were standing right at the foot of the volcano, Mount Popocatépetl.
 
 [00:33:58] Art Bell:  
 Yes.
@@ -655,13 +658,13 @@ Well, I think they may still have a few down there, but I don't think they're to
 All right.
 
 [00:34:25] Joyce Murphy:  
-But anyway, that one of the abductees. In fact, I guess he's about or 17 years old. She's a contactee. They're not abductees down there. They're very fortunate contactees because they consider these beings, you know, kind of angelic. They're not anything bad or to be dreaded. But she told us that her friends were going to come by and say hello at about 9:30 that evening.
+But anyway, that one of the abductees. In fact, I guess she's about 16 or 17 years old. She's a contactee. They're not abductees down there. They're very fortunate contactees because they consider these beings, you know, kind of angelic. They're not anything bad or to be dreaded. But she told us that her friends were going to come by and say hello at about 9:30 that evening.
 
 [00:34:47] Art Bell:  
 Yeah.
 
 [00:34:47] Joyce Murphy:  
-And now picture this. How could we be any more fortunate? I mean, here I am with a TV crew, cameras set up, the beta cams rolling. I have an expedition group of probably about 10 or 12 people besides the the TV producer. And at 9:30, here comes a big golden glow, a yellow light, just right along the edge of the hill, very slowly. Just huge, and it comes across just very slowly, too slow to be an aircraft that goes out over the valley. It stops and then it turns and it comes right toward us. There it is, nine thirty.
+And now picture this. How could we be any more fortunate? I mean, here I am with a TV crew, cameras set up, the beta cams rolling. I have an expedition group of probably about 10 or 12 people besides the TV producer. And at 9:30, here comes a big golden glow, a yellow light, just right along the edge of the hill, very slowly. Just huge, and it comes across just very slowly, too slow to be an aircraft that goes out over the valley. It stops and then it turns and it comes right toward us. There it is, 9:30.
 
 [00:35:24] Art Bell:  
 And you're getting all of this on film.
@@ -670,13 +673,10 @@ And you're getting all of this on film.
 We got it on film. We certainly did. And you can imagine the excitement. We, after we sort of got over it, the cameraman had a cellular phone, so we just about killed him over his phone, and we called everybody we could think of in the United States.
 
 [00:35:42] Art Bell:  
-Ah ha.
-
-[00:35:43] Art Bell:  
-Well, you have since seen the video. How definitive is the video?
+Ah ha. Well, you have since seen the video. How definitive is the video?
 
 [00:35:49] Joyce Murphy:  
-Well, it it shows a lot. Jim Delatorre actually analyzed it and said that it was a very large something barbell shape or dog bone shape, very far out in space. It was much further away than we thought, and it shows the lights splitting and separating, and then coming back together. You can't really see the definitive shape. We had some very good night vision equipment, but even the person who ran off with the night vision equipment at the time had her own private sighting, so that she really couldn't see the definitive shape, you know, as being a barbell. So that was sort of a surprise. But it was dark, and you know, at night when you see lights, you really can't tell a lot of times, you know, what shape you have. But we knew it was definitely not an aircraft.
+Well, it shows the lights. Jim Dilettoso actually analyzed it and said that it was a very large something barbell shape or dog bone shape, very far out in space. It was much further away than we thought, and it shows the lights splitting and separating, and then coming back together. You can't really see the definitive shape. We had some very good night vision equipment, but even the person who ran off with the night vision equipment at the time had her own private sighting, so that she really couldn't see the definitive shape, you know, as being a barbell. So that was sort of a surprise. But it was dark, and you know, at night when you see lights, you really can't tell a lot of times, you know, what shape you have. But we knew it was definitely not an aircraft.
 
 [00:36:37] Art Bell:  
 Well, what do you think the relationship to the UFO sightings on such an almost scheduled basis and the volcano is? What do you think?
@@ -700,10 +700,10 @@ Yeah.
 And then it doesn't.
 
 [00:37:19] Joyce Murphy:  
-Yeah, December the twenty-ninth, I think it threw out some giant red-hot spouters, you know, bright red, and they really thought it was going that time, but didn't quite make it. But we're going to be there next week. We're going down actually Saturday, and we have a group of Australians coming in.
+Yeah, December the 29th, I think it threw out some giant red-hot spouters, you know, bright red, and they really thought it was going that time, but didn't quite make it. But we're going to be there next week. We're going down actually Saturday, and we have a group of Australians coming in.
 
 [00:37:37] Art Bell:  
-You're going where to Costa Rica?
+You're going where? To Costa Rica?
 
 [00:37:39] Joyce Murphy:  
 We're going down to Mexico first.
@@ -712,13 +712,13 @@ We're going down to Mexico first.
 Mexico.
 
 [00:37:41] Joyce Murphy:  
-Yeah, and we're going to do the go down to down to Tepoztlán and check on the plasma craft, and then back around to the state of Puebla near the volcano, and we'll you know check on the activity there, and we'll do some investigating a couple of days in Mexico City, and meet with people who are having current experiences. You know, very current, like last week, yesterday, and tomorrow.
+Yeah, and we're going to do the- go down to Tepoztlán and check on the plasma craft, and then back around to the state of Puebla near the volcano, and we'll you know check on the activity there, and we'll do some investigating a couple of days in Mexico City, and meet with people who are having current experiences. You know, very current, like last week, yesterday, and tomorrow.
 
 [00:38:03] Art Bell:  
-Let me tell you what I hear. I hear that UFO sightings in Mexico City and around it are so frequent that the people are blasé about it. They just just-it's like an everyday occurrence at this point. There, there's so much of it going on. Is that true?
+Let me tell you what I hear. I hear that UFO sightings in Mexico City and around it are so frequent that the people are blasé about it. They just-it's like an everyday occurrence at this point. There's so much of it going on. Is that true?
 
 [00:38:20] Joyce Murphy:  
-That's true. Everybody, everywhere has seen something at some time, and they have, as you've probably heard, the group of vigilantes-the group of young people. They usually meet with us, and they-they always have new videos, and and they keep a camera with them all the time because they have so many sightings, and it's their hobby, their job to film, to record everything they see. And there's one man down there that we're going to see this time that actually has 1,500 captures of something either on videotape or just a still camera.
+That's true. Everybody, everywhere has seen something at some time, and they have, as you've probably heard, the group of vigilantes-the group of young people. They usually meet with us, and they always have new videos, and they keep a camera with them all the time because they have so many sightings, and it's their hobby, their job to film, to record everything they see. And there's one man down there that we're going to see this time that actually has 1,500 captures of something either on videotape or just a still camera.
 
 [00:38:57] Art Bell:  
 I've seen quite a bit of video of the things flying about near Mexico City, and it is fairly definitive. You know, it's very clear. As a matter of fact, I've heard that aircraft going in and out of the international airport there have had near collisions with these objects.
@@ -730,7 +730,7 @@ Almost daily.
 Almost daily?
 
 [00:39:18] Joyce Murphy:  
-Yeah, we're going to talk with some air traffic controllers also who there. It's not you know anything that's a shame or anything to report this. I mean, they they report it freely, so it's not anything that they're you know doing against their job or anything. But they see them almost daily over the airport, and that's a very busy airport. So I'm sure there are a lot of near collisions.
+Yeah, we're going to talk with some air traffic controllers also who there. It's not you know anything that's a shame or anything to report this. I mean, they report it freely, so it's not anything that they're you know doing against their job or anything. But they see them almost daily over the airport, and that's a very busy airport. So I'm sure there are a lot of near collisions.
 
 [00:39:43] Art Bell:  
 Then why isn't there more news about all of that? I mean, we're having near collisions with F-16s off the east coast and elsewhere, and that's all over the news. But you have near collisions with UFOs in Mexico, and in America, you don't even hear a word about it unless you listen to this program. Listen, hang on, Joyce. We'll do some more. It's top of the hour, and my guest is Joyce Murphy from Beyond Boundaries. We've got a link to her website at www.artbell.com. Go take a look.
@@ -751,19 +751,16 @@ Yes.
 We've got some people here who would like to comment again on this Jasper story. Do you believe that U.S. Title 50 business isn't that amazing?
 
 [00:47:50] Joyce Murphy:  
-Well, that's just terrible. I don't want to hear that.
-
-[00:47:52] Joyce Murphy:  
-I'm going to take my grandchildren and go somewhere.
+Well, that's just terrible. I don't want to hear that. I'm going to take my grandchildren and go somewhere.
 
 [00:47:55] Art Bell:  
-I know. I know. In a
+I know. I know.
 
 [00:47:57] Joyce Murphy:  
-Hole, I think.
+In a hole, I think.
 
 [00:47:58] Art Bell:  
-In a hole, east of the Rockies. You're on the air with with Art Bell and Joyce Murphy. Hi.
+In a hole. East of the Rockies, you're on the air with Art Bell and Joyce Murphy. Hi.
 
 [00:48:04] Caller 3 (Bob):  
 Yes. Hello, Bob from Houston.
@@ -781,7 +778,7 @@ Fire away.
 I recall in my past readings that the town of Pine Bluff, Arkansas, I believe there is an army base there. I know this town has a history of military history of storage and or manufacture possible manufacture of biological and/or chemical weapons. Maybe you should get a caller from Pine Bluff to confirm if this military base is still in operation.
 
 [00:49:05] Art Bell:  
-All right, we we can certainly try and do that, and it's as good as a bit of speculation as anybody else's. So I thank you.
+All right, we can certainly try and do that, and it's as good as a bit of speculation as anybody else's. So I thank you.
 
 [00:49:15] Caller 3 (Bob):  
 You are welcome, sir, and welcome back, Art.
@@ -838,7 +835,7 @@ We all are, sir. I thank you for the call. One one thing that one thing I think 
 Hi, I'm calling from Jasper.
 
 [00:53:17] Art Bell:  
-Jas, another call from Jasper.
+Jasper, another call from Jasper.
 
 [00:53:19] Caller 5 (Alan):  
 Yep, I'm the second person.
@@ -879,7 +876,7 @@ Well, I, I think the other caller pretty much covered everything with regards to
 All right. Well, now, she said that there had been. All she said was there had been rumors of military aircraft.
 
 [00:54:09] Caller 5 (Alan):  
-Well, the students reported seeing a jet fly over the school. That that was said by several students.
+Well, the students reported seeing a jet fly over the school. That was said by several students.
 
 [00:54:17] Art Bell:  
 A jet.
@@ -906,19 +903,19 @@ That's when they saw the jet.
 Right.
 
 [00:54:50] Art Bell:  
-And it flew right overhead.
+And it flew right overhead?
 
 [00:54:55] Caller 5 (Alan):  
-I would. You yes, you'd almost have to say overhead because Jasper's surrounded by mountains. You know, I mean, you don't have a broad range of view under of of the sky.
+I would- You- yes, you'd almost have to say overhead because Jasper's surrounded by mountains. You know, I mean, you don't have a broad range of view under- of the sky.
 
 [00:55:10] Art Bell:  
-Huh.
+Huh. Oh my.
 
 [00:55:11] Caller 5 (Alan):  
-Oh my. But there, you know, there weren't any troops here. The other thing I want to talk about or mention is that this is a center of anti-government activities that stems from the takeover of property some twenty, thirty years back.
+But there, you know, there weren't any troops here. The other thing I want to talk about or mention is that this is a center of anti-government activities that stems from the takeover of property some 20, 30 years back.
 
 [00:55:31] Art Bell:  
-Okay, I understand that. But but that those anti-government people generally don't fly jets.
+Okay, I understand that. But that- those anti-government people generally don't fly jets.
 
 [00:55:37] Caller 5 (Alan):  
 No, but it can result in many rumors being spread.
@@ -977,7 +974,7 @@ All right. Well, the lady who called, I'm sure you heard it, right?
 Said that she was not satisfied with regard to what she was being told about what it was. Do you feel the same way?
 
 [00:56:50] Caller 5 (Alan):  
-Well, something happened, and you know it could have been something that the school did. You know it could have been insecticide spraying, or it could have been something in the area locally that that the you know the local officials were responsible for. I'm like a lot of people. I don't trust the government. They they like to cover themselves, and it could very well have been something of that nature.
+Well, something happened, and you know it could have been something that the school did. You know it could have been insecticide spraying, or it could have been something in the area locally that that the you know the local officials were responsible for. I'm like a lot of people. I don't trust the government. They like to cover themselves, and it could very well have been something of that nature.
 
 [00:57:16] Art Bell:  
 Well, now the lady said that they had identified some unknown compound. I think was the word she used in their blood and urine.
@@ -989,28 +986,28 @@ Correct. Also, I'm being told on their clothing also.
 On their clothing as well.
 
 [00:57:29] Caller 5 (Alan):  
-Right, and and later on the linens in the hospital.
+Right, and later on the linens in the hospital.
 
 [00:57:33] Art Bell:  
 Well, if there was some sort of insecticide, fairly common in agricultural use, you would think they would have easily identified that.
 
 [00:57:40] Caller 5 (Alan):  
-Well, I would think almost any compound could be easily identified. which is why I'm skeptical that they don't know what it was. I mean, you know, we're pretty sophisticated these days.
+Well, I would think almost any compound could be easily identified, which is why I'm skeptical that they don't know what it was. I mean, you know, we're pretty sophisticated these days.
 
 [00:57:52] Art Bell:  
-Yes, sir. So something is very, something very strange occurred there. Whatever it was.
+Yes, sir. So something is very- something very strange occurred there. Whatever it was.
 
 [00:58:00] Caller 5 (Alan):  
-Absolutely. When when you have 35, 40 kids fall out, and then the medical people come in and they fall out, something is going on.
+Absolutely. When you have 35, 40 kids fall out, and then the medical people come in and they fall out, something is going on.
 
 [00:58:11] Art Bell:  
 You bet, Alan. We really appreciate your call.
 
 [00:58:16] Caller 5 (Alan):  
-Okay. Thank you.
+Okay.
 
 [00:58:17] Art Bell:  
-So there you are, Joyce. You know, the more I hear about this, the more it's tending to confirm that something really, really weird occurred there in Jasper.
+Thank you. So there you are, Joyce. You know, the more I hear about this, the more it's tending to confirm that something really, really weird occurred there in Jasper.
 
 [00:58:28] Joyce Murphy:  
 Exactly.
@@ -1066,19 +1063,19 @@ Yes,
 And we saw a what we thought was a meteor heading north to south, and it seemed to be heading in the direction of Arkansas. And this was like two days before the report on the ball that fell in Texas. And that same night.
 
 [01:01:12] Art Bell:  
-All right, well that's kind of a kind of a long shot, but look, I I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that that Joyce does in conjunction with Beyond Boundaries. This is CBC.
+All right, well that's kind of a long shot, but look, I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
 [01:01:42] Unknown Speaker 2:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell:  
-This is Art Bell. If you've never heard anything like it, we don't do your standard cookie cutter talk radio. What we do here is different, sometimes even bizarre, strange, cutting edge. Everybody seems to like it. The surveys are going great. Something you've never heard before, but it sure is fun. BBC Chancellor Broadcasting Company for the strange and unusual. It's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+This is Art Bell, and you've never heard anything like it. We don't do your standard cookie cutter talk radio. What we do here is different, sometimes even bizarre, strange, cutting edge. Everybody seems to like it. The surveys are going great. Something you've never heard before, but it sure is fun. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:02:59] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:03:38] Art Bell:  
-It absolutely is. Well, stranger and stranger, whatever happened in Jasper, Arkansas, definitely occurred. A lot of people got sick for an unknown reason. You're not hearing about it anywhere else, so I thought we air it here and see what we could dig up. My guest is Joyce Murphy, and as long as I've got her on the line, we're going to ask her some other questions as we began to last hour. But this is a puzzle. All right, back now to Joyce Murphy, of Beyond Boundaries newsletter. And Joyce, how frequently does this come out?
+It absolutely is. Well, stranger and stranger, whatever happened in Jasper, Arkansas, definitely occurred. A lot of people got sick for an unknown reason. You're not hearing about it anywhere else, so I thought we'd air it here and see what we could dig up. My guest is Joyce Murphy, and as long as I've got her on the line, we're going to ask her some other questions as we began to last hour. But this is a puzzle. All right, back now to Joyce Murphy, of Beyond Boundaries newsletter. And Joyce, how frequently does this come out?
 
 [01:04:17] Joyce Murphy:  
 It comes out every other month, so it's actually six times a year. And the information is very fresh. We go out and cover these stories ourselves, and so we bring the news back and share it immediately as fast as we can.
@@ -1093,7 +1090,7 @@ Yes, it's all UFO-related phenomenon. We don't research anything else. Just UFO-
 Uh huh. And you actually take field trips. You go to Mexico.
 
 [01:04:45] Joyce Murphy:  
-Oh yes, we go really all over the world. We're going out Saturday to Mexico with a group of people who are coming from Australia, all the way from Australia. And then we have some more people who are joining them. We usually take about twelve people, which is a nice-sized group. And then the group actually goes around and investigates and works with the people who are having contacts and experiences with UFO, with crafts, with beings. We hear of a story. We work with researchers in each country that we go into, and they give us leads on stories, and usually actually even go out with us. And these are are incidences that have happened, like in the past six months or less. You know, some of them like yesterday or last week.
+Oh yes, we go really all over the world. We're going out Saturday to Mexico with a group of people who are coming from Australia, all the way from Australia. And then we have some more people who are joining them. We usually take about 12 people, which is a nice-sized group. And then the group actually goes around and investigates and works with the people who are having contacts and experiences with UFO, with crafts, with beings. We hear of a story. We work with researchers in each country that we go into, and they give us leads on stories, and usually actually even go out with us. And these are incidences that have happened, like in the past six months or less. You know, some of them like yesterday or last week.
 
 [01:05:29] Art Bell:  
 All right. Well, you've got some remarkable video of a UFO sighted near a volcano in Mexico. How long ago was that?
@@ -1105,7 +1102,7 @@ This was in October of '96.
 What have you done with that video?
 
 [01:05:41] Joyce Murphy:  
-What have we done with it? We're probably going to package it and sell it. *Strange Universe* actually had it on their TV show. They went with us, and and they had the Mex Files. That was our expedition that that was found the Mex Files.
+What have we done with it? We're probably going to package it and sell it. *Strange Universe* actually had it on their TV show. They went with us, and they had the Mex Files. That was our expedition that was found the Mex Files.
 
 [01:05:59] Art Bell:  
 Do you have any idea? This is what I meant to ask. Why Mexico?
@@ -1113,17 +1110,20 @@ Do you have any idea? This is what I meant to ask. Why Mexico?
 [01:06:07] Joyce Murphy:  
 Why Mexico?
 
-[01:06:08] Art Bell:  
-Because
-
-[01:06:09] Joyce Murphy:  
-Well, it's a not quite as as expensive to go to Mexico.
+[01:06:08] Joyce Murphy:  
+Because, well, it's a- not quite as expensive to go to Mexico.
 
 [01:06:13] Art Bell:  
 No, no, no. I don't mean from an expedition point of view. I mean, why so many?
 
 [01:06:18] Joyce Murphy:  
-Why so many UFOs? Yeah. Well, there is a theory, and this is kind of interesting. And we have one person who actually tells us about this when we go down there with an interpreter. But the ancient pyramids that are in Mexico, you know, they're all over the place. I don't know really any here in the United States, so Mexico may be kind of unique, you know, in this respect. But they're actually joined, or they're sitting at intersections of ley lines. You know the earth energy grid.
+Why so many UFOs?
+
+[01:06:20] Art Bell:  
+Yeah.
+
+[01:06:22] Joyce Murphy:  
+Well, there is a theory, and this is kind of interesting. And we have one person who actually tells us about this when we go down there with an interpreter. But the ancient pyramids that are in Mexico, you know, they're all over the place. I don't know really any here in the United States, so Mexico may be kind of unique, you know, in this respect. But they're actually joined, or they're sitting at intersections of ley lines. You know the earth energy grid.
 
 [01:06:52] Art Bell:  
 Yes.
@@ -1135,7 +1135,7 @@ You know what ley lines are?
 Not specific. Well, I know about the energy grids or vortexes, whatever they're called.
 
 [01:06:59] Joyce Murphy:  
-Yeah, yeah. And where these ley lines cross, some of the ancient peoples of Mexico, you know, recognized this earth energy that we've kind of lost our ability to feel unless we learn to dowse or do something like that. But they were more sensitive and they felt this energy actually from the earth. And the pyramids were built on the intersections of these ley lines. And then later, the churches came in, and I guess they liked the way it felt or something. But they built the churches on top of the pyramids. And then the the U F O's seem to draw maybe some some of their propulsion energy or whatever from these ley lines. They follow these lines actually, and the ancient sites have a lot to do with actually drawing U F O activity. And there are I don't know how many quartz crystal areas there are in Mexico, but a lot of people believe that U F O's are coming in search of quartz crystal. And actually, Arkansas area is very rich in quartz, and there are a lot of UFO sightings where we were talking about earlier. A lot of the people don't like to talk about it, I don't think, but there are
+Yeah, yeah. And where these ley lines cross, some of the ancient peoples of Mexico, you know, recognized this earth energy that we've kind of lost our ability to feel unless we learn to dowse or do something like that. But they were more sensitive and they felt this energy actually from the earth. And the pyramids were built on the intersections of these ley lines. And then later, the churches came in, and I guess they liked the way it felt or something. But they built the churches on top of the pyramids. And then the UFOs seem to draw maybe some of their propulsion energy or whatever from these ley lines. They follow these lines actually, and the ancient sites have a lot to do with actually drawing UFO activity. And there are I don't know how many quartz crystal areas there are in Mexico, but a lot of people believe that UFOs are coming in search of quartz crystal. And actually, Arkansas area is very rich in quartz, and there are a lot of UFO sightings where we were talking about earlier. A lot of the people don't like to talk about it, I don't think, but there are
 
 [01:08:10] Art Bell:  
 In Arkansas.
@@ -1156,7 +1156,7 @@ And a lot of Bible Belt people don't want to talk about those things. As far as 
 Yeah.
 
 [01:08:42] Art Bell:  
-Or something, satanic, and they just don't want to talk about those kinds of things. So they don't, even if they see them, they don't talk about them.
+Or something satanic, and they just don't want to talk about those kinds of things. So they don't, even if they see them, they don't talk about them.
 
 [01:08:52] Joyce Murphy:  
 Well, of course, the Bible mentions a you know a lot of phenomenon that's really I think UFO related.
@@ -1165,13 +1165,19 @@ Well, of course, the Bible mentions a you know a lot of phenomenon that's really
 Wheels within wheels, that kind of thing.
 
 [01:09:01] Joyce Murphy:  
-Yeah, yeah, but I don't think it says, you know, Ezekiel traveled in a UFO or something like that. I don't think comes out and says that.
+Yeah, yeah, but I don't think it says, you know, Ezekiel traveled in a UFO or something like that. I don't think it comes out and says that.
 
 [01:09:10] Art Bell:  
 No, and if it did, then there wouldn't be the problem in talking about it. I guarantee UFO equals demonic something or another to a lot of people in this country, Joyce. And so if there is a lot of activity there, that's why you might not hear a lot about it. East of the Rockies, you're on the air with Joyce Murphy.
 
 [01:09:28] Caller 7 (Mark):  
-Hi. Hi. I'm Mark from Wichita, Kansas.
+Hi.
+
+[01:09:28] Art Bell:  
+Hi.
+
+[01:09:29] Caller 7 (Mark):  
+I'm Mark from Wichita, Kansas.
 
 [01:09:31] Art Bell:  
 Hi, Mark.
@@ -1180,10 +1186,10 @@ Hi, Mark.
 Just wanted to make comment. I hope them kids aren't being affected by HAARP for one. You know, I doubt it.
 
 [01:09:40] Art Bell:  
-Well, I I doubt it too. I doubt that HAARP could be that specific geographically. Yeah,
+Well, I doubt it too. I doubt that HAARP could be that specific geographically.
 
 [01:09:46] Caller 7 (Mark):  
-No, but I just hope that they they get well, you know.
+Yeah, no, but I just hope that they get well, you know.
 
 [01:09:50] Art Bell:  
 Well, I do too. And as as far as I understand, or I guess, I guess they are getting well. Now we're having a hard time getting follow-up information so far. I don't know how we would do it. Somebody mentioned the CDC. Nobody has confirmed the CDC is there, but you know, it occurred to me that if they're not, they should be. Seems to me they should be. At any rate, onward west of the Rockies. You're on the air with Joyce Murphy and Art Bell. Hi.
@@ -1195,7 +1201,7 @@ Yeah, my name is José, and I was born in Mexico.
 Yes, José.
 
 [01:10:26] Caller 8 (José):  
-So I know a little about these things. UFO. are familiar to the Mexican population.
+So I know a little about these things. UFO. And since 1968, they are familiar to the Mexican population.
 
 [01:10:36] Art Bell:  
 Yes.
@@ -1213,13 +1219,13 @@ Yes, north of Mexico City. This is a rock, like much alike like the one on the m
 Yes.
 
 [01:10:58] Caller 8 (José):  
-Remember that rock, the tall rock that, well, this one like that in Mexico, and for many years the locals they say they have seen lights coming out at night and taking off and landing and everything else. I'm talking 20 years ago, so there is much activity in Mexico and about religion. Well, Mexico is a very religious place, you know, Catholics, 90 percent of it.
+Remember that rock, the tall rock that, well, this one like that in Mexico, and for many years the locals they say they have seen lights coming out at night and taking off and landing and everything else. I'm talking 20 years ago, so there is much activity in Mexico and about religion. Well, Mexico is a very religious place, you know, Catholics, 90% of it.
 
 [01:11:25] Art Bell:  
 Catholic, yes.
 
 [01:11:26] Caller 8 (José):  
-Yeah. So, but there is a you can you don't hear that satanic thing about UFOs because nobody knows what it's all about. So some new religions are saying that in the Bible that God created man because a likeness or something like that, and they are not like us, so they are not good. That's what they say.
+Yeah. So, but there is a- you can- you don't hear that satanic thing about UFOs because nobody knows what it's all about. So some new religions are saying that in the Bible that God created man to his likeness or something like that, and they are not like us, so they are not good. That's what they say.
 
 [01:11:48] Art Bell:  
 I understand what they say. Is that typical that man of the people that you talk to in Mexico?
@@ -1234,13 +1240,19 @@ Well, they could. I guess they could.
 Why do we have to think bad that they're demons? Couldn't they just as easily be angels? They've been, in many cases, they come to heal people.
 
 [01:12:13] Art Bell:  
-Well, it could be, and I've got to be honest with you, Joyce. We talk many times with many people. As a matter of fact, Whitley Strieber, who's going to be here tomorrow night, about whether these are good guys or bad guys. And most people hope that they're good guys, but I think it's about fifty-fifty, Joyce.
+Well, it could be, and I've got to be honest with you, Joyce. We talk many times with many people. As a matter of fact, Whitley Strieber, who's going to be here tomorrow night, about whether these are good guys or bad guys. And most people hope that they're good guys, but I think it's about 50-50, Joyce.
 
 [01:12:35] Joyce Murphy:  
-Yeah, there's there's bad ones out there, I'm sure.
+Yeah, there's bad ones out there, I'm sure.
 
 [01:12:37] Art Bell:  
-I just I'm unconvinced one way or the other. First time caller line, you're on the air with Joyce Murphy and Art Bell. Hi. Hello there.
+I just- I'm unconvinced one way or the other. First time caller line, you're on the air with Joyce Murphy and Art Bell.
+
+[01:12:44] Caller 9 (Blair):  
+Hi.
+
+[01:12:46] Art Bell:  
+Hello there.
 
 [01:12:47] Caller 9 (Blair):  
 Hello.
@@ -1273,19 +1285,19 @@ Yes, sir, I have. I've seen three newscasts about it.
 Three newscasts about it, huh?
 
 [01:13:46] Caller 9 (Blair):  
-Yes, sir. Two on Channel Seven, which is ABC, and one on Channel Eleven, which is CBS.
+Yes, sir. Two on Channel 7, which is ABC, and one on Channel 11, which is CBS.
 
 [01:13:56] Art Bell:  
-Well, it I I would assume those are the local network affiliates there in Little Rock.
+Well, it- I would assume those are the local network affiliates there in Little Rock.
 
 [01:14:01] Caller 9 (Blair):  
-Yes.
+Yes, sir.
 
 [01:14:02] Art Bell:  
-All right, I I appreciate the the call and the information. I'm going to try and figure out how to follow up on this. And anybody out there with information on this, please contact me by email, Joyce by do you have email? Yes,
+All right, I appreciate the call and the information. I'm going to try and figure out how to follow up on this. And anybody out there with information on this, please contact me by email, Joyce by- Do you have email?
 
 [01:14:17] Joyce Murphy:  
-I do. My address is `jmurphy@onramp.net`.
+Yes, I do. My address is `jmurphy@onramp.net`.
 
 [01:14:28] Art Bell:  
 All right. I presume also that they can send email at your website.
@@ -1388,7 +1400,7 @@ Yeah, I believe that. I really, I totally believe that. I think we're the human 
 What is it?
 
 [01:18:56] Joyce Murphy:  
-It's the actually the heartbeat of the Earth is increasing in frequency or in in beating faster, and that's something to do with our vibrational frequency that we're trying to accelerate and you know, vibrate at a higher level. So I really believe all that stuff is true. I do. I'm not into all of the new new age things because I don't have time to really educate myself on them because I you know tied to to UFO phenomena. But I believe that there's a lot of truth in all of this.
+It's the actually the heartbeat of the Earth is increasing in frequency or in beating faster, and that's something to do with our vibrational frequency that we're trying to accelerate and you know, vibrate at a higher level. So I really believe all that stuff is true. I do. I'm not into all of the New Age things because I don't have time to really educate myself on them because I you know tied to UFO phenomena. But I believe that there's a lot of truth in all of this.
 
 [01:19:28] Art Bell:  
 Well, I've heard about the heartbeat of the earth. I know there is a resonance frequency, and so I too am not into all of this new age stuff. But I have been a talk host for well over a decade now, and I observe this change that we're going through. East of the Rockies, you're on the air with Joyce Murphy and Art Bell.
@@ -1400,13 +1412,7 @@ Hi. Hi.
 Where are you, sir?
 
 [01:19:51] Caller 11 (Charlie):  
-I'm in St. Louis.
-
-[01:19:52] Art Bell:  
-St.
-
-[01:19:53] Caller 11 (Charlie):  
-Charlie.
+I'm in St. Louis. My name is Charlie.
 
 [01:19:53] Art Bell:  
 Yes, Charlie.
@@ -1427,7 +1433,7 @@ That Jas-I'm looking at a map right now, Jasper, and I see Fort Smith not too fa
 Right.
 
 [01:20:06] Caller 11 (Charlie):  
-And I have a couple ideas. when when you mentioned Harris, that the kids had to be taken to Harrison,
+And I have a couple ideas. When you mentioned Harris, that the kids had to be taken to Harrison,
 
 [01:20:14] Art Bell:  
 Right,
@@ -1445,7 +1451,7 @@ Well, if this is an experiment, you know, I'm just saying it might be. The peopl
 Correct.
 
 [01:20:27] Caller 11 (Charlie):  
-So, so maybe the doctors or professionals that are around there look look around and check them out because they're going to be looking at these kids.
+So maybe the doctors or professionals that are around there look around and check them out because they're going to be looking at these kids.
 
 [01:20:36] Art Bell:  
 Well, that's true. I mean, we're off into utter speculation here, and we should.
@@ -1462,7 +1468,13 @@ You're correct. I mean, you know, if there is if that is going on, maybe you you
 [01:20:55] Art Bell:  
 I sure would like to talk to a doctor in Jasper.
 
-I appreciate your call, sir. Thank you, Joyce.
+I appreciate your call, sir.
+
+[01:21:00] Caller 11 (Charlie):  
+Thank you.
+
+[01:21:01] Art Bell:  
+Joyce?
 
 [01:21:02] Joyce Murphy:  
 Yes.
@@ -1471,16 +1483,16 @@ Yes.
 How frequently do you conduct these UFO expeditions?
 
 [01:21:08] Joyce Murphy:  
-We usually have one a month, going to somewhere in the world. Some of them, we just take primary teams for the primary investigation, maybe four or five people, and a lot of times we'll take a PhD psychologist with us, and we go out and and actually, you know, do the logistics for taking a group back later and line up all of the the investigation that we want to do, so we can be more efficient with our time when we go back. So, but we're out at least once a month, and then the the rest of the year we're traveling to different parts of the United States with our slide show presentation, our roadshow that we do free of charge just to share our information.
+We usually have one a month, going to somewhere in the world. Some of them, we just take primary teams for the primary investigation, maybe four or five people, and a lot of times we'll take a PhD psychologist with us, and we go out and actually, you know, do the logistics for taking a group back later and line up all of the investigation that we want to do, so we can be more efficient with our time when we go back. So, but we're out at least once a month, and then the rest of the year we're traveling to different parts of the United States with our slide show presentation, our roadshow that we do free of charge just to share our information.
 
 [01:21:48] Art Bell:  
 All right. Well, you've been so good coming on in an area that really is not generally your area. I very much appreciate it. Is there a phone number people can call if they are interested?
 
 [01:22:00] Joyce Murphy:  
-Yes, there sure is. It's an 800 number, and it's when I'm out of the country, it's usually you know has a machine on it, but it's 800-259-8747. 8747.
+Yes, there sure is. It's an 800 number, and it's when I'm out of the country, it's usually you know has a machine on it, but it's 800-259-8747.
 
 [01:22:13] Art Bell:  
-That's 800-259-8747, right?
+8747. That's 800-259-8747, right?
 
 [01:22:20] Joyce Murphy:  
 Right.
@@ -1504,10 +1516,10 @@ Great.
 Have a very good source there who also wants to remain anonymous, but yes, definitely the chupacabra is definitely in the high desert area of California near Victorville.
 
 [01:22:47] Art Bell:  
-Oh, just what I wanted to hear. That's not far from me. Well, it
+Oh, just what I wanted to hear. That's not far from me.
 
 [01:22:51] Joyce Murphy:  
-Usually it's kind of out of its territory. It usually sticks to a more jungle-like conditions. So now it's gone to the high desert. So I don't know what's happening.
+Well, it- usually it's kind of out of its territory. It usually sticks to a more jungle-like conditions. So now it's gone to the high desert. So I don't know what's happening.
 
 [01:22:59] Art Bell:  
 Hey, just what I wanted to hear, Joyce.
