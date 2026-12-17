@@ -1121,7 +1121,7 @@ Well, we're going to provide a little bit of that evidence tonight, Art, because
 All right, well that's what's coming up next. Stay right where you are. Glenn Kimball is my guest. Archaeology in the middle of Illinois. I guess so. I'm Art Bell.
 
 [01:20:43] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033.
 
 [01:21:43] Art Bell:  
 Once again, here's Glenn Kimball, and Glenn, the second photograph down on the first page shows what appear to be golden-colored artifacts with inscriptions on them, some kind of writing. One appears to be obviously Egyptian, no question about it. It's Egyptian. It must be.
