@@ -5,7 +5,7 @@
 **Topics:** Future-Life Progression, Past-Life Regression, UFO Invisibility  
 
 [00:00:49] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily walked. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 Sunday evening once again in Dreamland. Hi everybody, I'm Art Bell, and I think you're going to enjoy this evening, as in a way kind of a follow-up to what we we've done with Gordon Michael Scallion and beyond, of course. But we'll follow up on a couple of those things as well, because our guest is going to be Dr. Bruce Goldberg, and his specialty is hypnosis, past life regression, future life progression. Wait a minute now, future life progression seems to me if we can look into the future, we can look into the future. So we'll ask him about some of what Gordon Michael Scallion said, predicted.
 
