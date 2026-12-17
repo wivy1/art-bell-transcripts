@@ -1768,7 +1768,7 @@ Grant, listen, the phones are ringing off the hook, but we're out of time. And w
 `presidentialufo.com` is my website.
 
 [02:32:43] Art Bell:  
-`presidentialufo.com`. So if they want to read more about this, be presumably be in touch with you or something like that. That would be the place.
+`presidentialufo.com`. So if they want to read more about this, presumably be in touch with you or something like that. That would be the place.
 
 [02:32:54] Grant Cameron:  
 Yeah, or give me my email, `WhiteHouseUFO@gmail.com`.
