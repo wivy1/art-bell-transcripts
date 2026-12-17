@@ -7,7 +7,7 @@
 [00:00:01] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. Time zones, each and every one covered like a blanket by this program, Coast to Coast AM, the very largest program of its type in the world. Well, that's really something to be able to say that, isn't it? Very good evening to you. I'm Art Bell, and I'm here now for the second part of my weekend, sharing my weekend with you, and a fascinating one indeed it is. There has been a large earthquake, folks, and an accompanying tsunami. Now the reports are early. This occurred in the Solomon Islands. Actually, a pair of powerful earthquakes under sea, one 8.0, and then a six point something or another. Following that, a tsunami several yards high crashed into the Solomon Islands. Now I'm getting late word, early word on this is always very difficult. We know of some dead. The Associated Press was talking to a guy on the phone, then it cut out abruptly before he could give his name or any further information. But we're now learning that several villages in the Solomon Islands were completely destroyed by a tsunami in the west of the South Pacific nation on Monday. That's according to the chairman of the National Disaster Council. Some villages, he said, are completely wiped out. So that's the latest word we have. This sort of thing always comes slowly to the news, particularly when it occurs on the other side of the world. So, kind of keep your eyes open as the evening goes on for more news. But an eight-point earthquake is big, no matter how you crack it up. I will get to more of the never to be disappointed by how depressing it is world news in a moment, but there is one.
 
-I'm going to put a picture of Airyn up. Oh, I don't know, in the next month or so. She's already kind of looking like a walking basketball. She's only 4'8", and she's always telling me I think I'm going to blow up. So tonight, you know, being April 1st, I looked at her with solemn eyes. She knows I was preparing for the show, and I said, " Hey, and I wasn't going to tell you about this, but there is a gal in New Mexico earlier in the evening, and she's only eight months old, about five feet tall, and she blew up." And she paused for a moment and looked at me and laughed. She's getting to know me, so it didn't work. But she keeps saying she's going to blow up. A volunteer search team - this is a very sad story - found the bodies of two young brothers encased in ice on the Red Lake Indian Reservation Sunday, more than four months after they had disappeared. Tristan Anthony White, four years of age; Avery Lee Stately, just two years of age, and had been missing since November 22nd. The two boys, who lived on the reservation near the Canadian border, disappeared while playing outside their home. Iranian state TV has done it again-a new video showing two of the 15 captured British sailors pointing to a spot on the map of the Persian Gulf where they were seized, acknowledging it was Iranian territorial waters. British Foreign Office immediately denounced the video, saying it was completely unacceptable for these pictures to be shown on TV at all, and that is true. Two Democratic presidential candidates broke previous fundraising records during the first three months of the year. Any guesses out there who it might be? First would be Senator Hillary Clinton, setting the bar high at $26 million in new contributions for the quarter. Former Senator John Edwards, more than $14 million since the beginning of the year. Clinton also transferred $10 million additional from her Senate campaign, bringing her total receipts for the quarter to $36 million. That's a lot of money. So we're going to have a woman, and with Obama, I guess a black man, running for president, and it should be quite. Boy, it's going to be interesting, isn't it? Very, very interesting. Six U.S. troops die. McCain, as McCain tours Baghdad. After a heavily guarded trip to a Baghdad market, Senator McCain insisted Sunday that a U.S.-Iraqi security crackdown in the capital was working, and he said Americans lacked a quote full picture end quote of the progress. U.S. military later reported six soldiers were killed in roadside bombing southwest of Baghdad. Four soldiers killed responding to the blast that killed the first two.
+I'm going to put a picture of Airyn up. Oh, I don't know, in the next month or so. She's already kind of looking like a walking basketball. She's only 4'8", and she's always telling me I think I'm going to blow up. So tonight, you know, being April 1st, I looked at her with solemn eyes. She knows I was preparing for the show, and I said, "Hey, and I wasn't going to tell you about this, but there is a gal in New Mexico earlier in the evening, and she's only eight months old, about five feet tall, and she blew up." And she paused for a moment and looked at me and laughed. She's getting to know me, so it didn't work. But she keeps saying she's going to blow up. A volunteer search team - this is a very sad story - found the bodies of two young brothers encased in ice on the Red Lake Indian Reservation Sunday, more than four months after they had disappeared. Tristan Anthony White, four years of age; Avery Lee Stately, just two years of age, and had been missing since November 22nd. The two boys, who lived on the reservation near the Canadian border, disappeared while playing outside their home. Iranian state TV has done it again-a new video showing two of the 15 captured British sailors pointing to a spot on the map of the Persian Gulf where they were seized, acknowledging it was Iranian territorial waters. British Foreign Office immediately denounced the video, saying it was completely unacceptable for these pictures to be shown on TV at all, and that is true. Two Democratic presidential candidates broke previous fundraising records during the first three months of the year. Any guesses out there who it might be? First would be Senator Hillary Clinton, setting the bar high at $26 million in new contributions for the quarter. Former Senator John Edwards, more than $14 million since the beginning of the year. Clinton also transferred $10 million additional from her Senate campaign, bringing her total receipts for the quarter to $36 million. That's a lot of money. So we're going to have a woman, and with Obama, I guess a black man, running for president, and it should be quite. Boy, it's going to be interesting, isn't it? Very, very interesting. Six U.S. troops die. McCain, as McCain tours Baghdad. After a heavily guarded trip to a Baghdad market, Senator McCain insisted Sunday that a U.S.-Iraqi security crackdown in the capital was working, and he said Americans lacked a quote full picture end quote of the progress. U.S. military later reported six soldiers were killed in roadside bombing southwest of Baghdad. Four soldiers killed responding to the blast that killed the first two.
 
 And from the Philippines, bowls of piping hot barracuda soup were the much anticipated treat when the Roa family gathered for a casual, relaxing Sunday meal. Within hours, all six fell deathly ill. So did two dozen others from the same neighborhood. Some complained of body-wide numbness. Others had weakness in their legs. Several couldn't speak or even open their mouths. Seafood poisoning because of warming seawater. Oh, and speaking of seawater, unnamed sources. Now, how this got through without our knowing about it is just astounding to me. But Death Valley will be Death Valley no more if this continues. Unnamed sources say that piping has already been installed from an undisclosed location at the Pacific Ocean. Now, Death Valley, as you know, is below sea level. So, what they're going to do is pump seawater. Well, not yet. They actually they don't even have to pump it. I mean, if they had somebody with a big enough mouth, they'd just suck, and it would come automatically. Because remember, Death Valley is below sea level, so they're going to fill Death Valley with seawater, and it's going to be Death Valley Lake. It's going to be a big sucking sea siphon. And what used to be the lowest area on land will be a giant lake.
 
@@ -57,7 +57,7 @@ Oh, all right. Then, all right. Thank you, and take care. West of the Rockies, y
 Wow! Really? You're kidding me.
 
 [00:19:27] Art Bell:  
-No, I don't joke about such. Well, I might, but no, you are really on here.
+No, I don't joke about such things. Well, I might, but no, you are really on the air.
 
 [00:19:32] Caller 2 (Justin):  
 This is Justin, just outside of Payette, Idaho, somewhere, trekking along.
@@ -117,7 +117,13 @@ Yeah.
 Right. I think well, preferably they should just go ahead and clone humans because it's the far more worthless species than any other animal. But hey, Art, I think honestly you're going to have what much more than one child to carry on. I hope so. Anyway.
 
 [00:23:07] Art Bell:  
-Well, you never know. But maybe Cornelius would be a good name. Cornelius.
+Well, you never know.
+
+[00:23:09] Caller 3:  
+But maybe Cornelius would be a good name.
+
+[00:23:12] Art Bell:  
+Cornelius?
 
 [00:23:14] Caller 3:  
 Cornelius.
@@ -129,7 +135,7 @@ I wouldn't lay that on any poor soul.
 Hey, I think you know better than Planet of the Apes. How about Planet of the Cats?
 
 [00:23:21] Art Bell:  
-Of the cats. All right, Planet of the Cats. Why not? Asia Rayne Bell. Her middle name is going to be Rayne, R-A-Y-N-E, by the way. And why Rayne? Well, two reasons. One, she was conceived in Hong Kong during a big rainstorm. And two, because that was my wife's nickname, Rayne, in college. So, seems to fit Asia Rayne Bell. Asia Rayne Bell, it shall be. West of the Rockies, you're on the air. Good morning.
+Planet of the Cats. All right, Planet of the Cats. Why not? Asia Rayne Bell. Her middle name is going to be Rayne, R-A-Y-N-E, by the way. And why Rayne? Well, two reasons. One, she was conceived in Hong Kong during a big rainstorm. And two, because that was my wife's nickname, Rayne, in college. So, seems to fit Asia Rayne Bell. Asia Rayne Bell, it shall be. West of the Rockies, you're on the air. Good morning.
 
 [00:23:56] Caller 4 (Chris):  
 Hello, my name's Chris. I'm calling from Oregon.
@@ -213,7 +219,7 @@ Okay.
 I've heard the topic come up on your show a couple times about draconians, and I was wondering where we could get some more information on that.
 
 [00:25:42] Art Bell:  
-I don't have the slightest idea. I really don't know what draconians are, to be honest. What are they?
+I don't have the slightest idea. I really don't know what draconians are, to be honest with you. What are they?
 
 [00:25:49] Caller 5 (James):  
 You know, like lizard type men.
@@ -243,7 +249,7 @@ Mm-hmm.
 And probably this winter time, like late at night, we would be outside, and I actually thought I seen one in our driveway, and my fiancee seen it too. So, kind of freaked us out.
 
 [00:26:24] Art Bell:  
-I can imagine two of you seeing it. Yes.
+I can imagine the two of you seeing it. Yes.
 
 [00:26:27] Caller 5 (James):  
 Yeah, like weird stuff would start happening around and going on. You know, like trash cans all tilted over, but like we have like this huge trash can gate type thing, so it's really hard to get into. Like, no animal could get into it. All kinds of stuff going on.
@@ -593,7 +599,7 @@ Well, all right. There's a report coming out next week. Then I've got kind of a 
 Like Daryl Hannah said in Blade Runner, then we're stupid and we're going to die.
 
 [00:58:42] Art Bell:  
-And on that note, we're going to take a break from the High Desert and the Great American Southwest. I'm Art Bell. Here I am. Listen, one of the reasons I continue to have Ed Dames on is because about a lot of the larger, scarier things he's had to say, he's been right, and the signs are all around us of his being right on a whole bunch of different major predictions. Certainly, one of them the sun. Remember the big flare we had? Scientists said it was so big. Their instruments, their satellite measuring instruments, all pegged out. Then they started saying, " Well, that that flare was so big, it might have been an X48 or bigger. So big, we don't even know how big it really was." And if it had been pointed at Earth, it would have been an event on the surface of the Earth. And that's with the current configuration of our atmosphere, which is quickly deteriorating. So over the next number of years, if something really major, no pun intended, occurs on the sun, could indeed be a surface event. Living underground, I don't know. What do I want to live? And if my life depends on living underground, do I really want to make that choice? I'm not at all sure about that. We'll be right back.
+And on that note, we're going to take a break from the High Desert and the Great American Southwest. I'm Art Bell. Here I am. Listen, one of the reasons I continue to have Ed Dames on is because about a lot of the larger, scarier things he's had to say, he's been right, and the signs are all around us of his being right on a whole bunch of different major predictions. Certainly, one of them the sun. Remember the big flare we had? Scientists said it was so big. Their instruments, their satellite measuring instruments, all pegged out. Then they started saying, "Well, that flare was so big, it might have been an X48 or bigger. So big, we don't even know how big it really was." And if it had been pointed at Earth, it would have been an event on the surface of the Earth. And that's with the current configuration of our atmosphere, which is quickly deteriorating. So over the next X number of years, if something really major, no pun intended, occurs on the sun, it could indeed be a surface event. Living underground, I don't know. What do I want to live? And if my life depends on living underground, do I really want to make that choice? I'm not at all sure about that. We'll be right back.
 
 Let me tell you something. If in let's say the year 1958, the year 1960, we had been talking about the kinds of things that we're not talking about tonight, just kinds of things that the mainstream press is now talking about, all the fish in the sea being dead, the collapse of honeybees nationwide, just gone, a major eruptions from the sun so large nobody could have imagined or even guessed at, or the current or the North Pole melting due to become a sea shortly, or all of these other things that are going on-if we'd talked about that in '58 or '60, it would have been laughed at. It would have been a horror movie. But now it's mainstream science talking about all of these things. And I assure you, had we talked about them then, it would have been an absolute horror movie. It would have been laughed at. Ed, welcome back.
 
@@ -670,7 +676,7 @@ No, we don't know how big it is. What we could do with another four, probably th
 All right. Well, I guess we all want to know how big, and we certainly all want to know which one, if it's possible to know, and then of course maybe there's a way. Ed, with by the way, let me say this: everybody, not everybody, but a lot of people think that remote viewing is like psychic work. In other words, they will fast blast me or send me an email and say, "Give Ed a test during a break. Have him remote view this or that." Well, it doesn't. Remote viewing does not work that way, and I really don't want to have to go back and explain remote viewing, but it's done by a team of people, and almost always now in Ed's case, right, Ed?
 
 [01:13:28] Edward A. Dames:  
-No. People, we've trained so so many thousands of students. They're trained to do this to solve a problem by themselves with no other with no help. When you work as a team, you can solve the problem faster. That that's the long and the short of it.
+No. People, we've trained so so many thousands of students. They're trained to do this to solve a problem by themselves with no other with no help. When you work as a team, you can solve the problem faster. That's the long and the short of it.
 
 [01:13:44] Art Bell:  
 And more accurately?
@@ -715,7 +721,7 @@ All right. Timeline-wise on this Russian accident, nuclear accident, any you wan
 Yeah, my colleagues and my marketing folks would not like me to do this, but I'm going to do it. I would say a month to two months outside. Outside two months.
 
 [01:17:53] Art Bell:  
-That is sticking your neck out. That's very very soon. Outside would be two months.
+God, that is sticking your neck out. That's very very soon. Outside would be two months.
 
 [01:17:59] Edward A. Dames:  
 Yeah, I'd say no more than two months.
@@ -916,7 +922,7 @@ Two days. Two days, and the second day we actually do sports betting. So a lot o
 Well, you never know, Ed. I just might.
 
 [01:40:31] Edward A. Dames:  
-So you can sign. There's a toll free number to sign up for that. Okay. Or order the DVDs if you want that. I can give it to you.
+So you can sign up. There's a toll free number to sign up for that. Okay. Or order the DVDs if you want that. I can give it to you.
 
 [01:40:40] Art Bell:  
 Fire away.
@@ -928,7 +934,7 @@ It's toll free 1-866-607-8439.
 Okay, that's 866-607-8439. Correct?
 
 [01:40:57] Edward A. Dames:  
-Correct. Or you can go to my website `LearnRV.com`. `LearnRV.com`, and that's where I teach also, and I teach all the advanced techniques there for free. I'm there every day teaching advanced techniques, including how to correctly cue, which means setting up the search terms for making sure that you get what you want.
+Correct. Or you can go to my website `learnrv.com`. `learnrv.com`, and that's where I teach also, and I teach all the advanced techniques there for free. I'm there every day teaching advanced techniques, including how to correctly cue, which means setting up the search terms for making sure that you get what you want.
 
 [01:41:21] Art Bell:  
 Okay, Ed. Here's a question for you. Again, looking out 40 or 50 years to catastrophic events, isn't it possible that something major could change on the world that you haven't looked at yet? For example, some major new source of energy would be discovered on our world that would just change the course of everything.
@@ -1105,7 +1111,7 @@ I think that I would compare it, would like to compare it to sort of a river whe
 Yeah, and that kind of leads into my question, which is, how do you determine if you're in the right timeline or the right parallel? You know, as far as parallel universes are concerned, how do you know that you're actually within your timeline? How do you determine that you're?
 
 [02:00:18] Edward A. Dames:  
-I won't call it a parallel universe. What we, in our business, we call an optimum trajectory. Some people are already on their optimum trajectory; they just know they don't need to be a remote viewer to do that. But people who are analytical types like myself, who think we know it all consciously, we don't know anything because we're not dealing with the higher mind. So we turn to the higher mind and we use the search term our name optimum trajectory, and then that tells us, hey, you need to be over here. Need to be doing this because that's your super conscious telling you, and it it's your superior mind as opposed to your analytical mind, and it knows what's best for you, and that's how we make the determination as viewers.
+I won't call it a parallel universe. What we, in our business, we call an optimum trajectory. Some people are already on their optimum trajectory; they just know they don't need to be a remote viewer to do that. But people who are analytical types like myself, who think we know it all consciously, we don't know anything because we're not dealing with the higher mind. So we turn to the higher mind and we use the search term our name optimum trajectory, and then that tells us, hey, you need to be over here. Need to be doing this because that's your super conscious telling you, and it's your superior mind as opposed to your analytical mind, and it knows what's best for you, and that's how we make the determination as viewers.
 
 [02:01:02] Caller 12 (Melissa):  
 Okay, have you ever had an experience with remote viewing? And I don't know if it's like maybe astral traveling, crossing over into remote viewing, but of going of ever having any contact with anyone or speaking to anyone, I had that happen to me one time, and I both astral travel and remote view, but to where I actually
@@ -1183,7 +1189,7 @@ Hey, gentlemen. How you at tonight?
 Well, I'm okay.
 
 [02:05:54] Caller 15 (Missing Learjet Tim):  
-Calling from Cold Lake, Alberta. It's Missing Learjet Tim. It's funny. I haven't been on the site Coast to Coast for about a month and a half, and I was just sitting here ready to go to bed. And for some reason, I just said, "Hey, check Art Bell." And lo and behold, it's Major Ed Dames on.
+Calling from Cold Lake, Alberta. It's Missing Learjet Tim. It's funny. I haven't been on the site Coast to Coast AM for about a month and a half, and I was just sitting here ready to go to bed. And for some reason, I just said, "Hey, check Art Bell." And lo and behold, it's Major Ed Dames on.
 
 [02:06:08] Art Bell:  
 Yes.
@@ -1432,7 +1438,7 @@ I just give a technical question. I always understood remote viewing to be more 
 That was a coordinate remote viewing in the early days, where geographic coordinates were provided to a military operative, and the military operative would describe what's at the site. That was the beginning, called Project SCANATE. Go ahead.
 
 [02:24:56] Caller 23 (Daryl):  
-So what you're doing then is that different than precognitive psychic does?
+So what you're doing then, is that different than what the precognitive psychic does?
 
 [02:25:02] Art Bell:  
 We -
@@ -1591,7 +1597,7 @@ Past is much easier.
 Huh.
 
 [02:32:35] Edward A. Dames:  
-Yes, because we don't have to worry about the any. It's set. It's locked in stone. Whereas the future, we may not. You know, there are things that if for instance, if you were attempted to try to remote view somebody that might be in an accident and they never were, you would get no information. Past is easy.
+Yes, because we don't have to worry about the any. It's set. It's locked in stone. Whereas the future, we may not. You know, there are things that if for instance, if you were to attempt to try to remote view somebody that might be in an accident and they never were, you would get no information. Past is easy.
 
 [02:32:54] Art Bell:  
 Did you look at the assassination of President Kennedy?
@@ -1636,13 +1642,13 @@ Major Ed, what I there are different realms of Earth, I realized that you tapped
 I kind of know where you're going. I kind of know where you're going in terms of the new age movement here. I know what you're saying because I've been around newagers like yourself. We are. This is a mind tool, specifically mind. Okay, and other dimensions, other realms, other aspects of existence are real. I know that they are. But this tool is a mind tool. That's it. And we only operate in the arena of mind. Period.
 
 [02:35:48] Art Bell:  
-All right, listen. That's it. We're out of time. Clock rules. We've got to go. You've got your workshop coming up in Las Vegas. What dates?
+All right, listen, Ed. That's it. We're out of time. Clock rules. We've got to go. You've got your workshop coming up in Las Vegas. What dates?
 
 [02:35:56] Edward A. Dames:  
 The May 26th, 27th. Tropicana Hotel.
 
 [02:35:59] Art Bell:  
-All right, go to `LearnRV.com` and you'll find the information. All right, buddy, thanks so very much. Until next time.
+All right, go to `learnrv.com` and you'll find the information. All right, buddy, thanks so very much. Until next time.
 
 [02:36:07] Edward A. Dames:  
 Good to talk to you, Art.
