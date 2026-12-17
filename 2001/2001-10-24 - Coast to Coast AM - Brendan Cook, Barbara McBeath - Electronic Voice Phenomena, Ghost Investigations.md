@@ -2297,7 +2297,7 @@ Yes, definitely.
 If they've experienced activity there, yes, I would say so because even if the I've had people tell me that their children will be the ones that notice things a lot, where the parents will you know blow it off and be not be aware of things, where the children will be aware of things.
 
 [02:07:21] Art Bell:  
-There's actually two groups. On there's children, and there is there's a very old folks, the very elderly, which almost revert to a childlike state. They don't mind anyone. Yeah, absolutely.
+There's actually two groups. On there's children, and there is there's a very old folks, the very elderly, which almost revert to a childlike state of mind anyway. Yeah, absolutely.
 
 [02:07:37] Barbara McBeath:  
 Mhm.
@@ -2312,7 +2312,7 @@ Right.
 Okay. Before the top of the hour, the next one, number 15, actually, I think.
 
 [02:07:51] Brendan Cook:  
-All right. Well, this one was recorded by Barbara. In it's called the Union Station. It's an old train station here in Ogden, Utah, and it's sort of a museum right now. And Barbara and her husband, and I believe one other person, had gone and conducted this investigation at this station, which we've since done more investigations there. But when they were inside of the station, they had walked past a police substation that was inside of the building. And when they were walking past the door, policemen had opened the door, come out, and I guess had asked, "What are you doing here?" or "What are you doing in here?" But this woman's voice comes in before the cop's voice even comes in and says, "What are you doing in here?" Almost saying the exact same thing that he did.
+All right. Well, this one was recorded by Barbara in a... It's called the Union Station. It's an old train station here in Ogden, Utah, and it's sort of a museum right now. And Barbara and her husband, and I believe one other person, had gone and conducted this investigation at this station, which we've since done more investigations there. But when they were inside of the station, they had walked past a police substation that was inside of the building. And when they were walking past the door, policemen had opened the door, come out, and I guess had asked, "What are you doing here?" or "What are you doing in here?" But this woman's voice comes in before the cop's voice even comes in and says, "What are you doing in here?" Almost saying the exact same thing that he did.
 
 [02:08:45] Art Bell:  
 All right. Let's see if we can hear it. What are you doing in here? Here we go.
@@ -2357,7 +2357,7 @@ Same magnetic tape, basically.
 That's right.
 
 [02:09:53] Art Bell:  
-That's serious stuff. A lot of people ask about digital modes. Why you don't use a mini CD player or a CD recorder, you know, whatever, something like that. It would take out the hiss sound. And your answer to that is?
+That's eerie stuff. A lot of people ask about digital modes. Why you don't use a mini CD player or a CD recorder or, you know, whatever, something like that. It would take out the hiss sound. And your answer to that is?
 
 [02:10:09] Brendan Cook:  
 Well, first of all, I'm not aware of a lot of people who have gotten results with a digital recorder. And the other problem with that is, the people that I am aware of that have got results with it, run into a problem of what's called digital static or static discharge, basically.
