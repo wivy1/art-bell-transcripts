@@ -2441,10 +2441,10 @@ But all of this takes it takes money.
 Yeah, yeah, and-
 
 [02:38:09] Jose Escamilla:  
-Time.
+And time.
 
 [02:38:10] Art Bell:  
-And time. Yeah, I understand. Horsepower. And time is money too. If you travel,
+And time. Yeah, I understand. And horsepower. And time is money too. If you travel,
 
 [02:38:14] James A. Peters:  
 And we've all got our day jobs.
@@ -2459,10 +2459,10 @@ Well, I'll tell you guys, next time you get out of the cave, I'll supply a coupl
 There you go.
 
 [02:38:28] Caller 8:  
-Jose, I met you a couple of years ago at the San Mateo Marriott when Richard Hoagland was doing a gig there, and you introduced me to rods. When was this? And gave me a tape, and I was quite intrigued. When was this? A couple years ago.
+Jose, I met you a couple of years ago at the San Mateo Marriott when Richard Hoagland was doing a gig there, and you introduced me to rods and gave me a tape, and I was quite intrigued. When was this? A couple years ago.
 
 [02:38:41] Jose Escamilla:  
-Over in San Francisco.
+Over in San Francisco?
 
 [02:38:42] Caller 8:  
 Yeah. Yeah. San Mateo. Yeah, we had a couple drinks together.
@@ -2480,7 +2480,7 @@ Oh well, thanks for tuning in.
 Have you seen the latest on the website, sir?
 
 [02:38:58] Caller 8:  
-Oh, all right. I've top to bottom.
+Oh, all right. I've- top to bottom.
 
 [02:39:00] Art Bell:  
 Top to bottom,
@@ -2507,7 +2507,7 @@ Well, yeah, and obviously if these little guys are made of water and a little ti
 Hold on, hold on. Everybody's trying to talk at once. We can't do that.
 
 [02:39:42] James A. Peters:  
-Yeah, but I think what we can definitely say with these is we're talking about the preponderance of the evidence, and especially as time goes on and we look at more details of what makes this phenomenon unique.
+Yeah, but I think what we can definitely say with these is that we're talking about the preponderance of the evidence, and especially as time goes on and we look at more details of what makes this phenomenon unique.
 
 [02:39:54] Art Bell:  
 All right, caller.
@@ -2534,7 +2534,7 @@ Yeah.
 That's interesting. And your other question, sir?
 
 [02:40:57] Caller 8:  
-Yeah. The other question was, is what are these guys eating? I mean, if they're flying through the air all the time on every piece of footage, and they're burning a lot of energy,
+Yeah. The other question was- is what are these guys eating? I mean, if they're flying through the air all the time on every piece of footage, and they're burning a lot of energy,
 
 [02:41:05] Art Bell:  
 Uh huh.
