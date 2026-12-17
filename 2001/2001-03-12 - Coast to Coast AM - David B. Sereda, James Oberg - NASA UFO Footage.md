@@ -15,7 +15,7 @@ Now, continuing with something that is simply not being covered in the mainstrea
 
 Ottawa, Canada. Mysterious ice rings in Ontario and Quebec are baffling investigators tracking the appearance of strange circles in ponds and fields all across Canada. Cold hard facts about the frozen phenomena are scarce indeed, making it too early to tell if the rings are related to their better known cousins, the crop circles that continue to turn up in farmers' fields worldwide. Two rural ice ring cases are among 11 sightings now described in the Canadian Crop Circle Research Network's annual summary report for 2000. The round ice formations have been documented only rarely in Canada, the U.S., Germany, and Russia. According to Paul Anderson, the network's Vancouver-based director, we're lucky if we hear of one. Well, early last December, a woman in the eastern Ontario town of Delta awoke to find an ice ring, almost five meters in diameter, on the pond behind the family barn. She swore up and down that it wasn't there the night before. Said the ice was too thin to walk on, making a hoax unlikely. Oh, now that's interesting. So it was too thin to walk on. So if somebody had been out there hoaxing it, they would have gone through the ice, plunged into the icy water, and probably would have been a Darwin Award nominee. But it could not have been a hoax because the ice was too thin. And for years, I have said, along with a lot of others, if crop circles are real, then we should find snow circles, ice circles, dirt circles, and by God, we've been getting dirt circles and ice circles. We had I had a photograph of a circle in a sort of a, in Southern California in a sort of a, slightly grassy but mostly dirt area. It was no question about what it was. And now all across Canada, with increasing frequency, increasing frequency. Remember how they began in Europe as simple circles, and then slowly increased in complexity as though they were trying to send some kind of a message, right? Well, now we've got the simple ones in ice all across Canada. They're trying to send a message. I wonder what it might be. Whatever else you do, check out that ghost photo on my website right now. It is the best.
 
-[00:22:02] Ross Mitchell:  
+[00:22:02] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222. Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:48] Art Bell:  
@@ -414,7 +414,7 @@ I'm going to try to go through our equivalent to California POST officers' stand
 [00:39:01] Art Bell:  
 I think Ed believes that as well. Thank you very much for the call and good luck. I saw a funny joke about Texas and Survivor. Anybody hear that one? I can't remember it properly to tell it to you, but it had something to do with a bumper sticker that you would have to put on your car. Be a new Survivor series, you know, after the Outback, and you'd have to put this bumper sticker on your car. Something about "Hi, I'm here to take your guns," and there was more to it. I don't think I can repeat it on the air, but you get the idea. And the challenge was to make it all the way from West Texas to East Texas and survive with that bumper sticker on your car. So I don't know. Texans are not exactly the first to rush in on something that's sort of on the edge here, but I don't know, maybe parts of Texas. All right, well one more time. Plus good music for a ghost, huh? This ghost photograph is the best in my opinion ever taken, and it's on my website right now. Just go to the What's New section. You'll see Montreal ghost. Oh my, half here and half there. Absolutely incredible. `www.artbell.com`. That's A-R-T-B-E-L-L dot com.
 
-[00:40:51] Ross Mitchell:  
+[00:40:51] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:41:28] Art Bell:  
@@ -617,7 +617,7 @@ Yeah, in fact, or actually, one night you had a woman on. I was dying to try to 
 [01:00:56] Art Bell:  
 All right. Listen, David, you've got to hold it right there. We'll be right back.
 
-[01:02:15] Ross Mitchell:  
+[01:02:15] Ross Mitchell (recording):  
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:51] Art Bell:  
@@ -845,7 +845,7 @@ I'll go into that when we get there.
 [01:21:41] Art Bell:  
 Stay right there.
 
-[01:22:29] Ross Mitchell:  
+[01:22:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:23:35] Art Bell:  
@@ -1063,8 +1063,8 @@ Exactly.
 [01:43:03] Art Bell:  
 I've got you. All right, hold on, David. We're at the bottom of the hour. I'm going to see if I'm going to able to get James Oberg on the telephone, and we'll have a little conversation between the two of these gentlemen. NASA mission control veteran is what Mr. Oberg is, as well as a buff on space age mythology and a self-described debunker. We'll be right back.
 
-[01:44:38] Ross Mitchell:  
-Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+[01:44:38] Ross Mitchell (recording):  
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:45:11] Art Bell:  
 That would be me. Good morning, everybody. I'm Art Bell. All kinds of things going on on the website right now. A photograph of a ghost that defies explanation, best I've ever seen from Montreal. You take a look. It's called Montreal Ghost. Be interested in hearing from you. We have, of course, with us David Sereda right now talking about NASA UFOs. In it, in a moment, coming up is a NASA Mission Control veteran. They don't frequently speak out at all. A named James Oberg, Jim Oberg, and he's also a buff on space age mythology, and his own word, his word, a debunker. Stay right there. David Sereda has drawn quite a picture for you, folks. He's got evidence in the form of photographs on my website, NASA photographs, I might add, of something that matches up perfectly with something seen in England. So secret it's locked in a bank vault right now. We've talked about the whys and the wherefores of it all, and now what I'm going to do. Let's be sure David is still there. Are you there, David?
@@ -1480,7 +1480,7 @@ No, I've got the.
 [02:03:14] Art Bell:  
 Gentlemen, time, time, time. Everybody, hold on. We'll be right back. From the high desert, this is Coast to Coast AM. Ex-NASA guy, David Sereda, the objects we're looking at on the website, and a bit of a discussion underway. We'll be right back.
 
-[02:04:28] Ross Mitchell:  
+[02:04:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:09] Art Bell:  
@@ -1710,7 +1710,7 @@ I mean, you. I'm not. I'm not going to go into that conversation. I'm only going
 [02:23:46] Art Bell:  
 Gentlemen, gentlemen, we're at hold it, hold it. We're at the bottom of the hour. Hold on, both of you. Stand by. We have lost our satellite, and this is only the second time that's ever happened in years and years and it always occurs during an absolutely brilliant conversation. Now I'm not saying that somebody took our satellite away, but it does occur at critical times. Really weird stuff, folks. I'm Art Bell. This is Coast to Coast AM.
 
-[02:25:40] Ross Mitchell:  
+[02:25:40] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:26:09] Art Bell:  
