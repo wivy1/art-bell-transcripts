@@ -15,7 +15,7 @@ By the way, somebody sent me a wormhole message asking Art, wondering if you rea
 
 All right, coming up now, David Darling, Doctor Darling, is a British astronomer and science writer who has written many books on subjects such as extraterrestrial life, the origin of the universe, megacatastrophes-look, gotta love those-and the nature of consciousness. And you know I love that. He lectures widely, plays in a rock band. How many astronomers play in a rock band? And runs a popular science website `www.daviddarling.info`. You might want to check it out. His latest books are *Mayday!* (about pioneering aviators) and a new edition of *The Extraterrestrial Encyclopedia*. He lives in Dundee, Scotland. What an interesting place to be! I would love to go to Scotland. I have been around the world no less than three or four times, and I have never touched the ground in Scotland. I don't know why. I never have. Anyway, coming up in a moment, Doctor Darling, and we will talk about things above, things that may enter here below. I'm Art Bell. This is Midnight in the Desert.
 
-[00:09:07] Ross Mitchell:  
+[00:09:07] Ross Mitchell (recording):  
 In that darkest time, between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:09:15] Art Bell:  
@@ -177,7 +177,7 @@ Yeah, it's like that old science fiction film, you know, When Worlds Collide. Wi
 [00:25:54] Art Bell:  
 Okay, all right. I have a challenging question for you when we get back about exactly this scenario. Think of it sailing out there in silent space, tumbling a little bit, very dark rock against a very dark background of space.
 
-[00:26:32] Ross Mitchell:  
+[00:26:32] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:26:39] Art Bell:  
@@ -475,7 +475,7 @@ So fossil fuels are limited. We can't we you know so we're going to have to lear
 [01:12:00] Art Bell:  
 Okay, hold it right there. We'll be right back.
 
-[01:12:28] Ross Mitchell:  
+[01:12:28] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:45] Art Bell:  
@@ -739,7 +739,7 @@ My thoughts would be the same if it were not for the fact that we can and we are
 [01:32:08] Art Bell:  
 Hold it right there, doctor. We've got a break. We'll be right back. I'm Art Bell.
 
-[01:32:39] Ross Mitchell:  
+[01:32:39] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:32:56] Art Bell:  
