@@ -1337,13 +1337,13 @@ Ah, most of it's naturally occurring, and we're not going to presume anything to
 Okay,
 
 [01:30:28] Glenn Kimball:  
-I think would be a preposterous claim, though. I secretly in the back of my mind know that some of these caverns were, after the people had lived there for such a long time, certainly had to be dug out in some fashion.
+I think it would be a preposterous claim, though. I secretly in the back of my mind know that some of these caverns were, after the people had lived there for such a long time, certainly had to be dug out in some fashion.
 
 [01:30:43] Art Bell:  
 Do you think that people actually lived underground, or do you think that this was just where they stored their goodies?
 
 [01:30:51] Glenn Kimball:  
-I think neither one. I think this was used as a not as a storage site, but as both a ceremonial. Of almost horizontal blue lines.
+I think neither one. I think this was used as a... not as a storage site, but as both a ceremonial... Of almost horizontal blue lines.
 
 [01:31:02] Art Bell:  
 Oh yes.
@@ -1352,16 +1352,16 @@ Oh yes.
 Okay, and there. Let me tell you what we're seeing here.
 
 [01:31:05] Art Bell:  
-What? What? First of all, what kind of photo? What kind of overhead scan? It says
+What? What? First of all, what kind of photo? What kind of overhead scan? It says...
 
 [01:31:09] Glenn Kimball:  
-We're looking down. We're looking down at about a little bit more than a 45-degree angle into the into this cavern.
+We're looking down. We're looking down at about a little bit more than a 45-degree angle into the... into this cavern.
 
 [01:31:16] Art Bell:  
 Okay.
 
 [01:31:17] Glenn Kimball:  
-And this cavern is a sonogram recording, or GPR recording, in essence. And it the problem with the GPR from time to time is that if you get a very solid surface, like if you were to look at a piece of glass, or to look at a golden table, or something, it is very reflective, and it will reflect differently than if you have a stone, which is absorbent or semi-permeable.
+And this cavern is a sonogram recording, or a GPR recording, in essence. And it... the problem with the GPR from time to time is that if you get a very solid surface, like if you were to look at a piece of glass, or to look at a golden table, or something, it is very reflective, and it will reflect differently than if you have a stone, which is absorbent or semi-permeable.
 
 [01:31:43] Art Bell:  
 All right. At the top of this picture, there is a thick white line. Is that the?
@@ -1373,7 +1373,7 @@ That's off the map. That's off the picture.
 Okay.
 
 [01:31:53] Glenn Kimball:  
-But you notice two blue bulbs that are kind of like hanging from a ceiling there.
+But you notice two blue bulbs that are kind of like hanging from a ceiling there?
 
 [01:31:58] Art Bell:  
 Yes.
