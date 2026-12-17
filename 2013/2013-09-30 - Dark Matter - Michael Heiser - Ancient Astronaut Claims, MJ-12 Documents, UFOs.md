@@ -214,7 +214,7 @@ A reactor, I mean,
 [00:41:15] Art Bell:  
 Right? They're all the same elements. I'm going to have to interrupt you there, Mike. Hold tight, please. We're going to do a break, and I do want to talk to you about the Majestic documents because I know that you had them tested, and you got findings back on the Majestic documents. So we'll talk to you about that, and I want to talk to you now about a new product. The C. Crane Company has a new product, and you are going to love it. You're absolutely going to love it. Nobody makes anything like this. They're called the Senta-40 Wooden Headphones. Now, I know that sounds strange, doesn't it? Wooden headphones. Why would you have wooden headphones? I've got the answer. It's because you get the most incredible response. I mean, when I say a full-bodied bass response, nothing in the world does it like wood. Nobody ever thought of putting wood in headphones before, but you know Bob Crane was a a high-end wood craftsman. That's why he has wooden radios, and now it's why he's got wooden headphones. But oh my God, the difference, folks! The sound coming out of these headphones is awesome. Nobody's ever thought of it before, as far as I know. So I want you to try them, and it's not going to cost you $59.95. Now you can see them at `ccrane.com`. Trust this guy to come up with products that are different. Why do these headphones sound better than anybody else's? Well, it's simple. The wood. Think about it. Bass response, and wood, make sense? You want to ask about the Senta-40 wooden headphones? Full range stereo response, of course. Long lasting, built like tanks. Come with a carrying case. And on and on and on. This should just be a duh, you know. Just order them. Call C. Crane. You can call right now. $59.95. The Senta-40 wooden headphones. 1-800-522-8863. Operators are sitting there right now, waiting for you to call. 800-522-8863. The C. Crane Company and the new Senta-40 wooden headphones.
 
-[00:43:59] Unknown Speaker 1:  
+[00:43:59] Art Bell:  
 Yeah.
 
 [00:44:00] Art Bell:  
@@ -388,7 +388,7 @@ Yeah. What's wrong with carbon dating? I
 [01:18:46] Art Bell:  
 I don't know, Linda. Apparently heard you heard you. Linda apparently heard you reference something that was carbon dated.
 
-[01:18:56] Unknown Speaker 2:  
+[01:18:56] Unknown Speaker 1:  
 If
 
 [01:18:57] Michael Heiser:  
