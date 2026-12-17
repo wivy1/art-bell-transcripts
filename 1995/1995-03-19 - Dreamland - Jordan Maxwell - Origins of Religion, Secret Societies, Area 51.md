@@ -249,7 +249,7 @@ And consequently, if there is in fact some sort of a system in which all nations
 All right, Jordan, hold it right there. We're at the top of the hour. Relax. We'll be back to you. We will try to make some sort of galactic sense of all of this when we come back. Jordan Maxwell is my guest, and you're listening to Dreamland.
 
 [00:23:57] Ross Mitchell:  
-From the Kingdom of Nye, you're hearing Dreamland with Art - participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:24:20] Art Bell:  
 It certainly is. Dreamland, Dreamland, underway for a Sunday evening. I'm Art Bell. That's a busy night. All right, to Jordan Maxwell. Jordan, are you there?
