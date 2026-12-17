@@ -110,13 +110,13 @@ Well, it's going to go on all night.
 I know it is.
 
 [00:04:29] Richard C. Hoagland:  
-For everybody who's got, as you said, a family member who's slowly slumbering peacefully, check the weather and get them up because you're not going to want them to miss this. This is literally probably a once-in-a-lifetime event because we're at the peak of the cycle, and if we look at our hyperdimensional model, we're at the peak of several other cycles. So this particular cycle is the biggie.
+For everybody who's got, as you said, a family member who's slowly slumbering peacefully, check the weather, then get them up because you're not going to want them to miss this. This is literally probably a once-in-a-lifetime event because we're at the peak of the cycle, and if we look at our hyperdimensional model, we're at the peak of several other cycles. So this particular cycle is the biggie.
 
 [00:04:50] Art Bell:  
 All right, Richard. Thank you very much, and good night. Enjoy the show.
 
 [00:04:54] Richard C. Hoagland:  
-Thanks, Charlie.
+Thanks.
 
 [00:04:55] Art Bell:  
-Take care. You'll never see anything like this again. I absolutely guarantee you will not. So trust Richard. Trust me, and well, here-
+Richard, take care. You'll never see anything like this again. I absolutely guarantee you will not. So trust Richard. Trust me, and well, here-
