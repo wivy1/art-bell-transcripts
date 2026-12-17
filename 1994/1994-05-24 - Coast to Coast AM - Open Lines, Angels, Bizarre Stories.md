@@ -1704,85 +1704,85 @@ Okay.
 [01:47:49] Art Bell:  
 Thanks. Bye. So I'm not sure what that means. Maybe it means that people in the middle have a lot in common. I don't know. On the wild card line, you're on the air. Hello.
 
-[01:48:00] Caller 22 (Charlie):  
+[01:48:00] Caller 22 (Charlie Liberal):  
 Ah, this is Charlie Liberal in California.
 
 [01:48:03] Art Bell:  
 Yes.
 
-[01:48:04] Caller 22 (Charlie):  
+[01:48:04] Caller 22 (Charlie Liberal):  
 First of all, if you any guy that agrees with everything you say is not a new Democrat. You might be a new Neanderthal, but he's definitely not a new Democrat. There is a difference between Democrat and Republican.
 
 [01:48:16] Art Bell:  
 Ah, in your ear, Charlie.
 
-[01:48:18] Caller 22 (Charlie):  
+[01:48:18] Caller 22 (Charlie Liberal):  
 Democrats support the the middle class and social and social involvement of the government. Republicans don't because they're selfish. And if you you know, I mean, obviously this guy's a right winger trying to pretend to be a Democrat.
 
 [01:48:30] Art Bell:  
 I'm not I'm not Charlie Charlie I'm not selfish.
 
-[01:48:34] Caller 22 (Charlie):  
+[01:48:34] Caller 22 (Charlie Liberal):  
 Well, I mean, I mean, you personally might not be, but I mean, let's face it, the policy of the Republicans is selfish.
 
 [01:48:40] Art Bell:  
 No, it's not.
 
-[01:48:41] Caller 22 (Charlie):  
+[01:48:41] Caller 22 (Charlie Liberal):  
 Well, we obviously disagree on that. Just like you, just just like you say, our our policies are socialist.
 
 [01:48:46] Art Bell:  
 Well, you call you call names. Well, let me hear you document it. What is selfish about conservative ideology?
 
-[01:48:52] Caller 22 (Charlie):  
+[01:48:52] Caller 22 (Charlie Liberal):  
 Oh no! Oh, not supporting med a health care for working people who don't have it. Not supporting expanding welfare training. We could go on and on and on for days on that.
 
 [01:49:05] Art Bell:  
 Well, we could, but I I I would say that conservatives are merely not stupid.
 
-[01:49:10] Caller 22 (Charlie):  
+[01:49:10] Caller 22 (Charlie Liberal):  
 No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
 
 [01:49:25] Art Bell:  
 St Louis.
 
-[01:49:26] Caller 22 (Charlie):  
+[01:49:26] Caller 22 (Charlie Liberal):  
 But I honestly don't believe that it's gone far enough, which is what the problem is. When you get situations like that, people are afraid to go out of their houses. You've got people shooting randomly. As far as I'm concerned, they live in a state of siege. And when you live in a state of siege, I believe that it has to be rectified by any means necessary. And by any means necessary means just that.
 
 [01:49:50] Art Bell:  
 Well, isn't that like saying the end justifies the means, Charlie?
 
-[01:49:53] Caller 22 (Charlie):  
+[01:49:53] Caller 22 (Charlie Liberal):  
 In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house six o'clock in the in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:50:06] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means, because the means is anti-communist.
 
-[01:50:22] Caller 22 (Charlie):  
+[01:50:22] Caller 22 (Charlie Liberal):  
 Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the the gun owners. Excuse me, gun nuts.
 
 [01:50:45] Art Bell:  
 So, if that means a virtual police state, case raw.
 
-[01:50:48] Caller 22 (Charlie):  
+[01:50:48] Caller 22 (Charlie Liberal):  
 I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Jennifer. You might not know this, but Gennifer Flowers came out with some some tapes that she's selling for twenty bucks, and
 
 [01:51:03] Art Bell:  
 You mean conversations with the guy who sounds just like Bill Clinton?
 
-[01:51:06] Caller 22 (Charlie):  
+[01:51:06] Caller 22 (Charlie Liberal):  
 Yeah, right. But any anyway, let me just let me just say that, and it's kind of familiar because you know I I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
 
 [01:51:37] Art Bell:  
 Oh well, then you mean that you buy into all Jennifer Flowers' story then?
 
-[01:51:43] Caller 22 (Charlie):  
+[01:51:43] Caller 22 (Charlie Liberal):  
 Well, some of it, but like I said, there's a rumor out. Jennifer Flowers apparently is.
 
 [01:51:48] Art Bell:  
 Well, then we have a real problem. Which girlfriend do we believe?
 
-[01:51:52] Caller 22 (Charlie):  
+[01:51:52] Caller 22 (Charlie Liberal):  
 Well, Gennifer Flowers apparently getting some. She's going to get some females together. They're going to go down to Washington with arms, and they're going to take some people hostage.
 
 [01:52:01] Art Bell:  
