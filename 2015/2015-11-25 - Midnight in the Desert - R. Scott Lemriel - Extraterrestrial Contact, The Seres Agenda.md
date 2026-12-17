@@ -58,11 +58,8 @@ You understood these at three years of age.
 [00:20:52] R. Scott Lemriel:  
 Yes.
 
-[00:20:53] Art Bell:  
-So it was a my
-
-[00:20:54] R. Scott Lemriel:  
-Body is a fully mature being.
+[00:20:53] R. Scott Lemriel:  
+So it was my body as a fully mature being.
 
 [00:20:57] Art Bell:  
 Okay. Can you go back right now? Can you go back right now and remember that and remember what they meant?
@@ -125,7 +122,7 @@ All right, hold Scott. I'll hold it right there. We're to break because I used u
 That's right.
 
 [00:24:15] Art Bell:  
-Anyway, it's a good place to break. I was. I looked up and I saw. We'll be right.
+Anyway, it's a good place to break. I was. I looked up and I saw. We'll be right back.
 
 [00:24:22] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. A startup wants to build a Cube satellite to monitor for unidentified flying objects. The project, CubeSat for Disclosure, aims to launch a low orbit satellite, reportedly in the name of science and disclosure of extraterrestrial visitation to Earth. The satellite comes complete with cameras, radar, and diagnostic instruments to detect radiation, which will cost the group fifty thousand dollars to launch through the company I.O.S. Interorbital. The startup offers everything from instant data from the satellite to investment opportunities to be a part of the team. Read more about this project over on `ArtBell.com`. Could the next big natural disaster be predicted by artificial intelligence? IBM hopes so by using Watson to predict future events like volcanoes and earthquakes. The celebrity AI, which has appeared in videos alongside Bob Dylan on YouTube and also as a guest on the popular game show Jeopardy, would use data to simulate the future movement of Earth's tectonic plates in order to predict potential movement, researchers have also created a simulated model of lava flow beneath the Earth's surface to feed into the bot. The model was said to be so resource-intensive that it was initially run on the third-fastest supercomputer in the world. Still, some have their doubts about Watson's electronic clairvoyance. Critics of the lava flow models point out that no one has actually observed Earth's core, and that volcanic eruptions are not directly tied to the behavior of magma. They also point out that deep underground sensors would be needed to observe the complex behavior of tectonic plates in order to predict an earthquake. However, critics still hold hope that Watson may be able to provide valuable information to researchers with this data. Read more about IBM's latest Watson project on `ArtBell.com`. According to Cryptozoology News, a man has submitted a new video showing a purported alien in his bedroom. The man from Lee County, Florida, told the site on Sunday that the new footage shows a clearer view of the encounter which he, his mother and daughter, had with the beings in 2012. He had previously contacted the site with a blurrier video of the incident. He writes, " This is a new video. I'm not sure you would be interested. That night, I did not leave the camera on while I slept. After finding this video on my cell phone, I started to film myself while I slept. The images, which were taken from a different angle and presenting a visual improvement over the original submitted videos, show what the men call a " quote" creature in a pod and two " quote" alien robots or beings. This has been Amy Martin for Dark Matter Network News.
