@@ -1114,7 +1114,13 @@ But what they've really done is reinvent the balloon explanation. They have igno
 But more importantly, the documentation available shows that they believe it was balloon launch number nine, but they cannot prove there was any balloon launch number nine. And there's some documentation that came out of Project Sign in the Cambridge Research Station, run by the Air Materiel Command, dated April of 1949, that also fails to mention any balloon launch number nine. So we've built a foundation for this, this Project Mogul balloon on, on the will- will-o’-the-wisp, if you will. There's just- there's no solid evidence that there was a balloon launch number nine that would account for the Brazel Ranch. Yet there are people who accept balloon launch number nine as the explanation for at least the debris field that was found by Roswell, found out by Brazel.
 
 [01:24:05] Art Bell:  
-All right, back to the phones on the toll-free line. You're on the air with Kevin Randle. Good evening. Hello. Hello. Where are you, sir?
+All right, back to the phones on the toll-free line. You're on the air with Kevin Randle. Good evening.
+
+[01:24:10] Caller 14:  
+Hello. Hello.
+
+[01:24:11] Art Bell:  
+Where are you, sir?
 
 [01:24:12] Caller 14:  
 Out of Seattle.
