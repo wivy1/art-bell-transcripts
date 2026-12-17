@@ -83,7 +83,13 @@ And we will do this once again next week. Okay. Okay.
 Look forward.
 
 [00:16:47] Art Bell:  
-Take care, Linda Moulton Howe. I'm Art Bell. This is Dreamland with Art Bell. Now here again is Art. Once again, here I am. The content of Linda Moulton Howe's report has got to be contemplated very carefully. In other words, they have determined independently, scientifically, that there is a 100,000 to one chance that the objects on Mars, in the area of interest Cydonia and elsewhere, are not natural, 100,000 to one, that they are not natural. Let that sink in. You've got to imagine that NASA can also do the very same kind of calculations. 35,000 years ago, a period of time that they can't quite account for how we made the leap to become the humans that we are now. So the importance of that report should sink in slowly but surely. We may have Mark, Dr. Carlotto on the program late at night on Coast. That's incredible, absolutely incredible. Coming up, Sue Kovach, and Sue has-I don't know how Sue has done what she has done. She has a book called Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. Kind of a cute book cover. It shows a detective, a badge on the front, and I have a number of questions for Sue, as you might imagine. So Sue Kovach coming up in a moment. We are presently being inundated here in the high desert with what the media is calling an El Nino-enhanced storm, which more or less just means it's raining like hell here in the desert. However, we're going all the way across the country, and we're going to connect now with Sue Kovach, who is an investigative journalist. Sue, welcome to the program.
+Take care, Linda Moulton Howe. I'm Art Bell.
+
+[00:16:52] Network Announcer:  
+This is Dreamland with Art Bell. Now here again is Art.
+
+[00:16:56] Art Bell:  
+Once again, here I am. The content of Linda Moulton Howe's report has got to be contemplated very carefully. In other words, they have determined independently, scientifically, that there is a 100,000 to one chance that the objects on Mars, in the area of interest Cydonia and elsewhere, are not natural, 100,000 to one, that they are not natural. Let that sink in. You've got to imagine that NASA can also do the very same kind of calculations. 35,000 years ago, a period of time that they can't quite account for how we made the leap to become the humans that we are now. So the importance of that report should sink in slowly but surely. We may have Mark, Dr. Carlotto on the program late at night on Coast. That's incredible, absolutely incredible. Coming up, Sue Kovach, and Sue has-I don't know how Sue has done what she has done. She has a book called Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. Kind of a cute book cover. It shows a detective, a badge on the front, and I have a number of questions for Sue, as you might imagine. So Sue Kovach coming up in a moment. We are presently being inundated here in the high desert with what the media is calling an El Nino-enhanced storm, which more or less just means it's raining like hell here in the desert. However, we're going all the way across the country, and we're going to connect now with Sue Kovach, who is an investigative journalist. Sue, welcome to the program.
 
 [00:18:53] Sue Kovach:  
 Good evening, Art.
@@ -400,8 +406,11 @@ We want the problem fixed. We don't want this happening to anyone else.
 [00:37:19] USA Radio News:  
 Last month, the FBI ruled out a bomb blast or missile attack as possible causes that led to mechanical failure.
 
-[00:37:25] Art Bell:  
-This is Dreamland with Art Bell. Now, here again is Art. Well, the latter part is true. The first part is not. We are not yet taking calls, but we will be. My guest is Sue Kovach, who was a very, very much a mainstream investigative journalist, freelance for years and years, and turned her attention to law enforcement's true cases of the unexplained, the paranormal. Her book is called Hidden Files, and in a lot of ways, our careers have paralleled because I have done, if you think about it, much the same thing in the way I have turned my attention over the years. Sue Kovach, who wrote Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. Here she is. Welcome back, Sue.
+[00:37:25] Network Announcer:  
+This is Dreamland with Art Bell. Now, here again is Art.
+
+[00:37:30] Art Bell:  
+Well, the latter part is true. The first part is not. We are not yet taking calls, but we will be. My guest is Sue Kovach, who was a very, very much a mainstream investigative journalist, freelance for years and years, and turned her attention to law enforcement's true cases of the unexplained, the paranormal. Her book is called Hidden Files, and in a lot of ways, our careers have paralleled because I have done, if you think about it, much the same thing in the way I have turned my attention over the years. Sue Kovach, who wrote Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. Here she is. Welcome back, Sue.
 
 [00:38:18] Sue Kovach:  
 Okay, you can put me in for one of those newsletters. I'd call right now, but I'm kind of tied up.
@@ -629,7 +638,13 @@ Okay. Let me tell you something. I do a big nationwide show. This is one of them
 Well, I said it took some time, and there were some that I didn't get. So, but I'm still working on them.
 
 [00:53:44] Art Bell:  
-All right, Sue, hold on. We'll be right back to you. I've got an idea that might be kind of fun. When we begin taking calls, maybe you can sense what I'm up to. From an area near Dreamland, this is Dreamland. This is Dreamland with Art Bell. Now again, here's Art. Once again, here I am, and maybe you sensed where I was about to go. It occurred to me about an hour into this interview. I'm going to give you a full range of the telephone numbers here in a moment, and I'm going to try something. Now it may or may not work, but everybody, please clear all of the lines right now. I'm going to do something I have never really done before. I'm going to open all my lines, all of them, for anybody in law enforcement who has observed or seen something like Sue Kovach is talking about. Everybody from law enforcement who has a story to tell, and I'm going to extend it not just police, but to firemen, civil service workers of various sorts, and pilots. In other words, people in official positions who have observed the paranormal, in one form or another. Now I may not get any calls, or I may. I understand that a lot of you don't want to talk about this, but if any of you are willing to talk about it, we are certainly willing to listen. So once again, let me extinguish all of my phone lines for normal calls, and let's see if we can hear from any police officers or other official types who have seen and experienced some of the things we're talking about right now. We're about to delve into a couple of other very interesting areas. But if you're in that capacity, you don't have to use your real name, Sue Kovach. It'll be interesting to see what we get on the phones, huh?
+All right, Sue, hold on. We'll be right back to you. I've got an idea that might be kind of fun. When we begin taking calls, maybe you can sense what I'm up to. From an area near Dreamland, this is Dreamland.
+
+[00:53:59] Network Announcer:  
+This is Dreamland with Art Bell. Now again, here's Art.
+
+[00:54:03] Art Bell:  
+Once again, here I am, and maybe you sensed where I was about to go. It occurred to me about an hour into this interview. I'm going to give you a full range of the telephone numbers here in a moment, and I'm going to try something. Now it may or may not work, but everybody, please clear all of the lines right now. I'm going to do something I have never really done before. I'm going to open all my lines, all of them, for anybody in law enforcement who has observed or seen something like Sue Kovach is talking about. Everybody from law enforcement who has a story to tell, and I'm going to extend it not just police, but to firemen, civil service workers of various sorts, and pilots. In other words, people in official positions who have observed the paranormal, in one form or another. Now I may not get any calls, or I may. I understand that a lot of you don't want to talk about this, but if any of you are willing to talk about it, we are certainly willing to listen. So once again, let me extinguish all of my phone lines for normal calls, and let's see if we can hear from any police officers or other official types who have seen and experienced some of the things we're talking about right now. We're about to delve into a couple of other very interesting areas. But if you're in that capacity, you don't have to use your real name, Sue Kovach. It'll be interesting to see what we get on the phones, huh?
 
 [00:55:46] Sue Kovach:  
 Yeah, I thought of that earlier. Open a cop line.
@@ -937,8 +952,11 @@ There are reports the Justice Department has given an ultimatum to Charlie Trie.
 [01:12:37] USA Radio News:  
 Key Republicans are staffing up criticism of Attorney General Janet Reno, demanding that the FBI mount an independent investigation of campaign finance. Reno says, despite her decision not to appoint an independent prosecutor, her department's own probe is not over. This is USA Radio News.
 
-[01:12:57] Art Bell:  
-This is Dreamland with Art Bell. Now here again, you know, I should have thought of this years ago. Doing this years ago, it took having Sue Kovach on the program to get it going. She has written a book called Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. And it never occurred to me to open lines specifically for law enforcement officers. But lo and behold, here we do it, and they're clogged. Interesting, huh? I want to give Sue an opportunity to plug her book. This is a 209-page remarkable book with exactly the kinds of things that you're hearing this morning. Are no doubt painstakingly researched because it would not be easy, as you can tell from listening to the stories, to get people to go on the record about this. Sue, if people would like to get your book, Hidden Files, how do they do it?
+[01:12:57] Network Announcer:  
+This is Dreamland with Art Bell. Now here again is Art.
+
+[01:13:01] Art Bell:  
+You know, I should have thought of this years ago. Doing this years ago, it took having Sue Kovach on the program to get it going. She has written a book called Hidden Files: Law Enforcement's True Case Stories of the Unexplained and Paranormal. And it never occurred to me to open lines specifically for law enforcement officers. But lo and behold, here we do it, and they're clogged. Interesting, huh? I want to give Sue an opportunity to plug her book. This is a 209-page remarkable book with exactly the kinds of things that you're hearing this morning. Are no doubt painstakingly researched because it would not be easy, as you can tell from listening to the stories, to get people to go on the record about this. Sue, if people would like to get your book, Hidden Files, how do they do it?
 
 [01:13:51] Sue Kovach:  
 Okay. Well, it's available in all your favorite bookstores, but also we have a toll-free number, and not to be cliche, but there are operators standing by even now.
