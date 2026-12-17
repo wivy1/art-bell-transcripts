@@ -5,16 +5,16 @@
 **Topics:** Climate Change, Mass Extinctions, Open Lines  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good evening and/or good morning wherever you may be across this great land of ours, from the island of Guam, way out past the date line where it's another day altogether, Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Lots and lots to do tonight. Now you've heard from many sort of new age types about what may have happened on our Earth millions, billions of years ago. That others may have come before us. That there may have been mass extinctions. That life on Earth may have been snuffed out before, more or less. But tonight you're going to hear it from Professor Peter D. Ward, who is a professor of geology sciences, geological sciences at the University of Washington, Seattle. He wrote a book called Rivers in Time. That's my kind of title, Rivers in Time. So we'll do that next hour. This hour we will do open lines. Anything you want to talk about? Fair game. There's a lot to talk about. The Pentagon is reviewing future contracts with the Chinese military. As a matter of fact, Pentagon said Wednesday the future contract with the Chinese military are under review now. But it withdrew a directive from our defense secretary to suspend all contracts. They were going to just stop everything. And maybe they should because we're in a war right now, a cyber war with China. I'll tell you more about that. House passes an IRA bill, so you can put more money away. Eventually, Mexico has fired 43 federal tax workers for corruption, inefficiency. Headline like that here, would you? The Mount Airy News is a newspaper in Mount Airy, North Carolina, and somebody sent me the front page of the Mount Airy News. And what it says, the headline is "Quarantines Plan for Foot and Mouth." So they're getting ready. Here's a quote from a local official: If a farm is infected, there will be a two-mile hot quarantine around that area. Every cloven hoofed animal will be put down. There will be no movement outside the home for those who live in that two-mile area, people or animals. Four miles outside that quarantine, people will be allowed to leave by permit only. Besides, that cloven hoofed animals in the hot zone will be destroyed regardless of whether the owner permits it or not. This is the only way to have a quick containment. And it goes on. That's front page of the Mount Airy News. Pretty scary stuff. And I don't know why I believe this, but when you see headlines like this, you cannot help but believe it's going to happen, and they know it's going to happen, and so they're getting ready. Every time we've had this kind of news, it has preceded an event, and so I just think both the mad cow disease that many, many now are saying already is here. God, I hope not. And now hoof and mouth, and they're already getting all plans in place. And I'm not saying that government shouldn't do that because that is what government does. It prepares, you know, to protect and serve and all that, like the side of the police cars, and they should be getting ready, I guess, for things like this. But that's pretty scary. Can you imagine being on a farm where that would occur? Well, I have a feeling it's on the way, folks. Oh, by the way, it's going to be interesting to see. Not that I'm expecting nor holding my breath for this event. However, my network, at the urging of Richard C. Hoagland, is contacting NASA. Yes, NASA, to see if it can arrange an interview with Mr. Tito. Wouldn't that be fun to do? Interview Mr. Tito here on the air. I would love it. But will NASA allow such an interview to occur through its communications equipment. I don't know. We'll see. We'll see what they say. Frankly, I'm expecting a not only no, but hell no response. We'll see. On Wednesday, May 9th, over 20 military, intelligence, government, and corporate and scientific witnesses will come forward at the National Press Club in Washington, D.C. to establish the reality of UFOs or extraterrestrial vehicles, extraterrestrial life forms, and resulting advanced energy and propulsion technologies. Is going to finally do it, folks. Dr. Stephen Greer is going to finally do it. The weight of this firsthand testimony, along with supporting government documentation and other evidence, will establish without any doubt the reality of this phenomena. According to Dr. Greer, who will be our guest Friday night, for years about this, those of you who know Dr. Greer, just years and years, I've got a lot of details here, and I don't want to really disclose ahead of time things that I ought not. So I'm just going to tell you, after all these years, Dr. Greer finally really is going to do it. It'll be at the National Press Club in Washington, and we'll get a preview with some names. I am told on Friday night with Dr. Greer. So I wonder how he's going to do. It's a big event at the National Press Club. Will be testimony from some real military heavyweights, real heavy heavyweights, folks, about all kinds of contact and cover up. For example, you remember that that big sighting by an airliner in Alaska. Well, there's more to that story than you've heard. Number of other things that have kind of boiled under the radar. Well, no more big National Press Club affair in Washington. We'll see. A group of astronomers using the 1.5 meter Catalina telescope report the nucleus of Comet C/2001 A2 (LINEAR) has split in two. That's right. Two big pieces of comet. Only a week ago, it appeared whole. The comet's brightness has soared 100 fold since the end of March, probably because of volatile ices in the fragmenting nucleus, which now are being exposed to solar radiation. 100 fold brighter. Wonder what's going to happen to it. Giant sunspot 9393 has gone now once again from direct view over the sun's western limb, concluding a second rare transit across the solar disk. Rarely, rarely do you see a sunspot make it all the way around. They develop quickly, usually go putawkey off into space or toward Earth, whatever, and then shrink back into nothing. But 9393 went all the way around, and then all the way around again. Somebody sent me this. They wrote it, and I guess I'll read it, and you can consider it. All right, Ken in Colorado. Art. It seems to me the purpose of life is death. It is unfortunate that so many are detoured by the stuff that occurs in life, but even that doesn't diminish life's ultimate goal, which is death. I think that many are unable to see the forest because the trees are in their way. They cannot take the time to contemplate and explore the question of death because life keeps getting in the way. Ha! This is pretty negative stuff. He goes on. This life is simply a state of transition that we're passing through. This is just a part of a journey as we explore the state of being that we find ourselves in. People must learn to embrace the journey. They must not. They must learn not to fear the unknown, or what lies ahead of them. They must learn to let go of the temporary here and now and learn to embrace the infinite and eternal journey they are on. So life is about death, and death is simply letting go and moving on with your journey. So you could either, I suppose, be encouraged by that or discouraged by it. But may want to comment on it. The U.S. Navy is asking to be exempted from a federal law that forbids the harassment or killing of whales. Now, why would the U.S. Navy want to be exempted from a federal law that would allow harassment or killing of whales? Well, because they're just about to begin some exercises with a powerful new sonar designed to hunt for super quiet submarines. Well, who's making those? I wonder. The Russians are out there with fairly quiet subs. The Chinese subs are not particularly quiet, and I don't think anybody else is doing any serious work except us. Anyway, a controversial sonar system designed to blast swaths of ocean with low-frequency sound waves will be the subject of protests in Los Angeles and a public hearing to follow. Actor Pierce Brosnan joins Joel Reynolds. Joel Reynolds will get it. Senior attorney for the Natural Resources Defense Council as they watch a video presentation at a news conference. See that was in Santa Monica on the 26th. Anyway, the plan. Blast this incredible noise equivalent to on the ground if you were listening to an airliner take off directly over your head into the ocean, and then of course use listening systems to see what kind of returns you get, so that no matter how quiet a submarine would be, the level of this blast, this new sonar, would be so strong that even if a sub were dead quiet, it wouldn't matter because the noise would go slamming out there, hit and reflect off the sub and identify where it is. I don't care if they're not making us a sound inside. If not one little thing rattles, they will find it. But they will also find lots of whales who are going to be very upset, very disturbed. All of this occurring, maybe even suicidal, as a result of it. Some people believe so. I guess that fight is getting ready to heat up again. I interviewed somebody on that in my last incarnation, and I may again. So here they go again. They want to be exempt from anything that would harm or harass whales. We are not exempt from that, nor do I wish to be. But our very own military wishes to be exempt to go after subs. I guess whales at the same time.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, from the island of Guam, way out past the date line where it's another day altogether, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning. I'm Art Bell. Lots and lots to do tonight. Now you've heard from many sort of New Age types about what may have happened on our Earth millions, billions of years ago. That others may have come before us. That there may have been mass extinctions. That life on Earth may have been snuffed out before, more or less. But tonight you're going to hear it from Professor Peter D. Ward, who is a professor of geology sciences, geological sciences at the University of Washington, Seattle. He wrote a book called *Rivers in Time*. That's my kind of title, *Rivers in Time*. So we'll do that next hour. This hour we will do open lines. Anything you want to talk about? Fair game. There's a lot to talk about. The Pentagon is reviewing future contracts with the Chinese military. As a matter of fact, Pentagon said Wednesday the future contract with the Chinese military are under review now. But it withdrew a directive from our defense secretary to suspend all contracts. They were going to just stop everything. And maybe they should because we're in a war right now, a cyber war with China. I'll tell you more about that. House passes an IRA, 401(k) bill, so you can put more money away eventually. Mexico has fired 43 federal tax workers for corruption and inefficiency. Headline like that here, would you? The Mount Airy News is a newspaper in Mount Airy, North Carolina, and somebody sent me the front page of the Mount Airy News. And what it says, the headline is "Quarantines Plan for Foot and Mouth." So they're getting ready. Here's a quote from a local official: "If a farm is infected, there will be a two-mile hot quarantine around that area. Every cloven-hoofed animal will be put down. There will be no movement outside the home for those who live in that two-mile area, people or animals. Four miles outside that quarantine, people will be allowed to leave by permit only. Besides that, cloven-hoofed animals in the hot zone will be destroyed regardless of whether the owner permits it or not. This is the only way to have a quick containment." And it goes on. That's front page of the Mount Airy News. Pretty scary stuff. And I don't know why I believe this, but when you see headlines like this, you cannot help but believe it's going to happen, and they know it's going to happen, and so they're getting ready. Every time we've had this kind of news, it has preceded an event, and so I just think both the mad cow disease that many, many now are saying already is here. God, I hope not. And now hoof and mouth, and they're already getting all plans in place. And I'm not saying that government shouldn't do that because that is what government does. It prepares, you know, to protect and serve and all that, like the side of the police cars, and they should be getting ready, I guess, for things like this. But that's pretty scary. Can you imagine being on a farm where that would occur? Well, I have a feeling it's on the way, folks. Oh, by the way, it's going to be interesting to see. Not that I'm expecting nor holding my breath for this event. However, my network, at the urging of Richard C. Hoagland, is contacting NASA. Yes, NASA, to see if it can arrange an interview with Mr. Tito. Wouldn't that be fun to do? Interview Mr. Tito here on the air. I would love it. But will NASA allow such an interview to occur through its communications equipment? I don't know. We'll see. We'll see what they say. Frankly, I'm expecting a not only no, but hell no response. We'll see. On Wednesday, May 9th, over 20 military, intelligence, government, and corporate and scientific witnesses will come forward at the National Press Club in Washington, D.C. to establish the reality of UFOs or extraterrestrial vehicles, extraterrestrial life forms, and resulting advanced energy and propulsion technologies. It's going to finally do it, folks. Dr. Stephen Greer is going to finally do it. The weight of this firsthand testimony, along with supporting government documentation and other evidence, will establish without any doubt the reality of this phenomena, according to Dr. Greer, who will be our guest Friday night. For years about this, those of you who know Dr. Greer, just years and years, I've got a lot of details here, and I don't want to really disclose ahead of time things that I ought not. So I'm just going to tell you, after all these years, Dr. Greer finally really is going to do it. It'll be at the National Press Club in Washington, and we'll get a preview with some names, I am told, on Friday night with Dr. Greer. So I wonder how he's going to do. It's a big event at the National Press Club. Will be testimony from some real military heavyweights, real heavy heavyweights, folks, about all kinds of contact and cover-up. For example, you remember that big sighting by an airliner in Alaska? Well, there's more to that story than you've heard. Number of other things that have kind of boiled under the radar. Well, no more. Big National Press Club affair in Washington. We'll see. A group of astronomers using the 1.5-meter Catalina telescope report the nucleus of Comet C/2001 A2 (LINEAR) has split in two. That's right. Two big pieces of comet. Only a week ago, it appeared whole. The comet's brightness has soared 100-fold since the end of March, probably because of volatile ices in the fragmenting nucleus, which now are being exposed to solar radiation. 100-fold brighter. Wonder what's going to happen to it. Giant sunspot 9393 has gone now once again from direct view over the sun's western limb, concluding a second rare transit across the solar disk. Rarely, rarely do you see a sunspot make it all the way around. They develop quickly, usually go putawkey off into space or toward Earth, whatever, and then shrink back into nothing. But 9393 went all the way around, and then all the way around again. Somebody sent me this. They wrote it, and I guess I'll read it, and you can consider it. All right, Ken in Colorado. "Art, it seems to me the purpose of life is death. It is unfortunate that so many are detoured by the stuff that occurs in life, but even that doesn't diminish life's ultimate goal, which is death. I think that many are unable to see the forest because the trees are in their way. They cannot take the time to contemplate and explore the question of death because life keeps getting in the way." Ha! This is pretty negative stuff. He goes on. "This life is simply a state of transition that we're passing through. This is just a part of a journey as we explore the state of being that we find ourselves in. People must learn to embrace the journey. They must not- they must learn not to fear the unknown, or what lies ahead of them. They must learn to let go of the temporary here and now and learn to embrace the infinite and eternal journey they are on. So life is about death, and death is simply letting go and moving on with your journey." So you could either, I suppose, be encouraged by that or discouraged by it. But may want to comment on it. The U.S. Navy is asking to be exempted from a federal law that forbids the harassment or killing of whales. Now, why would the U.S. Navy want to be exempted from a federal law that would allow harassment or killing of whales? Well, because they're just about to begin some exercises with a powerful new sonar designed to hunt for super quiet submarines. Well, who's making those? I wonder. The Russians are out there with fairly quiet subs. The Chinese subs are not particularly quiet, and I don't think anybody else is doing any serious work except us. Anyway, a controversial sonar system designed to blast swaths of ocean with low-frequency sound waves will be the subject of protests in Los Angeles and a public hearing to follow. Actor Pierce Brosnan joins Joel Reynolds. Joel Reynolds will get it. Senior attorney for the Natural Resources Defense Council as they watch a video presentation at a news conference. See that was in Santa Monica on the 26th. Anyway, the plan is to blast this incredible noise equivalent to on the ground if you were listening to an airliner take off directly over your head into the ocean, and then of course use listening systems to see what kind of returns you get, so that no matter how quiet a submarine would be, the level of this blast, this new sonar, would be so strong that even if a sub were dead quiet, it wouldn't matter because the noise would go slamming out there, hit and reflect off the sub and identify where it is. I don't care if they're not making a sound inside. If not one little thing rattles, they will find it. But they will also find lots of whales who are going to be very upset, very disturbed. All of this occurring, maybe even suicidal, as a result of it. Some people believe so. I guess that fight is getting ready to heat up again. I interviewed somebody on that in my last incarnation, and I may again. So here they go again. They want to be exempt from anything that would harm or harass whales. We are not exempt from that, nor do I wish to be. But our very own military wishes to be exempt to go after subs. I guess whales at the same time.
 
 [00:14:45] Art Bell:  
-Big war going on, cyber war between the U.S. and China. It is now underway. A hacker war between the U.S. and China heated up today, as the White House websites. The website for the main one for the White House was hit with email bombs. Dozens of sites in both countries were defaced, said security experts. Now wait a minute, both countries. So I guess, well anyway, the intensity. We'll talk about that. The intensification came as Chinese hackers today began a week-long campaign of attacks targeting U.S. government and commercial internet sites in retaliation for what they see as assaults by pro-U.S. hackers. So our hackers are going up against their hackers now. Their hackers are government trained. Our hackers are self-educated. OJT on-the-job training, right? They better not get in a hacking war with us. We've got really good hackers, and they are relentless, and they are undirected, anarchistic bunch who will have no mercy whatsoever on the Chinese. So my advice to the Chinese would be to quit this, because they're not in our class. Our hackers are better than their government hackers. So, see what other sites have been targeted so far besides the White House. Sites operated by the FBI, NASA, Congress. As well as oh my God, media outlets like the New York Times, Los Angeles Times, CNN, and MSNBC. Well, that's it. Say good luck to our hackers. Go get 'em, guys. You know what you're doing. If it's war, then let it be war. Our hackers are far better than their hackers. Play this tasty little tidbit for you. With hoof and mouth getting close, apparently. Mad cow maybe already here. This London, Reuters, always from London. How come I've got to read so many stories from London? Researchers have isolated and cultivated brain cells from human corpses in a scientific feat, which could provide a new source of stem cells for research and developing medical treatments. Professor Fred Gage and his colleagues at the Salk Institute in California obtained the brain cells that can grow, divide, and form specialized brain cells from tissue samples of people shortly after they have died. Their achievement, reported in the science journal Nature, very prestigious journal, on Wednesday, could overcome the ethical obstacles of using stem cells derived from embryos. In other words, actually, in a way, it's a big, even though it sounds a little morbid, it's a big advance, because previously we needed, you know, when we needed brain cell, as brain stem cells, they would come from embryos. Right now, instead, they will take them from the freshly dead. Speaking of freshly dead, spiders, killer bees in Guyana have stung to death an elderly woman in the, get this, second fatal bee attack this month in the South American nation. Relatives said Iris Lynch, 65, died after being attacked on Wednesday by a swarm of the bees while cleaning her yard in Golden Grove Village east of the capital Georgetown. A 25-year-old man who tried to help her was taken to a hospital himself for treatment of multiple stings from the insects. A particularly aggressive strain of honeybee, that of course, as you know, came from South Africa. Residents said the bees had been nesting in nearby towns. As she was only 47 years old, died after being engulfed by a horde of the deadly bees while working in a village just west of the capital. These have periodically attacked people along the coast over the last 20 years. There, the insects were brought to Brazil in the 1950s to increase honey production. Now, of course, they've spread throughout South and Central America into parts of the U.S. as well. We've got killer bees here, and look, I'm not saying that science doesn't know what it's doing. However, in a lot of cases, they don't know what the hell they're doing. They really don't. And if they can't get something like this right, then what's going to happen when they get to the gray goo stage? Of course, the scientists say these big blasts of you know noise will not affect the whales, for example. But do they really know that? I don't think so. They're working on an awful lot of things out there right now. That I don't know. Should we push the button, Fred? Sure. Let's do it, Jim. Woo. Gray goo. We'll be right back. I'm Art Bell.
+Big war going on, cyber war between the U.S. and China. It is now underway. A hacker war between the U.S. and China heated up today, as the White House websites- the website for the main one for the White House was hit with email bombs. Dozens of sites in both countries were defaced, said security experts. Now wait a minute, both countries. So I guess, well anyway, the intensity. We'll talk about that. The intensification came as Chinese hackers today began a week-long campaign of attacks targeting U.S. government and commercial internet sites in retaliation for what they see as assaults by pro-U.S. hackers. So our hackers are going up against their hackers now. Their hackers are government-trained. Our hackers are self-educated. OJT, on-the-job training, right? They better not get in a hacking war with us. We've got really good hackers, and they are relentless, and they are undirected, anarchistic bunch who will have no mercy whatsoever on the Chinese. So my advice to the Chinese would be to quit this, because they're not in our class. Our hackers are better than their government hackers. So, see what other sites have been targeted so far besides the White House. Sites operated by the FBI, NASA, Congress. As well as oh my God, media outlets like the New York Times, Los Angeles Times, CNN, and MSNBC. Well, that's it. Say good luck to our hackers. Go get 'em, guys. You know what you're doing. If it's war, then let it be war. Our hackers are far better than their hackers. Play this tasty little tidbit for you, with hoof and mouth getting close, apparently. Mad cow may be already here. This, London, Reuters, always from London. How come I've got to read so many stories from London? Researchers have isolated and cultivated brain cells from human corpses in a scientific feat, which could provide a new source of stem cells for research and developing medical treatments. Professor Fred Gage and his colleagues at the Salk Institute in California obtained the brain cells that can grow, divide, and form specialized brain cells from tissue samples of people shortly after they have died. Their achievement, reported in the science journal *Nature*, very prestigious journal, on Wednesday, could overcome the ethical obstacles of using stem cells derived from embryos. In other words, actually, in a way, it's a big, even though it sounds a little morbid, it's a big advance, because previously we needed, you know, when we needed brain cell- brain stem cells, they would come from embryos. Right now, instead, they will take them from the freshly dead. Speaking of freshly dead, spiders, killer bees in Guyana have stung to death an elderly woman in the- get this- second fatal bee attack this month in the South American nation. Relatives said Iris Lynch, 65, died after being attacked on Wednesday by a swarm of the bees while cleaning her yard in Golden Grove Village, east of the capital, Georgetown. A 25-year-old man who tried to help her was taken to a hospital himself for treatment of multiple stings from the insects, a particularly aggressive strain of honeybee, that of course, as you know, came from South Africa. Residents said the bees had been nesting in nearby towns. As she was only 47 years old, died after being engulfed by a horde of the deadly bees while working in a village just west of the capital. These have periodically attacked people along the coast over the last 20 years there. The insects were brought to Brazil in the 1950s to increase honey production. Now, of course, they've spread throughout South and Central America into parts of the U.S. as well. We've got killer bees here, and look, I'm not saying that science doesn't know what it's doing. However, in a lot of cases, they don't know what the hell they're doing. They really don't. And if they can't get something like this right, then what's going to happen when they get to the gray goo stage? Of course, the scientists say these big blasts of, you know, noise will not affect the whales, for example. But do they really know that? I don't think so. They're working on an awful lot of things out there right now that, I don't know. Should we push the button, Fred? Sure. Let's do it, Jim. Woo. Gray goo. We'll be right back. I'm Art Bell.
 
 [00:22:31] Art Bell:  
-So, on a scale of one to a hundred, with total acceptance being one hundred and a complete turn down being zero, what do you think the chances are of NASA letting us interview Mr. Tito while he's up there on the space shuttle? Huh? What was that number? I wonder who from the network is going to get the call. Hi, this is so and so. Is this NASA? Yes. Is this so and so? It's Art Bell. Yes, Art Bell. Maybe they had to tape that conversation.
+So, on a scale of 1 to 100, with total acceptance being 100 and a complete turndown being 0, what do you think the chances are of NASA letting us interview Mr. Tito while he's up there on the space shuttle? Huh? What was that number? I wonder who from the network is going to get the call. "Hi, this is so-and-so. Is this NASA?" "Yes." Is this so and so? It's Art Bell. Yes, Art Bell. Maybe they had to tape that conversation.
 
 [00:23:28] Art Bell:  
-Back into the night we go. I'm getting ready to do some really controversial shows that'll probably get me in trouble, but I don't care. Tomorrow night there's going to be a reverend here, Reverend Howard Storm, and this man was an atheist and had a death experience and went to hell, and he's going to give you actual details of hell. That's tomorrow night. He's going to actually tell you what hell was like. In fact, he wrote a book called My Descent into Death and the Message of Love, which brought me back. It should have said My Descent into Hell, actually, because that's where he went. Friday night, Saturday morning. I already told you, Doctor Greer is going to be here. That's big time. Monday night, Tuesday morning next week. You better get ready for this guy. Patch Adams, the real Patch Adams, is going to be here, not the one from the movie. Now that was the movie. This is the real Patch Adams, and I'm not sure you're ready for the real Patch Adams, but that'll be some show. Get ready. That's all I can say. The next night, Neil Slade's here. He believes he's found another brain in the human body. Another brain in the human body. Thursday night, Thursday is going to be Kent Walker, and I'm going to tell you an amazing story. He was born to a family of grifters. You may have heard about it in the news. You may remember all of this in the news. The twisted tale of Sante and Kenny Kimes, the most notorious con artists in America. A memoir by the other son. So he watched all this happen to his brother and his mother, and he'll talk about that. Mike Heiser Thursday night, Friday, lots of arguments with Sitchin and company, and then Tuesday night, Wednesday, the fifteenth is Bob Larson. He'll be here on exorcisms, and I've already had ten thousand emails on Bob Larson. Oh no, Art, you can't do this. You can't. Oh, sure, I can, and will. Oh, that's the kind of stuff that's coming up right now. It's you, first time caller line. You're on the air. Hello.
+Back into the night we go. I'm getting ready to do some really controversial shows that'll probably get me in trouble, but I don't care. Tomorrow night there's going to be a reverend here, Reverend Howard Storm, and this man was an atheist and had a death experience and went to hell, and he's going to give you actual details of hell. That's tomorrow night. He's going to actually tell you what hell was like. In fact, he wrote a book called *My Descent into Death and the Message of Love Which Brought Me Back*. It should have said *My Descent into Hell*, actually, because that's where he went. Friday night, Saturday morning, I already told you, Dr. Greer is going to be here. That's big time. Monday night, Tuesday morning next week, you better get ready for this guy. Patch Adams, the real Patch Adams, is going to be here, not the one from the movie. Now that was the movie. This is the real Patch Adams, and I'm not sure you're ready for the real Patch Adams, but that'll be some show. Get ready. That's all I can say. The next night, Neil Slade's here. He believes he's found another brain in the human body. Another brain in the human body. Thursday night, Thursday is going to be Kent Walker, and I'm going to tell you an amazing story. He was born to a family of grifters. You may have heard about it in the news. You may remember all of this in the news. The twisted tale of Sante and Kenny Kimes, the most notorious con artists in America. A memoir by the other son. So he watched all this happen to his brother and his mother, and he'll talk about that. Mike Heiser Thursday night, Friday, lots of arguments with Sitchin and company, and then Tuesday night, Wednesday, the 15th, is Bob Larson. He'll be here on exorcisms, and I've already had 10,000 emails on Bob Larson. "Oh no, Art, you can't do this. You can't." Oh, sure, I can, and will. Oh, that's the kind of stuff that's coming up right now. It's you, first-time caller line. You're on the air. Hello.
 
 [00:26:06] Caller 1 (Tim):  
 Hi, this is Tim from St. Paul.
@@ -23,16 +23,16 @@ Hi, this is Tim from St. Paul.
 Hey, Tim.
 
 [00:26:08] Caller 1 (Tim):  
-Yeah, I'm in currently in training to become the supreme coordinator of roadside operations. When
+Yeah, I'm currently in training to become the supreme coordinator of Earthside operations. When-
 
 [00:26:14] Art Bell:  
-Wait, supreme coordinator of Earthside operations.
+Wait, supreme coordinator of Earthside operations?
 
 [00:26:20] Caller 1 (Tim):  
 Right. And this is when Commander Christ comes back for Daimat, the divine military operational takeover, also known in civilian terms as the Second Advent.
 
 [00:26:31] Art Bell:  
-So I should address you as your supreme commandership.
+So I should address you as Your Supreme Commandership?
 
 [00:26:35] Caller 1 (Tim):  
 Right. I suppose I haven't heard the name yet, but I wanted to give you one thing, guy. I know you've talked about the black holes, for example.
@@ -50,7 +50,7 @@ And I bet I know. That's where the Christians are going to get sucked into.
 Well, I'm not sure. I consider myself a Christian, but I think it's a military operation.
 
 [00:26:58] Art Bell:  
-Well, I know, but there's this Christian thing about getting sucked up, and what is that now? I mean, you never heard of that? Well, what does Christians suddenly get sucked up?
+Well, I know, but there's this Christian thing about getting sucked up, and what is that now? I mean, you never heard of that? Well, what does- Don't Christians suddenly get sucked up?
 
 [00:27:07] Caller 1 (Tim):  
 Oh, you're talking about the rapture.
@@ -62,7 +62,7 @@ I don't believe that. Supreme Commander's got to know about these things.
 No, I know that's the rapture.
 
 [00:27:13] Art Bell:  
-Even if yeah, but even if he doesn't necessarily subscribe to them, the Supreme Commander would have to deal with things like this. He should be informed.
+Even if- yeah, but even if he doesn't necessarily subscribe to them, the Supreme Commander would have to deal with things like this. He should be informed.
 
 [00:27:20] Caller 1 (Tim):  
 Absolutely, I'm always on the lookout. I know it. I know certain preachers talk about that.
@@ -77,7 +77,13 @@ Ah, good evening or morning, such as it may be.
 Good morning. Are you part of the Supreme Commander's Legion?
 
 [00:27:41] Caller 2:  
-Oh no, no. All right, I'm just part of my own Legion.
+Oh no.
+
+[00:27:42] Art Bell:  
+No? All right.
+
+[00:27:43] Caller 2:  
+I'm just part of my own legion.
 
 [00:27:44] Art Bell:  
 All right, that's good enough, isn't it?
@@ -107,16 +113,16 @@ Yep, that's true. Well, you throw so much out there. How about this hell guy's e
 Well, we've heard Dan's story in great detail, and I think it's fair to allow this man to tell his story in equal solitary detail. And then, you know, if there's reason to get them together after that, we'll see.
 
 [00:28:23] Caller 2:  
-That might be fine. Yeah. I think the odds on the interview might be slim and none, and slim left out.
+That might be fun. Yeah. I think the odds on the interview might be Slim and none, and Slim left out.
 
 [00:28:30] Art Bell:  
 Oh, you mean Tito?
 
 [00:28:31] Caller 2:  
-Yeah,
+Yeah.
 
 [00:28:32] Art Bell:  
-Yeah. I know. I think it'd be. I hope they record the call.
+Yeah. I know. I think it'd be- I hope they record the call.
 
 [00:28:37] Caller 2:  
 That would be nice.
@@ -128,7 +134,7 @@ It'd be at least a memento.
 Yeah, I call because you know you have this healthy skepticism towards scientists and their discoveries and such. In that, at least in so far as, at least up until it comes to global warming.
 
 [00:28:57] Art Bell:  
-Well, all right, but let's we'll get to global warming in just a second. We've got some other things going on right right here on Earth at the moment, like hoof and mouth disease. Did you hear the newspaper article I read from North Carolina?
+Well, all right, but let's- we'll get to global warming in just a second. We've got some other things going on right here on Earth at the moment, like hoof and mouth disease. Did you hear the newspaper article I read from North Carolina?
 
 [00:29:09] Caller 2:  
 Oh yes.
@@ -146,7 +152,7 @@ I know. I can tell you're not a believer in global warming, but you know, here I
 What have we had all day long in Nevada?
 
 [00:29:43] Art Bell:  
-Winds, well, steady straight line winds between 40 and 50 miles an hour all day long.
+Winds, well, steady straight-line winds between 40 and 50 miles an hour all day long.
 
 [00:29:52] Caller 2:  
 I'm in Northern Colorado. We're about to get those.
@@ -164,22 +170,28 @@ That's right.
 And the weather changed, and then millions of years later there were mastodons.
 
 [00:30:12] Art Bell:  
-The main story is the weather changed. The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly try as we might harm the earth. And you know what? I agree with that assessment. My point. Try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we, you know, we're not going to destroy the Earth. I agree with you, but if we destroy our ability to continue to live on the Earth, what's the difference?
+The main story is the weather changed. The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly, try as we might, harm the earth. And you know what? I agree with that assessment. My point: try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we- you know, we're not going to destroy the Earth.
+
+[00:30:50] Caller 2:  
+I agree with you.
+
+[00:30:51] Art Bell:  
+But if we destroy our ability to continue to live on the Earth, what's the difference?
 
 [00:30:57] Caller 2:  
 Well, I agree with that point of view. Good. What I don't buy with the global warming and all of that is the staticism of the planet of life in general. There's no static. Everything is in change. It goes from warm to hot, to cold. Everything changes. If it's one thing that's constant, it's change.
 
 [00:31:19] Art Bell:  
-Right or wrong. Okay. But in the end, if it changes so that it makes Earth uninhabitable for humans, then. Then the argument doesn't much matter because
+Right or wrong. Okay. But in the end, if it changes so that it makes Earth uninhabitable for humans, then the argument doesn't much matter because-
 
 [00:31:33] Caller 2:  
-They're incontrovertible proof that humans are responsible for this change.
+Is there incontrovertible proof that humans are responsible for this change?
 
 [00:31:39] Art Bell:  
-Well, I think humans have a hand in it. Clearly, for example, if you go to I was talking to somebody, a reporter, about this earlier. If you go to Bangkok, and I've been to Bangkok, half of the traffic cops who work in Bangkok have advanced a lung disease. You know that just from standing out in the air every day. That's fifty percent, sir.
+Well, I think humans have a hand in it. Clearly, for example, if you go to- I was talking to somebody, a reporter, about this earlier. If you go to Bangkok, and I've been to Bangkok, half of the traffic cops who work in Bangkok have advanced lung disease. You know that? Just from standing out in the air every day. That's 50%, sir.
 
 [00:32:04] Caller 2:  
-There are. What about the people in Russia whose average life expectancy is in the low fifties because just because of the terrible environmental conditions locally.
+There are. What about the people in Russia whose average life expectancy is in the low 50s, because- just because of the terrible environmental conditions locally?
 
 [00:32:17] Art Bell:  
 Thank you very much. You certainly are correct there and in many more places. So I don't think that man is totally controlling what may happen to him, and I don't think that man is chiefly necessarily responsible for the changes that are going on right now. But does man have a hand in it? Yes. And can small percentage changes in certain areas make big percentage changes for us? Yes. East of the Rockies, you're on the air. Hello.
@@ -191,19 +203,19 @@ Yeah, all right, Chuck. How you doing tonight?
 Hi, Chuck. Where are you?
 
 [00:32:55] Caller 3 (Chuck):  
-I'm in Central Florida, listening to you on 540, driving back and forth from work here, live in the central part of the state. Work over at the space center. Okay, and I think that your zero to one hundred percent would be a negative five.
+I'm in Central Florida, listening to you on 540, driving back and forth from work here, live in the central part of the state. Work over at the Space Center. Okay, and I think that your 0 to 100% would be a negative 5.
 
 [00:33:11] Art Bell:  
 Yeah, I think so too. But we had to ask, you know.
 
 [00:33:14] Caller 3 (Chuck):  
-Right. I tried to go ahead and give you a call when the gentleman was on. The editor of Popular Communications.
+Right. I tried to go ahead and give you a call when the gentleman was on. The editor of *Popular Communications*.
 
 [00:33:23] Art Bell:  
 Harold Ort. Yes.
 
 [00:33:25] Caller 3 (Chuck):  
-Yeah. To correct him on one thing that he had said about thirty megahertz and below communications by ITU treaties and agreements, you have to have Morse code at some speed to be able to make contacts on the HF bands, and that's been around ever since the mid 30s.
+Yeah. To correct him on one thing that he had said about 30 megahertz and below communications. By ITU treaties and agreements, you have to have Morse code at some speed to be able to make contacts on the HF bands, and that's been around ever since the mid-'30s.
 
 [00:33:54] Art Bell:  
 Well, you mean as a ham?
@@ -215,13 +227,13 @@ As a ham.
 As a ham, yes. Well, it's down to five words a minute for all classes now.
 
 [00:34:02] Caller 3 (Chuck):  
-I'll write you that.
+Roger that.
 
 [00:34:03] Art Bell:  
-Yeah, I mean you can learn to do five words a minute as soon as you memorize a code.
+Yeah, I mean you can learn to do five words a minute as soon as you memorize the code.
 
 [00:34:07] Caller 3 (Chuck):  
-But the thing that he was talking about was someone was trying to push where there would be no codes for the more than line of sight communications on FM frequencies, and I mean on HF frequencies, and that just will not happen because it'd be a violation of the treaties.
+But the thing that he was talking about was someone was trying to push where there would be no codes for the more than line-of-sight communications on FM frequencies- and I mean on HF frequencies, and that just will not happen because it'd be a violation of the treaties.
 
 [00:34:25] Art Bell:  
 Well, all right, I appreciate your call, but I don't know about that. Treaties can change. You know, they have a Geneva Convention every now and then to look at radio. And if they were to change that, my impression would be the FCC would drop the code requirement like a hot potato. And the whole thing is a hot potato, as far as I'm, you know, as far as hams are concerned. West of the Rockies, you're on the air. Hello.
@@ -239,13 +251,13 @@ Yeah, Zan, calling from Saugus, California.
 Yes, sir.
 
 [00:34:54] Caller 4 (Zan):  
-I've just been reading a book on the did we go to the moon question, which impressed me greatly. I wonder if you've heard of it. It's called Dark Moon by Mary Bennett and David S. Percy, their English authors.
+I've just been reading a book on the "Did we go to the moon?" question, which impressed me greatly. I wonder if you've heard of it. It's called *Dark Moon* by Mary Bennett and David S. Percy. They're English authors.
 
 [00:35:07] Art Bell:  
 I have heard of it. I have not read it.
 
 [00:35:10] Caller 4 (Zan):  
-It's like an encyclopedia on the subject. It's 560 pages. I was a photographer at Rocketdyne, oddly enough, and you know worked on the Apollo little.
+It's like an encyclopedia on the subject. It's 560 pages. I was a photographer at Rocketdyne, oddly enough, and, you know, worked on the Apollo a little.
 
 [00:35:21] Art Bell:  
 Right.
@@ -254,13 +266,13 @@ Right.
 And I will tell you, I don't know if we went to the moon or not, but I do know that those photographs are phony, phony, phony. Were done in a studio, no question about it.
 
 [00:35:32] Art Bell:  
-Well, it seems I'll go this far. It's obvious, and I think they have proven conclusively that a number of the photographs were at the very least altered, and that's pretty serious right there. That that much I can say for sure. That it was done on a sound stage, you know, or out here where I live, I don't know.
+Well, it seems- I'll go this far. It's obvious, and I think they have proven conclusively that a number of the photographs were at the very least altered, and that's pretty serious right there. That much I can say for sure. That it was done on a soundstage, you know, or out here where I live, I don't know.
 
 [00:35:52] Caller 4 (Zan):  
 Well, why would they alter them to make them look phony? That doesn't make any sense.
 
 [00:35:57] Art Bell:  
-Well, well, because the ones that went on the cover of magazines and stuff like that, they claim they wanted them to look clean without the cross hatch marks and all that.
+Well, well, because the ones that went on the cover of magazines and stuff like that, they claim they wanted them to look clean without the crosshatch marks and all that.
 
 [00:36:09] Caller 4 (Zan):  
 I'm going to give you an example of one of the things that really impressed me. You know, if you stand near a light, your shadow is huge, right? And as you walk away from the light, your shadow becomes less extensive, right? Well, let me show a picture.
@@ -275,22 +287,28 @@ Well, let's say behind you in this case.
 Okay.
 
 [00:36:31] Caller 4 (Zan):  
-This picture, taken from supposedly taken from the lamp, and you show the two astronauts. They're maybe like 15 feet apart. The one on the right, his shadow is very long. The one on the left is quite short. Now the only reason that could only way that could happen is if the one on the right was standing closer to a light source. Yeah, you see, and it's not the sun. Yes, yes, it's a wonderful book, and maybe you could even think of him as a guest sometime. David S. Percy, he's a very very distinguished gentleman. I mean, he's not schlock. He's a producer of movie and TV and advertising.
+This picture, taken from- supposedly taken from the lamp, and you show the two astronauts. They're maybe like 15 feet apart. The one on the right, his shadow is very long. The one on the left is quite short. Now, the only reason that could- only way that could happen is if the one on the right was standing closer to a light source. Yeah, you see, and it's not the sun. Yes, yes, it's a wonderful book, and maybe you could even think of him as a guest sometime. David S. Percy, he's a very, very distinguished gentleman. I mean, he's not schlock. He's a producer of movie and TV and advertising.
 
 [00:37:14] Art Bell:  
-You don't you really don't think we went, huh?
+You don't- you really don't think we went, huh?
 
 [00:37:17] Caller 4 (Zan):  
-Well, I'm not. My mind isn't made up, but I'll tell you what he thinks, and I'm quite impressed with him. He thinks that the named astronauts definitely did not go. It would have been a public relations disaster to have them radiation poisoning or you know die on the moon, and he thinks that perhaps some no name sacrificial lamb types went, you know. So it's a damn interesting.
+Well, I'm not- my mind isn't made up, but I'll tell you what he thinks, and I'm quite impressed with him. He thinks that the named astronauts definitely did not go. It would have been a public relations disaster to have them die of radiation poisoning or, you know, die on the moon, and he thinks that perhaps some no-name sacrificial lamb types went, you know. So it's a damn interesting-
 
 [00:37:43] Art Bell:  
-And didn't make it back or did? And the sacrificial.
+And didn't make it back or did? And the sacrificial-
 
 [00:37:47] Caller 4 (Zan):  
-He's clear about that. I said not clear about that.
+Nobody's clear about that.
+
+[00:37:48] Art Bell:  
+I see.
+
+[00:37:49] Caller 4 (Zan):  
+Not clear about that.
 
 [00:37:50] Art Bell:  
-All right. Well, I appreciate the call, and it is an interesting controversy. I lean toward thinking we really did go to the moon. You know, I watched it like zillions of other Americans on TV live. I'm that old. I saw it. I remember it. It was a dramatic, incredible moment. Could it all have been done on a sound stage. It could have, it probably could have. They could have gotten away with that if they'd wanted to, and held the secret all these years. Well, could it be the secret is beginning to slip? And that's why we're hearing so much about it. I don't know. Well, first-time caller line, you're on the air. Hello.
+All right. Well, I appreciate the call, and it is an interesting controversy. I lean toward thinking we really did go to the moon. You know, I watched it like zillions of other Americans on TV live. I'm that old. I saw it. I remember it. It was a dramatic, incredible moment. Could it all have been done on a soundstage? It could have. It probably could have. They could have gotten away with that if they'd wanted to, and held the secret all these years. Well, could it be the secret is beginning to slip? And that's why we're hearing so much about it. I don't know. Well, first-time caller line, you're on the air. Hello.
 
 [00:38:37] Caller 5 (John):  
 Hi, Art. How are you?
@@ -299,7 +317,7 @@ Hi, Art. How are you?
 I'm well, thank you.
 
 [00:38:40] Caller 5 (John):  
-Well, I think you've driven the American Air Force underground because, in regards to the chemtrails.
+Well, I think you've driven the American Air Force underground because, in regards to the chemtrails-
 
 [00:38:46] Art Bell:  
 Oh.
@@ -311,13 +329,13 @@ I live in Toronto, and my name is John.
 Yes, sir.
 
 [00:38:51] Caller 5 (John):  
-They used to come over with about ten planes and just cloud the entire sky right over, you know, with the long trails and that.
+They used to come over with about 10 planes and just cloud the entire sky right over, you know, with the long trails and that.
 
 [00:38:58] Art Bell:  
 Yes.
 
 [00:38:59] Caller 5 (John):  
-And since you've made the revelations, parents, or you've broadcast them on your show,
+And since you've made the revelations apparent, or you've broadcast them on your show,
 
 [00:39:04] Art Bell:  
 You think they backed off?
@@ -341,7 +359,7 @@ So I think your show has done a lot to curtail some of their, you know, some of 
 What do you think the best guess would be about what they were trying to do? I rather thought the whole weather modification thing was pretty right on.
 
 [00:40:03] Caller 5 (John):  
-I think they want to keep the jet stream, which normally moves down south. I think they want to move it further south so that the Americans get more water. But I think in the process they're going to cause a lot of disruptions with the weather. In other words, if they keep the colder air up north in Canada and keep the air cool by a couple of degrees, let's say, that'll force the jet stream further down south. That way, you'll have a lot more rain in the Midwest. You know, with the meeting of the moist Gulf air, right, cold Canadian air,
+I think they want to keep the jet stream, which normally moves down south. I think they want to move it further south so that the Americans get more water. But I think in the process they're going to cause a lot of disruptions with the weather. In other words, if they keep the colder air up north in Canada and keep the air cool by a couple of degrees, let's say, that'll force the jet stream further down south. That way, you'll have a lot more rain in the Midwest. You know, with the meeting of the moist Gulf air, right, cold Canadian air-
 
 [00:40:40] Art Bell:  
 Right.
@@ -350,7 +368,7 @@ Right.
 So I think that's maybe one of the things they want to do.
 
 [00:40:44] Art Bell:  
-You know, it might even be a joint U.S. Russian project, because if you could direct the jet stream here, you could certainly direct where it went over there as well, right?
+You know, it might even be a joint U.S.-Russian project, because if you could direct the jet stream here, you could certainly direct where it went over there as well, right?
 
 [00:40:56] Caller 5 (John):  
 That's true.
@@ -365,7 +383,7 @@ You'd also get more tornadoes, and you'd get more disruption in weather.
 Absolutely, but we'd get that rain.
 
 [00:41:11] Caller 5 (John):  
-You'd also. The other thing too is you get a heck of a lot more wind.
+You'd also- the other thing too is you get a heck of a lot more wind.
 
 [00:41:16] Art Bell:  
 Well, boy, let me tell you about the wind. I'm serious. We've been getting near 50 miles an hour all day long. That's really big wind.
@@ -374,7 +392,7 @@ Well, boy, let me tell you about the wind. I'm serious. We've been getting near 
 And we're getting the same thing up here. You are getting a heck of a lot of wind. I mean, I went golfing on Sunday, and you know, I mean, the ball was flying all over the place because of the wind. I mean, because of my golfing ability, obviously.
 
 [00:41:39] Art Bell:  
-Well, what I was listen, we're almost out of time. But what I was going to suggest is, if it would be, you could say, good for us, more rain, and or good for Russia if they were involved, then it would have to be bad for some people in third world nations who would be expecting either rain or dry, depending on what was "quote" normal for them.
+Well, what I was- listen, we're almost out of time. But what I was going to suggest is, if it would be, you could say, good for us, more rain, and/or good for Russia if they were involved, then it would have to be bad for some people in third-world nations who would be expecting either rain or dry, depending on what was "quote" normal for them.
 
 [00:42:02] Caller 5 (John):  
 Well, you know the one thing you said before about the scientists. You know, like you know, you don't have the trust in them. I don't know if they know what they're doing when they're playing. Do you? Do you trust them?
@@ -386,7 +404,7 @@ I don't. Right. All right. Have a good night, sir. We certainly agree. Coming ne
 Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up. If you'll just stay exactly where you are, this is Coast to Coast AM.
 
 [00:46:50] Art Bell:  
-Here we go, folks. Here comes the professor. He is Professor Peter D. Ward. He is a professor of geological sciences at the University of Washington, Seattle. He is author of many books, including Rare Earth, In Search of Nautilus, The End of Evolution. I was finalist for the Los Angeles Times Book Award. Methuselah's Trail, which won the Paleontological Society's Golden Trilobite Award for the best popular science book of 1992. Here is Professor Ward. Professor, welcome.
+Here we go, folks. Here comes the professor. He is Professor Peter D. Ward. He is a professor of geological sciences at the University of Washington, Seattle. He is author of many books, including *Rare Earth*, *In Search of Nautilus*, *The End of Evolution*. It was finalist for the Los Angeles Times Book Award. *On Methuselah's Trail*, which won the Paleontological Society's Golden Trilobite Award for the best popular science book of 1992. Here is Professor Ward. Professor, welcome.
 
 [00:47:36] Peter D. Ward:  
 Hey, thanks, Art.
@@ -410,7 +428,7 @@ Uh-huh. So we're good friends here with NASA.
 I'm getting to be.
 
 [00:48:00] Art Bell:  
-You take the position. I really like your book title, "Rivers in Time." That's really good.
+You take the position- I really like your book title, "Rivers in Time." That's really good.
 
 [00:48:08] Peter D. Ward:  
 Thank you.
@@ -425,25 +443,25 @@ Yes. Unbelievable catastrophes have punctuated geological time. There's no getti
 All right. How long ago would you say the last one was? I mean, was it the dinosaurs going belly up, or what?
 
 [00:48:34] Peter D. Ward:  
-Well, ten minutes ago, because I believe we're in such a catastrophe now, and have been really for the last 15,000 years. There's been just unending catastrophe. We had 15,000 years ago. Of course, we had mammoths, mastodons, saber-toothed tigers, all the great ice age creatures. And in those 15,000 years, we have lost those as well as a significant portion of biodiversity. So we are in a catastrophe.
+Well, 10 minutes ago, because I believe we're in such a catastrophe now, and have been really for the last 15,000 years. There's been just unending catastrophe. We had 15,000 years ago- of course, we had mammoths, mastodons, saber-toothed tigers, all the great ice age creatures. And in those 15,000 years, we have lost those as well as a significant portion of biodiversity. So we are in a catastrophe.
 
 [00:49:01] Art Bell:  
-We just we're like the lobster that is getting warmer and warmer and warmer, and just enjoying the heat and the not knowing we're about to boil.
+We just- we're like the lobster that is getting warmer and warmer and warmer, and just enjoying the heat and the- not knowing we're about to boil.
 
 [00:49:10] Peter D. Ward:  
 I'm quite terrified by what I see is happening in terms of climate now.
 
 [00:49:15] Art Bell:  
-Yes. That bothers me a little too. Our climate is. I had a fellow call in the first hour, you know, naysaying global warming, just saying what a bunch of baloney, and I said to him, "Well, is it obvious to you that the climate is changing? That our weather is rapidly changing?" He said, "Yes." I said, "Then, in the end, what difference will it make to you whether we had a hand in it or not? If it happens and we can no longer live here, certainly we can't destroy the Earth. That's the argument that my colleague Rush and many others make, and they're right. We can't destroy the Earth itself, but we can probably destroy our ability to continue to be on it. And they're sort of the same thing, in a way."
+Yes. That bothers me a little too. Our climate is- I had a fellow call in the first hour, you know, naysaying global warming, just saying what a bunch of baloney, and I said to him, "Well, is it obvious to you that the climate is changing? That our weather is rapidly changing?" He said, "Yes." I said, "Then, in the end, what difference will it make to you whether we had a hand in it or not if it happens and we can no longer live here? Certainly we can't destroy the Earth. That's the argument that my colleague Rush and many others make, and they're right. We can't destroy the Earth itself, but we can probably destroy our ability to continue to be on it. And they're sort of the same thing, in a way."
 
 [00:50:02] Peter D. Ward:  
-Well, what scares me the most is that, as you know, there have been wonderful studies in Antarctic ice and Greenland ice. Ice core studies are called.
+Well, what scares me the most is that, as you know, there have been wonderful studies in Antarctic ice and Greenland ice. Ice core studies, they're called.
 
 [00:50:11] Art Bell:  
-Yes,
+Yes.
 
 [00:50:12] Peter D. Ward:  
-People are able to take little bits of ice and run it through mass specs, mass spectromscopes, and get temperature analyses. And any number of studies have shown that there are significant climate changes in as little as ten years. We could go from the current day climate to a full on ice age, where you are looking at really the freezing of Europe in a ten year period. Europe currently has 750 million people in it. They feed themselves. Europe is completely self sustaining in food, and yet Europe is at the same latitude as Canada, which supports about 20 million people. Canada is the temperature Europe ought to be. Damn cold. Now, if we start one of these ice ages, we freeze Europe, and the prospect of 750 million angry, well-armed Europeans should be enough to frighten anybody on this planet. If they can't feed themselves, what are they going to do? They're going to go after some other countries, and that is the prospect that scares me.
+People are able to take little bits of that ice and run it through mass specs, mass spectroscopes, and get temperature analyses. And any number of studies have shown that there are significant climate changes in as little as 10 years. We could go from the current-day climate to a full-on ice age, where you are looking at really the freezing of Europe in a 10-year period. Europe currently has 750 million people in it. They feed themselves. Europe is completely self-sustaining in food, and yet Europe is at the same latitude as Canada, which supports about 20 million people. Canada is the temperature Europe ought to be. Damn cold. Now, if we start one of these ice ages, we freeze Europe, and the prospect of 750 million angry, well-armed Europeans should be enough to frighten anybody on this planet. If they can't feed themselves, what are they going to do? They're going to go after some other countries, and that is the prospect that scares me.
 
 [00:51:13] Art Bell:  
 And you really believe that could occur? It's happened before.
@@ -461,7 +479,7 @@ Well, let's just say we drop average temperature in Europe only 10 to 20 degrees
 All right.
 
 [00:51:29] Peter D. Ward:  
-And now we're going from, say, a nice 70 degree day in summer in England, as you can get those, it rains a lot, to 50 degrees.
+And now we're going from, say, a nice 70-degree day in summer in England, as you can get those, it rains a lot, to 50 degrees.
 
 [00:51:37] Art Bell:  
 Right.
@@ -473,43 +491,43 @@ But we have the same change where you have an average temperature maybe 40 degre
 Right.
 
 [00:51:43] Peter D. Ward:  
-Now your crop time is very much reduced. You don't get those nice long, sort of autumny days that European crops depend upon. And in 10-year period, you could have massive famine. So the European situation is very very critical. What would cause this is a change in the Atlantic water circulation patterns.
+Now your crop time is very much reduced. You don't get those nice long, sort of autumny days that European crops depend upon. And in 10-year period, you could have massive famine. So the European situation is very, very critical. What would cause this is a change in the Atlantic water circulation patterns.
 
 [00:52:05] Art Bell:  
 Yes, indeed.
 
 [00:52:06] Peter D. Ward:  
-And Europe is warmed by the Gulf Stream. The Gulf Stream simply has to slightly change configuration, and Europe goes into what happened actually in about 1200 was called a Little Ice Age, and Europe got very cold. And this is what threw all the Vikings out of Greenland. We had one of these temperature changes, and Greenland at that time was a wonderful warm place. It was warm enough to grow wine on it because the Vikings were growing grapes, and in ten years it froze, and they were tossed out of these colonies. Now we could go right back to that in the ten-year time period, and it is terrifying.
+And Europe is warmed by the Gulf Stream. The Gulf Stream simply has to slightly change configuration, and Europe goes into what happened actually in about 1200 was called a Little Ice Age, and Europe got very cold. And this is what threw all the Vikings out of Greenland. We had one of these temperature changes, and Greenland at that time was a wonderful warm place. It was warm enough to grow wine on it because the Vikings were growing grapes, and in 10 years it froze, and they were tossed out of these colonies. Now we could go right back to that in the 10-year time period, and it is terrifying.
 
 [00:52:40] Art Bell:  
-Well, I wrote a book with Whitley Strieber called The Coming Global Superstorm, and it actually talked about exactly what you just said as the beginning of the sad affair that follows. It's a work of science fiction, but it talked about a change in the Atlantic currents and what that would do, beginning in Europe.
+Well, I wrote a book with Whitley Strieber called *The Coming Global Superstorm*, and it actually talked about exactly what you just said as the beginning of the sad affair that follows. It's a work of science fiction, but it talked about a change in the Atlantic currents and what that would do, beginning in Europe.
 
 [00:53:00] Peter D. Ward:  
-Yes, yes, Europe is is ground zero for this.
+Yes, yes, Europe is ground zero for this.
 
 [00:53:03] Art Bell:  
-You betcha. And so, and I talked about the you know fast climate change. And when we wrote the book, we were oh boy, did we get in trouble? I was on NBC, and they gave me real tough way to go, and saying, "Look, if any of this was really true, wouldn't it be in the mainstream press? Wouldn't-" and just really gave me a rough time. A year later, I came back on the Today Show, the NBC Today Show, and it was February fifth, the day I came back to the radio. And in U.S. News and World Report, they had a headline, "Scary Weather," and it detailed the rapid climate change that may be coming, and that we're beginning to see signs of. And I held it up for NBC that morning and reminded them one year later. Said, "Here, is this mainstream enough for you, U.S. News and World Report?" And so it seems as though we're in the middle of a change right now. Today, where I live here in Nevada, all day long. We had fifty mile per hour unrelenting winds. It was horrible. I mean, everywhere has their own little horror story to tell about how the weather is changing with respect to how it generally or normally is. How much more violent everything is becoming.
+You betcha. And so- and I talked about the, you know, fast climate change. And when we wrote the book, we were- oh boy, did we get in trouble! I was on NBC, and they gave me a real tough way to go, and saying, "Look, if any of this was really true, wouldn't it be in the mainstream press? Wouldn't-" and just really gave me a rough time. A year later, I came back on the Today Show, the NBC Today Show, and it was February 5th, the day I came back to the radio. And in *U.S. News and World Report*, they had a headline, "Scary Weather," and it detailed the rapid climate change that may be coming, and that we're beginning to see signs of. And I held it up for NBC that morning and reminded them one year later. Said, "Here, is this mainstream enough for you, *U.S. News and World Report*?" And so it seems as though we're in the middle of a change right now. Today, where I live here in Nevada, all day long we had 50-mile-per-hour unrelenting winds. It was horrible. I mean, everywhere has their own little horror story to tell about how the weather is changing with respect to how it generally or normally is. How much more violent everything is becoming.
 
 [00:54:18] Peter D. Ward:  
-Well, I agree with you entirely. I'm in the midst of writing a new book with my partner Don Brownlee. Don was my co-author on Rare Earth, and Don is, he's not chopped liver as a scientist. He is a member of the National Academy of Sciences and is the project investigator on Project Stardust, a NASA satellite that's collecting a comet and will come back to Earth in six years.
+Well, I agree with you entirely. I'm in the midst of writing a new book with my partner Don Brownlee. Don was my co-author on *Rare Earth*, and Don is- he's not chopped liver as a scientist. He is a member of the National Academy of Sciences and is the project investigator on Project Stardust, a NASA satellite that's collecting a comet and will come back to Earth in six years.
 
 [00:54:40] Art Bell:  
 Oh yes.
 
 [00:54:41] Peter D. Ward:  
-So our book is called The Ends of the World, and we are taking the best science that we know and predicting how the Earth and its habitability will come about, how the end of that will occur. So we're not. Neither of us. We suspect that neither of us are crackpots. And the publishing world actually bid this book wonderfully up for us. But it is something that no one really has thought about. It's not just kind of the stark, raving view of how the world will end, but what is the best information? And we go back to climate records and we go back to geological evidence, and we have some pretty clear trends of how we will transform from this warm, benevolent world to a much worse place.
+So our book is called *The Ends of the World*, and we are taking the best science that we know and predicting how the Earth and its habitability will come about, how the end of that will occur. So we're not- neither of us- we suspect that neither of us are crackpots. And the publishing world actually bid this book wonderfully up for us. But it is something that no one really has thought about. It's not just kind of the stark, raving view of how the world will end, but what is the best information? And we go back to climate records and we go back to geological evidence, and we have some pretty clear trends of how we will transform from this warm, benevolent world to a much worse place.
 
 [00:55:21] Art Bell:  
 Well, if we do go back through the courtesy of ice samples, core in the Antarctic or whatever, what do we learn? How many times has this occurred? Has it been as drastic each time? Are some worse than others from a percentage of change point of view? What do we learn?
 
 [00:55:41] Peter D. Ward:  
-Some are worse, some aren't. Some the most rapid, of course, is 10 years, and some take many hundreds of years. And I think your listeners can take hope in the fact that there is really a good chance that all of our lives will go by and nothing really drastic might happen. Although I live in Seattle, Washington, and having just experienced a pretty major earthquake here, and knowing that I'm in one of the most riskiest places on earth, I you worry because I have two children. I worry about my children, and now I'm in a position where I need to worry about my children's children because that's the sort of scale, timescale we need to worry about. Is our grandkids could definitely be seeing the end of habitability as we know it? This wonderful, kind of constant climate that we're in, where a farmer can plant a crop and have a pretty good expectation that climate will stay constant enough to get a harvest.
+Some are worse, some aren't. Some- the most rapid, of course, is 10 years, and some take many hundreds of years. And I think your listeners can take hope in the fact that there is really a good chance that all of our lives will go by and nothing really drastic might happen. Although I live in Seattle, Washington, and having just experienced a pretty major earthquake here, and knowing that I'm in one of the most riskiest places on earth, I- you worry because I have two children. I worry about my children, and now I'm in a position where I need to worry about my children's children because that's the sort of scale, timescale we need to worry about, is our grandkids could definitely be seeing the end of habitability as we know it, this wonderful, kind of constant climate that we're in, where a farmer can plant a crop and have a pretty good expectation that climate will stay constant enough to get a harvest.
 
 [00:56:34] Art Bell:  
 Well, we worry a little bit about our children and hardly at all about their children.
 
 [00:56:40] Peter D. Ward:  
-Well, that
+Well, that-
 
 [00:56:40] Art Bell:  
 We don't think that far ahead.
@@ -518,49 +536,49 @@ We don't think that far ahead.
 No, we do not.
 
 [00:56:43] Art Bell:  
-Now, what is what do you think about this great global warming controversy? Is the hand of man materially affecting the weather change on our planet? Is it? Is it a? What percentage of the change do you think we could have a hand in?
+Now, what is- what do you think about this great global warming controversy? Is the hand of man materially affecting the weather change on our planet? Is it- is it a- what percentage of the change do you think we could have a hand in?
 
 [00:57:01] Peter D. Ward:  
-Well, we're certainly changing it. The very ironic aspect of all this is that our global warming could tip us into the next ice age. And this seems counterintuitive. You say, well, global warming, that's the end of ice ages, right? But we change. Of course, the ocean circulation patterns are the major thermostat on the planet. If we warm the oceans, we can begin changing these circulation patterns, causing places like Europe, paradoxically, to get colder. And Europe, the northern hemisphere, is loaded with people. As we know, we have these artificially warm places. The populations are gigantic, and so the catastrophe is the disruption of agriculture, mass famine, and the breakdown of all the very thin treaties. I mean, let's look at Yugoslavia. Those people live together for thousands of years. They all hate one another, and they're in pretty good times. Now let's take Yugoslavia and starve them, and make that all of Europe, and you really have a recipe for catastrophe.
+Well, we're certainly changing it. The very ironic aspect of all this is that our global warming could tip us into the next ice age. And this seems counterintuitive. You say, "Well, global warming, that's the end of ice ages, right?" But we change- of course, the ocean circulation patterns are the major thermostat on the planet. If we warm the oceans, we can begin changing these circulation patterns, causing places like Europe, paradoxically, to get colder. And Europe, the northern hemisphere, is loaded with people. As we know, we have these artificially warm places. The populations are gigantic, and so the catastrophe is the disruption of agriculture, mass famine, and the breakdown of all the very thin treaties. I mean, let's look at Yugoslavia. Those people have lived together for thousands of years. They all hate one another, and they're in pretty good times. Now let's take Yugoslavia and starve them, and make that all of Europe, and you really have a recipe for catastrophe.
 
 [00:58:02] Art Bell:  
 Would our misfortune at this latitude be somebody else's good fortune at another latitude?
 
 [00:58:12] Peter D. Ward:  
-Well, yes and no. It's you know a little good news and a lot of really bad news. Let's say that we get a very cool Europe, and what we're doing now is we have we are condensing downward to where you can grow crops. That you really need your grasslands. Let's face it, most of the world's population lives on grain of some sort. We eat a lot of meat, of course, but it is grain that sustains us, and it is grain that will have to sustain us in the future. Grain itself is really a product of the long climate constancy we've had for the last ten thousand years. If we start perturbing climate, we begin changing these vegetation belts. Then we have this ability not to feed everybody. And I'm a parent. I'll do anything I have to do to make sure my kids eat. And we're all that have kids in that same boat.
+Well, yes and no. It's, you know, a little good news and a lot of really bad news. Let's say that we get a very cool Europe, and what we're doing now is we have- we are condensing downward to where you can grow crops. That you really need your grasslands. Let's face it, most of the world's population lives on grain of some sort. We eat a lot of meat, of course, but it is grain that sustains us, and it is grain that will have to sustain us in the future. Grain itself is really a product of the long climate constancy we've had for the last 10,000 years. If we start perturbing climate, we begin changing these vegetation belts. Then we have this ability not to feed everybody. And I'm a parent. I'll do anything I have to do to make sure my kids eat. And we're all that have kids in that same boat.
 
 [00:59:02] Art Bell:  
 And we would all go to that length, I'm sure, to feed them.
 
 [00:59:05] Peter D. Ward:  
-Boy, I sure go to any length to keep my kids alive.
+Boy, I'd sure go to any length to keep my kids alive.
 
 [00:59:07] Art Bell:  
-Of course. But again, my question would be: If Europe can no longer grow crops and feed itself. Would the more temperate zones shift south toward northern Africa, or you know, in other words, would some other areas suddenly benefit?
+Of course. But again, my question would be: If Europe can no longer grow crops and feed itself, would the more temperate zones shift south toward northern Africa, or you know, in other words, would some other areas suddenly benefit?
 
 [00:59:26] Peter D. Ward:  
-Some would, but the other aspect of this is that a world that goes into ice becomes a world that is drier. The ice ages are really terrible times for a large human population. Again, my coauthor Brownlee and I. Here's a strange thing: during the ice ages, winds are faster. You were talking about 50 mile an hour winds
+Some would, but the other aspect of this is that a world that goes into ice becomes a world that is drier. The ice ages are really terrible times for a large human population. Again, my coauthor Brownlee and I- here's a strange thing: during the ice ages, winds are faster. You were talking about 50-mile-an-hour winds.
 
 [00:59:45] Art Bell:  
 All day long.
 
 [00:59:46] Peter D. Ward:  
-How would you feel if there were 100 mile an hour winds every day, all day?
+How would you feel if there were 100-mile-an-hour winds every day, all day?
 
 [00:59:50] Art Bell:  
-Well, I have a hundred foot tower above me that I put up that I'm very proud of, and I wouldn't like that at all.
+Well, I have a 100-foot tower above me that I put up that I'm very proud of, and I wouldn't like that at all.
 
 [00:59:56] Peter D. Ward:  
-Well, you that's pretty much a recipe for what happens in the front of glaciers, we get these gigantic deposits called loess, L-O-E-S-S. We have lots of these around the world. This is caused by these hundred mile an hour winds pushing dust. Brownlee and I calculate that jet travel will become impossible, just as you can no longer fly over a volcano because of all the dust coming up. It corrodes the inside of jet engines. In these conditions, no jet travel will be possible just south of any of the glaciers because you have so much dust in the air you cannot run jet engines. So we're kicked back as propeller technology is the first guess.
+Well, you- that's pretty much a recipe for what happens in the front of glaciers. We get these gigantic deposits called loess, L-O-E-S-S. We have lots of these around the world. This is caused by these 100-mile-an-hour winds pushing dust. Brownlee and I calculate that jet travel will become impossible, just as you can no longer fly over a volcano because of all the dust coming up. It corrodes the inside of jet engines. In these conditions, no jet travel will be possible just south of any of the glaciers because you have so much dust in the air you cannot run jet engines. So we're kicked back as propeller technology is the first guess.
 
 [01:00:33] Art Bell:  
 Wow!
 
 [01:00:34] Peter D. Ward:  
-Little strange things that would so disrupt the planet. World population jumps quickly as we know we're aiming towards 11 billion people in the next century, but with a change of climate conditions, one of these ten-year changes, we could drop off to three billion.
+Little strange things that would so disrupt the planet. World population jumps quickly, as we know. We're aiming towards 11 billion people in the next century, but with a change of climate conditions, one of these 10-year changes, we could drop off to 3 billion.
 
 [01:00:50] Art Bell:  
-One other question: with a change like this, right now we're seeing retreat of glaciers almost worldwide at a scary rate. They're really retreating. Oh, it's incredible! Down in the Antarctic, we're seeing pieces, very large pieces, beginning to break off or threatened to break off from the mainland ice pack, which of course then adds to the totality of the water in the oceans. And so, what happens at the poles?
+One other question: with a change like this, right now we're seeing retreat of glaciers almost worldwide at a scary rate. They're really retreating. Oh, it's incredible! Down in the Antarctic, we're seeing pieces, very large pieces, beginning to break off or threaten to break off from the mainland ice pack, which of course then adds to the totality of the water in the oceans. And so, what happens at the poles?
 
 [01:01:18] Peter D. Ward:  
 Well, same thing. Unfortunately, let's take the opposite case now. Let's have scenario two, and again, the world climate is so complicated. Let's say the global warming does not shift that current. Europe stays where it is, but that we start getting really much hotter, much faster.
@@ -575,13 +593,13 @@ And the second scenario is just as scary as the first scenario because instead o
 Right.
 
 [01:01:49] Peter D. Ward:  
-Except if you move grain north, because the days are so short in the winter, they're long in the summer, but nevertheless, you get one less crop in. You don't get that nice mid latitude winter wheat. So once again, we're looking at tropical regions growing, and what we get then is again a lowered grain harvest. We are really in a perfect optimal position where we are now for feeding all these people. If we get either warmer or colder, we're going to have mass starvation.
+Except if you move grain north, because the days are so short in the winter, they're long in the summer, but nevertheless, you get one less crop in. You don't get that nice mid-latitude winter wheat. So once again, we're looking at tropical regions growing, and what we get then is again a lowered grain harvest. We are really in a perfect optimal position where we are now for feeding all these people. If we get either warmer or colder, we're going to have mass starvation.
 
 [01:02:18] Art Bell:  
 And of course, we're getting more people.
 
 [01:02:21] Peter D. Ward:  
-We're getting a lot more people, a lot more people. You know, Art, I travel a lot. I'm very lucky in that my job takes me to so many places. But I've spent, I guess, I go to Africa twice a year, and I go to both North Africa and South Africa. And we always think about the equatorial parts of Africa as having the huge population run up. And in Kenya, for instance, there's six kids per family.
+We're getting a lot more people, a lot more people. You know, Art, I travel a lot. I'm very lucky in that my job takes me to so many places. But I've spent, I guess- I go to Africa twice a year, and I go to both North Africa and South Africa. And we always think about the equatorial parts of Africa as having the huge population run-up. And in Kenya, for instance, there's six kids per family.
 
 [01:02:45] Art Bell:  
 Right.
@@ -590,19 +608,19 @@ Right.
 But North Africa is the area with some of the highest population growth in the world. It is the Arab countries that are just populating beyond belief. Tunisia is bursting at the seams, and so is Morocco. And you have very marginally habitable regions as it is now. Tunisia is really the grain belt as it was all the way back for the Romans, back to Carthage. Any sort of climate change there, and you have a gigantic population of Arabs who are starving and become militants. So we're really looking at this bursting world. Look at India. Look at China. These are areas that the population growth is just beyond belief.
 
 [01:03:22] Art Bell:  
-Well, we like to believe that we're now we have evolved somehow, consciousness wise, and we won't have these big wars anymore.
+Well, we like to believe that we're now- we have evolved somehow, consciousness-wise, and we won't have these big wars anymore.
 
 [01:03:31] Peter D. Ward:  
 Yeah, right.
 
 [01:03:32] Art Bell:  
-But if nations began to starve, they get very dangerous. I mean, even North Korea right now, which is starving, is considered to be a very very dangerous place for the rest of the world just because they are starving to death. So, Professor. We're at the bottom of the hour. We'll pick this up in a moment. He's right. What do you think? Have we evolved our consciousness to the point where we would starve politely? Do you think, or do you think we might go to war over food? I think we're pretty warlike, actually.
+But if nations began to starve, they get very dangerous. I mean, even North Korea right now, which is starving, is considered to be a very, very dangerous place for the rest of the world just because they are starving to death. So, Professor, we're at the bottom of the hour. We'll pick this up in a moment. He's right. What do you think? Have we evolved our consciousness to the point where we would starve politely? Do you think, or do you think we might go to war over food? I think we're pretty warlike, actually.
 
 [01:06:16] Art Bell:  
 My guest is Professor Peter D. Ward, a professor of geological sciences, adjunct professor of zoology. Now that's interesting. That might fit right in, actually. He's a professor at the University of Washington, Seattle, and we're talking about mass extinction, and the reasons for it. So stay right where you are.
 
 [01:07:10] Art Bell:  
-Once again, Professor Ward, Professor, welcome back.
+Once again, Professor Ward. Professor, welcome back.
 
 [01:07:13] Peter D. Ward:  
 Thank you, Art.
@@ -617,13 +635,13 @@ Well, if there's anything that the history of life on this planet has shown is t
 So inevitable.
 
 [01:07:39] Peter D. Ward:  
-Inevitable. But that said, also, I'm almost alone among my colleagues and friends in thinking that, of all the species on Earth, we are the least susceptible to extinction. I tend to view humans as a good pair of Levi's, kind of extinction proof. You can't bust us, and I'd be happy to debate that with almost anybody.
+Inevitable. But that said, also, I'm almost alone among my colleagues and friends in thinking that, of all the species on Earth, we are the least susceptible to extinction. I tend to view humans as a good pair of Levi's, kind of extinction-proof. You can't bust us, and I'd be happy to debate that with almost anybody.
 
 [01:08:01] Art Bell:  
 All right. There already have been a number of species that, in our lifetimes, we have seen just go away.
 
 [01:08:08] Peter D. Ward:  
-Oh, very very quickly, and it's happening at an increasing pace. I have the sad duty of going to Hawaii this past year. I was filming actually an adaptation of one of my books about mass extinction for a PBS series.
+Oh, very, very quickly, and it's happening at an increasing pace. I have the sad duty of going to Hawaii this past year. I was filming actually an adaptation of one of my books about mass extinction for a PBS series.
 
 [01:08:23] Art Bell:  
 Right.
@@ -635,10 +653,10 @@ And one of my friends there has been trying to keep Hawaiian land snails alive. 
 All right, answer me this: Why is this snail important, one way or the other?
 
 [01:09:22] Peter D. Ward:  
-Well, let's put it this way: If we were to go back 64 million years ago and see a little tiny rat-like creature that had survived the giant catastrophic death of the dinosaurs via impact, who would say that that little rat would someday be us? And who could say that that snail, that humble little snail itself, through odd evolutionary scenarios, true does not also lead to intelligence.
+Well, let's put it this way: If we were to go back 64 million years ago and see a little tiny rat-like creature that had survived the giant catastrophic death of the dinosaurs via impact, who would say that that little rat would someday be us? And who could say that that snail, that humble little snail itself, through odd evolutionary scenarios, does not also lead to intelligence?
 
 [01:09:49] Art Bell:  
-Very true. But what about? I guess I was about to say the natural selection of nature, because extinctions do occur naturally, man around or not.
+Very true. But what about- I guess I was about to say the natural selection of nature, because extinctions do occur naturally, man around or not.
 
 [01:10:02] Peter D. Ward:  
 Oh sure.
@@ -659,7 +677,7 @@ Well, certainly the rate of extinction now is higher than any time since 65 mill
 Oh, no kidding.
 
 [01:10:22] Peter D. Ward:  
-Oh yeah, we are in a time that is approaching the rate of extinction. If we prorate it now over the next several thousand years, we kill off about half of the species on the planet, which is exactly what happened with the death of the dinosaurs. It wasn't just dinosaurs that went out; it was fifty to sixty percent of all species. So much of what I do, my research, is tracking these mass extinctions, trying to compare what happens now to what happened in the past.
+Oh yeah, we are in a time that is approaching the rate of extinction. If we prorate it now over the next several thousand years, we kill off about half of the species on the planet, which is exactly what happened with the death of the dinosaurs. It wasn't just dinosaurs that went out; it was 50 to 60% of all species. So much of what I do, my research, is tracking these mass extinctions, trying to compare what happens now to what happened in the past.
 
 [01:10:45] Art Bell:  
 When the dinosaurs bit it, what was left? You say about half of everything got zapped. What tended to survive the big rock?
@@ -668,7 +686,7 @@ When the dinosaurs bit it, what was left? You say about half of everything got z
 Well, you know, it's real interesting. Three weeks ago, I was lecturing at Los Alamos, where we build all our nuclear weapons, and that same question was asked me, and I told them, and I got a great laugh, is that those that could produce bomb shelters survived. And these people in Los Alamos thought it was a great joke, but that's the reality. Anything that could burrow and anything that could excavate or get underground.
 
 [01:11:18] Art Bell:  
-Yeah, that's Los Alamos type humor.
+Yeah, that's Los Alamos-type humor.
 
 [01:11:21] Peter D. Ward:  
 Oh, they loved it.
@@ -677,19 +695,19 @@ Oh, they loved it.
 Uh-huh. So anything that could go underground, and that that might be true of the next mass extinction as well.
 
 [01:11:31] Peter D. Ward:  
-Yeah, I think things that can get through really bad times will survive. The trouble is, big animals can never get underground. So really big stuff like dinosaurs, they couldn't get away from all the nasty environmental effects of this impact. Now, what has to happen? Animals and plants that can escape us, our presence, will be okay. So I think most of the oceans' deep sea creatures, we have yet to really penetrate the deepest parts of the oceans in any meaningful way, and the deep sea is okay, but stuff on land isn't.
+Yeah, I think things that can get through really bad times will survive. The trouble is, big animals can never get underground. So really big stuff like dinosaurs, they couldn't get away from all the nasty environmental effects of this impact. Now, what has to happen? Animals and plants that can escape us, our presence, will be okay. So I think most of the oceans' deep-sea creatures, we have yet to really penetrate the deepest parts of the oceans in any meaningful way, and the deep sea is okay, but stuff on land isn't.
 
 [01:12:03] Art Bell:  
 So life would continue even another catastrophic event of even that magnitude. Life would continue at some level, and eventually, no doubt, if you believe in evolution, crawl back up on land and begin again.
 
 [01:12:19] Peter D. Ward:  
-Oh yeah, and I think it would be very difficult. Even these almost say planet sterilizing impact events, which there have been a handful in the last 500 million years, things survive, things get through. There's always little refuges, but we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
+Oh yeah, and I think it would be very difficult. Even these almost, say, planet-sterilizing impact events, which there have been a handful in the last 500 million years, things survive, things get through. There's always little refuges, but we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
 
 [01:12:45] Art Bell:  
 Well, you can't even rule out the rock scenario. I think we've identified one out of ten Earth-crossing asteroids.
 
 [01:12:52] Peter D. Ward:  
-Oh, there's plenty out there, and certainly I have a lot of friends in that business. And it is enough to really be sobering. You talk to these people, and I was, I had the privilege of knowing the late Gene Shoemaker, who spent a lot of his time peering out through telescopes trying to find these things.
+Oh, there's plenty out there, and certainly I have a lot of friends in that business. And it is enough to really be sobering. You talk to these people, and I was- I had the privilege of knowing the late Gene Shoemaker, who spent a lot of his time peering out through telescopes trying to find these things.
 
 [01:13:08] Art Bell:  
 As does his wife.
