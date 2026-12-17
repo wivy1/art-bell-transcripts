@@ -2083,13 +2083,19 @@ Gee, I've listened to you since probably the mid '80s.
 A long time.
 
 [02:42:00] Caller 33 (Eric):  
-Time, long time. I started in the state of Washington, and and now I live in the Englewood, Colorado area. I see. And first time I've ever gotten through.
+Long time. I started in the state of Washington, and now I live in the Englewood, Colorado area.
+
+[02:42:06] Art Bell:  
+I see.
+
+[02:42:08] Caller 33 (Eric):  
+And first time I've ever gotten through.
 
 [02:42:10] Art Bell:  
-Well,
+Well, there.
 
 [02:42:10] Caller 33 (Eric):  
-There now I can buy a real talk. But I just wanted to thank you for your years of enjoyment. I'm kind of like you. Some of the things that you do, we have a talk show host up here that really thinks you're nuts. Nuts, yeah. But he doesn't listen. He doesn't. I'm surprised they don't have real talks. You know, he had a well.
+Now I can buy a Reel-Talk. But I just wanted to thank you for your years of enjoyment. I'm kind of like you. Some of the things that you do, we have a talk show host up here that really thinks you're nuts. Nuts, yeah. But he doesn't listen. He doesn't. I'm surprised they don't have real talks. You know, he had a well.
 
 [02:42:34] Art Bell:  
 There's a good reason for that. A lot of them think I'm nuts or say I'm nuts, and it's because they don't understand what I'm doing. They don't understand why it's popular, and therefore it is to them threatening. So, you know, I've given up a long time ago on the people taking potshots at me. Let them take potshots. Who cares?
