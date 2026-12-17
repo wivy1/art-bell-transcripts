@@ -559,7 +559,7 @@ Well, here in Bakersfield today, our news station put on a segment where an NBC 
 Yeah, that's one of the complaints, and some of the people who file complaints and lawsuits will will get a piece of that money.
 
 [00:47:20] Caller 6:  
-You know, I just I can't believe because there's certain Denny's my husband and I happen to frequent all the time at all hours of the night and and and him and I actually have a certain amount of of Indian blood in us and I'm sure a lot of people do. I just can't believe that in this day and age this is going on. It shocked me.
+You know, I just I can't believe because there's certain Denny's my husband and I happen to frequent all the time at all hours of the night and him and I actually have a certain amount of of Indian blood in us and I'm sure a lot of people do. I just can't believe that in this day and age this is going on. It shocked me.
 
 [00:47:38] Art Bell:  
 It is shocking. I agree with you. It is shocking. And I I too I I kind of wondered, you know, I thought, well, this is an important story, but what angle do I take on it earlier tonight? And what I thought of is, will it ever end, either in America or worldwide? This that you know, we've got enough things that divide us already. Why in the hell do we have to be divided by skin color?
@@ -649,7 +649,7 @@ Yes, I believe. I believe that that we are. We, you know, there's been many, man
 Oh yes.
 
 [00:52:05] Caller 7 (Jerry):  
-And you know, there's a lot of discussion about why that is. And without going into my whole dissertation on that, I really believe that we are. That we are. We are spiritual beings. The the the force that gives us life is very mysterious.
+And you know, there's a lot of discussion about why that is. And without going into my whole dissertation on that, I really believe that we are. That we are. We are spiritual beings. The force that gives us life is very mysterious.
 
 [00:52:25] Art Bell:  
 Well, there's two ways to look at it. Either the human mind once used a lot more of its brain, and now is actually using less. Kind of depressing, or the other way around-that we are progressing, that evolution continues with the hand of God. Thank you, and that we will eventually use more and more of our brain. That's a more pleasant one to believe.
@@ -996,7 +996,7 @@ I understand. Well, give KTUC a call when you can.
 All right. Have a good night.
 
 [01:09:53] Art Bell:  
-Thank you very much. And good morning. You know, I I know. I I I wish we were on a little earlier in Tucson as well, but all things in good time. You're on the wild card line. You're on the air. Good morning.
+Thank you very much. And good morning. You know, I I know. I wish we were on a little earlier in Tucson as well, but all things in good time. You're on the wild card line. You're on the air. Good morning.
 
 [01:10:09] Caller 12 (Bryce):  
 Good morning, Art.
@@ -1101,7 +1101,7 @@ You know, and it gets so big that it starts thinking for itself.
 Yes, one of the great ones was the Forbin Project.
 
 [01:14:59] Caller 13:  
-Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it it it demolishes its creator?
+Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it demolishes its creator?
 
 [01:15:19] Art Bell:  
 I'm not sure that it's a process that can be reversed. You know, it sounds good, unplug it. But the way civilization is going right now, and the social structure appears to be breaking down, I'm not sure the answer is that there's a way to stop it. Now I'm the one who's digging out the depression. Thank you very much for the call.
@@ -1738,7 +1738,7 @@ Well, you call you call names. Well, let me hear you document it. What is selfis
 Oh no! Oh, not supporting med a health care for working people who don't have it. Not supporting expanding welfare training. We could go on and on and on for days on that.
 
 [01:49:05] Art Bell:  
-Well, we could, but I I I would say that conservatives are merely not stupid.
+Well, we could, but I would say that conservatives are merely not stupid.
 
 [01:49:10] Caller 22 (Charlie Liberal):  
 No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
@@ -2075,7 +2075,7 @@ Because I don't agree with absolutely everything you say,
 Right?
 
 [02:00:05] Caller 25 (Ron):  
-But a lot of it. But I wanted to comment on that program on Dateline NBC tonight. I've read a lot of these type of books and and and listened to a lot of different Laura Lee show and your show and Dreamland et cetera, and heard a lot of different you know discussions on this. It was it was very good. I thought it was well done. Patty Duke was a great host for that. She you know she brought a level of sincerity across. One thing that upsets me though is it seems so unfair. Now doesn't it seem to you a little bit that God is a little bit politically incorrect?
+But a lot of it. But I wanted to comment on that program on Dateline NBC tonight. I've read a lot of these type of books and listened to a lot of different Laura Lee show and your show and Dreamland et cetera, and heard a lot of different you know discussions on this. It was it was very good. I thought it was well done. Patty Duke was a great host for that. She you know she brought a level of sincerity across. One thing that upsets me though is it seems so unfair. Now doesn't it seem to you a little bit that God is a little bit politically incorrect?
 
 [02:00:32] Art Bell:  
 In in what sense?
