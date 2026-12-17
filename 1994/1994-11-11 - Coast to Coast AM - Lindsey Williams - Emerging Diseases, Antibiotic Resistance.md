@@ -189,7 +189,7 @@ Yes, yes, really, truly frightening. And I wonder, in Zaire, what stopped it, Li
 According to let's see, Richard Preston, who wrote the book, there was no rhyme no reason. It began, it stopped, it could break out again, and he said it could spread because of modern day air travel all over the world in no time flat.
 
 [00:16:41] Art Bell:  
-God, that's right, Dina. And I've always wondered what a terrible end for the human race. Instead of some man generated catastrophe like a nuclear war, to in ten or twenty hours, and with international air travel, it would be entirely possible the human race basically expires.
+God, that's frightening. And I've always wondered what a terrible end for the human race. Instead of some man generated catastrophe like a nuclear war, to in ten or twenty hours, and with international air travel, it would be entirely possible the human race basically expires.
 
 [00:17:00] Lindsey Williams:  
 Well, in Richard Preston's book, he says five hundred and fifty thousand were killed by the influenza pandemic of 1918-19. He says that was before modern day air travel.
