@@ -71,7 +71,7 @@ Yes, you're right. I will be out of office on July 1st, and so will all members 
 The United States is a great force in the world, or at least we always have been, and I'm sure that many there look to the United States for some guidance, some help. What are you- what signals are the pro-democracy groups getting officially from the United States?
 
 [00:09:21] Emily Lau Wai-hing:  
-Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seem to be just lip service. And it's not just about Hong Kong; it's over human rights in general. Yes. Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just- they're just after money.
+Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seems to be just lip service. And it's not just about Hong Kong; it's over human rights in general. Yes. Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just- they're just after money.
 
 [00:10:13] Art Bell:  
 Well, okay, we will come back to that. How wrong do you think it is likely to go? I mean, what is your real sense now of what China is going to do? There is a change there now in leadership. Is there any change in the political direction of China?
@@ -583,7 +583,7 @@ It's real news, and I and everybody else appreciates it. For Emily, I'm real int
 No, that's a good question. In fact, when I was in Hong Kong, I watched them making a movie, and in the movie there was a demonstration going on, a very political movie. And so it is a good question. What do you think will happen to the arts in Hong Kong?
 
 [01:10:02] Emily Lau Wai-hing:  
-Well, I think anything to do with free thinking, the Chinese will want to control. And I mean, for many years we do not see many political movies in Hong Kong. The artists have always, I mean, according to me, I mean, I think they always have been quite self-censoring. And not too long ago, they even took their films to the local New China News Agency, which is the de facto Chinese embassy, and ask them to edit. So I don't really see much hope of the artists being able- being given all the freedom for them to be creative after 1997.
+Well, I think anything to do with free thinking, the Chinese will want to control. And I mean, for many years we do not see many political movies in Hong Kong. The artists have always, I mean, according to me, I mean, I think they always have been quite self-censoring. And not too long ago, they even took their films to the local New China News Agency, which is the de facto Chinese embassy, and asked them to edit. So I don't really see much hope of the artists being able- being given all the freedom for them to be creative after 1997.
 
 [01:10:46] Art Bell:  
 What do you think will happen to tourism? Tourism is very important to Hong Kong, Emily. I was one of those tourists, and there are- have been so many millions coming to Hong Kong, not so many into China. After the takeover, what do you think will happen to the tourist dollars?
@@ -724,7 +724,7 @@ Emily, but what he was saying was that traditionally with China, forward public 
 Exactly, and I think the Chinese have responded to such pressures. They have released political dissidents, and we have a journalist in Hong Kong who has been locked up and has been given 12 years for stealing state financial secrets when he just wrote an economic story. And what happened to him recently? He was released after being kept in jail for three years. Why did they release him? Of course, it's a sop to public opinion.
 
 [01:22:48] Art Bell:  
-Public opinion. All right. Well, then I guess I should ask you. The interview is almost over, so I should ask you the same question they ask you in New Zealand, Emily. If you are arrested, what would you like those who support you to do?
+Public opinion. All right. Well, then I guess I should ask you. The interview is almost over, so I should ask you the same question they asked you in New Zealand, Emily. If you are arrested, what would you like those who support you to do?
 
 [01:23:07] Emily Lau Wai-hing:  
 Well, I hope they will find someone influential and get the person to help. And I hope they would. And it's not just for me, really. If any of us in the pro-democracy movement in Hong Kong should get into trouble, I hope people in America, people in the international community, will, you know, write to their governments, and also, if they can, start some kind of international campaign to help to get these people released.
@@ -1402,7 +1402,7 @@ Hello, Art.
 Hello.
 
 [02:22:45] Caller 17 (Jason):  
-Hi, this is Jason, Vancouver, Washington.
+Hi, this is Jason from Vancouver, Washington.
 
 [02:22:48] Art Bell:  
 Hi, Jason.
@@ -1447,7 +1447,7 @@ Yeah.
 Uh huh.
 
 [02:23:32] Caller 17 (Jason):  
-Well, he was talking, you know, some about researching Indian legends. And I know there's a guy up in Kelso or Longview area of Washington, over here on the western side of the Cascades.
+Well, he was talking, you know, something about researching Indian legends. And I know there's a guy up in Kelso or Longview area of Washington, over here on the western side of the Cascades.
 
 [02:23:43] Art Bell:  
 Yes.
@@ -1930,7 +1930,7 @@ Well, that's for somebody else to decide. Hey, listen, I got a Levitron story fo
 All right.
 
 [02:46:24] Caller 25 (Pat):  
-I've been telling my friends that I've been getting all these mystical powers from a lot of concentration and lot of time off for work because I'm not working right now. I'm on disability, and I've been spooking him about a few things, like you know, one of those bulbs that's in a vacuum and has a black and a white side fins in it and spins when you put light on it.
+I've been telling my friends that I've been getting all these mystical powers from a lot of concentration and a lot of time off of work because I'm not working right now. I'm on disability, and I've been spooking him about a few things, like you know, one of those bulbs that's in a vacuum and has a black and a white side fins in it and spins when you put light on it.
 
 [02:46:45] Art Bell:  
 Yeah.
