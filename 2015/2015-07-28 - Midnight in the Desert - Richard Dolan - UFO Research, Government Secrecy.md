@@ -34,7 +34,7 @@ I'm really glad that you jumped in with this question. First of all, Grant is no
 That's a really good answer. That's a really good answer. How can we know?
 
 [00:09:16] Richard Dolan:  
-It's tricky because, as you mentioned in your intro, I have been looking into this phenomenon for 20 years, which is not as long as probably many of the listeners or other researchers, but it's long enough. And I have turned myself into this field, and the longer that I'm in it, the more I realize that we're dealing with some very very difficult mysteries, and one of them is simply, you know, definitively getting the intentions and motivations of what is the intelligence behind this phenomenon? It's eluded us. I have ideas. I'm sure you have ideas, and I'm happy to speculate about them. But I really can't say that I know for sure.
+It's tricky because, as you mentioned in your intro, I have been looking into this phenomenon for 20 years, which is not as long as probably many of the listeners or other researchers, but it's long enough. And I have thrown myself into this field, and the longer that I'm in it, the more I realize that we're dealing with some very very difficult mysteries, and one of them is simply, you know, definitively getting the intentions and motivations of what is the intelligence behind this phenomenon? It's eluded us. I have ideas. I'm sure you have ideas, and I'm happy to speculate about them. But I really can't say that I know for sure.
 
 [00:09:57] Art Bell:  
 Have you had your own sightings or sighting?
@@ -123,10 +123,10 @@ All right, so here's another one for you. One of the things that we used to rely
 Oh yeah.
 
 [00:22:25] Art Bell:  
-There's just no way that I know that you can actually verify that something you're looking at has not been created or tampered with. We've actually gotten so good with CGI that how do you feel about that? Can photographs be verified as not messed with?
+There's just no way that I know of that you can actually verify that something you're looking at has not been created or tampered with. We've actually gotten so good with CGI that how do you feel about that? Can photographs be verified as not messed with?
 
 [00:22:46] Richard Dolan:  
-I have a really hard time with photographs these days. I can almost I would almost say that I don't even consider them evidence anymore, which is a shame, but for the reason that you're expressing, the ability to fake is so good now. But I would qualify it and say everything in context. So it really comes down to witness testimony combined with photographic evidence. If an investigator is looking into a sighting and you do have multiple witnesses, are let's say independent of each other. You know, there's ways of kind of gauging that, I suppose. And if they have photographic evidence with their testimony, I think you have to look at it obviously and do your best to have it analyzed in a careful way. There are people who are good at detecting CGI effects. No one is probably perfect. I'm disinclined to throw out photographic or video evidence for that matter out of hand, but we do have to be very very very cautious in dealing with it for sure.
+I have a really hard time with photographs these days. I can almost I would almost say that I don't even consider them evidence anymore, which is a shame, but for the reason that you're expressing, the ability to fake is so good now. But I would qualify it and say everything in context. So it really comes down to witness testimony combined with photographic evidence. If an investigator is looking into a sighting and you do have multiple witnesses that are, let's say, independent of each other. You know, there's ways of kind of gauging that, I suppose. And if they have photographic evidence with their testimony, I think you have to look at it obviously and do your best to have it analyzed in a careful way. There are people who are good at detecting CGI effects. No one is probably perfect. I'm disinclined to throw out photographic or video evidence for that matter out of hand, but we do have to be very very very cautious in dealing with it for sure.
 
 [00:23:48] Art Bell:  
 A recent one that I saw that was really intriguing was the cube. Have you seen?
@@ -150,7 +150,7 @@ Well, I mean, I'm doing a lot of different projects right now, so. Is it totally
 Yes, it is. Yeah, yeah.
 
 [00:24:16] Richard Dolan:  
-I'm sure I would have come across it. I don't know. I don't really know what to say about that. I get, you know, people show me UFO videos every, several every week. I mean, I'm constantly being asked to comment, and it's funny to me because I mean, other than the fact that I write about the subject and I've looked at a lot of UFO video. I'm really not any more of an expert on detecting fakes than the next guy out there. There are people who are really skilled at, and I'm not particularly one of them, but I do get shown these things all the time.
+I'm sure I would have come across it. I don't know. I don't really know what to say about that. I get, you know, people show me UFO videos every, several every week. I mean, I'm constantly being asked to comment, and it's funny to me because I mean, other than the fact that I write about the subject and I've looked at a lot of UFO video. I'm really not any more of an expert on detecting fakes than the next guy out there. There are people who are really skilled at it, and I'm not particularly one of them, but I do get shown these things all the time.
 
 [00:24:49] Art Bell:  
 Well, I recently saw an earthquake movie. That then the CGI was so good in it that as they showed California being destroyed, you couldn't tell it from the real thing for the most part. I mean, it was that good. So, you know, we're sort of doomed in the photographic area, I guess.
@@ -232,7 +232,7 @@ By the way, when you get a break or anybody else out there, I got a whole bunch 
 Oh, I just looked at that.
 
 [00:42:33] Art Bell:  
-It's at the top of our. Oh, you did. It's at the top of `ArtBell.com` website right now. If you go there, so Midnight in the Desert. So take a look at it.
+It's at the top of our. Oh, you did. It's at the top of `artbell.com` website right now. If you go there, so Midnight in the Desert. So take a look at it.
 
 [00:42:43] Richard Dolan:  
 I saw an article on it.
@@ -241,7 +241,7 @@ I saw an article on it.
 Yeah, the raw cube is not so good, but the video there is a video associated with it, and it's astounding. I mean, you can actually see this thing breaking out of a cloud. It's pretty amazing.
 
 [00:42:56] Richard Dolan:  
-The photograph I'm in the article I'm seeing, by the way, is really not the best article. It has a lot of irrelevancies in it, but I'm seeing an image of what looks like a black cube and a lot of kind of smoke above it. I don't know if that's the same thing you're seeing. It is quite interesting.
+The photograph I'm seeing, the article I'm seeing, by the way, is really not the best article. It has a lot of irrelevancies in it, but I'm seeing an image of what looks like a black cube and a lot of kind of smoke above it. I don't know if that's the same thing you're seeing. It is quite interesting.
 
 [00:43:12] Art Bell:  
 Yeah, you've got to see the whole video. So when you get a couple of minutes, just click on the video and take a look. It's really astounding. Anyway, so you think that we could take the truth? Do you think it would upset existing institutions?
@@ -600,7 +600,7 @@ It sort of underwrites what you just said, in a way. At least some of it does. T
 Probably. You know, Groom Lake, at least south of Area 51. Excuse me, S-4 south of Area 51. And I think, yeah, I think it's an underground facility there. I think that there are many underground facilities actually throughout the United States. The technology has been there for years, and I think that there is one there. I got the chance to meet Bob Lazar finally, just less than a year ago, in Phoenix at the International UFO Congress, briefly, but it was nice to meet him. George Knapp, friend of mine, introduced us, and Lazar actually gave a much better explication of a lot of what his experience was when he was there back in 1988-89. And yes, I thought he was credible to me. I think most people who listened to him thought he was credible as well. For many years, Stanton Friedman, who I consider a friend and a colleague, has always been a little unhappy with me. I think very unhappy with me because I do credit Lazar's story, but what can I say? I do. I dreaded researching it for my second volume of UFOs and the National Security State. There's so many minefields in the UFO subject, and Lazar's story is certainly one. But after I dove into it, I became acquainted, very acquainted with it. I feel that he is not a liar, and I feel that I think he was telling the truth as he understands it.
 
 [01:38:33] Art Bell:  
-Well, there's one measure that I use. You know, I've been interviewing for years, forever it seems like, and I've noticed that people who tend to not tell the truth, you know, the first time you hear their story, it's like wow, and then the second time you hear their story, there are additional details. Okay, maybe third time you hear their story, there are amazing additional details. Thing about Bob Lazar is, he always tells the same stories.
+Well, there's one measure that I use. You know, I've been interviewing for years, forever it seems like, and I've noticed that people who tend to not tell the truth, you know, the first time you hear their story, it's like wow, and then the second time you hear their story, there are additional details. Okay, maybe third time you hear their story, there are amazing additional details. The thing about Bob Lazar is, he always tells the same story.
 
 [01:39:07] Richard Dolan:  
 Exactly, and he's never cared to speculate beyond what he experienced. He's always been very careful.
@@ -671,7 +671,7 @@ Midnight matters are best handled by those that understand how to move in the da
 Sometimes you want to hear the rest of the story. Sometimes you want to hear the rest of the song. Hi everybody, I am Art Bell. My guest is Richard Dolan, and in this last hour, I would like to open the lines. Now, this will take a slight bit of explanation, as we are new. As you well know, we're very new. So, to ask a question, to call us, number one, I would suggest at your first opportunity that you put Skype on your telephone. Got a smartphone? Apple, Android, whatever. Put Skype on your phone, and then kind of try to call us. And by that I mean put in if you're in North America, America, Canada, MITD 51. That's the way to get us on Skype. MITD 51. And then it'll be on your list of people you call, and you can punch it up at any time. If you're outside of North America, it's simple. You put in MITD 55. MITD 55. Beyond that, we have a public line. So if you have a question for Richard, here is the number: area code 952-225-5278. Once again, 952-225-5278. Richard, we will go to the phones in a moment. I want to find out though if you want to finish a thought or you know get another one out before we do.
 
 [01:47:26] Richard Dolan:  
-Oh gosh, I don't know. I've been, I've really enjoyed my time here with you, Art. We've had a lot of different things that we've been talking about. I guess if I were to finalize any of my thoughts on the subject before we hit the phones, I would just say I think the UFO subject really does constitute the greatest mystery of our time. I've been saying this for a while lately. I really believe it's true, and I say it because I think it has it affects every facet of human civilization that really matters, and our politics, our science, who we are existentially-that is what are human beings vis-a-vis any other beings that are here looking at the nature of space-time reality itself. I mean, there are just so many leading-edge issues that this subject of UFOs touches upon, and the fact that it gets really no love from the establishment media tells me that this is something very, very significant going on. You know, you've got this very important topic, and it is absolutely forbidden to this day to get a serious hearing in the mainstream. I mean, there's some cable stations, History Channel, Sci-Fi that'll do a UFO documentary, but really for the establishment, what I like to call the official reality.
+Oh gosh, I don't know. I've been, I've really enjoyed my time here with you, Art. We've had a lot of different things that we've been talking about. I guess if I were to finalize any of my thoughts on the subject before we hit the phones, I would just say I think the UFO subject really does constitute the greatest mystery of our time. I've been saying this for a while lately. I really believe it's true, and I say it because I think it has it affects every facet of human civilization that really matters, and our politics, our science, who we are existentially-that is what are human beings vis-a-vis any other beings that are here looking at us, the nature of space-time reality itself. I mean, there are just so many leading-edge issues that this subject of UFOs touches upon, and the fact that it gets really no love from the establishment media tells me that this is something very, very significant going on. You know, you've got this very important topic, and it is absolutely forbidden to this day to get a serious hearing in the mainstream. I mean, there's some cable stations, History Channel, Sci-Fi that'll do a UFO documentary, but really for the establishment, what I like to call the official reality.
 
 [01:48:49] Art Bell:  
 Right.
@@ -963,7 +963,7 @@ Good. Well, it's really nice to talk to you and to your guest, Richard. And I ha
 Okay.
 
 [02:07:02] Caller 6 (Mary):  
-On January 7th, about 2:00 a.m. in the morning, my husband had just gotten home from running at the track. He works late, so we began to hear a really loud rumbling noise, and it just continued. And it was uneven. It wasn't smooth like a jet or anything. And it just got louder and louder. It sounded like it was passing right overhead. So we ran outside and looked at the sky, and at first we didn't see anything. But whatever it was sounded massive, and we finally saw lights moving towards the northwest. And there were a couple of white lights that were widely separated, kind of in a vertical line. And my husband, my night vision's not too good. He said there were some smaller red lights on there, and the noise that it was making was something neither one of us had ever heard before. And he's very interested in aircraft and that sort of thing.
+On January 7th, about 2:00 a.m. in the morning, my husband had just gotten home from running at the track. He works late, so we began to hear a really loud rumbling noise, and it just continued. And it was uneven. It wasn't smooth like a jet or anything. And it just got louder and louder. It sounded like it was passing right overhead. So we ran outside and looked at the sky, and at first we didn't see anything. But whatever it was sounded massive, and we finally saw lights moving towards the northwest. And there were a couple of white lights that were widely separated, kind of in a vertical line. And my husband, my night vision's not too good, but he said there were some smaller red lights on there, and the noise that it was making was something neither one of us had ever heard before. And he's very interested in aircraft and that sort of thing.
 
 [02:08:05] Art Bell:  
 Okay, so not a helicopter.
@@ -993,7 +993,7 @@ This year, I mean, January seventh,
 January seventh, about two a.m. in the morning.
 
 [02:09:13] Richard Dolan:  
-Well, I think it's fascinating. I mean, in my view, there's it could be something that they made. It could be something that we made. I'm of the opinion that there's a substantial, highly classified, what often I've called a breakaway civilization that is classified civilization that's so advanced that they're basically different from our own, and they're using radical technology that includes black triangles. I think in some cases, and maybe other types of crafts. What I would say is that there is a massive infrastructure that is beyond the, you know, what we are supposed to be dealing with in our day to day life. And that infrastructure, some of it belongs to human beings, and I think some of it does not. There's a lot of activity, and you and your husband, I think, encountered it.
+Well, I think it's fascinating. I mean, in my view, there's it could be something that they made, or it could be something that we made. I'm of the opinion that there's a substantial, highly classified, what often I've called a breakaway civilization that is classified civilization that's so advanced that they're basically different from our own, and they're using radical technology that includes black triangles. I think in some cases, and maybe other types of crafts. What I would say is that there is a massive infrastructure that is beyond the, you know, what we are supposed to be dealing with in our day to day life. And that infrastructure, some of it belongs to human beings, and I think some of it does not. There's a lot of activity, and you and your husband, I think, encountered it.
 
 [02:10:02] Art Bell:  
 Okay. All right. Very quickly, Nancy, in Lincoln, something. You're on the air.
@@ -1300,7 +1300,7 @@ Question for Richard: Have you ever heard of a craft that looks like a cloud, a 
 Well, there are cases of objects, you know, of people saying an object was disguised as a cloud or look move, you know, it moved, but it was it looked like a cloud, a black cloud. I don't know.
 
 [02:32:11] Caller 13 (Rob):  
-This was pretty distinct. I mean, I came out my house the other day, and a beautiful blue sky. There was a couple of white billowy clouds, and all there was one black cloud, all by itself. And all the clouds were moving like towards Area 51, northeast, and this one went the opposite way and just left.
+This was pretty distinct. I mean, I came out of my house the other day, and it was a beautiful blue sky. There was a couple of white billowy clouds, and all there was one black cloud, all by itself. And all the clouds were moving like towards Area 51, northeast, and this one went the opposite way and just left.
 
 [02:32:30] Richard Dolan:  
 Oh wow!
