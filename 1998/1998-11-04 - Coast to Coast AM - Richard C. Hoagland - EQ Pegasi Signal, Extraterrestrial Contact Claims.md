@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** EQ Pegasi Signal, Extraterrestrial Contact Claims  
 
-[00:00:09] Ross Mitchell:  
+[00:00:09] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:00:53] Art Bell:  
@@ -296,7 +296,7 @@ They did not.
 [00:19:44] Art Bell:  
 All right, hold on. So now you're beginning to get a sense of where we are tonight. Mysterious NSA seals showing up. Australian reception of gigantic signals that they dismiss as interference, but refuse to identify. The plot thickens.
 
-[00:20:00] Ross Mitchell:  
+[00:20:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:21:17] Art Bell:  
@@ -572,7 +572,7 @@ You're going to tell me.
 [00:36:48] Art Bell:  
 Arizona. I'm not kidding. That's the truth. That's the absolute truth. They shot that scene in Arizona and called it Pahrump. I couldn't resist. From the high desert in Pahrump. This is Coast to Coast AM.
 
-[00:37:52] Ross Mitchell:  
+[00:37:52] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then eight hundred three. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:38:33] Art Bell:  
@@ -1002,7 +1002,7 @@ Only if- yes. Well, I have to be reminded too, and you very gently reminded me. 
 [00:57:51] Art Bell:  
 All right, Richard, I- we're going to lay this out for everybody, and there is a connection between these signals in a way that makes absolute sense, and that's what I want you to lay out. And that is, in fact, what's on his website. Serious stuff. And I'll tell you what I'm going to do. I'm going to close down all my phone lines. Everybody, hang up out there, and only people who have some serious information on this story call. And that applies to all phone lines. Everybody, hang up. Only people who have serious information call.
 
-[00:59:12] Ross Mitchell:  
+[00:59:12] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the USA. Then, 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:53] Art Bell:  
@@ -1403,7 +1403,7 @@ I love the higher desert.
 [01:19:28] Art Bell:  
 Yeah, you're way up there. All right, hold on. We're at the top of the hour. We'll break here. And again, all phone lines are being restricted to people who have information on this particular subject. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:19:44] Ross Mitchell:  
+[01:19:44] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:28] Art Bell:  
@@ -1877,7 +1877,7 @@ Yes.
 [01:56:13] Art Bell:  
 All right, we'll be right back. This is Coast to Coast AM.
 
-[01:56:30] Ross Mitchell:  
+[01:56:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:57:14] Art Bell:  
@@ -2114,7 +2114,7 @@ And the pattern is fulfilled if you stand north of Phoenix on this- noon at- on 
 [02:11:13] Art Bell:  
 All right, we'll be right back. Hold-
 
-[02:11:54] Ross Mitchell:  
+[02:11:54] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the USA. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:12:38] Art Bell:  
