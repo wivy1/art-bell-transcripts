@@ -2325,19 +2325,19 @@ Yeah. Okay.
 Okay. So number nineteen. This is in the same building, and you hear me drop my recorder, and it's it was actually for the time. This was 2005. It was an expensive digital recorder, and you hear me say, "Oh, well, that can't be good." And then all of a sudden, this woman just says, "He broke my neck," which we later found out that happened in that building.
 
 [02:42:55] Art Bell:  
-Really,
+Really?
 
 [02:42:57] Jimmy Chunga:  
-And she doesn't sound too happy. Yeah,
+And she doesn't sound too happy.
 
 [02:42:59] Brendan Cook:  
-She is very, very upset.
+Yeah, she is very, very upset.
 
 [02:43:03] Art Bell:  
 All right, number nineteen.
 
 [02:43:06] Brendan Cook (recording):  
-Oh, I can't do this.
+Oh, that can't be good.
 
 [02:43:08] Unknown Speaker 19 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
@@ -2355,10 +2355,10 @@ Ah.
 But
 
 [02:44:07] Art Bell:  
-Okay, here-here-here it is. One more time. Listen.
+Okay, here it is. One more time. Listen.
 
 [02:44:11] Brendan Cook (recording):  
-Oh, I can't do
+Oh, that can't be good.
 
 [02:44:20] Art Bell:  
 Now, if you want a show for Halloween, you might want to record this one and have sort of a family night in the dark on Halloween. Number twenty.
