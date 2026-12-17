@@ -402,10 +402,10 @@ Mark Burnett was saying that after everybody managed to get up out of the bat po
 Because I was so mad.
 
 [00:27:38] Art Bell:  
-They yeah angry right? Burnett said he said that everybody would be angry when they got up there and saw what was ahead of them.
+They... yeah, angry, right? Burnett said, he said that everybody would be angry when they got up there and saw what was ahead of them.
 
 [00:27:45] Jennifer LaVoie:  
-Well, you know when we were getting up there, I saw the flag and I started like almost running, like if you can call that running up that cliff. And we get there and you look over and you can see it on TV. You can see the highest peak and it's like, oh my God! You know we have that far to go. And let me tell you something, the tears just fell because you're so discouraged. You think you're at the top and it looks like what looks to be days away. And I'll tell you though, they captured it. We got up there, we were just like, you know, thank God we made it here. And little do we know, the descent was just as hell. Yeah.
+Well, you know when we were getting up there, I saw the flag and I started like almost running, like if you can call that running up that cliff. And we get there and you look over and you can see it on TV. You can see the highest peak and it's like, oh my God! You know we have that far to go. And let me tell you something, the tears just fell because you're so discouraged. You think you're at the top and it looks like what looks to be days away. And I'll tell you, though, they captured it. When we got up there, we were just like, you know, thank God we made it here. And little do we know, the descent was just as hell. Yeah.
 
 [00:28:24] Art Bell:  
 How did they? They had cameras on you girls a lot, of course. I guess because of who you are. But how did they manage to get the cameras around? I'm curious.
@@ -432,16 +432,16 @@ Like, and it was so dangerous. But you know what? The cameras were on us a lot, 
 Why? What was the good stuff they missed?
 
 [00:29:03] Jennifer LaVoie:  
-Well, when we crashed our boat, when we dumped it over, they got it. Like you could see us floating in the water, but you didn't actually see the actual hitting of the tree and dumping over. When we got stuck in a flash flood. They weren't there. I mean, dangerous stuff. When the snake, when the pit viper, almost jumped into our boat.
+Well, when we crashed our boat, when we dumped it over, they got it. Like you could see us floating in the water, but you didn't actually see the actual hitting of the tree and dumping over. When we got stuck in a flash flood, they weren't there. I mean, dangerous stuff. When the snake, when the pit viper, almost jumped into our boat.
 
 [00:29:24] Art Bell:  
-Really.
+Really?
 
 [00:29:25] Jennifer LaVoie:  
 Just crazy, crazy stuff.
 
 [00:29:27] Art Bell:  
-There was a 300 foot rappel.
+There was a 300-foot rappel.
 
 [00:29:30] Jennifer LaVoie:  
 320 feet.
@@ -456,7 +456,7 @@ To be exact.
 I guess that was the longest rappel in the Eco-Challenge history.
 
 [00:29:39] Kalin Olson:  
-My first rappel.
+That was my first rappel.
 
 [00:29:41] Jennifer LaVoie:  
 Yeah, that was our first rappel.
@@ -501,7 +501,7 @@ Oh yeah, that's the most. That's the best part, huh, Kalin? It's the camaraderie
 Yeah, there are times where you spent hours with the same team with another team. Danelle and I, when we were trekking by ourselves, we joined up with another team and we went up the mountain together, and then a huge group of teams went down together. So I think that's cool. Yeah, there was a lot of team spirit.
 
 [00:31:26] Art Bell:  
-Is there anything that you girls can think of that you could have done differently that might have had you finish actually ranked.
+Is there anything that you girls can think of that you could have done differently that might have had you finish actually ranked?
 
 [00:31:34] Jennifer LaVoie:  
 Absolutely. Well, how about bringing a derailleur?
@@ -510,7 +510,7 @@ Absolutely. Well, how about bringing a derailleur?
 Yeah, I mean as far as equipment goes, what can you do? You know, we yeah,
 
 [00:31:43] Jennifer LaVoie:  
-You never know. I mean, you know, there are things that I watched the show like three times and I've seen things that definitely if we do the Eco-Challenge, definitely quicker at the PCs. We a couple of the PCs we spent like two hours and we wasted a lot of time. Mark's right. You know, people rookies that spend two to three hours. You're talking at the end of the race they've added on like two days.
+You never know. I mean, you know, there are things that I watched the show like three times and I've seen things that definitely if we do the Eco-Challenge, definitely quicker at the PCs. We... a couple of the PCs we spent like two hours, and we wasted a lot of time. Mark's right. You know, people rookies that spend two to three hours. You're talking at the end of the race they've added on like two days.
 
 [00:32:07] Art Bell:  
 Sure.
