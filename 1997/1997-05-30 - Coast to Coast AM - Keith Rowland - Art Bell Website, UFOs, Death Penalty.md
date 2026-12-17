@@ -1643,7 +1643,7 @@ Yeah. How are you doing tonight?
 Fine.
 
 [01:47:55] Caller 33 (Uncle Leo):  
-I know you get tired of hearing that question, but anyway, a couple of questions and then one. Comment I would have that you might be able to help me out on, okay? Okay. First thing I spoke to you about, oh, I guess it's about three months ago regarding the one-hour delay in the Los Angeles area for KBC. You know, they don't put your show on until midnight.
+I know you get tired of hearing that question, but anyway, a couple of questions and then one. Comment I would have that you might be able to help me out on, okay? Okay. First thing I spoke to you about, oh, I guess it's about three months ago regarding the one-hour delay in the Los Angeles area for KABC. You know, they don't put your show on until midnight.
 
 [01:48:18] Art Bell:  
 Oh, right.
