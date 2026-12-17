@@ -238,7 +238,7 @@ The nastiest part of it. The best we can tell is that these deceptive activities
 [00:40:44] Art Bell:  
 Right, doctor. Relax, we're at the top of the hour. Welcome back. This is incredible stuff, folks. You're listening to Doctor Steven Greer, who is head of CSETI. Absolutely incredible. I'm Art Bell, and this, of course, is CBC.
 
-[00:41:12] Art Bell:  
+[00:41:12] KSTP Station ID:  
 KSTP.
 
 [00:41:33] Ross Mitchell:  
@@ -346,10 +346,13 @@ All right, let me tell you a quick little story. We're going to move back for a 
 Yes, I know. It's I know the answer to that, and and but if I stated the answer, I'm afraid it would just be over the top for most people. What you have to understand is that the okay, the management of this thing is frankly, I think, been diabolical, and it has subverted the presidents and the Constitution. They have been told lies, they have been deceived, and they have been shown trump be made very clear to them that if they don't play along, that the trump card can be played, and I mean it's a big trump card, and that that you know, and you have to ask yourself where will these people stop if they will kidnap a Secretary General of the United Nations, which has happened, and I have personal knowledge of it from a head of state who described it to me. When did this happen? It happened in November of 1989. Budd Hopkins thinks it was an abduction. It was not an abduction. It was a covert kidnapping of the SG at that time, and you know the things that have been done for what purpose? Was he about to say something? Yes, he was working with a number of other world leaders to come out with exactly what CSETI is attempting to do now, and he was made to disappear, as it were, in a faked or hoaxed abduction attempt. And he was told on board the craft that he should cease and desist from any further attempts to bring this information out, and that if he and the other leaders didn't, that all of them would be abducted.
 
 [01:01:10] Art Bell:  
-All right, Doctor, hold it right there. We're at the bottom of the hour. We've got a break here. Doctor Steven Greer, head of CSETI, is my guest. You're listening to the Independent American CBC Radio Network, AM 1500, KSTP.
+All right, Doctor, hold it right there. We're at the bottom of the hour. We've got a break here. Doctor Steven Greer, head of CSETI, is my guest. You're listening to the Independent American CBC Radio Network.
+
+[01:01:20] KSTP Station ID:  
+AM 1500, KSTP.
 
 [01:01:35] Ross Mitchell:  
-Calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:58] Art Bell:  
 All right, back now to Doctor Steven Greer. And a lot of people out there, I can tell you, Doctor, are totally blown away. You should see the faxes jamming my machine right now. You are definitely affecting them by what you're saying. Listen, everybody, I have got a link now on my website to Doctor Greer's CSETI website, and I believe Doctor, people are telling me by fax that you've got some kind of form up there that they can use to contact their representatives. Well, it's a
