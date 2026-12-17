@@ -1019,7 +1019,7 @@ There is, and at the same time, may I point out? Because I'm a pretty positive w
 Hold on to the positive part. We'll get to that right after the break. Bigger the disaster, the better. Hoping for a 25. What a 25 earthquake would be? It would be. Well, there would be no America, Europe, Japan, the Orient, all gone. African continent, everything would go underwater. You wouldn't be watching anything on CNN. Nothing, because they wouldn't be there, because there'd be no Atlanta. George Carlin is here, and we'll be right back.
 
 [01:06:27] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call it on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:06:58] Art Bell:  
 After that, we're wondering if God is still there and if he's coming back. Once again, here is George Carlin. Actually, I've always read disaster books, gone to disaster movies, and I think most people, even though they don't admit it, are just like George. the bigger the disaster, the better.
