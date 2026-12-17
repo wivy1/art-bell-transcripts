@@ -735,10 +735,10 @@ SAT scores are up on a national level. They're at the highest rate since I guess
 [01:18:09] Art Bell:  
 All right, thanks. Well, you know about the last part. He really is correct. Like it or not, believe it or not, all of the latest polls show that Bill Clinton will beat Bob Dole substantially. I might add, in a head-on race, I'm sure you've seen it. Clinton will woop Dole straight out and by quite a bit. Now, of course, you know what does a poll mean right now, and you don't know until you get into a campaign what really is going on. However, you should hear these polls as you would hear the rattle of a snake, warning you that you're about to be bitten and come down with the severe illness that's going to last at least another four long, hard to bear years. I do not underestimate Bill Clinton. I do not underestimate the capacity of the American people to again be taken in by somebody who will tell people exactly what they want to hear. In other words, I don't think Bill Clinton's going to be a pushover at all in the election. I don't think Bob Dole can beat Bill Clinton. I don't think any of the other candidates, including Pat Buchanan, can beat Bill Clinton. I speak of presently announced candidates. I think that a Phil Gramm was not so much strong in the Iowa poll as Bob Dole was weak. I'm frankly disenchanted entirely with the presidential possibilities for a race at this point. And if you want to know the person I think that would give Clinton a run for his money, it's the Speaker of the House, Newt Gingrich. Think what you will of him. The man is extremely intelligent, very fast on his feet, would put on a campaign that wouldn't take any crapola from the the Clinton campaign, and there's going to be a lot of that chucked. And could answer everything quickly and efficiently, and would run a good campaign. That's my view. I know you may hate his guts, or you may not agree with me, or you may think somebody else is a better candidate. That's my pragmatic look at it. I don't think anybody else that I can imagine right now, that is presently even considering running, would have the chance against Clinton that Newt Gingrich would have.
 
-East of the Rockies, you're on the air. Good morning. Good
+East of the Rockies, you're on the air. Good morning.
 
 [01:21:05] Caller 14:  
-Morning, Art.
+Good morning, Art.
 
 [01:21:06] Art Bell:  
 Hi.
