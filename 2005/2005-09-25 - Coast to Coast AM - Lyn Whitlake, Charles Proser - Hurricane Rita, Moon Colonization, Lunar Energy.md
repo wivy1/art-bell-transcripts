@@ -16,7 +16,7 @@ Yeah, I've actually forgotten about it because it was just before I made the dec
 That's right. That's right. And you were getting stuff up off the floor. You had your car packed up. You had your dog ready to go with you, and you were telling me you were thinking about sticking around so you could put visqueen over your roof or what was left of it if it got torn off. That's where we left it. And I said, "Go."
 
 [00:08:12] Lyn Whitlake:  
-Okay. Well, eventually, what I did, my best friend came up right after I talked to you, as a matter of fact, and urged me not to play a hero, you know. And at about that time, the final prod, moving the projected trajectory even closer to Lake Charles than it had been before, which would have brought it up, and as it did, indeed, happened across the Sabine River area border between Texas and Louisiana. I figured, well, that's too close for comfort, and I decided to take off with my friend to Baton Rouge, and that's where we spent the thought the storm.
+Okay. Well, eventually, what I did, my best friend came up right after I talked to you, as a matter of fact, and urged me not to play a hero, you know. And at about that time, the final prod, moving the projected trajectory even closer to Lake Charles than it had been before, which would have brought it up, and as it did, indeed, happened across the Sabine River area border between Texas and Louisiana. I figured, well, that's too close for comfort, and I decided to take off with my friend to Baton Rouge, and that's where we spent this storm.
 
 [00:08:46] Art Bell:  
 Baton Rouge. All right.
@@ -28,7 +28,7 @@ In fact, indeed, that's where I am right now as I'm speaking to you because I ha
 All right. I know that you've watched the coverage of Lake Charles very carefully. I'm sure from Baton Rouge. What are you able to conclude anything about your area?
 
 [00:09:04] Lyn Whitlake:  
-Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, my neighborhood, which of course has been shrouded in a-I think I told you before-a forest, has been literally decimated. That's from what I'm told.
+Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, my neighborhood, which of course has been shrouded in a - I think I told you before - a forest, has been literally decimated. That's from what I'm told.
 
 [00:09:19] Art Bell:  
 You said there were like hundred-foot-plus trees all around your home.
@@ -55,13 +55,13 @@ Well, according to the authorities, there's I guess there's no water or electric
 I'm guessing somewhere into there. Now I've got the water and the food, and of course, like I say, my emergency generator. The question is, the gas lines go into the top of that garage where they feed the generator, which is in the garage.
 
 [00:11:19] Art Bell:  
-Oh,
+Oh.
 
 [00:11:20] Lyn Whitlake:  
 And if those lines have been severed, then I'm out of business.
 
 [00:11:23] Art Bell:  
-Yeah,
+Yeah.
 
 [00:11:23] Lyn Whitlake:  
 I don't know yet. The guy you know who made the initial inspection just told me that he looked in through the windows; he could see sunlight shining in my garage.
@@ -76,7 +76,7 @@ Not right.
 Oh boy. Well, so but apparently it did not hit your house. Is that correct?
 
 [00:11:38] Lyn Whitlake:  
-Well, see, that tree is about a hundred feet high, and depending upon how it came down, it could have very well extended back into part of my house. Like, I don't know that. He couldn't get around to the backyard. So I have other friends more bound and determined than he was to make a thorough inspection today. So I'll find out.
+Well, see, that tree is about 100 feet high, and depending upon how it came down, it could have very well extended back into part of my house. Like, I don't know that. He couldn't get around to the backyard. So I have other friends more bound and determined than he was to make a thorough inspection today. So I'll find out.
 
 [00:11:55] Art Bell:  
 All right. Well, listen, buddy. The offer remains open. You know, we've got a guest house here, and you're welcome. Any time you want to get in your car and drive, you're welcome. But I understand why you're going to stay. You know, relatively close, of course.
@@ -139,13 +139,13 @@ All right. Do us all a favor, and whoever is doing the show, when you find out w
 Absolutely. I can actually even get you guys a website with a little bit more detailed information if you want, I can be put on hold and send that out for you.
 
 [00:21:48] Art Bell:  
-Well, you can't be put on hold because there's no one here to pick it up. But go ahead and send it to Art Bell at `mindspring.com`, or well, that'd be the one, Art Bell at `mindspring.com`. Okay. Okay,
+Well, you can't be put on hold because there's no one here to pick it up. But go ahead and send it to Art Bell at `mindspring.com`, or well, that'd be the one, Art Bell at `mindspring.com`. Okay. Okay.
 
 [00:22:00] Caller 1:  
 You got it.
 
 [00:22:00] Art Bell:  
-Okay, buddy. Take care, and thank you very much for the call. So apparently, something is going on in Toronto. Whenever you hear of small animals dying in mass like that, you want to know why, and usually there is a reason. It's kind of the state of the world right now, though, where something like that has to be examined very quickly. You want to get it examined very quickly and make sure there is a logical reason that doesn't have bad news, contain bad news for us. By the way, on the website, I wanna point out a picture Denise sent this to me during the week. I thought it was quite good. Two reasons really to go to the website. One, my webcam. It says Art's webcam. At least it, yeah, there it is, Art's webcam. If you look at that, those are our two latest additions to the house. In the foreground would be Abbey Dose, and behind Abbey is Dusty. Beautiful kittens. Both of them were having a blast with them. Our large cat Yeti isn't too wild about them, but nevertheless, I share that photo with you, and Denise shares a photo on the front page of the website. That I think is pretty compelling. I think it's very compelling. It's a photo of her departed cat, or that's what she believes it is. And certainly, the photograph itself would seem to show a cat ghost, if you will. I mean, clearly that's a cat. I don't think anybody would argue that. Moreover, I see a little crinkle through it, so it looks like instead of some Photoshop creation or something, that this is an actual photograph that was scanned, making it all the more impressive. But that certainly does look like. Would anybody argue that's her cat? I would not argue that, and I thought it was good enough. You know, I pass up a lot of these in the course of doing this show, but every now and then, one hits me, and I go, You know, that's pretty good, and you just never know about this sort of thing. But this is definitely under the category of that's pretty good, right there on the front page. Oh, and oh, one other thing to promote. Don't forget, take a stroll by a place called `s-meter.net`. On the nights when I'm not here, many times I can be heard on what we call the prump receiver in the evenings. So if you want to peek into the world of shortwave, and you want to hear me chatting with some of my friends? Then that can be done through a site called `smeter.net`. That's S-M-E-T-E-R dot net. Matter of fact, it's if you didn't get it right, just look at the picture of my two little kittens, and you'll see `www.smeter.net` right above it. First time caller line, you are on the air. Hi.
+Okay, buddy. Take care, and thank you very much for the call. So apparently, something is going on in Toronto. Whenever you hear of small animals dying in mass like that, you want to know why, and usually there is a reason. It's kind of the state of the world right now, though, where something like that has to be examined very quickly. You want to get it examined very quickly and make sure there is a logical reason that doesn't have bad news, contain bad news for us. By the way, on the website, I wanna point out a picture Denise sent this to me during the week. I thought it was quite good. Two reasons really to go to the website. One, my webcam. It says Art's webcam. At least it, yeah, there it is, Art's webcam. If you look at that, those are our two latest additions to the house. In the foreground would be Abbey Dose, and behind Abbey is Dusty. Beautiful kittens. Both of them were having a blast with them. Our large cat Yeti isn't too wild about them, but nevertheless, I share that photo with you, and Denise shares a photo on the front page of the website. That I think is pretty compelling. I think it's very compelling. It's a photo of her departed cat, or that's what she believes it is. And certainly, the photograph itself would seem to show a cat ghost, if you will. I mean, clearly that's a cat. I don't think anybody would argue that. Moreover, I see a little crinkle through it, so it looks like instead of some Photoshop creation or something, that this is an actual photograph that was scanned, making it all the more impressive. But that certainly does look like. Would anybody argue that's her cat? I would not argue that, and I thought it was good enough. You know, I pass up a lot of these in the course of doing this show, but every now and then, one hits me, and I go, You know, that's pretty good, and you just never know about this sort of thing. But this is definitely under the category of that's pretty good, right there on the front page. Oh, and oh, one other thing to promote. Don't forget, take a stroll by a place called `s-meter.net`. On the nights when I'm not here, many times I can be heard on what we call the prump receiver in the evenings. So if you want to peek into the world of shortwave, and you want to hear me chatting with some of my friends? Then that can be done through a site called `smeter.net`. That's S-M-E-T-E-R dot net. Matter of fact, it's if you didn't get it right, just look at the picture of my two little kittens, and you'll see `www.smeter.net` right above it. First-time caller line, you are on the air. Hi.
 
 [00:25:10] Caller 2:  
 Yeah, Art. I mean, yeah, Art. I got it right this time.
@@ -202,7 +202,7 @@ And I'm gonna tell you, I think we have learned. Everybody in this country and r
 We have. That's true.
 
 [00:28:12] Caller 3:  
-And the list is really too long to go over. There's just so many things that that people have gotten out of these two storms. And we really dodged the bullet with Rita here because if it had gone into Galveston, right there Texas City.
+And the list is really too long to go over. There's just so many things that people have gotten out of these two storms. And we really dodged the bullet with Rita here because if it had gone into Galveston, right there Texas City.
 
 [00:28:31] Art Bell:  
 Yeah, there's no no question about it.
@@ -307,7 +307,7 @@ Well, in fact, a rocket hitting Israel for the first time recently in a very lon
 Art.
 
 [00:34:20] Art Bell:  
-Yes,
+Yes.
 
 [00:34:21] Caller 6:  
 Thank you for having me on board, sir.
@@ -322,13 +322,13 @@ I wanted to share with you and the Coast to Coast listeners a really wonderful t
 Yes, sir.
 
 [00:34:38] Caller 6:  
-And you know, last night I had my kids over the weekend, and yeah, I said, you know, let's go to church, let's pray for Grandpa's soul or whatever. And you know, last night I was listening to Coast to Coast, and I'm thinking, recently Sylvia Browne is that the woman that she talks about the afterlife and is that the lady?
+And you know, last night I had my kids over the weekend, and yeah, I said, you know, let's go to church, let's pray for Grandpa's soul or whatever. And you know, last night I was listening to Coast to Coast, and I'm thinking, recently Sylvia Browne, is that the woman that she talks about the afterlife? And is that the lady?
 
 [00:35:00] Art Bell:  
 Yes.
 
 [00:35:02] Caller 6:  
-She, I was thinking, you know, these things that she talks about people coming and telephoning you and leaving signs that they're there with you know, and these things would never happen to me, and that sort of thing. But
+She, I was thinking, you know, these things that she talks about people coming and telephoning you and leaving signs that they're there with you know, and these things would never happen to me, and that sort of thing. But -
 
 [00:35:19] Art Bell:  
 What happened?
@@ -367,7 +367,7 @@ Yes, sir.
 Art, I got a timeline for you. A lot of the things, a lot of the subjects that you cover on your show, I was experiencing 30 years ago. I don't have exact dates, but I do have the 30-year timeline. Various things, contrails.
 
 [00:37:16] Art Bell:  
-Well, I've got a timeline for you, and it's less than a minute, so we're coming to the top of the hour. So
+Well, I've got a timeline for you, and it's less than a minute, so we're coming to the top of the hour. So -
 
 [00:37:22] Caller 7 (John):  
 It was 30 years, 30 years ago that many of the things that you cover that we're experiencing now, such as the weather, etc., that I was going through and seeing and things. It was 26 years ago that I moved to an area that was supposed to be a safety land. Just something to jot down, in so far as a timeline is concerned.
@@ -385,13 +385,13 @@ Great to have you. Remember to stay good and close to your phone for us. All rig
 I believe so. In fact, in my film, I predicted the super hurricanes. Not that that was a great prediction, but you know, we see two Category Fives in a row, and we look at the temperature in the Gulf, which is 82 degrees, which is hotter than a lot of swimming pools out here. We can see that the climate is changing.
 
 [00:40:28] Art Bell:  
-It was as much actually as ninety degrees for Katrina.
+It was as much actually as 90 degrees for Katrina.
 
 [00:40:33] Charles Proser:  
 Wow!
 
 [00:40:34] Art Bell:  
-Parts of the water, parts of the currents were up at around ninety degrees, and so that's why, of course, we get the category fives so quickly.
+Parts of the water, parts of the currents were up at around 90 degrees, and so that's why, of course, we get the category fives so quickly.
 
 [00:40:44] Charles Proser:  
 Right.
@@ -424,13 +424,13 @@ Yeah, well, of course, Great Britain doesn't have a faith-based administration, 
 That's correct.
 
 [00:42:38] Charles Proser:  
-When the ice melts and it hits open ocean, ninety percent is absorbed.
+When the ice melts and it hits open ocean, 90% is absorbed.
 
 [00:42:43] Art Bell:  
 That's correct.
 
 [00:42:44] Charles Proser:  
-So we're going to see a as the ice is melting, and it is, and they've shown that in satellite photos.
+So we're going to see as the ice is melting, and it is, and they've shown that in satellite photos.
 
 [00:42:52] Art Bell:  
 Have you seen the satellite photographs, Chip, of the North Pole, for example?
@@ -439,7 +439,7 @@ Have you seen the satellite photographs, Chip, of the North Pole, for example?
 North Pole and the South Pole.
 
 [00:42:58] Art Bell:  
-And the South Pole, but most worries him to me is North Pole at the moment, though the South is also worries him. But boy, you look at the North over forty years, which is about how long we've been able to take those kind of photographs. It seems like about I don't know what would you say forty fifty percent of the ice is gone.
+And the South Pole, but most worrisome to me is the North Pole at the moment, though the South is also worrisome. But boy, you look at the North over forty years, which is about how long we've been able to take those kind of photographs. It seems like about, I don't know, what would you say, 40, 50% of the ice is gone.
 
 [00:43:18] Charles Proser:  
 Yeah, yeah, and they're looking to during the high point of the summer all of it being gone, and that's very scary because they had another graphic which was the area up around the North Pole of permafrost, and the permafrost is melting because of the heat in the Arctic Ocean. Will melt the permafrost next to it in Siberia and so forth. When the permafrost melts, there's a lot of methane that's sequestered in the permafrost, and that is released into the atmosphere. So it's a positive feedback loop that accelerates things.
@@ -457,7 +457,7 @@ Methane would be much more damaging.
 Right. So the main problem is we've got to find alternate forms of energy, and right now, fossil fuel is around eighty-five percent of our energy. The big problem that you know, when I started doing this documentary, I started doing to just go back a little while. I was a Hollywood screenwriter, and I started off writing a science fiction type of thing, high tech science fiction. So, of course, I got offered then to rewrite every just about every science fiction known to man, and they were all so dumb that I it just got to me, and I started researching into what really we should be thinking about the next hundred years in near Earth space rather than in a galaxy far away with pointy ears and bad makeup. Looking into this, you know, I started wanting to do a documentary, just saying, technically, why we aren't on the moon, which we all expected to be, and what it would take to get there. I started filming or videotaping a documentary. While I was doing it all changed because I read a paper by Marty Hoffert and a about thirty other of the top scientists who looked at global climate change from a totally technological point of view. In other words, forget politics, forget taking congressmen to lunch to try to get them to do something. Look at it from a purely technological point of view. What if we decided tomorrow to do this? What would we need to do?
 
 [00:45:44] Art Bell:  
-Okay,
+Okay.
 
 [00:45:44] Charles Proser:  
 Their finding was very scary, and they found out that all of our earthly technologies put together would not be able to produce enough energy, primary energy, that we're going to need in 50 years. And so, I started looking for other means to get energy.
@@ -466,7 +466,7 @@ Their finding was very scary, and they found out that all of our earthly technol
 Are you convinced, Chip, that going to space in a big way, utilizing the moon and satellites for energy, is our only hope? Is that what it comes down to?
 
 [00:46:19] Charles Proser:  
-According to this, these scientists, you know, we can ameliorate things. Everything that we're talking about doing will help to some extent. The big problem is, right now we have about, depending on who's counting, six billion people on Earth. They're projecting ten billion by 2050.
+According to this, these scientists, you know, we can ameliorate things. Everything that we're talking about doing will help to some extent. The big problem is, right now we have about, depending on who's counting, 6 billion people on Earth. They're projecting 10 billion by 2050.
 
 [00:46:40] Art Bell:  
 Right.
@@ -496,10 +496,10 @@ Yeah, 12 right now.
 12 terawatts.
 
 [00:47:07] Art Bell:  
-12 terawatts, and in 50 years we're going to need. Did you say 30?
+12 terawatts, and in 50 years we're going to need - did you say 30?
 
 [00:47:11] Charles Proser:  
-30\. That's the projection, and that's because of
+30\. That's the projection, and that's because of -
 
 [00:47:16] Art Bell:  
 People, more people.
@@ -526,7 +526,7 @@ Yes.
 Yes. And you can imagine what that's going to do.
 
 [00:47:56] Art Bell:  
-I can, and on a scale, people have to understand the scale. For example, in China is so gigantic that there's no comparison to be made in the U.S. I mean, they're so big with so many people that if they really do achieve everything that we have, maybe that thirty forecast is is is accurate or even low. And we don't have that much energy. Period.
+I can, and on a scale, people have to understand the scale. For example, in China is so gigantic that there's no comparison to be made in the U.S. I mean, they're so big with so many people that if they really do achieve everything that we have, maybe that 30 forecast is accurate or even low. And we don't have that much energy. Period.
 
 [00:48:23] Charles Proser:  
 Right, and that that is the problem. So you know, we can get cleaner cars. We can put windmills in. We can put more photovoltaics all over the desert and so forth. But we're not going to catch up with the tremendous new demand in energy and in primary energy. So we're going to have to get it from somewhere. If we get it from fossil fuels, and if we just go completely ape and burn everything we can, we won't be able to breathe. I mean, you know, kids are getting asthma now.
@@ -547,10 +547,10 @@ Right, right.
 So you know, in other parts of the world, this is very, very, very serious and getting worse, at a rate that we're. What you're saying is we're not going to be able to keep up with it. We're going to have energy from elsewhere. Just before we move there, Chip, what about oil? I mean, there's great arguments that go on about how much is left, whether we're at peak oil, getting as much as we're ever going to get right now, whether it's downhill from here. What's your take on that?
 
 [00:49:55] Charles Proser:  
-My take on that is it's taken four and a half billion years for us to get the oil that we have, and we've used more than, or nearly half, probably more than half, since the industrial revolution. So in less than 200 years, whether you argue it's going to end next Tuesday or 20 years from now, not really relevant. It's going to end. It takes an extremely long time to build up oil reserves, and as we use them, you know, every mile that you drive in your car on oil today is a mile nobody else will ever drive. There just is no more. It's a finite resource. Nobody knows how much is really there. The Saudis, you know, you cannot trust what they say because they project different things for different political reasons.
+My take on that is it's taken 4.5 billion years for us to get the oil that we have, and we've used more than, or nearly half, probably more than half, since the industrial revolution. So in less than 200 years, whether you argue it's going to end next Tuesday or 20 years from now, not really relevant. It's going to end. It takes an extremely long time to build up oil reserves, and as we use them, you know, every mile that you drive in your car on oil today is a mile nobody else will ever drive. There just is no more. It's a finite resource. Nobody knows how much is really there. The Saudis, you know, you cannot trust what they say because they project different things for different political reasons.
 
 [00:50:44] Art Bell:  
-Yes,
+Yes.
 
 [00:50:45] Charles Proser:  
 People have described the Earth as a pincushion, and that we've drilled in every possible place. We've gotten all the low hanging fruit. We're resorting to exotic technologies to get the rest of the oil out, and so forth. And no matter whether you know, it's not like we turn off the tap tomorrow. It's as it goes on a downward slope. It gets more and more expensive, which has all kinds of ramifications. For instance, you know, everybody thinks that, well, if we won't be able to drive as much. Well, just as an experiment, look around the room where you're sitting right now, and look at everything. See if you can find anything that was made totally with human muscle power or animal muscle power.
@@ -562,10 +562,10 @@ I'm a very bad case, Chip, and the answer is clearly no. Everything I have aroun
 Right, and you're not alone. I mean, the only thing if you had a mirror, you would see yourself. That's the only thing made with total muscle power. However, since we are what we eat, everything we eat has to be grown, transported, distributed, cooked, refrigerated. All that takes power. That's what I mean when I say here in the West, here in the developed countries, we use up 25 percent of the world's power.
 
 [00:52:24] Art Bell:  
-You know, Chip. I yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
+You know, Chip, I - yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
 
 [00:52:44] Charles Proser:  
-Yeah, you know, nobody wants to adjust to the concept. You know, somebody said the other night that people won't do anything unless there's a crisis. You know, if we look at a long-term development, nobody gets that excited about it until it's you know sneaks up on us. When I started shooting this, which was a year or so ago, a little more than a year, oil was at $28 a barrel, and now it's at you know what it is. So you know, this is how fast things are changing. Now we're used, we're getting used to oil at $70 a barrel, or around there. Now, if you told somebody five years ago that would happen, they'd look at you like you're crazy. But this is the trend, and as if you look at the slope of how many, you know, another four billion people on the planet. Most people on the planet go to sleep hungry. There's two billion people or more on the planet that aren't on any kind of electricity grid. In other words, they don't have power, so they don't have an infrastructure. When you look at energy is wealth. With energy, you can do anything. Without energy, you can do very little, except go to sleep at night when the sun goes down.
+Yeah, you know, nobody wants to adjust to the concept. You know, somebody said the other night that people won't do anything unless there's a crisis. You know, if we look at a long-term development, nobody gets that excited about it until it's you know sneaks up on us. When I started shooting this, which was a year or so ago, a little more than a year, oil was at $28 a barrel, and now it's at you know what it is. So you know, this is how fast things are changing. Now we're used, we're getting used to oil at $70 a barrel, or around there. Now, if you told somebody five years ago that would happen, they'd look at you like you're crazy. But this is the trend, and as if you look at the slope of how many, you know, another 4 billion people on the planet. Most people on the planet go to sleep hungry. There's 2 billion people or more on the planet that aren't on any kind of electricity grid. In other words, they don't have power, so they don't have an infrastructure. When you look at energy is wealth. With energy, you can do anything. Without energy, you can do very little, except go to sleep at night when the sun goes down.
 
 [00:53:55] Art Bell:  
 You're quite right. It means everything.
@@ -592,13 +592,13 @@ And so the whole name Gaia Selene?
 Yes, Selene is the moon. Selene is the moon goddess from ancient Greek mythology. So Gaia Selene. I'm trying to get across the idea that we should look at the Earth and Moon as a two-planet system. You know, not as a dead thing that affects us only in tides and things, but as part of an integral part of where we live. Which it's pretty unique, certainly in the solar system, possibly in many solar systems, to have this type of a planet, large moon that close that we could use, and we should be using.
 
 [00:55:34] Art Bell:  
-All right, now that's what I want to know about. Use the moon for what? I mean, we sent man there. He collected a few rocks that are now quite precious. Brought them home, and then we packed up and stopped. You know, the whole idea of going to the moon, and sort of withdrew generally from space to the point where these days we're worried about keeping the space station in orbit. I mean, that's
+All right, now that's what I want to know about. Use the moon for what? I mean, we sent man there. He collected a few rocks that are now quite precious. Brought them home, and then we packed up and stopped. You know, the whole idea of going to the moon, and sort of withdrew generally from space to the point where these days we're worried about keeping the space station in orbit. I mean, that's -
 
 [00:55:57] Charles Proser:  
 Right.
 
 [00:55:58] Art Bell:  
-So so we've really in these years withdrawn severely from space. Obviously, you feel that we should be back on the moon, and we should be doing things on the moon, and that the moon somehow will save the Earth. Once again, Chip Proser and Chip. I think the people, at least a very great number of the people who listen to Coast to Coast AM, they've had enough death, destruction, and predictions of more of the same. I think that most of us kind of agree we're in rough shape. Whether you want to look at the oil, the energy, the amount of population coming to the planet, all the climate, all these things that we've detailed, I think the majority of this audience probably agrees. What they're looking for now is any light at the end of the tunnel? Any light at all? Anything positive? Anything in the form of a solution? And sure enough, science fiction has detailed many of the things we now use. What do you? What? What is it about the moon that might save and be a solution for Earth?
+So we've really in these years withdrawn severely from space. Obviously, you feel that we should be back on the moon, and we should be doing things on the moon, and that the moon somehow will save the Earth. Once again, Chip Proser and Chip. I think the people, at least a very great number of the people who listen to Coast to Coast AM, they've had enough death, destruction, and predictions of more of the same. I think that most of us kind of agree we're in rough shape. Whether you want to look at the oil, the energy, the amount of population coming to the planet, all the climate, all these things that we've detailed, I think the majority of this audience probably agrees. What they're looking for now is any light at the end of the tunnel? Any light at all? Anything positive? Anything in the form of a solution? And sure enough, science fiction has detailed many of the things we now use. What do you? What? What is it about the moon that might save and be a solution for Earth?
 
 [00:57:24] Charles Proser:  
 Well, first of all, it's a new frontier, and if you look at it as a new frontier and look at it as analogous to the American frontier, Europe was in terrible trouble. Europe was overcrowded, polluted, had all kinds of old political forms. When we developed the new American frontier, First of all, everybody got rich, and a new land of opportunity opened up. The moon is the same place, right now. In fact, we're far ahead because technically we know how to go there and get there and do what we need to do. We know how to build out lunar bases, and it's. They say it's not rocket science anymore. It's just engineering. We've been there, and when you look at how we got there 40 years ago with the equivalent of a Dodge Dart, and look at the technology you have in your cars today, it's amazing that we haven't been there all along. What it gives us is hope in a great number of areas, and mainly in natural resources. When we get off the planet, suddenly all the natural resources of space are open to us.
@@ -625,22 +625,22 @@ Correct. Because when we did fission, we were in a war. We threw $20 billion at 
 Right.
 
 [01:01:09] Charles Proser:  
-The two of those in a reaction is not a very good reaction because it's still radioactive. The second stage reaction is when you take deuterium and helium three. Now helium three is a radical of helium, and we the problem with helium three is there's virtually none of that left on Earth. Just to go on to stage three.
+The two of those in a reaction is not a very good reaction because it's still radioactive. The second stage reaction is when you take deuterium and helium-3. Now helium-3 is a radical of helium, and we the problem with helium-3 is there's virtually none of that left on Earth. Just to go on to stage three.
 
 [01:01:33] Art Bell:  
-How so? Helium three is that rare that there's actually very little left on Earth. Again, that's correct.
+How so? Helium-3 is that rare that there's actually very little left on Earth. Again, that's correct.
 
 [01:01:39] Charles Proser:  
-Very little landed on Earth, and I'll explain because helium three is propagated from the sun. The sun is a giant fusion reactor,
+Very little landed on Earth, and I'll explain because helium-3 is propagated from the sun. The sun is a giant fusion reactor,
 
 [01:01:49] Art Bell:  
 Right?
 
 [01:01:50] Charles Proser:  
-And as it fuses, it propagates all kinds of electromagnetic spectrum plus helium three in the solar wind. Now, they're look when they were looking for developing these reactions, and by the way, the third reaction is is helium three helium three reaction, and that's the one that eventually gives you just water as waste. So your atomic waste is water. You can make tea with it.
+And as it fuses, it propagates all kinds of electromagnetic spectrum plus helium-3 in the solar wind. Now, they're look when they were looking for developing these reactions, and by the way, the third reaction is is helium-3 helium-3 reaction, and that's the one that eventually gives you just water as waste. So your atomic waste is water. You can make tea with it.
 
 [01:02:18] Art Bell:  
-So, in other words, to have, are we sure that with helium three available in quite large quantity, I guess on the moon, that we will come up with a practical fusion reactor to produce energy here on Earth? How locked down a deal is that?
+So, in other words, to have, are we sure that with helium-3 available in quite large quantity, I guess on the moon, that we will come up with a practical fusion reactor to produce energy here on Earth? How locked down a deal is that?
 
 [01:02:39] Charles Proser:  
 Well, it's still you know it's still in the research stages. But I was at the university. I saw a room temperature reaction vessel, which was as big as a large beach ball, and there was two grids inside of this thing. There was helium plasma accelerated from the outside of the sphere into the middle, so that it would hit one coming from the other side. When the two hit, that's a fusion reaction. They're getting milliwatts out of it. Milliwatts, milliwatts.
@@ -670,7 +670,7 @@ All right. So there's no reason.
 There's no technological reason why it wouldn't be possible.
 
 [01:04:16] Art Bell:  
-All right. So maybe helium three, if we have it sufficient quantities, would provide us with fusion. But it's only a maybe at this point.
+All right. So maybe helium-3, if we have it sufficient quantities, would provide us with fusion. But it's only a maybe at this point.
 
 [01:04:25] Charles Proser:  
 Right.
@@ -682,43 +682,43 @@ Acknowledge that. Right.
 Yes. Yeah.
 
 [01:04:27] Art Bell:  
-Okay. Helium three is available in what kind of quantity on the moon?
+Okay. Helium-3 is available in what kind of quantity on the moon?
 
 [01:04:33] Charles Proser:  
-Well, let me first tell you about why it's at the moon. It comes from the sun, and helium three-the the waves, the flux of it-is blocked by either magnetosphere or an atmosphere. Now, the first two planets, Mercury and Venus, one has a magnetosphere, the other has an atmosphere. On Earth, we have both because we have an iron core and we have an atmosphere. So, none of it got through the magnetosphere or the atmosphere. That's why we don't have any on Earth.
+Well, let me first tell you about why it's at the moon. It comes from the sun, and helium-3 - the waves, the flux of it-is blocked by either magnetosphere or an atmosphere. Now, the first two planets, Mercury and Venus, one has a magnetosphere, the other has an atmosphere. On Earth, we have both because we have an iron core and we have an atmosphere. So, none of it got through the magnetosphere or the atmosphere. That's why we don't have any on Earth.
 
 [01:05:02] Art Bell:  
 That's why it's not here. Okay.
 
 [01:05:03] Charles Proser:  
-The moon has neither a magnetosphere or an atmosphere, so it has washed over the moon since the beginning of the solar system, the moon dust, or the regolith, is what it's called, is very sharp, crystalline structure. It has been trapped in there to a depth of like eight feet. When and I was going back to the moon rocks. So Gerald Kulcinski and the other people at the university in doing the research and saying, we believe this fusion is possible. We don't have a good fuel. We can't find any helium three. Then suddenly they realized that the Apollo astronauts had brought back moon rocks. So they went down. They flew down to the Johnson Space Center. They walked in. They talked to the scientists about the moon rocks, and they said, you know, do they have any trace of helium three?
+The moon has neither a magnetosphere or an atmosphere, so it has washed over the moon since the beginning of the solar system, the moon dust, or the regolith, is what it's called, is very sharp, crystalline structure. It has been trapped in there to a depth of like eight feet. When and I was going back to the moon rocks. So Gerald Kulcinski and the other people at the university in doing the research and saying, we believe this fusion is possible. We don't have a good fuel. We can't find any helium-3. Then suddenly they realized that the Apollo astronauts had brought back moon rocks. So they went down. They flew down to the Johnson Space Center. They walked in. They talked to the scientists about the moon rocks, and they said, you know, do they have any trace of helium-3?
 
 [01:06:04] Art Bell:  
 Yes.
 
 [01:06:04] Charles Proser:  
-And they said, Yeah, of course. So what? So they're saying, Well, we know how to do fusion. We think, but we don't have any fuel. They have fuel, but they don't know what to do with it. So the two of them got together, and they realized that there is enough helium three on the moon to power us for as long as we need. And because once we get to the moon, it's a stepping stone to other areas in the solar system.
+And they said, Yeah, of course. So what? So they're saying, Well, we know how to do fusion. We think, but we don't have any fuel. They have fuel, but they don't know what to do with it. So the two of them got together, and they realized that there is enough helium-3 on the moon to power us for as long as we need. And because once we get to the moon, it's a stepping stone to other areas in the solar system.
 
 [01:06:35] Art Bell:  
 Yes.
 
 [01:06:36] Charles Proser:  
-And the big gas planets are made a lot of helium three. So eventually, we'll be going to the big gas planet and scooping it up for free, but meanwhile it's right in our neighborhood at the moon, and it's held in very loose chemical bonds. In other words, you can scrape up the helium three, boil it off using solar-powered, you know, ovens, collect it as a liquid, and ship it back to Earth. Now, four a ton of helium three, or basically, is worth at the time when I started filming this, with $28 a barrel, would be worth $4 billion, equivalent in oil.
+And the big gas planets are made a lot of helium-3. So eventually, we'll be going to the big gas planet and scooping it up for free, but meanwhile it's right in our neighborhood at the moon, and it's held in very loose chemical bonds. In other words, you can scrape up the helium-3, boil it off using solar-powered, you know, ovens, collect it as a liquid, and ship it back to Earth. Now, four a ton of helium-3, or basically, is worth at the time when I started filming this, with $28 a barrel, would be worth $4 billion, equivalent in oil.
 
 [01:07:29] Art Bell:  
 Now that much energy, how much did you say? A ton?
 
 [01:07:34] Charles Proser:  
-Yeah, a ton of helium three. So a shuttle load, just taking a shuttle as an example of a large cargo carrying thing,
+Yeah, a ton of helium-3. So a shuttle load, just taking a shuttle as an example of a large cargo carrying thing,
 
 [01:07:43] Art Bell:  
-Sure
+Sure.
 
 [01:07:43] Charles Proser:  
-Could handle 25 tons, and could power the U.S. for a year. That's the equivalent of energy stored in the helium three.
+Could handle 25 tons, and could power the U.S. for a year. That's the equivalent of energy stored in the helium-3.
 
 [01:07:53] Art Bell:  
-How stable, Chip? How stable is helium three? Is it a stable element that is safe to transport? Assuming that you mine it, you purify it, or do whatever you're going to do, and you've got helium three. Is it safe?
+How stable, Chip? How stable is helium-3? Is it a stable element that is safe to transport? Assuming that you mine it, you purify it, or do whatever you're going to do, and you've got helium-3. Is it safe?
 
 [01:08:07] Charles Proser:  
 Yeah, it's not like you know plutonium or something that's going to radiate everything. It's something that is. It's been stable on the moon for eons. So it's when you accelerate it toward each other and get it to fuse that you get the energy out of it. So they say that you could have a fusion reactor in the city, in the middle of a city. There's no danger. There's no danger like a fission reactor where it can go critical and have a China syndrome.
@@ -736,13 +736,13 @@ I know,
 No one will take it.
 
 [01:09:11] Art Bell:  
-But again, for this not to be pie in the sky, there has to be a proven fusion reaction using helium three, right?
+But again, for this not to be pie in the sky, there has to be a proven fusion reaction using helium-3, right?
 
 [01:09:23] Charles Proser:  
 Right.
 
 [01:09:24] Art Bell:  
-And when do we? How far are we from that? What nobody's going to go to the moon and spend a whole bunch of money digging up helium three until we have the absolute need for it. That's for sure.
+And when do we? How far are we from that? What nobody's going to go to the moon and spend a whole bunch of money digging up helium-3 until we have the absolute need for it. That's for sure.
 
 [01:09:34] Charles Proser:  
 Right, and that requires funding for the research. I mean, I can't give you a specific timetable because the funding is so low for this area that it's nothing like what we spent on fission.
@@ -763,7 +763,7 @@ I believe theoretically it is the answer. With how soon we develop engineering t
 Well, Chip, you know, hoping more than ever though, there's a force working in the other direction. In other words, with all the troubles that we have here on Earth, including, for example, the cost to rebuild New Orleans-whether or not that's a good idea-the cost to rebuild New Orleans, the cost to rebuild the damage now in Western Louisiana, East Texas-you know, people are going to say, "Space, the Moon, come on! We've got troubles right here at home." In and right now, it's a pretty powerful argument, isn't it?
 
 [01:11:47] Charles Proser:  
-Not to me, because the UN did research on these climate change controlled catastrophes, and their research says that on average it costs us $60 billion a year for these things like the heat wave in Europe, so forth, growing at a rate of ten percent. Now that is in my show, which has just got blown out because now we're looking at $200 billion for the first hurricane. I don't know how much for the second.
+Not to me, because the UN did research on these climate change controlled catastrophes, and their research says that on average it costs us $60 billion a year for these things like the heat wave in Europe, so forth, growing at a rate of 10%. Now that is in my show, which has just got blown out because now we're looking at $200 billion for the first hurricane. I don't know how much for the second.
 
 [01:12:27] Art Bell:  
 I know,
@@ -775,7 +775,7 @@ And no one knows how much for the next one's coming in line.
 I know.
 
 [01:12:31] Charles Proser:  
-So, do we want to spend money looking for a solution, or do we want to play catch up? Do we want to keep rebuilding things, or are we going to take control? Try to take control of these climate changes and do something about them. And I don't see how you cannot try to do this. And helium three is only one of the things I'm talking about. The other is lunar solar power and space solar power, which are proven technologies. And there's no legitimate, as far as I can tell, question about them.
+So, do we want to spend money looking for a solution, or do we want to play catch up? Do we want to keep rebuilding things, or are we going to take control? Try to take control of these climate changes and do something about them. And I don't see how you cannot try to do this. And helium-3 is only one of the things I'm talking about. The other is lunar solar power and space solar power, which are proven technologies. And there's no legitimate, as far as I can tell, question about them.
 
 [01:13:05] Art Bell:  
 Why aren't we doing it? That's a legitimate question. Why aren't I've heard about solar collection things in orbit and then microwaving power back to Earth? It seems a reasonable idea. God knows we need the energy.
@@ -868,16 +868,16 @@ It did.
 And the main Russian, who was the father of the Russian space initiative, Korolev, also suddenly died. Khrushchev was deposed, and the Russians' space initiative went dormant. So there was no real reason to keep beating the Russians. We'd beaten them. We'd shown the flag, and people basically lost interest. Although NASA went on at $13 billion a year for the last for forty years, trying to come up with some other reasons to exist, which they successfully did, but colonizing the moon and having a base there, a continual base, was seen as too expensive, and there was no real reason to do it at that time.
 
 [01:18:58] Art Bell:  
-Is helium three the reason?
+Is helium-3 the reason?
 
 [01:19:01] Charles Proser:  
-They hadn't realized about helium three, but it is one of the reasons.
+They hadn't realized about helium-3, but it is one of the reasons.
 
 [01:19:04] Art Bell:  
 No, no, no, no. Is it the reason now?
 
 [01:19:06] Charles Proser:  
-Yes, helium three and lunar solar power.
+Yes, helium-3 and lunar solar power.
 
 [01:19:09] Art Bell:  
 Now, to lunar solar power. Explain that one.
@@ -910,31 +910,31 @@ Right.
 Same thing. A Russian, Tsiolkovsky, came up with this idea in 1885 or so, and then Artsutanov did, and then again, Arthur C. Clarke wrote "The Fountains of Paradise" with this idea in mind. You need something that's 50 times stronger than steel in linear strength.
 
 [01:21:51] Art Bell:  
-That would come from the nano
+That would come from the nano -
 
 [01:21:52] Charles Proser:  
 Carbon nanotubes. Yes, buckyballs expressed as carbon long carbon tubes, put together in a ribbon, and then you send a mechanical climber up and down, adding more ribbons as you go, until you can. Now mechanically, you're sending things into space, so you're not taking a big tank full of fuel, and you're getting power from the ground by hitting it with lasers, that are transformed into kinetic energy and drive the mechanical shuttles up and down the elevator. So using this, you can bring cost orbit down to something closer to $100 a kilo to orbit. Now things start getting doable as far as putting a lot of stuff up into space, including people.
 
 [01:22:45] Art Bell:  
-Very very doable. I love the idea of a space elevator or you know a freight elevator in essence to take things up at a very inexpensive price. But how realistic is it? I've interviewed people in the nano world and they seem to really feel that not only is it possible, but it's in the near term that we could come up with this substance in the near term.
+Very, very doable. I love the idea of a space elevator or you know a freight elevator in essence to take things up at a very inexpensive price. But how realistic is it? I've interviewed people in the nano world and they seem to really feel that not only is it possible, but it's in the near term that we could come up with this substance in the near term.
 
 [01:23:11] Charles Proser:  
-Yes,
+Yes.
 
 [01:23:11] Art Bell:  
 You agree with that?
 
 [01:23:12] Charles Proser:  
-Yeah, Brad Edwards friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need no kidding, fifty-two thousand.
+Yeah, Brad Edwards, friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need, no kidding, 52,000 -
 
 [01:23:32] Art Bell:  
-I know
+I know.
 
 [01:23:33] Charles Proser:  
-Miles,
+Miles.
 
 [01:23:34] Art Bell:  
-But even if they're out to feet, that's from the nano world. Yes, pretty big jump. This would be an elevator, folks, right from the ground. I assume Chip that it would probably be at the equator. Would it be?
+But even if they're out to feet, that's from the nanoworld. Yes, pretty big jump. This would be an elevator, folks, right from the ground. I assume Chip that it would probably be at the equator. Would it be?
 
 [01:23:48] Charles Proser:  
 It's yes. The equator gives you the proper area. Where they're looking at is right by that earthquake they just had. They're looking at the sea off the west coast of South America, because that's the place with the fewest storms and has the best weather. It would be at sea, so they could move it around in case of storms, anchored to something akin to a giant oil platform that floats and moves.
@@ -943,7 +943,7 @@ It's yes. The equator gives you the proper area. Where they're looking at is rig
 But this would be a true Jack and the Beanstalk kind of actual physical elevator, all the way through the atmosphere,
 
 [01:24:32] Charles Proser:  
-Right
+Right.
 
 [01:24:33] Art Bell:  
 To the other side, all the way up potentially to geosync locations and beyond.
@@ -964,25 +964,25 @@ The whole concept is so incredible and so science fictiony, and yet from everyth
 Yeah.
 
 [01:26:09] Art Bell:  
-When do you suppose, if you were to just take a guess, as a science fiction guy, a number of years before we might actually begin such a project.
+When do you suppose, if you were to just take a guess, as a science fiction guy, a number of years before we might actually begin such a project?
 
 [01:26:21] Charles Proser:  
-Well, it depends how defined "begin," because
+Well, it depends how defined "begin," because -
 
 [01:26:24] Art Bell:  
-Okay,
+Okay.
 
 [01:26:25] Charles Proser:  
 It has begun.
 
 [01:26:26] Art Bell:  
-All right,
+All right.
 
 [01:26:26] Charles Proser:  
-They are serious people working on it.
+There are serious people working on it.
 
 [01:26:28] Art Bell:  
-Sure, I'll set one up for you. We have a real crisis. Since we don't do anything until we have a crisis, we suddenly have a real crisis. The price of gasoline goes unbelievably high, makes seventy dollars a gallon look like or a barrel look like nothing.
+Sure, I'll set one up for you. We have a real crisis. Since we don't do anything until we have a crisis, we suddenly have a real crisis. The price of gasoline goes unbelievably high, makes $70 a gallon look like - or a barrel look like nothing.
 
 [01:26:44] Charles Proser:  
 Right.
@@ -1006,7 +1006,7 @@ The space elevator.
 It would be just a guess for me. I would say within ten years.
 
 [01:27:07] Art Bell:  
-Ten ten years.
+Ten years.
 
 [01:27:09] Charles Proser:  
 Well, they are trying to raise money right now, and they're raising money in strange places. They're raising money in countries that can't afford a real space program. They can't afford rockets and the whole infrastructure and so forth. But who would love to have power beamed down?
@@ -1021,7 +1021,7 @@ Yes. Brad Edwards is.
 Really? Yes. And how is he being received?
 
 [01:27:41] Charles Proser:  
-He is being received very seriously. I've been to one of this one of the conventions. All the NASA people seem to take them seriously. They're building an exhibit in Barcelona.
+He is being received very seriously. I've been to one of this - one of the conventions. All the NASA people seem to take them seriously. They're building an exhibit in Barcelona.
 
 [01:27:57] Art Bell:  
 Well, actually-
@@ -1054,7 +1054,7 @@ I bet it would. Boy, talk about a photo op!
 Right, you would have cocktails overlooking the entire section of the Earth as the weather passes.
 
 [01:29:51] Art Bell:  
-That's amazing, and
+That's amazing, and -
 
 [01:29:54] Charles Proser:  
 It would be like the blimps, the Hindenburg. Not to bring up a bad subject, but the dirigibles.
@@ -1075,7 +1075,7 @@ The old days. Rather than bouncing around in a choppy plane, you would float, an
 Would it? Well, there's an interesting question. Would so at a couple of days to get there? That would mean you'd be traveling at a speed of what, roughly?
 
 [01:30:36] Charles Proser:  
-I don't know. Take sixty-two thousand divided by two or three days, but well,
+I don't know. Take 62,000 divided by two or three days, but well,
 
 [01:30:43] Art Bell:  
 Somebody will do the math.
@@ -1084,7 +1084,7 @@ Somebody will do the math.
 Somebody will do the math. You should have Brad Edwards on, and he can give you all the exotic details. I'm just a filmmaker here. I failed chemistry in tenth grade.
 
 [01:30:54] Art Bell:  
-I understand. Somebody will do the math for us. It'd be interesting to know how long it would take you to get from Earth to geosync point. Right. But you'd be traveling at you'd be traveling at a pretty good clip, but not one that you couldn't stand.
+I understand. Somebody will do the math for us. It'd be interesting to know how long it would take you to get from Earth to geosync point. Right. But you'd be traveling at a pretty good clip, but not one that you couldn't stand.
 
 [01:31:10] Charles Proser:  
 No, no, you wouldn't. You know, it'd be like an once it started up, I doubt that you would feel any acceleration at all. So it would be totally benign. You wouldn't have to take any astronaut training or anything like that. And when you get there would be the hotel there waiting for you, and all the fun that you could have in low grav.
@@ -1129,7 +1129,7 @@ Carbon Designs.
 Let's promo your video since you did it, and obviously you're here to promote the whole concept. The video takes what from A to Z in this area in colonizing the moon in putting up perhaps a space elevator. All of this is in that, right?
 
 [01:35:16] Charles Proser:  
-And also lunar solar power, helium three, and it also goes into what it will be like when we have lunar colonies, and you know how we will live, what we can do on the moon, how much fun it'll be, and what a great time it'll be for everybody, both on the moon and on Earth, because it will create tremendous wealth on Earth.
+And also lunar solar power, helium-3, and it also goes into what it will be like when we have lunar colonies, and you know how we will live, what we can do on the moon, how much fun it'll be, and what a great time it'll be for everybody, both on the moon and on Earth, because it will create tremendous wealth on Earth.
 
 [01:35:38] Art Bell:  
 All right. Look, the moon is a pretty inhospitable place. It doesn't have air.
@@ -1138,19 +1138,19 @@ All right. Look, the moon is a pretty inhospitable place. It doesn't have air.
 Right.
 
 [01:35:47] Art Bell:  
-It may have water, but that's going to have to be mined, like your helium three. Mm-hmm. So how do we establish a colony on the moon? Is it realistic to even try?
+It may have water, but that's going to have to be mined, like your helium-3. Mm-hmm. So how do we establish a colony on the moon? Is it realistic to even try?
 
 [01:36:00] Charles Proser:  
 Well, NASA has announced that they were going back there for a extended stay. If you look at the moon, to get into this idea of inhospitable moon, if you look at the moon and you see the dark areas,
 
 [01:36:19] Art Bell:  
-Yes,
+Yes.
 
 [01:36:19] Charles Proser:  
-Those are the lunar, the maria, the lunar seas. It's not water; it's lava. There were giant impacts that then filled up with molten lava and solidified. Yes, in the molten lava, there are lava tubes where the lava runs down and then crusts over, and then evacuates as the flow diminishes. These are called rills. It's what the Apollo astronauts went and discovered.
+Those are the lunar, the maria, the lunar seas. It's not water; it's lava. There were giant impacts that then filled up with molten lava and solidified. Yes, in the molten lava, there are lava tubes where the lava runs down and then crusts over, and then evacuates as the flow diminishes. These are called rilles. It's what the Apollo astronauts went and discovered.
 
 [01:36:45] Art Bell:  
-Yes,
+Yes.
 
 [01:36:45] Charles Proser:  
 They find that some of these rills are not collapsed. In other words, there are complete lava domes and rills which have lava roofs. You could burrow into them, and you have an enclosed environment.
@@ -1165,7 +1165,7 @@ Yes, they do, and we've seen them, and we know where the ones that aren't broken
 All right, NASA did announce they're going to go back to the moon. They said something I think about a couple of weeks is what I heard. Man, to stay,
 
 [01:37:23] Charles Proser:  
-Yes,
+Yes.
 
 [01:37:23] Art Bell:  
 To stay two weeks. Now, what's the point of that? What could they do, Chip, in two weeks that would be valuable for mankind?
@@ -1213,25 +1213,25 @@ Yes, and there is also it's also salted in the regolith, very thinly, hydrogen a
 Okay, if I'm the president of the United States, Chip, I wish you were, but I'm not. Were I, however, yes. And you were trying to talk me, especially when I have domestic expenditures and I have a war going on. I've got a lot of very expensive things going on, actually, Chip. And you're going to come to me and try to talk me into the kind of money it's going to take to go to the moon and perhaps even establish a full time presence on the moon. How are you going to convince me? Because I've got my jaw locked pretty hard right now in terms of the money I've got to spend for all this stuff we've got going wrong, you know, wrong around here.
 
 [01:41:06] Charles Proser:  
-Right. I would say you're spending the money in the wrong place right now. We're spending a hundred billion a year protecting our oil, shall we say, or grabbing oil from other areas and bringing it back home.
+Right. I would say you're spending the money in the wrong place right now. We're spending $100 billion a year protecting our oil, shall we say, or grabbing oil from other areas and bringing it back home.
 
 [01:41:19] Art Bell:  
-Yes,
+Yes.
 
 [01:41:20] Charles Proser:  
-We're spending apparently now two hundred million dollars and more this year on building back up what the climate change.
+We're spending apparently now $200 million and more this year on building back up what the climate change.
 
 [01:41:30] Art Bell:  
-Oh no, that'd be billions, billions, sorry,
+Oh no, that'd be billions, billions, sorry.
 
 [01:41:32] Charles Proser:  
-Billions,
+Billions.
 
 [01:41:32] Art Bell:  
 Billions.
 
 [01:41:33] Charles Proser:  
-You know, so look, project that out in the future and see what you're going to be spending. Look at the going to the moon and bringing back helium three, projecting back, microwaving back clean solar power everywhere. Now the problems with the power is you can't store it, you can't transmit it without a cost. But if you microwave it back from the moon or from orbit, it's on time, on target. In other words, you could have a rectenna field in a small village in Africa. You don't need a grid. You don't need anything. You need rectennas, and it's power right there when you need it. And you can bounce it off reflectors and get it to anywhere on Earth at any time. And you don't have to store it, which is the big problem.
+You know, so look, project that out in the future and see what you're going to be spending. Look at the going to the moon and bringing back helium-3, projecting back, microwaving back clean solar power everywhere. Now the problems with the power is you can't store it, you can't transmit it without a cost. But if you microwave it back from the moon or from orbit, it's on time, on target. In other words, you could have a rectenna field in a small village in Africa. You don't need a grid. You don't need anything. You need rectennas, and it's power right there when you need it. And you can bounce it off reflectors and get it to anywhere on Earth at any time. And you don't have to store it, which is the big problem.
 
 [01:42:21] Art Bell:  
 Can we get enough hardware, Chip, to the moon, to do this kind of thing without the space elevator? Or does the cost to orbit stop us until we get the space elevator or another way to get things to space or the moon cheaply?
@@ -1267,10 +1267,10 @@ Now, Criswell, who is the proponent of lunar solar power, said that to return lu
 Yes.
 
 [01:44:51] Charles Proser:  
-And the Department of Defense budget for a year is three hundred billion.
+And the Department of Defense budget for a year is $300 billion.
 
 [01:44:55] Art Bell:  
-Well, when people are doing things like this, many times they're required to put together a business plan. In other words, can you show me that for that three hundred billion dollars or whatever, we're going to end up with something that's going to be profitable in the end? That that it's going to make a profit. I mean, every business model has, at the end of the day, got to show you how it's going to make money.
+Well, when people are doing things like this, many times they're required to put together a business plan. In other words, can you show me that for that $300 billion or whatever, we're going to end up with something that's going to be profitable in the end? That that it's going to make a profit. I mean, every business model has, at the end of the day, got to show you how it's going to make money.
 
 [01:45:19] Charles Proser:  
 Right. I would just myself. I'm not that smart, but I'll point you to Criswell. And again, it's you can Google it. It's Criswell, University of Houston. He's done a plan. He's done the engineering.
@@ -1309,7 +1309,7 @@ Isn't that interesting?
 So they're unwilling to even consider the presentation.
 
 [01:47:43] Charles Proser:  
-Yes, and I found that
+Yes, and I found that -
 
 [01:47:45] Art Bell:  
 That's odd.
@@ -1342,10 +1342,10 @@ Everything in the world's bottom line. So if you can prove that even with today'
 Right. I think what I think that thing that you're looking at that may get people to notice this would be a Chinese Sputnik. The Chinese are very aggressive and have announced that they're going to the moon.
 
 [01:51:01] Art Bell:  
-It's all true. They have
+It's all true. They have -
 
 [01:51:03] Charles Proser:  
-India and-
+India and -
 
 [01:51:04] Art Bell:  
 But what you're telling me right now amounts to look. If we get embarrassed, or we find ourselves in a race with somebody, then we'll do it. But see, then we're doing it because we're in a race with somebody again for a national pride thing, not for profit.
@@ -1360,7 +1360,7 @@ And I'm saying, look, why isn't profit enough of a motive by itself? Why do we h
 You're right. Profit is the motivation. I'm wondering why the giant energy companies, knowing that they're going to run out of product, aren't the ones leading the charge. Why isn't Bechtel? Why isn't Halliburton? Why isn't these people who have such a bad rap now,
 
 [01:52:05] Art Bell:  
-Exxon
+Exxon.
 
 [01:52:06] Charles Proser:  
 And so forth? Why aren't they looking for alternate energy, and why aren't they going there and doing this?
@@ -1372,7 +1372,7 @@ Good question. Once again, Chip Proser, and he certainly has vision. He certainl
 Yes.
 
 [01:52:47] Art Bell:  
-DVD
+DVD.
 
 [01:52:48] Charles Proser:  
 Gaia Selene.
@@ -1387,10 +1387,10 @@ Animations, yes, animations, interviews.
 All right. How do people get this? A lot of people are interested in this, Chip. And how much and where do you get it and all that?
 
 [01:53:12] Charles Proser:  
-It's $19.95. You can get it on `GaiaSelene.com`, G-A-I-A-S-E-L-E-N-E.
+It's $19.95. You can get it on `gaiaselene.com`, G-A-I-A-S-E-L-E-N-E.
 
 [01:53:19] Art Bell:  
-In other words, right now only through your website, as I can.
+In other words, right now only through your website, as I can -
 
 [01:53:22] Charles Proser:  
 And Amazon.
@@ -1408,13 +1408,13 @@ How's it been received so far?
 I've gotten a couple of good reviews. You know, no one has complained so far.
 
 [01:53:40] Art Bell:  
-Well, I meant by and any critical reviews of it yet from Men of Science? How about that?
+Well, I meant by and any critical reviews of it yet from men of science? How about that?
 
 [01:53:47] Charles Proser:  
-Men of Science, no.
+Men of science? No.
 
 [01:53:49] Art Bell:  
-Well, I mean, an awful lot of this involves.
+Well, I mean, an awful lot of this involves -
 
 [01:53:52] Charles Proser:  
 The only critical review from one NASA scientist I didn't include, so he was upset at that, but that'll be for the next DVD.
@@ -1465,7 +1465,7 @@ I'd like to ask him what he thinks about any sort of decentralized production, l
 All right. Well, yeah. Let's ask that. It's at a far smaller scale than what you've been envisioning, Chip. But there are other things immediately doable here on Earth. Biodiesel is one of them. How do you view these kinds of technologies? These lesser things that people talk about, like bio.
 
 [01:55:47] Charles Proser:  
-Right. From what I have read and from the scientists that I've talked to, you know, they're all valuable in themselves. But again, it's the size of the problem. Bio is very low efficiency, one to two percent. You know, eight percent maximum. When you know, all of these things together right now are less than fifteen percent of the total primary energy, so it's a massive problem. We're going to need a lot more.
+Right. From what I have read and from the scientists that I've talked to, you know, they're all valuable in themselves. But again, it's the size of the problem. Bio is very low efficiency, 1 to 2%. You know, 8% maximum. When you know, all of these things together right now are less than 15% of the total primary energy, so it's a massive problem. We're going to need a lot more.
 
 [01:56:22] Art Bell:  
 You mean it's that percentage of it right now?
@@ -1474,7 +1474,7 @@ You mean it's that percentage of it right now?
 Yeah.
 
 [01:56:25] Art Bell:  
-Or it could only ever be that percentage.
+Or it could only ever be that percentage?
 
 [01:56:29] Charles Proser:  
 As fossil fuel runs out, it'll grow to a greater percentage, but we'll have less primary power unless we do something else. So you know what I'm saying. If you look at things like hydroelectric, well, all the rivers practically that can be dammed have been dammed. Some of them we're trying to blow up now to get fish back in them. You know, you talk about making corn into you know ethanol and stuff. You're using fossil fuel to grow the corn, to plant it, to harvest it. You know, it's not terribly efficient, and so the studies that they've done and they've looked at all the efficiencies of these various things, and they aren't efficient, and they can't become. You know, eighty-five percent fossil fuel is a tremendous amount to make up.
@@ -1486,7 +1486,7 @@ Yes, and I'm with you there. So you're saying the solution is going to have to b
 Right.
 
 [01:57:37] Art Bell:  
-A wild card line. You're on the air with Chip Proser. Hi.
+A Wildcard line. You're on the air with Chip Proser. Hi.
 
 [01:57:40] Caller 9:  
 Yes. Good morning, Art, and to your guest. You're both doing a great service to humanity, and I wanted to say that first of all.
@@ -1495,37 +1495,37 @@ Yes. Good morning, Art, and to your guest. You're both doing a great service to 
 Thank you. I hope we're doing something. Making people think is our, I think, our mission is.
 
 [01:57:53] Caller 9:  
-Yes, indeed. But I wanted to address a couple of things that you had mentioned earlier about the energy increase to everyone, and as we all know, the Earth population is doubling at about what is it every thirty two years now? What are we at? About six billion, seven billion now.
+Yes, indeed. But I wanted to address a couple of things that you had mentioned earlier about the energy increase to everyone, and as we all know, the Earth's population is doubling at about what is it every 32 years now? What are we at? About 6 billion, 7 billion now.
 
 [01:58:15] Art Bell:  
 Yes, we're in the six range.
 
 [01:58:17] Caller 9:  
-Okay, so let's say it's six billion, and at the same time, all of the people on Earth are actually getting more and more energy at their disposal, and we're starting to see some of the preliminary effects because energy translates quite often into heat. I mean, there's no free lunch, and with greenhouse effect, we're actually starting to see a rise in global temperature.
+Okay, so let's say it's 6 billion, and at the same time, all of the people on Earth are actually getting more and more energy at their disposal, and we're starting to see some of the preliminary effects because energy translates quite often into heat. I mean, there's no free lunch, and with greenhouse effect, we're actually starting to see a rise in global temperature.
 
 [01:58:44] Art Bell:  
 Well, you'll get a big fight about that. I, you know, I think it doesn't matter whether it is us or whether it's a natural cycle that has come upon us. You know, the fact is, it's happening. If we could just get agree get together and agree on that fact, then we could proceed with something like Chip's talking about.
 
 [01:59:03] Caller 9:  
-Okay. Well, the next thing that we're going to though is if say we're getting cold fusion, and each person has their own portable cold fusion generator, or even that we're microwaving it from the moon in huge amounts, and now everybody's got ten, a hundred, a thousand times more energy at their disposal, which is great for personal power. However, the planet is going to-I think we're going to all see the planet significantly warming up when we have a population of ten billion, and each person has maybe a hundred times more energy.
+Okay. Well, the next thing that we're going to though is if say we're getting cold fusion, and each person has their own portable cold fusion generator, or even that we're microwaving it from the moon in huge amounts, and now everybody's got 10, 100, 1,000 times more energy at their disposal, which is great for personal power. However, the planet is going to-I think we're going to all see the planet significantly warming up when we have a population of 10 billion, and each person has maybe a hundred times more energy.
 
 [01:59:35] Art Bell:  
 Okay, all right, right there, you've made a wonderful point, Chip. He has. No matter how we get the energy, even if it came from the moon, there's going to be some sort of effect on the environment with all of these billions of people doing these billions of things that people love to do, like barbecuing and driving around and going on vacations and flying in jet aircraft and all the things human beings do. His that's his point.
 
 [02:00:01] Charles Proser:  
-Yeah, I think two two things. One, we've seen as countries develop and as people get richer that their birth rate goes down. So, in all the developed countries, the birth rate is essentially flat. It's the developing countries, the ones that haven't yet started to develop, where there's still that great slope. So, hopefully, as people get more rich in terms of energy and everything else, there won't we can stop this massive growth. And I've heard that the carrying capacity of Earth has been exceeded in many times already. It may be that we just can't have ten billion people on Earth and survive.
+Yeah, I think two things. One, we've seen as countries develop and as people get richer that their birth rate goes down. So, in all the developed countries, the birth rate is essentially flat. It's the developing countries, the ones that haven't yet started to develop, where there's still that great slope. So, hopefully, as people get more rich in terms of energy and everything else, there won't we can stop this massive growth. And I've heard that the carrying capacity of Earth has been exceeded in many times already. It may be that we just can't have 10 billion people on Earth and survive.
 
 [02:00:47] Art Bell:  
 Has anybody done a good study on the actual carrying capacity, as you put it, of Earth? How many people reasonably can be here, living it up, whooping it up, comfortably?
 
 [02:01:01] Charles Proser:  
-I the figure that I've read is two billion, and that what that means is people are, lots of people are hungry, are going to bed hungry. Lots of people don't have the energy, you know, not personal energy, but you know, primary energy to do anything to develop. People live, you know, lots of people live miserable lives because of this. As we develop, and we see in the developing countries, we aren't producing as many human beings, and that's a major thing. And the other thing is, it might be wise to have an escape route for the masses of people that we are bringing into the world. Because, what is our future? Is our future totally tied to this one little planet, or can we go to the moon, to the to Mars, to other solar systems, and propagate out? And I believe that that is our destiny if we have the brains and willpower to do it.
+I the figure that I've read is 2 billion, and that what that means is people are, lots of people are hungry, are going to bed hungry. Lots of people don't have the energy, you know, not personal energy, but you know, primary energy to do anything to develop. People live, you know, lots of people live miserable lives because of this. As we develop, and we see in the developing countries, we aren't producing as many human beings, and that's a major thing. And the other thing is, it might be wise to have an escape route for the masses of people that we are bringing into the world. Because, what is our future? Is our future totally tied to this one little planet, or can we go to the moon, to the to Mars, to other solar systems, and propagate out? And I believe that that is our destiny if we have the brains and willpower to do it.
 
 [02:02:03] Art Bell:  
 Well, there is a certain sense, Chip, that if really too many people are on the planet, eventually, if we don't do something about it ourselves, Mother Nature will. Mother Nature seeks out a balance in all things.
 
 [02:02:17] Charles Proser:  
-Yeah,
+Yeah.
 
 [02:02:17] Art Bell:  
 And eventually she will seek out a balance in the Earth's population in self-defense.
@@ -1543,7 +1543,7 @@ Well, if you look at the Earth as Gaia, as an organism, you might consider us to
 Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth.
 
 [02:03:58] Art Bell:  
-Do you think the six billion we now have, all moving into the modern age, is sustainable? Chip,
+Do you think the 6 billion we now have, all moving into the modern age, is sustainable? Chip?
 
 [02:04:06] Charles Proser:  
 That's a good question, and I don't really know. We know that the population that since World War II, it's been this tremendous spike, and that matches the spike in pollution, matches the spike in the damage to the environment. So I suspect that it is too many, but we certainly don't need People in developed nations with massive families because the kids are going to die because they figure you have ten kids three will live till you're an old man and take care of you.
@@ -1564,10 +1564,10 @@ I think yeah, to an extent. I think that if we are smart enough and evolved enou
 So we're not going to have to drive the Moonies off, right?
 
 [02:06:31] Charles Proser:  
-Okay, right, and plus we can build our own habitats in space, O'Neill type space colonies. So there is plenty of room in space, and there are plenty of resources that we can use. It's our destiny. I hope to bring life and bring intelligence into dark, dead areas, and
+Okay, right, and plus we can build our own habitats in space, O'Neill-type space colonies. So there is plenty of room in space, and there are plenty of resources that we can use. It's our destiny. I hope to bring life and bring intelligence into dark, dead areas, and -
 
 [02:06:59] Art Bell:  
-That and Sierra Club coming around, right?
+That and the Sierra Club coming around, right?
 
 [02:07:03] Charles Proser:  
 If they ever do,
@@ -1591,7 +1591,7 @@ Reno, yes.
 Nevada, yes. Coming through very clear tonight. I have a question and then a comment. Question being that the- ecologically, you know, it regulates our tides. I mean, women's menses. I mean, I can't tell you how many things the moon regulates. What do you think about the gentle balance that the moon gives us, as far as all that? And we start interrupting the moon. Wouldn't it have some kind of magnetic imbalance in concern with the planet?
 
 [02:07:52] Art Bell:  
-All right, but that that that question assumes that we disturb the moon by what we're going to do. I think Chip would probably argue we're not going to, right, Chip?
+All right, but that question assumes that we disturb the moon by what we're going to do. I think Chip would probably argue we're not going to, right, Chip?
 
 [02:08:01] Charles Proser:  
 Right. There's, you know, the moon is as big as North and South America combined. You know, we can certainly inhabit it without. You know, we're not going to change the weight of it. We're not going to. It has no magnetosphere anyway because it's all light material. It has no iron core. There's nothing unless we. You know, we're just as likely to ruin this planet. We're more likely to ruin this planet than the moon because when we get there, we'll have to be very careful. We'll have to recycle everything. It's not like here where we can pollute everything and let our grandchildren worry about it. When we go to the moon, everything will have to be in balance. Got it. Recycle everything.
@@ -1696,7 +1696,7 @@ And these are the same people looking towards space and saying there is tremendo
 And I think I might agree with that. Yeah. Yes.
 
 [02:16:03] Charles Proser:  
-Make a you know you realize that you'll be able to fly on the moon. I weigh 180. I'll weigh 30 pounds on the moon. I could support myself on some Nike Sport Wings, and as long as I fly in the containment where the atmosphere is
+Make a you know you realize that you'll be able to fly on the moon. I weigh 180. I'll weigh 30 pounds on the moon. I could support myself on some Nike Sport Wings, and as long as I fly in the containment where the atmosphere is -
 
 [02:16:20] Art Bell:  
 Nike Sport Rings?
@@ -1705,7 +1705,7 @@ Nike Sport Rings?
 Sport wings.
 
 [02:16:23] Art Bell:  
-Wings.
+Wings?
 
 [02:16:24] Charles Proser:  
 Small wings like Icarus. Come on. That'll be the way that people will get around because it's very efficient.
@@ -1729,7 +1729,7 @@ We glide. We don't fly.
 There's a big difference.
 
 [02:16:55] Charles Proser:  
-Yeah, but you know, imagine that all you have to lift is one sixth of your body weight. You know, so that'll be a sport on the moon. People believe flying Olympic flying.
+Yeah, but you know, imagine that all you have to lift is one-sixth of your body weight. You know, so that'll be a sport on the moon, people believe. Flying, Olympic flying.
 
 [02:17:09] Art Bell:  
 Olympic flying. International line. You're on the air with Chip Proser. Hello.
@@ -1765,7 +1765,7 @@ So I've been thinking about this for years now, Art. After ten years listening, 
 Well, that's right, and so they've got to see the end of their little fossil fuel empire and begin to invest. I guess that's when we'll know, Chip. When these large companies begin to invest in these kinds of things, we'll know we're close to the end. That'll be like the canary,
 
 [02:18:57] Charles Proser:  
-Right,
+Right.
 
 [02:18:57] Art Bell:  
 Keeling over in its little cage as you go down in the mine. You'll know then that the end is near, and hopefully they'll be investing in this exactly this kind of thing. How close are we?
@@ -1783,7 +1783,7 @@ There is a guy, and he's in your neighborhood, that has the Lunar Embassy, and a
 He has a Lunar Embassy?
 
 [02:20:09] Charles Proser:  
-He has the Lunar Embassy and sold various. He tells me he sold- million dollars worth of moon.
+He has the Lunar Embassy and sold various. He tells me he sold - million dollars worth of moon.
 
 [02:20:18] Art Bell:  
 Moon, but how does he give deed legally to somebody who buys some moon?
@@ -1792,7 +1792,7 @@ Moon, but how does he give deed legally to somebody who buys some moon?
 He gives. He has a you know, and I'm not saying to go and do this, but people have apparently done it.
 
 [02:20:34] Art Bell:  
-Yes,
+Yes.
 
 [02:20:35] Charles Proser:  
 He gives them a certificate. He's suing the United Nations.
@@ -1816,7 +1816,7 @@ Get your acre now.
 Yeah, no, I'm not saying to go and do this. I'm just telling you that there's a guy who is selling this, and he's in Nevada.
 
 [02:21:09] Art Bell:  
-Gives me hope. Good old American ingenuity. That's it. First time caller line. You're on the air with Chip Proser. Hi.
+Gives me hope. Good old American ingenuity. That's it. First-time caller line. You're on the air with Chip Proser. Hi.
 
 [02:21:18] Caller 14 (Trey):  
 Hey, how you doing? This is Trey calling from Nikiski, Alaska. Listen on 650 KENI,
@@ -1825,10 +1825,10 @@ Hey, how you doing? This is Trey calling from Nikiski, Alaska. Listen on 650 KEN
 Where the tundra melts as we speak.
 
 [02:21:26] Caller 14 (Trey):  
-Yeah, fifty thousand watts. I've got a couple questions, and you brought up a good point earlier, and that is, you know, why aren't the oil companies investing in this type of thing? And I guess my first question slash point is, Chip, that you know, I don't know that I believe that we're actually that close to running out of oil? I mean, is it impossible to believe that there's another 500 or maybe a thousand ANWRs out there?
+Yeah, 50,000 watts. I've got a couple questions, and you brought up a good point earlier, and that is, you know, why aren't the oil companies investing in this type of thing? And I guess my first question slash point is, Chip, that you know, I don't know that I believe that we're actually that close to running out of oil? I mean, is it impossible to believe that there's another 500 or maybe 1,000 ANWRs out there?
 
 [02:21:54] Art Bell:  
-All right, hold it. One thing at a time. That's a big question. Chip, could a thousand what? A thousand ANWRs out there?
+All right, hold it. One thing at a time. That's a big question. Chip, could 1,000 what? 1,000 ANWRs out there?
 
 [02:22:04] Charles Proser:  
 What is an ANWR?
@@ -1849,7 +1849,7 @@ They have found, you know, they oil companies have been very aggressive in searc
 Well, it's true that we haven't had a lot of stories saying magnificent, incredible new discovery of more oil than man could use in the next whatever. We haven't heard that really since Saudi Arabia.
 
 [02:22:51] Charles Proser:  
-Right, and that's because they haven't found it. It's not there. It took four and a half billion years to make what's there, and we're using it as fast as we can.
+Right, and that's because they haven't found it. It's not there. It took 4.5 billion years to make what's there, and we're using it as fast as we can.
 
 [02:23:01] Art Bell:  
 Yeah, caller, that sounds like it might be a point. I mean, wouldn't we know?
@@ -1873,7 +1873,7 @@ Listen. I hate to play devil's advocate.
 No, go ahead.
 
 [02:24:12] Caller 15:  
-But Chip, I'm totally on your side. I think out of the box thinking is great, and we should go to the moon, and we should have bases, and blah blah blah. But there are two reasons why your scenario might fail. Number one is it's not that we don't have oil. There's plenty of oil. There's plenty of oil to take us probably the next thousand years. The problem is it's getting it's not cheap enough to take it out. But if nanotubes can make an elevator ribbon that can go from the Earth to 61- you know, sixty-one thousand miles into space, then surely technology can be make nano drills that could drill much deeper than they can right now, and therefore the cost would go down. I think that's one of the main reasons why oil companies they know they have an ace in the hole because if the technology can exist for an elevator, hell, a lot of other stuff can be made to make their drilling even cheaper.
+But Chip, I'm totally on your side. I think out of the box thinking is great, and we should go to the moon, and we should have bases, and blah blah blah. But there are two reasons why your scenario might fail. Number one is it's not that we don't have oil. There's plenty of oil. There's plenty of oil to take us probably the next thousand years. The problem is it's getting it's not cheap enough to take it out. But if nanotubes can make an elevator ribbon that can go from the Earth to 61 - you know, 61,000 miles into space, then surely technology can be make nano drills that could drill much deeper than they can right now, and therefore the cost would go down. I think that's one of the main reasons why oil companies they know they have an ace in the hole because if the technology can exist for an elevator, hell, a lot of other stuff can be made to make their drilling even cheaper.
 
 [02:25:15] Charles Proser:  
 Well, I think we would have heard about that too.
@@ -1894,7 +1894,7 @@ Yes, sir.
 All right. To have a base on the moon, Chip, would require ongoing oxygen. Would that be a problem, or would it be easy for a moon colony?
 
 [02:26:09] Charles Proser:  
-Luckily, lunar regolith is 40% oxygen by weight. So again, you collect the lunar regolith, you put it in a solar oven, you boil off the oxygen and collect it. At the same time, you're collecting helium three and any other useful gases that you may need. You then put that in the shade and it liquefies, and then you can transport it anywhere you want. There's plenty of oxygen on the moon. That's not a problem. There's more than you need.
+Luckily, lunar regolith is 40% oxygen by weight. So again, you collect the lunar regolith, you put it in a solar oven, you boil off the oxygen and collect it. At the same time, you're collecting helium-3 and any other useful gases that you may need. You then put that in the shade and it liquefies, and then you can transport it anywhere you want. There's plenty of oxygen on the moon. That's not a problem. There's more than you need.
 
 [02:26:36] Art Bell:  
 All right.
@@ -1924,22 +1924,22 @@ I did. I did.
 Might I ask how much real estate you acquired?
 
 [02:26:52] Caller 17:  
-I acquired what is it, seventeen hundred and forty arcades or something like that? It's the acre spelled backwards, but it's a sizable chunk. It's right on the rim of a crater.
+I acquired, what is it, 1,740 arcades or something like that? It's the acres spelled backwards, but it's a sizable chunk. It's right on the rim of a crater.
 
 [02:27:05] Art Bell:  
 Well, wait a minute. Acres spelled backward. When you get a document with acres spelled backward on it, doesn't it worry you?
 
 [02:27:11] Caller 17:  
-I, well-
+I, well -
 
 [02:27:12] Charles Proser:  
 Work in the mirror?
 
 [02:27:13] Caller 17:  
-The area M three is quadrant lot number 187. Okay, it's approximately 1,777.58 acres.
+The area M3 is quadrant lot number 187. Okay, it's approximately 1,777.58 acres.
 
 [02:27:24] Art Bell:  
-Yes, I shouldn't laugh. I
+Yes, I shouldn't laugh. I -
 
 [02:27:25] Caller 17:  
 It's a Sercas, S-E-R-C-A-S.
@@ -1948,7 +1948,7 @@ It's a Sercas, S-E-R-C-A-S.
 Yes, what did you pay for this five?
 
 [02:27:31] Caller 17:  
-Oh, it was like forty bucks. The weirdest thing was that he was in Rio Vista when he was doing this. When I saw him, I was on my way to take my instrument rating, and I lost a mag on the plane I was flying. And Rio Vista was like right there. It's like, I guess I'm landing at Rio Vista today.
+Oh, it was like 40 bucks. The weirdest thing was that he was in Rio Vista when he was doing this. When I saw him, I was on my way to take my instrument rating, and I lost a mag on the plane I was flying. And Rio Vista was like right there. It's like, I guess I'm landing at Rio Vista today.
 
 [02:27:48] Art Bell:  
 I say, all right. Well, and there you met the salesman and acquired your Moon real estate. Incredible. East of the Rockies, you're on the air with Chip Proser. Hi.
@@ -1984,10 +1984,10 @@ Right, and that's also in the DVD, and that's from a scientist from the Union of
 Okay, and this DVD again only available at your website, right?
 
 [02:29:32] Charles Proser:  
-And Amazon dot com, the library video.
+And `amazon.com` and Library Video.
 
 [02:29:36] Art Bell:  
-And when they go to look for it, they should ask for
+And when they go to look for it, they should ask for -
 
 [02:29:39] Charles Proser:  
 Gaia Selene, G-A-I-A-S-E-L-E-N-E.
