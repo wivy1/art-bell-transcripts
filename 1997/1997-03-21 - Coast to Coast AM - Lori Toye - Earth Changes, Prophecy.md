@@ -1519,7 +1519,7 @@ No, neither do I really.
 [02:06:16] Lori Toye:  
 I don't think that that's what the message is about anyway. I think it's really about. Well, for some
 
-[02:06:22] Unknown Speaker 4:  
+[02:06:22] Art Bell:  
 People
 
 [02:06:23] Art Bell:  
@@ -1612,7 +1612,7 @@ Yes, I did.
 [02:10:23] Art Bell:  
 So in other words, you're going to stick around.
 
-[02:10:26] Unknown Speaker 5:  
+[02:10:26] Unknown Speaker 4:  
 Oh
 
 [02:10:27] Art Bell:  
