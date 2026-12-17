@@ -1673,4 +1673,4 @@ So I'm sorry about that and everything else that occurred during the show. Stran
 You and your family are in my prayers. Be safe.
 
 [02:17:36] Art Bell:  
-Take care, my friend. And for everybody else, remember what I said at the beginning of the show, please. I got to essentially say something that I've been thinking about all my life. I want to thank everybody who had anything to do with this show. Telos, Joe Talbot, Keith, my webmaster, Heather Wade, my producer, Stream Guys, LB. Net sales, Pete Everhart, TuneIn Radio, Amy Martin, who does the news and such a good job with it. From everybody, coast to coast, twenty-five time zones wide. Good night.
+Take care, my friend. And for everybody else, remember what I said at the beginning of the show, please. I got to essentially say something that I've been thinking about all my life. I want to thank everybody who had anything to do with this show. Telos, Joe Talbot, Keith, my webmaster, Heather Wade, my producer, StreamGuys, `lv.net`, sales, Pete Eberhardt, TuneIn Radio, Amy Martin, who does the news and such a good job with it. From everybody, coast to coast, twenty-five time zones wide. Good night.
