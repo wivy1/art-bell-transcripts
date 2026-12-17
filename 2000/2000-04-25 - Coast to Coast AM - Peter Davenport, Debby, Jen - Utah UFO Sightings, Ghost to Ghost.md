@@ -1226,7 +1226,7 @@ But as I'm looking up, I catch this little like almost like a little kind of a r
 All of this inside a mountain.
 
 [01:10:49] Caller 7 (Dean):  
-Exactly. So as I'm looking up and I'm thinking, what am I looking at here? And the most amazing thing was it wasn't shifting anything on the side of not far as the snow.
+Exactly. So as I'm looking up and I'm thinking, what am I looking at here? And the most amazing thing was it wasn't shifting anything on the side of the mountain, far as the snow.
 
 [01:10:56] Art Bell:  
 Yeah.
