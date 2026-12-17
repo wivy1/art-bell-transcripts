@@ -173,10 +173,10 @@ Yeah. Yes.
 And that's a nice variation. And then there's the superstring theory in which you had a ten-dimensional universe which split into a six-dimensional universe which has been shrinking ever since, on the four-dimensional one we know, which has been expanding ever since. And I think these are all interesting speculations, but they're pretty far from the level of anything we can prove. These, this is more the philosophy of science than actual science itself. I think when you get down to engineering, you're dealing with something real, or the thing falls apart and blows up on you. When you're dealing with cosmology, there's no real way of checking the theories in a strict way. It's just which ones are fashionable at a given time.
 
 [00:19:19] Art Bell:  
-So in other words, until we actually see things begin beginning to come closer to us, and rather than redshift, we get a different color one night, then we'll know. Otherwise, it's all just theory. Is
+So in other words, until we actually see things begin beginning to come closer to us, and rather than redshift, we get a different color one night, then we'll know. Otherwise, it's all just theory. Is that about right?
 
 [00:19:32] Robert Anton Wilson:  
-That about right? Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different three hundred years from now than they've been for the last three hundred.
+Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different three hundred years from now than they've been for the last three hundred.
 
 [00:19:44] Art Bell:  
 Very good. Hold tight. We're at the bottom of the hour. We'll be right back. This is CBC.
