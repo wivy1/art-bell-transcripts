@@ -1751,10 +1751,10 @@ Ah, Charlie, liberal in California.
 Yes.
 
 [02:20:18] Caller 18 (Charlie):  
-Let me ask you a question. How do you think we got to this point concerning the divisions between those military types on the far right? Well,
+Let me ask you a question. How do you think we got to this point concerning the divisions between those military types on the far right?
 
 [02:20:27] Art Bell:  
-You've been a lot of help yourself.
+Well, you've been a lot of help yourself.
 
 [02:20:28] Caller 18 (Charlie):  
 Oh, what do you mean by that?
@@ -1763,7 +1763,7 @@ Oh, what do you mean by that?
 Well, I mean that you're so far out over on the other side that you've pushed people.
 
 [02:20:38] Caller 18 (Charlie):  
-Well, well, come. My my thing is this, okay? This is a this is a country of law and order, and I believe that any that even if you're on the far right, you have a right to say whatever you want. You can criticize the government, but when you start endorsing violence, you know, you can say, you know, I hate Bill Clinton. I think Bill Clinton's a lousy president, so forth and so on. But when you say, you know what, I think we should blow Bill Clinton's head off, or we should march into Washington D.C. and start hanging congressmen, that's when you've crossed over the line,
+Well, well, come. My thing is this, okay? This is a country of law and order, and I believe that any that even if you're on the far right, you have a right to say whatever you want. You can criticize the government, but when you start endorsing violence, you know, you can say, you know, I hate Bill Clinton. I think Bill Clinton's a lousy president, so forth and so on. But when you say, you know what, I think we should blow Bill Clinton's head off, or we should march into Washington D.C. and start hanging congressmen, that's when you've crossed over the line,
 
 [02:21:09] Art Bell:  
 Way over.
@@ -1772,43 +1772,37 @@ Way over.
 And I think that for some reason, I don't know when it happened, but there are more and more of these people who have made the decision to cross the line. And I don't think that that's our fault. I don't think you know. I've worked for the federal government for.
 
 [02:21:23] Art Bell:  
-I know, Charlie, and you're calling for reason now, and that's fine. That's what I've been doing all night. But the the problem, Charles, is that you're so damn far over the line on the other side that you have pushed people that you're complaining about. Well, maybe
+I know, Charlie, and you're calling for reason now, and that's fine. That's what I've been doing all night. But the problem, Charles, is that you're so damn far over the line on the other side that you have pushed people that you're complaining about. Well, maybe
 
 [02:21:37] Caller 18 (Charlie):  
-See, because I don't follow you how I put how individuals like myself push people. Maybe you can give me a well, I would be
+See, because I don't follow you how I put how individuals like myself push people. Maybe you can give me a clear example.
 
 [02:21:44] Art Bell:  
-Example. Oh, I could give you so many examples that that people throw up out there. I could do a montage of your calls in the past.
+Oh, I could give you so many examples that people throw up out there. I could do a montage of your calls in the past.
 
 [02:21:50] Caller 18 (Charlie):  
-Well, I I can't recall ever. Maybe you can give me an. If you if you got that many, then maybe you can give me one.
+Well, I can't recall ever. Maybe you can give me one. If you got that many, then maybe you can give me one.
 
 [02:21:57] Art Bell:  
 You know. Oh, Charles.
 
 [02:21:59] Caller 18 (Charlie):  
-You know all all I'm
-
-[02:22:01] Art Bell:  
-All I'm saying is that
-
-[02:22:01] Caller 18 (Charlie):  
-I've called.
+You know, all I'm saying is that I've called.
 
 [02:22:02] Art Bell:  
 Oh, Charles of he would fight with anybody else's blood, but not himself.
 
 [02:22:06] Caller 18 (Charlie):  
-Look, I've called in the past, and I've said yes. If someone if someone is collecting a large amount of weapons, yes, they should be investigated. Yes, that's right. They decide to draw those weapons. Oh,
+Look, I've called in the past, and I've said yes. If someone is collecting a large amount of weapons, yes, they should be investigated. Yes, that's right. They decide to draw those weapons.
 
 [02:22:19] Art Bell:  
-Charles! Oh, Charles of the people at Waco got what they deserved.
+Oh, Charles! Oh, Charles of the people at Waco got what they deserved.
 
 [02:22:23] Caller 18 (Charlie):  
-Oh, you know something. You know. I
+Oh, you know something. You know.
 
 [02:22:25] Art Bell:  
-Mean, you wanted examples. I could go on.
+I mean, you wanted examples. I could go on.
 
 [02:22:27] Caller 18 (Charlie):  
 You know something. Those there are people when people decide to declare war on the government, let's not forget they were the guys who blew up those federal buildings. They were the guys like Glenda Thomas who decided
@@ -1817,17 +1811,15 @@ You know something. Those there are people when people decide to declare war on 
 That's Thompson Thompson
 
 [02:22:42] Caller 18 (Charlie):  
-Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right
+Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right now.
 
 [02:23:20] Art Bell:  
-Now. Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.
+Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.
 
-Now, what I would like is a free man or free man sympathizer to debate Charles. Should be educational, and if not, at least entertaining. What do you think? So, if you are a free man or a free man sympathizer, and I know there's lots of you out there because I've sure been getting lots of calls. Call me now on any other line you can get through on. Everybody else, hang up. I want a free man or a free man sympathizer to debate Charlie. Any other line? Everybody else, hang up because I'm going to screen calls and you'll just be wasting your money. So any any line you can get through on, I want a free man. Maybe even the one who called earlier. One who said that China was the freer place. Or somebody somebody else who would like to represent the free man group more accurately. If you thought that was not accurate, 
-
-Call now on any line. I will screen the calls during this coming commercial set, and we'll put you on the air with Charlie, and as I said, if it's not informative, it's bound to be entertaining.
+Now, what I would like is a Freeman or Freeman sympathizer to debate Charles. Should be educational, and if not, at least entertaining. What do you think? So, if you are a Freeman or a Freeman sympathizer, and I know there's lots of you out there because I've sure been getting lots of calls. Call me now on any other line you can get through on. Everybody else, hang up. I want a Freeman or a Freeman sympathizer to debate Charlie. Any other line? Everybody else, hang up because I'm going to screen calls and you'll just be wasting your money. So any line you can get through on, I want a Freeman. Maybe even the one who called earlier. One who said that China was the freer place. Or somebody else who would like to represent the Freeman group more accurately. If you thought that was not accurate, call now on any line. I will screen the calls during this coming commercial set, and we'll put you on the air with Charlie, and as I said, if it's not informative, it's bound to be entertaining.
 
 [02:27:01] Art Bell:  
-Okay, I'm continuing to screen calls now, and we'll see if we can find somebody who would like to debate Charles. Are you a freeman sympathizer?
+Okay, I'm continuing to screen calls now, and we'll see if we can find somebody who would like to debate Charles. Are you a Freeman sympathizer?
 
 [02:27:23] Caller 19 (David):  
 Yep. Yup.
@@ -1851,7 +1843,7 @@ What is your first name?
 David.
 
 [02:27:34] Art Bell:  
-David. And David, what what is it that that you believe with regard to the freeman?
+David. And David, what is it that you believe with regard to the Freeman?
 
 [02:27:41] Caller 19 (David):  
 Well, first of all, the Constitution sets about three levels of authority over this government.
@@ -1863,10 +1855,10 @@ Okay, can you get closer to your phone or something?
 Sure. Hold on a second.
 
 [02:27:53] Caller 19 (David):  
-Okay, the Constitution sets about three levels of authority over this government. Sets about federal, state, and the commonwealth.
+Okay, the Constitution sets about three levels of authority over this government. It sets about federal, state, and the commonwealth.
 
 [02:28:01] Art Bell:  
-All right. All right. Hold on. You sound like the right guy, so you you you win the prize here. Whoopi. All right, Whoopi is right. All right, Charles, are you there? Charlie, wait a minute here. There he is. Charlie, are you there?
+All right. All right. Hold on. You sound like the right guy, so you win the prize here. Whoopee. All right, whoopee is right. All right, Charles, are you there? Charlie, wait a minute here. There he is. Charlie, are you there?
 
 [02:28:15] Caller 18 (Charlie):  
 Yeah.
@@ -1878,10 +1870,10 @@ Okay. Charlie. Charlie. No, this. No, wait. Wait a minute. Hold on here. Let's s
 Yes.
 
 [02:28:27] Art Bell:  
-You are. All right. Yes. All right then. let's see. Here is your debater, gentlemen. It's all yours.
+You are. All right. Yes. All right then. Let's see. Here is your debater, gentlemen. It's all yours.
 
 [02:28:36] Caller 18 (Charlie):  
-Yes, I'm simply saying that no society, no society can allow violent protest. We're a free society. We can allow we can allow people to say whatever they want to say as long as they don't get into the violent end of it. But when they start reaching that point and we allow it, our society will collapse. There is no question about that.
+Yes, I'm simply saying that no society, no society can allow violent protest. We're a free society. We can allow people to say whatever they want to say as long as they don't get into the violent end of it. But when they start reaching that point and we allow it, our society will collapse. There is no question about that.
 
 [02:29:00] Caller 19 (David):  
 The fact is that the ultimate authority over this country is the people itself.
@@ -1890,7 +1882,7 @@ The fact is that the ultimate authority over this country is the people itself.
 All right, sir, you're going to have to get you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
 
 [02:29:11] Caller 19 (David):  
-Okay. The ultimate authority over this country is not the government. it's the people itself.
+Okay. The ultimate authority over this country is not the government. It's the people itself.
 
 [02:29:16] Caller 18 (Charlie):  
 I agree with that.
@@ -1920,10 +1912,10 @@ Hold it a second. Jefferson himself said about the punishment for treason.
 You tell me where in the Constitution?
 
 [02:30:35] Caller 19 (David):  
-Let me make my point. You tell me if the people decide that these people are acting irresponsibly, they have a right, a one thousand year old right under common law to set up a common court in order to try these.
+Let me make my point. You tell me if the people decide that these people are acting irresponsibly, they have a right, a 1,000-year-old right under common law to set up a common court in order to try these people.
 
 [02:30:45] Caller 18 (Charlie):  
-And how the hell we got to bring them in, don't we? We have to arrest them, don't we? Don't we?
+And how the hell? We got to bring them in, don't we? We have to arrest them, don't we? Don't we?
 
 [02:30:52] Caller 19 (David):  
 People don't have to be arrested right now.
@@ -1944,10 +1936,10 @@ Amendment is there. Do you know why the shot that was heard around the world was
 That
 
 [02:31:26] Caller 19 (David):  
-Amendment wasn't fired because of of unfair taxation. It wasn't fired because England was running around passing all these laws. It was fired when the when the English troops went down there to take those people's guns.
+Amendment wasn't fired because of unfair taxation. It wasn't fired because England was running around passing all these laws. It was fired when the English troops went down there to take those people's guns.
 
 [02:31:38] Caller 18 (Charlie):  
-Let me tell you something. You can you can mumble jumble about it all you want. All right, hold it, Charlie. Charlie. Color, color, color. The matter is.
+Let me tell you something. You can mumble jumble about it all you want. All right, hold it, Charlie. Charlie. Color, color, color. The matter is.
 
 [02:31:47] Art Bell:  
 Hold it.
@@ -1974,31 +1966,31 @@ Yes. Yeah.
 All right. Good.
 
 [02:33:23] Art Bell:  
-Can I pick the times for my apocalyptic bumper music, or what? All right, coming up a resumption of talking about what's going on in Montana and elsewhere. Back to it, you two are back on the air. It's all yours. Go ahead.
+Can I pick the times for my apocalyptic bumper music, or what? All right, coming up, a resumption of the debate. We're talking about what's going on in Montana and elsewhere. Back to it, you two are back on the air. It's all yours. Go ahead.
 
 [02:34:02] Caller 18 (Charlie):  
-Well, I was simply saying that as a federal employee, I believe that I'm personally obliged to protect the people of this country, and protecting the people of this country means protecting protecting them against extremist groups. Did
+Well, I was simply saying that as a federal employee, I believe that I'm personally obliged to protect the people of this country, and protecting the people of this country means protecting them against extremist groups.
 
 [02:34:16] Caller 19 (David):  
-You swear an oath to that, or did you swear an oath to to support the Constitution?
+Did you swear an oath to that, or did you swear an oath to support the Constitution?
 
 [02:34:20] Caller 18 (Charlie):  
-I swore an oath to both,
+I swore an oath to both.
 
 [02:34:22] Caller 19 (David):  
-And both swore an oath to support the Constitution of the United States. That's correct. Tell me where in the Constitution. does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
+You swore an oath to support the Constitution of the United States. That's correct. Tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
 
 [02:34:41] Caller 18 (Charlie):  
-First of all, when there is this, when there is insurrection in any in any state in this union, oh, it's an insurrection. Let me give you an example. I will give you I will give you a clear example. Do you remember in nineteen in nineteen fifty four Eisenhower was president of the United States. We're not
+First of all, when there is this, when there is insurrection in any state in this union, oh, it's an insurrection. Let me give you an example. I will give you a clear example. Do you remember in 1954 Eisenhower was president of the United States?
 
 [02:34:56] Caller 19 (David):  
-Talking about.
+We're not talking about Eisenhower.
 
 [02:34:56] Caller 18 (Charlie):  
-No, no, no, no. You wanted an example. Let me give you. I will give you an example, and this was taken. Who was shot at? Up
+No, no, no, no. You wanted an example. Let me give you. I will give you an example, and this was taken in court.
 
 [02:35:02] Caller 19 (David):  
-In Montana.
+Who was shot at up in Montana?
 
 [02:35:03] Caller 18 (Charlie):  
 I will give you an example.
@@ -2007,28 +1999,28 @@ I will give you an example.
 Just tell me who was shot at in Montana.
 
 [02:35:07] Caller 18 (Charlie):  
-What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in nineteen fifty four is that these black. We're talking about 1996. No, no, no. We're talking. Let me give you an example. Who have these people shot at? These people. These these people have been are clearly are clearly they are the ones who are who are prosecuted. They set up a common law court. Wait a minute. They are the ones. They set up a common law court and they tried officials for violating their constitutional rights. Oh come on. Let's get let's get this straight. We have these guys in Montana have threatened to violently violently attempt to overthrow officials of that who were who were duly elected.
+What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in 1954 is that these black. We're talking about 1996. No, no, no. We're talking. Let me give you an example. Who have these people shot at? These people. These people have been are clearly they are the ones who are prosecuted. They set up a common law court. Wait a minute. They are the ones. They set up a common law court and they tried officials for violating their constitutional rights. Oh come on. Let's get this straight. We have these guys in Montana have threatened to violently violently attempt to overthrow officials of that who were duly elected.
 
 [02:35:46] Caller 19 (David):  
-What is
+What is the punishment for treason in this country?
 
 [02:35:46] Caller 18 (Charlie):  
-The punishment for treason in this country? Who were duly elected? That is a our system is that if you have a duly elected government official, whether it be a state whether it be a state governor or whether it be a senator, is the way you get them out of office? You either impeach them for wrongdoings, or you vote them out. You do not kill them. Who set up that government? Who said the people of the United States of America set up that government? Okay, so the people set up the government that's working for them, right? That's correct. Okay, now the Tenth Amendment says the power is not delegated to the United States by the Constitution,
+Who were duly elected? That is a our system is that if you have a duly elected government official, whether it be a state governor or whether it be a senator, is the way you get them out of office? You either impeach them for wrongdoings, or you vote them out. You do not kill them. Who set up that government? Who said the people of the United States of America set up that government? Okay, so the people set up the government that's working for them, right? That's correct.
 
 [02:36:22] Caller 19 (David):  
-Nor prohibited to it to the states, or reserved to states and the people.
+Okay, now the Tenth Amendment says the power is not delegated to the United States by the Constitution, nor prohibited to it to the states, or reserved to states and the people.
 
 [02:36:26] Caller 18 (Charlie):  
-Here's what you can't.
+Here's what you can't get through.
 
 [02:36:27] Caller 19 (David):  
 And the people.
 
 [02:36:27] Caller 18 (Charlie):  
-Hold it. Three levels of authority. Hold it a second. Here's what you can't. Hold it. Here's what you can't get through. Here's what you can't get through. Hold it a second. Here's what you can't get through that thick skull of yours. This we are not talking about the majority of people of the people of Montana. We don't know that. we're not there. We're talking. We don't know
+Hold it. Three levels of authority. Hold it a second. Here's what you can't. Hold it. Here's what you can't get through. Here's what you can't get through. Hold it a second. Here's what you can't get through that thick skull of yours. This we are not talking about the majority of people of the people of Montana. We don't know that. We're not there. We're talking.
 
 [02:36:47] Caller 19 (David):  
-That we're not there. These people on my plate are sitting out there in the middle of nowhere.
+We don't know that. We're not there. These people on my plate are sitting out there in the middle of nowhere.
 
 [02:36:52] Caller 18 (Charlie):  
 You're sitting there telling me that the majority-
@@ -2040,7 +2032,7 @@ They set up a township.
 The majority-
 
 [02:36:55] Caller 19 (David):  
-They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the, the signs say Justice Township, USA.
+They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the signs say Justice Township, USA.
 
 [02:37:05] Caller 18 (Charlie):  
 Who the-
