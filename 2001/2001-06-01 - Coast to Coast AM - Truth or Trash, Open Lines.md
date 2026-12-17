@@ -4381,7 +4381,7 @@ I think it's a good one.
 All right.
 
 [02:46:27] Caller 88:  
-All right. Back when I was 15, I worked there Florida, and I was a supermarket bag boy. And you know, it was a simple job. Folks come down, they give you groceries, you bag them up.
+All right. Back when I was 15, I worked there in Florida, and I was a supermarket bag boy. And you know, it was a simple job. Folks come down, they give you groceries, you bag them up.
 
 [02:46:41] Art Bell:  
 Right.
