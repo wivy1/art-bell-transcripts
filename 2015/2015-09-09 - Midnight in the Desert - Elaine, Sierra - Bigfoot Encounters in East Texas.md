@@ -904,9 +904,6 @@ Yeah, and the police, they didn't know what to think. You know, nobody ever susp
 [01:16:30] Art Bell:  
 All right, Sierra. Thank you very much. We're going to take a break here. Elaine, when we come back, what do you folks think?
 
-[01:17:14] Caller 4:  
-Once upon a time, once when you
-
 [01:18:20] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
@@ -919,7 +916,7 @@ Yeah, I'm here.
 [01:19:08] Art Bell:  
 Okay, lots of people to talk to you, Elaine. Jereen on Skype. You're on the air.
 
-[01:19:13] Caller 5 (Jereen):  
+[01:19:13] Caller 4 (Jereen):  
 Howdy, Elaine. I got a couple of questions about that pie. I'm curious, what kind of pie are you putting out, or does he have a favorite?
 
 [01:19:24] Elaine:  
@@ -928,13 +925,13 @@ He gets what I got, whether he likes it or not. But that happened back in '07, a
 [01:19:51] Art Bell:  
 Would have been my choice too.
 
-[01:19:53] Caller 5 (Jereen):  
+[01:19:53] Caller 4 (Jereen):  
 The second question is: You said that he didn't eat loose food. You talked about sandwiches of different types. How solid is your pie?
 
 [01:20:02] Elaine:  
 Oh well, it was just like a regular pie, you know, regular pie crust and stuff. I put it in a plate. I didn't wrap it up. Normally he gets sandwiches.
 
-[01:20:13] Caller 5 (Jereen):  
+[01:20:13] Caller 4 (Jereen):  
 Okay. Appreciate it. Thank you much.
 
 [01:20:15] Art Bell:  
@@ -952,25 +949,25 @@ It's not going to work if I put it in a baggie and put it out there. That's. You
 [01:20:43] Art Bell:  
 Okay. Santa Ana, California. You're on the air with Elaine. Hi.
 
-[01:20:47] Caller 6:  
+[01:20:47] Caller 5:  
 Hi. I wanted to talk to the guest.
 
 [01:20:48] Art Bell:  
 Oh, you are.
 
-[01:20:50] Caller 6:  
+[01:20:50] Caller 5:  
 Don't you think if you're talking about it on the talk show and you're laughing because you like it, that you're putting it in danger because there are always going to be be people out there that want to kill it
 
 [01:21:00] Art Bell:  
 Number one, we haven't identified the town she's in. We've only said East Texas, and we haven't given a name that would lead anybody to her. So, we're trying to be careful about that.
 
-[01:21:13] Caller 6:  
+[01:21:13] Caller 5:  
 How about this? How about if I'm positive and I go on the other spectrum and ask something else?
 
 [01:21:18] Art Bell:  
 Sure.
 
-[01:21:19] Caller 6:  
+[01:21:19] Caller 5:  
 Okay. I have a idea. If you hired one guy, maybe one to two, and you had him sign a paper with three things: number one, you're in control of your house, your area, and you can kick them off anytime. Number two, you get to talk about what happens if they do find something. And number three, you get to talk about what information gets out to the people that way. You're in complete control, and you've only got one to two guys that are specifically picked out by maybe Art and you, and they can use their infrared. They can be like, you know, masters like Rangers and stuff in the army. They use their infrared. They do all this, but you're in control of what happens to it, what information gets out, and maybe they can say like, yeah, we found something, but you know, get off the land.
 
 [01:22:09] Art Bell:  
@@ -1030,25 +1027,25 @@ Yeah, because I'm not gonna put it out there. Oh, I live at so and so on this ro
 [01:24:54] Art Bell:  
 All right, Washington, Georgia. You're on with Elaine.
 
-[01:24:58] Caller 7:  
+[01:24:58] Caller 6:  
 Hey, Elaine. I have a question. I think I saw something a lot like what you're describing. One of the things that struck me was the way it moved its head. Did it move its head oddly to you or very distinctive at all?
 
 [01:25:18] Elaine:  
 Well, it was at night, and I he just stood there and looked at me. You know, I really didn't get a chance to see him looking around or nothing. The other time I seen him, my bloodhound showed and looked over towards the drive going by the house. He was him and the other, the young one, were there, and they just stood there like, "Oh, I'm caught." And they were very still and didn't move. And then the one across the road, the same guy, he just went very slowly, slowly down behind the hay. So I really haven't seen them do much moving around, really, with their heads.
 
-[01:25:57] Caller 7:  
+[01:25:57] Caller 6:  
 Okay, and then another question I have is, when you hear them running through the woods, they they sound like they're very like nimble, very careful where they step as they're running quite fast.
 
 [01:26:11] Elaine:  
 You know, in the beginning, he was very more open, and he was around a lot, moving in the woods, and you could hear him stepping on limbs and crackling in the bushes and stuff. But Ken, he don't do that too much anymore. But in the beginning, when we first moved here, there was he was very active, and you could hear him walking through the woods, and it was pretty scary.
 
-[01:26:39] Caller 7:  
+[01:26:39] Caller 6:  
 What about his legs?
 
 [01:26:43] Elaine:  
 Well,
 
-[01:26:43] Caller 7:  
+[01:26:43] Caller 6:  
 Were they normal human type legs, or were they a little different?
 
 [01:26:48] Elaine:  
@@ -1057,139 +1054,139 @@ No, you know, it's just like comparing any animal to a human. There's a distinct
 [01:27:32] Art Bell:  
 That must sound great.
 
-[01:27:34] Caller 7:  
+[01:27:34] Caller 6:  
 Yeah, I tell you, Art, this this sounds a lot like the dog man that I spoke to Linda about.
 
 [01:27:42] Art Bell:  
 Could be. I don't know what we're hearing about, but yeah, I I don't know what we're hearing about, but again, I'll say this caller. I don't know if you agree or not, but if you're going to make something up, you're going to hoax something like this. You're going to use some photograph grabbed from somewhere. You're not going to talk about it wearing a human shirt at one point. You're just not going to make up these kind of facts. I I it rings true.
 
-[01:28:07] Caller 7:  
+[01:28:07] Caller 6:  
 Oh, absolutely. I've been trying to get people to believe me. I tell them I saw something just like that for years, and you know, it's only now that I get to hear people who hear the same kind of description of of weird things that they see. You know, and I understand, you know, that you might come across people who are skeptical until they see it themselves. But I believe everything she says. I think it's fascinating.
 
 [01:28:32] Art Bell:  
 Thank you. All right. Thank you very much for the call. There is one that believes you. Let's go to Max on Skype. Hello, Max.
 
-[01:28:40] Caller 8 (Max):  
+[01:28:40] Caller 7 (Max):  
 Hey. Good evening, Art. How you doing?
 
 [01:28:41] Art Bell:  
 Fine.
 
-[01:28:42] Caller 8 (Max):  
+[01:28:42] Caller 7 (Max):  
 Welcome back on the air. It's great to hear you.
 
 [01:28:44] Art Bell:  
 Great to be here.
 
-[01:28:46] Caller 8 (Max):  
+[01:28:46] Caller 7 (Max):  
 Elaine, I I actually have a background of about 20 plus years researching these animals and have had the the privilege, I would say, of interacting with them in the wild here in the Pacific Northwest. I used to work a lot with the BFRO. So a lot of the stuff you're saying sounds sounds pretty familiar. And I will say, this is not the first case I've ever heard of where Bigfoots are wearing clothes of of different sorts. I've heard of a case. the Pacific Northwest coast of Sasquatch or Bigfoot, there on the coastal region, wearing what looked kind of like a rain slicker over his shoulders-not necessarily putting it on over the head and arms as a human would, but certainly propping it over their back. I've heard of that before, so certainly not the first there.
 
 [01:29:36] Elaine:  
 Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
 
-[01:29:56] Caller 8 (Max):  
+[01:29:56] Caller 7 (Max):  
 Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all the time. I did have a couple questions for you, if if you don't mind.
 
 [01:30:03] Elaine:  
 Sure.
 
-[01:30:04] Caller 8 (Max):  
+[01:30:04] Caller 7 (Max):  
 You you talked a lot about about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those those piles that you're finding? What does what does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
 
 [01:30:25] Elaine:  
 Well, they're different, you know, according to the seasons. Like right now we're getting ready for harvest season, and there are a lot of persimmons down here, and of course what part of the country you're in too. But I've got pictures of all kinds scats. Matter of fact, I found some scats in the garage and baggies that I threw in the fire the other day, but I just take pictures of them still. But they're usually full of whatever's in season. I have acre, a couple acres of berries. They're kind of like loganberries, I guess, and there'll be a pile of scat that's just nothing but berry seeds, just solid berries.
 
-[01:31:11] Caller 8 (Max):  
+[01:31:11] Caller 7 (Max):  
 That's interesting. I kind of a funny subject here, but it's one of those things that researchers in the field, you know, we run across, and there's usually a pretty consistent theme of, of you know, we describe it as soft serve, kind of like soft serve ice cream for a lack of a better descriptor there. But it's interesting to hear what you said there. Now, you mentioned you'd sold some of this stuff. I'm curious.
 
 [01:31:34] Art Bell:  
 We just suddenly, sir, we just suddenly lost her on the line. I have no idea.
 
-[01:31:40] Caller 8 (Max):  
+[01:31:40] Caller 7 (Max):  
 Lost her?
 
 [01:31:40] Art Bell:  
 Yeah, we lost her. I had no idea what happened. Nothing.
 
-[01:31:42] Caller 8 (Max):  
+[01:31:42] Caller 7 (Max):  
 It was probably that lady from last night putting a hex on you again.
 
 [01:31:46] Art Bell:  
 Nothing bad, I hope.
 
-[01:31:48] Caller 8 (Max):  
+[01:31:48] Caller 7 (Max):  
 Well, Mike, I'll wrap up my question. My question was, how does she market this Bigfoot scat? If I wanted to buy a baggie of it, how could I do so, and what would it cost me?
 
 [01:31:56] Art Bell:  
 Do you really want to?
 
-[01:31:57] Caller 8 (Max):  
+[01:31:57] Caller 7 (Max):  
 I'm interested. I am. I, I, I don't. I, I don't want to say that you know those previous stories that I mentioned lend any credence. I think there's a huge gap there for misidentification. You know, whenever you hear about you know this wild animal wearing clothing. I see a lot of space for, you know, the feral human thing that you had mentioned earlier. And I'm interested here because, you know, she doesn't have a lot of reason to make these stories up. But if she's profiting off of them in some way, I'm curious as to what the going rate is and how she's marketing this.
 
 [01:32:32] Art Bell:  
 I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, "Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And and I completely understand that. And she's never had anybody back since, nor wanted them back. So.
 
-[01:33:04] Caller 8 (Max):  
+[01:33:04] Caller 7 (Max):  
 Sure. Well, it's a great story for sure. You know, these things are happening all over the world. I'm up here in the Pacific Northwest. Most of, sadly, the habitat up here has burned up in the last couple of weeks. But keep your ear to the ground, Art. I'll let you get back to your show. Thank you very much.
 
 [01:33:20] Art Bell:  
 All right. Thank you very much for the call, and take care. Let's go to the phones. We'll try to reestablish the top of the hour here, and if not, then we'll just keep going. Hello there. You're on the air.
 
-[01:33:31] Caller 9 (Tom):  
+[01:33:31] Caller 8 (Tom):  
 Hey, Art. It's Tom from Florida. Hi. Yeah. I just hey, how you doing? But hopefully, your daughter gets better, feels better.
 
 [01:33:37] Art Bell:  
 Thank you. Thank you.
 
-[01:33:39] Caller 9 (Tom):  
+[01:33:39] Caller 8 (Tom):  
 Yeah, I wanted to ask her if there's been any because in this type of situations, there's always, or you'll hear a lot about reports of UFO sightings. If there's any ongoing UFO sightings,
 
 [01:33:54] Art Bell:  
 That is a good question. Yeah, it is a good question.
 
-[01:33:57] Caller 9 (Tom):  
+[01:33:57] Caller 8 (Tom):  
 Yeah, and I also wanted to see if she could elaborate more on the triangle or whatever that she saw on the ground.
 
 [01:34:05] Art Bell:  
 Hopefully, she's got a photograph or a picture of that.
 
-[01:34:10] Caller 9 (Tom):  
+[01:34:10] Caller 8 (Tom):  
 Yeah, that just sounded very peculiar, and I haven't, you know, I didn't hear much about it. But I'd like to hear her elaborate what exactly it was, or did she say it was a burn mark? Or
 
 [01:34:20] Art Bell:  
 I didn't hear. Well, I don't know that I heard burn. We'll ask her when we get get her back if we can. I really hope nothing bad has happened.
 
-[01:34:32] Caller 9 (Tom):  
+[01:34:32] Caller 8 (Tom):  
 Yeah, me too.
 
 [01:34:32] Art Bell:  
 I wonder if a creature like this would have enough intelligence, for example, to know that she's talking about it publicly. That might not be true.
 
-[01:34:45] Caller 9 (Tom):  
+[01:34:45] Caller 8 (Tom):  
 I mean, we yeah, we. I mean, we don't know anything about these beings or creatures, whatever you want to call them. I mean, they could, they could definitely sense things, for all we know.
 
 [01:34:55] Art Bell:  
 All right. Well, let me ask you this: you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
 
-[01:35:08] Caller 9 (Tom):  
+[01:35:08] Caller 8 (Tom):  
 No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
 I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
 
-[01:35:59] Caller 9 (Tom):  
+[01:35:59] Caller 8 (Tom):  
 I mean, I I think that's actually so far in left field that that I mean that that that could be believable. I mean these these be these beings or creatures whatever they are could very well be making their own clothing or or things that they put on to protect themselves from the elements.
 
 [01:36:18] Art Bell:  
 Honestly, it hits me that way too. I mean, if these things are intelligent to some degree, then they observe human behavior, and if they do, then they know that humans wear these things on top of their skin or whatever, and so if they found one of these things hanging on a line outside, which it would be common in that area to do, it might grab it and try and wear it. Wouldn't that be a intelligent thing to do?
 
-[01:36:47] Caller 9 (Tom):  
+[01:36:47] Caller 8 (Tom):  
 Oh yeah, yeah. They're. I think these. These. I think they're more intelligent in certain aspects than we are, because they're not destroying the environment. They're. They. They seem like they're. They're friendly when they need to be, or or or maybe they're defensive when they need to be as well. They. They sound like defensive creatures, and and they do small or they do sound very intelligent.
 
 [01:37:12] Art Bell:  
 She also is defensive. Defensive of it. In other words, she's she's worried about it. She doesn't want it hurt. All right. Listen. Thanks, buddy. I appreciate the call and your assessment. Take care.
 
-[01:37:23] Caller 9 (Tom):  
+[01:37:23] Caller 8 (Tom):  
 Yep.
 
 [01:37:25] Art Bell:  
@@ -1243,37 +1240,37 @@ Yeah.
 [01:40:28] Art Bell:  
 Okay, let's try and go back to calls here. You're on the air with Elaine. Hi.
 
-[01:40:34] Caller 10 (Mike):  
+[01:40:34] Caller 9 (Mike):  
 Hello. This is Mike. I'm in the Pocono Mountains.
 
 [01:40:37] Art Bell:  
 Yes, sir.
 
-[01:40:38] Caller 10 (Mike):  
+[01:40:38] Caller 9 (Mike):  
 Yeah, I, you know, probably would have been a skeptic until about two months ago, when I saw a creature which is exactly like the creature that's pictured in the, you know, the second photo you have on the website right now. I was driving through a remote area up here and looking for a trailhead, and as I came over a ridge in a logging area, a creature ran from one of the logging trucks in front of me on all fours, and it was chestnut colored, just like the creature in the photograph, had long hair in its arms, and it was very fast. I couldn't get my camera out or do anything. It ran across the road in front of me, and I last thing I expected to see. I'm an avid outdoorsman. I've been in the you know backpacking for years, and it was fast and extremely powerful. And the one thing that was interesting about it though was the the rear half of the creature seemed to have short hair, more like a horse, and it scattered into the woods. And I thought maybe it was a bear that was kind of mangy or something like that. So as I turned around to go out and see some of the loggers and ask them, you know, if they knew anything about this creature, and at that moment, a huge black bear ran across the road, coming out of the woods from the other direction, and it had a completely different gait, just a different body type. It was actually taller at the shoulder than this creature. But I'm a believer. It's completely changed my life seeing this creature. And Elaine, you know, once you see something like that, it changes everything. That's all I can say about.
 
 [01:42:25] Art Bell:  
 Okay, so you believe the story?
 
-[01:42:28] Caller 10 (Mike):  
+[01:42:28] Caller 9 (Mike):  
 Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's there's something out there. I don't know what it was. It looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
 
 [01:43:05] Art Bell:  
 Okay. Thank you. I understand my producer has sent over to the website and now is posted not footprint pictures, but pictures of scat and living area, which is now on her guest page. So if you want to take a look at that, feel free, please. Let's try Brad on Skype. Hi, Brad.
 
-[01:43:27] Caller 11 (Brad):  
+[01:43:27] Caller 10 (Brad):  
 Hello, Art. How are you doing?
 
 [01:43:28] Art Bell:  
 Very well, thank you.
 
-[01:43:30] Caller 11 (Brad):  
+[01:43:30] Caller 10 (Brad):  
 And Elaine, how are you doing tonight?
 
 [01:43:32] Elaine:  
 Hi, I'm doing good.
 
-[01:43:35] Caller 11 (Brad):  
+[01:43:35] Caller 10 (Brad):  
 Elaine, I'm curious. Have you ever contacted any of the? I know that there are some organizations there in Texas that investigate Bigfoot and similar creatures. Have you considered reaching out to them?
 
 [01:43:55] Elaine:  
@@ -1288,7 +1285,7 @@ I don't know. I've got the emails. I ended up sending the copy of the email to t
 [01:45:06] Art Bell:  
 Okay.
 
-[01:45:07] Caller 11 (Brad):  
+[01:45:07] Caller 10 (Brad):  
 Well, thank you.
 
 [01:45:09] Art Bell:  
@@ -1324,37 +1321,37 @@ And they're so big that if they sit very long in one area, they'll kill the gras
 [01:46:36] Art Bell:  
 Wow. Okay. Let's go to Clackamas, Oregon. Hi, Clackamas, Oregonite. I think it is. Yes, sir.
 
-[01:46:47] Caller 12:  
+[01:46:47] Caller 11:  
 Okay. Yeah. Didn't know that I'm borrowing this phone, but I wanted to say something from my own experience that may apply here. If these creatures are anything smarter than a dog, they're probably extremely telepathic. I've documented so many things, and it really does get under people's skin. And so they may very well know when there's a recorder around because I started documenting through audio recordings, I ended up calling them audio psychic signals. It seems like animals do know when they're going to be recorded. Dogs, cats-I just want to say that I've seen it firsthand.
 
 [01:47:25] Elaine:  
 Yeah, they do. You know, because my neighbor had some guineas, and they were down here in my yard making all kinds of noise. And we turned on the camera; they shut up and walked away.
 
-[01:47:36] Caller 12:  
+[01:47:36] Caller 11:  
 Well, if I'm still on here, I'd like to say-I'd like to say one more thing about it is, I've seen what people, you know, what they do when you tell them that you're documenting very specific information through audio recordings with animals, and they-they roll their eyes. And sometimes they can't hear it as well as me, but when they do hear it, that's when they really go away. That's all I want to say.
 
 [01:47:59] Art Bell:  
 All right. Well, listen, you've heard her whole story. I take it you you believe her.
 
-[01:48:04] Caller 12:  
+[01:48:04] Caller 11:  
 I just know that when it comes to what's all around us, like the telepathy and things that that scare people, it really does get complicated. I can understand her defensiveness for sure.
 
 [01:48:17] Art Bell:  
 Okay. Thank you so much for the call.
 
-[01:48:19] Caller 12:  
+[01:48:19] Caller 11:  
 You're welcome.
 
 [01:48:20] Art Bell:  
 And take care. Good night. Abby, You're on the air with Elaine.
 
-[01:48:25] Caller 13 (Abby):  
+[01:48:25] Caller 12 (Abby):  
 Hi, Elaine. This is Abby. Hi. Hi. I just I'm listening to you, and at the beginning, it sounded like you were scared. You know, and all I kept thinking is, why wouldn't you move? Because how do you know he's not going to knock your door down? You do. But as you're talking about it, you're not afraid of him.
 
 [01:48:48] Elaine:  
 I'm afraid of him if he gets mad at me and wants to rip my house down. But that's why I offer him food, and I don't shoot guns around him, and I don't put cameras out there that will flash in his face and make him mad. I have to live here because I'm not financially able to move at this point in time. But I'm afraid of him because I know he's a powerful creature.
 
-[01:49:17] Caller 13 (Abby):  
+[01:49:17] Caller 12 (Abby):  
 So, have you ever considered putting up some type of of cameras that not like you know you know take a picture, but just putting up some type of surveillance camera so that if he came around, it would
 
 [01:49:30] Elaine:  
@@ -1369,19 +1366,19 @@ He can sense it, and I've said I've been here for nine years, and I've had camer
 [01:49:54] Art Bell:  
 Yeah, I'm actually a whole bunch of
 
-[01:49:56] Caller 13 (Abby):  
+[01:49:56] Caller 12 (Abby):  
 Audio recording. Though he doesn't sense the audio, just the video.
 
 [01:50:00] Art Bell:  
 Actually, caller, a whole bunch of the other callers have verified that these things know how to evade cameras.
 
-[01:50:08] Caller 13 (Abby):  
+[01:50:08] Caller 12 (Abby):  
 I know. I just, how would they know if it was audio or video?
 
 [01:50:12] Art Bell:  
 Well, I guess they don't know about audio. I I played a recording a little while ago. Do you hear that?
 
-[01:50:16] Caller 13 (Abby):  
+[01:50:16] Caller 12 (Abby):  
 Mm-hmm. That's what I'm wondering. And if you can get audio, why wouldn't you be able to get video? That doesn't. Do they know the difference?
 
 [01:50:25] Elaine:  
@@ -1390,31 +1387,31 @@ Well, probably if I had a high-powerful camera that would pick up thermal or som
 [01:50:43] Art Bell:  
 All right. Somewhere in Oklahoma, you're on the air with Elaine.
 
-[01:50:48] Caller 14:  
+[01:50:48] Caller 13:  
 Is this me?
 
 [01:50:49] Art Bell:  
 It is you.
 
-[01:50:51] Caller 14:  
+[01:50:51] Caller 13:  
 Awesome. I was just going to say that in she's in East Texas. My mother has some property down off of Toledo Bend in eastern Texas, and she had a her and her boyfriend had a pretty amazing experience when they were loading a boat, and it was about a 15 minute experience with a with a large male and a large female, and I don't I don't know where I don't know where that is from you, but that's you know east Texas.
 
 [01:51:19] Elaine:  
 Yeah, it's not far.
 
-[01:51:21] Caller 14:  
+[01:51:21] Caller 13:  
 Right, and then you know I had a neighbor. I'm in Oklahoma, and I'm in eastern southeastern Oklahoma. We have a a friend of ours before she passed away. She was in her 70s, and she lived in the Wichita Mountains, and she said that she used to see him all the time, and it just I about fell out of the chair when you said a ham sandwich because this lady told us all the time she'd leave him about half a dozen ham sandwiches on a plate, and she'd get the next morning and there'd be a plate on her porch with a rock on it or a shard of glass or some kind of gift, and she just put it in her flower garden and pretty soon she had a whole flower garden full of
 
 [01:52:01] Art Bell:  
 Wow.
 
-[01:52:02] Caller 14:  
+[01:52:02] Caller 13:  
 Things. Also, it was kind of funny when you brought the persimmons because on my mom's property when they go down there, they'll go to bed, wake up the next morning, and there's persimmons all over the house. They'll hear them hitting hitting their cabin all night long. I just wow, this is I I was shocked when I start hearing all this. This sounds like my mom all over.
 
 [01:52:23] Art Bell:  
 All right, caller, thank you.
 
-[01:52:26] Caller 14:  
+[01:52:26] Caller 13:  
 Thanks.
 
 [01:52:28] Art Bell:  
@@ -1453,37 +1450,37 @@ Yes, ma'am. Yeah, he did.
 [01:54:19] Art Bell:  
 All right, let's go to Denver, Colorado, on the phone. Hi.
 
-[01:54:24] Caller 15 (Matt):  
+[01:54:24] Caller 14 (Matt):  
 Hey, Art. This is Matt. I called in last night.
 
 [01:54:27] Art Bell:  
 Yes, sir.
 
-[01:54:28] Caller 15 (Matt):  
+[01:54:28] Caller 14 (Matt):  
 I am not the Sunday school teacher, by the way.
 
 [01:54:31] Art Bell:  
 I understand completely. Completely. I know his accent.
 
-[01:54:34] Caller 15 (Matt):  
+[01:54:34] Caller 14 (Matt):  
 Associated with that.
 
 [01:54:35] Art Bell:  
 Yeah.
 
-[01:54:35] Caller 15 (Matt):  
+[01:54:35] Caller 14 (Matt):  
 Oh yeah. I've you actually kind of started a little bit of a Twitter feud on the DM chat hashtag on Twitter because of it, but it has been quite hilarious. So good work. You've gained some points. I defended last night's guest when Matthew, the Sunday school teacher, ripped into her. I said that she's actually a really good lawyer as well, and I heard from a reliable source how good of a lawyer she was.
 
 [01:55:00] Art Bell:  
 Okay. Well, thank you very much for the call, and have a great night. Let's go to where is this anyway? Sacramento, possibly. Yes. Hello.
 
-[01:55:12] Caller 16 (Ray):  
+[01:55:12] Caller 15 (Ray):  
 Hi, this is Ray in Citrus Heights. First of all, I want to tell you I have over 35 years' experience in both law enforcement and insurance fraud investigation, and your guest sounds totally credible. I believe every word she said.
 
 [01:55:29] Art Bell:  
 Okay. I guess she would say thank you. Okay.
 
-[01:55:33] Caller 16 (Ray):  
+[01:55:33] Caller 15 (Ray):  
 One question I have is, she keeps referring to the creature as he. I would like to know: does she know for sure it's a male creature?
 
 [01:55:41] Art Bell:  
@@ -1492,7 +1489,7 @@ I ask the same question, Elaine.
 [01:55:45] Elaine:  
 Well, I believe it's a male because of the sound of his voice and and the strength in his voice. And I've heard a female holler, and they have a more high pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know three miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of of Bigfoots answering each other at sunset.
 
-[01:56:43] Caller 16 (Ray):  
+[01:56:43] Caller 15 (Ray):  
 Okay, I have one more question for you, Elaine. At any time when you've had a close encounter with this creature, have you felt that in any way, shape, or form it has tried to communicate with you either verbally or telepath-telepathically?
 
 [01:57:00] Elaine:  
@@ -1576,43 +1573,43 @@ Yeah, the old man was so scared though he wouldn't come outside.
 [02:03:21] Art Bell:  
 I get it. Yep, I get it. All right, Skype, Aaron. You're on with Elaine.
 
-[02:03:27] Caller 17 (Aaron):  
+[02:03:27] Caller 16 (Aaron):  
 Hello. Good morning, Elaine. Art. Hi. My name is Aaron, and I actually run one of the the stations that that you mentioned tonight.
 
 [02:03:38] Art Bell:  
 Oh, which one?
 
-[02:03:39] Caller 17 (Aaron):  
+[02:03:39] Caller 16 (Aaron):  
 KQRP over here in in Malakoff, Texas.
 
 [02:03:42] Art Bell:  
 Ah, well, I'll be doggone. Malakoff. Yeah, fellow Texan there.
 
-[02:03:47] Caller 17 (Aaron):  
+[02:03:47] Caller 16 (Aaron):  
 But something that I wanted to bring up, you know, there was some mention about these these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the the 15 15 kilohertz horizontal output tube in it. You know, there's there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they they oscillate, they put off a signal.
 
 [02:04:24] Art Bell:  
 That's right.
 
-[02:04:25] Caller 17 (Aaron):  
+[02:04:25] Caller 16 (Aaron):  
 And could it be that it's above the 20k limit that humans hear, and they're they're able to pick it up just as dogs can pick up frequencies higher than we can.
 
 [02:04:36] Art Bell:  
 Of course, that could be true, sure.
 
-[02:04:38] Caller 17 (Aaron):  
+[02:04:38] Caller 16 (Aaron):  
 And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But but back during the 90s, when when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.
 
-[02:05:20] Caller 17 (Aaron):  
+[02:05:20] Caller 16 (Aaron):  
 Well, you know, we we we we had our guns, and so we you know we worked. We weren't too scared. But what was weird was the next.
 
 [02:05:26] Art Bell:  
 Listen, I I'm up against a break. I got to run. Can you hold on?
 
-[02:05:30] Caller 17 (Aaron):  
+[02:05:30] Caller 16 (Aaron):  
 Yes. Yes.
 
 [02:05:31] Art Bell:  
@@ -1633,7 +1630,7 @@ Yes, I'm here.
 [02:09:50] Art Bell:  
 Okay, let's see if Aaron is. Hi, hello. Okay, you're back on, Aaron.
 
-[02:09:55] Caller 17 (Aaron):  
+[02:09:55] Caller 16 (Aaron):  
 Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
 
 [02:10:33] Art Bell:  
@@ -1642,22 +1639,22 @@ Well, it sure is true
 [02:10:34] Elaine:  
 That some of them do. Yeah, I think some of them migrate and some of them hang out. If they got a good spot, they stay there.
 
-[02:10:41] Caller 17 (Aaron):  
+[02:10:41] Caller 16 (Aaron):  
 Oh yeah, why move if you know if there's if there's food sustenance in the area? Food, why move? That's right. All right, why move? Well, one thing I want to say before before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I right after I upgraded from a technician to a to a general. Oh, you're in. It's nice to have you back on the air and hope to hope to catch you over on eighty or forty meters sometime.
 
 [02:11:10] Art Bell:  
 All right, my friend. Thanks, Aaron.
 
-[02:11:12] Caller 17 (Aaron):  
+[02:11:12] Caller 16 (Aaron):  
 You have a good one.
 
 [02:11:13] Art Bell:  
 Take care. How about that? All right, let's go to. Well, don't advertise your call on a cell phone. Says cell phone BC. Cell phone BC. Hello.
 
-[02:11:24] Caller 18:  
+[02:11:24] Caller 17:  
 Hey, how's it going? It's going.
 
-[02:11:27] Caller 18:  
+[02:11:27] Caller 17:  
 I'm just fascinated. I'm just hanging on every word that she's saying here. Uh huh. Any questions? Yeah, it's going to come. It may come off as a bit odd, but anything sexual.
 
 [02:11:43] Art Bell:  
@@ -1666,7 +1663,7 @@ No, it's not an odd question at all. Actually, it's a good question. Elaine.
 [02:11:49] Elaine:  
 Yeah, it was in the beginning. I knew that he liked to look at my windows, and he got mad when I put up curtains, and he sang songs to me when I go outside and run back in. You know, it was. It's not anymore, but I think it was.
 
-[02:12:08] Caller 18:  
+[02:12:08] Caller 17:  
 Elaine, what kind of songs did he sing to you?
 
 [02:12:11] Elaine:  
@@ -1681,13 +1678,13 @@ Yeah.
 [02:12:57] Art Bell:  
 Thank you very much.
 
-[02:12:58] Caller 18:  
+[02:12:58] Caller 17:  
 Thank you for my call.
 
 [02:12:58] Art Bell:  
 All right, you're, you're. Thank you for making it. and you were a little breaking up there, but, but okay. Let's let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
 
-[02:13:18] Caller 19:  
+[02:13:18] Caller 18:  
 Dooby dooby doo. On Bigfoot looking at you. I mean, look, look. Elaine sounds like a very nice woman, but she's either a pathological liar or a complete toke. I mean, she said earlier in the interview, right, that the Bigfoot sits there so long in one particular area that it actually kills the grass. But she can't get a photograph of it. There's just no way. We get photographs of celebrities. We get photographs of obscure, rare creatures of all you know sizes and shapes. I just can't buy that she can't get a clear shot of this Bigfoot for years.
 
 [02:14:05] Elaine:  
@@ -1696,13 +1693,13 @@ I don't go out there in the middle of the night looking for Bigfoot sitting in t
 [02:14:09] Art Bell:  
 It's only out at night, sir. You may have heard that earlier if you were listening.
 
-[02:14:14] Caller 19:  
+[02:14:14] Caller 18:  
 What about a night cam? I mean, we have so many cameras with night vision on.
 
 [02:14:18] Elaine:  
 I don't. I don't. I don't. I don't. My camcorder was bought in '05, and that's about the best I've got. You know, I don't have fancy cameras.
 
-[02:14:29] Caller 19:  
+[02:14:29] Caller 18:  
 Listen, I would think if if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for thirty bucks.
 
 [02:14:44] Art Bell:  
@@ -1720,13 +1717,13 @@ Right. Well, Social Security.
 [02:15:20] Art Bell:  
 Well, right. That's kind of what I thought. All right. Let's go to somebody named Cortana. Is that right? Hi.
 
-[02:15:31] Caller 20 (Cortana):  
+[02:15:31] Caller 19 (Cortana):  
 Hi. This is Cortana. I'm from the Dark Matter Twitter group, the DM Talkers. So I want to present a theory on also Mega Roswells. I want to present a theory in that I think Bigfoot is more responsive to her because she's a woman. Whereas if there's a bunch of men in the forest, Bigfoot's going to get territorial because men are territorial. So I just wanted to present that theory to everyone, and I think the best way to be able to contact Bigfoot is to just be female. Now, when it comes to her son, I think Bigfoot senses that family bond, so he would leave them alone. Whereas that other guy, that in that story where he got beat up because he was just some stranger or whatever, so that's my theory. And shout out to DM Talk.
 
 [02:16:28] Art Bell:  
 Okay, thank you very much.
 
-[02:16:29] Caller 20 (Cortana):  
+[02:16:29] Caller 19 (Cortana):  
 And And Elaine, you sound so sweet.
 
 [02:16:32] Elaine:  
@@ -1738,37 +1735,37 @@ Right, right. Thank you for your call.
 [02:16:43] Art Bell:  
 Right, thank you very much. And let's go to I think Gardnerville. Is that right?
 
-[02:16:48] Caller 21:  
+[02:16:48] Caller 20:  
 Yes. Hi, Elaine. Hi. I believe you totally, and it's because my nephew lives on Indian reservation, and he has sweat lodges, and they do Sundance out there. So there's quite a few people, and out there, so many times at night, they encountered Bigfoot. Now, when they kept telling me that, I was like, okay, yeah, well, I mean, it is hard to believe, but anyway. So then, one night we had a circle, and there was like six of us sitting in a circle, and we all had our eyes closed. We were in prayer, and all of a sudden there was like five or six, and they were way behind us, but they all. When you hear that sound, when that it's like it echoes the mountains when they're
 
 [02:17:42] Elaine:  
 It does
 
-[02:17:42] Caller 21:  
+[02:17:42] Caller 20:  
 It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
 
 [02:18:44] Elaine:  
 Well, no, I I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't. Oh, he doesn't. No, and he won't bother the food. If I put the food out there next to the scat, none of the animals will bother the food.
 
-[02:19:39] Caller 21:  
+[02:19:39] Caller 20:  
 Have you ever seen him eat in front of you?
 
 [02:19:42] Elaine:  
 No, I just seen him stand up and look at me, and then I seen him across the road, and I saw him and the junior with him in the driveway, and they just stood there real still, looking at me like, "Oh, I'm caught." But it was just. Oh
 
-[02:20:02] Caller 21:  
+[02:20:02] Caller 20:  
 Well. Really, I'm very glad you're telling your story, Elaine, because I know it's true. I know it's true. You know, my nephew, like I said, for a long, long time, he kept talking about it, and I had a hard time believing it. I mean, he was my nephew, right? But when I was out there and I experienced the whole thing, there's no denying it. And I'm glad you're telling your story. I really appreciate it.
 
 [02:20:25] Art Bell:  
 Thank you so much for the call and take care. Let's go to Skype and Al. Hello, Al.
 
-[02:20:31] Caller 22 (Al):  
+[02:20:31] Caller 21 (Al):  
 Hello.
 
 [02:20:32] Art Bell:  
 Yes, hello.
 
-[02:20:33] Caller 22 (Al):  
+[02:20:33] Caller 21 (Al):  
 Hi. Okay, so I just had a theory. Since this creature is white, I was just thinking, well, the fur is at least perhaps it's an albino, and maybe if it is an albino, it's perhaps rejected from its its flock. You know
 
 [02:20:48] Art Bell:  
@@ -1786,73 +1783,73 @@ I don't know where he came from, if he's albino or if he came here. I know there
 [02:21:33] Art Bell:  
 Okay, caller.
 
-[02:21:34] Caller 22 (Al):  
+[02:21:34] Caller 21 (Al):  
 Okay, and just it's a thrill to have you back on the air.
 
 [02:21:37] Art Bell:  
 Thank you. It is a thrill to be back and to allow just an average person to tell their story, and you can think of it what you will. Belfair, Washington. Hello.
 
-[02:21:49] Caller 23:  
+[02:21:49] Caller 22:  
 Hello.
 
 [02:21:50] Art Bell:  
 Hi.
 
-[02:21:51] Caller 23:  
+[02:21:51] Caller 22:  
 Hi. I'm sorry. I have not been on the radio before either. I actually was told to call in, or actually listen to your show for the first time by a gentleman named David Ellis. He's part of the Olympic Project, and he thought I would be very interested in this story because I have the same thing happening here at my place.
 
 [02:22:07] Unknown Speaker 14:  
 Really?
 
-[02:22:08] Caller 23:  
+[02:22:08] Caller 22:  
 Oh my gosh! I listened to some of her stuff. I was just, I'm getting shaking. I've never done this before, but
 
 [02:22:14] Art Bell:  
 Just take a good deep breath. You have the same thing happening where you are.
 
-[02:22:18] Caller 23:  
+[02:22:18] Caller 22:  
 That's correct.
 
 [02:22:20] Art Bell:  
 Okay. What is happening exactly?
 
-[02:22:22] Caller 23:  
+[02:22:22] Caller 22:  
 We have. Well, I believe it's a group here. I do believe that they travel in and out of this area. I do believe they're here quite often. I've been at this house. This house was vacant for four and a half years. I've been at this house now for a couple years.
 
 [02:22:36] Art Bell:  
 Right.
 
-[02:22:36] Caller 23:  
+[02:22:36] Caller 22:  
 It took about the first month, month and a half. We realized I realized something was going going on. You know, our dogs. We had dogs. They were acting funny. They wouldn't go outside. All sorts of stuff was going on. A couple months after that, I actually saw one. And before that,
 
 [02:22:54] Art Bell:  
 Describe what you please. Describe what you saw.
 
-[02:22:58] Caller 23:  
+[02:22:58] Caller 22:  
 We were actually coming up. My husband was with me. We were coming up. We live a mile up a dirt road, up a hill. We're on the top. We're about almost the end of the house. End of the houses. There's only seven houses up here, and then beyond that, there's nothing but woods. But we were coming up, and he was navigating the road because there was a bunch of switchbacks. And I was looking off to the side, and it was about I could have touched the car. It was so close to me that to the vehicle, I couldn't see this him fully when we were right next to him. It's just they're huge. The the chest is is huge. There's tons of muscle definition on the in the chest area down into the stomach area. Big bubble butt. The legs, they're built like a like a bodybuilder. At least the one I saw. Tilted. They weren't. Was he wasn't standing straight up. Tilted. got different views because we were going up the hill and around a corner, and he was staying stationary. He didn't move, so I got different views of them as well.
 
 [02:24:07] Art Bell:  
 You know, I'm beginning to think that human or non-human, whatever these things are, they're they're like humans in that some of them are built differently. I mean, there's big, big, fat ones, and there's skinny ones, and there's all kinds apparently.
 
-[02:24:22] Caller 23:  
+[02:24:22] Caller 22:  
 I have to. I I agree with you. I think that I think that I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.
 
 [02:24:45] Art Bell:  
 Sure. Well, you've heard her story. I take it you believe what she says.
 
-[02:24:50] Caller 23:  
+[02:24:50] Caller 22:  
 Wholeheartedly. And and you know when she said that she heard them quack. Mhm. I've never heard that before. I have recordings of them quacking, making a quacking sound. I record almost every single night. Yeah. And and you were talking about your recordings and stuff. And you know, if you're ever interested, I can tell you how to get through those recordings in record time. because every night, in fact, I'm recording right now. We record every night here and get some amazing sounds and some their chatter and the talking and and just you know different knocks. I mean, you didn't mention any knocking. Did they knock for you?
 
 [02:25:26] Elaine:  
 Yeah, I do the tree. They used to answer back, but I don't do that anymore. But I used to knock on wood with them. And
 
-[02:25:34] Caller 23:  
+[02:25:34] Caller 22:  
 You talk you talk about whistles and stuff. Do they mimic things? That's what I think about the quacks and so forth. So do you hear them mimicking other things?
 
 [02:25:44] Elaine:  
 Yeah. You do all kinds. They do the coyote thing down here a lot.
 
-[02:25:50] Caller 23:  
+[02:25:50] Caller 22:  
 Well, it's interesting because when I record and stuff, I use a David Ellis taught me how to do all this. In fact, I send everything through him too. But there's visualized. We can visualize do it visually. Where you not only are hearing it, but it's to visualize. I forget what it's called. I'm a little nervous, but you put it through, and you can actually tell if it's really a coyote or if it's something else.
 
 [02:26:10] Art Bell:  
