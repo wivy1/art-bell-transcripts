@@ -5,7 +5,7 @@
 **Topics:** Pet Food, Animal Rendering, Open Lines  
 
 [00:00:28] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, under this great, big, beautiful full moon from the Hawaiian and Tahitian Island chains eastward to the Caribbean and the U.S. Virgin Islands. That skips a lot of us. South into South America, north to the pole, and worldwide on the great old internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell, and I'm not going to tell you what I've got coming up. In a moment, you'll fully understand. The following story is being related by a couple of young ladies in Higginsville, Missouri. The two ladies were shopping in Kansas City last week. Afterwards, they decided to eat at the Olive Garden, but there, they found a freshly deceased, freshly run over cat in their parking space. One lady is especially, perhaps unreasonably, fond of cats. She could not stand the thought of leaving that dead cat there, so she took one of those brightly colored shopping bags, you know the ones the stores give out at that time of year, and put the cat in it. She intended to take it home and give it a proper burial. But for the time being, she put it instead on the trunk of their car. Then the two women went into the restaurant. They ended up being seated in a raised area of that restaurant where they could see the car and they could see the people waiting to be seated. Well, eventually, a nicely dressed woman walked by their car, saw the bag on the trunk, and stole it, slipping it quickly under her coat. The thief then went on into the restaurant. There is a round fountain there around which people sit while waiting for a table. The woman with the bag under her coat sat on the steps of the fountain for a while. Our young ladies watched her closely. Apparently, she could no longer wait. She couldn't resist looking at her newly stolen prize, so she opened her coat and took a peek. She fainted, dead out, fell on the floor. The management called 911. The ambulance arrived, and the woman, who was still unconscious, was taken out on a gurney. As the paramedics were wheeling her out, someone said, " Wait a minute! Here's her gift." And they placed the lightly colored bag on her stomach, and took her to the ambulance. That's from Jack in Seattle. So, you know, the reason I think I told you that story is because not only was it somewhat humorous in a macabre kind of way, but it shows the way we feel about our pets. I have three cats. Two relatively normal cats and one wild cat, Feral. And I love cats, and I really do love cats. Don't ask me why. And I know a lot of you like dogs or cats or whatever. And a lady called the program the other morning and said, " Art, did you know that pet food in America is made up of, along with other things, cats and dogs?" And you know, I do open line talk radio, and I don't field calls here, as you probably understand. I don't screen calls, and so you're liable to get anything. And of course, that was under the category of anything, and I, I kind of doubted it. I said, " My God, I hope you're wrong." You know, that's just too horrible to contemplate. Well, inevitably, it apparently turns out to be true. Now, I want to issue a warning at this point that what you're about to hear is going to disturb a lot of people. And so, I issue my normal invitation to twist the dial at this point, if you wish, and turn away. Somebody will be talking about the budget that didn't, or Newt Gingrich's fine that may not, or something or another, somewhere else on the dial, because what we are about to talk about is not going to be very easy intellectually digest. My guest comes from London, not London, England, but London, Ontario. Her name is Ann Martin, and she has authored a book called provocatively " Food Pets Die For." Ann, welcome to the program.
+From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, under this great, big, beautiful full moon from the Hawaiian and Tahitian Island chains eastward to the Caribbean and the U.S. Virgin Islands. That skips a lot of us. South into South America, north to the pole, and worldwide on the great old internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell, and I'm not going to tell you what I've got coming up. In a moment, you'll fully understand. The following story is being related by a couple of young ladies in Higginsville, Missouri. The two ladies were shopping in Kansas City last week. Afterwards, they decided to eat at the Olive Garden, but there, they found a freshly deceased, freshly run over cat in their parking space. One lady is especially, perhaps unreasonably, fond of cats. She could not stand the thought of leaving that dead cat there, so she took one of those brightly colored shopping bags, you know the ones the stores give out at that time of year, and put the cat in it. She intended to take it home and give it a proper burial. But for the time being, she put it instead on the trunk of their car. Then the two women went into the restaurant. They ended up being seated in a raised area of that restaurant where they could see the car and they could see the people waiting to be seated. Well, eventually, a nicely dressed woman walked by their car, saw the bag on the trunk, and stole it, slipping it quickly under her coat. The thief then went on into the restaurant. There is a round fountain there around which people sit while waiting for a table. The woman with the bag under her coat sat on the steps of the fountain for a while. Our young ladies watched her closely. Apparently, she could no longer wait. She couldn't resist looking at her newly stolen prize, so she opened her coat and took a peek. She fainted, dead out, fell on the floor. The management called 911. The ambulance arrived, and the woman, who was still unconscious, was taken out on a gurney. As the paramedics were wheeling her out, someone said, "Wait a minute! Here's her gift." And they placed the lightly colored bag on her stomach, and took her to the ambulance. That's from Jack in Seattle. So, you know, the reason I think I told you that story is because not only was it somewhat humorous in a macabre kind of way, but it shows the way we feel about our pets. I have three cats. Two relatively normal cats and one wild cat, Feral. And I love cats, and I really do love cats. Don't ask me why. And I know a lot of you like dogs or cats or whatever. And a lady called the program the other morning and said, "Art, did you know that pet food in America is made up of, along with other things, cats and dogs?" And you know, I do open line talk radio, and I don't field calls here, as you probably understand. I don't screen calls, and so you're liable to get anything. And of course, that was under the category of anything, and I, I kind of doubted it. I said, "My God, I hope you're wrong." You know, that's just too horrible to contemplate. Well, inevitably, it apparently turns out to be true. Now, I want to issue a warning at this point that what you're about to hear is going to disturb a lot of people. And so, I issue my normal invitation to twist the dial at this point, if you wish, and turn away. Somebody will be talking about the budget that didn't, or Newt Gingrich's fine that may not, or something or another, somewhere else on the dial, because what we are about to talk about is not going to be very easy intellectually digest. My guest comes from London, not London, England, but London, Ontario. Her name is Ann Martin, and she has authored a book called provocatively " Food Pets Die For." Ann, welcome to the program.
 
 [00:05:36] Ann N. Martin:  
 Good morning, Art.
@@ -253,7 +253,7 @@ And I never thought that. I honestly, to God, I thought that when I, you know, I
 I know.
 
 [00:17:00] Art Bell:  
-And they put it to sleep, and and they say, " We'll take care of it."
+And they put it to sleep, and and they say, "We'll take care of it."
 
 [00:17:03] Ann N. Martin:  
 I know. That's the standard phrase. Yeah. I've heard that so often from so many people, and people assume this is the point. They assume that the pet is being cremated.
@@ -304,7 +304,7 @@ And and that seems to be. a lot of this. Is where there's money, it's going to b
 I'm never, I, I, I never cease to be amazed at what the reality is versus what I imagine we can do in, in evil. And hold on, we're at the bottom of the hour, and we'll be back. So I warned you. I warned you. If you want to know the truth, keep listening. If you can't handle it, you know where the dial is.
 
 [00:21:01] Art Bell:  
-I warn you, the material we're covering right now is not easy intellectually or emotionally to digest, pun intended. If you can't handle this kind of information, and/or if you have children around, I suggest you get them out and either listen yourself, or if you're in their category, go elsewhere. I'm serious. My guest is Ann Martin, and she wrote a book called " Food Pets Die For," in the literal sense. We'll get back to her in a moment. All right, back now to Ann Martin in London, Ontario, and what you know. I was thinking during the break. I mean, this is so horrible. I was thinking during the break. What about dogs, for example, that have rabies?
+I warn you, the material we're covering right now is not easy intellectually or emotionally to digest, pun intended. If you can't handle this kind of information, and/or if you have children around, I suggest you get them out and either listen yourself, or if you're in their category, go elsewhere. I'm serious. My guest is Ann Martin, and she wrote a book called "Food Pets Die For," in the literal sense. We'll get back to her in a moment. All right, back now to Ann Martin in London, Ontario, and what you know. I was thinking during the break. I mean, this is so horrible. I was thinking during the break. What about dogs, for example, that have rabies?
 
 [00:21:57] Ann N. Martin:  
 Yes. Now I know there have been dead stock removal operations that will pick up dogs minus their heads.
@@ -406,7 +406,7 @@ You trust the vet,
 And I mean, as I say, I'm not saying anything against the vets because knowing what I know from the vets here in London, they didn't know.
 
 [00:29:49] Art Bell:  
-Now, how many have you gone to vets, and have you said, " Look, here's what I know, here's what I can prove"? Did you know it was going on?
+Now, how many have you gone to vets, and have you said, "Look, here's what I know, here's what I can prove"? Did you know it was going on?
 
 [00:29:57] Ann N. Martin:  
 Right, I have done that, and and and just by the vets here in London, they didn't know what was going on. When they found out, they immediately canceled their contracts with this company. All the vets in London and the surrounding area are now using the Humane Society, where they are incinerated.
@@ -469,7 +469,7 @@ I mean, it's so undercover that it's unbelievable. Everything is done in the dea
 And have you involved any friends or professional people in this? I mean, are you out there by yourself?
 
 [00:32:37] Ann N. Martin:  
-There are a lot of people. I have an awful lot of support from people that do know what is happening. And I, it is scary in that, well, the industry more or less knows where I am. And a couple of years ago, I did get some unsigned letters, more or less saying, " Stop now."
+There are a lot of people. I have an awful lot of support from people that do know what is happening. And I, it is scary in that, well, the industry more or less knows where I am. And a couple of years ago, I did get some unsigned letters, more or less saying, "Stop now."
 
 [00:33:05] Art Bell:  
 Really?
@@ -592,7 +592,7 @@ Can you stick around?
 Yes.
 
 [00:40:29] Art Bell:  
-All right. Good. Stay right there, then. My guest is Ann Martin, and she has authored a book that is not yet out, about to be out, called " Food Pets Die For." And when we come back after the top of the hour, we will briefly recap and then go to the telephones.
+All right. Good. Stay right there, then. My guest is Ann Martin, and she has authored a book that is not yet out, about to be out, called "Food Pets Die For." And when we come back after the top of the hour, we will briefly recap and then go to the telephones.
 
 [00:41:37] Unknown Speaker 1:  
 Ann
@@ -814,7 +814,7 @@ Yeah, and when when you when you give people information like you're giving it t
 Absolutely shocked? A lot of people cry. A lot of people think of the pets they've had that have gone. Is this what has happened to them? It's well, that's what I say. It's horrifying, you know. When you think, I was sick when I found out what was going on, and I couldn't understand. Well, I guess nobody's bothered though. Why hasn't someone looked into this before?
 
 [00:54:29] Art Bell:  
-All right, I'm going to intersperse this now with faxes. Hey, Art, I too am an animal lover here in Vancouver, Canada. Listening to your program tonight reminds me of a horrific incident that I witnessed a few days ago while on a bus downtown. I saw a meat packer truck pulled up beside a barbecue meat store, the back of the truck was open, with a man removing an animal carcass from brown packing paper. To my shock and horror, when he turned toward the bus, I saw that it was the carcass of a dog. I suspect a golden lab or similar breed. The head had been neatly severed; only a bloody stump remained. It was the kind of scenario I would read about and think, " No way."
+All right, I'm going to intersperse this now with faxes. Hey, Art, I too am an animal lover here in Vancouver, Canada. Listening to your program tonight reminds me of a horrific incident that I witnessed a few days ago while on a bus downtown. I saw a meat packer truck pulled up beside a barbecue meat store, the back of the truck was open, with a man removing an animal carcass from brown packing paper. To my shock and horror, when he turned toward the bus, I saw that it was the carcass of a dog. I suspect a golden lab or similar breed. The head had been neatly severed; only a bloody stump remained. It was the kind of scenario I would read about and think, "No way."
 
 [00:55:09] Ann N. Martin:  
 Right.
@@ -1009,7 +1009,7 @@ All right. I I appreciate the call, and Ann. Hold on for a moment. We'll do anot
 Wonderful world, is it a wonderful world? Good morning, everybody. I'm Art Bell. My guest is Ann Martin, and she's in in Canada, actually, and she's talking to you about something that is not going on just in Canada. It's going on here. It's actually going on worldwide. We're feeding our pets to our pets. Think about it for a minute. It's cannibalism.
 
 [01:03:27] Art Bell:  
-I'll bet you, bet your baby, even babies know that it's wrong. All right, back to this. Now, I've got an article in front of me from the Earth Island Journal by Dr. Wendell Belfield, I believe it is B E L F I E L D, and he begins the article. It's a long article, but he begins it by saying the most frequently asked question in my practice is, " Which commercial pet food do you recommend?" My standard answer is none. When the label reads meat and bone meal, that includes dogs and cats. So there's something to back you up.
+I'll bet you, bet your baby, even babies know that it's wrong. All right, back to this. Now, I've got an article in front of me from the Earth Island Journal by Dr. Wendell Belfield, I believe it is B E L F I E L D, and he begins the article. It's a long article, but he begins it by saying the most frequently asked question in my practice is, "Which commercial pet food do you recommend?" My standard answer is none. When the label reads meat and bone meal, that includes dogs and cats. So there's something to back you up.
 
 [01:04:23] Ann N. Martin:  
 Yes.
@@ -1494,7 +1494,7 @@ Hi, Tina.
 I was very upset about the story that I heard tonight. I don't know if I have a headache or a stroke or maybe both. The reason why I was calling, I can't wait until September to find out, you know, about her book. I was wondering if there's any other way that I could find out, you know, the safest foods to feed my cat. You know.
 
 [01:39:10] Art Bell:  
-Well, okay, sure. I can tell you right now what she would say because she did say it. She said, " Feed your animals what you consider fit for human consumption."
+Well, okay, sure. I can tell you right now what she would say because she did say it. She said, "Feed your animals what you consider fit for human consumption."
 
 [01:39:20] Caller 11 (Tina):  
 Would that be like tuna that you feed a human?
@@ -2134,7 +2134,7 @@ Well, I like you had not heard anything about this until your show last week, an
 Yeah, but they wouldn't know, J J.
 
 [02:18:41] Caller 22 (JJ):  
-Well, well, what was odd is that the the lady knew all about it. She said, " Well, we do carry pet-free pet food." And I said, " What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
+Well, well, what was odd is that the the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
 
 [02:18:54] Art Bell:  
 Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And and I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it. West of the Rockies, you're on the air. Hello.
@@ -2587,7 +2587,7 @@ No, in other words, I had no idea.
 Oh, you let the vet take care of it?
 
 [02:38:53] Art Bell:  
-Yeah, the vet said, " I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I I've done it. I've taken several animals in and had them put to sleep.
+Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I I've done it. I've taken several animals in and had them put to sleep.
 
 [02:39:10] Caller 28:  
 And like I said, my grandmother was an old Sioux Indian, and she didn't go with the cremation like the Apaches and all them people did with people. But my grandfather had a pet chicken, and she actually buried it with a walnut. Back in you know a nice meadow.
@@ -2605,7 +2605,7 @@ I understand. I understand.
 It was part of it was part of their heritage.
 
 [02:39:42] Art Bell:  
-If you get an opportunity, go to a bookstore and and get a book called " Speaker for the Dead." You want to read a good book, and that that that comment with regard to the tree just reminded me of it. Get a book called " Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
+If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that that that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
 
 [02:40:04] Caller 29 (Chris):  
 Ah, good morning to you too. This is Chris in Seminole, Florida. I have a few things to say.

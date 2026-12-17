@@ -29,7 +29,7 @@ But the question I would ask God, if He were guaranteed to give me an answer,
 Yes, oh, He would be. I mean, you know, God would never lie to you.
 
 [00:15:54] Caller 1:  
-Well, He could say, " No, I don't want to answer." I mean,
+Well, He could say, "No, I don't want to answer." I mean,
 
 [00:15:56] Art Bell:  
 No, no, no, no. The the presumption of the question, sir, is that He would answer you no matter what you asked.
@@ -92,7 +92,7 @@ All right, the other thing we'll have to hold until after the break, as as will 
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:20:21] Art Bell:  
-Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, " Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
+Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, "Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
 
 [00:21:01] Caller 2:  
 Well, hi. One thing I wanted to there are two little quick things here. One was on our television, our ABC affiliate here, a couple days ago, they asked a question on a talkback type thing.
@@ -128,13 +128,13 @@ Ah, no, I did not. What did they say about Roswell?
 Well, they turned it into a complete farce, and they made Roswell look like an opportunistic little town that made up a fake UFO crash so they could get revenue because they were starving to death down here.
 
 [00:22:33] Art Bell:  
-Oh, Dateline, Dateline, Dateline. And they said, " You know, there's not one shred of evidence."
+Oh, Dateline, Dateline, Dateline. And they said, "You know, there's not one shred of evidence."
 
 [00:22:38] Art Bell:  
 Well, now wait a minute, wait a minute, wait a minute. It is true that Roswell has a couple of museums, but so what? The museums did not predate the crash.
 
 [00:22:46] Caller 2:  
-Well, and they never talked to one of the bonafide people who had anything really to do with it. Just a couple of farmers that said, " Well, you know, I think I know what happened." And they said, " There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device. It was called
+Well, and they never talked to one of the bonafide people who had anything really to do with it. Just a couple of farmers that said, "Well, you know, I think I know what happened." And they said, "There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device. It was called
 
 [00:23:09] Art Bell:  
 A balloon train. Yeah. It wasn't a balloon. It was a different kind of balloon. That's what they're saying. All right, sir, I've got to wander along here. Thank you.
@@ -395,7 +395,7 @@ I'll find it here by Marlow. Oh, I'm sorry, I don't have it right in front of me
 Months.
 
 [00:36:49] Caller 5:  
-The most hilarious part of it was that they they actually use are capable using mental telepathy and even a form of remote viewing. But whenever they were taken to the city and they saw someone talking on a payphone, one of them said, " You modern people are not too modern if you have to put a piece of metal in a box to talk to someone you can't see."
+The most hilarious part of it was that they they actually use are capable using mental telepathy and even a form of remote viewing. But whenever they were taken to the city and they saw someone talking on a payphone, one of them said, "You modern people are not too modern if you have to put a piece of metal in a box to talk to someone you can't see."
 
 [00:37:08] Stan Deyo:  
 Well, look, we have heard that the certainly the aborigines have a the tribes in the center do have an ability to communicate over vast distances with their own kind. They know when things happen; they can tell you.
@@ -476,7 +476,7 @@ Well, the fastest ones. are capable of incredible, apparently instantaneous acce
 Wow!
 
 [00:46:03] Stan Deyo:  
-I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, " Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in eleven seconds. Well, that's that's fairly impressive. When you pack your bags and go home.
+I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in eleven seconds. Well, that's that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
 That's right. All right, let's go back to the lines. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -700,7 +700,7 @@ This is CBC, and we'll be right back.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:11] Art Bell:  
-My guest is Stan Deyo. A surprise visit. Stan is in Perth, Australia. Stan has one of the wildest backgrounds you'd ever want to hear about, and that is what you're hearing about this morning. I'm just sort of holding on to him. He happened to call, so it's one of those things. That's what talk radio is all about. If it's planned, it's generally poop. If it just happens, it's fun. Back now to Perth, Australia, and Stan Deyo. And Stan, I would like to read you a bit of the report. Here's what happened. We've got a scientist, a very prestigious scientist, working on what we call Art’s Parts. It got to the point, Stan, where there were only about three or four locations that could do an isotope study on these parts, specifically the magnesium bismuth layered piece, the very strange piece we've got. So, Linda Moulton Howe and myself split the costs. Linda flew down to Washington D.C. to the Carnegie Institute in Washington D.C., where they did an isotope analysis. Now the metals generally checked out to be within range of that which you would expect to find on Earth. But I'm reading now from the report: most striking anomaly of the testing was the amount of ions emitted by our sample. As Dr. Erik Hauri states in paragraph one of his report, the bismuth magnesium sample gave count rates of Mg plus ions, which were enhanced by 60 times normal over pure magnesium metal standard, so it is a very very striking anomaly indeed. I mentioned to Richard Hoagland the results, and he said, " Well, you know what you've got there, don't you?" He said, " The next thing you've got to do is a crystalline test, which they are going to perform." And he said, " What you're probably going to find is if they apply a high voltage, up to a million volts, to this piece, that sucker is going to rise right up off the kitchen table."
+My guest is Stan Deyo. A surprise visit. Stan is in Perth, Australia. Stan has one of the wildest backgrounds you'd ever want to hear about, and that is what you're hearing about this morning. I'm just sort of holding on to him. He happened to call, so it's one of those things. That's what talk radio is all about. If it's planned, it's generally poop. If it just happens, it's fun. Back now to Perth, Australia, and Stan Deyo. And Stan, I would like to read you a bit of the report. Here's what happened. We've got a scientist, a very prestigious scientist, working on what we call Art’s Parts. It got to the point, Stan, where there were only about three or four locations that could do an isotope study on these parts, specifically the magnesium bismuth layered piece, the very strange piece we've got. So, Linda Moulton Howe and myself split the costs. Linda flew down to Washington D.C. to the Carnegie Institute in Washington D.C., where they did an isotope analysis. Now the metals generally checked out to be within range of that which you would expect to find on Earth. But I'm reading now from the report: most striking anomaly of the testing was the amount of ions emitted by our sample. As Dr. Erik Hauri states in paragraph one of his report, the bismuth magnesium sample gave count rates of Mg plus ions, which were enhanced by 60 times normal over pure magnesium metal standard, so it is a very very striking anomaly indeed. I mentioned to Richard Hoagland the results, and he said, "Well, you know what you've got there, don't you?" He said, "The next thing you've got to do is a crystalline test, which they are going to perform." And he said, "What you're probably going to find is if they apply a high voltage, up to a million volts, to this piece, that sucker is going to rise right up off the kitchen table."
 
 [01:03:33] Stan Deyo:  
 The Townsend Brown effect, the Biefeld-Brown effect.
@@ -1018,7 +1018,7 @@ And left it to him in a will. You have the guy that sent it to you saying he is 
 And as a matter of fact, an officer. Yes,
 
 [01:20:11] Stan Deyo:  
-Yeah, and he tells you, " I don't want to go public with this. I don't want any trouble." so I'm going to use a pseudonym, et cetera, et cetera, et cetera. And then he tells you enough information in almost the first letter about we're on maneuvers and the East Coast here, and I'm in this, and and my grandfather was assigned to that unit. Yeah,
+Yeah, and he tells you, "I don't want to go public with this. I don't want any trouble." so I'm going to use a pseudonym, et cetera, et cetera, et cetera. And then he tells you enough information in almost the first letter about we're on maneuvers and the East Coast here, and I'm in this, and and my grandfather was assigned to that unit. Yeah,
 
 [01:20:27] Art Bell:  
 But Stan, but Stan, I know, but the the guy intentionally distorted some of the information about himself. Stan, we're at the top of the hour. You got more time?
@@ -1033,7 +1033,7 @@ All right, we'll do some more then. Stan Deyo from Perth, Australia. He'll be ba
 Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:39] Art Bell:  
-It absolutely is, and I'll tell you, this is turning into one of those magical broadcast nights. You're not going to believe it. Ron in Birmingham, Alabama, sent me a fax and says, " Dear Art, maybe in quotes, they will tell you you should mind your own bismuth."
+It absolutely is, and I'll tell you, this is turning into one of those magical broadcast nights. You're not going to believe it. Ron in Birmingham, Alabama, sent me a fax and says, "Dear Art, maybe in quotes, they will tell you you should mind your own bismuth."
 
 [01:21:55] Art Bell:  
 Ha ha ha ha! Cute, Ron. Now, believe it or not, let's let's make sure we've still got Stan in Australia. Stan, are you there?
@@ -1105,7 +1105,7 @@ Well, I was fiddling with the radio one night. I have this really old radio, and
 Well, except the hatred calls, yes, indeed. Well, we're glad to know that French Polynesia listens. I've been getting postcards of beautiful island girls from Tahiti for a couple of years now, but you're the first one who has called.
 
 [01:27:31] Caller 14 (Jan):  
-I do know another one here, and of course, I'm spreading the word around. I met a fellow yesterday who's here on vacation, and he said he's from California, and he said, " Oh, that's my favorite talk show." So I said, " Well, come on over, and we're going to listen to him together." So you've got an audience building up around here. I'm spreading the word around, and I'm a journalist, so I've got a big mouth.
+I do know another one here, and of course, I'm spreading the word around. I met a fellow yesterday who's here on vacation, and he said he's from California, and he said, "Oh, that's my favorite talk show." So I said, "Well, come on over, and we're going to listen to him together." So you've got an audience building up around here. I'm spreading the word around, and I'm a journalist, so I've got a big mouth.
 
 [01:27:50] Art Bell:  
 All right, Jan, thank you for opening your big mouth this morning for us. And you take care.
@@ -2448,7 +2448,7 @@ No, no, no. But the physics student said under the conditions that Stan specifie
 Well, I thought the physics student was refuting Stan's argument.
 
 [02:28:24] Art Bell:  
-He tried. Yeah. Well, yeah, that's what he was doing. But then by the time the phone call ended, the physics student was saying, " Well, yeah, maybe under those conditions." So.
+He tried. Yeah. Well, yeah, that's what he was doing. But then by the time the phone call ended, the physics student was saying, "Well, yeah, maybe under those conditions." So.
 
 [02:28:32] Caller 39:  
 Oh, okay. Well, I guess I.
@@ -2466,7 +2466,7 @@ Yes.
 And that there could be it like a different medium in space.
 
 [02:28:54] Art Bell:  
-And the physics student said, " Yes."
+And the physics student said, "Yes."
 
 [02:28:57] Caller 39:  
 I see. I well.

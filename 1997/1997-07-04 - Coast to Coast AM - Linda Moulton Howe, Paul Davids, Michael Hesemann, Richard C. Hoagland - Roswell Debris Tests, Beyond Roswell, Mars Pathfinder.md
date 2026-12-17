@@ -284,7 +284,7 @@ That's right. It is the hard science that is emerging right now, fifty years aft
 All right, Linda. Then thank you so much for the update tonight. Bless your heart, and please thank Paul Davids. The two big stories from Roswell are the ones that they ought to be going to cover. And yes, I'm a lightning rod. So if somebody wants to contact me from one of the networks and would like to talk to Paul Davids or yourself about the presentation you're going to give tomorrow or the one given today. The two big stories uncovered, basically, except perhaps by CBS from Roswell. Contact me and I'll put you in touch with the right people. But the big news is here, not in the people milling around. Linda.
 
 [00:32:37] Linda Moulton Howe:  
-Yes, I would agree, Art. And one thing that was made a very interesting point today in one of the press conferences, it was a reporter who said, " Why is it that the science reporter for the New York Times would run with the Air Force release and put on the front page of the New York Times, the newspaper of record for the world?"
+Yes, I would agree, Art. And one thing that was made a very interesting point today in one of the press conferences, it was a reporter who said, "Why is it that the science reporter for the New York Times would run with the Air Force release and put on the front page of the New York Times, the newspaper of record for the world?"
 
 [00:32:59] Art Bell:  
 Yes.
@@ -341,7 +341,7 @@ I'm looking forward to it.
 All right, Michael Hesemann is my guest. Beyond Roswell is the book authored by Michael Hesemann and Philip Mantle. So the Santilli connection is going to be what we are going to explore next. The alien autopsy, which, by the way, as far as I know, has had no definitive holes shot in it, even after all this time. Plenty of shooting, but no holes, none I've seen. I'm Art Bell from the High Desert. It's going to be quite a night. Later on tonight, Richard C. Hoagland commenting on Pathfinder. I would have said the apparent success of Pathfinder, but I didn't. We'll be right back.
 
 [00:44:49] Art Bell:  
-Good evening from the High Desert. It's great to be here. There's several simultaneous stories that we're following this evening. In hour one, we had Linda Moulton Howe and Paul Davids reporting on the incredible revelations today at Roswell, a news conference in which a San Diego University professor from the University of California at San Diego said that this piece that he has examined absolutely has isotope ratios not of Earth origin. It is a manufactured piece, the origins of which, according to Paul Davids, come from a retired military person who soon will come forward. So, that's big news. Linda Moulton Howe will do a news conference later tomorrow in this time zone, about two o'clock in Roswell, on the Bismuth Magnesium findings. These are the two big stories that should be coming from Roswell. About ninety percent of the faxes I'm getting say, " Hey Art, I haven't seen any coverage of the Roswell news conference." There was a bit on KSDO radio, KOGO's sister in San Diego, because of the origin, no doubt, of the science. And there was apparently a CBS story. But other than that, we've been seeing tinfoil hats, museum stuff, and crowds milling around in Roswell. The hard science story is not coming out, but everything else is. No surprise there. Item two, Pathfinder. I personally believe that NASA has done it. That's my opinion. I spoke earlier with Richard C. Hoagland, and we're going to let him have his say at one o'clock. Richard will be here one o'clock Pacific, and he will discuss the Pathfinder business. But I want to congratulate NASA because I believe they have done it and nearly flawlessly. So the pictures are superb. I contacted at the behest of Richard C. Hoagland Wayne Green, and we may try to get Wayne Green on. Wayne, if you're out there, contact me. I've got a message on your machine right now. Wayne returned a fax to me regarding. I asked Wayne at the request of Richard C. Hoagland, to check on the signal, just in case, the signal coming from Mars. And Wayne returned the following: Art, I checked with my VHF editor and his friends, testing a new 27-meter dish, which checked out the Mars signal yesterday, and found them right where they should have been. That dish has a very narrow reception pattern, so it's quite accurate. Thus, it looks as if Dick's predictions and theories of a July 20th landing have not panned out. That's from Wayne Green. And again, I do. I believe personally that they have done it. That is not necessarily the view of Richard C. Hoagland, and you'll get an opportunity to hear that. My guest, Michael Hesemann, has authored a book, co-authored a book actually with Philip Mantle, called Beyond Roswell. And we're going to go back and talk a little bit about the Santilli film, the autopsy film, because of course Michael, who is from Dusseldorf, Germany, was right there when all of it began to break, and he hopped over to London and took a look before any of the rest of us got to see it.
+Good evening from the High Desert. It's great to be here. There's several simultaneous stories that we're following this evening. In hour one, we had Linda Moulton Howe and Paul Davids reporting on the incredible revelations today at Roswell, a news conference in which a San Diego University professor from the University of California at San Diego said that this piece that he has examined absolutely has isotope ratios not of Earth origin. It is a manufactured piece, the origins of which, according to Paul Davids, come from a retired military person who soon will come forward. So, that's big news. Linda Moulton Howe will do a news conference later tomorrow in this time zone, about two o'clock in Roswell, on the Bismuth Magnesium findings. These are the two big stories that should be coming from Roswell. About ninety percent of the faxes I'm getting say, "Hey Art, I haven't seen any coverage of the Roswell news conference." There was a bit on KSDO radio, KOGO's sister in San Diego, because of the origin, no doubt, of the science. And there was apparently a CBS story. But other than that, we've been seeing tinfoil hats, museum stuff, and crowds milling around in Roswell. The hard science story is not coming out, but everything else is. No surprise there. Item two, Pathfinder. I personally believe that NASA has done it. That's my opinion. I spoke earlier with Richard C. Hoagland, and we're going to let him have his say at one o'clock. Richard will be here one o'clock Pacific, and he will discuss the Pathfinder business. But I want to congratulate NASA because I believe they have done it and nearly flawlessly. So the pictures are superb. I contacted at the behest of Richard C. Hoagland Wayne Green, and we may try to get Wayne Green on. Wayne, if you're out there, contact me. I've got a message on your machine right now. Wayne returned a fax to me regarding. I asked Wayne at the request of Richard C. Hoagland, to check on the signal, just in case, the signal coming from Mars. And Wayne returned the following: Art, I checked with my VHF editor and his friends, testing a new 27-meter dish, which checked out the Mars signal yesterday, and found them right where they should have been. That dish has a very narrow reception pattern, so it's quite accurate. Thus, it looks as if Dick's predictions and theories of a July 20th landing have not panned out. That's from Wayne Green. And again, I do. I believe personally that they have done it. That is not necessarily the view of Richard C. Hoagland, and you'll get an opportunity to hear that. My guest, Michael Hesemann, has authored a book, co-authored a book actually with Philip Mantle, called Beyond Roswell. And we're going to go back and talk a little bit about the Santilli film, the autopsy film, because of course Michael, who is from Dusseldorf, Germany, was right there when all of it began to break, and he hopped over to London and took a look before any of the rest of us got to see it.
 
 [00:50:27] Art Bell:  
 Back now to Michael Hesemann in Roswell, New Mexico. And Michael, I want to get it right. How should I say your last name? Is it Hesemann or Hesemann?
@@ -401,7 +401,7 @@ No, I mean definitely. I lean towards the authenticity. Oh. I'm 95 percent sure 
 Of course.
 
 [00:53:37] Michael Hesemann:  
-But the question is why? First of all, Kent Jeffrey, who now is denying anything happened in Roswell and is just quoting the UFO for the balloon baloney, and then the ufology for damage we published about a few weeks ago about time traveling crash test damage or whatever they claim it was, and the same Kent Jeffrey saw the film on May the fifth, nineteen ninety-five, on the preview in the London theater in London, England. And his first comment is, " It has to be a fake because the being looked humanoid and no alien can look humanoid."
+But the question is why? First of all, Kent Jeffrey, who now is denying anything happened in Roswell and is just quoting the UFO for the balloon baloney, and then the ufology for damage we published about a few weeks ago about time traveling crash test damage or whatever they claim it was, and the same Kent Jeffrey saw the film on May the fifth, nineteen ninety-five, on the preview in the London theater in London, England. And his first comment is, "It has to be a fake because the being looked humanoid and no alien can look humanoid."
 
 [00:54:13] Art Bell:  
 Well, let me correct you just on one point. Not time travel. The Air Force talked about time compression.
@@ -410,7 +410,7 @@ Well, let me correct you just on one point. Not time travel. The Air Force talke
 I know. I know. I'm joking. A very humorous. All over the world, we are joking about this explanation, and I have my own version of it. But indeed, they did the time travel experiment in nineteen fifty-three. They, you know, sent those four crash test dummies back in time and space, and they landed on the radar reflector of a Mogul balloon, caused the balloon to crash, and this is what happened according to the U.S. Air Force. If you believe this, hallelujah.
 
 [00:54:49] Art Bell:  
-Well, I also saw a very nice cartoon in which it showed two aliens in a saucer. One saying, " Oh my God, we're going to crash," and the other said, " Okay, throw out the Air Force dummies now."
+Well, I also saw a very nice cartoon in which it showed two aliens in a saucer. One saying, "Oh my God, we're going to crash," and the other said, "Okay, throw out the Air Force dummies now."
 
 [00:55:00] Michael Hesemann:  
 I love it. I love it. I mean, everybody makes jokes about it all over the world. So, I mean, the U.S. Air Force definitely did a very great contribution to comedy, and I congratulate them for it.
@@ -422,7 +422,7 @@ I see. All right. So, you think that 95 percent chance it is authentic? My next 
 You know the nice Chinese proverb, and it says it is difficult to prophesy, especially the future. And I can't tell you, I just don't know. I know the situation in which he is living. He is living in a neighborhood of retired military people like him. And you know, besides of his pension, besides of whatever legal follow up, because at least you know he got a large amount of money and didn't pay the tax for it. And the real reason why he is not going public is that he didn't want his neighbors to think that he did something illegal, something wrong. He doesn't want to be isolated in the neighborhood and the community where he's living and where his friends are and everything. And this is the main reason.
 
 [00:56:25] Art Bell:  
-All right. Now, what about Ray Santilli himself? I interviewed Ray from England long, you know, as the news was breaking, and he admitted to me on the phone. He said, " Sure, I'm, you know, I'm a film person, and I want to make money." And he said that straight out. And I presume he said the same thing to you.
+All right. Now, what about Ray Santilli himself? I interviewed Ray from England long, you know, as the news was breaking, and he admitted to me on the phone. He said, "Sure, I'm, you know, I'm a film person, and I want to make money." And he said that straight out. And I presume he said the same thing to you.
 
 [00:56:46] Michael Hesemann:  
 So he did. And I said, Ray, I mean, look, you can make more money if the thing is verified. So please cooperate with me. If you don't cooperate with me, it's up to you. But you know, it's good for you too. Of course, I never got anything from him. I don't want a percentage. I didn't, you know, I didn't want anything from him. Of course not. I want to know the truth. But he finally realized that a careful, let me say, nearly scientific investigation of the circumstances of the film is also in his interest. And you know, those in the UFO community who didn't do research, who published papers full of mistakes and half truths and allegations and whatever.
@@ -1175,7 +1175,7 @@ Now, well, this is also an AP.
 Yep, it's incredible, Richard.
 
 [02:04:42] Richard C. Hoagland:  
-How many murders lately? The claim is, of course, that the local police are saying, " Oh, it was carjackers." Now, my problem with that theory is that all carjackers I know they take the car. Putting a car into the bottom of the lake tends to depreciate its blue book value significantly, particularly when its owner is found in the trunk.
+How many murders lately? The claim is, of course, that the local police are saying, "Oh, it was carjackers." Now, my problem with that theory is that all carjackers I know they take the car. Putting a car into the bottom of the lake tends to depreciate its blue book value significantly, particularly when its owner is found in the trunk.
 
 [02:05:02] Art Bell:  
 And then I think a tree fell on another very important person with Pathfinder.
@@ -1193,10 +1193,10 @@ Just as Pathfinder was about to make this burn, in fact, the day after the morni
 These are uncontestable facts. It is true, and it seems like an awful lot of coincidence.
 
 [02:06:06] Richard C. Hoagland:  
-And there's a fourth person, Mary Kay Olson, who was the program manager for Mars Surveyor from NASA headquarters. Young woman, 35 years of age, a few months ago went to JPL, went to Pasadena, and wound up dead in a hospital of a very strange and anomalous embolism. When you begin to look at the NASA community and the tiny number of people and the statistics of people dying violent deaths, mysterious deaths, all of a sudden, that connected with the anomalous events of the missions themselves, connected to this unusual pattern that we have. Decoded through the mathematics and the computer and traced all the way back to the beginning of the space program. When I stand back and look at all this, when someone says to me, " You have to automatically accept what you're seeing on CNN as reality," I say, " Without independent confirmation, wait a minute. I'm going to try to get additional independent information."
+And there's a fourth person, Mary Kay Olson, who was the program manager for Mars Surveyor from NASA headquarters. Young woman, 35 years of age, a few months ago went to JPL, went to Pasadena, and wound up dead in a hospital of a very strange and anomalous embolism. When you begin to look at the NASA community and the tiny number of people and the statistics of people dying violent deaths, mysterious deaths, all of a sudden, that connected with the anomalous events of the missions themselves, connected to this unusual pattern that we have. Decoded through the mathematics and the computer and traced all the way back to the beginning of the space program. When I stand back and look at all this, when someone says to me, "You have to automatically accept what you're seeing on CNN as reality," I say, "Without independent confirmation, wait a minute. I'm going to try to get additional independent information."
 
 [02:07:07] Art Bell:  
-Well, that's a reasonable course. But again, if we get that confirmation, at that point, do you buckle and say, " Hey, folks, I was wrong"?
+Well, that's a reasonable course. But again, if we get that confirmation, at that point, do you buckle and say, "Hey, folks, I was wrong"?
 
 [02:07:17] Richard C. Hoagland:  
 It's not a matter of buckling. It's a matter of independent evidence. Or it's a matter of evidence. You know, when I mean you believe we're when you say you believe we're on Mars, you know, why do you believe? Because NASA says so. Because the pictures look great.
@@ -1235,7 +1235,7 @@ On the fourth. Then I want to know why this extraordinary pattern has been viola
 We will do that, Richard. I've been kind of, you know, some people think I've been teasing on Phoenix, but you and I both have information on Phoenix that it would not be responsible at this point to go into, and we're trying as best we can to confirm what we can, but would you please tell the audience that that is so? That we've been sharing this information back and forth, receiving it from different places, including from sources in Phoenix, and at the proper time we'll lay it out.
 
 [02:10:01] Richard C. Hoagland:  
-Well, I think you said it, and I think the responsible thing is to continue to do checking. But again, my dear friend, that's another reason why I don't want to leap in a knee-jerk fashion and simply say, " Okay, I was wrong," because somehow Phoenix is part of a very disturbing pattern, and I'm trying to figure out the pattern. Let's leave right or wrong aside. I want to find out why we're wrong if we're wrong, but I don't think we're at that point yet.
+Well, I think you said it, and I think the responsible thing is to continue to do checking. But again, my dear friend, that's another reason why I don't want to leap in a knee-jerk fashion and simply say, "Okay, I was wrong," because somehow Phoenix is part of a very disturbing pattern, and I'm trying to figure out the pattern. Let's leave right or wrong aside. I want to find out why we're wrong if we're wrong, but I don't think we're at that point yet.
 
 [02:10:29] Art Bell:  
 All right.
@@ -1340,7 +1340,7 @@ All right. Here's something that argues on your side. The following from Wes Tho
 I saw that same comment.
 
 [02:19:29] Art Bell:  
-In addition, John Holliman, CNN, quote, " Looks like Arizona to me." End quote. Story Musgrave, astronaut, quote, " Very familiar territory." End quote. All of those comments made during the day.
+In addition, John Holliman, CNN, quote, "Looks like Arizona to me." End quote. Story Musgrave, astronaut, quote, "Very familiar territory." End quote. All of those comments made during the day.
 
 [02:19:44] Richard C. Hoagland:  
 Well, those are qualitative comments. What I'm raising are more profound questions. Which is, and this is really important. Art, you have a webcam.
@@ -1604,7 +1604,7 @@ Well, we. It's part of a larger pattern. It's part of a larger disinformation by
 Yeah.
 
 [02:29:57] Richard C. Hoagland:  
-If this is going on, it's part of a much bigger problem, and it is kind of analogous to Roswell. Remember when you asked Jamie Chanderay why Roswell, and he said, " Well, it's not Roswell; it's all the other stuff they've been covering up ever since Roswell." Sure. But if they admit that Roswell was real, all the rest will fall out of the closet.
+If this is going on, it's part of a much bigger problem, and it is kind of analogous to Roswell. Remember when you asked Jamie Chanderay why Roswell, and he said, "Well, it's not Roswell; it's all the other stuff they've been covering up ever since Roswell." Sure. But if they admit that Roswell was real, all the rest will fall out of the closet.
 
 [02:30:17] Art Bell:  
 Everything else unwinds.
@@ -1775,7 +1775,7 @@ Yeah.
 So let's find out from David what they're really thinking.
 
 [02:40:04] Art Bell:  
-But I mean, there is, of course, a political, gigantic political aspect. All this, I saw. I think it was Goldin or his boss on CNN said, " I gotta go. The vice president's waiting for me." That was Goldin. Yeah, that was that Goldin. And so the vice president, it seems to me, was already there, and wasn't he
+But I mean, there is, of course, a political, gigantic political aspect. All this, I saw. I think it was Goldin or his boss on CNN said, "I gotta go. The vice president's waiting for me." That was Goldin. Yeah, that was that Goldin. And so the vice president, it seems to me, was already there, and wasn't he
 
 [02:40:29] Richard C. Hoagland:  
 No, he was on the phone. Remember, they were going to the auditorium to von Karman to wait for the phone call.
@@ -1829,7 +1829,7 @@ Okay. You're on the air with Richard C. Hoagland. Hi.
 Hi. I'd like to agree with Richard very much. Part of me wanted to believe that this was going on, but the whole thing just seemed too slick.
 
 [02:42:16] Richard C. Hoagland:  
-You know, having lived through these and having lived through the extraordinary ups, I really and I'm trying to communicate this. I have been so torn today because part of me resonated to the way it used to be when we were all much younger and more naive, and the other part said to me, " Wait a minute, it's just too damn." Exactly. I like your word.
+You know, having lived through these and having lived through the extraordinary ups, I really and I'm trying to communicate this. I have been so torn today because part of me resonated to the way it used to be when we were all much younger and more naive, and the other part said to me, "Wait a minute, it's just too damn." Exactly. I like your word.
 
 [02:42:38] Art Bell:  
 Okay, I understand that line of thinking, but we've had plenty of things that have gone really wrong. Why is it not reasonable a reasonable expectation that occasionally things go really right?

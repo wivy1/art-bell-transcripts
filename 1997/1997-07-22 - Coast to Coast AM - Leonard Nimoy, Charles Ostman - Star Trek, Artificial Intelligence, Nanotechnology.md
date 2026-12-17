@@ -89,7 +89,7 @@ Well, an interesting question. I saw some a few episodes of Outer Limits that I 
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?
 
 [00:08:01] Leonard Nimoy:  
-I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called " Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who was scantily dressed.
+I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called "Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who was scantily dressed.
 
 [00:08:42] Art Bell:  
 Yes,
@@ -113,7 +113,7 @@ We were doing an episode called, I believe, Dagger of the Mind, and there was an
 I remember clearly and I saw every single episode and every single movie and I remember when you died. I remember when your casket I thought flashed and burned in the atmosphere. Yeah, what was it like to be killed off?
 
 [00:10:35] Leonard Nimoy:  
-I had a tough time with it. I had a tough time with it. I took the job because, frankly, I believed that that might be the last Star Trek movie. And I thought, why not go out in a flash and a blaze of glory, saving the Enterprise and the crew, and dying in the process? I really thought this might be the last film. By the time we got around to shooting the final scene, the goodbye scene where I'm saying goodbye to Captain Kirk, I had the sense that the movie was going to work. And I thought, if this movie is as good as I think it is, there's going to be more. And I began to have second thoughts about what I had done. But the die was cast, and I was a little late. It was a little too late to do anything about it. Except on the day we were shooting that scene, Harve Bennett came down on the set and said, " Do you think that you could do something in this scene that would give us a thread to pick up if there is another movie?" And that's when I came up with this idea of doing a mind meld with DeForest Kelley and simply saying the word " remember."
+I had a tough time with it. I had a tough time with it. I took the job because, frankly, I believed that that might be the last Star Trek movie. And I thought, why not go out in a flash and a blaze of glory, saving the Enterprise and the crew, and dying in the process? I really thought this might be the last film. By the time we got around to shooting the final scene, the goodbye scene where I'm saying goodbye to Captain Kirk, I had the sense that the movie was going to work. And I thought, if this movie is as good as I think it is, there's going to be more. And I began to have second thoughts about what I had done. But the die was cast, and I was a little late. It was a little too late to do anything about it. Except on the day we were shooting that scene, Harve Bennett came down on the set and said, "Do you think that you could do something in this scene that would give us a thread to pick up if there is another movie?" And that's when I came up with this idea of doing a mind meld with DeForest Kelley and simply saying the word " remember."
 
 [00:11:43] Art Bell:  
 Yes,
@@ -134,7 +134,7 @@ Yeah, exactly. If there's another movie, if there's another movie, don't forget 
 Well, I tell you, In Search of was a pleasant surprise to me. Again, I thought maybe two or three seasons would be the stretch of the show. We did seven years, and we did 144 episodes, and I think it became sort of the model and the granddaddy of a lot of the reality based searching shows that are on the air now. In fact, for the last couple of years, I've been narrating a show called Ancient Mysteries, which has its own similarities to In Search of. I haven't heard any word about In Search of being resurrected, but it's not a bad idea.
 
 [00:12:40] Art Bell:  
-All right, it was Alan Keyes, a presidential candidate in the last election who said, " Star Trek, in many ways, more personifies the spirit of what NASA used to be than does the current NASA." Would you agree with that?
+All right, it was Alan Keyes, a presidential candidate in the last election who said, "Star Trek, in many ways, more personifies the spirit of what NASA used to be than does the current NASA." Would you agree with that?
 
 [00:12:59] Leonard Nimoy:  
 That's interesting. I wasn't aware of that. I think it's true, and I think just this last week that we've been seeing a revival of interest in NASA. I think they've had an enormous success with the rover on Mars, and I think that they have gotten out of their kind of bureaucratic bind and gotten into an adventurous spirit that's captured the imagination again. And if that's true, and if they can keep that that kind of sense of adventure going. I think that they might build on it successfully. There's still a tremendous interest, I think, in what's out there, and I think NASA is the organization is best set up to do the exploring.
@@ -143,7 +143,7 @@ That's interesting. I wasn't aware of that. I think it's true, and I think just 
 A building greater interest than ever in what's out there. More UFO reports, lights over Phoenix recently, the celebration of Roswell, the rest of it. What about moving into the realm of reality? How much chance do you think there really is that we will be contacted? I mean, there is so much media. It's almost as though we are being prepared.
 
 [00:14:09] Leonard Nimoy:  
-Yeah, you know, when we were making the Star Trek series, the first season, middle of the first season, some people came to me, and they said, " You may not know it, but you have been chosen as a kind of a vessel to carry information to this civilization, to help prepare this society for the coming of another civilization, for alien arrival. And your character is a character designed to educate this public that that there's nothing to fear, that that it's possible to interact with other species." And I said, " Okay, okay with me if that's the case." And yes, the it's ongoing; it doesn't stop. I guess there's something in me that that responds to it as well. That's why I hooked up with John de Lancie and several other Star Trek actors and actresses, and we call ourselves Alien Voices, this group that's doing these audio tapes: the Journey to the Center of the Earth and the Time Machine and Lost World. And we, I guess, we're kind of touched by that idea. We're tickled by that idea. We're our imaginations are awakened, aroused by that idea. I'm curious. I'm very curious. The Carl Sagan movie that just opened, the book, the movie based on Carl Sagan's book Contact, just opened.
+Yeah, you know, when we were making the Star Trek series, the first season, middle of the first season, some people came to me, and they said, "You may not know it, but you have been chosen as a kind of a vessel to carry information to this civilization, to help prepare this society for the coming of another civilization, for alien arrival. And your character is a character designed to educate this public that that there's nothing to fear, that that it's possible to interact with other species." And I said, "Okay, okay with me if that's the case." And yes, the it's ongoing; it doesn't stop. I guess there's something in me that that responds to it as well. That's why I hooked up with John de Lancie and several other Star Trek actors and actresses, and we call ourselves Alien Voices, this group that's doing these audio tapes: the Journey to the Center of the Earth and the Time Machine and Lost World. And we, I guess, we're kind of touched by that idea. We're tickled by that idea. We're our imaginations are awakened, aroused by that idea. I'm curious. I'm very curious. The Carl Sagan movie that just opened, the book, the movie based on Carl Sagan's book Contact, just opened.
 
 [00:15:34] Art Bell:  
 Right.
@@ -938,13 +938,13 @@ I swear, I seven months. You threw something out at your audience about seven mo
 What was it?
 
 [01:06:52] Caller 9:  
-You put it out. You said, " What if you got up in the morning and you dressed and showered, went downstairs, and the sun didn't come out?" Right, and that actually happened in 1780.
+You put it out. You said, "What if you got up in the morning and you dressed and showered, went downstairs, and the sun didn't come out?" Right, and that actually happened in 1780.
 
 [01:07:03] Art Bell:  
 Well, I think there would be worldwide pandemonium. I think people would go berserk.
 
 [01:07:10] Caller 9:  
-Some of your people called in and says, " Well, that's great. I wouldn't have to go to work today." And some folks said it scared the hell out of me. And
+Some of your people called in and says, "Well, that's great. I wouldn't have to go to work today." And some folks said it scared the hell out of me. And
 
 [01:07:17] Art Bell:  
 Yeah, that's right. All kinds of answers. That's right. I appreciate the call. It's because it's a good question. It's just one of those things that would turn us. I am convinced into instant savages. It would only take one day to wake up, and the sun simply not to come up. Within hours, cities would be burning, people would be trampled, the world would be a complete disaster. In hours, you want to bet?
@@ -1217,7 +1217,7 @@ Yes, yes.
 That was the one thing that made Spock heroic was his human side.
 
 [01:21:55] Caller 13 (Cyrus):  
-Mm-hmm. And he wasn't out to destroy the human race. He was only out to point out, you know, how we could do things better. You know, Captain Kirk had this great thing. He says, " Spock, I believe more in your guesses than in our facts."
+Mm-hmm. And he wasn't out to destroy the human race. He was only out to point out, you know, how we could do things better. You know, Captain Kirk had this great thing. He says, "Spock, I believe more in your guesses than in our facts."
 
 [01:22:12] Art Bell:  
 Uh-huh. I recall that. I recall that. Yeah. As a matter of fact.
@@ -1322,7 +1322,7 @@ In a sense, yes. In other words, in nature, there are genetically driven process
 Correct.
 
 [01:33:07] Charles Ostman:  
-And this is exactly the strategy used for growing a brain. Now, Dr. de Garis is very interesting because he and I have had quite a bit of discussion along these lines. And I said, " Well, why do you suppose NTT is actually financing your efforts?" And his whole bent, of course, has been he sees synthetic brains as being as common as say toasters or something. In other words, somewhere in the future, not that far off, perhaps ten, twelve, fifteen years, these will be modular components that you can insert into almost every kind of appliance, household gadgetry, robots, etc. But he also envisions a world where there will be self-assembling, self-replicating brains of enormous physical size, perhaps the size of an asteroid. I mean, these are his words. Now, I want to make sure you understand this.
+And this is exactly the strategy used for growing a brain. Now, Dr. de Garis is very interesting because he and I have had quite a bit of discussion along these lines. And I said, "Well, why do you suppose NTT is actually financing your efforts?" And his whole bent, of course, has been he sees synthetic brains as being as common as say toasters or something. In other words, somewhere in the future, not that far off, perhaps ten, twelve, fifteen years, these will be modular components that you can insert into almost every kind of appliance, household gadgetry, robots, etc. But he also envisions a world where there will be self-assembling, self-replicating brains of enormous physical size, perhaps the size of an asteroid. I mean, these are his words. Now, I want to make sure you understand this.
 
 [01:33:50] Art Bell:  
 All right. Well, yeah, but you just heard me interview Leonard Nimoy about the character Spock.
@@ -1613,7 +1613,7 @@ Yes, that's right.
 And you're saying these guys
 
 [01:58:23] Charles Ostman:  
-Blowed it within seven weeks. Seven seven weeks. The NSA swarmed in, as one might expect. The guys with the black suits, literally, you know, Stephen Dorris said, " Would you come with us, please?" Now, what they've done, of course, is the students were very above board. They said, " Look, we just did this as an experiment to show how fallible this really is."
+Blowed it within seven weeks. Seven seven weeks. The NSA swarmed in, as one might expect. The guys with the black suits, literally, you know, Stephen Dorris said, "Would you come with us, please?" Now, what they've done, of course, is the students were very above board. They said, "Look, we just did this as an experiment to show how fallible this really is."
 
 [01:58:38] Art Bell:  
 Those and those students were just getting Cs. Think what the A students can do.
@@ -1661,7 +1661,7 @@ Well, a means to an end. Yes, it was. It was an enforcement of discipline with t
 Agriculture,
 
 [02:02:15] Charles Ostman:  
-Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, " For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an.
+Agriculture, etc. No, you're right. Everything is interconnected. So in that context, yes, there could be a parental kind of mechanism saying, "For your own good, I am now going to implement policy X." And this is what I was trying to lead to a few minutes ago. Right now, I will tend to support this argument until I go to the grave. That we're at a horizon line where, once again, knowledge velocity, volume, and complexity is exceeding in most cases human capacity to render decisions in an ever more shorter timescale. Therefore, people are, in sense, being trained to surrender their belief barriers, if you will, to this external intelligence. Not just as a matter of as an option, but as a strategic requirement to remain functional in an.
 
 [02:03:01] Art Bell:  
 You know who you remind me of. The guy in Jurassic Park.
@@ -1835,7 +1835,7 @@ Let me tell you a little more about this computer they just turned on or awakene
 Right. Well, the answer to that is simply have somebody standing by the plug in the wall ready to yank the.
 
 [02:17:11] Art Bell:  
-Well, that's we covered that with Charles. You see, there wouldn't be a plug. Right now, there is no plug. If you wanted to turn off the internet, right now, let's say you said, " Oh my God, something's loose on the internet,"
+Well, that's we covered that with Charles. You see, there wouldn't be a plug. Right now, there is no plug. If you wanted to turn off the internet, right now, let's say you said, "Oh my God, something's loose on the internet,"
 
 [02:17:26] Caller 15 (Marcus):  
 Right,
@@ -2093,7 +2093,7 @@ If only UPS did the voting.
 Oh man! Now, like I said, you know we.
 
 [02:39:55] Art Bell:  
-I think you're right, though. I think I owe that man an apology. I think you're absolutely right. He said, " Gay people." I could sworn he said, " Gay people," and I thought, " Oh, great! You know, there's some real help."
+I think you're right, though. I think I owe that man an apology. I think you're absolutely right. He said, "Gay people." I could sworn he said, "Gay people," and I thought, "Oh, great! You know, there's some real help."
 
 [02:40:07] Caller 19 (Roger):  
 No, but I believe you know I believe that the how do you say the radio management know that the that there's a pretty good listening crowd out there at night now.

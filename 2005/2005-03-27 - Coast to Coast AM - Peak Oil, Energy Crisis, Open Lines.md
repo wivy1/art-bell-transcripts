@@ -111,7 +111,7 @@ Yeah, I mean this is this is sort of a no brainer. Our government's being run by
 Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.
 
 [00:28:53] Caller 2 (Robert):  
-You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only $21 a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, " Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
+You remember when the artificial prices went up really quick, and everybody wondered why is oil going up so high? And the barrel is still only $21 a barrel of oil. I remember. And then they, yeah, then they go, oh my God, you know, we forgot to raise the price of oil, so they drop gas down for a couple weeks, and then they then they try to figure out how to manipulate it again. It raised up, and they're investigated, and they're investigated, they investigated four or five times, and they said, "Okay, let's raise the price of barrel of oil." See, it's all manipulation. They're just taking advantage and stealing billions of dollars.
 
 [00:29:21] Art Bell:  
 Well, with China and India now, it's up to $55 a barrel. There's no such thing as local oil really anymore. I mean, it's all world spot oil, so it's the world price. You know, whatever. It's a demand market. We want the oil. We'll pay X number of dollars. We'll get it for now. But at some point, there won't be any sell at any price, almost or at least at least before we ever get to that conundrum, we get to the we can't afford it anyway price.
@@ -423,7 +423,7 @@ Jet
 Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [00:45:11] Art Bell:  
-Good morning, everybody. We're talking about oil, gas, and whether it's all coming to an end. Really, that's the first and most important question. Do you believe this whole crisis is manufactured or real? It is a crisis. Now, I think it's real. I must tell you, I do think these peak oil things are real. There's less than there was, and worldwide, the year two thousand five. That's what jolted me. This year, that's peak oil for the world. You know, I've had plenty of guests on about peak oil and about the crisis and the economic side of it and all the rest. None seem to fit entirely tonight, and so I told the producers, " Forget it. You know, forget it. Stop trying. We'll just go to the audience. We'll let them talk about this. That's what we're going to do." First-time caller line, you're on the air. Hello.
+Good morning, everybody. We're talking about oil, gas, and whether it's all coming to an end. Really, that's the first and most important question. Do you believe this whole crisis is manufactured or real? It is a crisis. Now, I think it's real. I must tell you, I do think these peak oil things are real. There's less than there was, and worldwide, the year two thousand five. That's what jolted me. This year, that's peak oil for the world. You know, I've had plenty of guests on about peak oil and about the crisis and the economic side of it and all the rest. None seem to fit entirely tonight, and so I told the producers, "Forget it. You know, forget it. Stop trying. We'll just go to the audience. We'll let them talk about this. That's what we're going to do." First-time caller line, you're on the air. Hello.
 
 [00:46:19] Caller 6 (Brian):  
 Hello, Art. Hi.
@@ -571,7 +571,7 @@ Thirty-seven. I remember. I was a kid. I remember the gas lines.
 Do you and the fights and all that stuff?
 
 [00:53:01] Caller 7 (Jim):  
-Oh yeah, it was seventy seventy something, and I was a little kid, and I remember sitting in the car going, " Wow, why are we waiting so long to get gas?"
+Oh yeah, it was seventy seventy something, and I was a little kid, and I remember sitting in the car going, "Wow, why are we waiting so long to get gas?"
 
 [00:53:06] Art Bell:  
 People were punching each other in the face. It was awful.
@@ -825,7 +825,7 @@ Love the show.
 Yes, sir.
 
 [01:07:45] Caller 11 (Scott):  
-And anyway, you were reading the Rolling Stone article, and he was talking about alternative energies. And for some reason, whenever I hear people talk about alternative energies, they always talk about solar and all that stuff. But I never hear anyone say how we could vastly increase-and I mean vastly increase-the hydropower of the United States. There's two great books out: " Cadillac Desert" and " Water Wars." Everyone ought to read them. They're mainly concerned. Maybe you've read them. I don't know, but they're concerned mainly about water usage and things like that in the Southwest. But they also talk about hydropower and how it can be increased. And you know, and real quickly, first off, the capacities of all of our existing. Now I'm only I'm 60 miles right now from one of the biggest hydro dams in the entire world, the Hoover Dam.
+And anyway, you were reading the Rolling Stone article, and he was talking about alternative energies. And for some reason, whenever I hear people talk about alternative energies, they always talk about solar and all that stuff. But I never hear anyone say how we could vastly increase-and I mean vastly increase-the hydropower of the United States. There's two great books out: "Cadillac Desert" and " Water Wars." Everyone ought to read them. They're mainly concerned. Maybe you've read them. I don't know, but they're concerned mainly about water usage and things like that in the Southwest. But they also talk about hydropower and how it can be increased. And you know, and real quickly, first off, the capacities of all of our existing. Now I'm only I'm 60 miles right now from one of the biggest hydro dams in the entire world, the Hoover Dam.
 
 [01:08:36] Unknown Speaker 3:  
 That's
@@ -918,7 +918,7 @@ Well, that's that's something else I wanted to talk about. If it does get down a
 I don't think anybody ever turns something over to anarchy.
 
 [01:12:59] Caller 12:  
-Well, that's true. I didn't necessarily mean that they're just going to step back and say, " Okay."
+Well, that's true. I didn't necessarily mean that they're just going to step back and say, "Okay."
 
 [01:13:03] Art Bell:  
 No, I think they would do everything they could. But if if real anarchy broke out, there aren't enough police or military to stop it.
@@ -936,7 +936,7 @@ No, I do think that somebody's already got the answer. Since I, I believe that i
 Me a favor. Will you pass along my number? Because I want to have that person on the show. I
 
 [01:13:41] Caller 12:  
-Will do that. But I believe that in some dark CEO, CEO boardroom, there's probably somebody with an answer saying, " Okay."
+Will do that. But I believe that in some dark CEO, CEO boardroom, there's probably somebody with an answer saying, "Okay."
 
 [01:13:49] Art Bell:  
 Yeah, we know what it is, but let's use up all the oil first, and then we'll pull this one out of the bag. Man, I hope that's true. I know it's a popular opinion. It's very popular that there is some secret magic bullet, but it will not be employed until the very last drop of extremely expensive oil is gouged from our bleeding pockets. I hope that's true, but I, I don't know. East of the Rockies, you're on the air. Hello.
@@ -1311,7 +1311,7 @@ Hey, Art. you ever feel you ever feel like that guy on the movie Network that yo
 Yeah,
 
 [01:34:57] Caller 17 (Jim):  
-Yeah, sure. Well, you know what I'm you know what I'm angry about is the fact that yes, this energy crisis is real, but it's actually coming upon us like 20 or 30 years premature, and the American people and obviously your show hasn't had anybody on to say anything about what the real true problem is, and it's not the availability of crude oil, it's the it is the our ability to our ability to refine it and ship it in pipelines around our own country because our refinery systems and our pipelines are in disrepair. And there was a Saudi royal on TV just the other day that said, " Look, you know, it's not a problem with you know availability of crude. We can send you as much as you can handle, but it's the fact that you cannot refine it. So what's the use?" He said that right on national TV. We are not able to refine enough oil, which is the fault of who knows who knows who. Well,
+Yeah, sure. Well, you know what I'm you know what I'm angry about is the fact that yes, this energy crisis is real, but it's actually coming upon us like 20 or 30 years premature, and the American people and obviously your show hasn't had anybody on to say anything about what the real true problem is, and it's not the availability of crude oil, it's the it is the our ability to our ability to refine it and ship it in pipelines around our own country because our refinery systems and our pipelines are in disrepair. And there was a Saudi royal on TV just the other day that said, "Look, you know, it's not a problem with you know availability of crude. We can send you as much as you can handle, but it's the fact that you cannot refine it. So what's the use?" He said that right on national TV. We are not able to refine enough oil, which is the fault of who knows who knows who. Well,
 
 [01:35:48] Art Bell:  
 Nobody wants a refinery in their backyard, sir.
@@ -1718,7 +1718,7 @@ Well, it is sort of. I mean, you're pointing you're you're pointing that out as 
 Well, I speak of the new world order and one world government. You know that doesn't just have to do with the United States. But what I'm saying is that Bush and his cronies and the entire Congress are all in on it. That's what I'm saying.
 
 [01:54:54] Art Bell:  
-All right, thank you very much. For one thing, you know, if you want to, if you really want to look at what President Bush has done, he's been on the side of life here, not on the the so-called new world order, population reduction. Let's just whisk them away side. He hasn't been on that side at all. So I don't know why you're coming down on him for that. All right, now look, biodiesel. The last time when I had Willie on, I got a lot of faxes saying, " Oh yeah, but what will it do to the environment?" I mean, it seems so reasonable, doesn't it? Bio diesel, but it'll screw up the environment. They said, well, that's wrong. Here are the facts. Here are some facts. Bio diesel reduces carbon dioxide exhaust emissions by up to eighty percent. Bio diesel produces a hundred percent less sulfur dioxide than petroleum-based diesel, and sulfur dioxide is the major component of acid rain. Bio diesel reduces exhaust smoke, particulates, emissions up to seventy-five percent. So the usual black cloud associated with diesel engines gone. The smell of bio diesel far more pleasant than petroleum-based products, sometimes smelling like popcorn or donuts if the fuel is made from a waste vegetable oil feedstock of some sort, biodiesel smells better than diesel fuel, so it is a pleasant experience refilling the vehicle's tank. Mmm, good. Biodiesel is much easier to handle; does not require mechanics to use barrier cream on their hands to protect their skin from cracking or redness. Biodiesel is much less dangerous. Put in a vehicle's fuel tank, as the flash point of biodiesel is about 150 degrees centigrade, 300 Fahrenheit, as opposed to petroleum diesel, which is at about plus or minus 70.
+All right, thank you very much. For one thing, you know, if you want to, if you really want to look at what President Bush has done, he's been on the side of life here, not on the the so-called new world order, population reduction. Let's just whisk them away side. He hasn't been on that side at all. So I don't know why you're coming down on him for that. All right, now look, biodiesel. The last time when I had Willie on, I got a lot of faxes saying, "Oh yeah, but what will it do to the environment?" I mean, it seems so reasonable, doesn't it? Bio diesel, but it'll screw up the environment. They said, well, that's wrong. Here are the facts. Here are some facts. Bio diesel reduces carbon dioxide exhaust emissions by up to eighty percent. Bio diesel produces a hundred percent less sulfur dioxide than petroleum-based diesel, and sulfur dioxide is the major component of acid rain. Bio diesel reduces exhaust smoke, particulates, emissions up to seventy-five percent. So the usual black cloud associated with diesel engines gone. The smell of bio diesel far more pleasant than petroleum-based products, sometimes smelling like popcorn or donuts if the fuel is made from a waste vegetable oil feedstock of some sort, biodiesel smells better than diesel fuel, so it is a pleasant experience refilling the vehicle's tank. Mmm, good. Biodiesel is much easier to handle; does not require mechanics to use barrier cream on their hands to protect their skin from cracking or redness. Biodiesel is much less dangerous. Put in a vehicle's fuel tank, as the flash point of biodiesel is about 150 degrees centigrade, 300 Fahrenheit, as opposed to petroleum diesel, which is at about plus or minus 70.
 
 [01:56:52] Art Bell:  
 Biodiesel degrades about four times faster than petroleum diesel after spillage, with most of a spill broken down after 28 days. That's interesting. Bio diesel provides significant lubricity improvement over petroleum, and so forth and so on. So those are a few stats about the reality of bio diesel. I just thought you ought to know. We, I didn't have that information for you at the time. But even all of that being true, bio diesel, according to the article, is not by Howard Kunstler is not going to sufficiently. In fact, it's a net loser. He says that the amount of petroleum and energy required to do the farming and the I don't know the you know the fertilizer and everything that that's all petroleum based. So you might as well burn that product first to transport yourself. First time caller line. You're on the air. Hello.
@@ -1958,7 +1958,7 @@ Yeah, that's really wild that you had this guy on about this fuel situation, che
 What? Well,
 
 [02:05:56] Caller 23:  
-Suppose there was a guy in the fifties that lived, and he was a chemist, and this guy worked for Halliburton, of all things. And the kids around the neighborhood, this guy was always tinkering around in his garage, and and we had motor scooters. And the guy says, " Come over here. I'm going to show you something." And he takes some water and some chem some chemicals and puts it together, and it fuses around. And then all of a sudden, it smells like gasoline. And he pours it in the motorcycle and says, " Now ride your motorcycle."
+Suppose there was a guy in the fifties that lived, and he was a chemist, and this guy worked for Halliburton, of all things. And the kids around the neighborhood, this guy was always tinkering around in his garage, and and we had motor scooters. And the guy says, "Come over here. I'm going to show you something." And he takes some water and some chem some chemicals and puts it together, and it fuses around. And then all of a sudden, it smells like gasoline. And he pours it in the motorcycle and says, "Now ride your motorcycle."
 
 [02:06:32] Art Bell:  
 Yeah.
@@ -1970,7 +1970,7 @@ And it ran on it.
 And
 
 [02:06:37] Caller 23:  
-After some more refining, when we progressed to where we have a 55 Chevy, he says, " Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
+After some more refining, when we progressed to where we have a 55 Chevy, he says, "Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
 
 [02:06:53] Art Bell:  
 What happened to this man?
@@ -2117,7 +2117,7 @@ Wow! Don't you want to save the world?
 Well, both. would like to make some too.
 
 [02:09:48] Art Bell:  
-Well, I would imagine, if verified, such thing would be worth a very great deal of money. Of course, you know when you went up to Larry King or whoever and said, " Look, yeah, right."
+Well, I would imagine, if verified, such thing would be worth a very great deal of money. Of course, you know when you went up to Larry King or whoever and said, "Look, yeah, right."
 
 [02:10:02] Caller 23:  
 So I wanted just to hear what you would say with that scenario.
@@ -2358,10 +2358,10 @@ Okay, and it would just it'll bring things to a halt, I would think, pretty quic
 I know.
 
 [02:26:46] Caller 26 (Ron):  
-Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, " Okay, I got to believe that if this same scenario was going on, and if it was the nineteen fifties today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
+Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, "Okay, I got to believe that if this same scenario was going on, and if it was the nineteen fifties today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
 
 [02:27:18] Art Bell:  
-Maybe so. Do you think that a president today could go on television and say, " I'm here to address the American people and tell them the truth about our immediate energy future," and then just lay out the whole truth? Could could he do that? Could the American people take that kind of blunt reality? They,
+Maybe so. Do you think that a president today could go on television and say, "I'm here to address the American people and tell them the truth about our immediate energy future," and then just lay out the whole truth? Could could he do that? Could the American people take that kind of blunt reality? They,
 
 [02:27:38] Caller 26 (Ron):  
 I think, yes, I think we could take it. But more of the problem is we don't want to take it.
@@ -2393,7 +2393,7 @@ Well, perhaps so. But there would be even you must admit there. You can know the
 Well, hopefully they'll change their mind after hearing this, because under this scenario, the sooner you surrender to the new totalitarian military New World Order and are executed for refusing the mark of the beast, the better for you then and for the eternity of your soul. And only a fool would steal or kill for food or oil and damn his soul to hell forever.
 
 [02:29:07] Art Bell:  
-Well, I understand that from your point of view, that's absolutely true. But person after man after man after man, and some women have come on here this morning and said, " In a New York second,"
+Well, I understand that from your point of view, that's absolutely true. But person after man after man after man, and some women have come on here this morning and said, "In a New York second,"
 
 [02:29:20] Caller 27 (Daniel):  
 But to prolong your, even if they're not spiritually minded, to prolong your life under that scenario is a sin. To prolong your own agony and
@@ -2845,7 +2845,7 @@ Okay. My biggest point is that had we spent the three hundred billion that we sp
 I wonder if that's true. I mean, I wonder if just throwing money at something, even $300 billion, whether it can make it happen. You think?
 
 [02:52:40] Caller 36 (Brian):  
-I think it can. And the question that you're asking, " Would we kill for oil?" is a rhetorical question because that's exactly what we're doing in Iraq. Yes. There's no way that we would be there if the oil were not there.
+I think it can. And the question that you're asking, "Would we kill for oil?" is a rhetorical question because that's exactly what we're doing in Iraq. Yes. There's no way that we would be there if the oil were not there.
 
 [02:52:54] Art Bell:  
 Well, you're about the fifth person this morning, at least, to tell me that. You're absolutely correct. I happen to believe that also. We are doing that, but there's. It's going to get a lot worse. It's going to get a whole lot worse.
