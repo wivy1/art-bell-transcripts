@@ -176,7 +176,7 @@ Well, the concept was interesting. You know, the story got a little wild as they
 [00:31:24] Raymond E. Fowler:  
 Not that I know of. It's never been made public that they did. What is interesting in some of these abduction experiences, that these people are trained. They're trained on consoles and things like that. You say, well, what are these people being trained for? They certainly aren't being trained for something now. Then you have a number of cases where the entities actually know when humans are going to die. I mean, they told Betty, for example, her two sons were going to die, and you know, a few days later they did. And I remember her coming to my house, feeling very, very depressed because something was on her mind in her subconscious, and she didn't know what it was, but something terrible was going to happen. And I can remember I even recorded this. She was crying and said that something terrible was going to happen. And she had been we've been working with her during the investigation, and I tried to calm her down and say, well, it's just this investigation. I think it's just getting you, and then she called me up about a day and a half later, and her two sons had died. Well, under hypnosis, she was told that relived an experience where she was told this, and it was there, but she didn't remember. I have another report that where someone was told that someone was going to. Several reports that were these entities during a UFO abduction experience were told that so and so was going to die or this person was going to die, and lo and behold, it did. So again, you had this connection with death, or either either that or precognition.
 
-[00:32:49] Unknown Speaker 1:  
+[00:32:49] Art Bell:  
 Mm-hmm.
 
 [00:32:51] Raymond E. Fowler:  
