@@ -2273,7 +2273,7 @@ You're gonna have to speak up.
 [02:41:17] Caller 17:  
 Okay, I received a letter.
 
-[02:41:18] Unknown Speaker 1:  
+[02:41:18] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:41:24] Art Bell:  
