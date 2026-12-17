@@ -1573,10 +1573,10 @@ All right. Let's try this angle with you. How do you feel about that? How do you
 Pretty much, I really don't think about it that way, but I guess it could be other states. I don't know.
 
 [01:57:13] Art Bell:  
-So, is there a sort of sacrilege putting the Wheel of Fortune on it? I
+So, is there a sort of sacrilege putting the Wheel of Fortune on it?
 
 [01:57:23] Caller 24:  
-Think it's kind of stupid. Does it, you know, make it kind of colorful? But that's about it.
+I think it's kind of stupid. Does it, you know, make it kind of colorful? But that's about it.
 
 [01:57:28] Art Bell:  
 Does it sadden you as a Seattle resident?
