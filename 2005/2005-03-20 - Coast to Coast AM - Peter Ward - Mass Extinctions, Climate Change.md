@@ -2173,7 +2173,7 @@ Where are-
 [02:26:05] Caller 14 (Paul):  
 How are you? This is Paul from Big Ditch, California. That's in Spanish. That's Arroyo Grande.
 
-[02:26:11] Unknown Speaker 8:  
+[02:26:11] Caller 14 (Paul):  
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
