@@ -1262,7 +1262,7 @@ Thank you very much, and thank you to your listeners and to you. And you've been
 Thank you, my friend.
 
 [01:50:58] Robert Morning Sky:  
-Take care, guy.
+Take care, guys.
 
 [01:50:58] Art Bell:  
-Good night. That's Robert Morning Sky, and if you'd like a copy of this program to archive, I can imagine you would. You can get it by calling 1-800-917-4278 right now, twenty four hours a day. That's 1-800-917-4278 from an area near Dreamland. This is Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+Good night. That's Robert Morning Sky, and if you'd like a copy of this program to archive, I can imagine you would. You can get it by calling 1-800-917-4278 right now, twenty four hours a day. That's 1-800-917-4278. From an area near Dreamland, this is Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
