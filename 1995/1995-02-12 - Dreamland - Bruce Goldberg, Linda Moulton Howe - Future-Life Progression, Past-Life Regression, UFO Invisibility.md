@@ -758,7 +758,7 @@ You'd have physical signs. Right. Yeah.
 
 Okay. Let's let's move on. You're on the air, coast to coast, with Dr. Bruce Goldberg. Good evening. No, you're not. Let's see here.
 
-[01:05:43] Unknown Speaker 3:  
+[01:05:43] Bruce Goldberg:  
 Lost in a dream.
 
 [01:05:43] Art Bell:  
@@ -886,7 +886,7 @@ Oregon. Okay, what is your question?
 [01:13:08] Caller 6:  
 Last week I had my first regression, and to work on a specific issue.
 
-[01:13:14] Unknown Speaker 4:  
+[01:13:14] Unknown Speaker 3:  
 Mm-hmm.
 
 [01:13:16] Caller 6:  
