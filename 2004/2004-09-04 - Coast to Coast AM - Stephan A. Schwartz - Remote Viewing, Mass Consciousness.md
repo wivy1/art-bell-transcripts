@@ -396,7 +396,7 @@ Yes, I'm over here by 95, by Palm City over here.
 Oh man, you're right in you're in about the worst place you can be, sir. Where are you?
 
 [00:26:52] Caller 9:  
-Yeah, they got the traffic stop now. I had to deliver down here in Riviera Beach a trailer load of water down there. I guess they needed some water down there for the shelters over there. But they told me to get out of there. But now they got the whole everything stopped. The wind's blowing. I don't know what's going on.
+Yeah, they got the traffic stopped now. I had to deliver down here in Riviera Beach a trailer load of water down there. I guess they needed some water down there for the shelters over there. But they told me to get out of there. But now they got the whole everything stopped. The wind's blowing. I don't know what's going on.
 
 [00:27:11] Art Bell:  
 You're so you're in a truck. You're in an eighteen wheeler.
@@ -450,7 +450,7 @@ I'm in North Sarasota, in Florida.
 In Florida, okay. Welcome. How is it where you are?
 
 [00:29:25] Caller 10:  
-We're okay here right now. I wanted to grab this. I was just looking forward to your program this weekend because it's comforting. And I thought, well, Art Bell will be on Saturday night and Sunday night.
+We're okay here right now. I wanted to grab this opportunity. I was just looking forward to your program this weekend because it's comforting. And I thought, well, Art Bell will be on Saturday night and Sunday night.
 
 [00:29:43] Art Bell:  
 It looks that way, yes.
@@ -474,7 +474,7 @@ Yeah. Hi, Art. Wow, I'm on my way down to the hurricane.
 You're doing. You're what?
 
 [00:30:56] Caller 11:  
-We're on our way. There's a hurricane party at a hotel.
+We're on our way. There's a hurricane party in Hobe Sound.
 
 [00:31:00] Art Bell:  
 You're going to have. You're a hurricane party. In other words, you're actually traveling to the hurricane to have a party.
@@ -510,7 +510,7 @@ Yes.
 Yes, that's very sad. But some of us do wonder why people would choose to have a party in a hurricane.
 
 [00:31:52] Caller 11:  
-All of curiosity. That's basically being face to face with the power of nature, God, all of that.
+Well, it's a matter of curiosity. That's basically being face to face with the power of nature, God, all of that.
 
 [00:32:01] Art Bell:  
 Well, I guess you know, I guess there is that in human beings. I would not choose. Well, you know, that's really a lie. I would. I really would. I used to chase tornadoes, and so there is. I do understand his insanity. Now, going to have a party in a hurricane. I'm sorry. It is in my mind insanity. However, I share in some of that insanity, not to the degree of partying in a very large, dangerous, potentially even deadly storm. However, I am fascinated by the weather. I always have been. I used to chase tornadoes, and we all know only crazy people really do that, right? Right. So I guess I do under. I was prepared to be shocked by what he said, but I guess I'm not really. There's something about something very attractive about it. East of the Rockies, you're on the air. Hello.
@@ -843,7 +843,7 @@ Was published in a physics journal, and these two people sit and meditate, and t
 Yes.
 
 [00:57:06] Stephan A. Schwartz:  
-And then they put the other person who that of the team that was meditating together in another Faraday cage, and they found that when the brainwave patterns of the person who was being monitored were the same as the person who was the
+And then they put the other person of the team that was meditating together in another Faraday cage, and they found that when the brainwave patterns of the person who was being monitored were the same as the person who was the
 
 [00:57:25] Art Bell:  
 Yeah, which is completely impossible. Now a Faraday cage, a Faraday cage, folks, blocks all RF, blocks all radio frequency, all
@@ -953,7 +953,7 @@ I think that remote viewing has gone from an obscure laboratory protocol into a 
 Right,
 
 [01:09:02] Stephan A. Schwartz:  
-It's amazing, and I started following this in September of 1991. There were about 30,000 sites, and I thought that was pretty amazing. It's been growing at the rate of about 3,000 a month, and it's up to like 140, 150,000 now.
+It's amazing, and I started following this in September of 1991. There were about 30,000 sites, and I thought that was pretty amazing. It's been growing at the rate of about 3,000 a month, and it's up to like 140,000, 150,000 now.
 
 [01:09:18] Art Bell:  
 All right, we all know the CIA, you know, and the guys in government had this locked behind closed doors for about 20 years. Now it's been out in the public for quite a while. And my
@@ -1685,7 +1685,7 @@ Well, I mean, they. What I will tell you that in 1978 they started talking about
 Oh yes.
 
 [01:56:49] Stephan A. Schwartz:  
-They describe in detail the development of virtual reality, which I also did not understand. The reason I picked 2050, by the way, is if you go any further down you wouldn't understand what they brought back.
+They describe in detail the development of virtual reality, which I also did not understand. The reason I picked 2050, by the way, is if you go any further down the line, you wouldn't understand what they brought back.
 
 [01:57:02] Art Bell:  
 Well, what is our 2050 world like, Stephan?
