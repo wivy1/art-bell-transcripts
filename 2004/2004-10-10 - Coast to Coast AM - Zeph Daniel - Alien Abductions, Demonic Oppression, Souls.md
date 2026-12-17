@@ -49,7 +49,7 @@ George, and you're calling me from where?
 Around Columbia, Missouri.
 
 [00:24:22] Art Bell:  
-Missouri. Well, I'm not a guest. All right, George, what's up?
+Missouri. Well, I might have guessed. All right, George, what's up?
 
 [00:24:27] Caller 1 (George):  
 Well, in my opinion, I think we've got too many people in the world, and nature's going to do what the locusts do. You know, every so many years, locusts go through a deal where they. I think it's the humans' turn here in the near future.
@@ -115,7 +115,7 @@ Yes.
 All right.
 
 [00:30:05] Art Bell:  
-Glad it would be me. Yes.
+That would be me, yes.
 
 [00:30:07] Caller 4:  
 Okay. I'm sorry. About four, several years ago, I sent you a stone to the mail.
@@ -169,7 +169,7 @@ You know, that may well be that, sir. That was back during the time when early i
 Just wondering about that.
 
 [00:31:29] Art Bell:  
-All right, take care. I'm sorry that should have, of course, stuck out in my mind. But I do get a lot of things, you know, like that, and I would not necessarily have said, " My God, we better save this skyscraper." Tens of the hundreds of thousands of faxes. Finally, the computer came along and email. Thank God. And speaking of that, if you would like to get hold of me, there are two ways to do it. I am Art Bell. A R T B E L at `mindspring.com`. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Ah, west of the Rockies, you're on the air. Hi.
+All right, take care. I'm sorry that should have, of course, stuck out in my mind. But I do get a lot of things, you know, like that, and I would not necessarily have said, " My God, we better save this skyscraper." Tens of the hundreds of thousands of faxes. Finally, the computer came along and email. Thank God. And speaking of that, if you would like to get hold of me, there are two ways to do it. I am Art Bell. A R T B E L L at `mindspring.com`. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Ah, west of the Rockies, you're on the air. Hi.
 
 [00:32:11] Caller 6:  
 Hey, Mr. Bell. Yes. Yeah, it's coming about that feminization of the genes and hormones.
@@ -481,7 +481,7 @@ Well, you got to read the story here, sir.
 I don't think it's. I think manhood has a lot more to do with your mental state than it has to do with anything physiologic?
 
 [00:42:46] Art Bell:  
-You think so? Okay, all right. Thank you very much for the call, and good luck in your new life. We'll have a guest, Zeph Daniel, coming up right after the news break at the top of the hour from the High Desert in the middle of the night, which is where we do our very best work. You're listening to Coast AM.
+You think so? Okay, all right. Thank you very much for the call, and good luck in your new life. We'll have a guest, Zeph Daniel, coming up right after the news break at the top of the hour from the High Desert in the middle of the night, which is where we do our very best work. You're listening to Coast to Coast AM.
 
 [00:44:51] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -745,7 +745,7 @@ All right, hold tight, right there, Zeph. We're at the bottom of the hour. Zeph 
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:42] Art Bell:  
-Well, it was back in the late eighteen or the early 1900s-I don't recall the details now-but I had the wire service story came out of the medical journals too. A doctor did very carefully controlled experiments back before the PC days when you couldn't do this kind of thing, and he put things that were dying on a scale-a very, very, very accurate scale-and this doctor measured the exit of the soul and actually was able to detect the weight of a human soul at about three quarters of an ounce leaving the human body at the moment of death. That's a real story, folks, and somewhere I've got it, and I'll dig it out and get it on the website if I can. But that's what we're talking about tonight. In the end, we're talking about the soul, the human soul. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Zeph Daniel will be right back. You know, before you get all out of control and say, "Oh no," you know they're measuring body gases or liquids or something like that. Forget it. All of that was taken into account. In this scientific study. Now, Chris can't do that in modern day. At least I don't think he can. It's politically incorrect, you know. Hey, you're dying. Hop up on that scale. Can't do that these days. Zeph, well, welcome back. Have you ever heard of that medical study?
+Well, it was back in the late 1800s or the early 1900s-I don't recall the details now-but I had the wire service story came out of the medical journals too. A doctor did very carefully controlled experiments back before the PC days when you couldn't do this kind of thing, and he put things that were dying on a scale-a very, very, very accurate scale-and this doctor measured the exit of the soul and actually was able to detect the weight of a human soul at about three quarters of an ounce leaving the human body at the moment of death. That's a real story, folks, and somewhere I've got it, and I'll dig it out and get it on the website if I can. But that's what we're talking about tonight. In the end, we're talking about the soul, the human soul. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Zeph Daniel will be right back. You know, before you get all out of control and say, "Oh no," you know they're measuring body gases or liquids or something like that. Forget it. All of that was taken into account. In this scientific study. Now, Chris can't do that in modern day. At least I don't think he can. It's politically incorrect, you know. Hey, you're dying. Hop up on that scale. Can't do that these days. Zeph, well, welcome back. Have you ever heard of that medical study?
 
 [01:08:31] Zeph Daniel:  
 Yes, I have heard.
