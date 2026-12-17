@@ -459,7 +459,7 @@ Good enough.
 [00:31:39] Art Bell:  
 Stay right there, and thank you very much. My guest.
 
-[00:31:44] Ross Mitchell:  
+[00:31:44] Ross Mitchell (recording):  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [00:32:30] Ross Mitchell:  
