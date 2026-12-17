@@ -1541,7 +1541,7 @@ Well, that's the advantage of. I mean, everybody. It's already been scientifical
 [01:44:51] Art Bell:  
 Right.
 
-[01:44:51] Unknown Speaker 2:  
+[01:44:51] Art Bell:  
 Right.
 
 [01:44:52] Michael Marcum:  
@@ -2135,7 +2135,7 @@ Actually, this is a remarkable interview taking place eighteen to twenty years r
 [02:21:06] Michael Marcum:  
 No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
 
-[02:21:13] Unknown Speaker 4:  
+[02:21:13] Art Bell:  
 Right.
 
 [02:21:14] Art Bell:  
@@ -2216,7 +2216,7 @@ Really?
 [02:24:58] Michael Marcum:  
 Yeah, but the thing is, though, as far as you know, actually that question was asked before we went to break.
 
-[02:25:04] Unknown Speaker 2:  
+[02:25:04] Art Bell:  
 Right.
 
 [02:25:05] Michael Marcum:  
@@ -2564,7 +2564,7 @@ Yes,
 [02:48:26] Caller 17:  
 Has some level of sentience after it.
 
-[02:48:29] Unknown Speaker 5:  
+[02:48:29] Art Bell:  
 Huh.
 
 [02:48:29] Caller 17:  
@@ -2678,7 +2678,7 @@ Yeah,
 [02:52:13] Caller 19:  
 Yeah. Well, that was just a theory on my part. No, so
 
-[02:52:15] Unknown Speaker 6:  
+[02:52:15] Art Bell:  
 Oh,
 
 [02:52:16] Art Bell:  
