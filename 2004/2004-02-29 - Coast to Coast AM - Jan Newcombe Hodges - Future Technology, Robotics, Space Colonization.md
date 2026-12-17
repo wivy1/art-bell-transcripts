@@ -33,13 +33,13 @@ Scenes, yes.
 It is time that the truth was told, and I think it's best. And my 11-year-old daughter of a minister went to see this, and it completely changed her life. But the reason that this was so bad is because the Romans knew this was coming, they knew he was coming. They were scared to death of him. He was from the house of David. He was to be the king of Israel, and they didn't want anybody from the house of David alive.
 
 [00:12:11] Art Bell:  
-Yes, why so? Let me ask you this, ma'am. If if the Christ were to return today, do you think the ending would be all that different?
+Yes, why so? Let me ask you this, ma'am. If the Christ were to return today, do you think the ending would be all that different?
 
 [00:12:24] Caller 1:  
 Ending in what way?
 
 [00:12:25] Art Bell:  
-Yeah, in in in in other words, in his second presence on earth, assuming that he came back without having the final Armageddon-type job in mind. In other words, if he were to appear today as he did originally, how do you think he would be treated?
+Yeah, in in other words, in his second presence on earth, assuming that he came back without having the final Armageddon-type job in mind. In other words, if he were to appear today as he did originally, how do you think he would be treated?
 
 [00:12:40] Caller 1:  
 A lot differently.
@@ -57,7 +57,7 @@ Yes,
 Well, you know, I mean, this was part of what they knew. This was coming. They wanted the whole house of David dead. They wanted the whole family dead.
 
 [00:13:08] Art Bell:  
-Oh, I believe me. Yes, thank you. I fully understand. Now, I may take the more negative view on things, and I, in fact, I know I do. That's me. But I really don't think the outcome would be really different. Perhaps in in manner in which it occurs, but I don't think the outcome would be that different today, frankly. Wildcard line, you're on the air. Hi.
+Oh, I believe me. Yes, thank you. I fully understand. Now, I may take the more negative view on things, and I, in fact, I know I do. That's me. But I really don't think the outcome would be really different. Perhaps in manner in which it occurs, but I don't think the outcome would be that different today, frankly. Wildcard line, you're on the air. Hi.
 
 [00:13:34] Caller 2 (Michael):  
 Hello, Art.
@@ -84,7 +84,7 @@ I'm doing fine for tonight. The issue, the first issue, would be about gay marri
 Mm-hmm.
 
 [00:13:50] Caller 2 (Michael):  
-I not, I'm not opposed to gay marriage because I do not believe that the government has the right to interfere with people's personal relationships, whether they're the same gender or the different gender. And and I just feel feel like that. Even if it becomes illegal, not many people will agree with the new amendment as the federal government made the decision, but most of society actually loosen up their feelings about homosexual behavior. And
+I not, I'm not opposed to gay marriage because I do not believe that the government has the right to interfere with people's personal relationships, whether they're the same gender or the different gender. And I just feel like that. Even if it becomes illegal, not many people will agree with the new amendment as the federal government made the decision, but most of society actually loosen up their feelings about homosexual behavior. And
 
 [00:14:24] Art Bell:  
 I don't think an amendment is going to happen, Michael. You know, they're proposed for many things, and rarely do they ever go through.
@@ -105,7 +105,7 @@ How about it?
 That Canada, the rest of Europe, Japan. I don't want to give you a whole list.
 
 [00:14:47] Art Bell:  
-Yeah, but you know what? You know what? Well, you have it. You're proposing universal health care, which is fine, and you serve me up a little list of countries that have it. But what you should do now, Michael, is go back to the countries that you just mentioned, Canada would be good. It's our nearest neighbor, and look at what they're dealing with with universal health care. Yes, they have it, but they're going belly up. Hospitals are going broke. The taxpayers are going broke. The country is going broke. So, look real, real hard. East of the Rockies, you're on the air. Hi.
+Yeah, but you know what? You know what? Well, you have it. You're proposing universal health care, which is fine, and you serve me up a little list of countries that have it. But what you should do now, Michael, is go back to the countries that you just mentioned, Canada would be good. It's our nearest neighbor, and look at what they're dealing with universal health care. Yes, they have it, but they're going belly up. Hospitals are going broke. The taxpayers are going broke. The country is going broke. So, look real, real hard. East of the Rockies, you're on the air. Hi.
 
 [00:15:22] Caller 3:  
 Hello.
@@ -117,7 +117,7 @@ Hello.
 I'm... Hello, Art. I just had a gripe about the gay marriage. I just want to know. I'm so curious, and I don't understand it. That why are people so scared? Like yesterday, I'm not. You know, I'm not pro-active. I'm not pro-gay, anti-gay, or any of that. I just, I'm not gay, so therefore, I don't understand it. So I'm not going to judge it, you know. And I was, I'm listening to the calls, and why? I just don't understand why people get so scared religiously. They go on, you know, quoting the Bible, and I feel as though if you know, if you don't want gays to get married, don't let it happen in your church, you know. But as far as the government saying, you know, and I was listening to the news today, and
 
 [00:15:59] Art Bell:  
-Well, okay, the reason you heard the reactions that you heard, hon, is because they feel that the Lord's Word says it's an abomination or whatever it is, and that's that's real serious stuff. And for religious people, that's their faith, that's what they believe, and therefore that's what that is, and that's why you hear those reactions, you know.
+Well, okay, the reason you heard the reactions that you heard, hon, is because they feel that the Lord's Word says it's an abomination or whatever it is, and that's real serious stuff. And for religious people, that's their faith, that's what they believe, and therefore that's what that is, and that's why you hear those reactions, you know.
 
 [00:16:18] Caller 3:  
 Right, but you know, it's like also at the same time. I mean, I am a religious person, but you know, also I believe that God is understanding and forgiving, and you know, don't judge thy neighbor. So while you know, I just-I guess you're right. I'll just let that go. And the other thing that I was just saying-I was listening to the news, and they said the government said that marriage should be defined between one man and one woman. Now, what about all the other religions, as far as Mormons and some Islamic religions?
@@ -132,7 +132,7 @@ Hi.
 Hi.
 
 [00:18:05] Caller 4 (Tanya):  
-Hi. This is Tanya from Wind in Arizona.
+Hi. This is Tanya from Linden, Arizona.
 
 [00:18:07] Art Bell:  
 Yes, welcome.
@@ -156,13 +156,13 @@ All right. I feel like I'm a magnet for the weird stuff. Almost everything that 
 A magnet for the weird. It's all happened to you, huh?
 
 [00:18:38] Caller 4 (Tanya):  
-Just about all of it, you know, from ghosts to the the shadow people.
+Just about all of it, you know, from ghosts to the shadow people.
 
 [00:18:45] Art Bell:  
 Yes,
 
 [00:18:45] Caller 4 (Tanya):  
-I have actually I have actually seen an alien in 1995. I believe it was.
+I have actually seen an alien in 1995. I believe it was.
 
 [00:18:51] Art Bell:  
 You're right. Really close, but I believe it.
@@ -174,7 +174,7 @@ It was.
 You've been through most of it.
 
 [00:18:55] Caller 4 (Tanya):  
-I've been I've been through a lot of it, and if it wasn't for your show, I may actually you know seek help seriously. But I know that other people have experienced one or maybe two of these things, but all of it, a little strange.
+I've been through a lot of it, and if it wasn't for your show, I may actually you know seek help seriously. But I know that other people have experienced one or maybe two of these things, but all of it, a little strange.
 
 [00:19:08] Art Bell:  
 Well, here's a thought for you. It may be that once you open yourself to this sort of thing, once you lay your psyche open, then it comes to you because it may be some it may be single sourced somewhere. All of this phenomena. So once you have one thing happen, it may be that more happens to you, particularly if you invite it. First time caller. Whoops, would have been a Wildcard Line. You're on the air. Hello.
@@ -201,16 +201,16 @@ Okay, what is your theory on cattle mutilations?
 Well, if what Red Elk says is true, then there are is a mining operation going on below the ground. Okay, Mel's Hole. He lowered the sheep into the hole, and he came back, and then they said they cut it open, and there was this little creature that crawled out and jumped back in the hole.
 
 [00:20:05] Caller 5 (Mike):  
-Right, and if and if this mining operation is going on, Red Elk, I think, said that there were very few females. So they would one of the problems was they would step through these places and mate with women up here. Now, if they've got to replenish their supply of workers, then what if cattle make a better host than sheep or this lamb, and they could step right through and drop it? They couldn't burn them. I'm kind of being sarcastic here, but at any rate, okay. So now then, what if they know that Earth is fixing to do some serious changing, so they're going to jump up and they're going to leave? Well, what would they do? Their ships would be in mothballs, so that would explain them testing the things out. Is with the people in Indiana that's hearing the hum underneath, and what if these ships run on nuclear waste?
+Right, and if this mining operation is going on, Red Elk, I think, said that there were very few females. So they would one of the problems was they would step through these places and mate with women up here. Now, if they've got to replenish their supply of workers, then what if cattle make a better host than sheep or this lamb, and they could step right through and drop it? They couldn't burn them. I'm kind of being sarcastic here, but at any rate, okay. So now then, what if they know that Earth is fixing to do some serious changing, so they're going to jump up and they're going to leave? Well, what would they do? Their ships would be in mothballs, so that would explain them testing the things out. Is with the people in Indiana that's hearing the hum underneath, and what if these ships run on nuclear waste?
 
 [00:20:58] Art Bell:  
-On that note, my friend, I have to go. We're at the hour mark. Thank you very much for the call and and take care. All right, we'll stay in open lines through the top of the hour. Then we're going to talk about robotics and small things and some pretty scary things with Jan Newcombe Hodges. It's going to be an interesting program. Going to be an interesting night. As the saying goes, don't touch that dial.
+On that note, my friend, I have to go. We're at the hour mark. Thank you very much for the call and take care. All right, we'll stay in open lines through the top of the hour. Then we're going to talk about robotics and small things and some pretty scary things with Jan Newcombe Hodges. It's going to be an interesting program. Going to be an interesting night. As the saying goes, don't touch that dial.
 
 [00:22:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
-I have something that you can do during the coming break. Other than you know listen to my commercial, which you're obligated to do, but I I want you to give this a try. I think y'all will enjoy this. Someone sent this to me an email and it blew me away. You ready? I want you to try this, all of you sitting there. He writes, it's one of the strangest things I've ever encountered in my life to demonstrate left brain right brain. While sitting in your chair or your desk or wherever it is you're sitting right now, lift your right foot off the floor and make clockwise circles with your foot. Are you doing that? Now, while doing this, draw the the number six in the air with your right hand. I guarantee your foot will change direction, and there's not a damn thing you can do about it. It's the dumbest thing. You got to try it. So during the break coming up, do that. Lift your right foot off the floor and start making clockwise little circles with it. And then while while you're doing that, draw the number six in the air, a big six with your right hand. And then tell me what happens to that leg of yours. John in Brooklyn, New York, blasts me: "Ha ha ha! Art, I'm going to perfect this, and I'm going to make bar bets, and I'm going to get all my beer for free." I suppose you could do that. It is pretty weird, though, isn't it? First-time caller line, you're on the air. Hi.
+I have something that you can do during the coming break. Other than you know listen to my commercial, which you're obligated to do, but I want you to give this a try. I think y'all will enjoy this. Someone sent this to me an email and it blew me away. You ready? I want you to try this, all of you sitting there. He writes, it's one of the strangest things I've ever encountered in my life to demonstrate left brain right brain. While sitting in your chair or your desk or wherever it is you're sitting right now, lift your right foot off the floor and make clockwise circles with your foot. Are you doing that? Now, while doing this, draw the number six in the air with your right hand. I guarantee your foot will change direction, and there's not a damn thing you can do about it. It's the dumbest thing. You got to try it. So during the break coming up, do that. Lift your right foot off the floor and start making clockwise little circles with it. And then while you're doing that, draw the number six in the air, a big six with your right hand. And then tell me what happens to that leg of yours. John in Brooklyn, New York, blasts me: "Ha ha ha! Art, I'm going to perfect this, and I'm going to make bar bets, and I'm going to get all my beer for free." I suppose you could do that. It is pretty weird, though, isn't it? First-time caller line, you're on the air. Hi.
 
 [00:25:10] Caller 6:  
 Hi, Art.
@@ -234,16 +234,16 @@ Ah.
 And I didn't find it to be anti-Semitic at all.
 
 [00:25:20] Art Bell:  
-Yeah. Well, that's that's the reviewer said that. I mean, not not anti-Semitic, but.
+Yeah. Well, that's the reviewer said that. I mean, not not anti-Semitic, but.
 
 [00:25:24] Caller 6:  
-And what your the article you were reading, her her perception, or that I'm sorry, that person's perception was pretty much right on. I mean, it's definitely not a popcorn movie.
+And what your the article you were reading, her perception, or that I'm sorry, that person's perception was pretty much right on. I mean, it's definitely not a popcorn movie.
 
 [00:25:34] Art Bell:  
 Yeah, was that much impact and it grabbed you? This person said in the first five seconds and didn't let go. That that like that?
 
 [00:25:43] Caller 6:  
-Yeah, it was a lot like that in in the visual sense. You know, I I have pretty strong personal beliefs in in that area, and I I actually found the the whole account, the rendition that they as they did it to me was quite impersonal actually. But it they I think they depicted it pretty accurately, and it it it definitely is. It's an attention getter.
+Yeah, it was a lot like that in the visual sense. You know, I have pretty strong personal beliefs in that area, and I actually found the whole account, the rendition that they as they did it to me was quite impersonal actually. But it they I think they depicted it pretty accurately, and it definitely is. It's an attention getter.
 
 [00:26:06] Art Bell:  
 I can tell you this: if I could travel in time, there's no contest about where I would go. That's when I would go. I would want to see that for myself, and I can't think of any greater question that anybody could answer than to go back and see it for themselves. Can you imagine?
@@ -258,7 +258,7 @@ Yes.
 And I agree emphatically. If if Christ were to appear to appear today, and under the same circumstances, he would be executed by the state and at the at the hands of religious leaders. I think you're right on there. I don't, you know, it's what he represented, what he what he is. You know, he would be crucified. That the prophets in his day said, "Oh, you know," or excuse me, the Pharisees, the leaders, religious leaders in his day said, "Oh, if the prophets were here, we wouldn't have killed them like our ancestors did." And he said, "No, you're wrong."
 
 [00:27:02] Art Bell:  
-Yeah, I I fully agree. In the U.S., you'd probably be declared a national security risk. You know, in Islamic countries, top the hit list right away. So would would would Christ survive today? I don't think so. No, I don't think so. I think the ending would be the same. Perhaps the methodology of it all would be different, but the ending would be the same. A wild card line. You're on the air. Hi.
+Yeah, I fully agree. In the U.S., you'd probably be declared a national security risk. You know, in Islamic countries, top the hit list right away. So would Christ survive today? I don't think so. No, I don't think so. I think the ending would be the same. Perhaps the methodology of it all would be different, but the ending would be the same. A wild card line. You're on the air. Hi.
 
 [00:27:28] Caller 7 (Sam):  
 Howdy there, Art. How you doing?
@@ -267,7 +267,7 @@ Howdy there, Art. How you doing?
 Fine.
 
 [00:27:30] Caller 7 (Sam):  
-Well, my name's Sam, and I'm calling from Southern San Joaquin Valley. Listen to you on K-N Z-R.
+Well, my name's Sam, and I'm calling from Southern San Joaquin Valley. Listen to you on KNZR.
 
 [00:27:34] Art Bell:  
 Yes, sir.
@@ -279,7 +279,7 @@ Now I was a farmer just about all my life, and you know, on this gay marriage is
 Ah yes the
 
 [00:27:46] Caller 7 (Sam):  
-I I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
+I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
 
 [00:28:31] Caller 7 (Sam):  
 And that.
@@ -324,16 +324,16 @@ Fantastic movie. On your ham rig, I was just wondering if you could tell me what
 I have a lot of ham rigs, mostly made by Icom, and it's an Icom 756PROII specifically. And what was your other question? I'm sorry.
 
 [00:31:11] Caller 8:  
-On your on your meter that you usually run, is it forty or
+On your meter that you usually run, is it 40 or
 
 [00:31:15] Art Bell:  
-Oh seventy five meters is where I'm normally found, or one hundred and sixty meters or forty meters? Those seventy five, I would say, more than any other.
+Oh, 75 meters is where I'm normally found, or 160 meters or 40 meters. Though 75, I would say, more than any other.
 
 [00:31:24] Caller 8:  
 Okay, great. And then that wire that you just had put up, is it like a long wire?
 
 [00:31:30] Art Bell:  
-It's technically a loop, and I'll give you the breakdown real quickly here. All right, the loop is a double loop about 2,200 feet long. The top, it's fed up at 100 feet with 450-ohm twin-lead line. This is a little technical, but it'll it'll explain to the hams out there what it is. Fed up at 100 feet with 450-ohm twin-lead, which is tuned by a double inductor tuner without a balun. It is about 2,200 feet long. It angles down to about 75 feet on each side, and then takes off in kind of an odd shape. It's not a circle or a square. It's kind of an odd shape, and all the way around, it's 75. One wire is 75 feet in altitude, and the other is 68 feet, seven feet below it. And then there's a four-foot-wide wire mesh screen that's grounded to water wells and all kinds of things, going down 160 feet. And that mesh screen runs under the loop all the way around. So it's really two wires, about 4,400 feet of number 10 wire to be specific. And then it's got that that ground or counterpoise, if you will, underneath. So it's a pretty interesting experimental antenna. And now it's all up and done and adjusted. And now I get to play with it. West of the Rockies, you're on the air. Hi.
+It's technically a loop, and I'll give you the breakdown real quickly here. All right, the loop is a double loop about 2,200 feet long. The top, it's fed up at 100 feet with 450-ohm twin-lead line. This is a little technical, but it'll explain to the hams out there what it is. Fed up at 100 feet with 450-ohm twin-lead, which is tuned by a double inductor tuner without a balun. It is about 2,200 feet long. It angles down to about 75 feet on each side, and then takes off in kind of an odd shape. It's not a circle or a square. It's kind of an odd shape, and all the way around, it's 75 feet. One wire is 75 feet in altitude, and the other is 68 feet, 7 feet below it. And then there's a 4-foot-wide wire mesh screen that's grounded to water wells and all kinds of things, going down 160 feet. And that mesh screen runs under the loop all the way around. So it's really two wires, about 4,400 feet of number 10 wire to be specific. And then it's got that that ground or counterpoise, if you will, underneath. So it's a pretty interesting experimental antenna. And now it's all up and done and adjusted. And now I get to play with it. West of the Rockies, you're on the air. Hi.
 
 [00:32:48] Caller 9 (Jack):  
 Hi, Art. This is Jack in Tucson.
@@ -342,7 +342,7 @@ Hi, Art. This is Jack in Tucson.
 Hey, Jack.
 
 [00:32:51] Caller 9 (Jack):  
-I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost 10 bucks for the popcorn and a drink, and I don't think I got 10 cents worth.
+I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost $10 for the popcorn and a drink, and I don't think I got 10 cents worth.
 
 [00:33:01] Art Bell:  
 It's almost enough to make me jump in the car and go see it in the theater, not wait for the DVD. And there are not many movies I will do that for. But it sounds like a monstrously important emotional impact on people, and that's what a good movie is, huh?
@@ -360,7 +360,7 @@ I think it's more about money than it is about marriage, to be honest with you.
 You really think so?
 
 [00:33:35] Caller 9 (Jack):  
-Yes. I'll give you a hypothetical, though probably a little bit extreme and and abstract, but hypothetical now.
+Yes. I'll give you a hypothetical, though probably a little bit extreme and abstract, but hypothetical now.
 
 [00:33:43] Art Bell:  
 Okay.
@@ -407,8 +407,8 @@ And gay marriage. I don't have much problem with it, other than everybody that's
 [00:36:33] Art Bell:  
 Yeah, the modern Rome.
 
-[00:36:34] Unknown Speaker 1:  
-Yeah,
+[00:36:34] Caller 10:  
+Yeah.
 
 [00:36:35] Art Bell:  
 Yeah, yeah.
@@ -456,13 +456,13 @@ Yes.
 Get into that phone and yell at us.
 
 [00:37:17] Caller 11 (Trinity):  
-Really? Well, what? What? I heard that you're you have some gray areas that you're that you're not sure about. Is there is there some areas or questions that you've heard that I can help respond to?
+Really? Well, what? What? I heard that you're you have some gray areas that you're not sure about. Is there some areas or questions that you've heard that I can help respond to?
 
 [00:37:31] Art Bell:  
 I don't feel any gray areas. There are gray areas for a lot of people in this.
 
 [00:37:37] Caller 11 (Trinity):  
-Well, I hear from I hear from your voice. It's not going to hurt anybody. So why not? But you don't really have any reason to do it.
+Well, I hear from your voice. It's not going to hurt anybody. So why not? But you don't really have any reason to do it.
 
 [00:37:46] Art Bell:  
 No, that's true. I'm not gay.
@@ -480,7 +480,7 @@ So I don't. You know I.
 Who.
 
 [00:37:53] Art Bell:  
-I I I was forced to think about it. I mean they they began doing this in San Francisco. It hit all the media, and so I just sat back and I said, and you know I have been very much against it, but I just.
+I was forced to think about it. I mean they began doing this in San Francisco. It hit all the media, and so I just sat back and I said, and you know I have been very much against it, but I just.
 
 [00:38:04] Caller 11 (Trinity):  
 And you were against it. Why?
@@ -495,7 +495,7 @@ Wrong for you.
 But the more I thought about it, the more I thought about it, I started thinking, "Well, why not? I mean, why not?"
 
 [00:38:20] Caller 11 (Trinity):  
-Well, I understand the the wrong issue, and I understand that would be wrong for you, but
+Well, I understand the wrong issue, and I understand that would be wrong for you, but
 
 [00:38:26] Art Bell:  
 Yes,
@@ -504,28 +504,28 @@ Yes,
 Because something's wrong for one person again.
 
 [00:38:28] Art Bell:  
-Yes, well, that's that's the conclusion I came to. Yes,
+Yes, well, that's the conclusion I came to. Yes,
 
 [00:38:31] Caller 11 (Trinity):  
-Right. But it's the I heard a caller say something about it being a money money issue or something like that.
+Right. But it's the I heard a caller say something about it being a money issue or something like that.
 
 [00:38:38] Art Bell:  
 Yes,
 
 [00:38:38] Caller 11 (Trinity):  
-It goes so much far past that. It's about there's about 384 different things that are covered if if you are legally married that that you are discriminated against if you are gay.
+It goes so much far past that. It's about there's about 384 different things that are covered if you are legally married that that you are discriminated against if you are gay.
 
 [00:38:54] Art Bell:  
 Yes,
 
 [00:38:54] Caller 11 (Trinity):  
-And I believe that we're founded on separation of church and state. I am a very spiritual person, personally. I understand. I'm like you. You can't, you can't even get in an argument with with people's interpretation of the Bible. I am a Christian.
+And I believe that we're founded on separation of church and state. I am a very spiritual person, personally. I understand. I'm like you. You can't, you can't even get in an argument with people's interpretation of the Bible. I am a Christian.
 
 [00:39:10] Art Bell:  
 Shouldn't even try.
 
 [00:39:11] Caller 11 (Trinity):  
-Right. I am a Christian, and I I don't see it that way. I have a very much, very very close, I probably closer relationship and more more of a devout relationship than most most Christians that I know go through. And I know in my heart that you know God God wouldn't give me a wonderful partner like I have and give me such a precious gift in my life just to throw it in my face.
+Right. I am a Christian, and I don't see it that way. I have a very much, very very close, I probably closer relationship and more more of a devout relationship than most Christians that I know go through. And I know in my heart that you know God God wouldn't give me a wonderful partner like I have and give me such a precious gift in my life just to throw it in my face.
 
 [00:39:36] Art Bell:  
 I don't think so.
@@ -534,10 +534,10 @@ I don't think so.
 Right. But it's just a civil rights issue, is what it boils down to. It's you know it's so many things.
 
 [00:39:45] Art Bell:  
-To tell you what a lot of people object to. A lot of people that I've talked to say, you know, I'm just sick of it being in my face. You know, and and and gays do do that sometimes. You know, they really put it in your face. And but but you know what I said. I got into this discussion. I said, look, even though the parallel is not a good one because the blacks in America had a much more difficult situation, slavery and all the rest of it. But there are some parallels after you get past that. There are some parallels because any minority group that feels they're being persecuted has to get in America political power. And the only way you can get political power in America is to get in people's faces, and and so that goes on. And a byproduct of that is a lot of people get angry when it's you know put in their face like that. But there's no other way to get movement in America, or for for that matter, anywhere else in the world. You've got to gain political power.
+To tell you what a lot of people object to. A lot of people that I've talked to say, you know, I'm just sick of it being in my face. You know, and gays do do that sometimes. You know, they really put it in your face. And but you know what I said. I got into this discussion. I said, look, even though the parallel is not a good one because the blacks in America had a much more difficult situation, slavery and all the rest of it. But there are some parallels after you get past that. There are some parallels because any minority group that feels they're being persecuted has to get in America political power. And the only way you can get political power in America is to get in people's faces, and so that goes on. And a byproduct of that is a lot of people get angry when it's you know put in their face like that. But there's no other way to get movement in America, or for that matter, anywhere else in the world. You've got to gain political power.
 
 [00:40:50] Caller 11 (Trinity):  
-Yes, I don't think that the ones who are being in their face though are having consciously doing that. I think maybe subconsciously they're acting out in that way, kind of like a a teenager who's you know told you're not going to you know go out Friday night and they throw a temper tantrum about it. Right.
+Yes, I don't think that the ones who are being in their face though are having consciously doing that. I think maybe subconsciously they're acting out in that way, kind of like a teenager who's you know told you're not going to you know go out Friday night and they throw a temper tantrum about it. Right.
 
 [00:41:08] Art Bell:  
 Right.
@@ -560,14 +560,14 @@ No problem.
 [00:42:26] Art Bell:  
 And have a good night. All right, we're gonna break here. When we come back, we're gonna talk about robotics and a whole lot more. So don't touch that dial.
 
-[00:43:27] Unknown Speaker 2:  
+[00:43:27] Unknown Speaker 1:  
 Clinical, oh, act.
 
 [00:44:29] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:11] Art Bell:  
-It is, and I do love my music. And I had it rocking so hard in here during that song, the speaker fell right off my table. It rocked itself right off the table. Yes, I do love music. Coming up in a moment, Jan Newcombe Hodges. Professor Jan Hodges has been one of the foremost leaders in new technology and innovation for decades. In nineteen seventy-eight, he founded Hodges Robotics International. There, he developed numerous robotic systems for application work in aerospace, ocean exploration, entertainment, nuclear. Built first mobile robot that entered the crippled Three Mile Island reactor. Want to talk to him about that? Then expanded these systems to work in bomb squad operations, firefighting, and space exploration applications. In 1985, he managed R&D operations for automated, computerized robotic applications in building the stealth B-2 bomber aircraft. My my! Since 1990, he has been lecturing, instructing, and developing technology to aid in the modification and repair of nuclear power plants in Spain, Taiwan, Japan, and France. Today, while lecturing and producing a year-long series of radio programs, he remains very active in the world of new technology introduction and application. So, in a moment, comes Jan Newcombe Hodges. Stay right where you are.
+It is, and I do love my music. And I had it rocking so hard in here during that song, the speaker fell right off my table. It rocked itself right off the table. Yes, I do love music. Coming up in a moment, Jan Newcombe Hodges. Professor Jan Hodges has been one of the foremost leaders in new technology and innovation for decades. In 1978, he founded Hodges Robotics International. There, he developed numerous robotic systems for application work in aerospace, ocean exploration, entertainment, nuclear. Built first mobile robot that entered the crippled Three Mile Island reactor. Want to talk to him about that? Then expanded these systems to work in bomb squad operations, firefighting, and space exploration applications. In 1985, he managed R&D operations for automated, computerized robotic applications in building the stealth B-2 bomber aircraft. My my! Since 1990, he has been lecturing, instructing, and developing technology to aid in the modification and repair of nuclear power plants in Spain, Taiwan, Japan, and France. Today, while lecturing and producing a year-long series of radio programs, he remains very active in the world of new technology introduction and application. So, in a moment, comes Jan Newcombe Hodges. Stay right where you are.
 
 Managed to get my speaker back on the table and hooked back up again during the break. Not bad. All right, Jan Newcombe Hodges, welcome to the show.
 
@@ -587,13 +587,13 @@ In northern Nevada.
 Yep.
 
 [00:47:13] Art Bell:  
-Okay. The areas that we're going into. Let me give the audience a little, sort of a little preview. The limits of electrons, elementary frequencies. Let's see, anti-gravity, bio-computers, nanotechnology, teleportation, life frequency mapping. When are the robots going to grow up? The soul and whether we can store it. Ghosts, particle communications, radiant energy, time travel. Huh? The first Mars colony. ESP. My goodness, that's quite quite a quite a long list of things we could cover.
+Okay. The areas that we're going into. Let me give the audience a little, sort of a little preview. The limits of electrons, elementary frequencies. Let's see, anti-gravity, bio-computers, nanotechnology, teleportation, life frequency mapping. When are the robots going to grow up? The soul and whether we can store it. Ghosts, particle communications, radiant energy, time travel. Huh? The first Mars colony. ESP. My goodness, that's quite a long list of things we could cover.
 
 [00:47:46] Jan Newcombe Hodges:  
 Oh, the places we're going to go tonight, Art.
 
 [00:47:48] Art Bell:  
-Yeah, I guess, huh? Now you you built the robot that went into Three Mile Island.
+Yeah, I guess, huh? Now you built the robot that went into Three Mile Island.
 
 [00:47:53] Jan Newcombe Hodges:  
 Yeah, I did.
@@ -605,7 +605,7 @@ Okay.
 Back in '79, I think.
 
 [00:47:56] Art Bell:  
-Yeah, when when you built that, or when when Three Mile Island happened, correction. I lived in Blue Ridge Summit, Pennsylvania, not very far from it, and I remember listening to the radio, and they were telling us, "Oh, you know, everything's all right, everything's cool, don't worry," that sort of thing. What was going on?
+Yeah, when you built that, or when Three Mile Island happened, correction. I lived in Blue Ridge Summit, Pennsylvania, not very far from it, and I remember listening to the radio, and they were telling us, "Oh, you know, everything's all right, everything's cool, don't worry," that sort of thing. What was going on?
 
 [00:48:20] Jan Newcombe Hodges:  
 A lot of water. There's a lot of water in there.
@@ -638,10 +638,10 @@ Oh, I'm sorry.
 That's better. That's better.
 
 [00:48:59] Jan Newcombe Hodges:  
-All right. Well, there was the the pumping system essentially just shut down, and the water just started filling up the place. The core itself, because the reaction started just heating up, superheat, and you know the the you couldn't get a straight answer from anybody there because nobody could actually get in there. Nothing like this has ever happened before.
+All right. Well, there was the pumping system essentially just shut down, and the water just started filling up the place. The core itself, because the reaction started just heating up, superheat, and you know the you couldn't get a straight answer from anybody there because nobody could actually get in there. Nothing like this has ever happened before.
 
 [00:49:26] Art Bell:  
-Huh. How did how did you how did you come to build the robot that went in there?
+Huh. How did you how did you come to build the robot that went in there?
 
 [00:49:30] Jan Newcombe Hodges:  
 I was contacted by Three Mile Island personnel, and they said we have to get in there. We have to decontaminate the walls after the water is drained and allow people to get in there to do the investigation, clean up, lessons learned. The system I came up with was a little mobile robot system made entirely of stainless steel that could either be run by radio operation or umbilical cord.
@@ -650,7 +650,7 @@ I was contacted by Three Mile Island personnel, and they said we have to get in 
 Huh. All right.
 
 [00:50:02] Jan Newcombe Hodges:  
-And the robot itself could be equipped with spotlights, mannequin equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, things out of the way, going basically it went in where humans couldn't go first. It was the first entry unit.
+And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, things out of the way, going basically it went in where humans couldn't go first. It was the first entry unit.
 
 [00:50:21] Art Bell:  
 Did you operate it when it went in, Jan?
@@ -725,7 +725,7 @@ There's gravity pull and gravity push.
 Yes.
 
 [00:53:37] Jan Newcombe Hodges:  
-All right. Actually, I put a lot of information on my website at tamashii.biz under the C2C companion material.
+All right. Actually, I put a lot of information on my website at `tamashii.biz` under the C2C companion material.
 
 [00:53:46] Art Bell:  
 Yeah, I'm sure we've got a link.
@@ -734,7 +734,7 @@ Yeah, I'm sure we've got a link.
 Yeah.
 
 [00:53:48] Art Bell:  
-But but what about antigravity?
+But what about antigravity?
 
 [00:53:51] Jan Newcombe Hodges:  
 Okay. Let's say we have a particle floating around out in space, or even standing here. I'll put it another way. We have two ping pong balls, one in each hand. We drop them the same time.
@@ -791,10 +791,10 @@ All right. So we have particles of a light frequency being attracted by a larger
 Yes.
 
 [00:55:05] Jan Newcombe Hodges:  
-Let's say we artificially induce a resonance into that ping pong ball that sounds like maybe hundred thousand times more ping pong balls than it should be. It's like putting a volume control on that one ping pong ball at a specific resonance. One ping pong ball requires, let's say, twenty inductor below it to be attracted. All of a sudden, we got a ping pong ball that's got 100,000 properties.
+Let's say we artificially induce a resonance into that ping pong ball that sounds like maybe 100,000 times more ping pong balls than it should be. It's like putting a volume control on that one ping pong ball at a specific resonance. One ping pong ball requires, let's say, twenty inductor below it to be attracted. All of a sudden, we got a ping pong ball that's got 100,000 properties.
 
 [00:55:38] Art Bell:  
-You're totally confusing me, Jan. I I don't know what you're talking about. How do you achieve anti-gravity?
+You're totally confusing me, Jan. I don't know what you're talking about. How do you achieve anti-gravity?
 
 [00:55:43] Jan Newcombe Hodges:  
 Okay, what it is is vibration.
@@ -802,7 +802,7 @@ Okay, what it is is vibration.
 It's the resonance, the vibration.
 
 [00:55:48] Art Bell:  
-Okay, that much I've got. So you're you're saying that you could vibrate a ping pong ball at a certain frequency,
+Okay, that much I've got. So you're saying that you could vibrate a ping pong ball at a certain frequency,
 
 [00:55:54] Jan Newcombe Hodges:  
 Correct?
@@ -811,7 +811,7 @@ Correct?
 That would cause it to lose gravitational attraction.
 
 [00:56:00] Jan Newcombe Hodges:  
-Right. What it would do. The reason the moon sits out where it is is the exact size has has to be for the mass.
+Right. What it would do. The reason the moon sits out where it is is the exact size has to be for the mass.
 
 [00:56:07] Art Bell:  
 Right. Right. But can you demonstrate that scientifically? I mean, can you cause a ping pong ball to rise up off the floor?
@@ -826,7 +826,7 @@ A plate, that's fine. A plate is good. You mean like a dinner plate or a what?
 It's a metal plate.
 
 [00:56:21] Art Bell:  
-A metal plate, and and you can do that by inducing a vibration in it. What what kind of frequency do you do you have to reach, and what what sort of amplitude?
+A metal plate, and you can do that by inducing a vibration in it. What kind of frequency do you have to reach, and what sort of amplitude?
 
 [00:56:31] Jan Newcombe Hodges:  
 Okay, it has to be a specific frequency of that element. It has to be a pure element plate.
@@ -835,7 +835,7 @@ Okay, it has to be a specific frequency of that element. It has to be a pure ele
 Okay,
 
 [00:56:38] Jan Newcombe Hodges:  
-It can't be a compound because I'm resonating every single particle in that in that plate.
+It can't be a compound because I'm resonating every single particle in that plate.
 
 [00:56:42] Art Bell:  
 Okay, I think I'm with you now. So so for whatever element the plate is made of, you need a particular resonance.
@@ -868,7 +868,7 @@ What is? I'm sorry. What is francium?
 It's the probably the rarest element on the planet. There's only about an ounce of it that exists any one time on the earth.
 
 [00:57:14] Art Bell:  
-And what what would the frequency of that be?
+And what would the frequency of that be?
 
 [00:57:18] Jan Newcombe Hodges:  
 I have it on the website. I'll just have to look it up.
@@ -877,7 +877,7 @@ I have it on the website. I'll just have to look it up.
 No, no, no, no. That's all right.
 
 [00:57:22] Jan Newcombe Hodges:  
-Okay. Now, so let's say this copper plate is actually vibrating at fifty pounds of francium.
+Okay. Now, so let's say this copper plate is actually vibrating at 50 pounds of francium.
 
 [00:57:30] Art Bell:  
 Yes.
@@ -889,13 +889,13 @@ You know the volume.
 Yes.
 
 [00:57:33] Jan Newcombe Hodges:  
-The Earth does not have a a link a attraction of that vibration in that amount of space to support that amount of material.
+The Earth does not have a link a attraction of that vibration in that amount of space to support that amount of material.
 
 [00:57:46] Art Bell:  
 I understand the theory, Jan. Have you done this?
 
 [00:57:49] Jan Newcombe Hodges:  
-I've done it to a a small degree. I can bounce the thing around to get it to float. See, the problem we have is when you get it up, it's going to try to shift. Like like if you take two magnets and put north and north together,
+I've done it to a small degree. I can bounce the thing around to get it to float. See, the problem we have is when you get it up, it's going to try to shift. Like if you take two magnets and put north and north together,
 
 [00:58:04] Art Bell:  
 Yeah,
@@ -910,7 +910,7 @@ So you can get it up, but it's not stable.
 Yes, it's not stable. You're going to need some type of vector control on the plate itself.
 
 [00:58:11] Art Bell:  
-Gotcha. But you have you're you're telling me that you have started the process of lifting the plate.
+Gotcha. But you have you're telling me that you have started the process of lifting the plate.
 
 [00:58:17] Jan Newcombe Hodges:  
 Yeah, yeah, I've been doing it for about five years now.
@@ -919,7 +919,7 @@ Yeah, yeah, I've been doing it for about five years now.
 And do you think that this application, as you've described it, could be fitted into some sort of craft that could could you do?
 
 [00:58:31] Jan Newcombe Hodges:  
-Yep. Let's say that we had the generator itself on board the craft. Let's say to lift, we crank it up to a hundred thousand times whatever it's supposed to be. We lift up X amount of distance. The farther out we go, the less intensity we need on that plate. We turn it down. We get up about halfway to the moon.
+Yep. Let's say that we had the generator itself on board the craft. Let's say to lift, we crank it up to 100,000 times whatever it's supposed to be. We lift up X amount of distance. The farther out we go, the less intensity we need on that plate. We turn it down. We get up about halfway to the moon.
 
 [00:58:50] Art Bell:  
 Right.
@@ -928,7 +928,7 @@ Right.
 The moon starts attracting us. We turn it back up, slowly descend to it, slingshot around, just keep on going. If you want to land, just you know, turn it up and just do a control.
 
 [00:59:01] Art Bell:  
-How did how did you Jan come upon this idea or a conclusion? How did this how did this come to you?
+How did you Jan come upon this idea or a conclusion? How did this come to you?
 
 [00:59:13] Jan Newcombe Hodges:  
 Man, boy, I've been working on this stuff about 25 years.
@@ -937,19 +937,19 @@ Man, boy, I've been working on this stuff about 25 years.
 Okay.
 
 [00:59:17] Jan Newcombe Hodges:  
-And it seemed like one thing led to another. It's when I when I had the robots, it was like when we ran. This is back in '79 and '80. We didn't have a lot of computers back then. We had a Z, Z80, Zilog.
+And it seemed like one thing led to another. It's when I had the robots, it was like when we ran. This is back in '79 and '80. We didn't have a lot of computers back then. We had a Z, Z80, Zilog.
 
 [00:59:30] Art Bell:  
 Yeah.
 
 [00:59:30] Jan Newcombe Hodges:  
-That's about it. We could put in some basic programming, but nothing real spectacular. It was all on disk. More computers came out faster and faster. We were able to put in reprogrammable programs in there. The robot can then do 30,000 points of movement, control speed. We got to servos. Things started growing faster and faster. I got to a point where I needed a robotic system with probably the the capability of thinking almost as fast as the human brain. I started getting a little farther than than what I needed.
+That's about it. We could put in some basic programming, but nothing real spectacular. It was all on disk. More computers came out faster and faster. We were able to put in reprogrammable programs in there. The robot can then do 30,000 points of movement, control speed. We got to servos. Things started growing faster and faster. I got to a point where I needed a robotic system with probably the capability of thinking almost as fast as the human brain. I started getting a little farther than what I needed.
 
 [01:00:06] Art Bell:  
 You're drifting away from the phone again, there, Jan.
 
 [01:00:09] Jan Newcombe Hodges:  
-And what I found was that I couldn't get anything to go as fast as I wanted to in the computer system because silicon breaks down at seven hundred gigahertz. Yes, seven hundred gigahertz. Okay. So that kind of led me to the next phase of what would I use to control the computer system, the clocking system.
+And what I found was that I couldn't get anything to go as fast as I wanted to in the computer system because silicon breaks down at 700 gigahertz. Yes, 700 gigahertz. Okay. So that kind of led me to the next phase of what would I use to control the computer system, the clocking system.
 
 [01:00:28] Art Bell:  
 Huh.
@@ -958,16 +958,16 @@ Huh.
 So what I can't, I started studying this and I started getting into particle physics and getting deeper and deeper. And I came up with I charted every frequency of every element and its wavelength.
 
 [01:00:41] Art Bell:  
-I see. So in other words, the the work on robotics slid you into the work on what really is anti-gravity. I mean, where do you take this from here? If you really have anti-gravity, this is no small matter. This is a gigantic thing. So, what do you do with it now?
+I see. So in other words, the work on robotics slid you into the work on what really is anti-gravity. I mean, where do you take this from here? If you really have anti-gravity, this is no small matter. This is a gigantic thing. So, what do you do with it now?
 
 [01:00:59] Jan Newcombe Hodges:  
-That's just one of the things I have. It's all part of an overall approach of what's coming next. We could probably get in as the as the time goes along. Here, we'll cover probably every single aspect of how this all comes together and what is actually coming through the the particle generation system that I needed to clock a computer faster. I found I needed something up in the ektahertz range, which is totally impossible. We have nothing that can generate those kind of signals,
+That's just one of the things I have. It's all part of an overall approach of what's coming next. We could probably get in as the time goes along. Here, we'll cover probably every single aspect of how this all comes together and what is actually coming through the the particle generation system that I needed to clock a computer faster. I found I needed something up in the ektahertz range, which is totally impossible. We have nothing that can generate those kind of signals,
 
 [01:01:32] Art Bell:  
 Right?
 
 [01:01:32] Jan Newcombe Hodges:  
-So I started getting into terahertz operations, which is in the the infrared, and one thing kind of led to another, and I came up with systems like like the nanotechnology, carbon nanotubes, things like this.
+So I started getting into terahertz operations, which is in the infrared, and one thing kind of led to another, and I came up with systems like the nanotechnology, carbon nanotubes, things like this.
 
 [01:01:49] Art Bell:  
 You used carbon nanotubes.
@@ -994,13 +994,13 @@ Pretty cool.
 Yeah.
 
 [01:02:19] Art Bell:  
-And and so these nanotubes, you're working with these nanotubes.
+And so these nanotubes, you're working with these nanotubes.
 
 [01:02:23] Jan Newcombe Hodges:  
-Yeah. What I'm working with is the moments that reside within the seconds. I've kind of got out of the one-second universe and start getting deeper, deeper into the femtoseconds and attoseconds because that seems to be where all the all the answers are lying.
+Yeah. What I'm working with is the moments that reside within the seconds. I've kind of got out of the one-second universe and start getting deeper, deeper into the femtoseconds and attoseconds because that seems to be where all the answers are lying.
 
 [01:02:40] Art Bell:  
-You must have some sort of gigantic laboratory, or or where is it you conduct this work?
+You must have some sort of gigantic laboratory, or where is it you conduct this work?
 
 [01:02:45] Jan Newcombe Hodges:  
 High desert, northern Nevada.
@@ -1029,7 +1029,7 @@ I've been presently working on these projects since '92.
 If you really have gone this far with so many things, why do you think the government has not yet grabbed you and your stuff up?
 
 [01:03:27] Jan Newcombe Hodges:  
-I I I work closely with a lot of agencies.
+I work closely with a lot of agencies.
 
 [01:03:30] Art Bell:  
 Oh, you do.
@@ -1044,7 +1044,7 @@ Uh huh. You remind me of the guy in the movie The Core. You know, where they go 
 I didn't see that one.
 
 [01:03:46] Art Bell:  
-You didn't? Oh, you really ought to. You'd probably enjoy that. The same sort of wild inventor that you apparently are. Is that is that how you term yourself? By the way, Jan, as an inventor.
+You didn't? Oh, you really ought to. You'd probably enjoy that. The same sort of wild inventor that you apparently are. Is that how you term yourself? By the way, Jan, as an inventor.
 
 [01:03:58] Jan Newcombe Hodges:  
 Geez, I do my lecture series. I'm always introduced as the future technologist, and this and that and the other. Somebody has to put a label on me.
@@ -1058,11 +1058,11 @@ We just can't find a label for me yet.
 [01:04:14] Art Bell:  
 Well, I'll work on it during the program here. I'm beginning to get a little bit of a sense of you, so I'm sure we'll come up with something. Nanotubes, robots, the soul of man. We're going to get to that yet too. Can you store the soul? Jan apparently knows. From the high southern Nevada desert, I'm Art Bell and this is Coast to Coast AM, raging its way through the nighttime just for you.
 
-[01:05:14] Unknown Speaker 2:  
+[01:05:14] Unknown Speaker 1:  
 Might still get by. Every time I think about it, I want to
 
 [01:06:16] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:56] Art Bell:  
 It certainly is. Jan Newcombe Hodges is my guest. He's a well, I don't know. I haven't thought of a moniker yet. He's an inventor, obviously. He's a tinkerer, obviously, and he's come up with some pretty fascinating things. If you want to begin with antigravity, and we'll cover a lot more with him. Fascinating guy. By the way, we've got him on a different telephone. We'll see if we've got an improved situation in a moment. Are you going to pursue this anti-gravity technology to the next step? I mean, are you going to try and really cause something to levitate?
@@ -1095,7 +1095,7 @@ Yeah, there you go. All right. All right. So, this is interesting stuff. I mean,
 It's in phases. The first phase you're going to need is to come up with the the generator that is stable enough.
 
 [01:08:24] Art Bell:  
-You're breaking up on me, Jan. What what is going on over there with your phone?
+You're breaking up on me, Jan. What is going on over there with your phone?
 
 [01:08:28] Jan Newcombe Hodges:  
 No, no, it's Northern Nevada or something here.
@@ -1179,7 +1179,7 @@ One one particle at a time. Each particle has its own resonant frequency, its ow
 Right.
 
 [01:11:34] Jan Newcombe Hodges:  
-What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material. All right.
+What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material. All right.
 
 [01:11:53] Art Bell:  
 Okay. I think. I in other words, I understand the concept of scanning something.
@@ -1236,7 +1236,7 @@ Everything at its vibrational level.
 Correct.
 
 [01:13:30] Art Bell:  
-And so, what are you telling me that you could take an orange and scan it, and then end up with that orange also turning up at a receiving site ten thousand miles away?
+And so, what are you telling me that you could take an orange and scan it, and then end up with that orange also turning up at a receiving site 10,000 miles away?
 
 [01:13:42] Jan Newcombe Hodges:  
 A copy of the orange.
@@ -1311,7 +1311,7 @@ Yeah.
 This is what keeps us inventors going.
 
 [01:15:11] Art Bell:  
-Yeah, this is all based on on the same base technology, antigravity, teleportation. So far that we've discussed, all based on your central concept of of the frequency of virtually everything. Is that correct?
+Yeah, this is all based on the same base technology, antigravity, teleportation. So far that we've discussed, all based on your central concept of the frequency of virtually everything. Is that correct?
 
 [01:15:28] Jan Newcombe Hodges:  
 Correct.
@@ -1338,7 +1338,7 @@ And they were all invented in a sequence. First was the diode, then one thing af
 Oh, indeed. Yes.
 
 [01:16:24] Jan Newcombe Hodges:  
-Okay, so it was a natural progression of a technology that eventually evolved into the television, and even farther. Now the television with the screens, we we knew what we wanted by replacing the screens with plasma, and it just kept developing. To. In order to scan all of these elements, you need a scanning device that's above those frequencies to read down.
+Okay, so it was a natural progression of a technology that eventually evolved into the television, and even farther. Now the television with the screens, we knew what we wanted by replacing the screens with plasma, and it just kept developing. To. In order to scan all of these elements, you need a scanning device that's above those frequencies to read down.
 
 [01:16:49] Art Bell:  
 Yes, you said that life couldn't be scanned; that it was higher.
@@ -1434,7 +1434,7 @@ You got some cross frequency modulation that's like nails on a chalkboard. So le
 Uh huh.
 
 [01:21:35] Jan Newcombe Hodges:  
-And they go back to the database three hundred years ago and the exact number down to the last digit with some famous piano player. What does that mean? Are we just receivers of an existing cosmos of a continuous frequency that's out there, and we're just little radios? Could be. You know, that's that's the future. It's things that a number of people will work on.
+And they go back to the database 300 years ago and the exact number down to the last digit with some famous piano player. What does that mean? Are we just receivers of an existing cosmos of a continuous frequency that's out there, and we're just little radios? Could be. You know, that's the future. It's things that a number of people will work on.
 
 [01:22:02] Art Bell:  
 Huh. And then there's this "What's your sign?" business. Life frequency mapping. Well, I presume if you believe we can all do all that, then we could indeed map somebody's life frequency. And once we've got that, out of curiosity, what kind of control do you imagine we would have over that person?
@@ -1446,7 +1446,7 @@ Probably. Do I dare scare everyone?
 Yeah, sure. On this show, of course. Okay,
 
 [01:22:34] Jan Newcombe Hodges:  
-You're familiar with frequencies. I know this. We take two speakers of a perfect sine wave, a thousand cycles, and we point them at each other. What happens in the middle? They cancel each other out, essentially.
+You're familiar with frequencies. I know this. We take two speakers of a perfect sine wave, 1,000 cycles, and we point them at each other. What happens in the middle? They cancel each other out, essentially.
 
 [01:22:49] Art Bell:  
 Okay.
@@ -1494,7 +1494,7 @@ I know.
 You could just turn people off.
 
 [01:23:28] Jan Newcombe Hodges:  
-So anyway, this is who knows. We're not going to be around long enough to find that out, but it's a it's a real possibility.
+So anyway, this is who knows. We're not going to be around long enough to find that out, but it's a real possibility.
 
 [01:23:39] Art Bell:  
 Radio frequency identification, RFID.
@@ -1509,7 +1509,7 @@ Is that what we're talking about here?
 No.
 
 [01:23:47] Art Bell:  
-Well, in in a way, though,
+Well, in a way, though,
 
 [01:23:49] Jan Newcombe Hodges:  
 Sort of. Yeah, let's. Yeah, we can get into that. Let's do that. Probably, I'll fill the audience in on what RFID actually is. Radio-frequency identification, or RFID, is the application of little transponder radios onto items such as automobiles, pallets, trucks, and when these little radios pass a reader, the little radio transmits its information into the reader that goes into a database. Now, the data that's transmitted from these little tags could be nothing as simple or as small as just a little serial number one two three four five. In the database, one two three four five means pallet number seven full of oranges that left Cleveland on its way to Dallas.
@@ -1557,10 +1557,10 @@ Okay.
 Now these little active tags can contain a ton of information. It can contain the entire manifest within a truck, within a ship. The United States military has been using this for about twelve, fourteen years on every container.
 
 [01:25:51] Art Bell:  
-Yeah, I wonder how many people really know this stuff is going on. It it is, Jan. Hold on, we're at a break point here. Everything will eventually have a number. Everything will eventually be tagged, probably with little active tags, and everything, including you, me, all of us, will all be kept track of. That day is coming. Right now, we're talking about that day with Jan Newcombe Hodges. I'm Art Bell. Don't touch that dial.
+Yeah, I wonder how many people really know this stuff is going on. It is, Jan. Hold on, we're at a break point here. Everything will eventually have a number. Everything will eventually be tagged, probably with little active tags, and everything, including you, me, all of us, will all be kept track of. That day is coming. Right now, we're talking about that day with Jan Newcombe Hodges. I'm Art Bell. Don't touch that dial.
 
 [01:27:46] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:27] Art Bell:  
 It is, and Jan Newcombe Hodges, and you know, under other conditions, I might be inclined to say Jan Newcombe Hodges sounds like a mad inventor. But we're talking about the man who invented the first robot that went into the Three Mile Island reactor and things like that. He's done so much robotic work for, you know, bomb squad operators, space flight application, that sort of thing. So he's not a mad inventor, and yet some of what he's saying sounds mad, doesn't it? The frequencies of things and people can be read, duplicated, transported. That we all, in the end, will have numbers. That in effect, our soul would even have a number. All of this is pretty wild stuff, but it's coming from a man who's done a lot of real-world stuff, we'll get right back to it.
@@ -1568,7 +1568,7 @@ It is, and Jan Newcombe Hodges, and you know, under other conditions, I might be
 I can consider the possibility, Jan, that everything and even living beings on a frequency yet farther up have a vibrational level, an actual frequency. Frequencies are nothing but rates of vibration, and so everything indeed could have a frequency. And so maybe the technology you're working on, maybe it really, maybe there really is something there. I guess is what I'm saying. Listen, time travel is something you claim to know something about. The same technology, same application, somehow.
 
 [01:29:57] Jan Newcombe Hodges:  
-Yeah, it's very close. It's making a copy of, and it's not even a copy. It's transmitting data. You can transmit information. Every, every communication system, every every network requires a physical connection of some kind. Now, the physical connection in our case is wires, fiber optics, things like that. On the level of time and souls, if you will, we're talking in the particle level. Okay, we're transmitting on the particle level. You have electrons, which are these big bowling balls, run by particles. Now, the particles themselves carry the information. They're streaming just like a carrier wave. Now, the great part of a particle is-I can give you. I have to do an analogy on this one, just to.
+Yeah, it's very close. It's making a copy of, and it's not even a copy. It's transmitting data. You can transmit information. Every, every communication system, every network requires a physical connection of some kind. Now, the physical connection in our case is wires, fiber optics, things like that. On the level of time and souls, if you will, we're talking in the particle level. Okay, we're transmitting on the particle level. You have electrons, which are these big bowling balls, run by particles. Now, the particles themselves carry the information. They're streaming just like a carrier wave. Now, the great part of a particle is-I can give you. I have to do an analogy on this one, just to.
 
 [01:30:52] Art Bell:  
 You're going to get too technical.
@@ -1622,7 +1622,7 @@ Okay. Yes. So by the time you get to the other wall, your stomach is touching th
 I don't know. Faster. Yeah. Yeah, faster.
 
 [01:31:57] Jan Newcombe Hodges:  
-Okay. So when you when you bang a particle, the particle goes into absorption and it will grow to the size of an electron, and then it goes into emission, and back down to its normal size.
+Okay. So when you bang a particle, the particle goes into absorption and it will grow to the size of an electron, and then it goes into emission, and back down to its normal size.
 
 [01:32:09] Art Bell:  
 Okay. Having said all that, time travel. What do you mean time travel? Do you mean actual physical?
@@ -1685,7 +1685,7 @@ Well, all right. Let me stop you for a second.
 All right.
 
 [01:33:58] Art Bell:  
-20/20. Maybe this will fit in with what what you're talking about. 20/20 did this really strange piece a few years ago, Jan, in which they would put a camera in a dog owner's home, and with that camera they would monitor the dog, and then the owner of the dog, who was at work, would start home at an earlier time. I mean, if he normally came home at six o'clock in the evening, for the TV show would have him start home at one in the afternoon instead. Well, how bizarre is this, Jan? In every case, the dog began to agitate, go to the door, knew that their owner was about to come home at a totally outrageous time. Somehow, that dog knew. In case after case after case, it was true. Every time they'd start the owner home, the dog knew it. How, Jan?
+20/20. Maybe this will fit in with what you're talking about. 20/20 did this really strange piece a few years ago, Jan, in which they would put a camera in a dog owner's home, and with that camera they would monitor the dog, and then the owner of the dog, who was at work, would start home at an earlier time. I mean, if he normally came home at six o'clock in the evening, for the TV show would have him start home at one in the afternoon instead. Well, how bizarre is this, Jan? In every case, the dog began to agitate, go to the door, knew that their owner was about to come home at a totally outrageous time. Somehow, that dog knew. In case after case after case, it was true. Every time they'd start the owner home, the dog knew it. How, Jan?
 
 [01:35:05] Jan Newcombe Hodges:  
 That is the communication link between the frequencies. The information is being passed on that wavelength, whatever that happens to be. That's already been established. The link was made, and the information packets are passing.
@@ -1694,13 +1694,13 @@ That is the communication link between the frequencies. The information is being
 Now you see, other scientists are saying no. I mean, that that idea is wrong. That that communication is not going on. But I believe they're only saying that because they have not yet detected where it's going on. To me, in my mind, I'm a logical person. There has to be some communication at some level that we don't yet understand, or it couldn't be happening.
 
 [01:35:41] Jan Newcombe Hodges:  
-That's that's right. It's identical twins separated at birth. They get together fifty years later. They married almost identical type people. They drive the same car. They have the same jobs.
+That's right. It's identical twins separated at birth. They get together 50 years later. They married almost identical type people. They drive the same car. They have the same jobs.
 
 [01:35:54] Art Bell:  
 Right.
 
 [01:35:55] Jan Newcombe Hodges:  
-Okay. It's a very small version of entanglement, but sort of kind of taps on that a little bit for for our limited minds to try to understand this type of thing.
+Okay. It's a very small version of entanglement, but sort of kind of taps on that a little bit for our limited minds to try to understand this type of thing.
 
 [01:36:09] Jan Newcombe Hodges:  
 Okay. Now the communication link is not a physical one, such as phone lines and touching and line of sight. It's something to
@@ -1712,7 +1712,7 @@ Stay good and close to that phone, Jan. This is out on the edge of you know.
 Yeah, I'm out in the middle of nowhere. I'm communicating.
 
 [01:36:25] Art Bell:  
-No, no, no, no. I meant I'm out on the edge of what I can reasonably grasp with what we're talking about here. You know, I'm pretty grounded in electronics and some science, but you're way out there beyond what I understand, but not beyond what I can grasp as as perhaps having meaning and the technology you're describing, does, it does make sense actually, and so you think then that time travel, in the sense of retrieving information from the past or even the future, would be possible? Developing the technology we've been talking about all evening, right?
+No, no, no, no. I meant I'm out on the edge of what I can reasonably grasp with what we're talking about here. You know, I'm pretty grounded in electronics and some science, but you're way out there beyond what I understand, but not beyond what I can grasp as perhaps having meaning and the technology you're describing, does, it does make sense actually, and so you think then that time travel, in the sense of retrieving information from the past or even the future, would be possible? Developing the technology we've been talking about all evening, right?
 
 [01:37:07] Jan Newcombe Hodges:  
 Correct, correct. Now the we talked about transmitter and receiver, or the device that actually sends that information, some way of receiving it could actually be human beings.
@@ -1721,7 +1721,7 @@ Correct, correct. Now the we talked about transmitter and receiver, or the devic
 Yeah,
 
 [01:37:16] Jan Newcombe Hodges:  
-It could be us. Visions of the future we get, visions of the past we have, all this stuff. Where's this stuff coming from? How do how do I get this premonition? How do I know how to play the piano? I've never played piano before. Stuff like this-where is this information coming from?
+It could be us. Visions of the future we get, visions of the past we have, all this stuff. Where's this stuff coming from? How do I get this premonition? How do I know how to play the piano? I've never played piano before. Stuff like this-where is this information coming from?
 
 [01:37:34] Art Bell:  
 Boy, it has to be coming from somewhere because it's real, Jan.
@@ -1733,7 +1733,7 @@ Yes, it is.
 It's all real. I've experienced it, so it has to be happening at some level that we can't yet measure. And maybe you're on to it. I-I don't know where. You even have some something to say about ghosts, don't you?
 
 [01:37:50] Jan Newcombe Hodges:  
-Yeah, I do. For those of you that have a computer, can get on my site and go to the Coast to Coast material. There's a actual picture that one of my associates in Singapore had sent me about two months ago from a monastery. And what you're looking at basically is a phase shift. Something is existing in a moment in time that we're not part of, but with our digital cameras, because the the 256 or the 3 meg or whatever we're using in that lens do not fire all at once. Okay, it would totally drain the battery and wouldn't make any sense to the system. They're firing in a sequence, and one of those pixels or ten of those pixels pick up something within nanosecond, a femtosecond, or something that we can't see.
+Yeah, I do. For those of you that have a computer, can get on my site and go to the Coast to Coast material. There's a actual picture that one of my associates in Singapore had sent me about two months ago from a monastery. And what you're looking at basically is a phase shift. Something is existing in a moment in time that we're not part of, but with our digital cameras, because the 256 or the 3 meg or whatever we're using in that lens do not fire all at once. Okay, it would totally drain the battery and wouldn't make any sense to the system. They're firing in a sequence, and one of those pixels or ten of those pixels pick up something within nanosecond, a femtosecond, or something that we can't see.
 
 [01:38:42] Art Bell:  
 All right, well, I've got something I want to try out on you. All right, Jan. This whole-I'm sure if you've heard the program before, you've heard the term "shadow people."
@@ -1763,7 +1763,7 @@ Finer and finer.
 That's right.
 
 [01:40:35] Jan Newcombe Hodges:  
-And every now and then, our brain kind of locks into that little clocking mechanism in our in our system, including our visual cortex and everything else, our human nucleus, guys call it, and we get out of phase just for a moment.
+And every now and then, our brain kind of locks into that little clocking mechanism in our system, including our visual cortex and everything else, our human nucleus, guys call it, and we get out of phase just for a moment.
 
 [01:40:50] Art Bell:  
 That's right.
@@ -1818,7 +1818,7 @@ But when we get to biocomputers, we're going to have a problem there. Who in the
 [01:43:55] Art Bell:  
 Maybe at some point, the computers begin to write for themselves.
 
-[01:44:00] Unknown Speaker 3:  
+[01:44:00] Unknown Speaker 2:  
 Ha!
 
 [01:44:01] Jan Newcombe Hodges:  
@@ -1828,7 +1828,7 @@ Now we're starting to get into colonization of Mars.
 How so?
 
 [01:44:07] Jan Newcombe Hodges:  
-The first colonies of Mars are probably going to be pretty advanced, semi-autonomous, a loose word-robotic systems that we can call mectoskeletons. That what's people ask me? Why do we want to go to Mars to live there? I think no, not really. We want to go there to explore, to obtain materials, maybe a jumping-off point to the next wherever we're going. Because as humans, we got to explore. We're just boring ourselves to death right now. So we're going to do is probably send robotic have a robotic colony. The robots are fixed robots. Robots do all kinds of stuff controlled by human-based operators on particle communications.
+The first colonies of Mars are probably going to be pretty advanced, semi-autonomous, a loose word-robotic systems that we can call exoskeletons. That what's people ask me? Why do we want to go to Mars to live there? I think no, not really. We want to go there to explore, to obtain materials, maybe a jumping-off point to the next wherever we're going. Because as humans, we got to explore. We're just boring ourselves to death right now. So we're going to do is probably send robotic have a robotic colony. The robots are fixed robots. Robots do all kinds of stuff controlled by human-based operators on particle communications.
 
 [01:44:59] Art Bell:  
 So you're basically saying machines or biological machine combinations will colonize Mars.
@@ -1861,7 +1861,7 @@ I can't mention the companies I'm with, the departments I'm representing, the ag
 Uh huh. So, you talk to the guys. You're employed by the guys in the suits.
 
 [01:46:36] Jan Newcombe Hodges:  
-I I have suits in my life,
+I have suits in my life,
 
 [01:46:38] Art Bell:  
 Yeah.
@@ -1897,18 +1897,18 @@ Now, when we get down to, say we want to put a chip on an orange and a pack of g
 No, that's right. You're going to need. Listen, I want to hear all about the patent. That I do want to hear. So we'll get that when we get back from the break. Gee, I wonder if he's patented the chip that they're going to be sliding into you pretty soon, huh? The one that you'll be able to put in your palm of your hand there and just slide it over something and buy anything you want, do anything you want, long as you take the number.
 
 [01:49:23] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:04] Art Bell:  
 Gotta wonder a little bit if Jan Newcombe Hodges working in a quiet but well-equipped laboratory in Northern Nevada, connected with a whole bunch of three-letter agencies, he says, and an inventor of things that move people, souls, allow time travel, levitation, anti-gravity. Working with a technology that would allow all of this is the man who just filed the patent for the device that may be getting under your skin sometime soon. We're about to find out.
 
-Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone we could connect with more easily. Let's see. Got it. You there?
+Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone we could connect with more easily. Let's see. Got it. You there?
 
 [01:52:29] Jan Newcombe Hodges:  
 Oh yeah.
 
 [01:52:29] Art Bell:  
-All right. Well, I gave you this great introduction. All right. Anyway, it came down to asking you about your your patent.
+All right. Well, I gave you this great introduction. All right. Anyway, it came down to asking you about your patent.
 
 [01:52:35] Jan Newcombe Hodges:  
 Okay. You were mentioning earlier placing chips into people.
@@ -1917,7 +1917,7 @@ Okay. You were mentioning earlier placing chips into people.
 Yes.
 
 [01:52:44] Jan Newcombe Hodges:  
-Yeah. My technology. We talked earlier about pocket holes and nanotubes and all this. My latest patent is we call it smear or liquid code.
+Yeah. My technology. We talked earlier about particles and nanotubes and all this. My latest patent is we call it smear or liquid code.
 
 [01:52:56] Art Bell:  
 Smear? Huh.
@@ -2048,11 +2048,8 @@ Embedded invisibility.
 [01:55:44] Jan Newcombe Hodges:  
 Embedded visibility. So in order to not get this out in the wrong hands, I control anything that even comes close to this.
 
-[01:55:55] Unknown Speaker 4:  
-Okay.
-
 [01:55:55] Art Bell:  
-Did you say invisibility or visibility?
+Okay, did you say invisibility or visibility?
 
 [01:55:58] Jan Newcombe Hodges:  
 Visibility.
@@ -2067,7 +2064,7 @@ Right.
 And you, you control the technology, and you're going to what? What? Just control it and not allow it out? Is that what you're worried about?
 
 [01:56:24] Jan Newcombe Hodges:  
-To a certain degree, let's say I walk into Singapore with a United States one dollar bill, and they put it in a Coke machine. The Coke machine reads that number without touching it, without seeing it, has tracked that dollar bill from the moment it was made.
+To a certain degree, let's say I walk into Singapore with a United States $1 bill, and they put it in a Coke machine. The Coke machine reads that number without touching it, without seeing it, has tracked that dollar bill from the moment it was made.
 
 [01:56:41] Art Bell:  
 Right.
@@ -2079,13 +2076,13 @@ Who carried it on and on and on?
 Right.
 
 [01:56:44] Jan Newcombe Hodges:  
-Gives you the change back in Singapore dollars, and gives you your your drink.
+Gives you the change back in Singapore dollars, and gives you your drink.
 
 [01:56:49] Art Bell:  
 Yeah.
 
 [01:56:49] Jan Newcombe Hodges:  
-And tied into a central database that tracks the movement of this particular dollar bill. Now this goes down to a box of cereal. Could go down to an automobile. This is ways ways of tracking item-level items. Okay, item-level visibility, embedded visibility. It's the next step in the RFID. We we call it the supply chain visibility. And yes, I I did this because I didn't want it to go in the wrong hands.
+And tied into a central database that tracks the movement of this particular dollar bill. Now this goes down to a box of cereal. Could go down to an automobile. This is ways of tracking item-level items. Okay, item-level visibility, embedded visibility. It's the next step in the RFID. We call it the supply chain visibility. And yes, I did this because I didn't want it to go in the wrong hands.
 
 [01:57:21] Art Bell:  
 Well, I guess you know you you know that if the government, for example, wants this, and they have reason to believe it really exists, your patent isn't going to stop them.
@@ -2102,14 +2099,14 @@ No, no, no. But I know how the stuff goes together.
 [01:57:55] Art Bell:  
 Right.
 
-[01:57:57] Unknown Speaker 5:  
+[01:57:57] Jan Newcombe Hodges:  
 Okay.
 
 [01:57:59] Jan Newcombe Hodges:  
 You kind of glimpsing into my world a little bit there now, are you? Can see my, my life.
 
 [01:58:07] Art Bell:  
-Yes, I can. Yeah. And I, I think you probably lead a very interesting life. I, I, I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the the right details or what? Yes.
+Yes, I can. Yeah. And I, I think you probably lead a very interesting life. I, I, I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what? Yes.
 
 [01:58:35] Jan Newcombe Hodges:  
 Yes.
@@ -2124,7 +2121,7 @@ We mentioned earlier about the length of information that can be transmitted, su
 Yes.
 
 [01:58:46] Jan Newcombe Hodges:  
-Right now, we can get up to probably hundred or ninety-six bits of information.
+Right now, we can get up to probably 100 or 96 bits of information.
 
 [01:58:53] Art Bell:  
 Now. That's a lot.
@@ -2157,28 +2154,28 @@ Right?
 It goes into the primer paint of cars. It goes onto the little meals you buy for your microwave oven when you shop at the stores. When you get home, you put in the microwave. The microwave reads that and cooks the food.
 
 [02:00:37] Art Bell:  
-No, I I'm thoroughly I think in tune with what you're talking about. Everything again has a specific frequency,
+No, I'm thoroughly I think in tune with what you're talking about. Everything again has a specific frequency,
 
 [02:00:45] Jan Newcombe Hodges:  
 Correct,
 
 [02:00:46] Art Bell:  
-An identifying frequency, and so no two boxes of cereal, with the labeling and the packaging, would be exactly alike. Each one would be as individual as every human being is individual on Earth, or or every grain of sand. It's the truth is in itself individual.
+An identifying frequency, and so no two boxes of cereal, with the labeling and the packaging, would be exactly alike. Each one would be as individual as every human being is individual on Earth, or every grain of sand. It's the truth is in itself individual.
 
 [02:01:04] Jan Newcombe Hodges:  
-Well, let's look at these ninety-six numbers. Ninety-six bit number would give you one trillion trillion separate items. That's every grain of sand. That's just with the ninety-six numbers. So the possibilities are unlimited.
+Well, let's look at these 96 numbers. 96-bit number would give you one trillion trillion separate items. That's every grain of sand. That's just with the 96 numbers. So the possibilities are unlimited.
 
 [02:01:21] Art Bell:  
 When did you stumble or move into this technology? I mean, from robotics to this is a pretty big leap.
 
 [02:01:32] Jan Newcombe Hodges:  
-It was a natural progression again through the computer aspect. I need faster computers, and how do you get computers faster? You start getting into computers that no longer rely on a one-second universe, such as clocking x amount of cycles per second based on a silicon chip or a crystal. You get up into the higher levels. Well, what exists in those higher levels? The more I researched, the more I delved into it, I found everything exists. We, in this universe, in our time frame, are living off the leftovers. Everything we have is what what has decayed down to a solid object that we can either burn or build or weld or nail. It's time to get up into the levels that where the particles themselves they have the same frequency as the end product.
+It was a natural progression again through the computer aspect. I need faster computers, and how do you get computers faster? You start getting into computers that no longer rely on a one-second universe, such as clocking x amount of cycles per second based on a silicon chip or a crystal. You get up into the higher levels. Well, what exists in those higher levels? The more I researched, the more I delved into it, I found everything exists. We, in this universe, in our time frame, are living off the leftovers. Everything we have is what has decayed down to a solid object that we can either burn or build or weld or nail. It's time to get up into the levels that where the particles themselves they have the same frequency as the end product.
 
 [02:02:28] Art Bell:  
 Right.
 
 [02:02:28] Jan Newcombe Hodges:  
-Like a million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. We just tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
+Like a million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. We just tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
 
 [02:03:17] Art Bell:  
 Yes.
@@ -2187,7 +2184,7 @@ Yes.
 But we're humans, you know. We are the Klingons.
 
 [02:03:23] Art Bell:  
-Well, again, I wonder how you deal with the people you deal with. I mean, do you make deals with them? Do you? They're going to want a lot of what you're not going to want to give. How how do you handle that with them?
+Well, again, I wonder how you deal with the people you deal with. I mean, do you make deals with them? Do you? They're going to want a lot of what you're not going to want to give. How do you handle that with them?
 
 [02:03:41] Jan Newcombe Hodges:  
 Give and take. A lot of give and take. It's well, we have to think back to Tesla, I suppose.
@@ -2196,7 +2193,7 @@ Give and take. A lot of give and take. It's well, we have to think back to Tesla
 Okay.
 
 [02:03:54] Jan Newcombe Hodges:  
-Who who showed up first? You know, the money guys, and that's that's who's appearing around me almost all the time.
+Who showed up first? You know, the money guys, and that's who's appearing around me almost all the time.
 
 [02:04:04] Art Bell:  
 So you're not having trouble raising money for this? In other words, you get enough people who understand it and want to back it. Is that correct?
@@ -2277,7 +2274,7 @@ You a young guy?
 I'm mid-fifty.
 
 [02:05:51] Art Bell:  
-Or you're mid-fifties?
+Oh, you're mid-50s?
 
 [02:05:52] Jan Newcombe Hodges:  
 Yeah.
@@ -2304,10 +2301,10 @@ Yep.
 So, do you imagine that might occur upon your demise?
 
 [02:06:05] Jan Newcombe Hodges:  
-Yeah, that that that's occurred to me. That's why this information is scattered in packets.
+Yeah, that's occurred to me. That's why this information is scattered in packets.
 
 [02:06:11] Art Bell:  
-In packets. So, you you you would make it a giant clue race to yeah to get it all. You have to look for it. Is there anything that you can practically demonstrate? For example, if I was at your lab, any of the things that we've talked about, could you produce a demonstration?
+In packets. So, you would make it a giant clue race to yeah to get it all. You have to look for it. Is there anything that you can practically demonstrate? For example, if I was at your lab, any of the things that we've talked about, could you produce a demonstration?
 
 [02:06:37] Jan Newcombe Hodges:  
 On the liquid code smear.
@@ -2334,13 +2331,13 @@ On the computer screen, it says one stick of gum, 5 cents. Manufacturer put in a
 Yeah, you could make a lot of money with that.
 
 [02:07:06] Jan Newcombe Hodges:  
-Yeah, just think of a shopping cart. You know, the commercials of guy running in and taking stuff out. We just put the stuff on a shopping cart itself, and every item that goes in the cart, your handle shows.
+Yeah, just think of a shopping cart. You know, the commercial is a guy running in and taking stuff out. We just put the stuff on a shopping cart itself, and every item that goes in the cart, your handle shows.
 
 [02:07:15] Art Bell:  
 You know, in our little town of Pahrump, although I know we're talking about an archaic technology compared to what you're discussing right now, but in our little town of Pahrump, we have an experiment going on. We're apparently a good town to experiment on, they have the self-checkout things. It may now be in a lot of part of parts of the country where you don't have a checkout person. You just do the checkout yourself. You know, running it, running each one over the scanner. And what you're talking about is a magnitude of you know a thousand times beyond that.
 
 [02:07:48] Jan Newcombe Hodges:  
-Yeah, the the cart itself would be the reader would be around the rim of the cart. It's just a little one eighth of an inch fiber optic. As you put it in, the accumulator at the bottom of the cart stores the information that you see on your hand.
+Yeah, the cart itself would be the reader would be around the rim of the cart. It's just a little one eighth of an inch fiber optic. As you put it in, the accumulator at the bottom of the cart stores the information that you see on your hand.
 
 [02:08:02] Art Bell:  
 Adds it all up, inventories.
@@ -2349,7 +2346,7 @@ Adds it all up, inventories.
 So when you go through the checkout, it's just reading one manifest on that little accumulator, and that's all you need. Just roll right out the door with it.
 
 [02:08:14] Art Bell:  
-Well, you know the the checkers are really going to hate you.
+Well, you know the checkers are really going to hate you.
 
 [02:08:18] Jan Newcombe Hodges:  
 I know, but the robotics industry when that came in, I had a lot of people in the factories hating me too. Until they found out that
@@ -2361,13 +2358,13 @@ Yes,
 Until I set up curriculums where they could come and be retrained, and because they knew the job the robot was essentially replacing, they now knew how to program it for that particular job. The robot ran 24 hours a day, so they could run as many shifts as they want. All of a sudden, they got pay raises.
 
 [02:08:49] Art Bell:  
-You you probably don't get a lot of invitations to speak in front of unions and things like that.
+You probably don't get a lot of invitations to speak in front of unions and things like that.
 
 [02:08:54] Jan Newcombe Hodges:  
 I have an invitation. I have to speak in Chicago, a medical association thing in August. That's the type of people I speak with.
 
 [02:09:01] Art Bell:  
-Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. Inventing things that really would would take away jobs and that sort of thing. No more checkers. The job would just disappear. The shopping cart would do it all, record everything, take care of inventory, and probably ask you to jump in and take you out to the car or something. From the high desert, in the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
+Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. Inventing things that really would take away jobs and that sort of thing. No more checkers. The job would just disappear. The shopping cart would do it all, record everything, take care of inventory, and probably ask you to jump in and take you out to the car or something. From the high desert, in the middle of the night. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:09:32] Ross Mitchell:  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
@@ -2376,10 +2373,10 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 Can some people really find water?
 
 [02:11:01] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:42] Art Bell:  
-And the internet is a very interesting place. I have a computer next to me, and on that computer, you listeners can send me messages. Fast blast, it's called. It can be done from the `coasttocoastam.com` website, and and I must say, the response to Jan Newcombe Hodges so far is very, very interesting, and it ranges from those who buy it, like Mike in Toledo, Ohio, who says, "Logically, Art, he's in the design and maybe even experimental stages of string theory application. He'd have to have to be to go to the next level. Something to consider." On the one hand, on the other hand, we've got Martin from San Rafael, California, who is smelling something fishy. Says he checked out the the name on the net, nada, n-a-d-a, nothing except his own website. Nothing in robotics or Chernobyl. No academic history. Is there an actual laboratory? Anyone who worked with him, maybe a complete phony. So, a pretty wide range of opinion there. I would say. In a moment, we'll try and find out more. We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
+And the internet is a very interesting place. I have a computer next to me, and on that computer, you listeners can send me messages. Fast blast, it's called. It can be done from the `coasttocoastam.com` website, and I must say, the response to Jan Newcombe Hodges so far is very, very interesting, and it ranges from those who buy it, like Mike in Toledo, Ohio, who says, "Logically, Art, he's in the design and maybe even experimental stages of string theory application. He'd have to have to be to go to the next level. Something to consider." On the one hand, on the other hand, we've got Martin from San Rafael, California, who is smelling something fishy. Says he checked out the name on the net, nada, n-a-d-a, nothing except his own website. Nothing in robotics or Chernobyl. No academic history. Is there an actual laboratory? Anyone who worked with him, maybe a complete phony. So, a pretty wide range of opinion there. I would say. In a moment, we'll try and find out more. We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
 
 [02:14:05] Jan Newcombe Hodges:  
 Oh, not too much. I'm not phony. I'm right here, and this is what I do. I've been doing it for many, many years, and I do it daily. I do it daily.
@@ -2412,7 +2409,7 @@ Yeah, certainly. I face that constantly.
 Right.
 
 [02:14:47] Jan Newcombe Hodges:  
-I'm constantly giving lectures. I'm constantly traveling and training and teaching and doing demonstrations. And last year, I was out of the country 300 days out of the year. It was, I think, was last it was last year, and it's nonstop creating applications, developing new technologies, new new ways of asset tracking, logistics everywhere. It's implementing new technology, new software applications, new ways of communication through networks. It just goes on and on.
+I'm constantly giving lectures. I'm constantly traveling and training and teaching and doing demonstrations. And last year, I was out of the country 300 days out of the year. It was, I think, was last it was last year, and it's nonstop creating applications, developing new technologies, new ways of asset tracking, logistics everywhere. It's implementing new technology, new software applications, new ways of communication through networks. It just goes on and on.
 
 [02:15:23] Art Bell:  
 All right, let's see what the audience has to say. First-time caller line, you're on the air with Jan Hodges. Hi.
@@ -2430,7 +2427,7 @@ Hey, yeah, my name is Steve, and I'm calling from Dayton, Ohio.
 Yeah.
 
 [02:15:35] Caller 12 (Steve):  
-I guess you could call me a bit of an amateur theorist, and you know, your guest, Mr. Hodges, has been speaking about frequencies a lot, and it's kind of funny. You just mentioned a little bit about string theory, and that was kind of what what my question is pertaining to. I was just wondering, you know, the string theory is on a tremendously small scale, the Planck length, which I believe is ten to the negative thirty three centimeters. And I was just wondering, are these frequencies that he's talking about coming from that scale? And if so, how on earth are you measuring them?
+I guess you could call me a bit of an amateur theorist, and you know, your guest, Mr. Hodges, has been speaking about frequencies a lot, and it's kind of funny. You just mentioned a little bit about string theory, and that was kind of what my question is pertaining to. I was just wondering, you know, the string theory is on a tremendously small scale, the Planck length, which I believe is 10 to the negative 33 centimeters. And I was just wondering, are these frequencies that he's talking about coming from that scale? And if so, how on earth are you measuring them?
 
 [02:16:22] Art Bell:  
 Good questions. All
@@ -2454,13 +2451,13 @@ Yeah, based on information that's been passed down from the beginning of trackin
 Caller, do you understand the basic concept of the technology that he is explaining?
 
 [02:17:38] Caller 12 (Steve):  
-I do. I do. I think I. I think I get the essence of of what they're doing there. They're basically they're taking one thing that they know, and basically trying to connect the two dots. I mean, if that's what I'm understanding here.
+I do. I do. I think I. I think I get the essence of what they're doing there. They're basically they're taking one thing that they know, and basically trying to connect the two dots. I mean, if that's what I'm understanding here.
 
 [02:17:58] Jan Newcombe Hodges:  
-Right. Let's say I have a a reader, a emitter of some kind, and I was to emit at about 299 terahertz, or about one micrometer, and I struck hydrogen particle at point 302. Now I'd have two outputs. I have a superposition sum, and I have the beat frequency. We cannot read the superposition. We know it's there, but we can read the beat, and that's what we're working with.
+Right. Let's say I have a reader, a emitter of some kind, and I was to emit at about 299 terahertz, or about one micrometer, and I struck hydrogen particle at point 302. Now I'd have two outputs. I have a superposition sum, and I have the beat frequency. We cannot read the superposition. We know it's there, but we can read the beat, and that's what we're working with.
 
 [02:18:26] Caller 12 (Steve):  
-Okay, yeah, and and that that relates to like what what is it? The Schrödinger's cat.
+Okay, yeah, and that that relates to like what is it? The Schrödinger's cat.
 
 [02:18:33] Jan Newcombe Hodges:  
 Yep.
@@ -2468,17 +2465,17 @@ Yep.
 [02:18:33] Caller 12 (Steve):  
 Got it.
 
-[02:18:34] Unknown Speaker 6:  
+[02:18:34] Unknown Speaker 3:  
 Yeah.
 
 [02:18:35] Jan Newcombe Hodges:  
-Yeah. Schrödinger also said that this this whole entanglement thing all depended on the speed of light, and everything had to be within a close proximity for it to work. We found that no, that's not that's not true. So,
+Yeah. Schrödinger also said that this whole entanglement thing all depended on the speed of light, and everything had to be within a close proximity for it to work. We found that no, that's not true. So,
 
 [02:18:47] Caller 12 (Steve):  
 Yeah,
 
 [02:18:48] Jan Newcombe Hodges:  
-Things are starting to break down, and new new paths are being.
+Things are starting to break down, and new paths are being.
 
 [02:18:52] Art Bell:  
 All right, caller. Thank you.
@@ -2487,7 +2484,7 @@ All right, caller. Thank you.
 Hey, no problem.
 
 [02:18:54] Art Bell:  
-Yeah, take care. It's you know you you are talking over even my head many times here, but I still am grasping enough that I think I know what you're talking about.
+Yeah, take care. It's you know you are talking over even my head many times here, but I still am grasping enough that I think I know what you're talking about.
 
 [02:19:09] Jan Newcombe Hodges:  
 Let's say I have a bell and I hit the bell with a banana and I hit it with a hammer. I still get the same tone. It just sounds a little different. It's the same frequency, but if I hit a bell with another bell, then I'm going to get something completely different.
@@ -2502,10 +2499,10 @@ And that's what we're dealing with.
 Okay, wildcard line. You're on the air with Jan Hodges. Hi.
 
 [02:19:28] Caller 13:  
-Hi, I'm grateful to that prior caller because it's way over my head too. When they know something, it helps bring it, you know, into clarity. When when the other callers know, I have kind of two paths that I would like to go in. One is a path about the protection of the of the process that he's talking about, and the other is as a spiritual path. A question about it. In the protection thing, what would keep your associates? How do you know your associates won't give away the information? And if you have figured this out, what's to keep someone else? I mean, once a certain amount of information is out there, we know that other people can, you know, are going to evolve into this knowledge as well.
+Hi, I'm grateful to that prior caller because it's way over my head too. When they know something, it helps bring it, you know, into clarity. When the other callers know, I have kind of two paths that I would like to go in. One is a path about the protection of the process that he's talking about, and the other is as a spiritual path. A question about it. In the protection thing, what would keep your associates? How do you know your associates won't give away the information? And if you have figured this out, what's to keep someone else? I mean, once a certain amount of information is out there, we know that other people can, you know, are going to evolve into this knowledge as well.
 
 [02:20:18] Jan Newcombe Hodges:  
-Yeah, unfortunately, I live in a community of humans, and we just have to deal with human nature. If there's a buck in it, somebody can take what you have and sell it or misuse it. It's very difficult to to protect this. That's why so many things are being put in place now. Yeah, it keeps me up at night a lot. It was either that or not do anything and wait for it to happen without any involvement at all. I'm just my morality is a little bit too high to say yeah, go ahead, do it. I wanted to be part of it, at least get my foot in the door, at least have a finger on something that's happening here. At least, if I can control any portion of it, I'm going to sure try.
+Yeah, unfortunately, I live in a community of humans, and we just have to deal with human nature. If there's a buck in it, somebody can take what you have and sell it or misuse it. It's very difficult to protect this. That's why so many things are being put in place now. Yeah, it keeps me up at night a lot. It was either that or not do anything and wait for it to happen without any involvement at all. I'm just my morality is a little bit too high to say yeah, go ahead, do it. I wanted to be part of it, at least get my foot in the door, at least have a finger on something that's happening here. At least, if I can control any portion of it, I'm going to sure try.
 
 [02:21:08] Art Bell:  
 Well, I thank you, caller. I can put myself in your position from that point of view. I mean, just taking, for the sake of argument, everything you've been saying tonight as absolutely true, this would have such weight to it that it might make the consideration of whether or not to drop the atomic bomb on Hiroshima seem like nothing.
@@ -2529,19 +2526,19 @@ Hello.
 Hi.
 
 [02:21:44] Caller 14:  
-Yeah, I have have a question for for for your guest.
+Yeah, I have a question for your guest.
 
 [02:21:48] Art Bell:  
 Okay, speak up, good and loud, and let her rip.
 
 [02:21:51] Caller 14:  
-Okay. My question is, is that I'm a psychol, I'm a psychology student right now, and I've been doing a lot of study on. You haven't reached the topic of ESP yet, but I I have been I have been studying that, and you mentioned before when you was talking way at the beginning on antigravity and on resonance and how and how and how on like all the frequencies basically all have a signature.
+Okay. My question is, is that I'm a psychol, I'm a psychology student right now, and I've been doing a lot of study on. You haven't reached the topic of ESP yet, but I have been I have been studying that, and you mentioned before when you was talking way at the beginning on antigravity and on resonance and how on like all the frequencies basically all have a signature.
 
 [02:22:19] Jan Newcombe Hodges:  
 Yes.
 
 [02:22:20] Caller 14:  
-Well, my question is, is that well, I have a lot of experience with with telepathy, but my interest what my interest of where my educational career is heading towards right now is I'm actually trying to come up with a way for PK or psychokinesis in a way to actually cure the body using our own natural frequencies.
+Well, my question is, is that well, I have a lot of experience with telepathy, but my interest what my interest of where my educational career is heading towards right now is I'm actually trying to come up with a way for PK or psychokinesis in a way to actually cure the body using our own natural frequencies.
 
 [02:22:43] Jan Newcombe Hodges:  
 Yes.
@@ -2565,16 +2562,16 @@ Let's.
 Beamed up.
 
 [02:22:50] Art Bell:  
-Yeah, he just beamed up. So I'm sorry, I'm not. But but he was certainly going down the right road, wasn't he?
+Yeah, he just beamed up. So I'm sorry, I'm not. But he was certainly going down the right road, wasn't he?
 
 [02:22:57] Jan Newcombe Hodges:  
-Yeah, yeah. He was talking about the the brain waves and finding transmission. Unfortunately, all that all the research that's going into this brainwave technology is down around the five to thirty to forty cycle range, and that's way down there. That's that's gonna. That's not gonna do it, Art. It's not gonna do it. It's like playing with bowling balls.
+Yeah, yeah. He was talking about the brain waves and finding transmission. Unfortunately, all that all the research that's going into this brainwave technology is down around the 5 to 30 to 40 cycle range, and that's way down there. That's gonna. That's not gonna do it, Art. It's not gonna do it. It's like playing with bowling balls.
 
 [02:23:22] Art Bell:  
 And they are playing with bowling balls. By the way, they're playing with something called HAARP, which is a big bowling ball in that area and in those frequencies. And they're playing with some interesting ways to magnify and produce harmonics. I presume you've studied HAARP a little bit.
 
 [02:23:41] Jan Newcombe Hodges:  
-Yeah, the HAARP on. I think it's a thirty cycle they're playing with in the communication with submarines and stuff. When you're down around that range, what you're doing? We have LF and UHF. Basically, it's what we're dealing with in today's world. On the U on the LF range, that's That's some major bass.
+Yeah, the HAARP on. I think it's a thirty cycle they're playing with in the communication with submarines and stuff. When you're down around that range, what you're doing? We have LF and UHF. Basically, it's what we're dealing with in today's world. On the U on the LF range, that's some major bass.
 
 [02:24:01] Art Bell:  
 You probably meant
@@ -2601,16 +2598,16 @@ What? All right, west of the Rockies, you're on the air with Jan Hodges. Hello.
 Aloha.
 
 [02:24:30] Art Bell:  
-Aloha,
+Aloha.
 
 [02:24:31] Caller 15:  
-Art and Professor Hodges. A couple quick questions. One, do you have any job opportunities for people like me living in Hawaii? I'll
+Aloha, Art and Professor Hodges. A couple quick questions. One, do you have any job opportunities for people like me living in Hawaii? I'll
 
 [02:24:41] Jan Newcombe Hodges:  
 Get on a boat and head over to Singapore.
 
 [02:24:45] Caller 15:  
-I looked in my Japanese dictionary. Your website tamashii.biz, tamashii in my dictionary reads soul.
+No, okay. The other is, I looked in my Japanese dictionary. Your website `tamashii.biz`, tamashii in my dictionary reads soul.
 
 [02:24:54] Jan Newcombe Hodges:  
 That's correct.
@@ -2652,7 +2649,7 @@ Yeah, tomorrow we're what? Sign every book?
 Yes.
 
 [02:25:43] Jan Newcombe Hodges:  
-All right. What the heck? Yeah. For Coast to Coast listeners, I'll I'll do it again.
+All right. What the heck? Yeah. For Coast to Coast listeners, I'll do it again.
 
 [02:25:49] Art Bell:  
 And how much is your book?
@@ -2697,7 +2694,7 @@ Hello. Yeah. Well, I'm a believer in every action has an opposite and equal reac
 Yes.
 
 [02:26:30] Caller 17:  
-What? What? You know, he he has expressed a couple times concerns about this technology falling into the wrong hands. What kind of countermeasures are there for it?
+What? What? You know, he has expressed a couple times concerns about this technology falling into the wrong hands. What kind of countermeasures are there for it?
 
 [02:26:44] Jan Newcombe Hodges:  
 Well, there's different kinds of countermeasures depending on who has it. Let's say I. All right. Here's here's one example of a possible use of the technology that's been brought up a few times. The soldiers in the field they wear a waistband reader that can read everything he's carrying, including his rifle, how many bullets he's had, how much food. Plus, not only that, it's monitoring his heart and his breathing, everything else.
@@ -2751,7 +2748,7 @@ I'm sorry. I think I cut off the wrong person.
 Oh no.
 
 [02:28:06] Art Bell:  
-Yes. Anyway, so away you go. Some parts of this you're going to let to get let get to market. I mean, you've got to you've got to come up with. If you can't, you have not yet accepted investor money.
+Yes. Anyway, so away you go. Some parts of this you're going to let to get let get to market. I mean, you've got to come up with. If you can't, you have not yet accepted investor money.
 
 [02:28:21] Jan Newcombe Hodges:  
 Correct.
@@ -2775,10 +2772,10 @@ Huh. Okay.
 That is being looked at. How's that? And there are many, many others. Let's say I the bluing on every rifle has this material in it. I will know where every rifle in the world is at all times, down to a bullet.
 
 [02:28:56] Art Bell:  
-I'm trying to imagine the world that your technology, if it if it's real, would would would bring to us. The kind of world it would bring to us, Jan. I don't know.
+I'm trying to imagine the world that your technology, if it if it's real, would bring to us. The kind of world it would bring to us, Jan. I don't know.
 
 [02:29:09] Jan Newcombe Hodges:  
-Well, there's immediate needs for it. Let's say you go into the airport and you you you check in your bag as always, but they also put a tag on your hand baggage. That tag always has a barcode, and it's always printed up with information. They put it on there.
+Well, there's immediate needs for it. Let's say you go into the airport and you check in your bag as always, but they also put a tag on your hand baggage. That tag always has a barcode, and it's always printed up with information. They put it on there.
 
 [02:29:23] Art Bell:  
 Right.
@@ -2837,23 +2834,23 @@ What else goes behind that cell phone call you just made?
 [02:30:51] Art Bell:  
 All right, hold on. Jan Newcombe Hodges is my guest. His book is A Primer for Tomorrow. Tamashii: Primer for Tomorrow. That would be your soul.
 
-[02:32:05] Unknown Speaker 7:  
+[02:32:05] Unknown Speaker 4:  
 One could take your place. And if you get hurt, by the
 
 [02:32:36] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:18] Art Bell:  
-My guest is Jan Newcombe Hodges. What do you think about Jan? He's really something, isn't he? And if what he says he has, well, if he really has it, he holds the new world in the palm of his hands. Or maybe you don't buy it. But you know what? Little I can assimilate, what bit I can assimilate does have a logical path to it. Interesting. My guest is Jan Newcombe Hodges, and a fascinating individual with a fascinating technology. He certainly is that, isn't he? So, what you have to say here, I'm finding to be absolutely fascinating. He's got a book, and you can get a personally he says personally autographed copy of it, right? Tamashii: A Primer for Tomorrow, and and all of how much of this technology is explained in that book?
+My guest is Jan Newcombe Hodges. What do you think about Jan? He's really something, isn't he? And if what he says he has, well, if he really has it, he holds the new world in the palm of his hands. Or maybe you don't buy it. But you know what? Little I can assimilate, what bit I can assimilate does have a logical path to it. Interesting. My guest is Jan Newcombe Hodges, and a fascinating individual with a fascinating technology. He certainly is that, isn't he? So, what you have to say here, I'm finding to be absolutely fascinating. He's got a book, and you can get a personally he says personally autographed copy of it, right? Tamashii: A Primer for Tomorrow, and all of how much of this technology is explained in that book?
 
 [02:34:27] Jan Newcombe Hodges:  
-I I explain everything that leads up to it, and I try to explain the best I can how things work, not not only how, but why.
+I explain everything that leads up to it, and I try to explain the best I can how things work, not only how, but why.
 
 [02:34:43] Art Bell:  
-I can give you one way they don't work, and this is a little tip for my audience. You heard that CD skipping, right? That was a CD skipping. In order to clean that and make the information once available for transfer, you just take a little denatured alcohol and a soft cloth, and you clean the CD, and then you dry it very carefully. And it's going to be a very soft cloth, and voila, the CD and the information are now clear again. And that's what I did during the break, and that's why you heard that bad CD. So there you are. So, Jan, this this technology that you have for greater information transfer-in fact, so great that it would change the entire face of the globe-you're sort of half sitting on it, developing a little bit, trying to make a few bucks, and keep it out of the hands of the bad guys. That about what it boils down to?
+I can give you one way they don't work, and this is a little tip for my audience. You heard that CD skipping, right? That was a CD skipping. In order to clean that and make the information once available for transfer, you just take a little denatured alcohol and a soft cloth, and you clean the CD, and then you dry it very carefully. And it's going to be a very soft cloth, and voila, the CD and the information are now clear again. And that's what I did during the break, and that's why you heard that bad CD. So there you are. So, Jan, this technology that you have for greater information transfer-in fact, so great that it would change the entire face of the globe-you're sort of half sitting on it, developing a little bit, trying to make a few bucks, and keep it out of the hands of the bad guys. That about what it boils down to?
 
 [02:35:35] Jan Newcombe Hodges:  
-Yeah, I guess I I know it's going to come about when this technology is married with another technology, and on and on and on, and eventually we'll get where we want to go, where we should have been fifty years ago. But I can't do it alone, Art, and I just need the support of a lot of people-not just you know-I just want people to understand and believe. I try to educate people on where things are going. There's two ways you can actually educate people on this. You can either entertain them with toys that they say, "Well, that's not threatening." Then you come out with a real thing. They go, "Oh, that's cool. I saw that in the toy once." Or you can just force it on them, and I don't want this forced on them at all.
+Yeah, I guess I know it's going to come about when this technology is married with another technology, and on and on and on, and eventually we'll get where we want to go, where we should have been 50 years ago. But I can't do it alone, Art, and I just need the support of a lot of people-not just you know-I just want people to understand and believe. I try to educate people on where things are going. There's two ways you can actually educate people on this. You can either entertain them with toys that they say, "Well, that's not threatening." Then you come out with a real thing. They go, "Oh, that's cool. I saw that in the toy once." Or you can just force it on them, and I don't want this forced on them at all.
 
 [02:36:20] Art Bell:  
 All right, back to the phones. First-time caller line. You're on the air with Jan Hodges. Hello.
@@ -2874,19 +2871,19 @@ Okay.
 Are you concerned that a new standard will be brought out and that the packaging industry will take that on, and you'll be left holding the bag while you're
 
 [02:36:40] Jan Newcombe Hodges:  
-There? You go
+There you go.
 
 [02:36:41] Caller 18 (Dave):  
-Waiting for your safeguards to be built.
+Waiting for your safeguards to be built?
 
 [02:36:43] Jan Newcombe Hodges:  
 Yeah. Let's say all the contracts that are out now for a number of mandates that have been put out for all these passive tags and other things. All of a sudden, these this technology comes out, and the companies that have put out these contracts say, "Wait a minute, there's a new technology coming here. I don't want to use your guys' stuff. Well, let's hold on until we see this." That could disrupt a very burgeoning, very very wonderful technology that's happening right now, and I don't want to be responsible for that. So, it'll be phased in. It will have its place, and that's about all I can say on that.
 
 [02:37:22] Caller 18 (Dave):  
-Yeah. Do you have any idea how long it'll be before something like this comes out? We've been. I'm in the retail. I supply to the retail industry, and and they warned us that it's coming and you will supply packaging that.
+Yeah. Do you have any idea how long it'll be before something like this comes out? We've been. I'm in the retail. I supply to the retail industry, and they warned us that it's coming and you will supply packaging that.
 
 [02:37:33] Jan Newcombe Hodges:  
-Yep. Well, you know the company is mandating that too, and yeah, it's very large. The the passive tags right now, the little chips, they're available now. You can buy those in mass quantities, and they'll do the job down to the box level. What's inside the box? Nobody can do that yet. My stuff will do that, but I'm not going to issue that out until this first wave of this mandate is completed, because it will totally disrupt a lot of stuff.
+Yep. Well, you know the company is mandating that too, and yeah, it's very large. The passive tags right now, the little chips, they're available now. You can buy those in mass quantities, and they'll do the job down to the box level. What's inside the box? Nobody can do that yet. My stuff will do that, but I'm not going to issue that out until this first wave of this mandate is completed, because it will totally disrupt a lot of stuff.
 
 [02:38:00] Art Bell:  
 It sure would.
@@ -2898,7 +2895,7 @@ Thank you.
 All right. Yes. Thank you, caller. Yeah, it sure would. It sure would disrupt a lot of stuff. That's putting it mildly. Wildcard line, you're on the air with Jan Hodges. Hello.
 
 [02:38:13] Caller 19:  
-Hello. Am I the one I the one talking?
+Hello. Am I the one talking?
 
 [02:38:15] Art Bell:  
 You are.
@@ -2922,13 +2919,13 @@ I've been afraid because the simplicity involved in what I've been working on is
 That's correct.
 
 [02:38:45] Caller 19:  
-And personally, I'm looking for a position, but I'm looking to prove what I'm talking about. And some of the things I would like to prove, and they could be very quick and not that expensive, is how the blocks were moved for the pyramids. Two, three people could move a ten-thousand-pound block up a forty-five-degree incline.
+And personally, I'm looking for a position, but I'm looking to prove what I'm talking about. And some of the things I would like to prove, and they could be very quick and not that expensive, is how the blocks were moved for the pyramids. Two, three people could move a 10,000-pound block up a 45-degree incline.
 
 [02:39:05] Art Bell:  
 By the way, both of you, what about the man down in Florida who moved these incredible rocks? I mean, it was almost like Egypt. Yeah, the Coral Castle. What about him?
 
 [02:39:14] Caller 19:  
-I believe I believe I understand what it was he was doing. I ordered his book. The library I deal through had to special order. It's like an 18-page pamphlet. I couldn't understand the end of the book that he was writing, the gibberish part. I've wanted to go down to Florida. I'm disabled now, and I'm getting almost fifty years old. And I'm looking at that: if I pass away, what I know passes away with me, because I won't put it in writing and leave it that way for any length of time. I write things, I make my drawings, and I destroy them because it's just too much for. Well, something the government should be involved in, and I can't see how the government doesn't already know what I know.
+I believe I understand what it was he was doing. I ordered his book. The library I deal through had to special order. It's like an 18-page pamphlet. I couldn't understand the end of the book that he was writing, the gibberish part. I've wanted to go down to Florida. I'm disabled now, and I'm getting almost 50 years old. And I'm looking at that: if I pass away, what I know passes away with me, because I won't put it in writing and leave it that way for any length of time. I write things, I make my drawings, and I destroy them because it's just too much for. Well, something the government should be involved in, and I can't see how the government doesn't already know what I know.
 
 [02:39:58] Jan Newcombe Hodges:  
 If you don't do it, somebody else will.
@@ -2960,31 +2957,31 @@ Why people?
 Why do we have people. Why do we have to put people up there? We have the
 
 [02:40:32] Caller 19:  
-Well, most people on the planet now. They they are born, live, and die within a hundred miles of where they live. Uh huh. You could build a craft a hundred miles in diameter, and they would never know the difference.
+Well, most people on the planet now. They are born, live, and die within 100 miles of where they live. Uh huh. You could build a craft 100 miles in diameter, and they would never know the difference.
 
 [02:40:43] Jan Newcombe Hodges:  
-Yeah. Well, Buckminster Fuller had a theory once: you build a a globe, a sphere, three miles in diameter, it would float by itself. You could fill that thing up with people, and away you go.
+Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, three miles in diameter, it would float by itself. You could fill that thing up with people, and away you go.
 
 [02:40:53] Art Bell:  
-You do sound like you have a lot in common, Jan. Do you do you have some way that this caller?
+You do sound like you have a lot in common, Jan. Do you have some way that this caller?
 
 [02:40:59] Jan Newcombe Hodges:  
-He goes to my website and sends me a personal email. I've gotten about three hundred so far in the last hour. So.
+He goes to my website and sends me a personal email. I've gotten about 300 so far in the last hour. So.
 
 [02:41:04] Art Bell:  
-I have you. huh. Okay. Well.
+Have you? Uh-huh. Okay. Well.
 
 [02:41:08] Jan Newcombe Hodges:  
-In two and a half million hits.
+And 2.5 million hits.
 
 [02:41:10] Art Bell:  
-So no doubt, Jan, you're you're going to get some emails from some people who are legitimately working on the same thing you are.
+So no doubt, Jan, you're going to get some emails from some people who are legitimately working on the same thing you are.
 
 [02:41:21] Jan Newcombe Hodges:  
 Certainly,
 
 [02:41:22] Art Bell:  
-It's got to it's got to be. It might even be that been that last man. No
+It's got to be. It might even be that been that last man. No
 
 [02:41:26] Jan Newcombe Hodges:  
 Parallel development.
@@ -3002,7 +2999,7 @@ So would you?
 They were different parts of the country.
 
 [02:41:36] Art Bell:  
-Yes, would you talk to someone like that? Communicate to them? Find out how far down the same path they are. How how would you handle it if you run into yourself out there?
+Yes, would you talk to someone like that? Communicate to them? Find out how far down the same path they are. How would you handle it if you run into yourself out there?
 
 [02:41:49] Jan Newcombe Hodges:  
 I run into that all the time. Up to certain facets, certain people mainly focus. What they do, they invent. They say, "I'm going to invent this and work my way back." That's not the way I do it. I say, "This is what we've got. What's going to happen if I put this together and that and that and that? And all of a sudden, holy cow! Look at that!" And go to the next step and the next step. And as I move along, I say, "Well, I better do something with this, or somebody else is going to come up with it because it's so simple."
@@ -3020,7 +3017,7 @@ Yes, ma'am.
 And I had a question for your guest. I wanted to know: Have you ever done any experiments with microwaves, such as the kind that go into your brain when you're using a cell phone, and if you know what the effect might be on the human brain?
 
 [02:42:42] Jan Newcombe Hodges:  
-Yeah, it's about 13.5 megahertz, and it's not really going to... Wait. Gigahertz. I'm sorry. Let me get on my notes again. It's been a long night. It's the same frequency basically that we're using on passive RFID tags. Also, it's a great frequency for emissions, and it doesn't really affect us. Not at all. I I'm not concerned about that in the least.
+Yeah, it's about 13.5 megahertz, and it's not really going to... Wait. Gigahertz. I'm sorry. Let me get on my notes again. It's been a long night. It's the same frequency basically that we're using on passive RFID tags. Also, it's a great frequency for emissions, and it doesn't really affect us. Not at all. I'm not concerned about that in the least.
 
 [02:43:09] Art Bell:  
 You're not worried about the biological effects of microwave. Okay.
@@ -3038,19 +3035,19 @@ Hi. Hi. Hello.
 Hello.
 
 [02:43:22] Caller 21:  
-Yeah. Hi. Well, I don't know whether to to be nasty and yell and scream, or whether to try to control myself and just ask a question. I mean.
+Yeah. Hi. Well, I don't know whether to be nasty and yell and scream, or whether to try to control myself and just ask a question. I mean.
 
 [02:43:32] Art Bell:  
-Well, let's let's hear how you are when you can't control yourself. Go on.
+Well, let's hear how you are when you can't control yourself. Go on.
 
 [02:43:36] Caller 21:  
-Yeah. Well, I mean, has this person and all and and and other all the others of his ilk ever considered making value judgments in life? Just because you can do something doesn't mean you should.
+Yeah. Well, I mean, has this person and all and other all the others of his ilk ever considered making value judgments in life? Just because you can do something doesn't mean you should.
 
 [02:43:53] Art Bell:  
 How about it, Jan?
 
 [02:43:54] Jan Newcombe Hodges:  
-The value judgment was to do it and at least be part of it. And as a one little individual, gathering more support, more associates, have the leverage to try to put some limitations, some standards, some regulation on the technology. As the founder, I I can I have the right. I have the. I'm actually so far ahead of everybody. If they had to start developing it today, that I could choose the path and decide through a number of negotiations what should be put out first, second, third. It's yes, it was a very moral issue.
+The value judgment was to do it and at least be part of it. And as a one little individual, gathering more support, more associates, have the leverage to try to put some limitations, some standards, some regulation on the technology. As the founder, I can I have the right. I have the. I'm actually so far ahead of everybody. If they had to start developing it today, that I could choose the path and decide through a number of negotiations what should be put out first, second, third. It's yes, it was a very moral issue.
 
 [02:44:35] Caller 21:  
 Hi, am I still connected?
@@ -3059,7 +3056,7 @@ Hi, am I still connected?
 Oh yes.
 
 [02:44:37] Caller 21:  
-Yeah. Well, you know, of course, the thing is, Mr. Hodges can say with with truth that you know he he's not the only one. You know, none of these people, like like you know the guy involved in nanotechnology and and the you know the gooey stuff or whatever it is that we have to. Yeah, the gray goo. I mean, none of these people is putting the brakes on and saying just because I know I'm smart and I can do this, perhaps I shouldn't. Perhaps I should put my intelligence in some other direction. And but but I don't think you know if everybody says well everybody else is doing it then you know then then the whole world is hopeless you know and I don't know whether it's going to be possible for people who just refuse to go along with this stuff. I could. I mean, I don't like the technology that we have now. And you know, I'm certainly not going to go to a store that has this stupid stuff. I hate shopping.
+Yeah. Well, you know, of course, the thing is, Mr. Hodges can say with truth that you know he's not the only one. You know, none of these people, like like you know the guy involved in nanotechnology and the you know the gooey stuff or whatever it is that we have to. Yeah, the gray goo. I mean, none of these people is putting the brakes on and saying just because I know I'm smart and I can do this, perhaps I shouldn't. Perhaps I should put my intelligence in some other direction. And but I don't think you know if everybody says well everybody else is doing it then you know then the whole world is hopeless you know and I don't know whether it's going to be possible for people who just refuse to go along with this stuff. I could. I mean, I don't like the technology that we have now. And you know, I'm certainly not going to go to a store that has this stupid stuff. I hate shopping.
 
 [02:45:40] Art Bell:  
 But you yes, but you will though.
@@ -3077,22 +3074,22 @@ You know, I'm an ex.
 I say you will.
 
 [02:45:46] Caller 21:  
-I'm an ex-computer programmer from from way back. I'm 71. Back to the main, and I don't have a computer.
+I'm an ex-computer programmer from way back. I'm 71. Back to the main, and I don't have a computer.
 
 [02:45:53] Art Bell:  
 I don't care, 71 years of age or not. You'll take that number.
 
 [02:45:57] Caller 21:  
-No, I won't. I won't. I won't do it. I don't fly at all, and I'm probably never going to fly again. And no, I mean I won't put up with it. And and and convenience, convenience. I mean, this is just you know. Well, as far as the shopping thing is concerned, of course, what I object to is is being tracked and having our privacy invaded. And the bottom line of all of this is this extreme desire of all of these people to control.
+No, I won't. I won't. I won't do it. I don't fly at all, and I'm probably never going to fly again. And no, I mean I won't put up with it. And convenience, convenience. I mean, this is just you know. Well, as far as the shopping thing is concerned, of course, what I object to is is being tracked and having our privacy invaded. And the bottom line of all of this is this extreme desire of all of these people to control.
 
 [02:46:25] Art Bell:  
 But you know, ma'am, it's going to happen as well as I do. I mean, we can both screech against it all we want. You're not going to stop forward progress. All of history shows you that.
 
 [02:46:35] Caller 21:  
-But we we should not stop screeching though, because that might retard things and make them think a little bit.
+But we should not stop screeching though, because that might retard things and make them think a little bit.
 
 [02:46:43] Art Bell:  
-Well, okay, it's perhaps a screech in in the night.
+Well, okay, it's perhaps a screech in the night.
 
 [02:46:49] Caller 21:  
 Well, but I don't think I'm alone.
@@ -3106,7 +3103,7 @@ Thank you.
 [02:46:54] Art Bell:  
 I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 8:  
+[02:47:13] Unknown Speaker 5:  
 Yeah.
 
 [02:47:14] Art Bell:  
@@ -3182,7 +3179,7 @@ What about it, Jan?
 Okay, I'm going to do a one-minute quickie here. Okay.
 
 [02:48:48] Jan Newcombe Hodges:  
-All right. Let's say we develop a camera that can take a photograph, not an X-ray, a photograph in a attosecond or in one quadrillionth of a second.
+All right. Let's say we develop a camera that can take a photograph, not an X-ray, a photograph in an attosecond or in one quadrillionth of a second.
 
 [02:48:56] Art Bell:  
 Yes, sir.
@@ -3260,7 +3257,7 @@ Yep.
 I'm looking up. Thank you.
 
 [02:51:08] Art Bell:  
-God bless you. Take care. All right, we we don't want to have more time. Gosh. Tamashii, right? A Primer for Tomorrow. Your book, you will personally autograph.
+God bless you. Take care. All right, we don't want to have more time. Gosh. Tamashii, right? A Primer for Tomorrow. Your book, you will personally autograph.
 
 [02:51:20] Jan Newcombe Hodges:  
 Yes, I will personally autograph 8 million copies.
@@ -3269,7 +3266,7 @@ Yes, I will personally autograph 8 million copies.
 And all they have to do is go to your website, which is
 
 [02:51:27] Jan Newcombe Hodges:  
-Www. Tamashii. T-A-M-A-S-H-I-I. You can do it. Biz or dot com. There's two sites. Biz or com.
+`www.tamashii`, T-A-M-A-S-H-I-I. You can do it .biz or .com. There's two sites. Biz or com.
 
 [02:51:41] Art Bell:  
 Okay, Professor, it has been a pleasure to have you here.
