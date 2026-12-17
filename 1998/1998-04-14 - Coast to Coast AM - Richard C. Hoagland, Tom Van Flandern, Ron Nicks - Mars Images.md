@@ -581,7 +581,7 @@ But did you notice in his offhand remarks he talked about them sending him to Ma
 Right.
 
 [01:27:58] Richard C. Hoagland:  
-That's a 6 p.m. event. It's a social hour. Then a 7 p.m. program. I'm going to be showing the enhancements of these images and some pretty amazing things up close and personal. If people want to call for information as to how to get tickets, they can call our 800 number, which is 888 338-8581. That's 888-338-8581.
+That's a 6 p.m. event. It's a social hour. Then a 7 p.m. program. I'm going to be showing the enhancements of these images and some pretty amazing things up close and personal. If people want to call for information as to how to get tickets, they can call our 800 number, which is 888-338-8581. That's 888-338-8581.
 
 [01:28:23] Art Bell:  
 That's actually the Art Bell Chat Club, there, isn't it?
