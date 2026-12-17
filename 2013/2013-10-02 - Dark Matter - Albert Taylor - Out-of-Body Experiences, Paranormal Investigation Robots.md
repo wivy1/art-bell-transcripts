@@ -1321,7 +1321,7 @@ Well, there are some cases. It depends on the situation. Stress can, like abuse,
 [03:09:15] Art Bell:  
 Yeah, I can see that. In other words, you'd want to escape. You'd want to be away, and that would be the will that would carry you. Calling
 
-[03:09:23] Unknown Speaker 4:  
+[03:09:23] Caller 14:  
 Right.
 
 [03:09:23] Caller 14:  
@@ -1345,7 +1345,7 @@ Thank you very much, and take care. Let's go here and say hello. You're on with 
 [03:11:44] Caller 15:  
 Hello. Hi, Art. Doctor Taylor and your Roswells.
 
-[03:11:46] Unknown Speaker 5:  
+[03:11:46] Unknown Speaker 4:  
 Hello.
 
 [03:11:47] Art Bell:  
