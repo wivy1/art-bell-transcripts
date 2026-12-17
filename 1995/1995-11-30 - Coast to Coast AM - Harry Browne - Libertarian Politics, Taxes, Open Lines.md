@@ -1446,10 +1446,10 @@ All right, sir.
 Now that's a heavy statement.
 
 [02:24:42] Art Bell:  
-Don't go away and leave me. I've got to go away and leave you because I have things to do, sir. It's
+Don't go away and leave me. I've got to go away and leave you because I have things to do, sir.
 
 [02:24:47] Caller 14:  
-Awfully hard to reach you, but I. I understand. How does how does the socialist get in to us? He got another phone number or something.
+It's awfully hard to reach you, but I. I understand. How does how does the socialist get in to us? He got another phone number or something.
 
 [02:24:53] Art Bell:  
 Ah, nobody has another phone number. All my I have no private phone numbers. Period.
