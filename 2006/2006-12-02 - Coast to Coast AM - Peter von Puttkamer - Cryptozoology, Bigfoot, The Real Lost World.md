@@ -559,7 +559,7 @@ Here's here's a question, just off the hip, before we get to this this big thing
 [01:25:55] Peter von Puttkamer:  
 Well, I don't know. I don't think that would have gone across too well with the Venezuelan paramilitary forces that are ever present when you're down there.
 
-[01:26:07] Unknown Speaker 1:  
+[01:26:07] Art Bell:  
 Yeah,
 
 [01:26:08] Art Bell:  
