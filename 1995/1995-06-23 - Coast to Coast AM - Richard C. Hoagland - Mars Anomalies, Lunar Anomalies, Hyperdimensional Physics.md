@@ -2121,14 +2121,8 @@ Okay.
 [01:54:48] Art Bell:  
 All right, Richard C. Hoagland. Richard C. Hoagland indeed is here. And we're going to move on now, as you can quickly tell, to the moon. Coming up next on CBC.
 
-[01:54:58] Unknown Speaker 3:  
-Art
-
-[01:55:06] Unknown Speaker 5:  
-Bell
-
 [01:55:26] Ross Mitchell:  
-Is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:49] Art Bell:  
 This has been a very, very interesting show so far because while we have retrenched a lot of ground we've covered previously, it's been with a lot of new information. And as someone once said, "you ain't seen nothing yet," because here comes the moons.
@@ -2500,7 +2494,7 @@ Oh yeah.
 [02:17:29] Art Bell:  
 Yeah. Yeah.
 
-[02:17:29] Unknown Speaker 6:  
+[02:17:29] Unknown Speaker 5:  
 And
 
 [02:17:30] Richard C. Hoagland:  
@@ -3562,7 +3556,7 @@ Good morning.
 [03:06:04] Caller 4:  
 Can I ask something slightly more esoteric?
 
-[03:06:07] Unknown Speaker 7:  
+[03:06:07] Unknown Speaker 6:  
 Sure.
 
 [03:06:08] Caller 4:  
