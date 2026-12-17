@@ -2470,7 +2470,10 @@ Please do.
 I do not know the technology. It's not. It's an extremely simple procedure to do.
 
 [01:53:35] Art Bell:  
-Yeah, that's exactly what I thought. I'll tell you what I want to do. I want to thank you for the call. I want to play that segment for my audience. It occurred not very long ago, and you'll hear. Listen to the tone of this guy's voice. Listen very carefully to the tone of his voice, and then at the end of the call, we went off. I mean, we went off the air. 400 affiliates gone, like that. That's the truth. At the end of this call, and you tell me about that timing. Now listen very carefully. Up at the network, go ahead and roll that call. On my Area 51 line, you're on the air. Hello.
+Yeah, that's exactly what I thought. I'll tell you what I want to do. I want to thank you for the call. I want to play that segment for my audience. It occurred not very long ago, and you'll hear. Listen to the tone of this guy's voice. Listen very carefully to the tone of his voice, and then at the end of the call, we went off. I mean, we went off the air. 400 affiliates gone, like that. That's the truth. At the end of this call, and you tell me about that timing. Now listen very carefully. Up at the network, go ahead and roll that call.
+
+[01:54:12] Art Bell (recording, aired 1997-09-11):  
+On my Area 51 line, you're on the air. Hello.
 
 [01:54:16] Caller 21 (recording, aired 1997-09-11):  
 Hello, Art.
@@ -2491,7 +2494,7 @@ Area 51.
 Yeah, that's right. Were you an employee or are you now?
 
 [01:54:32] Caller 21 (recording, aired 1997-09-11):  
-I a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're-they're-they're going to-they'll triangulate on this position really, really soon.
+I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're-they're-they're going to-they'll triangulate on this position really, really soon.
 
 [01:54:55] Art Bell (recording, aired 1997-09-11):  
 So you can't spend a lot of time on the phone. So give us something quick.
