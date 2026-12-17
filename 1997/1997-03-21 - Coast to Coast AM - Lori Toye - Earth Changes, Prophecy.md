@@ -1870,7 +1870,7 @@ In ice in the form of ice.
 [02:38:02] Lori Toye:  
 Well, that's prophecy to melt, and new lands will emerge off of the South Pole. Wow.
 
-[02:38:10] Unknown Speaker 6:  
+[02:38:10] Caller 17:  
 Okay.
 
 [02:38:10] Art Bell:  
