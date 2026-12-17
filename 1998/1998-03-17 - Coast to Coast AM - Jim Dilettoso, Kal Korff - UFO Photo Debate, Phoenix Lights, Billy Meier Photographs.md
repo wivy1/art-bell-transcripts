@@ -95,7 +95,7 @@ All right, Kal. I don't agree with that. All right, Kal. I believe it is a posit
 Very quickly, Kal. Is there any way looking at the older set of photographs that Jim is talking about, without the negatives, without going over there, can you still examine them and declare them, in your opinion, to be a hoax? And if so, how?
 
 [00:12:29] Kal Korff:  
-If you find evidence of a hoax, yes. But if you find no evidence of a hoax, just that doesn't mean they're real because without original negatives, you can't. But UFO photographs by themselves are not necessarily proof of extraterrestrial spacecraft. If you don't find a it doesn't mean one isn't there. The film itself has limited resolution, and it could always be some large model. You don't know, but you'd need original negatives. If the best and clearest photos, which are in the book, there's over 115 of them in there, and these came from Billy Meier's negatives from an individual that used to manage Meier's photo albums, and that's the best copies we have until if and when the negatives ever resurface.
+If you find evidence of a hoax, yes. But if you find no evidence of a hoax, just that doesn't mean they're real because without original negatives, you can't. But UFO photographs by themselves are not necessarily proof of extraterrestrial spacecraft. If you don't find a string, it doesn't mean one isn't there. The film itself has limited resolution, and it could always be some large model. You don't know, but you'd need original negatives. If the best and clearest photos, which are in the book, there's over 115 of them in there, and these came from Billy Meier's negatives from an individual that used to manage Meier's photo albums, and that's the best copies we have until if and when the negatives ever resurface.
 
 [00:13:11] Jim Dilettoso:  
 Well, that's your allegation that he used to manage, because isn't he now deceased? And you met with his wife.
@@ -242,7 +242,7 @@ Have you held Billy Meier's camera?
 It doesn't exist anymore, Jim.
 
 [00:27:34] Jim Dilettoso:  
-What did you say in an interview? You have not. Didn't you say in an interview with Mr. Tom Tulane, in order to analyze photos which present a challenge need the original negatives and camera, which we must study because no two cameras are the same.
+What did you say in an interview? You have not. Didn't you say in an interview with Mr. Tom Tulane, in order to analyze photos which present a challenge to study, we not only need the original negatives and camera, which we must study because no two cameras are the same.
 
 [00:27:52] Kal Korff:  
 What I was referring to, Jim, and I think you know this, is if you analyze a photograph and you find no evidence of a hoax, the next thing you have to do is look at the camera that took it. In my case, there was no camera to look at, and I never said the photos were real. You have done that, saying they're real, and you've had no negative, and you've never been to the location to take measurements. You also don't know.
@@ -275,7 +275,7 @@ Okay, so let's stick to you know this.
 Yes, okay, now back to one thing. Can you tell me when you actually report? How did you determine what hardware, what software? Where did you go to determine that they were a hoax?
 
 [00:29:43] Kal Korff:  
-Jim, there's more than one answer to that because there's a wide variety of pictures. Again, let me finish and please interrupt me.
+Jim, there's more than one answer to that because there's a wide variety of pictures. Again, let me finish and please don't interrupt me.
 
 [00:29:49] Kal Korff:  
 I'm trying not to interrupt you.
@@ -296,7 +296,7 @@ So all I'm saying is, is that if you take the very first photo, you don't need a
 Yeah, let's nail that down. What are we referring to? Which photograph?
 
 [00:30:21] Kal Korff:  
-The very. If you look in chapter four of my book, the very first photo series that Meier took in January of 1975 when he first met Semjase. Okay, that's a key sequence of photos because if he faked the very first pictures, one has to wonder whether he had a contact at all. And you know, I don't have a problem with people claiming they're in contact with aliens. Not at all. My is if somebody makes claims that they are and takes pictures of the said event, and those pictures don't hold up because the object is in focus and everything that's behind it is out of focus.
+The very. If you look in chapter four of my book, the very first photo series that Meier took in January of 1975 when he first met Semjase. Okay, that's a key sequence of photos because if he faked the very first pictures, one has to wonder whether he had a contact at all. And you know, I don't have a problem with people claiming they're in contact with aliens. Not at all. My concern is if somebody makes claims that they are and takes pictures of the said event, and those pictures don't hold up because the object is in focus and everything that's behind it is out of focus.
 
 [00:30:57] Art Bell:  
 Hold tight, both of you. Thank you. In order that we might understand, since not everybody has your book or can see the photo.
@@ -317,7 +317,7 @@ That's not correct.
 Well, it is correct. Switzerland.
 
 [00:31:28] Jim Dilettoso:  
-That's not the series we're talking confused, but I would just like to know how you tested that picture to arrive at the conclusion that it's a small model.
+That's not the series we're talking about. I am confused, but I would just like to know how you tested that picture to arrive at the conclusion that it's a small model.
 
 [00:31:38] Art Bell:  
 Good question.
@@ -491,7 +491,7 @@ I would give more regard to your book in my bathroom.
 Well, apparently not because you haven't even opened it, Jim.
 
 [00:45:22] Art Bell:  
-All right, but again, we're arguing about we know he hasn't read the book, and you both seen the same photographs. One believing they're absolutely genuine, the other believing they're absolutely a hoax.
+All right, but again, we're arguing about we know he hasn't read the book, and you've both seen the same photographs. One believing they're absolutely genuine, the other believing they're absolutely a hoax.
 
 [00:45:33] Jim Dilettoso:  
 And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did, Jim.
@@ -611,7 +611,7 @@ Yes, that's correct. I was Kal. Not a major participant.
 I'm sorry, Kal. Did I not invite you to upload photographs?
 
 [00:52:27] Kal Korff:  
-You asked me for a of the cover of the book.
+You asked me for images of the cover of the book.
 
 [00:52:31] Art Bell:  
 No, Kal. I said I gave you my webmaster's address, and I said send him any photographs you would like supporting your story.
@@ -1457,7 +1457,7 @@ Good.
 I'm calling right down the road from Jim.
 
 [01:57:15] Art Bell:  
-All right. Neighbors. And do you ask all that far? What do you have to contribute, Jeff?
+All right. Neighbors. And do you have to go that far? What do you have to contribute, Jeff?
 
 [01:57:20] Jeff Erskine:  
 Well, I'll tell you what, Art. I prefer to be called Erskine, but Erskine.
@@ -2318,7 +2318,7 @@ Yeah.
 Well, it says here, did you say that, Jim, to Channel Ten?
 
 [02:42:39] Jim Dilettoso:  
-Yeah, I did, and I stand by that. I stand by the fact that for about a year we had here at our facility involving dozens of people beyond me. Okay, where we were designing, and it was our design used to prototype the system, which was then used by Digital Domain and Mister Hoffman at Digital Domain. And I last week had some contention about did we build the piano or did we play the piano?
+Yeah, I did, and I stand by that. I stand by the fact that for about a year we had meetings here at our facility involving dozens of people beyond me. Okay, where we were designing, and it was our design used to prototype the system, which was then used by Digital Domain and Mister Hoffman at Digital Domain. And I last week had some contention about did we build the piano or did we play the piano?
 
 [02:43:08] Kal Korff:  
 Well,
@@ -2528,7 +2528,7 @@ Okay, Art. Yes. This is Roger from Chula Vista, California. I have a challenge f
 I have one right here.
 
 [03:01:17] Caller 4 (Roger):  
-Yeah. Well, I had a poster, a wall poster up there, and on there explained that the portals would light up when the craft was energized, and was dark on a portal, and a white lettering on, and says that there was these.
+Yeah. Well, I had a poster, a wall poster up there, and on there it explained that the portals would light up when the craft was energized, and was dark on a portal, and a white lettering on, and says that there was these.
 
 [03:01:35] Art Bell:  
 What is your question?
