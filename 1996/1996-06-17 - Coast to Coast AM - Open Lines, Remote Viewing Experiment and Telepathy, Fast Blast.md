@@ -2993,7 +2993,7 @@ Clinton, divorce Hillary, marry Princess Di. Art. what's your date of birth, you
 I was born on Camp Lejeune in North Carolina. I was born at twelve fifty, twelve fifty three, I think, in the afternoon, June seventeenth, nineteen forty five. West of the Rockies, you're on the air.
 
 [02:18:36] Caller 69:  
-I got two quick comments. I'm calling from Alaska, and KE and I is no longer on the water. They moved into the Diamond Center. And number two, anybody but Clinton in ' 96.
+I got two quick comments. I'm calling from Alaska, and KE and I is no longer on the water. They moved into the Diamond Center. And number two, anybody but Clinton in '96.
 
 [02:18:46] Art Bell:  
 All right, first-time caller line, you're on the air.

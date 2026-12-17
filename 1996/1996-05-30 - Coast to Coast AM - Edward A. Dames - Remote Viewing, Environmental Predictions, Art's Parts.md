@@ -246,7 +246,7 @@ I know.
 I'll tell you, this year has been weird. Now, I think something arguably is going on. If you combine the hurricane season last year and the tornado season so far this year, and presuming that the people who produced Twister are not able to control the weather to hype their movie, something weird is going on.
 
 [00:33:20] Caller 4 (Corey):  
-Yeah, I think something is. I was in one and back in like ' 92 in a town nearby where I'm from is Wichita, but suburb is Andover,
+Yeah, I think something is. I was in one and back in like '92 in a town nearby where I'm from is Wichita, but suburb is Andover,
 
 [00:33:34] Art Bell:  
 Which is

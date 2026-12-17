@@ -275,7 +275,7 @@ Well, that's a possibility. Although I think the evidence for it is pretty stron
 Are you going to talk about the redshift?
 
 [00:38:07] Richard Berendzen:  
-Well, the redshift implies that the universe is getting larger. It doesn't necessarily imply that there was a big bang. I mean, Fred Hoyle over in England, for example, proposed way back in the ' 40s that there was a steady state model that the universe has been around forever and that matter is continuously coming into being.
+Well, the redshift implies that the universe is getting larger. It doesn't necessarily imply that there was a big bang. I mean, Fred Hoyle over in England, for example, proposed way back in the '40s that there was a steady state model that the universe has been around forever and that matter is continuously coming into being.
 
 [00:38:24] Art Bell:  
 Yes, I would agree with the man I had on last night. Yeah,
@@ -881,7 +881,7 @@ I got that directly from him. That isn't made up, reconstructed, suggested by th
 Well, there's there's more. There's Goldwater and Lemay. I've got that on tape.
 
 [01:36:14] Stanton Friedman:  
-Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the five on Ninth. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in ' 47.
+Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the five on Ninth. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in '47.
 
 [01:36:38] Art Bell:  
 That's right.
@@ -1040,7 +1040,7 @@ I won't tell anybody who says, "Oh, I can make that." Yeah, go ahead, show me.
 All right, there are several
 
 [01:52:42] Stanton Friedman:  
-Possibilities here. If it really was from skin, and if this device used not jet engines, obviously, or internal combustion engines, if there was, say, an electromagnetic or magneto aerodynamic system, and I've been talking about such systems since the late ' 60s in my congressional testimony, because there is work that points in that direction. If there were, then it may have very peculiar electrical and magnetic properties. one major possibility. There's a lot of work showing if you can create electric and magnetic fields at the right orientation to each other, you can control heating, drag, lift, radar profile, a whole bunch of other things by running a current through the outer boundary of whatever you got going up there. So that's one possibility. Another is that it may fulfill one of the objectives that you need. For example, heat protection. It could be. I don't know of any superconductor made out of just those two metals, but there are special superconducting materials which allow for the passage of a very high current, the creation of a big magnetic field, etc., that are made out of bismuth compounds, but that these aren't compounds as far as we can tell.
+Possibilities here. If it really was from skin, and if this device used not jet engines, obviously, or internal combustion engines, if there was, say, an electromagnetic or magneto aerodynamic system, and I've been talking about such systems since the late '60s in my congressional testimony, because there is work that points in that direction. If there were, then it may have very peculiar electrical and magnetic properties. one major possibility. There's a lot of work showing if you can create electric and magnetic fields at the right orientation to each other, you can control heating, drag, lift, radar profile, a whole bunch of other things by running a current through the outer boundary of whatever you got going up there. So that's one possibility. Another is that it may fulfill one of the objectives that you need. For example, heat protection. It could be. I don't know of any superconductor made out of just those two metals, but there are special superconducting materials which allow for the passage of a very high current, the creation of a big magnetic field, etc., that are made out of bismuth compounds, but that these aren't compounds as far as we can tell.
 
 [01:54:07] Art Bell:  
 Where is bismuth in the elemental table? Do you know?

@@ -1469,7 +1469,7 @@ Charles is.
 Charles
 
 [01:23:53] Caller 12:  
-Was laying in bed when that one hit St. Louis in ' 88, but it just kind of shook things a
+Was laying in bed when that one hit St. Louis in '88, but it just kind of shook things a
 
 [01:23:56] Art Bell:  
 Little bit. Charles is a very unusual person.
@@ -2993,7 +2993,7 @@ Just fine. I was just calling. This is my way. I guess you know it's the first t
 Yes, sir.
 
 [02:43:34] Caller 38 (Lee):  
-There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late ' 60s.
+There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late '60s.
 
 [02:43:58] Art Bell:  
 Yes.

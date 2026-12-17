@@ -1006,7 +1006,7 @@ Off.
 Thank you.
 
 [01:38:35] Caller 17 (Bill):  
-Art, this is Bill in Redding, and I called you all two and a half, a little better years ago. Started to tell you something about an experiment that was done in 1952, and the scientist came out of Roswell. Pieces you've got, and about what Boeing was experimenting with now, with a plane that takes and takes off conventionally, and then goes into the ionosphere and refuels. This was an experiment that was done in ' 52 with three scientists, and they done a full mock-up. Now, the men are still alive, and the experiment is going on now.
+Art, this is Bill in Redding, and I called you all two and a half, a little better years ago. Started to tell you something about an experiment that was done in 1952, and the scientist came out of Roswell. Pieces you've got, and about what Boeing was experimenting with now, with a plane that takes and takes off conventionally, and then goes into the ionosphere and refuels. This was an experiment that was done in '52 with three scientists, and they done a full mock-up. Now, the men are still alive, and the experiment is going on now.
 
 [01:39:27] Art Bell:  
 Where?
@@ -1966,7 +1966,7 @@ Yes, sir. Well, it's been nice talking to you. I can't think of anything to atta
 What battle?
 
 [02:16:48] Caller 29:  
-I told you when when you was all hyped up on that ' 94 election. Gosh darn, you should.
+I told you when when you was all hyped up on that '94 election. Gosh darn, you should.
 
 [02:16:53] Art Bell:  
 I was. That was a very interesting election. This one's boring.
@@ -1993,7 +1993,7 @@ I say it. Say it again.
 I am not a communist.
 
 [02:17:37] Art Bell:  
-All right, thank you. We'll see how that settles in on the audience. Yeah, that's true. I was very excited in ' 94, even ' 92, but I'm not excited about this election. I'm just not. Not excited by Bob Dole. I'm not excited by Bill Clinton. I don't even see what the campaign is really going to be about. Maybe it will get exciting, but that moment has not yet arrived. I am, more or less, crushingly at the moment bored by politics. How many of you feel the same way? How many of you? I'm just bored. I don't see any, a decisively cutting, issues or difference between the candidates. With regard to things that do matter like Medicare, they're both out to lunch and lying their butts off to us. You know, it's going down in the out years anyway. no matter what they do, not tackling the really difficult issues of the economy and the debt and what it's going to do. They're not even talking about that. There is a mutually agreed pact, I believe, not to talk about the really important issues, and so I'm bored. It's absolutely boring. First time caller line, you're on the air. Hi. Going once.
+All right, thank you. We'll see how that settles in on the audience. Yeah, that's true. I was very excited in '94, even '92, but I'm not excited about this election. I'm just not. Not excited by Bob Dole. I'm not excited by Bill Clinton. I don't even see what the campaign is really going to be about. Maybe it will get exciting, but that moment has not yet arrived. I am, more or less, crushingly at the moment bored by politics. How many of you feel the same way? How many of you? I'm just bored. I don't see any, a decisively cutting, issues or difference between the candidates. With regard to things that do matter like Medicare, they're both out to lunch and lying their butts off to us. You know, it's going down in the out years anyway. no matter what they do, not tackling the really difficult issues of the economy and the debt and what it's going to do. They're not even talking about that. There is a mutually agreed pact, I believe, not to talk about the really important issues, and so I'm bored. It's absolutely boring. First time caller line, you're on the air. Hi. Going once.
 
 [02:19:08] Caller 30 (Ron):  
 Hello.
@@ -2071,7 +2071,7 @@ Golly, so sick of it.
 I just can't get engaged. There's nothing to grab onto.
 
 [02:21:54] Caller 31 (Eric):  
-But you know, I was I was pretty hyped up about the ' 92 election, and I was in college at the time. And you know, I wrote an article in the paper and all that. And my cousins and all my family out in Virginia, they're all that side of the family is like real liberal, and then my side, my mother and my father and everybody, we're all real conservative. So every time we go out there and into Virginia, it's like a big joke that oh, don't talk politics, we'll get into a big argument. Now, out there, last time we went out there in ' 92, we did get into a big argument about it. But last time we went out there last year, everybody was just like, "Ah, we're bored of it."
+But you know, I was I was pretty hyped up about the '92 election, and I was in college at the time. And you know, I wrote an article in the paper and all that. And my cousins and all my family out in Virginia, they're all that side of the family is like real liberal, and then my side, my mother and my father and everybody, we're all real conservative. So every time we go out there and into Virginia, it's like a big joke that oh, don't talk politics, we'll get into a big argument. Now, out there, last time we went out there in '92, we did get into a big argument about it. But last time we went out there last year, everybody was just like, "Ah, we're bored of it."
 
 [02:22:32] Art Bell:  
 Yeah,
@@ -2221,7 +2221,7 @@ No, no, I'm not making a prediction. This is based on a fantastic set of mathema
 I understand. Okay,
 
 [02:28:07] Caller 33:  
-But the second thing is, I've had this theory about gravity since I think back in ' 65. I was checking my notes, and I think ' 65 or ' 68 that gravity pushes you down instead of pulling you down. That it's the combination of all electromagnetic propagation in the universe. And you know, if that's true, then it does explain the 180 degree turns that vehicles can make because once you use that type of propulsion, you're not even aware of any movement because it pushes on every particle of your being at the same time.
+But the second thing is, I've had this theory about gravity since I think back in '65. I was checking my notes, and I think '65 or '68 that gravity pushes you down instead of pulling you down. That it's the combination of all electromagnetic propagation in the universe. And you know, if that's true, then it does explain the 180 degree turns that vehicles can make because once you use that type of propulsion, you're not even aware of any movement because it pushes on every particle of your being at the same time.
 
 [02:28:40] Art Bell:  
 It was a fascinating presentation.
@@ -2646,7 +2646,7 @@ Is it? Did he? Did he say where? Whereabouts in the country that it was?
 We will specifically inquire about that. No, he didn't say exactly where. But I have a feeling it's probably going to be the farm belt.
 
 [02:51:22] Caller 41 (Dan):  
-Yeah, yeah. My mom was telling me it looked like they're going to have another dust bowl, like the ' 30s or
+Yeah, yeah. My mom was telling me it looked like they're going to have another dust bowl, like the '30s or
 
 [02:51:27] Art Bell:  
 Something. ABC did a big story on it. Said it's turning

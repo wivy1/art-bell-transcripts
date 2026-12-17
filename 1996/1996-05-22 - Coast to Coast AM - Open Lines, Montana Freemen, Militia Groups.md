@@ -1734,7 +1734,7 @@ Art, I'm going to suggest something that's going to tail your chupacabra into in
 Oh. Oh
 
 [01:56:23] Caller 24:  
-Yeah. Well, I study scripture and prophecy and have been for years, and I bet you it'll be before ' 99, and it may very well be in ' 97.
+Yeah. Well, I study scripture and prophecy and have been for years, and I bet you it'll be before '99, and it may very well be in '97.
 
 It'll be in the winter time, and it'll be in the Sabbath day, and that'll be the beginning of this world government silliness.
 

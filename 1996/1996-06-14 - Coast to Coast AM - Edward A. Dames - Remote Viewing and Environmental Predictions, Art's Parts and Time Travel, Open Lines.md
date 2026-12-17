@@ -32,7 +32,7 @@ Only in the very elite units. Some of the the the sexier jobs in the military, a
 And what were these units?
 
 [00:05:47] Edward A. Dames:  
-Let's see. The last one, just prior to my retirement, ' 91, I cannot talk about. The two prior to that were very interesting. The first, beginning in 1980, 1979. I'm sorry, 1983, 1980. Actually, had me as a targeting officer at the officer of the Secretary of Defense level, at the national agency level. My job there was to choose from among America's intelligence collection priorities, mostly those were weapons of mass destruction, foreign weapons of mass destruction, and to select targets, and to engineer penetration missions using any means at my disposal and carte blanche when it came to funding.
+Let's see. The last one, just prior to my retirement, '91, I cannot talk about. The two prior to that were very interesting. The first, beginning in 1980, 1979. I'm sorry, 1983, 1980. Actually, had me as a targeting officer at the officer of the Secretary of Defense level, at the national agency level. My job there was to choose from among America's intelligence collection priorities, mostly those were weapons of mass destruction, foreign weapons of mass destruction, and to select targets, and to engineer penetration missions using any means at my disposal and carte blanche when it came to funding.
 
 [00:06:38] Art Bell:  
 When
