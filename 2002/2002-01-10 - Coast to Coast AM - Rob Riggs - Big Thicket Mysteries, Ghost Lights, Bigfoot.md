@@ -1061,7 +1061,7 @@ Yeah. Now you go over to Louisiana, and they will tell you that there are wizard
 No, it's interesting to take the mythology and put it together with the real world reports, and there's probably something there. No,
 
 [01:11:20] Rob Riggs:  
-I'll tell you. I'll tell you something else interesting. I there's another place where the wild man is not only seen on the back road in the Big Thicket. It's actually seen in a large area.
+I'll tell you. I'll tell you something else interesting. I there's another place where the wild man is not only seen on the Bragg Road in the Big Thicket. It's actually seen in a large area.
 
 [01:11:31] Art Bell:  
 Right.
@@ -1619,7 +1619,7 @@ And I've been sitting in a deer blind, looking down a pipeline, and seeing a man
 Right. Can you describe those noises?
 
 [01:40:29] Caller 3 (Travis):  
-It they a lot like the howling Art was playing earlier. It was real faint though. I mean, I couldn't.
+It would sound a lot like the howling Art was playing earlier. It was real faint though. I mean, I couldn't.
 
 [01:40:37] Rob Riggs:  
 Like in the distance?
