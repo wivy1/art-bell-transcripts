@@ -1090,31 +1090,31 @@ Uh huh.
 I listen to you usually on WLS, but it's in and out. And tonight you mentioned twelve ten, and I turned it over, and there you were,
 
 [01:13:24] Art Bell:  
-Loud and clear. They must have. All right. Well, thank you very much. I'll tell you, they must have some kind of pattern then, because the pattern you know they have what's called a pattern book and it it's very old I don't think you can get them anymore my boss has one and we looked up the pattern for Philadelphia and it showed a very nice circle which seemed to cut through Vermont and New Hampshire and to eastern Ohio and then down across the top third of North Carolina and then of course out to sea apparently with a good radio why that is an understated pattern east of the Rockies you're on the air hi
+Loud and clear. They must have. All right. Well, thank you very much. I'll tell you, they must have some kind of pattern then, because the pattern, you know, they have what's called a pattern book, and it it's very old. I don't think you can get them anymore. My boss has one, and we looked up the pattern for Philadelphia, and it showed a very nice circle which seemed to cut through Vermont and New Hampshire and to eastern Ohio and then down across the top third of North Carolina and then, of course, out to sea. Apparently, with a good radio, why, that is an understated pattern. East of the Rockies, you're on the air. Hi.
 
 [01:14:04] Caller 23 (Nancy):  
-Hi Art Bell
+Hi, Art Bell.
 
 [01:14:05] Art Bell:  
-Yes
+Yes.
 
 [01:14:06] Caller 23 (Nancy):  
-Yes this is Nancy from New York
+Yes, this is Nancy from New York.
 
 [01:14:08] Art Bell:  
-Well hello Nancy from New York where in New York Nance
+Well, hello, Nancy from New York. Where in New York, Nance?
 
 [01:14:11] Caller 23 (Nancy):  
-Long Island
+Long Island.
 
 [01:14:12] Art Bell:  
-Long Island
+Long Island.
 
 [01:14:13] Caller 23 (Nancy):  
-Yes
+Yes.
 
 [01:14:13] Art Bell:  
-All right
+All right.
 
 [01:14:14] Caller 23 (Nancy):  
 I could not resist talking to you about the mouse food.
