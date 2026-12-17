@@ -773,31 +773,28 @@ This is Jeff. I'm calling from Toronto.
 Hey, Jeff.
 
 [01:02:02] Caller 10 (Jeff):  
-I don't want to appear for some of your your American patriot listeners to be American bashing or slagging you as a country. But the thing is, is that I'm as as an outsider looking in, I'm really getting sick and tired of you guys not walking the walk, as opposed to just talking the talk.
+I don't want to appear for some of your American patriot listeners to be American bashing or slagging you as a country. But the thing is, is that I'm as an outsider looking in, I'm really getting sick and tired of you guys not walking the walk, as opposed to just talking the talk.
 
 [01:02:24] Art Bell:  
-All
+All right.
 
 [01:02:24] Caller 10 (Jeff):  
-Right. You always present yourself as being the world leaders.
-
-[01:02:27] Art Bell:  
-What
+You always present yourself as being the world leaders.
 
 [01:02:27] Caller 10 (Jeff):  
-Would I would like to really genuinely see you guys doing something from an entrepreneurial standpoint of being the leaders that you always purport yourself as
+What would... I would like to really genuinely see you guys doing something from an entrepreneurial standpoint of being the leaders that you always purport yourself as being.
 
 [01:02:39] Art Bell:  
-Being. Give me an example.
+Give me an example.
 
 [01:02:40] Caller 10 (Jeff):  
-Well, the thing is, is that you. It's so it's so difficult for for for us here in Canada, knowing that we've got so much natural resources that you guys are just clamoring for because you're not prepared to bite the bullet and be. in your in your consumption. Now, unfortunately, because we are more of a Nordic country than you are, in as much as we have to deal with the the meteorological conditions, we actually consume on a per capita basis more energy than you guys do, only because we have to heat our homes. Now, the thing is, is that you've got this the the automobile industry that we know in North America runs everything, virtually the whole economy.
+Well, the thing is, is that you. It's so difficult for us here in Canada, knowing that we've got so much natural resources that you guys are just clamoring for because you're not prepared to bite the bullet and be conserving in your consumption. Now, unfortunately, because we are more of a Nordic country than you are, in as much as we have to deal with the meteorological conditions, we actually consume on a per capita basis more energy than you guys do, only because we have to heat our homes. Now, the thing is, is that you've got this the automobile industry that we know in North America runs everything, virtually the whole economy.
 
 [01:03:40] Art Bell:  
 You began your call by saying we need to walk the walk. What do you mean by that? You want us to do what?
 
 [01:03:46] Caller 10 (Jeff):  
-I want to see you guys coming out with technology. Don't don't go around the rest of the world throwing your might around, trying to show you know induce people into participating in democracies if they don't want to do it. For instance, Iraq. The amount of money that you guys have spent just being there is the amount of money that your own guests that you and George Noory have had on would be more than sufficient to turn that corner and get you guys going into solar energy, into wind energy, to get you off of the dependence on on on non-renewable fossil fuels, and it just it you know like it just really really hurts me as a human being when I see just the squandering of resources.
+I want to see you guys coming out with technology. Don't go around the rest of the world throwing your might around, trying to show you know induce people into participating in democracies if they don't want to do it. For instance, Iraq. The amount of money that you guys have spent just being there is the amount of money that your own guests that you and George Noory have had on would be more than sufficient to turn that corner and get you guys going into solar energy, into wind energy, to get you off of the dependence on non-renewable fossil fuels, and it just it you know like it just really really hurts me as a human being when I see just the squandering of resources.
 
 [01:04:44] Art Bell:  
 We're squandering things here. Okay, listen, I got a break. We're at the bottom of the hour. I appreciate your call, sir. Your Canadian call. We'll be right back. From the high desert in the middle of the night, if you can't tell already, this is going to be one rock and roll kind of night. I'm looking
