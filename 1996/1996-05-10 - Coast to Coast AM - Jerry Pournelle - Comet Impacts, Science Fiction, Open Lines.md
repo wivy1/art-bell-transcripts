@@ -2837,7 +2837,7 @@ It absolutely is, and those of you on the IRC chat channel will be happy to hear
 Hi, Art.
 
 [02:42:00] Art Bell:  
-Hello,
+Hello.
 
 [02:42:00] Caller 41 (Charles):  
 Charles from St. Louis.
@@ -2846,10 +2846,10 @@ Charles from St. Louis.
 Hi, Charles.
 
 [02:42:03] Caller 41 (Charles):  
-Yes. So you're not going to hear any more from this guy that sent the Roswell debris.
+Yes. So you're not going to hear any more from this guy that sent the Roswell debris?
 
 [02:42:11] Art Bell:  
-Well, I just read you the last letter I got, and you heard it same as I did. So he he's out of it.
+Well, I just read you the last letter I got, and you heard it same as I did. So he's out of it.
 
 [02:42:19] Art Bell:  
 I read you the letter, sir. I can't tell you any more than that.
@@ -2861,7 +2861,7 @@ Okay, so you haven't heard. You don't know when we're going to hear any.
 I think we're going to have the results from the tests preliminary results anyway by Dreamland Sunday.
 
 [02:42:33] Caller 41 (Charles):  
-Oh, you will.
+Oh, you will?
 
 [02:42:34] Art Bell:  
 Oh, I think so. Yeah. Oh,
@@ -2870,7 +2870,7 @@ Oh, I think so. Yeah. Oh,
 Oh, good, good, okay. Because I was wondering about that, and I'll be listening for it.
 
 [02:42:41] Art Bell:  
-All right. Well, we'll probably have it. I mean, Linda Moulton Howe's going to be here, and I got a message from her earlier today saying, "Well, I don't. Anyway, we'll we'll probably have something for you then." She said she had something on it, so we'll see. Hey, Art, I'll bet you whatever laid that five-foot egg has a seriously bruised backside. What do you think, Richard and Covina? And that may be topped simply by Brin Marie in San Francisco, who says, "I've got pretty good guess as to the creature sounds, what the creature sounds like that laid that five-foot egg." Ouch is what she says. Yes, that would be. Of course, you know, a five-foot egg might not be a problem for a twenty-foot chicken east of the Rockies. You're on the air.
+All right. Well, we'll probably have it. I mean, Linda Moulton Howe's going to be here, and I got a message from her earlier today saying, "Well, I don't. Anyway, we'll probably have something for you then." She said she had something on it, so we'll see. "Hey, Art, I'll bet you whatever laid that five-foot egg has a seriously bruised backside. What do you think?" Richard in Covina. And that may be topped simply by Bryn Marie in San Francisco, who says, "I've got pretty good guess as to the creature sounds, what the creature sounds like that laid that five-foot egg." "Ouch" is what she says. Yes, that would be. Of course, you know, a five-foot egg might not be a problem for a 20-foot chicken. East of the Rockies, you're on the air.
 
 [02:43:28] Caller 42 (Daryl):  
 How you doing, Art?
@@ -2891,52 +2891,43 @@ When are you going to get the shortwave on?
 Well, it's in progress, sir. It involves a transatlantic satellite link, and a commissioning of a Eastern European large shortwave station. We're working on it now.
 
 [02:43:46] Caller 42 (Daryl):  
-Okay, ' cause KTRH
+Okay, 'cause KTRH always cuts us off.
 
 [02:43:47] Art Bell:  
-Always cuts us off. Well, I mean, morning shows begin.
+Well, I mean, morning shows begin.
 
 [02:43:50] Caller 42 (Daryl):  
 Yeah, well, I want to hear it all.
 
 [02:43:53] Art Bell:  
-All right, sir. All right, thank you. Tonight on Fox News, they had a report. Get this of a chupacabra attack in the city of Simar, Simar, California. Twenty chickens attacked in one night, drained of blood. Animal control officers tried to blame it on weasels, but when asked about the lack of blood in the bodies, they could not explain. Think they come up with a better explanation than that. At least the Mexico governors try. A giant bat sounded better. Man, oh man, oh man! What is going on with all of this chupacabra business? What began as a trickle has become a flood. East of the Rockies, you're on the air.
+All right, sir. All right, thank you. Tonight on Fox News, they had a report, get this, of a chupacabra attack in the city of Sylmar, Sylmar, California. 20 chickens attacked in one night, drained of blood. Animal control officers tried to blame it on weasels, but when asked about the lack of blood in the bodies, they could not explain. Think they come up with a better explanation than that. At least the Mexico governors try. A giant bat sounded better. Man, oh man, oh man! What is going on with all of this chupacabra business? What began as a trickle has become a flood. East of the Rockies, you're on the air.
 
 [02:44:37] Caller 43:  
 Good morning, Mister Bell.
 
 [02:44:38] Art Bell:  
-Hello. I
+Hello.
 
 [02:44:39] Caller 43:  
-Have three questions for you. First of all, you were born at Camp Lejeune, North Carolina, U.S. Naval Hospital. How long ago was that?
+I have three questions for you. First of all, you were born at Camp Lejeune, North Carolina, U.S. Naval Hospital. How long ago was that?
 
 [02:44:47] Art Bell:  
 In other words, you're asking my age.
 
 [02:44:49] Caller 43:  
-Well, well, you can tell me what. Like, was it like in ' 69? I
-
-[02:44:52] Caller 43:  
-Was
-
-[02:44:53] Caller 43:  
-Stationed there.
+Well, well, you can tell me what. Like, was it like in '69? I was stationed there.
 
 [02:44:53] Art Bell:  
 I was born, sir, June 17th, 1945.
 
 [02:44:58] Caller 43:  
-Oh goodness gracious! All right, that's one. Secondly, regarding the the water situation in Cheyenne, that came down over the the newslines that there is a parasite in their water.
+Oh goodness gracious! All right, that's one. Secondly, regarding the water situation in Cheyenne, that came down over the newslines that there is a parasite in their water.
 
 [02:45:12] Art Bell:  
 Well, they suspect, yes.
 
 [02:45:14] Caller 43:  
-Came
-
-[02:45:15] Caller 43:  
-Over the newswires to us.
+Came over the newswires to us.
 
 [02:45:16] Art Bell:  
 Well, I just talked to someone in Cheyenne. Give us the whole story, yes,
@@ -2954,19 +2945,13 @@ Well, maybe that's what that egg is, right?
 I hope not. It would be about the right size, though.
 
 [02:45:31] Caller 43:  
-Ah, yeah, there we go. All right, so so we here in Odessa, Texas, will be watching out for it.
+Ah, yeah, there we go. All right, so we here in Odessa, Texas, will be watching out for it.
 
 [02:45:39] Art Bell:  
 Well, Texas is the place of big, right?
 
 [02:45:42] Caller 43:  
-Yes.
-
-[02:45:43] Art Bell:  
-So
-
-[02:45:44] Caller 43:  
-We thought it was just a small Texas chicken.
+Yes. So we thought it was just a small Texas chicken.
 
 [02:45:49] Art Bell:  
 Thank you, sir.
@@ -2975,7 +2960,7 @@ Thank you, sir.
 You're welcome.
 
 [02:45:50] Art Bell:  
-Have a good morning, Odessa. K R I L, I think in Odessa. Boy, my memory's getting better. I've always had a good memory for things that I want to remember. Call letters have always been easy for me. Radio station ham calls, that kind of thing. But it's a very selective memory. Very selective. Wildcard line, you're on the air. Hi.
+Have a good morning, Odessa. K-R-I-L, I think in Odessa. Boy, my memory's getting better. I've always had a good memory for things that I want to remember. Call letters have always been easy for me. Radio station ham calls, that kind of thing. But it's a very selective memory. Very selective. Wildcard line, you're on the air. Hi.
 
 [02:46:14] Caller 44 (Elizabeth):  
 Hi, it's Elizabeth.
@@ -2990,7 +2975,7 @@ Well.
 Is that true?
 
 [02:46:28] Caller 44 (Elizabeth):  
-A right wing brother and a left-wing brother bought a radio station together.
+A right-wing brother and a left-wing brother bought a radio station together.
 
 [02:46:34] Art Bell:  
 Really?
@@ -3014,13 +2999,7 @@ But the last, the last, the very last episode was.
 Why? Why were you banned?
 
 [02:46:56] Caller 44 (Elizabeth):  
-Because they like
-
-[02:46:57] Art Bell:  
-To
-
-[02:46:57] Caller 44 (Elizabeth):  
-Use liberals for cannon fodder. What do you think?
+Because they like to use liberals for cannon fodder. What do you think?
 
 [02:47:00] Art Bell:  
 Well, I know, but why would they ban you? I mean, if you don't have anything to aim your cannon at, what fun is it?
@@ -3032,31 +3011,19 @@ Well, I haven't been banned by the left-wing brother. The last thing that happen
 Wow!
 
 [02:47:21] Caller 44 (Elizabeth):  
-And that was the end of it for now. I'm not calling that station anymore. But I
+And that was the end of it for now. I'm not calling that station anymore.
 
 [02:47:24] Art Bell:  
-Mean, what did you do to cause this? Just be yourself.
+But I mean, what did you do to cause this? Just be yourself?
 
 [02:47:29] Caller 44 (Elizabeth):  
-No, I think I defended liberalism too successfully,
-
-[02:47:34] Art Bell:  
-Which
-
-[02:47:34] Caller 44 (Elizabeth):  
-Is why I called, incidentally.
+No, I think I defended liberalism too successfully, which is why I called, incidentally.
 
 [02:47:36] Art Bell:  
 Really?
 
 [02:47:37] Caller 44 (Elizabeth):  
-Well, actually, first of all, I have to tell you that I'm very depressed,
-
-[02:47:40] Art Bell:  
-And
-
-[02:47:40] Caller 44 (Elizabeth):  
-I'm not going to stop being depressed until I can debate the quickening, until I can wrestle it to the floor, until I can drive a stake through its filthy little heart.
+Well, actually, first of all, I have to tell you that I'm very depressed, and I'm not going to stop being depressed until I can debate the quickening, until I can wrestle it to the floor, until I can drive a stake through its filthy little heart.
 
 [02:47:49] Art Bell:  
 Well, yeah, but you can't do that to something that exists. I mean, you're trying. It's like people trying to erase history.
@@ -3068,25 +3035,25 @@ I don't think so, and I think that I could. I think I could drive a stake throug
 Yes,
 
 [02:48:05] Caller 44 (Elizabeth):  
-Is because you know Charlie Liberal almost hit upon something he he missed, and you know I don't really align myself with Charlie Liberal because I don't favor his particular slant on liberalism. I don't find it vigorous, robust enough. But
+Is because you know Charlie Liberal almost hit upon something he missed, and you know I don't really align myself with Charlie Liberal because I don't favor his particular slant on liberalism. I don't find it vigorous, robust enough. But
 
 [02:48:21] Art Bell:  
-Really,
+Really?
 
 [02:48:23] Caller 44 (Elizabeth):  
-Really, but you know I've been thinking a lot about the difference between false conservatism, and I think this is what he was aiming at, and true conservatism, and there's a there's a huge difference.
+Really, but you know I've been thinking a lot about the difference between false conservatism, and I think this is what he was aiming at, and true conservatism, and there's a huge difference.
 
 [02:48:34] Art Bell:  
 Well, I was trying to explain that to him.
 
 [02:48:36] Caller 44 (Elizabeth):  
-Well, true conservatism is there there is none. I mean, it's completely evaporated from our culture. We have no true conservatism. That's why we have the Montana militia, you know, who think that they're conservatives, but they've they've made they've made a pact, they've made a covenant with YHWH. You know, they want to start a revolution. They've had a revelation.
+Well, true conservatism is... there is none. I mean, it's completely evaporated from our culture. We have no true conservatism. That's why we have the Montana militia, you know, who think that they're conservatives, but they've made a pact, they've made a covenant with YHWH. You know, they want to start a revolution. They've had a revelation.
 
 [02:48:57] Art Bell:  
 True
 
 [02:48:58] Caller 44 (Elizabeth):  
-Conservatism is not revolutionary. You know, it's not like Reverend Rush has a revelation, and you know, we're going to have a right wing revolution and all that stuff. It's not like that.
+Conservatism is not revolutionary. You know, it's not like Reverend Rush has a revelation, and you know, we're going to have a right-wing revolution and all that stuff. It's not like that.
 
 [02:49:10] Art Bell:  
 The Reverend Rush.
@@ -3095,7 +3062,7 @@ The Reverend Rush.
 You know, true conservatism is dead in our culture, and I aim to revive it.
 
 [02:49:17] Art Bell:  
-Well, you're you're trying to put a stake through all kinds of things here, aren't you?
+Well, you're trying to put a stake through all kinds of things here, aren't you?
 
 [02:49:21] Caller 44 (Elizabeth):  
 No, I'm going to revive something for us. I'm going to revive, you know, the chief virtue of true conservatism is practical wisdom. Now, don't you see that we need that in our society?
@@ -3107,7 +3074,7 @@ Practical wisdom. Yes, of course I do.
 Well, anyway, I'd like to talk to you about this another time. But anyway, congratulations on your rating success. You deserve it.
 
 [02:49:42] Art Bell:  
-Thank You.
+Thank you.
 
 [02:49:42] Caller 44 (Elizabeth):  
 Your philosophy of talk radio is perfect.
@@ -3116,16 +3083,10 @@ Your philosophy of talk radio is perfect.
 Well, it's just what it is, and yeah, it's successful.
 
 [02:49:50] Caller 44 (Elizabeth):  
-I mean,
-
-[02:49:51] Art Bell:  
-You may have a dark
-
-[02:49:52] Caller 44 (Elizabeth):  
-Mind art, but your philosophy of talk radio is above criticism.
+I mean, you may have a dark mind, Art, but your philosophy of talk radio is above criticism.
 
 [02:49:58] Art Bell:  
-All right, Elizabeth. Thank you. Take care. That's Elizabeth banned in Portland. Banned in Portland. Why do people do that? I don't know why people do that. You know, it's kind of thing where. it seems to me any talk host, and this is not a reflection, or maybe it is, on those people up there, worth their salt will take anything on. I mean, why ban people? There's only a couple reasons to ban people, and that's bad language and libelous statements. Other than that, any talk host who is not willing to accept whatever comes along is either lazy, in my opinion, or inadequate. Lazy or inadequate. That's pretty rough charge, I know, but you know this should be an open forum, and people behind microphones ought to be willing to take on whatever comes. I'm not intimidated, frightened by, or scared of whatever comes up on the phones. It's fun, and you know if it's going to be somebody yelping and scream, screaming and screeching at you because they don't agree with you, then that's what it's supposed to be all about. You know, this is not just mutual admiration society. You've got to allow that kind of stuff on the air, and if you don't, then I don't know what you're doing. Then you've got some sort of a choir out there, or the choir is the only one allowed in to say anything. It's just not good talk radio, in my opinion. But I, I think a lot of other people catch on to this. Our ratings success will ensure that. And the the other philosophy of talk radio that I have that I I feel very strongly about is that you don't limit conversations to anything in particular. You just do whatever comes up. Sure, I might stimulate you toward one topic or another, but as you well can tell from listening, anything can come up, and divert the show in any direction at all. And I wouldn't have it any other way. This too is something that if talk radio does not open itself to be more a reflection of people's lives and interests, and get a lot less preachy about politics, gonna go the way disco went, in my opinion. West of the Rockies, you're on the air. Hello.
+All right, Elizabeth. Thank you. Take care. That's Elizabeth banned in Portland. Banned in Portland. Why do people do that? I don't know why people do that. You know, it's kind of thing where it seems to me any talk host, and this is not a reflection, or maybe it is, on those people up there, worth their salt will take anything on. I mean, why ban people? There's only a couple reasons to ban people, and that's bad language and libelous statements. Other than that, any talk host who is not willing to accept whatever comes along is either lazy, in my opinion, or inadequate. Lazy or inadequate. That's pretty rough charge, I know, but you know this should be an open forum, and people behind microphones ought to be willing to take on whatever comes. I'm not intimidated, frightened by, or scared of whatever comes up on the phones. It's fun, and you know if it's going to be somebody yelping and scream, screaming and screeching at you because they don't agree with you, then that's what it's supposed to be all about. You know, this is not just mutual admiration society. You've got to allow that kind of stuff on the air, and if you don't, then I don't know what you're doing. Then you've got some sort of a choir out there, or the choir is the only one allowed in to say anything. It's just not good talk radio, in my opinion. But I think a lot of other people catch on to this. Our ratings success will ensure that. And the other philosophy of talk radio that I have that I feel very strongly about is that you don't limit conversations to anything in particular. You just do whatever comes up. Sure, I might stimulate you toward one topic or another, but as you well can tell from listening, anything can come up, and divert the show in any direction at all. And I wouldn't have it any other way. This too is something that if talk radio does not open itself to be more a reflection of people's lives and interests, and get a lot less preachy about politics, gonna go the way disco went, in my opinion. West of the Rockies, you're on the air. Hello.
 
 [02:52:36] Caller 45:  
 Hello, Art, Aberdeen, Washington.
@@ -3155,7 +3116,7 @@ Yes, I am.
 What does that mean to you?
 
 [02:52:58] Art Bell:  
-That means to me one who who would be worshipped.
+That means to me one who would be worshipped.
 
 [02:53:06] Caller 45:  
 Well, that was the original name for the Hebrew God, which is our God now.
@@ -3167,16 +3128,16 @@ One who would be worshipped, sir.
 I'm saying that that's the name of the creator.
 
 [02:53:18] Art Bell:  
-I understand
+I understand that.
 
 [02:53:18] Caller 45:  
-That, but it's a sacred word. But anyway, that's that's not what I'm really getting out here.
+But it's a sacred word. But anyway, that's not what I'm really getting at here.
 
 [02:53:23] Art Bell:  
 What are you getting?
 
 [02:53:25] Caller 45:  
-I'm getting at that these these white these right wing groups they do have that they have that name and and that's very important to them and they think that they're untouchable. They think that that name saves them from anything. And the fact of it is is that they're not really saved because they they have committed horrible crimes. They should come out for the crimes, but they they they will not ever come out. And anybody that thinks that the militias are just going to be defeated and that's all it's going to be just another thing to blow by is going to realize that it's not that at all.
+I'm getting at that these white these right wing groups they do have that they have that name and that's very important to them and they think that they're untouchable. They think that that name saves them from anything. And the fact of it is is that they're not really saved because they have committed horrible crimes. They should come out for the crimes, but they will not ever come out. And anybody that thinks that the militias are just going to be defeated and that's all it's going to be just another thing to blow by is going to realize that it's not that at all.
 
 [02:53:58] Art Bell:  
 All right, thank you. Ah, you know I've got more. I didn't want to get into that because I've got a big Oregonian article, entitled "Militias Draw Plans for War." It's the same story about Hussy, the one I read you the other night. He's the legal guy for a militia up in Oregon, ready to declare war against the military. But I am not going to end my weekend with discussion of that. We can bring this up next week. Oh, don't forget. Not to forget, please. Apollo 14 astronaut, Dr. Edgar Mitchell and Richard C. Hoagland together. 1 a.m., Wednesday morning, Pacific Coast time. One of the events of the century in radio. I have no idea how it's going to turn out. It may be very explosive, and you know, I have no way of telling. And so I'm just telling you it's going to happen. I'm not predicting outcome or anything else. Believe me, it's going to be a an event. East of the Rockies, you're on the air.
@@ -3197,7 +3158,7 @@ What do you think the difference is?
 Well, I really don't know. I just have the typical ideas about liberalism and conservative.
 
 [02:55:40] Art Bell:  
-All right. What do What do you think the difference is between a real liberal and a false liberal?
+All right. What do you think the difference is between a real liberal and a false liberal?
 
 [02:55:46] Caller 46:  
 Well, it seems like the way conservative conservatism is practiced in our society these days, it's really kind of mostly, you know, greed of everybody after getting after their own self with very little concern for.
@@ -3206,16 +3167,13 @@ Well, it seems like the way conservative conservatism is practiced in our societ
 All right. You've described what you think a false conservative is. What do you think a false liberal is?
 
 [02:56:08] Caller 46:  
-A false liberal, kind of a goody two shoes.
+A false liberal, kind of a goody-two-shoes.
 
 [02:56:14] Art Bell:  
 Sort of somebody who would spend money on anything just to enlarge the size of government.
 
 [02:56:22] Caller 46:  
-I don't know if their thinking is even that sophisticated. It seems like a goody two shoes is
-
-[02:56:27] Caller 46:  
-Kind of somebody that's putting on airs and
+I don't know if their thinking is even that sophisticated. It seems like a goody-two-shoes is kind of somebody that's putting on airs and
 
 [02:56:30] Art Bell:  
 Yeah,
@@ -3227,16 +3185,16 @@ And trying to maybe work off some personal karma or something like that.
 There you are, and I'll tell you what: it is my view that our world today is full of too damn many false liberals and false conservatives, and that they're the voices that are heard because they screech the loudest, and they're driving the political process right now. And I am frankly sick to death of it.
 
 [02:56:57] Caller 46:  
-Yeah, I am too. It seems like matter of
+Yeah, I am too. It seems like...
 
 [02:56:59] Art Bell:  
-Fact, I'm sick of politics right now.
+Matter of fact, I'm sick of politics right now.
 
 [02:57:01] Caller 46:  
-Yeah, yeah, yeah. That's why I was thinking, as we get closer to election, it would be interesting to hear some of her ideas. Because I've heard her on your program before, and I I like the way she talks.
+Yeah, yeah, yeah. That's why I was thinking, as we get closer to election, it would be interesting to hear some of her ideas. Because I've heard her on your program before, and I like the way she talks.
 
 [02:57:13] Art Bell:  
-Well, whether you do or don't like the way she talks, or Charlie, or anybody else who calls this program, I really am saddened that people like that are getting banned. Whether you like her her discourse or not, to be banned from the air because of your strong political views really sucks.
+Well, whether you do or don't like the way she talks, or Charlie, or anybody else who calls this program, I really am saddened that people like that are getting banned. Whether you like her discourse or not, to be banned from the air because of your strong political views really sucks.
 
 [02:57:35] Caller 46:  
 Well, I agree with you, but if you come across in a strong, clear, assertive fashion like she is, you certainly do risk it happening to you.
@@ -3248,7 +3206,7 @@ Yeah, I guess so. That and that's a shame because it hurts everybody. You're lis
 Midnight at the Oasis. Sing your camel to bed. Shadows painting on faces. Traces of romance in our heads. Heaven's holding a half moon, shining just for
 
 [02:58:48] Art Bell:  
-Once again, can you believe it? The weeks, the months, they just race by now, don't they? A five foot egg. I love this. All right, my email address for those of you that would like to send me email is Art Bell. That's A R T B E L L, no spaces in there at aol dot com. That's Art Bell at aol dot com. East of the Rockies, you're on the air.
+Once again, can you believe it? The weeks, the months, they just race by now, don't they? A five-foot egg. I love this. All right, my email address for those of you that would like to send me email is Art Bell. That's A-R-T-B-E-L-L, no spaces in there at aol.com. That's artbell@aol.com. East of the Rockies, you're on the air.
 
 [02:59:36] Caller 47:  
 Good morning, Art. How are you today?
