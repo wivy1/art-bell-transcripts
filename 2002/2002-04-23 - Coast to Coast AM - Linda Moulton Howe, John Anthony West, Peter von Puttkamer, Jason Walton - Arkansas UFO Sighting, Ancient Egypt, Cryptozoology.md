@@ -236,154 +236,154 @@ When we come back, Art, we'll go back and back further and further in time.
 [00:23:08] Art Bell:  
 Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. Been a lot of changes. Zahi Hawass is now exalted with a new title. I think John Linda probably will have that. We'll be right back. Time caller line, you're on the air. Hello.
 
-[00:24:01] Caller 1:  
+[00:24:01] Caller 1 (recording):  
 How are you?
 
-[00:24:02] Art Bell:  
+[00:24:02] Art Bell (recording):  
 I'm all right. How old are you?
 
-[00:24:04] Caller 1:  
+[00:24:04] Caller 1 (recording):  
 13.
 
-[00:24:05] Art Bell:  
+[00:24:05] Art Bell (recording):  
 Thirteen. Since you've gotten through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[00:24:15] Caller 1:  
+[00:24:15] Caller 1 (recording):  
 I'll get a really high allowance.
 
-[00:24:17] Art Bell:  
+[00:24:17] Art Bell (recording):  
 Like how big?
 
-[00:24:19] Caller 1:  
+[00:24:19] Caller 1 (recording):  
 $50 each week.
 
-[00:24:21] Art Bell:  
+[00:24:21] Art Bell (recording):  
 $50 a week?
 
-[00:24:23] Caller 1:  
+[00:24:23] Caller 1 (recording):  
 Yeah. I do so much around here.
 
-[00:24:26] Art Bell:  
+[00:24:26] Art Bell (recording):  
 Oh, what do you presently get?
 
-[00:24:28] Caller 1:  
+[00:24:28] Caller 1 (recording):  
 $5.
 
-[00:24:29] Art Bell:  
+[00:24:29] Art Bell (recording):  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[00:24:34] Caller 1:  
+[00:24:34] Caller 1 (recording):  
 Yeah.
 
-[00:24:34] Art Bell:  
+[00:24:34] Art Bell (recording):  
 But what would you be willing to do for that?
 
-[00:24:36] Caller 1:  
+[00:24:36] Caller 1 (recording):  
 Do laundry, do the dishes, clean the living room, my brothers and sisters' bedrooms.
 
-[00:24:42] Art Bell:  
+[00:24:42] Art Bell (recording):  
 That's pretty heavy.
 
-[00:24:43] Caller 1:  
+[00:24:43] Caller 1 (recording):  
 Yeah.
 
-[00:24:44] Art Bell:  
+[00:24:44] Art Bell (recording):  
 Tell your parents, Art said ten times.
 
-[00:24:45] Caller 1:  
+[00:24:45] Caller 1 (recording):  
 Okay.
 
-[00:24:47] Art Bell:  
+[00:24:47] Art Bell (recording):  
 All right.
 
-[00:24:48] Caller 1:  
+[00:24:48] Caller 1 (recording):  
 Thank you.
 
-[00:24:48] Art Bell:  
+[00:24:48] Art Bell (recording):  
 Bye. I'll see you later. I would look for lightning to strike before you get it, but you can ask. A West of the Rockies, you're on the air. Are you going to speak?
 
-[00:25:02] Caller 2 (Deborah):  
+[00:25:02] Caller 2 (Deborah) (recording):  
 Art?
 
-[00:25:02] Art Bell:  
+[00:25:02] Art Bell (recording):  
 Yes.
 
-[00:25:03] Caller 2 (Deborah):  
+[00:25:03] Caller 2 (Deborah) (recording):  
 This is Deborah in Missoula, Montana.
 
-[00:25:05] Art Bell:  
+[00:25:05] Art Bell (recording):  
 How you doing?
 
-[00:25:05] Caller 2 (Deborah):  
+[00:25:05] Caller 2 (Deborah) (recording):  
 Very good, and I am a satanic feminist.
 
-[00:25:09] Art Bell:  
+[00:25:09] Art Bell (recording):  
 A satanic feminist?
 
-[00:25:11] Caller 2 (Deborah):  
+[00:25:11] Caller 2 (Deborah) (recording):  
 Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was the first satanic feminist. I mean, she starts out as a simple country girl tending a garden.
 
-[00:25:20] Art Bell:  
+[00:25:20] Art Bell (recording):  
 Yes.
 
-[00:25:20] Caller 2 (Deborah):  
+[00:25:20] Caller 2 (Deborah) (recording):  
 Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
-[00:25:31] Art Bell:  
+[00:25:31] Art Bell (recording):  
 Well, it was obvious that it was her.
 
-[00:25:33] Caller 2 (Deborah):  
+[00:25:33] Caller 2 (Deborah) (recording):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
-[00:25:41] Art Bell:  
+[00:25:41] Art Bell (recording):  
 You're saying it's for real, huh?
 
-[00:25:42] Caller 2 (Deborah):  
+[00:25:42] Caller 2 (Deborah) (recording):  
 Well, of course it's for real. Why would I want to lie about something like this?
 
-[00:25:46] Art Bell:  
+[00:25:46] Art Bell (recording):  
 Because you're satanic.
 
-[00:25:47] Caller 2 (Deborah):  
+[00:25:47] Caller 2 (Deborah) (recording):  
 That's right.
 
-[00:25:48] Art Bell:  
+[00:25:48] Art Bell (recording):  
 Hello. The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
 
-[00:26:00] Unknown Speaker 4:  
+[00:26:00] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
 
-[00:26:03] Art Bell:  
+[00:26:03] Art Bell (recording):  
 East of the Rockies, you're on the air.
 
-[00:26:05] Caller 3:  
+[00:26:05] Caller 3 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
-[00:26:13] Art Bell:  
+[00:26:13] Art Bell (recording):  
 Oh.
 
-[00:26:13] Caller 3:  
+[00:26:13] Caller 3 (recording):  
 And there are many, many crowns with a little Art Bell twist on them.
 
-[00:26:19] Art Bell:  
+[00:26:19] Art Bell (recording):  
 Are you serious?
 
-[00:26:20] Caller 3:  
+[00:26:20] Caller 3 (recording):  
 Yeah, I weave little A's and B's into the anatomy.
 
-[00:26:26] Art Bell:  
+[00:26:26] Art Bell (recording):  
 So there are people walking around with my initials in their anatomy and their crown of bridge, yeah. How many of these things do you?
 
-[00:26:35] Caller 3:  
+[00:26:35] Caller 3 (recording):  
 Oh, I've done thousands.
 
-[00:26:39] Art Bell:  
+[00:26:39] Art Bell (recording):  
 That's the best yet. All right, I appreciate it, sir.
 
-[00:26:43] Caller 3:  
+[00:26:43] Caller 3 (recording):  
 All right, thanks, Art.
 
-[00:26:45] Art Bell:  
+[00:26:45] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of mouths.
 
 [00:26:52] Art Bell:  
@@ -944,118 +944,118 @@ Right here on Earth, right now. All right, hold on, I'm Art Bell, and we have wi
 
 You are on the air on the international line. Where are you calling from, please?
 
-[01:24:02] Caller 5:  
+[01:24:02] Caller 5 (recording):  
 Renfrew, Scotland.
 
-[01:24:03] Art Bell:  
+[01:24:03] Art Bell (recording):  
 You are the first caller from Scotland. Where are you, please?
 
-[01:24:06] Caller 6:  
+[01:24:06] Caller 6 (recording):  
 I'm in Madrid, Spain.
 
-[01:24:07] Art Bell:  
+[01:24:07] Art Bell (recording):  
 In Madrid, Spain. On the international line, you're on the air. Hello.
 
-[01:24:10] Caller 7 (Mario):  
+[01:24:10] Caller 7 (Mario) (recording):  
 Mario from South Africa, Cape Town.
 
-[01:24:12] Art Bell:  
+[01:24:12] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[01:24:14] Caller 8:  
+[01:24:14] Caller 8 (recording):  
 Oslo, Norway.
 
-[01:24:15] Art Bell:  
+[01:24:15] Art Bell (recording):  
 Coast to Coast AM with Art Bell.
 
-[01:24:18] Unknown Speaker 11:  
+[01:24:18] Unknown Speaker 11 (recording):  
 Coast to Coast and worldwide.
 
-[01:25:27] Caller 9 (Kayla):  
+[01:25:27] Caller 9 (Kayla) (recording):  
 Hi, this is Kayla. I'd like to tell you about the shadow people I've seen.
 
-[01:25:33] Art Bell:  
+[01:25:33] Art Bell (recording):  
 You've seen them?
 
-[01:25:33] Caller 9 (Kayla):  
+[01:25:33] Caller 9 (Kayla) (recording):  
 Yes, I looked over to the hall, the hallway, the entrance to the hallway, and I saw these figures standing there. I mean, they were shadows, like black shadows of figures of people.
 
-[01:25:44] Art Bell:  
+[01:25:44] Art Bell (recording):  
 That's right. Yes. You looked at them. Was there any sign that they knew you were seeing them?
 
-[01:25:51] Caller 9 (Kayla):  
+[01:25:51] Caller 9 (Kayla) (recording):  
 I got up and I went in my grandma's room and I could not sleep there anymore.
 
-[01:25:59] Art Bell:  
+[01:25:59] Art Bell (recording):  
 You've got your radio on, don't you? Turn your radio off.
 
-[01:26:03] Caller 10:  
+[01:26:03] Caller 10 (recording):  
 Is this Art?
 
-[01:26:05] Art Bell:  
+[01:26:05] Art Bell (recording):  
 Yes, it is. Extinguish your radio, please.
 
-[01:26:08] Caller 10:  
+[01:26:08] Caller 10 (recording):  
 Okay, just a second.
 
-[01:26:08] Art Bell:  
+[01:26:08] Art Bell (recording):  
 Yes, turn your radio off.
 
-[01:26:09] Caller 10:  
+[01:26:09] Caller 10 (recording):  
 Who's this?
 
-[01:26:11] Art Bell:  
+[01:26:11] Art Bell (recording):  
 What's your best guess?
 
-[01:26:12] Caller 10:  
+[01:26:12] Caller 10 (recording):  
 Are you Art Bell?
 
-[01:26:13] Art Bell:  
+[01:26:13] Art Bell (recording):  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[01:26:21] Caller 11:  
+[01:26:21] Caller 11 (recording):  
 Hi.
 
-[01:26:21] Art Bell:  
+[01:26:21] Art Bell (recording):  
 Hello.
 
-[01:26:23] Caller 11:  
+[01:26:23] Caller 11 (recording):  
 Who am I calling?
 
-[01:26:23] Art Bell:  
+[01:26:23] Art Bell (recording):  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[01:26:28] Caller 11:  
+[01:26:28] Caller 11 (recording):  
 I'm trying to reach Art Bell.
 
-[01:26:29] Art Bell:  
+[01:26:29] Art Bell (recording):  
 Uh huh. Who do you think you've reached?
 
-[01:26:32] Caller 11:  
+[01:26:32] Caller 11 (recording):  
 Oh, I have no idea.
 
-[01:26:35] Art Bell:  
+[01:26:35] Art Bell (recording):  
 Well, you wanted what kind of pizza?
 
-[01:26:36] Caller 11:  
+[01:26:36] Caller 11 (recording):  
 Oh, I don't want any pizza.
 
-[01:26:39] Art Bell:  
+[01:26:39] Art Bell (recording):  
 No. You did order one, anchovies, right?
 
-[01:26:43] Caller 11:  
+[01:26:43] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Programme announcer:  
+[01:26:46] Programme announcer (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
-[01:26:52] Art Bell:  
+[01:26:52] Art Bell (recording):  
 Are you sure you're canceling this order then?
 
-[01:26:57] Caller 11:  
+[01:26:57] Caller 11 (recording):  
 No pizza.
 
-[01:26:57] Art Bell:  
+[01:26:57] Art Bell (recording):  
 All right. Well, all right.
 
 [01:26:58] Art Bell:  
@@ -1257,64 +1257,64 @@ First time caller line, you're on the air.
 
 Hello.
 
-[01:52:50] Caller 1:  
+[01:52:50] Caller 1 (recording):  
 How are you?
 
-[01:52:50] Art Bell:  
+[01:52:50] Art Bell (recording):  
 I'm all right. How old are you?
 
-[01:52:53] Caller 1:  
+[01:52:53] Caller 1 (recording):  
 Thirteen.
 
-[01:52:53] Art Bell:  
+[01:52:53] Art Bell (recording):  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[01:53:03] Caller 1:  
+[01:53:03] Caller 1 (recording):  
 I'll get a really high allowance.
 
-[01:53:06] Art Bell:  
+[01:53:06] Art Bell (recording):  
 Like how big?
 
-[01:53:08] Caller 1:  
+[01:53:08] Caller 1 (recording):  
 $50 each week.
 
-[01:53:10] Art Bell:  
+[01:53:10] Art Bell (recording):  
 $50 a week?
 
-[01:53:11] Caller 1:  
+[01:53:11] Caller 1 (recording):  
 Yeah, I do so much around here.
 
-[01:53:14] Art Bell:  
+[01:53:14] Art Bell (recording):  
 Oh, what do you presently get?
 
-[01:53:15] Caller 1:  
+[01:53:15] Caller 1 (recording):  
 Five dollars.
 
-[01:53:17] Art Bell:  
+[01:53:17] Art Bell (recording):  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[01:53:22] Caller 1:  
+[01:53:22] Caller 1 (recording):  
 Yeah.
 
-[01:53:23] Art Bell:  
+[01:53:23] Art Bell (recording):  
 What would you be willing to do for that?
 
-[01:53:24] Caller 1:  
+[01:53:24] Caller 1 (recording):  
 Do laundry, do the dishes, clean the living room, my brothers and sisters' bedroom.
 
-[01:53:30] Art Bell:  
+[01:53:30] Art Bell (recording):  
 That's pretty heavy. Tell your parents, Art said ten times.
 
-[01:53:36] Caller 1:  
+[01:53:36] Caller 1 (recording):  
 Okay.
 
-[01:53:36] Art Bell:  
+[01:53:36] Art Bell (recording):  
 All right.
 
-[01:53:36] Caller 1:  
+[01:53:36] Caller 1 (recording):  
 Thank you.
 
-[01:53:37] Art Bell:  
+[01:53:37] Art Bell (recording):  
 Bye. I'll see you later. I would look for lightning to strike before you get it, but you can ask.
 
 [01:54:03] Jason Walker:  
@@ -1577,154 +1577,154 @@ We'll be right back.
 
 Time caller line, you're on the air. Hello.
 
-[02:24:03] Caller 1:  
+[02:24:03] Caller 1 (recording):  
 How are you?
 
-[02:24:04] Art Bell:  
+[02:24:04] Art Bell (recording):  
 I'm all right. How old are you?
 
-[02:24:07] Caller 1:  
+[02:24:07] Caller 1 (recording):  
 Thirteen.
 
-[02:24:07] Art Bell:  
+[02:24:07] Art Bell (recording):  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[02:24:17] Caller 1:  
+[02:24:17] Caller 1 (recording):  
 I'll get a really high allowance.
 
-[02:24:19] Art Bell:  
+[02:24:19] Art Bell (recording):  
 Like how big?
 
-[02:24:22] Caller 1:  
+[02:24:22] Caller 1 (recording):  
 $50 each week.
 
-[02:24:23] Art Bell:  
+[02:24:23] Art Bell (recording):  
 $50 a week?
 
-[02:24:25] Caller 1:  
+[02:24:25] Caller 1 (recording):  
 Yeah. I do so much around here.
 
-[02:24:28] Art Bell:  
+[02:24:28] Art Bell (recording):  
 Oh, what do you presently get?
 
-[02:24:30] Caller 1:  
+[02:24:30] Caller 1 (recording):  
 $5.
 
-[02:24:31] Art Bell:  
+[02:24:31] Art Bell (recording):  
 So you don't want much then. You want a ten times boost in your allowance.
 
-[02:24:36] Caller 1:  
+[02:24:36] Caller 1 (recording):  
 Yeah.
 
-[02:24:36] Art Bell:  
+[02:24:36] Art Bell (recording):  
 But what would you be willing to do for that?
 
-[02:24:38] Caller 1:  
+[02:24:38] Caller 1 (recording):  
 Do laundry, do the dishes, clean the living room, my brother's and sister's bedroom.
 
-[02:24:44] Art Bell:  
+[02:24:44] Art Bell (recording):  
 That's pretty heavy. Tell your parents, Art said ten times.
 
-[02:24:49] Caller 1:  
+[02:24:49] Caller 1 (recording):  
 Okay.
 
-[02:24:49] Art Bell:  
+[02:24:49] Art Bell (recording):  
 All right.
 
-[02:24:50] Caller 1:  
+[02:24:50] Caller 1 (recording):  
 Thank you.
 
-[02:24:50] Art Bell:  
+[02:24:50] Art Bell (recording):  
 Bye. I'll see you later. I would look for lightning to strike before you get it, but you can ask. A west of the Rockies, you are on the air. Are you going to speak?
 
-[02:25:04] Caller 2 (Deborah):  
+[02:25:04] Caller 2 (Deborah) (recording):  
 Art?
 
-[02:25:04] Art Bell:  
+[02:25:04] Art Bell (recording):  
 Yes.
 
-[02:25:05] Caller 2 (Deborah):  
+[02:25:05] Caller 2 (Deborah) (recording):  
 This is Deborah in Missoula, Montana.
 
-[02:25:07] Art Bell:  
+[02:25:07] Art Bell (recording):  
 How you doing?
 
-[02:25:08] Caller 2 (Deborah):  
+[02:25:08] Caller 2 (Deborah) (recording):  
 Very good, and I am a satanic feminist.
 
-[02:25:12] Art Bell:  
+[02:25:12] Art Bell (recording):  
 A satanic feminist?
 
-[02:25:13] Caller 2 (Deborah):  
+[02:25:13] Caller 2 (Deborah) (recording):  
 Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was the first satanic feminist. I mean, she starts out as a simple country girl tending a garden.
 
-[02:25:22] Art Bell:  
+[02:25:22] Art Bell (recording):  
 Yes.
 
-[02:25:22] Caller 2 (Deborah):  
+[02:25:22] Caller 2 (Deborah) (recording):  
 Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
-[02:25:33] Art Bell:  
+[02:25:33] Art Bell (recording):  
 Well, it was obvious that it was her.
 
-[02:25:35] Caller 2 (Deborah):  
+[02:25:35] Caller 2 (Deborah) (recording):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
-[02:25:43] Art Bell:  
+[02:25:43] Art Bell (recording):  
 You're saying this for real, huh?
 
-[02:25:44] Caller 2 (Deborah):  
+[02:25:44] Caller 2 (Deborah) (recording):  
 Well, of course it's for real. Why would I want to lie about something like this?
 
-[02:25:47] Art Bell:  
+[02:25:47] Art Bell (recording):  
 Because you're satanic.
 
-[02:25:49] Caller 2 (Deborah):  
+[02:25:49] Caller 2 (Deborah) (recording):  
 That's right.
 
-[02:25:50] Art Bell:  
+[02:25:50] Art Bell (recording):  
 Hello. The satanic feminist. You know, there's a lot of people that say, "Well, they're all satanic."
 
-[02:26:02] Unknown Speaker 4:  
+[02:26:02] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
 
-[02:26:06] Art Bell:  
+[02:26:06] Art Bell (recording):  
 East of the Rockies, you're on the air.
 
-[02:26:07] Caller 3:  
+[02:26:07] Caller 3 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
-[02:26:14] Art Bell:  
+[02:26:14] Art Bell (recording):  
 Oh.
 
-[02:26:15] Caller 3:  
+[02:26:15] Caller 3 (recording):  
 And there are many, many crowns with a little Art Bell twist on them.
 
-[02:26:20] Art Bell:  
+[02:26:20] Art Bell (recording):  
 Are you serious?
 
-[02:26:22] Caller 3:  
+[02:26:22] Caller 3 (recording):  
 Yeah, I weave little A's and B's into the anatomy.
 
-[02:26:28] Art Bell:  
+[02:26:28] Art Bell (recording):  
 So there are people walking around with my initials in their anatomy and their crown of bridge.
 
-[02:26:34] Caller 3:  
+[02:26:34] Caller 3 (recording):  
 Yeah.
 
-[02:26:34] Art Bell:  
+[02:26:34] Art Bell (recording):  
 How many of these things do you?
 
-[02:26:37] Caller 3:  
+[02:26:37] Caller 3 (recording):  
 Oh, I've done thousands.
 
-[02:26:42] Art Bell:  
+[02:26:42] Art Bell (recording):  
 That's the best yet. All right, I appreciate it, sir.
 
-[02:26:45] Caller 3:  
+[02:26:45] Caller 3 (recording):  
 All right, thanks, sir.
 
-[02:26:46] Art Bell:  
+[02:26:46] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 [02:27:04] Art Bell:  
@@ -2016,49 +2016,49 @@ Now to reserve your copy of the April issue of the one and only After Dark newsl
 
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
 
-[02:52:54] Caller 12:  
+[02:52:54] Caller 12 (recording):  
 Well, some. I was thinking if you could build your own coffin and get used to it.
 
-[02:53:00] Art Bell:  
+[02:53:00] Art Bell (recording):  
 People, they don't think about these things, but yeah, you could go out and buy a coffin and just sort of try to get used to it.
 
-[02:53:05] Caller 12:  
+[02:53:05] Caller 12 (recording):  
 Sleeping.
 
-[02:53:06] Art Bell:  
+[02:53:06] Art Bell (recording):  
 Oh, that's right. You know, spend a little recreational time in your coffin.
 
-[02:53:10] Caller 12:  
+[02:53:10] Caller 12 (recording):  
 Put the door down.
 
-[02:53:10] Art Bell:  
+[02:53:10] Art Bell (recording):  
 You know, when you have the urge. Every now.
 
-[02:53:12] Caller 12:  
+[02:53:12] Caller 12 (recording):  
 Yeah, but see, I want sound in there.
 
-[02:53:14] Art Bell:  
+[02:53:14] Art Bell (recording):  
 Coffins are generally quiet.
 
-[02:53:16] Caller 12:  
+[02:53:16] Caller 12 (recording):  
 Well, but that doesn't go together, so I decided to be cremated instead because it's too quiet.
 
-[02:53:22] Art Bell:  
+[02:53:22] Art Bell (recording):  
 Well, there's a kind of sound with cremation too.
 
-[02:53:24] Caller 12:  
+[02:53:24] Caller 12 (recording):  
 You mean like the sizzle,
 
-[02:53:26] Art Bell:  
+[02:53:26] Art Bell (recording):  
 Like the frying? Like
 
-[02:53:27] Caller 12:  
+[02:53:27] Caller 12 (recording):  
 Listen. I don't know if I like that sound.
 
-[02:53:34] Art Bell:  
+[02:53:34] Art Bell (recording):  
 Well, well, you'll find out. I guess it'll last.
 
-[02:53:38] Caller 12:  
+[02:53:38] Caller 12 (recording):  
 Look, you know how they cook you for several hours. I might get used to it
 
 [02:54:03] Jason Walker:  
@@ -2486,106 +2486,106 @@ Ah, now you're talking, Art.
 [03:24:27] Unknown Speaker 16 (recording):  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
-[03:25:31] Art Bell:  
+[03:25:31] Art Bell (recording):  
 You are on the air on the international line. Where are you calling from, please?
 
-[03:25:34] Caller 5:  
+[03:25:34] Caller 5 (recording):  
 Renfrew, Scotland.
 
-[03:25:35] Art Bell:  
+[03:25:35] Art Bell (recording):  
 You are the first caller from Scotland. Where are you, please?
 
-[03:25:37] Caller 6:  
+[03:25:37] Caller 6 (recording):  
 I'm in Madrid, Spain.
 
-[03:25:38] Art Bell:  
+[03:25:38] Art Bell (recording):  
 In Madrid, Spain, on the international line, you're on the air. Hello.
 
-[03:25:42] Caller 7 (Mario):  
+[03:25:42] Caller 7 (Mario) (recording):  
 Mario from South Africa, Cape Town.
 
-[03:25:44] Art Bell:  
+[03:25:44] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[03:25:46] Caller 8:  
+[03:25:46] Caller 8 (recording):  
 Oslo, Norway.
 
-[03:25:47] Unknown Speaker 11:  
+[03:25:47] Unknown Speaker 11 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
-[03:25:58] Art Bell:  
+[03:25:58] Art Bell (recording):  
 You've got your radio on, don't you? Turn your radio off.
 
-[03:26:02] Caller 10:  
+[03:26:02] Caller 10 (recording):  
 Is this Art?
 
-[03:26:02] Art Bell:  
+[03:26:02] Art Bell (recording):  
 Yes, it is. Extinguish your radio, please.
 
-[03:26:05] Caller 10:  
+[03:26:05] Caller 10 (recording):  
 Okay, just a second.
 
-[03:26:07] Art Bell:  
+[03:26:07] Art Bell (recording):  
 Yes, turn your radio off.
 
-[03:26:08] Caller 10:  
+[03:26:08] Caller 10 (recording):  
 Who is this?
 
-[03:26:10] Art Bell:  
+[03:26:10] Art Bell (recording):  
 What's your best guess?
 
-[03:26:11] Caller 10:  
+[03:26:11] Caller 10 (recording):  
 Are you Art Bell?
 
-[03:26:12] Art Bell:  
+[03:26:12] Art Bell (recording):  
 No, I'm Harry. Turn off the radio. West of the Rockies, you're on the air. Hi.
 
-[03:26:20] Caller 11:  
+[03:26:20] Caller 11 (recording):  
 Hi.
 
-[03:26:20] Art Bell:  
+[03:26:20] Art Bell (recording):  
 Hello.
 
-[03:26:20] Caller 11:  
+[03:26:20] Caller 11 (recording):  
 Who am I calling?
 
-[03:26:22] Art Bell:  
+[03:26:22] Art Bell (recording):  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[03:26:29] Caller 11:  
+[03:26:29] Caller 11 (recording):  
 I was trying to reach Art Bell.
 
-[03:26:29] Art Bell:  
+[03:26:29] Art Bell (recording):  
 Uh huh. Who do you think you've reached?
 
-[03:26:30] Caller 11:  
+[03:26:30] Caller 11 (recording):  
 I have no idea.
 
-[03:26:33] Art Bell:  
+[03:26:33] Art Bell (recording):  
 So who? Well, you wanted what kind of pizza?
 
-[03:26:35] Caller 11:  
+[03:26:35] Caller 11 (recording):  
 Oh, I don't want any pizza.
 
-[03:26:38] Art Bell:  
+[03:26:38] Art Bell (recording):  
 No
 
-[03:26:38] Caller 11:  
+[03:26:38] Caller 11 (recording):  
 Thanks.
 
-[03:26:38] Art Bell:  
+[03:26:38] Art Bell (recording):  
 You did order one, anchovies, right?
 
-[03:26:41] Caller 11:  
+[03:26:41] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[03:26:45] Programme announcer:  
+[03:26:45] Programme announcer (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
-[03:26:51] Art Bell:  
+[03:26:51] Art Bell (recording):  
 Are you sure you're canceling this order then?
 
-[03:26:56] Caller 11:  
+[03:26:56] Caller 11 (recording):  
 No pizza.
 
 [03:26:58] Art Bell:  
@@ -2891,34 +2891,34 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 
 West of the Rockies, you're on the air. Hello.
 
-[03:53:18] Caller 17:  
+[03:53:18] Caller 17 (recording):  
 Who is this?
 
-[03:53:20] Art Bell:  
+[03:53:20] Art Bell (recording):  
 Who do you think it might be?
 
-[03:53:21] Caller 17:  
+[03:53:21] Caller 17 (recording):  
 I don't know.
 
-[03:53:22] Art Bell:  
+[03:53:22] Art Bell (recording):  
 Let's try it differently. So let's try a different approach. Who were you trying to reach?
 
-[03:53:29] Caller 17:  
+[03:53:29] Caller 17 (recording):  
 Art Bell.
 
-[03:53:30] Art Bell:  
+[03:53:30] Art Bell (recording):  
 That's me.
 
-[03:53:31] Caller 17:  
+[03:53:31] Caller 17 (recording):  
 No, it's not.
 
-[03:53:32] Art Bell:  
+[03:53:32] Art Bell (recording):  
 Oh well. So you think I'm just kidding you?
 
-[03:53:36] Caller 17:  
+[03:53:36] Caller 17 (recording):  
 Yeah.
 
-[03:53:37] Art Bell:  
+[03:53:37] Art Bell (recording):  
 Darn. I try and tell people I'm Art Bell all the time, you know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
 
 [03:54:03] Jason Walker:  
