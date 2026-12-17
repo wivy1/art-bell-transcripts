@@ -4,7 +4,7 @@
 **Guest:** Robert Ghost Wolf  
 **Topics:** Prophecy, Earth Changes  
 
-[00:00:14] Ross Mitchell:  
+[00:00:14] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:00:18] Art Bell:  
@@ -934,7 +934,7 @@ And it's moving up, and it's changing the weather patterns up here in America. B
 [01:43:36] Art Bell:  
 All right, listen, we're at the bottom of the hour, and I need a break, and I think they do too. So we will break right here. Robert Ghost Wolf is my guest. We are discussing seven thunders, rolling thunder on the radio.
 
-[01:44:59] Ross Mitchell:  
+[01:44:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:46:10] Art Bell:  
@@ -1348,7 +1348,7 @@ Okay. And what I was commenting upon is there was in more or less recent years, 
 [02:26:44] Art Bell:  
 Caller, you're going to have to hold tight through the break here. We've got a break, all right? Okay. Robert, stand by. Everybody, stand by. This is Coast to Coast AM.
 
-[02:27:19] Ross Mitchell:  
+[02:27:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:27:23] Art Bell:  
