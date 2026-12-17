@@ -477,7 +477,7 @@ Yeah. Ah, anyway.
 Yeah.
 
 [00:28:06] Art Bell:  
-Anyway, listen. Ah, I loved you in this show, and I think a lot of people loved you. I want to ask you a couple of tough questions about a couple of the other contestants. Okay. Jamie, the beauty queen. The ah to some would say the somewhat vacuous beauty queen. But then again, I wasn't in the house with her for all that time. You were. What are your impressions of Jamie post show?
+Anyway, listen. Ah, I loved you in this show, and I think a lot of people loved you. I want to ask you a couple of tough questions about a couple of the other contestants. Okay. Jamie, the beauty queen. The- ah, to some- some would say the somewhat vacuous beauty queen. But then again, I wasn't in the house with her for all that time. You were. What are your impressions of Jamie post show?
 
 [00:28:42] Brittany Petros:  
 Post show.
@@ -486,7 +486,7 @@ Post show.
 Yeah. See, she's pausing to put together her words here.
 
 [00:28:46] Brittany Petros:  
-Yes. Jamie's a very difficult one for me to pinpoint. My feelings towards her change a lot, and I think it's because I can't quite figure it out. I can't quite figure out if she's actually that nice and actually does like everybody, or if she just doesn't say what she thinks. I mean, I really flip flop when I went into the house. I didn't like her immediately the first night. I had actually in my mind decided I was going to nominate George and Jamie first, and then all that stuff happened with Will and Jordan. And the moment where it changed and I liked Jamie was Jordan and I had sat up all night and plotted this big, stupid, lame scheme to hurt Josh.
+Yes. Jamie's a very difficult one for me to pinpoint. My feelings towards her change a lot, and I think it's because I can't quite figure it out. I can't quite figure out if she's actually that nice and actually does like everybody, or if she just doesn't say what she thinks. I mean, I really flip-flop. When I went into the house, I didn't like her immediately the first night. I had actually in my mind decided I was going to nominate George and Jamie first, and then all that stuff happened with Will and Jordan. And the moment where it changed and I liked Jamie was Jordan and I had sat up all night and plotted this big, stupid, lame scheme to hurt Josh.
 
 [00:29:38] Art Bell:  
 Right.
@@ -495,7 +495,7 @@ Right.
 And Jamie pulled me aside and she said, "I watched you talk with Jordan. That's going to look really bad. That that she's Jordan's manipulating you, and you're going to look horrible on TV."
 
 [00:29:51] Art Bell:  
-That's all she seemed worried about her image on TV.
+That's all she seemed worried about, her image on TV.
 
 [00:29:53] Brittany Petros:  
 Yeah, but it was nice of her to do that because if Jordan and I would have done this, it would have looked really bad, and it probably would have made viewers not like me and Jordan, and it maybe would have saved Jamie. At the time, that's what I was thinking in the house, and I was like, "Wow, she actually did something for my best interest."
@@ -507,19 +507,19 @@ Yes.
 But hanging out with her outside of the show, I mean, that's her. I mean, what you saw is her. You know, it's just especially if you watch the internet. I mean, she's very consistent with who Jamie is.
 
 [00:30:26] Art Bell:  
-What you see is what you get. So you went on you went to Las Vegas after the show, right?
+What you see is what you get. So you went on- you went to Las Vegas after the show, right?
 
 [00:30:30] Brittany Petros:  
 With a group, yeah.
 
 [00:30:31] Art Bell:  
-She was in that group.
+And she was in that group?
 
 [00:30:32] Brittany Petros:  
 She was in that group.
 
 [00:30:33] Art Bell:  
-And the Jamie we saw on TV was the same Jamie with her hair down, going to Las Vegas.
+And the Jamie we saw on TV was the same Jamie with her hair down, going to Las Vegas?
 
 [00:30:39] Brittany Petros:  
 Yeah, yeah.
@@ -537,10 +537,10 @@ Uh-huh. Yes.
 It's just, yeah.
 
 [00:30:48] Art Bell:  
-Yeah. All right. I'll just leave it there. Listen, why do you think the American public? This is what puzzled me, drove me absolutely nuts. The American public consistently voted out the most interesting, confrontational, people. It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
+Yeah. All right. I'll just leave it there. Listen, why do you think the American public- this is what puzzled me, drove me absolutely nuts- the American public consistently voted out the most interesting, confrontational people? It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
 
 [00:31:23] Brittany Petros:  
-Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them because they don't do anything? They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
+Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them? Because they don't do anything. They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
 
 [00:32:25] Art Bell:  
 That's right. Interesting. All right. You remember Karen, right?
