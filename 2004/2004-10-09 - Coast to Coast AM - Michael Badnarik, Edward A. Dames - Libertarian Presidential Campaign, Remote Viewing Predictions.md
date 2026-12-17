@@ -215,7 +215,7 @@ Not even an answer.
 No. We when we have invited them to our debates, we have sent those invitations certified or maybe registered, but we've gotten some physical evidence back that they have received the invitations, but they haven't even deigned to call us to acknowledge they've gotten. You know, they haven't even taken the time to make up an excuse that they're busy washing their hair.
 
 [00:18:59] Art Bell:  
-Oh, all right. So I suppose when you get the no, then you go to the media, don't you? I mean, you go to the media and say, " Look, I'm on the ballot in 48 states and Washington D.C. For God's sakes, I ought to be part of the debates."
+Oh, all right. So I suppose when you get the no, then you go to the media, don't you? I mean, you go to the media and say, "Look, I'm on the ballot in 48 states and Washington D.C. For God's sakes, I ought to be part of the debates."
 
 [00:19:15] Michael Badnarik:  
 I've been challenging George Bush and John Kerry to the debates for the last three months. Every time I've had an opportunity, either on television or on radio, and even in print, I formally challenge them. You know, based on one of two possibilities: either, you know, I am a, you know, small, insignificant third party, and you know, I couldn't possibly be any trouble to them, and they should allow me in just, you know, based on freedom of speech, or possibly, they are terrified that the libertarian platform would resonate with Americans and that a significant percentage of people would vote libertarian and thus, you know, crush the stranglehold that the Democrats and Republicans currently have in America.
@@ -562,7 +562,7 @@ Well, I'm used to that reaction. I mean, I've been in that position in the milit
 Sure.
 
 [00:51:33] Ed Dames:  
-When I was an intelligence officer in Germany, electronic warfare officer, my commander, retired as a two star general, asked me how World War III would start there, how the Second Armored Cavalry Regiment would be informed of the start of World War III. I said this is the way it's going to go according to the Soviets. What will happen is Soviet Spetsnaz agents, Soviet special forces agents, will lob some VR-55 nerve gas grenades into the compounds of American students, elementary school students, during their lunch breaks. The shock of that event will buy them enough time to make it past our defensive positions and cross the and make it through Bamberg and all of the forward defenses. My commander was appalled at me. He took it out on me because I was-he thought I was some type of a barbaric animal. And I was telling him, " Sir, you've got to remember, the mindset of our enemy is different than yours, which is honorable, according to our paradigm." But he still wasn't very happy with my answer. But it was the truth. That's actually what they had planned upon doing.
+When I was an intelligence officer in Germany, electronic warfare officer, my commander, retired as a two star general, asked me how World War III would start there, how the Second Armored Cavalry Regiment would be informed of the start of World War III. I said this is the way it's going to go according to the Soviets. What will happen is Soviet Spetsnaz agents, Soviet special forces agents, will lob some VR-55 nerve gas grenades into the compounds of American students, elementary school students, during their lunch breaks. The shock of that event will buy them enough time to make it past our defensive positions and cross the and make it through Bamberg and all of the forward defenses. My commander was appalled at me. He took it out on me because I was-he thought I was some type of a barbaric animal. And I was telling him, "Sir, you've got to remember, the mindset of our enemy is different than yours, which is honorable, according to our paradigm." But he still wasn't very happy with my answer. But it was the truth. That's actually what they had planned upon doing.
 
 [00:52:56] Art Bell:  
 It did not happen.
@@ -592,7 +592,7 @@ That's correct. I'm going to say no.
 It wasn't a hit.
 
 [00:54:33] Ed Dames:  
-It was no, that wasn't a hit because it wasn't the thing that I've been predicting for eight years, which will be the next use of a nuclear weapon in anger. That will be on the Korean Peninsula, and that was not it. Now, you're going to see it. You're going to see it soon because the DPRK is upping the ante here. I mean, so are we. We're it's been a big provocation. We now have a missile cruiser, patrolling the straits there. So, and you have a statement that's only a week old that, and I quote using this translation: " The U.S. has no monopoly on a first strike." Unquote.
+It was no, that wasn't a hit because it wasn't the thing that I've been predicting for eight years, which will be the next use of a nuclear weapon in anger. That will be on the Korean Peninsula, and that was not it. Now, you're going to see it. You're going to see it soon because the DPRK is upping the ante here. I mean, so are we. We're it's been a big provocation. We now have a missile cruiser, patrolling the straits there. So, and you have a statement that's only a week old that, and I quote using this translation: "The U.S. has no monopoly on a first strike." Unquote.
 
 [00:55:14] Art Bell:  
 So, well, of course, you know, I take it that was probably over North Korean radio.
@@ -1075,7 +1075,7 @@ Who are you going to take to the remains? How does that work? When it comes down
 The same press that there was a newspaper, a television station, and two and law enforcement from two agencies with us. They'll be with us there again this time.
 
 [01:35:33] Art Bell:  
-Isn't there any little? Let me lay something on you, Ed. Just as a, I don't know. I don't mean this in any negative way, nor do I mean to accuse you of anything. But I'll tell you, Ed. If I was in law enforcement and a remote viewer like you called me and said, " Look, I'm going to lead you to a body," or even if it happened with the press the way you're proposing. You have a movie called Zero Suspect, right? Suspect Zero. Well, you'd be suspect one if you were able to lead the police to a murdered body, dig it right up, and get it right away. You'd be suspect one. I mean, haven't you thought about that?
+Isn't there any little? Let me lay something on you, Ed. Just as a, I don't know. I don't mean this in any negative way, nor do I mean to accuse you of anything. But I'll tell you, Ed. If I was in law enforcement and a remote viewer like you called me and said, "Look, I'm going to lead you to a body," or even if it happened with the press the way you're proposing. You have a movie called Zero Suspect, right? Suspect Zero. Well, you'd be suspect one if you were able to lead the police to a murdered body, dig it right up, and get it right away. You'd be suspect one. I mean, haven't you thought about that?
 
 [01:36:16] Ed Dames:  
 Yeah, and of course, long ago. But because of your show over the years, and people who know you and I, many many many people in law enforcement are Art Bell fans, Coast to Coast fans.
@@ -1228,7 +1228,7 @@ I understand.
 And then you also said earlier, right? We can't leave our homes on Thanksgiving or Christmas this year. People want to know more about that.
 
 [01:41:40] Ed Dames:  
-What I mean is that that a couple of years ago, a year before last, I said on your show, " This is the last Merry Christmas we're going to have." Yep. That was just before 9/11. There ain't going to be any more Merry Christmases.
+What I mean is that that a couple of years ago, a year before last, I said on your show, "This is the last Merry Christmas we're going to have." Yep. That was just before 9/11. There ain't going to be any more Merry Christmases.
 
 [01:41:55] Art Bell:  
 And what's going to make it so unmerry specifically? I mean that is a timeline.
@@ -1621,7 +1621,7 @@ Okay.
 It does change. You know that you can potentially know anything. So just that information alone changes your perspective on life.
 
 [02:15:54] Art Bell:  
-You know, it's funny here on the first. I've got hundreds of messages here, but just on one chosen page of messages, I see one that says from Arlene in Felton, California. I saw a report of the children in Africa on TV many years ago. It's just like Ed said. Mike in Norfolk, Virginia, says, " Major Ed, hogwash?" Question mark. And you know, and so forth. It's exactly what I told you at the beginning of the program. There's no in between here, Ed. Either they're with you, or they hate your guts.
+You know, it's funny here on the first. I've got hundreds of messages here, but just on one chosen page of messages, I see one that says from Arlene in Felton, California. I saw a report of the children in Africa on TV many years ago. It's just like Ed said. Mike in Norfolk, Virginia, says, "Major Ed, hogwash?" Question mark. And you know, and so forth. It's exactly what I told you at the beginning of the program. There's no in between here, Ed. Either they're with you, or they hate your guts.
 
 [02:16:27] Ed Dames:  
 Well, I'm just I'm pointing out chain of custody here. What I did, what influenced me, was Professor Mack's report, and he was not the only one there to investigate that. So it isn't just his interviews that I'm referring to.
@@ -1891,7 +1891,7 @@ Yes.
 It was a female, and she was saying similar things that you know someone's trying to contact you. The world is in needs help, and it was basically stating that it was wanting me to wise up, and it was really strange. I went back to bed, and my girlfriend came over at about 6:30 or 6:45, just before my alarm went off, and she woke me up, and I jumped out of bed screaming. I was terrified. Oh, but the other thing I missed was when the call is what I thought someone was on my phone, I walked out into the kitchen, and I have never sleepwalked. I walked out into the kitchen, thinking that someone had just left a strange message on my phone, and the message light was not blinking. Played the message; there was nothing on it.
 
 [02:29:30] Art Bell:  
-Yeah, I've got okay. I've got the idea, sir. Now he, in other words, he had a thought laid into his brain, much the way those children did. Do you think, Ed, that that this is a frequent occurrence, or more frequent than we imagine that people, you know, on the Earth right now, are getting these messages and probably not talking about it? I mean, you know, if you go out in public and say, " Look, I just, you know, I heard from aliens in my head or God in my head," you're not going to get a lot of action.
+Yeah, I've got okay. I've got the idea, sir. Now he, in other words, he had a thought laid into his brain, much the way those children did. Do you think, Ed, that that this is a frequent occurrence, or more frequent than we imagine that people, you know, on the Earth right now, are getting these messages and probably not talking about it? I mean, you know, if you go out in public and say, "Look, I just, you know, I heard from aliens in my head or God in my head," you're not going to get a lot of action.
 
 [02:30:09] Ed Dames:  
 Yeah, I don't know of-

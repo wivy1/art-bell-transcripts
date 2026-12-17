@@ -449,7 +449,7 @@ Yeah. One of the things you see in reverse speech is is past conversations repea
 I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or or possessive.
 
 [00:31:05] David John Oates:  
-And now we'll play it in reverse, and he says, " Damn, you're lost. Never see lovers."
+And now we'll play it in reverse, and he says, "Damn, you're lost. Never see lovers."
 
 [00:31:10] Art Bell:  
 Wait a minute. Wait a minute. Say that again. Never see lovers.
@@ -644,7 +644,7 @@ Sorry. I really?
 Yeah, Yeah, that that was hard to understand. Forward, that was a that was a poor audio clip, I guess.
 
 [00:39:05] David John Oates:  
-Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, " Oswald ang ang angry." So you'll hear both of them together. Hear them wish to kill president Oswald angry. Was that clear or
+Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, "Oswald ang ang angry." So you'll hear both of them together. Hear them wish to kill president Oswald angry. Was that clear or
 
 [00:39:43] Art Bell:  
 Not? It was it was as clear as the forward. Right.
@@ -737,7 +737,7 @@ I actually have quite quite a thriving practice in San Diego where I use this in
 All right, well, all right. So you being so interested, and I know about being compelled to do things. Yeah, I'm very much that way myself. Followed your little daughters before they could speak, putting a tape recorder in their little faces and recording their sounds. And if you would give us that example one more time, and here you were chasing them around the house with a tape recorder, putting in their face. So what you hear in reverse is so logical that it gives you the heebie-jeebies. This was before they could talk, folks. Now play it forward.
 
 [00:48:22] David John Oates:  
-Okay, this one was at seven months of age, and she was actually reaching for the tape player. And and the noise she makes is when she actually saw the tape player and reached and reached for it. And backwards she says, " What's that?"
+Okay, this one was at seven months of age, and she was actually reaching for the tape player. And and the noise she makes is when she actually saw the tape player and reached and reached for it. And backwards she says, "What's that?"
 
 [00:48:49] Art Bell:  
 And we should we should tell everybody we play that in reverse at three separate speeds. Now, somebody is asking a question from Indiana, Lafayette, Indiana. Dear Art, there is no way the examples of reverse speech can be obtained by simply reversing the speech. There has to be some other extensive processing. What is that? In other words, he's hardly believing his ears, and he believes you're processing this.
@@ -845,7 +845,7 @@ Yeah, right. And you know, and reverse speech is exactly the same way. Let me do
 All right.
 
 [00:55:06] David John Oates:  
-But anyway, here's another one of kids. This is this is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it forwards and backwards. It says, " I now come here."
+But anyway, here's another one of kids. This is this is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it forwards and backwards. It says, "I now come here."
 
 [00:55:45] Art Bell:  
 Oh, Jesus! Oh, yeah, it's quite clear.
@@ -1007,13 +1007,13 @@ All right, all right, David, hold on. We're at the bottom of the hour here. Okay
 Reverse speech. Does it have meaning? Is it straight out of the subconscious? You listen. You be the judge. It's not manipulated. It's simply reversed. That's it. My guest is David John Oates, and he'll be back in a moment. We just registered a six point two earthquake off the northeast eastern coast of Mindanao in the Philippines. That's pretty good size, and so I thought I'd make note. We'll get back to reverse speech, and David, in a moment.
 
 [01:07:48] Art Bell:  
-Yesterday I had a fax from somebody who said they clearly heard their cat in a conversation, or actually another cat who challenged their cat and kept saying Who are you? Who are you? Who are you? Demanding to know Who are you? You know, those two cats meet, and it was really kind of cute. And then the other cat said clearly, " You ugly." Then there was a cat fight, and it was just a cute fax to read. But here's an interesting angle, dear. I remember last night's fax from the man who claimed that he heard the cat speaking English. Has Mr. Oates ever tried analyzing the sounds made by animals to see if there's any meaning in them? It'd be interesting too to compare domestic animals and pets who grow up hearing human speech with wild animals that have never seen mankind. That's Ron in Birmingham, Alabama, and he says, by the way, here's a personal experience. He claims one day one of my cats went to the back door, looked back, looked back from the door to me, and clearly said what sounded very much like out. It was clearly not meow. It was out, and that is-it's kind of far out, but it is fascinating. David, have you ever researched animals?
+Yesterday I had a fax from somebody who said they clearly heard their cat in a conversation, or actually another cat who challenged their cat and kept saying Who are you? Who are you? Who are you? Demanding to know Who are you? You know, those two cats meet, and it was really kind of cute. And then the other cat said clearly, "You ugly." Then there was a cat fight, and it was just a cute fax to read. But here's an interesting angle, dear. I remember last night's fax from the man who claimed that he heard the cat speaking English. Has Mr. Oates ever tried analyzing the sounds made by animals to see if there's any meaning in them? It'd be interesting too to compare domestic animals and pets who grow up hearing human speech with wild animals that have never seen mankind. That's Ron in Birmingham, Alabama, and he says, by the way, here's a personal experience. He claims one day one of my cats went to the back door, looked back, looked back from the door to me, and clearly said what sounded very much like out. It was clearly not meow. It was out, and that is-it's kind of far out, but it is fascinating. David, have you ever researched animals?
 
 [01:09:11] David John Oates:  
 Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate it.
 
 [01:09:33] Art Bell:  
-It's their own. I've got you. All right. Another fact says, " Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
+It's their own. I've got you. All right. Another fact says, "Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
 
 [01:09:41] David John Oates:  
 Oh, what? Yeah. Well, I have a wealth of information on Bill, in particular, I'm just having a massive debate here as to how controversial do I get? You know. Well, when
@@ -1064,7 +1064,7 @@ Example.
 There are a lot of people in West Virginia who embody the America I want to see. Dorothy Slack, 82 years old, who's given 1,300 thirteen hundred hours to the Ronald McDonald House.
 
 [01:11:18] David John Oates:  
-And backwards he says, " We used id id idiots." Excuse me, I must stutter there. We used idiots, idiots, idiot. Thank you.
+And backwards he says, "We used id id idiots." Excuse me, I must stutter there. We used idiots, idiots, idiot. Thank you.
 
 [01:11:28] Art Bell:  
 All right. Idiot. Idiot. Idiot. Oh my!
@@ -2006,10 +2006,10 @@ Yeah. Hey, could I ask you one question?
 Sure.
 
 [02:06:15] Caller 8:  
-I'm just curious to know what came out when that baby said, " What's that?" To about the video recorder there.
+I'm just curious to know what came out when that baby said, "What's that?" To about the video recorder there.
 
 [02:06:23] Art Bell:  
-Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed. It clearly was, what's that, in a child's voice? What's that? You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why call them up and tell them? It sure would be nice if you would carry more of the program. If you hate it, call up and say, " Get that crazy man off our airwaves." West of the Rockies, you're on the air.
+Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed. It clearly was, what's that, in a child's voice? What's that? You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why call them up and tell them? It sure would be nice if you would carry more of the program. If you hate it, call up and say, "Get that crazy man off our airwaves." West of the Rockies, you're on the air.
 
 [02:07:43] Caller 9 (Dennis):  
 Hi, Art.
@@ -2366,7 +2366,7 @@ And I looked off to my side and I saw two little shoes with little socks rolled 
 Was he seeing this too?
 
 [02:24:07] Caller 12:  
-Yes, but at the time I didn't know that. And then finally I shook him, and he came around. He jumped up and literally picked me up my feet and ran up this little sandy incline, and we jumped into the convertible with the top down, and started driving up out of the canyon. And I said, " Why did you carry me?" And he says, " Because there were snakes and lizards crawling all over your feet." And as we were going up out of the canyon, I heard the first sound. it was a clip clop, clip clop, clip clop, and here came a man on a black horse that looked like Abraham Lincoln, with the hat, cape, all black the whole bit.
+Yes, but at the time I didn't know that. And then finally I shook him, and he came around. He jumped up and literally picked me up my feet and ran up this little sandy incline, and we jumped into the convertible with the top down, and started driving up out of the canyon. And I said, "Why did you carry me?" And he says, "Because there were snakes and lizards crawling all over your feet." And as we were going up out of the canyon, I heard the first sound. it was a clip clop, clip clop, clip clop, and here came a man on a black horse that looked like Abraham Lincoln, with the hat, cape, all black the whole bit.
 
 [02:25:00] Art Bell:  
 Maybe it was
@@ -2756,7 +2756,7 @@ Well, that's amazing. I see. I on the one hand, you want to say it's a a kind of
 No, it was like it was more kind of a dark place, I guess. there were like colored things. I thought that I was just having terrible migraine headaches because that that was the result of it. Afterwards, that that that intense buzzing and vibrations that that felt was just real bad migraine headaches. But listening to people, I've never heard of anyone else having that. I thought this was uniquely my own experience. So I'm like, wow, there's others out there too. It's illuminating to me.
 
 [02:47:40] Art Bell:  
-I I appreciate the call, and I can I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying. I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeins, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date. When, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, " No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
+I I appreciate the call, and I can I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying. I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeins, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date. When, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, "No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
 
 [02:50:01] Caller 19 (Jane):  
 Hey, good morning.
