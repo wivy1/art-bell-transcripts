@@ -230,7 +230,7 @@ Yes, I certainly, having studied them extensively, I do know.
 So we've got a couple really weird things here. There's no question about that. Anyway, so if you were to project this, what would it be? Is there any way to know at all how big it would be, for example? Is it just a little tiny piece from something giant, or in fact- hold on to that, if you would, please. Hold on to your answers, and we'll get- we'll pick that up after the bottom of the hour. Whitley Strieber, Dr. Roger Leir, and they've got something out of this world. The isotopes tell the story. The question is, I wonder what it was part of and what we're going to do with it.
 
 [00:21:50] Ross Mitchell:  
-Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:25] Art Bell:  
 Well, one of two things is happening right now on the Weakest Link contest: either Rick Gilmour is marshaling his evil forces back in Cleveland, or a lot of you are voting the wrong way. Now listen to me very carefully, will you? When you go up there to vote, the way you vote for me is by voting for Rick Gilmour. That's how it works. You see, we're trying to determine here who's the weakest link. So vote the right way. Consider your vote very carefully. Remember what happened with the chads and all the rest of that. Well, let's be careful out there. Remember, when you go to my website and you go to this Weakest Link thing, you're voting for Rick Gilmour in order that I not be the weakest link. In order that he be the weakest link. Got to get it straight. It's very important that you get it straight. Either that or Gilmour is really marshaling some evil forces out there. I have no way to know which it is. Anyway, my own evil forces, Dr. Roger Leir and Whitley Strieber, will be right back. And we'll let that sound usher in Dr. Roger Leir and Whitley Strieber. By the way, Dreamland, Whitley's Dreamland, has moved from Sunday to Saturday, its new home. And so tell your radio stations, or, radio stations, please take note. One way or the other, gentlemen, welcome back. So now we're talking about what this thing might be part of, or what we imagine it might be part of, or its overall size, or lots of stuff. So more.
@@ -620,7 +620,7 @@ Yes. Good night. All right. Coming up shortly, we've got- well, we've got a hell
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:45] Art Bell:  
-It certainly is. I'd like to welcome everybody in because we're going to be talking about an entire- well, the title is The Time of Global Shift. That sounds pretty serious, doesn't it? With Dr. Scott Mandelker and David Wilcock. David was on most recently talking about the sun with us. You may recall that for an hour, and now we've scheduled a whole show. But this one's going to be pretty serious stuff: The Time of Global Shift. That's coming right up. But first, this is very important. Listen to me very, very carefully, and I mean listen to me very carefully. It's important that you listen carefully because some of you are not. Here's the deal: WTAM, the monster radio station in Cleveland, has started a Weakest Link contest, and it's been going on, unbeknownst to me, certainly, for about, oh, I guess, a 10 or 12 days or something like that, quite a while. And they have taken all their radio personalities, national and local, and thrown them into this contest called The Weakest Link. And under the category of "Goodbye," we have already lost Rush Limbaugh, Dr. Laura, Kim Mihalik, Dr. Natasha, Mike Trivisonno, I think Kevin Keane, Bill Wills, John Webster, Casey Coleman, Paul Harvey, all voted off. And I found out only today that I am in the final round against a local personality there named Rick Gilmour. So I need your vote. I need it now, and you've got to cast it the right way. It's really important. What you do is you go to my website `www.artbell.com`. Go to the What's New. You know, it's- you know, it's right there. Let's see. How do you do it? You go to What's New. It'll say, "Art Trying to Win Weakest Link Contest." Click on that. That will take you to an explanation of this. Now it's very important to understand that in order to vote for me, you have to vote. Ah, you have to vote for Rick Gilmour. You have to vote for Rick Gilmour as the weakest link. Therefore, you vote for me. Some of you are mixing this up. Ah, plus the fact that the evil Gilmour will marshal his evil forces later in the day and try and overtake me. So during the overnight hours, we must do as much as we can. So in order to defeat the evil Gilmour and his forces, you must go to my website, click on What's New, and follow the link over. And remember, again, let me say this one more time with emphasis: a vote for Rick Gilmour is really a vote for me, because you're voting him the weakest link. Do not go there and vote for me. Shh. Remember, a saucer in every pot. That's my campaign promise. Anyway, all of that's there, and a lot more on the website. And thanks, Keith. Yes, I found my- you should see my webcam picture. Every now and then, I'll go there, ready to put up a webcam picture, and I go there and I go, "What?" Obviously Keith, on his way to California, as a gesture of last- as he left, put up this. I have no idea where he got it, but it's on my webcam right now. All right, in a moment we begin talking about The Time of Global Shift. Now, we have two guests coming up. Dr. Scott Mandelker has an M.A. in counseling, a Ph.D. in East-West psychology, and over 20 years' experience in Buddhism and Eastern religion. He is the author of two books, From Elsewhere in 1995, and Universal Vision in 2000, has spoken at UFO and New Age expos throughout the U.S., Japan, and Israel. Has appeared on over 75 radio and TV shows. Wow! Has done spiritual counseling for the last 10 years. Has a website that we've got a link to right now on my website. Is project director for a multimedia seminar entitled "The Time of Global Shift," which will be held in a number of cities across the country, including Chicago this coming May, Boulder, Colorado this coming June. Mr. David Wilcock is a specialist in theoretical science and the interfaces between metaphysics and the new paradigms of matter and universal energy. He is the author of several books, including Wanderer Awakening, and The Shift of the Ages. He lectures throughout the USA, has appeared on international talk radio, and his work has been featured in several magazine articles and referenced in frontier scientific publications. Just earlier tonight, his new book Convergence III has been posted free of charge on his website. Wow, that's `Ascension2000.com`, and we have a link on my website, and of course the good doctor's website is `www.universal-vision.com`. We also have a link, so all of these are on my website. Anyway, in celebration of this broadcast, he's put a book up there free of charge for you. His new book involves a completely new view of quantum mechanics, anomalous Earth and solar phenomena, and planetary and galactic energy systems. Mr. Wilcock is also the research director for the Time of Global Shift seminar tour. Tonight, Dr. Mandelker and Mr. Wilcock will discuss their upcoming multimedia seminar tour entitled The Time of Global Shift. They suggest the quickening, which we have talked about so much on this program, is not just occurring with the Earth and Sun. Similar energetic changes, luminous and magnetic anomalies, are occurring all throughout the solar system. They will also argue that the movement of the solar system is what is driving these changes. As we are now breaking through into a more energetic area of the galaxy, tonight we'll find out what they think the scientific and spiritual implications of this event will be for humanity, and learn about the connection of this event to ancient prophecies, modern UFO visitations, and the phenomenon of ET souls. Here they are, and let's see if we can learn to recognize their voices. Dr. Scott Mandelker, first.
+It certainly is. I'd like to welcome everybody in because we're going to be talking about an entire- well, the title is The Time of Global Shift. That sounds pretty serious, doesn't it? With Dr. Scott Mandelker and David Wilcock. David was on most recently talking about the sun with us. You may recall that for an hour, and now we've scheduled a whole show. But this one's going to be pretty serious stuff: The Time of Global Shift. That's coming right up. But first, this is very important. Listen to me very, very carefully, and I mean listen to me very carefully. It's important that you listen carefully because some of you are not. Here's the deal: WTAM, the monster radio station in Cleveland, has started a Weakest Link contest, and it's been going on, unbeknownst to me, certainly, for about, oh, I guess, a 10 or 12 days or something like that, quite a while. And they have taken all their radio personalities, national and local, and thrown them into this contest called The Weakest Link. And under the category of "Goodbye," we have already lost Rush Limbaugh, Dr. Laura, Kim Mihalik, Dr. Natasha, Mike Trivisonno, I think Kevin Keane, Bill Wills, John Webster, Casey Coleman, Paul Harvey, all voted off. And I found out only today that I am in the final round against a local personality there named Rick Gilmour. So I need your vote. I need it now, and you've got to cast it the right way. It's really important. What you do is you go to my website `www.artbell.com`. Go to the What's New. You know, it's- you know, it's right there. Let's see. How do you do it? You go to What's New. It'll say, "Art Trying to Win Weakest Link Contest." Click on that. That will take you to an explanation of this. Now it's very important to understand that in order to vote for me, you have to vote. Ah, you have to vote for Rick Gilmour. You have to vote for Rick Gilmour as the weakest link. Therefore, you vote for me. Some of you are mixing this up. Ah, plus the fact that the evil Gilmour will marshal his evil forces later in the day and try and overtake me. So during the overnight hours, we must do as much as we can. So in order to defeat the evil Gilmour and his forces, you must go to my website, click on What's New, and follow the link over. And remember, again, let me say this one more time with emphasis: a vote for Rick Gilmour is really a vote for me, because you're voting him the weakest link. Do not go there and vote for me. Shh. Remember, a saucer in every pot. That's my campaign promise. Anyway, all of that's there, and a lot more on the website. And thanks, Keith. Yes, I found my- you should see my webcam picture. Every now and then, I'll go there, ready to put up a webcam picture, and I go there and I go, "What?" Obviously Keith, on his way to California, as a gesture of last- as he left, put up this. I have no idea where he got it, but it's on my webcam right now. All right, in a moment we begin talking about The Time of Global Shift. Now, we have two guests coming up. Dr. Scott Mandelker has an M.A. in counseling, a Ph.D. in East-West psychology, and over 20 years' experience in Buddhism and Eastern religion. He is the author of two books, From Elsewhere in 1995, and Universal Vision in 2000, has spoken at UFO and New Age expos throughout the U.S., Japan, and Israel. Has appeared on over 75 radio and TV shows. Wow! Has done spiritual counseling for the last 10 years. Has a website that we've got a link to right now on my website. Is project director for a multimedia seminar entitled "The Time of Global Shift," which will be held in a number of cities across the country, including Chicago this coming May, Boulder, Colorado this coming June. Mr. David Wilcock is a specialist in theoretical science and the interfaces between metaphysics and the new paradigms of matter and universal energy. He is the author of several books, including Wanderer Awakening, and The Shift of the Ages. He lectures throughout the USA, has appeared on international talk radio, and his work has been featured in several magazine articles and referenced in frontier scientific publications. Just earlier tonight, his new book Convergence III has been posted free of charge on his website. Wow, that's `ascension2000.com`, and we have a link on my website, and of course the good doctor's website is `www.universal-vision.com`. We also have a link, so all of these are on my website. Anyway, in celebration of this broadcast, he's put a book up there free of charge for you. His new book involves a completely new view of quantum mechanics, anomalous Earth and solar phenomena, and planetary and galactic energy systems. Mr. Wilcock is also the research director for the Time of Global Shift seminar tour. Tonight, Dr. Mandelker and Mr. Wilcock will discuss their upcoming multimedia seminar tour entitled The Time of Global Shift. They suggest the quickening, which we have talked about so much on this program, is not just occurring with the Earth and Sun. Similar energetic changes, luminous and magnetic anomalies, are occurring all throughout the solar system. They will also argue that the movement of the solar system is what is driving these changes. As we are now breaking through into a more energetic area of the galaxy, tonight we'll find out what they think the scientific and spiritual implications of this event will be for humanity, and learn about the connection of this event to ancient prophecies, modern UFO visitations, and the phenomenon of ET souls. Here they are, and let's see if we can learn to recognize their voices. Dr. Scott Mandelker, first.
 
 [00:50:48] Scott Mandelker:  
 I'm here. Thanks, Art, for having me- and us- back again.
@@ -947,7 +947,7 @@ Now, it is true, as far as I understand it, that the physical body, as we now kn
 That's an interesting way of putting it. I said hamburger.
 
 [01:06:33] David Wilcock:  
-And well, the difference with hamburger is that you're still hamburger is a three dimensional object.
+And, well, the difference with hamburger is that you're still- hamburger is a three-dimensional object.
 
 [01:06:40] Art Bell:  
 It still has form. Yeah, that's true. So we'll be even less. We'll be energy, right?
@@ -956,25 +956,25 @@ It still has form. Yeah, that's true. So we'll be even less. We'll be energy, ri
 No mad cow in this hamburger. You know, we're going to be prion-free in the fourth density.
 
 [01:06:52] Art Bell:  
-Uh huh. We'll be batting prions, prions back and forth like ping and pong, I suppose.
+Uh-huh. We'll be batting prions, prions back and forth like ping and pong, I suppose.
 
 [01:06:58] Scott Mandelker:  
-Let me just jump in and say, when David uses the term fourth density,
+Let me just jump in and say, when David uses the term "fourth density,"
 
 [01:07:02] Art Bell:  
-Yes,
+Yes.
 
 [01:07:03] Scott Mandelker:  
-That's sort of a technical term that some sources, metaphysical sources, use to describe the condition of Earth in the new civilization or Earth's kind of next stage of evolution. That now we're in the 3D condition for those mystics in the audience, correlating to the third chakra in the human seven chakra or energy center system, and that Earth moves into the fourth dimensional condition, also associated with love or fourth chakra or the heart. So that's the meaning of the fourth density term.
+That's sort of a technical term that some sources, metaphysical sources, use to describe the condition of Earth in the new civilization or Earth's kind of next stage of evolution, that now we're in the 3D condition, for those mystics in the audience, correlating to the third chakra in the human seven-chakra or energy-center system, and that Earth moves into the fourth-dimensional condition, also associated with love or fourth chakra or the heart. So that's the meaning of the "fourth density" term.
 
 [01:07:39] Art Bell:  
 All right.
 
 [01:07:39] Scott Mandelker:  
-So David.
+So, David.
 
 [01:07:40] David Wilcock:  
-Okay. Yeah. My understanding of the whole business of the body transmuting that does bring us into some very deep metaphysics. I'd just like to start by saying that when I was five years old, I woke up and was floating over my own body. And Art, I remember you had an experience like that in Paris, right?
+Okay. Yeah. My understanding of the whole business of the body transmuting- that does bring us into some very deep metaphysics. I'd just like to start by saying that when I was five years old, I woke up and was floating over my own body. And Art, I remember you had an experience like that in Paris, right?
 
 [01:08:03] Art Bell:  
 An instantaneous experience. Yes.
@@ -989,13 +989,13 @@ Really?
 Yeah.
 
 [01:08:11] Art Bell:  
-All right. Well, I had been doing shows on OBEs for a long time, out-of-body experiences. I've never, I had never had one up to that point. Years of doing them, and my wife and I went. We love Paris. It's very romantic, even though the French are kind of stubborn, egotistical people who don't how to cook meat. Their country is wonderful, and we would go and we'd sit by the Seine, and you know, just be romantic and have wine and bread and stuff. Anyway, I was all off my regular schedule. I was relaxed, not the same, you know, sort of pressure day to day to do the program and that kind of thing. And I was totally off my rhythm. And I was lying in bed, and all of a sudden, without notice, and I mean, without notice, without wishing for it, thinking about it, without any of the humming or buzzing that people talk about, instantaneously I was far above the city of Paris. Looking down, I could see the city of Paris, but believe me, that's not what I was concentrating on. That was almost in my peripheral vision. I was in this place where I had so much overwhelming joy, and there are not words to describe the intensity of this. It was so intense, so intense, totally joyful, and then it shocked me so badly that the next instant, boom! I was back in my body, waking up my wife, saying, "Oh my God! You wouldn't believe what just happened," and you know which is not a good idea to do for any of you who have OBEs. That's what happened to me.
+All right. Well, I had been doing shows on OBEs for a long time, out-of-body experiences. I've never- I had never had one up to that point. Years of doing them, and my wife and I went. We love Paris. It's very romantic, even though the French are kind of stubborn, egotistical people who don't know how to cook meat. Their country is wonderful, and we would go and we'd sit by the Seine, and you know, just be romantic and have wine and bread and stuff. Anyway, I was all off my regular schedule. I was relaxed, not the same, you know, sort of pressure day to day to do the program and that kind of thing. And I was totally off my rhythm. And I was lying in bed, and all of a sudden, without notice, and I mean, without notice, without wishing for it, thinking about it, without any of the humming or buzzing that people talk about, instantaneously I was far above the city of Paris. Looking down, I could see the city of Paris, but believe me, that's not what I was concentrating on. That was almost in my peripheral vision. I was in this place where I had so much overwhelming joy, and there are not words to describe the intensity of this. It was so intense, so intense, totally joyful, and then it shocked me so badly that the next instant, boom! I was back in my body, waking up my wife, saying, "Oh my God! You wouldn't believe what just happened," and, you know, which is not a good idea to do for any of you who have OBEs. That's what happened to me.
 
 [01:09:51] David Wilcock:  
-Yeah, that's a wonderful retelling, and I thank you. When I was five years old, a similar thing happened to me, except that in my case, I was only about three feet over my body, and I turned over and saw that my body was continuing to breathe and continuing to sleep, and it was definitely me. And another thing that was strange was that I was my physical body was wearing these pajamas that were yellow, and had red cuffs. And when I was out of body, I was still wearing yellow pajamas with red cuffs. So, what happened in my case? And this is the first of probably I've probably had about 70 or 80 of these OBEs now in my life. Most of them have been consciously induced.
+Yeah, that's a wonderful retelling, and I thank you. When I was five years old, a similar thing happened to me, except that in my case, I was only about three feet over my body, and I turned over and saw that my body was continuing to breathe and continuing to sleep, and it was definitely me. And another thing that was strange was that I was- my physical body was wearing these pajamas that were yellow, and had red cuffs. And when I was out of body, I was still wearing yellow pajamas with red cuffs. So, what happened in my case? And this is the first of probably- I've probably had about 70 or 80 of these OBEs now in my life. Most of them have been consciously induced.
 
 [01:10:41] Art Bell:  
-70 or 80.
+70 or 80?
 
 [01:10:43] David Wilcock:  
 Yeah, yeah. Most of them are consciously induced through a practice of meditation. You've had William Buhlman on the show before.
@@ -1010,13 +1010,13 @@ I read his book Adventures Out of Body.
 Yes.
 
 [01:10:56] David Wilcock:  
-And the techniques that he gave directly precipitated the out of body state. And like you said, Art, it's I find it's actually easier to do the quick flash method, where you just pop into a new zone, than it is to try to like get on up out of your body, and like actually experience yourself sort of peeling away from your body. What I find is the easier way is if you can get yourself to a very very deep state of meditation, and then in that moment strongly visualize a particular location. Then, if you can start it as just like there's a periscope in front of you and you're opening it up slowly like an aperture.
+And the techniques that he gave directly precipitated the out of body state. And like you said, Art, it's- I find it's actually easier to do the quick flash method, where you just pop into a new zone, than it is to try to, like, get on up out of your body and, like, actually experience yourself sort of peeling away from your body. What I find is the easier way is if you can get yourself to a very, very deep state of meditation, and then in that moment strongly visualize a particular location. Then, if you can start it as just like there's a periscope in front of you and you're opening it up slowly like an aperture-
 
 [01:11:39] Art Bell:  
 Yes.
 
 [01:11:40] David Wilcock:  
-Then what'll happen is it'll start to solidify, and all of a sudden your perception will move there. And this gets back to the idea of the shamanic teachings. Shamanism worldwide is a spiritual understanding of how to manipulate the energy of the universe, and in the shamanic beliefs, such as is recorded in books like The Active Side of Infinity by Carlos Castaneda, we have cases where the shamans are telling us that if you can completely direct your focus of consciousness to a certain area in the out-of-body state, and you can keep it steady, you can stabilize the area. Then you can actually end up teleporting yourself to that area. And I know that sounds ridiculous, but we have to remember that, like in the case of D. D. Home, here's a guy who lived on the east end of Lake Ontario, and between 1820 and 1860, he could levitate in front of rooms full of people, and this was witnessed and recorded by crowned dignitaries throughout Europe, by scientific authority figures of the day, and no one could disprove what he was doing. There were no wires, nothing like that. He was able to actually levitate an accordion and have it play by itself inside of a metallic cage. He was able. He was able to plunge his head.
+Then what'll happen is it'll start to solidify, and all of a sudden your perception will move there. And this gets back to the idea of the shamanic teachings. Shamanism worldwide is a spiritual understanding of how to manipulate the energy of the universe, and in the shamanic beliefs, such as is recorded in books like The Active Side of Infinity by Carlos Castaneda, we have cases where the shamans are telling us that if you can completely direct your focus of consciousness to a certain area in the out-of-body state, and you can keep it steady, you can stabilize the area. Then you can actually end up teleporting yourself to that area. And I know that sounds ridiculous, but we have to remember that, like in the case of D. D. Home, here's a guy who lived on the east end of Lake Ontario, and between 1820 and 1860, he could levitate in front of rooms full of people, and this was witnessed and recorded by crowned dignitaries throughout Europe, by scientific authority figures of the day, and no one could disprove what he was doing. There were no wires, nothing like that. He was able to actually levitate an accordion and have it play by itself inside of a metallic cage. He was able to plunge his head-
 
 [01:13:13] Art Bell:  
 Who documented this? How do you know this?
@@ -1025,13 +1025,13 @@ Who documented this? How do you know this?
 It's well known in metaphysical literature. One example would be a book by Colin Wilson called "Mysterious Powers."
 
 [01:13:30] Art Bell:  
-So he levitated an accordion and had it play.
+So he levitated an accordion and had it play?
 
 [01:13:33] David Wilcock:  
 Yeah, he could also open up a stove filled with fire and stick his head in the stove. Now we don't recommend doing that at home.
 
 [01:13:42] Art Bell:  
-Any more than looking at the sun.
+Any more than looking at the sun-
 
 [01:13:44] David Wilcock:  
 Of course not.
@@ -1049,10 +1049,10 @@ Don't try that either.
 Absolutely not.
 
 [01:13:56] Art Bell:  
-All right, David. You know Scott is kind of handling most of the metaphysical side of this. Maybe you better do a little rehash of you know he talked about the Earth and the Sun as virtual living beings. Now maybe you can give us a little bit of the science side as you did on a last program regarding the Earth and the Sun and the interaction between the planetary bodies, can you give us a little of the science side of this?
+All right, David. You know Scott is kind of handling most of the metaphysical side of this. Maybe you better do a little rehash of- you know, he talked about the Earth and the Sun as virtual living beings. Now maybe you can give us a little bit of the science side as you did on the last program regarding the Earth and the Sun and the interaction between the planetary bodies. Can you give us a little of the science side of this?
 
 [01:14:23] David Wilcock:  
-Why don't I? Why don't I use the discussion that I've started because I was getting to a point?
+Why don't I use the discussion that I've started? Because I was getting to a point-
 
 [01:14:28] Art Bell:  
 Absolutely, go ahead.
@@ -1070,13 +1070,13 @@ So, if we have somebody like D. D. Home who can do these things, if we have some
 Yes.
 
 [01:14:55] David Wilcock:  
-And what I'm saying is that there are cases in the Bermuda Triangle, for example, of ghost ships where the ship remains visible. You, in other words, there's an area between Puerto Rico, the Bahamas, and Miami, Florida, and that's a triangle you can draw between those three points. And within that area, at certain times of the year, which are favorable for the vortex, and that has to do with planetary and galactic position, there will be sudden and very noticeable fluctuations in matter, energy, and consciousness. Now, sometimes there are people who have gone through that vortex and they have not actually disappeared, but they've come back and recorded their experiences. These people don't know each other, but yet their experiences that they've recorded are highly similar. And the one that I think is the most illustrative of what might be happening here is the case of Charles Wakely, which is recorded in the book The Bermuda Triangle by Charles Berlitz, published 1974. In that book, Charles Wakely's experience is that he's flying his own private plane through the Bermuda Triangle, not really thinking about the fact that it was the Bermuda Triangle. He really didn't know anything about it.
+And what I'm saying is that there are cases in the Bermuda Triangle, for example, of ghost ships where the ship remains visible. You- in other words, there's an area between Puerto Rico, the Bahamas, and Miami, Florida, and that's a triangle you can draw between those three points. And within that area, at certain times of the year, which are favorable for the vortex, and that has to do with planetary and galactic position, there will be sudden and very noticeable fluctuations in matter, energy, and consciousness. Now, sometimes there are people who have gone through that vortex and they have not actually disappeared, but they've come back and recorded their experiences. These people don't know each other, but yet their experiences that they've recorded are highly similar. And the one that I think is the most illustrative of what might be happening here is the case of Charles Wakely, which is recorded in the book The Bermuda Triangle by Charles Berlitz, published 1974. In that book, Charles Wakely's experience is that he's flying his own private plane through the Bermuda Triangle, not really thinking about the fact that it was the Bermuda Triangle. He really didn't know anything about it.
 
 [01:16:24] Art Bell:  
 Right.
 
 [01:16:25] David Wilcock:  
-And he looks out either window, and to his surprise and probably horror, he starts to notice that there is a blue-green luminosity forming on either of the wingtips. So his first impulse was, well, I must be going through the Aurora Borealis, St. Elmo's fire.
+And he looks out either window, and to his surprise and probably horror, he starts to notice that there is a blue-green luminosity forming on either of the wingtips. So his first impulse was, "Well, I must be going through the aurora borealis, St. Elmo's fire."
 
 [01:16:46] Art Bell:  
 Sure, sure.
@@ -1088,19 +1088,19 @@ But something else started to happen at this point. All of the electromagnetical
 Oh.
 
 [01:17:08] David Wilcock:  
-Everything he lost everything.
+Everything. He lost everything.
 
 [01:17:10] Art Bell:  
 Okay.
 
 [01:17:11] David Wilcock:  
-Now, as he keeps on flying through the air, the light on the edge of the wings goes from blue green to white, and it ends up becoming so intense that it literally engulfs the entire jet and the cabin inside to the point where, as if from everywhere and nowhere at the same time, all there is was blinding white light. He could not see anything else. He couldn't see his own hands in front of his face. Tell me about it. Now imagine what this would be like to experience.
+Now, as he keeps on flying through the air, the light on the edge of the wings goes from blue-green to white, and it ends up becoming so intense that it literally engulfs the entire jet and the cabin inside to the point where, as if from everywhere and nowhere at the same time, all there is- was blinding white light. He could not see anything else. He couldn't see his own hands in front of his face. Tell me about it. Now imagine what this would be like to experience.
 
 [01:17:50] Art Bell:  
-Well, I guess. I guess I have no way, actually, of.
+Well, I guess I have no way, actually, of-
 
 [01:17:55] David Wilcock:  
-But you do, because
+But you do, because-
 
 [01:17:58] Art Bell:  
 I suppose if my experience is analogous to it, maybe. Is that what you're saying?
@@ -1109,25 +1109,31 @@ I suppose if my experience is analogous to it, maybe. Is that what you're saying
 It wasn't your physical body you were in, obviously. You see. So what was it?
 
 [01:18:13] Art Bell:  
-Well, my only question always has been since that incident, was what happened to me, the product of a conscious, living, brain, and something that we're all able to do. This is something I'm leaning toward, as opposed to proof of existence after physical death. Do you see the delineation? I have. I understand. I understand. I have personal proof of one, but not the other.
+Well, my only question always has been since that incident: was what happened to me the product of a conscious, living brain and something that we're all able to do- this is something I'm leaning toward- as opposed to proof of existence after physical death? Do you see the delineation? I have-
+
+[01:18:42] David Wilcock:  
+I understand. I understand.
+
+[01:18:43] Art Bell:  
+I have personal proof of one, but not the other.
 
 [01:18:46] David Wilcock:  
 Right, you're drawing off of Matthew Alper's research with the God of the Brain.
 
 [01:18:50] Art Bell:  
-No, I'm not. I'm just saying that I have every reason to say this really happened to me. It could happen to any conscious living brain, but I don't know that that I have no way of saying it also proves that I will have a conscious existence after a physical death.
+No, I'm not. I'm just saying that I have every reason to say this really happened to me. It could happen to any conscious, living brain, but I don't know that that- I have no way of saying it also proves that I will have a conscious existence after a physical death.
 
 [01:19:08] David Wilcock:  
 I understand.
 
 [01:19:09] Scott Mandelker:  
-Actually, of course, it doesn't prove that. There's no there there. As far as I'm aware, there is no concrete proof that there's existence outside the physical body, because if we experience it through our brain or through our body, of course it could be a projection or hallucination or you know, brain chemistry.
+Actually, of course, it doesn't prove that. There's no there there. As far as I'm aware, there is no concrete proof that there's existence outside the physical body, because if we experience it through our brain or through our body, of course it could be a projection or hallucination or, you know, brain chemistry.
 
 [01:19:32] Art Bell:  
 One of many things, but of course, okay.
 
 [01:19:35] Scott Mandelker:  
-So, I but I, one thing is, I don't want us to get lost in the trees and miss the big forest.
+So, I- but I- one thing is, I don't want us to get lost in the trees and miss the big forest.
 
 [01:19:42] Art Bell:  
 Well, I don't either. But if we're going to go through a global shift and we're going to lose our physical bodies, it's a pretty important question.
@@ -1139,7 +1145,7 @@ But what David is saying, the connection between some of that sort of energetic,
 Okay, what happened to that pilot, by the way?
 
 [01:20:19] David Wilcock:  
-Charles Wakeley. After it got all bright in his case, now this doesn't always happen, but in his case, he kept on flying, and the light gradually wore off, and his compass gradually came back. All the electromagnetic instruments resumed their normal function, and eventually he saw the blue green on the wingtips, and then that disappeared, and then everything was back to normal.
+Charles Wakely. After it got all bright in his case- now, this doesn't always happen- but in his case, he kept on flying, and the light gradually wore off, and his compass gradually came back. All the electromagnetic instruments resumed their normal function, and eventually he saw the blue-green on the wingtips, and then that disappeared, and then everything was back to normal.
 
 [01:20:43] Art Bell:  
 So it all faded away.
@@ -1148,13 +1154,13 @@ So it all faded away.
 Yeah.
 
 [01:20:44] Art Bell:  
-Okay, fine. But we also must note here that the Bermuda Triangle is is famous for what? It's famous for people flying into it and not flying out.
+Okay, fine. But we also must note here that the Bermuda Triangle is famous for what? It's famous for people flying into it and not flying out.
 
 [01:20:55] David Wilcock:  
-Right. However, there are other cases where, for example, a Miami Airlines 727 jet goes through the vortex. They disappear completely from the radar screen for ten minutes. Okay, they were gone.
+Right. However, there are other cases where, for example, a Miami Airlines 727 jet goes through the vortex. They disappear completely from the radar screen for 10 minutes. Okay, they were gone.
 
 [01:21:11] Art Bell:  
-I have never heard this. When did this?
+I have never heard this. When did this-
 
 [01:21:14] David Wilcock:  
 This is also in Charles Berlitz's 1974 book, The Bermuda Triangle.
@@ -1163,19 +1169,19 @@ This is also in Charles Berlitz's 1974 book, The Bermuda Triangle.
 All right.
 
 [01:21:19] David Wilcock:  
-For ten minutes, they did not show up on the radar screen. Period. Then they
+For 10 minutes, they did not show up on the radar screen. Period. Then they-
 
 [01:21:25] Art Bell:  
 Wow.
 
 [01:21:25] David Wilcock:  
-Appeared again, and they were not. They had not gotten any farther along in physical space.
+Appeared again, and they were not- they had not gotten any farther along in physical space.
 
 [01:21:30] Art Bell:  
 What flight was this, please?
 
 [01:21:34] David Wilcock:  
-It was. I will look that up for you as I keep talking because I want to be specific. I don't want to misquote anything.
+It was- I will look that up for you as I keep talking because I want to be specific. I don't want to misquote anything.
 
 [01:21:40] Art Bell:  
 All right, all right, but it was a major airline.
@@ -1190,7 +1196,7 @@ Was this in the last 10 or 20 years?
 This would have been, I believe, in the late '60s, early '70s.
 
 [01:21:54] Art Bell:  
-Would that be when they still had skin-painted radar, or and or I guess even then they had transponders, right? Active transponders.
+Would that be when they still had skin-painted radar, or- and/or, I guess, even then they had transponders, right? Active transponders?
 
 [01:22:02] David Wilcock:  
 I'm not sure what you're asking.
@@ -1199,7 +1205,7 @@ I'm not sure what you're asking.
 Okay, airplanes run active transponders. In other words, they actually transmit a signal to identify what aircraft they are and what location they're in, as opposed to just radar that paints the skin of an aircraft and finds it that way.
 
 [01:22:20] David Wilcock:  
-Uh huh.
+Uh-huh.
 
 [01:22:21] Art Bell:  
 So if they disappeared, then they really disappeared. So if you're able to find that reference, it would be helpful.
@@ -1211,7 +1217,7 @@ I'm working on it. I'm in the chapter right now.
 Okay. Anyway,
 
 [01:22:35] David Wilcock:  
-As I go along, I will. I'm gonna.
+As I go along, I will. I'm gonna-
 
 [01:22:38] Art Bell:  
 Yeah, you'll get it during the break here. Okay, what did happen? Just go ahead with that because you're coming on a break anyway.
@@ -1223,22 +1229,22 @@ Here it is. Here it is. It's a National Airlines 727 passenger plane coming into
 Wow.
 
 [01:22:54] David Wilcock:  
-Now I'll read you actually the excerpt right out of the book here. The National Airlines 727 plane landed without incident, and the pilot and crew evinced some surprise over the expressed concern of the ground crew, since as far as the jet's crew was concerned, nothing unusual had happened. By way of an explanation, one of the air control staff said to one of the pilots, "Man, for ten minutes you just did not exist." It was at this point that the crew checked their watches and the various time indicators in the plane.
+Now I'll read you, actually, the excerpt right out of the book here. "The National Airlines 727 plane landed without incident, and the pilot and crew evinced some surprise over the expressed concern of the ground crew, since as far as the jet's crew was concerned, nothing unusual had happened. By way of an explanation, one of the air control staff said to one of the pilots, 'Man, for 10 minutes you just did not exist.' It was at this point that the crew checked their watches and the various time indicators in the plane-"
 
 [01:23:29] Art Bell:  
-Yes,
+Yes.
 
 [01:23:30] David Wilcock:  
-And discovered that they were uniformly ten minutes slow according to real time.
+"And discovered that they were uniformly 10 minutes slow according to real time."
 
 [01:23:36] Art Bell:  
-Holy smokes! So ten minutes, gentlemen, hold on. We're going to pick up on that exact point when we get back. Remember, we were talking about time the other day. Time, ten minutes gone, uniformly from all the clocks and all the watches in the airplane. Oh my! I'm Art Bell.
+Holy smokes! So, 10 minutes- gentlemen, hold on. We're going to pick up on that exact point when we get back. Remember, we were talking about time the other day? Time- 10 minutes gone, uniformly from all the clocks and all the watches in the airplane. Oh my! I'm Art Bell.
 
 [01:24:53] Ross Mitchell:  
-Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:28] Art Bell:  
-You know, I've been thinking about the space tourist, Mr. Tito. I think he's a wise man. I have no idea how rich he is, but if you had $40 million, what's $20 million to go to space? Never going to happen to anybody else, right? Not another civilian. And so, what's $20 million of your money? How much money can anybody use? Period. How much can they use? So, what's $20 million? What the hell? Why not? I think Tito's right on the money. Glad, glad the Russians did it. Now, one more item, and that is the weakest link voting. I need your help here, folks. I need your help. Remember, I had forgotten to say use Internet Explorer. It's very important you use Internet Explorer as your browser to go over there. What you do is get Internet Explorer. Go to my website at `www.artbell.com`, and there you will see under What's New the link to the whole Weakest Link thing. And what you've got to remember in all this is that the evil Rick Gilmour is the one you've got to vote for as the weakest link. Do not vote for me; vote for Rick Gilmour. And when you do that, you help me. It's the whole concept of Weakest Link. Now, ten others have already gone down, and I just found out today that I'm in the finals. I didn't even know this whole contest was going on. I mean, they've got a whole section at the bottom where it says Goodbye, and under Goodbye, they've got ten other people that have already, you know, like Rush and Laura, have already bit the. You can help me out by going to my website under What's New and just follow the link over and vote for Rick Gilmour. He's got he's certainly marshaling his evil minions to go over there and try and tamper with this vote. Well, I mean that's the wrong word. That's not fair. He's not tampering. He's just encouraging his evil minions to vote for me. So I'm encouraging all of my highly evolved minions to vote for the evil Rick Gilmour. Anyway, that's it. In a moment, we will return. Ten minutes. Ten minutes. Boy, we have talked about time so many times. How many times on this program have we discussed this, and timeline slips and all kinds of things? And here we've got a National Airlines airliner that goes through the Bermuda Triangle, and then there's a 10-minute differential on all the clocks and watches when they land. All right, back now to my guests, my esteemed guests. What a program this already is, Dr. Scott Mandelker and David Wilcock, gentlemen. Welcome back. Thank you. 10 minutes of difference on all the watches and all the timekeeping instruments in the aircraft.
+You know, I've been thinking about the space tourist, Mr. Tito. I think he's a wise man. I have no idea how rich he is, but if you had $40 million, what's $20 million to go to space? Never going to happen to anybody else, right? Not another civilian. And so, what's $20 million of your money? How much money can anybody use? Period. How much can they use? So, what's $20 million? What the hell? Why not? I think Tito's right on the money. Glad, glad the Russians did it. Now, one more item, and that is the Weakest Link voting. I need your help here, folks. I need your help. Remember, I had forgotten to say use Internet Explorer. It's very important you use Internet Explorer as your browser to go over there. What you do is get Internet Explorer. Go to my website at `www.artbell.com`, and there you will see under What's New the link to the whole Weakest Link thing. And what you've got to remember in all this is that the evil Rick Gilmour is the one you've got to vote for as the weakest link. Do not vote for me; vote for Rick Gilmour. And when you do that, you help me. It's the whole concept of Weakest Link. Now, ten others have already gone down, and I just found out today that I'm in the finals. I didn't even know this whole contest was going on. I mean, they've got a whole section at the bottom where it says "Goodbye," and under "Goodbye," they've got 10 other people that have already, you know, like Rush and Laura, have already bit the dust. So you can help me out by going to my website under What's New and just follow the link over and vote for Rick Gilmour. He's got- he's certainly marshaling his evil minions to go over there and try and tamper with this vote. Well, I mean, that's the wrong word. That's not fair. He's not tampering. He's just encouraging his evil minions to vote for me. So I'm encouraging all of my highly evolved minions to vote for the evil Rick Gilmour. Anyway, that's it. In a moment, we will return. Ten minutes. Ten minutes. Boy, we have talked about time so many times. How many times on this program have we discussed this, and timeline slips and all kinds of things? And here we've got a National Airlines airliner that goes through the Bermuda Triangle, and then there's a 10-minute differential on all the clocks and watches when they land. Incredible. All right, back now to my guests, my esteemed guests. What a program this already is. Dr. Scott Mandelker and David Wilcock. Gentlemen, Welcome back. Thank you. 10 minutes of difference on all the watches and all the timekeeping instruments in the aircraft?
 
 [01:28:26] David Wilcock:  
 Absolutely. Here's the next point I want to advance.
@@ -1250,19 +1256,19 @@ Okay.
 There is another area that is exactly on the opposite side of the Earth called the Devil's Triangle off the coast of Japan.
 
 [01:28:39] Art Bell:  
-I've heard that, and that is true exactly on the opposite side.
+I've heard that, and that is true, exactly on the opposite side.
 
 [01:28:42] David Wilcock:  
-That's right. And by the end of 1954, in the span between 1950 and 1954, they had nine different ships and several hundred persons missing. That includes airplanes as well as marine vessels. So what happened was the Japanese government. This is officially now. They put a series of scientists into a ship. The name of the ship was the Kaiyo Maru No. 5. And on this ship, they had all the appropriate instruments that would be needed to check for magnetic anomalies, gravitational anomalies, and they were also trying to figure out if it might have just been like a whirlpool or a tidal wave or some sort of natural thing. Not surprisingly, as they proceeded forward with this investigation, their ship suddenly vanished with all the crew and the investigating scientists, and no trace of wreckage was ever found.
+That's right. And by the end of 1954, in the span between 1950 and 1954, they had nine different ships and several hundred persons missing. That includes airplanes as well as marine vessels. So what happened was the Japanese government- this is officially now- they put a series of scientists into a ship. The name of the ship was the Kaiyo Maru No. 5. And on this ship, they had all the appropriate instruments that would be needed to check for magnetic anomalies, gravitational anomalies, and they were also trying to figure out if it might have just been like a whirlpool or a tidal wave or some sort of natural thing. Not surprisingly, as they proceeded forward with this investigation, their ship suddenly vanished with all the crew and the investigating scientists, and no trace of wreckage was ever found.
 
 [01:29:39] Art Bell:  
 What?
 
 [01:29:41] David Wilcock:  
-What? Yeah, and in the wake of this event, the Japanese government declared the Devil's Sea to be an official hazardous area. Now, here's the thing that I think is going to start to open people up to the fact that this is a lot bigger than just two spots on the- The Bermuda Triangle, situated 80 degrees west longitude on the Earth,
+What? Yeah, and in the wake of this event, the Japanese government declared the Devil's Sea to be an official hazardous area. Now, here's the thing that I think is going to start to open people up to the fact that this is a lot bigger than just two spots on the Earth. The Bermuda Triangle is situated at 80 degrees west longitude on the Earth,
 
 [01:30:04] Art Bell:  
-Right,
+Right.
 
 [01:30:05] David Wilcock:  
 And the Devil's Triangle is located at 150 degrees east longitude.
@@ -1274,22 +1280,22 @@ All right.
 Now, when you use a compass in either of these two locations, the compass will be pointing at magnetic north and rotational north at the same time.
 
 [01:30:23] Art Bell:  
-Well, I've heard that in these areas, certainly in the Bermuda Triangle, compasses spin or have been known to spin. Right.
+Well, I've heard that in these areas, certainly in the Bermuda Triangle, compasses spin or have been known to spin, right?
 
 [01:30:34] David Wilcock:  
-Yes. Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet these points. I'm going to try to move quickly through some of this stuff so we can get to the time of global shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tags that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually twelve points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect twelve points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor. If any of us go back that far,
+Yes. Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet at these points. I'm going to try to move quickly through some of this stuff so we can get to The Time of Global Shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tags that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually 12 points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect 12 points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor, if any of us go back that far.
 
 [01:31:57] Art Bell:  
-Please. I don't. You know, I was born in 1973. You're talking about one of those things that casts little blurb of light all around the walls and the floor and everywhere, right?
+Please. I don't. You know, I was born in 1973. You're talking about one of those things that casts little blurbs of light all around the walls and the floor and everywhere, right?
 
 [01:32:06] David Wilcock:  
-Now, those balls are made out of each face on that ball would be a square, and there would probably be somewhere in the neighborhood of about six or seven hundred squares, at least. What we're talking about here is a lot simpler than that. It's a geometric object where every face is an equilateral triangle, meaning that 60 degrees, 60 degrees, 60 degrees inside. All sides are the same length, and there's twelve sides. I'm sorry, there's twenty sides. There's twenty sides, so it looks like a geometric ball. Now, you've had Richard C. Hoagland on the program many times discussing the idea that the monuments of Mars have a complex geometric arrangement that suggests a tetrahedron in a sphere.
+Now, those balls are made out of- each face on that ball would be a square, and there would probably be somewhere in the neighborhood of about 600 or 700 squares, at least. What we're talking about here is a lot simpler than that. It's a geometric object where every face is an equilateral triangle, meaning that 60 degrees, 60 degrees, 60 degrees inside. All sides are the same length, and there's 12 sides. I'm sorry, there's 20 sides. There's 20 sides, so it looks like a geometric ball. Now, you've had Richard C. Hoagland on the program many times discussing the idea that the monuments of Mars have a complex geometric arrangement that suggests a tetrahedron in a sphere.
 
 [01:32:54] Art Bell:  
 Right.
 
 [01:32:56] David Wilcock:  
-What I'm going to propose tonight is that.
+What I'm going to propose tonight is that-
 
 [01:32:59] Art Bell:  
 And may I add one thing very quickly?
@@ -1298,7 +1304,7 @@ And may I add one thing very quickly?
 Sure.
 
 [01:33:01] Art Bell:  
-He, if you imagine a sphere, as in a globe, as in a planet, and you put this tetrahedron inside it, you will notice that all the activity occurs, as he points out, on every planet you look at, at 19.5 degrees.
+He- if you imagine a sphere, as in a globe, as in a planet, and you put this tetrahedron inside it, you will notice that all the activity occurs, as he points out, on every planet you look at, at 19.5 degrees.
 
 [01:33:21] David Wilcock:  
 That's correct. Either north or south of the equator.
@@ -1319,13 +1325,13 @@ And one point will be on either the north or south pole, and the other three wil
 Bingo.
 
 [01:33:39] David Wilcock:  
-Okay. Now, of course, you can tie in all sorts of phenomena with this. The Hawaiian volcanic islands, the Great Red Spot on Jupiter, the Great Dark Spot on Neptune, et cetera, et cetera, all throughout the solar system. Now, what my research has uncovered, and Richard is certainly aware of this, is that there are a total of five shapes in the category like the tetrahedron. They all have the same qualities. They're known collectively as the Platonic solids. Okay, Platonic because they were discovered or supposedly discovered by the Greek mathematician philosopher Plato. Now, these Platonic solids are a very important part of understanding how the universe works, and we've had an increasing number of crop circle formations year after year, that are showing us platonic solids inside spheres. Now you could argue, you know, well these are a bunch of college kids, or this is a bunch of hedgehogs running round and round. You know, you've heard everything. Doug and Dave, these two guys getting tipsy and going out there, and you know,
+Okay. Now, of course, you can tie in all sorts of phenomena with this. The Hawaiian volcanic islands, the Great Red Spot on Jupiter, the Great Dark Spot on Neptune, et cetera, et cetera, all throughout the solar system. Now, what my research has uncovered, and Richard is certainly aware of this, is that there are a total of five shapes in the category like the tetrahedron. They all have the same qualities. They're known collectively as the Platonic solids. Okay, Platonic because they were discovered or supposedly discovered by the Greek mathematician-philosopher Plato. Now, these Platonic solids are a very important part of understanding how the universe works, and we've had an increasing number of crop circle formations year after year that are showing us Platonic solids inside spheres. Now, you could argue, you know, "Well, these are a bunch of college kids," or, "This is a bunch of hedgehogs running round and round." You know, you've heard everything. Doug and Dave, these two guys getting tipsy and going out there, and you know,
 
 [01:34:52] Art Bell:  
 I'm over Doug and Dave. I've seen some of the crop circles, not Doug and Dave.
 
 [01:34:58] David Wilcock:  
-So the point is, and this is where we start to tie all this together. These geometric formations are what happens when you have the planet vibrating with energy. And let me explain exactly what I mean.
+So the point is- and this is where we start to tie all this together- these geometric formations are what happens when you have the planet vibrating with energy. And let me explain exactly what I mean.
 
 [01:35:14] Art Bell:  
 All right.
@@ -1334,28 +1340,28 @@ All right.
 The first researcher to start to suggest this was Dr. Buckminster Fuller in around the 1950s of last century, of course. And Fuller's research uncovered the fact that these geometric forms were very fundamental in understanding everything from quantum physics to questions of higher dimensions. We also know that Dr. Hans Jenny, and that's spelled J-E-N-N-Y, did experiments in the wake of Buckminster Fuller that are highly fascinating. He took spherical areas of liquid, just plain old water,
 
 [01:35:54] Art Bell:  
-Right,
+Right.
 
 [01:35:55] David Wilcock:  
-That had particles that were very, very fine floating in the liquid, like you might see with milk. Milk is called a colloidal suspension because colloids, there's little colloids of fat that actually are floating in water, and that's what milk is. Now this is a little bit. The colloids in milk are very very fine. The colloids in Jenny's solution were a little bit more like sand, but basically he would vibrate this sphere of liquid, and it would show the Platonic solids at different sound tones. So when you see the tetrahedron on a planet, it's as if the whole planet is resonating like a drum. Now here's the next thing. These vortices, like what you see with the Bermuda Triangle, like what you see with the Great Red Spot on Jupiter, et cetera, are areas where a higher vibrational quality of energy is bleeding through to our physical dimension. Okay.
+That had particles that were very, very fine floating in the liquid, like you might see with milk. Milk is called a colloidal suspension because colloids- there's little colloids of fat that actually are floating in water, and that's what milk is. Now, this is a little bit- the colloids in milk are very, very fine. The colloids in Jenny's solution were a little bit more like sand, but basically he would vibrate this sphere of liquid, and it would show the Platonic solids at different sound tones. So when you see the tetrahedron on a planet, it's as if the whole planet is resonating like a drum. Now, here's the next thing. These vortices, like what you see with the Bermuda Triangle, like what you see with the Great Red Spot on Jupiter, et cetera, are areas where a higher vibrational quality of energy is bleeding through to our physical dimension. Okay.
 
 [01:36:58] Art Bell:  
 Okay.
 
 [01:37:00] David Wilcock:  
-Now I'm going to put those two things together. What happens when you have an energy all throughout the universe, an energy that is essentially conscious, and we know this from subatomic particle experiments where the experimenters' expectations change the observation of subatomic particles.
+Now I'm going to put those two things together. What happens when you have an energy all throughout the universe, an energy that is essentially conscious, and we know this from subatomic particle experiments where the experimenters' expectations change the observation of subatomic particles?
 
 [01:37:18] Art Bell:  
 Yes.
 
 [01:37:19] David Wilcock:  
-That's documented. Okay. The energy itself possesses a form of consciousness. When the energy vibrates at a higher speed.
+That's documented. Okay. The energy itself possesses a form of consciousness. When the energy vibrates at a higher speed-
 
 [01:37:29] Art Bell:  
 Well, the experiments on plants also.
 
 [01:37:32] David Wilcock:  
-Right, that's what we talked about last time-the Backster effect.
+Right, that's what we talked about last time, the Backster effect.
 
 [01:37:35] Art Bell:  
 Yes, absolutely.
@@ -1364,7 +1370,7 @@ Yes, absolutely.
 And how this kid has a cheek cell removed from his cheek, and they catch him with a porno magazine, and in the other room, his cheek cell registers the same shock that his body did in the room where they caught him.
 
 [01:37:47] Art Bell:  
-Uh huh. Or even as impressive, the scientists who chop the lettuce-I'm sure you've seen that, right? Or heard about that experiment. Mm-hmm. And then after a while, the same scientists, other scientists in white coats go by, plant doesn't react. The scientist who had chopped the lettuce comes by or gets near, and they go berserk.
+Uh-huh. Or even as impressive, the scientists who chopped the lettuce- I'm sure you've seen that, right? Or heard about that experiment. Mm-hmm. And then after a while, the same scientists- other scientists in white coats go by. Plant doesn't react. The scientist who had chopped the lettuce comes by or gets near, and they go berserk.
 
 [01:38:09] David Wilcock:  
 Exactly.
@@ -1385,7 +1391,7 @@ If it's not an intelligent force of some kind, I don't know what it would be.
 Exactly correct.
 
 [01:38:35] David Wilcock:  
-Now, the point that we're trying to get to here is that what's happening with the Bermuda Triangle is only, and I stress this, I can't stress this enough, it is only because that is an area where a higher level of energy vibration is able to bleed through. And what's happening now is that our entire solar system, and I can prove this, and we will get into that if we have time. Our entire solar system is moving into an area of the galaxy that has a higher level of this same vibration, the same vibration that bleeds through the vortexes of the tetrahedron at 19.5, the same energy that bleeds through the Bermuda Triangle, the Devil's Triangle, the South Pole, etc. This is a unified energetic system, and what Scott brings to us is the knowledge of the fact that this is not just something that the ETs are saying. Okay, Scott will be able to help us understand how this knowledge of energy being conscious runs through all ancient prophecies, ancient religious faith, spiritual beliefs. In other words, everybody in the past used to know that this is what was going on.
+Now, the point that we're trying to get to here is that what's happening with the Bermuda Triangle is only- and I stress this, I can't stress this enough- it is only because that is an area where a higher level of energy vibration is able to bleed through. And what's happening now is that our entire solar system- and I can prove this, and we will get into that if we have time- our entire solar system is moving into an area of the galaxy that has a higher level of this same vibration, the same vibration that bleeds through the vortexes of the tetrahedron at 19.5, the same energy that bleeds through the Bermuda Triangle, the Devil's Triangle, the South Pole, etc. This is a unified energetic system, and what Scott brings to us is the knowledge of the fact that this is not just something that the ETs are saying. Okay, Scott will be able to help us understand how this knowledge of energy being conscious runs through all ancient prophecies, ancient religious faith, spiritual beliefs. In other words, everybody in the past used to know that this is what was going on.
 
 [01:40:00] Art Bell:  
 Universal knowledge.
@@ -1403,13 +1409,13 @@ So he is certainly qualified to talk on this.
 Absolutely.
 
 [01:40:10] David Wilcock:  
-And what I'd like to do is I don't want to have all the microphone time here, so I would like for
+And what I'd like to do is- I don't want to have all the microphone time here, so I would like for-
 
 [01:40:16] Art Bell:  
-No, we'll divide it up. He had the first
+No, we'll divide it up. He had the first-
 
 [01:40:18] David Wilcock:  
-Over the next break, when we come back, I'd like for Scott to help us understand some of the metaphysical understandings of these planes and when we can get a little bit more of a footing on that, and tie it in with your out-of-body experience, Art, some of the other things that we've discussed tonight, then we're ready to go into an understanding of the implications of what's going to happen to this planet as a result of easily visible changes that are happening with the sun, with the earth, with the planets.
+Over the next break, when we come back, I'd like for Scott to help us understand some of the metaphysical understandings of these planes. And when we can get a little bit more of a footing on that, and tie it in with your out-of-body experience, Art, some of the other things that we've discussed tonight, then we're ready to go into an understanding of the implications of what's going to happen to this planet as a result of easily visible changes that are happening with the sun, with the Earth, with the planets.
 
 [01:40:52] Art Bell:  
 Okay, may I ask a question?
@@ -1418,16 +1424,16 @@ Okay, may I ask a question?
 Sure.
 
 [01:40:53] Art Bell:  
-The changes that you're talking about-is there any way of gauging how quickly they're accelerating, and therefore extrapolating absolutely a time when all of this will likely culminate in an event?
+The changes that you're talking about- is there any way of gauging how quickly they're accelerating, and therefore extrapolating absolutely a time when all of this will likely culminate in an event?
 
 [01:41:08] David Wilcock:  
-Absolutely. There are a number of different ways to attack that subject. One of which would be the fact that, as I mentioned in the last program, Mike Lockwood, Dr. Mike Lockwood from Rutherford Appleton National Laboratories, mentioned in his research that since 1901, the total strength of the sun's magnetic field, and a magnet is what attracts metal to itself, the magnetic strength of the sun's field has increased by 230% since 1901, and it is geometrically increasing in its overall increase. So what that means for us is that since the 1960s, we've jumped 40% of that 230% gap. So, and that was research that was done in the '90s. So it's like, it's a geometric increase. And of course, there are several other ways to look at this too. Worldwide volcanism, volcanic activity, has increased by more than 500% since 1875.
+Absolutely. There are a number of different ways to attack that subject, one of which would be the fact that, as I mentioned in the last program, Mike Lockwood, Dr. Mike Lockwood from Rutherford Appleton National Laboratories, mentioned in his research that since 1901, the total strength of the sun's magnetic field- and a magnet is what attracts metal to itself- the magnetic strength of the sun's field has increased by 230% since 1901, and it is geometrically increasing in its overall increase. So what that means for us is that since the 1960s, we've jumped 40% of that 230% gap. So, and that was research that was done in the '90s. So it's like, it's a geometric increase. And of course, there are several other ways to look at this too. Worldwide volcanism, volcanic activity, has increased by more than 500% since 1875.
 
 [01:42:23] Art Bell:  
-My my.
+My, my.
 
 [01:42:25] David Wilcock:  
-And that's something that a researcher by the name of Michael Mandeville did. Hello, Michael. And he came about this by discounting all the volcanoes that we didn't have a solid data record for, and then he counted the number of total days that they spent emitting ash, emitting lava, showing seismic behavior, etc. There's a 500% overall increase, and similarly, in the same fashion, just since 1973, 1975. I'm sorry, just since 1975, there has been an overall 400% increase in the number and the severity of earthquakes above 2.5 on the Richter scale. 400% just since the mid-'70s.
+And that's something that a researcher by the name of Michael Mandeville did. Hello, Michael. And he came about this by discounting all the volcanoes that we didn't have a solid data record for, and then he counted the number of total days that they spent emitting ash, emitting lava, showing seismic behavior, etc. There's a 500% overall increase, and similarly, in the same fashion, just since 1973- 1975, I'm sorry, just since 1975- there has been an overall 400% increase in the number and the severity of earthquakes above 2.5 on the Richter scale. 400% just since the mid-'70s.
 
 [01:43:18] Art Bell:  
 Well, you're beginning to build a pretty strong case.
@@ -1448,10 +1454,10 @@ That's the quickening.
 That's the quickening in a nutshell. However, it's not just these. It's not just the Earth and the Sun.
 
 [01:44:11] Art Bell:  
-Actually, that's just a part of the. That's the Earth changes part of the quickening. The quickening is a broader thing than that.
+Actually, that's just a part of the- that's the Earth changes part of the quickening. The quickening is a broader thing than that.
 
 [01:44:18] David Wilcock:  
-Right. I mean, that's the quantitative. Throw it up on a graph and show everybody. Hey, look at this kind of the quickening. Whereas there's more subjective things having to do with social deterioration, political changes, economic changes,
+Right. I mean, that's the quantitative, throw it up on a graph and show everybody, "Hey, look at this," kind of the quickening. Whereas there's more subjective things having to do with social deterioration, political changes, economic changes,
 
 [01:44:32] Art Bell:  
 On and on. Every area of human behavior, actually.
@@ -1460,52 +1466,52 @@ On and on. Every area of human behavior, actually.
 Yeah.
 
 [01:44:36] Art Bell:  
-All right, and endeavor. All right, gentlemen, hold on. We'll be right back to you. You know, I didn't have as many figures when I wrote The Quickening as David just rattled off to you, but I didn't need them to know. And I'm sure that for most of you can feel it down deep inside, in your gut, you know, it's happening. We all know. This is Coast to Coast AM.
+All right, and endeavor. All right, gentlemen, hold on. We'll be right back to you. You know, I didn't have as many figures when I wrote The Quickening as David just rattled off to you, but I didn't need them to know. And I'm sure that for most of you, you can feel it down deep inside, in your gut. You know it's happening. We all know. This is Coast to Coast AM.
 
 [01:45:44] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
-Indeed, I do, and that's where my voters are. Don't forget, you want to vote in this, you have to vote for Rick Gilmour. A Rick for Rick for the evil Rick Gilmour and his minions is a vote for me. Well, this is obviously incredible stuff. My guests are Doctor Scott Mandelker and David Wilcock, and together they are making a case in the physical and the metaphysical for the change we're about to go through, called the Time of Global Shift, it grows closer. Gentlemen, welcome back. As you would like to take it from here.
+Indeed, I do, and that's where my voters are. Don't forget, if you want to vote in this, you have to vote for Rick Gilmour. A Rick for Rick- for the evil Rick Gilmour and his minions- is a vote for me. Well, this is obviously incredible stuff. My guests are Doctor Scott Mandelker and David Wilcock, and together they are making a case in the physical and the metaphysical for the change we're about to go through, called The Time of Global Shift. It grows closer. Gentlemen, welcome back. As you would like to take it from here.
 
 [01:47:23] Scott Mandelker:  
-Okay, maybe I'll. What I'd like to do is take further some of what David said about the physical changes, energetic changes, and make an interesting bridge to the metaphysical.
+Okay, maybe I'll- what I'd like to do is take further some of what David said about the physical changes, energetic changes, and make an interesting bridge to the metaphysical.
 
 [01:47:36] Art Bell:  
 Sure.
 
 [01:47:37] Scott Mandelker:  
-The first comment I just want to say is that you know we talk about quickening a lot, and at the beginning of the show I talked about the idea that you know the sun is a being, the earth is a being. There's the quickening of form, and then there's the quickening of consciousness.
+The first comment I just want to say is that you know we talk about quickening a lot, and at the beginning of the show I talked about the idea that, you know, the sun is a being, the Earth is a being. There's the quickening of form, and then there's the quickening of consciousness.
 
 [01:47:53] Art Bell:  
 Yes.
 
 [01:47:54] Scott Mandelker:  
-The quickening of form we see in this increased energetic phenomena within the solar system and the changes of the planet and the Earth changes. The quickening of consciousness is actually what we see happening in the community of humanity. In that, many on the positive side, we see more and more people aware of global matters and wanting to help other people, help the world, and you know the resurgence of interest in spiritual phenomena.
+The quickening of form we see in this increased energetic phenomena within the solar system and the changes of the planets and the Earth changes. The quickening of consciousness is actually what we see happening in the community of humanity. In that, many on the positive side, we see more and more people aware of global matters and wanting to help other people, help the world, and you know the resurgence of interest in spiritual phenomena.
 
 [01:48:26] Art Bell:  
-But, Doctor, both of these things-the physical that David has talked about and the metaphysical that you're talking about-really, it's the same force.
+But, Doctor, both of these things- the physical that David has talked about and the metaphysical that you're talking about- really, it's the same force.
 
 [01:48:34] Scott Mandelker:  
-Exactly, it's the same thing. Now, when we talk about dating, you asked David the question. You know, can we extrapolate a projected date to this great kind of transformation or any kind of singular discontinuous event. When we look at prophecy and when we look at modern sources, in my awareness, there are not so many sources speaking of a date. The Mayans, however, did talk about the date or the Mayan calendar called the Tzolkin can be understood as projecting the end of this world cycle at the winter solstice of the year 2012. Now, which is very interesting.
+Exactly, it's the same thing. Now, when we talk about dating, you asked David the question, you know, "Can we extrapolate a projected date to this great kind of transformation or any kind of singular discontinuous event?" When we look at prophecy and when we look at modern sources, in my awareness, there are not so many sources speaking of a date. The Mayans, however, did talk about the date or the Mayan calendar called the Tzolkin can be understood as projecting the end of this world cycle at the winter solstice of the year 2012. Now, which is very interesting.
 
 [01:49:21] Art Bell:  
-Yes, well, it's the end of the Mayan calendar, and
+Yes, well, it's the end of the Mayan calendar, and-
 
 [01:49:23] Scott Mandelker:  
-Yeah, and the Terence McKenna researcher from Hawaii, I think he just passed away, also projected that, and several other people working from that found support for that notion. When we look at other sources of prophecy, mainly we find them in the channeled community, ET channeling. Now, channeling, of course, is fraught with all sorts of delusion and deception, and people misunderstanding and some flaky stuff. But we see many sources or many people claiming to make channeled transmissions, also talking about the time period 2010 to 2013 as this time of what could be called harvest or ascension. I want to read a quote, and you can then you won't know who it comes from, but it's interesting, and then we can talk about the source.
+Yeah, and the- Terence McKenna, researcher from Hawaii, I think he just passed away, also projected that, and several other people working from that found support for that notion. When we look at other sources of prophecy, mainly we find them in the channeled community, ET channeling. Now, channeling, of course, is fraught with all sorts of delusion and deception, and people misunderstanding and some flaky stuff. But we see many sources or many people claiming to make channeled transmissions, also talking about the time period 2010 to 2013 as this time of what could be called harvest or ascension. I want to read a quote, and you can- then you won't know who it comes from, but it's interesting, and then we can talk about the source.
 
 [01:50:14] Art Bell:  
 Sure.
 
 [01:50:15] Scott Mandelker:  
-The question was: Will the effects of this fourth density, meaning the next vibrational kind of continuum, increase in the next thirty years? This question was asked in 1981. Will we see more changes in our environment and our effect upon our environment? The answer is: The fourth density is a vibrational spectrum. Your time-space continuum has spiraled your planetary sphere and your star, meaning the sun and the solar system, into this vibration. This will cause the planetary sphere itself to electromagnetically realign its vortices of reception of the instreaming cosmic forces, expressing themselves as vibrational webs, just like the tetrahedron, that's my little gloss there, expressing themselves as vibrational webs so that the earth thus be fourth-density magnetized. This is going to occur with some inconvenience. Read Earth changes, as we have said before. Why? Due to the energies of the thought forms of your peoples, which disturb the orderly constructs of energy patterns within your earth spirals of energy, which increases entropy and unusable heat, i.e. volcanism. This will cause your planetary sphere to have some ruptures in its outer garment while making itself appropriately magnetized for fourth density. This is the planetary adjustment. That comes from an so-called ET source called Ra, R A, claiming to have given teachings to the Pharaoh Akhenaten, and have basically came in a set of four volumes called the Law of One, published in the early '80s. Out of Louisville, Kentucky, Don Elkins was the primary researcher, and it was a group of three people that did this channeling, and they make the very important linkage between the electromagnetic transformation of the body of Earth, the consciousness of humanity being what they would call very disharmonious for the last, they say, 75,000 years, creating sort of the conditions in which the planet cannot make this electromagnetic readjustment to its new condition in a smooth or harmonious way. Thus, we have Earth changes.
+The question was: "Will the effects of this fourth density," meaning the next vibrational kind of continuum, "increase in the next 30 years?" This question was asked in 1981. "Will we see more changes in our environment and our effect upon our environment?" The answer is: "The fourth density is a vibrational spectrum. Your time/space continuum has spiraled your planetary sphere and your star," meaning the sun and the solar system, "into this vibration. This will cause the planetary sphere itself to electromagnetically realign its vortices of reception of the in-streaming cosmic forces, expressing themselves as vibrational webs," just like the tetrahedron, that's my little gloss there, "expressing themselves as vibrational webs so that the Earth thus be fourth-density magnetized. This is going to occur with some inconvenience," read Earth changes, "as we have said before." Why? "Due to the energies of the thought-forms of your peoples, which disturb the orderly constructs of energy patterns within your Earth spirals of energy, which increases entropy and unusable heat," i.e., volcanism. "This will cause your planetary sphere to have some ruptures in its outer garment while making itself appropriately magnetized for fourth density. This is the planetary adjustment." That comes from an so-called ET source called Ra, R-A, claiming to have given teachings to the Pharaoh Akhenaten, and have basically came in a set of four volumes called The Law of One, published in the early '80s out of Louisville, Kentucky. Don Elkins was the primary researcher, and it was a group of three people that did this channeling, and they make the very important linkage between the electromagnetic transformation of the body of Earth, the consciousness of humanity being what they would call very disharmonious for the last, they say, 75,000 years, creating sort of the conditions in which the planet cannot make this electromagnetic readjustment to its new condition in a smooth or harmonious way. Thus, we have Earth changes.
 
 [01:52:50] Art Bell:  
-So, put it put a similar way, we're bringing it on ourselves. There is certainly plenty of history.
+So, put a similar way, we're bringing it on ourselves. There is certainly plenty of history.
 
 [01:52:57] Scott Mandelker:  
-It doesn't have to be a painful birth,
+It doesn't have to be a painful birth.
 
 [01:53:01] Art Bell:  
 But it's going to be.
@@ -1520,10 +1526,10 @@ It already is. So we've got plenty of history. We can look back at the disharmon
 Oh my God!
 
 [01:53:10] Art Bell:  
-All the way for all the time we have records, it remains disharmonious today,
+All the way, for all the time we have records. It remains disharmonious today.
 
 [01:53:16] Scott Mandelker:  
-Right?
+Right.
 
 [01:53:16] Art Bell:  
 Although it's a little better, maybe a little better.
@@ -1535,28 +1541,28 @@ Well, I mean, isn't you know, isn't there some figure that a hundred million peo
 Sure.
 
 [01:53:26] Scott Mandelker:  
-Now, when we talk about cycles, we get back to the notion of time. It's very important. Again, we only have subjective sources, but they have a strong linkage, which David will bring up again, to a very real astronomical, astrophysical cycle of 25,000, 26,000 years. Many sources, including the Mayans, talk about a 25,000- to 26,000-year cycle. Astronomically, it's called the precession of the equinox, related to the solar system's movement around the twelve zodiac signs. Right.
+Now, when we talk about cycles, we get back to the notion of time. It's very important. Again, we only have subjective sources, but they have a strong linkage, which David will bring up again, to a very real astronomical, astrophysical cycle of 25,000, 26,000 years. Many sources, including the Mayans, talk about a 25,000- to 26,000-year cycle. Astronomically, it's called the precession of the equinox, related to the solar system's movement around the 12 zodiac signs. Right.
 
 [01:53:58] Art Bell:  
 Right.
 
 [01:53:59] Scott Mandelker:  
-Now we're moving into a sign of Aquarius. Right, these are just 2,160-year cycles each sign, not such a big deal. Many people say, "Oh, the Age of Aquarius." In my understanding, that doesn't explain quite what's really happening, according to Ra and according to many other sources, including the Mayans. Humanity is ending its final 25, 26,000 year cycle, which represents the end of third dimensional life on Earth and the beginning of a new age. And when we vector in, you know, the Bible, Jesus, who was a very esoteric teacher, whether you're Christian or not, I think, said, "The meek shall inherit the earth," and we will have a new heaven and a new earth. This is a metaphorical, veiled way of saying: number one, only those people who come from love, quality of heart, quality of fourth chakra, relating to fourth dimension, will remain on the Earth when we have a new heaven and new Earth, which, according to the Mayans and Ra and other sources, and in my personal belief, and I think David would agree, and I think many of the listeners actually, will begin very soon. And that my understanding is that this new cycle will be completely established in our lifetimes between the period of 2010 to 2013, and that is the global shift and the consciousness factor, which brings it back to personal responsibility, is the fact that only those of us who are living from love, compassion, kindness, caring, honesty, will be able to survive. Whether it's physically or metaphysically, doesn't quite matter.
+Now we're moving into a sign of Aquarius. Right, these are just 2,160-year cycles, each sign, not such a big deal. Many people say, "Oh, the Age of Aquarius." In my understanding, that doesn't explain quite what's really happening, according to Ra and according to many other sources, including the Mayans. Humanity is ending its final 25,000, 26,000-year cycle, which represents the end of third-dimensional life on Earth and the beginning of a new age. And when we vector in, you know, the Bible, Jesus, who was a very esoteric teacher, whether you're Christian or not, I think, said, "The meek shall inherit the earth," and we will have a new heaven and a new earth. This is a metaphorical, veiled way of saying: number one, only those people who come from love, quality of heart, quality of fourth chakra, relating to fourth dimension, will remain on the Earth when we have a new heaven and new Earth, which, according to the Mayans and Ra and other sources, and in my personal belief, and I think David would agree, and I think many of the listeners actually, will begin very soon. And that my understanding is that this new cycle will be completely established in our lifetimes between the period of 2010 to 2013, and that is the global shift. And the consciousness factor, which brings it back to personal responsibility, is the fact that only those of us who are living from love, compassion, kindness, caring, honesty, will be able to survive. Whether it's physically or metaphysically, doesn't quite matter.
 
 [01:55:48] Art Bell:  
 Well, you rolled off some numbers, percentages earlier, and that wouldn't be too many of us, would it?
 
 [01:55:53] Scott Mandelker:  
-No, I don't. You see, again, the thing is, the only people who would-and this is another interesting point we can bring in-the only human beings living on the planet now who could survive physically would be those who have fourth-dimensional bodies. Now, who has a fourth-dimensional body? Well, we couldn't see it, obviously, right? Ra says something interesting, and there's a book called The Indigo Children. I think I forget the author, but there are other writings around now talking about these unusual children around the world.
+No, I don't. You see, again, the thing is, the only people who would- and this is another interesting point we can bring in- the only human beings living on the planet now who could survive physically would be those who have fourth-dimensional bodies. Now, who has a fourth-dimensional body? Well, we couldn't see it, obviously, right? Ra says something interesting, and there's a book called The Indigo Children. I think I forget the author, but there are other writings around now talking about these unusual children around the world.
 
 [01:56:25] Art Bell:  
-Yes,
+Yes.
 
 [01:56:25] Scott Mandelker:  
 I think Drunvalo Melchizedek, some teacher, talks about this, and other people, you know, the sort of people, the little kids who come in with magical powers, right?
 
 [01:56:33] Art Bell:  
-Yes,
+Yes.
 
 [01:56:34] Scott Mandelker:  
 Like you saw in the movie The Matrix.
@@ -1565,13 +1571,13 @@ Like you saw in the movie The Matrix.
 Correct.
 
 [01:56:36] Scott Mandelker:  
-In my understanding, these children, not everybody, but many of the children around, or some at least, have a fourth dimensional body, and they're accessing it unconsciously to make their thoughts real, to basically do magic, to kind of do to manifest the powers of a higher dimensional body; those children will, in my understanding, smoothly go through the transition because they're already living in a fourth dimensional body. They would be what we call double bodied.
+In my understanding, these children, not everybody, but many of the children around, or some at least, have a fourth-dimensional body, and they're accessing it unconsciously to make their thoughts real, to basically do magic, to kind of do- to manifest the powers of a higher-dimensional body; those children will, in my understanding, smoothly go through the transition because they're already living in a fourth-dimensional body. They would be what we call double-bodied.
 
 [01:57:13] Art Bell:  
 So they will move through it as if by magic.
 
 [01:57:16] Scott Mandelker:  
-Exactly. And you know there may be some callers coming in and I calling in and I've talked to you know I do spiritual counseling and I've met mothers around the country and some other countries who've said yes when my child was conceived and during the pregnancy I had these special feelings or dreams or my body changed or I had these insights and my child is unusually precocious and this is not unusual. This is happening all over the globe, and this is the hope of the future. These children, some of them, these some of these children now, are the forerunners of humanity's next step in evolution.
+Exactly. And, you know, there may be some callers coming in and I- calling in, and I've talked to- you know, I do spiritual counseling, and I've met mothers around the country and some other countries who've said, "Yes, when my child was conceived and during the pregnancy, I had these special feelings or dreams, or my body changed, or I had these insights, and my child is unusually precocious." And this is not unusual. This is happening all over the globe, and this is the hope of the future. These children, some of them, these- some of these children now are the forerunners of humanity's next step in evolution.
 
 [01:57:58] Art Bell:  
 All right. Is it too soon to ask either one of you, on the other side of this, 2012, 2013, 2014, whenever we get to the other side, what kind of world will we have?
@@ -1580,28 +1586,28 @@ All right. Is it too soon to ask either one of you, on the other side of this, 2
 It's not too soon at all.
 
 [01:58:14] Scott Mandelker:  
-It's not too far away. My, I mean, the quick answer is heaven on earth. If you read some science fiction books, they give one indication of this. There was a book I forget the author who was sort of visions of the future, dreams, dreams of the future. I forget his name. Very sweet man. Some of these dreams of the future, they could be categorized into a few main types. That's Chet Snow, Mass Dreams of the Future.
+It's not too far away. My- I mean, the quick answer is heaven on earth. If you read some science fiction books, they give one indication of this. There was a book- I forget the author- who was sort of visions of the future, dreams, dreams of the future. I forget his name. Very sweet man. Some of these dreams of the future, they could be categorized into a few main types. That's Chet Snow, Mass Dreams of the Future.
 
 [01:58:43] Art Bell:  
-Doctor Chet Snow. Yeah,
+Doctor Chet Snow. Yeah.
 
 [01:58:45] Scott Mandelker:  
-Doctor Chet Snow, a very aware, very kind man. One of the dreams was sort of the pastoral, idyllic, lush green earth. One of them was the high tech UFOs flying all over the cities. Everybody in harmony and crystal buildings vision. One of them was sort of the disaster, you know, Escape from New York vision. My sense is that the Earth will basically return. You know, again, we're talking to Earth's fourth dimensional condition. I think it'll be quite idyllic, with both high technology, drawing on free energy and you know radionics and all sorts of very enlightened technologies in all fields, as well as a renaissance of spiritual values. And as well, which will lead us maybe later in the interview tonight to the discussion of ET souls. In the next civilization, there will be free interplay between Earth humanity and other dimensional beings. And we can already see this happening with the continued increase of claims of ET contact.
+Doctor Chet Snow, a very aware, very kind man. One of the dreams was sort of the pastoral, idyllic, lush green earth. One of them was the high-tech UFOs flying all over the cities, everybody in harmony and crystal buildings vision. One of them was sort of the disaster, you know, Escape from New York vision. My sense is that the Earth will basically return. You know, again, we're talking to Earth's fourth-dimensional condition. I think it'll be quite idyllic, with both high technology, drawing on free energy and, you know, radionics and all sorts of very enlightened technologies in all fields, as well as a renaissance of spiritual values. And as well, which will lead us maybe later in the interview tonight to the discussion of ET souls. In the next civilization, there will be free interplay between Earth humanity and other-dimensional beings. And we can already see this happening with the continued increase of claims of ET contact.
 
 [01:59:49] Art Bell:  
-Oh, now here's where I jump in quickly, and I say, I think I talked to David about this. I don't recall. I think I did, David. And it's going to fit right in. I talked to a caller. A caller called me and said, "I see these beings. I used to see them in peripheral vision. Right now, I see them full on." And he called them shadow people. Well, here come. I've got a good 5,500, 6,000 emails now, from people who are also now saying they're beginning, either have seen them all their lives, saw them as children, or are now beginning to see them. It's an exponential growth. There's no question about it in the number of people that are beginning to see entities or shadow beings or shadow whatever you want to call them, shadow people. I guess it doesn't matter. They're seeing things that have never that they've never seen before. Something is clearly changing.
+Oh, now here's where I jump in quickly, and I say, I think I talked to David about this. I don't recall. I think I did, David. And it's going to fit right in. I talked to a caller. A caller called me and said, "I see these beings. I used to see them in peripheral vision. Right now, I see them full on." And he called them shadow people. Well, here come- I've got a good 5,500, 6,000 emails now, from people who are also now saying they're beginning, either have seen them all their lives, saw them as children, or are now beginning to see them. It's an exponential growth- there's no question about it- in the number of people that are beginning to see entities or shadow beings or shadow- whatever you want to call them, shadow people. I guess it doesn't matter. They're seeing things that they've never seen before. Something is clearly changing.
 
 [02:00:48] Scott Mandelker:  
-This is the bleed through between the physical dimension and other dimensions, and this is increasing and will continue all the way up to this time of 2010 to 2013.
+This is the bleed-through between the physical dimension and other dimensions, and this is increasing and will continue all the way up to this time of 2010 to 2013.
 
 [02:01:00] David Wilcock:  
-I believe those Jose Escamilla's Roswell rods fall into that category too.
+I believe those- Jose Escamilla's Roswell rods fall into that category too.
 
 [02:01:04] Art Bell:  
 Rods, they absolutely do fall in that category. Yes.
 
 [02:01:08] Scott Mandelker:  
-Yeah, and so it's a very magical time on the planet. But when we maybe we'll have time later to talk about it. When we talk about human society, in my view, what we see is an extreme polarization of consciousness, both positive and negative. And this is another interesting point.
+Yeah, and so it's a very magical time on the planet. But when we- maybe we'll have time later to talk about it- when we talk about human society, in my view, what we see is an extreme polarization of consciousness, both positive and negative. And this is another interesting point.
 
 [02:01:28] Art Bell:  
 Do you both, one coming from science and one coming from the metaphysical side, both think that we have eternal souls?
@@ -1610,10 +1616,10 @@ Do you both, one coming from science and one coming from the metaphysical side, 
 I would say relatively eternal.
 
 [02:01:43] Art Bell:  
-Well, that's like that's like a little pregnant.
+Well, that's like a little pregnant.
 
 [02:01:50] Scott Mandelker:  
-Well, what I mean by that is
+Well, what I mean by that is-
 
 [02:01:51] Art Bell:  
 Relatively eternal.
@@ -1622,25 +1628,25 @@ Relatively eternal.
 Yeah, I mean, you see, now we get into the heart of metaphysics, which we can't get into so much right now, but maybe we'll explore more or a caller. You know, all mystic traditions around the world talk about a human personality,
 
 [02:02:07] Art Bell:  
-Yes,
+Yes.
 
 [02:02:08] Scott Mandelker:  
 Body, mind, spirit,
 
 [02:02:09] Art Bell:  
-Yes,
+Yes.
 
 [02:02:09] Scott Mandelker:  
 And a human soul, sometimes also called a higher self,
 
 [02:02:14] Art Bell:  
-Yes,
+Yes.
 
 [02:02:14] Scott Mandelker:  
-Or Atman. This human true essence or higher self is considered a completed body mind spirit entity, a completed being. In the Buddhist tradition, it's called a bodhisattva. Bodhisattva is an is kind of called a enlightenment being, but not yet a Buddha, not yet one with infinity. The higher self, which is the essence of the human being, is aware of oneness, no separation, is aware of joy, and has tremendous power. And that's why you know, if we turn within, like all spiritual traditions counsel, we can find answers, we can find power, we can find wisdom and love. That comes from our essence. Ultimately, though, even that level of our being will be transcended when we move into sort of joining or fusion in the infinite, and then there's no more sense of self at all. So that's why I say the higher self is relatively eternal, but even that is just a station along the way back to the infinite creator.
+Or Atman. This human true essence or higher self is considered a completed body, mind, spirit entity, a completed being. In the Buddhist tradition, it's called a bodhisattva. Bodhisattva is an- is kind of called an enlightenment being, but not yet a Buddha, not yet one with infinity. The higher self, which is the essence of the human being, is aware of oneness, no separation, is aware of joy, and has tremendous power. And that's why, you know, if we turn within, like all spiritual traditions counsel, we can find answers, we can find power, we can find wisdom and love. That comes from our essence. Ultimately, though, even that level of our being will be transcended when we move into sort of joining or fusion in the infinite, and then there's no more sense of self at all. So that's why I say the higher self is relatively eternal, but even that is just a station along the way back to the infinite creator.
 
 [02:03:20] Art Bell:  
-Okay, Doctor, you have your doctorate is in East-West psychology,
+Okay, Doctor, you have- your doctorate is in East-West psychology.
 
 [02:03:26] Scott Mandelker:  
 Right?
@@ -1652,25 +1658,25 @@ And so you really are uniquely qualified then to answer this. Obviously, in the 
 Pretty much.
 
 [02:03:44] Art Bell:  
-And but here in the West we have a different view of things. It's not the kind of oneness they think of in the East. We have Christianity and we have different religions that look at things in a very different way. Are these beginning to merge?
+And- but here in the West, we have a different view of things. It's not the kind of oneness they think of in the East. We have Christianity and we have different religions that look at things in a very different way. Are these beginning to merge?
 
 [02:04:05] Scott Mandelker:  
-Well, yeah. You see, this is an entirely separate field, which is sort of the impact of Eastern religion on Western culture, and let's just say the Buddhist Christian dialogue of which there's a tremendous the tremendous activity in America and has been for the last thirty or four years. There are certain there's certain overlap, and then there are certain areas where they just can't meet. Certainly, we have more people in America interested in Eastern religion than ever before. There are certain interesting connections between the Eastern view of the cosmos and UFO phenomena.
+Well, yeah. You see, this is an entirely separate field, which is sort of the impact of Eastern religion on Western culture, and let's just say the Buddhist-Christian dialogue, of which there's a tremendous activity in America and has been for the last 30 or 40 years. There's certain overlap, and then there are certain areas where they just can't meet. Certainly, we have more people in America interested in Eastern religion than ever before. There are certain interesting connections between the Eastern view of the cosmos and UFO phenomena.
 
 [02:04:45] Art Bell:  
-Yeah,
+Yeah.
 
 [02:04:46] Scott Mandelker:  
-That's just one entire subject, which is that, and I talk. We talk about this in the seminar. The Eastern view is of cosmic polarity. Cosmic polarity means that there are two paths to the Creator, or two paths for souls to traverse on the path of return or their full development. Right. One is called service to other. One is called service to self. One involves love and unity and truth. The other one, though, involves deception, separation, and control over others.
+That's just one entire subject, which is that- and I talk- we talk about this in the seminar- the Eastern view is of cosmic polarity. Cosmic polarity means that there are two paths to the Creator, or two paths for souls to traverse on the path of return or their full development. Right. One is called "service to other." One is called "service to self." One involves love and unity and truth. The other one, though, involves deception, separation, and control over others.
 
 [02:05:13] Art Bell:  
 I know about that one. All right, hold on, both of you. We are at the top of the hour. I'm Art Bell. Good morning.
 
 [02:06:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:07:47] Art Bell:  
-Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to? Have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully. Once again, everybody, my guests, an incredible program. If you've been following, and I hope you have, Dr. Scott Mandelker and David Wilcock, gentlemen, welcome back.
+Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to- have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully. Once again, everybody, my guests- an incredible program, if you've been following, and I hope you have- Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
 
 [02:08:58] Scott Mandelker:  
 Thank you. Hello, Art.
@@ -1679,37 +1685,37 @@ Thank you. Hello, Art.
 All right, take it wherever you want from here.
 
 [02:09:03] Scott Mandelker:  
-Well, what we were saying right before the break was the notion metaphysically that there is cosmic polarity. This is something that many Buddhists don't talk about. In that, you know, I mean, I have long experience in Buddhism and Buddhist groups. They're not interested in UFOs and ETs. Okay, they're only interested in enlightenment and their total self development.
+Well, what we were saying right before the break was the notion metaphysically that there is cosmic polarity. This is something that many Buddhists don't talk about. In that, you know, I mean, I have long experience in Buddhism and Buddhist groups. They're not interested in UFOs and ETs. Okay, they're only interested in enlightenment and their total self-development.
 
 [02:09:27] Art Bell:  
-Well, let me ask you. Stop and ask you a question. There must be a change going on because the Japanese, for the most part, are Buddhists. Correct. Japanese are in the last few years. The Japanese have shown an increasing, almost fervor with regard to UFOs and ETs.
+Well, let me ask you- stop and ask you a question. There must be a change going on because the Japanese, for the most part, are Buddhists, correct? Japanese are- in the last few years, the Japanese have shown an increasing, almost fervor with regard to UFOs and ETs.
 
 [02:09:45] Scott Mandelker:  
-Totally. Yeah. See, that's you know.
+Totally. Yeah. See, that's- you know.
 
 [02:09:47] Art Bell:  
 Interesting change, huh?
 
 [02:09:48] Scott Mandelker:  
-Yeah. Actually, Japan is a very. I have been to Japan many times. My first book, From Elsewhere, was translated into Japanese and sold very well. And I was there three times a year for the last three years. You know, the Japanese, in a certain sense, don't consider themselves Asians, and many Asians don't consider the Japanese part of their group. Japanese are very forward-thinking in many ways, and I think it comes partly from their sort of strong technological, concrete mental view.
+Yeah. Actually, Japan is a very- I have been to Japan many times. My first book, From Elsewhere, was translated into Japanese and sold very well. And I was there three times a year for the last three years. You know, the Japanese, in a certain sense, don't consider themselves Asians, and many Asians don't consider the Japanese part of their group. Japanese are very forward-thinking in many ways, and I think it comes partly from their sort of strong technological, concrete mental view.
 
 [02:10:24] Art Bell:  
 Yes.
 
 [02:10:25] Scott Mandelker:  
-It's. I had a tremendously positive response there, and found that in terms of UFO interest, there were things on national television in Japan five years ago that were never shown in U.S.
+It's- I had a tremendously positive response there, and found that in terms of UFO interest, there were things on national television in Japan five years ago that were never shown in U.S.
 
 [02:10:40] Art Bell:  
 That's correct.
 
 [02:10:41] Scott Mandelker:  
-In terms of sightings and
+In terms of sightings and connections.
 
 [02:10:43] Art Bell:  
-Absolutely
+Absolutely.
 
 [02:10:44] Scott Mandelker:  
-Underground bases,
+Underground bases.
 
 [02:10:45] Art Bell:  
 Absolutely.
@@ -1721,28 +1727,28 @@ I mean, they were in Area 51 before it was ever a big thing over here.
 That is absolutely correct. They had camera crews over here, and I met with some of them, so I know it's true.
 
 [02:10:55] Scott Mandelker:  
-Exactly, and it's that you know they hold the religion Buddhism very lightly in a sense, while other groups are much stronger, like in Thailand or something.
+Exactly, and it's that, you know, they hold the religion Buddhism very lightly in a sense, while other groups are much stronger, like in Thailand or something.
 
 [02:11:06] Art Bell:  
-Yes,
+Yes.
 
 [02:11:06] Scott Mandelker:  
 They're a little more conservative or orthodoxical. The Japanese, you know, as they do with technology and culture, they take what they think is good and they adapt it and make it Japanese. And there's a certain kind of openness to very alternative ways of thinking, and that's why the youth culture there is so wild in some ways.
 
 [02:11:28] Art Bell:  
-Indeed,
+Indeed.
 
 [02:11:29] Scott Mandelker:  
-And quite difficult for the elders over there to figure out or kind of integrate into their old culture. But let me get back. The Buddhist view is really that you know enlightenment is the only thing that's really important. However, in Buddhism, just as in Hinduism, there's a notion of positive and negative spirits or gods. On the positive side, they're called devas or shining ones. That's the Sanskrit word deva. On the negative side, or on the side of what we could call service self, or what's called asuras. Asuras are considered that the title, the term means fighting God, jealous God, angry God, and it correlates very well with an understanding of sort of benevolent and non-benevolent extraterrestrials. Without getting into it too much, to me this is the only paradigm that really does justice to and explains the full range of human ET contacts that are happening globally. Some are so you know incredibly uplifting. Their books, you know, ET healing and the crop circle phenomenon, and people getting very positive messages. And on the other side, you have abductions and some very scary, unpleasant things.
+And quite difficult for the elders over there to figure out or kind of integrate into their old culture. But let me get back. The Buddhist view is really that, you know, enlightenment is the only thing that's really important. However, in Buddhism, just as in Hinduism, there's a notion of positive and negative spirits or gods. On the positive side, they're called devas, or "shining ones." That's the Sanskrit word deva. On the negative side, or on the side of what we could call service self, or what's called asuras. Asuras are considered- that the title- the term means "fighting god," "jealous god," "angry god," and it correlates very well with an understanding of sort of benevolent and non-benevolent extraterrestrials. Without getting into it too much, to me this is the only paradigm that really does justice to and explains the full range of human ET contacts that are happening globally. Some are so, you know, incredibly uplifting. There are books, you know, ET healing and the crop circle phenomenon, and people getting very positive messages. And on the other side, you have abductions and some very scary, unpleasant things.
 
 [02:12:41] Art Bell:  
-By the way, so that I'm comfortable in my mind about this, it might bring David back. I'm not sure, but with regard to crop circles, would you be would either one of you be suggesting that these are from ETs or that these are messages from the living Earth that we have been discussing? Or
+By the way, so that I'm comfortable in my mind about this, it might bring David back. I'm not sure, but with regard to crop circles, would either one of you be suggesting that these are from ETs or that these are messages from the living Earth that we have been discussing? Or-
 
 [02:13:04] Scott Mandelker:  
-Yeah, let me make a quick comment and then let David carry it on and kind of bridge back to the scientific. In my understanding, the crop circle phenomenon, which I think is you know 80 or 90% not made by humans,
+Yeah, let me make a quick comment and then let David carry it on and kind of bridge back to the scientific. In my understanding, the crop circle phenomenon, which I think is, you know, 80 or 90% not made by humans,
 
 [02:13:19] Art Bell:  
-I agree,
+I agree.
 
 [02:13:19] Scott Mandelker:  
 And not made by hoaxers.
@@ -1751,7 +1757,7 @@ And not made by hoaxers.
 Right.
 
 [02:13:22] Scott Mandelker:  
-To me, represents the most visible and dramatic intrusion and manifestation of supremely benevolent extraterrestrial intelligence and consciousness from outside the third dimension, and you know one of the their prime directive, just as in Star Trek, is non-interference. That's because the law of free will, or the notion that souls have the right, given by the creator, to choose what they want to believe and whether they want to see or not see a kind of cosmic truth. To me, the fact that the crop circles keep coming again and again, and I clearly think that they're made by benevolent extraterrestrial forces, to me represents the fact that we're really close to the end of this cycle because it's such you know, for anybody in my view who sort of has eyes to see, it's such a dramatic example of sacred geometry and a cosmic beauty that it's in some sense so obviously non-human that it really skirts the line of sort of infringing on free will because it's a view saying hello, we're here, you're not alone. Plus, then of course there are many many coded messages in there as to the nature of the solar system and you know the human path of evolution. We talk about this more. We have many many crop circles, especially from a lady Denny Clark, in our Global Shift seminar in Chicago and Boulder. Maybe David can carry on some of this with the scientific side.
+To me, represents the most visible and dramatic intrusion and manifestation of supremely benevolent extraterrestrial intelligence and consciousness from outside the third dimension, and, you know, one of the- their prime directive, just as in Star Trek, is non-interference. That's because the law of free will, or the notion that souls have the right, given by the creator, to choose what they want to believe and whether they want to see or not see a kind of cosmic truth. To me, the fact that the crop circles keep coming again and again, and I clearly think that they're made by benevolent extraterrestrial forces, to me represents the fact that we're really close to the end of this cycle because it's such- you know, for anybody, in my view, who sort of has eyes to see, it's such a dramatic example of sacred geometry and a cosmic beauty that it's in some sense so obviously non-human that it really skirts the line of sort of infringing on free will because it's a view saying, "Hello, we're here. You're not alone." Plus, then of course there are many, many coded messages in there as to the nature of the solar system and, you know, the human path of evolution. We talk about this more. We have many, many crop circles, especially from a lady, Denni Clarke, in our Global Shift seminar in Chicago and Boulder. Maybe David can carry on some of this with the scientific side.
 
 [02:15:04] Art Bell:  
 David, do you agree that these are from benevolent extraterrestrials, or do you imagine a more physical Occam's razor kind of reason for these?
@@ -1763,28 +1769,28 @@ Well, we can slice this one cleanly with Occam's razor. We do not have the techn
 Oh yes.
 
 [02:15:38] David Wilcock:  
-I mean that's something a lot of people don't realize is that if you just trample down the grains, then they die, but with the crop circles, they continue to grow in the swirled configuration. Another thing that you don't hear about too much is they've done infrared studies where they have these infrared meters in the plane as they fly over the formation, and they've determined that a huge amount of underground water is absorbed at the time that the formation is made. After it's made,
+I mean, that's something a lot of people don't realize is that if you just trample down the grains, then they die, but with the crop circles, they continue to grow in the swirled configuration. Another thing that you don't hear about too much is they've done infrared studies where they have these infrared meters in the plane as they fly over the formation, and they've determined that a huge amount of underground water is absorbed at the time that the formation is made. After it's made-
 
 [02:16:14] Art Bell:  
 I have never heard that.
 
 [02:16:16] David Wilcock:  
-Well, it's you can find that on some of the crop circle websites like Crop Circle Connector and some of the other ones in that category. The important thing is that somehow someone is using a form of microwave radiation because the growth nodes have all the signs of being microwaved. But here's the thing: what would happen most likely if you put dry grass in a microwave oven? It would burst into flames.
+Well, it's- you can find that on some of the crop circle websites like Crop Circle Connector and some of the other ones in that category. The important thing is that somehow someone is using a form of microwave radiation because the growth nodes have all the signs of being microwaved. But here's the thing: what would happen most likely if you put dry grass in a microwave oven? It would burst into flames.
 
 [02:16:46] Art Bell:  
 Sure.
 
 [02:16:47] David Wilcock:  
-So somehow these what I consider to be extraterrestrial forces have an energetic system where they are capable of drawing water out of the water table in the ground to act as a catalyst for the heating of the growth nodes of these plants, so that they do not burst into flames.
+So, somehow, these- what I consider to be extraterrestrial forces- have an energetic system where they are capable of drawing water out of the water table in the ground to act as a catalyst for the heating of the growth nodes of these plants, so that they do not burst into flames.
 
 [02:17:07] Art Bell:  
 All right. Well, maybe this will go to both of you, but why is it not also reasonable to imagine that the crop circles are a message from what you both describe, in essence, one way or the other, as a living Earth. A message of instruction or distress, either one. Why is that not an equally probable scenario?
 
 [02:17:31] Scott Mandelker:  
-Let me make an interesting bridge, just briefly. I think you one could probably say that the level of consciousness of the living Earth is not dissimilar from the level of consciousness of the elder extraterrestrial community. The living Earth, as a being of tremendous power and intelligence, is on par with the particular groups that are making these crop circles, in harmony with the needed transformation of the planet and humanity. That we're actually those two things may be actually akin and quite quite similar.
+Let me make an interesting bridge, just briefly. I think you- one could probably say that the level of consciousness of the living Earth is not dissimilar from the level of consciousness of the elder extraterrestrial community. The living Earth, as a being of tremendous power and intelligence, is on par with the particular groups that are making these crop circles, in harmony with the needed transformation of the planet and humanity. That we're actually- those two things may be actually akin and quite similar.
 
 [02:18:12] David Wilcock:  
-That's a really good point. What I'd like to say on that point is that we do know from crop circle sightings that the forms that are seen most often in the sky that are associated with these formations are not saucer shaped, you know, metallic discs.
+That's a really good point. What I'd like to say on that point is that we do know from crop circle sightings that the forms that are seen most often in the sky that are associated with these formations are not saucer-shaped, you know, metallic discs.
 
 [02:18:35] Art Bell:  
 No, they're not. They're lights. They're energy.
@@ -1793,13 +1799,13 @@ No, they're not. They're lights. They're energy.
 Points of light.
 
 [02:18:38] Art Bell:  
-Yes. Uh huh.
+Yes. Uh-huh.
 
 [02:18:38] David Wilcock:  
-Now, Dr. Mandelker mentioned this series of five books called "The Law of One," which is the work of an entity that calls itself Ra, says that they're from high sixth density, very close to seventh, which is basically almost a complete graduation from any type of having separate consciousness. Now, I actually got into reading this stuff about Ra because it's not a very popular channeled material right now, just because it's complex and it's it hasn't gotten the popularity of like Edgar Cayce or Jane Roberts or some of the others. But I found Dr. Mandelker's book in 1995 in a bookstore in Albany, New York, and he said in Appendix Two, I believe it is, and I can quote this: "Without a doubt, the Ra material is the single most important source of written teaching that I have ever encountered." End quote. And I said, "Okay, here's a guy who's laying his PhD on the line, number one, to say that certain people have souls that originate from higher levels of being. Other than that, you know, they may not appear to be any different from an ordinary person, but in terms of their temperament, in terms of their attitude and emotions, and in terms of their overall intrinsic belief in a utopia that is possible, these people very much exist." And Art, you've had Dr. Bruce Goldberg on many times,
+Now, Dr. Mandelker mentioned this series of five books called "The Law of One," which is the work of an entity that calls itself Ra. It says that they're from high sixth density, very close to seventh, which is basically almost a complete graduation from any type of having separate consciousness. Now, I actually got into reading this stuff about Ra because it's not a very popular channeled material right now, just because it's complex and it's- it hasn't gotten the popularity of, like, Edgar Cayce or Jane Roberts or some of the others. But I found Dr. Mandelker's book in 1995 in a bookstore in Albany, New York, and he said in Appendix Two, I believe it is, and I can quote this: "Without a doubt, the Ra Material is the single most important source of written teaching that I have ever encountered." End quote. And I said, "Okay, here's a guy who's laying his Ph.D. on the line, number one, to say that certain people have souls that originate from higher levels of being. Other than that, you know, they may not appear to be any different from an ordinary person, but in terms of their temperament, in terms of their attitude and emotions, and in terms of their overall intrinsic belief in a utopia that is possible, these people very much exist." And, Art, you've had Dr. Bruce Goldberg on many times-
 
 [02:20:13] Art Bell:  
-Yes,
+Yes.
 
 [02:20:14] David Wilcock:  
 Talking about time travelers.
@@ -1817,10 +1823,16 @@ Absolutely.
 I do not perceive there to be any difference between Dr. Mandelker's phenomena that he calls wanderers and Dr. Bruce Goldberg's phenomena of time travelers, because in this Law of One series, they explain that your higher self, my higher self, we all have one of these. It's like your guardian angel. It exists in the sixth density. That is the equivalent of your own soul, millions of years in the future. That's what it is. You don't have these points in linear time separate. When you actually look at the physics of the universe and how it functions in the multi-dimensional spectrum, there is no time. Time is simultaneous.
 
 [02:21:07] Art Bell:  
-Right. All right. Before we stray too far from crop circles, one last question. Okay. And it's a good one. Do either one of you have a take on why crop circles are more widespread and complex in Britain than North America? This is from Ed in Toronto.
+Right. All right. Before we stray too far from crop circles, one last question.
+
+[02:21:11] David Wilcock:  
+Okay.
+
+[02:21:12] Art Bell:  
+And it's a good one. Do either one of you have a take on why crop circles are more widespread and complex in Britain than North America? This is from Ed in Toronto.
 
 [02:21:23] David Wilcock:  
-Good question. Yes, I can tackle that one. If you, if your listeners would like to find out a whole lot more about what I've been discussing, as you said at the beginning of this broadcast, I've put my whole book up there now. Convergence III. It's just been posted tonight, and you might want to write this website down. It's A-S-C-E-N-S-I-O-N, Ascension, 2-0-0-0 dot com, `Ascension2000.com`.
+Good question. Yes, I can tackle that one. If your listeners would like to find out a whole lot more about what I've been discussing, as you said at the beginning of this broadcast, I've put my whole book up there now, Convergence III. It's just been posted tonight, and you might want to write this website down. It's A-S-C-E-N-S-I-O-N, Ascension, 2-0-0-0 dot com, `ascension2000.com`.
 
 [02:21:55] Art Bell:  
 And it's also linked on our site tonight.
@@ -1829,10 +1841,10 @@ And it's also linked on our site tonight.
 Oh, great! You want to go up there now? Once you've got your After Dark newsletter and you get your Kita Slim and Ultimate HGH, get my book. You know, you're all set. Oh, and the radio too.
 
 [02:22:08] Art Bell:  
-All right. So,
+All right. So-
 
 [02:22:09] David Wilcock:  
-But here's the thing. Here's the thing that I want to address. The Europe, Britain is right on a node of the grid. You know how I was talking before about the Bermuda Triangle?
+But here's the thing. Here's the thing that I want to address. The- Europe- Britain is right on a node of the grid. You know how I was talking before about the Bermuda Triangle?
 
 [02:22:19] Art Bell:  
 Of course.
@@ -1841,16 +1853,16 @@ Of course.
 Britain is right on one of those nodes, and you can see that in the book. So the reason why crop circles are going to show up there is that there's a higher degree of available energy for them to do these formations. So there's no doubt in my mind that what we're seeing with the crop circle formation dovetails perfectly with the data in the Ra books regarding the levels of extraterrestrial beings. When you have beings in the fourth or fifth density or dimension, they usually will have to travel around in some sort of spacecraft. When you go up to the sixth density, they say in the Ra books that an entity will appear as a point of light, and that's what people see making these crop formations.
 
 [02:23:03] Scott Mandelker:  
-Yeah, and just to I know you want to ask a question, Art. I just want to link back to the metaphysics because David keeps talking about densities and densities, and some people are not familiar with that terminology. The easy link in or link up to all the talk of dimensional existence and other groups beyond the physical is again the relationship to the chakra system or the eastern understanding of the energy centers in the human anatomy. These are not physical centers, but they're energetic and relate to states of consciousness. And according to many sources, mystic sources as well as Ra and some other groups, souls progress through dimensions according to their level of consciousness, and that there are discrete cycles of evolution for souls at particular dimensional levels. And the connection to sixth density is sixth chakra or third eye, the in the center of the forehead, like the Indian ladies put the red dot there. The notion is that that represents a state of unity. That represents the state of sort of enlightenment, the relative enlightenment that I talked about as the higher self.
+Yeah, and just to- I know you want to ask a question, Art. I just want to link back to the metaphysics because David keeps talking about densities and densities, and some people are not familiar with that terminology. The easy link-in or link-up to all the talk of dimensional existence and other groups beyond the physical is again the relationship to the chakra system or the Eastern understanding of the energy centers in the human anatomy. These are not physical centers, but they're energetic and relate to states of consciousness. And according to many sources, mystic sources as well as Ra and some other groups, souls progress through dimensions according to their level of consciousness, and that there are discrete cycles of evolution for souls at particular dimensional levels. And the connection to sixth density is sixth chakra or third eye, the- in the center of the forehead, like the Indian ladies put the red dot there. The notion is that that represents a state of unity. That represents the state of sort of enlightenment, the relative enlightenment that I talked about as the higher self.
 
 [02:24:12] Art Bell:  
 Yes.
 
 [02:24:13] Scott Mandelker:  
-Humanity and where we get the distinction now between, without being elitist, the distinction between the native population of Earth, humanity, and those people who consider themselves ET souls, is that 98.5% of the people here are basically working from third chakra into fourth, moving into love. But those people who consider themselves ET souls would say that they are old souls. You go to any psychic down the block, and she'll say maybe you know you're an old soul. What does it mean? It means that's a soul or a being who's not native to this soul group on Earth and who is coming from life relating to a higher center, like fourth chakra love, fifth chakra wisdom, sixth chakra unity or enlightenment.
+Humanity and where we get the distinction now between, without being elitist, the distinction between the native population of Earth, humanity, and those people who consider themselves ET souls, is that 98.5% of the people here are basically working from third chakra into fourth, moving into love. But those people who consider themselves ET souls would say that they are old souls. You go to any psychic down the block, and she'll say maybe, you know, "You're an old soul." What does it mean? It means that's a soul or a being who's not native to this soul group on Earth and who is coming from life relating to a higher center, like fourth chakra love, fifth chakra wisdom, sixth chakra unity or enlightenment.
 
 [02:25:00] Art Bell:  
-Well, minor complaint here. You never hear of anybody going to a psychic and the psychic saying, "Whoa, you're really a new soul. Talk about unevolved." I mean, that's what worries me. That, along with channeling, channeling has always worried me for reasons I've articulated before. And I'm not saying there isn't something really to it. I'm just saying that there's too much opportunity for fraud, which worries me. And then, so, so the same sort of thing applies. Really, I mean, you never go and get told you're a new soul. How come?
+Well, minor complaint here. You never hear of anybody going to a psychic and the psychic saying, "Whoa, you're really a new soul. Talk about unevolved." I mean, that's what worries me. That, along with channeling, channeling has always worried me for reasons I've articulated before. And I'm not saying there isn't something really to it. I'm just saying that there's too much opportunity for fraud, which worries me. And then, so the same sort of thing applies. Really, I mean, you never go and get told you're a new soul. How come?
 
 [02:25:33] Scott Mandelker:  
 Well, first of all, I wouldn't trust what every psychic says. I mean, information from psychics is sort of notoriously polluted or tarnished by their own personal agenda. And the same thing with channeling. It's just too easy to do and to claim that it's coming from somebody other than yourself.
@@ -1862,10 +1874,10 @@ That's right.
 I mean, honestly, I mean, you know, I've read dozens of channeled books and met channels and everything. Most of them, I think, are relatively distorted. And most channels, you know, I think can't really tell the difference between information that comes from beyond them to information that really is just their own thoughts.
 
 [02:26:13] Art Bell:  
-Here, here, gentlemen, hold on. We'll pick up right there when we get back. Yeah, would be so easy to do. I'm Art Bell. One minute, the next minute. I'm Ra Ra. Look out! It's gonna all change within the year. Write it down. So it is written. So it shall be. I'm Art Bell, and this is Coast to Coast AM.
+Hear, hear. Gentlemen, hold on. We'll pick up right there when we get back. Yeah, would be so easy to do. I'm Art Bell one minute, the next minute I'm Ra Ra. Look out! It's gonna all change within the year. Write it down. So it is written, so it shall be. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:27:44] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:19] Art Bell:  
 Well, these two opened up the subject of time travel, and so I'm going to ask a question in that area. I think once you open the door, you're allowed to walk in. We'll see what they have to say. Time travel and time shifting. All right. Well, I don't want this to take anybody off track. My guests are Dr. Scott Mandelker, who's taking the metaphysical side of it, and David Wilcock, who's taking the scientific side of our discussion about global shift, the Time of Global Shift. And this may be a cog in the wheel. I don't mean it to be that. But you did mention you opened the door to time travel, and I think it's absolutely logical that if we survive long enough, if mankind survives, there will be time travel. There may be time travel now, and so therefore there is time travel now, assuming that some small percentage of humans survive, eventually time travel will be a reality, which means it is now, which also opens the possibility of the following: the manipulation of timelines for specific reasons, ET or human. Now I've been running into a lot of people lately. It's almost like the shadow person thing: people having memories, not very strong memories, but memories of things the way they are not now. In other words, as an example, the Germans won World War II. As an example, Mandela died in jail, didn't become free to run South Africa. Or I could go on and on on and on, historical things that people remember happened in a very different way. But they remember it not as a surface memory, but as a nagging memory. You know, damn it, it didn't happen that way. I remember it some other way. So if somebody is out there toying with events in time for some manipulative reason, we would expect to find what we're getting. Anybody? Anybody?
