@@ -1312,7 +1312,7 @@ It was my contention then; it is my contention tonight that therein lies the sou
 [00:56:13] Art Bell:  
 Hold it right there, and when we come back, Paul will respond. Now, I really think we're on the right track. Now, I too believe that it's probable that neither one of these gentlemen perpetrated the hoax. Somebody else did, and I think they had a specific reason for it. It just was not a little present, a pre-Christmas present for us. There was a reason why this was done. It was too elaborate. It was worldwide, and there was a reason.
 
-[00:56:59] Ross Mitchell:  
+[00:56:59] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:57:54] Art Bell:  
@@ -2498,7 +2498,7 @@ Richard, hit me then.
 [01:52:32] Art Bell:  
 No, no, I don't. I don't want this to turn into an invitation for a hitting thing. We're going to terminate this interview right now, and we're going to move on to other things. This was ridiculous, absolutely ridiculous. This is Coast to Coast AM.
 
-[01:52:53] Ross Mitchell:  
+[01:52:53] Ross Mitchell (recording):  
 Or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:53:04] Art Bell:  
