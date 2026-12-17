@@ -341,10 +341,11 @@ And then I came back into the body. I came back into the body, and this was when
 [00:23:11] Art Bell:  
 All right, hold hold hold that, and repeat it when we get back. We're going to a break here. It's the bottom of the hour. My guest is Dannion Brinkley. Most of the world knows Dan. If not, keep listening, and you will soon. Saved by the Light, a New York Times bestseller, and many books since. And he's got a lot of things going on now too. And we'll get to all of that. But first, I want you to get the rest of the story about what happened to Dannion. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
-First time caller line, you're on the air. Hello. How
+[00:23:59] Art Bell (recording):  
+First time caller line, you're on the air. Hello.
 
 [00:24:02] Caller 1 (recording):  
-Are you?
+How are you?
 
 [00:24:02] Art Bell (recording):  
 I'm all right. How old are you?
