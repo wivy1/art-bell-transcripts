@@ -328,7 +328,10 @@ I think we all want to see it, and I'm not surprised to hear about it, but I'd c
 Hey, Art. How are you doing?
 
 [00:36:22] Art Bell:  
-Very well, indeed. Thank you.
+Very well, indeed.
+
+[00:36:23] Caller 6 (John):  
+Thank you.
 
 [00:36:25] Caller 6 (John):  
 My father was classically educated by the Franciscan monks, and as such, he spoke Latin though he wasn't fluent. He understood and spoke it even years later when I was in law school. He knew more Latin than I did. He also loved your show, Art, and he would listen almost every night. When I would talk to him, he would often talk about guests and topics from your show. He even had a favorite story that he would tell from his days in the army when he was in Alaska. But he died on 13 April 1999 from complications following surgery from which he never recovered.
@@ -468,7 +471,10 @@ How old are you now? I don't want to know.
 I'm 27 right now.
 
 [01:01:19] Art Bell:  
-27\. Okay.
+27\.
+
+[01:01:19] Caller 10 (Joseph):  
+Okay.
 
 [01:01:22] Caller 10 (Joseph):  
 And I just want to let you know a scary story that I have experienced when I was 10. I remember over at my mom's boyfriend's house, I was getting ready to go to sleep. I, for some reason, I couldn't sleep. I kept tossing and turning, not that long.
@@ -1111,7 +1117,7 @@ Oh, hello.
 Hi.
 
 [02:14:55] Caller 31 (Elaine):  
-I couldn't hear. My name's Elaine. Are you? I have a story.
+I couldn't hear you. My name's Elaine. Are you? I have a story.
 
 [02:14:59] Art Bell:  
 Yes, go ahead, Elaine.
