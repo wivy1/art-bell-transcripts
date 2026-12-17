@@ -344,7 +344,13 @@ No,
 Tunguska. No, I'm the KT event. KT. KT.
 
 [00:57:27] Tom Van Flandern:  
-That's right. Thank you. The KT boundary. Exactly. So, you know, all the talk right now in the field is about the Chicxulub crater in Yucatan, but there are six major impact craters scattered around the Earth that from the same epoch, plus the one of the largest episodes of volcanism in the history of the Earth, the Deccan Traps in India, all occurred at the same time. Changes in the atmospheres and oceans globally. I was amused because I think, of course, that the Earth was suffering from this planetary explosion and not just from a chance single large impact at Chicxulub. But there was a recent NASA survey down there where they were trying to find more samples of meteorites from the big impact in Mexico, and in the course of looking for debris from the large impact, they discovered two additional craters from the same epoch down in Mexico.
+That's right.
+
+[00:57:28] Art Bell:  
+Thank you. The KT.
+
+[00:57:29] Tom Van Flandern:  
+KT boundary. Exactly. So, you know, all the talk right now in the field is about the Chicxulub crater in Yucatan, but there are six major impact craters scattered around the Earth that are dated from the same epoch, plus the one of the largest episodes of volcanism in the history of the Earth, the Deccan Traps in India, all occurred at the same time. Changes in the atmospheres and oceans globally. I was amused because I think, of course, that the Earth was suffering from this planetary explosion and not just from a chance single large impact at Chicxulub. But there was a recent NASA survey down there where they were trying to find more samples of meteorites from the big impact in Mexico, and in the course of looking for debris from the large impact, they discovered two additional craters from the same epoch down in Mexico.
 
 [00:58:36] Art Bell:  
 So right around the same time, Mars got hit. We got hit, and no doubt other planets got hit as well. Even our own moon, presumably.
@@ -359,7 +365,7 @@ And it would have been Mars would have been from space a blue planet.
 Mars is a red planet.
 
 [00:59:06] Art Bell:  
-I understand red now, Doctor. Hold on for just a moment. We'll be right back. This is Coast
+I understand red now, Doctor. Hold on for just a moment. We'll be right back. This is Coast to Coast AM.
 
 [00:59:57] Ross Mitchell:  
 What does code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
