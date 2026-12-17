@@ -1764,7 +1764,7 @@ Anyway, I. This was. I didn't have a car yet, so I had to take a bus every day f
 
 Now, as you know, we have 33 evil eyes on my website now, and here's a grandmother from St. Louis who writes, "Art, I thought number 10 was bad until I saw number 25. 28 is really cool." So there you are. That's from Easy Grandma in St. Louis, home of the Cardinals, Blues, and tonight the Pope. Wonder if he's listening. Wonder if he's considering the new rules that have come from the Vatican about exorcism and the reasons for exorcism, because he is, after all, going to meet with our president, right? First time caller line, you're on the air. Hello.
 
-[02:15:46] Unknown Speaker 1:  
+[02:15:46] Unknown Speaker 1 (recording):  
 Call the wildcard lines area 702-727-1295.
 
 [02:15:52] Art Bell:  
