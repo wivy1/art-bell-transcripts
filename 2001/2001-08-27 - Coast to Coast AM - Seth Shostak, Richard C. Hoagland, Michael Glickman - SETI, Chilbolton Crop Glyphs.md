@@ -110,13 +110,13 @@ It is. Just imagine it in black and white, and then you've got the real thing.
 Okay. Is it worth going over what all these things mean?
 
 [00:05:56] Seth Shostak:  
-Well, I don't know. I mean, you know, we could spend a lot of time on that. That's probably not worthwhile. But let me just say very briefly that you know some thought was given to what should we tell the aliens. I mean that's what this was about. It was just an exercise,
+Well, I don't know. I mean, you know, we could spend a lot of time on that. That's probably not worthwhile. But let me just say very briefly that you know some thought was given to what should we tell the aliens. I mean that's what this was about. It was just an exercise-
 
 [00:06:08] Art Bell:  
 Right?
 
 [00:06:09] Seth Shostak:  
-To you know broadcast something about us to them, and people sat around the observatory and decided well what the aliens would probably want to know, at least what we would want to know if we were the aliens is what do Earthlings look like, where are they located, and how are they built? And to some extent that's all answered in this little graphic, this bitmap you might call it if you're a computer type.
+to, you know, broadcast something about us to them, and people sat around the observatory and decided well what the aliens would probably want to know, at least what we would want to know if we were the aliens is: What do Earthlings look like? Where are they located? And how are they built? And to some extent that's all answered in this little graphic, this bitmap you might call it if you're a computer type.
 
 [00:06:31] Art Bell:  
 Bitmap, right?
@@ -550,7 +550,7 @@ Okay. Let me interject one quick thing. Suppose this signal was received by some
 Yeah. Well, you have the same problem because the chances that they're in the beam now are actually smaller because they're closer and the beam is smaller.
 
 [00:31:47] Richard C. Hoagland:  
-Well, let me, you know, again, we're backing up to assumptions. Let me follow what Archer said. My theory about this, if it is real, that it has nothing to do with the signal being intercepted and returned, et cetera, et cetera. It is that someone has decided it is time to respond in an idiom that we understand, and they took the most well-known message we ever sent, the first radio SETI signal we ever sent, and they basically laid it out with modifications to describe something they want us to think about as part of an acculturation. If aliens have been wandering around, if the UFO phenomenon is representative of someone looking us over since the 1940s, if not before, then we don't have to consider that they received this out there at all. They would have been able to pick it up on the equivalent of CNN, although CNN didn't exist in 1974.
+Well, let me, you know, again, we're backing up to assumptions. Let me follow what Art just said. My theory about this, if it is real, that it has nothing to do with the signal being intercepted and returned, et cetera, et cetera. It is that someone has decided it is time to respond in an idiom that we understand, and they took the most well-known message we ever sent, the first radio SETI signal we ever sent, and they basically laid it out with modifications to describe something they want us to think about as part of an acculturation. If aliens have been wandering around, if the UFO phenomenon is representative of someone looking us over since the 1940s, if not before, then we don't have to consider that they received this out there at all. They would have been able to pick it up on the equivalent of CNN, although CNN didn't exist in 1974.
 
 [00:32:45] Art Bell:  
 And by the way, was it really on Fox, Seth?
