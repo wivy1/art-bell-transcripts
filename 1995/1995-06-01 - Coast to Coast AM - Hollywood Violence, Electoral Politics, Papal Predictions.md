@@ -600,7 +600,7 @@ Yes. Well, I happen to have some information about a conspiracy fact about the.
 [00:50:12] Art Bell:  
 That that can't be. I mean, if if it is fact, then it is not a conspiracy. It's fact.
 
-[00:50:19] Unknown Speaker 4:  
+[00:50:19] Art Bell:  
 Oh well,
 
 [00:50:19] Art Bell:  
@@ -663,7 +663,7 @@ Why?
 [00:52:55] Art Bell:  
 Because somebody sent me a large sword and dubbed and and had inscribed on it. You know, like I'm talking the big sword. I'm talking a big regular sword. It says Sir Arthur Bell on it. Now,
 
-[00:53:07] Unknown Speaker 5:  
+[00:53:07] Unknown Speaker 4:  
 uh-oh,
 
 [00:53:08] Caller 11 (Two Birds):  
@@ -1180,7 +1180,7 @@ There it is, ladies and gentlemen. That is the Pope's predictions to the year 20
 
 Oh, incidentally, these are in a text form, and you can get a copy of these by calling our bulletin board service, which is open 24 hours a day with many photographs and these predictions.
 
-[01:42:44] Unknown Speaker 6:  
+[01:42:44] Unknown Speaker 5:  
 Ah.
 
 [01:43:40] Art Bell:  
@@ -1329,7 +1329,7 @@ Okay.
 [01:52:10] Art Bell:  
 Okay.
 
-[01:52:11] Unknown Speaker 7:  
+[01:52:11] Caller 23 (Josh):  
 Okay.
 
 [01:52:12] Caller 23 (Josh):  
@@ -1477,13 +1477,13 @@ I'll tell you something. they indeed, he's made a couple of statements in the la
 [01:59:19] Caller 26 (Joe):  
 Well, you know, he didn't. He didn't say no. Whereas before, he said he decided to call it off a few months ago.
 
-[01:59:24] Unknown Speaker 8:  
+[01:59:24] Art Bell:  
 Right.
 
 [01:59:25] Caller 26 (Joe):  
 But then on Meet the Press, he said, "Well, I don't know. I'm not going to rule it out."
 
-[01:59:29] Unknown Speaker 9:  
+[01:59:29] Art Bell:  
 That's
 
 [01:59:30] Caller 26 (Joe):  
@@ -1699,7 +1699,7 @@ And he wrote this article, and there's a lot to this article, and he's in Santa 
 [02:10:54] Art Bell:  
 All right. Well, I'll tell you what. Have him contact me, and big pardon.
 
-[02:10:56] Unknown Speaker 10:  
+[02:10:56] Unknown Speaker 6:  
 I beg
 
 [02:10:57] Art Bell:  
@@ -1723,7 +1723,7 @@ Yeah. Hey, Art. How you doing?
 [02:11:40] Art Bell:  
 I'm pretty well.
 
-[02:11:40] Unknown Speaker 11:  
+[02:11:40] Unknown Speaker 7:  
 Hi.
 
 [02:11:41] Caller 31 (Anthony):  
@@ -2253,7 +2253,7 @@ I wonder. Hey,
 [02:33:20] Caller 38:  
 I
 
-[02:33:21] Unknown Speaker 12:  
+[02:33:21] Unknown Speaker 8:  
 Wonder. I
 
 [02:33:21] Art Bell:  
