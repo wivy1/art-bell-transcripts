@@ -864,7 +864,7 @@ Wow.
 [01:20:11] Caller 14:  
 So I've, I've got about possibly, maybe fifteen people out there listening to you. But now that I have this beloved scanner, it's all your fault.
 
-[01:20:24] Unknown Speaker 3:  
+[01:20:24] Caller 14:  
 Have a
 
 [01:20:25] Art Bell:  
@@ -1168,7 +1168,7 @@ All of them?
 [01:33:55] Caller 18 (Jim):  
 Yes, sir. They don't never. I got a I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
 
-[01:34:07] Unknown Speaker 4:  
+[01:34:07] Unknown Speaker 3:  
 Yeah.
 
 [01:34:08] Art Bell:  
@@ -1669,7 +1669,7 @@ Oh.
 [01:53:05] Caller 25:  
 Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet
 
-[01:53:19] Unknown Speaker 5:  
+[01:53:19] Unknown Speaker 4:  
 They
 
 [01:53:19] Art Bell:  
@@ -2023,7 +2023,7 @@ I get one woman who claims to be a rebel from Montana, but all my life, and I ne
 
 Well, I'm going to take the time now to pre-read a couple of these faxes, so that I don't lose my career instantly. My, my, my language, people, language. I know you're you get upset about these issues, but come on now. We'll be right back.
 
-[02:07:36] Unknown Speaker 6:  
+[02:07:36] Unknown Speaker 5:  
 Oh,
 
 [02:08:31] Art Bell:  
@@ -2506,7 +2506,7 @@ And where you can lock the door when you get inside,
 [02:38:49] Caller 37 (PJ):  
 Right?
 
-[02:38:49] Unknown Speaker 7:  
+[02:38:49] Unknown Speaker 6:  
 Huh.
 
 [02:38:50] Art Bell:  
