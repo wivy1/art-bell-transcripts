@@ -1223,19 +1223,19 @@ And do you know what it was?
 Well, it actually looked like a gate that was sticking straight out from it, and I have no idea where it might have come from, but it was very clear to me.
 
 [01:17:00] Art Bell:  
-A gate is that? Yeah, a horse definitely would totally either freeze or stumble or try to jump or whatever if it perceived a gate in front of that.
+A gate is that? Yeah, a horse definitely would totally either freeze or stumble or try to jump or whatever if it perceived a gate in front of it.
 
 [01:17:13] Ginny Porter:  
-And that's exactly what was happening. And the woman was just beside herself. Oh, that's interesting. And so what happened was, and we of course don't go into a lot of details, but in fact, a lot of times we don't even hear, you know, because everybody goes on their happy way and they feel much better, and then and that's the way it should be because we don't want people tethered to us. But in this case, the woman did let us know that after the clearing, the horse went around the ring and did not even have any problems at all.
+And that's exactly what was happening. And the woman was just beside herself. Oh, that's interesting. And so what happened was, and we of course don't go into a lot of details, but in fact, a lot of times we don't even hear, you know, because everybody goes on their happy way and they feel much better. And then... and that's the way it should be because we don't want people tethered to us. But in this case, the woman did let us know that after the clearing, the horse went around the ring and did not even have any problems at all.
 
 [01:17:42] Art Bell:  
 That's pretty impressive.
 
 [01:17:44] Ginny Porter:  
-And that's not that uncommon because we were. You wouldn't be. You'd be amazed at how many energies animals absorb for people. They're like sponges, and we. I just have, like I said, so much compassion. In fact, when we clear a home for a person, we clear the animals in the home out of as a gift because we know, and it's very it's time consuming for us, but they are just amazing at protecting the owners. Like if you had cats or dogs in your home, they would be absorbing the energies in your home and also protecting you.
+And that's not that uncommon because we were... You wouldn't be... You'd be amazed at how many energies animals absorb for people. They're like sponges, and we. I just have, like I said, so much compassion. In fact, when we clear a home for a person, we clear the animals in the home out of as a gift because we know, and it's very it's time consuming for us, but they are just amazing at protecting the owners. Like if you had cats or dogs in your home, they would be absorbing the energies in your home and also protecting you.
 
 [01:18:19] Art Bell:  
-Animals do that.
+Animals do that?
 
 [01:18:21] Ginny Porter:  
 Oh yes, definitely.
@@ -1277,13 +1277,13 @@ Etheric hairballs. Yeah. That's a big problem that cats have.
 Hairballs.
 
 [01:19:52] Art Bell:  
-Yeah. Anyway, so cats are particularly, they're empaths, then, right?
+Yeah. Anyway, so cats are particularly... they're empaths, then, right?
 
 [01:19:56] Ginny Porter:  
 Oh God.
 
 [01:19:57] Art Bell:  
-What you say?
+What do you say?
 
 [01:19:57] Ginny Porter:  
 They really are. They are super protective.
