@@ -5,7 +5,7 @@
 **Topics:** Terrorism, Iraq War, September 11 Attacks  
 
 [00:00:30] Art Bell:  
-From the high desert in the Great American Southwest, I bid you good evening, good morning, good afternoon. I'm Art Bell, and this program is Coast to Coast AM. Slipping, sliding, moving right across every single one of the time zones around the world. Nice to be here. My honor and privilege to escort you through this weekend. Well, of course, big news is in Iraq, and late word has it, by the way, that airstrikes are again underway and a fierce pounding underway. In April of the year 2000, Marines fought for about three weeks and failed to take Fallujah from its insurgent defenders. This time, however, war planners sent six times the number of troops, and they fought their way across the rebel city in six days, far faster than anybody thought. The Marine general who designed the ground attack said Sunday. A military statement Sunday said actually 38 U.S. troops had been killed, so it's not without price. 275 wounded so far in the operation as we continue to press war in Iraq. Mohammed, I guess that would be Mohammed Abbas, the temporary successor to Arafat, escaped unharmed. But it was close Sunday when militants firing assault rifles burst into a mourning tent, the deceased Palestinian leader, killing two security guards, wounding six other people. Iran, believe it or not, notified the U.N. nuclear watchdog committee in writing Sunday that it says it will suspend uranium enrichment and related activities to dispel any suspicions that it might be trying to build a nuclear bomb. With its move, Iran appeared to have dropped demands to modify a tentative deal worked out on November 7th with European negotiators, agreeing then to make either nuclear fuel or the core for nuclear weapons. No, no, no, they will not do that, and they will suspend, they say, related activities. So we'll see if they really, really do it.
+From the High Desert in the Great American Southwest, I bid you good evening, good morning, good afternoon. I'm Art Bell, and this program is Coast to Coast AM. Slipping, sliding, moving right across every single one of the time zones around the world. Nice to be here. My honor and privilege to escort you through this weekend. Well, of course, big news is in Iraq, and late word has it, by the way, that airstrikes are again underway and a fierce pounding underway. In April of the year 2000, Marines fought for about three weeks and failed to take Fallujah from its insurgent defenders. This time, however, war planners sent six times the number of troops, and they fought their way across the rebel city in six days, far faster than anybody thought. The Marine general who designed the ground attack said Sunday. A military statement Sunday said actually 38 U.S. troops had been killed, so it's not without price. 275 wounded so far in the operation as we continue to press war in Iraq. Mohammed, I guess that would be Mohammed Abbas, the temporary successor to Arafat, escaped unharmed. But it was close Sunday when militants firing assault rifles burst into a mourning tent, the deceased Palestinian leader, killing two security guards, wounding six other people. Iran, believe it or not, notified the U.N. nuclear watchdog committee in writing Sunday that it says it will suspend uranium enrichment and related activities to dispel any suspicions that it might be trying to build a nuclear bomb. With its move, Iran appeared to have dropped demands to modify a tentative deal worked out on November 7th with European negotiators, agreeing then to make either nuclear fuel or the core for nuclear weapons. No, no, no, they will not do that, and they will suspend, they say, related activities. So we'll see if they really, really do it.
 
 In a moment, we'll move on and look at some of the other news. And you know, it doesn't change much week to week, month to month, but over the years, we've got a big change coming. Last night, I suggested you ought to watch 60 Minutes. I hope a lot of you did that. I read you the story from Drudge. You'll recall, I hope, with regard to the CIA guy who was in charge of going after Osama bin Laden, right? And I guess the big shock or thrust of the story was that Osama bin Laden has now been given religious permission to use an atomic weapon against the U.S. against us, and that was underscored with the 60 Minutes program tonight, so I hope some of you got to see that. I wonder how you feel about that. I really do wonder how you feel about that. And tonight's guest is going to fit right in, Joel Skousen, who is going to be talking about exactly this sort of thing. In other words, how big the threat is, what you can do about it, if anything, and so forth. So he'll fit right in. But I do wonder how many of you saw 60 Minutes and how the man impressed you. Did he impress you as a oh I don't know what a reckless enhancer of facts, or do you think that our government may be perhaps a little lax on the job of going after bin Laden? If so, why?
 
@@ -46,10 +46,10 @@ Unfortunately, I was watching the Minnesota Vikings lose to the Green Bay Packer
 I haven't watched that yet.
 
 [00:09:45] Caller 1 (Chris):  
-Oh, oh, sorry, Art. Sorry, it was a good game. You'll enjoy it.
+Oh, oh, sorry, Art. Sorry. It was a good game. You'll enjoy it.
 
 [00:09:50] Art Bell:  
-Yes!
+Yes, I know.
 
 [00:09:51] Caller 1 (Chris):  
 I know you're a fan.
@@ -61,7 +61,7 @@ I'm trying to, sir. Yes, I am a fan. And I was about at the end of the second qu
 Oh, well.
 
 [00:10:06] Art Bell:  
-Rotten spoiler. All right. Anyway.
+Rotten spoiler! All right. Anyway.
 
 [00:10:09] Caller 1 (Chris):  
 My point is that you know I think a couple of the callers last night suggested that our policies created Al Qaeda and that if we'd only leave the Middle East or do something different, that they'd leave us alone. And I think our history shows that that's not the case. We were attacked in '93. We were attacked. You know, the World Trade Center was bombed in '93.
@@ -94,19 +94,19 @@ Hello.
 Turn your radio off, please. Excellent. That's good.
 
 [00:12:30] Caller 2:  
-Yes, sir. About last night.
+Yes, sir. About last night?
 
 [00:12:32] Art Bell:  
 Ah, yes.
 
 [00:12:33] Caller 2:  
-Oh, talking about the time travel and all.
+Oh, talking about the time travel and all?
 
 [00:12:36] Art Bell:  
 Yes.
 
 [00:12:37] Caller 2:  
-I heard no one bring up. I've heard it on Coast to Coast. The speed of thought.
+I heard no one bring up, I've heard it on Coast to Coast, the speed of thought.
 
 [00:12:42] Art Bell:  
 The speed of thought.
@@ -151,10 +151,10 @@ Yes.
 It's just now it's a little more interesting with the you know nuclear war aspect of it.
 
 [00:15:32] Art Bell:  
-Interesting is a fascinating choice of words. Yes, they all rush forward into battle, our side and theirs, right? With a rifle in one hand and the Quran or the Bible in the other, and a plea to their God to live through about what's about to happen, right? I cannot recall the source of the quote, but it certainly would apply here. God, you would think, would be ever so weary. Ever so, God would be so weary of constantly being petitioned on two sides of a cause, right? First time caller line, you're on the air. Hello.
+Interesting is a fascinating choice of words. Yes, they all rush forward into battle, our side and theirs, right? With a rifle in one hand and the Quran or the Bible in the other, and a plea to their God to live through about what's about to happen, right? I cannot recall the source of the quote, but it certainly would apply here. God, you would think, would be ever so weary. Ever so, God would be so weary of constantly being petitioned on two sides of a cause, right? First-time caller line, you're on the air. Hello.
 
 [00:16:16] Caller 4 (Dave):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:16:17] Art Bell:  
 I'm doing all right, sir. Where are you?
@@ -166,10 +166,10 @@ Ah, this is Dave. I'm calling from Alaska, and the air conditioner is working up
 How cold is it up there?
 
 [00:16:26] Caller 4 (Dave):  
-Ah, it's about I don't know ten, I guess.
+Ah, it's about, I don't know, 10, I guess.
 
 [00:16:29] Art Bell:  
-About ten. All right.
+About 10. All right.
 
 [00:16:31] Caller 4 (Dave):  
 Hey, anyway, a couple comments I wanted to make. I guess I'm going to say illegal alien problem in Arizona.
@@ -193,7 +193,7 @@ Do you think our borders? I had a theoretical physicist on here last night who r
 Well, I hope so, but you know, by hook or by crook, you know, contrived or consigned, something's going to happen.
 
 [00:17:29] Art Bell:  
-Yeah, I'm afraid the caller is right. Something's going to happen. It's not a matter of if, but when. Do you feel that you can almost feel it creeping up on you? All right, Wildcard Line, you're on the air. Hello.
+Yeah, I'm afraid the caller is right. Something's going to happen. It's not a matter of if, but when. Do you feel that you can almost feel it creeping up on you? All right, Wildcard line, you're on the air. Hello.
 
 [00:17:43] Caller 5:  
 Hi.
@@ -232,7 +232,7 @@ I have this to say. I made an attempt to write to the Western states. In other w
 Yes.
 
 [00:19:52] Caller 6 (Tom):  
-And I had made a proposal that they put pipelines to the Pacific Ocean, pulling ocean water and have desalination plants inland. Last year, I wrote that.
+And I had made a proposal that they put pipelines to the Pacific Ocean, pull in ocean water and have desalination plants inland. Last year, I wrote that.
 
 [00:20:09] Art Bell:  
 Well-
@@ -241,7 +241,7 @@ Well-
 Another way-
 
 [00:20:11] Art Bell:  
-I doubt that we're economically there. I mean, when like talking about I don't know energy right now. We're not quite there. Wind generators, solar power. It's just not quite there. But if the price of oil keeps going up, we're in a little dip right now, right? But if the price of oil keeps going up, that it's then at some point very quickly we are going to be there, and it's going to be worth doing. Now, when the price of water gets to the point where it would be worth dragging it in from the ocean, yanking out the salt and dispensing it to the poor hungry people here, thirsty people here in the West. When it gets to be that price, well, by then we'll all be pretty thirsty. Open lines. Anything you want to talk about, all night long. I'm Art Bell.
+I doubt that we're economically there. I mean, it's like talking about, I don't know, energy right now. We're not quite there. Wind generators, solar power. It's just not quite there. But if the price of oil keeps going up, we're in a little dip right now, right? But if the price of oil keeps going up, that it's then at some point very quickly we are going to be there, and it's going to be worth doing. Now, when the price of water gets to the point where it would be worth dragging it in from the ocean, yanking out the salt and dispensing it to the poor hungry people here, thirsty people here in the West. When it gets to be that price, well, by then we'll all be pretty thirsty. Open lines. Anything you want to talk about, all night long. I'm Art Bell.
 
 [00:21:07] Ross Mitchell:  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
@@ -250,7 +250,7 @@ To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com
 Now I want you all to listen very carefully. The phone numbers on the weekend, well, they're a little bit different, and here they are.
 
 [00:22:34] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
 Moving right through the darkness. Good morning, everybody. Hope you're having a fine Monday morning, or is it still Sunday night with some small vestiges of the weekend left for you? Either way, we'll be right back. In a moment, I'm going to endeavor to take a photograph of that cute little time machine. First-time caller line, though. You are on the air. Hello.
@@ -298,10 +298,10 @@ Somehow, somebody's really getting pretty dang close to where it's going to real
 All right. All that said, what is it you have to say?
 
 [00:25:20] Caller 7:  
-Well, it's kind of interesting. We're starting to see this pattern. Kind of reminds me the inverse we had a few years back, where it was in April was snowing in Arizona more than it was in Iowa, we got the same kind of pattern, but it's shifted all to the east. With a, you know, West Texas, they've had you know multiple snow events already, and up here in Iowa, we're not getting that yet. So I'm wondering if we're getting a little hint of El Niño, and there's a low level El Niño already started, and I'm also kind of hinting a little bit like El Niño may be kicking back in if it does. And
+Well, it's kind of interesting. We're starting to see this pattern. It kind of reminds me of the inverse we had a few years back, where it was in April it was snowing in Arizona more than it was in Iowa. We got the same kind of pattern, but it's shifted all to the east. With a, you know, West Texas, they've had, you know, multiple snow events already, and up here in Iowa, we're not getting that yet. So I'm wondering if we're getting a little hint of El Niño, and there's a low-level El Niño already started, and I'm also kind of hinting a little bit like El Niño may be kicking back in if it does. And-
 
 [00:25:55] Art Bell:  
-Well, I you know I can only speak for where I live and what I observe, but I can tell you this: here in the high desert, we have an annual rainfall. I don't know about five inches or something. It has been normally it has been raining and raining and raining and raining here. We've had a lot of water, a very wet year, whatever that means.
+Well, I- you know, I can only speak for where I live and what I observe, but I can tell you this: here in the High Desert, we have an annual rainfall, I don't know, about 5 inches or something. It has been normally- it has been raining and raining and raining and raining here. We've had a lot of water, a very wet year, whatever that means.
 
 [00:26:20] Caller 7:  
 Well, that usually is an indication of an El Niño kicking in. I mean, you have that water is coming from the evaporation from the warmer temperatures in the Pacific. Well, you're going to have that.
@@ -310,13 +310,13 @@ Well, that usually is an indication of an El Niño kicking in. I mean, you have 
 Okay, there's a lot of people sitting in front of their TVs right now watching Day of Destruction. Do you think Day of Destruction is coming in the weather? Is anything that severe going to happen?
 
 [00:26:46] Caller 7:  
-Well, it's certainly a interesting discussion in our office, that's for sure. The idea of two polar, you know, the polar jet and the tropical jet stream merging over North America would be a bit of a push. I haven't heard what their comments on that part of yet. The Day After Tomorrow, which was its own little fascinating treatise, I kind of brought up. By the way, I'm not a meteorologist. I only play one on TV. It's my joke in the office. I'm the CIO there, but the idea of getting extremes like that is, you know, we don't have the history to go by. Someone, somebody trumpets that. Oh well, that's just Hollywood, and just that thing. Well, real, real, real frank with you, nobody really knows because we don't have a detailed record of what real weather conditions have been like. You know,
+Well, it's certainly an interesting discussion in our office, that's for sure. The idea of two polar, you know, the polar jet and the tropical jet stream merging over North America would be a bit of a push. I haven't heard what their comments on that part of yet. The Day After Tomorrow, which was its own little fascinating treatise, I kind of brought up. By the way, I'm not a meteorologist. I only play one on TV. It's my joke in the office. I'm the CIO there, but the idea of getting extremes like that is, you know, we don't have the history to go by. So when somebody trumpets that, "Oh, well, that's just Hollywood," and just that thing. Well, real, real, real frank with you, nobody really knows because we don't have a detailed record of what real weather conditions have been like. You know,
 
 [00:27:37] Art Bell:  
 Well, it is a fair criticism to some degree. It is Hollywood. It was a two hour movie. Whether it's that or Day of Destruction or whatever, it's a movie, and you have to pack the information and story into a movie. So they did collapse it from that point of view. However, the weather changes that really are going on in the world right now, both at the top and bottom of the world, and in between, are startling in my mind.
 
 [00:28:01] Caller 7:  
-Oh yeah, they certainly are disconcerting. I mean, I have a pretty clear memory what it was like in the '70s with the standard extremes you'd have, and it's nothing like that at all.
+Oh, yeah, they certainly are disconcerting. I mean, I have a pretty clear memory what it was like in the '70s with the standard extremes you'd have, and it's nothing like that at all.
 
 [00:28:12] Art Bell:  
 That's right. Listen, the only things that human beings are supposed to notice are seasonal changes. In other words, the weather per se isn't really supposed to shift in our lifetimes. We should always be able to look forward to the same general kind of spring, summer, fall, winter, right? But all of that may be changing in our lifetimes, and that's not supposed to happen. That's supposed to happen only after generations and generations. Nothing for you to worry about. But if you look carefully, the weather right now is changing in front of our mortal, short, short mortal lives. Wildcard line, you're on the air.
@@ -340,19 +340,19 @@ I have a question for us on a little bit of a different topic, but-
 Okay, that's fine.
 
 [00:29:06] Caller 8 (David):  
-Over the years, you've done many shows on UFOs. You had experts. In your opinion, your personal opinion, what is your favorite UFO story, and what is your most believable UFO story that you've ever heard?
+Over the years, you've done many shows on UFOs. You've had experts. In your opinion, your personal opinion, what is your favorite UFO story, and what is your most believable UFO story that you've ever heard?
 
 [00:29:20] Art Bell:  
 Travis Walton.
 
 [00:29:21] Caller 8 (David):  
-Okay. Fire in the Sky.
+Okay. Fire in the Sky?
 
 [00:29:24] Art Bell:  
-Travis Walton. I, you know, I saw Fire in the Sky, sir. But I sat here and several times had the opportunity to interview Travis and his boss, his foreman. I know the entire story intimately. I know about the lie detector tests. It is by far, I think, the best documented, witnessed, verified story out there. Period.
+Travis Walton. I, you know, I saw Fire in the Sky, sir. But I sat here and several times had the opportunity to interview Travis and his boss, his foreman. I know the entire story intimately. I know about the lie detector tests. It is by far, I think, the best-documented, witnessed, verified story out there. Period.
 
 [00:29:49] Caller 8 (David):  
-Excellent. Well, that answers my questions. Been wonderful talking with you. A longtime fan, seven or eight years.
+Excellent. Well, that answers my question. It's been wonderful talking with you. A longtime fan, seven or eight years.
 
 [00:29:54] Art Bell:  
 Have a good night, sir.
@@ -448,7 +448,7 @@ Oh, hi, Art. This is Anthony calling in from Fairbanks.
 Yes, Anthony.
 
 [00:34:30] Caller 10 (Anthony):  
-Been a long time listener of your show. I think one of the last times I talked to you is when I asked you to hold up a spoon to your webcam and have everybody in the country try and bend it.
+I've been a longtime listener of your show. I think one of the last times I talked to you is when I asked you to hold up a spoon to your webcam and have everybody in the country try and bend it.
 
 [00:34:39] Art Bell:  
 I remember that.
@@ -466,7 +466,7 @@ Okay. The one of the big arguments is we never find the bodies. You know, you ne
 Right.
 
 [00:35:01] Caller 10 (Anthony):  
-What if the phenomenon of Bigfoot is similar to werewolves? What if they're people that are shape shifting and they change back later, which is why we never find them?
+What if the phenomenon of Bigfoot is similar to werewolves? What if they're people that are shape-shifting and they change back later, which is why we never find them?
 
 [00:35:10] Art Bell:  
 Well, that would be the easy answer, and maybe the only answer, because by now we really ought to have a body. If they're real, I would think we should have a body by now. Now, I once interviewed a man who was really credible, and he said he shot a couple of Bigfoot.
@@ -529,7 +529,7 @@ Well, the wait is over. You're on the air, so you need to turn your radio off.
 The radio's off.
 
 [00:39:33] Art Bell:  
-And tell me what is your first name?
+And tell me, what is your first name?
 
 [00:39:35] Caller 12 (Christine):  
 My name is Christine, and I'm from Lincoln, Nebraska.
@@ -538,7 +538,7 @@ My name is Christine, and I'm from Lincoln, Nebraska.
 Fire away, Christine.
 
 [00:39:39] Caller 12 (Christine):  
-I oh, I'm so happy to talk to you, Art. Last time I talked to you was around O.J.'s trial.
+I- oh, I'm so happy to talk to you, Art. Last time I talked to you was around O.J.'s trial.
 
 [00:39:47] Art Bell:  
 That's a long time ago. Yes.
@@ -574,7 +574,7 @@ No, you don't. In the news media on TV, I don't hear it at all, and it's very di
 My dear, I hope you're right because I am telling you and all the rest of the audience right now that the most god awful thing that any of you can think about would be to be at war with Islam, to have a full fledged Christianity versus Islam war. I mean, it would be absolutely. Ultimately, it's going to go, or it could well go to a state of Armageddon. That's where it could go. You have two major religious forces in the world clashing, and that's where it's going to go to the end of it all. So we need to hope it ain't so. However, if you'll just hang on through the news and a thing or two, we're going to talk to Joel Skousen, and he'll probably scare the pants right off you on the heels of the 60 Minutes report and the permission now given to Osama bin Laden to explode an atomic bomb in the United States.
 
 [00:43:53] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:33] Art Bell:  
 Joel Skousen is coming up in a moment. Joel Skousen is the publisher and principal author of the World Affairs Brief, a weekly news analysis service on the web. He is a political scientist by training, specialist in projecting future threats relative to war and terrorism. Exactly what we've been talking about. The author of several books concerning security measures individuals can take, like all of you out there, not like getting under your desk and putting your hands over the back of your neck. I'm just kidding. To protect themselves against the threat of terrorism and other security issues, I guess I'll never forget that. I'll never forget it. They are Strategic Relocation: North American Guide to Safe Places, The Secure Home, and How to Implement a High Security Shelter in the Home. He has traveled extensively throughout the world, speaks several foreign languages, very talented, an advisor to emerging political parties in Central America, and has a great deal of understanding about how the world actually works politically and behind the scenes. In a moment, Joel Skousen. Just like they do in football games, I'd like to welcome the audience here on the West Coast who has now seen the Day of Destruction. Actually, you've only seen half of the Day of Destruction, right? Welcome in. Joel would have no idea what I'm talking about. He doesn't watch TV or doesn't have one. Doesn't even have a radio. He said when I talked to him just a moment before the program, so he didn't get an opportunity to hear the first hour. Here is Joel Skousen. Joel, welcome to the program.
@@ -781,10 +781,10 @@ Oh.
 That's a very bad track record for a supposed improved intelligence agency.
 
 [01:03:39] Art Bell:  
-Well, the track record of assessing the communist threat in the old Soviet Union during the Cold War, was also blown up a little bit, wasn't it, Joel? Listen, hold on to your answer to that one. We'll be back in a moment from the high desert in the middle of the night. My guest is Joel Skousen. We're talking about terrorism. I'm Art Bell.
+Well, the track record of assessing the communist threat in the old Soviet Union during the Cold War, was also blown up a little bit, wasn't it, Joel? Listen, hold on to your answer to that one. We'll be back in a moment from the High Desert in the middle of the night. My guest is Joel Skousen. We're talking about terrorism. I'm Art Bell.
 
 [01:05:35] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
 It is indeed. My guest is Joel Skousen, and I have a feeling that Thomas from Vancouver, Canada, who fast blasts the following, agrees with him. I think the government is lying about Osama, terrorist threats, nukes, 9/11, the whole thing, because they need something that people will fear, and fear is a powerful tool to control citizens. Before it was Russia, now it's terror. I would think that Joel probably agrees with that assessment. We'll be right back. That's actually perfect, Joel. Welcome back to the program.
@@ -1024,7 +1024,7 @@ Yeah, and the evidence points to the fact that our own government agents took ou
 Okay, hold it right there. We're here at the top of the hour. Joel Skousen is my guest. In the nighttime, we talk of things like this.
 
 [01:27:09] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
 It is. My guest is Joel Skousen, and he said President Bush is virtually a script reader. Well, if that would be true, then our president is not really our president, or in name only. Certainly, he's not running things. Then the question is begged: Who is running things? My guest is Joel Skousen. We're talking about terrorism. We're talking about 9/11. We're talking about the Iraq War. We're talking about well, kind of what's going on out there today. And just prior to the top of the hour, you were saying the president is basically a script reader. Who do you imagine, Joel, that he's reading the script for?
@@ -1240,7 +1240,7 @@ We don't have the original film. There's no way to prove. But I can tell you tha
 All right. All right, Joel, hold on. We're here at the bottom of the hour. What I'm going to do is turn you over to the audience and kind of just see where this goes. Joel Skousen is my guest in the night time, which is where we do our work. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [01:48:43] Ross Mitchell:  
-To talk with Art Bell, call the wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wild card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:24] Art Bell:  
 It is, and Joel Skousen. Joel and I are on rather separate universes, but that's okay. We're going to turn it over to the audience now. Traditionally, Joel has been here talking about. Actually, interestingly, normally Joel has come on the show and talked about how to protect yourself against, well, things like terrorism and nuclear war and all that sort of thing. You know, the safe places to live, how to have a shelter, and how to survive whatever might happen. And certainly, are enough threats out there that has traditionally been his role when he's been on the program. Tonight, however, he's certainly expressed some opinions that cast a kind of a different light, and so it's going to be a very interesting remainder of the program, and you are going to make it so. We'll be right back. Historically, Joel Skousen's come on the program and talked about how to protect yourself individually from you know threats. Oh, I don't know, biological terrorism, nuclear terrorism. Where to move? Where there are safe zones? All that sort of thing. We've talked a lot about that. You know, having stashes of food and water and the things you would have to do. It seems, Joel, as though you sort of moved into. You probably still need to prepare in the ways that I've been saying, but you'll be preparing for an attack from your own government.
@@ -1255,7 +1255,7 @@ But not expressed through a strong Al Qaeda.
 No, I think the threat will come through the Russian and China axis, which are clearly preparing to instill war against the West. They're just taking the time to accrue the technology through feigning weakness and feigning friendship.
 
 [01:51:52] Art Bell:  
-Okay, we're going to go to the phones. First time caller line. You're on the air with Joel Skousen. Hello.
+Okay, we're going to go to the phones. First-time caller line. You're on the air with Joel Skousen. Hello.
 
 [01:51:57] Caller 13 (Bill Haley):  
 Hi, Art. My name is Bill Haley. I'm calling from Vancouver.
@@ -1474,7 +1474,7 @@ Yes.
 Yes, sir. I was just listening to the show and-
 
 [02:02:03] Art Bell:  
-No, you're on. You're on the show, so.
+No, you're on. You're on the show, so-
 
 [02:02:05] Caller 15:  
 No, but I was just listening to the show before, and he was saying how the buildings had melted, and that prior to that, they had people doing maintenance in there. Well, I work in New Jersey, and the tenth of September, I work at night. And as I was driving down by Giants Stadium, if you know anything about New Jersey, it's on Route 3. You can see the World Trade Center from there. And I've lived here my whole life. And normally, there's lights on in both towers at one time. You know, one time I noticed someone doing maintenance in there. But this particular night, both towers were completely black except for the beacons on both the roofs and the antennas up there. But I was just and I had told people about it, and they couldn't understand why I was saying that. But normally, there's some type of light, someone doing maintenance in there at one particular time. But this particular night, both towers were actually black.
@@ -1579,7 +1579,7 @@ Absolutely. But what I'm saying is, is that there were a lot of Kerry voters all
 Hold on, Joel. We're at the top of the hour. Now we're talking about the election.
 
 [02:09:25] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:06] Art Bell:  
 Conspiracy Central, actually. Now we're onto the election, and I think Joel is saying that because the exit polling went one way, it's just impossible that the actual vote went the other. And by the way, I'm in one of those swing states, Nevada. My state was a swing state. We'll be right back. Joel, much as I might not agree with it, what you just heard was an example of the fact that the United States certainly is not where they-you used the "they" thing a little while ago-wish to take it. Because if we were there, then you couldn't hear ads like that, and guests like you couldn't be on the air and live through the experience. So we're not there for them yet, right? Hello.
@@ -1624,7 +1624,7 @@ A free copy. That's very good. All right, give that number again.
 It's 877. That's toll free. 877-518-5888.
 
 [02:13:56] Art Bell:  
-Okay. All right. Forward. First time caller line. You're on the air with Joel Skousen. Hello.
+Okay. All right. Forward. First-time caller line. You're on the air with Joel Skousen. Hello.
 
 [02:14:01] Caller 17:  
 Yes. Hello, gentlemen. I'm a retired airline captain, and I used to fly the 757 and 767.
@@ -1939,7 +1939,7 @@ Building was prepped for the collapse.
 All right, Joel, hold tight. We're at the bottom of the hour. Yes, only in America will you hear this?
 
 [02:32:00] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:42] Art Bell:  
 Over the years, I've disagreed with many of my guests. That's no secret, and tonight is no exception. But it is proof, without a doubt, that we will have those on the air that we disagree with and who have very contrary opinions, because that's what this program is. It's a place where things that sometimes during the day cannot be said are said. This question about the airplane that didn't hit the Pentagon really is an important question. I mean, if this big plane is not what happened to the Pentagon, if it was as you're suggesting, Joel, a missile or something like that, and then you said, well, maybe the airplane just flew through the smoke or something, was what you said. That really doesn't get down easily at all for me, Joel. It just doesn't. I mean, those people are gone. The airplane is gone. So it either crashed or those people are secretly alive in some incredibly grand conspiracy that, not I would think, not even you could buy. I mean, where are they?
@@ -1972,7 +1972,7 @@ I don't think anybody would argue that it is, but you know, it's in response to 
 Certainly, there's something you could do, but we take issue with the fact that he said, "Let's go to Afghanistan." I mean, any military expert, and I'm certainly well qualified as a military expert, would not have said and advertised, "Well, we're going to go bomb all the training camps." They were all empty when they were bombed. I mean, that was a futile gesture to get into Afghanistan. They gave an ultimatum to give up the Taliban, and then didn't give any conditions by which you would determine who was Taliban and who were the supporters. It was an ultimatum that the Taliban or give up Al Qaeda. The Taliban could not have fulfilled even if they had wanted to.
 
 [02:37:20] Art Bell:  
-All right, back to the phones. First time caller line. You're on the air with Joel Skousen. Hi.
+All right, back to the phones. First-time caller line. You're on the air with Joel Skousen. Hi.
 
 [02:37:26] Caller 21 (Scott):  
 Hi. Thank you. Scott in Sacramento.
@@ -2002,7 +2002,7 @@ All right. I asked- all right. Thank you. I asked that question earlier, and we 
 I'm saying we have. I had personal evidence that Rockefeller seemed to be a person who could give orders to high placed international officials.
 
 [02:39:00] Art Bell:  
-That was the answer. Okay, Wildcard Line, you're on the air with Joel Skousen. Hello.
+That was the answer. Okay, Wildcard line, you're on the air with Joel Skousen. Hello.
 
 [02:39:05] Caller 22:  
 Yes. Good morning. I'm on the East Coast here, so it's a little earlier than probably where you're at.
@@ -2158,7 +2158,7 @@ All right, that may have been gamed or war gamed or something at some point. Who
 No, they certainly did not. However, they presented it to the president, and the anecdotal story is that the president threw them out of the office. But even to propose such a thing,
 
 [02:45:44] Art Bell:  
-Yeah, it's horrible. Sure enough, but at least you go on to say he tossed them out on their ear. First time caller line, you're on the air with Joel Skousen.
+Yeah, it's horrible. Sure enough, but at least you go on to say he tossed them out on their ear. First-time caller line, you're on the air with Joel Skousen.
 
 [02:45:52] Caller 25:  
 Yes, how are you? I just have really a couple of quick points I want to make.
