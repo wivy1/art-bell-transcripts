@@ -560,7 +560,7 @@ Is Dr. Evelyn Paglini, a real witch. Great to have you back on the show.
 Always a pleasure, Art.
 
 [00:42:36] Art Bell:  
-I've got a lot that I want to talk about, but I guess I want to begin. Where to begin? These people who keep writing me email when they find out you're going to be on, you know, and it goes up on the guest schedule, it begins. I get inundated with people who say, "You're a fake and you're a fraud because there's no such thing as a real witch because there's no such thing as the dark side of witchcraft."
+I've got a lot that I want to talk about, but I guess I want to begin. Where to begin? These people who keep writing me emails when they find out you're going to be on, you know, and it goes up on the guest schedule, it begins. I get inundated with people who say, "You're a fake and you're a fraud because there's no such thing as a real witch because there's no such thing as the dark side of witchcraft."
 
 [00:43:04] Evelyn Paglini:  
 Okay, well, I can understand that, but unfortunately, knowledge is a double-edged sword, and so there is a black and a white to everything. All you have to do is have an understanding of the power of the craft, and therefore, you are the determining factor whether you're going to use it for black or white.
@@ -575,13 +575,13 @@ Well, maybe they don't want to believe it, or maybe they have not come in contac
 You know, I refer mostly to those who call themselves Wiccans.
 
 [00:43:44] Evelyn Paglini:  
-I understand the Wiccan's philosophy is to harm none,
+I understand the Wiccans' philosophy is to harm none.
 
 [00:43:49] Art Bell:  
-Yeah,
+Yeah.
 
 [00:43:49] Evelyn Paglini:  
-And I respect it. You know, there's many, many people out there for peace and want the olive branch.
+And I respect it. You know, there's many, many people out there for peace, and they want the olive branch.
 
 [00:43:56] Art Bell:  
 Yeah, but what they almost say is none can be harmed. In other words, it's impossible.
@@ -1472,7 +1472,7 @@ Listen, I know that you've got a service, and you provide candles and incense an
 Yes, I do.
 
 [01:34:35] Art Bell:  
-How do people get in touch with you to find out what you've got? I guess.
+How do people get in touch with you to find out what you've got, I guess?
 
 [01:34:41] Evelyn Paglini:  
 All right. The phone number is 818-783-2995.
@@ -1484,7 +1484,7 @@ All right. The phone number is 818-783-2995.
 Yes. And of course, we have a link to Mystical Blend on your website.
 
 [01:35:02] Art Bell:  
-Right. Your website, Mystical Blend.
+Right, your website, Mystical Blend.
 
 [01:35:04] Evelyn Paglini:  
 And then there is `qep@msn.com`.
