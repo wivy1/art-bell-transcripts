@@ -649,7 +649,7 @@ Actually, I'll tell you a little quick, funny story about that. When we first st
 Disorienting. Yeah, I'm
 
 [00:59:41] Marshall Barnes:  
-Sure. Yeah, it was weird because it was just weird seeing something that our minds were telling us this is impossible, even though we wanted to believe it that it would work. I mean, it was still strange. Now, now it does not affect me it now, but I remember back when we first started doing this back in ' 94, it was, and we're not even talking about electromagnetic fields. We're just talking about seeing an optical illusion. Yes, of course. Being able to create that, and that was that was really weird.
+Sure. Yeah, it was weird because it was just weird seeing something that our minds were telling us this is impossible, even though we wanted to believe it that it would work. I mean, it was still strange. Now, now it does not affect me it now, but I remember back when we first started doing this back in '94, it was, and we're not even talking about electromagnetic fields. We're just talking about seeing an optical illusion. Yes, of course. Being able to create that, and that was that was really weird.
 
 [01:00:05] Art Bell:  
 I can understand. It would probably disorient you, nauseate you, possibly.
@@ -736,7 +736,7 @@ Let me turn down my.
 Turn it off.
 
 [01:05:26] Caller 9 (Robert):  
-Yeah, there we go. I'm with Army Intelligence currently. I was involved in the SR-71 program back in the ' 70s, and anyway, I got to review a lot of the material on the Philadelphia experiment when it was declassified. When it
+Yeah, there we go. I'm with Army Intelligence currently. I was involved in the SR-71 program back in the '70s, and anyway, I got to review a lot of the material on the Philadelphia experiment when it was declassified. When it
 
 [01:05:42] Marshall Barnes:  
 Was declassified.
@@ -745,7 +745,7 @@ Was declassified.
 When was it declassified?
 
 [01:05:45] Caller 9 (Robert):  
-In the ' 70s. It's in the Library of Congress right now.
+In the '70s. It's in the Library of Congress right now.
 
 [01:05:48] Marshall Barnes:  
 Okay.
@@ -1618,7 +1618,7 @@ All right.
 Could you please tell me when is Hale-Bopp supposed to be coming in?
 
 [01:52:53] Art Bell:  
-Ah, yeah. I it'll be I think about March of ' 97. It'll be at its peak viewing. I've got a schedule, and I think I left it in the other room. But by then, the tail of Hail Bob should be covering about 20 percent of the sky.
+Ah, yeah. I it'll be I think about March of '97. It'll be at its peak viewing. I've got a schedule, and I think I left it in the other room. But by then, the tail of Hail Bob should be covering about 20 percent of the sky.
 
 [01:53:10] Caller 22:  
 Okay, and I had another question as well. You know the material that the gentleman turned over you that you're getting examined.
@@ -1912,7 +1912,7 @@ A film called The Lord of the Flies.
 Lord of the Flies.
 
 [02:05:38] Caller 27 (Paul):  
-Yeah, it's black and white. There's two versions. There was a remake. I don't know about the remake, but in the original version, which was made I think in the ' 60s, black and white, and I've got a copy of it somewhere. There is a sequence on this island where the story takes place, where these marooned school kids get a hold of this horn and they blow this thing as a signal, and that is exactly the sound I think they're looking for. It's actually in the movie produced by this conch, a shell that they blow into as a signal. But it's this clear, ringing tone, and I'll bet you this whoever the sound people were did not actually use a conch shell to produce that sound.
+Yeah, it's black and white. There's two versions. There was a remake. I don't know about the remake, but in the original version, which was made I think in the '60s, black and white, and I've got a copy of it somewhere. There is a sequence on this island where the story takes place, where these marooned school kids get a hold of this horn and they blow this thing as a signal, and that is exactly the sound I think they're looking for. It's actually in the movie produced by this conch, a shell that they blow into as a signal. But it's this clear, ringing tone, and I'll bet you this whoever the sound people were did not actually use a conch shell to produce that sound.
 
 [02:06:17] Art Bell:  
 All right. Well, I appreciate the suggestions, and I'll look into them. Yep. All right.

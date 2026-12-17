@@ -8,7 +8,7 @@
 Well, it's as good as any other explanation you can come up with, and there are many.
 
 [00:00:04] Linda Moulton Howe:  
-And we know, Art, that there have been these stories since the ' 40s of silver discs with non-human beings being found in New Mexico and other places. And you got that. You've now had one correspondence that you have put out. You've gotten another. I don't know if you are going to distribute that publicly, but it comes down to the fact that some somebody says that they have had pieces of artifacts from a crash. And in the letter, it says Roswell. We don't know where. There's no specific coordinates.
+And we know, Art, that there have been these stories since the '40s of silver discs with non-human beings being found in New Mexico and other places. And you got that. You've now had one correspondence that you have put out. You've gotten another. I don't know if you are going to distribute that publicly, but it comes down to the fact that some somebody says that they have had pieces of artifacts from a crash. And in the letter, it says Roswell. We don't know where. There's no specific coordinates.
 
 [00:00:43] Art Bell:  
 All right, if I might, let me stop you and tell everybody the second letter, the one Linda is now referring to, with regard to the Roswell pieces, is now on the internet. It's under anonymous letters. That you see first the photographs of the material, then the first letter, and now the second letter has been added to it as of this moment on my web page.

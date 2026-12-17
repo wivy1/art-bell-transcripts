@@ -1385,7 +1385,7 @@ Michigan.
 Yes, sir.
 
 [01:20:47] Caller 20 (Mike):  
-Yeah. I was. I'm going to reserve comment on the Bigfoot thing till I hear a little more. Little more. But I was calling. This is kind of a strange story that I read in one of the. one of the tabloids, but it was such-it was sort of off the wall that it. There is an element of truth to it, I think, because it involves. Were you familiar with the ' 60s rock band Iron Butterfly?
+Yeah. I was. I'm going to reserve comment on the Bigfoot thing till I hear a little more. Little more. But I was calling. This is kind of a strange story that I read in one of the. one of the tabloids, but it was such-it was sort of off the wall that it. There is an element of truth to it, I think, because it involves. Were you familiar with the '60s rock band Iron Butterfly?
 
 [01:21:14] Art Bell:  
 Sure.
@@ -2083,7 +2083,7 @@ And just qualify myself. I've done hunting all throughout North America and in S
 Okay,
 
 [02:09:09] Caller 31 (Mark):  
-The one thing he did say they were out there. The reason they were hunting in the ' 70s was fur trade. What he said, hides were worth so much money.
+The one thing he did say they were out there. The reason they were hunting in the '70s was fur trade. What he said, hides were worth so much money.
 
 [02:09:17] Art Bell:  
 Yeah,
@@ -2391,7 +2391,7 @@ Hi, Art. This is Pam calling from Central Point.
 Yes.
 
 [02:31:59] Caller 37 (Pam):  
-And I have done some hunting here in Oregon. Believe it or not, my father was a coon hunter in the ' 70s.
+And I have done some hunting here in Oregon. Believe it or not, my father was a coon hunter in the '70s.
 
 [02:32:05] Art Bell:  
 I see.
