@@ -1932,7 +1932,7 @@ That that takes care of that.
 [02:06:40] Art Bell:  
 Okay. It does. It does. And if you wouldn't mind, I'd like you to take a few questions on the phones.
 
-[02:06:46] Unknown Speaker 1:  
+[02:06:46] Stan Deyo:  
 Great stuff.
 
 [02:06:46] Art Bell:  
@@ -1947,7 +1947,7 @@ Where are you, sir?
 [02:07:04] Caller 17:  
 I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble.
 
-[02:07:14] Unknown Speaker 2:  
+[02:07:14] Caller 17:  
 Right.
 
 [02:07:14] Caller 17:  
@@ -2066,7 +2066,7 @@ Well, since you let me read out my web page address over the air few minutes ago
 [02:22:35] Art Bell:  
 Yeah, see there you go. Amazing,
 
-[02:22:36] Unknown Speaker 3:  
+[02:22:36] Unknown Speaker 1:  
 It
 
 [02:22:37] Art Bell:  
