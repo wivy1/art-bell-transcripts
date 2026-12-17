@@ -884,10 +884,16 @@ Got a link up there right now.
 Thank you, sir.
 
 [02:17:34] Art Bell:  
-Sean, as always, thank you. Until next time. Are you in rare form?
+Sean, as always, thank you. Until next time.
 
 [02:17:37] Sean David Morton:  
-Thank you so much. It's an honor and a pleasure and keep going strong, pal. Good night. Bye bye.
+You're in rare form. Thank you so much. It's an honor and a pleasure and keep going strong, pal.
+
+[02:17:41] Art Bell:  
+Good night.
+
+[02:17:41] Sean David Morton:  
+Bye-bye.
 
 [02:17:42] Art Bell:  
 All right, there you have it, folks. We will do it again with Sean as time permits. And one thing we have late at night is lots of time from the high desert. I'm Art Bell. Ta ta.
