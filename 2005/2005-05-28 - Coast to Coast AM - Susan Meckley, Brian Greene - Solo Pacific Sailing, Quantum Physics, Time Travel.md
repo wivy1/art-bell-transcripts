@@ -32,13 +32,13 @@ Well, the swells, the biggest swells I've run into have been those long rolling 
 I'm sure that's right. Wow, that's quite an undertaking for somebody of your age, Susan. Why did you decide to do it? I mean, you had to know you'd be risking your life.
 
 [00:10:37] Susan Meckley (recording):  
-Well, The way I figured, I've done an awful lot of my life, far more than most people ever dream of doing, and most people never get to live their dream. And I don't know what I did correct in my life, but here I am, I'm living my dream, and I don't think it's all that dangerous. There are very few boats out here. You don't see. You hardly ever see anyone. I haven't seen another boat on radar, which is 24 miles for the last four or five days. The boat sails itself. I hooked up Martha. Martha is my wind vane, and Martha has been steering without a complaint all the way from Puerto Vallarta to here. So raise the sails, hook up your wind vane, and lean back.
+Well, the way I figured, I've done an awful lot of my life, far more than most people ever dream of doing, and most people never get to live their dream. And I don't know what I did correct in my life, but here I am, I'm living my dream, and I don't think it's all that dangerous. There are very few boats out here. You don't see. You hardly ever see anyone. I haven't seen another boat on radar, which is 24 miles for the last four or five days. The boat sails itself. I hooked up Martha. Martha is my wind vane, and Martha has been steering without a complaint all the way from Puerto Vallarta to here. So raise the sails, hook up your wind vane, and lean back.
 
 [00:11:32] Art Bell (recording):  
 All right, W7KFI Maritime Mobile, about 200 miles from Hawaii. This is W6OBB in Pahrump, Nevada. Very good. I'm glad I got a chance to chat with you, and I am recording this. So I guess you're looking forward to a shower and a good meal when you get to the islands, and then your plans are to stay there for some period of time. And then are you going to take off again, or have you rethought that, Susan? Over.
 
 [00:11:59] Susan Meckley (recording):  
-Well, I have rethought it, or as I said, re-thunk it. However, I'll probably spend a month or two months. I really can't say how long I'll be there, because Hawaii, I may stay there for quite a while. But by August first, I want to have left Hawaii and be heading for the Marshall Islands, about my next stop, and I expect six to eight months there, doing scuba diving and just laying back in a hammock and watching the world go by. From the Marshalls, I'm going to work my way down through the North Cooks. Then I've been talking to a man, the ham radio operator in the South Cooks. I'm going to go by and see him, and then on to American Samoa, and Apia, Samoa, I'm told, is a very nice place to live. And just working my way around, looking for a spot to live. If I don't find one in the islands, I'll end up back over in Phuket in Thailand. Over.
+Well, I have rethought it, or as I said, re-thunk it. However, I'll probably spend a month or two months. I really can't say how long I'll be there, because Hawaii, I may stay there for quite a while. But by August 1, I want to have left Hawaii and be heading for the Marshall Islands, about my next stop, and I expect six to eight months there, doing scuba diving and just laying back in a hammock and watching the world go by. From the Marshalls, I'm going to work my way down through the North Cooks. Then I've been talking to a man, the ham radio operator in the South Cooks. I'm going to go by and see him, and then on to American Samoa, and Apia, Samoa, I'm told, is a very nice place to live. And just working my way around, looking for a spot to live. If I don't find one in the islands, I'll end up back over in Phuket in Thailand. Over.
 
 [00:13:04] Art Bell:  
 Well, there you have it. That's Susan Meckley, crazy Susan Meckley. That's an affectionate crazy. That's amazing. 72 years old in a 32-foot sailboat, all by herself in mid-Pacific, and gonna head on out from there. That's incredible. In more ways than one. Her only mode of communication: what you just heard. Nothing else on board, and that was 40 watts on 40 meters. Absolutely amazing. Just literally hours ago. So I hope on Hilo they'll form a little committee and welcome Susan to Hilo. That's one hell of an accomplishment. Just I'm going to be 60 years of age next month and add another 12 years to that. And on top of that, being a woman sailing across the Pacific, hey, that's way out there. We'll be right back.
@@ -51,7 +51,7 @@ I'm sure you heard about the standoff, the big 56-hour standoff with a homicide 
 And then here it is appearing in the Associated Press. Listen to this: Could the petroleum joyride, cheap, abundant oil that has sent the global economy whizzing along with a pedal to the metal and the AC blasting for decades now be coming to an end? Some observers in the oil industry now think so. They predict that this year, maybe next, almost certainly by the end of the decade, the world's oil production, having grown exuberantly for more than a century, is going to peak and then begin to decline, and then it will really be all downhill. The price of oil will increase drastically. Major oil-consuming countries will experience crippling inflation, unemployment, and economic instability. Princeton University geologist Kenneth S. Deffeyes predicts a permanent state of oil shortage. Now that appears in this hour's five-minute Associated News summary. So what was and has been reported here for quite some time now about peak oil and where we are and what's going to happen when, you know, we begin running out. All of that is breaking from Coast to Coast into the mainstream press, as you know, occurs with so many of the stories that we have for you here. I'm afraid that this next story is indicative of something larger going on. The headline is increase in dead zones, starving the world's seas. It has arrived early, and it's bigger than ever, and it promises a summer of death and destruction. The annual dead zone in the Gulf of Mexico, starved of oxygen and thus killing fish and underwater vegetation, actually everything, has appeared earlier than usual this year, and this is just one sign of a rapidly growing crisis. The number of similar dead zones in the world's seas has doubled every decade since 1960 as a result of increasing pollution. The United Nations Environment Programme says there are now 146 dead zones worldwide, mainly around the coasts of rich countries. No surprise there. Its executive director calls their growth "a gigantic global experiment, triggering alarming and sometimes irreversible effects." Now, once again, these are gigantic zones in the world's seas, zones where nothing lives. Nothing, not fish, not any aquatic life of any sort. Perhaps right down to the microbial level. Absolutely nothing lives. So there you have it. All right, we're going to take a break, and when we come back, we're going to do all the open lines you would like. So listen carefully because the phone numbers are a little different on the weekend. But in a moment, we'll open the lines and see what awaits us in the nighttime. I'm Art Bell.
 
 [00:22:50] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:32] Art Bell:  
 Actually, that's for Susan Meckley in that little teeny dot of a boat crossing those mountains of waves in the Pacific. I'm telling you, dedicated absolutely to her. She's a rolling stone. She picked up everything. She's in that little sailboat. She's gonna go find somewhere to live, maybe Thailand, one of the Pacific atolls, whatever. She's looking around until she finds where she wants to live. Then she'll stop. Maybe.
@@ -66,7 +66,7 @@ Hi.
 Hi.
 
 [00:24:31] Caller 1:  
-I called because I was amused and a little objecting to your suppose you know seemingly harping on the 72 years old because I'm 72, but no way in God's green earth, could I do what she's doing?
+I called because I was amused and a little objecting to your supposed, you know, seemingly harping on the 72 years old because I'm 72, but no way on God's green earth could I do what she's doing.
 
 [00:24:47] Caller 1:  
 And again, I don't know any guys who could either.
@@ -90,7 +90,7 @@ Well, right. Well, then, okay, that's good enough. You know, there can be mounta
 Well, I think she, you know, she seems like a really interesting person, and I think that she's obviously somebody who skates near the edge.
 
 [00:25:33] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [00:25:34] Caller 1:  
 And the fact that she's verbalizing that she's looking for a place to live-you know-every time some old guy has you know sailed out and maybe gone around the world, I've read interviews or you know heard them, and they never say why they did it, you know, and but she would be really interesting, I think, to touch base with along the way, and I would you know I have great sympathy with her of looking for a place to live.
@@ -102,7 +102,7 @@ What a thing to do! And there are some incredible places out across the Pacific,
 Yeah, really.
 
 [00:26:19] Art Bell:  
-I appreciate your call, ma'am. Thank you. And again, that was 40 watts of power that you were listening coming. Oh, I don't know what 2,300 miles short of Hawaii or something like that. Just astounding. It was on 7158. For those who want the technical details, early this morning, 7158, and it was just it was so astounding. I just rolled, you know, the computer hard drive on it. Astounding. First time caller line. You're on the air. Hello.
+I appreciate your call, ma'am. Thank you. And again, that was 40 watts of power that you were listening coming. Oh, I don't know what 2,300 miles short of Hawaii or something like that. Just astounding. It was on 7158. For those who want the technical details, early this morning, 7158, and it was just it was so astounding. I just rolled, you know, the computer hard drive on it. Astounding. First-time caller line. You're on the air. Hello.
 
 [00:26:46] Caller 2:  
 Art, that was magnificent.
@@ -138,7 +138,7 @@ It violates almost everything they say. I mean, to go alone on something like th
 Absolutely. But nevertheless, you know, I salute and applaud her for doing it, especially at age 72.
 
 [00:27:49] Art Bell:  
-Right, and you know, life and limb is at stake here. So I've tried to keep track of her sporadically as she's crossed the Pacific, and that was an example of it. I just saw
+Right, and you know, life and limb is at stake here. So I've tried to keep track of her sporadically as she's crossed the Pacific, and that was an example of it. I just saw -
 
 [00:27:58] Caller 2:  
 Art, the clarity of that transmission was really marvelous.
@@ -194,97 +194,97 @@ But what he did is he could he was proving it with Detroit turbo diesels where i
 [00:29:46] Art Bell:  
 Well, that is a major accomplishment, and as I thank you very much. As I just read in the news, even the mainstream news is now beginning to cover this. We're going to have to do not any single thing, but all kinds of things to make it through this coming long emergency. That's what it's going to be, as oil begins to become very expensive. There's going to be a long emergency of all kinds, and so we're going to have to figure out different ways and methods to get better mileage from our cars, make the oil go farther than it ever has before because we're starting to run out. Wildcard line, you're on the air. Hello.
 
-[00:30:27] Caller 3:  
+[00:30:27] Caller 3 (Stephen):  
 Good morning, Art.
 
 [00:30:28] Art Bell:  
 Good morning.
 
-[00:30:29] Caller 3:  
+[00:30:29] Caller 3 (Stephen):  
 I tell you what, Cojones is not. I don't know. I don't know seasoned captain.
 
 [00:30:36] Art Bell:  
 Yes.
 
-[00:30:36] Caller 3:  
-I've done a ton of deep sea fishing, and I have been in 14- and 15-foot swells.
+[00:30:36] Caller 3 (Stephen):  
+I've done a ton of deep-sea fishing, and I have been in 14- and 15-foot swells.
 
 [00:30:43] Art Bell:  
 Uh huh.
 
-[00:30:44] Caller 3:  
+[00:30:44] Caller 3 (Stephen):  
 And son, it is not a pleasure.
 
 [00:30:47] Art Bell:  
 She told me that she would sleep in 45-minute, you know, snippets, 24 hours a day, 45 minutes of sleep, and then get up, check the radar.
 
-[00:30:55] Caller 3:  
+[00:30:55] Caller 3 (Stephen):  
 Do you know what kind of electronics she has on her boat?
 
 [00:30:58] Art Bell:  
 Almost nothing. She has a very short-range radar that I think she said goes twenty-five or six miles or something. Has GPS. Very tiny little ham radio and just one of the normal little GPSs. Handheld. Yeah.
 
-[00:31:10] Caller 3:  
-Oh my God. Jeez. Look here. I called you last Sunday and asked about your book, The Art-
+[00:31:10] Caller 3 (Stephen):  
+Oh my God. Jeez. Look here. I called you last Sunday and asked about your book, The Art -
 
 [00:31:19] Art Bell:  
-Oh, The Art of Talk. Oh, you were the one. Yes,
+Oh, The Art of Talk. Oh, you were the one.
 
-[00:31:20] Caller 3:  
-I did. And look here. I found twenty-four copies.
+[00:31:20] Caller 3 (Stephen):  
+Yes, I did. And look here. I found 24 copies.
 
 [00:31:24] Art Bell:  
 On eBay?
 
-[00:31:25] Caller 3:  
-On `Amazon.com`.
+[00:31:25] Caller 3 (Stephen):  
+On `amazon.com`.
 
 [00:31:26] Art Bell:  
-`Amazon.com`.
+`amazon.com`.
 
-[00:31:28] Caller 3:  
+[00:31:28] Caller 3 (Stephen):  
 And they routed you to an Alibris bookstore. You familiar with them?
 
 [00:31:35] Art Bell:  
 Uh-huh.
 
-[00:31:35] Caller 3:  
+[00:31:35] Caller 3 (Stephen):  
 You did some book signings with them.
 
 [00:31:37] Art Bell:  
 Oh yes, that's right.
 
-[00:31:37] Caller 3:  
+[00:31:37] Caller 3 (Stephen):  
 And then at Geo Books in New York City, I bought five autographed copies.
 
 [00:31:45] Art Bell:  
 Congrats.
 
-[00:31:46] Caller 3:  
+[00:31:46] Caller 3 (Stephen):  
 Okay.
 
 [00:31:46] Art Bell:  
 Are they the hardback version?
 
-[00:31:48] Caller 3:  
+[00:31:48] Caller 3 (Stephen):  
 Yes, they are.
 
 [00:31:49] Art Bell:  
 All right. Well, you know that.
 
-[00:31:51] Caller 3:  
+[00:31:51] Caller 3 (Stephen):  
 And I'm gonna tell you, people need to go right now if they want your book.
 
 [00:31:55] Art Bell:  
-You're gonna just
+You're gonna just -
 
-[00:31:56] Caller 3:  
+[00:31:56] Caller 3 (Stephen):  
 Which is a collector's item.
 
 [00:31:57] Art Bell:  
 You're gonna cause it to just disappear.
 
-[00:31:59] Caller 3:  
+[00:31:59] Caller 3 (Stephen):  
 Well, hey, well, whoever gets it first, they can put it up on their shelf and enjoy it.
 
 [00:32:06] Art Bell:  
@@ -339,7 +339,7 @@ Oh, I just wanted to throw a theory at you. It's German from Los Angeles. It was
 The Nephilim? Yes.
 
 [00:35:14] Caller 5 (German):  
-Yeah. I heard from an old man a long time ago that he told me that the Earth might be a penal colony. So
+Yeah. I heard from an old man a long time ago that he told me that the Earth might be a penal colony. So -
 
 [00:35:25] Art Bell:  
 Yes.
@@ -348,16 +348,16 @@ Yes.
 And they imprison our ancestors here. But we're in a sector of the galaxy where we can't hear any contact from the other civilizations.
 
 [00:35:36] Art Bell:  
-Maybe we're not allowed contacts there. Maybe we're in the hole, the galactic equivalent of the hole. And you know, when prisoners are really bad, they get thrown in the hole, right? Where it's dark and they barely get anything to eat. And maybe we're cosmically in the hole, prisoners that we are. First time caller line, you're on the air. Hello. Hello. Hello.
+Maybe we're not allowed contacts there. Maybe we're in the hole, the galactic equivalent of the hole. And you know, when prisoners are really bad, they get thrown in the hole, right? Where it's dark and they barely get anything to eat. And maybe we're cosmically in the hole, prisoners that we are. First-time caller line, you're on the air. Hello. Hello. Hello.
 
 [00:36:04] Caller 6 (Joseph):  
-Yeah, this Joseph.
+Yeah, this is Joseph.
 
 [00:36:05] Art Bell:  
-Joseph. Yes.
+Joseph.
 
 [00:36:06] Caller 6 (Joseph):  
-From Long Beach.
+Yes, Joseph from Long Beach.
 
 [00:36:07] Art Bell:  
 Okay, Joseph, what's up?
@@ -483,10 +483,10 @@ Oh man, I used to go in there and just pick her brains because she just knew rad
 Would you do what she's doing?
 
 [00:40:33] Caller 8:  
-Well, we're right now we're coastal cruising, and we left our boat down in Huatulco, Mexico. We're on our way around to go to Florida and cruise the East Coast, and you know, do that. Years ago, I had thought about going, you know, ocean navigating like that, and you know, going out to Hawaii and doing the Pacific and everything. Right now, I'm I don't have a desire for it. At the moment, I'm content with you know just doing the.
+Well, we're - right now we're coastal cruising, and we left our boat down in Huatulco, Mexico. We're on our way around to go to Florida and cruise the East Coast, and you know, do that. Years ago, I had thought about going, you know, ocean navigating like that, and you know, going out to Hawaii and doing the Pacific and everything. Right now, I'm - I don't have a desire for it. At the moment, I'm content with, you know, just doing the -
 
 [00:41:01] Art Bell:  
-Man, I hear you. Believe me, I not a million years would I do that. But as I said, it seems to me that that's dangerous enough to do alone as an old older person. That you'd have to make peace with God, you know, and sort of figure to yourself, okay, you know, I want to do this. So,
+Man, I hear you. Believe me, not in a million years would I do that. But as I said, it seems to me that that's dangerous enough to do alone as an old - older person that you'd have to make peace with God, you know, and sort of figure to yourself, okay, you know, I want to do this. So -
 
 [00:41:20] Caller 8:  
 Yeah, yeah, I actually heard her when she left port. I was out at sea and I could hear her still on my VHF radio. I don't have a ham radio, and she's in touch with- You know Don from Summer Passage?
@@ -507,13 +507,13 @@ When you're out there, you know why when you're out there, and it's just beautif
 Yes.
 
 [00:42:39] Caller 8:  
-Not at all. You know she you know person of that vitality. You know she's just younger. Everybody was fascinated with her, anyway.
+Not at all. You know, she's, you know, a person of that vitality. You know she's just younger. Everybody was fascinated with her, anyway.
 
 [00:42:48] Art Bell:  
-All right. Well, thank you, thank you. And I'm sure she'd be glad to hear that. That's Susan Meckley. The story's on the website if you happen to miss it, along with the audio of the communication I had with her. She's approaching Hilo, Hawaii, and it's my sincerest hope that the Hilo media will be out there to greet her. Certainly, she is deserving of that. And what a story! I mean, what a story! Maybe the wire services ought to be out there, kind of thing. Just isn't done, not by the likes of me, anyway. Susan Meckley, pretty heroic heroine, actually, from the high desert in the middle of the night. I'm Art Bell. This is Coast to Coast AM.
+All right. Well, thank you, thank you. And I'm sure she'd be glad to hear that. That's Susan Meckley. The story's on the website if you happen to miss it, along with the audio of the communication I had with her. She's approaching Hilo, Hawaii, and it's my sincerest hope that the Hilo media will be out there to greet her. Certainly, she is deserving of that. And what a story! I mean, what a story! Maybe the wire services ought to be out there, kind of thing. Just isn't done, not by the likes of me, anyway. Susan Meckley, pretty heroic heroine, actually. From the high desert in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
 
 [00:45:00] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
 When it comes to reaching out and touching the very best, we can do that, and tonight we shall. Professor Brian Greene received his undergraduate degree from Harvard University. He got his doctorate from Oxford University, where he was a Rhodes Scholar. Joined the physics faculty at Cornell University in 1990. Was appointed to a full professorship in 1995. In 1996, he joined the Columbia University, where he is currently a professor of physics and mathematics. He has lectured in more than 20 countries and is widely regarded for a number of groundbreaking discoveries in superstring theory. His discoveries have been reported in Science, the Los Angeles Times, Science News, and elsewhere. He is the author of *The Elegant Universe* and, of course, his latest book, *The Fabric of the Cosmos*. Here is Brian Greene. Professor Greene, welcome to the program. Actually, back. It's good to have you back.
@@ -591,10 +591,10 @@ Well, that depends.
 That we don't now?
 
 [00:53:14] Brian Greene:  
-Yes. So, as far as understanding goes, I think it would be a dramatic step forward. For instance, we still do not know how the universe began. We understand an awful lot about how the universe has evolved from whatever process or event brought it into existence in the first place. But if you ask any scientist who's honest, with their reply, "How did it actually start? What brought our universe into existence in the first place?" We don't know. And part of the reason why we don't know is because we lack this unified theory. So, for me, the most important motivating question for searching for the unified theory is to understand why there is a universe at all, how it all got started, and that is at least a potential outcome of finding this equation,
+Yes. So, as far as understanding goes, I think it would be a dramatic step forward. For instance, we still do not know how the universe began. We understand an awful lot about how the universe has evolved from whatever process or event brought it into existence in the first place. But if you ask any scientist who's honest, with their reply, "How did it actually start? What brought our universe into existence in the first place?" We don't know. And part of the reason why we don't know is because we lack this unified theory. So, for me, the most important motivating question for searching for the unified theory is to understand why there is a universe at all, how it all got started, and that is at least a potential outcome of finding this equation.
 
 [00:54:02] Art Bell:  
-Professor, perhaps a heretical question. I don't know. Couldn't the this small equation point? Isn't one possibility that it would point straight to God?
+Professor, perhaps a heretical question. I don't know. Couldn't this small equation point - Isn't one possibility that it would point straight to God?
 
 [00:54:15] Brian Greene:  
 I doubt it.
@@ -615,7 +615,7 @@ The interpretation would, I believe, be so subjective that it would be hard for 
 Yeah, I don't think you can rule it out when you just finish telling me that any honest scientist would say that from the moment of creation they understand quite a bit, but the moment of creation itself and just prior to they understand nothing.
 
 [00:55:16] Brian Greene:  
-Yes, that's the current state of affairs. But let me just point out
+Yes, that's the current state of affairs. But let me just point out -
 
 [00:55:19] Art Bell:  
 That'd be where the God part would come in.
@@ -633,7 +633,7 @@ Yeah, it's a possibility, but I don't think we're in any way, shape, or form for
 Right.
 
 [00:56:08] Brian Greene:  
-Because, for instance, you know, if you would have asked a hundred years ago what makes up matter, and if people would have thrown around ideas, well, molecules, atoms-we don't really understand what they are yet. You could say, well, you don't understand what they are, so maybe it's God that's behind the fundamental makeup of matter. And yet, now from today's vantage point, a hundred years later, we understand a tremendous amount about molecules and atoms, and we do understand
+Because, for instance, you know, if you would have asked 100 years ago what makes up matter, and if people would have thrown around ideas, well, molecules, atoms - we don't really understand what they are yet. You could say, well, you don't understand what they are, so maybe it's God that's behind the fundamental makeup of matter. And yet, now from today's vantage point, 100 years later, we understand a tremendous amount about molecules and atoms, and we do understand molecules.
 
 [00:56:33] Art Bell:  
 Not enough. Not enough to say that it doesn't involve God.
@@ -645,7 +645,7 @@ Correct.
 I mean, matter.
 
 [00:56:38] Brian Greene:  
-That's right. So I absolutely always admit that as a possibility that God could be behind our understanding. But I guess what I think is unfortunate is when one uses gaps in our understanding, that God must be the explanation for the gap. And the reason is because ultimately we do fill in the gaps. And when you fill in the gaps, you kind of begin to push God outside of the explanation, and a God of the gaps, as it is sometimes called, is a God that will always be sidelined because understanding and knowledge will always push the gaps away because our understanding always grows.
+That's right. So I absolutely always admit that as a possibility that God could be behind our understanding. But I guess what I think is unfortunate is when one uses gaps in our understanding to say God must be the explanation for the gap. And the reason is because ultimately we do fill in the gaps. And when you fill in the gaps, you kind of begin to push God outside of the explanation, and a God of the gaps, as it is sometimes called, is a God that will always be sidelined because understanding and knowledge will always push the gaps away because our understanding always grows.
 
 [00:57:15] Art Bell:  
 Sure, sure. Well, do you have any other guesses? I mean, they could. Sure, from accident to, you know what?
@@ -657,7 +657,7 @@ Well, you have to ask. You know who was doing what when this accident took place
 We're a quantum fluctuation. I'll tell you what, Professor. Hold on one sec. I rushed right into you and I didn't do my break. So let me take care of my break, and we of the quantum fluctuation will be right back.
 
 [00:58:38] Art Bell:  
-See that's what happens when I get so interested in what I'm talking about. I just blow right by my breaks, or the necessity for them. All right, Professor, we're back on it. So a quantum fluctuation-that's a sort of a physics accident, I guess. Instant. And then I'm trying to picture what was here before that magic instant. Was there no such thing as time? No such thing as space? Were we some giant blank slate? Did was there no space?
+See that's what happens when I get so interested in what I'm talking about. I just blow right by my breaks, or the necessity for them. All right, Professor, we're back on it. So a quantum fluctuation-that's a sort of a physics accident, I guess. Instant. And then I'm trying to picture what was here before that magic instant. Was there no such thing as time? No such thing as space? Were we some giant blank slate? Did - was there no space?
 
 [00:59:09] Brian Greene:  
 Yes, that's actually part of current thinking that when you get back to the most basic form of the universe, the earliest moments, if you will, the very notion of space and the very notion of time, in fact, which even makes it hard to talk about this regime, has ceased to have meaning. It's as if we enter a realm that's spaceless and timeless, and only when this region or this realm evolves to a form that's close to what we are familiar with, do the ideas of space and time even emerge. So it's even hard to dream up language that used to describe this realm because we are so embedded in our language ideas of space and time. I mean, the notion of before, the notion of a moment-that's temporal. That has to do with time. But if these ideas are correct, we'll have to excise those ideas and find new language and new mathematics to describe the realm from which our universe emerged in the earliest moment,
@@ -720,7 +720,7 @@ Yeah, I'd say it's real. Whether we can travel to it, that's a harder question. 
 All right, so that means there's one long line, curving or straight. I don't know, but with all events, past, current, and future, all waiting there to be explored, as Susan explores the ocean. I'm Art Bell.
 
 [01:06:54] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:35] Art Bell:  
 I think I had one guest once describe time to me as like, I don't know, being in a traffic helicopter. You know, way up above the ground where you could look down upon a single highway and see cars that were 20 miles behind, cars directly below you, and cars far ahead of you. To think of time in those terms, so that whole highway is still there. All those cars are still traveling. I wonder if that's a reasonable way to think about it. I wonder, Professor, if that view from the traffic helicopter of one road with cars past 20 miles below you and then ahead 20 miles is that a way to sort of look at time?
@@ -840,7 +840,7 @@ And when you study the motion of that electron using the laws of quantum physics
 Oh.
 
 [01:17:28] Brian Greene:  
-You find that there's like a 13 percent chance that it'll land over here. There's a 22 percent chance that it will land over there. There's a 12 percent chance it will land over there, and so forth.
+You find that there's like a 13% chance that it'll land over here. There's a 22% chance that it will land over there. There's a 12% chance it will land over there, and so forth.
 
 [01:17:37] Art Bell:  
 Oh.
@@ -870,7 +870,7 @@ That is that turns out to be the case, but it's a somewhat secondary when it com
 Huh?
 
 [01:19:09] Brian Greene:  
-And that's what's so different. So prior to the advent of quantum physics, everybody thought, "What is physics? Well, you tell me how things are today, and I'll tell you how they will be tomorrow." But then we learned with quantum physics, uh huh, that's not how it works. You tell me how things are today, and I will tell you the probability that things will be one way or another tomorrow. And Einstein himself didn't like this idea. He said physics is not in the business of making odds. Physicists are not bookies. He says this is not the physics that I know and love. And he spent many, many years trying to come up with a new theory that would go beyond quantum physics and show that the probabilities in quantum physics were simply an artifact of our lack of complete understanding. I mean, when you go and you listen to the news, the weatherman says, you know, 30 percent chance of rain tomorrow, 20 percent chance that it won't rain, and so forth. Now that's not quantum physics. That's simply him saying we don't understand exactly what's going on, so this is the best we can do: give probabilities.
+And that's what's so different. So prior to the advent of quantum physics, everybody thought, "What is physics? Well, you tell me how things are today, and I'll tell you how they will be tomorrow." But then we learned with quantum physics, uh huh, that's not how it works. You tell me how things are today, and I will tell you the probability that things will be one way or another tomorrow. And Einstein himself didn't like this idea. He said physics is not in the business of making odds. Physicists are not bookies. He says this is not the physics that I know and love. And he spent many, many years trying to come up with a new theory that would go beyond quantum physics and show that the probabilities in quantum physics were simply an artifact of our lack of complete understanding. I mean, when you go and you listen to the news, the weatherman says, you know, 30% chance of rain tomorrow, 20% chance that it won't rain, and so forth. Now that's not quantum physics. That's simply him saying we don't understand exactly what's going on, so this is the best we can do: give probabilities.
 
 [01:20:12] Art Bell:  
 Yes.
@@ -906,7 +906,7 @@ That's right. That's the way it certainly seems today. Any sober assessment of t
 All right. In the quantum world, I've heard it said, experiments at IBM and elsewhere, that two particles separated by perhaps immense amounts of space can be seen to do the same thing at the same time, implying there's a communication of some sort going on between these particles of a nature that we can't possibly understand yet. Is that true?
 
 [01:21:21] Brian Greene:  
-Well, you're referring to something that we call quantum entanglement,
+Well, you're referring to something that we call quantum entanglement.
 
 [01:21:25] Art Bell:  
 Right?
@@ -972,7 +972,7 @@ That's a hard idea to take on. And I would emphasize that I don't consider this 
 I mean, it's because we're trying to take it on with today's understanding of physics. But you just finished telling me that at the quantum level, the rules are not the same. So we've run into a rule that's not the same.
 
 [01:24:37] Brian Greene:  
-Exactly, and that's what makes it so hard to take on board because our brains, if you will, have evolved to understand the universe on the everyday scales of common experience, our brains have not really evolved to be well suited to understanding the micro realm. I mean, when we were out in the jungle trying to survive, right? We didn't need to know the laws of quantum physics. We needed to know the laws of how do we get tonight's dinner,
+Exactly, and that's what makes it so hard to take on board because our brains, if you will, have evolved to understand the universe on the everyday scales of common experience, our brains have not really evolved to be well suited to understanding the micro realm. I mean, when we were out in the jungle trying to survive, right? We didn't need to know the laws of quantum physics. We needed to know the laws of how do we get tonight's dinner?
 
 [01:25:03] Art Bell:  
 Right?
@@ -1014,28 +1014,28 @@ So the observer is certainly part of the story, but in a manner that we think we
 But not central to the story. In other words-
 
 [01:26:22] Brian Greene:  
-Not central. In other words, there was a time when people tried to say the observer is absolutely central in quantum physics, and the reason for that was there's this notion that I mentioned before that quantum physics says things evolve probabilistically, but yet when you make a measurement, it's always in one place or another. The electron, it's not sort of 22 percent over there and 11 percent over here. When you do a measurement, it's always in one definite position.
+Not central. In other words, there was a time when people tried to say the observer is absolutely central in quantum physics, and the reason for that was there's this notion that I mentioned before that quantum physics says things evolve probabilistically, but yet when you make a measurement, it's always in one place or another. The electron, it's not sort of 22% over there and 11% over here. When you do a measurement, it's always in one definite position.
 
 [01:26:48] Art Bell:  
 Got it. All right, hold it right there, Professor. Professor Brian Greene is my guest from the High Desert in the middle of the night, where we talk things just like this all the time. I'm Art Bell. As the old saying goes, touch not that dial.
 
 [01:28:45] Ross Mitchell:  
-Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:25] Art Bell:  
 Indeed, good morning, everybody. We're talking about things quantum at the moment with Professor Brian Greene. In the quantum world, we're told the rules are not the same. The rules of physics simply are not the same in the quantum world. Therefore, I wonder what's going to happen when we develop a quantum computer. My understanding is that we're well on the way, or at least on the way, toward that possibility. When you go to the great Google on the quantum computer, I wonder what kind of answers you might get some life's more difficult questions. What a thought! I'm certainly at the very edge of what I understand about any of this myself, but I have heard talk of quantum computers taking quantum technology and applying it to a computer. And I started wondering, Professor, if such a computer could be constructed, of what kind of insights it might provide. Might it actually go elsewhere to retrieve answers that we can't, with the physics of the world we understand, retrieve?
 
 [01:30:54] Brian Greene:  
-In a sense, the answer is yes. Again, it goes back to those probabilities that we were talking about before, because in essence, what a quantum computer does, it harnesses those probabilities in the following sense: if there's like a 10 percent chance an electron can be here and a 42 percent chance it can be over there, well, in essence, maybe you can do two calculations at the same time-one using the location of the electron to your left-and the other using the location of the electron to your right. And a quantum computer, in essence, makes use of this whole spectrum of possibilities to do a whole spectrum of calculations simultaneously, and thereby it can do much more in the same period of time than a conventional computer could do.
+In a sense, the answer is yes. Again, it goes back to those probabilities that we were talking about before, because in essence, what a quantum computer does, it harnesses those probabilities in the following sense: if there's like a 10% chance an electron can be here and a 42% chance it can be over there, well, in essence, maybe you can do two calculations at the same time - one using the location of the electron to your left - and the other using the location of the electron to your right. And a quantum computer, in essence, makes use of this whole spectrum of possibilities to do a whole spectrum of calculations simultaneously, and thereby it can do much more in the same period of time than a conventional computer could do.
 
 [01:31:40] Art Bell:  
 Any ideas? How much?
 
 [01:31:41] Brian Greene:  
-Oh, it can be enormously more fast. It can be exponentially fast compared to today's computers. It can therefore do calculations that we would, for instance, have to wait thousands or millions of years for a conventional computer could do, and in principle, it could do those quite quickly.
+Oh, it can be enormously more fast. It can be exponentially fast compared to today's computers. It can therefore do calculations that we would, for instance, have to wait thousands or millions of years for a conventional computer to do, and in principle, it could do those quite quickly.
 
 [01:31:59] Art Bell:  
-Are we talking about something that is more a more powerful computational capability than the human brain?
+Are we talking about something that is a more powerful computational capability than the human brain?
 
 [01:32:07] Brian Greene:  
 Well, it presumably operates according to an architecture that's rather different from the one in which the human brain operates, according to although there's much about the brain that we still don't know.
@@ -1092,25 +1092,25 @@ You know, I doubt it. I think it's a kind of thing that one bears in mind as a r
 Or could it be that when we finally do get the quantum computer, it's the one that comes up with the elusive theory of all?
 
 [01:36:20] Brian Greene:  
-Well, that would be nice. That would be fantastic. You know, I don't really care where the answer comes from. You know, we are searching for the deep laws of the universe, and if our gray matter inside our heads is not up to the challenge of figuring out the fundamental laws of physics, maybe the gray matter inside our head can create something that is up to the task, and that would be a perfectly acceptable way to find the deep laws of physics from my point of view,
+Well, that would be nice. That would be fantastic. You know, I don't really care where the answer comes from. You know, we are searching for the deep laws of the universe, and if our gray matter inside our heads is not up to the challenge of figuring out the fundamental laws of physics, maybe the gray matter inside our head can create something that is up to the task, and that would be a perfectly acceptable way to find the deep laws of physics from my point of view.
 
 [01:36:48] Art Bell:  
 Professor. You said if we were to discover the theory of everything, that it wouldn't have any immediate impact on our lives necessarily. I understand that, but what can you imagine it might ultimately mean in practical application?
 
 [01:37:04] Brian Greene:  
-Well, let me give you an analogy because I can't give you a complete answer by any means. But imagine we were having this conversation and the year was say 1925.
+Well, let me give you an analogy because I can't give you a complete answer by any means. But imagine we were having this conversation and the year was, say, 1925.
 
 [01:37:13] Art Bell:  
-All right,
+All right.
 
 [01:37:15] Brian Greene:  
-People were just now discovering quantum physics, and you said to me, " Okay, you've got this understanding of molecules and atoms. What's it good for in practical terms?" And I think I probably would have said to you back then, "
+People were just now discovering quantum physics, and you said to me, "Okay, you've got this understanding of molecules and atoms. What's it good for in practical terms?" And I think I probably would have said to you back then,
 
 [01:37:27] Art Bell:  
 Not much.
 
 [01:37:28] Brian Greene:  
-Not much at all." And yet today, the year 2005, 80 years later, quantum physics is the reason why we have cell phones. It's the reason why we have personal computers. It's the reason why we have lasers. It's the reason why we have all manner of medical technology. It allows us to do fantastic things in preserving and extending human life. So, quantum physics has a tremendous impact on everyday life. This is something which, in fact, I've been surprised at how many people don't realize this. A significant fraction of our gross national product comes from quantum physics because quantum physics underlies the integrated circuit, which is inside of every computer. So, this is just a long way of saying that 80 years have elapsed, and something which we could never have predicted in 1925-that quantum physics would have an incredible impact on our everyday lives- has come to pass.
+"Not much at all." And yet today, the year 2005, 80 years later, quantum physics is the reason why we have cell phones. It's the reason why we have personal computers. It's the reason why we have lasers. It's the reason why we have all manner of medical technology. It allows us to do fantastic things in preserving and extending human life. So, quantum physics has a tremendous impact on everyday life. This is something which, in fact, I've been surprised at how many people don't realize this. A significant fraction of our gross national product comes from quantum physics because quantum physics underlies the integrated circuit, which is inside of every computer. So, this is just a long way of saying that 80 years have elapsed, and something which we could never have predicted in 1925 - that quantum physics would have an incredible impact on our everyday lives - has come to pass.
 
 [01:38:18] Art Bell:  
 Well, can you look ahead and guess at any practical application that another oh I don't know 50 years of understanding might bring?
@@ -1143,7 +1143,7 @@ Right.
 But I don't consider it to be absurd imagine that a thousand years from now we'll be able to manipulate time in ways that today we would consider, you know, part of science fiction.
 
 [01:39:52] Art Bell:  
-Well, people suggest then, no matter when it might be in the future, then of course today we can reasonably ask, well, then where are the time travelers, the manipulators? Where are they? Or
+Well, people suggest then, no matter when it might be in the future, then of course today we can reasonably ask, well, then where are the time travelers, the manipulators? Where are they? Or -
 
 [01:40:05] Brian Greene:  
 Yeah, why haven't they come back?
@@ -1167,7 +1167,7 @@ Well, you don't see any airplanes flying in the air until the day we invented th
 That's right.
 
 [01:41:47] Art Bell:  
-So I guess in that sense, yes. But the very nature of a time machine would be to travel in the past, not just the past where one has been invented, but
+So I guess in that sense, yes. But the very nature of a time machine would be to travel in the past, not just the past where one has been invented, but -
 
 [01:41:58] Brian Greene:  
 But here's a rough way, very loose way of saying it. Imagine you did have this machine, and you used it to travel to the past, and you travel to the moment before the first time machine was built.
@@ -1215,7 +1215,7 @@ Well, all right. Now this really walks out on a plank. I know, but we have these
 Well, I think you probably recall my views from our previous conversations. That I'm 100% skeptical of any of these claims of UFOs being anything beyond things that we can explain in terrestrial terms using the known laws of physics.
 
 [01:45:15] Art Bell:  
-Yes,
+Yes.
 
 [01:45:16] Brian Greene:  
 But you know, you could say to me, "Well, can you prove that?" No, I can't prove that, and therefore, do I have to admit the possibility that there are strange things that go on? Yeah, I do. I do admit that I am an open-minded person and open-minded physicist in general. So I don't rule out with 100% certainty that there are strange things that we have yet to explain. But I need to emphasize that I've never seen any data. I've never seen any example that really convinced me that there are things beyond what we can explain using our known laws of physics and using known terrestrial objects, you know, weather satellites and things of that sort.
@@ -1239,7 +1239,7 @@ Right?
 And therefore, you could at least imagine that on some fraction of those planetary systems, some form of life exists, and perhaps it has evolved, and perhaps it has evolved to an intelligence beyond ours. I do consider this a real possibility. But if you then go further and say, "Have we been visited? And is there data from these sightings that you mentioned that suggest we have been visited?" That's where at least my comfort level dropped.
 
 [01:47:07] Art Bell:  
-Well, I understand that that dropping of the comfort level, and I'm even with you there. But there are a lot of inexplicable things that just don't agree with physics as we understand them. Things move in the sky in ways that gravity and you know a being of our sort certainly couldn't do it. So
+Well, I understand that that dropping of the comfort level, and I'm even with you there. But there are a lot of inexplicable things that just don't agree with physics as we understand them. Things move in the sky in ways that gravity and you know a being of our sort certainly couldn't do it. So -
 
 [01:47:28] Brian Greene:  
 Well, again, I don't see any data supporting that statement. I've never been presented with any convincing data.
@@ -1266,7 +1266,7 @@ In fact, I have to say I love that idea. I'd love to meet these individuals. I'd
 Might be arranged, Professor. Hold tight.
 
 [01:50:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:07] Art Bell:  
 Want to know more about all of this? And my guest Brian Greene, Professor Brian Greene, he's got two books, The Elegant Universe and The Fabric of the Cosmos: Space, Time, and the Texture of Reality. Exactly the kinds of things we're talking about right now, and hopefully written so somebody who's well like myself can understand what we're reading. We'll ask about all of that in a moment. Once again, Professor Brian Greene, a couple of books out there. Professor, are they written so that the average person can have a hope of grasping what you've written about?
@@ -1278,10 +1278,10 @@ Yeah, that's exactly the whole point of these books. You know, the research that
 Wonderful. If somebody were going to begin and go get a book today, which one would you recommend?
 
 [01:52:33] Brian Greene:  
-Well, I would say actually, strange enough, go for the second one, "The Fabric of the Cosmos," the more recent one, because it actually has a level of difficulty that's much more even keeled. "The Elegant Universe" starts out in a way that is pretty accessible, but it builds and it builds and it gets kind of steep toward the end. And also, "The Fabric of the Cosmos" talks more about the ideas that we've been speaking about tonight. These ideas of quantum entanglement-that's a central part of the book. These ideas about what is space, what is time, which features are real, which features are illusory-all of that is what " The Fabric of the Cosmos" is about.
+Well, I would say actually, strange enough, go for the second one, "The Fabric of the Cosmos," the more recent one, because it actually has a level of difficulty that's much more even keeled. "The Elegant Universe" starts out in a way that is pretty accessible, but it builds and it builds and it gets kind of steep toward the end. And also, "The Fabric of the Cosmos" talks more about the ideas that we've been speaking about tonight. These ideas of quantum entanglement - that's a central part of the book. These ideas about what is space, what is time, which features are real, which features are illusory - all of that is what "The Fabric of the Cosmos" is about.
 
 [01:53:11] Art Bell:  
-All right, probably available `Amazon.com`, all the usual places, right?
+All right, probably available `amazon.com`, all the usual places, right?
 
 [01:53:16] Brian Greene:  
 Sure.
@@ -1302,10 +1302,10 @@ Well, of course, I haven't the slightest idea. So now we're entering realms that
 Oh, we absolutely are, and the way you've just set it up is really perfect. Assuming that they're benign at the very least, if not better, then what is called the Prime Directive in Star Trek might well apply, and that would be to observe, for example, but not to intervene in any potentially harmful way.
 
 [01:56:44] Brian Greene:  
-But of course, in Star Trek, there is constant intervention. But that-that's a
+But of course, in Star Trek, there is constant intervention. But that's a -
 
 [01:56:48] Art Bell:  
-Well, you're right, but there is the rule, even though they break it all the time. There is that rule,
+Well, you're right, but there is the rule, even though they break it all the time. There is that rule.
 
 [01:56:55] Brian Greene:  
 And I can certainly imagine that that would be the case, and I could imagine that one day in the far future, when we do reach the stars ourselves, we probably will have some sort of guidelines and how to interact. Should we find other beings in place as well? So it's quite natural.
@@ -1386,7 +1386,7 @@ And by 2007 or 2008, that machine should be ready. It is not going to be as powe
 I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get passed.
 
 [02:05:50] Brian Greene:  
-Well, I think it's a real worry because to remain part of the world conversation on these cutting edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research,
+Well, I think it's a real worry because to remain part of the world conversation on these cutting edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research.
 
 [02:06:10] Art Bell:  
 Right?
@@ -1431,7 +1431,7 @@ We sent out some early satellites, actually designed to leave our immediate area
 Yeah, you talk about like these Pioneer anomalies?
 
 [02:09:52] Art Bell:  
-That's right. Yes,
+That's right. Yes.
 
 [02:09:52] Brian Greene:  
 I don't. I don't know much about that, so I don't know how seriously those anomalies are taken, or to what extent people have found explanations for it. I would doubt that dark matter has anything to do with it, simply because while a great amount of the total mass of the universe is in this dark stuff, the amount of gravity that it exerts in a local environment is pretty small. It's really only on the large scales of the universe, scales of galaxies and clusters of galaxies, that the dark stuff really exerts a force that we can measure.
@@ -1449,7 +1449,7 @@ All right, hold it right there. Well, something is though. Something is pushing 
 Good morning, everybody. We're about to start taking calls for Professor Brian Greene. Based on the material you've heard this evening, if you have a question, well, here's how you do it:
 
 [02:12:30] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
 In a way, theoretical physics is your wildest dreams, isn't it? Anyway, that's what my guest is all about. And if you have questions, well, here he is. We're about to begin taking questions for Professor Brian Greene, and again, his books are, and we've got a link to his website on ours, "The Elegant Universe," and the one he recommends you would read now, "The Fabric of the Cosmos: Space, Time, and the Texture of Reality." Once again, Professor Greene, Professor, we've been discussing this morning all manner of matter, in other words, from just down to the tiniest little perhaps vibrating strings. Is there such a thing as antimatter?
@@ -1536,7 +1536,7 @@ There you have it, Karen.
 Thank you.
 
 [02:18:47] Art Bell:  
-You're very welcome. Take care. First time caller line, you're on the air with Professor Brian Greene. Hi.
+You're very welcome. Take care. First-time caller line, you're on the air with Professor Brian Greene. Hi.
 
 [02:18:53] Caller 10 (Christopher):  
 Hi, this is Christopher in Miami. Is it me?
@@ -1578,7 +1578,7 @@ Well, Professor, it doesn't seem as though today's youth-and I sound like the ty
 Well, I think that's a problem with the educational system because you know, I go out and I give lectures around the country, and I encounter students who tell me that they've thought science and physics is boring, but then they come to a lecture in which the cutting-edge ideas are explained in a way that they can grasp, and they get excited about science. I mean, I get emails from ten, eleven, twelve-year-olds who watch this NOVA program that we did on my first book, The Elegant Universe, who have decided they want to go into science. And before they saw this program, they didn't. Which is just one small example of how, if we as a nation can really put our resources behind education that will not be rote, that won't be boring, but will be exciting and compelling, then I think we can turn it around and make science the thing that kids want to do and want to study. I see this as a real possibility and a real responsibility for us to have a future that we want to be part of.
 
 [02:23:12] Art Bell:  
-Well, Professor, some of it may have to do with the quality of teaching, in other words, being able to really grab these young minds. I find that, for example, I've got a new, you know, widescreen plasma high-definition TV here, and when you are on channels like Discovery or watching programs like NOVA, as you mentioned, the magnetism of those programs is just incredible, and I find myself sitting there thinking, you know, Discovery ought to be on plasma TVs in every schoolroom in America, and there'd be so much interest as opposed to a sort of a very dry classroom approach. And I understand there has to be some of that, but
+Well, Professor, some of it may have to do with the quality of teaching, in other words, being able to really grab these young minds. I find that, for example, I've got a new, you know, widescreen plasma high-definition TV here, and when you are on channels like Discovery or watching programs like NOVA, as you mentioned, the magnetism of those programs is just incredible, and I find myself sitting there thinking, you know, Discovery ought to be on plasma TVs in every schoolroom in America, and there'd be so much interest as opposed to a sort of a very dry classroom approach. And I understand there has to be some of that, but -
 
 [02:23:57] Brian Greene:  
 Yeah, no, I agree. In fact, when we did our NOVA program, part of what we did was create a teacher's manual and make the DVD widely available so that it could be a teaching tool in schools. And to some extent, you know, it has been used in that way. But you know, one thing that I find striking is, you know, when you go to an elementary or junior high school, oftentimes there's a specialty teacher in music or art because those are fields which we view as requiring an expert. Why isn't there a specialty teacher always in the fields of math and in physics? I mean, those are equally difficult and equally specialized fields. But oftentimes, it's the same teacher that has to be responsible for math and science and English and history, and that's such a huge burden. I think if we really put the resources in, we'd have specialists to teach the fields that are difficult, like math and science, and perhaps make use of the resources that you're mentioning. You know the Discovery programs, the NOVA programs, that make science the most exciting subject.
@@ -1653,7 +1653,7 @@ Yes, indeed.
 So you know, I'm open to it, but I consider it to be a rather excessive way of interpreting the rules of quantum physics. But maybe it will be the one that we're led to when you know the final I is dotted and T is crossed. That's possible.
 
 [02:28:54] Art Bell:  
-East of the Rockies, you're on the air with Professor Greene. Hi,
+East of the Rockies, you're on the air with Professor Greene. Hi.
 
 [02:28:57] Caller 12 (Bob):  
 Bob of Mansfield, Ohio. It's been announced that the children downwind of Chernobyl have higher reaction rates and higher IQs than neighboring children. And to the extent that the human mind is a quantum calculator, does Professor Greene have an explanation for this?
@@ -1704,16 +1704,16 @@ Yeah, absolutely, and this has been documented certainly in you know weather sys
 Well, I hope it is all that ordered. Professor Brian Greene is my guest. Good morning in the darkness, which is where we operate most of the time. This is Coast to Coast AM, and I'm Art Bell.
 
 [02:34:10] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033, from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:51] Art Bell:  
 Good morning. You're traveling in time this morning with Professor Brian Greene. The stuff we're all made of, really-that's what we're talking about. The matter that we're all made of. What we don't know is how we got made, right? From the high desert, it all continues with you in a moment. Well, all right. Interestingly, you just had to know it would come. Melissa from I don't know where she's writing from quotes an article in the Sun. That's the UK Sun, entitled "Mutant Children Are Best." The Chernobyl nuclear disaster has spawned a generation of mutant, super-brainy children. Kids growing up in areas damaged by radiation from the plant do, in fact, have a higher IQ and faster reaction time. Hope this helps. Well, it helps, but it just piques my curiosity intensely, Professor. That is strange, isn't it?
 
 [02:36:08] Brian Greene:  
-It sounds strange, and again, I don't know anything about it, and I wouldn't use the Sun as a primary source. But you know, curious.
+It sounds strange, and again, I don't know anything about it, and I wouldn't even use the Sun as a primary source. But you know, curious.
 
 [02:36:16] Art Bell:  
-At least not a primary source in that sense. Yeah. First time caller line, you're on the air with Professor Brian Greene. Good morning.
+At least not a primary source in that sense. Yeah. First-time caller line, you're on the air with Professor Brian Greene. Good morning.
 
 [02:36:23] Caller 14:  
 Good morning, Professor. I wanted to know about the. You're talking about the time travel and the timeline, and you were saying something about the three different the past, present, and future. All three being both independent of themselves, but also functioning at the same time. Would that not also create, in a sense, a way where no matter what you did, you could not affect the future, and no matter what you did in the past couldn't affect the future, and no matter what you were doing in the present, it was already predetermined by what your future already has in store?
@@ -1950,7 +1950,7 @@ How many years away from fusion might we be?
 I don't know. Again, I wish I could predict the rate of scientific progress. People have been working on fusion for a long time, with only limited progress. We need some, you know, wonderful new idea, wonderful new approach, wonderful new technology, and the wonderful thing about science is that breakthroughs do happen at the least expected moment. So who knows? Maybe it's not that far off.
 
 [02:51:54] Art Bell:  
-First time caller line, you're on the air with Professor Brian Greene. Good morning.
+First-time caller line, you're on the air with Professor Brian Greene. Good morning.
 
 [02:51:58] Caller 19:  
 Good morning, Art. Hi, Professor.
@@ -1989,7 +1989,7 @@ Good morning, Art. Good morning, Professor.
 Hi.
 
 [02:53:10] Caller 20:  
-If I can understand time travel as much as a layman can understand it, if you were able to propel yourself the speed of light squared, 186,000 miles per second squared, that's when you're able to achieve time travel. Is that- am I somewhere near?
+If I can understand time travel as much as a layman can understand it, if you were able to propel yourself the speed of light squared, 186,000 miles per second squared, that's when you're able to achieve time travel. Is that - am I somewhere near?
 
 [02:53:23] Brian Greene:  
 No, at any speed you achieve time travel. If you walk across a room and walk back, you are actually a little bit younger than the person that was sitting still on the couch. The amount that you are younger, however, is so tiny it's a billionth of a billionth of a second. You don't notice it. So the faster you go, the more the time travel takes place, and the more manifest it becomes. Near the speed of light, it's the largest effect that it could be. So indeed, if you want to jump thousands of years into the future, that speed is what you need to achieve.
