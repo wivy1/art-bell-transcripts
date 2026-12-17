@@ -356,8 +356,8 @@ You're quietly learning how to pick up the pictures inside their minds, feel the
 
 And I thought, great, you know, I'm getting hoodwinked here. What kind of an idiot doesn't know that a cat likes to eat chicken? And then she says, "It needs to be white breast chunks in a light sauce."
 
-[00:45:45] Art Bell:  
-That sounds like him.
+[00:45:45] Amelia Kinkade:  
+Okay, that sounds like him.
 
 [00:45:47] Amelia Kinkade:  
 And then she said, "I'm asking him his favorite place to sit." And he tells me that he likes to sit on the back of a peach-colored armchair in your den, that has a big bay window overlooking it. And across the street, through that bay window, what he can see is a wooden fence, and behind that wooden fence is a little white terrier. And he goes over there and makes that dog bark.
