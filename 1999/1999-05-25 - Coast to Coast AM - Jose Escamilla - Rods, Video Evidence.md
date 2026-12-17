@@ -498,7 +498,7 @@ All right, all right. I'm sorry. Look, where - I just realized we're at the top 
 [00:35:13] Unknown Speaker 1:  
 Catch Art Bell 10 p.m. to 5 a.m. seven days a week on Hot Talk 105.1.
 
-[00:36:21] Ross Mitchell:  
+[00:36:21] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:36:57] Art Bell:  
@@ -762,7 +762,7 @@ Okay.
 [00:53:13] Art Bell:  
 And when we come back from the break, I'm going to now open the lines, all my lines, to anybody who has seen the video. If you've seen the video and you have questions and you have comments, then I want you to call me right now. Everybody else, this is your chance to get a picture of what people who have actually now seen this think. We're continuing to run it on streaming video, so if you've seen it, call me. If you haven't seen it, just lay back and listen to those who have, because they're here. They're all around us, everywhere. I'm Art Bell. This is Coast to Coast AM.
 
-[00:54:30] Ross Mitchell:  
+[00:54:30] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial one.
 
 [00:54:38] Art Bell:  
@@ -1437,7 +1437,7 @@ I never give up.
 [01:29:52] Art Bell:  
 All right, thank you very much. Jose, hold on, we're at the bottom of the hour. Yes, it really is very exciting. To see this is to challenge you. If you have the slightest open mind at all, you cannot look at this and not be challenged intellectually to know what it is that is living with us. Again, Jose's email address is skyfish at PacBell, P A C K B E L L dot net. Skyfish at PacBell dot net. If you have questions or contributions or you can help, then for heaven's sakes, email Jose Escamilla and let him know. Help him cut a path so we can figure out what we're living with on this planet.
 
-[01:30:48] Ross Mitchell:  
+[01:30:48] Ross Mitchell (recording):  
 On the Premiere Radio Network.
 
 [01:30:50] Art Bell:  
@@ -1893,7 +1893,7 @@ I strongly believe that our continuing engagement with China has produced benefi
 [01:55:02] Jason Walker:  
 And Beijing's reaction? A spokesman for the Foreign Ministry says the report is designed to incite anti-China sentiment following the recent bombing of the Chinese embassy in Belgrade. This is USA Radio News.
 
-[01:56:15] Ross Mitchell:  
+[01:56:15] Ross Mitchell (recording):  
 This is a special edition of Dreamland with Linda Moulton Howe. To call Linda from east of the Rockies dial 1-800-825-5033. West of the Rockies 1-800-618-8255. Now filling in for Art Bell, here's Linda Moulton Howe.
 
 [01:56:37] Linda Moulton Howe:  
