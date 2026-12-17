@@ -1264,19 +1264,19 @@ No, it's true. That is certainly true. true. All right, Joy, stand by. We're at 
 Joy Gilbert, abductee, now back.
 
 [01:10:16] Art Bell:  
-Dear Art, a few minutes ago, a caller asked how he might seek an abduction experience. Another caller asked the same question during your interview with Michelle LaVigne. Do you know Michelle, by the way?
+"Dear Art, a few minutes ago, a caller asked how he might seek an abduction experience. Another caller asked the same question during your interview with Michelle LaVigne." Do you know Michelle, by the way?
 
 [01:10:28] Joy Gilbert:  
 No.
 
 [01:10:28] Art Bell:  
-Okay, she's another and it's a simple answer. I'm told. Michelle said during her interview, spouses of abductees often get abducted. The answer then is, if you want to become an abduct an abductee, try marrying one. Would that be a good bet?
+Okay, she's another and it's a simple answer. I'm told. "Michelle said during her interview, spouses of abductees often get abducted. The answer then is, if you want to become an abduct an abductee, try marrying one." Would that be a good bet?
 
 [01:10:46] Joy Gilbert:  
 Wonderful. I think that the problem is not not being abducted. It's the mat. It's the matter of being aware of what's happening in your sleep and what's happening to your life. So I think being awareness, greater awareness, which can come about by focusing more on yourself and meditation and those kinds of self development kinds of things, are are benefit to becoming aware of what's happening. Like I said earlier, I believe everyone is having these experiences.
 
 [01:11:22] Art Bell:  
-All right. Art, thanks for having controversial guests on your show it broadens our perspectives. Well, that's what the show is for. Please ask your guests to explain in some more detail her life's purpose, what kind of knowledge, or what is she supposed to reactivate in people, and what will happen afterwards.
+All right. "Art, thanks for having controversial guests on your show. It broadens our perspectives." Well, that's what the show is for. "Please ask your guests to explain in some more detail her life's purpose, what kind of knowledge, or what is she supposed to reactivate in people, and what will happen afterwards."
 
 [01:11:41] Joy Gilbert:  
 What I'm supposed to activate in people is their DNA, their cellular structure. So by seeing me, hearing me, no matter how people react, positive or negative, they are experiencing the energy that flows through me. When I was taken on the ship, been told it's time to remember. It was very. I did not at the end of that evening want to come back. Art. I did not want to come back into this form because the love and the feelings of being at one with them was so powerful. And in order to for me to understand what I had to do here, the doctor told me that I had to be here until 2034. And I, like many people who exist here, like you, like other people, serve a purpose in helping people awaken.
