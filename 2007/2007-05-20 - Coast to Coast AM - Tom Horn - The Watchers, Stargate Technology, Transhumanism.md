@@ -32,7 +32,7 @@ Yeah, this is Steve calling from Reno.
 Yes, Steve. Hi.
 
 [00:13:57] Caller 1 (Steve):  
-Boy, I finally got through. I don't know how many times I've been trying to get hold of you. It's always busy signal.
+Boy, I finally got through. I don't know how many times I've been trying to get a hold of you. It's always busy signal.
 
 [00:14:01] Art Bell:  
 Well, here you are.
@@ -68,7 +68,7 @@ Well, I thought because I could have sworn last year something he was offering s
 No, sir, not that I'm aware of.
 
 [00:15:11] Caller 1 (Steve):  
-Sure, you know, you're talking about the global warming and stuff. I remember a few weeks ago I saw on the History Channel they talk about the in the Corn Belt where they grow that corn, and they had a little blurb saying that 4,000 gallons of water is transpired from every acre of corn. You know, out there in the Ogallala Aquifer, which pretty much is probably going to suck that dry, and that's what I'm thinking is causing most of the global warming there, because water vapor is a big greenhouse gas, and so, and of course, even when it rains in the Midwest, it doesn't replenish everything that we pull out. And they were talking about carbon dioxide. Well, carbon dioxide is heavier than the atmosphere, so it's going to stay pretty much, you know.
+Sure, you know, you're talking about the global warming and stuff. I remember a few weeks ago I saw on the History Channel they talk about the in the Corn Belt where they grow all that corn, and they had a little blurb saying that 4,000 gallons of water is transpired from every acre of corn. You know, out there in the Ogallala Aquifer, which pretty much is probably going to suck that dry, and that's what I'm thinking is causing most of the global warming there, because water vapor is a big greenhouse gas, and so, and of course, even when it rains in the Midwest, it doesn't replenish everything that we pull out. And they were talking about carbon dioxide. Well, carbon dioxide is heavier than the atmosphere, so it's going to stay pretty much, you know.
 
 [00:16:03] Art Bell:  
 Well, they're claiming carbon dioxide is the main problem that we have, and I will continue to have experts on, but I don't think there's a whole lot of debate about it anymore. I think that most mainstream scientists are getting behind the concept that what we're putting into the atmosphere is doing what we're beginning to observe here on the ground and in the air around us, I think that argument is pretty much closing off. Wildcard line, you're on the air.
@@ -290,7 +290,7 @@ Yeah, I want to know. Please, I want to know if the Earth's getting bigger becau
 You want to know if the Earth is getting bigger?
 
 [00:24:55] Caller 5:  
-Yeah, because of over a thousand years, all these trees grow and cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
+Yeah, because of over a thousand years, all these trees grow and we're cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
 
 [00:25:06] Art Bell:  
 I don't think so.
@@ -320,7 +320,7 @@ I have wanted to talk to you for a long time. I want to make three comments. Num
 Well, look, we just we all have different styles, and number two?
 
 [00:26:17] Caller 6:  
-I wanted to ask you. A few months ago, you had a caller on that purported to be abducted by aliens any number of times. In fact, you were so interested in him that you kept him on like an extra hour.
+I wanted to ask you. A few months ago, you had a caller on that purported to be abducted by aliens any number of times. In fact, you were so interested in him that you even kept him on like an extra hour.
 
 [00:26:27] Art Bell:  
 Oh, yes.
@@ -640,7 +640,7 @@ And so I don't know what happened, but anyway, this is a treat. And as far as me
 Wow.
 
 [00:42:30] Tom Horn:  
-Search today. So anyway, we're happy about all of that. We also own a publishing house, Anomalous Publishing, that's about two years old. That's doing well. We're kind of just hand-picking who we want to publish but we're publishing material that's, you know, it's more the metaphysical, esoteric type of information. And the thing that, you know, I would say that probably what my wife and I love most of all, besides each other and our kids, is this personal research into things that interest us, which of course led to the writing of the last two books, the new one, Nephilim Stargates, which we're probably talking about tonight, and then the one that you mentioned, the Ahriman Gate, that came out last year, and that book has done very well. We're very happy with the way that it's done. It's been, I think, number 23 in the whole CBA market for more than a year.
+Search today. So anyway, we're happy about all of that. We also own a publishing house, Anomalous Publishing, that's about two years old. That's doing well. We're kind of just hand-picking who we want to publish but we're publishing material that's, you know, it's more of the metaphysical, esoteric type of information. And the thing that, you know, I would say that probably what my wife and I love most of all, besides each other and our kids, is this personal research into things that interest us, which of course led to the writing of the last two books, the new one, Nephilim Stargates, which we're probably talking about tonight, and then the one that you mentioned, the Ahriman Gate, that came out last year, and that book has done very well. We're very happy with the way that it's done. It's been, I think, number 23 in the whole CBA market for more than a year.
 
 [00:43:32] Art Bell:  
 Wow!
@@ -895,7 +895,7 @@ No. Okay, let's try and do this without Bible quotes.
 Oh, I understand.
 
 [01:33:50] Art Bell:  
-Okay, can we do that? Can we talk about this without a constant stream of Bible quotes? I need to try to understand what you're putting together here. You believe that the ancients, if I'm getting this right, that angels fell mixed with human beings, that the cradle of civilization certainly was in Iraq. And beyond that, you're talking about modern science and what we're doing in terms of mixing human and animal genetics. I'm with you there, but I'm not getting the whole picture. I guess.
+Okay, can we do that? Can we talk about this without a constant stream of Bible quotes? I need to try to understand what you're putting together here. You believe that the ancients, if I'm getting this right, that the angels fell mixed with human beings, that the cradle of civilization certainly was in Iraq. And beyond that, you're talking about modern science and what we're doing in terms of mixing human and animal genetics. I'm with you there, but I'm not getting the whole picture. I guess.
 
 [01:34:26] Tom Horn:  
 Well, just that we may be repeating a science that has occurred once before in history, which was conducted by these super intelligences that are identified as the Watchers, and that the ancient record, not just the Bible, discusses that activity in terms of them. The you know the word is sinning, but using women, animals, even plant life, and that they used that mix to create for themselves some pathway through which they could extend themselves into our reality. Now, so for to me, the concept of hidden, unseen intelligence that somehow, at times, and for reasons that we might not understand, can reach through from another world and touch us is something that intersects with our humanity on so many different levels, including spiritually. And sometimes, Art, it seem it has seemed to me as if this is happening in staged events that occur as we can accept or absorb the ramifications.
@@ -952,7 +952,7 @@ Well, I mean, when I was a child, my dad was a police officer. He also worked wi
 Oh yes, I interviewed Travis a number of times along with his coworkers. It's a very believable abduction story.
 
 [01:42:01] Tom Horn:  
-I think it is believable. I mean, I don't know Travis. I've never met him, but I've talked to Stanton Friedman. Friedman knows him, and he believes his story is true. And I don't know whether his story was connected at all with what my dad had discovered. My dad worked for Del Webb for a long time. Dad was connected on both sides of the law, if you know what I mean. And what I do know, though, is that after his original discovery, and this happened, you have to keep in mind. Here we are, very conservative family. I mean, we don't. There was nothing about aliens or anything that really there was even no classical definitions of it back then. And my aunt, who lived just down the road from us, right after Dad made that discovery, comes up to our house, face ashen white, telling my mother that she had seen some large circular thing hovering above our house. And Mom went outside and didn't see anything. It was a just a few days after that, and I remember this night vividly, that I was asleep, maybe two o'clock in the morning, and all of a sudden my sister, my older sister, begins screaming in a way that you never want to hear a human scream. And I jumped up, as well as did everybody else in the household. We ran into her room, and she was sitting up in bed with her eyes like silver dollars. My dad immediately made me and my brother go back to our room, and it wasn't until years later. In fact, I was pastoring before I knew what that story was about, and my mother told me that she that my sister had woke up in the middle of the night, heard kind of a clicking sound, and felt something touch her feet, and she woke up, and there was light coming in from the bathroom because we always left the light on in the bathroom, and here are these three small bulbous headed beings that today you would just you would classify them as your typical alien greys, but back then there wasn't any description of them, and they were next to her bed, and they were whispering something, or they were talking in a really low voice.
+I think it is believable. I mean, I don't know Travis. I've never met him, but I've talked to Stanton Friedman. Friedman knows him, and he believes his story is true. And I don't know whether his story was connected at all with what my dad had discovered. My dad worked for Del Webb for a long time. Dad was connected on both sides of the law, if you know what I mean. And what I do know, though, is that after his original discovery, and this happened, you have to keep in mind. Here we are, a very conservative family. I mean, we don't. There was nothing about aliens or anything that really there was even no classical definitions of it back then. And my aunt, who lived just down the road from us, right after Dad made that discovery, comes up to our house, face ashen white, telling my mother that she had seen some large circular thing hovering above our house. And Mom went outside and didn't see anything. It was a just a few days after that, and I remember this night vividly, that I was asleep, maybe two o'clock in the morning, and all of a sudden my sister, my older sister, begins screaming in a way that you never want to hear a human scream. And I jumped up, as well as did everybody else in the household. We ran into her room, and she was sitting up in bed with her eyes like silver dollars. My dad immediately made me and my brother go back to our room, and it wasn't until years later. In fact, I was pastoring before I knew what that story was about, and my mother told me that she that my sister had woke up in the middle of the night, heard kind of a clicking sound, and felt something touch her feet, and she woke up, and there was light coming in from the bathroom because we always left the light on in the bathroom, and here are these three small bulbous headed beings that today you would just you would classify them as your typical alien greys, but back then there wasn't any description of them, and they were next to her bed, and they were whispering something, or they were talking in a really low voice.
 
 It wasn't English; she didn't have no idea what they were saying, but it just terrified her. And she was looking at them, trying to figure out whether she was asleep, having a nightmare, or whether this was really happening. But her senses told her it was really happening. And these things seemed to have an interest in her feet and her legs, and so they were touching her feet and her legs. And then they one of them walked up and laid its hand on her head. And when it did, she started screaming. Now, Art, that experience didn't stop there; it continued, continues. And what you have to understand is that we this was simply not something that could be adaptable to our world view.
 
@@ -1092,7 +1092,7 @@ Anyway, I wanted to talk to you. You mentioned something about the Stargate, and
 Well, personally, I mean, I wouldn't know, but I do think that the explanations that we've been given so far, in my opinion, don't hold water.
 
 [02:00:22] Art Bell:  
-I think almost all of us agree on that, Tom. Yeah. The question was, though, could it be the Ark of the Covenant? Could it be something?
+I think almost all of us agree on that, Tom. Yeah. The question was, though, could it be the Ark of the Covenant or could it be something?
 
 [02:00:28] Tom Horn:  
 It's possible. I think we went there for something, and it could be that we had intelligence that told us that there were things in specific areas. It was you know it was interesting that all of the pre-invasion press all had to do with how we were going to go there. Not only would we be accepted with open arms, but we were going to make sure that infrastructure was taken care of. We were going to take care of the Iraqis.
@@ -1203,7 +1203,7 @@ You know, I'm like I said earlier on this program. I'm neither a scientist. I'm 
 But when you don't know the answer to a question, just better to say you don't know. Terry in Wisconsin, you're on with Tom Horn.
 
 [02:14:39] Caller 18 (Terry):  
-Hi Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or were going to do with her. And I'd be interested to hear what you have to say about that.
+Hi Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by it, but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or were going to do with her. And I'd be interested to hear what you have to say about that.
 
 [02:15:20] Art Bell:  
 Okay, did the encounters recur, Tom?
