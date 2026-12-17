@@ -17,13 +17,13 @@ Virginia, huh? I thought it was West Virginia.
 We're building a hospital in West Virginia, but you can't raise money in West Virginia, and that's my job.
 
 [00:03:29] Art Bell:  
-Raising money. In other words, you obviously want to finish your project, right?
+Raising money? In other words, you obviously want to finish your project, right?
 
 [00:03:35] Patch Adams:  
 Well, we're in our thirty-first year. I thought it would take four.
 
 [00:03:40] Art Bell:  
-Yeah, that's a pretty long haul, isn't it? To live with an unrealized dream.
+Yeah, that's a pretty long haul, isn't it, to live with an unrealized dream?
 
 [00:03:47] Patch Adams:  
 Well, it's not really safe to say it was unrealized. I mean, really important for people who want to create things or to have their intentions come true that they see each day as it being real. Because Gesundheit has been living every day for over thirty years now. It's not waiting to happen for a building in West Virginia.
@@ -47,10 +47,10 @@ It's well, it's one of the biggest ones, that's for sure. All businesses. Rememb
 Well, that's certainly the message our children get.
 
 [00:05:12] Art Bell:  
-Mm-hmm. Well, I guess they're taught to survive in the atmosphere that we have in America. Economically, their parents naturally would teach them to survive in the atmosphere that exists out there, and so it's propagated, right?
+Mm-hmm. Well, I guess they're taught to survive in the atmosphere that we have in America, economically. Their parents naturally would teach them to survive in the atmosphere that exists out there, and so it's propagated, right?
 
 [00:05:28] Patch Adams:  
-Right. Well, even more dangerous than just surviving in it, there's an undercurrent that children hear, that to excel in it and to go to the, kind of a who wants to be a millionaire, has a huge number of listeners because they want to be the millionaires. It's just it's not a matter of surviving; it's being the top consumer that is pushed on to the population, where surviving is a lot different than that.
+Right. Well, even more dangerous than just surviving in it, there's an undercurrent that children hear, that to excel in it and to go to the, kind of a... *Who Wants to Be a Millionaire* has a huge number of listeners because they want to be the millionaires. It's just it's not a matter of surviving; it's being the top consumer that is pushed on to the population, where surviving is a lot different than that.
 
 [00:05:55] Art Bell:  
 Well, they are the millionaires. They're ABC. They're billionaires. They're a big, gigantic corporation, no question about it. And it's a popular show. I don't know why. Why do you think it's so popular?
@@ -62,10 +62,10 @@ I think there are a number of reasons. One, people have been so dumbfied by the 
 Depressed and anxious,
 
 [00:07:00] Patch Adams:  
-And the message of our society, and implied in the statement of the show, who wants to be a millionaire? If you actually ask people, most everybody does. It is a much closer definition of success than being a good friend.
+And the message of our society, and implied in the statement of the show, *Who Wants to Be a Millionaire?*, if you actually ask people, most everybody does. It is a much closer definition of success than being a good friend.
 
 [00:07:19] Art Bell:  
-Well, I'm not. You know what? I'm not sure that's as universally true as it was. I think it's generally true, but I think that there are changes that are beginning to take place in with regard to people's spirituality. You notice any of that?
+Well, I'm not. You know what? I'm not sure that's as universally true as it was. I think it's generally true, but I think that there are changes that are beginning to take place in... with regard to people's spirituality. You notice any of that?
 
 [00:07:38] Patch Adams:  
 Well, I mean, on the microcosm, one could say they see a lot of it. But we could take people, number of people that said they belong to the Christian Church, and I wouldn't take that as figure as to be the number of people who are actually Christians. That for me probably less than five percent of Christians actually are, because Christ's message is to serve, to live a life in service and caring for others. So unless you're doing that, you're not really a Christian. You're just hovering. And I think the same is true. I think there is a hunger for people to have meaning in their life, and the spiritual life is one area to have meaning.
