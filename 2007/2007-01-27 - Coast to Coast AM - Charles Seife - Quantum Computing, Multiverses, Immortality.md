@@ -122,10 +122,19 @@ Oh, Art, so I'm so excited to talk with you. I've been trying for years. My boyf
 Oh well, thank you.
 
 [00:26:22] Caller 3 (Carol):  
-And we both know, met Shorty in Vista, California, which is about 50 miles north from us, who is a ham radio operator. He said he. You know Shorty?
+And we both know, met Shorty in Vista, California, which is about 50 miles north from us, who is a ham radio operator. He said he.
+
+[00:26:31] Art Bell:  
+You know Shorty?
 
 [00:26:32] Art Bell:  
-Yeah. Know Shorty. Yes. Shorty and I go back about 20 years or so, actually 25 or 30 years.
+You know Shorty?
+
+[00:26:33] Caller 3 (Carol):  
+Yes.
+
+[00:26:34] Art Bell:  
+Shorty and I go back about 20 years or so, actually 25 or 30 years.
 
 [00:26:38] Caller 3 (Carol):  
 I'm embarrassed to say this. My palms are sweating. I'm just so happy. If it wasn't for Daryl, I would not be listening to you.
